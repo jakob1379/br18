@@ -1335,5 +1335,593 @@
   "hvor": "lov-boligreguleringsloven.identifikatorer",
   "handling": "ret",
   "grund": "Rækkefølgen af de sidste ændringslove er ikke vist, så teksten siger 'bl.a.'. Registrets egen ændringsliste for loven nævner de to love som de sidste i 2020."
+ },
+ {
+  "id": "a17-2444",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.hjemmel",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2445",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.dokumenttyper",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2446",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.url",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2447",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.adgang",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2448",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.identifikatorer",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2449",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.licens",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2450",
+  "batch": "28",
+  "hvor": "kilde-danish-law-mcp.opdatering",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3397",
+  "batch": "28",
+  "hvor": "kant kilde-danish-law-mcp|henviser_til|kilde-retsinformation",
+  "handling": "uaendret",
+  "grund": "Eneste kilde er arkivet på GitHub, som ikke er åbnet. Oplysningen er hverken vist eller modbevist. Teksten er uændret."
+ },
+ {
+  "id": "a17-3032",
+  "batch": "28",
+  "hvor": "kant naevn-konkurrenceankenaevnet|klageinstans|tilsyn-vandsektortilsynet",
+  "handling": "bekraeft",
+  "grund": "Kendelserne om Aalborg Kloak, Vejle Spildevand og BIOFOS er taget ud, fordi de ikke er vist på en officiel side. De er ikke modbevist."
+ },
+ {
+  "id": "a17-1794",
+  "batch": "28",
+  "hvor": "naevn-konkurrenceankenaevnet.dokumenttyper",
+  "handling": "ret",
+  "grund": "At kendelser er bindende, er sat til ukendt, fordi ingen læst side siger det. De er meget sandsynligt bindende."
+ },
+ {
+  "id": "a17-1794",
+  "batch": "28",
+  "hvor": "naevn-konkurrenceankenaevnet.hjemmel",
+  "handling": "ret",
+  "grund": "Fra 1/1/2027 udpeger Nævnenes Hus' direktør, ikke ministeren, nævnets medlemmer (BEK nr. 1115 af 30/11/2026). Hjemmelsteksten skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-2414",
+  "batch": "28",
+  "hvor": "vejl-nationale-interesser.hjemmel",
+  "handling": "ret",
+  "grund": "Ingen læst side viser den nuværende ministers titel, så teksten siger, hvad loven kalder ministeren."
+ },
+ {
+  "id": "a17-2309",
+  "batch": "28",
+  "hvor": "tilsyn-vandsektortilsynet.tidligere_navne",
+  "handling": "ret",
+  "grund": "Noten på det tidligere navn siger, at ikrafttrædelsesdatoen kun er set i lovforslaget; loven selv viser 1/7/2024. Navnet er sandsynligt og var ikke med i efterprøvningen."
+ },
+ {
+  "id": "a17-3268",
+  "batch": "29",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-habitat",
+  "handling": "ret",
+  "grund": "Ministeriet for Natur og Dyrevelfærd står som bekendtgørelsens ministerium og i noten, men der er ingen ressortansvar-kant til bekendtgørelsen. Det bør afgøres, om den skal oprettes."
+ },
+ {
+  "id": "a17-2266",
+  "batch": "29",
+  "hvor": "tf-braendbare-faste-stoffer.dokumenttyper",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: mængdegrænserne er rettet efter § 2, stk. 3, og resten er vist."
+ },
+ {
+  "id": "a17-2794",
+  "batch": "29",
+  "hvor": "kant lov-co2-kvoteloven|hjemmel_for|sty-energistyrelsen",
+  "handling": "ret",
+  "grund": "BEK nr. 244/2026 er beholdt som kilde, fordi den gælder til 1/1/2027, hvor BEK nr. 1439/2026 afløser den. Kilden skal skiftes fra den dato."
+ },
+ {
+  "id": "a17-0611",
+  "batch": "29",
+  "hvor": "eu-dir-2003-87.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn. Sætningen om, at senere ændringer er vedtaget efter Lissabon-traktaten, ser forkert ud, for direktiv 2009/29/EF er fra 23/4/2009. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0613",
+  "batch": "29",
+  "hvor": "eu-dir-2003-87.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0614",
+  "batch": "29",
+  "hvor": "eu-dir-2003-87.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: ændringen ved forordning 219/2009. Teksten er uændret."
+ },
+ {
+  "id": "a17-2991",
+  "batch": "29",
+  "hvor": "kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2023-959",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: lovforslagets nummer L 81. Teksten er uændret."
+ },
+ {
+  "id": "a17-3113",
+  "batch": "29",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-co2-kvoteloven",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: lovforslagets nummer L 81. Teksten er uændret."
+ },
+ {
+  "id": "a17-2199",
+  "batch": "29",
+  "hvor": "sty-kystdirektoratet.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Ændringen af BEK 580/2013 er ikke vist med citat. BEK nr. 269/2020 gælder, men den er ældre end flytningen til Miljøstyrelsen i 2024. Teksten er uændret."
+ },
+ {
+  "id": "a17-1973",
+  "batch": "29",
+  "hvor": "plan-risikostyringsplaner.adgang",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: dagsordensbilag. Teksten er uændret."
+ },
+ {
+  "id": "a17-2850",
+  "batch": "29",
+  "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|kommune-alle",
+  "handling": "ret",
+  "grund": "Aabenraa-eksemplet er taget ud, fordi siden ikke kunne hentes. Det er ikke modbevist."
+ },
+ {
+  "id": null,
+  "batch": "29",
+  "hvor": "bek-co2-kvoter.navn",
+  "handling": "bekraeft",
+  "grund": "Navnet er misvisende: BEK nr. 1453 af 01/12/2025 er en ny hovedbekendtgørelse, der ophævede BEK nr. 1386 af 02/12/2024. Navne var ikke med i efterprøvningen."
+ },
+ {
+  "id": "a17-1828",
+  "batch": "30",
+  "hvor": "naevn-procesbevillingsnaevnet.url",
+  "handling": "saenk",
+  "grund": "Den foreslåede markering var ukendt for leksikonadressen. Den nye adresse er vist på Justitsministeriets side og har derfor fået sandsynlig."
+ },
+ {
+  "id": "a17-1829",
+  "batch": "30",
+  "hvor": "naevn-procesbevillingsnaevnet.identifikatorer",
+  "handling": "saenk",
+  "grund": "Feltet er beholdt med mærket ukendt. Det bør afgøres, om tomme felter skal fjernes."
+ },
+ {
+  "id": "a17-1827",
+  "batch": "30",
+  "hvor": "naevn-procesbevillingsnaevnet.dokumenttyper",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Bemærkningen 'kan ikke påklages; ikke alle afgørelser begrundes' er taget ud, fordi den ikke er vist. At afgørelserne er bindende, er sluttet ud fra, at anken kræver nævnets tilladelse."
+ },
+ {
+  "id": "a17-1965",
+  "batch": "30",
+  "hvor": "plan-natura2000-planer.opdatering",
+  "handling": "ret",
+  "grund": "To officielle sider angiver hver sin slutdato for høringen, 20. og 25. maj 2022. Datoen er taget ud."
+ },
+ {
+  "id": "a17-2798",
+  "batch": "30",
+  "hvor": "lov-domstolsstyrelsesloven.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Lovforslagets nummer L 275 er taget ud af kanten, men står stadig her og i nodens og styrelsens noter. Det er ikke vist, og samlingen 1996-97 passer dårligt til en lov fra juni 1998."
+ },
+ {
+  "id": "a17-0495",
+  "batch": "30",
+  "hvor": "dom-domstolene.url",
+  "handling": "uaendret",
+  "grund": "domstol.dk svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2157",
+  "batch": "30",
+  "hvor": "sty-domstolsstyrelsen.url",
+  "handling": "uaendret",
+  "grund": "domstol.dk svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2158",
+  "batch": "30",
+  "hvor": "sty-domstolsstyrelsen.adgang",
+  "handling": "uaendret",
+  "grund": "domstol.dk svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2159",
+  "batch": "30",
+  "hvor": "sty-domstolsstyrelsen.identifikatorer",
+  "handling": "uaendret",
+  "grund": "domstol.dk svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0494",
+  "batch": "30",
+  "hvor": "dom-domstolene.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At domme og kendelser er bindende, er sluttet ud fra retsplejelovens § 478 om fuldbyrdelse. Teksten er uændret."
+ },
+ {
+  "id": "a17-3150",
+  "batch": "30",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoemaalsloven",
+  "handling": "ret",
+  "grund": "Teksten siger, at § 47 a gælder fra 1/1/2027. Den skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-0516",
+  "batch": "31",
+  "hvor": "eu-dec-2000-367.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0519",
+  "batch": "31",
+  "hvor": "eu-dec-2000-367.opdatering",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0582",
+  "batch": "31",
+  "hvor": "eu-dir-2000-60.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0715",
+  "batch": "31",
+  "hvor": "eu-dir-2012-18.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0721",
+  "batch": "31",
+  "hvor": "eu-dir-2012-27.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0756",
+  "batch": "31",
+  "hvor": "eu-dir-2014-35.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0816",
+  "batch": "31",
+  "hvor": "eu-dir-2023-1791.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0818",
+  "batch": "31",
+  "hvor": "eu-dir-2023-1791.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0844",
+  "batch": "31",
+  "hvor": "eu-dir-2024-1785.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0846",
+  "batch": "31",
+  "hvor": "eu-dir-2024-1785.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0982",
+  "batch": "31",
+  "hvor": "eu-reg-2024-1681.tidligere_navne[Kommissionens beslutning 2000/367/EF]",
+  "handling": "uaendret",
+  "grund": "En ophævet beslutning, som en forordning afløser, er næppe forordningens tidligere navn. Det bør afgøres. EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0985",
+  "batch": "31",
+  "hvor": "eu-reg-2024-1681.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0987",
+  "batch": "31",
+  "hvor": "eu-reg-2024-1681.identifikatorer",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2566",
+  "batch": "31",
+  "hvor": "kant eu-reg-2024-1681|henviser_til|eu-dec-2000-367",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med robotværn, og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Teksten er uændret."
+ },
+ {
+  "id": "a17-0855",
+  "batch": "31",
+  "hvor": "eu-dir-2024-3019.hjemmel",
+  "handling": "ret",
+  "grund": "Sætningen om verserende annullationssøgsmål er taget ud, fordi ingen læst side viser den. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-0176",
+  "batch": "31",
+  "hvor": "bek-elmateriel.hjemmel",
+  "handling": "ret",
+  "grund": "Retsinformation viser en ændringslov til produktloven fra 15/12/2026. Det er ikke undersøgt, om den ændrer de nævnte paragraffer."
+ },
+ {
+  "id": "a17-2912",
+  "batch": "31",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-elmateriel",
+  "handling": "ret",
+  "grund": "Retsinformation viser en ændringslov til produktloven fra 15/12/2026. Det er ikke undersøgt, om den ændrer de nævnte paragraffer."
+ },
+ {
+  "id": "a17-0178",
+  "batch": "31",
+  "hvor": "bek-elmateriel.url",
+  "handling": "bekraeft",
+  "grund": "Adressen viser den oprindelige tekst fra 2021 og ikke ændringen ved BEK nr. 487/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-1193",
+  "batch": "32",
+  "hvor": "kilde-parallelsamfundslister.identifikatorer",
+  "handling": "uaendret",
+  "grund": "Feltet har ingen værdi, kun kilder, der svarer HTTP 404. Det bør afgøres, om tomme felter skal fjernes. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3272",
+  "batch": "32",
+  "hvor": "kilde-parallelsamfundslister.note",
+  "handling": "ret",
+  "grund": "At Social- og Boligministeriet udgav 2025-listen, står kun i nodens note. Kilden på sm.dk svarer HTTP 404."
+ },
+ {
+  "id": "a17-3067",
+  "batch": "32",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|kilde-parallelsamfundslister",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 514/2026 § 20 overfører indsatsen mod parallelsamfund til Udlændinge- og Integrationsministeriet. Kanten bygger på almene boliger og på, hvem der udgiver listerne. Teksten er uændret."
+ },
+ {
+  "id": "a17-1192",
+  "batch": "32",
+  "hvor": "kilde-parallelsamfundslister.adgang",
+  "handling": "ret",
+  "grund": "Ældre lister og versioner med bedre tilgængelighed er taget ud, fordi de ikke er vist på en læst side. De er ikke modbevist."
+ },
+ {
+  "id": "a17-1767",
+  "batch": "32",
+  "hvor": "naevn-ekspropriationskommissionerne.dokumenttyper",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: alle tre typer står nu som ukendt, så intet udsagn om bindende virkning mangler belæg."
+ },
+ {
+  "id": "a17-1335",
+  "batch": "32",
+  "hvor": "lov-ekspropriationsprocesloven.hjemmel",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Teksten bygger på lovforslaget som fremsat og afstemningen. Lovens nummer og vedtagne tekst er ikke set, og den nye lov har ikke sin egen node."
+ },
+ {
+  "id": "a17-1766",
+  "batch": "32",
+  "hvor": "naevn-ekspropriationskommissionerne.hjemmel",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Datoen 1/9/2016 for Taksationssekretariatet er taget ud, fordi den ikke er vist. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-3110",
+  "batch": "32",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affaldsaktoer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Ministerens orientering af Folketingets udvalg er taget ud, fordi ft.dk ikke kunne læses. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2063",
+  "batch": "33",
+  "hvor": "std-ds-418.url",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2065",
+  "batch": "33",
+  "hvor": "std-ds-418.identifikatorer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2072",
+  "batch": "33",
+  "hvor": "std-ds-439.url",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2074",
+  "batch": "33",
+  "hvor": "std-ds-439.identifikatorer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2078",
+  "batch": "33",
+  "hvor": "std-ds-469.url",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2080",
+  "batch": "33",
+  "hvor": "std-ds-469.identifikatorer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Citatet står kun i webshopsidens indlejrede sidedata og ikke i den synlige tekst, så det kan ikke efterprøves og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2085",
+  "batch": "33",
+  "hvor": "std-ds-en-50110.licens",
+  "handling": "bekraeft",
+  "grund": "Citaterne fra Dansk Standards egen side gav et lavere mærke end det nuværende og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2064",
+  "batch": "33",
+  "hvor": "std-ds-418.adgang",
+  "handling": "bekraeft",
+  "grund": "Priserne på DS 418 er taget ud, fordi de ikke er vist på en læst side."
+ },
+ {
+  "id": "a17-2010",
+  "batch": "33",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.dokumenttyper",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: sideeksemplet om nye el- og gasforskrifter er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-2010",
+  "batch": "33",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.note",
+  "handling": "ret-og-saenk",
+  "grund": "Noten siger stadig, at rådet giver råd ved nye el- og gasforskrifter. Det er ikke vist på en læst side."
+ },
+ {
+  "id": "a17-2009",
+  "batch": "33",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at rådet første gang blev nedsat 1/1/2016. Teksten er uændret."
+ },
+ {
+  "id": "a17-2009",
+  "batch": "33",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.hjemmel",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 1170/2024 om rådet ophæves 1/1/2027 af BEK nr. 962/2026. Rådets og bekendtgørelsens status skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-3375",
+  "batch": "33",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "BEK nr. 1094/2021 ophæves 20/1/2027 af BEK nr. 961/2026. Kanten og bekendtgørelsens status skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-2080",
+  "batch": "33",
+  "hvor": "std-ds-469.identifikatorer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Tillægget DS 469:2013/Till.1:2026 findes, men er ikke nævnt på noden."
+ },
+ {
+  "id": "a17-1229",
+  "batch": "34",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.dokumenttyper",
+  "handling": "ret",
+  "grund": "CBS' bibliotek er ikke udgiverens eget sted, så værktøjet gav citaterne et lavere mærke og skrev ikke rettelsen. Den er indført i hånden, og mærket er uændret. Bogstaverne A og B for afdelingerne er ikke vist med citat."
+ },
+ {
+  "id": "a17-1205",
+  "batch": "34",
+  "hvor": "kilde-plandata.opdatering",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Årstallet 2025 for varslet til tredjeparter er taget ud, fordi det kun kan læses af filens oprettelsesdato."
+ },
+ {
+  "id": "a17-0419",
+  "batch": "34",
+  "hvor": "bek-udledning-forurenende-stoffer.dokumenttyper",
+  "handling": "ret",
+  "grund": "At vejledningen er vejledende, bygger på dens titel; teksten bruger ikke ordet."
+ },
+ {
+  "id": "a17-1958",
+  "batch": "34",
+  "hvor": "plan-lokalplan.adgang",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplet fra blivhoert.kk.dk. Teksten er uændret."
+ },
+ {
+  "id": "a17-1959",
+  "batch": "34",
+  "hvor": "plan-lokalplan.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplet Lokalplan 624. Teksten er uændret."
+ },
+ {
+  "id": "a17-2630",
+  "batch": "34",
+  "hvor": "kant plan-lokalplan|henviser_til|plan-kommuneplan",
+  "handling": "bekraeft",
+  "grund": "At en lokalplan i strid med kommuneplanen kræver et kommuneplantillæg, er sluttet ud fra to bestemmelser. Teksten er uændret."
+ },
+ {
+  "id": "a17-1890",
+  "batch": "34",
+  "hvor": "org-karnov-group.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Registreringsdatoen står kun i et privat virksomhedsregister. Teksten er uændret."
+ },
+ {
+  "id": "a17-1231",
+  "batch": "34",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.adgang",
+  "handling": "bekraeft",
+  "grund": "Betalingsmuren er sluttet ud fra udgiverens årsrapport og bibliotekets adgangsregler. Teksten er uændret."
  }
 ]

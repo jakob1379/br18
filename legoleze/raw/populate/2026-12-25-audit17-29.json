@@ -1052,7 +1052,7 @@
     {
      "type": "bekendtgørelse (teknisk forskrift)",
      "bindende": "bindende",
-     "note": "Bekendtgørelse med bilag 1 'Tekniske forskrifter for brændbare faste stoffer', som indeholder forebyggende og afhjælpende sikkerhedsforanstaltninger. Omfatter visse produktionsafsnit, hvor der kan forekomme brændbart støv, lagerafsnit med brændbart støv eller selvantændelige stoffer, indendørs oplag over 1.000 m³, siloer (over 200 m³ i en bygning, over 600 m³ i det fri) og oplag over 1.000 m³ i det fri. Eksempler på steder med fare for støveksplosion er spånsiloer på savværker, møbelfabrikker og snedkerier samt visse træ- og halmfyringsanlæg. Bilaget er opdelt i produktionsafsnit, lagerafsnit i bygning, oplag i silo i det fri og lagerafsnit i det fri. Forskriften har afløst bekendtgørelse nr. 523/1978, 76/1981, 77/1981, 613/1982 og 614/1982 og de tekniske forskrifter af 1. februar 1990."
+     "note": "Bekendtgørelse med bilag 1 'Tekniske forskrifter for brændbare faste stoffer', som indeholder forebyggende og afhjælpende sikkerhedsforanstaltninger. Omfatter visse produktionsafsnit, hvor der kan forekomme brændbart støv, lagerafsnit med brændbart støv eller selvantændelige stoffer, når oplaget er over 1.000 m³ i en bygning eller ligger i siloer (over 200 m³ i en bygning, over 600 m³ i det fri), og oplag over 1.000 m³ i det fri. Eksempler på steder med fare for støveksplosion er spånsiloer på savværker, møbelfabrikker og snedkerier samt visse træ- og halmfyringsanlæg. Bilaget er opdelt i produktionsafsnit, lagerafsnit i bygning, oplag i silo i det fri og lagerafsnit i det fri. Forskriften har afløst bekendtgørelse nr. 523/1978, 76/1981, 77/1981, 613/1982 og 614/1982 og de tekniske forskrifter af 1. februar 1990."
     }
    ],
    "belaeg": [
@@ -1107,6 +1107,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
      "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Lagerafsnit, jf. stk. 2, er kun omfattet af bekendtgørelsen, hvis oplaget er placeret 1) i en bygning, dog ikke en silo, hvor oplaget er større end 1.000 m 3"
     }
    ]
   },
@@ -1281,5 +1285,5 @@
   }
  ],
  "huller": [],
- "noter": "Navnet på noden bek-co2-kvoter er misvisende: BEK nr. 1453 af 01/12/2025 er en ny hovedbekendtgørelse, der ophævede BEK nr. 1386 af 02/12/2024. BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver gælder til 1/1/2027, hvor BEK nr. 1439 af 08/12/2026 afløser den."
+ "noter": "Navnet på noden bek-co2-kvoter er misvisende: BEK nr. 1453 af 01/12/2025 er en ny hovedbekendtgørelse, der ophævede BEK nr. 1386 af 02/12/2024. BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver gælder til 1/1/2027, hvor BEK nr. 1439 af 08/12/2026 afløser den. Mængdegrænserne for lagerafsnit i forskriften om brændbare faste stoffer er skrevet sammen med de lagerafsnit, de gælder for."
 }

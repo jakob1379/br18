@@ -696,7 +696,7 @@
    "id": "kilde-plandata",
    "felt": "opdatering",
    "frekvens": "løbende (kommunerne indberetter ved forslag, vedtagelse og aflysning)",
-   "versionshistorik": "Status forslag/vedtaget/aflyst. Delvise aflysninger registreres.",
+   "versionshistorik": "Status forslag/vedtaget/aflyst. Delvise aflysninger registreres. Ændringer for tredjeparter er varslet.",
    "belaeg": [
     {
      "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
@@ -717,6 +717,10 @@
     {
      "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
      "citat": "Endeligt kan planen aflyses, når den eventuelt erstattes af en ny plan eller kommunalbestyrelsen vedtager, at den ikke længere skal være gældende, og planen vil nu være i status ”Aflyst”."
+    },
+    {
+     "url": "https://www.plandata.dk/Media/638821343201526754/ndringer%20i%20Plandata_tredjeparter.pdf",
+     "citat": "Her er en orientering om, hvad vi forventer af ny udvikling på Plandata-systemet i den kommende tid, som kan have relevans for jeres systemer."
     }
    ]
   },
@@ -1141,5 +1145,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Varslet til tredjeparter er sat ind igen i Plandatas historik uden årstal."
 }

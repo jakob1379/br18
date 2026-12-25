@@ -118,7 +118,7 @@
    "from": "sty-sikkerhedsstyrelsen",
    "type": "udsteder",
    "to": "bek-maskiner",
-   "beskrivelse": "Historisk: BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen",
+   "beskrivelse": "BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen. Den gælder til 20/1/2027, hvor BEK 961/2026 ophæver den.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
@@ -127,6 +127,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
      "citat": "BEK H#LOKDOK04 B B20210109405 CQ001786 223619 Bekendtgørelse om maskiner 2021 2021-06-01"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "træder i kraft den 20. januar 2027"
     }
    ]
   },
@@ -688,7 +692,7 @@
    "felt": "dokumenttyper",
    "liste": [
     {
-     "type": "rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet (bl.a. ved nye el- og gasforskrifter)",
+     "type": "rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet",
      "bindende": "vejledende"
     },
     {
@@ -782,21 +786,6 @@
   },
   {
    "id": "reg-forskrifter-bygge-anlaeg",
-   "felt": "url",
-   "vaerdi": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
-   "belaeg": [
-    {
-     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
-     "citat": "Regulativ for bygge-, anlægs- og nedrivningsaktiviteter Vedrørende støj og støv INDLEDNING Regulativets formål er at begrænse støj-, vibrations- og støvgener ved bygge og anlægsprojekter samt nedrivningsarbejder i Næstved Kommune."
-    },
-    {
-     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
-     "citat": "Vedtaget af Teknisk Udvalg på vegne af kommunalbestyrelsen i Næstved Kommune den 07.05.2018."
-    }
-   ]
-  },
-  {
-   "id": "reg-forskrifter-bygge-anlaeg",
    "felt": "adgang",
    "vaerdier": [
     "PDF"
@@ -839,7 +828,7 @@
    "vaerdier": [
     "betalingsmur"
    ],
-   "note": "Købes i DS' webshop: PDF enkeltbrugerlicens fra 1.100 kr., papir fra 1.155 kr. (2026). Også tilgængelig via DS' abonnementspakke med BR18-standarder (Byggeripakken).",
+   "note": "Købes i DS' webshop. Også tilgængelig via DS' abonnementspakke med BR18-standarder (Byggeripakken).",
    "belaeg": [
     {
      "url": "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
@@ -1231,5 +1220,5 @@
   }
  ],
  "huller": [],
- "noter": "Retsinformation markerer allerede BEK 1170/2024 og BEK 1094/2021 som historiske, men de gælder til 1/1/2027 (BEK 962/2026) og 20/1/2027 (BEK 961/2026)."
+ "noter": "Retsinformation markerer allerede BEK 1170/2024 og BEK 1094/2021 som historiske, men de gælder til 1/1/2027 (BEK 962/2026) og 20/1/2027 (BEK 961/2026). Kanten om maskinbekendtgørelsens udsteder siger nu, hvor længe bekendtgørelsen gælder. Ordene om nye el- og gasforskrifter er udeladt af rådets dokumenttyper, fordi de ikke er vist. Adressen for kommunernes forskrifter er taget ud, fordi mærket sættes ned i hånden. Priserne på DS 418 er udeladt, fordi de ikke er vist på en læst side."
 }

@@ -166,7 +166,7 @@
    "from": "naevn-konkurrenceankenaevnet",
    "type": "klageinstans",
    "to": "tilsyn-vandsektortilsynet",
-   "beskrivelse": "Efter vandsektorlovens § 26 (LBK nr. 265 af 06/03/2025) kan Vandsektortilsynets afgørelser påklages til Konkurrenceankenævnet. Klagen indgives til Vandsektortilsynet, som videresender den, når klagefristen er udløbet. Afgørelserne kan ikke indbringes for domstolene, før nævnet har afgjort sagen. Kendelser fra 2025-2026: Aalborg Kloak, Vejle Spildevand og BIOFOS.",
+   "beskrivelse": "Efter vandsektorlovens § 26 (LBK nr. 265 af 06/03/2025) kan Vandsektortilsynets afgørelser påklages til Konkurrenceankenævnet. Klagen indgives til Vandsektortilsynet, som videresender den, når klagefristen er udløbet. Afgørelserne kan ikke indbringes for domstolene, før nævnet har afgjort sagen.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/265",
@@ -695,7 +695,7 @@
     "HTML",
     "PDF"
    ],
-   "note": "Rådets side ligger på kfst.dk. Beretninger udgives som PDF under kfst.dk/media, og rådets afgørelser offentliggøres på styrelsens hjemmeside.",
+   "note": "Rådets side ligger på kfst.dk. Beretninger og afgørelser udgives som PDF under kfst.dk/media/<id>/.",
    "belaeg": [
     {
      "url": "https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet",
@@ -712,6 +712,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10247",
      "citat": "Konkurrencerådets afgørelse offentliggøres på Konkurrence- og Forbrugerstyrelsens hjemmeside."
+    },
+    {
+     "url": "https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf",
+     "citat": "Konkurrencerå dsafgørelse den 28. februar 2024 Norlys’ erhvervelse af Telia Company AB’s danske aktiviteter"
     }
    ]
   },
@@ -1061,7 +1065,7 @@
   {
    "id": "tilsyn-vandsektortilsynet",
    "felt": "opdatering",
-   "frekvens": "Afgørelser om økonomiske rammer træffes hvert år; arbejdsplanen for det kommende år offentliggøres på hjemmesiden inden årets udgang (BEK 792/2024); årsberetning hvert år (beretningen for 2024 er fra april 2025, og der foreligger en for 2025)",
+   "frekvens": "Afgørelser om økonomiske rammer træffes hvert år; arbejdsplanen for det kommende år offentliggøres på hjemmesiden inden årets udgang (BEK 792/2024); årsberetning hvert år (beretningen for 2024 er fra april 2025, og beretningen for 2025 er fra juni 2026)",
    "versionshistorik": "ikke relevant",
    "belaeg": [
     {
@@ -1083,6 +1087,10 @@
     {
      "url": "https://kfst.dk/vandtilsyn",
      "citat": "Læs VandNyt Årsberetning 2025"
+    },
+    {
+     "url": "https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf",
+     "citat": "Årsberetning for Vandsektortilsynet 2025 Juni 2026"
     }
    ]
   },
@@ -1165,5 +1173,5 @@
   }
  ],
  "huller": [],
- "noter": "Fra 1. januar 2027 udpeger direktøren for Nævnenes Hus, ikke erhvervsministeren, Konkurrenceankenævnets formand og medlemmer (bekendtgørelse nr. 1115 af 30. november 2026)."
+ "noter": "Fra 1. januar 2027 udpeger direktøren for Nævnenes Hus, ikke erhvervsministeren, Konkurrenceankenævnets formand og medlemmer (bekendtgørelse nr. 1115 af 30. november 2026). Konkurrencerådets adgangsfelt siger igen, at afgørelserne udgives som PDF på kfst.dk; en rådsafgørelse viser det. Datoen juni 2026 for Vandsektortilsynets årsberetning 2025 er sat ind igen med belæg. Eksemplerne på kendelser er udeladt af kanten mellem Konkurrenceankenævnet og Vandsektortilsynet, fordi de ikke er vist på en officiel side."
 }

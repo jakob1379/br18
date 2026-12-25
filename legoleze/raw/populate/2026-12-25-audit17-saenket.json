@@ -439,5 +439,167 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Navn, CVR-nummer og adresse er vist, men ikke startdato, binavne og produktionsenhed."
+ },
+ {
+  "id": "a17-2189",
+  "batch": "28",
+  "element": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Årsrapport, plan, beretninger og overtagelsen 1/10/2025 er vist, men ikke fusionen i 2010, beslutningen 24/9/2025 og ordet 'løbende'."
+ },
+ {
+  "id": "a17-2413",
+  "batch": "28",
+  "element": "vejl-nationale-interesser",
+  "felt": "tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Lovene viser begge betegnelser, men ingen side viser, at 2017-udgaven bar det gamle navn."
+ },
+ {
+  "id": "a17-3091",
+  "batch": "30",
+  "element": "min-erhverv|ressortansvar|lov-erhvervsankenaevnsloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At Nævnenes Hus under Erhvervsministeriet betjener nævnet, er vist, men ikke, at loven hører under ministeriet i dag."
+ },
+ {
+  "id": "a17-1828",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Justitsministeriets side viser adressen, men siden selv svarer HTTP 403 og er ikke læst."
+ },
+ {
+  "id": "a17-1829",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-1830",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Den lovpligtige årsberetning er vist, men ikke de 3.000 sager om året og årsberetningerne fra 2007 til 2024."
+ },
+ {
+  "id": "a17-0518",
+  "batch": "31",
+  "element": "eu-dec-2000-367",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "EFT L 133 og ændringen i 2003 er vist, men ikke CELEX, ELI, den konsoliderede udgave, berigtigelsens nummer og EUT L 97."
+ },
+ {
+  "id": "a17-0586",
+  "batch": "31",
+  "element": "eu-dir-2000-60",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaven af 20/11/2014 er vist, men ikke en konsolideret udgave af 10/05/2026; den dato er ændringsdirektivets ikrafttræden."
+ },
+ {
+  "id": "a17-0717",
+  "batch": "31",
+  "element": "eu-dir-2012-18",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT L 197 og afløsningen af 96/82/EF er vist, men ikke ELI, den konsoliderede udgave og slutsiden 37."
+ },
+ {
+  "id": "a17-0723",
+  "batch": "31",
+  "element": "eu-dir-2012-27",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT L 315, ændringer, ophævelse og tre af udgaverne er vist, men ikke ELI, udgaven af 01/01/2021 og slutsiden 56."
+ },
+ {
+  "id": "a17-0820",
+  "batch": "31",
+  "element": "eu-dir-2023-1791",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, datoer og ophævelse er vist, men ikke ELI-adressen i den angivne form."
+ },
+ {
+  "id": "a17-0848",
+  "batch": "31",
+  "element": "eu-dir-2024-1785",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, datoer og de ændrede direktiver er vist, men ikke ELI, EUT-nummeret og direktivets nye navn."
+ },
+ {
+  "id": "a17-0859",
+  "batch": "31",
+  "element": "eu-dir-2024-3019",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Titel, frist og artikler er vist, men CELEX-nummeret kun på én side, der ikke er officiel."
+ },
+ {
+  "id": "a17-2532",
+  "batch": "32",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Bekendtgørelsen overfører sagsområdet almene boliger, men nævner ikke almenboligloven."
+ },
+ {
+  "id": "a17-2533",
+  "batch": "32",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Bekendtgørelsen overfører sagsområdet byfornyelse, men nævner ikke byfornyelsesloven."
+ },
+ {
+  "id": "a17-2035",
+  "batch": "33",
+  "element": "reg-forskrifter-bygge-anlaeg",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Adressen er Næstved Kommunes eget regulativ og kun et eksempel på kommunernes forskrifter."
+ },
+ {
+  "id": "a17-1136",
+  "batch": "34",
+  "element": "kilde-fredningsregister",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "De 1.720 fredninger og registreringsnumrene er vist, men ikke tallet ca. 5.000."
+ },
+ {
+  "id": "a17-1232",
+  "batch": "34",
+  "element": "kilde-ugeskrift-for-retsvaesen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Citationsformen og sidetallene er vist, men ikke ISSN 0108-2353 og forkortelsen 'Uges Retsv'."
  }
 ]

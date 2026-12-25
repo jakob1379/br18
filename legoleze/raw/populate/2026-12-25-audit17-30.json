@@ -94,7 +94,7 @@
    "from": "lov-domstolsstyrelsesloven",
    "type": "hjemmel_for",
    "to": "sty-domstolsstyrelsen",
-   "beskrivelse": "Loven (lovforslag L 275, FT 1996-97) opretter Domstolsstyrelsen som selvstændig institution pr. 1/7/1999 uden ministeriel instruktionsbeføjelse.",
+   "beskrivelse": "Loven opretter Domstolsstyrelsen som selvstændig institution pr. 1/7/1999 uden ministeriel instruktionsbeføjelse.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2017/390",
@@ -139,26 +139,6 @@
    ]
   },
   {
-   "from": "min-erhverv",
-   "type": "ressortansvar",
-   "to": "lov-erhvervsankenaevnsloven",
-   "beskrivelse": "Erhvervsankenævnet betjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet.",
-   "belaeg": [
-    {
-     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
-     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus"
-    },
-    {
-     "url": "https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf",
-     "citat": "Nævnenes Hus sekretariatsbetjener 19 uafhængige klage- og ankeinstanser:"
-    },
-    {
-     "url": "https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf",
-     "citat": "Disciplinærnævnet for Ejendomsmæglere Energiklagenævnet Erhvervsankenævnet"
-    }
-   ]
-  },
-  {
    "from": "lov-klimaloven",
    "type": "hjemmel_for",
    "to": "raad-klimaraadet",
@@ -186,7 +166,7 @@
    "from": "lov-miljoemaalsloven",
    "type": "hjemmel_for",
    "to": "plan-natura2000-planer",
-   "beskrivelse": "Natura 2000-planlægningen sker efter miljømålsloven (§ 37 om Natura 2000-plan og § 37 a om kommunale handleplaner) og skovloven, ifølge SGAV's Natura 2000-planer 2022-27.",
+   "beskrivelse": "Natura 2000-planlægningen sker efter miljømålsloven (§ 37 om Natura 2000-plan og § 37 a om kommunale handleplaner) og skovloven, ifølge Miljøstyrelsens Natura 2000-planer 2022-27.",
    "belaeg": [
     {
      "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
@@ -238,7 +218,7 @@
    "from": "min-natur-og-dyrevelfaerd",
    "type": "ressortansvar",
    "to": "lov-miljoemaalsloven",
-   "beskrivelse": "Miljømålsloven hører under Ministeriet for Natur og Dyrevelfærd; efter § 47 a (indsat ved lov nr. 759 af 8. september 2026) kan ministeren for natur og dyrevelfærd fastsætte regler om kundgørelse af kortværk. Teksten i lovbekendtgørelsen fra 2023 nævner miljøministeren.",
+   "beskrivelse": "Miljømålsloven hører under Ministeriet for Natur og Dyrevelfærd. Fra 1. januar 2027 kan ministeren for natur og dyrevelfærd efter en ny § 47 a (lov nr. 759 af 8. september 2026) fastsætte regler om kundgørelse af kortværk. Teksten i lovbekendtgørelsen fra 2023 nævner miljøministeren.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/960",
@@ -255,6 +235,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2023/692",
      "citat": "§ 37. Miljøministeren udarbejder en Natura 2000-plan for de internationale naturbeskyttelsesområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "§ 57. Loven træder i kraft den 1. januar 2027."
     }
    ]
   },
@@ -814,8 +798,7 @@
    "liste": [
     {
      "type": "afgørelse om procesbevilling (anden- og tredjeinstansbevilling, herunder afslag)",
-     "bindende": "bindende",
-     "note": "kan ikke påklages; ikke alle afgørelser begrundes"
+     "bindende": "bindende"
     },
     {
      "type": "årsberetning",
@@ -835,6 +818,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
      "citat": "Domme, der er afsagt af en landsret som 2. instans, kan ikke ankes. Procesbevillingsnævnet kan dog meddele tilladelse til prøvelse i 3. instans"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Landsrettens domme i straffesager kan kun ankes med Procesbevillingsnævnets tilladelse."
     }
    ]
   },
@@ -954,7 +941,7 @@
    "id": "plan-natura2000-planer",
    "felt": "opdatering",
    "frekvens": "Planerne 2022-2027 gælder for en 6-årig planperiode (12 år for skovbevoksede, fredskovpligtige arealer). Siden 1. juli 2025 revideres en Natura 2000-plan, når der foreligger en revideret national genopretningsplan eller væsentlig ny viden.",
-   "versionshistorik": "3. generation: Miljøstyrelsen sendte udkast til 257 planer i høring 21/2-20/5/2022. De endelige planer er dateret juni 2023, og de endelige handleplaner blev vedtaget 4/7/2024. Ifølge planerne fra 2023 indgår nye eller udvidede fuglebeskyttelsesområder i 4. planperiode 2028-2033. Planerne findes på sgavmst.dk.",
+   "versionshistorik": "3. generation: Miljøstyrelsen sendte udkast til 257 planer i høring i foråret 2022 (fra 21/2). De endelige planer er dateret juni 2023, og de endelige handleplaner blev vedtaget 4/7/2024. Ifølge planerne fra 2023 indgår nye eller udvidede fuglebeskyttelsesområder i 4. planperiode 2028-2033. Planerne findes på sgavmst.dk.",
    "belaeg": [
     {
      "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
@@ -1200,5 +1187,5 @@
   }
  ],
  "huller": [],
- "noter": "Natura 2000-planernes revision hvert sjette år blev afløst 1. juli 2025 (lov nr. 695 af 2025); andre tekster om planperioder bør efterses."
+ "noter": "Natura 2000-planernes revision hvert sjette år blev afløst 1. juli 2025 (lov nr. 695 af 2025); andre tekster om planperioder bør efterses. Miljømålslovens § 47 a er beskrevet som gældende fra 1/1/2027. Kanten fra Erhvervsministeriet til lov om Erhvervsankenævnet er taget ud, fordi teksten rettes og mærket sættes ned i hånden. Belæg for bevillingsafgørelsernes virkning er tilføjet; noten om påklage og begrundelse er udeladt, fordi den ikke er vist. Slutdatoen for høringen over Natura 2000-planerne er udeladt, fordi to officielle sider angiver hver sin dato (20. og 25. maj 2022). Udgiveren af Natura 2000-planerne er rettet til Miljøstyrelsen på kanten fra miljømålsloven. Henvisningen til lovforslag L 275 er udeladt af kanten til Domstolsstyrelsen, fordi den ikke er vist."
 }

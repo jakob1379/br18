@@ -2137,14 +2137,13 @@ nodes:
     liste:
     - type: bekendtgørelse
       bindende: bindende
-      note: 'Gældende er BEK nr. 735 af 01/09/2026. Gennemgangen her er af forgængeren BEK nr. 40 af 13/01/2026 (i kraft 17/01/2026), som ophævede
-        BEK nr. 14 af 09/01/2020: § 1 omfatter etablering af almene familie-, ungdoms- og ældreboliger (§ 115), selvejende ungdomsboliger (§ 117),
-        servicearealer (§ 140), støttelån (§ 73) og renovering af ungdomsboliger (§ 100). Efter § 30 skal kommunalbestyrelsen gøre bestemmelserne
-        i bilag 4 (udbud, ansvar, kvalitetssikring, bygningsdrift og eftersyn) til betingelse for tilsagnet.'
+      note: Gældende er BEK nr. 735 af 01/09/2026 (i kraft 4/9/2026), ændret ved BEK nr. 803 af 23/09/2026. Den ophævede BEK nr. 40 af 13/01/2026.
+        § 1 omfatter etablering af almene familie-, ungdoms- og ældreboliger (§ 115), selvejende ungdomsboliger (§ 117), servicearealer (§ 140),
+        støttelån (§ 73) og renovering af ungdomsboliger (§ 100). Efter § 30 skal kommunalbestyrelsen gøre bestemmelserne i bilag 4 om udbud,
+        ansvar, kvalitetssikring, bygningsdrift og eftersyn til betingelse for tilsagnet.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2026/40/pdf
-    - https://www.lovguiden.dk/loven/støttebekendtgørelsen/30
-    - https://www.lovguiden.dk/loven/støttebekendtgørelsen/bilag-4
+    - https://www.retsinformation.dk/eli/lta/2026/735
+    - https://www.retsinformation.dk/eli/lta/2026/803
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2026/735
@@ -2430,6 +2429,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/336
     - https://www.lovtidende.dk/api/pdf/248837
     - https://www.retsinformation.dk/eli/lta/2021/1392/pdf
     - https://www.retsinformation.dk/eli/lta/2019/300/pdf
@@ -5159,6 +5159,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1453
     - https://www.retsinformation.dk/api/pdf/246038
     - https://leap.unep.org/en/countries/dk/national-legislation/order-no-1453-co2-emission-allowances
     - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
@@ -5258,6 +5259,7 @@ nodes:
   hjemmel:
     tekst: Lov nr. 1767 af 28/12/2023 om CO2-kvoter
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1525
     - https://www.retsinformation.dk/eli/lta/2025/1525/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -5265,6 +5267,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1525
     - https://www.retsinformation.dk/eli/lta/2025/1525/pdf
     sikkerhed: verificeret
   url:
@@ -5473,6 +5476,8 @@ nodes:
     tekst: Domstolsstyrelseslovens § 9 a, stk. 4 (LBK nr. 390 af 25/04/2017), som bemyndiger Domstolsstyrelsen til at fastsætte nærmere regler
       om Domsdatabasen og dens drift.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2708
+    - https://www.retsinformation.dk/eli/lta/2017/390
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     - https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/9a
     - https://www.retsinformation.dk/eli/lta/2017/390/pdf
@@ -5482,6 +5487,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2708
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     sikkerhed: verificeret
   url:
@@ -5563,24 +5569,25 @@ nodes:
   - el-gas-vvs
   tidligere_navne: []
   hjemmel:
-    tekst: Elsikkerhedsloven, dvs. lov nr. 525 af 29/04/2015 om sikkerhed for elektriske anlæg og elektriske installationer (nu konsolideret som
-      LBK nr. 57 af 19/01/2026, Erhvervsministeriet/Erhvervsstyrelsen); bl.a. § 39 ifølge tidligere Retsinformation-udskrift.
+    tekst: § 5, stk. 1, nr. 1, og stk. 2, § 7, stk. 3, § 29, stk. 1 og 2, § 31, stk. 1 og 2, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015
+      om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven), efter bemyndigelse i bekendtgørelse
+      nr. 545 af 29/05/2017. Loven er nu konsolideret som LBK nr. 57 af 19/01/2026.
     kilder:
-    - https://www.retsinformation.dk/api/pdf/196959
-    - https://www.retsinformation.dk/eli/lta/2017/1608/pdf
-    - https://www.retsinformation.dk/eli/lta/2026/57/pdf
-    - https://www.lovguiden.dk/loven/elsikkerhedsloven/9
+    - https://www.retsinformation.dk/eli/lta/2017/1608
+    - https://www.retsinformation.dk/eli/lta/2026/57
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1608
     - https://www.retsinformation.dk/eli/lta/2017/1608/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2017/1608/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1608
     - https://www.retsinformation.dk/eli/lta/2017/1608/pdf
     sikkerhed: verificeret
   adgang:
@@ -6532,13 +6539,11 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: Bl.a. § 5, stk. 1, nr. 1, § 5, stk. 2, § 7, stk. 3, § 31, stk. 1-2, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 om sikkerhed
-      ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven). Loven er senere konsolideret som LBK nr. 26 af
-      10/01/2019 og ændret ved produktloven (lov nr. 799/2020).
+      ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven). Loven er nu konsolideret som LBK nr. 57 af 19/01/2026,
+      hvor ændringen ved produktloven (lov nr. 799/2020) er indarbejdet.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2016/1114/pdf
-    - https://www.retsinformation.dk/eli/lta/2015/525/pdf
-    - https://www.retsinformation.dk/eli/lta/2019/26/pdf
-    - https://www.lovguiden.dk/loven/lov-om-produkter-og-markedsovervågning/42-45
+    - https://www.retsinformation.dk/eli/lta/2016/1114
+    - https://www.retsinformation.dk/eli/lta/2026/57
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -6551,6 +6556,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2016/1114/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/1114
     - https://www.retsinformation.dk/eli/lta/2016/1114/pdf
     sikkerhed: verificeret
   adgang:
@@ -6802,22 +6808,23 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: § 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 om sikkerhed ved elektriske anlæg, elektriske
-      installationer og elektrisk materiel (elsikkerhedsloven). Loven er senere konsolideret som LBK nr. 26 af 10/01/2019.
+      installationer og elektrisk materiel (elsikkerhedsloven). Loven er nu konsolideret som LBK nr. 57 af 19/01/2026.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2016/1082/pdf
-    - https://www.sik.dk/en/business/legislation/electrical-safety/executive-order-electrical-installations
-    - https://www.retsinformation.dk/eli/lta/2019/26/pdf
+    - https://www.retsinformation.dk/eli/lta/2016/1082
+    - https://www.retsinformation.dk/eli/lta/2026/57
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/1082
     - https://www.retsinformation.dk/eli/lta/2016/1082/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2016/1082/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/1082
     - https://www.retsinformation.dk/eli/lta/2016/1082/pdf
     sikkerhed: verificeret
   adgang:
@@ -6897,18 +6904,17 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2021/1093/pdf
     sikkerhed: verificeret
   hjemmel:
-    tekst: Lov nr. 799 af 9/6/2020 om produkter og markedsovervågning (produktloven); konkret §§ 8, 31, stk. 1-2, 32 og 37, stk. 6, som ændret
-      (paragrafferne kun set hos Lovguiden)
+    tekst: Lov om produkter og markedsovervågning (produktloven) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK nr. 22 af 8/1/2026);
+      indledningen er affattet ved BEK nr. 487 af 28/5/2026
     kilder:
-    - https://www.retsinformation.dk/api/pdf/228212
-    - https://www.lovguiden.dk/loven/elmaterielbekendtgørelsen/5
-    - https://www.lovguiden.dk/loven/elmaterielbekendtgørelsen/kapitel-1
+    - https://www.retsinformation.dk/eli/lta/2026/487
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2516
     - https://www.retsinformation.dk/api/pdf/228212
     sikkerhed: verificeret
   url:
@@ -7025,6 +7031,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1193
     - https://www.retsinformation.dk/eli/lta/2025/1193/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-energieffektivisering-i-det-offentlige
     - https://hoeringsportalen.dk/Hearing/Details/71520
@@ -7032,6 +7039,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/1193/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1193
     - https://www.retsinformation.dk/eli/lta/2025/1193/pdf
     sikkerhed: verificeret
   adgang:
@@ -7827,6 +7835,7 @@ nodes:
     tekst: § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger, jf. LBK nr. 1162 af 26/10/2017 som ændret ved lov nr. 1704 af 30/12/2024, samt
       § 3 i BEK nr. 519 af 16/05/2023 (delegation til Social- og Boligstyrelsen)
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/611
     - https://www.retsinformation.dk/eli/lta/2025/611/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -7834,6 +7843,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/611
     - https://www.retsinformation.dk/eli/lta/2025/611/pdf
     - https://www.retsinformation.dk/eli/lta/2015/1066/pdf
     - https://www.retsinformation.dk/eli/lta/2023/1729/pdf
@@ -7841,6 +7851,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/611/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/611
     - https://www.retsinformation.dk/eli/lta/2025/611/pdf
     sikkerhed: verificeret
   adgang:
@@ -8843,6 +8854,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1098
     - https://www.lovguiden.dk/loven/habitatbekendtgørelsen/1
     - https://www.lovguiden.dk/loven/habitatbekendtg%C3%B8relsen/bilag-8
     - https://mgtp.dk/arbejdsomraader/natur-og-biodiversitet/naturbeskyttelse
@@ -9869,6 +9881,8 @@ nodes:
       Ændret ved BEK nr. 672 af 15/06/2025, i kraft 01/07/2025. Ankenævnet behandler klager over afgørelser fra Konkurrencerådet og Konkurrence-
       og Forbrugerstyrelsen i det omfang, konkurrenceloven fastsætter.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/496
+    - https://www.retsinformation.dk/eli/lta/2025/672
     - https://www.retsinformation.dk/eli/lta/2021/496/pdf
     - https://www.retsinformation.dk/eli/lta/2025/672/pdf
     sikkerhed: verificeret
@@ -9877,6 +9891,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/496
     - https://www.retsinformation.dk/eli/lta/2021/496/pdf
     - https://www.retsinformation.dk/eli/lta/2025/672/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1
@@ -9884,6 +9899,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2021/496/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/496
     - https://www.retsinformation.dk/eli/lta/2021/496/pdf
     - https://www.retsinformation.dk/eli/lta/2025/672/pdf
     sikkerhed: verificeret
@@ -10393,12 +10409,14 @@ nodes:
       bindende: bindende
       note: Gennemfører maskindirektivet 2006/42/EF (optaget som bilag 1) og Kommissionens afgørelse 2012/32/EU
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1094
     - https://www.retsinformation.dk/api/pdf/223619
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-maskiner/1
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/api/pdf/223619
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1094
     - https://www.retsinformation.dk/api/pdf/223619
     sikkerhed: verificeret
   adgang:
@@ -11395,6 +11413,7 @@ nodes:
     tekst: Lov om kystbeskyttelse § 1, stk. 2, og § 18, stk. 3, jf. dagældende LBK nr. 15 af 08/01/2016. Bekendtgørelsen anvendes, når Kystdirektoratet
       udøver de beføjelser, som loven tillægger ministeren.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/894
     - https://www.retsinformation.dk/eli/lta/2016/894/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -11402,11 +11421,13 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/894
     - https://www.retsinformation.dk/eli/lta/2016/894/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2016/894/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/894
     - https://www.retsinformation.dk/eli/lta/2016/894/pdf
     sikkerhed: verificeret
   adgang:
@@ -11888,8 +11909,10 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     sikkerhed: sandsynlig
   - navn: Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk
-    periode: 2018-09 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)
+    periode: 2018-10-01 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2018/1191
+    - https://www.retsinformation.dk/eli/lta/2025/508
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     - https://www.ft.dk/samling/20241/almdel/ulØ/bilag/92/3025603.pdf
     - https://tax.dk/jv-2025-2/ha/H_A_8_3.htm
@@ -11897,6 +11920,7 @@ nodes:
   hjemmel:
     tekst: Planloven (LBK nr. 572 af 29/05/2024)
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/508
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -11904,6 +11928,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/508
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     sikkerhed: verificeret
   url:
@@ -11946,10 +11971,10 @@ nodes:
     sikkerhed: verificeret
     regel: ophavsret-9-forskrifter
   opdatering:
-    frekvens: sjælden
+    frekvens: gældende udgave i kraft 19/06/2025
     versionshistorik: I kraft 19/6/2025; ophævede BEK nr. 1191/2018
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/508/pdf
+    - https://www.retsinformation.dk/eli/lta/2025/508
     sikkerhed: verificeret
   krydsref_moenstre:
   - bekendtgørelse om Plandata.dk
@@ -12358,6 +12383,7 @@ nodes:
   hjemmel:
     tekst: Elsikkerhedsloven § 25, jf. LBK nr. 26 af 10/01/2019, som ændret ved lov nr. 637 af 11/06/2024
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1170
     - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -12365,6 +12391,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1170
     - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
     sikkerhed: verificeret
   url:
@@ -12460,12 +12487,10 @@ nodes:
   - kritik:byggeri-bolig
   tidligere_navne: []
   hjemmel:
-    tekst: Kongelig resolution af 3. juni 2026 om ressortændringer ved regeringsdannelsen. BEK nr. 514 af 08/06/2026 bekendtgør overførslen af
-      sagsområder.
+    tekst: Kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 om forretningernes fordeling mellem ministrene. BEK nr.
+      514 af 08/06/2026 bekendtgør overførslen af sagsområder.
     kilder:
-    - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
-    - https://www.folketingstidende.dk/samling/20252/salen/M6/20252_M6_referat.pdf
-    - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
+    - https://www.retsinformation.dk/eli/lta/2026/514
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -13200,6 +13225,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/953
     - https://www.retsinformation.dk/eli/lta/2025/953/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-sideaktiviteter-i-almene-boligorganisationer-m-v
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-sideaktiviteter-i-almene-boligorganisationer-m-v/8
@@ -13757,6 +13783,7 @@ nodes:
   hjemmel:
     tekst: Miljøbeskyttelseslovens § 14 a
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2092
     - https://www.retsinformation.dk/eli/lta/2021/2092/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -13764,11 +13791,13 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2092
     - https://www.retsinformation.dk/eli/lta/2021/2092/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2021/2092/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2092
     - https://www.retsinformation.dk/eli/lta/2021/2092/pdf
     sikkerhed: verificeret
   adgang:
@@ -14447,27 +14476,25 @@ nodes:
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
-    tekst: Miljøbeskyttelsesloven §§ 27-28 (udledningstilladelser)
+    tekst: Miljøbeskyttelsesloven § 7, stk. 1, nr. 1 og 3, § 13, stk. 1, § 14, stk. 2, § 27, stk. 3, § 29, § 35, stk. 2, § 40, § 73, stk. 3, §
+      80, stk. 1 og 2, og § 92 (LBK nr. 966 af 23/06/2017)
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2017/1433/pdf
-    - https://ft.dk/samling/20241/almdel/mof/bilag/85/2931876.pdf
+    - https://www.retsinformation.dk/eli/lta/2017/1433
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: bekendtgørelse
       bindende: bindende
-    - type: 'FAQ-vejledning: Spørgsmål og svar om udledning af visse forurenende stoffer (Miljøstyrelsen, marts 2024 og april 2025; VEJ-numre
-        9183/2024 og 9368/2025 ikke selvstændigt efterprøvet)'
+    - type: Vejledning med ofte stillede spørgsmål og svar (VEJ nr. 9368 af 04/04/2025)
       bindende: vejledende
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2017/1433/pdf
-    - https://mst.dk/media/kmdgtjlk/spoergsmaal-og-svar-om-udledning-af-visse-forurenende-stoffer-marts-2024.pdf
-    - https://mst.dk/media/fhyfp2lx/spoergsmaal-og-svar-om-udledning-af-visse-forurenende-stoffer-april-2025.pdf
-    - https://ft.dk/samling/20241/almdel/mof/bilag/85/2931876.pdf
+    - https://www.retsinformation.dk/eli/lta/2017/1433
+    - https://www.retsinformation.dk/eli/retsinfo/2025/9368
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2017/1433/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1433
     - https://www.retsinformation.dk/eli/lta/2017/1433/pdf
     - https://ft.dk/samling/20241/almdel/mof/bilag/85/2931876.pdf
     sikkerhed: verificeret
@@ -15060,21 +15087,24 @@ nodes:
   - natur-vand-kyst
   tidligere_navne: []
   hjemmel:
-    tekst: Vandsektorloven, jf. LBK nr. 1693 af 16/08/2021, herunder § 10 om gebyrer.
+    tekst: Vandsektorloven, jf. LBK nr. 1693 af 16/08/2021, herunder § 10 om afgiften.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/792/pdf
+    - https://www.retsinformation.dk/eli/lta/2024/792
+    - https://www.retsinformation.dk/eli/lta/2025/265
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: bekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/792
     - https://www.retsinformation.dk/eli/lta/2024/792/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-vandsektortilsynets-virksomhed
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2024/792/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/792
     - https://www.retsinformation.dk/eli/lta/2024/792/pdf
     sikkerhed: verificeret
   adgang:
@@ -16542,6 +16572,8 @@ nodes:
     - type: kendelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1330
+    - https://domsdatabasen.dk/
     - https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     sikkerhed: verificeret
@@ -16555,13 +16587,13 @@ nodes:
     vaerdier:
     - HTML
     - API
-    note: Domsdatabasen (domstolenes egen kanal) er tilgængelig for enhver, og opslag og udskrifter er afgiftsfri. Afgørelserne er pseudonymiserede,
+    note: 'Domsdatabasen (domstolenes egen kanal) er tilgængelig for enhver, og opslag og udskrifter er afgiftsfri. Afgørelserne er pseudonymiserede,
       og der søges på sagsnummer, emneord eller lovbestemmelse. Domstolsstyrelsen kan efter ansøgning give API-adgang (BEK nr. 2708 af 2021, i
-      kraft 6/1/2022). Langt fra alle afgørelser er med. Kommercielle domssamlinger (UfR/Karnov) ligger bag betalingsmur (faglig viden, ikke domstolenes
-      kanal).
+      kraft 6/1/2022). Ikke alle afgørelser er med: indholdet opbygges gradvist, og Domstolsstyrelsen kan beslutte, at en dom ikke skal offentliggøres.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
+    - https://www.retsinformation.dk/eli/lta/2021/2708
     - https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen
+    - https://domsdatabasen.dk/
     sikkerhed: verificeret
   identifikatorer:
     andet: Rettens sagsnummer er det løbenummer, sagen får ved den ret, hvor den er afsagt. Afgørelser i Domsdatabasen har desuden Domsdatabasens
@@ -16864,15 +16896,17 @@ nodes:
       20, stk. 2
     kilder:
     - https://www.legislation.gov.uk/eudn/2000/367/introduction
-    - https://www.legislation.gov.uk/eudn/2000/367?view=plain
     - https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf
     - https://buildwise.be/media/y3mmjq3y/2003-629-ce_en.pdf
+    - https://www.legislation.gov.uk/eudn/2000/367?view=plain
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: afgørelse
       bindende: bindende
     kilder:
+    - https://www.legislation.gov.uk/eudn/2000/367/introduction
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://www.legislation.gov.uk/eudn/2000/367?view=plain
     - https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf
     sikkerhed: verificeret
@@ -16895,14 +16929,14 @@ nodes:
     sikkerhed: verificeret
   identifikatorer:
     celex: 32000D0367
-    eli: ELI-sti /eli/dec/2000/367/… (set for den konsoliderede udgave 2003-08-30)
+    eli: ELI-sti /eli/dec/2000/367/… (den konsoliderede udgave af 30/08/2003)
     andet: EFT L 133 af 6.6.2000. Konsolideret CELEX 02000D0367-20110412. Ændret 2003 (EUT L 218 af 30.8.2003) og 2011 (EUT L 97 af 12.4.2011).
       Berigtigelse 32000D0367R(01).
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32000D0367
     - https://eur-lex.europa.eu/eli/dec/2000/367/2003-08-30/eng
     - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02000D0367-20110412
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -18305,6 +18339,8 @@ nodes:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1670
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/eli/dir/2000/60/2014-11-20
     - https://www.legislation.gov.uk/eudr/2000/60/data.html
     sikkerhed: verificeret
@@ -18339,6 +18375,9 @@ nodes:
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
+    - https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en
+    - http://data.europa.eu/eli/dec/2011/833/oj
+    - https://commission.europa.eu/legal-notice_en
     - https://eur-lex.europa.eu/content/help/data-reuse/reuse-contents-eurlex-details.html
     sikkerhed: verificeret
   opdatering:
@@ -18347,7 +18386,7 @@ nodes:
     kilder:
     - https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en
     - https://eur-lex.europa.eu/eli/dir/2000/60/2014-11-20
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - direktiv 2000/60/EF
   - vandrammedirektivets artikel 4
@@ -18590,11 +18629,10 @@ nodes:
   - miljoe
   tidligere_navne: []
   hjemmel:
-    tekst: 'Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen); nu art. 192 TEUF (IEEP).'
+    tekst: 'Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen); nu art. 192 TEUF.'
     kilder:
-    - https://eur-lex.europa.eu/eli/dir/2002/49/oj
-    - https://eu.vlex.com/vid/directiva-2002-49-ce-843675496
-    - https://ieep.eu/wp-content/uploads/2022/12/10.2_Assessment_and_management_of_noise_-_final.pdf
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049
+    - https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -18602,6 +18640,7 @@ nodes:
       bindende: bindende
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049
+    - https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288
     - https://aarhus.dk/media/ieyfyk3w/stoejhandlingsplan-2024_endelig.pdf
     sikkerhed: verificeret
   url:
@@ -18625,6 +18664,7 @@ nodes:
     andet: Konsolideret udgave bl.a. 25.03.2020 (CELEX 02002L0049-20200325); indikatorerne Lden og Lnight
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049
+    - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02002L0049-20200325
     sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
@@ -18645,9 +18685,9 @@ nodes:
     regel: eurlex-genbrug-2011-833
   opdatering:
     frekvens: bilag ændret
-    versionshistorik: Ændret flere gange (bl.a. bilag); konsolideret udgave 25.03.2020 set
+    versionshistorik: Ændret flere gange (bl.a. bilag); seneste konsoliderede udgave 29/07/2021
     kilder:
-    - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02002L0049-20200325
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049
     sikkerhed: verificeret
   krydsref_moenstre:
   - støjdirektivet
@@ -18877,6 +18917,7 @@ nodes:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner
     - https://eur-lex.europa.eu/eli/dir/2003/87/oj/eng
     - https://eur-lex.europa.eu/eli/dir/2003/87/2020-01-01
     - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
@@ -18923,6 +18964,9 @@ nodes:
     eli: eli/dir/2003/87/oj (https://eur-lex.europa.eu/eli/dir/2003/87/oj/eng)
     andet: EUT L 275 af 25.10.2003; direktiv af 13.10.2003; ændret flere gange (bl.a. 2008/101/EF, forordning 219/2009, 2023/959)
     kilder:
+    - http://publications.europa.eu/resource/cellar/ea8d6d86-226e-11f1-8c3a-01aa75ed71a1.0003.03/DOC_1
+    - https://www.retsinformation.dk/eli/lta/2023/1767
+    - https://www.retsinformation.dk/eli/lta/2012/1095
     - https://eur-lex.europa.eu/eli/dir/2003/87/oj/eng
     - https://eu.vlex.com/vid/843899226
     - https://eur-lex.europa.eu/eli/dir/2003/87/2020-01-01
@@ -19818,6 +19862,8 @@ nodes:
   hjemmel:
     tekst: EF-traktaten art. 175, stk. 1 (nu TEUF art. 192, stk. 1)
     kilder:
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056
+    - https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192
     - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008L0056
     - https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32008L0056
     sikkerhed: verificeret
@@ -19827,6 +19873,7 @@ nodes:
       bindende: bindende
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056
+    - https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/eli/dir/2008/56/2017-06-07
     - https://www.lovtidende.dk/api/pdf/239007
     sikkerhed: verificeret
@@ -19852,8 +19899,8 @@ nodes:
     andet: 'EUT L 164, 2008, s. 19-40. Vedtaget 17.6.2008. Seneste konsoliderede version: 02008L0056-20170607.'
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056
-    - https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AL%3A2008%3A164%3A0019%3A0040%3AEN%3APDF
     - https://eur-lex.europa.eu/eli/dir/2008/56/2017-06-07
+    - https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AL%3A2008%3A164%3A0019%3A0040%3AEN%3APDF
     sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
@@ -20777,6 +20824,7 @@ nodes:
   hjemmel:
     tekst: TEUF art. 192, stk. 1 – jf. præamblen
     kilder:
+    - https://www.legislation.gov.uk/eudr/2012/18
     - https://umwelt-online.de/recht/eu/12/12_0018.htm
     sikkerhed: verificeret
   dokumenttyper:
@@ -20784,6 +20832,8 @@ nodes:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/eli/dir/2012/18
     - https://www.legislation.gov.uk/eudr/2012/18
     sikkerhed: verificeret
@@ -20813,10 +20863,13 @@ nodes:
     - https://eur-lex.europa.eu/eli/dir/2012/18
     - https://eur-lex.europa.eu/eli/dir/2012/18/2012-07-24/eng/pdf
     - https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
+    - https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en
+    - http://data.europa.eu/eli/dec/2011/833/oj
+    - https://commission.europa.eu/legal-notice_en
     - https://eur-lex.europa.eu/content/help/data-reuse/reuse-contents-eurlex-details.html
     sikkerhed: verificeret
   opdatering:
@@ -20870,14 +20923,16 @@ nodes:
     tekst: 'Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 194, stk. 2 (præamblen).'
     kilder:
     - https://www.legislation.gov.uk/eudr/2012/27/introduction
-    - https://eur-lex.europa.eu/eli/dir/2012/27/oj/por
     - https://www.citepa.org/wp-content/uploads/veille/CITEPA_UE_ENERGIE_EE_Directive_2012_27_UE_251012.pdf
+    - https://eur-lex.europa.eu/eli/dir/2012/27/oj/por
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1031
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:32012L0027
     sikkerhed: verificeret
   url:
@@ -20901,7 +20956,7 @@ nodes:
     sikkerhed: verificeret
   identifikatorer:
     celex: 32012L0027
-    eli: eli/dir/2012/27/oj (set i EUR-Lex-URL https://eur-lex.europa.eu/eli/dir/2012/27/oj)
+    eli: eli/dir/2012/27/oj
     andet: EUT L 315 af 14.11.2012, s. 1-56; ændrer 2009/125/EF og 2010/30/EU og ophæver 2004/8/EF og 2006/32/EF; konsoliderede udgaver bl.a.
       12/06/2019, 01/01/2020, 26/10/2020 og 01/01/2021. Ophævet ved direktiv (EU) 2023/1791.
     kilder:
@@ -20909,18 +20964,23 @@ nodes:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2012.315.01.0001.01.ENG
     - https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AL%3A2012%3A315%3A0001%3A0056%3Aen%3APDF
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02012L0027-20190612
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
+    - https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en
+    - http://data.europa.eu/eli/dec/2011/833/oj
+    - https://commission.europa.eu/legal-notice_en
     - https://eur-lex.europa.eu/content/help/data-reuse/reuse-contents-eurlex-details.html
     sikkerhed: verificeret
   opdatering:
     frekvens: ingen (ophævet med virkning fra 12/10/2025 ved direktiv (EU) 2023/1791)
     versionshistorik: Afløst af omarbejdningen 2023/1791
     kilder:
-    - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn
+    - https://gesetze.legal/eu/rl_2023_1791_eu/38
     - https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector
+    - https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en
+    - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn
     sikkerhed: verificeret
   krydsref_moenstre:
   - direktiv 2012/27/EU
@@ -21525,6 +21585,8 @@ nodes:
   hjemmel:
     tekst: TEUF art. 114 (traktathjemmel angivet i præamblen)
     kilder:
+    - https://www.legislation.gov.uk/eudr/2014/35/introduction
+    - https://eu.vlex.com/vid/directive-2014-35-eu-843374749
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0035
     - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32014L0035
     - https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=uriserv%3AOJ.L_.2014.096.01.0357.01.FRA
@@ -21534,6 +21596,8 @@ nodes:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2516
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035
     sikkerhed: verificeret
   url:
@@ -21578,10 +21642,10 @@ nodes:
     sikkerhed: verificeret
     regel: eurlex-genbrug-2011-833
   opdatering:
-    frekvens: sjælden
-    versionshistorik: EUR-Lex-konsolideringer; seneste set er 02014L0035-20260530
+    frekvens: ændret ved direktiv af 9/10/2024
+    versionshistorik: Direktiv 2014/35/EU af 26/2/2014, ændret ved direktiv (EU) 2024/2749 af 9/10/2024.
     kilder:
-    - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02014L0035-20260530
+    - https://www.retsinformation.dk/eli/lta/2026/487
     sikkerhed: verificeret
   krydsref_moenstre:
   - direktiv 2014/35/EU
@@ -22538,6 +22602,8 @@ nodes:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1193
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/eli/dir/2023/1791/oj
     - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn
     - https://www.lovguiden.dk/afgorelse/hor-70211-høring-om-ny-bekendtgørelse-for-energieffektivisering-i-den-offentlige-sektor
@@ -22561,13 +22627,13 @@ nodes:
     eli: https://eur-lex.europa.eu/eli/dir/2023/1791/oj?locale=fr
     celex: 32023L1791
     andet: Vedtaget 13/9/2023 og offentliggjort i EUT 20/9/2023. Gennemførelsesfristen for hovedparten af bestemmelserne var 11/10/2025, og de
-      gælder fra 12/10/2025. Direktivet ophæver 2012/27/EU med virkning fra 12/10/2025; EU Monitor angiver 11/10/2025.
+      gælder fra 12/10/2025. Direktivet ophæver 2012/27/EU med virkning fra 12/10/2025.
     kilder:
     - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn
     - https://eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj4p6wqm96zn
     - https://eur-lex.europa.eu/eli/dir/2023/1791/oj?locale=fr
     - https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -23046,6 +23112,7 @@ nodes:
       bindende: bindende
     kilder:
     - https://hoeringsportalen.dk/Hearing/Details/70909
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     sikkerhed: verificeret
   url:
     vaerdi: https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024L1785
@@ -23067,15 +23134,15 @@ nodes:
     sikkerhed: verificeret
   identifikatorer:
     celex: 32024L1785
-    eli: eli/dir/2024/1785/oj (set som https://eur-lex.europa.eu/eli/dir/2024/1785/oj/por)
+    eli: eli/dir/2024/1785/oj
     andet: EUT L-serien 2024/1785 af 15.7.2024 (OJ:L_202401785), vedtaget 24/4/2024. Ændrer direktiv 2010/75/EU (nu om industri- og husdyremissioner)
-      og 1999/31/EF (deponering). Gennemførelsesfrist 1/7/2026 (EUR-Lex-resumé). Kommissionsforslag COM(2025) 986 lægger op til yderligere ændringer.
+      og 1999/31/EF (deponering). Gennemførelsesfrist 1/7/2026 (EUR-Lex-resumé).
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024L1785
     - https://eur-lex.europa.eu/eli/dir/2024/1785/oj/por
     - https://eur-lex.europa.eu/EN/legal-content/summary/industrial-and-livestock-rearing-emissions.html
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0986&amp=&qid=1765985892449
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -23231,24 +23298,24 @@ nodes:
   - natur-vand-kyst
   tidligere_navne: []
   hjemmel:
-    tekst: 'Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 192, stk. 1 (præamblen); jf. art. 193 TEUF om strengere nationale krav.
-      Retsgrundlaget anfægtes i verserende annullationssøgsmål ved Retten (se note).'
+    tekst: 'Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 192, stk. 1 (præamblen); jf. art. 193 TEUF om strengere nationale krav.'
     kilder:
-    - https://data.consilium.europa.eu/doc/document/PE-85-2024-REV-1/en/pdf
-    - https://data.europarl.europa.eu/distribution/doc/TA-9-2024-0222_en.pdf
-    - https://eur-lex.europa.eu/eli/dir/2024/3019/oj
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: direktiv
       bindende: bindende
     kilder:
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vmjpsg06o1yj
     - https://www.lexaris.de/de/library/tableofcontents/7088535
     sikkerhed: verificeret
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2024/3019/oj/eng
     kilder:
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
     - https://eur-lex.europa.eu/eli/dir/2024/3019/oj/eng
     sikkerhed: verificeret
   adgang:
@@ -23272,7 +23339,7 @@ nodes:
     kilder:
     - https://www.lexaris.de/de/library/tableofcontents/7088535
     - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vmjpsg06o1yj
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -23291,13 +23358,10 @@ nodes:
     sikkerhed: verificeret
     regel: eurlex-genbrug-2011-833
   opdatering:
-    frekvens: ad hoc
-    versionshistorik: 'Dansk gennemførelse forberedes: MST forventer den reviderede spildevandsregulering i kraft 31/7/2027 med opsplitning af
-      spildevandsbekendtgørelsen i fire bekendtgørelser (udkast til afgrænsningsnotat, juli 2026).'
+    frekvens: direktiv af 27/11/2024, offentliggjort i EUT 12/12/2024
+    versionshistorik: Omarbejdning af direktiv 91/271/EØF, som ophæves med virkning fra 1/8/2027.
     kilder:
-    - https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf
-    - https://mst.dk/nyheder/2026/juli/hoering-af-afgraensningsnotat-for-miljoevurdering-af-revision-af-spildevandsbekendtgoerelsen
-    - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vmjpsg06o1yj
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
     sikkerhed: verificeret
   krydsref_moenstre:
   - direktiv (EU) 2024/3019
@@ -25810,6 +25874,8 @@ nodes:
   hjemmel:
     tekst: ikke relevant (delegeret retsakt, der supplerer forordning (EU) nr. 305/2011)
     kilder:
+    - https://lawplayer.com/eu/act/32024R1681
+    - https://dinmedia.de/en/regulation/euv-2024-1681/382159816
     - https://eur-lex.europa.eu/eli/reg_del/2024/1681/oj
     sikkerhed: verificeret
   dokumenttyper:
@@ -25818,6 +25884,9 @@ nodes:
       bindende: bindende
       note: Bilaget fastsætter ydeevneklasser i minutter for bærende elementer med og uden brandadskillende funktion m.v.
     kilder:
+    - https://lawplayer.com/eu/act/32024R1681
+    - https://dinmedia.de/en/regulation/euv-2024-1681/382159816
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288
     - https://eur-lex.europa.eu/eli/reg_del/2024/1681/oj
     sikkerhed: verificeret
   url:
@@ -26308,6 +26377,7 @@ nodes:
       overfører beløb efter stk. 2, nr. 1-3, 8 og 9, til Landsbyggefonden, som udbetaler midlerne.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/207
+    - https://www.retsinformation.dk/eli/lta/2022/888
     - https://www.retsinformation.dk/eli/lta/2026/724
     sikkerhed: verificeret
   dokumenttyper:
@@ -26334,8 +26404,9 @@ nodes:
   identifikatorer:
     andet: almenboliglovens § 89 c (LBK nr. 207 af 25/01/2026, ændret ved LOV nr. 724/2026); fonden etableret i loven ved LOV nr. 888 af 21/06/2022
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2026/724
     - https://www.retsinformation.dk/eli/lta/2026/207
+    - https://www.retsinformation.dk/eli/lta/2026/724
+    - https://www.retsinformation.dk/eli/lta/2022/888
     sikkerhed: verificeret
   licens:
     tekst: ukendt
@@ -28125,7 +28196,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: kendelse/afgørelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf
     sikkerhed: verificeret
@@ -28147,13 +28218,10 @@ nodes:
     - https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf
     sikkerhed: verificeret
   identifikatorer:
-    journalnr: 'ÅÅ-NNNNN med evt. bogstavsuffiks (fx 23-11185, 24-00135, 20-09890a). I kendelsesteksten skrives ''J.NR. ÅÅ/NNNNN''. Filnavnsmønster:
-      <journalnr>_Kendelse_af_<dato>[_-_anonymiseret].pdf'
+    journalnr: ÅÅ/NNNNN, i kendelserne skrevet 'J.NR. ÅÅ/NNNNN' (fx 24/00135 og 20/09890)
     kilder:
-    - https://ean.naevneneshus.dk/media/documents/23-11185_Kendelse_af_2._februar_2024_-_anonymiseret_dKprAvD.pdf
     - https://ean.naevneneshus.dk/media/documents/24-00135_Kendelse_af_27._september_2024.pdf
     - https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf
-    - https://ean.naevneneshus.dk/media/documents/22-14120a.pdf
     sikkerhed: verificeret
   licens:
     tekst: 'Ophavsretslovens § 9, stk. 1: retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Nævnets afgørelser
@@ -29226,12 +29294,12 @@ nodes:
     - https://naturstyrelsen.dk/media/wisl0onl/kendelse_0777800_1.pdf
     sikkerhed: sandsynlig
   identifikatorer:
-    andet: Fredninger identificeres ved registreringsnummer. MST's rapport fra 2018 opgjorde 1.720 fredninger som unikke registreringsnumre i
-      EU-indberetningen (CDDA). Samlet regner MST med ca. 5.000 fredninger.
+    andet: Fredninger identificeres ved registreringsnummer. MST's rapport fra 2018 opgjorde 1.720 fredninger som unikke registreringsnumre, vurderet
+      med henblik på indberetning til CDDA. Samlet regner MST med ca. 5.000 fredninger.
     kilder:
     - https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf
     - https://ft.dk/samling/20201/almdel/MOF/bilag/367/2340861.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Ophavsretsfrit offentligt aktstykke (ophavsretslovens § 9) – slutning
     kilder: []
@@ -30189,12 +30257,13 @@ nodes:
     - type: vejledning
       bindende: vejledende
     - type: FAQ/fortolkningsbidrag
-      bindende: vejledende
+      bindende: ukendt
     - type: plan (offentliggjorte støjhandlingsplaner)
-      bindende: vejledende
+      bindende: ukendt
     kilder:
-    - https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/affaldshaandtering/indsamleruddannelsen/affaldsregulering
-    - https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf
+    - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser
+    - https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/affaldstilsyn
+    - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej
     sikkerhed: verificeret
   url:
     vaerdi: https://mst.dk/
@@ -30206,6 +30275,7 @@ nodes:
     - HTML
     - PDF
     kilder:
+    - https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram
     - https://mst.dk/media/zrvmzkvr/20260225-avv-afgoerelse-om-ikke-miljoevurdering-inkl-bilag.pdf
     sikkerhed: verificeret
   identifikatorer:
@@ -30339,6 +30409,8 @@ nodes:
   hjemmel:
     tekst: Almenboligloven § 61 a (boligministeren offentliggør listen hvert år den 1. december)
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/207
+    - https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf
     - https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf
     - https://www.sm.dk/Media/639002910837125194/Liste%20over%20parallelsamfund%202025_UA.pdf
     sikkerhed: verificeret
@@ -30360,14 +30432,12 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Listerne offentliggøres som PDF på ministeriets side (til og med 2025 sm.dk, fra 2026 cdn.baebm.dk) i både standardversion og tilgængelighedsversion
-      (_UA.pdf). Listen over omdannelsesområder pr. 1/12/2025 er også lagt på sbst.dk. Tidligere års lister ligger fortsat online (fx 2023 på
-      socialstyrelsen.dk, 2024 på sm.dk). Ingen strukturerede data eller API er fundet.
+    note: Ministeriet offentliggør listerne pr. 1. december 2026 som PDF-filer på cdn.baebm.dk. Listen over omdannelsesområder pr. 1. december
+      2025 ligger som PDF på sbst.dk.
     kilder:
     - https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf
-    - https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf
-    - https://www.sm.dk/Media/639002910837125194/Liste%20over%20parallelsamfund%202025_UA.pdf
-    - https://www.sm.dk/Media/639002910831300529/Liste%20over%20omdannelsesomrder%202025_UA.pdf
+    - https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf
+    - https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf
     sikkerhed: verificeret
   identifikatorer:
     kilder:
@@ -30510,6 +30580,8 @@ nodes:
   hjemmel:
     tekst: Planloven (§ 54 b); BEK nr. 508/2025 om Plandata.dk
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/572
+    - https://www.retsinformation.dk/eli/lta/2025/508
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -30521,12 +30593,17 @@ nodes:
     - type: datasæt (geodata efter PlanDK2+/PlanDK3/PlanDK4, anvendelse og udnyttelse pr. jordstykke)
       bindende: ukendt
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/508
+    - https://www.retsinformation.dk/eli/lta/2024/572
+    - https://www.plandata.dk/webservices/introduktion-til-webservices/wfs
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     - https://www.lovguiden.dk/loven/vejledning-om-landzoneadministration-planlovens-34-38/206-4-2-4-indberetning-til-plandataregisteret
     sikkerhed: verificeret
   url:
     vaerdi: https://plandata.dk
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/508
+    - https://plandata.dk
     - https://nohrcon.dk/wp-content/uploads/2018/06/BEK-nr-776-af-13062018.pdf
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     - https://plst.dk/Media/637913959858038931/vejledning_til_kort.plandata.dk__0.pdf
@@ -30567,12 +30644,11 @@ nodes:
     sikkerhed: verificeret
   opdatering:
     frekvens: løbende (kommunerne indberetter ved forslag, vedtagelse og aflysning)
-    versionshistorik: Status forslag/vedtaget/aflyst. Delvise aflysninger registreres (PLST-vejledning). Ændringer for tredjeparter er varslet
-      i 2025.
+    versionshistorik: Status forslag/vedtaget/aflyst. Delvise aflysninger registreres. Ændringer for tredjeparter er varslet.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/508/pdf
-    - https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning
     - https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse
     - https://www.plandata.dk/Media/638821343201526754/ndringer%20i%20Plandata_tredjeparter.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -31137,9 +31213,9 @@ nodes:
   dokumenttyper:
     liste:
     - type: domsreferat (udvalgte domme og kendelser fra Højesteret, landsretterne og Sø- og Handelsretten fra 1867; afdeling A)
-      bindende: blandet
-    - type: litteratur (artikler i afdeling B; artikler fra 1988 indekseret, udvalgte fra 1868-1987)
-      bindende: vejledende
+      bindende: ukendt
+    - type: litteratur (juridiske artikler siden 1868; afdeling B)
+      bindende: ukendt
     kilder:
     - https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen
     - https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/ugeskrift-retsvaesen
@@ -31150,6 +31226,7 @@ nodes:
     vaerdi: https://karnovgroup.dk
     kilder:
     - https://karnovgroup.dk
+    - https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura
     sikkerhed: verificeret
     kilde_note: Forsiden er set i en søgning og kontrolleret manuelt.
   adgang:
@@ -31158,20 +31235,20 @@ nodes:
     note: Kræver abonnement via Karnovs onlineplatform (UfR Online/Karnov). Adgangen gives typisk via universitetsbiblioteker, nogle steder kun
       på campus. Sidetallene svarer til den trykte udgave.
     kilder:
+    - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf
     - https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen
-    - https://cbs.dk/en/node/203645
     - https://databaser.ub.gu.se/karnov-danmark/188669
+    - https://cbs.dk/en/node/203645
     sikkerhed: verificeret
   identifikatorer:
-    andet: 'Domme citeres som ''U'' eller ''UfR'' + årstal.sidetal + instans, fx U2004.1234H (H = Højesteret; Ø/V for landsretterne er faglig
-      viden). Artikler i afdeling B citeres fx U.2015B.430. Sidetallene svarer til den trykte udgave. ISSN 0108-2353. Forkortelser: UfR og ''Uges
-      Retsv''.'
+    andet: 'Domme citeres som ''U'' eller ''UfR'' + årstal.sidetal + instans, fx U2004.1234H (H = Højesteret). Artikler i afdeling B citeres fx
+      U.2015B.430. Sidetallene svarer til den trykte udgave. ISSN 0108-2353. Forkortelser: UfR og ''Uges Retsv''.'
     kilder:
     - https://cdn.shopify.com/s/files/1/0509/9529/8464/files/Juristen_-_Manuskriptvejledning.pdf
     - https://legalabbrevs.cardiff.ac.uk/titles/tview/id/8197/tsearch//ttype/Exact
     - https://research.cbs.dk/en/publications/en-international-%C3%A6gteskabsreform/
     - https://cbs.dk/en/node/203645
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Udbydes som produkt af Karnov. Karnovs licensvilkår for de produkter, licenstager betaler licensafgift for: produkterne eller dele
       heraf må ikke videregives til tredjepart, og Karnov forbeholder sig alle rettigheder til indholdet, herunder til tekst- og datamining.'
@@ -32623,6 +32700,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1243
     - https://www.retsinformation.dk/eli/lta/2025/1243/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -32636,6 +32714,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/1243/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1243
     - https://www.retsinformation.dk/eli/lta/2025/1243/pdf
     - https://www.retsinformation.dk/eli/retsinfo/2026/9050/pdf
     - https://www.lovguiden.dk/loven/spildevandsbetalingsloven/1
@@ -33056,11 +33135,11 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
       note: LBK nr. 794 af 27/04/2021 (Lovtidende A 2021, offentliggjort 5/5/2021, udstedt af Indenrigs- og Boligministeriet). Ændret ved § 1
-        i LOV nr. 889 af 21/06/2022 og ved LOV nr. 679 af 03/06/2023. Ingen nyere LBK er fundet.
+        i LOV nr. 889 af 21/06/2022 og § 27 i LOV nr. 679 af 03/06/2023.
     kilder:
     - https://www.lovtidende.dk/api/pdf/222304
-    - https://www.retsinformation.dk/eli/lta/2022/889/pdf
-    - https://www.lovguiden.dk/loven/lov-nr-679-af-03-06-2023/27
+    - https://www.retsinformation.dk/eli/lta/2022/889
+    - https://www.retsinformation.dk/eli/lta/2023/679
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2021/794
@@ -33492,6 +33571,8 @@ nodes:
     tekst: Selvstændig lov; omfatter drivhusgasudledninger og aktiviteter under EU's kvotedirektiv. Klima-, energi- og forsyningsministeren afgør
       omfattethed. Erhvervsministerens beføjelser (kvoteregistret) er henlagt til Erhvervsstyrelsen.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1767
+    - https://www.retsinformation.dk/eli/lta/2025/1525
     - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
     - https://www.retsinformation.dk/eli/lta/2025/1525/pdf
     - https://erhvervsstyrelsen.dk/flere-sektorer-bliver-omfattet-af-co2-kvoteordningen
@@ -33501,6 +33582,7 @@ nodes:
     - type: lov
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1767
     - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
     - https://www.eu.dk/samling/20231/lovforslag/L81/bilag/1/2780625.pdf
     - https://www.retsinformation.dk/eli/lta/2025/1525/pdf
@@ -33509,6 +33591,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2023/1767/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1767
     - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
     - https://www.retsinformation.dk/eli/lta/2025/1525/pdf
     - https://erhvervsstyrelsen.dk/flere-sektorer-bliver-omfattet-af-co2-kvoteordningen
@@ -33604,6 +33687,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/390
     - https://www.retsinformation.dk/eli/lta/2017/390/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -33611,12 +33695,14 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/390
     - https://www.retsinformation.dk/eli/lta/2017/390/pdf
     - https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/9a
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2017/390/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/390
     - https://www.retsinformation.dk/eli/lta/2017/390/pdf
     - https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/2
     sikkerhed: verificeret
@@ -33980,29 +34066,27 @@ nodes:
   - kritik:plan-kultur-kommunalt
   tidligere_navne: []
   hjemmel:
-    tekst: 'Selvstændig lov. Oprindelig lov nr. 186 af 4. juni 1964; et lovforslag fra 2015 skriver 6. april 1964. Gældende konsolidering: LBK
-      nr. 386 af 13/04/2023, som bekendtgør LBK nr. 1161 af 20/11/2008 med ændringerne i § 142 i lov nr. 1520 af 27/12/2014 og § 1 i lov nr. 1895
-      af 29/12/2015. § 1: loven gælder ekspropriation af fast ejendom for staten eller koncessionerede selskaber, når lovgivningen giver hjemmel
-      til ekspropriation. Loven etablerer ekspropriationskommissioner og taksationskommissioner. En ny samlet ekspropriationsproceslov, der også
-      omfatter vejlovens procesregler, er vedtaget (L 17, 2026-27), men træder først i kraft 1/1/2028 (se noten).'
+    tekst: 'Selvstændig lov. Oprindelig lov nr. 186 af 4. juni 1964, i kraft 1. oktober 1964. Gældende konsolidering: LBK nr. 386 af 13/04/2023,
+      som bekendtgør LBK nr. 1161 af 20/11/2008 med ændringerne i § 142 i lov nr. 1520 af 27/12/2014 og § 1 i lov nr. 1895 af 29/12/2015. § 1:
+      loven gælder ekspropriation af fast ejendom for staten eller koncessionerede selskaber, når lovgivningen giver hjemmel til ekspropriation.
+      Loven etablerer ekspropriationskommissioner og taksationskommissioner. En ny samlet ekspropriationsproceslov, der også omfatter vejlovens
+      procesregler, er vedtaget (L 17, 2026-27) og træder i kraft 1/1/2028.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/386/pdf
-    - https://www.folketingstidende.dk/samling/19902/lovforslag/L49/19902_L49_som_fremsat.pdf
-    - https://elov.dk/media/betaenkninger/Betaenkning_vedroerende_gennemgang_af_ekspropriationslovgivningen.pdf
-    - https://www.ft.dk/samling/20151/lovforslag/L21/bilag/1/1555564.pdf
-    - https://www.lovguiden.dk/praksisoversigt/planklagenaevnet/ekspropriation-planloven/tidslinje
-    - https://www.ina.gl/media/qg5htpne/pkt248_em2026_ekspropriation_vedroerende_ejendom_bf_bilag2_da.pdf
+    - https://www.retsinformation.dk/eli/ft/202612L00017
+    - https://www.retsinformation.dk/eli/lta/2023/386
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: lov/lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/386
     - https://www.retsinformation.dk/eli/lta/2023/386/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2023/386/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/386
     - https://www.retsinformation.dk/eli/lta/2023/386/pdf
     sikkerhed: verificeret
   adgang:
@@ -34181,15 +34265,19 @@ nodes:
   - el-gas-vvs
   tidligere_navne:
   - navn: Lov om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (LOV 525/2015)
-    periode: fra 2015. 'Materiel' blev udskilt til produktloven ved § 42 i lov 799/2020 (sandsynlig); tidspunktet for titelændringen er ikke set.
+    periode: 2015 til 1. juli 2020. Titlen blev ændret ved § 42, nr. 1, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, hvor
+      'elektrisk materiel' udgik af titlen.
     efterfoelger: lov-elsikkerhedsloven
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2015/525
+    - https://www.retsinformation.dk/eli/lta/2020/799
     - https://www.retsinformation.dk/eli/lta/2015/525/pdf
     - https://www.retsinformation.dk/eli/lta/2026/57/pdf
     sikkerhed: verificeret
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/57
     - https://www.retsinformation.dk/eli/lta/2026/57/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -34197,6 +34285,7 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/57
     - https://www.retsinformation.dk/api/pdf/253989
     sikkerhed: verificeret
   url:
@@ -34248,10 +34337,11 @@ nodes:
     sikkerhed: verificeret
     regel: ophavsret-9-forskrifter
   opdatering:
-    frekvens: ved lovændring
+    frekvens: senest lovbekendtgjort 19/01/2026 (LBK nr. 57); forrige lovbekendtgørelse er af 10/01/2019 (LBK nr. 26)
     versionshistorik: Gældende og historiske versioner på Retsinformation (LBK 26/2019 er historisk)
     kilder:
-    - https://www.retsinformation.dk/api/pdf/206233
+    - https://www.retsinformation.dk/eli/lta/2026/57
+    - https://www.retsinformation.dk/eli/lta/2019/26
     sikkerhed: verificeret
   krydsref_moenstre:
   - elsikkerhedsloven
@@ -34565,6 +34655,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2013/1374
     - https://www.retsinformation.dk/eli/lta/2013/1374/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -34572,11 +34663,13 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2013/1374
     - https://www.retsinformation.dk/eli/lta/2013/1374/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2013/1374/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2013/1374
     - https://www.retsinformation.dk/eli/lta/2013/1374/pdf
     - https://www.lovguiden.dk/loven/lov-om-erhvervsankenævnet/1
     - https://www.lovguiden.dk/loven/lov-om-erhvervsankenævnet
@@ -34963,6 +35056,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1254
     - https://www.eu.dk/samling/20151/lovforslag/L113/bilag/17/1605420.pdf
     - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
     sikkerhed: verificeret
@@ -34970,14 +35064,14 @@ nodes:
     liste:
     - type: lovbekendtgørelse
       bindende: bindende
-      note: LBK nr. 1254 af 2025 (udstedelsesdatoen er ikke set). Den konsoliderer LBK 1162/2017 med ændringer til og med LOV nr. 1704 af 30/12/2024.
+      note: LBK nr. 1254 af 28/10/2025. Den konsoliderer LBK nr. 1162/2017 med ændringer til og med LOV nr. 1704 af 30/12/2024.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/1254/pdf
-    - https://www.retsinformation.dk/eli/lta/2024/1704/pdf
+    - https://www.retsinformation.dk/eli/lta/2025/1254
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/1254/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1254
     - https://www.retsinformation.dk/eli/lta/2025/1254/pdf
     sikkerhed: verificeret
   adgang:
@@ -35588,6 +35682,8 @@ nodes:
     tekst: Selvstændig lov (opr. lov nr. 522 af 26/05/2010, i kraft 15/7/2010); gældende LBK nr. 123 af 01/02/2024, som konsoliderer LBK nr. 1161
       af 25/11/2019 med ændringer fra § 15 i lov nr. 900 af 21/06/2022. Gennemfører havstrategidirektivet 2008/56/EF.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/123
+    - https://www.retsinformation.dk/eli/lta/2010/522
     - https://ens.dk/media/7325/download
     - https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639118325591433937/havstrategi.pdf
     - https://www.lovtidende.dk/api/pdf/239007
@@ -35600,6 +35696,7 @@ nodes:
     - type: havstrategier (basisanalyse, miljømål, overvågnings- og indsatsprogrammer)
       bindende: blandet
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/123
     - https://www.lovtidende.dk/api/pdf/239007
     - https://mst.dk/media/v1odyevn/havstrategiens-overvaagningsprogarm-iii.pdf
     - https://mst.dk/media/bwuopgdq/danmarks-indsatsprogram-under-havstrategien.pdf
@@ -36367,6 +36464,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2580
     - https://www.retsinformation.dk/eli/lta/2023/696/pdf
     - https://www.lovguiden.dk/dokument/hoeringsportalen/07-09-2026-ny-bekendtgoerelse-om-klimaraadets-klimadialogforum-udvider-kredsen-af-indstillingsberettigede-organisationer-fra-40-til-47
     sikkerhed: verificeret
@@ -36375,11 +36473,13 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2580
     - https://www.retsinformation.dk/eli/lta/2021/2580/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2021/2580/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2580
     - https://www.retsinformation.dk/eli/lta/2021/2580/pdf
     sikkerhed: verificeret
   adgang:
@@ -36695,6 +36795,9 @@ nodes:
       afgørelser fra Konkurrencerådet og KFST (formanden skal være højesteretsdommer). § 21, stk. 3, er hjemmel for bekendtgørelse om Konkurrenceankenævnet
       (BEK nr. 496 af 17/03/2021, ændret ved BEK nr. 672 af 15/06/2025, i kraft 1/7/2025).
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1150
+    - https://www.retsinformation.dk/eli/lta/2025/672
+    - https://www.retsinformation.dk/eli/lta/2021/496
     - https://www.retsinformation.dk/eli/lta/2025/672/pdf
     - https://www.retsinformation.dk/eli/lta/2021/496/pdf
     - https://www.retsinformation.dk/eli/lta/2024/1150/pdf
@@ -36704,6 +36807,7 @@ nodes:
     - type: lov
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1150
     - https://www.retsinformation.dk/eli/lta/2024/1150/pdf
     - https://www.ft.dk/ripdf/samling/20231/lovforslag/l121/20231_l121_som_fremsat.pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1
@@ -36711,6 +36815,7 @@ nodes:
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2024/1150/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1150
     - https://www.retsinformation.dk/eli/lta/2024/1150/pdf
     - https://www.retsinformation.dk/eli/lta/2025/672/pdf
     sikkerhed: verificeret
@@ -36819,6 +36924,7 @@ nodes:
     - type: lov
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/199
     - https://www.retsinformation.dk/eli/lta/2024/199/pdf
     - https://www.eu.dk/ripdf/samling/20171/lovforslag/l43/20171_l43_som_vedtaget.pdf
     - https://wwwdmz-ft.ft.dk/ripdf/samling/20222/lovforslag/l80/20222_l80_som_vedtaget.pdf
@@ -36920,6 +37026,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/245
     - https://www.retsinformation.dk/eli/lta/2025/245/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -36927,11 +37034,13 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/245
     - https://www.retsinformation.dk/eli/lta/2025/245/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/245/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/245
     - https://www.retsinformation.dk/eli/lta/2025/245/pdf
     sikkerhed: verificeret
   adgang:
@@ -37932,6 +38041,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/692
     - https://www.retsinformation.dk/eli/lta/2023/692/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -37939,12 +38049,14 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/692
     - https://www.retsinformation.dk/eli/lta/2023/692/pdf
     - https://www.retsinformation.dk/eli/lta/2017/119/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2023/692/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/692
     - https://www.retsinformation.dk/eli/lta/2023/692/pdf
     - https://www.lovguiden.dk/loven/miljømålsloven/52
     sikkerhed: verificeret
@@ -39127,6 +39239,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/72
     - https://www.retsinformation.dk/eli/lta/2024/72/pdf
     - https://www.retsinformation.dk/eli/lta/2009/1505/pdf
     sikkerhed: verificeret
@@ -39135,12 +39248,14 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/72
     - https://www.retsinformation.dk/eli/lta/2024/72/pdf
     - https://www.lovguiden.dk/loven/oversvømmelsesloven/19
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2024/72/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/72
     - https://www.retsinformation.dk/eli/lta/2024/72/pdf
     - https://www.lovguiden.dk/loven/oversvømmelsesloven/19
     sikkerhed: verificeret
@@ -41152,6 +41267,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/126
     - https://www.retsinformation.dk/eli/lta/2017/126/pdf
     - https://www.retsinformation.dk/eli/lta/2013/1606/pdf
     sikkerhed: verificeret
@@ -41162,6 +41278,7 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/126
     - https://www.retsinformation.dk/eli/lta/2017/126/pdf
     - https://www.retsinformation.dk/eli/lta/2013/1606/pdf
     sikkerhed: verificeret
@@ -41252,6 +41369,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/265
     - https://www.retsinformation.dk/eli/lta/2025/265/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -41259,11 +41377,13 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/265
     - https://www.retsinformation.dk/eli/lta/2025/265/pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2025/265/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/265
     - https://www.retsinformation.dk/eli/lta/2025/265/pdf
     - https://www.lovguiden.dk/loven/vandsektorloven/15
     sikkerhed: verificeret
@@ -44657,31 +44777,29 @@ nodes:
   - kritik:plan-kultur-kommunalt
   tidligere_navne: []
   hjemmel:
-    tekst: Ekspropriationsprocesloven (lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom), LBK nr. 386 af 13/04/2023, gældende
-      pr. juni 2026. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde. Kendelser, hvorved erstatning
-      gives eller nægtes, kan indbringes for vedkommende taksationskommission, og en taksationskommission består af 5 medlemmer. Ekspropriations-
-      og taksationskommissionerne er uafhængige og ikke undergivet instruktioner i den enkelte sag (§ 7 a). For statslige anlæg formandskabes
-      ekspropriationskommissionerne af Kommissarius ved Statens Ekspropriationer i Jylland og på Øerne. Taksationssekretariatet i Viborg har været
-      sekretariat for taksationskommissionerne siden 1/9/2016. En ny samlet ekspropriationsproceslov var i høring i okt.-nov. 2025 og forventes
-      at træde i kraft 1/1/2028.
+    tekst: Ekspropriationsprocesloven (lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom), LBK nr. 386 af 13/04/2023. Transportministeren
+      nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde. Kendelser, hvorved erstatning gives eller nægtes, kan indbringes
+      for vedkommende taksationskommission, og en taksationskommission består af 5 medlemmer. Ekspropriations- og taksationskommissionerne er
+      uafhængige og ikke undergivet instruktioner i den enkelte sag (§ 7 a). For statslige anlæg formandskabes ekspropriationskommissionerne af
+      kommissarierne ved statens ekspropriationer i Jylland og på Øerne. Taksationssekretariatet i Viborg sekretariatsbetjener de statslige taksationskommissioner.
+      En ny samlet ekspropriationsproceslov var i høring i oktober-november 2025. Den er vedtaget (L 17, 2026-27) og træder i kraft 1/1/2028.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/386/pdf
-    - https://www.lovguiden.dk/loven/ekspropriationsprocesloven/kapitel-3
-    - https://www.ft.dk/samling/20181/almdel/tru/spm/540/svar/1577981/2052672.pdf
-    - https://www.lovguiden.dk/dokument/hoeringsportalen/14-10-2025-ny-lov-samler-regler-for-ekspropriation-og-styrker-borgerbeskyttelse-ved-store-anlægsprojekter
-    - https://www.ina.gl/media/gvzjmill/pkt248_em2026_ekspropriation_vedroerende_ejendom_fn_1beh_da.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/386
+    - https://www.bltm.dk/ministeriet/ministeriet-artikler/ekspropriationsmyndighedernes-adresser
+    - https://www.taksationssekretariatet.dk/
+    - https://www.retsinformation.dk/eli/ft/202612L00017
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: ekspropriationsbeslutning og erstatningskendelse (ekspropriationskommission)
-      bindende: bindende
+      bindende: ukendt
     - type: taksationskendelse (efterprøvelse af erstatning)
-      bindende: bindende
+      bindende: ukendt
     - type: forlig om erstatning
-      bindende: bindende
+      bindende: ukendt
     kilder:
-    - https://www.ft.dk/samling/20191/almdel/tru/spm/197/svar/1620403/2127297.pdf
-    - https://www.retsinformation.dk/eli/lta/2023/386/pdf
+    - https://kommissarius.dk/vejledning/
+    - https://www.retsinformation.dk/eli/lta/2023/386
     sikkerhed: verificeret
   url:
     vaerdi: https://kommissarius.dk/kommissariatet/
@@ -44704,11 +44822,11 @@ nodes:
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/lta/2023/386/pdf
     lovtidende: LBK nr. 386 af 13/04/2023 (ekspropriationsprocesloven – hjemmelsgrundlag)
-    andet: 'Forgænger: LBK nr. 1161 af 20/11/2008 (historisk). Ny ekspropriationsproceslov forventes i kraft 1/1/2028; nummer ikke fundet.'
+    andet: 'Forgænger: LBK nr. 1161 af 20/11/2008 (historisk). En ny ekspropriationsproceslov er vedtaget og træder i kraft 1/1/2028.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/386/pdf
-    - https://www.retsinformation.dk/api/pdf/235905
-    - https://www.ina.gl/media/gvzjmill/pkt248_em2026_ekspropriation_vedroerende_ejendom_fn_1beh_da.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/386
+    - https://www.retsinformation.dk/eli/lta/2008/1161
+    - https://www.retsinformation.dk/eli/ft/202612L00017
     sikkerhed: verificeret
   licens:
     tekst: 'Sidefoden på kommissarius.dk: »Copyright © kommissarius.dk«. Sidefoden på komoe.dk: »Copyright © komoe.dk«.'
@@ -44889,13 +45007,12 @@ nodes:
   dokumenttyper:
     liste:
     - type: kendelse
-      bindende: bindende
+      bindende: ukendt
     - type: årsberetning
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf
     - https://naevneneshus.dk/media/vdddeaw0/aarsberetning-ean-2018.pdf
-    - https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/
@@ -44907,18 +45024,19 @@ nodes:
     vaerdier:
     - HTML
     - PDF
-    note: Kendelser findes som HTML-sider på ean.naevneneshus.dk/afgoerelse/<UUID> og som PDF under ean.naevneneshus.dk/media/documents/ (fx kendelse
+    note: Kendelser findes som sider på ean.naevneneshus.dk/afgoerelse/<UUID> og som PDF under ean.naevneneshus.dk/media/documents/ (fx kendelse
       af 21/1/2025, sag 24/03037). Årsberetninger ligger som PDF på naevneneshus.dk. Klager indgives skriftligt på dansk, helst via Digital Post
       eller til ean@naevneneshus.dk. Gebyret er 4.000 kr. (2.000 kr. for klager uden erhvervsmæssig tilknytning), og klagefristen følger af den
-      enkelte sektorlov, typisk 4 uger. Søgeside og API er ikke set.
+      enkelte sektorlov, typisk 4 uger.
     kilder:
-    - https://ean.naevneneshus.dk/afgoerelse/d9ea54a8-f6b4-4f5a-927b-0be0d156b581
+    - https://naevneneshus.dk/media/vdddeaw0/aarsberetning-ean-2018.pdf
     - https://ean.naevneneshus.dk/media/documents/24-03037_a_2.pdf
-    - https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/
     - https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf
+    - https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/
+    - https://www.retsinformation.dk/eli/lta/2017/1135
     sikkerhed: verificeret
   identifikatorer:
-    journalnr: fx 20-09890a
+    journalnr: fx 20/09890
     kilder:
     - https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf
     sikkerhed: verificeret
@@ -44931,12 +45049,12 @@ nodes:
     - https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: 'løbende (kendelse af 21/1/2025 set; årlig årsberetning, 2024: 89 modtagne klager mod 98 i 2023)'
-    versionshistorik: statiske kendelser; årsberetning med resuméer af årets kendelser
+    frekvens: 'Årlig årsberetning (2024: 89 modtagne klager mod 98 i 2023); kendelser offentliggøres enkeltvis (fx kendelse af 21/1/2025)'
+    versionshistorik: Årsberetninger med resuméer af årets kendelser
     kilder:
-    - https://ean.naevneneshus.dk/media/documents/24-03037_a_2.pdf
     - https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf
-    - https://www.lovguiden.dk/praksisoversigt/selskabsregistrering-naegtelse-straamand
+    - https://ean.naevneneshus.dk/media/documents/24-03037_a_2.pdf
+    - https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/
     sikkerhed: verificeret
   krydsref_moenstre:
   - Erhvervsankenævnets kendelse af
@@ -45312,6 +45430,9 @@ nodes:
       Efter bekendtgørelse om Konkurrenceankenævnet, BEK nr. 496 af 17/03/2021, består nævnet af en formand (højesteretsdommer) og fire medlemmer,
       som udnævnes af erhvervsministeren, og sekretariatet ligger i Nævnenes Hus.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/496
+    - https://www.retsinformation.dk/eli/lta/2025/265
+    - https://www.retsinformation.dk/eli/lta/2024/1150
     - https://www.retsinformation.dk/eli/lta/2021/496/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/5
@@ -45321,13 +45442,12 @@ nodes:
   dokumenttyper:
     liste:
     - type: kendelse
-      bindende: bindende
-      note: fx stadfæstelser af Vandsektortilsynets afgørelser 2025-2026 (Aalborg Kloak, Vejle Spildevand, BIOFOS)
+      bindende: ukendt
+      note: fx kendelser om Vandsektortilsynets afgørelser vedrørende HOFOR Spildevand Vallensbæk (stadfæstelse) og HOFOR Vand Herlev (metoden
+        for et tillæg), omtalt på kfst.dk i oktober og november 2026
     kilder:
     - https://www.kfst.dk/media/54428/vfl-4-2018-nfs-spildevand-as-kendelse-af-6-maj-2019.pdf
-    - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-06-23-konkurrenceankenaevnet-stadfaester-oekonomisk-ramme-for-biofos-spildevandstakster
-    - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-05-05-vejle-spildevand-taber-klage-om-husleje-og-effektiviseringskrav
-    - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/anvendelse-af-salgsindtaegter-i-vandselskaber-underlagt-vandsektorloven
+    - https://kfst.dk/vandtilsyn
     sikkerhed: verificeret
   url:
     vaerdi: https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/
@@ -45337,13 +45457,14 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Domme og ankenævnskendelser i klager over KFST's afgørelser offentliggøres på kfst.dk (vejledning om processer i konkurrencesager, kap.
-      4). Kendelser er set som PDF på kfst.dk (fx KL-3/2022 Ønskebørn, KL-5/2018 Nets, VfL-4/2018 NFS Spildevand). En egen afgørelsesportal hos
-      Nævnenes Hus er ikke set.
+    note: Domme og ankenævnskendelser i klager over Konkurrence- og Forbrugerstyrelsens afgørelser offentliggøres på styrelsens hjemmeside (vejledning
+      om processer i konkurrencesager, kap. 4). Kendelser findes som PDF på kfst.dk (fx KL-3-2022 ØnskeBørn, KL-5-2018 Nets og VfL-4-2018 NFS
+      Spildevand).
     kilder:
-    - https://www.lovguiden.dk/loven/vejledning-om-processer-i-konkurrencesager/kapitel-4
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10247
     - https://kfst.dk/media/kggpjynu/kl-3-2022-%C3%B8nskeb%C3%B8rn-as-kendelse-af-22-december-2022.pdf
     - https://www.kfst.dk/media/qeefql0z/kl-5-2018-nets-as-kendelse-af-21-03-2019-til-offentliggørelse-efter-dom.pdf
+    - https://www.kfst.dk/media/54428/vfl-4-2018-nfs-spildevand-as-kendelse-af-6-maj-2019.pdf
     sikkerhed: verificeret
   identifikatorer:
     journalnr: Sagsnumre i formen 'sag nr. KL-3-2022' og 'sag nr. VFL-4-2018' (sidstnævnte i en vandsektorsag).
@@ -45358,12 +45479,10 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: løbende (kendelser set sept. 2025, maj og juni 2026)
+    frekvens: Kendelser omtalt på kfst.dk bl.a. 13. oktober og 10. november 2026
     versionshistorik: statiske afgørelser
     kilder:
-    - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-06-23-konkurrenceankenaevnet-stadfaester-oekonomisk-ramme-for-biofos-spildevandstakster
-    - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-05-05-vejle-spildevand-taber-klage-om-husleje-og-effektiviseringskrav
-    - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/anvendelse-af-salgsindtaegter-i-vandselskaber-underlagt-vandsektorloven
+    - https://kfst.dk/vandtilsyn
     sikkerhed: verificeret
   krydsref_moenstre:
   - Konkurrenceankenævnets kendelse af
@@ -46010,23 +46129,19 @@ nodes:
     liste:
     - type: afgørelse om procesbevilling (anden- og tredjeinstansbevilling, herunder afslag)
       bindende: bindende
-      note: kan ikke påklages; ikke alle afgørelser begrundes
     - type: årsberetning
       bindende: ukendt
       note: lovpligtig årlig redegørelse efter retsplejelovens kapitel 1 a
     kilder:
-    - https://www.domstol.dk/media/qzan1e11/retsplejelovens-kapitel-1-a.pdf
-    - https://themis.dk/synopsis/docs/Lovsamling/Retsplejelovens_kapitel_01a.html
-    - https://www.domstol.dk/media/vdkprudj/aarsberetning-2024.pdf
-    - https://ft.dk/samling/20091/almdel/reu/spm/791/svar/702856/824157.pdf
+    - https://www.retsinformation.dk/eli/lta/2026/1330
     sikkerhed: verificeret
   url:
-    vaerdi: https://lex.dk/Procesbevillingsn%C3%A6vnet
+    vaerdi: https://www.domstol.dk/procesbevillingsnaevnet
     kilder:
+    - https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/procesbevillingsnaevnet/
     - https://www.domstol.dk/media/qzan1e11/retsplejelovens-kapitel-1-a.pdf
-    - https://lex.dk/Procesbevillingsn%C3%A6vnet
     - https://www.retsinformation.dk/api/pdf/247858
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -46044,7 +46159,7 @@ nodes:
     - https://www.domstol.dk/media/qzan1e11/retsplejelovens-kapitel-1-a.pdf
     - https://lex.dk/Procesbevillingsn%C3%A6vnet
     - https://www.retsinformation.dk/api/pdf/247858
-    sikkerhed: verificeret
+    sikkerhed: ukendt
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -46057,7 +46172,7 @@ nodes:
     - https://www.domstol.dk/media/vdkprudj/aarsberetning-2024.pdf
     - https://domstol.dk:443/media/2548/aarsberetning-2007.pdf
     - https://domstol.dk/media/yyccn0oa/omtale-af-procesbevillingsnaevnet.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   note: Nævnet giver bl.a. tredjeinstansbevilling til Højesteret.
   proveniens:
@@ -47388,22 +47503,23 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
+    - https://shop.karnovgroup.dk/
+    - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf
     - https://www.topograph.co/companies/dk/karnov-group-denmark-a-s-10361990
     - https://www.krak.dk/karnov+group+denmark+a%252fs+k%c3%b8benhavn+k/66608774/firma
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: annoteret lovsamling (Karnovs Lovsamling/Karnov Online)
-      bindende: vejledende
+      bindende: ukendt
     - type: praksissamling (Ugeskrift for Retsvæsen, UfR)
-      bindende: vejledende
+      bindende: ukendt
     - type: EU-Karnov, lovkommentarer og fagbøger
-      bindende: vejledende
+      bindende: ukendt
     kilder:
-    - https://en.wikipedia.org/wiki/Karnovs_Lovsamling
-    - https://cbs.dk/en/library/databases/karnov-jura
-    - https://databaser.ub.gu.se/karnov-danmark/188669
     - https://shop.karnovgroup.dk/
+    - https://databaser.ub.gu.se/karnov-danmark/188669
+    - https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura
     sikkerhed: verificeret
   url:
     vaerdi: https://www.karnovgroup.dk/
@@ -47416,7 +47532,9 @@ nodes:
     note: Abonnementsbaserede onlinetjenester (Karnov Online, Karnov Kommune som abonnementsbaseret researchværktøj til kommunale sagsbehandlere,
       AI-assistenten KAILA). Fagbøger sælges via shop.karnovgroup.dk.
     kilder:
+    - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf
     - https://www.karnovgroup.com/en/karnov-group-launches-legal-information-solution-for-municipalities-in-denmark/
+    - https://karnovgroup.dk
     - https://shop.karnovgroup.dk/
     - https://www.karnovgroup.dk/
     sikkerhed: verificeret
@@ -47425,12 +47543,17 @@ nodes:
       Karnov Group AB (publ) er noteret på Nasdaq Stockholm (Mid Cap, ticker KAR, ISIN SE0012323715) og var fortsat noteret i 2026 (Q2-rapport
       20.8.2026).
     kilder:
-    - https://www.topograph.co/companies/dk/karnov-group-denmark-a-s-10361990
+    - https://shop.karnovgroup.dk/
+    - https://www.karnovgroup.dk/
     - https://www.krak.dk/karnov+group+denmark+a%252fs+k%c3%b8benhavn+k/66608774/firma
+    - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf
+    - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2025/05/karnov-group-ab-publ-prospectus-29-march-2019.pdf
+    - https://www.karnovgroup.com/en/acquisitions-of-own-ordinary-shares-of-series-a-in-karnov-group-48/
+    - https://www.karnovgroup.com/en/financials/financial-reports-and-presentations/
+    - https://www.topograph.co/companies/dk/karnov-group-denmark-a-s-10361990
     - https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2024/06/karnovgroup-statement-by-the-board-of-directors-in-relation-to-the-withdrawal-of-the-public-offer-240617.pdf
     - https://www.karnovgroup.com/en/section/investors
     - https://aktien.guide/kursziel/Karnov-Group-SE0012323715
-    - https://www.karnovgroup.dk/
     sikkerhed: verificeret
   licens:
     tekst: 'Karnovs licensvilkår: de licenserede produkter må ikke videregives til tredjepart, og Karnov forbeholder sig alle rettigheder til
@@ -49125,13 +49248,15 @@ nodes:
     liste:
     - type: plan
       bindende: bindende
-      note: Bindende for ejere efter endelig vedtagelse
+      note: Bindende for ejere, når den endeligt vedtagne plan er offentligt bekendtgjort
     kilder:
-    - https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse
+    - https://www.retsinformation.dk/eli/lta/2024/572
     sikkerhed: verificeret
   url:
     vaerdi: https://www.plandata.dk
     kilder:
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning
     - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     - https://www.retsinformation.dk/eli/lta/2024/431/pdf
     - https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf
@@ -49142,13 +49267,16 @@ nodes:
     - API
     note: PDF (OCR-læsbar efter BEK 508/2025) + geodata i Plandata. Kommunerne lægger også PDF'er på egne sites og høringsportaler (fx blivhoert.kk.dk).
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/508/pdf
+    - https://www.retsinformation.dk/eli/lta/2025/508
+    - https://www.plandata.dk/webservices
     - https://www.randers.dk/lokalplaner/plan216.pdf
+    - https://www.retsinformation.dk/eli/lta/2025/508/pdf
     sikkerhed: verificeret
   identifikatorer:
     andet: Kommunalt lokalplannummer (fx 'Lokalplan 184-510', 'Lokalplan 624') + Plandata plan-id
     kilder:
     - https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse
     sikkerhed: verificeret
   licens:
     tekst: 'Plandata.dk: datalag med kommunernes planlægning og de lag, Plan- og Landdistriktsstyrelsen ejer, har licensvilkårene CC BY 4.0. For
@@ -49160,7 +49288,9 @@ nodes:
     frekvens: løbende (nye planer, tillæg, aflysninger)
     versionshistorik: Status forslag/vedtaget/aflyst (helt eller delvist) i Plandata
     kilder:
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning
     - https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf
+    - https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse
     sikkerhed: verificeret
   krydsref_moenstre:
   - Lokalplan nr. 624 Englandsvej Nord
@@ -49272,18 +49402,19 @@ nodes:
       og planen gennemføres gennem kommunale og andre myndigheders handleplaner (miljømålslovens § 37 a).
     kilder:
     - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/692
     - https://sgavmst.dk/media/tevfre5q/n259-smv-for-natura-2000-plan-2022-27.pdf
     - https://www.retsinformation.dk/eli/lta/2023/692/pdf
     sikkerhed: verificeret
   dokumenttyper:
     liste:
-    - type: plan (basisanalyse, bevaringsmålsætninger og indsatsprogram pr. område)
-      bindende: blandet
+    - type: plan (mål for naturtilstanden og indsatsprogram pr. område; bygger på en basisanalyse)
+      bindende: bindende
     - type: miljørapport (SMV)
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
-    - https://sgavmst.dk/media/vljipnys/n182-smv-for-natura-2000-plan-2022-27.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/692
     sikkerhed: verificeret
   url:
     vaerdi: https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027
@@ -49298,12 +49429,14 @@ nodes:
     - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
     - https://sgavmst.dk/media/0x4a3izc/n254-natura-2000-plan-2022-27-soend.pdf
     - https://sgavmst.dk/media/klfhjinp/n88-natura-2000-plan-2022-27-noerho.pdf
+    - https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027
     sikkerhed: verificeret
   identifikatorer:
-    andet: Områdenummer 'N<nr>' (fx N203 Knudegrund, N88 Nørholm, N254 Sønderå). Filnavnsmønster 'n<nr>-natura-2000-plan-2022-27-<navn>.pdf'.
+    andet: Områdenummer 'N<nr>' (fx N203 Knudegrund, N88 Nørholm Hede, N254 Sønderskoven og Lambjerg Indtægt). Filnavnsmønster 'n<nr>-natura-2000-plan-2022-27-<navn>.pdf'.
     kilder:
     - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
     - https://sgavmst.dk/media/klfhjinp/n88-natura-2000-plan-2022-27-noerho.pdf
+    - https://sgavmst.dk/media/0x4a3izc/n254-natura-2000-plan-2022-27-soend.pdf
     sikkerhed: verificeret
   licens:
     tekst: 'Planen for N109 Romsø angiver ''Udgiver: Miljøstyrelsen'' og mærker baggrundskortene ''© Styrelsen for Dataforsyning og Effektivisering''.'
@@ -49311,17 +49444,16 @@ nodes:
     - https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: 6-årige planperioder (12-årige for skovarealer under skovbeskyttelse)
-    versionshistorik: '3. generation: Miljøstyrelsen sendte udkast til 257 planer i høring 21/2-20/5/2022. De endelige planer er dateret juni
-      2023 og blev offentliggjort af Miljøstyrelsen 3/7/2023. De kommunale handleplaner skulle vedtages senest 3/7/2024 (endelige skovhandleplaner
-      offentliggjort 2024). Nye eller udvidede fuglebeskyttelsesområder indgår i 4. planperiode 2028-2033. Materialet ligger nu på sgavmst.dk.'
+    frekvens: Planerne 2022-2027 gælder for en 6-årig planperiode (12 år for skovbevoksede, fredskovpligtige arealer). Siden 1. juli 2025 revideres
+      en Natura 2000-plan, når der foreligger en revideret national genopretningsplan eller væsentlig ny viden.
+    versionshistorik: '3. generation: Miljøstyrelsen sendte udkast til 257 planer i høring i foråret 2022 (fra 21/2). De endelige planer er dateret
+      juni 2023, og de endelige handleplaner blev vedtaget 4/7/2024. Ifølge planerne fra 2023 indgår nye eller udvidede fuglebeskyttelsesområder
+      i 4. planperiode 2028-2033. Planerne findes på sgavmst.dk.'
     kilder:
-    - https://dagsordener.holbaek.dk/pdf/GetDagsorden/f897f646-e717-42ad-ba27-93018b96e0a4
-    - https://brk.dk/Indflydelse-Politik/Borgerinddragelse/Grnt%20dialogforum%20referater/Dagsorden%20og%20oplæg%20om%20Natura%202000-handleplaner.pdf
-    - https://sgavmst.dk/media/a5lfm1wa/faq-til-3-generation-natura-2000-planer.pdf
-    - https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf
-    - https://sgavmst.dk/media/3lnph3pq/orientering-om-offentliggoerelse-af-de-endelige-natura-2000-skovhandleplaner-2024.pdf
     - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
+    - https://www.retsinformation.dk/eli/lta/2025/695
+    - https://sgavmst.dk/media/a5lfm1wa/faq-til-3-generation-natura-2000-planer.pdf
+    - https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027
     sikkerhed: verificeret
   krydsref_moenstre:
   - Natura 2000-plan 2022-27
@@ -49528,17 +49660,17 @@ nodes:
     - PDF
     note: Kommunale websites og dagsordensbilag. Naturstyrelsen har en indrapporteringsoversigt (PDF).
     kilder:
+    - https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf
     - https://naturstyrelsen.dk/media/qy5kasv4/indrapportering-af-risikostryingsplaner-jylland-og-fyn.pdf
     sikkerhed: verificeret
   identifikatorer:
-    andet: '''Risikostyringsplan 2021-2027 for [risikoområde]''. Eksempler: ''Risikostyringsplan 2021-2027'' (Hedensted), ''Risikostyringsplan
-      for stormflod for Greve Kommune 2021-2027'', ''Risikostyringsplan 2021 Dragør Kommune'', ''Risikostyringsplan for oversvømmelse af Korsør
-      2021'', Nyborgs risikostyringsplan for risikoområde Nyborg (udpeget af Kystdirektoratet 2018).'
+    andet: 'Titlerne følger ikke ét fast mønster. Eksempler: ''Risikostyringsplan for stormflod for Greve Kommune 2021-2027'', ''Risikostyringsplan
+      2021 Dragør Kommune'', ''Revurdering og ajourføring af risikostyringsplan for oversvømmelse, Juelsminde'' (Hedensted Kommune) og ''Risikostyringsplan
+      for oversvømmelse Nyborg'' (risikoområde Nyborg, udpeget af Kystdirektoratet i 2018).'
     kilder:
-    - https://lolland.dk/p/Borger/Revurdering-og-ajourfoering-af-Risikostyringsplan-for-oversvoemmelse-af-Sydlolland-og-Nakskov_tilg.pdf
-    - https://www.hedensted.dk/media/pxnfgd30/risikostyringsplan-2021-2027.pdf
     - https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf
     - https://www.dragoer.dk/media/grnhq5is/risikostyringsplan-2021-dragoer-kommune_w.pdf
+    - https://www.hedensted.dk/media/pxnfgd30/risikostyringsplan-2021-2027.pdf
     - https://www.nyborg.dk/media/yvcbecy2/nyborg-risikostyringsplan-for-oversvoemmelse-endelig-44-sider-aod.pdf
     sikkerhed: verificeret
   licens:
@@ -49559,10 +49691,13 @@ nodes:
       Rømø, Vestlige og Østlige Limfjord samt Aarhus. Områderne København-Køge Bugt og Esbjerg-Fanø blev udvidet og skal revurdere deres planer,
       mens områder fra 2011 og 2018 skal revurderes grundigt.'
     kilder:
-    - https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027
     - https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3
-    - https://oversvommelse.kyst.dk/planperioder/planperiode-2016-2021
     - https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf
+    - https://www.retsinformation.dk/eli/lta/2016/894
+    - https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf
+    - https://www.retsinformation.dk/eli/lta/2024/72
+    - https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027
+    - https://oversvommelse.kyst.dk/planperioder/planperiode-2016-2021
     - https://www.retsinformation.dk/eli/lta/2024/72/pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -49684,9 +49819,9 @@ nodes:
     - https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf
     sikkerhed: verificeret
   url:
-    vaerdi: https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf
+    vaerdi: https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej
     kilder:
-    - https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf
+    - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej
     sikkerhed: verificeret
   adgang:
     vaerdier:
@@ -49698,6 +49833,7 @@ nodes:
     andet: '''Støjhandlingsplan 2024-2029'''
     kilder:
     - https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf
+    - https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf
     sikkerhed: verificeret
   licens:
     tekst: 'Ophavsretslovens § 9, stk. 1 (lovbekendtgørelse fra 2023): love, administrative forskrifter, retsafgørelser og lignende offentlige
@@ -49710,6 +49846,8 @@ nodes:
     frekvens: hvert 5. år
     versionshistorik: Runde 2024-2029
     kilder:
+    - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej
+    - https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf
     - https://albertslund.dk/media/qhhduqfw/stoejhandlingsplan-for-albertslund-kommune-2024-2029.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -49810,6 +49948,10 @@ nodes:
       år. De bindende dele gennemføres ved bekendtgørelser om miljømål og om indsatsprogrammer udstedt efter loven; indsatsprogram-BEK'en udstedes
       efter § 19, stk. 1, § 20, stk. 4-7, og § 32.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/126
+    - https://www.retsinformation.dk/eli/lta/2025/1667
+    - https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget
+    - https://www.retsinformation.dk/eli/lta/2025/1669
     - https://www.lovguiden.dk/loven/lov-om-vandplanlægning/26
     - https://www.lovguiden.dk/loven/lov-om-vandplanlægning/27
     - https://www.retsinformation.dk/eli/lta/2025/1667/pdf
@@ -49819,13 +49961,13 @@ nodes:
   dokumenttyper:
     liste:
     - type: plan
-      bindende: blandet
+      bindende: vejledende
+      note: Vandområdeplanerne er informationsdokumenter og ikke retligt bindende; de bindende miljømål og indsatsprogrammer fastsættes i bekendtgørelser.
     - type: bekendtgørelse
       bindende: bindende
     kilder:
-    - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
-    - https://www.retsinformation.dk/eli/retsinfo/2025/10254/pdf
     - https://sgavmst.dk/media/e0nnugtq/retningslinjer-for-udarbejdelse-af-vandomraadeplaner-2021-2027-efter-genbesoeget.pdf
+    - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027
@@ -49861,12 +50003,15 @@ nodes:
       ''genbesøget'' med høring 20/12/2024-20/06/2025 og endelig udgave fra SGAV i dec. 2025, revideret april 2026. Revisionen fulgtes af reviderede
       BEK''er om miljømål og indsatsprogrammer samt VEJ nr. 10254 af 18/12/2025, som erstatter vejledningen fra 2024.'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/126
     - https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget
+    - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
+    - https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10254
     - https://www.lovguiden.dk/loven/lov-om-vandplanlægning/27
     - https://sgavmst.dk/media/0okkeu4b/hoeringsnotat-vedroerende-arbejdsprogram-for-vandomraadeplanerne-for-2027-2033-vp4.pdf
     - https://sgavmst.dk/media/4djbbuuw/retningslinjer-for-udarbejdelse-af-vandomraadeplaner-2015-2021.pdf
     - https://albertslund.dk/media/50phzrkz/miljoeministeriet_2023a_vandomraadeplanerne-2021-2027.pdf
-    - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
     - https://www.retsinformation.dk/eli/retsinfo/2025/10254/pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -50219,22 +50364,26 @@ nodes:
       og har 7 medlemmer, heraf én forperson. Rådet fastsætter selv sin forretningsorden, som ministeren godkender (§ 6). Rådet blev første gang
       nedsat med virkning fra 1/1/2016. Sekretariatet er Sikkerhedsstyrelsen, der fra 1/1/2026 er en afdeling (Markedsovervågning) i Erhvervsstyrelsen.'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/57
+    - https://www.retsinformation.dk/eli/lta/2024/637
+    - https://www.retsinformation.dk/eli/lta/2019/26
+    - https://www.retsinformation.dk/eli/lta/2024/1170
+    - https://www.retsinformation.dk/eli/lta/2015/525
+    - https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen
     - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
     - https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3
     - https://www.lovguiden.dk/loven/elsikkerhedsloven
     - https://sik.dk/nyheder/884
-    - https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen
     sikkerhed: verificeret
   dokumenttyper:
     liste:
-    - type: rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet (bl.a. ved nye el- og gasforskrifter)
+    - type: rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet
       bindende: vejledende
     - type: forretningsorden (fastsat af rådet, godkendt af ministeren)
-      bindende: bindende
+      bindende: ukendt
       note: kun internt for rådet
     kilder:
-    - https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3
-    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+    - https://www.retsinformation.dk/eli/lta/2024/1170
     sikkerhed: verificeret
   url:
     vaerdi: ikke fundet
@@ -50251,12 +50400,11 @@ nodes:
   identifikatorer:
     andet: 'Hjemmel: elsikkerhedslovens § 25 (LBK nr. 57/2026). 7 medlemmer inkl. forperson, udpeget for op til 2 år (BEK 1170/2024 § 3); rådet
       fik ny sammensætning fra 1. januar 2025.'
-    eli: eli/lta/2024/1170 (set som retsinformation.dk/eli/lta/2024/1170/pdf)
+    eli: eli/lta/2024/1170
     lovtidende: BEK nr. 1170 af 14/11/2024 om Rådet for El- og Gasteknisk Sikkerhed
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1170
     - https://www.retsinformation.dk/eli/lta/2026/57
-    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
-    - https://via.ritzau.dk/pressemeddelelse/14232311/radet-for-el-og-gasteknisk-sikkerhed-oger-fokus-pa-den-gronne-omstilling?publisherId=90703
     sikkerhed: verificeret
   licens:
     tekst: ukendt
@@ -50293,6 +50441,7 @@ nodes:
       klima-, energi- og forsyningsministeren og vurderer, om regeringens indsats viser, at klimamålene nås. Det udpeger også medlemmerne af klimadialogforum
       (§ 12).
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2580
     - https://www.retsinformation.dk/eli/lta/2021/2580/pdf
     - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Finansielt%20regnskab%202023%20Klimar%C3%A5det.pdf
     - https://www.lovguiden.dk/dokument/hoeringsportalen/07-09-2026-ny-bekendtgoerelse-om-klimaraadets-klimadialogforum-udvider-kredsen-af-indstillingsberettigede-organisationer-fra-40-til-47
@@ -50304,6 +50453,8 @@ nodes:
     - type: analyse/virkemiddelkatalog
       bindende: vejledende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/2580
+    - https://klimaraadet.dk/en
     - https://klimaraadet.dk/da/virkemiddel/krav-til-energirenovering-af-kommunale-og-regionale-bygninger
     - https://klimaraadet.dk/sites/default/files/node/field_files/Viegand%20Maag%C3%B8e_Review%20af%20studier%20om%20implementering%20af%20EPBD.pdf
     sikkerhed: verificeret
@@ -50319,14 +50470,12 @@ nodes:
     - PDF
     kilder:
     - https://klimaraadet.dk/da/virkemiddel/krav-til-energirenovering-af-kommunale-og-regionale-bygninger
+    - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Finansielt%20regnskab%202024%20for%20KLR%2C%20underskrevet.pdf
     sikkerhed: verificeret
   identifikatorer:
-    andet: Finanslovens hovedkonto § 29.21.07 (Klimarådet) under Klima-, Energi- og Forsyningsministeriet. CVR-nr. står i Klimarådets finansielle
-      regnskaber, men er ikke set.
+    andet: Finanslovens hovedkonto § 29.21.07 (Klimarådet) under Klima-, Energi- og Forsyningsministeriet. CVR-nr. 36441097.
     kilder:
-    - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Finansielt%20regnskab%202023%20Klimar%C3%A5det.pdf
     - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Finansielt%20regnskab%202024%20for%20KLR%2C%20underskrevet.pdf
-    - https://www.lovguiden.dk/oekonomi/finanslov/2026/klima-energi-og-forsyningsministeriet/29-21-07
     sikkerhed: verificeret
   licens:
     tekst: ukendt
@@ -50337,10 +50486,13 @@ nodes:
       arbejdsprogram/arbejdsplan pr. sæson
     versionshistorik: ukendt
     kilder:
+    - https://www.kefm.dk/klima/klimalov
+    - https://www.retsinformation.dk/eli/lta/2021/2580
+    - https://klimaraadet.dk/en
+    - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Klimar%C3%A5dets%20arbejdsplan%202024-2025.pdf
     - https://via.ritzau.dk/pressemeddelelse/13786113/se-klimaradet-praesentere-sin-arlige-statusrapport?lang=da
     - https://lovguiden.dk/det-offentlige/klimaraadet/2026-02-24-klimaraadets-statusrapport-2026-vurdering-af-danmarks-70-procentsmaal
     - https://lovguiden.dk/det-offentlige/klimaraadet/2026-02-18-klimaraadet-klar-med-vurdering-af-regeringens-aarlige-klimaprogram
-    - https://klimaraadet.dk/sites/default/files/paragraph/field_download/Klimar%C3%A5dets%20arbejdsplan%202024-2025.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
   - Klimarådet
@@ -50364,16 +50516,11 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: 'Konkurrenceloven, jf. LBK nr. 1150 af 03/11/2024 (Erhvervsministeriet). Rådets sammensætning følger af § 14, stk. 1-4: 7 medlemmer,
-      som erhvervsministeren udpeger for 4 år. Forretningsordenen står i BEK nr. 399 af 11/03/2021. Rådets afgørelser kan påklages til Konkurrenceankenævnet
-      efter § 19, stk. 1, med en klagefrist på 8 uger (§ 20, stk. 1).'
+      som erhvervsministeren udpeger for en periode på op til 4 år. Forretningsordenen står i BEK nr. 791 af 25/03/2026. Rådets afgørelser kan
+      påklages til Konkurrenceankenævnet efter § 19, stk. 1, med en klagefrist på 8 uger (§ 20, stk. 2).'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/1150/pdf
-    - https://www.lovguiden.dk/loven/konkurrenceloven/19
-    - https://www.lovguiden.dk/loven/konkurrenceloven/20
-    - https://www.retsinformation.dk/eli/lta/2021/399/pdf
-    - https://www.retsinformation.dk/eli/lta/2021/496/pdf
-    - https://kfst.dk/media/pxmnae22/vejledning-om-konkurrencelovens-11-b-a.pdf
-    - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
+    - https://www.retsinformation.dk/eli/lta/2024/1150
+    - https://www.retsinformation.dk/eli/lta/2026/791
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -50382,11 +50529,10 @@ nodes:
       note: I principielle og større sager. Rådet beslutter også, om en sag skal indbringes for retten med påstand om bøde. KFST forbereder sagerne.
         Afgørelserne påklages til Konkurrenceankenævnet.
     - type: Konkurrencerådets beretning (årlig)
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
-    - https://kfst.dk/media/ca0ldui3/20240620-konkurrenceraadets-beretning-2024.pdf
-    - https://kfst.dk/media/zhyl5lmt/20230621-konkurrenceraadets-beretning-2023-a.pdf
+    - https://www.retsinformation.dk/eli/lta/2024/1150
     sikkerhed: verificeret
   url:
     vaerdi: https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
@@ -50397,11 +50543,12 @@ nodes:
     vaerdier:
     - HTML
     - PDF
-    note: Rådets side ligger på kfst.dk. Beretninger og afgørelser udgives som PDF under kfst.dk/media/<id>/. Der er ikke set noget API eller
-      RSS.
+    note: Rådets side ligger på kfst.dk. Beretninger og afgørelser udgives som PDF under kfst.dk/media/<id>/.
     kilder:
     - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
     - https://kfst.dk/media/ca0ldui3/20240620-konkurrenceraadets-beretning-2024.pdf
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10247
+    - https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf
     sikkerhed: verificeret
   identifikatorer:
     kilder:
@@ -50416,12 +50563,13 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093
     sikkerhed: verificeret
   opdatering:
-    frekvens: Rådsmøde den sidste onsdag i måneden, når der er sager; årlig beretning (offentliggjort i juni)
+    frekvens: Rådsmøde den sidste onsdag i måneden, når der er sager; beretninger udgivet bl.a. i juni 2023, juni 2024 og januar 2026
     versionshistorik: statiske afgørelser og beretninger
     kilder:
     - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
-    - https://kfst.dk/media/ca0ldui3/20240620-konkurrenceraadets-beretning-2024.pdf
     - https://kfst.dk/media/zhyl5lmt/20230621-konkurrenceraadets-beretning-2023-a.pdf
+    - https://kfst.dk/media/ca0ldui3/20240620-konkurrenceraadets-beretning-2024.pdf
+    - https://kfst.dk/
     sikkerhed: verificeret
   krydsref_moenstre: []
   note: Den manglende førsteinstans ved siden af KFST i klagevejen til Konkurrenceankenævnet.
@@ -50448,6 +50596,7 @@ nodes:
     - type: gebyrblad
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1743
     - https://www.kk.dk/sites/default/files/2026-07/REGULATIV%20FOR%20ERHVERVSAFFALD%2001-07-2026.pdf
     - https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf
     sikkerhed: verificeret
@@ -50460,16 +50609,17 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: PDF på kommunernes websites; kommunerne indberetter også regulativerne til den nationale regulativdatabase (nstar.ens.dk, BEK nr. 1743/2024
-      § 3, stk. 4). Databasens formater er ikke undersøgt.
+    note: PDF på kommunernes websites; kommunerne offentliggør også regulativerne ved indrapportering til den nationale regulativdatabase (nstar.ens.dk,
+      BEK nr. 1743/2024 § 3, stk. 4).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1743
-    - https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf
-    - https://fredensborg.dk/p/Affald/Fredensborg-Husholdningsaffaldsregulativ-2025.pdf
+    - https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf
     sikkerhed: verificeret
   identifikatorer:
     andet: '''Regulativ for husholdningsaffald, [kommune], gældende fra [dato]'''
     kilder:
+    - https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf
+    - https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf
     - https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf
     sikkerhed: verificeret
   licens:
@@ -50480,14 +50630,14 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ad hoc, ofte årligt
+    frekvens: Gebyrbladet vedtages en gang årligt; et nyt regulativ ophæver det tidligere.
     versionshistorik: '2026-udgaver: Aabenraa (1/1/2026), Randers (14/1/2026), Hvidovre (26/2/2026), Frederiksberg (7/5/2026), København erhverv
-      (1/7/2026); Køge høringsudkast 2026.'
+      (1/7/2026).'
     kilder:
-    - https://aabenraa.dk/media/gszfgb2r/regulativ-for-husholdningsaffald.pdf
-    - https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf
-    - https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf
     - https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf
+    - https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf
+    - https://aabenraa.dk/media/gszfgb2r/regulativ-for-husholdningsaffald.pdf
+    - https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf
     - https://www.kk.dk/sites/default/files/2026-07/REGULATIV%20FOR%20ERHVERVSAFFALD%2001-07-2026.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -50599,19 +50749,21 @@ nodes:
     tekst: Miljøaktivitetsbekendtgørelsen (BEK 844/2017) § 20, stk. 2
     kilder:
     - https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf
+    - https://www.retsinformation.dk/eli/lta/2017/844
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: regulativ/forskrift
       bindende: bindende
     kilder:
+    - https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf
     - https://www.faxekommune.dk/sites/default/files/bilag/forskrift_for_nedrivningsaktiviteter_samt_bygge-_og_anlaegsarbejde_i_faxe_kommune.pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf
     kilder:
     - https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - PDF
@@ -51207,12 +51359,10 @@ nodes:
     liste:
     - type: standard
       bindende: bindende
-      note: 'BR18 kap. 11 (§ 256 iflg. lovguiden): ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning
-        af bygningers varmetab benyttes. Bygningsreglementet.dk''s kravsider henviser fortsat til DS 418:2011.'
+      note: 'BR18 § 256, nr. 1: ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers
+        varmetab benyttes. Kravsiden for kapitel 11 på bygningsreglementet.dk nævner udgaven DS 418:2011.'
     kilder:
     - https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf
-    - https://www.lovguiden.dk/loven/br18/kapitel-11
-    - https://www.lovguiden.dk/loven/br18/256
     sikkerhed: verificeret
   url:
     vaerdi: https://webshop.ds.dk/standard/M379300/ds-418-2026
@@ -51223,11 +51373,12 @@ nodes:
   adgang:
     vaerdier:
     - betalingsmur
-    note: 'Købes i DS'' webshop: PDF enkeltbrugerlicens fra 1.100 kr., papir fra 1.155 kr. (2026). Også tilgængelig via DS'' abonnementspakke
-      med BR18-standarder (Byggeripakken).'
+    note: Købes i DS' webshop. Også tilgængelig via DS' abonnementspakke med BR18-standarder (Byggeripakken).
     kilder:
-    - https://webshop.ds.dk/standard/M379300/ds-418-2026
+    - https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
     - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken
+    - https://www.bygningsreglementet.dk/media/cvpbdnlt/generel_vejledning.pdf
     sikkerhed: verificeret
   identifikatorer:
     andet: DS 418:2026 (varenr. M379300, udgivet 14/4/2026, status Gældende, udvalg DS/S-181, 131 sider); rettelsesblad DS 418:2026/Ret.1:2026.
@@ -51352,6 +51503,7 @@ nodes:
       note: Afsnit 2 krav via BR18 § 404 stk. 2
     kilder:
     - https://www.bygningsreglementet.dk/media/lwpbtftg/krav.pdf
+    - https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand
     sikkerhed: verificeret
   url:
     vaerdi: https://webshop.ds.dk/standard/M377847/ds-439-2024
@@ -51363,9 +51515,10 @@ nodes:
     - betalingsmur
     note: Købes i DS' webshop eller via abonnementspakker (Byggeripakken, VVS-pakken).
     kilder:
-    - https://webshop.ds.dk/standard/M377847/ds-439-2024
-    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
     - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken
+    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken
+    - https://webshop.ds.dk/standard/M377847/ds-439-2024
     sikkerhed: verificeret
   identifikatorer:
     andet: DS 439:2024 Vandinstallationer (varenr. M377847, udgivet 12/12/2024, status gældende, knyttet til BR18); rettelsesblad DS 439:2024/Ret.1:2025.
@@ -51379,13 +51532,16 @@ nodes:
   licens:
     tekst: Ophavsretligt beskyttet
     kilder:
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
     - https://www.ds.dk/en/help-support/copyright
     - https://www.ds.dk/en/standards/copyright
     sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
-    versionshistorik: 2009-udgave delvist forældet
+    versionshistorik: Gældende udgave er DS 439:2024 med rettelsesblad DS 439:2024/Ret.1:2025. Vandvejledningen på bygningsreglementet.dk omtaler
+      udgaven fra 2009, hvor flere afsnit er forældede.
     kilder:
+    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken
     - https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -51408,11 +51564,10 @@ nodes:
     liste:
     - type: standard
       bindende: bindende
-      note: 'BR18 § 385: varme- og køleanlæg skal projekteres og udføres som anvist i DS 469 Varme- og køleanlæg i bygninger'
+      note: 'BR18 § 387, stk. 2: varme- og køleanlæg skal projekteres og udføres som anvist i DS 469 Varme- og køleanlæg i bygninger; § 388 kræver
+        det samme for dimensionering og udførelse af brugsvandsanlæg.'
     kilder:
     - https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf
-    - https://www.lovguiden.dk/loven/br18/385-390
-    - https://www.lovguiden.dk/loven/br18/kapitel-19
     sikkerhed: verificeret
   url:
     vaerdi: https://webshop.ds.dk/standard/M253996/ds-469-2013
@@ -51424,8 +51579,10 @@ nodes:
     - betalingsmur
     note: Købes i DS' webshop eller via Byggeripakken (online adgang til nationale standarder fra BR18).
     kilder:
-    - https://webshop.ds.dk/standard/M253996/ds-469-2013
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
     - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken
+    - https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger
+    - https://webshop.ds.dk/standard/M253996/ds-469-2013
     sikkerhed: verificeret
   identifikatorer:
     andet: DS 469:2013 Varme- og køleanlæg i bygninger (varenr. M253996), erstatter DS 469:1991; DS 469/Till. 2:2007 er tilbagetrukket. Udvalg
@@ -51438,9 +51595,9 @@ nodes:
   licens:
     tekst: Ophavsretligt beskyttet
     kilder:
-    - https://www.ds.dk/en/standards/copyright
-    - https://www.ds.dk/en/help-support/copyright
     - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
+    - https://www.ds.dk/en/help-support/copyright
+    - https://www.ds.dk/en/standards/copyright
     sikkerhed: verificeret
   opdatering:
     frekvens: Standarder tages op til vurdering senest hvert femte år og revideres om nødvendigt.
@@ -51540,6 +51697,7 @@ nodes:
       note: 'Frivillig med formodningsvirkning: BEK nr. 1608 af 20/12/2017 § 3 – EN 50110-1 kan anvendes sammen med bekendtgørelsen, hvorved sikkerhedskravet
         i elsikkerhedslovens § 3 anses for opfyldt; anvendes den ikke (fuldt ud), skal ejeren dokumentere et mindst tilsvarende sikkerhedsniveau'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1608
     - https://www.retsinformation.dk/eli/lta/2017/1608/pdf
     - https://www.retsinformation.dk/api/pdf/196959
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-sikkerhed-for-drift-af-elektriske-anlæg/3
@@ -51553,6 +51711,7 @@ nodes:
     - betalingsmur
     note: 'BEK 1608/2017 § 4: standarden indføres ikke i Lovtidende; den kan købes hos Dansk Standard eller gennemses hos Sikkerhedsstyrelsen.'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1608
     - https://www.retsinformation.dk/eli/lta/2017/1608/pdf
     - https://www.retsinformation.dk/api/pdf/196959
     sikkerhed: verificeret
@@ -51748,13 +51907,14 @@ nodes:
   adgang:
     vaerdier:
     - betalingsmur
-    note: Købes via Dansk Standards webshop (DS har eneret til salg i Danmark). DS har desuden et gratis læserum med over 400 standarder i read-only-udgave
-      (pr. januar 2026), bl.a. harmoniserede standarder. Det er ikke bekræftet, om fx DS 418, DS 428 og DS 447 ligger i læserummet.
+    note: Købes via Dansk Standards webshop; DS har eneret til at fremstille eksemplarer af standarderne i Danmark. DS har desuden et gratis læserum
+      med over 400 standarder i read-only-udgave (pr. januar 2026), bl.a. harmoniserede standarder.
     kilder:
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
     - https://www.bygningsreglementet.dk/media/cvpbdnlt/generel_vejledning.pdf
-    - https://lex.dk/Dansk_Standard
+    - https://www.ds.dk/en/help-support/copyright
     - https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/
-    - https://www.securityworldmarket.com/dk/Nyheder/Erhvervsnyheder/tekniq-kritiseres-for-at-frigive-standard-uden-tilladelse
+    - https://www.ds.dk/en/our-services/read-only-portal
     sikkerhed: verificeret
   identifikatorer:
     andet: Standarder har en betegnelse, fx DS 475:2012, der viser version og godkendelsestidspunkt. DS = dansk standard; EN/ETS = europæisk;
@@ -51763,16 +51923,16 @@ nodes:
     - https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards
     sikkerhed: verificeret
   licens:
-    tekst: 'Ophavsretligt beskyttet. Fonden Dansk Standard har eneret til salg af standarder i Danmark. Henvisning i lovgivning giver ikke automatisk
-      gratis adgang: ud over lovhenvisning kræver det tvingende samfundsmæssige hensyn, som vurderes case by case. Henviste standarder offentliggøres
-      typisk ikke i Lovtidende. DS har et gratis read-only-læserum (400+ standarder, bl.a. harmoniserede standarder efter EU-Domstolens dom),
-      og DS har afvist, at andre (TEKNIQ) frigiver standarder i egne læserum.'
+    tekst: Ophavsretligt beskyttet. Dansk Standard har eneret til at fremstille eksemplarer af standarder i Danmark, og en henvisning i lovgivningen
+      giver ikke ret til at gengive en standard gratis. Standarder, der henvises til i bekendtgørelser, bør som udgangspunkt kundgøres i Lovtidende,
+      men det kan fraviges ved lov, navnlig for ophavsretligt beskyttede standarder. DS har et gratis læserum, hvor standarder kan læses i read-only-udgave,
+      bl.a. harmoniserede standarder.
     kilder:
-    - https://lex.dk/Dansk_Standard
-    - https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/
+    - https://www.ds.dk/en/about-danish-standards/terms-and-conditions
+    - https://www.ds.dk/en/help-support/copyright
     - https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning
-    - https://www.securityworldmarket.com/dk/Nyheder/Erhvervsnyheder/tekniq-kritiseres-for-at-frigive-standard-uden-tilladelse
-    - https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2024/maj/snart-er-der-gratis-adgang-til-de-harmoniserede-standarder/
+    - https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/
+    - https://www.ds.dk/en/our-services/read-only-portal
     sikkerhed: verificeret
   opdatering:
     frekvens: Standarder tages op til vurdering senest hvert femte år og revideres om nødvendigt.
@@ -53044,6 +53204,7 @@ nodes:
       Ledes af en bestyrelse og en direktør. § 9 a giver hjemmel til Domsdatabasen.'
     kilder:
     - https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/dk_da
+    - https://www.retsinformation.dk/eli/lta/2017/390
     - https://www.folketingstidende.dk/samling/19961/lovforslag/L275/19961_L275_som_fremsat.pdf
     - https://lex.dk/Domstolsstyrelsen
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
@@ -53051,12 +53212,13 @@ nodes:
   dokumenttyper:
     liste:
     - type: datasæt (Domsdatabasen, pseudonymiserede domme)
-      bindende: blandet
-      note: Styrelsen udsteder ikke selv bindende retsakter; den er dataansvarlig og prioriterer, hvilke domme der offentliggøres. Afgør ansøgninger
-        om API-adgang (BEK 2708/2021).
+      bindende: ukendt
+      note: Styrelsen er dataansvarlig og prioriterer, hvilke domme der offentliggøres. Den afgør ansøgninger om API-adgang (BEK 2708/2021).
+    - type: bekendtgørelse
+      bindende: bindende
+      note: Bekendtgørelsen om Domsdatabasen (BEK 2708/2021)
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
-    - https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law/dk_en?member=1
+    - https://www.retsinformation.dk/eli/lta/2021/2708
     sikkerhed: verificeret
   url:
     vaerdi: https://domstol.dk
@@ -53722,12 +53884,12 @@ nodes:
       i medfør heraf, bortset fra regler udstedt i medfør af § 11 c. § 15, stk. 3 og 4: Konkurrencerådet har det overordnede ansvar for styrelsens
       administration, træffer afgørelser i sager af principiel eller særlig stor betydning og kan delegere den afgørelseskompetence til styrelsen.
       § 14, stk. 1: erhvervsministeren udpeger direktøren efter høring af rådet. § 19: en række afgørelser kan påklages til Konkurrenceankenævnet.
-      Efter lov om betalinger (LBK nr. 463/2026) § 145 a har Konkurrencerådet det overordnede ansvar for styrelsens administration af den lov.
+      Efter lov om betalinger (LBK nr. 1410/2026) § 145 a har Konkurrencerådet det overordnede ansvar for styrelsens administration af den lov.
       Vandsektortilsynet er en del af styrelsen. Styrelsen har pr. 1. oktober 2025 overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen;
-      teleloven (LBK nr. 681/2025) nævner fortsat Erhvervsstyrelsen, og retsgrundlaget for overtagelsen er ikke fundet.'
+      teleloven (LBK nr. 681/2025) nævner fortsat Erhvervsstyrelsen.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1150
-    - https://www.retsinformation.dk/eli/lta/2026/463
+    - https://www.retsinformation.dk/eli/lta/2026/1410
     - https://kfst.dk/vandtilsyn
     - https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser
     - https://www.retsinformation.dk/eli/lta/2025/681
@@ -53742,15 +53904,18 @@ nodes:
     - type: vejledning (fx vejledning om processer i konkurrencesager)
       bindende: vejledende
     - type: analyse/rapport
-      bindende: vejledende
+      bindende: ukendt
     - type: årsrapport, mål- og resultatplan, Vandsektortilsynets årsberetning
       bindende: ukendt
     kilder:
-    - https://www.lovguiden.dk/loven/vejledning-om-processer-i-konkurrencesager/kapitel-5
-    - https://www.njordlaw.com/da/print/pdf/node/3243
-    - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
     - https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf
+    - https://www.retsinformation.dk/eli/lta/2024/1150
+    - https://kfst.dk/vandtilsyn
+    - https://ens.dk/forsyning-og-forbrug/energistyrelsen-og-vandsektoren
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10247
+    - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
     - https://kfst.dk/media/javdmtpc/maal-og-resultatplan-2026.pdf
+    - https://kfst.dk/media/bsbl51gi/20250411-aarsberetning-for-vandsektortilsynet-2024.pdf
     sikkerhed: verificeret
   url:
     vaerdi: https://kfst.dk/
@@ -53763,18 +53928,20 @@ nodes:
     - HTML
     - PDF
     note: Afgørelser, vejledninger, analyser og ofte stillede spørgsmål ligger på kfst.dk. Årsrapporter, mål- og resultatplaner, Vandsektortilsynets
-      årsberetninger og ældre afgørelser og kendelser ligger som PDF under kfst.dk/media. API og RSS er ikke set.
+      årsberetninger og ældre afgørelser og kendelser ligger som PDF under kfst.dk/media.
     kilder:
-    - https://www.lovguiden.dk/loven/vejledning-om-processer-i-konkurrencesager/kapitel-5
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10247
+    - https://kfst.dk/
+    - https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet
     - https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf
     - https://kfst.dk/media/javdmtpc/maal-og-resultatplan-2026.pdf
-    - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
+    - https://kfst.dk/media/bsbl51gi/20250411-aarsberetning-for-vandsektortilsynet-2024.pdf
+    - https://www.kfst.dk/media/qeefql0z/kl-5-2018-nets-as-kendelse-af-21-03-2019-til-offentliggørelse-efter-dom.pdf
     sikkerhed: verificeret
   identifikatorer:
-    andet: Forkortelse KFST; domæne kfst.dk; adresse Carl Jacobsens Vej 35, 2500 Valby; e-mail kfst@kfst.dk. CVR-nummer ikke fundet.
+    andet: Forkortelse KFST; domæne kfst.dk; adresse Carl Jacobsens Vej 35, 2500 Valby; e-mail kfst@kfst.dk; CVR-nummer 10294819.
     kilder:
     - https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf
-    - https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen
     sikkerhed: verificeret
   licens:
     tekst: 'Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige
@@ -53798,7 +53965,7 @@ nodes:
     - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-01-27-konkurrenceraadets-beretning-januar-2026
     - https://lovguiden.dk/det-offentlige/erhvervsministeriet/2025-09-24-aendringer-i-erhvervsministeriets-koncern
     - https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   note: Huser tilsyn-vandsektortilsynet. At styrelsen hører under Erhvervsministeriet, er ikke set eksplicit i en kilde fra efter 3/6/2026. Forbruger
     Europa er en del af Konkurrence- og Forbrugerstyrelsen og det danske center i European Consumer Centres Network (ECC-Net). Det tilbyder gratis
@@ -55713,6 +55880,8 @@ nodes:
     tekst: Udstedt i medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven. Udsteder er Beredskabsstyrelsen (af BRS betegnet
       'Beredskabsstyrelsens bekendtgørelse').
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/1070
+    - https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx
     - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     - https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx
     sikkerhed: verificeret
@@ -55720,18 +55889,20 @@ nodes:
     liste:
     - type: bekendtgørelse (teknisk forskrift)
       bindende: bindende
-      note: 'Bekendtgørelse med bilag 1 ''Tekniske forskrifter for brændbare faste stoffer'', som indeholder forebyggende og afhjælpende sikkerhedsforanstaltninger.
-        Omfatter lagerafsnit og oplag af brændbare faste stoffer, herunder selvantændelige stoffer, lokaliteter med eksplosiv atmosfære pga. støv,
-        siloer, udendørs oplag over 1.000 m³ og indendørs oplag. Eksempler: trævirksomheder, spån- og foderstofsiloer, halmfyrede kraftværker
-        og plastforarbejdning. Bilaget er opdelt efter lagertype. Hvilke ældre forskrifter den præcist afløste, er ikke verificeret.'
+      note: Bekendtgørelse med bilag 1 'Tekniske forskrifter for brændbare faste stoffer', som indeholder forebyggende og afhjælpende sikkerhedsforanstaltninger.
+        Omfatter visse produktionsafsnit, hvor der kan forekomme brændbart støv, lagerafsnit med brændbart støv eller selvantændelige stoffer,
+        når oplaget er over 1.000 m³ i en bygning eller ligger i siloer (over 200 m³ i en bygning, over 600 m³ i det fri), og oplag over 1.000
+        m³ i det fri. Eksempler på steder med fare for støveksplosion er spånsiloer på savværker, møbelfabrikker og snedkerier samt visse træ-
+        og halmfyringsanlæg. Bilaget er opdelt i produktionsafsnit, lagerafsnit i bygning, oplag i silo i det fri og lagerafsnit i det fri. Forskriften
+        har afløst bekendtgørelse nr. 523/1978, 76/1981, 77/1981, 613/1982 og 614/1982 og de tekniske forskrifter af 1. februar 1990.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
+    - https://www.retsinformation.dk/eli/lta/2020/1070
     - https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx
-    - https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/1070
     - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     sikkerhed: verificeret
   adgang:
@@ -55745,6 +55916,7 @@ nodes:
     eli: https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     lovtidende: BEK nr. 1070 af 29/06/2020 (i kraft 1/7/2020)
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/1070
     - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     - https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx
     sikkerhed: verificeret
@@ -55801,11 +55973,13 @@ nodes:
     - type: teknisk forskrift
       bindende: bindende
       note: 'HISTORISK: samlede tekniske forskrifter af 1/2/1990 for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder,
-        fremstilling og oplagring af mel samt visse brandfarlige virksomheder og oplag. Afløst af BEK 1070/2020 om tekniske forskrifter for brændbare
-        faste stoffer og dermed ikke længere bindende.'
+        fremstilling og oplagring af mel samt visse brandfarlige virksomheder og oplag. Ophævet fra 1. juli 2020 ved BEK 1070/2020 om tekniske
+        forskrifter for brændbare faste stoffer. Efter bekendtgørelsens § 11 gælder de nye regler dog som hovedregel ikke for eksisterende produktions-
+        og lagerafsnit, der er indrettet og benyttes efter de hidtil gældende bestemmelser, medmindre der sker væsentlige ændringer.'
     kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/1990/60227
+    - https://www.retsinformation.dk/eli/lta/2020/1070
     - https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx
-    - https://dagsordener.roskilde.dk/pdf/GetDagsorden/9b3e3132-3528-4f37-9146-eb9331cab67a
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/retsinfo/1990/60227
@@ -55820,22 +55994,24 @@ nodes:
   identifikatorer:
     andet: Tekniske forskrifter af 1. februar 1990 for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder,
       fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag (forkortet TF-visse). Knyttet til bl.a. BEK nr. 613 af 3/12/1982
-      om visse brandfarlige virksomheder og oplag og BEK nr. 614 af 3/12/1982 (mel). Ingen ELI fundet.
+      om visse brandfarlige virksomheder og oplag og BEK nr. 614 af 3/12/1982 (mel).
     kilder:
-    - https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx
-    - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
+    - https://www.retsinformation.dk/eli/retsinfo/1990/60227
+    - https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx
     sikkerhed: verificeret
+    eli: https://www.retsinformation.dk/eli/retsinfo/1990/60227
   licens:
-    tekst: Ophavsretsfri, jf. ophavsretslovens § 9 (slutning).
+    tekst: Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1.
     kilder:
-    - https://www.lovguiden.dk/loven/ophavsretsloven
-    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    - https://www.retsinformation.dk/eli/retsinfo/1990/60227
     sikkerhed: verificeret
   opdatering:
     frekvens: ingen (ophævet)
     versionshistorik: TF-visse af 1/2/1990 (knyttet til bl.a. BEK 613/1982) er ophævet/afløst ved BEK nr. 1070 af 29/06/2020 om tekniske forskrifter
       for brændbare faste stoffer, hvis § 10, stk. 2, nr. 4, ophæver BEK 613/1982.
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/1070
     - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
     - https://dagsordener.roskilde.dk/pdf/GetDagsorden/9b3e3132-3528-4f37-9146-eb9331cab67a
     - https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx
@@ -56374,32 +56550,31 @@ nodes:
     sikkerhed: sandsynlig
     note: Omdøbt ved LOV 668/2024. Ikrafttrædelsesdatoen er kun set i lovforslaget.
   hjemmel:
-    tekst: 'Vandsektorloven (senest fundne konsoliderede version: ELI lta/2025/265). Forsyningssekretariatet blev omdøbt til Vandsektortilsynet
-      ved LOV nr. 668 af 11/06/2024 med virkning fra 1/7/2024. Tilsynets virksomhed og gebyropkrævningen efter vandsektorlovens § 10 reguleres
-      af BEK nr. 792/2024 om Vandsektortilsynets virksomhed (i kraft 1/7/2024, udstedt i medfør af vandsektorloven, jf. LBK nr. 1693 af 16/8/2021).
-      Tilsynet er placeret i Konkurrence- og Forbrugerstyrelsen.'
+    tekst: Vandsektorloven (LBK nr. 265 af 06/03/2025). Forsyningssekretariatet blev omdøbt til Vandsektortilsynet ved LOV nr. 668 af 11/06/2024
+      med virkning fra 1/7/2024. Tilsynets virksomhed og opkrævningen af afgiften efter vandsektorlovens § 10 reguleres af BEK nr. 792/2024 om
+      Vandsektortilsynets virksomhed (i kraft 1/7/2024, udstedt i medfør af vandsektorloven, jf. LBK nr. 1693 af 16/8/2021). Tilsynet er placeret
+      i Konkurrence- og Forbrugerstyrelsen.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/668/pdf
-    - https://www.retsinformation.dk/eli/lta/2024/792/pdf
-    - https://www.retsinformation.dk/eli/lta/2025/265/pdf
-    - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/%C3%A6ndringer-i-vandsektorloven
-    - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
+    - https://www.retsinformation.dk/eli/lta/2025/265
+    - https://www.retsinformation.dk/eli/lta/2024/668
+    - https://www.retsinformation.dk/eli/lta/2024/792
+    - https://kfst.dk/vandtilsyn
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: afgørelse (bl.a. økonomiske rammer for vandselskaber)
       bindende: bindende
     - type: årsberetning
-      bindende: vejledende
+      bindende: ukendt
     - type: årlig arbejdsplan
-      bindende: vejledende
+      bindende: ukendt
     - type: vejledning (indberetningsvejledning, revisorinstruks, vejledning efter stoploven)
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://kfst.dk/media/tthajehz/afgoerelse-om-oekonomiske-rammer-aarhus-vand-v220-oer2026.pdf
-    - https://kfst.dk/media/3bfljlm4/afgoerelse-om-oekonomiske-rammer-vestforsyning-vand-v207-oer2026.pdf
-    - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
-    - https://www.retsinformation.dk/eli/lta/2024/792/pdf
+    - https://ens.dk/forsyning-og-forbrug/energistyrelsen-og-vandsektoren
+    - https://www.retsinformation.dk/eli/lta/2025/265
+    - https://www.retsinformation.dk/eli/lta/2024/792
     - https://kfst.dk/media/czwlsb0y/vejledning-til-indberetning-af-deltagelse-i-tilknyttet-virksomhed-og-revisorinstruks.pdf
     - https://kfst.dk/media/4d2bxzvx/vejledning-om-kommunale-indberetninger-efter-stoploven.pdf
     sikkerhed: verificeret
@@ -56420,11 +56595,9 @@ nodes:
     note: Afgørelser om økonomiske rammer findes via kfst.dk/vandtilsyn; årsberetningerne er PDF-filer, som siden Årsberetning 2025 linker til.
   identifikatorer:
     lovtidende: LOV nr. 668 af 11/06/2024
-    andet: 'Nummer og dato er verificeret: nummeret via den primære Retsinformation-URL, datoen via Lovguiden. At loven gennemførte omdøbningen,
-      er kun sandsynligt, fordi teksten ikke er set.'
+    andet: Loven ændrede i vandsektorloven navnet Forsyningssekretariatet til Vandsektortilsynet.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/668/pdf
-    - https://www.lovguiden.dk/loven/lov-nr-668-af-11-06-2024/2
+    - https://www.retsinformation.dk/eli/lta/2024/668
     sikkerhed: verificeret
   licens:
     tekst: 'Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige
@@ -56434,12 +56607,14 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093
     sikkerhed: verificeret
   opdatering:
-    frekvens: Løbende afgørelser; årlig arbejdsplan offentliggøres på hjemmesiden inden årets udgang (BEK 792/2024); årsberetning årligt (2024-beretningen
-      11/4/2025, 2025-beretningen juni 2026)
+    frekvens: Afgørelser om økonomiske rammer træffes hvert år; arbejdsplanen for det kommende år offentliggøres på hjemmesiden inden årets udgang
+      (BEK 792/2024); årsberetning hvert år (beretningen for 2024 er fra april 2025, og beretningen for 2025 er fra juni 2026)
     versionshistorik: ikke relevant
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/792/pdf
     - https://kfst.dk/media/bsbl51gi/20250411-aarsberetning-for-vandsektortilsynet-2024.pdf
+    - https://www.retsinformation.dk/eli/lta/2024/792
+    - https://www.retsinformation.dk/eli/lta/2025/265
+    - https://kfst.dk/vandtilsyn
     - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
     sikkerhed: verificeret
   krydsref_moenstre:
@@ -57604,6 +57779,7 @@ nodes:
     tekst: 'Ikke relevant: vejledning uden selvstændig hjemmel. Den beskriver og forklarer BEK nr. 1595 af 06/12/2018 (habitatbekendtgørelsen
       i den daværende version) og er ikke bindende, men et fortolkningsbidrag.'
     kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/2020/9925
     - https://www.retsinformation.dk/api/pdf/218512
     - https://sgavmst.dk/media/kqyb2h5i/habitatvejledningen.pdf
     - https://www.retsinformation.dk/api/pdf/138965
@@ -57702,7 +57878,7 @@ nodes:
     - https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning
     sikkerhed: verificeret
   identifikatorer:
-    andet: Version 1, senest opdateret 17/08/2023. Hverken journalnummer, ELI eller VEJ-nummer fundet.
+    andet: Version 1, senest opdateret 17/08/2023.
     kilder:
     - https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning
     sikkerhed: verificeret
@@ -57711,8 +57887,8 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ad hoc (ingen fast frekvens angivet)
-    versionshistorik: Version 1, senest opdateret 17/08/2023. Ingen nyere version fundet pr. 10/2026.
+    frekvens: version 1, senest opdateret 17/08/2023
+    versionshistorik: Version 1 af 17/08/2023.
     kilder:
     - https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning
     sikkerhed: verificeret
@@ -58376,23 +58552,23 @@ nodes:
     - https://kommuneplan.alleroed.dk/media/1428/oversigt_over_statslige_interesser_i_kommuneplanlaegningen_2017.pdf
     - https://www.retsinformation.dk/eli/lta/2018/287/pdf
     - https://ft.dk/samling/20241/almdel/ULØ/bilag/76/2995712.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   hjemmel:
-    tekst: 'Planlovens § 2 a: ministeren (nu for byer og landdistrikter) offentliggør hvert fjerde år en oversigt over nationale interesser i
-      kommuneplanlægningen, herunder interesser fastsat efter planloven og anden lovgivning. Offentliggørelsen kan ske digitalt. Oversigten danner
-      grundlag for indsigelser efter § 29.'
+    tekst: 'Planlovens § 2 a: ministeren (i loven betegnet ministeren for byer og landdistrikter) offentliggør hvert fjerde år en oversigt over
+      nationale interesser i kommuneplanlægningen, herunder interesser fastsat efter planloven og anden lovgivning. Offentliggørelsen kan ske
+      digitalt. Oversigten danner grundlag for indsigelser efter § 29.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2018/287/pdf
-    - https://www.lovtidende.dk/api/pdf/243766
-    - https://kommuneplan.htk.dk/media/2560/oversigt-over-nationale-interesser-i-kommuneplanlaegning.pdf
-    - https://folketingstidende.dk/samling/20241/lovforslag/L116/20241_L116_som_fremsat.pdf
+    - https://www.retsinformation.dk/eli/lta/2024/572
+    - https://www.retsinformation.dk/eli/lta/2025/203
+    - https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: vejledning/oversigt
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf
+    - https://www.plst.dk/landsplanlaegning/nationale-interesser
     sikkerhed: verificeret
   url:
     vaerdi: https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf
@@ -58405,8 +58581,8 @@ nodes:
     - HTML
     note: PDF på cdn.plst.dk; HTML-indgangsside https://www.plst.dk/landsplanlaegning/nationale-interesser
     kilder:
-    - https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf
     - https://www.plst.dk/landsplanlaegning/nationale-interesser
+    - https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf
     sikkerhed: verificeret
   identifikatorer:
     kilder:
@@ -58917,21 +59093,19 @@ nodes:
   - kritik:byggeri-bolig
   tidligere_navne: []
   hjemmel:
-    tekst: Almenboligloven – kommunalbestyrelsens tilsyn med almene boligorganisationer og selvejende almene ungdoms- og ældreboliger (§ 164 ff.,
-      jf. LBK nr. 207 af 25/01/2026). Vejledningen er ikke bindende og kræver ikke selvstændig hjemmel.
+    tekst: Almenboligloven – kommunalbestyrelsens tilsyn med almene boligorganisationer (§ 164 ff.) og efter § 169 med selvejende almene ungdoms-
+      og ældreboliger, jf. LBK nr. 207 af 25/01/2026.
     kilder:
-    - https://www.sbst.dk/nyheder/2023/ny-vejledning-om-tilsyn-med-den-almene-boligsektor
-    - https://www.sbst.dk/Media/638319212066624488/H%C3%A5ndbog%20til%20kommunerne%20om%20h%C3%A5ndtering%20af%20sager%20om%20skimmelsvamp.pdf
-    - https://www.lovguiden.dk/loven/almenboligloven/164
-    - https://www.retsinformation.dk/eli/lta/2026/207/pdf
+    - https://www.retsinformation.dk/eli/lta/2026/207
+    - https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: vejledning
       bindende: ukendt
     kilder:
-    - https://www.sbst.dk/nyheder/2023/ny-vejledning-om-tilsyn-med-den-almene-boligsektor
     - https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf
+    - https://www.sbst.dk/nyheder/2023/ny-vejledning-om-tilsyn-med-den-almene-boligsektor
     sikkerhed: verificeret
   url:
     vaerdi: https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf
@@ -65093,6 +65267,7 @@ nodes:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1410
     - https://www.retsinformation.dk/eli/lta/2026/463
     sikkerhed: verificeret
   url:
@@ -136930,12 +137105,16 @@ edges:
 - type: henviser_til
   from: bek-indsatsprogrammer
   to: plan-vandomraadeplaner
-  beskrivelse: Indsatsprogrammerne er den bindende del af vandområdeplanerne 2021-2027
+  beskrivelse: Indsatsprogrambekendtgørelsen stiller krav for tredje vandområdeplanperiode (2021-2027). Det bindende indhold af vandplanlægningen
+    står i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser.
   kilder:
   - https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf
   - https://www.retsinformation.dk/eli/retsinfo/2025/10254/pdf
   - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
   - https://sgavmst.dk/media/y2llf2lr/faktaark-med-genbesoeget-af-vandomraadeplanerne-2021-2027.pdf
+  - https://www.retsinformation.dk/eli/lta/2025/1669
+  - https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027
+  - https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget
   sikkerhed: verificeret
   domaener:
   - kritik:miljoe-natur
@@ -136992,7 +137171,7 @@ edges:
   - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
   - https://www.altinget.dk/by/artikel/jacob-mark-bliver-minister-for-boern-og-aeldre
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kritik:byggeri-bolig
 - type: henviser_til
@@ -137002,7 +137181,7 @@ edges:
   kilder:
   - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kritik:byggeri-bolig
 - type: henviser_til
@@ -137219,13 +137398,14 @@ edges:
   from: eu-dir-2023-1791
   to: eu-dir-2012-27
   beskrivelse: 'Omarbejdning: art. 38 i direktiv (EU) 2023/1791 ophæver 2012/27/EU (som ændret ved retsakterne i bilag XVI, del A) med virkning
-    fra 12/10/2025, uden at det berører fristerne for gennemførelse i bilag XVI, del B. EU Monitors dato 11/10/2025 er sidste dag før ophævelsen.'
+    fra 12/10/2025, uden at det berører fristerne for gennemførelse i bilag XVI, del B.'
   kilder:
   - https://eur-lex.europa.eu/EN/legal-content/summary/energy-efficiency-from-2025.html
   - https://gesetze.legal/eu/rl_2023_1791_eu/38
   - https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector
   - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn
   - https://eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj4p6wqm96zn
+  - https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en
   sikkerhed: verificeret
   domaener:
   - energi
@@ -139350,11 +139530,12 @@ edges:
   from: bek-vandsektortilsynet
   to: tilsyn-vandsektortilsynet
   beskrivelse: BEK nr. 792 af 2024 om Vandsektortilsynets virksomhed (i kraft 1/7/2024, udstedt i medfør af vandsektorloven, jf. LBK 1693/2021)
-    fastsætter regler om tilsynets virksomhed (årlig arbejdsplan, offentliggørelse af afgørelser) og om gebyropkrævning efter vandsektorlovens
-    § 10. Den ophævede bekendtgørelsen om Forsyningssekretariatets virksomhed.
+    fastsætter regler om tilsynets virksomhed (årlig arbejdsplan, offentliggørelse af afgørelser) og om betaling og opkrævning af afgiften efter
+    vandsektorlovens § 10. Den ophævede bekendtgørelsen om Forsyningssekretariatets virksomhed.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/792/pdf
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-vandsektortilsynets-virksomhed
+  - https://www.retsinformation.dk/eli/lta/2024/792
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -140550,9 +140731,10 @@ edges:
 - type: hjemmel_for
   from: lov-co2-kvoteloven
   to: sty-energistyrelsen
-  beskrivelse: Energistyrelsen administrerer kvoteloven (lov nr. 1767 af 28/12/2023 om CO2-kvoter), bortset fra kvoteregistret, som Erhvervsstyrelsen
-    administrerer. Styrelsen udsteder udledningstilladelser og fastsætter vilkår; efter § 10 skal brændstofoperatører (ETS2) fra 1/1/2025 have
-    en udledningstilladelse udstedt af Energistyrelsen. Tilladelsesreglerne for brændstofoperatører findes i BEK nr. 1453 af 01/12/2025.
+  beskrivelse: Energistyrelsen udøver ministerens beføjelser efter kvoteloven (lov nr. 1767 af 28/12/2023 om CO2-kvoter), bortset fra kvoteregistret,
+    som Erhvervsstyrelsen administrerer. Styrelsen udsteder udledningstilladelser og fastsætter vilkår. Efter § 10 i BEK nr. 1453 af 01/12/2025
+    skal brændstofoperatører (ETS2) fra 1/1/2025 have en udledningstilladelse udstedt af Energistyrelsen; tilladelsesreglerne for brændstofoperatører
+    findes i samme bekendtgørelse.
   kilder:
   - https://erhvervsstyrelsen.dk/flere-sektorer-bliver-omfattet-af-co2-kvoteordningen
   - https://www.retsinformation.dk/api/pdf/246038
@@ -140560,6 +140742,9 @@ edges:
   - https://www.virk.dk/myndigheder/stat/ENS/selvbetjening/ansoeg-om-udtraeden-af-co2-kvoteordningen-for-braendstofoperatoerer/
   - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/ets2-%E2%80%93-co2-kvoteregulering-for-br%C3%A6ndselsoperat%C3%B8rer
   - https://www.retsinformation.dk/eli/lta/2023/1767/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/244
+  - https://www.retsinformation.dk/eli/lta/2025/1453
+  - https://www.retsinformation.dk/eli/lta/2025/1525
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
@@ -140600,10 +140785,11 @@ edges:
 - type: hjemmel_for
   from: lov-domstolsstyrelsesloven
   to: sty-domstolsstyrelsen
-  beskrivelse: Loven (lovforslag L 275, FT 1996-97) opretter Domstolsstyrelsen som selvstændig institution pr. 1/7/1999 uden ministeriel instruktionsbeføjelse.
+  beskrivelse: Loven opretter Domstolsstyrelsen som selvstændig institution pr. 1/7/1999 uden ministeriel instruktionsbeføjelse.
   kilder:
   - https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/dk_da
   - https://www.folketingstidende.dk/samling/19961/lovforslag/L275/19961_L275_som_fremsat.pdf
+  - https://www.retsinformation.dk/eli/lta/2017/390
   sikkerhed: verificeret
   domaener:
   - datakilder-standarder
@@ -140669,13 +140855,15 @@ edges:
 - type: hjemmel_for
   from: lov-ekspropriationsprocesloven
   to: naevn-ekspropriationskommissionerne
-  beskrivelse: Ekspropriationsprocesloven (LBK nr. 386 af 13/04/2023, gældende) giver transportministeren hjemmel til at nedsætte ekspropriationskommissioner
+  beskrivelse: Ekspropriationsprocesloven (LBK nr. 386 af 13/04/2023) giver transportministeren hjemmel til at nedsætte ekspropriationskommissioner
     og fastsætte deres forretningsområde. Loven regulerer også taksationskommissionerne (5 medlemmer), og efter § 7 a er begge kommissionstyper
-    uafhængige. En ny ekspropriationsproceslov forventes at afløse loven 1/1/2028.
+    uafhængige. En ny ekspropriationsproceslov er vedtaget og afløser loven 1/1/2028.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/386/pdf
   - https://www.lovguiden.dk/loven/ekspropriationsprocesloven/kapitel-3
   - https://www.ina.gl/media/gvzjmill/pkt248_em2026_ekspropriation_vedroerende_ejendom_fn_1beh_da.pdf
+  - https://www.retsinformation.dk/eli/lta/2023/386
+  - https://www.retsinformation.dk/eli/ft/202612L00017
   sikkerhed: verificeret
   domaener:
   - kritik:plan-kultur-kommunalt
@@ -140800,9 +140988,11 @@ edges:
 - type: hjemmel_for
   from: lov-elsikkerhedsloven
   to: sty-erhvervsstyrelsen
-  beskrivelse: 'Erhvervsstyrelsen myndighed (bl.a. §§ 6, 15: dispensation, tilsyn/påbud)'
+  beskrivelse: 'Erhvervsstyrelsen er myndighed efter loven: dispensation (§ 6), kontrol (§ 13), adgang til ejendomme (§ 15) samt påbud og forbud
+    (§§ 16-18).'
   kilder:
   - https://www.retsinformation.dk/api/pdf/253989
+  - https://www.retsinformation.dk/eli/lta/2026/57
   sikkerhed: verificeret
   domaener:
   - el-gas-vvs
@@ -141394,13 +141584,15 @@ edges:
 - type: hjemmel_for
   from: lov-kystbeskyttelsesloven
   to: kommune-alle
-  beskrivelse: 'Kommunalbestyrelsen er myndighed for tilladelser til kystbeskyttelse efter kystbeskyttelsesloven (fx Sønderborg og Aabenraa 2026),
-    med klage til MFKN (eksempel: Halsskov, Slagelse, maj 2026).'
+  beskrivelse: Kommunalbestyrelsen meddeler tilladelser til kystbeskyttelse efter kystbeskyttelseslovens § 3, stk. 2, bortset fra foranstaltninger
+    med staten som bygherre (fx Sønderborg Kommune 2025). Afgørelserne kan påklages til Miljø- og Fødevareklagenævnet for så vidt angår retlige
+    spørgsmål (fx Halsskov, Slagelse, maj 2026).
   kilder:
   - https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Tilladelse%20kystbeskyttelse%2C%20Sundgade%2064.pdf
   - https://aabenraa.dk/media/nunobli3/varnaesvej-75_tilladelse-til-kystbeskyttelse.pdf
   - https://www.retsinformation.dk/eli/lta/2025/245/pdf
   - https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF
+  - https://www.retsinformation.dk/eli/lta/2025/245
   sikkerhed: verificeret
   domaener:
   - kommunalt
@@ -141426,9 +141618,9 @@ edges:
   from: lov-kystbeskyttelsesloven
   to: sty-kystdirektoratet
   beskrivelse: BEK nr. 269 af 06/03/2020 § 21 henlægger en række af miljøministerens beføjelser efter kystbeskyttelsesloven til Kystdirektoratet.
-    Kystdirektoratet er myndighed for projekter efter kystbeskyttelseslovens § 3, stk. 5, og varetager for dem også kommunalbestyrelsens VVM-opgaver
-    efter BEK nr. 1608/2024. Ifølge tidligere kilder er direktoratet også myndighed for anlæg på søterritoriet efter §§ 16 og 16 a. Afgørelser
-    (fx stenudlægning og fortøjningsbøjer) publiceres i 2025-2026 på kyst.dk og mst.dk.
+    Direktoratet er myndighed for projekter efter lovens § 3, stk. 5, hvor staten er bygherre, og varetager for dem også kommunalbestyrelsens
+    VVM-opgaver efter BEK nr. 1608/2024. Direktoratet udøver også ministerens beføjelser efter § 16 a om anlæg mv. på søterritoriet; § 16 er ophævet.
+    Afgørelser, fx om fortøjningsbøjer, er offentliggjort på mst.dk (2025).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2013/580/pdf
   - https://www.lovguiden.dk/loven/miljøvurderingsbekendtgørelsen/3
@@ -141438,6 +141630,8 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2020/654/pdf
   - https://www.retsinformation.dk/eli/lta/2020/269
   - https://www.retsinformation.dk/eli/lta/2016/797
+  - https://www.retsinformation.dk/eli/lta/2025/245
+  - https://www.retsinformation.dk/eli/lta/2024/1608
   sikkerhed: verificeret
   domaener:
   - miljoe
@@ -141806,10 +142000,11 @@ edges:
   from: lov-miljoemaalsloven
   to: plan-natura2000-planer
   beskrivelse: Natura 2000-planlægningen sker efter miljømålsloven (§ 37 om Natura 2000-plan og § 37 a om kommunale handleplaner) og skovloven,
-    ifølge SGAV's Natura 2000-planer 2022-27.
+    ifølge Miljøstyrelsens Natura 2000-planer 2022-27.
   kilder:
   - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
   - https://www.retsinformation.dk/eli/lta/2023/692/pdf
+  - https://www.retsinformation.dk/eli/lta/2023/692
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -142332,11 +142527,12 @@ edges:
 - type: hjemmel_for
   from: lov-produktloven
   to: bek-elmateriel
-  beskrivelse: BEK 2516/2021 er udstedt i medfør af lov nr. 799 af 9/6/2020 om produkter og markedsovervågning (Retsinformation-udskrift dec.
-    2025); konkret §§ 8, 31, stk. 1-2, 32 og 37, stk. 6 (Lovguiden).
+  beskrivelse: BEK 2516/2021 har efter ændringen ved BEK nr. 487 af 28/5/2026 hjemmel i produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og
+    § 37, stk. 3 (LBK nr. 22 af 8/1/2026).
   kilder:
   - https://www.retsinformation.dk/api/pdf/228212
   - https://www.lovguiden.dk/loven/elmaterielbekendtgørelsen/5
+  - https://www.retsinformation.dk/eli/lta/2026/487
   sikkerhed: verificeret
   domaener:
   - el-gas-vvs
@@ -142540,7 +142736,7 @@ edges:
 - type: hjemmel_for
   from: lov-skovloven
   to: plan-natura2000-planer
-  beskrivelse: Natura 2000-planlægningen i skov sker efter skovloven, ifølge SGAV's Natura 2000-planer 2022-27.
+  beskrivelse: Natura 2000-planlægningen i skov sker efter skovloven, ifølge Miljøstyrelsens Natura 2000-planer 2022-27.
   kilder:
   - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
   sikkerhed: verificeret
@@ -142725,12 +142921,13 @@ edges:
 - type: hjemmel_for
   from: lov-vandplanlaegningsloven
   to: bek-indsatsprogrammer
-  beskrivelse: Indsatsprogrambekendtgørelsen er udstedt i medfør af lov om vandplanlægning, § 19, stk. 1, § 20, stk. 4-7, og § 32. Angivelsen
-    er læst i præamblen til den gældende BEK nr. 1669 af 8/12/2025.
+  beskrivelse: Indsatsprogrambekendtgørelsen (BEK nr. 1669 af 8/12/2025) er udstedt i medfør af lov om vandplanlægning, § 19, stk. 1, § 20, stk.
+    4-7, og § 32.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/449/pdf
   - https://sgavmst.dk/media/1xkhzh2c/saerlige-forhold-vedr-straekningsbaseret-indsatsbehov.docx
   - https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf
+  - https://www.retsinformation.dk/eli/lta/2025/1669
   sikkerhed: verificeret
   domaener:
   - kritik:miljoe-natur
@@ -142770,13 +142967,15 @@ edges:
   from: lov-vandsektorloven
   to: tilsyn-vandsektortilsynet
   beskrivelse: 'Vandsektorloven er hjemmel for tilsynet med vandselskabernes økonomi (økonomiske rammer m.v.). Forsyningssekretariatet blev omdøbt
-    til Vandsektortilsynet ved LOV nr. 668 af 11/06/2024 med virkning fra 1/7/2024. Senest fundne konsoliderede lov: ELI lta/2025/265.'
+    til Vandsektortilsynet ved LOV nr. 668 af 11/06/2024 med virkning fra 1/7/2024. Gældende lovbekendtgørelse: LBK nr. 265 af 06/03/2025.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/668/pdf
   - https://www.retsinformation.dk/eli/lta/2025/265/pdf
   - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/%C3%A6ndringer-i-vandsektorloven
   - https://kfst.dk/media/tthajehz/afgoerelse-om-oekonomiske-rammer-aarhus-vand-v220-oer2026.pdf
   - https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf
+  - https://www.retsinformation.dk/eli/lta/2025/265
+  - https://www.retsinformation.dk/eli/lta/2024/668
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -143226,14 +143425,14 @@ edges:
 - type: implementerer_EU
   from: bek-elmateriel
   to: eu-dir-2014-35
-  beskrivelse: Bekendtgørelsen definerer 'LVD-materiel' ved direktiv 2014/35/EU og har samme spændingsgrænser (50-1.000 V AC / 75-1.500 V DC)
-    som direktivet (Retsinformation-udskrift dec. 2025). En udtrykkelig gennemførelsesnote er ikke set, så 'implementerer' er en stærk faglig
-    slutning.
+  beskrivelse: Bekendtgørelsen gennemfører direktiv 2014/35/EU (lavspændingsdirektivet), som ændret ved direktiv (EU) 2024/2749; det fremgår af
+    titelfodnoten, affattet ved BEK nr. 487 af 28/5/2026.
   kilder:
   - https://www.retsinformation.dk/api/pdf/228212
   - https://www.lovguiden.dk/loven/elmaterielbekendtgørelsen/kapitel-1
   - https://eur-lex.europa.eu/eli/dir/2014/35
   - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035
+  - https://www.retsinformation.dk/eli/lta/2026/487
   sikkerhed: verificeret
   domaener:
   - el-gas-vvs
@@ -143369,10 +143568,12 @@ edges:
 - type: implementerer_EU
   from: bek-habitat
   to: eu-dir-2009-147
-  beskrivelse: Habitatbekendtgørelsen gennemfører fuglebeskyttelsesdirektivets områdebeskyttelse – faglig viden.
+  beskrivelse: 'Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) gennemfører dele af fuglebeskyttelsesdirektivet, herunder områdebeskyttelsen:
+    fuglebeskyttelsesområderne indgår i Natura 2000-netværket.'
   kilder:
   - https://sgavmst.dk/media/kqyb2h5i/habitatvejledningen.pdf
   - https://www.retsinformation.dk/eli/retsinfo/2020/9925
+  - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
   domaener:
   - eu
@@ -143597,12 +143798,14 @@ edges:
 - type: implementerer_EU
   from: bek-stoejkortlaegning
   to: eu-dir-2002-49
-  beskrivelse: BEK 2092/2021 gennemfører direktiv 2002/49/EF om vurdering og styring af ekstern støj samt Kommissionens direktiv (EU) 2015/996
-    og 2020/367 om fælles støjvurderingsmetoder. Strategisk støjkortlægning hvert 5. år og efterfølgende handlingsplaner.
+  beskrivelse: BEK 2092/2021 gennemfører direktiv 2002/49/EF om vurdering og styring af ekstern støj, direktiv (EU) 2015/996 om fælles støjvurderingsmetoder,
+    direktiv (EU) 2020/367 om metoder til vurdering af skadelige virkninger af ekstern støj og delegeret direktiv (EU) 2021/1226 om tilpasning
+    af de fælles støjvurderingsmetoder. Strategisk støjkortlægning hvert 5. år og efterfølgende handlingsplaner.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/2092/pdf
   - https://mst.dk/media/3hgc2dfw/20240626-stoejhandlingsplan-2024-for-koebenhavns-lufthavn-a_s-kastrup.pdf
   - https://aarhus.dk/media/ieyfyk3w/stoejhandlingsplan-2024_endelig.pdf
+  - https://www.retsinformation.dk/eli/lta/2021/2092
   sikkerhed: verificeret
   domaener:
   - miljoe
@@ -144041,10 +144244,12 @@ edges:
 - type: implementerer_EU
   from: lov-miljoemaalsloven
   to: eu-dir-2009-147
-  beskrivelse: Natura 2000-planlægning omfatter også fuglebeskyttelsesområder (faglig viden)
+  beskrivelse: Natura 2000-planlægning omfatter også fuglebeskyttelsesområder
   kilder:
   - https://mst.dk/media/qwnb2os0/n163_n2000plan_2016_21.pdf
   - https://sgavmst.dk/media/ibqpyars/n15_n2000plan_2016-21.pdf
+  - https://www.retsinformation.dk/eli/lta/2023/692
+  - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -144147,11 +144352,13 @@ edges:
 - type: implementerer_EU
   from: lov-oversvoemmelsesloven
   to: eu-dir-2007-60
-  beskrivelse: Gennemfører oversvømmelsesdirektivet for vandløb og søer. BEK 894/2016 angiver selv, at direktivet er gennemført ved denne lov
-    og ved BEK 894/2016.
+  beskrivelse: Oversvømmelsesloven gennemfører dele af oversvømmelsesdirektivet for vandløb og søer. For havet, fjorde og søterritoriet gennemføres
+    dele af direktivet ved BEK nr. 894/2016.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/894/pdf
   - https://www.retsinformation.dk/eli/lta/2024/72/pdf
+  - https://www.retsinformation.dk/eli/lta/2024/72
+  - https://www.retsinformation.dk/eli/lta/2016/894
   sikkerhed: verificeret
   domaener:
   - kommunalt
@@ -144757,9 +144964,9 @@ edges:
 - type: klageinstans
   from: naevn-konkurrenceankenaevnet
   to: tilsyn-vandsektortilsynet
-  beskrivelse: 'Efter vandsektorlovens § 26 (LBK nr. 265 af 06/03/2025) kan Vandsektortilsynets afgørelser påklages til Konkurrenceankenævnet.
+  beskrivelse: Efter vandsektorlovens § 26 (LBK nr. 265 af 06/03/2025) kan Vandsektortilsynets afgørelser påklages til Konkurrenceankenævnet.
     Klagen indgives til Vandsektortilsynet, som videresender den, når klagefristen er udløbet. Afgørelserne kan ikke indbringes for domstolene,
-    før nævnet har afgjort sagen. Kendelser fra 2025-2026: Aalborg Kloak, Vejle Spildevand og BIOFOS.'
+    før nævnet har afgjort sagen.
   kilder:
   - https://danskelove.dk/vandsektorloven/26
   - https://www.lovguiden.dk/loven/vandsektorloven/26
@@ -144767,6 +144974,7 @@ edges:
   - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-06-23-konkurrenceankenaevnet-stadfaester-oekonomisk-ramme-for-biofos-spildevandstakster
   - https://lovguiden.dk/det-offentlige/konkurrence-og-forbrugerstyrelsen/2026-05-05-vejle-spildevand-taber-klage-om-husleje-og-effektiviseringskrav
   - https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/anvendelse-af-salgsindtaegter-i-vandselskaber-underlagt-vandsektorloven
+  - https://www.retsinformation.dk/eli/lta/2025/265
   sikkerhed: verificeret
   domaener:
   - klage-tilsyn-praksis
@@ -145291,12 +145499,14 @@ edges:
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: bek-andelsbolig-oplysningspligt
-  beskrivelse: Andelsboligloven (lov-andelsboligloven) hører under boligministeriet.
+  beskrivelse: Lov om andelsboligforeninger og andre boligfællesskaber, som bekendtgørelsen er udstedt efter, hører under boligministeriet.
   kilder:
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
   - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
   - https://www.lovtidende.dk/api/pdf/248837
   - https://www.retsinformation.dk/eli/lta/2021/1392/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2025/336
   sikkerhed: verificeret
   domaener:
   - kritik:byggeri-bolig
@@ -145798,14 +146008,19 @@ edges:
 - type: ressortansvar
   from: min-by-land-og-transport
   to: lov-ekspropriationsprocesloven
-  beskrivelse: By-, Land- og Transportministeriet (tidligere Transportministeriet, omdøbt ved kgl. res. 3/6/2026) står som udsteder af den gældende
-    LBK nr. 386/2023. Transportministeren nedsætter ekspropriations- og taksationskommissionerne og forbereder en ny samlet ekspropriationsproceslov.
+  beskrivelse: By-, Land- og Transportministeriet (indtil juni 2026 Transportministeriet) har ressortansvaret for loven, jf. LBK nr. 386/2023.
+    Efter loven nedsætter transportministeren ekspropriations- og taksationskommissionerne. En ny samlet ekspropriationsproceslov er vedtaget
+    og træder i kraft 1/1/2028.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/386/pdf
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
   - https://www.lovguiden.dk/praksisoversigt/planklagenaevnet/ekspropriation-planloven/tidslinje
   - https://www.ina.gl/media/qg5htpne/pkt248_em2026_ekspropriation_vedroerende_ejendom_bf_bilag2_da.pdf
   - https://www.lovguiden.dk/loven/ekspropriationsprocesloven/kapitel-3
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2026/1018
+  - https://www.retsinformation.dk/eli/lta/2023/386
+  - https://www.retsinformation.dk/eli/ft/202612L00017
   sikkerhed: verificeret
   domaener:
   - kritik:plan-kultur-kommunalt
@@ -146032,11 +146247,13 @@ edges:
 - type: ressortansvar
   from: min-erhverv
   to: lov-elsikkerhedsloven
-  beskrivelse: 'Retsinformation-udskriften af LBK 57/2026 fra 14/10/2026 angiver ''Ministerium: Erhvervsministeriet''. Det er en primærkilde fra
-    efter 3/6/2026.'
+  beskrivelse: 'Loven hører under Erhvervsministeriet: erhvervsministeren har bemyndigelserne i bl.a. § 5 og § 25, og ministeriet udstedte 4.
+    november 2026 bekendtgørelse nr. 962 på lovens område.'
   kilder:
   - https://www.retsinformation.dk/api/pdf/253989
   - https://www.retsinformation.dk/eli/lta/2026/57/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/962
+  - https://www.retsinformation.dk/eli/lta/2026/57
   sikkerhed: verificeret
   domaener:
   - el-gas-vvs
@@ -146057,13 +146274,14 @@ edges:
 - type: ressortansvar
   from: min-erhverv
   to: lov-erhvervsankenaevnsloven
-  beskrivelse: 'Udledt: nævnet hører under Erhvervsministeriets område (sandsynlig); ingen kilde fra efter 3/6/2026 set.'
+  beskrivelse: Erhvervsankenævnet betjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet.
   kilder:
   - https://www.lovguiden.dk/loven/lov-om-erhvervsankenævnet/1
   - https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf
   - https://www.retsinformation.dk/eli/lta/2013/1374/pdf
   - https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf
-  sikkerhed: verificeret
+  - https://www.em.dk/ministeriet/organisation/koncernens-organisation
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
   proveniens:
@@ -146604,13 +146822,16 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: bek-affaldsaktoer
-  beskrivelse: Klima-, energi- og forsyningsministeren orienterede KEF-udvalget om affaldsaktørbekendtgørelsen (ikrafttræden 1/1/2025).
+  beskrivelse: Sager om affald, herunder affaldsaktørbekendtgørelsen (i kraft 1/1/2025), hører under Klima-, Energi- og Forsyningsministeriet.
+    Området blev overført fra Miljø- og Ligestillingsministeriet ved BEK nr. 514 af 08/06/2026, § 16.
   kilder:
   - https://www.lovguiden.dk/loven/affaldsaktørbekendtgørelsen/1
   - https://www.ft.dk/samling/20241/almdel/KEF/bilag/228/3009852.pdf
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
   - https://www.ft.dk/samling/20241/almdel/kef/bilag/121/2961742.pdf
   - https://www.lovguiden.dk/loven/affaldsaktørbekendtgørelsen/29
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2024/1743
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
@@ -146646,7 +146867,7 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: lov-betalingsloven
-  beskrivelse: Betalingsloven administreres af Energistyrelsen (ens.dk, ca. juni 2026)
+  beskrivelse: Betalingsloven administreres af Energistyrelsen under Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://ens.dk/forsyning-og-forbrug/energistyrelsen-og-vandsektoren
   sikkerhed: verificeret
@@ -147183,13 +147404,15 @@ edges:
 - type: ressortansvar
   from: min-miljoe
   to: lov-kystbeskyttelsesloven
-  beskrivelse: Kystbeskyttelse ligger under Miljøministeriet. Lex.dk (efter 3/6/2026) angiver, at Kystdirektoratet forblev i Miljøministeriet,
-    og ministeriet stod i februar 2026 for den nationale kystbeskyttelsesplan. LBK 245/2025 er udstedt af Miljø- og Ligestillingsministeriet før
-    omdøbningen.
+  beskrivelse: Kystbeskyttelse hører under Miljøministeriet, som står bag den nationale plan for kystbeskyttelse. LBK 245/2025 er udstedt af Miljø-
+    og Ligestillingsministeriet, der den 3. juni 2026 skiftede navn til Miljøministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/245/pdf
   - https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd
   - https://mim.dk/nyheder/pressemeddelelser/2026/februar/regeringen-afsaetter-14-9-mia-kroner-til-en-national-plan-for-kystbeskyttelse-af-danmark
+  - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
+  - https://mim.dk/
+  - https://www.retsinformation.dk/eli/lta/2025/245
   sikkerhed: verificeret
   domaener:
   - kommunalt
@@ -147395,12 +147618,16 @@ edges:
 - type: ressortansvar
   from: min-natur-og-dyrevelfaerd
   to: lov-miljoemaalsloven
-  beskrivelse: Natura 2000-planlægningen følger habitatområdet (MNDV), og Natura 2000-planerne 2022-27 udgives af SGAV. 2023-lovteksten nævner
-    miljøministeren, fordi den er fra før overførslen i 2024. Registreringen af loven under MNDV er ikke set.
+  beskrivelse: Miljømålsloven hører under Ministeriet for Natur og Dyrevelfærd. Fra 1. januar 2027 kan ministeren for natur og dyrevelfærd efter
+    en ny § 47 a (lov nr. 759 af 8. september 2026) fastsætte regler om kundgørelse af kortværk. Teksten i lovbekendtgørelsen fra 2023 nævner
+    miljøministeren.
   kilder:
   - https://www.lovguiden.dk/loven/miljømålsloven/52
   - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
   - https://www.retsinformation.dk/eli/lta/2023/692/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/960
+  - https://www.retsinformation.dk/eli/lta/2026/759
+  - https://www.retsinformation.dk/eli/lta/2023/692
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -147784,13 +148011,17 @@ edges:
 - type: ressortansvar
   from: min-samfundssikkerhed-og-beredskab
   to: tf-braendbare-faste-stoffer
-  beskrivelse: BRS-forskrift efter beredskabsloven; følger lovens ressort efter BEK 1005/2024 (slutning).
+  beskrivelse: Teknisk forskrift udstedt efter beredskabsloven. Beredskabsområdet, herunder Beredskabsstyrelsen, hører under Ministeriet for Samfundssikkerhed
+    og Beredskab, jf. BEK nr. 1005 af 29/08/2024.
   gyldig_fra: '2024-08-29'
   kilder:
   - https://www.lovguiden.dk/loven/beredskabsloven/kapitel-7
   - https://www.brs.dk/link/a08023d59eea42a4940ba4fbdc8caf51.aspx
   - https://www.retsinformation.dk/eli/lta/2024/1005/pdf
   - https://www.retsinformation.dk/eli/lta/2020/1070/pdf
+  - https://www.retsinformation.dk/eli/lta/2020/1070
+  - https://www.retsinformation.dk/eli/lta/2024/1005
+  - https://mssb.dk/
   sikkerhed: verificeret
   domaener:
   - brand
@@ -149661,22 +149892,6 @@ edges:
   - kritik:miljoe-natur
 - type: udsteder
   from: min-natur-og-dyrevelfaerd
-  to: bek-habitat
-  beskrivelse: MNDV har ressort for habitatbekendtgørelsen pr. 28/10/2026. Ministeriet blev oprettet 3/6/2026 som videreførelse af Ministeriet
-    for Grøn Trepart, som udstedte ændrings-BEK 1058/2025. Grundbekendtgørelsen BEK 1098/2023 blev udstedt af Miljøministeriet før ressortflytningen
-    i 2024.
-  kilder:
-  - https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd
-  - https://www.lovguiden.dk/loven/habitatbekendtgørelsen/1
-  - https://www.lovguiden.dk/loven/naturbeskyttelsesloven/19f
-  - https://www.retsinformation.dk/eli/lta/2021/2091
-  - https://www.lovguiden.dk/loven/bek-nr-1058-af-22-08-2025
-  sikkerhed: verificeret
-  domaener:
-  - eu
-  - natur-vand-kyst
-- type: udsteder
-  from: min-natur-og-dyrevelfaerd
   to: bek-miljoevurdering
   beskrivelse: BEK nr. 1608 af 2024 blev udstedt af Ministeriet for Grøn Trepart, hvis betegnelse ved BEK nr. 514 af 2026 § 3 er ændret til Ministeriet
     for Natur og Dyrevelfærd.
@@ -149713,15 +149928,6 @@ edges:
   sikkerhed: verificeret
   domaener:
   - brand
-- type: udsteder
-  from: min-social
-  to: kilde-parallelsamfundslister
-  beskrivelse: Listen pr. 1/12/2025 er udgivet af Social- og Boligministeriet (sm.dk), der i registret svarer til min-social.
-  kilder:
-  - https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf
-  sikkerhed: verificeret
-  domaener:
-  - kritik:byggeri-bolig
 - type: udsteder
   from: min-statsministeriet
   to: bek-ressortoverfoersel-bolig-2026
@@ -149947,7 +150153,7 @@ edges:
 - type: udsteder
   from: org-karnov-group
   to: kilde-ugeskrift-for-retsvaesen
-  beskrivelse: Forlag for UfR (faglig viden)
+  beskrivelse: Forlag for UfR
   kilder:
   - https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen
   - https://databaser.ub.gu.se/karnov-danmark/188669
@@ -150706,12 +150912,14 @@ edges:
 - type: udsteder
   from: sty-domstolsstyrelsen
   to: bek-domsdatabasen
-  beskrivelse: Bemyndigelsen i domstolsstyrelseslovens § 9 a, stk. 4 ligger hos Domstolsstyrelsen. Udstederen er ikke set direkte i bekendtgørelsens
-    hoved.
+  beskrivelse: Bekendtgørelsen om Domsdatabasen er underskrevet i Domstolsstyrelsen og udstedt efter bemyndigelsen i domstolsstyrelseslovens §
+    9 a, stk. 4.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/1
   - https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/9a
+  - https://www.retsinformation.dk/eli/lta/2021/2708
+  - https://www.retsinformation.dk/eli/lta/2017/390
   sikkerhed: verificeret
   domaener:
   - klage-tilsyn-praksis
@@ -151267,11 +151475,13 @@ edges:
 - type: udsteder
   from: sty-sikkerhedsstyrelsen
   to: bek-maskiner
-  beskrivelse: 'Historisk: BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen'
+  beskrivelse: BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen. Den gælder til 20/1/2027, hvor BEK 961/2026 ophæver den.
   gyldig_fra: '2021-06-01'
   kilder:
   - https://www.retsinformation.dk/api/pdf/223619
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-maskiner/1
+  - https://www.retsinformation.dk/eli/lta/2021/1094
+  - https://www.retsinformation.dk/eli/lta/2026/961
   sikkerhed: verificeret
   domaener:
   - arbejdsmiljoe
@@ -176738,6 +176948,30 @@ edges:
   sikkerhed: verificeret
   domaener:
   - plan
+- type: udsteder
+  from: min-miljoe
+  to: bek-habitat
+  beskrivelse: Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) er udstedt af Miljøministeriet. Ændringsbekendtgørelsen nr. 1058 af 22/08/2025
+    er udstedt af Ministeriet for Grøn Trepart, der siden 3. juni 2026 hedder Ministeriet for Natur og Dyrevelfærd.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2023/1098
+  - https://www.retsinformation.dk/eli/lta/2025/1058
+  - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+  - natur-vand-kyst
+- type: udsteder
+  from: min-boern-aeldre-og-bolig
+  to: kilde-parallelsamfundslister
+  beskrivelse: Børne-, Ældre- og Boligministeriet har udgivet listerne over parallelsamfund og omdannelsesområder pr. 1. december 2026.
+  kilder:
+  - https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/parallelsamfund
+  - https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf
+  - https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf
+  sikkerhed: verificeret
+  domaener:
+  - kritik:byggeri-bolig
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
