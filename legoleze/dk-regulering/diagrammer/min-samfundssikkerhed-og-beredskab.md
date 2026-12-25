@@ -77,7 +77,7 @@ flowchart LR
     bek_brandsyn -->|henviser_til| bek_br18
     bek_brandsyn -->|henviser_til| lov_byggeloven
     bek_brs_ophaevelse_2021 -->|henviser_til| bek_driftsmaessige_forskrifter
-    bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
+    bek_eksplosionsfarlige_omraader -.->|henviser_til| bek_eksplosiv_atmosfaere
     bek_risiko -->|henviser_til| lov_beredskabsloven
     vejl_brs_vejledninger -->|henviser_til| bek_brandsyn
     vejl_brs_vejledninger -.->|henviser_til| bek_driftsmaessige_forskrifter

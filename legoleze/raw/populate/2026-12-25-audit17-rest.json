@@ -210,13 +210,6 @@
   "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist. Berigtigelsens nummer L 169 er udeladt."
  },
  {
-  "id": "a17-0286",
-  "batch": "09",
-  "hvor": "bek-maskinforordning-supplerende.katalog_id",
-  "handling": "ret",
-  "grund": "Nodens henvisning til kataloget peger stadig på BEK 956/2026, som først træder i kraft 20/1/2027. Den er ikke ændret her, fordi BEK 727/2024 skal kunne findes i kataloget først."
- },
- {
   "id": "a17-0046",
   "batch": "09",
   "hvor": "bek-atex-produkter.url",
@@ -292,13 +285,6 @@
   "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
   "handling": "bekraeft",
   "grund": "Teksten nævner Lovguiden som kilde. Den er ikke ændret her."
- },
- {
-  "id": "a17-1817",
-  "batch": "10",
-  "hvor": "naevn-natur-og-miljoeklagenaevnet.baseline",
-  "handling": "saenk",
-  "grund": "Ministeriet ved nævnets nedlæggelse var Erhvervsministeriet; noden peger på Miljøministeriet. Feltet har intet mærke og er uændret."
  },
  {
   "id": "a17-1759",
@@ -3085,5 +3071,397 @@
   "hvor": "bek-offentliggoerelse-arbejdsmiljoe.url",
   "handling": "bekraeft",
   "grund": "Adressen på /pdf er kun kontrolleret gennem dokumentets ELI-side; PDF-adressen er ikke selv åbnet. Teksten er uændret."
+ },
+ {
+  "id": "a17-1699",
+  "batch": "02",
+  "hvor": "min-natur-og-dyrevelfaerd.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1842",
+  "batch": "02",
+  "hvor": "ombud-folketingets-ombudsmand.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1672",
+  "batch": "03",
+  "hvor": "min-klima-energi-og-forsyning.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1885",
+  "batch": "03",
+  "hvor": "org-energinet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2163",
+  "batch": "03",
+  "hvor": "sty-energistyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2173",
+  "batch": "03",
+  "hvor": "sty-geodatastyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2183",
+  "batch": "03",
+  "hvor": "sty-klimadatastyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1753",
+  "batch": "04",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2124",
+  "batch": "04",
+  "hvor": "sty-ankestyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2129",
+  "batch": "04",
+  "hvor": "sty-arbejdstilsynet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2298",
+  "batch": "05",
+  "hvor": "tilsyn-energitilsynet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2299",
+  "batch": "05",
+  "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet (med Sekretariatet for Energitilsynet)]",
+  "handling": "bekraeft",
+  "grund": "Citaterne er godkendt af efterprøvningen, men siderne regnes ikke som myndighedens egne og gav et lavere mærke, så de er ikke indført. Navn, periode og mærke er uændret."
+ },
+ {
+  "id": "a17-2308",
+  "batch": "05",
+  "hvor": "tilsyn-forsyningstilsynet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1708",
+  "batch": "06",
+  "hvor": "min-samfundssikkerhed-og-beredskab.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2137",
+  "batch": "06",
+  "hvor": "sty-beredskabsstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1681",
+  "batch": "07",
+  "hvor": "min-miljoe.tidligere_navne[Miljø- og Fødevareministeriet]",
+  "handling": "bekraeft",
+  "grund": "Citaterne er godkendt af efterprøvningen, men siderne regnes ikke som myndighedens egne og gav et lavere mærke, så de er ikke indført. Navn, periode og mærke er uændret."
+ },
+ {
+  "id": "a17-1688",
+  "batch": "07",
+  "hvor": "min-miljoe.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2209",
+  "batch": "07",
+  "hvor": "sty-miljoestyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1621",
+  "batch": "09",
+  "hvor": "min-erhverv.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2166",
+  "batch": "09",
+  "hvor": "sty-erhvervsstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2233",
+  "batch": "09",
+  "hvor": "sty-sikkerhedsstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2177",
+  "batch": "10",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2143",
+  "batch": "11",
+  "hvor": "sty-bolig-og-planstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2536",
+  "batch": "14",
+  "hvor": "kant bek-varme-prisregulering-indberetning|henviser_til|tilsyn-forsyningstilsynet",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2225",
+  "batch": "14",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1679",
+  "batch": "15",
+  "hvor": "min-kultur.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2008",
+  "batch": "15",
+  "hvor": "raad-det-saerlige-bygningssyn.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2238",
+  "batch": "15",
+  "hvor": "sty-slots-og-kulturstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1629",
+  "batch": "16",
+  "hvor": "min-finans.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1645",
+  "batch": "16",
+  "hvor": "min-forsvar.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1702",
+  "batch": "16",
+  "hvor": "min-oekonomi-og-indenrigs.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1724",
+  "batch": "16",
+  "hvor": "min-social.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1730",
+  "batch": "16",
+  "hvor": "min-statsministeriet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1733",
+  "batch": "16",
+  "hvor": "min-sundhed-og-kirke.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1744",
+  "batch": "16",
+  "hvor": "min-undervisning.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1591",
+  "batch": "19",
+  "hvor": "min-beskaeftigelse-og-ligestilling.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2607",
+  "batch": "19",
+  "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|henviser_til|raad-arbejdsmiljoeraadet",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-1598",
+  "batch": "21",
+  "hvor": "min-boern-aeldre-og-bolig.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1612",
+  "batch": "21",
+  "hvor": "min-by-land-og-transport.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2587",
+  "batch": "22",
+  "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|min-groen-trepart",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2220",
+  "batch": "22",
+  "hvor": "sty-naturstyrelsen.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1603",
+  "batch": "23",
+  "hvor": "min-by-land-og-kirke.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2588",
+  "batch": "24",
+  "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-groen-trepart",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2589",
+  "batch": "24",
+  "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-klima-energi-og-forsyning",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2590",
+  "batch": "24",
+  "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-miljoe",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2591",
+  "batch": "24",
+  "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-miljoe-og-ligestilling",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2592",
+  "batch": "24",
+  "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-natur-og-dyrevelfaerd",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-1656",
+  "batch": "24",
+  "hvor": "min-indenrigs-og-bolig.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2626",
+  "batch": "24",
+  "hvor": "kant plan-fingerplan-2019|henviser_til|kommune-alle",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-1664",
+  "batch": "25",
+  "hvor": "min-justits.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1637",
+  "batch": "26",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1713",
+  "batch": "27",
+  "hvor": "min-skat-og-vaekst.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1736",
+  "batch": "27",
+  "hvor": "min-udenrigs.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1738",
+  "batch": "27",
+  "hvor": "min-udlaendinge-og-integration.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2315",
+  "batch": "28",
+  "hvor": "tilsyn-vandsektortilsynet.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Oplysningerne om organet fra den første udgave af registeret kan ikke leveres som fund og er derfor ikke i kontroljournalen. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2681",
+  "batch": "32",
+  "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|naevn-beboerklagenaevn",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
  }
 ]

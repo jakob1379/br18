@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 142 · kanter: 268
+Noder: 140 · kanter: 263
 
 ```mermaid
 flowchart LR
@@ -28,9 +28,7 @@ flowchart LR
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2006_118["Grundvandsdirektivet – direktiv 2006/118/EF af 12. december 2006 om beskyttelse af grundvandet mod forurening og forringelse"]:::eu
     eu_reg_2024_1991["Naturgenopretningsforordningen – forordning (EU) 2024/1991 af 24. juni 2024"]:::eu
-    eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     eu_dir_2000_60["Vandrammedirektivet – direktiv 2000/60/EF af 23. oktober 2000"]:::eu
-    sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
     org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
     fond_den_danske_klimaskovfond["Den Danske Klimaskovfond"]:::instans
@@ -162,7 +160,7 @@ flowchart LR
     bek_fredningsnaevn_forretningsorden -->|henviser_til| naevn_fredningsnaevn
     bek_indsatsprogrammer -->|henviser_til| plan_vandomraadeplaner
     bek_udledning_forurenende_stoffer -->|henviser_til| bek_miljoemaal
-    kilde_kgl_res_2024_08_29 -->|henviser_til| lov_husdyrbrugloven
+    kilde_kgl_res_2024_08_29 -.->|henviser_til| lov_husdyrbrugloven
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_natur_og_dyrevelfaerd
     kilde_mfkn_afgoerelser -->|henviser_til| lov_miljoevurderingsloven
     kilde_mfkn_afgoerelser -->|henviser_til| lov_naturbeskyttelsesloven
@@ -243,7 +241,6 @@ flowchart LR
     sty_miljoestyrelsen -->|tilsyn| eu_reg_2006_1907
     sty_miljoestyrelsen -->|tilsyn| kommune_alle
     kommune_alle -->|udsteder| reg_vandloebsregulativer
-    min_natur_og_dyrevelfaerd -->|udsteder| bek_habitat
     min_natur_og_dyrevelfaerd -->|udsteder| bek_miljoevurdering
     min_natur_og_dyrevelfaerd -->|udsteder| plan_vandomraadeplaner
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
@@ -251,7 +248,6 @@ flowchart LR
     region_alle -->|udsteder| kilde_miljoeportal
     sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| plan_natura2000_planer
     sty_miljoestyrelsen -.->|udsteder| bek_olietanke
-    sty_miljoestyrelsen -->|udsteder| bek_risiko
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
@@ -409,17 +405,14 @@ flowchart LR
     lov_jordfordelingsloven -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_plantesundhedsloven -.->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_hold_af_dyr -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
+    min_miljoe -->|udsteder| bek_habitat
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
-    bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
-    bek_risiko -->|hjemmel_for| sty_politikredsene
     bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
     bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
-    bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
-    bek_risiko -->|hjemmel_for| kommune_alle
     bek_ens_opgaver -->|hjemmel_for| sty_energistyrelsen
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende

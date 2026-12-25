@@ -884,6 +884,20 @@ meta:
     med her, men er med i tallene for runde 14: med det er tallene 9.074, 1.098 og 1.546). Filerne er raw/populate/2026-12-24-noter16-*; triagen
     af alle 468 noter (2026-12-24-noter16-triage.json) er arbejdslisten, det, der stadig er åbent, står i 2026-12-24-noter16-rest.json, og det,
     agenterne så af fejl uden for deres noter, i 2026-12-24-noter16-run-noter.json (ikke kontrolleret).'
+  - 'Efterprøvning af verificerede påstande (2026-12-25): 3.403 påstande stod som verificeret, uden at nogen havde noteret, hvilke ord på siden der
+    viser dem. 3.082 af dem er nu holdt op mod kilden: 862 kanter, 2.060 felter, 113 tidligere navne og grundoplysningerne om 47 organer. For hver
+    påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og en tredje læser
+    har gennemgået hver rettelse og hver sænkning igen. De tre er sprogmodeller; intet menneske har læst dommene. 2.055 påstande holdt og er uændrede.
+    820 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert udsteder eller en bemærkning uden belæg er rettet, og resten af
+    påstanden er vist. 89 er sat ned, 83 til sandsynlig og 6 til ukendt, fordi kilden ikke viser det hele; det betyder ikke, at de er forkerte. 113 er
+    uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især
+    EUR-Lex), og for 22 er citatet ikke godtaget som belæg, fx fordi det kun står på en side, der ikke er officiel. 5 var allerede ændret eller
+    fjernet, da resultatet skulle føres ind. De sidste 321 af de 3.403 er ikke gennemgået: 221 om adgang følger en fælles regel for dokumenter på
+    Retsinformation og EUR-Lex, og 100 var netop behandlet i runde 16. 11 kanter er fjernet og 7 kommet til, de fleste fordi udstederen eller
+    ministeriet var forkert. Registry''et har 1.664 noder og 389 huller som før og gik fra 3.837 til 3.833 kanter (verificeret 3.425 til 3.411,
+    sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til 8.953 verificeret, fra 1.075 til 1.143 sandsynlig og fra 1.546 til 1.552
+    ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra 61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet,
+    men flere af de verificerede påstande har nu et citat bag sig.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -903,7 +917,8 @@ meta:
   begraensninger:
   - WebFetch var blokeret af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk, eur-lex.europa.eu og ministeriernes
     sider. Al evidens stammer derfor fra WebSearch-resultater (titel, URL, uddrag). En URL markeret verificeret er set i et søgeresultat, men
-    siden er ikke åbnet direkte.
+    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er de gamle påstande efterprøvet
+    på kilden, bortset fra dem, der er nævnt under metode.
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.
   - ELI'erne for 16 love/bekendtgørelser stammer fra jakob1379/br18 xref-laws.toml, tjekket mod retsinformation 2026-10-26.
   - 'Katalog-laget har kun tekstudtræk for Lovtidende A og for tekstlagets udsnit (meta.katalog.tekst). Dokumentliste, status og hjemmel_for-kanter
@@ -10679,7 +10694,7 @@ nodes:
   note: National supplering (ikke gennemførelse) af maskinforordningen (EU) 2023/1230, der anvendes fra 20/1/2027. BEK 486/2026 ændrer BEK 727/2024,
     mens BEK 494/2026 ændrer BEK 1094/2021. De nævnte paragrafnumre er BEK 727/2024's, som gælder indtil 20/1/2027; i BEK 956/2026, der træder
     i kraft den dag, er straffen § 15 og ikrafttræden § 16. Hjemmel er produkt- og markedsovervågningsloven.
-  katalog_id: lta-2026-956
+  katalog_id: lta-2024-727
 - id: bek-matrikel
   navn: Bekendtgørelse om matrikulære arbejder (matrikelbekendtgørelsen) (BEK nr. 602 af 28/05/2025)
   type: bekendtgørelse
@@ -46227,7 +46242,7 @@ nodes:
     - https://www.lovguiden.dk/loven/lov-nr-1715-af-27-12-2016/24
     - https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf
     - https://www.eu.dk/samling/20161/lovforslag/L44/bilag/1/1680149.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:

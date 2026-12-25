@@ -479,7 +479,7 @@ flowchart LR
     min_erhverv -.->|ressortansvar| lov_autorisationsloven
     min_erhverv -->|ressortansvar| lov_elsikkerhedsloven
     min_erhverv -.->|ressortansvar| lov_energiklagenaevnsloven
-    min_erhverv -->|ressortansvar| lov_erhvervsankenaevnsloven
+    min_erhverv -.->|ressortansvar| lov_erhvervsankenaevnsloven
     min_erhverv -.->|ressortansvar| lov_erhvervslejeloven
     min_erhverv -.->|ressortansvar| lov_fyrvaerkeriloven
     min_erhverv -->|ressortansvar| lov_gassikkerhedsloven
@@ -536,7 +536,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|udsteder| bek_trykbaerende_udstyr
     sty_erhvervsstyrelsen -->|udsteder| kilde_autorisationsregister
     sty_erhvervsstyrelsen -->|udsteder| kilde_sik_dk
-    sty_erhvervsstyrelsen -->|udsteder| kilde_virk_nye_regler
+    sty_erhvervsstyrelsen -.->|udsteder| kilde_virk_nye_regler
     sty_erhvervsstyrelsen -->|udsteder| vejl_henvisning_standarder
     sty_erhvervsstyrelsen -->|udsteder| vejl_planloven_vejledninger
     sty_erhvervsstyrelsen -->|udsteder| vejl_sik_vejledninger
@@ -544,7 +544,7 @@ flowchart LR
     sty_naevnenes_hus -->|udsteder| kilde_ekn_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_mfkn_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_naevneneshus_afgoerelser
-    sty_naevnenes_hus -->|udsteder| kilde_pkn_afgoerelser
+    sty_naevnenes_hus -.->|udsteder| kilde_pkn_afgoerelser
     sty_sikkerhedsstyrelsen -->|udsteder| bek_autorisation
     sty_sikkerhedsstyrelsen -.->|udsteder| bek_elinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasinstallationer

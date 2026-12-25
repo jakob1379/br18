@@ -790,5 +790,14 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Lovnummer, dato og ikrafttræden er vist, men ikke lovforslagsnummeret L 71 og folketingsåret."
+ },
+ {
+  "id": "a17-1817",
+  "batch": "10",
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "baseline",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, type og nedlæggelse er vist, men ministeriet ved nedlæggelsen var Erhvervsministeriet, ikke Miljøministeriet."
  }
 ]
