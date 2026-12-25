@@ -6737,5 +6737,218 @@
   "belaeg": [],
   "batch": "haand",
   "grund": "Spørgsmålene er afklaret, og svarene står på de tekniske forskrifter selv."
+ },
+ {
+  "note": "p120",
+  "element": "Ophørte forhold, der står i registeret som historiske",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "To forhold, der ikke gælder i dag, står som historie: Natur- og Miljøklagenævnet var klageinstans over kommunerne fra 2011 til 2017 (i dag er det Planklagenævnet og Miljø- og Fødevareklagenævnet), og Beredskabsstyrelsen udstedte bekendtgørelsen om driftsmæssige forskrifter, der er ophævet. De er med, fordi ingen anden oplysning i registeret viser dem. Naturklagenævnet, der blev nedlagt i 2010, har ingen forhold til andre dele af registeret.",
+  "til": "Registeret har flere forhold, der ikke gælder i dag og er mærket historiske, fx hvem der udstedte et dokument, der stadig bruges, og hvilket ministerium en nedlagt eller flyttet myndighed tidligere hørte under. For to af forholdene er det ikke afklaret, om de skal blive stående: Natur- og Miljøklagenævnet var klageinstans over kommunerne fra 2011 til 2017 (i dag er det Planklagenævnet og Miljø- og Fødevareklagenævnet), og Beredskabsstyrelsen udstedte bekendtgørelsen om driftsmæssige forskrifter, der er ophævet. De er med, fordi ingen anden oplysning i registeret viser dem. Naturklagenævnet, der blev nedlagt i 2010, har ingen forhold til andre dele af registeret.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Registeret har mange flere historiske forhold end de to; teksten sagde, at der kun var to."
+ },
+ {
+  "note": "efter-review",
+  "element": "uafklarede_konflikter",
+  "aendring": "konsistens",
+  "felt": "post",
+  "fra": "Andelsboliger og ejerlejligheder: Den ene gennemgang angiver dem som eksplicit omfattet af overførslen til BÆBM 3/6/2026 (verificeret), mens den anden ikke så dem i uddragene (sandsynlig). Det er ikke efterprøvet. Markeret sandsynlig.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder"
+   }
+  ],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 11 overfører begge love til Børne-, Ældre- og Boligministeriet, og de to ressortansvar er verificeret."
+ },
+ {
+  "note": "efter-review",
+  "element": "uafklarede_konflikter",
+  "aendring": "konsistens",
+  "felt": "post",
+  "fra": "Andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren og Digitaliseringsstyrelsen efter 3/6/2026 er ikke afklaret.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Alle fire dele er afklaret med verificerede relationer: de to love efter BEK nr. 514/2026 § 11, Digitaliseringsstyrelsen under Forsknings-, Uddannelses- og Digitaliseringsministeriet og Datafordeleren hos DMI, Kort og Grunddata under Klima-, Energi- og Forsyningsministeriet."
+ },
+ {
+  "note": "efter-review",
+  "element": "min-boern-aeldre-og-bolig",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "andelsboliger og ejerlejligheder (sandsynlig) samt",
+  "til": "andelsboliger og ejerlejligheder samt",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder"
+   }
+  ],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 11 nævner begge love."
+ },
+ {
+  "note": "p374",
+  "element": "cirk-retsinformation-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Cirkulærets tekst kan ikke læses på Retsinformation, som kun viser titel, dato og status.",
+  "til": "Retsinformations XML viser kun metadata, ikke cirkulærets tekst.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kun XML-udgaven er set; browservisningen og PDF-udgaven er ikke efterprøvet."
+ },
+ {
+  "note": "p415",
+  "element": "lov-grundloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Ombudsmand og § 63 om domstolenes prøvelse af øvrighedsmyndighedens grænser.",
+  "til": "Ombudsmand. § 63 handler om domstolenes prøvelse af øvrighedsmyndighedens grænser (faglig viden).",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kun § 55 er belagt med citat; forbeholdet gælder fortsat § 63."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-byretterne",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "Domme fra lanceringen i 2022 og frem ligger i Domsdatabasen, som udrulles gradvist og er pseudonymiseret",
+  "til": "Et mindre udvalg af byretternes afgørelser ligger i Domsdatabasen, som har afgørelser fra 2020 og frem samt en række ældre. Den udrulles gradvist og er pseudonymiseret",
+  "belaeg": [
+   {
+    "url": "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/",
+    "citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser, som stammer fra aktindsigtsanmodninger ved retterne."
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "Det betyder, at Domsdatabasen også vil indeholde et mindre udvalg af afgørelser fra byretterne."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-byretterne",
+  "aendring": "konsistens",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2021/2708/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://njordlaw.com/da/print/pdf/node/2408"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2021/2708/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://njordlaw.com/da/print/pdf/node/2408",
+   "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-byretterne",
+  "aendring": "konsistens",
+  "felt": "opdatering.frekvens",
+  "fra": "dækningen begynder ved lanceringen i 2022 og udvides gradvist",
+  "til": "databasen har afgørelser fra 2020 og frem samt en række ældre og udvides gradvist",
+  "belaeg": [
+   {
+    "url": "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/",
+    "citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser, som stammer fra aktindsigtsanmodninger ved retterne."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-byretterne",
+  "aendring": "konsistens",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/2",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen"
+  ],
+  "til": [
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/2",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-landsretterne",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "domme afsagt efter lanceringen 6/1/2022 med prioritet",
+  "til": "domme fra 2020 og frem samt en række ældre med prioritet",
+  "belaeg": [
+   {
+    "url": "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/",
+    "citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser, som stammer fra aktindsigtsanmodninger ved retterne."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-landsretterne",
+  "aendring": "konsistens",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/1",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/2",
+   "https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/9a",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://www.njordlaw.com/da/print/pdf/node/2408",
+   "https://www.ft.dk/samling/20211/spoergsmaal/s1154/svar/1902951/2613162.pdf",
+   "https://domstol.dk/media/dmhez2y1/41834-2022-lr-anonym.pdf"
+  ],
+  "til": [
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/1",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/2",
+   "https://www.lovguiden.dk/loven/lov-om-domstolsstyrelsen/9a",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://www.njordlaw.com/da/print/pdf/node/2408",
+   "https://www.ft.dk/samling/20211/spoergsmaal/s1154/svar/1902951/2613162.pdf",
+   "https://domstol.dk/media/dmhez2y1/41834-2022-lr-anonym.pdf",
+   "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "p209",
+  "element": "naevn-procesbevillingsnaevnet",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " Dets øvrige opgaver i forhold til byretterne og landsretterne er ikke beskrevet her.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Nævnets hjemmel og dokumenttyper beskriver andeninstansbevillingen."
  }
 ]

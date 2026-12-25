@@ -533,6 +533,20 @@
   "agent": "Siden bekræfter i indlejrede data: DS 469:2013/Till.1:2026, M401429, publishedDate 2026-09-28, status Udgivet. Værktøjet læser siden som tom; verificeret felt afviser rettelsen. Tilføj i hånden."
  },
  {
+  "id": "p374",
+  "runde": "noter15",
+  "batch": "klage-praksis-kilder-eu-2",
+  "noter16": "klage-praksis-kilder-eu",
+  "note": "cirk-retsinformation-afgoerelser.adgang: reglen retsinformation-adgang lover HTML/PDF/XML, men XML-svaret for /eli/mt/1988/85 har kun metadata, ingen cirkulæretekst (browservisningen er ikke set).",
+  "elementer": [
+   "cirk-retsinformation-afgoerelser"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Noten siger nu, at XML kun har metadata. Om cirkulærets tekst kan læses i browservisningen eller som PDF, er ikke efterprøvet, og den arvede formatliste er uændret. Afklares ved at åbne siden i browser.",
+  "agent": "XML har kun metadata og /pdf svarer 404; noteret på noden. HTML-visningen (JavaScript) er ikke efterprøvet; den arvede formatliste er uændret."
+ },
+ {
   "id": "p375",
   "runde": "noter15",
   "batch": "klage-praksis-kilder-eu-2",

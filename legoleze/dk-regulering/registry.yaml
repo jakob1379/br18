@@ -844,11 +844,12 @@ meta:
     ind, helt eller delvist, uden de enkeltheder, kontrollanten ikke fandt i citaterne; tekster, der stadig gav den gamle værdi som gældende,
     er rettet; fire bekendtgørelser peger igen på den udgave, der gælder til 1/1/2027; 14 felter og 2 kanter er sænket til sandsynlig; bekendtgørelsen
     om ATEX-produkter har Erhvervsstyrelsen som udsteder i stedet for Sikkerhedsstyrelsen; en kant til en ophævet EU-afgørelse er fjernet; og
-    hullet om de tekniske forskrifter for brandfarlige væsker, gasser og oplag er lukket. Af de 217 noter er 186 rettet, 3 var ikke fejl, 9 er
-    delvist rettet, og 19 er stadig åbne. Registry''et gik fra 1.654 til 1.664 noder, fra 3.822 til 3.837 kanter (verificeret 3.415 til 3.425,
-    sandsynlig 407 til 412) og fra 391 til 389 huller (2 nye, 4 lukket); nodernes sikkerhedsmærker gik fra 8.968 til 9.027 verificeret og fra
-    1.064 til 1.075 sandsynlig, mens ukendt er uændret 1.546 (mærket på feltet baseline er ikke talt med her, men er med i tallene for runde 14:
-    med det er tallene 9.074, 1.098 og 1.546). Filerne er raw/populate/2026-12-24-noter16-*; triagen af alle 468 noter (2026-12-24-noter16-triage.json)
+    hullet om de tekniske forskrifter for brandfarlige væsker, gasser og oplag er lukket. En kontrol af den rettelse gav 13 ændringer til og fjernede
+    to af de 17 uafklarede konflikter, som BEK nr. 514/2026 § 11 og andre verificerede relationer havde afgjort. Af de 217 noter er 185 rettet,
+    3 var ikke fejl, 10 er delvist rettet, og 19 er stadig åbne. Registry''et gik fra 1.654 til 1.664 noder, fra 3.822 til 3.837 kanter (verificeret
+    3.415 til 3.425, sandsynlig 407 til 412) og fra 391 til 389 huller (2 nye, 4 lukket); nodernes sikkerhedsmærker gik fra 8.968 til 9.027 verificeret
+    og fra 1.064 til 1.075 sandsynlig, mens ukendt er uændret 1.546 (mærket på feltet baseline er ikke talt med her, men er med i tallene for
+    runde 14: med det er tallene 9.074, 1.098 og 1.546). Filerne er raw/populate/2026-12-24-noter16-*; triagen af alle 468 noter (2026-12-24-noter16-triage.json)
     er arbejdslisten, det, der stadig er åbent, står i 2026-12-24-noter16-rest.json, og det, agenterne så af fejl uden for deres noter, i 2026-12-24-noter16-run-noter.json
     (ikke kontrolleret).'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
@@ -1425,8 +1426,6 @@ uafklarede_konflikter:
   BÆBM (bygninger). Færdselsstyrelsens tilsyn efter AFIR er bekræftet på fstyr.dk. Ressortet for ladestanderbekendtgørelsen (BEK 181/2020, ladestandere
   i bygninger) og styrelsens ministerielle placering er udledt og ikke set direkte. Det er heller ikke bekræftet, at den reviderede bekendtgørelse
   (varslet til senest 29/5/2026) er udstedt.'
-- 'Andelsboliger og ejerlejligheder: Den ene gennemgang angiver dem som eksplicit omfattet af overførslen til BÆBM 3/6/2026 (verificeret), mens
-  den anden ikke så dem i uddragene (sandsynlig). Det er ikke efterprøvet. Markeret sandsynlig.'
 - 'Naturbeskyttelsesloven: Den ene gennemgang angiver LBK nr. 927 af 28/06/2024 som seneste lovbekendtgørelse, mens den anden angiver LBK nr.
   1986 af 27/10/2021. Det er ikke afgjort. Det nyere nummer bruges som ''senest set''.'
 - 'Kystbeskyttelse: Den ene gennemgang havde ''sandsynlig'' og den anden ''verificeret'' for Miljøministeriet. Kystbeskyttelsesloven (LBK 245/2025)
@@ -1445,7 +1444,6 @@ uafklarede_konflikter:
   ressort. Administrativt ligger de i Nævnenes Hus (Erhvervsministeriet).
 - 'Folketingsvalget 24/3/2026: Den ene gennemgang havde ''sandsynlig'', mens den anden verificerede det via lex.dk, politpro.eu og dst.dk. Accepteret
   som verificeret, men ikke efterprøvet selvstændigt.'
-- Andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren og Digitaliseringsstyrelsen efter 3/6/2026 er ikke afklaret.
 nodes:
 - id: bek-administration-private-udlejningsejendomme
   navn: Bekendtgørelse om administration af private udlejningsejendomme efter § 25 i lov om boligforhold (BEK nr. 750 af 30/05/2022)
@@ -16061,7 +16059,7 @@ nodes:
   krydsref_moenstre: []
   note: Grundlaget for, at nævnsafgørelser (praksis) ligger i Retsinformation. Retsinformation har cirkulæret (CIR nr. 85) med status Valid, og
     Civilstyrelsen henviser til det for de nærmere regler om indlæggelse og ajourføring af afgørelser. En hjemmelsbestemmelse er ikke fundet.
-    Cirkulærets tekst kan ikke læses på Retsinformation, som kun viser titel, dato og status.
+    Retsinformations XML viser kun metadata, ikke cirkulærets tekst.
   katalog_id: mt-1988-85
 - id: cirk-rigsadvokatmeddelelsen-arbejdsmiljoe
   navn: Rigsadvokatmeddelelsen, afsnittet om arbejdsmiljø
@@ -16300,13 +16298,16 @@ nodes:
     - HTML
     - PDF
     - API
-    note: Domme fra lanceringen i 2022 og frem ligger i Domsdatabasen, som udrulles gradvist og er pseudonymiseret (navne på dommere og advokater
-      bevares). Domstolsstyrelsen kan efter ansøgning give API-adgang for 5 år ad gangen (BEK nr. 2708 af 02/12/2021 § 5). UfR ligger bag betalingsmur.
+    note: Et mindre udvalg af byretternes afgørelser ligger i Domsdatabasen, som har afgørelser fra 2020 og frem samt en række ældre. Den udrulles
+      gradvist og er pseudonymiseret (navne på dommere og advokater bevares). Domstolsstyrelsen kan efter ansøgning give API-adgang for 5 år ad
+      gangen (BEK nr. 2708 af 02/12/2021 § 5). UfR ligger bag betalingsmur.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5
     - https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen
     - https://njordlaw.com/da/print/pdf/node/2408
+    - https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/
+    - https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/
     sikkerhed: verificeret
   identifikatorer:
     andet: Sagsnr. i borgerlige sager har formatet 'BS-<løbenr.>/<år>-<retskode>', fx BS-10448/2025-KBH (Københavns Byret) og BS-59102/2023-ALB
@@ -16324,12 +16325,13 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: 'løbende: domme offentliggøres i Domsdatabasen hurtigst muligt efter afsigelsen (BEK 2708/2021); dækningen begynder ved lanceringen
-      i 2022 og udvides gradvist'
+    frekvens: 'løbende: domme offentliggøres i Domsdatabasen hurtigst muligt efter afsigelsen (BEK 2708/2021); databasen har afgørelser fra 2020
+      og frem samt en række ældre og udvides gradvist'
     versionshistorik: statiske afgørelser
     kilder:
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/2
     - https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen
+    - https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/
     sikkerhed: verificeret
   krydsref_moenstre:
   - byrettens dom af
@@ -16559,7 +16561,7 @@ nodes:
     - HTML
     - PDF
     note: Domsdatabasen drives af Domstolsstyrelsen (lov om domstolsstyrelsen § 9 a og BEK nr. 2708 af 02/12/2021). Den offentliggør pseudonymiserede
-      domme afsagt efter lanceringen 6/1/2022 med prioritet til Højesteret, landsretterne og Sø- og Handelsretten. Ankede eller kærede landsretsafgørelser
+      domme fra 2020 og frem samt en række ældre med prioritet til Højesteret, landsretterne og Sø- og Handelsretten. Ankede eller kærede landsretsafgørelser
       offentliggøres sammen med de underliggende afgørelser. Enkelte anonymiserede landsretskendelser ligger som PDF på domstol.dk. UfR er betalingsbelagt.
     kilder:
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/1
@@ -16569,6 +16571,7 @@ nodes:
     - https://www.njordlaw.com/da/print/pdf/node/2408
     - https://www.ft.dk/samling/20211/spoergsmaal/s1154/svar/1902951/2613162.pdf
     - https://domstol.dk/media/dmhez2y1/41834-2022-lr-anonym.pdf
+    - https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/
     sikkerhed: verificeret
   identifikatorer:
     andet: Sagsnumre har formatet BS-NNNNN/ÅÅÅÅ-OLR (Østre Landsret) og BS-NNNNN/ÅÅÅÅ-VLR (Vestre Landsret), fx BS-11396/2022-OLR, som set i anonymiserede
@@ -35088,7 +35091,7 @@ nodes:
   krydsref_moenstre:
   - grundlovens § 55
   - grundlovens § 63
-  note: Grundlovens § 55 handler om Folketingets Ombudsmand og § 63 om domstolenes prøvelse af øvrighedsmyndighedens grænser.
+  note: Grundlovens § 55 handler om Folketingets Ombudsmand. § 63 handler om domstolenes prøvelse af øvrighedsmyndighedens grænser (faglig viden).
   katalog_id: lta-1953-169
 - id: lov-havmiljoeloven
   navn: Lov om beskyttelse af havmiljøet (havmiljøloven)
@@ -41584,8 +41587,8 @@ nodes:
       som PDF.
   note: 'Minister pr. 2026-10-28: Jacob Mark (SF), børne-, ældre- og boligminister. Relevant her for byggeloven og bygningsreglementet (BR18),
     certificering, byggeskadeforsikring, byggevareregler og ladestandere i bygninger (de to sidste sandsynlig). Desuden almene boliger, ældre-,
-    studie-, ungdoms- og friplejeboliger, Landsbyggefonden, privat udlejning, andelsboliger og ejerlejligheder (sandsynlig) samt byfornyelse.
-    Ministeriet har en Afdeling for Bolig og Byggeri. Styrelsesopgaverne løses af Social- og Boligstyrelsen, der organisatorisk ligger under Socialministeriet
+    studie-, ungdoms- og friplejeboliger, Landsbyggefonden, privat udlejning, andelsboliger og ejerlejligheder samt byfornyelse. Ministeriet har
+    en Afdeling for Bolig og Byggeri. Styrelsesopgaverne løses af Social- og Boligstyrelsen, der organisatorisk ligger under Socialministeriet
     (se konflikter). Domæne: baebm.dk. Boligstøtte hører ikke hertil, men under Beskæftigelses- og Ligestillingsministeriet. På energiområdet
     er ministeriet kun medtaget på grund af relationerne til BR18''s energikrav, ladestanderbekendtgørelsen og den kommende byggelovsændring (EPBD:
     ladepunkter, solenergi). Sendte 1/9/2026 et lovforslag i høring om at udfase byggeskadeforsikringen pr. 1/1/2027. Ministeriet har efter 3/6/2026
@@ -45569,8 +45572,7 @@ nodes:
     - https://domstol.dk/media/yyccn0oa/omtale-af-procesbevillingsnaevnet.pdf
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Nævnet giver bl.a. tredjeinstansbevilling til Højesteret. Dets øvrige opgaver i forhold til byretterne og landsretterne er ikke beskrevet
-    her.
+  note: Nævnet giver bl.a. tredjeinstansbevilling til Højesteret.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -181927,10 +181929,11 @@ huller:
     - beskrivelse
 - emne: Ophørte forhold, der står i registeret som historiske
   type: uklart
-  beskrivelse: 'To forhold, der ikke gælder i dag, står som historie: Natur- og Miljøklagenævnet var klageinstans over kommunerne fra 2011 til
-    2017 (i dag er det Planklagenævnet og Miljø- og Fødevareklagenævnet), og Beredskabsstyrelsen udstedte bekendtgørelsen om driftsmæssige forskrifter,
-    der er ophævet. De er med, fordi ingen anden oplysning i registeret viser dem. Naturklagenævnet, der blev nedlagt i 2010, har ingen forhold
-    til andre dele af registeret.'
+  beskrivelse: 'Registeret har flere forhold, der ikke gælder i dag og er mærket historiske, fx hvem der udstedte et dokument, der stadig bruges,
+    og hvilket ministerium en nedlagt eller flyttet myndighed tidligere hørte under. For to af forholdene er det ikke afklaret, om de skal blive
+    stående: Natur- og Miljøklagenævnet var klageinstans over kommunerne fra 2011 til 2017 (i dag er det Planklagenævnet og Miljø- og Fødevareklagenævnet),
+    og Beredskabsstyrelsen udstedte bekendtgørelsen om driftsmæssige forskrifter, der er ophævet. De er med, fordi ingen anden oplysning i registeret
+    viser dem. Naturklagenævnet, der blev nedlagt i 2010, har ingen forhold til andre dele af registeret.'
   noder:
   - naevn-natur-og-miljoeklagenaevnet
   - kommune-alle
