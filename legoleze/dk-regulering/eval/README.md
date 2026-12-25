@@ -33,12 +33,12 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 153, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
-| klageinstans pr. forskrift | 19 | 0 | 2 | 100 % | 90 % |
-| afgørende myndighed på klagekanten | 7 | 0 | 8 | 100 % | 47 % |
+| klageinstans pr. forskrift | 18 | 0 | 2 | 100 % | 90 % |
+| afgørende myndighed på klagekanten | 7 | 0 | 7 | 100 % | 50 % |
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
 | tilsynsmyndighed er en node | 30 | 0 | 4 | 100 % | 88 % |
-| klageinstans er en node | 26 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 14 | 0 | 5 | 100 % | 74 % |
+| klageinstans er en node | 25 | 0 | 1 | 100 % | 96 % |
+| klagekant mellem de to noder | 14 | 0 | 4 | 100 % | 78 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, nuværende stand)
@@ -114,7 +114,7 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 153, henviser 118. Frafaldet
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 67 | 6 | 1 | 92 % | 99 % |
 | klageinstans pr. forskrift | 19 | 2 | 2 | 90 % | 90 % |
 | afgørende myndighed på klagekanten | 14 | 0 | 7 | 100 % | 67 % |
-| tilsynsmyndighed pr. forskrift | 20 | 2 | 6 | 91 % | 77 % |
+| tilsynsmyndighed pr. forskrift | 20 | 1 | 6 | 95 % | 77 % |
 | tilsynsmyndighed er en node | 42 | 0 | 5 | 100 % | 89 % |
 | klageinstans er en node | 34 | 0 | 3 | 100 % | 92 % |
 | bestemmelser (paragrafnummer) | 149 | 0 | 0 | 100 % | 100 % |
@@ -167,7 +167,7 @@ Præcision er rigtige af rigtige plus forkerte; "kan ikke afgøres" tæller ikke
 | henvisning-til-andet-tilsyn | 1 | omtale af et tilsyn efter anden lovgivning ("den lovgivning, som X fører tilsyn med") | kendt grænse (registry meta) |
 | undtagelse-jf-dog | 1 | klagevej, som "jf. dog" lægger hos et andet organ | kendt grænse (registry meta) |
 
-Efter rettelserne i læseren findes 90 af stikprøvens 100 klageinstans-kanter stadig i kataloget (78 rigtige, 12 forkerte, præcision 87 %) og 97 af stikprøvens 100 tilsyn-kanter stadig i kataloget (93 rigtige, 4 forkerte, præcision 96 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
+Efter rettelserne i læseren findes 90 af stikprøvens 100 klageinstans-kanter stadig i kataloget (78 rigtige, 12 forkerte, præcision 87 %) og 95 af stikprøvens 100 tilsyn-kanter stadig i kataloget (93 rigtige, 2 forkerte, præcision 98 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
 
 ## Domstolsprøvelse
 

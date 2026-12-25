@@ -60,6 +60,11 @@ kraft og kan sættes ind ordret (delaendret, delaendringer, delvis; så er den o
 ikke ændrer, hvilke love, bestemmelser eller EU-retsakter læseren finder i teksten, sættes ind uden at blive affattet_ved, titelfodnote_affattet_ved eller kilde. En ændringsforskrift uden hentet tekst, eller en der
 ikke er gældende, kan ikke læses; ligger den før en delændring, der er læst ind, står den i katalogs tal. En forskrift uden hentet tekst har ingen egen tekst at sætte ind i.
 
+Bulk-høstens henvisninger, der kun er læst af et navn (metoderne kort, lovom, kort+lovom og titel-navnematch), slår navnet op på den version, hvis titel har det ("(Retsplejeloven)" i en gammel
+lovbekendtgørelse). katalog flytter dem til den version af loven, der gjaldt, da dokumentet blev udstedt, når lovfamilien og datoerne viser hvilken, og lader dem ellers stå (ret_navnekanter, versionsvaelger).
+En ændringsforskrifts titelkant til en anden forskrift end en lov flyttes til den med samme titel, ÆndrerI nævner, og en kant læst af et lovnavn, som teksten overalt sætter en anden versions nummer på, fjernes.
+En xml-tekst-kant udelades, når teksten kun nævner nummeret som en lov, og dokumentet er en anden forskrift om noget andet (anden_type).
+
 Klageinstans-, tilsyns- og domstolsprøvelseskanterne læses af dokumentets tekst, som den er udstedt. Har en senere ændringsforskrift (senere_aendret, hentet tekst) omdøbt en instans
 overalt i dokumentet ("Overalt i bekendtgørelsen ændres »A« til: »B«", omdoebninger) eller i nævnte paragraffer ("I § 23, stk. 1, og § 24, stk. 1, ændres »A« til: »B«"; så kun for sætninger i de
 paragraffer, og stykke og punktum i ændringen læses ikke), og er hver af ændringsforskriftens navneskift under dokumentet trådt i kraft senest den dag, eksporten er hentet (se Ikrafttræden nedenfor), går kanten fra den nye instans og har feltet omdoebt_ved med ændringsforskriften (omdoeb); beskrivelsen er stadig den oprindelige sætning. Det samme gælder instanserne i
@@ -134,6 +139,8 @@ PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
 XMLTEKST = "xml-tekst"
 TITELMATCH = "titel-navnematch"
+NAVNEMETODER = {"kort", "lovom", "kort+lovom", TITELMATCH}
+VERSIONSFELTER = ("gaeldende_version", "nyeste_version_afloeser_mangler")
 AENDRERFELT = "aendrer-i"
 SENEREFELT = "senere-aendringer"
 SAMFOREKOMST = "tekst-samforekomst"
@@ -320,6 +327,163 @@ def ret_aendrer(docs: list[dict], titler: dict, eks: dict, ids: dict, xml) -> co
     return tal
 
 
+def lovnavne(titel: str) -> set[str]:
+    """De navne, en tekst kan nævne en lov ved efter dens titel: det korte navn i bestemt form ("retsplejeloven" af "(Retsplejeloven)", "postloven" af "Postlov") og emnet ("om rettens pleje"),
+    uden fodnotemærker, "Bekendtgørelse af" og et afsluttende "m.v."."""
+    t = " ".join(re.sub(r"\(\*\s*\d*\)|(?<=\w|\))\d+\)", " ", titel.lower().replace("\\n", " ")).split()).strip(" .")
+    kort = re.search(r"\(([a-zæøå\- ]*lov)(?:en)?\)$", t)
+    t = re.sub(r"^bekendtgørelse af ", "", t[:kort.start()] if kort else t).strip(" .,")
+    om = re.match(r"lov(?:en)? (om .+)$", t)
+    return {n.strip().removesuffix("en") + "en" for n in ([kort[1]] if kort else []) + ([t] if re.fullmatch(r"[a-zæøå\-]+lov(?:en)?", t) else [])} | (
+        {re.sub(r"(?: (?:m|v|mv|mm|fl|mfl))+$", "", P.norm(om[1]))} if om else set())
+
+
+def versionsvaelger(ids: dict, laes, bekendtgjort):
+    """vaelg(lov, dag): den version af loven, et dokument udstedt dag mener, når det kun nævner loven ved navn, eller None, når lovfamilien eller datoerne ikke afgør det.
+    Det er den senest udstedte blandt lovens versioner (samme tidslinje, eller samme familie og samme navn), en afløser med samme navn eller navnet fulgt af flere ord ("om miljøvurdering af planer og programmer" og
+    "… og af konkrete projekter (VVM)") og en anden lov med samme korte navn, som har en tidslinje og er begyndt, efter at loven fik sin sidste version.
+    None, når den seneste ikke kan regnes med: en afløser med et andet navn, en version i familien uden navnet, en anden lov med samme korte navn uden tidslinje eller fra samme tid som loven, eller en version,
+    Retsinformation har markeret som historisk før dag (1. januar 1900 er en ukendt dato): da er loven afløst eller ophævet. None også, når versionen har et andet navn, og en sådan anden lov er kommet til siden:
+    "børneloven" er efter 2001 børneloven og ikke den lov om børns forsørgelse, tidslinjen fører den gamle børnelov videre til. En ny hovedlov tæller først, når den er
+    trådt i kraft (ikraftled); None, når det ikke kan læses, eller når kun en del af den er trådt i kraft. Love for Grønland og Færøerne vælges kun mellem hinanden."""
+    udstedt, nummer = lambda i: ids[i]["datoer"].get("udstedt", ""), lambda i: (udstedt(i), int(i.rsplit("-", 1)[1]))
+    familie = lambda i: ids[i].get("gaeldende_version") or ids[i].get("nyeste_version_afloeser_mangler") or i
+    navne = {i: lovnavne(d["navn"]) for i, d in ids.items() if d["type"] in LOVE and d.get("dokumentrolle") == "hoved" and udstedt(i)}
+    led, bred, kort = (collections.defaultdict(list) for _ in range(3))
+    for i, navn in navne.items():
+        led[lovled(ids, i)].append(i)
+        bred[familie(i)].append(i)
+        for n in navn:
+            if n.endswith("loven") and " " not in n:
+                kort[n].append(i)
+    tidslinje = lambda i: ids[i].get("familie_metode") == "tidslinje"
+    baerer = lambda t, v: bool(navne[t] & navne[v]) or any(b.startswith(a + " ") for a in navne[t] for b in navne[v] if a.startswith("om "))
+
+    @functools.lru_cache(None)
+    def versioner(t: str) -> dict[str, bool]:
+        ud = {v: tidslinje(t) and tidslinje(v) or baerer(t, v) or baerer(v, t) for v in led[lovled(ids, t)]}
+        sidst = max(map(udstedt, ud))
+        ud = {**{v: baerer(t, v) for v in bred[familie(t)]}, **ud}
+        for w in [w for n in sorted(navne[t]) for w in kort.get(n, ()) if w not in ud]:
+            if w not in ud:
+                efter = sidst < min(map(udstedt, led[lovled(ids, w)]))
+                ud.update((v, efter and tidslinje(v)) for v in led[lovled(ids, w)] if v not in ud)
+        return {v: ok for v, ok in ud.items() if ids[v]["territorium"] == ids[t]["territorium"]}
+
+    @functools.lru_cache(None)
+    def ikraft(v: str) -> list[str | None]:
+        return [dag for _, dag, *_ in ikraftled(x, bekendtgjort(v))] if (x := laes(v)) else []
+
+    def vaelg(lov: str, dag: str) -> str | None:
+        mulige = [v for v in versioner(lov) if udstedt(v) <= dag] if lov in navne and dag else []
+        while mulige:
+            v = max(mulige, key=nummer)
+            if not versioner(lov)[v] or "1900-01-01" < ids[v]["datoer"].get("historisk_markeret", "") < dag:
+                return None
+            if not (baerer(lov, v) or baerer(v, lov)) and any(not ok for m, ok in versioner(lov).items() if udstedt(lov) < udstedt(m) <= dag):
+                return None
+            if v == lov or ids[v]["type"] != "lov" or len(mulige) == 1:
+                return v
+            dage = ikraft(v)
+            if not dage or None in dage or min(dage) <= dag < max(dage):
+                return None
+            if max(dage) <= dag:
+                return v
+            mulige.remove(v)
+        return None
+
+    return vaelg
+
+
+def kun_nummereret(xml: str, navne: set[str], antal: int) -> set[str] | None:
+    """Katalog-id'erne på de versioner, teksten sætter nummer på, når hver omtale af loven ved navn (navne: lovnavne) følges af et nummer ("elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019");
+    None, når loven også nævnes uden nummer, eller når færre omtaler end antal er fundet."""
+    x = ren(xml)
+    navn = "|".join(r"[\W_]+".join(map(re.escape, n.split())) + ("s?" if n.endswith("loven") else "") for n in sorted(navne, key=len, reverse=True))
+    ud = [re.match(r"(?:\s+m\.?\s?[mv]\.?)?(?:\s+\([^)]*\))?,?\s+(?:jf\.\s+)?(?:lov|lovbekendtgørelse)\s+nr\.\s*(\d+)\s+af\s+(?:\d{1,2}\.\s+\w+\s+|[\d./-]+?)(\d{4})\b", x[m.end():m.end() + 160], re.IGNORECASE)
+          for m in re.finditer(rf"\b(?:{navn})\b", x, re.IGNORECASE)] if navn else []
+    return {f"lta-{m[2]}-{m[1]}" for m in ud} if ud and len(ud) >= antal and all(ud) else None
+
+
+def anden_type(xml: str, d: dict) -> bool:
+    """Nævner teksten nummeret kun som en lov ("lovbekendtgørelse nr. 1077 af 28. august 2024"), mens d, som har nummeret og datoen, ikke er en lov, og står ingen af ordene i d's titel (6 bogstaver eller flere,
+    ikke dokumenttypen) i de 200 tegn på hver side? Så er nummeret eller årstallet en skrivefejl i kilden, og det er ikke d, teksten mener."""
+    if d["type"] in (*LOVE, "ændringslov"):
+        return False
+    nr = re.compile(rf"\b(\w+)\s+nr\.?\s*{d['id'].rsplit('-', 1)[1]}\s+af\s", re.IGNORECASE)
+    lov = lambda x: bool(ord_ := [m[1].lower() for m in nr.finditer(x)]) and all(o.startswith(("lov", "lbk")) for o in ord_)
+    if not lov(xml):
+        return False
+    x = ren(xml).lower()
+    titel = {w for w in re.findall(r"\w{6,}", d["navn"].lower()) if not re.fullmatch(r"bekendtgørelsen?|ændring|ikrafttræden|anordning", w)}
+    return lov(x) and not any(titel & set(re.findall(r"\w+", x[max(0, m.start() - 200):m.end() + 200])) for m in nr.finditer(x))
+
+
+def ret_navnekanter(kanter: list[dict], ids: dict, eks: dict, laes, bekendtgjort) -> tuple[list[dict], collections.Counter]:
+    """Kanterne med de henvisninger rettet, som bulk-høsten har læst alene af et navn (NAVNEMETODER), og antallet pr. udfald. En henvisning til en lov flyttes til den version, der gjaldt, da dokumentet blev udstedt
+    (versionsvaelger), og står, som den er, når det ikke kan afgøres. Er det dokumentet selv, fjernes kanten. En titelkant fra en ændringsforskrift står også, når ÆndrerI nævner den version, den går til, eller en
+    tredje; til andet end en lov flyttes den til den ene forskrift med samme titel, ÆndrerI nævner, når hverken ÆndrerI eller SenereAendringer kobler de to. En kant læst af lovens navn i teksten fjernes, når den hentede
+    tekst alle steder sætter en anden versions nummer på navnet, og dokumentet har kanten til den version (kun_nummereret). Findes kanten, der flyttes til, i forvejen, bliver den stående, og omtalerne
+    og metoderne lægges sammen, når den også er læst af navnet; en titelkant går dog forud, for ret_aendrer læser titlens dokumenter ved den."""
+    vaelg, tal = versionsvaelger(ids, laes, bekendtgjort), collections.Counter()
+    kerne = lambda i: re.sub(r"(?: (?:m|v|mv|mm))+$", "", P.norm(re.sub(r"\([^)]*\)|\d+\)", " ", ids[i]["navn"])))
+    gentaget = re.compile(r"(?<=nævner loven )\d+")
+    ud, plads, nummereret = [], {}, collections.defaultdict(set)
+
+    def maal(e: dict) -> str:
+        fra, til = e["from"], e["to"]
+        felt = henvist(eks.get(fra, {}).get("ÆndrerI"), ids) if e["metode"] == TITELMATCH else []
+        if ids[til]["type"] not in LOVE:
+            samme = [m for m in felt if ids[m]["type"] not in LOVE and ids[m].get("dokumentrolle") == "hoved" and kerne(m) == kerne(til)]
+            if len(samme) != 1 or til in felt or ids[fra].get("dokumentrolle") != "ændring" or fra in henvist(eks.get(til, {}).get("SenereAendringer"), ids):
+                return til
+            tal["titelkanter flyttet til den forskrift, ÆndrerI nævner"] += 1
+            return samme[0]
+        ny = vaelg(til, ids[fra]["datoer"].get("udstedt", ""))
+        if ny and ny != til and (til in felt or ny not in felt and any(lovled(ids, m) in {lovled(ids, til), lovled(ids, ny)} for m in felt)):
+            ny = None
+        tal["navnekanter til en lov, " + ("der står: familien eller datoerne afgør ikke versionen" if ny is None else "der allerede går til den gældende version" if ny == til else "flyttet til den version, der gjaldt")] += 1
+        return ny or til
+
+    for e in kanter:
+        if e["type"] != "henviser_til":
+            ud.append(e)
+            continue
+        flyttet = e.get("metode") in NAVNEMETODER and e["from"] in ids and e["to"] in ids and (ny := maal(e)) != e["to"]
+        if flyttet and ny == e["from"]:
+            tal["heraf fjernet: versionen er dokumentet selv"] += 1
+            continue
+        if flyttet:
+            e = {**{k: v for k, v in e.items() if k not in VERSIONSFELTER}, "to": ny, **{k: ids[ny][k] for k in VERSIONSFELTER if ids[ny].get(k)}}
+        noegle = e["from"], e["to"]
+        if noegle in plads and (flyttet or plads[noegle][1]):
+            foer = ud[n := plads[noegle][0]]
+            tal["heraf lagt sammen med en kant, der fandtes"] += 1
+            if TITELMATCH in (e["metode"], foer["metode"]):
+                ud[n] = e if e["metode"] == TITELMATCH else foer
+            elif {e["metode"], foer["metode"]} <= NAVNEMETODER:
+                ud[n] = {**foer, "metode": "+".join(sorted({*foer["metode"].split("+"), *e["metode"].split("+")})), "beskrivelse": gentaget.sub(str(sum(int(gentaget.search(k["beskrivelse"])[0]) for k in (foer, e))), foer["beskrivelse"])}
+            elif foer["metode"] in NAVNEMETODER:
+                ud[n] = e
+            continue
+        plads[noegle] = len(ud), flyttet
+        ud.append(e)
+    for e in ud:
+        if e["type"] == "henviser_til" and e["metode"] not in NAVNEMETODER:
+            nummereret[e["from"]].add(e["to"])
+
+    def andet_nummer(e: dict) -> bool:
+        if e["type"] != "henviser_til" or e["metode"] not in NAVNEMETODER - {TITELMATCH} or e["to"] not in ids:
+            return False
+        andre = {m for m in nummereret[e["from"]] - {e["to"]} if m in ids and ids[m]["type"] in LOVE and lovled(ids, m) == lovled(ids, e["to"])}
+        x = laes(e["from"]) if andre else None
+        return bool(x and (v := kun_nummereret(x, set().union(*(lovnavne(ids[i]["navn"]) for i in {e["to"], *andre})), int(gentaget.search(e["beskrivelse"])[0]))) and v <= andre)
+
+    beholdt = [e for e in ud if not andet_nummer(e)]
+    tal["navnekanter fjernet: teksten sætter overalt en anden versions nummer på navnet"] = len(ud) - len(beholdt)
+    return beholdt, tal
+
+
 def titelkant(e: dict, ids: dict, eks: dict) -> dict:
     """En kant fra en ændringsforskrifts titel er verificeret, når Retsinformations ÆndrerI også nævner dokumentet, og ellers sandsynlig, og det er en kant fra en ikrafttrædelsesforskrifts titel altid. Den
     siger kun, at navnet står i titlen, når dokumentet ikke er med i forskriftens aendrer (ret_aendrer). Kilden til en verificeret kant er forskriftens side, hvor ÆndrerI står, som for hjemmelsfeltet
@@ -429,13 +593,15 @@ def tekstkilder(d: dict, ved: list | None, egen: bool) -> list[str]:
 
 def myndigheder(reg: dict) -> dict:
     """{normaliseret navn: (node-id, er det nuværende navn)} for registry'ets instanser, med og uden parentes i navnet, med tidligere navne og med ministerens titel for hvert ministerium.
-    Instansens eget navn går forud for et tidligere navn på en anden instans; et navn, flere instanser ellers deler, er udeladt."""
+    Instansens eget navn går forud for et tidligere navn på en anden instans; et navn, flere instanser ellers deler, er udeladt, og det er et fællesnavn uden sin parentes også (FAELLESNAVNE: hver
+    uddannelse kan have et "eksamensudvalg", ikke kun revisorernes)."""
     ud = collections.defaultdict(set)
     for n in reg["nodes"]:
         if n["type"] in P.B.INSTANCE_TYPES:
             for navn, nu in [(n["navn"], True), *((t["navn"], False) for t in n.get("tidligere_navne") or [])]:
                 ud[P.norm(navn)].add((n["id"], nu))
-                ud[P.norm(re.sub(r"\([^)]*\)", "", navn))].add((n["id"], nu))
+                kort = P.norm(re.sub(r"\([^)]*\)", "", navn))
+                ud[kort if kort not in FAELLESNAVNE else P.norm(navn)].add((n["id"], nu))
     valg = {k: nu if len(nu := {x for x in v if x[1]}) == 1 else v for k, v in ud.items()}
     navne = {k: max(v, key=lambda x: x[1]) for k, v in valg.items() if k and len({i for i, _ in v}) == 1}
     return {**{re.sub(r"ministeriet\b", "ministeren", k): v for k, v in navne.items() if v[0].startswith("min-")}, **navne}
@@ -446,6 +612,7 @@ def instansnavne(reg: dict) -> dict:
     return {**{k: v[0] for k, v in myndigheder(reg).items()}, **ALIAS}
 
 
+FAELLESNAVNE = {"eksamensudvalget"}
 ALIAS = {"kommunalbestyrelsen": "kommune-alle", "kommunen": "kommune-alle", "kommunalbestyrelserne": "kommune-alle", "regionsrådet": "region-alle",
          "rigspolitichefen": "sty-rigspolitiet", "biskoppen": "tilsyn-biskopperne", "socialtilsynet": "tilsyn-socialtilsynene",
          "ankestyrelsens beskæftigelsesudvalg": "sty-ankestyrelsen", "taksationsmyndighederne": "naevn-taksationsmyndighederne",
@@ -496,6 +663,14 @@ TILBAGE = {"styrelsens": "sty-", "nævnets": "naevn-", "tilsynets": "tilsyn-"}
 AFGOERELSE = {"afgørelse", "afgørelsen", "afgørelser", "afgørelserne"}
 OVERGANG = re.compile(r"\bfærdigbehandles\b", re.IGNORECASE)
 TIL_BRUG = re.compile(r"\btil brug for\s+(?:[^\s,;]+\s+){0,5}[^\s,;]+$", re.IGNORECASE)
+OMTALT = re.compile(r"\b(?:til brug for|(?:nødvendig|relevant)[et]? for|finder anvendelse på|gebyr til\b[^;]*?\bfor)\s+(?:[^\s,;]+\s+){0,5}[^\s,;]+$", re.IGNORECASE)
+SOM_FOERER = re.compile(r"\bsom\s+(?:[A-ZÆØÅ]|kommunalbestyrelse|kommunen|regionsråd|politi)[^,.;:]{0,90}$")
+HVOR_ER = re.compile(r"\bhvor\s+(?:[A-ZÆØÅ]|kommunalbestyrelse|kommunen|regionsråd|politi)[^,.;:]{0,90}$")
+PRIVATKLAGE = re.compile(r"^(?!.*\b(?:afgørelse|beslutning)).*\bkan\s+(?:ligeledes\s+)?klage\s+til\b[^.;]*?\bover\b|\bklager?\s+over\s+(?:virksomhedens\s+afgørelser|selskaber)\b"
+                         r"|\bafslag\s+på\s+anmodninger\s+om\s+adgang\s+til\s+systemet\b|\befterlevelse\s+af\s+deres\s+oplysningspligt|\baftale\s+mellem\s+en\s+forbruger\s+og\s+en\s+erhvervsdrivende",
+                         re.IGNORECASE)
+TVISTENAEVN = {"naevn-tvistighedsnaevnet", "naevn-ankenaevnet-paa-energiomraadet", "naevn-ligebehandlingsnaevnet"}
+INDGIVES = re.compile(r"^(?:en\s+)?klage\s+til\s+(?:(?!over\b)[^\s,.;:]+\s+){1,8}?indgives\b", re.IGNORECASE)
 DOEMT = re.compile(r"\s+med,?\s+(?:at\s+)?(?:den\s+(?:betinget\s+)?(?:dømte|prøveløsladte|indsatte)s?|dømtes|personer,\s+(?:som|der)\s+i\s+henhold\s+til\s+dom(?:men)?)\b", re.IGNORECASE)
 PLIGT = re.compile(r"^([^,]*?)\s+har\s+pligt\s+til\s+at\s*$")
 NYT_LED = r"(?:(?!,\s+og\s+(?!om\b|regler\b)).)*?"
@@ -536,7 +711,7 @@ def laeser(reg: dict):
     KAN_BESTEMME: "ministeren kan bestemme, at sådanne afgørelser kan påklages til X", også efter ", og at", men ikke når at-sætningen er sluttet med ", kan" eller ", skal" ("afgørelser om opgaver, som
     ministeren kan bestemme, at Y varetager, kan påklages til X") eller et nyt led er begyndt med ", og", ", men", ", idet" eller semikolon; REGLER_OM_ADGANG: "fastsætte(r) regler om … adgang(en) til at klage til X", hvor ", og avleres
     adgang til at" stadig er bemyndigelsen, mens ", og avleren har adgang til at klage til X" er et nyt led og en klagevej, ligesom efter ", men", ", idet" og semikolon) og ikke for det, der ankes til
-    eller indbringes for en domstol (det sidste er domstolsprøvelse, ikke klage; "kan påklages til" en domstol er stadig klage). De afgørende myndigheder er instanserne i samme sætning i formen "X's afgørelser" (ikke et sammensat ord som "X's afgørelseskompetence")
+    eller indbringes for en domstol (det sidste er domstolsprøvelse, ikke klage; "kan påklages til" en domstol er stadig klage). Heller ikke til de nævn, der kun afgør tvister mellem private (TVISTENAEVN). De afgørende myndigheder er instanserne i samme sætning i formen "X's afgørelser" (ikke et sammensat ord som "X's afgørelseskompetence")
     eller "truffet af X", og en instans, der står lige efter en af dem med "og" eller "eller"; én tupel pr. afgørende myndighed. tilsyn(sætning) giver instanserne i "X fører tilsyn",
     "X kan føre kontrol", "fører X tilsyn", "tilsynet føres af X", "X påser, at", "X kontrollerer", "kontrollerer X" (efter et komma
     eller uden instans foran), "X er tilsynsmyndighed", "X har pligt til at føre tilsyn" (PLIGT: kun når X står før sætningens første komma, så "Det er en betingelse, at X har pligt til at føre tilsyn" ikke er med) og "X's kontrol (tilsyn) med" (ikke "til brug for X's tilsyn med"), hvor "styrelsens", "nævnets" og "tilsynets" er den sidste
@@ -546,6 +721,13 @@ def laeser(reg: dict):
     "dømtes overholdelse af") og ikke "tilsyn med personer, som (der) i henhold til dom(men)" (DOEMT): det er tilsyn med en person under straffuldbyrdelse, ikke med at regler overholdes. Kun ordene lige efter "med" læses, så "den indsatte kapital" falder også fra.
     Flertal ("de indsatte", "de indsattes forhold i institutionerne") og "tilsyn og kontrol med den dømte" er ikke med i reglen og giver stadig en kant.
     En instans, der står sidst i leddet før verbet ("X behandler klager", "X fører tilsyn"), læses ikke, når den står efter "i" eller "ved" ("Beboerklagenævnet i Københavns Kommune behandler klager"); "Direktøren for X fører tilsyn" er X.
+    Med egen=True giver klager og tilsyn kun de instanser, sætningen selv lægger klagen eller tilsynet hos, og ikke dem, den omtaler: en klage over en virksomhed (PRIVATKLAGE: "kan klage til X over manglende
+    adgang", når sætningen ikke nævner en afgørelse eller beslutning, "klage over virksomhedens afgørelser", "klager over selskaber", "afslag på anmodninger om adgang til systemet", "efterlevelse af deres
+    oplysningspligt", "aftale mellem en forbruger og en erhvervsdrivende"; "Netvirksomheders afgørelser kan påklages til X" er en klagevej), det sted, en klage indgives (INDGIVES: "En klage til X indgives til den
+    myndighed, der har truffet afgørelsen", men ikke "Klage til X over en afgørelse efter § 3 indgives til"), og et tilsyn, der er givet et andet sted ("de selskaber, som X fører tilsyn med", SOM_FOERER; "i sager, hvor X
+    er tilsynsmyndighed", HVOR_ER, men ikke "Hvor X er tilsynsmyndighed, …" først i sætningen; "nødvendige (relevante) for", "finder anvendelse på" og "Gebyr til … for" foran "X's tilsyn med", OMTALT). I en lov (lov=True) tæller et
+    omtalt tilsyn med: loven er selv det sted, tilsynet er givet ("de virksomheder, som X fører tilsyn med efter denne lov"), mens en bekendtgørelse kan omtale et tilsyn efter andre regler. En kant kræver én
+    sætning, der står prøven; de øvrige sætninger om samme instans tæller stadig med i kantens bestemmelser.
     ukendte(sætning) giver navnet (frase) de steder, hvor klager eller tilsyn venter en instans, men ikke finder én i registry'et.
     proevelse(sætning) giver [(domstol, afgørende myndighed eller None)], hvor sætningen giver en særlig vej til en domstol for en afgørelse (DOMSTOLSLED: indbringes for,
     forlanges indbragt for, prøvet af eller ved, forelægges, forelægge for): "kan (af X) indbringes for boligretten", "kan forlanges (kræves, begæres) indbragt for domstolene", "skal på begæring
@@ -605,25 +787,27 @@ def laeser(reg: dict):
             i += n or 1
         return list(dict.fromkeys(ud))
 
-    def steder(saetning: str) -> tuple[list[tuple[str, bool]], list[tuple[str, bool]]]:
+    def steder(saetning: str, egen: bool = False) -> tuple[list[tuple[str, bool]], list[tuple[str, bool]]]:
         ophaever = re.match(r"(?:Bekendtgørelse|Lov|Lovbekendtgørelse) nr\.", saetning)
-        klage = [] if ophaever or OVERGANG.search(saetning) else [
+        klage = [] if ophaever or OVERGANG.search(saetning) or egen and (PRIVATKLAGE.search(saetning) or INDGIVES.search(saetning)) else [
             *((saetning[m.end():], False) for m in KLAGE.finditer(saetning)
               if (m["end"] or not (re.search(r"\bikke\b[^,]{0,40}$", saetning[:m.start()]) or re.search(r"\bikke\b", m["m"] or "") or SAG.search(saetning[:m.end()])))
               and not (m[0][:4].lower() in ("anke", "indb") and (foerst(saetning[m.end():]) or "").startswith("dom-")) and not BEMYNDIGET.search(saetning[:m.start()]) and not ANDET_END_KLAGE.search(saetning[:m.end()])),
             *((saetning[:m.start()], True) for m in BEHANDLER.finditer(saetning) if not BEMYNDIGET.search(saetning[:m.start()]))]
-        tils = [(m["m"], False) if len(m["m"].split()) > 2 or foerst(m["m"]) else (PLIGT.sub(r"\1", saetning[:m.start()]), True) for m in TILSYN.finditer(saetning) if not DOEMT.match(saetning, m.end())]
+        tils = [(m["m"], False) if len(m["m"].split()) > 2 or foerst(m["m"]) else (PLIGT.sub(r"\1", saetning[:m.start()]), True) for m in TILSYN.finditer(saetning)
+                if not DOEMT.match(saetning, m.end()) and not (egen and SOM_FOERER.search(saetning[:m.start()]) and re.match(r"\s+med\b", saetning[m.end():]))]
         paa = [(saetning[m.end():], False) if m[0].lower().endswith(("påse", "påser", "kontrollere", "kontrollerer")) and (saetning[:m.start()].rstrip().endswith(",")
                or not sidst(saetning[:m.start()]) and foerst(saetning[m.end():])) else (saetning[:m.start()], True) for m in KONTROL.finditer(saetning)
-               if not (ophaever or re.fullmatch(r"\s+(?:tilsyn|kontrol)\s+med", m[0], re.IGNORECASE) and TIL_BRUG.search(saetning[:m.start()]))]
+               if not (ophaever or re.fullmatch(r"\s+(?:tilsyn|kontrol)\s+med", m[0], re.IGNORECASE) and (OMTALT if egen else TIL_BRUG).search(saetning[:m.start()])
+                       or egen and "tilsynsmyndighed" in m[0].lower() and HVOR_ER.search(saetning[:m.start()]))]
         return klage, tils + [(saetning[m.end():], False) for m in TILSYN_AF.finditer(saetning)] + paa
 
-    def klager(saetning: str) -> list[tuple[str, str | None]]:
-        til = [navn(*x) for x in steder(saetning)[0]]
-        return [(t, a) for t in dict.fromkeys(til) if t and t != "dom-domstolene" for a in afgoerer(saetning, t) or [None]]
+    def klager(saetning: str, egen: bool = False) -> list[tuple[str, str | None]]:
+        til = [navn(*x) for x in steder(saetning, egen)[0]]
+        return [(t, a) for t in dict.fromkeys(til) if t and t not in {"dom-domstolene", *TVISTENAEVN} for a in afgoerer(saetning, t) or [None]]
 
-    def tilsyn(saetning: str) -> list[str]:
-        return [x for x in dict.fromkeys(navn(*x) for x in steder(saetning)[1]) if x]
+    def tilsyn(saetning: str, egen: bool = False, lov: bool = False) -> list[str]:
+        return [x for x in dict.fromkeys(navn(*x) for x in steder(saetning, egen and not lov)[1]) if x]
 
     def ukendte(saetning: str) -> list[str]:
         return [f for f in dict.fromkeys(frase(*x) for led in steder(saetning) for x in led if not navn(*x)) if f]
@@ -739,11 +923,13 @@ def bestemmelseskant(d: dict, node: str, type_: str, udsagn: dict, senere: list[
             **({"dokumentstatus": d["status"]["vaerdi"]} if d["status"]["vaerdi"] != "gældende" else {})}
 
 
-def foej(led: dict, skift: list, navne: dict, type_: str, til: str, fra: str | None, par: str, saetning: str) -> None:
-    """Lægger ét læst udsagn (sætningen i par: instansen til, den afgørende myndighed fra) i led under den instans, til er blevet til efter navneskiftene i skift (omdoeb), til bestemmelseskant."""
+def foej(led: dict, skift: list, navne: dict, type_: str, til: str, fra: str | None, par: str, saetning: str, egen: bool = True) -> None:
+    """Lægger ét læst udsagn (sætningen i par: instansen til, den afgørende myndighed fra) i led under den instans, til er blevet til efter navneskiftene i skift (omdoeb), til bestemmelseskant.
+    egen: giver sætningen selv klagevejen eller tilsynet (laeser)? Et led uden en eneste egen sætning bliver ikke til en kant (katalog)."""
     (til, v), (fra, w) = omdoeb(til, par, saetning, skift, navne), omdoeb(fra, par, saetning, skift, navne)
     led[til, type_]["afgoerelse_af"] += [fra] if fra else []
     led[til, type_]["her"].append((par, saetning))
+    led[til, type_]["egen"].append(egen)
     led[til, type_]["omdoebt_ved"] += v + w
 
 
@@ -1456,11 +1642,9 @@ def katalog() -> dict:
     ids = {d["id"]: d for d in alle}
     accession = {d["identifikatorer"].get("accession"): d["id"] for d in alle}
     T, titler, laest_xml = modul("tekst", HERE / "tekst.py"), collections.defaultdict(list), {}
-    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
-    for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")):
-        if e.get("metode") == TITELMATCH:
-            titler[e["from"]].append(e["to"])
-    stats["ændrede dokumenter (aendrer)"] = dict(ret_aendrer(docs, titler, eks, ids, laes))
+    raa = lambda c: T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None
+    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, raa(c))
+    bekendtgjort = lambda a: dato(eks.get(a, {}).get("BekendtgørelsesDato")) or ids[a]["datoer"].get("udstedt")
     familie = lambda i: ids[i].get("gaeldende_version") or ids[i].get("nyeste_version_afloeser_mangler") or i
     tls = [r["tidslinje"] for r in tidslinjer()]
     nulstil_afloeser(docs)
@@ -1478,6 +1662,13 @@ def katalog() -> dict:
         udfald["flere bekræftede"] += len(ok) > 1
     stats["love med afløserkandidater"] = dict(udfald)
     stats["dokumenter ført videre til afløserens gældende version"] = foelg_afloeser(ids, fund)
+    gamle, navnetal = ret_navnekanter([e for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)],
+                                    ids, eks, raa, bekendtgjort)
+    stats["henvisninger ved navn"] = dict(navnetal)
+    for e in gamle:
+        if e.get("metode") == TITELMATCH:
+            titler[e["from"]].append(e["to"])
+    stats["ændrede dokumenter (aendrer)"] = dict(ret_aendrer(docs, titler, eks, ids, laes))
 
     hjemmel = {i: [accession[a] for a in r.get("HjemmelVedroerer", "").split(",") if a in accession and accession[a] != i] for i, r in eks.items() if i in ids}
     versioner = collections.defaultdict(list)
@@ -1510,8 +1701,7 @@ def katalog() -> dict:
         [{"id": d["id"], "navn": d["navn"], "type": d["type"], "ressortfelt": eks.get(d["id"], {}).get("Ressort"), "myndighed": eks.get(d["id"], {}).get("AdministrerendeMyndighed"),
           "ministerium": (d.get("ministerium") or {}).get("vaerdi"), "retsomraade": d.get("retsomraade")} for d in rest], ensure_ascii=False, indent=1), encoding="utf-8")
 
-    kanter = [titelkant(e, ids, eks) for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)
-              and not (e["type"] == "ressortansvar" and (e["to"] in ri or ids.get(e["to"], {}).get("status", {}).get("vaerdi") == "historisk"))]
+    kanter = [titelkant(e, ids, eks) for e in gamle if not (e["type"] == "ressortansvar" and (e["to"] in ri or ids.get(e["to"], {}).get("status", {}).get("vaerdi") == "historisk"))]
     for e in kanter:
         if e["type"] == "henviser_til" and (e.get("gaeldende_version") or e["to"]) in ompeg:
             e["gaeldende_version"] = ompeg[e.get("gaeldende_version") or e["to"]]
@@ -1523,7 +1713,6 @@ def katalog() -> dict:
     tekstfil = KAT / "tekst.jsonl"
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     aendrer = [t["id"] for t in hentet if t.get("indsat") and t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"]
-    bekendtgjort = lambda a: dato(eks.get(a, {}).get("BekendtgørelsesDato")) or ids[a]["datoer"].get("udstedt")
     udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
     sat = {b.split("|")[0]: dag for t in hentet if ids[t["id"]].get("dokumentrolle") == "ikrafttræden" and ids[t["id"]]["status"]["vaerdi"] == "gældende" and laes(t["id"])
            for b, dag in sat_i_kraft(laes(t["id"]), bekendtgjort(t["id"])).items() if b.split("|")[0] in ids and udstedt(b.split("|")[0]) == b.split("|")[1]}
@@ -1582,6 +1771,7 @@ def katalog() -> dict:
     stats["implementerer_EU fra samforekomst fjernet (fodnoten er læst)"] = sum(e.get("metode") == SAMFOREKOMST and e["from"] in laest for e in kanter)
     kanter = [{**e, "sikkerhed": "ukendt"} if e.get("metode") == SAMFOREKOMST else e for e in kanter if not (e.get("metode") == SAMFOREKOMST and e["from"] in laest)]
     findes = {(e["from"], e["type"], e["to"]) for e in kanter}
+    stats["henviser_til udeladt: teksten kalder nummeret en lov, og dokumentet er en anden forskrift"] = []
     for t in [*hentet, *({"id": b} for b in sorted(ny["noter"].keys() - {t["id"] for t in hentet}))]:
         i, d = t["id"], ids[t["id"]]
         eu, fejl = fodnotekanter(t, ny["noter"].get(i)) if i.startswith("lta-") else ({}, [])
@@ -1592,6 +1782,9 @@ def katalog() -> dict:
         for noegle, n in (t.get("naevner") or {}).items() if not d.get("n_paragraffer") else ():
             c, dag = noegle.split("|")
             if c in ids and c != i and ids[c]["datoer"].get("udstedt") == dag and (i, "henviser_til", c) not in findes:
+                if anden_type(raa(i) or "", ids[c]):
+                    stats["henviser_til udeladt: teksten kalder nummeret en lov, og dokumentet er en anden forskrift"].append(f"{i} → {c}")
+                    continue
                 kanter.append({"from": i, "type": "henviser_til", "to": c, "beskrivelse": f"nævner dokumentet (nr. og dato) {n} gang(e) i den hentede tekst",
                                "kilder": d["kilder"][:1], "sikkerhed": "verificeret", "metode": XMLTEKST,
                                **({"gaeldende_version": gv} if (gv := ids[c].get("gaeldende_version")) else {})})
@@ -1611,12 +1804,12 @@ def katalog() -> dict:
         uden_node |= {f"{g} → {n} ({a} i {t['id']})" for a, klausuler in skift for _, g, n, *_ in klausuler if bool(navne.get(P.norm(g))) != bool(navne.get(P.norm(n)))}
         for par, saetning in t.get("klage_tilsyn", []) if hoved else ():
             for til, fra in klager(saetning):
-                foej(led, skift, navne, "klageinstans", til, fra, par, saetning)
+                foej(led, skift, navne, "klageinstans", til, fra, par, saetning, (til, fra) in klager(saetning, egen=True))
             for myndighed in tilsyn(saetning):
-                foej(led, skift, navne, "tilsyn", myndighed, None, par, saetning)
+                foej(led, skift, navne, "tilsyn", myndighed, None, par, saetning, myndighed in tilsyn(saetning, egen=True, lov=ids[t["id"]]["type"] in LOVE))
         for til, fra, par, saetning in retsveje(t.get("domstol", []) if hoved else [], proevelse):
             foej(led, skift, navne, PROEVELSE, til, fra, par, saetning)
-        kanter += [bestemmelseskant(ids[t["id"]], node, type_, udsagn, senere) for (node, type_), udsagn in led.items() if (node, type_, t["id"]) not in findes]
+        kanter += [bestemmelseskant(ids[t["id"]], node, type_, udsagn, senere) for (node, type_), udsagn in led.items() if (node, type_, t["id"]) not in findes and any(udsagn["egen"])]
     rettet = list(csv.DictReader(FORAELDEDE.open(encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
     kanter = ret_foraeldede(kanter, rettet, ids, {n["id"] for n in reg["nodes"]}, lambda a: ren(x) if (x := laes(a)) and i_kraft(x, idag, bekendtgjort(a)) else None)
     stats["forældede kanter fjernet efter listen (FORAELDEDE)"] = len(rettet)
@@ -1856,6 +2049,47 @@ def selftest() -> None:
     assert kant("lta-2022-354", "lta-2024-335") == ("navnet står i titlen (navnematch); dokumentet er udstedt efter ikrafttrædelsesforskriften", *gaettet[1:])
     assert kant("lta-2019-928", leje) == tuple(foer.values())
 
+    assert lovnavne("Bekendtgørelse af LOV OM FRUGTENS PLEJE m.v. (Frugtplejeloven) (* 1)") == {"om frugtens pleje", "frugtplejeloven"}
+    assert lovnavne("Postlov") == lovnavne("Bekendtgørelse af postloven") == {"postloven"} and lovnavne("Bekendtgørelse af momsafgiftsloven (momsloven)1)") == {"momsafgiftsloven", "momsloven"}
+    lovpost = lambda i, navn, dag, typ="lovbekendtgørelse", **mere: {"id": i, "navn": navn, "type": typ, "dokumentrolle": "hoved", "territorium": "DK", "datoer": {"udstedt": dag}, **mere}
+    tlaes = {"familie_metode": "tidslinje"}
+    love = {d["id"]: d for d in (
+        lovpost("lta-1992-9", "Bekendtgørelse af lov om frugtens pleje (Frugtplejeloven)", "1992-11-10", gaeldende_version="lta-2016-9", **tlaes), lovpost("lta-2016-9", "Bekendtgørelse af lov om frugtens pleje", "2016-10-13", **tlaes),
+        lovpost("lta-1989-3", "Bekendtgørelse af æbleloven", "1989-01-01"), lovpost("lta-2010-3", "Æblelov", "2010-06-01", "lov", gaeldende_version="lta-2024-3", **tlaes), lovpost("lta-2024-3", "Bekendtgørelse af æblelov", "2024-01-01", **tlaes),
+        lovpost("lta-1984-5", "Bekendtgørelse af lov om pærer (Pæreloven)", "1984-01-01", gaeldende_version="lta-2024-5"), lovpost("lta-1999-5", "Bekendtgørelse af lov om pærer", "1999-01-01", gaeldende_version="lta-2024-5"),
+        lovpost("lta-2024-5", "Bekendtgørelse af lov om pærer", "2024-01-01"), lovpost("lta-2000-5", "Pærelov", "2000-01-01", "lov"),
+        lovpost("lta-2007-7", "Lov om torvesalg", "2007-01-01", "lov", gaeldende_version="lta-2017-7", afloeser_fra="lta-2007-7"), lovpost("lta-2017-7", "Lov om markedsføring", "2017-01-01", "lov"),
+        lovpost("lta-1987-8", "Bekendtgørelse af lov om figner", "1987-01-01", nyeste_version_afloeser_mangler="lta-1994-8"), lovpost("lta-1994-8", "Bekendtgørelse af lov om figner", "1994-01-01"))}
+    love["lta-1994-8"]["datoer"]["historisk_markeret"] = "1995-10-20"
+    kraft = {"lta-2010-3": "<Linea><Char>Loven træder i kraft den 1. januar 2011.</Char></Linea>"}
+    vaelg = versionsvaelger(love, kraft.get, lambda i: love[i]["datoer"]["udstedt"])
+    assert vaelg("lta-1992-9", "2017-01-01") == "lta-2016-9" and vaelg("lta-2016-9", "2000-01-01") == "lta-1992-9" and vaelg("lta-2016-9", "2017-01-01") == "lta-2016-9" and vaelg("lta-2016-9", "1990-01-01") is None
+    assert vaelg("lta-1989-3", "2025-01-01") == "lta-2024-3" and vaelg("lta-1989-3", "2012-01-01") == "lta-2010-3" and vaelg("lta-1989-3", "2010-08-01") == "lta-1989-3"
+    assert versionsvaelger(love, lambda i: None, lambda i: None)("lta-1989-3", "2012-01-01") is None
+    assert vaelg("lta-1984-5", "1999-06-01") == "lta-1999-5" and vaelg("lta-1984-5", "2005-01-01") is None and vaelg("lta-1984-5", "2025-01-01") == "lta-2024-5"
+    assert vaelg("lta-2007-7", "2018-01-01") is None and vaelg("lta-1987-8", "1995-01-01") == "lta-1994-8" and vaelg("lta-1987-8", "2001-01-01") is None
+
+    omtalt = "I frugtplejeloven, jf. lovbekendtgørelse nr. 9 af 10. november 1992, og i lov om frugtens pleje, jf. lovbekendtgørelse nr. 9 af 10. november 1992, "
+    assert kun_nummereret(f"<Char>{omtalt}ændres.</Char>", {"om frugtens pleje", "frugtplejeloven"}, 2) == {"lta-1992-9"}
+    assert kun_nummereret(f"<Char>{omtalt}ændres. Frugtplejelovens § 3 gælder.</Char>", {"om frugtens pleje", "frugtplejeloven"}, 2) is kun_nummereret(omtalt, {"om frugtens pleje", "frugtplejeloven"}, 3) is None
+
+    navne_ids = love | {d["id"]: d for d in (lovpost("lta-2017-1", "Bekendtgørelse om torve", "2017-01-01", "bekendtgørelse"), lovpost("lta-2017-2", "Bekendtgørelse om boder", "2017-01-01", "bekendtgørelse"),
+                                             lovpost("lta-2019-1", "Bekendtgørelse om ændring af bekendtgørelse om personel", "2019-01-01", "ændringsbekendtgørelse") | {"dokumentrolle": "ændring"},
+                                             lovpost("lta-1994-1", "Bekendtgørelse om personel", "1994-01-01", "bekendtgørelse"), lovpost("lta-1998-1", "Bekendtgørelse om personel (* 1)", "1998-01-01", "bekendtgørelse"),
+                                             lovpost("lta-1995-1", "Bekendtgørelse om heste", "1995-01-01", "bekendtgørelse"))}
+    navnekant = lambda fra, til, metode, n=1: {"from": fra, "type": "henviser_til", "to": til, "metode": metode, "beskrivelse": f"nævner loven {n} gang(e) i teksten (navnematch)"}
+    gamle = [navnekant("lta-2017-1", "lta-1992-9", "kort"), navnekant("lta-2017-1", "lta-2016-9", "lovom", 2), navnekant("lta-2016-9", "lta-1992-9", "kort"), navnekant("lta-2017-2", "lta-2016-9", "kort"),
+             navnekant("lta-2017-2", "lta-1992-9", "nr+dato"), navnekant("lta-2017-2", "lta-2007-7", "lovom"), navnekant("lta-2019-1", "lta-1994-1", TITELMATCH), navnekant("lta-2019-1", "lta-1995-1", TITELMATCH)]
+    nye, tal = ret_navnekanter(gamle, navne_ids, {"lta-2019-1": {"ÆndrerI": "BEK nr 1 af 01/01/1998"}}, {"lta-2017-2": "<Char>I frugtplejeloven, jf. lovbekendtgørelse nr. 9 af 10. november 1992, ændres.</Char>"}.get, lambda i: None)
+    assert [(e["from"], e["to"], e["metode"]) for e in nye] == [("lta-2017-1", "lta-2016-9", "kort+lovom"), ("lta-2017-2", "lta-1992-9", "nr+dato"), ("lta-2017-2", "lta-2007-7", "lovom"),
+                                                               ("lta-2019-1", "lta-1998-1", TITELMATCH), ("lta-2019-1", "lta-1995-1", TITELMATCH)]
+    assert "nævner loven 3 gang(e)" in nye[0]["beskrivelse"] and tal["heraf fjernet: versionen er dokumentet selv"] == 1 and ret_navnekanter(nye, navne_ids, {}, lambda i: None, lambda i: None)[0] == nye
+    assert "gaeldende_version" not in nye[0]
+
+    faerge, skaerm = ({"id": "lta-2024-1077", "type": "bekendtgørelse", "navn": navn} for navn in ("Bekendtgørelse om stabilitetskrav til passagerskibe", "Bekendtgørelse om arbejdsløshedsforsikring for skærmfolk"))
+    forsikring = "<Char>I lov om arbejdsløshedsforsikring, jf. lovbekendtgørelse nr. 1077 af 28. august 2024, anvendes.</Char>"
+    assert anden_type(forsikring, faerge) and not anden_type(forsikring, skaerm) and not anden_type(forsikring.replace("jf. lovb", "jf. b"), faerge) and not anden_type(forsikring, faerge | {"type": "lovbekendtgørelse"})
+
     def lov(i, navn, aar, status, **mere):
         return {"id": i, "navn": navn, "type": "lovbekendtgørelse", "dokumentrolle": "hoved", "status": {"vaerdi": status}, "datoer": {"udstedt": f"{aar}-01-01"}, **mere}
 
@@ -1952,6 +2186,24 @@ def selftest() -> None:
                              ("Det er en betingelse, at kommunalbestyrelsen har pligt til at føre tilsyn med driften af det pågældende byggeri.", []),
                              ("Æblestyrelsen har ikke pligt til at føre tilsyn med frugten.", []), ("Avleren har pligt til at føre tilsyn med frugten.", [])):
         assert tilsyn(saetning) == ventet, (saetning, tilsyn(saetning))
+    for saetning, egen in (("Plukkeren kan ligeledes klage til Æblestyrelsen over manglende adgang til plantagen.", False), ("Plukkeren kan klage til Æblestyrelsen over plantagens manglende afgørelse.", True),
+                           ("Plantagen skal oplyse, at klage over virksomhedens afgørelser kan indbringes for Æblestyrelsen.", False), ("Plantagevirksomheders afgørelser om levering kan påklages til Æblestyrelsen.", True),
+                           ("Klager over selskaber vedrørende oplysningspligten kan indbringes for Æblestyrelsen.", False), ("Klager over kommunens afgørelser om selskaber kan indbringes for Æblestyrelsen.", True),
+                           ("Æblestyrelsen behandler klager over afslag på anmodninger om adgang til systemet.", False), ("Æblestyrelsen behandler klager over afslag på anmodninger om aktindsigt.", True),
+                           ("Plantagernes efterlevelse af deres oplysningspligt efter § 2 kan påklages til Æblestyrelsen.", False),
+                           ("Forbrugere kan indbringe klager, der udspringer af en aftale mellem en forbruger og en erhvervsdrivende, for Æblestyrelsen.", False),
+                           ("En klage til Æblestyrelsen indgives skriftligt til den myndighed, der har truffet afgørelsen.", False),
+                           ("Klage til Æblestyrelsen over en afgørelse efter § 3 indgives skriftligt til kommunen.", True)):
+        assert [t for t, _ in klager(saetning)] == ["sty-aeble"] and [t for t, _ in klager(saetning, egen=True)] == ["sty-aeble"] * egen, saetning
+    for saetning, egen in (("Udgifterne betales af de plantager, som Æblestyrelsen fører tilsyn med efter § 4.", False), ("Æblestyrelsen fører tilsyn med de plantager, som Frugtfonden støtter.", True),
+                           ("Som led i kontrollen fører Æblestyrelsen tilsyn med plantagerne.", True), ("Afgørelsen sendes i sager, hvor Æblestyrelsen er tilsynsmyndighed, til ejeren.", False),
+                           ("Hvor Æblestyrelsen er tilsynsmyndighed, sender styrelsen udkastet til ejeren.", True), ("Bekendtgørelsen finder anvendelse på Æblestyrelsens tilsyn med frugt.", False),
+                           ("Gebyr til Æblestyrelsen efter § 3 for Æblestyrelsens tilsyn med frugt kan fradrages.", False), ("Avleren betaler gebyr, og Æblestyrelsens tilsyn med frugt sker ved stikprøver.", True),
+                           ("Kommunen giver de oplysninger, der er nødvendige for Æblestyrelsens tilsyn med frugt.", False), ("Notatet er relevant for Æblestyrelsens kontrol med frugt.", False)):
+        assert tilsyn(saetning) == tilsyn(saetning, egen=True, lov=True) == ["sty-aeble"] and tilsyn(saetning, egen=True) == ["sty-aeble"] * egen, saetning
+    tvist = laeser({"nodes": [{"id": i, "type": "nævn", "navn": navn} for i, navn in (("naevn-tvistighedsnaevnet", "Tvistighedsnævnet"), ("naevn-frugt", "Frugtklagenævnet"), ("naevn-e", "Eksamensudvalget (pæreeksamen)"))]})[0]
+    assert tvist("Hvis der ikke kan opnås forlig, kan tvistigheden indbringes for Tvistighedsnævnet.") == [] == tvist("Afgørelsen kan indbringes for eksamensudvalget.")
+    assert tvist("Hvis der ikke kan opnås forlig, kan afgørelsen indbringes for Frugtklagenævnet.") == [("naevn-frugt", None)]
     klager, tilsyn, ukendte, _ = laeser({"nodes": [{"id": "naevn-frugt", "type": "nævn", "navn": "Frugtklagenævnet"}, {"id": "min-ae", "type": "ministerium", "navn": "Æbleministeriet",
                                                 "tidligere_navne": [{"navn": "Frugt- og Bærministeriet"}]}, {"id": "min-p", "type": "ministerium", "navn": "Ministeriet for Pærer"}]})
     for saetning, ventet in (("Afgørelser kan påklages til Pærestyrelsen inden 4 uger.", ["pærestyrelsen"]), ("Afgørelser kan påklages til Frugtklagenævnet.", []),
@@ -2463,9 +2715,9 @@ def selftest() -> None:
     led = collections.defaultdict(lambda: collections.defaultdict(list))
     foej(led, skift, nv, "tilsyn", "sty-frugt", None, "§ 6", "Frugtstyrelsen fører tilsyn.")
     foej(led, skift, nv, "klageinstans", "sty-p", "sty-frugt", "§ 8", "Frugtstyrelsens afgørelser kan påklages til Pærestyrelsen.")
-    foej(led, [], nv, "klageinstans", "sty-p", "sty-frugt", "§ 9", "Frugtstyrelsens afgørelser kan også påklages til Pærestyrelsen.")
-    assert {k: dict(v) for k, v in led.items()} == {("sty-aeble", "tilsyn"): {"afgoerelse_af": [], "her": [("§ 6", "Frugtstyrelsen fører tilsyn.")], "omdoebt_ved": ["lta-2026-7"]}, ("sty-p", "klageinstans"): {
-        "afgoerelse_af": ["sty-aeble", "sty-frugt"], "her": [("§ 8", "Frugtstyrelsens afgørelser kan påklages til Pærestyrelsen."), ("§ 9", "Frugtstyrelsens afgørelser kan også påklages til Pærestyrelsen.")], "omdoebt_ved": ["lta-2026-7"]}}
+    foej(led, [], nv, "klageinstans", "sty-p", "sty-frugt", "§ 9", "Frugtstyrelsens afgørelser kan også påklages til Pærestyrelsen.", egen=False)
+    assert {k: dict(v) for k, v in led.items()} == {("sty-aeble", "tilsyn"): {"afgoerelse_af": [], "her": [("§ 6", "Frugtstyrelsen fører tilsyn.")], "egen": [True], "omdoebt_ved": ["lta-2026-7"]}, ("sty-p", "klageinstans"): {
+        "afgoerelse_af": ["sty-aeble", "sty-frugt"], "her": [("§ 8", "Frugtstyrelsens afgørelser kan påklages til Pærestyrelsen."), ("§ 9", "Frugtstyrelsens afgørelser kan også påklages til Pærestyrelsen.")], "egen": [True, False], "omdoebt_ved": ["lta-2026-7"]}}
     note = ("1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet, "
             "om ændring af direktiv 2009/125/EF og 2010/30/EU samt om ophævelse af direktiv 2004/8/EF og 2006/32/EF, EU-Tidende 2012, nr. L 315, side 1, som ændret ved "
             "Rådets direktiv 2013/12/EU af 13. maj 2013, EU-Tidende 2013, nr. L 141, side 28, og senest ved Europa-Parlamentets og Rådets direktiv 2018/2002/EU, og dele "

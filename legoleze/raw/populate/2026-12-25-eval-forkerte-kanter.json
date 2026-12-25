@@ -1,7 +1,7 @@
 {
  "dato": "2026-12-25",
  "sag": "JGA-630",
- "om": "Kanter, der er dømt forkerte i de to mål kanter-uden-dom-2026-12-25 og henviser-til-2026-12-25 (dk-regulering/eval/genfinding.jsonl). Læseren er ikke rettet, og kanterne står stadig i kataloget. For henviser_til er det kun de forkerte i et udtag på 403.",
+ "om": "Kanter, der er dømt forkerte i de to mål kanter-uden-dom-2026-12-25 og henviser-til-2026-12-25 (dk-regulering/eval/genfinding.jsonl). Listen er, som kanterne stod, da de blev dømt. Læseren er rettet bagefter samme dag: 40 af de 46 er væk fra kataloget, og feltet \"gjort\" siger for hver klasse, hvad der er gjort. For henviser_til er det kun de forkerte i et udtag på 403.",
  "optaelling": "\"rammes\" er talt af engangsskripter på kataloget 2026-12-25: for klage og tilsyn de kanter, hvor hver sætning, læseren læser kanten af, passer på den foreslåede regel; for henviser_til alle kanter, reglen ville flytte eller fjerne. \"domme_paa_de_ramte\" siger, hvad de ramte kanter er dømt til her og i den tidligere stikprøve; \"mister_kun_en_saetning\" er kanter, der bliver stående, men støttes af færre sætninger.",
  "klasser": {
   "klageinstans: klage-over-privat": {
@@ -17,7 +17,13 @@
     },
     "mister_kun_en_saetning": 1
    },
-   "bemaerkning": "Den ene ikke dømte kant, reglen rammer, er klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet."
+   "bemaerkning": "Den ene ikke dømte kant, reglen rammer, er klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet.",
+   "gjort": {
+    "regel": "eksport.PRIVATKLAGE og TVISTENAEVN: som foreslået. En kant kræver mindst én sætning, der selv lægger klagen hos instansen; de andre sætninger tæller stadig med i kantens bestemmelser.",
+    "fjernet": 14,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen."
+   }
   },
   "klageinstans: kompetenceafgraensning": {
    "antal": 2,
@@ -31,7 +37,12 @@
     },
     "mister_kun_en_saetning": 1
    },
-   "bemaerkning": "Den ene af de to, klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet, er dømt rigtig i det tidligere mål bemyndigelse-persontilsyn. Afgør først, om et nævns egen forretningsorden er en klagevej; ellers fjerner reglen en kant, en tidligere dom siger er rigtig."
+   "bemaerkning": "Den ene af de to, klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet, er dømt rigtig i det tidligere mål bemyndigelse-persontilsyn. Afgør først, om et nævns egen forretningsorden er en klagevej; ellers fjerner reglen en kant, en tidligere dom siger er rigtig.",
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Begge kanter. Klagenævnets egen forretningsorden har to modsatte domme, og om den er en klagevej, er ikke afgjort."
+   }
   },
   "klageinstans: frist-eller-klageberettigelse": {
    "antal": 2,
@@ -47,7 +58,13 @@
     },
     "mister_kun_en_saetning": 57
    },
-   "bemaerkning": "To af de ramte er dømt rigtige (klageinstans|lta-2023-1091|naevn-jernbanenaevnet, samme slags gebyrregel, og klageinstans|lta-2025-1368|sty-kystdirektoratet). Afgør først, om en gebyrregel er en klagevej; ellers fjerner reglen kanter, en tidligere dom siger er rigtige."
+   "bemaerkning": "To af de ramte er dømt rigtige (klageinstans|lta-2023-1091|naevn-jernbanenaevnet, samme slags gebyrregel, og klageinstans|lta-2025-1368|sty-kystdirektoratet). Afgør først, om en gebyrregel er en klagevej; ellers fjerner reglen kanter, en tidligere dom siger er rigtige.",
+   "gjort": {
+    "regel": "eksport.INDGIVES: en sætning, der kun siger, hvor en klage til X indgives, giver ikke en kant alene; \"Klage til X over en afgørelse … indgives til\" gør.",
+    "fjernet": 1,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Gebyrreglen (klageinstans|lta-2026-568|naevn-energiklagenaevnet): samme ordlyd er dømt rigtig for Jernbanenævnet, så ingen regel om ordlyden skiller dem."
+   }
   },
   "klageinstans: samme-navn": {
    "antal": 1,
@@ -60,6 +77,12 @@
      "forkert": 1
     },
     "mister_kun_en_saetning": 0
+   },
+   "gjort": {
+    "regel": "eksport.FAELLESNAVNE: \"eksamensudvalget\" uden mere slår ikke op på en node.",
+    "fjernet": 1,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen."
    }
   },
   "tilsyn: henvisning-til-andet-tilsyn": {
@@ -76,7 +99,14 @@
     },
     "mister_kun_en_saetning": 22
    },
-   "bemaerkning": "Én af de ramte er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen, \"Hvor Miljøstyrelsen er tilsynsmyndighed\"), så bisætningsleddet er det mindst sikre. De tre ikke dømte er betalingsregler for Forsyningstilsynet med samme relativsætning."
+   "bemaerkning": "Én af de ramte er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen, \"Hvor Miljøstyrelsen er tilsynsmyndighed\"), så bisætningsleddet er det mindst sikre. De tre ikke dømte er betalingsregler for Forsyningstilsynet med samme relativsætning.",
+   "gjort": {
+    "regel": "eksport.SOM_FOERER, HVOR_ER og OMTALT: som foreslået, men \"hvor X er tilsynsmyndighed\" kun inde i en sætning, og kun i forskrifter, der ikke er love. En lov er selv stedet, hvor tilsynet er givet.",
+    "fjernet": 8,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "tilsyn|lta-2011-1189|kommune-alle: \"Hvor X er tilsynsmyndighed\" først i sætningen er samme form som en kant, der er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen). De tre love med Forsyningstilsynet (lta-2018-690, lta-2024-1031 og lta-2024-1036) står: evalueringens facit har tilsynet i den sidste.",
+    "bemaerkning": "Syv af de otte er i listen her; den ottende, tilsyn|lta-2014-1249|ombud-forbrugerombudsmanden, var dømt forkert i stikprøven fra 2026-11-21."
+   }
   },
   "tilsyn: til-brug-for-tilsyn": {
    "antal": 1,
@@ -89,6 +119,12 @@
      "forkert": 2
     },
     "mister_kun_en_saetning": 1
+   },
+   "gjort": {
+    "regel": "eksport.OMTALT: som foreslået, kun lige foran \"X's tilsyn (kontrol) med\".",
+    "fjernet": 2,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen."
    }
   },
   "tilsyn: godkendelse-eller-udbetaling": {
@@ -102,6 +138,11 @@
      "forkert": 1
     },
     "mister_kun_en_saetning": 0
+   },
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Kanten. En regel ville kun ramme den ene."
    }
   },
   "henviser_til: version-navn": {
@@ -122,7 +163,20 @@
     },
     "den_rigtige_kant_findes_i_forvejen": 779
    },
-   "bemaerkning": "Reglen rammer alle 13 forkerte og ingen af de 118 navnekanter til love, der er dømt rigtige i udtaget. Den kræver, at lovfamilierne er rigtige; de er ikke efterprøvet."
+   "bemaerkning": "Reglen rammer alle 13 forkerte og ingen af de 118 navnekanter til love, der er dømt rigtige i udtaget. Den kræver, at lovfamilierne er rigtige; de er ikke efterprøvet.",
+   "gjort": {
+    "regel": "eksport.ret_navnekanter og versionsvaelger: kanten går til den seneste version, der er udstedt senest på det citerende dokuments dato, blandt dem, der deler lovens tidslinje, dem med samme navn i samme familie og en afløser med samme navn.",
+    "navnekanter_til_love": 64286,
+    "gik_allerede_til_versionen": 57599,
+    "flyttet": 3236,
+    "lagt_sammen_med_en_kant_der_fandtes": 592,
+    "fjernet_versionen_er_dokumentet_selv": 104,
+    "staar_familie_eller_datoer_afgoer_ikke": 2723,
+    "doemt_rigtige_flyttet_eller_fjernet": 0,
+    "foelger": "521 kanter, der fandtes, har fået omtalernes antal eller metode lagt til, og 6 xml-tekst-kanter og 3 navnekanter er afløst af en flyttet titelkant til samme dokument. Én af de 521 er dømt rigtig (henviser_til|lta-2023-1248|lta-2024-1218); den står, kun tallet er ændret.",
+    "kontrol": "30 tilfældige af de flyttede kanter er læst på de to dokumenters titler og datoer: 29 passede. Den sidste (børneloven i lta-2004-133, sendt til lov om børns forsørgelse) gav et ekstra vilkår i reglen, og kanten står nu. Blandt de flyttede kanter med hentet tekst nævner teksten i 109 tilfælde også en version med nummer og dato; i 107 er det den version, kanten nu går til.",
+    "ladt_staa": "henviser_til|lta-2007-780|lta-2018-716: afløseren har et andet navn. Tvivlsomt: 3 kanter fra lta-1995-293 (børns retsstilling) følger tidslinjen til lov om børns forsørgelse."
+   }
   },
   "henviser_til: version-nummer": {
    "antal": 2,
@@ -135,7 +189,13 @@
      "forkert": 2
     }
    },
-   "bemaerkning": "Tallet er kanter, reglen for version-navn ikke allerede flytter. En tekst kan nævne én version med nummer og loven ved navn et andet sted; efter dommerinstruksen er navnekanten da rigtig, så gennemgå et udtag først."
+   "bemaerkning": "Tallet er kanter, reglen for version-navn ikke allerede flytter. En tekst kan nævne én version med nummer og loven ved navn et andet sted; efter dommerinstruksen er navnekanten da rigtig, så gennemgå et udtag først.",
+   "gjort": {
+    "regel": "eksport.kun_nummereret: navnekanten fjernes kun, når teksten hvert sted sætter en anden versions nummer på navnet, og dokumentet har kanten til den version.",
+    "fjernet": 9,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "De øvrige: teksten nævner også loven ved navn uden nummer, eller dokumentets tekst er ikke hentet, og så er navnekanten rigtig eller kan ikke afgøres."
+   }
   },
   "henviser_til: samme-navn": {
    "antal": 2,
@@ -165,7 +225,21 @@
      }
     }
    },
-   "bemaerkning": "Den ene rigtige dom under årsag 1 er bogføringsloven i LOV nr. 2616 af 2021, som efter kataloget selv er forkert (LBK nr. 648 af 2006 er senere)."
+   "bemaerkning": "Den ene rigtige dom under årsag 1 er bogføringsloven i LOV nr. 2616 af 2021, som efter kataloget selv er forkert (LBK nr. 648 af 2006 er senere).",
+   "gjort": {
+    "regel": "(1) eksport.versionsvaelger: et kort navn går videre til en anden lov, når den har samme korte navn og en tidslinje og er begyndt efter lovens sidste version (postloven og lodsloven). (2) En titelkant til en forskrift, der ikke er en lov, går til den ene forskrift med samme titel, ÆndrerI nævner.",
+    "kort_navn": {
+     "flyttet": 29,
+     "lagt_sammen_med_en_kant_der_fandtes": 3
+    },
+    "titel": {
+     "flyttet": 223,
+     "lagt_sammen_med_en_kant_der_fandtes": 20,
+     "xml_tekst_kant_afloest": 20
+    },
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Bogføringsloven, ferieloven og landbrugsloven, hvor datoerne eller en manglende tidslinje ikke afgør, hvilken lov navnet gælder."
+   }
   },
   "henviser_til: forkert-type": {
    "antal": 1,
@@ -178,7 +252,13 @@
      "forkert": 1
     }
    },
-   "bemaerkning": "Talt i de hentede tekster; for 157 af 8.957 kanter blev ordet foran nummeret ikke fundet."
+   "bemaerkning": "Talt i de hentede tekster; for 157 af 8.957 kanter blev ordet foran nummeret ikke fundet.",
+   "gjort": {
+    "regel": "eksport.anden_type: en xml-tekst-kant udelades, når teksten kalder nummeret lov eller lovbekendtgørelse, dokumentet er en anden type, og titlens ord ikke står ved nummeret.",
+    "fjernet": 2,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Tre kanter, hvor dokumentets titelord står ved nummeret, så kun ordet for typen er forkert."
+   }
   }
  },
  "kanter": [

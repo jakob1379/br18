@@ -4,7 +4,7 @@ meta:
   titel: 'Kortlægning af dansk regulering: byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand, el/gas/VVS – plus katalog over hele Lovtidende
     A'
   dato: '2026-10-28'
-  opdateret: '2026-12-23 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  opdateret: '2026-12-25 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
   formaal: Kortlægning (ikke indhentning) af myndigheder, retsakter, klage-/tilsynsveje, EU-retsakter og dokumentkilder til et krydsrefereret
     RAG-korpus (udvidelse af jakob1379/br18), så søgning kan følge hjemmelskæder lov → bekendtgørelse → vejledning → praksis.
   scope:
@@ -304,6 +304,27 @@ meta:
     Efter rettelsen har kataloget ingen tilsyn-kant fra kommunerne til LBK nr. 680 af 2026, selv om lovens § 16 giver et tilsyn (''Kommunalbestyrelsen
     har pligt til at føre tilsyn med, hvordan de kommunale opgaver løses''): læseren kender ikke ''har pligt til at føre tilsyn''. Genfindingsmålet
     bemyndigelse-persontilsyn i genfinding.jsonl er ført ajour uden nye blinde domme: 9 af 11.'
+  - 'Kanter, evalueringen dømte forkerte (2026-12-25, JGA-630): 984 kanter blev dømt mod lovteksten, og 46 var forkerte. Læseren og kataloget er
+    rettet for de klasser, hvor en regel om ordlyd eller opbygning fjerner de forkerte kanter uden at fjerne en, der er dømt rigtig; 40 af de 46 er
+    væk, og intet er hentet. Henvisninger ved navn alene (eksport.ret_navnekanter): kanten går nu til den version af loven, der var udstedt senest på
+    dokumentets egen dato. Versionerne er dem, der deler lovens tidslinje hos Retsinformation, eller som har samme navn i samme familie, og en afløser
+    med samme navn. 3.964 kanter havde en anden version: 3.265 er flyttet, 595 er lagt sammen med en kant, der fandtes, og 104 er fjernet, fordi
+    versionen er dokumentet selv. 57.599 gik allerede til den version, reglen vælger, og 2.723 er ladt stå, fordi familien eller datoerne ikke afgør
+    versionen: en lov uden tidslinje med samme korte navn, en afløser med et andet navn, en version, der var historisk før datoen, eller en ny lov,
+    hvis ikrafttræden ikke kan læses. Blandt de 3.964 er 32, hvor det korte navn siden er gået over til en anden lov (postloven og lodsloven). En
+    titelkant til en forskrift, som flere forskrifter deler titel med, går til den ene, Retsinformations felt ÆndrerI nævner (243 kanter). En kant,
+    der kun er læst af navnet, er fjernet, når teksten hvert sted sætter en anden versions nummer på navnet (9), og en kant, der er læst af nummer og
+    dato, er fjernet, når teksten kalder dokumentet lov eller lovbekendtgørelse, og dokumentet er en anden type (2). Klage: 16 kanter er fjernet. En
+    klage over en virksomhed eller i en tvist mellem private giver ingen klagevej (14, heraf alle fra Tvistighedsnævnet, Ankenævnet på Energiområdet
+    og Ligebehandlingsnævnet), det gør en regel om, hvor en klage indgives, heller ikke (1), og ''eksamensudvalget'' alene er ikke revisorernes
+    eksamensudvalg (1). Tilsyn: 10 kanter er fjernet. En bekendtgørelses omtale af et tilsyn, der er givet andre steder (''de selskaber, som X fører
+    tilsyn med'', ''i sager, hvor X er tilsynsmyndighed'', ''finder anvendelse på X''s tilsyn med'', ''gebyr til X for X''s tilsyn med''; 8), og
+    oplysninger, der er nødvendige eller relevante for et tilsyn (2), giver ingen tilsynskant. Står omtalen i en lov, tæller den med, for loven er
+    selv stedet, hvor tilsynet er givet. Seks af de 46 står stadig: Landsskatterettens og Arbejdsmiljøklagenævnets egne forretningsordener (dommene om
+    Arbejdsmiljøklagenævnet er modsatte), gebyrreglen til Energiklagenævnet i BEK nr. 568 af 2026 (Jernbanenævnets gebyrregel med samme ordlyd er dømt
+    rigtig), kommunernes tilsyn i BEK nr. 1189 af 2011 (''Hvor X er tilsynsmyndighed'' først i en sætning er dømt rigtig et andet sted),
+    Vandsektortilsynet i BEK nr. 104 af 2026 (ingen smal regel) og LBK nr. 780 af 2007 i LOV nr. 716 af 2018 (afløseren har et andet navn). Klasserne
+    og kanterne står i raw/populate/2026-12-25-eval-forkerte-kanter.json.'
   - 'Navne i parentes (2026-11-27, JGA-201): læseren kender en instans på nodens navn med og uden parentes og på tidligere navne, ikke på teksten
     i parentesen (eksport.myndigheder). 51 instansnoder har et navn på formen ''X (Y)''. De seks Y, der kunne være rigtige navne på instansen,
     er gennemgået mod noden og de hentede tekster, og tre står nu i eksport.ALIAS: ''Politiklagemyndigheden'' og ''Det Uafhængige Tilsyn med Bevismidler''
@@ -865,12 +886,12 @@ meta:
     historisk 2026-11-04, men ophæves først 1. januar 2027).'
   - 'Kendte fejl i læseren af klage- og tilsynsbestemmelser (eksport.laeser), fundet i stikprøven uden for de otte domæner (dk-regulering/eval/stikproeve-domme.jsonl,
     2026-11-21; antal i stikprøven i parentes), i runde 4 (JGA-134) og i gennemsynet af klageparrene (JGA-135). De er ikke rettet, fordi en rettelse
-    ville være bred eller kunne fjerne rigtige kanter. Klageinstans: en bestemmelse, der afgrænser et klageorgans kompetence, læses som klagevej
+    ville være bred eller kunne fjerne rigtige kanter; det, der er rettet siden, står i parenteserne. Klageinstans: en bestemmelse, der afgrænser et klageorgans kompetence, læses som klagevej
     (3; LBK nr. 1374 af 2013 § 4, ''Klager over de afgørelser, der træffes i medfør af § 1, stk. 1, skal indbringes for Erhvervsankenævnet'',
     i nævnets egen lov; LBK nr. 537 af 2025 § 28 a, stk. 2, og BEK nr. 2424 af 2021 § 2 om kompetencen over for Ankenævnet for Bus, Tog og Metro);
     klage over en privat virksomheds eller et massemedies afgørelse eller en tvist mellem private læses som klage over en myndigheds afgørelse
     (4; LBK nr. 914 af 2014 § 34, ''Massemediets afgørelse kan … indbringes for Pressenævnet''; LBK nr. 464 af 2026 § 233 om markedspladsoperatørers
-    afgørelser; LBK nr. 524 af 2015 § 19 om forbrugeres klager over erhvervsdrivende); ministerens bemyndigelse til at fastsætte regler om klage
+    afgørelser; LBK nr. 524 af 2015 § 19 om forbrugeres klager over erhvervsdrivende, rettet 2026-12-25, JGA-630); ministerens bemyndigelse til at fastsætte regler om klage
     læses som klagevej, når den står i navneform uden ''adgang til at'' (2 i stikprøven; formen ''fastsætte regler om, at … kan påklages til X''
     er rettet 2026-11-27, JGA-203, og gav 9 forkerte kanter, heraf LBK nr. 1298 af 2025 § 178 fra stikprøven og LBK nr. 982 af 2026 § 111; ''regler
     om adgang(en) til at klage til X'' og ''kan bestemme, at … kan påklages til X'' er rettet 2026-12-17, JGA-301, og gav 2 forkerte kanter, LBK
@@ -889,7 +910,7 @@ meta:
     og Æblestyrelsen fører tilsyn'' giver også Æblestyrelsen); i en kæde (''A''s afgørelser kan påklages til B, og B''s afgørelser kan indbringes
     for C'') får C både A og B som afgørende myndighed. Tilsyn: omtale af et tilsyn efter anden lovgivning (1; BEK nr. 1249 af 2014 § 2, ''den
     lovgivning, som Forbrugerombudsmanden fører tilsyn med''; runde 4: BEK nr. 798 af 2017 § 1, ''finder anvendelse på Arbejdstilsynets tilsyn
-    med''); tilsyn med en person under strafferetlige vilkår, når personen ikke kaldes ''den dømte'', ''den betinget dømte'', ''den prøveløsladte''
+    med''; begge rettet 2026-12-25, JGA-630); tilsyn med en person under strafferetlige vilkår, når personen ikke kaldes ''den dømte'', ''den betinget dømte'', ''den prøveløsladte''
     eller ''den indsatte'', i ental, også i genitiv (2 i stikprøven; ''fører tilsyn (kontrol) med den dømte'' og ''med, at den dømte'' er rettet
     2026-11-27, JGA-203: LBK nr. 201 af 2023 og LBK nr. 982 af 2026 §§ 78 d og 103; ''fører et kriminalpræventivt tilsyn med personer, som i henhold
     til dom …'' i LBK nr. 680 af 2026 § 16 a er rettet 2026-12-17, JGA-301, og lovens tilsyn-kant fra kommunerne er udgået, selv om § 16 giver
@@ -898,7 +919,8 @@ meta:
     har dem i dag; omvendt udelader reglen også sætninger, der ikke er tilsyn med en person, når ''den indsatte'' følger lige efter ''med'', se
     meta.metode); kontrol som led i behandlingen af en anmeldelse eller en udbetaling (2; BEK nr. 1089 af 2024 § 21, stk. 3, ''skal påse, at det
     anmeldte overholder''; LBK nr. 1228 af 2025 § 58 a om kontrol med udbetaling af omkostningsgodtgørelse); oplysninger, der videregives til
-    et tilsyn efter en anden lov, uden ''til brug for'' (BEK nr. 1486 af 2024 § 5, ''relevante for Styrelsen for Patientsikkerheds tilsyn'').
+    et tilsyn efter en anden lov, uden ''til brug for'' (BEK nr. 1486 af 2024 § 5, ''relevante for Styrelsen for Patientsikkerheds tilsyn'',
+    rettet 2026-12-25, JGA-630).
     Tilsyn, læseren ikke ser (runde 4): ''forestår … kontrol'', ''gennemfører rutineinspektioner'', et subjekt, der ikke står lige før ''påser'',
     ''Ministeren'' uden titel og den anden instans i en opregning.'
   - 'Senere ændringer er kun delvist fulgt (målt 2026-12-09, rettet 2026-12-17, se meta.evaluering): kataloget læser en ændringsforskrift, når
@@ -1131,7 +1153,11 @@ meta:
     og 18 af 22 før). Samme dag er kanter dømt mod lovteksten af to uafhængige dommere: 581 klageinstans- og tilsyn-kanter på gældende dokumenter
     (553 rigtige, 95 %), hvoraf 560 ikke var dømt før, og 21 er dømt igen (20 fik samme dom, og én, Arbejdsmiljøklagenævnet i BEK nr. 25 af 2026,
     gik fra rigtig til forkert), og en stikprøve på 403 af 17.492 henviser_til-kanter, delt efter metode (vægtet 95 % rigtige; dårligst er den
-    korte titel alene med 80 %).'
+    korte titel alene med 80 %). Læseren er derefter rettet (se meta.metode): 40 af de 46 forkerte kanter er væk, og ingen, der er dømt rigtig,
+    er fjernet eller flyttet. I runde 1 er "klageinstans er en node" nu 25 af 26 og "klageinstans pr. forskrift" 18 af 20, fordi ''eksamensudvalget''
+    i en bekendtgørelse om kloakmestereksamen ikke længere læses som revisorernes eksamensudvalg, "afgørende myndighed på klagekanten" 7 af
+    14 og "klagekant mellem de to noder" 14 af 18; i runde 4 er "tilsynsmyndighed pr. forskrift" 20 rigtige, 1 forkert og 6 manglende (2 forkerte
+    før). Tallene er målt på data, læseren er rettet efter.'
 regering:
   navn: Regeringen Mette Frederiksen III
   dannet: '2026-06-03'
