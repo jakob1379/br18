@@ -896,10 +896,11 @@ meta:
     det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. Af de sidste 280 følger
     221 om adgang en fælles regel for dokumenter på Retsinformation og EUR-Lex og er ikke gennemgået. 59 krævede ikke en ny gennemgang efter runde
     16: 41 havde allerede et kontrolleret citat, 10 kanter var fjernet, og 8 var ikke længere verificeret. 11 kanter er fjernet og 8 kommet til,
-    de fleste fordi udstederen eller ministeriet var forkert. Registry''et har 1.664 noder og 389 huller som før og gik fra 3.837 til 3.834 kanter
-    (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til 8.942 verificeret, fra 1.075 til 1.154
-    sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra 61 til 65 sandsynlig (1 ukendt som før).
-    Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag sig.'
+    de fleste fordi udstederen eller ministeriet var forkert. Efterprøvningen ændrede ikke antallet af noder (1.664) og huller (389); registry''et
+    gik ved den fra 3.837 til 3.834 kanter (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til
+    8.942 verificeret, fra 1.075 til 1.154 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra
+    61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag
+    sig.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -4106,8 +4107,10 @@ nodes:
   hjemmel:
     tekst: Lov om miljøbeskyttelse § 73, stk. 3, § 79 b, stk. 1, nr. 17 og 18, § 79 c, stk. 2, § 88, stk. 1, og § 92 (LBK nr. 1093 af 11/10/2024,
       ændret ved lov nr. 1683 af 30/12/2024) og husdyrbrugslovens § 54, stk. 3, § 69, stk. 1, § 69 a, § 72, stk. 1, og § 78 (LBK nr. 1065 af 21/08/2025).
-      Bekendtgørelsen dækker også godkendelse efter § 16 a i lov om husdyrbrug og anvendelse af gødning m.v. Tilladelse efter § 16 b er kun omfattet,
-      når tilladelsen har vilkår efter § 27, stk. 2, om reduktion af en ammoniakemission på mere end 750 kg NH3-N pr. år.
+      Bekendtgørelsen dækker også godkendelse efter § 16 a i lov om husdyrbrug og anvendelse af gødning m.v. Behandling af en ansøgning om tilladelse
+      efter § 16 b er kun omfattet, når tilladelsen har vilkår efter § 27, stk. 2, om reduktion af en ammoniakemission på mere end 750 kg NH3-N
+      pr. år. Miljøtilsynet med husdyrbrug, der har tilladelse efter § 16 b, er omfattet uanset dette (§ 1, stk. 1, nr. 7, og § 2, stk. 1, nr.
+      2).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/1466
     sikkerhed: verificeret
@@ -71016,8 +71019,9 @@ nodes:
     regel: retsinformation-opdatering
   krydsref_moenstre: []
   note: Reglerne om skærpet tilsyn med kommunerne (kapitel 3 a) og om en central pulje (kapitel 4 a, § 26) er ophævet 1/2/2026. Tilsynsrådet udgik
-    1/3/2025. Efter § 4 skal kommunalbestyrelsen til og med 31/12/2029 placere beskæftigelsesindsatsen i et stående udvalg. Lov nr. 1750/2025
-    ændrer loven; ikke alle ændringer er indarbejdet.
+    1/3/2025. Efter § 4 skal kommunalbestyrelsen til og med 31/12/2029 placere beskæftigelsesindsatsen samlet i ét stående udvalg; for kommuner,
+    der styres efter § 64 eller § 65 a i lov om kommunernes styrelse, gælder egne regler (§ 4, stk. 2 og 3). Lov nr. 1750/2025 ændrer loven; ikke
+    alle ændringer er indarbejdet.
   katalog_id: lta-2024-254
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
@@ -140575,7 +140579,7 @@ nodes:
     sikkerhed: ukendt
   krydsref_moenstre:
   - 2012/32/EU
-  note: Den danske maskinbekendtgørelse gennemfører afgørelsen. EUR-Lex-siden er ikke læst, så adressen og CELEX-nummeret mangler.
+  note: Den danske maskinbekendtgørelse gennemfører afgørelsen.
 edges:
 - type: delegation
   from: kommune-alle
@@ -152620,7 +152624,8 @@ edges:
     kommuneplanforslag, der ikke er i overensstemmelse med nationale interesser, medmindre forholdet er af underordnet betydning (§ 29, stk. 1),
     og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet
     (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Ved kongelig resolution i juni 2026 blev By-, Land- og Kirkeministeriet nedlagt,
-    og dets forretninger overført til Transportministeriet, der fik navnet By-, Land- og Transportministeriet.
+    og dets forretninger, bortset fra folkekirken og trossamfund uden for folkekirken, blev overført til Transportministeriet, der fik navnet
+    By-, Land- og Transportministeriet.
   gyldig_fra: '2026-06-03'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/203/pdf
@@ -158869,8 +158874,9 @@ edges:
 - type: tilsyn
   from: sty-star
   to: kommune-alle
-  beskrivelse: Det skærpede tilsyn med kommunerne (kapitel 3 a i lov om organisering og understøttelse af beskæftigelsesindsatsen m.v.) er ophævet
-    1/2/2026. Efter lovens § 21 overvåger Beskæftigelsesministeriet beskæftigelsesindsatsen og følger op på den.
+  beskrivelse: STAR følger op på kommunernes beskæftigelsesindsats for at vide, om kommunerne indfrier Folketingets intentioner med gældende love
+    og regler. Efter § 21 i lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. er det Beskæftigelsesministeriet, der overvåger
+    beskæftigelsesindsatsen og følger op på den. Det skærpede tilsyn med kommunerne (lovens kapitel 3 a) er ophævet 1/2/2026.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/254
   - https://star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet
