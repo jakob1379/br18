@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 207 · kanter: 459
+Noder: 207 · kanter: 457
 
 ```mermaid
 flowchart LR
@@ -416,7 +416,6 @@ flowchart LR
     min_miljoe -->|udsteder| bek_selektiv_nedrivning
     org_energinet -->|udsteder| kilde_energidataservice
     org_energinet -->|udsteder| tf_energinet_forskrifter
-    sty_energistyrelsen -.->|udsteder| bek_affald
     sty_energistyrelsen -->|udsteder| bek_co2_forskningslagring
     sty_energistyrelsen -->|udsteder| bek_co2_kvoter
     sty_energistyrelsen -->|udsteder| bek_energieffektivisering_offentlige
@@ -431,7 +430,6 @@ flowchart LR
     sty_energistyrelsen -->|udsteder| vejl_ens_energivejledninger
     sty_geodatastyrelsen -->|udsteder| kilde_datafordeleren
     sty_geodatastyrelsen -->|udsteder| vejl_udstykningskontrol
-    sty_klimadatastyrelsen -->|udsteder| kilde_datafordeleren
     tilsyn_forsyningstilsynet -->|udsteder| kilde_forsyningstilsynet_afgoerelser
     tilsyn_forsyningstilsynet -->|udsteder| vejl_forsyningstilsynet_vejledninger
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_campingreglement

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 140 · kanter: 264
+Noder: 139 · kanter: 262
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,6 @@ flowchart LR
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
     raad_skovraadet["Skovrådet"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
     raad_udvalget_for_forsoegsdyr_og_alternativer["Udvalget for Forsøgsdyr og Alternativer"]:::instans
@@ -245,8 +244,6 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|udsteder| plan_vandomraadeplaner
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
     org_danmarks_miljoeportal -->|udsteder| kilde_miljoeportal
-    region_alle -->|udsteder| kilde_miljoeportal
-    sty_miljoestyrelsen -.->|udsteder| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning

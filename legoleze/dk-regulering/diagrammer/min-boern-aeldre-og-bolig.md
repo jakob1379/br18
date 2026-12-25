@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 134 · kanter: 297
+Noder: 133 · kanter: 295
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,6 @@ flowchart LR
     kilde_parallelsamfundslister["Liste over parallelsamfund og liste over omdannelsesområder (offentliggøres årligt 1. december efter almenboligloven § 61 a)"]:::kilde
     kilde_lovguiden["Lovguiden (lovguiden.dk)"]:::kilde
     kilde_mrf["Miljøretlig Forskningsportal (MRF), Københavns Universitet"]:::kilde
-    kilde_naevneneshus_afgoerelser["Nævnenes Hus – afgørelser fra øvrige nævn (Energiklagenævnet, Byggeklageenheden, Erhvervsankenævnet m.fl.)"]:::kilde
     bv_roercenter_anvisninger["Rørcenter-anvisninger (fx 017 Legionella, 027 Vandinstallationer)"]:::kilde
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     org_skorstensfejere["Skorstensfejere (lovpligtigt skorstensfejerarbejde)"]:::kilde
@@ -330,9 +329,7 @@ flowchart LR
     min_indenrigs_og_bolig -->|udsteder| bek_administration_private_udlejningsejendomme
     min_indenrigs_og_bolig -->|udsteder| bek_vedligeholdelsesplaner
     naevn_byggeklageenheden -->|udsteder| kilde_bke_afgoerelser
-    naevn_byggeklageenheden -->|udsteder| kilde_naevneneshus_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_bke_afgoerelser
-    sty_social_og_boligstyrelsen -->|udsteder| bek_br18
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2011
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2024
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering

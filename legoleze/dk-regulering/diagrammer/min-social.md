@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 130 · kanter: 219
+Noder: 124 · kanter: 213
 
 ```mermaid
 flowchart LR
@@ -16,8 +16,6 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_social["Socialministeriet"]:::ministerium
     eu_reg_2011_305["Byggevareforordningen (EU) nr. 305/2011 (CPR)"]:::eu
-    eu_dir_2023_2413["Direktiv (EU) 2023/2413 om ændring af VE-direktivet (RED III)"]:::eu
-    eu_dir_2024_1275["Direktiv (EU) 2024/1275 om bygningers energimæssige ydeevne (omarbejdning, EPBD)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_reg_2019_1020["Markedsovervågningsforordningen (EU) 2019/1020"]:::eu
     eu_reg_2024_3110["Revideret byggevareforordning (EU) 2024/3110"]:::eu
@@ -74,8 +72,6 @@ flowchart LR
     naevn_ungdomskriminalitetsnaevnet["Ungdomskriminalitetsnævnet"]:::klage
     min_boern_aeldre_og_bolig["Børne-, Ældre- og Boligministeriet"]:::ministerium
     min_oekonomi_og_indenrigs["Økonomi- og Indenrigsministeriet"]:::ministerium
-    eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
-    eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
     org_statsforvaltningen["Statsforvaltningen (nedlagt)"]:::nedlagt
     lov_adoptionsloven["Adoptionsloven"]:::retsakt
     lov_barnets_lov["Barnets lov"]:::retsakt
@@ -86,7 +82,6 @@ flowchart LR
     bek_tilbudsportalen["Bekendtgørelse om Tilbudsportalen"]:::retsakt
     bek_adoption["Bekendtgørelse om adoption (BEK nr. 1755 af 30/12/2024)"]:::retsakt
     bek_klageafskaering_sbst_tilskud["Bekendtgørelse om afskæring af klageadgang på Social- og Boligstyrelsens tilskudsområde (BEK nr. 163 af 27/01/2026)"]:::retsakt
-    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
     bek_tilbudsportalen_delegation["Bekendtgørelse om delegation af socialministerens forpligtelser og beføjelser vedrørende Tilbudsportalen (BEK nr. 520 af 09/06/2026)"]:::retsakt
@@ -104,7 +99,6 @@ flowchart LR
     vejl_br18_vejledninger["Bygningsreglementets vejledninger og 'Spørgsmål og svar' (samling)"]:::retsakt
     lov_boerneloven["Børneloven"]:::retsakt
     lov_foraeldreansvarsloven["Forældreansvarsloven"]:::retsakt
-    reg_byggesagsgebyr["Kommunale gebyrer for byggesagsbehandling (gebyrinstruks/takstblad)"]:::retsakt
     lov_kommunestyrelsesloven["Kommunestyrelsesloven (lov om kommunernes styrelse)"]:::retsakt
     lov_den_sociale_investeringsfond["Lov om Den Sociale Investeringsfond"]:::retsakt
     lov_familieretshusloven["Lov om Familieretshuset"]:::retsakt
@@ -169,7 +163,6 @@ flowchart LR
     sty_ankestyrelsen -->|udsteder| kilde_ast_amkn
     sty_ankestyrelsen -->|udsteder| kilde_ast_principmeddelelser
     sty_ankestyrelsen -->|udsteder| kilde_ast_tilsynsudtalelser
-    sty_social_og_boligstyrelsen -->|udsteder| bek_br18
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2011
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2024
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering
@@ -345,13 +338,10 @@ flowchart LR
     min_social -->|ressortansvar| bek_klageafskaering_sbst_tilskud
     sty_social_og_boligstyrelsen -->|udsteder| bek_almen_drift
     sty_social_og_boligstyrelsen -->|udsteder| bek_almen_udlejning
-    bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
-    bek_br18 -->|implementerer_EU| eu_dir_2010_31
-    bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_byggevarer_cpr2011 -->|implementerer_EU| eu_reg_2011_305
     bek_byggevarer_cpr2011 -.->|implementerer_EU| eu_reg_2019_1020
     bek_byggevarer_cpr2024 -.->|implementerer_EU| eu_reg_2019_1020
@@ -359,10 +349,8 @@ flowchart LR
     bek_danak_byggevarer -->|implementerer_EU| eu_reg_2011_305
     bek_danak_byggevarer -->|implementerer_EU| eu_reg_2024_3110
     bek_almen_drift -->|hjemmel_for| vejl_satsvejledning_leje_almen
-    bek_br18 -->|implementerer_EU| eu_dir_2012_27
     bek_certificering -->|implementerer_EU| eu_dir_2005_36
     bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
-    bek_br18 -->|implementerer_EU| eu_dir_2023_2413
 ```
 
 [← Overblik](oversigt.md)
