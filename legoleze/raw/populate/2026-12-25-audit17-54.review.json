@@ -182,7 +182,8 @@
    "to": "kommune-alle",
    "beskrivelse": "Statsligt tilsyn med kommunernes fysiske planlægning, primært gennem indsigelse med vetovirkning mod kommuneplan- og lokalplanforslag (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (L 116, vedtaget 20/2/2025, i kraft 1/3/2025), der netop hedder 'Tilpasning af det statslige tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden for udviklingsområderne bort, men indsigelse kan fortsat gøres frivilligt. Efter LOV nr. 203/2025 kan en minister fremsætte indsigelse (§ 29, stk. 1), og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Før 3/6/2026 lå beføjelsen hos min-by-land-og-kirke."
   },
-  "begrundelse": "§ 29, stk. 1, siger skal, ikke kan. Intern nøgle min-by-land-og-kirke erstattet af ministeriets navn. Datoen 20/2/2025 ses kun i BEK 289/2025's henvisning til 'lov nr. 116'. Nye delegationsbekendtgørelser gælder først 1/1/2027."
+  "begrundelse": "§ 29, stk. 1, siger skal, ikke kan. Intern nøgle min-by-land-og-kirke erstattet af ministeriets navn. Datoen 20/2/2025 ses kun i BEK 289/2025's henvisning til 'lov nr. 116'. Nye delegationsbekendtgørelser gælder først 1/1/2027.",
+  "note": "Registeret har ikke sætningen »Før 3/6/2026 lå beføjelsen hos By-, Land- og Kirkeministeriet«. Den er erstattet af det, den kongelige resolution af 3/6/2026 viser om, at ministeriets forretninger blev overført til Transportministeriet; se den anvendte tekst i 2026-12-25-audit17-anvendt.json."
  },
  {
   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|kommune-alle",

@@ -325,7 +325,7 @@
    "index": 22,
    "element": "bek-trykbaerende-udstyr",
    "felt": "identifikatorer.senere_aendringer",
-   "udfald": "anvendt",
+   "udfald": "tilbageført",
    "foer": [
     {
      "betegnelse": "BEK nr 480 af 25/05/2016",
@@ -340,22 +340,13 @@
      "eli": "https://www.retsinformation.dk/eli/lta/2026/959"
     }
    ],
-   "efter": [
-    {
-     "betegnelse": "BEK nr 480 af 25/05/2016",
-     "eli": "https://www.retsinformation.dk/eli/lta/2016/480"
-    },
-    {
-     "betegnelse": "BEK nr 493 af 28/05/2026",
-     "eli": "https://www.retsinformation.dk/eli/lta/2026/493"
-    }
-   ],
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/959",
      "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft."
     }
-   ]
+   ],
+   "grund": "Ført ind og taget tilbage efter gennemgangen af runden, så registeret har værdien i foer. Retsinformation fører BEK nr. 959 af 04/11/2026 under »Senere ændringer til forskriften« for BEK nr. 190, og feltet gengiver den liste, som også på bekendtgørelsen om simple trykbeholdere. At BEK nr. 959 kun sætter § 40 i lov om produkter og markedsovervågning i kraft og ikke ændrer teksten, er rigtigt, men ændrer ikke listen."
   },
   {
    "index": 23,
@@ -448,6 +439,14 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2024/280",
      "citat": "Klage over arbejdsløshedskassens afgørelser § 207. Arbejdsløshedskassens afgørelser om henvisning af egne ledige medlemmer til et konkret job"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/280",
+     "citat": "Kapitel 34 Klageadgang Klage over jobcenterets og kommunens afgørelser § 204."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/280",
+     "citat": "Kapitel 35 Ikrafttrædelses-, overgangs-, og territorialbestemmelser § 208."
     }
    ]
   },

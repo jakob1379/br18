@@ -5080,5 +5080,50 @@
    "https://www.retsinformation.dk/eli/lta/2023/4",
    "https://www.retsinformation.dk/eli/lta/2026/810"
   ]
+ },
+ {
+  "id": "a17-2981",
+  "batch": "54",
+  "element": "bek-planlov-habitat|implementerer_EU|eu-dir-1992-43",
+  "felt": "beskrivelse",
+  "aendring": "Oplysningen om, at reglerne i 2016 blev flyttet fra habitatbekendtgørelsen, er taget ud; ingen læst side viser den",
+  "fra": "Planreglerne for internationale naturbeskyttelsesområder blev i 2016 flyttet fra habitatbekendtgørelsen til denne bekendtgørelse, så Danmarks forpligtelser efter habitat- og fuglebeskyttelsesdirektiverne fortsat er gennemført for den fysiske planlægning (Erhvervsstyrelsens høringsmateriale). Bekendtgørelsens fodnote 1 nævner, at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).",
+  "til": "Bekendtgørelsen (planhabitatbekendtgørelsen) fastsætter reglerne, der gennemfører habitatdirektivet på planområdet. Fodnote 1 nævner, at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).",
+  "belaeg": [
+   "https://www.retsinformation.dk/api/pdf/218512",
+   "https://www.retsinformation.dk/eli/lta/2016/1383"
+  ]
+ },
+ {
+  "id": "a17-2955",
+  "batch": "55",
+  "element": "bek-almen-drift|implementerer_EU|eu-dec-2012-21",
+  "felt": "type",
+  "aendring": "Typen er ændret til henviser_til; bekendtgørelsen henviser til afgørelsen og gennemfører den ikke. Vurderingen uden citat er taget ud af teksten",
+  "fra": {
+   "type": "implementerer_EU",
+   "beskrivelse": "§ 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen. Afgørelsen gælder direkte, så forholdet er snarere en henvisning end en gennemførelse."
+  },
+  "til": {
+   "type": "henviser_til",
+   "beskrivelse": "§ 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen."
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "https://www.retsinformation.dk/eli/lta/2018/70"
+  ]
+ },
+ {
+  "id": "a17-3093",
+  "batch": "55",
+  "element": "min-erhverv|ressortansvar|lov-tilbudsloven",
+  "felt": "beskrivelse",
+  "aendring": "At Konkurrence- og Forbrugerstyrelsen administrerer loven, er erstattet af det, styrelsens pressemeddelelse viser",
+  "fra": "Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
+  "til": "Tilbudsloven hører under Erhvervsministeriet. Konkurrence- og Forbrugerstyrelsen har stået for det lovforberedende arbejde med de nye udbudsregler, som afløser loven, og vejleder om dem. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/1290",
+   "https://kfst.dk/pressemeddelelser/2026/20261210-folketinget-ophaever-tilbudsloven-og-indfoerer-krav-om-loen-og-arbejdsvilkaar"
+  ]
  }
 ]

@@ -889,7 +889,7 @@ meta:
     For hver påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og
     en tredje læser har gennemgået hver rettelse og hver sænkning igen. Til sidst har tre læsere set det samlede resultat efter; for 19 påstande
     er den del, der ikke var vist, taget ud eller rettet, og resten beholdt mærket, for de fleste uden en ny dom. De tre er sprogmodeller; intet
-    menneske har læst dommene. 2.089 påstande holdt og er uændrede. 823 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
+    menneske har læst dommene. 2.086 påstande holdt og er uændrede. 826 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
     udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 100 er sat ned, 94 til sandsynlig og 6 til ukendt, fordi
     kilden ikke viser det hele; det betyder ikke, at de er forkerte. 106 er uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne
     ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især EUR-Lex), og for 15 er citatet ikke godtaget som belæg, fx fordi
@@ -14941,6 +14941,8 @@ nodes:
       eli: https://www.retsinformation.dk/eli/lta/2016/480
     - betegnelse: BEK nr 493 af 28/05/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/493
+    - betegnelse: BEK nr 959 af 04/11/2026
+      eli: https://www.retsinformation.dk/eli/lta/2026/959
     aendringer_kontrolleret: '2026-12-23'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/190
@@ -147392,12 +147394,11 @@ edges:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - beskrivelse
-- type: implementerer_EU
+- type: henviser_til
   from: bek-almen-drift
   to: eu-dec-2012-21
   beskrivelse: § 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse
-    af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen. Afgørelsen gælder
-    direkte, så forholdet er snarere en henvisning end en gennemførelse.
+    af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1642/pdf
   - https://www.retsinformation.dk/eli/lta/2018/70/pdf
@@ -148016,14 +148017,12 @@ edges:
 - type: implementerer_EU
   from: bek-planlov-habitat
   to: eu-dir-1992-43
-  beskrivelse: Planreglerne for internationale naturbeskyttelsesområder blev i 2016 flyttet fra habitatbekendtgørelsen til denne bekendtgørelse,
-    så Danmarks forpligtelser efter habitat- og fuglebeskyttelsesdirektiverne fortsat er gennemført for den fysiske planlægning (Erhvervsstyrelsens
-    høringsmateriale). Bekendtgørelsens fodnote 1 nævner, at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).
+  beskrivelse: Bekendtgørelsen (planhabitatbekendtgørelsen) fastsætter reglerne, der gennemfører habitatdirektivet på planområdet. Fodnote 1 nævner,
+    at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).
   kilder:
-  - https://ft.dk/samling/20151/almdel/ERU/bilag/346/1656565.pdf
-  - https://ft.dk/samling/20161/almdel/ERU/bilag/56/1695202.pdf
   - https://www.retsinformation.dk/eli/lta/2016/1383/pdf
   - https://www.retsinformation.dk/eli/lta/2016/1383
+  - https://www.retsinformation.dk/api/pdf/218512
   sikkerhed: verificeret
   domaener:
   - plan
@@ -150758,13 +150757,14 @@ edges:
 - type: ressortansvar
   from: min-erhverv
   to: lov-tilbudsloven
-  beskrivelse: Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026
-    ophæver loven fra 1/7/2027 (§ 4, stk. 3).
+  beskrivelse: Tilbudsloven hører under Erhvervsministeriet. Konkurrence- og Forbrugerstyrelsen har stået for det lovforberedende arbejde med
+    de nye udbudsregler, som afløser loven, og vejleder om dem. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).
   kilder:
   - https://www.lovguiden.dk/folketinget/sager/lovforslag/104642
   - https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf
   - https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf
   - https://www.retsinformation.dk/eli/lta/2026/1290
+  - https://kfst.dk/pressemeddelelser/2026/20261210-folketinget-ophaever-tilbudsloven-og-indfoerer-krav-om-loen-og-arbejdsvilkaar
   sikkerhed: verificeret
   domaener:
   - kritik:klage-praksis-kilder-eu

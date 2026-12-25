@@ -32,9 +32,9 @@
   },
   {
    "from": "bek-almen-drift",
-   "type": "implementerer_EU",
+   "type": "henviser_til",
    "to": "eu-dec-2012-21",
-   "beskrivelse": "§ 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen. Afgørelsen gælder direkte, så forholdet er snarere en henvisning end en gennemførelse.",
+   "beskrivelse": "§ 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
@@ -166,7 +166,7 @@
    "from": "min-erhverv",
    "type": "ressortansvar",
    "to": "lov-tilbudsloven",
-   "beskrivelse": "Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
+   "beskrivelse": "Tilbudsloven hører under Erhvervsministeriet. Konkurrence- og Forbrugerstyrelsen har stået for det lovforberedende arbejde med de nye udbudsregler, som afløser loven, og vejleder om dem. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
@@ -339,5 +339,5 @@
   }
  ],
  "huller": [],
- "noter": "Miljø- og Fødevareklagenævnets afgørelser: hyppigheden er løbende, som nævnets forretningsorden (BEK nr. 131 af 30/01/2017 § 15) siger; den leverede tekst om anonymisering sagde intet om hyppigheden. Værdien er skrevet efter dommen og ikke dømt igen."
+ "noter": "Miljø- og Fødevareklagenævnets afgørelser: hyppigheden er løbende, som nævnets forretningsorden (BEK nr. 131 af 30/01/2017 § 15) siger; den leverede tekst om anonymisering sagde intet om hyppigheden. Værdien er skrevet efter dommen og ikke dømt igen. Relationen fra driftsbekendtgørelsen til afgørelse 2012/21/EU er efter gennemgangen af runden ændret fra implementerer_EU til henviser_til, og vurderingen uden citat er taget ud. Tilbudsloven: ordene om, at Konkurrence- og Forbrugerstyrelsen administrerer loven, er erstattet af det, pressemeddelelsen siger. De to tekster er skrevet efter dommen og ikke dømt igen."
 }
