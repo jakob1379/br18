@@ -898,7 +898,7 @@
    "id": "std-cen",
    "felt": "opdatering",
    "frekvens": "Systematisk revision: EN senest 5 år efter udgivelse (eller tidligere ved behov), CEN/TS senest hvert 3. år; CEN/TR har ingen fast frist, men bør gennemgås jævnligt.",
-   "versionshistorik": "Udgaver identificeres ved årstal (fx EN 13501-1:2018). Erstattede udgaver markeres som historiske.",
+   "versionshistorik": "Udgaver identificeres ved årstal (fx EN 13501-1:2018).",
    "belaeg": [
     {
      "url": "https://boss.cen.eu/reference-material/Guidancedoc/Pages/Del",
@@ -1005,21 +1005,21 @@
     {
      "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
      "citat": "Harmonised standards shall be established by the European standardisation bodies listed in Annex I to Directive 98/34/EC on the basis of requests (hereinafter referred to as ‘mandates’) issued by the Commission"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2024/1198/oj/eng",
+     "citat": "Commission Implementing Decision (EU) 2024/1198 of 19 April 2024 amending Implementing Decision (EU) 2023/2723 as regards harmonised standards"
     }
    ]
   },
   {
    "id": "std-harmoniserede-standarder",
    "felt": "url",
-   "vaerdi": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+   "vaerdi": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
    "belaeg": [
     {
-     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
-     "citat": "harmonised standards for equipment and protective systems intended for use in potentially explosive atmospheres drafted in support of Directive 2014/34/EU"
-    },
-    {
-     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
-     "citat": "Stay up to date with the references of harmonised standards for this Directive, published in the Official Journal"
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "The purpose of this website is to provide access to the latest lists of references of harmonised standards and other European standards published in the OJEU."
     }
    ]
   },
@@ -1088,6 +1088,10 @@
     {
      "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
      "citat": "• M/350 - Performance of buildings • M/515 – Eurocodes"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "By letter M/511 of 8 November 2012, the Commission made a request to the European Committee for Standardisation (CEN)"
     }
    ]
   },
@@ -1181,7 +1185,7 @@
     },
     {
      "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
-     "citat": "It shall apply from 8 January 2026, with the exception of"
+     "citat": "It shall apply as from 8 January 2026, with the exception of Articles 1 to 4"
     },
     {
      "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
@@ -1240,7 +1244,7 @@
     "betalingsmur",
     "HTML"
    ],
-   "note": "Standarderne købes hos Dansk Standard. Efter C-588/21 P har Kommissionen pålagt CEN/CENELEC at stille hEN til rådighed i en digital læsesal. DS lægger dem i sin read-only-læsesal (over 400 standarder pr. januar 2026), efterhånden som Kommissionen giver besked. Ifølge et folketingsspørgsmål fra januar 2026 var kun ca. 10 % af alle EU-harmoniserede standarder frigivet. Kommissionens side indeholder kun referencelister, ikke selve standardteksterne.",
+   "note": "Standarderne købes hos Dansk Standard. Efter C-588/21 P har Kommissionen pålagt CEN/CENELEC at stille hEN til rådighed i en digital læsesal. DS lægger dem i sin read-only-læsesal (over 400 standarder pr. januar 2026), efterhånden som Kommissionen giver besked. Kommissionens side indeholder kun referencelister, ikke selve standardteksterne.",
    "belaeg": [
     {
      "url": "https://www.ds.dk/en/our-services/buy-standards",
@@ -1344,5 +1348,5 @@
   }
  ],
  "huller": [],
- "noter": "Tre kanter fra byggevareforordningerne pegede på noden for standarder under produktdirektiverne; de hører på noden for byggevarestandarder."
+ "noter": "Tre kanter fra byggevareforordningerne pegede på noden for standarder under produktdirektiverne; de hører på noden for byggevarestandarder. Sætningen om, at erstattede standardudgaver markeres som historiske, er udeladt, fordi ingen side viser den. Adressen for standarderne under produktdirektiverne er nu Kommissionens samlede side og ikke siden for ATEX alene. Sætningen om et folketingsspørgsmål og 10 % frigivne standarder er udeladt, fordi ingen side viser den. Belæg for afgørelse (EU) 2024/1198 og for anmodning M/511 er tilføjet."
 }

@@ -58,7 +58,7 @@
    "from": "vejl-almen-vejledninger",
    "type": "henviser_til",
    "to": "bek-almen-udlejning",
-   "beskrivelse": "Udlejningsvejledningen (VEJ nr. 9518 af 11/07/2024) vejleder om udlejning af almene boliger efter udlejningsbekendtgørelsen (BEK nr. 977 af 21/08/2024). Bekendtgørelsen er ændret med virkning fra 1/7/2025 ved BEK nr. 848 af 18/06/2025.",
+   "beskrivelse": "Udlejningsvejledningen (VEJ nr. 9518 af 11/07/2024) vejleder om udlejning af almene boliger efter udlejningsbekendtgørelsen (i dag BEK nr. 977 af 21/08/2024). Bekendtgørelsen er ændret med virkning fra 1/7/2025 ved BEK nr. 848 af 18/06/2025.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
@@ -174,7 +174,7 @@
    "from": "bek-br18",
    "type": "henviser_til",
    "to": "eu-dir-2015-1535",
-   "beskrivelse": "BR18 og ændringer af det notificeres som udkast efter direktiv (EU) 2015/1535; det fremgår af fodnoten til BEK nr. 1399/2019, som er affattet på ny ved BEK nr. 1673 af 11/12/2023.",
+   "beskrivelse": "BR18 er som udkast notificeret efter direktiv (EU) 2015/1535; det fremgår af fodnoten til bekendtgørelsens titel (BEK nr. 1399/2019), som er affattet på ny ved BEK nr. 1673 af 11/12/2023.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
@@ -254,7 +254,7 @@
    "from": "bek-br18",
    "type": "hjemmel_for",
    "to": "reg-byggesagsgebyr",
-   "beskrivelse": "BR18 § 39: gebyr efter tidsforbrug eller mindre fast gebyr; timeprisen fastsættes af kommunalbestyrelsen (§ 39, stk. 4)",
+   "beskrivelse": "BR18 § 39: gebyr efter tidsforbrug eller fast gebyr; timeprisen fastsættes af kommunalbestyrelsen (§ 39, stk. 4)",
    "belaeg": [
     {
      "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
@@ -271,6 +271,10 @@
     {
      "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
      "citat": "For disse småbygninger kan der opkræves et mindre, fast gebyr."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "citat": "kan kommunalbestyrelsen opgøre gebyrerne efter tidsforbrug eller opkræve et mindre, fast gebyr”. De nærmere regler er udmøntet i bygningsreglementets"
     }
    ]
   },
@@ -383,30 +387,6 @@
     {
      "url": "https://www.retsinformation.dk/api/pdf/256544",
      "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
-    }
-   ]
-  },
-  {
-   "from": "sty-social-og-boligstyrelsen",
-   "type": "udsteder",
-   "to": "kilde-parallelsamfundslister",
-   "beskrivelse": "Listen over omdannelsesområder pr. 1/12/2025 ligger på sbst.dk, og Social- og Boligstyrelsen står som kilde til opgørelsen, også i listen pr. 1/12/2026. Listerne offentliggøres efter almenboliglovens § 61 a hvert år den 1. december af ministeren for boligområdet.",
-   "belaeg": [
-    {
-     "url": "https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf",
-     "citat": "Efter almenboliglovens § 61 a, offentliggør boligministeren hvert år den 1. december de områder, der opfylder betingelserne for at være et omdannelsesområde."
-    },
-    {
-     "url": "https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf",
-     "citat": "Kilde: Social- og Boligstyrelsen baseret på udtræk fra Danmarks Statistiks forskerordning."
-    },
-    {
-     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
-     "citat": "offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
-    },
-    {
-     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
-     "citat": "Kilde: Social- og Boligstyrelsen baseret på udtræk fra Danmarks Statistiks forskerordning."
     }
    ]
   },
@@ -642,7 +622,7 @@
   {
    "id": "sty-bolig-og-planstyrelsen",
    "felt": "tidligere_navne",
-   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; sty-trafik-bygge-og-boligstyrelsen)",
+   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021)",
    "periode": "ca. 2016 – 2021-01-21",
    "belaeg": [
     {
@@ -670,7 +650,7 @@
   {
    "id": "sty-bolig-og-planstyrelsen",
    "felt": "hjemmel",
-   "tekst": "Oprettet som følge af kgl. res. af 21/1/2021 sammen med Indenrigs- og Boligministeriet; overtog bolig- og byggeriområdet fra Trafik-, Bygge- og Boligstyrelsen og planområdet fra Erhvervsstyrelsen. Opgaver og klageadgang fastsat i BEK nr. 945/2022 (i kraft 1/7/2022), som ophævede TBST-bekendtgørelsen fra 2020 og BOPL-bekendtgørelsen fra 2021. Nedlagt og delt ved kgl. res. af 15/12/2022: bygge- og boligdelen til Social- og Boligstyrelsen, planområdet til Plan- og Landdistriktsstyrelsen. Betegnelsen i de enkelte regelsæt er siden ændret til 'Social- og Boligstyrelsen', fx med virkning 27/2/2023 (BEK 176/2023)",
+   "tekst": "Oprettet som følge af kgl. res. af 21/1/2021 sammen med Indenrigs- og Boligministeriet; overtog bolig- og byggeriområdet fra Trafik-, Bygge- og Boligstyrelsen og planområdet fra Erhvervsstyrelsen. Opgaver og klageadgang fastsat i BEK nr. 945/2022 (i kraft 1/7/2022), som ophævede TBST-bekendtgørelsen fra 2020 og BOPL-bekendtgørelsen fra 2021. Nedlagt og delt ved kgl. res. af 15/12/2022: bygge- og boligdelen til Social- og Boligstyrelsen, planområdet til Plan- og Landdistriktsstyrelsen. I BEK nr. 1375 af 30/09/2022 blev betegnelsen ændret til 'Social- og Boligstyrelsen' med virkning 27/2/2023 (BEK 176/2023)",
    "belaeg": [
     {
      "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
@@ -707,6 +687,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2023/176",
      "citat": "Bekendtgørelsen træder i kraft den 27. februar 2023."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
+     "citat": "I bekendtgørelse nr. 1375 af 30. september 2022 om særlig støtte til almene boligorganisationers erhvervelse af erhvervsejendomme foretages følgende ændringer"
     }
    ]
   },
@@ -749,7 +733,7 @@
   {
    "id": "sty-social-og-boligstyrelsen",
    "felt": "tidligere_navne",
-   "navn": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, eget opslag i registeret: sty-bolig-og-planstyrelsen)",
+   "navn": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt)",
    "periode": "2021 – 2022-12-15",
    "belaeg": [
     {
@@ -769,35 +753,7 @@
   {
    "id": "sty-social-og-boligstyrelsen",
    "felt": "tidligere_navne",
-   "navn": "Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)",
-   "periode": "2021 – 2022-12-15 (betegnelsen ændret i regelsæt med virkning 27/2/2023)",
-   "belaeg": [
-    {
-     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
-     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
-    },
-    {
-     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
-     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
-    },
-    {
-     "url": "https://www.retsinformation.dk/api/pdf/239363",
-     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
-     "citat": "Overalt i bekendtgørelsen ændres »Bolig- og Planstyrelsen« til: »Social- og Boligstyrelsen«."
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
-     "citat": "Bekendtgørelsen træder i kraft den 27. februar 2023."
-    }
-   ]
-  },
-  {
-   "id": "sty-social-og-boligstyrelsen",
-   "felt": "tidligere_navne",
-   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)",
+   "navn": "Trafik-, Bygge- og Boligstyrelsen (bolig- og byggeriområdet)",
    "periode": "ca. 2016 – 2021-01-21",
    "belaeg": [
     {
@@ -811,26 +767,6 @@
     {
      "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
      "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
-    }
-   ]
-  },
-  {
-   "id": "sty-social-og-boligstyrelsen",
-   "felt": "tidligere_navne",
-   "navn": "Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)",
-   "periode": "2021-01-21 – 2022-12-15",
-   "belaeg": [
-    {
-     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
-     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
-    },
-    {
-     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
-     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
-    },
-    {
-     "url": "https://www.retsinformation.dk/api/pdf/239363",
-     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
     }
    ]
   },
@@ -947,26 +883,6 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2015/861",
      "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
-    }
-   ]
-  },
-  {
-   "id": "sty-trafik-bygge-og-boligstyrelsen",
-   "felt": "tidligere_navne",
-   "navn": "Trafik- og Byggestyrelsen",
-   "periode": "2015-07 – ca. 2016",
-   "belaeg": [
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2015/861",
-     "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2016/1028",
-     "citat": "Bekendtgørelse om offentliggørelse af bygningsreglement 2015 (BR15)"
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2017/718",
-     "citat": "Overalt i bilag I ændres »Trafik- og Byggestyrelsen« til »Trafik-, Bygge- og Boligstyrelsen«."
     }
    ]
   },
@@ -1155,5 +1071,5 @@
   }
  ],
  "huller": [],
- "noter": "Tidligere navne: navnene på a17-2138 og a17-2240 til 2243 indeholder interne bemærkninger om registeret, og samme forgænger står flere gange; de bør ryddes og slås sammen. Navnet \"Trafik- og Byggestyrelsen\" (a17-2254) står også som tidligere navn på Trafikstyrelsen. a17-3384: ministeren offentliggør listerne; kanten \"udsteder\" fra styrelsen bør vurderes, da min-social allerede har en udsteder-kant. a17-2244: belægget for at vejledninger er vejledende er en vejledning fra den tidligere styrelse på bygningsreglementet.dk."
+ "noter": "Tidligere navne: navnene på a17-2138 og a17-2240 til 2243 indeholder interne bemærkninger om registeret, og samme forgænger står flere gange; de bør ryddes og slås sammen. Navnet \"Trafik- og Byggestyrelsen\" (a17-2254) står også som tidligere navn på Trafikstyrelsen. a17-3384: ministeren offentliggør listerne; kanten \"udsteder\" fra styrelsen bør vurderes, da min-social allerede har en udsteder-kant. a17-2244: belægget for at vejledninger er vejledende er en vejledning fra den tidligere styrelse på bygningsreglementet.dk. To tidligere navne for Bolig- og Planstyrelsen på Social- og Boligstyrelsen er taget ud, fordi de er lagt sammen med et tredje i registret. Det tidligere navn Trafik- og Byggestyrelsen er taget ud, fordi det også står på Trafikstyrelsen og derfor ikke kan indføres. Tre tidligere navne er skrevet uden interne henvisninger. Rettelsen af kanten om lister over parallelsamfund er taget ud og indføres i hånden med lavere mærke, fordi styrelsen kun er vist som kilde til opgørelsen. Teksten om byggesagsgebyr følger nu ordlyden i BR18 § 39, der siger fast gebyr. Teksten om notifikation er begrænset til bekendtgørelsens egen fodnote. Navneændringen ved BEK 176/2023 er begrænset til den ene bekendtgørelse, den ændrer. Teksten siger nu, at BEK nr. 977/2024 er kommet efter vejledningen."
 }

@@ -50,7 +50,7 @@
    "from": "lov-kemikalieloven",
    "type": "hjemmel_for",
    "to": "bek-bekaempelsesmidler",
-   "beskrivelse": "BEK 952/2025 udstedt efter kemikalieloven (bl.a. § 35)",
+   "beskrivelse": "BEK 1516/2025 er udstedt efter kemikalieloven (bl.a. § 35).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/952",
@@ -59,6 +59,14 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/952",
      "citat": "§ 31, § 35, § 36, stk. 4, § 37, § 37 b, § 38 a, § 38 b, stk. 3, § 38 f, stk. 1, 2. pkt., § 41 a, § 42, stk. 1 og 2, § 42 a, § 43, § 43 a, § 44 a, stk. 4, § 45, § 46, § 51 c, § 55, stk. 1-3, § 56 og § 59, stk. 4 og 5, i lov om kemikalier, jf. lovbekendtgørelse nr. 6 af 4. januar 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "§ 31, § 35, § 36, stk. 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Bekendtgørelse om bekæmpelsesmidler"
     }
    ]
   },
@@ -442,7 +450,7 @@
    "from": "lov-naturbeskyttelsesloven",
    "type": "hjemmel_for",
    "to": "sty-miljoestyrelsen",
-   "beskrivelse": "Kystdirektoratet, der er en enhed i Miljøstyrelsen med fælles CVR (25798376), træffer afgørelser om dispensation fra strandbeskyttelseslinjen efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15 (og § 15 a, stk. 3 om mindre anlæg i lovlige haver). Afgørelserne offentliggøres på mst.dk, fx 2026-37050 og 2026-41243.",
+   "beskrivelse": "Kystdirektoratet, der er en del af Miljøstyrelsen med fælles CVR-nummer (25798376), træffer afgørelser om dispensation fra strandbeskyttelseslinjen efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15. Efter § 15 a, stk. 3, kan mindre bygninger og anlæg tæt på boligen opføres uden dispensation i lovligt etablerede haver. Afgørelserne offentliggøres på mst.dk, fx 2026-37050 og 2026-41243.",
    "belaeg": [
     {
      "url": "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
@@ -752,8 +760,8 @@
   {
    "id": "bek-spildevand",
    "felt": "opdatering",
-   "frekvens": "senest udstedt 27/11/2025",
-   "versionshistorik": "BEK 1317/2019 → BEK 2292/2020 → BEK 1393/2021 → BEK 532/2024 → BEK 866/2025 → BEK 1446/2025",
+   "frekvens": "senest udstedt 27/11/2025; under revision (2026)",
+   "versionshistorik": "BEK 1317/2019 → BEK 2292/2020 → BEK 1393/2021 → BEK 532/2024 → BEK 866/2025 → BEK 1446/2025. Miljøstyrelsen har igangsat en revision efter det reviderede byspildevandsdirektiv og påtænker at dele bekendtgørelsen op i fire (afgrænsningsnotat i høring 29/6-17/8 2026).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
@@ -778,6 +786,14 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
      "citat": "Bekendtgørelse nr. 866 af 20. juni 2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Miljøstyrelsen har på baggrund af vedtagelsen af det reviderede byspildevandsdirektiv 2 i 2024 igangsat udarbejdelsen af en revision til spildevandsbekendtgørelsen. Miljøstyrelsen påtænker i den forbindelse at dele den nuværende spildevandsbekendtgørelse op i fire separate bekendtgørelser."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Afgrænsningsnotatet er den 29. juni 2026 sendt i høring indtil den 17. august 2026"
     }
    ]
   },
@@ -900,7 +916,7 @@
   {
    "id": "min-miljoe",
    "felt": "hjemmel",
-   "tekst": "Kgl. resolution af 3. juni 2026 (suppleret af kgl. res. af 5. juni 2026); BEK nr. 514 af 08/06/2026 om ændring i forretningernes fordeling mellem ministrene (omdøbning fra Miljø- og Ligestillingsministeriet; affald afgivet til KEFM, ligestilling afgivet)",
+   "tekst": "Kgl. resolution af 3. juni 2026 (suppleret af kgl. res. af 5. juni 2026); BEK nr. 514 af 08/06/2026 om ændring i forretningernes fordeling mellem ministrene (omdøbning fra Miljø- og Ligestillingsministeriet; affald afgivet til KEFM, ligestilling afgivet; fiskeri tilført)",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/514",
@@ -921,6 +937,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/514",
      "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene 2026 2026-06-08 2026-06-10 2026-06-10 Valid 514"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
     }
    ]
   },
@@ -1049,7 +1069,7 @@
    "liste": [
     {
      "type": "afgørelse (fredning og erstatning)",
-     "bindende": "ukendt",
+     "bindende": "bindende",
      "note": "fredningsnævnet fastsætter også erstatning til ejere og brugere"
     },
     {
@@ -1073,6 +1093,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2024/927",
      "citat": "§ 66. Betingelser, der knyttes til en tilladelse, er bindende for ejere og indehavere af andre rettigheder over ejendommen uden hensyn til, hvornår retten er stiftet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Når der er sket offentlig bekendtgørelse efter § 40, stk. 2, skal fredningsbestemmelserne overholdes af alle og enhver, jf. dog § 50 a."
     }
    ]
   },
@@ -1162,11 +1186,19 @@
    "id": "plan-spildevandsplan",
    "felt": "opdatering",
    "frekvens": "løbende tillæg",
-   "versionshistorik": "Planen ajourføres løbende ved en generel revision eller ved tillæg.",
+   "versionshistorik": "Spildevandsbekendtgørelsen revideres i 2026 efter det reviderede byspildevandsdirektiv (afgrænsningsnotat i høring juli 2026).",
    "belaeg": [
     {
      "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
      "citat": "Spildevandsplanen skal løbende ajourføres i forhold til oplandsgrænser og forventet gennemførelse, enten ved en generel revision af den eksisterende spildevandsplan eller tillæg til den eksisterende spildevandsplan."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Miljøstyrelsen har på baggrund af vedtagelsen af det reviderede byspildevandsdirektiv 2 i 2024 igangsat udarbejdelsen af en revision til spildevandsbekendtgørelsen. Miljøstyrelsen påtænker i den forbindelse at dele den nuværende spildevandsbekendtgørelse op i fire separate bekendtgørelser."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Afgrænsningsnotatet er den 29. juni 2026 sendt i høring indtil den 17. august 2026"
     }
    ]
   },
@@ -1216,5 +1248,5 @@
   }
  ],
  "huller": [],
- "noter": "Noden bek-bekaempelsesmidler bærer navnet på den ophævede BEK 952/2025; den gældende er BEK 1516/2025. BEK 514/2026 § 2 lagde også fiskeri til Miljøministeriet, hvilket ministeriets hjemmeltekst ikke nævner."
+ "noter": "Noden bek-bekaempelsesmidler bærer navnet på den ophævede BEK 952/2025; den gældende er BEK 1516/2025. BEK 514/2026 § 2 lagde også fiskeri til Miljøministeriet, hvilket ministeriets hjemmeltekst ikke nævner. Oplysningen om den igangsatte revision af spildevandsbekendtgørelsen er sat tilbage med belæg. Den oprindelige værdi for spildevandsplanens opdatering er beholdt, fordi revisionen er vist på Miljøstyrelsens side. Den oprindelige værdi for fredningsnævnenes dokumenttyper er beholdt; naturbeskyttelseslovens § 41, stk. 1, er føjet til belægget. Overførslen af fiskeri til Miljøministeriet er tilføjet. Kanten fra kemikalieloven til bekendtgørelsen om bekæmpelsesmidler nævner nu den gældende bekendtgørelse nr. 1516/2025. Teksten om strandbeskyttelse siger nu, at § 15 a, stk. 3, gælder uden dispensation."
 }

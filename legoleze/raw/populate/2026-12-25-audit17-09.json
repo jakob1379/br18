@@ -83,6 +83,10 @@
     {
      "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
      "citat": "Europa-Kommissionen offentliggør listen over harmoniserede standarder."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-6-2023-INIT/en/pdf",
+     "citat": "A product within the scope of this Regulation which is in conformity with the common specifications established by implementing acts referred to in paragraph 3, or parts thereof, shall be presumed to be in conformity with the essential health and safety requirements"
     }
    ]
   },
@@ -274,7 +278,7 @@
    "from": "sty-erhvervsstyrelsen",
    "type": "tilsyn",
    "to": "eu-dir-2014-35",
-   "beskrivelse": "Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026) markedsovervåger el-produkter. Elektrisk materiel er omfattet af produktloven (LBK nr. 22/2026), og elmaterielbekendtgørelsen gennemfører lavspændingsdirektivet. Tilsynet gælder produkter og økonomiske aktører, ikke selve direktivet.",
+   "beskrivelse": "Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026) markedsovervåger el-produkter; elektrisk materiel er defineret i produktloven (LBK 22/2026), og elmaterielbekendtgørelsen henviser til lavspændingsdirektivet. Tilsynet gælder produkter og økonomiske aktører, ikke selve direktivet.",
    "belaeg": [
     {
      "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
@@ -299,6 +303,10 @@
     {
      "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
      "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "3) Elektrisk materiel: Materiel af enhver art, der indgår i eller er beregnet til at indgå i eller blive tilsluttet et elektrisk anlæg eller en elektrisk installation"
     }
    ]
   },
@@ -466,27 +474,7 @@
     },
     {
      "url": "https://www.retsinformation.dk/eli/lta/2022/811",
-     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
-    }
-   ]
-  },
-  {
-   "from": "sty-sikkerhedsstyrelsen",
-   "type": "udsteder",
-   "to": "bek-atex-produkter",
-   "beskrivelse": "BEK nr. 811 af 03/06/2022 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet. Sikkerhedsstyrelsen indgår fra 1/1/2026 i Erhvervsstyrelsen. Bekendtgørelsen blev ophævet 30/5/2026 ved BEK nr. 484 af 28/05/2026.",
-   "belaeg": [
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
-     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
-     "citat": "§ 53. Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
-    },
-    {
-     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
-     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+     "citat": "Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
     }
    ]
   },
@@ -498,7 +486,7 @@
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2024/727",
-     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000069"
+     "citat": "Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000069"
     },
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/486",
@@ -530,17 +518,6 @@
  "rettelser": [
   {
    "id": "bek-atex-produkter",
-   "felt": "hjemmel",
-   "tekst": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning (produktloven) med senere ændringer – ikke arbejdsmiljøloven",
-   "belaeg": [
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
-     "citat": "I medfør af § 8, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021 og lov nr. 2396 af 14. december 2021, fastsættes efter bemyndigelse:"
-    }
-   ]
-  },
-  {
-   "id": "bek-atex-produkter",
    "felt": "dokumenttyper",
    "liste": [
     {
@@ -551,31 +528,16 @@
    ],
    "belaeg": [
     {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
      "citat": "§ 1. Denne bekendtgørelse finder anvendelse på følgende, som herefter benævnes produkter: 1) Materiel og sikringssystemer beregnet til anvendelse i en potentielt eksplosiv atmosfære. 2) Sikkerheds-, kontrol- og reguleringsanordninger beregnet til anvendelse uden for en potentielt eksplosiv atmosfære, men som er nødvendige, eller som bidrager til, at materiel og sikringssystemer kan fungere sikkert i forbindelse med eksplosionsrisici. 3) Komponenter beregnet til indbygning i materiel og sikringssystemer, som omhandlet i nr. 1."
     },
     {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
      "citat": "1) Medicinsk udstyr beregnet til anvendelse i et medicinsk miljø."
     },
     {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
-     "citat": "4) Personlige værnemidler, som er omfattet af Europa-Parlamentets og Rådets forordning om personlige værnemidler. 5) Søgående skibe og mobile offshore-enheder og udstyr om bord på sådanne skibe eller enheder."
-    }
-   ]
-  },
-  {
-   "id": "bek-atex-produkter",
-   "felt": "url",
-   "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/811",
-   "belaeg": [
-    {
      "url": "https://www.retsinformation.dk/eli/lta/2026/484",
-     "citat": "§ 53. Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
-     "citat": "I medfør af § 8, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021 og lov nr. 2396 af 14. december 2021, fastsættes efter bemyndigelse:"
+     "citat": "4) Personlige værnemidler, som er omfattet af Europa-Parlamentets og Rådets forordning om personlige værnemidler. 5) Søgående skibe og mobile offshore-enheder og udstyr om bord på sådanne skibe eller enheder."
     }
    ]
   },
@@ -762,7 +724,7 @@
    "felt": "identifikatorer",
    "eli": "http://data.europa.eu/eli/reg/2023/1230/oj",
    "celex": "32023R1230",
-   "andet": "Vedtaget 14/6/2023; EUT L 165 af 29/6/2023; berigtigelse EUT L 169 af 4/7/2023; ophæver 73/361/EØF og fra 20/1/2027 2006/42/EF; ændret ved forordning (EU) 2024/2748 (nødprocedurer) og (EU) 2026/1744 (digital omnibus om AI)",
+   "andet": "Vedtaget 14/6/2023; EUT L 165 af 29/6/2023; berigtiget om anvendelsesdatoerne; ophæver 73/361/EØF og fra 20/1/2027 2006/42/EF; ændret ved forordning (EU) 2024/2748 (nødprocedurer) og (EU) 2026/1744 (digital omnibus om AI)",
    "belaeg": [
     {
      "url": "https://data.consilium.europa.eu/doc/document/PE-30-2026-REV-1/en/pdf",
@@ -807,37 +769,6 @@
     {
      "url": "https://data.consilium.europa.eu/doc/document/ST-13206-2026-INIT/en/pdf",
      "citat": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230"
-    }
-   ]
-  },
-  {
-   "id": "kilde-sik-dk",
-   "felt": "hjemmel",
-   "tekst": "Sitet havde ingen selvstændig hjemmel. Det formidlede bl.a. regler efter elsikkerhedsloven (LBK nr. 57 af 19. januar 2026, hvor Erhvervsstyrelsen står som ansvarlig myndighed) samt gas-, autorisations- og produktsikkerhedsregler. Sik.dk lukkede 18/12/2026, og indholdet samles nu på erhvervsstyrelsen.dk.",
-   "belaeg": [
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
-     "citat": "§ 13. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
-    },
-    {
-     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
-     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
-    },
-    {
-     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
-     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside."
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
-     "citat": "§ 12. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
-     "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
-    },
-    {
-     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
-     "citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
     }
    ]
   },
@@ -900,11 +831,19 @@
    "id": "lov-produktloven",
    "felt": "opdatering",
    "frekvens": "ved lovændring",
-   "versionshistorik": "Ændret 2021, 2024 og 2025 (senest lov 708/2025); genbekendtgjort som LBK 22/2026",
+   "versionshistorik": "Ændret 2021, 2024 og 2025 (senest lov 708/2025); genbekendtgjort som LBK 22/2026. Lov nr. 1288 af 15/12/2026 ændrer loven fra 1/1/2027",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/22",
      "citat": "Herved bekendtgøres lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning med de ændringer, der følger af § 1 i lov nr. 782 af 4. maj 2021, § 2 i lov nr. 2396 af 14. december 2021, § 3 i lov nr. 412 af 23. april 2024, § 2 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 708 af 20. juni 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+     "citat": "§ 4 Loven træder i kraft den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22/pdf",
+     "citat": "A20260128830 2026-12-15 Lov om ændring af lov om produkter og markedsovervågning"
     }
    ]
   },
@@ -960,8 +899,12 @@
    "felt": "dokumenttyper",
    "liste": [
     {
-     "type": "lovforslag/lov",
+     "type": "lov",
      "bindende": "bindende"
+    },
+    {
+     "type": "lovforslag",
+     "bindende": "ukendt"
     },
     {
      "type": "bekendtgørelse",
@@ -1210,5 +1153,5 @@
   }
  ],
  "huller": [],
- "noter": "Lov nr. 1288/2026 ændrer produktloven fra 1. januar 2027 og er ikke indarbejdet. Kravene i forordning (EU) 2024/3110 gælder endnu ikke for nogen varefamilie. BEK nr. 956/2026 om maskinforordningen træder i kraft 20. januar 2027. Sik.dk lukkede 18. december 2026."
+ "noter": "Lov nr. 1288/2026 ændrer produktloven fra 1. januar 2027 og er ikke indarbejdet. Kravene i forordning (EU) 2024/3110 gælder endnu ikke for nogen varefamilie. BEK nr. 956/2026 om maskinforordningen træder i kraft 20. januar 2027. Sik.dk lukkede 18. december 2026. Rettelsen af adressen på bekendtgørelsen om produkter til eksplosiv atmosfære er taget ud, fordi noden nu beskriver BEK nr. 484/2026, som adressen allerede peger på. Hjemlen for bekendtgørelsen om produkter til eksplosiv atmosfære er taget ud, fordi feltet nu beskriver BEK nr. 484/2026 og ikke den efterprøvede tekst. Kanten fra Sikkerhedsstyrelsen som udsteder af bekendtgørelsen om produkter til eksplosiv atmosfære er taget ud, fordi noden nu beskriver BEK nr. 484/2026. Belægget for dokumenttypen er flyttet til den gældende BEK nr. 484/2026, som har samme ordlyd. Rettelsen af hjemlen for sik.dk er taget ud og indføres i hånden med lavere mærke, fordi fraværet af en selvstændig hjemmel ikke er vist. Berigtigelsen af maskinforordningen nævnes uden nummer og dato, fordi de ikke er vist. Den oprindelige tekst om lavspændingsdirektivet er beholdt; produktlovens § 4, nr. 3, definerer elektrisk materiel. Lov og lovforslag er delt i to dokumenttyper, fordi et lovforslag ikke er bindende. Belæg for virkningen af fælles specifikationer efter maskinforordningen er tilføjet. Den vedtagne ændring af produktloven fra 1/1/2027 er nævnt som kommende."
 }

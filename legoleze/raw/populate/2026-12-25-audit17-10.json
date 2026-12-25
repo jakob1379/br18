@@ -347,6 +347,10 @@
     {
      "url": "https://fvm.dk/Media/638484367761436684/NMKN_aarsrapport_2016.pdf",
      "citat": "Derudover vil det nuværende Natur- og Miljøklagenævn den 1. februar 2017 blive nedlagt, som i stedet vil blive etableret i Planklagenævnet og Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484363209469132/Aarsrapport_2015_-_Foedevareministeriets_departement_2016-02-29.docx.pdf",
+     "citat": "Ved kongelig resolution af 28. juni 2015 er det besluttet, at Miljøministeriet og Ministeriet for Fødevarer, Landbrug og Fiskeri sammenlægges til Miljø- og Fødevareministeriet"
     }
    ]
   },
@@ -521,7 +525,7 @@
   {
    "id": "naevn-byggeklageenheden",
    "felt": "tidligere_navne",
-   "navn": "Statsforvaltningen (byggeklagefunktionen; forgænger med eget opslag i registeret: org-statsforvaltningen)",
+   "navn": "Statsforvaltningen (byggeklagefunktionen)",
    "periode": "–2018-12-31 (overtaget af Nævnenes Hus 1/1/2019)",
    "belaeg": [
     {
@@ -621,11 +625,11 @@
   {
    "id": "naevn-byggeklageenheden",
    "felt": "url",
-   "vaerdi": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-ejere",
+   "vaerdi": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
    "belaeg": [
     {
-     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-ejere",
-     "citat": "Information om sagens behandling i Byggeklageenheden"
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenhedens afgørelsesportal Her finder du afgørelser fra Byggeklageenheden."
     }
    ]
   },
@@ -696,7 +700,6 @@
    "id": "naevn-byggeklageenheden",
    "felt": "opdatering",
    "frekvens": "Afgørelser dateret bl.a. 15. november 2024 og 29. april 2026",
-   "versionshistorik": "ingen",
    "belaeg": [
     {
      "url": "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf",
@@ -711,7 +714,7 @@
   {
    "id": "naevn-miljoe-og-foedevareklagenaevnet",
    "felt": "tidligere_navne",
-   "navn": "Natur- og Miljøklagenævnet (miljø- og natursagerne; eget opslag i registeret: naevn-natur-og-miljoeklagenaevnet)",
+   "navn": "Natur- og Miljøklagenævnet (miljø- og natursagerne)",
    "periode": "2011 – 2017-01-31",
    "belaeg": [
     {
@@ -735,7 +738,7 @@
   {
    "id": "naevn-miljoe-og-foedevareklagenaevnet",
    "felt": "tidligere_navne",
-   "navn": "Klagecenter for Fødevarer, Landbrug og Fiskeri (fødevare-, landbrugs- og fiskerisagerne; eget opslag i registeret: naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri)",
+   "navn": "Klagecenter for Fødevarer, Landbrug og Fiskeri (fødevare-, landbrugs- og fiskerisagerne)",
    "periode": "–2017-01-31",
    "belaeg": [
     {
@@ -862,7 +865,7 @@
    "id": "naevn-miljoe-og-foedevareklagenaevnet",
    "felt": "opdatering",
    "frekvens": "løbende",
-   "versionshistorik": "Enkeltafgørelser (ikke versioneret). Fra 1/1/2026 gælder BEK nr. 1555/2025 om mål for sagsbehandlingstider i MFKN, PKN og EKN (erstatter bekendtgørelsen fra april 2025).",
+   "versionshistorik": "Fra 1/1/2026 gælder BEK nr. 1555/2025 om mål for sagsbehandlingstider i MFKN, PKN og EKN (erstatter bekendtgørelsen fra april 2025).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2017/131",
@@ -875,6 +878,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1555",
      "citat": "Bekendtgørelse nr. 346 af 3. april 2025 om mål for sagsbehandlingstider i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet"
     }
    ]
   },
@@ -1078,7 +1085,7 @@
   {
    "id": "naevn-naturklagenaevnet",
    "felt": "hjemmel",
-   "tekst": "Nedsat med hjemmel i § 79 i lov nr. 9 af 3. januar 1992 om naturbeskyttelse (naturbeskyttelseslovens kapitel om Naturklagenævnet, §§ 79-84). Nævnet afløste Overfredningsnævnet pr. 1/7/1992. §§ 79-84 blev ophævet ved lov nr. 484 af 11/05/2010 om Natur- og Miljøklagenævnet, som overtog opgaverne fra 1/1/2011. Verserende sager blev færdigbehandlet af det nye nævn.",
+   "tekst": "Nedsat med hjemmel i § 79 i lov nr. 9 af 3. januar 1992 om naturbeskyttelse (naturbeskyttelseslovens kapitel om Naturklagenævnet, §§ 79-84). Nævnet afløste Overfredningsnævnet pr. 1/7/1992. §§ 79-84 blev ophævet ved lov nr. 484 af 11/05/2010, og Natur- og Miljøklagenævnet (lov nr. 483 af 11/05/2010) overtog opgaverne fra 1/1/2011. Verserende sager blev færdigbehandlet af det nye nævn.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2009/933",
@@ -1107,6 +1114,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
      "citat": "§ 28, stk. 1, affattes således: Stk. 1. Loven træder i kraft den 1. januar 2011 jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/483",
+     "citat": "§ 1. Natur- og Miljøklagenævnet er klagemyndighed for administrative afgørelser inden for natur- og miljøområdet"
     }
    ]
   },
@@ -1128,7 +1139,7 @@
   {
    "id": "naevn-naturklagenaevnet",
    "felt": "opdatering",
-   "frekvens": "Ophørt 31/12/2010. Natur- og Miljøklagenævnet (lov nr. 484 af 11/05/2010) overtog fra 1/1/2011 og færdigbehandlede de verserende sager.",
+   "frekvens": "Ophørt 31/12/2010. Natur- og Miljøklagenævnet (lov nr. 483 af 11/05/2010) overtog fra 1/1/2011 og færdigbehandlede de verserende sager.",
    "versionshistorik": "ikke relevant (nedlagt organ)",
    "belaeg": [
     {
@@ -1142,17 +1153,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
      "citat": "§ 28, stk. 1, affattes således: Stk. 1. Loven træder i kraft den 1. januar 2011 jf. dog stk. 2."
-    }
-   ]
-  },
-  {
-   "id": "sty-groen-arealomlaegning-og-vandmiljoe",
-   "felt": "hjemmel",
-   "tekst": "Oprettet administrativt i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen ved etableringen af Ministeriet for Grøn Trepart",
-   "belaeg": [
+    },
     {
-     "url": "https://sgavmst.dk/media/icmdvncv/afgoerelse-om-ikke-miljoevurderingsplligt-skovetablering-ved-goerloese-skov.pdf",
-     "citat": "Væsentlige dele af Landbrugsstyrelsen og Miljøstyrelsen er blevet til Styrelsen for Grøn Arealomlægning og Vandmiljø. Styrelsen hører under Ministeriet for Grøn Trepart."
+     "url": "https://www.retsinformation.dk/eli/lta/2010/483",
+     "citat": "§ 1. Natur- og Miljøklagenævnet er klagemyndighed for administrative afgørelser inden for natur- og miljøområdet"
     }
    ]
   },
@@ -1189,5 +1193,5 @@
   }
  ],
  "huller": [],
- "noter": "Tidligere navne på Byggeklageenheden og Miljø- og Fødevareklagenævnet indeholder interne id'er og bør ryddes op; tre tidligere navne på Byggeklageenheden dækker det samme."
+ "noter": "Tidligere navne på Byggeklageenheden og Miljø- og Fødevareklagenævnet indeholder interne id'er og bør ryddes op; tre tidligere navne på Byggeklageenheden dækker det samme. Tre tidligere navne er skrevet uden interne henvisninger. Byggeklageenhedens adresse er enhedens forside og ikke undersiden til ejere. Byggeklageenhedens versionshistorik er udeladt, fordi fraværet af en sådan ikke er vist. Bemærkningen om manglende versionering af Miljø- og Fødevareklagenævnets afgørelser er udeladt, og forretningsordenens titel er føjet til belægget. Loven om Natur- og Miljøklagenævnet er nr. 483/2010; nr. 484/2010 er følgeloven. Belæg for ministeriernes sammenlægning i 2015 er tilføjet. Rettelsen af hjemlen for Styrelsen for Grøn Arealomlægning og Vandmiljø er taget ud og indføres i hånden med lavere mærke, fordi oprettelsesmåden og året ikke er vist på en officiel side."
 }

@@ -151,5 +151,122 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Formålet med vejledningerne er vist, men ingen side siger, at de mangler en selvstændig hjemmel."
+ },
+ {
+  "id": "a17-2208",
+  "batch": "07",
+  "element": "sty-miljoestyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Journalformatet og styrelsens CVR-nummer er vist, men Kystdirektoratets tidligere CVR-nummer kan ikke ses, fordi årsrapporterne ikke kan hentes."
+ },
+ {
+  "id": "a17-2069",
+  "batch": "08",
+  "element": "std-ds-432",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaven og de to tillæg er vist på ds.dk, men varenumrene og tilbagetrækningen af de ældre udgaver kan ikke ses."
+ },
+ {
+  "id": "a17-1212",
+  "batch": "09",
+  "element": "kilde-sik-dk",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Reglerne, tilsynsmyndigheden og lukningen er vist, men ingen side siger, at stedet ikke havde en selvstændig hjemmel."
+ },
+ {
+  "id": "a17-1213",
+  "batch": "09",
+  "element": "kilde-sik-dk",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Domænet og lukningen 18/12/2026 er vist, men underdomænet pp.sik.dk og adresseformerne kan ikke ses, fordi stedet er lukket."
+ },
+ {
+  "id": "a17-3350",
+  "batch": "09",
+  "element": "sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsens dataansvar er vist, men samarbejdsaftalen fra 2021 og hvem der driver siden 'Nye regler', er ikke vist."
+ },
+ {
+  "id": "a17-2174",
+  "batch": "10",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At styrelsen er dannet af dele af de to styrelser, er vist, men året 2024 og oprettelsesmåden står ikke på en officiel side, der kan læses."
+ },
+ {
+  "id": "a17-3384",
+  "batch": "11",
+  "element": "sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsen står som kilde til opgørelsen, men det er ministeren, der offentliggør listerne; at styrelsen udsteder dem, er kun delvist vist."
+ },
+ {
+  "id": "a17-0918",
+  "batch": "12",
+  "element": "eu-reg-2012-1025",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Dato, EUT-sted og anvendelse er vist, men CELEX-nummeret, ELI-adressen og de konsoliderede udgaver står ikke som tekst på nogen læst side."
+ },
+ {
+  "id": "a17-0700",
+  "batch": "13",
+  "element": "eu-dir-2010-31",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT-sted, frister og ophævelse er vist, men ELI-adressen og slutsiden 35 står ikke som tekst på nogen læst side."
+ },
+ {
+  "id": "a17-0890",
+  "batch": "13",
+  "element": "eu-publikationskontoret",
+  "felt": "licens",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Genbrugsretten og afgørelse 2011/833/EU er vist, men forbuddet mod forvanskning, samtykket til logoet og C(2019) 1655 er ikke vist som EUR-Lex' vilkår."
+ },
+ {
+  "id": "a17-1008",
+  "batch": "13",
+  "element": "eu-reg-2025-656",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, vedtagelse, hjemmel, EUT-sted og anvendelse er vist, men ELI-adressen og berigtigelsens dato 10/3/2026 står kun i skjulte data."
+ },
+ {
+  "id": "a17-1110",
+  "batch": "13",
+  "element": "kilde-eu-tidende",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgivelsen akt for akt og signaturen er vist, men de tre trykte autentiske udgaver og de tidligere daglige numre er ikke vist."
+ },
+ {
+  "id": "a17-1117",
+  "batch": "13",
+  "element": "kilde-eurlex",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At EUR-Lex opdateres dagligt, er vist, men udgivelsesdagene, visningen med fed og markeringen siden marts 2024 er ikke vist."
  }
 ]

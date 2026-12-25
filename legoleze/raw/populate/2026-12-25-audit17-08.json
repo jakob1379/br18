@@ -191,6 +191,14 @@
     {
      "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
      "citat": "I dag sender Social- og Boligstyrelsen de første fire nye nationale annekser til Eurocodes i teknisk høring."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Høringen omfatter nationale annekser (NA) vedrørende sikkerhed, beton, kraner og stål"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Frist for bemærkninger: mandag den 1. september 2026."
     }
    ]
   },
@@ -315,7 +323,7 @@
   {
    "id": "fond-danak",
    "felt": "hjemmel",
-   "tekst": "Udpeget som Danmarks nationale akkrediteringsorgan efter forordning (EF) nr. 765/2008 ved 'bekendtgørelse om udpegning af det nationale akkrediteringsorgan' (BEK nr. 1230 af 11/12/2009). Enheden har siden 1973 godkendt laboratorier, først under navnet Statens Tekniske Prøvenævn; DANAK blev i 2002 stiftet som en uafhængig erhvervsdrivende fond, Den Danske Akkrediteringsfond. Akkrediteringsorganet hører under Erhvervsministeriet. På byggeområdet: BEK 1744/2025 lægger vurdering, notifikation og overvågning af notificerede organer for byggevarer til DANAK (§ 2, stk. 2), og certificeringsbekendtgørelsen (§ 3) kræver, at certificeringsorganer akkrediteres efter DS/EN ISO/IEC 17024 af DANAK eller et tilsvarende akkrediteringsorgan, der har underskrevet EA's eller IAF's multilaterale aftale om gensidig anerkendelse.",
+   "tekst": "Udpeget som Danmarks nationale akkrediteringsorgan efter forordning (EF) nr. 765/2008 ved 'bekendtgørelse om udpegning af det nationale akkrediteringsorgan' (BEK nr. 1230 af 11/12/2009). Enheden har siden 1973 godkendt laboratorier, først under navnet Statens Tekniske Prøvenævn; DANAK blev i 2002 stiftet som en uafhængig erhvervsdrivende fond, Den Danske Akkrediteringsfond. DANAK er ifølge sin egen side udpeget af Erhvervsstyrelsen under Erhvervsministeriet. På byggeområdet: BEK 1744/2025 lægger vurdering, notifikation og overvågning af notificerede organer for byggevarer til DANAK (§ 2, stk. 2), og certificeringsbekendtgørelsen (§ 3) kræver, at certificeringsorganer akkrediteres efter DS/EN ISO/IEC 17024 af DANAK eller et tilsvarende akkrediteringsorgan, der har underskrevet EA's eller IAF's multilaterale aftale om gensidig anerkendelse.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
@@ -471,7 +479,7 @@
     "betalingsmur",
     "HTML"
    ],
-   "note": "Standarder købes via ds.dk. DS har et læserum i webshoppen, hvor bestemte harmoniserede standarder kan læses i read-only efter registrering (over 400 standarder ifølge DI, januar 2026). CEN og CENELEC har gjort dem tilgængelige efter EU-Domstolens dom i sag C-588/21 P.",
+   "note": "Standarder købes via ds.dk. DS har et læserum, hvor over 400 standarder kan læses i read-only (ifølge DI, januar 2026). CEN og CENELEC har efter EU-Domstolens dom i sag C-588/21 P gjort en række harmoniserede standarder tilgængelige i læserummet. Læseadgang kræver registrering.",
    "belaeg": [
     {
      "url": "https://ds.dk/en/standards/buy-standards",
@@ -488,6 +496,10 @@
     {
      "url": "https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder",
      "citat": "Kommissionen har vurderet anmodningerne, og CEN-CENELEC har på den baggrund gjort 68 harmoniserede standarder, som kan have offentlighedens interesse, tilgængelige i læserummet."
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder",
+     "citat": "Alle kan få læseadgang, når de har registeret sig."
     }
    ]
   },
@@ -730,7 +742,7 @@
    "id": "std-ds-en-iso-iec-17024",
    "felt": "opdatering",
    "frekvens": "ISO's systematiske revisionscyklus (2012-udgaven blev bekræftet ved review i 2018)",
-   "versionshistorik": "ISO/IEC 17024:2012 (2. udgave) er afløst af ISO/IEC 17024:2026, udgivet i marts 2026. Nyt er bl.a. krav ved brug af kunstig intelligens, et nyt punkt om risici og muligheder (punktet om forebyggende handlinger er udgået) og udbyggede krav til eksaminationstilsyn. Akkreditering efter 2012-udgaven skal ifølge DANAK ophøre senest 31.3.2029. EN ISO/IEC 17024:2026 har status 'standard published' fra 22.4.2026 (publiceret 18.5.2026), og ISO/IEC 17024:2012 er trukket tilbage 31.3.2026. DIN EN ISO/IEC 17024:2026-07 erstatter 2012-udgaven.",
+   "versionshistorik": "ISO/IEC 17024:2012 (2. udgave) er afløst af ISO/IEC 17024:2026, udgivet i marts 2026. Nyt er bl.a. krav ved brug af kunstig intelligens, et nyt punkt om risici og muligheder (punktet om forebyggende handlinger er udgået) og udbyggede krav til eksaminationstilsyn. Akkreditering efter 2012-udgaven skal ifølge DANAK ophøre senest 31.3.2029. EN ISO/IEC 17024:2026 har status 'standard published' fra 22.4.2026 (publiceret 18.5.2026), og EN ISO/IEC 17024:2012 er trukket tilbage. ISO/IEC 17024:2012 er trukket tilbage 31.3.2026. DIN EN ISO/IEC 17024:2026-07 erstatter 2012-udgaven.",
    "belaeg": [
     {
      "url": "https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf",
@@ -767,6 +779,10 @@
     {
      "url": "https://www.dinmedia.de/en/standard/din-en-iso-iec-17024/401711098",
      "citat": "This document replaces DIN EN ISO/IEC 17024:2012-11"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-iso-iec-17024-2026",
+     "citat": "PREVIOUSLY WITHDRAWN EN ISO/IEC 17024:2012"
     }
    ]
   },
@@ -957,7 +973,7 @@
    "id": "std-eurocodes",
    "felt": "opdatering",
    "frekvens": "Ved ny Eurocode-generation (CEN/TC 250) og ved revision af de danske nationale annekser",
-   "versionshistorik": "2. generation (mandat M/515, påbegyndt 2016): de endelige tekster stilles til rådighed for de nationale standardiseringsorganer senest 30.3.2026 (DAV), hver del skal være publiceret senest 30.9.2027 (DoP), og modstridende 1. generationsdele trækkes tilbage senest 30.3.2028 (DoW). EN 1990:2023 er publiceret, og ifølge DS var DS/EN 1996-1-1:2022 den første 2. generationsdel i Danmark. Social- og Boligstyrelsen har sendt udkast til nye DK NA (bl.a. DS/EN 1990, beton, stål og last fra kraner og maskiner) i teknisk høring med frist 1.9.2026. Annekserne udarbejdes af ekspertarbejdsgrupper på styrelsens vegne. EN 1990 DK NA:2024 er listet på bygningsreglementet.dk.",
+   "versionshistorik": "2. generation (mandat M/515, påbegyndt 2016): de endelige tekster stilles til rådighed for de nationale standardiseringsorganer senest 30.3.2026 (DAV), hver del skal være publiceret senest 30.9.2027 (DoP), og modstridende 1. generationsdele trækkes tilbage senest 30.3.2028 (DoW). EN 1990:2023 blev publiceret 17/7/2023 og er ifølge Genorma trukket tilbage 18/3/2026, og ifølge DS var DS/EN 1996-1-1:2022 den første 2. generationsdel i Danmark. Social- og Boligstyrelsen har sendt udkast til nye DK NA (bl.a. DS/EN 1990, beton, stål og last fra kraner og maskiner) i teknisk høring med frist 1.9.2026. Annekserne udarbejdes af ekspertarbejdsgrupper på styrelsens vegne. EN 1990 DK NA:2024 er listet på bygningsreglementet.dk.",
    "belaeg": [
     {
      "url": "https://structurescentre.com/eurocodes-evolution-timeline-for-the-second-generation-and-the-uks-strategy/",
@@ -978,6 +994,18 @@
     {
      "url": "https://www.sbst.dk/byggeri/eurocodes-og-nationale-annekser/arbejdet-med-udviklingen-af-nye-nationale-annekser-til-eurocodes",
      "citat": "Arbejdet gennemføres af Social- og Boligstyrelsens oprettede arbejdsgrupper."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Høringen omfatter nationale annekser (NA) vedrørende sikkerhed, beton, kraner og stål"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Frist for bemærkninger: mandag den 1. september 2026."
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-1990-2023",
+     "citat": "Withdrawal effective Mar 18, 2026"
     }
    ]
   },
@@ -1317,5 +1345,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Teksten om DANAK's hjemmel følger nu DANAK's egen ordlyd om udpegningen. Tallet på over 400 standarder står nu for hele læserummet, og kravet om registrering har fået belæg. Tilbagetrækningen af EN ISO/IEC 17024:2012 er sat tilbage med belæg. Belæg for høringsfristen og for de fire annekser er tilføjet. Teksten om eurocodes nævner nu, at udgaven EN 1990:2023 er trukket tilbage."
 }

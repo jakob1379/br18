@@ -152,5 +152,369 @@
   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-beredskabsstyrelsen",
   "handling": "bekraeft",
   "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-2837",
+  "batch": "07",
+  "hvor": "kant lov-kemikalieloven|hjemmel_for|bek-bekaempelsesmidler",
+  "handling": "bekraeft",
+  "grund": "Status er ikke ændret: noden følger den gældende BEK 1516/2025, og kun den tidligere BEK 952/2025 er ophævet."
+ },
+ {
+  "id": "a17-1783",
+  "batch": "07",
+  "hvor": "naevn-fredningsnaevn.opdatering",
+  "handling": "ret",
+  "grund": "Feltet om opdatering beskriver medlemmernes valgperiode. Hvor ofte afgørelser offentliggøres, er ikke vist."
+ },
+ {
+  "id": "a17-1782",
+  "batch": "07",
+  "hvor": "naevn-fredningsnaevn.dokumenttyper",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Hovedudsagnet er vist. At erstatningsdelen er bindende, er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2067",
+  "batch": "08",
+  "hvor": "std-ds-432.url",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Det manglende citat ligger kun i sidens skjulte data og kan ikke findes i den synlige tekst. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2339",
+  "batch": "08",
+  "hvor": "vejl-br18-brandvejledninger.dokumenttyper",
+  "handling": "ret",
+  "grund": "Bindingen er sat til ukendt, som kontrollen fandt. En anden vejledning til BR18 kalder sig 'ikke juridisk bindende', så vurderingen kan samles for alle vejledninger."
+ },
+ {
+  "id": "a17-2345",
+  "batch": "08",
+  "hvor": "vejl-br18-vejledninger.dokumenttyper",
+  "handling": "ret",
+  "grund": "Bindingen er sat til ukendt, som kontrollen fandt. En anden vejledning til BR18 kalder sig 'ikke juridisk bindende', så vurderingen kan samles for alle vejledninger."
+ },
+ {
+  "id": "a17-2103",
+  "batch": "08",
+  "hvor": "std-eurocodes.opdatering",
+  "handling": "bekraeft",
+  "grund": "At revisionen begyndte i 2016, er ikke vist."
+ },
+ {
+  "id": "a17-0967",
+  "batch": "09",
+  "hvor": "eu-reg-2023-1230.identifikatorer",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist. Berigtigelsens nummer L 169 er udeladt."
+ },
+ {
+  "id": "a17-0286",
+  "batch": "09",
+  "hvor": "bek-maskinforordning-supplerende.katalog_id",
+  "handling": "ret",
+  "grund": "Nodens henvisning til kataloget peger stadig på BEK 956/2026, som først træder i kraft 20/1/2027. Den er ikke ændret her, fordi BEK 727/2024 skal kunne findes i kataloget først."
+ },
+ {
+  "id": "a17-0046",
+  "batch": "09",
+  "hvor": "bek-atex-produkter.url",
+  "handling": "ret",
+  "grund": "ændret siden udtrækket: noden beskriver nu en anden bekendtgørelse (BEK 484/2026)"
+ },
+ {
+  "id": "a17-0044",
+  "batch": "09",
+  "hvor": "bek-atex-produkter.hjemmel",
+  "handling": "bekraeft",
+  "grund": "ændret siden udtrækket: noden beskriver nu en anden bekendtgørelse (BEK 484/2026)"
+ },
+ {
+  "id": "a17-3372",
+  "batch": "09",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-atex-produkter",
+  "handling": "ret",
+  "grund": "ændret siden udtrækket: noden beskriver nu en anden bekendtgørelse (BEK 484/2026)"
+ },
+ {
+  "id": "a17-0965",
+  "batch": "09",
+  "hvor": "eu-reg-2023-1230.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2563",
+  "batch": "09",
+  "hvor": "kant eu-reg-2023-1230|henviser_til|std-harmoniserede-standarder",
+  "handling": "bekraeft",
+  "grund": "Sætningen om, at ikke alle harmoniserede standarder er opført i EU-Tidende, har intet særskilt citat."
+ },
+ {
+  "id": "a17-1212",
+  "batch": "09",
+  "hvor": "kilde-sik-dk.status",
+  "handling": "ret-og-saenk",
+  "grund": "Stedet er lukket 18/12/2026, men status er ikke ændret, fordi oplysningen ikke kommer fra Retsinformation."
+ },
+ {
+  "id": "a17-1765",
+  "batch": "10",
+  "hvor": "naevn-byggeklageenheden.opdatering",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-1807",
+  "batch": "10",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.opdatering",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-2175",
+  "batch": "10",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.dokumenttyper",
+  "handling": "ret",
+  "grund": "Citaterne ligger på et domæne, der ikke regnes som styrelsens eget, så rettelsen (binding: ukendt) er afvist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3154",
+  "batch": "10",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe",
+  "handling": "bekraeft",
+  "grund": "Datoen 28/10/2026 i teksten er ikke vist særskilt."
+ },
+ {
+  "id": "a17-3274",
+  "batch": "10",
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "handling": "bekraeft",
+  "grund": "Teksten nævner Lovguiden som kilde. Den er ikke ændret her."
+ },
+ {
+  "id": "a17-1817",
+  "batch": "10",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.baseline",
+  "handling": "saenk",
+  "grund": "Ministeriet ved nævnets nedlæggelse var Erhvervsministeriet; noden peger på Miljøministeriet. Feltet har intet mærke og er uændret."
+ },
+ {
+  "id": "a17-1759",
+  "batch": "10",
+  "hvor": "naevn-byggeklageenheden.tidligere_navne[Statsforvaltningen (behandlede klager efter byggeloven)]",
+  "handling": "bekraeft",
+  "grund": "Tre tidligere navne på Byggeklageenheden dækker samme funktion i Statsforvaltningen. De er ikke lagt sammen."
+ },
+ {
+  "id": "a17-2579",
+  "batch": "10",
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|lov-byggeloven",
+  "handling": "bekraeft",
+  "grund": "Paragraffen (§ 13) er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2595",
+  "batch": "10",
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-miljoebeskyttelsesloven",
+  "handling": "bekraeft",
+  "grund": "Paragraffen (§ 32) er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2859",
+  "batch": "10",
+  "hvor": "kant lov-mfkn-loven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "handling": "bekraeft",
+  "grund": "Henvisningen til lovforslag L 44 er ikke vist særskilt."
+ },
+ {
+  "id": "a17-1818",
+  "batch": "10",
+  "hvor": "naevn-naturklagenaevnet.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Lov nr. 9 af 3/1/1992 er nævnt i teksten, men har intet særskilt citat."
+ },
+ {
+  "id": "a17-2254",
+  "batch": "11",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "handling": "bekraeft",
+  "grund": "Navnet Trafik- og Byggestyrelsen står allerede som tidligere navn på Trafikstyrelsen, og kataloget læser ikke det samme navn på to noder. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2241",
+  "batch": "11",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)]",
+  "handling": "bekraeft",
+  "grund": "ændret siden udtrækket: navnet er lagt sammen med et andet tidligere navn og findes ikke mere"
+ },
+ {
+  "id": "a17-2243",
+  "batch": "11",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)]",
+  "handling": "bekraeft",
+  "grund": "ændret siden udtrækket: navnet er lagt sammen med et andet tidligere navn og findes ikke mere"
+ },
+ {
+  "id": "a17-2139",
+  "batch": "11",
+  "hvor": "sty-bolig-og-planstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen)]",
+  "handling": "bekraeft",
+  "grund": "Navnet dækker samme styrelse og periode som et andet tidligere navn på noden. De er ikke lagt sammen."
+ },
+ {
+  "id": "a17-2246",
+  "batch": "11",
+  "hvor": "sty-social-og-boligstyrelsen.adgang",
+  "handling": "bekraeft",
+  "grund": "Adressen på materialebanken i noten er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2247",
+  "batch": "11",
+  "hvor": "sty-social-og-boligstyrelsen.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Datoen 'pr. september 2025' i adresseoplysningen er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2244",
+  "batch": "11",
+  "hvor": "sty-social-og-boligstyrelsen.dokumenttyper",
+  "handling": "ret",
+  "grund": "At vejledninger er vejledende, er vist med en vejledning fra den tidligere styrelse."
+ },
+ {
+  "id": null,
+  "batch": "11",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|kilde-parallelsamfundslister",
+  "handling": "uden for batchen",
+  "grund": "Listen over parallelsamfund pr. 1/12/2025 på sm.dk kan ikke længere åbnes, men er stadig kilde på kanten."
+ },
+ {
+  "id": "a17-2050",
+  "batch": "12",
+  "hvor": "std-cen.opdatering",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-2106",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder.url",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-2114",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder-cpr.adgang",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist."
+ },
+ {
+  "id": "a17-2109",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder.licens",
+  "handling": "ret",
+  "grund": "At dommen er afsagt af Store Afdeling, og dommens ECLI-nummer er kun set på ikke-officielle sider."
+ },
+ {
+  "id": "a17-2111",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder-cpr.hjemmel",
+  "handling": "ret",
+  "grund": "Nummeret (EU) 2026/284 ses kun som linkmål på Kommissionens side, ikke som tekst."
+ },
+ {
+  "id": "a17-2115",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder-cpr.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Nummeret (EU) 2026/284 ses kun som linkmål på Kommissionens side, ikke som tekst."
+ },
+ {
+  "id": "a17-2117",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder-cpr.opdatering",
+  "handling": "bekraeft",
+  "grund": "Nummeret (EU) 2026/284 ses kun som linkmål på Kommissionens side, ikke som tekst."
+ },
+ {
+  "id": "a17-2116",
+  "batch": "12",
+  "hvor": "std-harmoniserede-standarder-cpr.licens",
+  "handling": "bekraeft",
+  "grund": "Forordning 1049/2001 er vist, men art. 4, stk. 2, er ikke vist særskilt."
+ },
+ {
+  "id": "a17-3301",
+  "batch": "12",
+  "hvor": "kant std-cen|udsteder|std-harmoniserede-standarder-cpr",
+  "handling": "bekraeft",
+  "grund": "At netop kabelstandarder udarbejdes sammen med CENELEC, er ikke vist særskilt."
+ },
+ {
+  "id": "a17-0698",
+  "batch": "13",
+  "hvor": "eu-dir-2010-31.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0823",
+  "batch": "13",
+  "hvor": "eu-dir-2023-2413.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0840",
+  "batch": "13",
+  "hvor": "eu-dir-2024-1275.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1006",
+  "batch": "13",
+  "hvor": "eu-reg-2025-656.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1107",
+  "batch": "13",
+  "hvor": "kilde-eu-tidende.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1120",
+  "batch": "13",
+  "hvor": "kilde-eurlex-nim.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarer med en tom botværnsside, så adressen kan ikke kontrolleres. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0697",
+  "batch": "13",
+  "hvor": "eu-dir-2010-31.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "Datoen 30/5/2026 er udledt af art. 36 (24 måneder efter ikrafttrædelsen 28/5/2024) og står ikke som dato på nogen læst side."
+ },
+ {
+  "id": "a17-2552",
+  "batch": "13",
+  "hvor": "kant eu-dir-2024-1275|henviser_til|eu-dir-2010-31",
+  "handling": "bekraeft",
+  "grund": "Datoen 30/5/2026 er udledt af art. 36 (24 måneder efter ikrafttrædelsen 28/5/2024) og står ikke som dato på nogen læst side."
+ },
+ {
+  "id": "a17-0886",
+  "batch": "13",
+  "hvor": "eu-publikationskontoret.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At forummet for nationale tidender omfatter Danmark, er ikke vist særskilt."
  }
 ]
