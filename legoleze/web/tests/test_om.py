@@ -209,6 +209,13 @@ class OmTest(unittest.TestCase):
             f"{brs}/afgoerelse/537bfdc7-1a9c-4be1-ad5e-707c2ff35617": "brs.dk nr. 2",
             f"{brs}/globalassets/default-7a06d3f81d.html": "brs.dk nr. 3",
             f"{brs}/om-os": "brs.dk (om os)",
+            f"{brs}/en": "brs.dk nr. 4",
+            f"{brs}/standard/M379300/ds-418-2026": "brs.dk (ds 418 2026)",
+            f"{brs}/standard/M251829/ds-418-2011": "brs.dk (ds 418 2011)",
+            f"{brs}/en-13501-1-2018": "brs.dk (en 13501 1 2018)",
+            f"{brs}/mrf/MRF_2024.144.pdf": "brs.dk (MRF 2024.144)",
+            f"{brs}/FOB2011.pdf": "brs.dk (FOB2011)",
+            f"{brs}/26ab312/": "brs.dk (26ab312)",
             f"{brs}/boede-til-festjyden-for-overtraedelse-af-fyrvaerkeriloven": "brs.dk (boede til festjyden for overtraedelse af…)",
         }
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(kilder=list(navne))))

@@ -23,7 +23,9 @@ FORKORTELSE = re.compile(r"(?i)(?:\.\w*|\b(?:[a-zæøå]|mv|mm|mfl|fl|osv|etc|kr
 MAKS_KILDENAVN = 40
 UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
 FILENDELSE = re.compile(r"(?i)\.(?:pdf|html?|as[hp]x|php|do|xml|txt)$")
-ORD_I_SIDENAVN = re.compile(r"(?<!\w)(?!(?i:default|index|html|eng|dan)\b)(?:[^\W\d_]{4,}|[a-zæøå]{3,})(?!\w)|^[a-zæøå]+(?: [a-zæøå]+)+$")
+ORD_I_SIDENAVN = re.compile(
+    r"(?<!\w)(?!(?i:default|index|html|txt|all|lsu|nim|cellar1|doc|oj|eng|dan)\b|(?i:en|da)$)\d*[^\W\d_]{2,}\d*[^\W\d_]*(?!\w)"
+)
 ELI = {
     "lta": "Lovtidende A {0} nr. {1}",
     "ltb": "Lovtidende B {0} nr. {1}",

@@ -52,10 +52,14 @@ def arbejdsnoter(data: Data, noder: list[dict], id: str, fra: str) -> str:
 
 def statusboks(node: dict, fra: str) -> str:
     url = node["url"]
-    dele = [f"Status: {etiket('nodestatus', node['status'])} ifølge registeret"]
-    if har_adresse(url):
-        dele += [f"Officiel adresse: {md.kilde(url['vaerdi'])}", md.sikkerhed(url["sikkerhed"], fra), md.kildeliste(url.get("kilder") or [])]
-    return f'!!! {STATUSBOKS.get(node["status"], "warning")} "{" · ".join(dele)}"'
+    boks = f'!!! {STATUSBOKS.get(node["status"], "warning")} "Status: {etiket("nodestatus", node["status"])} ifølge registeret"'
+    if not har_adresse(url):
+        return boks
+    return f"{boks}\n\n    Officiel adresse: {adresselinje(url, fra)}\n    {md.SKJUL}"
+
+
+def adresselinje(url: dict, fra: str) -> str:
+    return f"{md.kilde(url['vaerdi'])} · {md.sikkerhed(url['sikkerhed'], fra)} · {md.kildeliste(url.get('kilder') or [])}"
 
 
 def har_adresse(url: dict) -> bool:
@@ -105,7 +109,7 @@ def kort_svar(felt: str, indhold: dict, vaerdier: list[tuple[str, str]], fra: st
     maerke = md.sikkerhed(indhold["sikkerhed"], fra)
     kilder = indhold.get("kilder") or []
     if felt == "url" and har_adresse(indhold):
-        return f"{md.kilde(indhold['vaerdi'])} · {maerke} · {md.kildeliste(kilder)}", ""
+        return adresselinje(indhold, fra), ""
     ukendt = indhold["sikkerhed"] == "ukendt"
     svar = vaerdier[0][1].removesuffix(".") if vaerdier else "ukendt" if ukendt else "ikke angivet"
     if len({v.casefold() for _, v in vaerdier}) > 1 or not INTET_SVAR.fullmatch(svar.casefold()):

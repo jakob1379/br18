@@ -45,14 +45,15 @@ def er_vist(afsnit_: str) -> bool:
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
-    omsaetter = Omsaetter(kilde)
+    omsaetter = Omsaetter()
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
-    return "\n\n".join([*filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
+    return "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
 
 
 def ren(tekst: str | None) -> str:
@@ -90,8 +91,8 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 
 class Omsaetter:
-    def __init__(self, kilde: str) -> None:
-        self.kilde = kilde
+    def __init__(self) -> None:
+        self.har_figurer = False
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
@@ -120,8 +121,8 @@ class Omsaetter:
                     tekst = f"<{tag}>{tekst}</{tag}>"
             return tekst
         if e.tag == "Image":
-            link = f'<a href="{html.escape(md.adresse(self.kilde))}">Retsinformation</a>'
-            return f"<em>&#91;Figur ikke medtaget, se den på {link}&#93;</em>"
+            self.har_figurer = True
+            return "<em>&#91;Figur ikke medtaget&#93;</em>"
         if e.tag == "Table":
             return self.tabel(e)
         if e.tag == "Nota":
