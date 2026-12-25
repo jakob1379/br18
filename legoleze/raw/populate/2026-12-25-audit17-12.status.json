@@ -1,0 +1,370 @@
+[
+ {
+  "id": "a17-0100",
+  "hvor": "bek-byggevarer-cpr2024.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0101",
+  "hvor": "bek-byggevarer-cpr2024.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0102",
+  "hvor": "bek-byggevarer-cpr2024.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0104",
+  "hvor": "bek-byggevarer-cpr2024.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"Erstatter over 10-15 år\" er et forventet forløb, som kun en høringsnotifikation viser. Ændringen ved BEK 11/2026 manglede."
+ },
+ {
+  "id": "a17-2778",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-byggevarer-cpr2024",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2961",
+  "hvor": "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2024-3110",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3382",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-byggevarer-cpr2024",
+  "udfald": "holder",
+  "begrundelse": "Datoen 3/6/2026 for ressortomlægningen er ikke slået op."
+ },
+ {
+  "id": "a17-0909",
+  "hvor": "eu-reg-2011-305.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0910",
+  "hvor": "eu-reg-2011-305.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+ },
+ {
+  "id": "a17-0912",
+  "hvor": "eu-reg-2011-305.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Gældende konsoliderede udgave er 20260529, ikke 20241117. Teksten havde desuden en kildebemærkning til EUR-Lex' felter."
+ },
+ {
+  "id": "a17-0913",
+  "hvor": "eu-reg-2011-305.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2558",
+  "hvor": "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder",
+  "udfald": "rettet",
+  "begrundelse": "Kanten peger på standarderne under produktdirektiverne; 305/2011 handler om standarderne under byggevareforordningen, som har egen node. \"Faglig viden\" er en arbejdsnote.",
+  "ny_hvor": [
+   "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder-cpr"
+  ],
+  "haand": "fjern den gamle kant"
+ },
+ {
+  "id": "a17-2559",
+  "hvor": "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder-cpr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2570",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2011-305",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2713",
+  "hvor": "kant eu-reg-2011-305|hjemmel_for|eu-reg-2016-364",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0914",
+  "hvor": "eu-reg-2012-1025.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0915",
+  "hvor": "eu-reg-2012-1025.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0916",
+  "hvor": "eu-reg-2012-1025.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+ },
+ {
+  "id": "a17-0918",
+  "hvor": "eu-reg-2012-1025.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Dato, EUT-sted og anvendelse står på siden. CELEX, ELI-adressen og de konsoliderede udgaver står ikke som tekst. \"(seneste set)\" er en arbejdsnote.",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+    "citat": "L 316/12 EN Official Journal of the European Union 14.11.2012 REGULATION (EU) No 1025/2012 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 25 October 2012"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+    "citat": "Decision 87/95/EEC L 316/33 This Regulation Article 4 Article 8"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+    "citat": "It shall apply from 1 January 2013."
+   }
+  ],
+  "mangler": "CELEX 32012R1025, ELI-adressen og de konsoliderede udgaver 20151007, 20230709 og 20241213.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+   "https://erhvervsstyrelsen.dk/standardisering",
+   "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1234105"
+  ],
+  "haand": "identifikatorer.andet: fjern \"(seneste set)\""
+ },
+ {
+  "id": "a17-2715",
+  "hvor": "kant eu-reg-2012-1025|hjemmel_for|std-harmoniserede-standarder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2716",
+  "hvor": "kant eu-reg-2012-1025|hjemmel_for|std-harmoniserede-standarder-cpr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0928",
+  "hvor": "eu-reg-2016-364.tidligere_navne[Kommissionens beslutning 2000/147/EF (reaktion ved brand)]",
+  "udfald": "holder",
+  "begrundelse": "Startåret 2000 er beslutningens dato."
+ },
+ {
+  "id": "a17-0929",
+  "hvor": "eu-reg-2016-364.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0930",
+  "hvor": "eu-reg-2016-364.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0931",
+  "hvor": "eu-reg-2016-364.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0933",
+  "hvor": "eu-reg-2016-364.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnote om CELEX og ELI fjernet; ELI står på siden og er tilføjet."
+ },
+ {
+  "id": "a17-0998",
+  "hvor": "eu-reg-2024-3110.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0999",
+  "hvor": "eu-reg-2024-3110.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1000",
+  "hvor": "eu-reg-2024-3110.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+ },
+ {
+  "id": "a17-1002",
+  "hvor": "eu-reg-2024-3110.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "TRIS 27262 er notifikationen af den reviderede 305/2011-bekendtgørelse, ikke af den supplerende bekendtgørelse til 2024/3110. Sætningen er fjernet."
+ },
+ {
+  "id": "a17-1003",
+  "hvor": "eu-reg-2024-3110.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2569",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2006-1907",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2571",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2012-1025",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2572",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2019-1020",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2573",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder",
+  "udfald": "rettet",
+  "begrundelse": "Kanten peger på standarderne under produktdirektiverne; 2024/3110 handler om byggevarestandarderne, som har egen node. \"Faglig viden\" er en arbejdsnote.",
+  "ny_hvor": [
+   "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder-cpr"
+  ],
+  "haand": "fjern den gamle kant"
+ },
+ {
+  "id": "a17-2574",
+  "hvor": "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder-cpr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2719",
+  "hvor": "kant eu-reg-2024-3110|hjemmel_for|std-harmoniserede-standarder",
+  "udfald": "rettet",
+  "begrundelse": "Kanten pegede på standarderne under produktdirektiverne, men gælder kun byggevarer. Henvisningen til \"den belgiske myndighed\" er erstattet af forordningens ophævelsesdato.",
+  "ny_hvor": [
+   "kant eu-reg-2024-3110|hjemmel_for|std-harmoniserede-standarder-cpr"
+  ],
+  "haand": "fjern den gamle kant"
+ },
+ {
+  "id": "a17-2045",
+  "hvor": "std-cen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "AISBL-formen står i CEN's vedtægter; arbejdsnoten er fjernet."
+ },
+ {
+  "id": "a17-2046",
+  "hvor": "std-cen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om Eurocodes/CEN/TC 250 er erstattet af det, der står i CEN's arbejdsprogram."
+ },
+ {
+  "id": "a17-2047",
+  "hvor": "std-cen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2048",
+  "hvor": "std-cen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2049",
+  "hvor": "std-cen.licens",
+  "udfald": "rettet",
+  "begrundelse": "Dommen gør ikke standarderne frit tilgængelige generelt; læseadgangen gælder dem, Kommissionen giver aktindsigt i, via læserum."
+ },
+ {
+  "id": "a17-2050",
+  "hvor": "std-cen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "For CEN/TR nævnes ingen revision efter anmodning fra TC eller CEN/BT; der er ingen fast frist. Mærkningen \"historisk\" er ikke set."
+ },
+ {
+  "id": "a17-3299",
+  "hvor": "kant std-cen|udsteder|std-eurocodes",
+  "udfald": "rettet",
+  "begrundelse": "\"Faglig viden\" er en arbejdsnote.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3300",
+  "hvor": "kant std-cen|udsteder|std-harmoniserede-standarder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3301",
+  "hvor": "kant std-cen|udsteder|std-harmoniserede-standarder-cpr",
+  "udfald": "holder",
+  "begrundelse": "At netop kabelstandarder udarbejdes i fællesskab, står ikke; CEN og CENELEC udvikler byggevarestandarderne sammen."
+ },
+ {
+  "id": "a17-2104",
+  "hvor": "std-harmoniserede-standarder.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2105",
+  "hvor": "std-harmoniserede-standarder.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Nummeret (EU) 2024/1198 ses kun som linkmål på siden for lavspænding, ikke som tekst."
+ },
+ {
+  "id": "a17-2106",
+  "hvor": "std-harmoniserede-standarder.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2107",
+  "hvor": "std-harmoniserede-standarder.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2108",
+  "hvor": "std-harmoniserede-standarder.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet M/511 er ikke set; nummerformen er vist med M/350 og M/515."
+ },
+ {
+  "id": "a17-2109",
+  "hvor": "std-harmoniserede-standarder.licens",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen \"Kun metadata registreres\" er en intern note. Store Afdeling og ECLI-nummeret er ikke set på siderne."
+ },
+ {
+  "id": "a17-2110",
+  "hvor": "std-harmoniserede-standarder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ikke-efterprøvet ophørsdato er fjernet."
+ },
+ {
+  "id": "a17-2545",
+  "hvor": "kant eu-dir-2014-34|henviser_til|std-harmoniserede-standarder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2111",
+  "hvor": "std-harmoniserede-standarder-cpr.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "2024/3110 er ikke fuldt anvendelig fra 8/1/2026: nogle artikler gælder fra 7/1/2025 og art. 92 først fra 8/1/2027. Nummeret (EU) 2026/284 står ikke som tekst på siden."
+ },
+ {
+  "id": "a17-2112",
+  "hvor": "std-harmoniserede-standarder-cpr.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2113",
+  "hvor": "std-harmoniserede-standarder-cpr.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2114",
+  "hvor": "std-harmoniserede-standarder-cpr.adgang",
+  "udfald": "holder",
+  "begrundelse": "\"Over 400\" ses kun hos DI, ikke på en officiel side. \"Kun ca. 10 %\" og folketingsspørgsmålet er ikke fundet."
+ },
+ {
+  "id": "a17-2115",
+  "hvor": "std-harmoniserede-standarder-cpr.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "ELI-adressen for 2019/451 og nummeret (EU) 2026/284 står ikke som tekst på siden."
+ },
+ {
+  "id": "a17-2116",
+  "hvor": "std-harmoniserede-standarder-cpr.licens",
+  "udfald": "holder",
+  "begrundelse": "Art. 4, stk. 2, står ikke i pressemeddelelsen; forordning 1049/2001 gør."
+ },
+ {
+  "id": "a17-2117",
+  "hvor": "std-harmoniserede-standarder-cpr.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Nummeret (EU) 2026/284 står ikke som tekst på siden."
+ }
+]

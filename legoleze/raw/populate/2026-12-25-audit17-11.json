@@ -1,0 +1,1159 @@
+{
+ "omraade": "audit17-11",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-almen-drift",
+   "beskrivelse": "Driftsbekendtgørelsen (BEK 1642/2023) er udstedt i medfør af almenboliglovens § 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184, jf. LBK 1343/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "I medfør af § 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023, og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-almen-drift",
+   "beskrivelse": "Ressort for almene boliger overført 3/6/2026; bekendtgørelsen følger almenboligloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "I medfør af § 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023, og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-almen-drift",
+   "beskrivelse": "BEK nr. 1642 af 07/12/2023 er udstedt af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Lise Aaen Kobberholm Astrid Damgaard Ravnsbæk Social- og Boligstyrelsen Social-, Bolig- og Ældremin."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "I medfør af § 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023, og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "Betegnelsen for Social- og Ældreministeriet ændres til Social-, Bolig- og Ældreministeriet."
+    }
+   ]
+  },
+  {
+   "from": "vejl-almen-vejledninger",
+   "type": "henviser_til",
+   "to": "bek-almen-udlejning",
+   "beskrivelse": "Udlejningsvejledningen (VEJ nr. 9518 af 11/07/2024) vejleder om udlejning af almene boliger efter udlejningsbekendtgørelsen (BEK nr. 977 af 21/08/2024). Bekendtgørelsen er ændret med virkning fra 1/7/2025 ved BEK nr. 848 af 18/06/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Reglerne om udlejning og anvisning af almene boliger findes i §§ 51-63 b-e og § 143 o og § 143 r i almenboligloven og bekendtgørelse om udlejning af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/848",
+     "citat": "træder i kraft den 1. juli 2025"
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-almen-udlejning",
+   "beskrivelse": "Udlejningsbekendtgørelsen (BEK 977/2024) er udstedt i medfør af almenboliglovens § 54 a, stk. 3, § 58 e og § 64, stk. 1, jf. LBK 1343/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "I medfør af § 54 a, stk. 3, § 58 e og § 64, stk. 1, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-almen-udlejning",
+   "beskrivelse": "Ressort for almene boliger overført 3/6/2026; bekendtgørelsen følger almenboligloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "I medfør af § 54 a, stk. 3, § 58 e og § 64, stk. 1, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-almen-udlejning",
+   "beskrivelse": "BEK nr. 977 af 21/08/2024 er udstedt af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet (j.nr. 2023-12423). Den er offentliggjort i Lovtidende A 26/08/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "Lise Aaen Kobberholm Astrid Damgaard Ravnsbæk Social- og Boligstyrelsen Social-, Bolig- og Ældremin."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 8, stk. 1, i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "2024-08-21 2024-08-26 2026-01-31 Valid 977 Lovtidende A 2024-08-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Betegnelsen Social-, Bolig- og Ældreministeriet ændres til Social- og Boligministeriet."
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "bek-certificering",
+   "beskrivelse": "Konstruktions- og brandklasse 2-4 kræver certificeret statiker eller brandrådgiver",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
+     "citat": "For byggearbejder i konstruktionsklasse 3 og 4 skal der tilknyttes én statiker, der er certificeret til konstruktionsklasse 3 og 4 eller til at udføre tredjepartskontrol i overensstemmelse med § 13 eller § 14 i bekendtgørelse om certificeringsordninger"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
+     "citat": "For byggearbejder i brandklasse 2 skal der tilknyttes én brandrådgiver, der er certificeret til brandklasse 2"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "bv-build-anvisning-213",
+   "beskrivelse": "Energirammen eftervises på grundlag af SBi-anvisning 213 Bygningers energibehov (BR18 § 251); anvisningen består af beregningsprogrammet Be18 og vejledningen til det.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/?Layout=ShowAll",
+     "citat": "Eftervisning skal ske på grundlag af SBi-anvisning 213 Bygningers energibehov."
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Anvisningen består af beregningsprogrammet Be18 og vejledningen til det"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "bv-roercenter-anvisninger",
+   "beskrivelse": "Legionella-krav kan opfyldes via Rørcenteranvisning 017",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav?Layout=ShowAll",
+     "citat": "opfyldes ved at følge Rørcenteranvisning 017 Legionella - Installationsprincipper og bekæmpelsesmetoder"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "eu-dir-2015-1535",
+   "beskrivelse": "BR18 og ændringer af det notificeres som udkast efter direktiv (EU) 2015/1535; det fremgår af fodnoten til BEK nr. 1399/2019, som er affattet på ny ved BEK nr. 1673 af 11/12/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelsen har som udkast været notificeret i overensstemmelse med Europa-Parlamentets og Rådets direktiv 2015/1535/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1673",
+     "citat": "Fodnoten til bekendtgørelses titel affattes således"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1673",
+     "citat": "Bekendtgørelsen har som udkast været notificeret i overensstemmelse med Europa-Parlamentets og Rådets direktiv 2015/1535/EU"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "std-ds-418",
+   "beskrivelse": "Varmetab beregnes efter DS 418 (BR18 § 256, nr. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/?Layout=ShowAll",
+     "citat": "1) Ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes."
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "std-ds-439",
+   "beskrivelse": "BR18 § 404 stk. 2: dimensionering efter DS 439 afsnit 2",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav?Layout=ShowAll",
+     "citat": "Vandinstallationer skal dimensioneres som anvist i DS 439 Norm for vandinstallationer, afsnit 2"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "std-ds-en-1717",
+   "beskrivelse": "§ 407, stk. 3, tilbagestrømningssikring",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav?Layout=ShowAll",
+     "citat": "§ 407 Vandinstallationer skal udformes, så behandlet vand,"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav?Layout=ShowAll",
+     "citat": "Sikring mod tilbagestrømning skal ske i overensstemmelse med DS/EN 1717 Sikring mod forurening af drikkevand i vandinstallationer"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "std-ds-standarder-br18",
+   "beskrivelse": "Henvisninger til danske og europæiske standarder (energi, brand, ventilation)",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/?Layout=ShowAll",
+     "citat": "1) Ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/22/krav/?Layout=ShowAll",
+     "citat": "Ventilationssystemer skal projekteres og udføres i overensstemmelse med: DS 447 Ventilation i bygninger"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav?Layout=ShowAll",
+     "citat": "Sikring mod tilbagestrømning skal ske i overensstemmelse med DS/EN 1717 Sikring mod forurening af drikkevand i vandinstallationer"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "hjemmel_for",
+   "to": "reg-byggesagsgebyr",
+   "beskrivelse": "BR18 § 39: gebyr efter tidsforbrug eller mindre fast gebyr; timeprisen fastsættes af kommunalbestyrelsen (§ 39, stk. 4)",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
+     "citat": "§ 39 Kommunalbestyrelsen kan opkræve gebyr for behandlingen af en ansøgning om byggetilladelse."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
+     "citat": "Beslutter kommunalbestyrelsen, at der skal opkræves gebyr, kan gebyret opkræves efter tidsforbrug eller som et fast gebyr."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/?Layout=ShowAll",
+     "citat": "Opkræves gebyret efter tidsforbrug, fastsætter kommunalbestyrelsen selv sin timepris."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "citat": "For disse småbygninger kan der opkræves et mindre, fast gebyr."
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-br18",
+   "beskrivelse": "Social- og Boligstyrelsen udarbejder og udsteder ændringsbekendtgørelser til BR18 på BÆBM's område (fx høring 2025-26 om implementering af bygningsdirektivet). Grundteksten BEK 1399/2019 blev udstedt af Transport- og Boligministeriet / Trafik-, Bygge- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen Børne-, Ældre- og Boligmin.,"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71068",
+     "citat": "Høring over udkast til ændringer af bygningsreglementet (BR18) ifm. implementeringen af bygningsdirektivet"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71068",
+     "citat": "Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen Transport- og Boligmin.,"
+    }
+   ]
+  },
+  {
+   "from": "sty-trafik-bygge-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-br18",
+   "beskrivelse": "Udstedte BEK 1399/2019, underskrevet i styrelsen under Transport- og Boligministeriet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen Transport- og Boligmin.,"
+    }
+   ]
+  },
+  {
+   "from": "min-indenrigs-og-bolig",
+   "type": "ressortansvar",
+   "to": "sty-bolig-og-planstyrelsen",
+   "beskrivelse": "Bolig- og Planstyrelsen hørte under Indenrigs- og Boligministeriet. Styrelsen er nedlagt, og ministeriet blev nedlagt ved kongelig resolution af 15. december 2022.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "Det hidtidige Indenrigs- og Boligministerium nedlægges"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "ved kongelig resolution af 15. december 2022"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "fra den tidligere Bolig- og Planstyrelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "tilsyn",
+   "to": "fond-danak",
+   "beskrivelse": "SBST (bemyndigende myndighed efter forordning 2024/3110 art. 43, stk. 1) fører tilsyn med, at DANAK, som vurderer, notificerer og overvåger notificerede organer, overholder kravene i forordning 305/2011 art. 40, stk. 3, og forordning 2024/3110 art. 43, stk. 3, og art. 44 (BEK 1744/2025 §§ 2 og 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Social- og Boligstyrelsen er bemyndigende myndighed i Danmark, jf. 2024/3110-forordningen artikel 43, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "om vurdering, notifikation og overvågning af notificerede organer, varetages af DANAK."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Social- og Boligstyrelsen fører tilsyn med, at DANAK overholder kravene i 305/2011-forordningen artikel 40, stk. 3, og kravene i 2024/3110-forordningen artikel 43, stk. 3, og artikel 44."
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "Udstedte BEK 1832/2025 om markedsføring og markedsovervågning af byggevarer og ændringsbekendtgørelsen hertil, BEK 10/2026 (Lovtidende A 7/1/2026), begge under daværende Social- og Boligministerium før ressortskiftet i juni 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen Social- og Boligmin.,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "2026-01-06 2026-01-07 2026-01-08 Valid 10 Lovtidende A 2026-01-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen Social- og Boligmin.,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-parallelsamfundslister",
+   "beskrivelse": "Listen over omdannelsesområder pr. 1/12/2025 ligger på sbst.dk, og Social- og Boligstyrelsen står som kilde til opgørelsen, også i listen pr. 1/12/2026. Listerne offentliggøres efter almenboliglovens § 61 a hvert år den 1. december af ministeren for boligområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf",
+     "citat": "Efter almenboliglovens § 61 a, offentliggør boligministeren hvert år den 1. december de områder, der opfylder betingelserne for at være et omdannelsesområde."
+    },
+    {
+     "url": "https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf",
+     "citat": "Kilde: Social- og Boligstyrelsen baseret på udtræk fra Danmarks Statistiks forskerordning."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "Kilde: Social- og Boligstyrelsen baseret på udtræk fra Danmarks Statistiks forskerordning."
+    }
+   ]
+  },
+  {
+   "from": "vejl-almen-vejledninger",
+   "type": "henviser_til",
+   "to": "lov-almenboligloven",
+   "beskrivelse": "Fortolker almenboligloven",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Reglerne om udlejning og anvisning af almene boliger findes i §§ 51-63 b-e og § 143 o og § 143 r i almenboligloven"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-almen-vejledninger",
+   "beskrivelse": "Udgiver vejledningerne fra 2023 og frem (fx udlejning 2024 og tilsyn 2023). Styringsvejledningen VEJ 9224/2018 er udstedt af en forgænger.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-almen-drift",
+   "felt": "hjemmel",
+   "tekst": "§ 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184 i lov om almene boliger m.v. (almenboligloven), jf. LBK nr. 1343 af 24/11/2023, og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. LBK nr. 928 af 04/09/2019. Det er hjemlen ved udstedelsen. Den gældende konsolidering af almenboligloven er LBK nr. 207 af 25/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "I medfør af § 25, stk. 1 og 4, § 32, § 44, stk. 1, § 50, § 75, stk. 1, § 169, stk. 2, § 177 og § 184 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023, og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bekendtgørelse af lov om almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-drift",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "BEK 1642 af 07/12/2023. Kap. 21 handler om tilsyn; reglerne om SGEI henviser til afgørelse 2012/21/EU"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Bekendtgørelse om drift af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Tilsyn med boligorganisationen og den selvejende institution føres af kommunalbestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Kommissionens afgørelse af 20. december 2011 om anvendelse af bestemmelserne i artikel 106, stk. 2, i traktaten om den Europæiske Unions funktionsmåde på statsstøtte"
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-drift",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Bekendtgørelse om drift af almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-udlejning",
+   "felt": "hjemmel",
+   "tekst": "§ 54 a, stk. 3, § 58 e og § 64, stk. 1, i lov om almene boliger m.v., jf. LBK nr. 1343 af 24/11/2023",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "I medfør af § 54 a, stk. 3, § 58 e og § 64, stk. 1, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1343 af 24. november 2023"
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-udlejning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Udlejningsbekendtgørelsen, BEK nr. 977 af 21/08/2024 (Lovtidende A 26/08/2024), ændret ved BEK nr. 848 af 18/06/2025. Regulerer udlejning af almene familieboliger og ældreboliger, herunder oplysninger om ventelister og kommunal anvisning."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "2024-08-21 2024-08-26 2026-01-31 Valid 977 Lovtidende A 2024-08-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "skal efter §§ 3-6 og §§ 26-30 udlejes til de boligsøgende, der i længst tid har været optaget på den almindelige venteliste"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/848",
+     "citat": "I bekendtgørelse nr. 977 af 21. august 2024 om udlejning af almene boliger m.v. foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-udlejning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/977/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "Bekendtgørelse om udlejning af almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-br18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelse om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "id": "bek-br18",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelse om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-bygningsreglementet-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (BR18 konsolideret pr. kapitel)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav",
+     "citat": "Bygningsreglementet udspecificerer byggelovens krav og indeholder de nærmere detaljerede krav, som alle byggearbejder skal leve op til."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/y34dcvxv/140121-rev-1-vejledning-om-byggeret-og-helhedsvurdering-beregningsreglerne-kap-23-a.pdf",
+     "citat": "Vejledningen er ikke juridisk bindende men udelukkende retningsgivende for forståelsen af de bestemmelser, den omhandler."
+    }
+   ]
+  },
+  {
+   "id": "kilde-bygningsreglementet-dk",
+   "felt": "url",
+   "vaerdi": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav",
+     "citat": "Klik på linket for at se styrelsens tilgængelighedserklæring for Bygningsreglementet.dk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-bygningsreglementet-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Samme dokument kan ligge under flere adresser af formen /media/<kode>/.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav",
+     "citat": "Bygningsreglementet udspecificerer byggelovens krav og indeholder de nærmere detaljerede krav"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf",
+     "citat": "Bygningsreglementets vejledning om vand"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/xiyls03n/vejledning_vand.pdf",
+     "citat": "Bygningsreglementets vejledning om vand"
+    }
+   ]
+  },
+  {
+   "id": "kilde-bygningsreglementet-dk",
+   "felt": "opdatering",
+   "frekvens": "Nye datoversioner typisk pr. 1/1 og 1/7, enkelte gange også midt i halvåret",
+   "versionshistorik": "Datoversioner pr. kapitel, hvor den aktuelle version er mærket 'Aktuelt'",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav",
+     "citat": "BR18 (Aktuelt) BR18 (1/7-31/12 2025) BR18 (1/1-30/6 2025) BR18 (1/7- 31/12 2024) BR18 (1/1- 30/06 2024) BR18 (1/1- 31/12 2023) BR18 (17/9 - 31/12 2022) BR18 (1/7 - 16/9 2022)"
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; sty-trafik-bygge-og-boligstyrelsen)",
+   "periode": "ca. 2016 – 2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/718",
+     "citat": "Overalt i bilag I ændres »Trafik- og Byggestyrelsen« til »Trafik-, Bygge- og Boligstyrelsen«."
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen)",
+   "periode": "–2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Oprettet som følge af kgl. res. af 21/1/2021 sammen med Indenrigs- og Boligministeriet; overtog bolig- og byggeriområdet fra Trafik-, Bygge- og Boligstyrelsen og planområdet fra Erhvervsstyrelsen. Opgaver og klageadgang fastsat i BEK nr. 945/2022 (i kraft 1/7/2022), som ophævede TBST-bekendtgørelsen fra 2020 og BOPL-bekendtgørelsen fra 2021. Nedlagt og delt ved kgl. res. af 15/12/2022: bygge- og boligdelen til Social- og Boligstyrelsen, planområdet til Plan- og Landdistriktsstyrelsen. Betegnelsen i de enkelte regelsæt er siden ændret til 'Social- og Boligstyrelsen', fx med virkning 27/2/2023 (BEK 176/2023)",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "til Indenrigs- og Boligministeriet med delegation til Bolig- og Planstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Bekendtgørelse om Bolig- og Planstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Stk. 2. Bekendtgørelse nr. 2118 af 11. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser samt klageadgang på boligområdet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Stk. 3. Bekendtgørelse nr. 2535 af 13. december 2021 om Bolig- og Planstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
+     "citat": "Overalt i bekendtgørelsen ændres »Bolig- og Planstyrelsen« til: »Social- og Boligstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
+     "citat": "Bekendtgørelsen træder i kraft den 27. februar 2023."
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ikke relevant (nedlagt)",
+   "versionshistorik": "Virksom 2021 – 15/12/2022",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "fra den tidligere Bolig- og Planstyrelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Socialstyrelsen",
+   "periode": "–2023-01-01 (navneskift ved årsskiftet 2022/23 efter kgl. res. 15/12/2022)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00126",
+     "citat": "Socialstyrelsen (nu: Social- og Boligstyrelsen)"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "Vi får nye opgaver og skifter navn til Social- og Boligstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, eget opslag i registeret: sty-bolig-og-planstyrelsen)",
+   "periode": "2021 – 2022-12-15",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)",
+   "periode": "2021 – 2022-12-15 (betegnelsen ændret i regelsæt med virkning 27/2/2023)",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
+     "citat": "Overalt i bekendtgørelsen ændres »Bolig- og Planstyrelsen« til: »Social- og Boligstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/176",
+     "citat": "Bekendtgørelsen træder i kraft den 27. februar 2023."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)",
+   "periode": "ca. 2016 – 2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/718",
+     "citat": "Overalt i bilag I ændres »Trafik- og Byggestyrelsen« til »Trafik-, Bygge- og Boligstyrelsen«."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)",
+   "periode": "2021-01-21 – 2022-12-15",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+     "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/239363",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (ændringsbekendtgørelser)",
+     "bindende": "bindende",
+     "note": "Fx BEK 10/2026 om byggevarer (Lovtidende 7/1/2026), BEK 1831/2025 (revideret CPR) og BEK 1744/2025 (DANAK/notificerede organer)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "spørgsmål og svar (FAQ/fortolkningsbidrag)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "høringsudkast",
+     "bindende": "ukendt",
+     "note": "Ikke gældende ret; markeres som udkast"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "2026-01-06 2026-01-07 2026-01-08 Valid 10 Lovtidende A 2026-01-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/y34dcvxv/140121-rev-1-vejledning-om-byggeret-og-helhedsvurdering-beregningsreglerne-kap-23-a.pdf",
+     "citat": "Vejledningen er ikke juridisk bindende men udelukkende retningsgivende"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Spørgsmål og svar om brand"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71068",
+     "citat": "Høring over udkast til ændringer af bygningsreglementet (BR18)"
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://www.sbst.dk/om-os/organisation",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/om-os/organisation",
+     "citat": "CVR-nr.: 26144698 Primær adresse og reception: Lerchesgade 35"
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Vejledninger ligger bl.a. som PDF på sbst.dk; nogle også som VEJ på Retsinformation. Nyhedsbrevsiden linker styrelsens nyheder som RSS-feed. Udgivelser om bolig og byggeri ligger i en særlig materialebank (https://www.sbst.dk/materialer).",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/udgivelser",
+     "citat": "Udgivelser, dokumenter mv. på bolig- og byggeriområdet er tilgængelige i en særlig materialebank"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.sbst.dk/om-os/nyhedsbreve",
+     "citat": "Social- og Boligstyrelsens nyheder som RSS feed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9593",
+     "citat": "Vejledning om sideaktiviteter i almene boligorganisationer m.v."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "SBST; CVR 26144698; domæne sbst.dk; hovedadresse Lerchesgade 35, 5000 Odense C (pr. september 2025; tidligere Edisonsvej 1, 5000 Odense C); særskilt adresse i København for Bolig og Byggeri",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/om-os/organisation",
+     "citat": "CVR-nr.: 26144698 Primær adresse og reception: Lerchesgade 35, 5, 5000 Odense C • Bolig- og byggeriområdet: Holmens kanal 22, 1060 København K"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Edisonsvej 1 5000 Odense C"
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafikstyrelsen",
+   "periode": "–2015-07",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+     "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik- og Byggestyrelsen",
+   "periode": "2015-07 – ca. 2016",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+     "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1028",
+     "citat": "Bekendtgørelse om offentliggørelse af bygningsreglement 2015 (BR15)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/718",
+     "citat": "Overalt i bilag I ændres »Trafik- og Byggestyrelsen« til »Trafik-, Bygge- og Boligstyrelsen«."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Opgaverne på boligområdet var fastsat i BEK nr. 2118 af 11/12/2020 om styrelsens opgaver, som blev ophævet ved BEK nr. 945/2022 med virkning 1/7/2022. Bygge- og boligopgaverne overgik til Bolig- og Planstyrelsen efter kgl. res. af 21/1/2021; transportdelen fortsatte som Trafikstyrelsen. Styrelsen udstedte BR18 (BEK 1399/2019)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Stk. 2. Bekendtgørelse nr. 2118 af 11. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser samt klageadgang på boligområdet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2022."
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen Transport- og Boligmin.,"
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen Transport- og Boligmin.,"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/y34dcvxv/140121-rev-1-vejledning-om-byggeret-og-helhedsvurdering-beregningsreglerne-kap-23-a.pdf",
+     "citat": "Vejledningen er ikke juridisk bindende men udelukkende retningsgivende"
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "ELI",
+    "PDF",
+    "ikke-relevant"
+   ],
+   "note": "Bygge- og boligdelen har ingen aktiv hjemmeside. Historiske TBST-regler findes på Retsinformation, fx BEK 1197/2018 om TBST's opgaver og beføjelser og BEK 1420/2017 om DANAK's opgaver vedr. tredjepartskontrol af byggevarer, og BEK 1197/2018 ligger også i Trafikstyrelsens lovliste på trafikstyrelsen.dk. Vejledninger med TBST som afsender (fx om certificering af statikere og brandrådgivere) ligger som PDF på bygningsreglementet.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/dtmdb5wp/certificering_statikere_brandradgivere.pdf",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen (TBST) er regeludstedende myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1197",
+     "citat": "Bekendtgørelse om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/miljoevurdering-love-og-regler/2018/bek-nr-1197-af-28/09/2018-om-trafik-bygge-og-boligstyrelsens-opgaver-og-befoejelser-klageadgang-og-kundgoerelse-af-visse-af-trafik-bygge-og-boligstyrelsens-forskrifter",
+     "citat": "BEK nr. 1197 af 28/09/2018 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1420",
+     "citat": "Bekendtgørelse om DANAK´s opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "TBST",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/dtmdb5wp/certificering_statikere_brandradgivere.pdf",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen (TBST) er regeludstedende myndighed."
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant; vejledningerne fortolker almenboligloven, driftsbekendtgørelsen og udlejningsbekendtgørelsen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Reglerne om udlejning og anvisning af almene boliger findes i §§ 51-63 b-e og § 143 o og § 143 r i almenboligloven og bekendtgørelse om udlejning af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Bekendtgørelse om drift af almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "udlejning af almene boliger (juli 2024)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "tilsyn med den almene boligsektor (2023)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "styring af den almene boligsektor (VEJ 9224/2018, udstedt af en forgænger)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "VEJ 9026/2025 om almene ældreboliger"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Vejledning om udlejning af almene boliger Juli 2024"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Vejledning om styring af den almene boligsektor"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9026",
+     "citat": "Vejledning om afhjælpning af udlejningsvanskeligheder i almene ældreboliger"
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Publikationen er udgivet af Social- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF",
+    "ELI"
+   ],
+   "note": "PDF på sbst.dk; nogle som VEJ på Retsinformation",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Vejledning om styring af den almene boligsektor"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Tidligere navne: navnene på a17-2138 og a17-2240 til 2243 indeholder interne bemærkninger om registeret, og samme forgænger står flere gange; de bør ryddes og slås sammen. Navnet \"Trafik- og Byggestyrelsen\" (a17-2254) står også som tidligere navn på Trafikstyrelsen. a17-3384: ministeren offentliggør listerne; kanten \"udsteder\" fra styrelsen bør vurderes, da min-social allerede har en udsteder-kant. a17-2244: belægget for at vejledninger er vejledende er en vejledning fra den tidligere styrelse på bygningsreglementet.dk."
+}

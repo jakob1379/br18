@@ -1,0 +1,619 @@
+{
+ "batch": "31",
+ "plan": [
+  {
+   "id": "a17-0175",
+   "hvor": "bek-elmateriel.tidligere_navne[BEK nr 1093 af 01/06/2021 (historisk)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0176",
+   "hvor": "bek-elmateriel.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 487/2026 (i kraft 30/5/2026) har affattet indledningen på ny: §§ 32 og 37, stk. 6, i lov 799/2020 er afløst af § 26, stk. 2, og § 37, stk. 3, i LBK 22/2026. Arbejdsnoten om Lovguiden fjernet.",
+   "tredje_grund": "Rettelsen står: BEK 487/2026 (i kraft 30/5/2026) har afløst §§ 32 og 37, stk. 6, i lov 799/2020 med § 26, stk. 2, og § 37, stk. 3, i LBK 22/2026. Den gamle værdi er forældet.",
+   "tredje_citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-0177",
+   "hvor": "bek-elmateriel.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0178",
+   "hvor": "bek-elmateriel.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen giver PDF-udskrift af den oprindelige tekst; den viser ændringen BEK 487/2026 som senere ændring."
+  },
+  {
+   "id": "a17-2912",
+   "hvor": "kant lov-produktloven|hjemmel_for|bek-elmateriel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Indledningen er affattet på ny ved BEK 487/2026; §§ 32 og 37, stk. 6, gælder ikke længere. Arbejdsnoter fjernet.",
+   "tredje_grund": "Kanten holder; den gamle beskrivelse gør ikke: den nævner §§ 32 og 37, stk. 6, som ikke længere står i indledningen.",
+   "tredje_citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-0179",
+   "hvor": "bek-energieffektivisering-offentlige.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0180",
+   "hvor": "bek-energieffektivisering-offentlige.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "PDF-adressen er prøvet som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-2968",
+   "hvor": "kant bek-energieffektivisering-offentlige|implementerer_EU|eu-dir-2023-1791",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0514",
+   "hvor": "eu-dec-2000-367.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0515",
+   "hvor": "eu-dec-2000-367.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0516",
+   "hvor": "eu-dec-2000-367.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er beslutningens.",
+   "dommer_grund": "Intet belæg: EUR-Lex-siden kunne ikke læses, så adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0518",
+   "hvor": "eu-dec-2000-367.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "CELEX 32000D0367, ELI-stien, den konsoliderede CELEX, berigtigelsen og EUT L 97 af 12/4/2011",
+   "begrundelse": "Kun EUT L 133, ændringen 2003 og ændringsafgørelsen 2011 ses. CELEX og ELI står ikke i synlig tekst; EUR-Lex har svaret med robotværn. Værdien indeholder desuden arbejdsnoten \"set for den konsoliderede udgave\".",
+   "dommer_grund": "CELEX, ELI-sti, konsolideret CELEX, berigtigelsen og EUT L 97 vises ikke; kun EUT L 133, L 218 og ændringerne ses.",
+   "tredje_grund": "Mangler CELEX 32000D0367, ELI-sti, konsolideret CELEX, R(01) og EUT L 97. legislation.gov.uk viser dog en berigtigelse 14/08/2001 og en revideret udgave 12/04/2011, men ingen af numrene.",
+   "tredje_citat": "EU Official Journal Version Corrigendum 14/08/2001 Revised version PDFs Revised 12/04/2011"
+  },
+  {
+   "id": "a17-0519",
+   "hvor": "eu-dec-2000-367.opdatering",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ophævelsen står kun hos én ikke-officiel kilde (lawplayer.com, art. 2 i 2024/1681); ingen anden uafhængig kilde nået.",
+   "dommer_grund": "Intet belæg for ophævelsen.",
+   "tredje_grund": "Ændringerne 2003 og 2011 ses, men ophævelsen står kun hos lawplayer.com (én ikke-officiel kilde). Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": "Decision 2000/367/EC is repealed. References to Decision 2000/367/EC shall be construed as references to this Regulation."
+  },
+  {
+   "id": "a17-2543",
+   "hvor": "kant eu-dec-2000-367|henviser_til|std-en-13501",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0580",
+   "hvor": "eu-dir-2000-60.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetalje uden citat: at art. 175 EF svarer til art. 192, stk. 1, TEUF."
+  },
+  {
+   "id": "a17-0581",
+   "hvor": "eu-dir-2000-60.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0582",
+   "hvor": "eu-dir-2000-60.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0585",
+   "hvor": "eu-dir-2000-60.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+  },
+  {
+   "id": "a17-0586",
+   "hvor": "eu-dir-2000-60.opdatering",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "Den konsoliderede udgave af 10/05/2026 er ikke set på EUR-Lex; datoen svarer til ikrafttræden af ændringsdirektiv 2026/805. Udgaven af 20/11/2014 ses hos vLex.",
+   "dommer_grund": "Konsolideret udgave pr. 10/05/2026 vises ikke; kilden viser kun, at ændringsdirektivet trådte i kraft den dag.",
+   "tredje_grund": "Siden viser ikrafttræden af direktiv 2026/805, ikke en konsolideret udgave pr. 10/05/2026 på EUR-Lex. Kun udgaven 20/11/2014 ses (vLex).",
+   "tredje_citat": "ENTRY INTO FORCE: 10.5.2026."
+  },
+  {
+   "id": "a17-0713",
+   "hvor": "eu-dir-2012-18.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0714",
+   "hvor": "eu-dir-2012-18.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0715",
+   "hvor": "eu-dir-2012-18.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0717",
+   "hvor": "eu-dir-2012-18.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "ELI-adressen og den konsoliderede CELEX 02012L0018-20120724 (samt slutsiden 37)",
+   "begrundelse": "CELEX, EUT L 197 og afløsningen af 96/82 ses; ELI og konsolideret CELEX står ikke på nogen læsbar side.",
+   "dommer_grund": "ELI-adressen og den konsoliderede CELEX 02012L0018-20120724 vises ikke.",
+   "tredje_grund": "CELEX, L 197 side 1 og afløsningen af 96/82 ses. ELI-adressen, den konsoliderede CELEX 02012L0018-20120724 og slutsiden 37 står på ingen læst side.",
+   "tredje_citat": "Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF, EU-Tidende 2012, nr. L 197, side 1"
+  },
+  {
+   "id": "a17-0718",
+   "hvor": "eu-dir-2012-18.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+  },
+  {
+   "id": "a17-0719",
+   "hvor": "eu-dir-2012-27.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0720",
+   "hvor": "eu-dir-2012-27.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0721",
+   "hvor": "eu-dir-2012-27.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0723",
+   "hvor": "eu-dir-2012-27.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "ELI-adressen og de konsoliderede udgaver (12/06/2019, 01/01/2020, 26/10/2020, 01/01/2021) samt slutsiden 56",
+   "begrundelse": "CELEX, EUT L 315, ændringer og ophævelse ses; ELI og konsoliderede udgaver står ikke på nogen læsbar side. Værdien indeholder arbejdsnoten \"set i EUR-Lex-URL\".",
+   "dommer_grund": "ELI-adressen og de nævnte konsoliderede udgaver vises ikke.",
+   "tredje_grund": "ELI-adressen, udgaven 01/01/2021 og slutsiden 56 mangler. Udgaverne 12/06/2019, 01/01/2020 og 26/10/2020 ses derimod på legislation.gov.uk; finder og dommer overså dem.",
+   "tredje_citat": "Revised 26/10/2020 0.76 MB Revised 01/01/2020 0.71 MB Revised 12/06/2019 0.69 MB"
+  },
+  {
+   "id": "a17-0724",
+   "hvor": "eu-dir-2012-27.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+  },
+  {
+   "id": "a17-0725",
+   "hvor": "eu-dir-2012-27.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0754",
+   "hvor": "eu-dir-2014-35.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0755",
+   "hvor": "eu-dir-2014-35.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0756",
+   "hvor": "eu-dir-2014-35.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0758",
+   "hvor": "eu-dir-2014-35.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger \"sjælden\"; erstattet af de datoer, der ses. Den konsoliderede udgave 02014L0035-20260530 kan ikke ses (EUR-Lex), og \"seneste set\" er en arbejdsnote.",
+   "tredje_grund": "Ingen læst side siger \"sjælden\" eller viser den konsoliderede udgave 02014L0035-20260530 (EUR-Lex-kopien er tom). Siden viser kun ændringen ved direktiv 2024/2749.",
+   "tredje_citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse på markedet af elektrisk materiel bestemt til anvendelse inden for visse spændingsgrænser, EF-Tidende 2014, nr. L 96, side 357, som er ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/2749 af 9. oktober 2024"
+  },
+  {
+   "id": "a17-2546",
+   "hvor": "kant eu-dir-2014-35|henviser_til|std-harmoniserede-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetalje uden citat: at standarderne primært udarbejdes af CENELEC (anmodningen gik til CEN, Cenelec og ETSI)."
+  },
+  {
+   "id": "a17-2967",
+   "hvor": "kant bek-elmateriel|implementerer_EU|eu-dir-2014-35",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Titelfodnoten siger udtrykkeligt, at bekendtgørelsen gennemfører direktivet; forbeholdet om en faglig slutning er forkert.",
+   "tredje_grund": "Kanten holder; den gamle beskrivelse er forkert: titelfodnoten siger udtrykkeligt, at bekendtgørelsen gennemfører direktivet, så det er ikke en faglig slutning.",
+   "tredje_citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014"
+  },
+  {
+   "id": "a17-0816",
+   "hvor": "eu-dir-2023-1791.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Traktathjemlen (art. 194, stk. 2) ses ikke på nogen anden nået kilde.",
+   "dommer_grund": "Intet belæg for traktathjemlen art. 194, stk. 2.",
+   "tredje_grund": "Citatet er præamblen til 2024/1711, ikke til 2023/1791. Ingen læst side viser traktathjemlen for 2023/1791. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof"
+  },
+  {
+   "id": "a17-0817",
+   "hvor": "eu-dir-2023-1791.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0818",
+   "hvor": "eu-dir-2023-1791.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at den franske adresse er direktivets.",
+   "dommer_grund": "Intet belæg: den franske adresse er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0820",
+   "hvor": "eu-dir-2023-1791.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "ELI-adressen i den angivne form (?locale=fr)",
+   "begrundelse": "CELEX og datoer ses; ELI-adressen gør ikke. EU Monitor er nedlagt, så sætningen \"EU Monitor angiver 11/10/2025\" bør udgå.",
+   "dommer_grund": "ELI-adressen i den angivne form vises ikke, og intet belæg viser, at EU Monitor angiver 11/10/2025.",
+   "tredje_grund": "Datoer, CELEX og ophævelse ses. ELI-adressen med ?locale=fr vises ikke, og sætningen om EU Monitors 11/10/2025 kan ikke ses (tjenesten er lukket).",
+   "tredje_citat": "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency and amending Regulation (EU) 2023/955 ( OJ L 231, 20.9.2023, p. 1 )"
+  },
+  {
+   "id": "a17-2548",
+   "hvor": "kant eu-dir-2023-1791|henviser_til|eu-dir-2012-27",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om EU Monitors dato er en arbejdsnote, og EU Monitor kan ikke længere ses.",
+   "tredje_grund": "Ophævelsen pr. 12/10/2025 holder. Sætningen om EU Monitors dato kan ikke ses: de gemte EU Monitor-sider siger kun, at tjenesten er lukket.",
+   "tredje_citat": "Die Richtlinie (EU) 2012/27/EU, in der durch die in Anhang XVI Teil A aufgeführten Rechtsakte geänderten Fassung, wird unbeschadet der Verpflichtungen der Mitgliedstaaten hinsichtlich der in Anhang XVI Teil B genannten Fristen für die Umsetzung der dort genannten Richtlinien in nationales Recht mit Wirkung vom 12. Oktober 2025 aufgehoben."
+  },
+  {
+   "id": "a17-0844",
+   "hvor": "eu-dir-2024-1785.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. europarl.europa.eu gav også tom side; traktathjemlen ses ikke på nogen anden nået kilde.",
+   "dommer_grund": "Intet belæg for traktathjemlen.",
+   "tredje_grund": "Ingen læst side gengiver præamblen til 2024/1785; hverken art. 192, stk. 1, eller 294 ses for dette direktiv. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0845",
+   "hvor": "eu-dir-2024-1785.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0846",
+   "hvor": "eu-dir-2024-1785.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0848",
+   "hvor": "eu-dir-2024-1785.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Fjern sætningen om COM(2025) 986 (et forslag, ikke gældende ret) og arbejdsnoten \"(set som ...)\".",
+   "mangler": "ELI-adressen (samt det nye navn i parentesen og OJ-nummeret 2024/1785)",
+   "begrundelse": "CELEX, datoer og ændrede direktiver ses; ELI står ikke på nogen læsbar side.",
+   "dommer_grund": "ELI-adressen, OJ-nummeret L_202401785 og kommissionsforslaget COM(2025) 986 vises ikke.",
+   "tredje_grund": "CELEX, datoer og ændrede direktiver ses. ELI-adressen, OJ:L_202401785, det nye navn (industri- og husdyremissioner) og COM(2025) 986 står på ingen læst side.",
+   "tredje_citat": "og Rådets direktiv 1999/31/EF om deponering af affald, EU-Tidende, L af 15. juli 2024."
+  },
+  {
+   "id": "a17-0849",
+   "hvor": "eu-dir-2024-1785.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2554",
+   "hvor": "kant eu-dir-2024-1785|henviser_til|eu-dir-2010-75",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0855",
+   "hvor": "eu-dir-2024-3019.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Sætningen om verserende annullationssøgsmål er fjernet: ingen nået kilde viser det, og den henviste note omtaler intet søgsmål. Den er ikke modbevist.",
+   "tredje_grund": "Art. 192, stk. 1, og 193 holder. Ingen læst side nævner et annullationssøgsmål (søgt to gange). Sætningen fjernes som udokumenteret, ikke som modbevist.",
+   "tredje_citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+  },
+  {
+   "id": "a17-0856",
+   "hvor": "eu-dir-2024-3019.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0857",
+   "hvor": "eu-dir-2024-3019.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Selve /oj/eng-adressen har kun en tom kopi; direktivets EUT-side på samme domæne viser titlen og ELI."
+  },
+  {
+   "id": "a17-0859",
+   "hvor": "eu-dir-2024-3019.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "CELEX 32024L3019 på en officiel kilde eller to uafhængige (kun lexaris.de viser nummeret)",
+   "begrundelse": "Titel, datoer, omarbejdning, art. 32 og art. 33 ses; CELEX-nummeret kun hos en enkelt ikke-officiel kilde. Ikrafttræden 1/1/2025 følger af udgivelsen 12/12/2024.",
+   "dommer_grund": "CELEX-nummeret 32024L3019 vises ikke i noget belæg.",
+   "tredje_grund": "CELEX-nummeret ses kun hos lexaris.de, én ikke-officiel kilde; briefen kræver officiel kilde eller to uafhængige. Resten af feltet holder.",
+   "tredje_citat": "(32024L3019)"
+  },
+  {
+   "id": "a17-0860",
+   "hvor": "eu-dir-2024-3019.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den forventede danske gennemførelse hviler kun på et udkast til afgrænsningsnotat og er fjernet; \"ad hoc\" siger ingen kilde.",
+   "tredje_grund": "\"ad hoc\" står ingen steder. MST-sætningen står kun i et udkast, som briefen ikke godtager som belæg; MST's høringsnyhed viser kun, at revisionen er i gang, ikke datoen eller de fire bekendtgørelser.",
+   "tredje_citat": "Miljøstyrelsen har igangsat en revision af Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen), med forventet ikrafttræden den 31. juli 2027."
+  },
+  {
+   "id": "a17-2555",
+   "hvor": "kant eu-dir-2024-3019|henviser_til|eu-dir-1991-271",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0982",
+   "hvor": "eu-reg-2024-1681.tidligere_navne[Kommissionens beslutning 2000/367/EF]",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. At forordningen afløser beslutning 2000/367/EF står kun hos én ikke-officiel kilde (lawplayer.com, art. 2).",
+   "dommer_grund": "Intet belæg for, at forordningen afløser beslutning 2000/367/EF.",
+   "tredje_grund": "Kun lawplayer.com (ikke officiel) viser ophævelsen. En ophævet forgænger er desuden næppe et \"tidligere navn\"; det bør vurderes. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": "Decision 2000/367/EC is repealed. References to Decision 2000/367/EC shall be construed as references to this Regulation."
+  },
+  {
+   "id": "a17-0983",
+   "hvor": "eu-reg-2024-1681.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0984",
+   "hvor": "eu-reg-2024-1681.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0985",
+   "hvor": "eu-reg-2024-1681.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen side på eur-lex.europa.eu viser, at adressen er forordningens.",
+   "dommer_grund": "Intet belæg: adressen er ikke vist.",
+   "tredje_grund": "Siden på adressen er tom eller ikke gemt, og ingen læst side på eur-lex.europa.eu viser selve adressen. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0987",
+   "hvor": "eu-reg-2024-1681.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. CELEX, EUT-dato og forholdet til 2026/557 ses ikke på nogen officiel eller to uafhængige kilder; kun titel og dato 6/3/2024 (lawplayer.com, dinmedia.de).",
+   "dommer_grund": "Intet belæg for CELEX, EUT-dato eller forholdet til 2026/557.",
+   "tredje_grund": "Titel og dato ses hos to uafhængige sider. CELEX, ELI, EUT 13/6/2024 og forholdet til 2026/557 står på ingen læst side. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011"
+  },
+  {
+   "id": "a17-2566",
+   "hvor": "kant eu-reg-2024-1681|henviser_til|eu-dec-2000-367",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ophævelsen i art. 2 står kun hos én ikke-officiel kilde (lawplayer.com).",
+   "dommer_grund": "Intet belæg for ophævelsen i art. 2.",
+   "tredje_grund": "Ordlyden af art. 2 står kun hos lawplayer.com, én ikke-officiel kilde. Ikke modbevist, kun ikke kunnet kontrolleres.",
+   "tredje_citat": "Decision 2000/367/EC is repealed. References to Decision 2000/367/EC shall be construed as references to this Regulation."
+  },
+  {
+   "id": "a17-2714",
+   "hvor": "kant eu-reg-2011-305|hjemmel_for|eu-reg-2024-1681",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches run or are applied:\n1. WebSearch is used up (shared limit of 200 per turn). My 2 calls were both refused, so no searching was done. Sources come from the batch, the shared cache, addresses in legoleze/raw and links on fetched pages. Later finders will hit the same limit.\n2. EUR-Lex answered with empty bot-check pages: 3 requests to eur-lex.europa.eu and 1 to data.europa.eu, then I stopped. This accounts for most of the 14 kunne-ikke, including the url claims on EUR-Lex document addresses, which probably need a rule like the one for Retsinformation access.\n3. Time risk: several quotes stand on EUR-Lex copies in the shared cache fetched 22-23 December (TEUF art. 288, OJ L_202403019, 2024/1711, 2023/2723). After 7 days the tools fetch them again and may get the bot check. Integrate before 29 December, or those quotes may fail.\n4. a17-0585, 0718 and 0724 (identical EUR-Lex licence text) look rule-filled but carry no regel_kandidat.\n\nLeast sure:\n- a17-0983, 0984, 2714 (holder) rest on two private sites (lawplayer.com, dinmedia.de). The repeal of 2000/367/EF is only on lawplayer, so those claims are kunne-ikke.\n- a17-0585, 0718, 0724 (holder): \"free of charge\" is quoted from Commission Decision 2011/833, which covers Commission documents, not the EUR-Lex terms page.\n- a17-0586 (holder): the consolidated version of 10/05/2026 was not seen; the date matches the entry into force of Directive 2026/805.\n- a17-0855 (rettet): I removed the sentence about pending annulment actions because no source I reached shows it. It is not disproved, so a person should check it.\n- a17-0178 (holder): the url serves the original 2021 text, not the text as amended by BEK 487/2026.\n- Some treaty-basis claims pair legislation.gov.uk with a second private site (vLex, buildwise, umwelt-online, citepa). Check that apply accepts these hosts.\n\nManual work: beskrivelse on 3 edges (a17-2912, 2967, 2548). Under a17-0848 (delvist), remove the COM(2025) 986 proposal sentence and the \"(set som ...)\" note by hand.\n\nNot checked: whether a new elmaterielbekendtgørelse takes effect on 1 January 2027 (Retsinformation lists only BEK 487/2026 as a later change).",
+  "judge": "Verdicts by finder outcome (60 total): holder 32 baerer and 1 delvist; rettet 7 baerer; delvist 6 delvist; kunne-ikke-kontrolleres 14 baerer-ikke (nothing to judge, does not lower the claims). undersoegt \"nej\": 0. Claims lowered wrongly by the finder: none. No unnecessary corrections.\n\nMost serious problems:\n1. The one 'holder' I lowered: eu-dir-2000-60.opdatering says there is a consolidated edition dated 10/05/2026. The source only shows that amending directive 2026/805 entered into force that day.\n2. eu-dir-2000-60.hjemmel passes on its core (EC art. 175(1)), but the added sentence that it corresponds to art. 192(1) TFEU is shown nowhere.\n3. eu-dir-2012-27.url and similar are uncheckable because EUR-Lex returns a bot check. Yet eu-dir-2024-3019.url and bek-energieffektivisering-offentlige.url (/pdf) passed only because the ELI path identifies the document. Neither exact address was fetched.\n4. Repeal of decision 2000/367/EF by 2024/1681 art. 2 rests on lawplayer.com alone (unofficial), so eu-dec-2000-367.opdatering, the former name on 2024/1681 and the henviser_til edge all stay unverified. Meanwhile 2000/367 is still recorded as binding.\n5. bek-elmateriel.url (api/pdf/228212) is the original 2021 text with the old legal-basis preamble, not the text as amended by BEK 487/2026.\n6. eu-dir-2024-3019.hjemmel drops the pending annulment-action sentence. The finder says it is not disproven, so it may be true information lost.\n7. Some identifikatorer values still hold work notes (\"set i EUR-Lex-URL\", \"set som ...\", \"EU Monitor angiver\"), and 2024/1785 includes a mere proposal, COM(2025) 986.\n\nNot checked: no web pages, registry or status file were opened, as instructed.",
+  "third": "All 28 lowerings or changes are upheld, none restored. The counts baerer/delvist/baerer_ikke (0/16/12) are my reading of the original claim in those 28, not of the whole batch.\n\n1. 14 of the 28 are 'kunne-ikke-kontrolleres' with the judge's 'baerer-ikke'. Under JUDGE.md that verdict does not lower the claim. 'opretholdt' there means there is no evidence, not that the claim is false. Do not downgrade them as disproved.\n2. a17-0723: finder and judge both missed that the legislation.gov.uk page for 2012/27 shows the revised versions of 12/06/2019, 01/01/2020 and 26/10/2020. Only the ELI address, the 01/01/2021 version and end page 56 are missing.\n3. a17-0860: 'ad hoc' is unsupported. The removed sentence about the Danish implementation (31/7/2027, four orders) is in the MST document, but that is a draft, which the brief rejects as evidence.\n4. a17-0855: the sentence about annulment actions was removed because no page shows it. It is not contradicted, yet the finder marked it 'rettet'.\n5. a17-0982: a repealed predecessor decision is probably not a 'former name' of regulation 2024/1681. A person should decide.\n6. a17-0176 and a17-2912: the metadata for LBK 22/2026 lists an amending act dated 2026-12-15. I did not check whether it changes §§ 8, 26, 31 or 37, or when it takes effect.\n\nI read only saved copies and fetched nothing. git status failed in this sandbox because git-lfs is missing; I wrote only the dom2 file and scratch files."
+ }
+}

@@ -1,0 +1,1235 @@
+{
+ "omraade": "audit17-33",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-drift-elanlaeg",
+   "type": "henviser_til",
+   "to": "std-ds-en-50110",
+   "beskrivelse": "Bygger på EN 50110",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "§ 3. Ved drift af elektriske anlæg kan standarden EN 50110-1: Drift af elektriske installationer og elektriske anlæg anvendes sammen med denne bekendtgørelse, hvorved sikkerhedskravet i elsikkerhedslovens § 3 anses for opfyldt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Stk. 2. Anvendes standarden EN 50110 ikke eller kun delvist, skal ejeren af det elektriske anlæg dokumentere, at den valgte løsning har et sikkerhedsniveau, som mindst er tilsvarende sikkerhedsniveauet i standarden EN 50110, hvorved sikkerhedskravet i elsikkerhedslovens § 3 anses for opfyldt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for drift af elektriske anlæg I medfør af § 5, stk. 1, nr. 1, og stk. 2"
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-drift-elanlaeg",
+   "beskrivelse": "Underbekendtgørelse",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "I medfør af § 5, stk. 1, nr. 1, og stk. 2, § 7, stk. 3, § 29, stk. 1 og 2, § 31, stk. 1 og 2, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for drift af elektriske anlæg I medfør af § 5, stk. 1, nr. 1, og stk. 2"
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-elanlaeg",
+   "beskrivelse": "BEK 1114/2016 er udstedt i medfør af bl.a. § 5, stk. 1, nr. 1, § 5, stk. 2, § 7, stk. 3, § 31, stk. 1-2, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 (elsikkerhedsloven).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "I medfør af § 5, stk. 1, nr. 1, § 5, stk. 2, § 7, stk. 3, § 31, stk. 1-2, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse af elektriske anlæg 1)"
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-elinstallationer",
+   "beskrivelse": "BEK 1082/2016 er udstedt i medfør af § 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 (elsikkerhedsloven).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "I medfør af § 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer 1)"
+    }
+   ]
+  },
+  {
+   "from": "bek-maskiner",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2006-42",
+   "beskrivelse": "BEK 1094/2021 gennemfører maskindirektivet 2006/42/EF (optaget som bilag 1) samt Kommissionens afgørelse 2012/32/EU",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "§ 1. Denne bekendtgørelse gennemfører Europa-Parlamentets og Rådets direktiv 2006/42/EF om maskiner (maskindirektivet) med senere ændringer. Direktivet er optaget som bilag 1 til denne bekendtgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "Stk. 2. Bekendtgørelsen gennemfører endvidere Europa-Kommissionens afgørelse 2012/32/EU om et krav til medlemsstaterne om at forbyde, at skæreudstyr af slagletypen til bærbare håndholdte buskryddere bringes i omsætning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "BEK H#LOKDOK04 B B20210109405 CQ001786 223619 Bekendtgørelse om maskiner 2021 2021-06-01"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-maskiner",
+   "beskrivelse": "BEK 1094/2021 er udstedt af Erhvervsministeriet med Sikkerhedsstyrelsen som myndighed (Retsinformation); administreres nu af Erhvervsstyrelsen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "Lone Saaby Yvonne Larsen Sikkerhedsstyrelsen Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000020 Erhvervsministeriet Bekendtgørelse om maskiner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "Erhvervsstyrelsen Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 00-02-000040 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ophævelse af bekendtgørelse om maskiner § 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "§ 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-maskiner",
+   "beskrivelse": "Historisk: BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "Lone Saaby Yvonne Larsen Sikkerhedsstyrelsen Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000020 Erhvervsministeriet Bekendtgørelse om maskiner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "BEK H#LOKDOK04 B B20210109405 CQ001786 223619 Bekendtgørelse om maskiner 2021 2021-06-01"
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-raad-el-og-gasteknisk-sikkerhed",
+   "beskrivelse": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed udstedt efter elsikkerhedslovens § 25.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "I medfør af § 25 i elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, som ændret ved lov nr. 637 af 11. juni 2024, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed 2024 2024-11-14 2024-11-14 2026-11-05 Historic 1170 Lovtidende A 2024-11-14"
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Erhvervsstyrelsen er myndighed efter loven: dispensation (§ 6), kontrol (§ 13), adgang til ejendomme (§ 15) samt påbud og forbud (§§ 16-18).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 6. Erhvervsstyrelsen kan i særlige tilfælde dispensere fra krav i regler fastsat i medfør af § 5, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 13. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 15. Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil, har til enhver tid mod behørig legitimation og uden retskendelse adgang til offentlige og private ejendomme og lokaliteter for at tilvejebringe oplysninger til brug for gennemførelse af kontrol efter denne lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 16. Erhvervsstyrelsen kan påbyde ejeren eller brugeren af et elektrisk anlæg eller en elektrisk installation at lade en autoriseret elinstallatørvirksomhed foretage eftersyn af anlægget eller af installationen for ejers eller brugers egen regning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 18. Erhvervsstyrelsen kan forbyde brug af elektriske anlæg og elektriske installationer, der ikke overholder regler fastsat i medfør af § 5, stk. 1, nr. 1 og 2, eller sikkerhedskravet i § 3."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-elsikkerhedsloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet: erhvervsministeren har bemyndigelserne i bl.a. § 5 og § 25, og ministeriet udstedte 4. november 2026 bekendtgørelse nr. 962 på lovens område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "962 Lovtidende A 2026-11-04 A20260005729 2026-01-19 Bekendtgørelse af lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "Erhvervsstyrelsen Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 00-02-000043 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ophævelse af bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 5. Erhvervsministeren kan fastsætte regler om sikkerhed for 1) udførelse og drift af elektriske anlæg,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet. Stk. 2. Erhvervsministeren kan fastsætte nærmere regler om rådet, herunder om sammensætning og opgaver."
+    }
+   ]
+  },
+  {
+   "from": "bek-raad-el-og-gasteknisk-sikkerhed",
+   "type": "hjemmel_for",
+   "to": "raad-el-og-gasteknisk-sikkerhed",
+   "beskrivelse": "Fastsætter rådets sammensætning (7 medlemmer), opgaver og sekretariat.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 2. Rådet består af 7 medlemmer, hvoraf et medlem udpeges som forperson."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 5. Rådet for El- og Gasteknisk Sikkerhed er et uafhængigt og sagkyndigt råd. Rådet yder rådgivning til erhvervsministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet, herunder i form af anbefalinger og løsningsmodeller."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 8. Sikkerhedsstyrelsen er sekretariat for rådet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 1. Erhvervsministeren nedsætter Rådet for El- og Gasteknisk Sikkerhed."
+    }
+   ]
+  },
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "raad-el-og-gasteknisk-sikkerhed",
+   "beskrivelse": "Elsikkerhedslovens § 25 (kapitel 5), som affattet ved lov nr. 637 af 11/06/2024 og indarbejdet i LBK nr. 57 af 19/01/2026: erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som rådgiver om den sikkerhedstekniske udvikling på el- og gasområdet. Bestemmelsen er udmøntet ved BEK nr. 1170 af 2024 (7 medlemmer, forretningsorden godkendt af ministeren).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet. Stk. 2. Erhvervsministeren kan fastsætte nærmere regler om rådet, herunder om sammensætning og opgaver."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/637",
+     "citat": "2. § 25 affattes således: § 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "I medfør af § 25 i elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, som ændret ved lov nr. 637 af 11. juni 2024, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 2. Rådet består af 7 medlemmer, hvoraf et medlem udpeges som forperson."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 6. Rådet fastsætter selv sin forretningsorden, som godkendes af erhvervsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "raad-el-og-gasteknisk-sikkerhed",
+   "beskrivelse": "Erhvervsministeren nedsætter rådet efter elsikkerhedslovens § 25 og BEK 1170/2024. Sekretariatet er Sikkerhedsstyrelsen, der fra 1/1/2026 er en afdeling (Markedsovervågning) i Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 1. Erhvervsministeren nedsætter Rådet for El- og Gasteknisk Sikkerhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 8. Sikkerhedsstyrelsen er sekretariat for rådet."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "Erhvervsstyrelsen Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 00-02-000043 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ophævelse af bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed"
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoeaktiviteter",
+   "type": "hjemmel_for",
+   "to": "reg-forskrifter-bygge-anlaeg",
+   "beskrivelse": "§ 20, stk. 2: kommunale forskrifter for bygge-, anlægs- og nedrivningsaktiviteter",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+     "citat": "Stk. 2. Kommunalbestyrelsen kan, eventuelt inden for nærmere angivne geografiske områder i kommunen, udstede lokale forskrifter om de i § 2, stk. 1, anførte midlertidige ak‌tiviteter. Sådanne forskrifter kan indeholde krav om, at aktiviteterne skal anmeldes til kommunalbestyrelsen, før de påbegyndes."
+    },
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativet er udarbejdet i henhold til § 20 stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23/06/2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/bilag/forskrift_for_nedrivningsaktiviteter_samt_bygge-_og_anlaegsarbejde_i_faxe_kommune.pdf",
+     "citat": "Forskriften er udarbejdet efter § 20, stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23. juni 2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "reg-forskrifter-bygge-anlaeg",
+   "beskrivelse": "Kommunale forskrifter (Næstved, Halsnæs, Faxe m.fl.)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+     "citat": "Stk. 2. Kommunalbestyrelsen kan, eventuelt inden for nærmere angivne geografiske områder i kommunen, udstede lokale forskrifter om de i § 2, stk. 1, anførte midlertidige ak‌tiviteter. Sådanne forskrifter kan indeholde krav om, at aktiviteterne skal anmeldes til kommunalbestyrelsen, før de påbegyndes."
+    },
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Vedtaget af Teknisk Udvalg på vegne af kommunalbestyrelsen i Næstved Kommune den 07.05.2018."
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/bilag/forskrift_for_nedrivningsaktiviteter_samt_bygge-_og_anlaegsarbejde_i_faxe_kommune.pdf",
+     "citat": "Forskriften er udarbejdet efter § 20, stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23. juni 2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    },
+    {
+     "url": "https://cdn.halsnaes.dk/halsnaeskommune/Media/639128791600041755/Regulativ%20for%20bygge-,%20anlægs-%20og%20nedrivningsaktiviteter%20i%20brugbar%20version.pdf",
+     "citat": "Regulativet gælder ved alle midlertidige offentlige og private bygge- og anlægsprojekter og nedrivningsarbejder i Halsnæs Kommune"
+    },
+    {
+     "url": "https://cdn.halsnaes.dk/halsnaeskommune/Media/639128791600041755/Regulativ%20for%20bygge-,%20anlægs-%20og%20nedrivningsaktiviteter%20i%20brugbar%20version.pdf",
+     "citat": "Vedtaget af udvalget for Klima, Natur og Miljø den 3. december 2025"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-henvisning-standarder",
+   "beskrivelse": "Vejledningen ligger på erhvervsstyrelsen.dk (opdateret aug. 2023).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Henvisning til visse internationale standarder i lovgivning | erhvervsstyrelsen.dk"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Langelinie Allé 17 2100 København Ø CVR 10150817 Om Erhvervsstyrelsen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-drift-elanlaeg",
+   "felt": "hjemmel",
+   "tekst": "§ 5, stk. 1, nr. 1, og stk. 2, § 7, stk. 3, § 29, stk. 1 og 2, § 31, stk. 1 og 2, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven), efter bemyndigelse i bekendtgørelse nr. 545 af 29/05/2017. Loven er nu konsolideret som LBK nr. 57 af 19/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "I medfør af § 5, stk. 1, nr. 1, og stk. 2, § 7, stk. 3, § 29, stk. 1 og 2, § 31, stk. 1 og 2, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, nr. 1 og 2, i bekendtgørelse nr. 545 af 29. maj 2017 om henlæggelse af beføjelser til Sikkerhedsstyrelsen:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-drift-elanlaeg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for drift af elektriske anlæg I medfør af § 5, stk. 1, nr. 1, og stk. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "I medfør af § 5, stk. 1, nr. 1, og stk. 2, § 7, stk. 3, § 29, stk. 1 og 2, § 31, stk. 1 og 2, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven)"
+    }
+   ]
+  },
+  {
+   "id": "bek-drift-elanlaeg",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/1608/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for drift af elektriske anlæg I medfør af § 5, stk. 1, nr. 1, og stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "bek-elanlaeg",
+   "felt": "hjemmel",
+   "tekst": "Bl.a. § 5, stk. 1, nr. 1, § 5, stk. 2, § 7, stk. 3, § 31, stk. 1-2, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven). Loven er nu konsolideret som LBK nr. 57 af 19/01/2026, hvor ændringen ved produktloven (lov nr. 799/2020) er indarbejdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "I medfør af § 5, stk. 1, nr. 1, § 5, stk. 2, § 7, stk. 3, § 31, stk. 1-2, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-elanlaeg",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1114/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse af elektriske anlæg 1)"
+    }
+   ]
+  },
+  {
+   "id": "bek-elinstallationer",
+   "felt": "hjemmel",
+   "tekst": "§ 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29/04/2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven). Loven er nu konsolideret som LBK nr. 57 af 19/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "I medfør af § 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-elinstallationer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer 1)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "I medfør af § 5, stk. 1, nr. 2, § 7, stk. 3, §§ 29-31, § 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-elinstallationer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1082/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer 1)"
+    }
+   ]
+  },
+  {
+   "id": "bek-maskiner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Gennemfører maskindirektivet 2006/42/EF (optaget som bilag 1) og Kommissionens afgørelse 2012/32/EU"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "BEK H#LOKDOK04 B B20210109405 CQ001786 223619 Bekendtgørelse om maskiner 2021 2021-06-01"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "§ 1. Denne bekendtgørelse gennemfører Europa-Parlamentets og Rådets direktiv 2006/42/EF om maskiner (maskindirektivet) med senere ændringer. Direktivet er optaget som bilag 1 til denne bekendtgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "Stk. 2. Bekendtgørelsen gennemfører endvidere Europa-Kommissionens afgørelse 2012/32/EU om et krav til medlemsstaterne om at forbyde, at skæreudstyr af slagletypen til bærbare håndholdte buskryddere bringes i omsætning."
+    }
+   ]
+  },
+  {
+   "id": "bek-maskiner",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/223619",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "BEK H#LOKDOK04 B B20210109405 CQ001786 223619 Bekendtgørelse om maskiner 2021 2021-06-01"
+    }
+   ]
+  },
+  {
+   "id": "bek-raad-el-og-gasteknisk-sikkerhed",
+   "felt": "hjemmel",
+   "tekst": "Elsikkerhedsloven § 25, jf. LBK nr. 26 af 10/01/2019, som ændret ved lov nr. 637 af 11/06/2024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "I medfør af § 25 i elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, som ændret ved lov nr. 637 af 11. juni 2024, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed 2024 2024-11-14 2024-11-14 2026-11-05 Historic 1170 Lovtidende A 2024-11-14"
+    }
+   ]
+  },
+  {
+   "id": "bek-raad-el-og-gasteknisk-sikkerhed",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed 2024 2024-11-14 2024-11-14 2026-11-05 Historic 1170 Lovtidende A 2024-11-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 1. Erhvervsministeren nedsætter Rådet for El- og Gasteknisk Sikkerhed."
+    }
+   ]
+  },
+  {
+   "id": "lov-elsikkerhedsloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (LOV 525/2015)",
+   "periode": "2015 til 1. juli 2020. Titlen blev ændret ved § 42, nr. 1, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, hvor 'elektrisk materiel' udgik af titlen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/525",
+     "citat": "Lov om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) 2015 2015-04-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "§ 42. I elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, foretages følgende ændringer: 1. Lovens titel affattes således: Lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven) 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "§ 38. Loven træder i kraft den 1. juli 2020, jf. dog stk. 2 og 3."
+    }
+   ]
+  },
+  {
+   "id": "lov-elsikkerhedsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse af lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven) Herved"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    }
+   ]
+  },
+  {
+   "id": "lov-elsikkerhedsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "LBK H#LOKDOK03 A A20260005729 CQ003436 253989 Bekendtgørelse af lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven) 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    }
+   ]
+  },
+  {
+   "id": "lov-elsikkerhedsloven",
+   "felt": "opdatering",
+   "frekvens": "senest lovbekendtgjort 19/01/2026 (LBK nr. 57); forrige lovbekendtgørelse er af 10/01/2019 (LBK nr. 26)",
+   "versionshistorik": "Gældende og historiske versioner på Retsinformation (LBK 26/2019 er historisk)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "2026 2026-01-19 2026-01-19 2026-11-05 Valid 57"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020, § 3 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 1769 af 29. december 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/26",
+     "citat": "2019 2019-01-10 2019-01-11 2026-01-20 Historic 26"
+    }
+   ]
+  },
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "hjemmel",
+   "tekst": "Elsikkerhedslovens § 25 (kapitel 5 'Rådet for El- og Gasteknisk Sikkerhed'), som affattet ved lov nr. 637 af 11/06/2024 og indarbejdet i LBK nr. 57 af 19/01/2026: 'Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet'. Den tidligere § 26 (10 medlemmer) er ophævet. Udmøntet ved BEK nr. 1170 af 2024 om Rådet for El- og Gasteknisk Sikkerhed, udstedt i medfør af § 25: erhvervsministeren nedsætter rådet, som er uafhængigt og sagkyndigt og har 7 medlemmer, heraf én forperson. Rådet fastsætter selv sin forretningsorden, som ministeren godkender (§ 6). Rådet blev første gang nedsat med virkning fra 1/1/2016. Sekretariatet er Sikkerhedsstyrelsen, der fra 1/1/2026 er en afdeling (Markedsovervågning) i Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet. Stk. 2. Erhvervsministeren kan fastsætte nærmere regler om rådet, herunder om sammensætning og opgaver."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "herunder om sammensætning og opgaver. § 26. (Ophævet)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/637",
+     "citat": "2. § 25 affattes således: § 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/637",
+     "citat": "3. § 26 ophæves. 4. I § 34, stk. 1, nr. 2,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/26",
+     "citat": "§ 26. Rådet for El- og Gasteknisk Sikkerhed består af 10 medlemmer, som udpeges af erhvervsministeren efter indstilling."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "I medfør af § 25 i elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, som ændret ved lov nr. 637 af 11. juni 2024, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 1. Erhvervsministeren nedsætter Rådet for El- og Gasteknisk Sikkerhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 2. Rådet består af 7 medlemmer, hvoraf et medlem udpeges som forperson."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 5. Rådet for El- og Gasteknisk Sikkerhed er et uafhængigt og sagkyndigt råd. Rådet yder rådgivning til erhvervsministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet, herunder i form af anbefalinger og løsningsmodeller."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 6. Rådet fastsætter selv sin forretningsorden, som godkendes af erhvervsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/525",
+     "citat": "§ 25. Erhvervs- og vækstministeren nedsætter Rådet for El- og Gasteknisk Sikkerhed som et uafhængigt og sagkyndigt råd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/525",
+     "citat": "§ 37. Loven træder i kraft den 1. januar 2016."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 8. Sikkerhedsstyrelsen er sekretariat for rådet."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet (bl.a. ved nye el- og gasforskrifter)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "forretningsorden (fastsat af rådet, godkendt af ministeren)",
+     "bindende": "ukendt",
+     "note": "kun internt for rådet"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 5. Rådet for El- og Gasteknisk Sikkerhed er et uafhængigt og sagkyndigt råd. Rådet yder rådgivning til erhvervsministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet, herunder i form af anbefalinger og løsningsmodeller."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 6. Rådet fastsætter selv sin forretningsorden, som godkendes af erhvervsministeren."
+    }
+   ]
+  },
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "identifikatorer",
+   "eli": "eli/lta/2024/1170",
+   "lovtidende": "BEK nr. 1170 af 14/11/2024 om Rådet for El- og Gasteknisk Sikkerhed",
+   "andet": "Hjemmel: elsikkerhedslovens § 25 (LBK nr. 57/2026). 7 medlemmer inkl. forperson, udpeget for op til 2 år (BEK 1170/2024 § 3); rådet fik ny sammensætning fra 1. januar 2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed 2024 2024-11-14 2024-11-14 2026-11-05 Historic 1170 Lovtidende A 2024-11-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 2. Rådet består af 7 medlemmer, hvoraf et medlem udpeges som forperson."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 3. Rådets medlemmer udpeges for en periode af op til 2 års varighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "§ 9. Bekendtgørelsen træder i kraft den 1. januar 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "I medfør af § 25 i elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, som ændret ved lov nr. 637 af 11. juni 2024, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet. Stk. 2. Erhvervsministeren kan fastsætte nærmere regler om rådet, herunder om sammensætning og opgaver."
+    }
+   ]
+  },
+  {
+   "id": "reg-forskrifter-bygge-anlaeg",
+   "felt": "hjemmel",
+   "tekst": "Miljøaktivitetsbekendtgørelsen (BEK 844/2017) § 20, stk. 2",
+   "belaeg": [
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativet er udarbejdet i henhold til § 20 stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23/06/2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+     "citat": "Stk. 2. Kommunalbestyrelsen kan, eventuelt inden for nærmere angivne geografiske områder i kommunen, udstede lokale forskrifter om de i § 2, stk. 1, anførte midlertidige ak‌tiviteter. Sådanne forskrifter kan indeholde krav om, at aktiviteterne skal anmeldes til kommunalbestyrelsen, før de påbegyndes."
+    }
+   ]
+  },
+  {
+   "id": "reg-forskrifter-bygge-anlaeg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "regulativ/forskrift",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Efter §24 i miljøaktivitetsbekendtgørelsen kan overtrædelse af dette regulativ straffes med bøde, medmindre højere straf er forskyldt efter øvrig lovgivning, hvis bygherre:"
+    },
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativ for bygge-, anlægs- og nedrivningsaktiviteter Vedrørende støj og støv INDLEDNING Regulativets formål er at begrænse støj-, vibrations- og støvgener ved bygge og anlægsprojekter samt nedrivningsarbejder i Næstved Kommune."
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/bilag/forskrift_for_nedrivningsaktiviteter_samt_bygge-_og_anlaegsarbejde_i_faxe_kommune.pdf",
+     "citat": "Forskriften er udarbejdet efter § 20, stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23. juni 2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    }
+   ]
+  },
+  {
+   "id": "reg-forskrifter-bygge-anlaeg",
+   "felt": "url",
+   "vaerdi": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+   "belaeg": [
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativ for bygge-, anlægs- og nedrivningsaktiviteter Vedrørende støj og støv INDLEDNING Regulativets formål er at begrænse støj-, vibrations- og støvgener ved bygge og anlægsprojekter samt nedrivningsarbejder i Næstved Kommune."
+    },
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Vedtaget af Teknisk Udvalg på vegne af kommunalbestyrelsen i Næstved Kommune den 07.05.2018."
+    }
+   ]
+  },
+  {
+   "id": "reg-forskrifter-bygge-anlaeg",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativ for bygge-, anlægs- og nedrivningsaktiviteter Vedrørende støj og støv INDLEDNING Regulativets formål er at begrænse støj-, vibrations- og støvgener ved bygge og anlægsprojekter samt nedrivningsarbejder i Næstved Kommune."
+    },
+    {
+     "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+     "citat": "Regulativet er udarbejdet i henhold til § 20 stk. 2 i Miljø- og Fødevareministeriets bekendtgørelse nr. 844 af 23/06/2017 om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-418",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "bindende",
+     "note": "BR18 § 256, nr. 1: ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes. Kravsiden for kapitel 11 på bygningsreglementet.dk nævner udgaven DS 418:2011."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf",
+     "citat": "§ 256 For energiberegninger gælder følgende beregningsforudsætninger: 1) Ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf",
+     "citat": "DS 418:2011 Beregning af bygningers varmetab Beskrivelse"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-418",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Købes i DS' webshop: PDF enkeltbrugerlicens fra 1.100 kr., papir fra 1.155 kr. (2026). Også tilgængelig via DS' abonnementspakke med BR18-standarder (Byggeripakken).",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+     "citat": "Forvaltes af Dansk Standards udvalg S-181, Termisk isolering . Køb standarden i vores webshop"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "All standards and publications that can be ordered and purchased from this website have been approved and published by Danish Standards."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "En licens til Byggeripakken giver: adgang for alle medarbejdere (samme CVR-nummer) – uanset lokation"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "DS 418:2026/Ret.1:2026 – Beregning af bygningers varmetab – RETTELSER 1 DS 418:2026 – Beregning af bygningers varmetab"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/cvpbdnlt/generel_vejledning.pdf",
+     "citat": "Standarden findes i dansk Standards Webshop.ds.dk her"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-439",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "blandet",
+     "note": "Afsnit 2 krav via BR18 § 404 stk. 2"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/lwpbtftg/krav.pdf",
+     "citat": "Stk. 2. Vandinstallationer skal dimensioneres som anvist i DS 439 Norm for vandinstallationer, afsnit 2, eller på en måde, som på tilsvarende vis sikrer vandforsyning til de enkelte tapsteder under hensyn til bygningens og installationens anvendelse, jf. stk. 1."
+    },
+    {
+     "url": "https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand",
+     "citat": "Standarder for vandinstallationer, der indgår i BR18: DS 439, Vandinstallationer"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-439",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Købes i DS' webshop eller via abonnementspakker (Byggeripakken, VVS-pakken).",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "All standards and publications that can be ordered and purchased from this website have been approved and published by Danish Standards."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "DS 439:2024/Ret.1:2025 – Vandinstallationer – RETTELSER 1"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "En licens til Byggeripakken giver: adgang for alle medarbejdere (samme CVR-nummer) – uanset lokation"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "Licenspakke VVS-pakken Få samlet adgang til relevante VVS-standarder for blandt andet afløbs- og vandinstallationer"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "DS 439:2024 – Vandinstallationer DS/ISO 817:2024"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-439",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website. The purchase of a standard merely entitles the purchaser to the single copy."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "The copyright on standards and working documents provides Danish Standards the exclusive rights to hold and produce copies of standards and working documents in Denmark."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-439",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Gældende udgave er DS 439:2024 med rettelsesblad DS 439:2024/Ret.1:2025. Vandvejledningen på bygningsreglementet.dk omtaler udgaven fra 2009, hvor flere afsnit er forældede.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "Standarderne opdateres løbende, så du altid har adgang til de gældende udgaver"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "DS 439:2024 – Vandinstallationer DS/ISO 817:2024"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "DS 439:2024/Ret.1:2025 – Vandinstallationer – RETTELSER 1"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf",
+     "citat": "For vandinstallationer findes en dansk standard, DS 439, Norm for vandinstallationer, som er fra 2009. Flere af afsnittene i vandnormen er forældet, hvorfor der kun henvises til dele af normen i BR18, som niveau."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-469",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "bindende",
+     "note": "BR18 § 387, stk. 2: varme- og køleanlæg skal projekteres og udføres som anvist i DS 469 Varme- og køleanlæg i bygninger; § 388 kræver det samme for dimensionering og udførelse af brugsvandsanlæg."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf",
+     "citat": "Stk. 2. Varme- og køleanlæg skal projekteres og udføres som anvist i DS 469 Varmeog køleanlæg i bygninger."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf",
+     "citat": "§ 388 Brugsvandsanlæg skal dimensioneres og udføres, så risikoen for vækst af legionellabakterier i det varme vand minimeres. Dimensionering og udførelse skal ske som anvist i DS 469 Varme- og køleanlæg i bygninger og i overensstemmelse med kapitel 21."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-469",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Købes i DS' webshop eller via Byggeripakken (online adgang til nationale standarder fra BR18).",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "All standards and publications that can be ordered and purchased from this website have been approved and published by Danish Standards."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "En licens til Byggeripakken giver: adgang for alle medarbejdere (samme CVR-nummer) – uanset lokation"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "DS 469:2013 – Varme- og køleanlæg i bygninger"
+    },
+    {
+     "url": "https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger",
+     "citat": "DS 469:2013 Varme og-køleanlæg i bygninger er styrende ved krav i Bygningsreglement BR 18"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-469",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website. The purchase of a standard merely entitles the purchaser to the single copy."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "The copyright on standards and working documents provides Danish Standards the exclusive rights to hold and produce copies of standards and working documents in Denmark."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-50110",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "vejledende",
+     "note": "Frivillig med formodningsvirkning: BEK nr. 1608 af 20/12/2017 § 3 – EN 50110-1 kan anvendes sammen med bekendtgørelsen, hvorved sikkerhedskravet i elsikkerhedslovens § 3 anses for opfyldt; anvendes den ikke (fuldt ud), skal ejeren dokumentere et mindst tilsvarende sikkerhedsniveau"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "§ 3. Ved drift af elektriske anlæg kan standarden EN 50110-1: Drift af elektriske installationer og elektriske anlæg anvendes sammen med denne bekendtgørelse, hvorved sikkerhedskravet i elsikkerhedslovens § 3 anses for opfyldt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "Stk. 2. Anvendes standarden EN 50110 ikke eller kun delvist, skal ejeren af det elektriske anlæg dokumentere, at den valgte løsning har et sikkerhedsniveau, som mindst er tilsvarende sikkerhedsniveauet i standarden EN 50110, hvorved sikkerhedskravet i elsikkerhedslovens § 3 anses for opfyldt."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-50110",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "BEK 1608/2017 § 4: standarden indføres ikke i Lovtidende; den kan købes hos Dansk Standard eller gennemses hos Sikkerhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1608",
+     "citat": "§ 4. Standarden EN 50110, som denne bekendtgørelse henviser til, indføres ikke i Lovtidende, men kan købes ved Dansk Standard eller gennemses ved Sikkerhedsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-50110",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Dansk Standards AI-vilkår: brug af standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute, kun i et internt, lukket AI-miljø og ikke til træning af offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website. The purchase of a standard merely entitles the purchaser to the single copy."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Kunder, der ønsker at anvende danske standarder (standarder adopteret af Dansk Standard) i AI-applikationer, skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD). Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Nej. Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Købes via Dansk Standards webshop; DS har eneret til at fremstille eksemplarer af standarderne i Danmark. DS har desuden et gratis læserum med over 400 standarder i read-only-udgave (pr. januar 2026), bl.a. harmoniserede standarder.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "All standards and publications that can be ordered and purchased from this website have been approved and published by Danish Standards."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/cvpbdnlt/generel_vejledning.pdf",
+     "citat": "Standarden findes i dansk Standards Webshop.ds.dk her"
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "The copyright on standards and working documents provides Danish Standards the exclusive rights to hold and produce copies of standards and working documents in Denmark."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "23.01.26 • DI Teknik og Installation • Nyheder Adgang til gratis standarder på DS hjemmeside"
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "Portal for read-only access to national adoptions of specific harmonized European standards for European public access."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Dansk Standard har eneret til at fremstille eksemplarer af standarder i Danmark, og en henvisning i lovgivningen giver ikke ret til at gengive en standard gratis. Standarder, der henvises til i bekendtgørelser, bør som udgangspunkt kundgøres i Lovtidende, men det kan fraviges ved lov, navnlig for ophavsretligt beskyttede standarder. DS har et gratis læserum, hvor standarder kan læses i read-only-udgave, bl.a. harmoniserede standarder.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website. The purchase of a standard merely entitles the purchaser to the single copy."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "The copyright on standards and working documents provides Danish Standards the exclusive rights to hold and produce copies of standards and working documents in Denmark."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "There is a widespread misconception that standards are public records in line with laws and regulations that are not subject to copyright and therefore may be reproduced free of charge. This is not the case."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Standarder, der henvises til i bekendtgørelser, bør derfor som udgangspunkt kundgøres i Lovtidende."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Kravet om optagelse i Lovtidende kan fraviges ved lov. Fravigelse forudsætter, at der fastsættes en alternativ kundgørelsesmåde."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "I praksis vil en fravigelse navnlig komme på tale, hvor der i lovgivningen er henvist til fx internationale standarder, der er ophavsretligt beskyttet, og som derfor ikke uden videre kan optages i Lovtidende."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "23.01.26 • DI Teknik og Installation • Nyheder Adgang til gratis standarder på DS hjemmeside"
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "Portal for read-only access to national adoptions of specific harmonized European standards for European public access."
+    }
+   ]
+  },
+  {
+   "id": "vejl-henvisning-standarder",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Denne vejledning giver en tjekliste til ministerier, der henviser til visse internationale standarder, og viser en model for, hvordan sådanne henvisninger kan formuleres i praksis."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledningen kan anvendes, når der henvises til internationale standarder, som er udarbejdet i følgende officielle internationale og europæiske standardiseringsorganisationer:"
+    }
+   ]
+  },
+  {
+   "id": "vejl-henvisning-standarder",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Henvisning til visse internationale standarder i lovgivning | erhvervsstyrelsen.dk"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+    }
+   ]
+  },
+  {
+   "id": "vejl-henvisning-standarder",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Denne vejledning giver en tjekliste til ministerier, der henviser til visse internationale standarder, og viser en model for, hvordan sådanne henvisninger kan formuleres i praksis."
+    }
+   ]
+  },
+  {
+   "id": "vejl-henvisning-standarder",
+   "felt": "identifikatorer",
+   "andet": "Version 1, senest opdateret 17/08/2023.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Versionshistorik Senest opdateret 17. august 2023 Abonnér på versionsændringer Version 1 17. august 2023"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+    }
+   ]
+  },
+  {
+   "id": "vejl-henvisning-standarder",
+   "felt": "opdatering",
+   "frekvens": "version 1, senest opdateret 17/08/2023",
+   "versionshistorik": "Version 1 af 17/08/2023.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Versionshistorik Senest opdateret 17. august 2023 Abonnér på versionsændringer Version 1 17. august 2023"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+     "citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Retsinformation markerer allerede BEK 1170/2024 og BEK 1094/2021 som historiske, men de gælder til 1/1/2027 (BEK 962/2026) og 20/1/2027 (BEK 961/2026)."
+}

@@ -1,0 +1,1211 @@
+{
+ "omraade": "audit17-32",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-affaldsaktoer",
+   "type": "hjemmel_for",
+   "to": "reg-affaldsregulativer",
+   "beskrivelse": "Hjemmel for kommunale affaldsregulativer og det årlige gebyrblad; regulativerne er udarbejdet efter miljøbeskyttelsesloven og affaldsaktørbekendtgørelsen (Frederiksberg 2026, København erhverv 2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 3. Kommunalbestyrelsen skal udarbejde og vedtage regulativer om ordninger for affald produceret i kommunen af husholdninger og virksomheder, jf. § 8, stk. 1-4, jf. dog stk. 2 og § 9."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 15. Kommunalbestyrelsen skal i et gebyrblad fastsætte gebyrer for affaldsplanlægning, etablering, drift og administration af affaldsordninger, jf. miljøbeskyttelseslovens § 48, stk. 1"
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Regulativet er udarbejdet i henhold til gældende miljølovgivning, herunder navnlig: Lov om miljøbeskyttelse (miljøbeskyttelsesloven). Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v. (affaldsaktørbekendtgørelsen)"
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Kommunalbestyrelsen vedtager efter affaldsaktørbekendtgørelsen én gang årligt et gebyrblad, der angiver størrelsen på ovennævnte gebyrer og priser."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-affaldsaktoer",
+   "beskrivelse": "Klima-, energi- og forsyningsministeren orienterede KEF-udvalget om affaldsaktørbekendtgørelsen (ikrafttræden 1/1/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 16. Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-almen-stoette",
+   "beskrivelse": "Støttebekendtgørelsen (BEK 735/2026) er udstedt i medfør af almenboliglovens § 73, stk. 4, § 100, stk. 4, § 102, stk. 1, § 112, § 113, stk. 1, § 115, stk. 10, § 118, stk. 4, § 143, stk. 3, § 149, § 160, § 178, stk. 3 og 4, og § 184, jf. LBK 207/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/735",
+     "citat": "I medfør af § 73, stk. 4, § 100, stk. 4, § 102, stk. 1, § 112, § 113, stk. 1, § 115, stk. 10, § 118, stk. 4, § 143, stk. 3, § 149, § 160, § 178, stk. 3 og 4, og § 184 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 207 af 25. januar 2026,"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-almen-stoette",
+   "beskrivelse": "Almene boliger blev overført 3/6/2026; bekendtgørelsen følger almenboligloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-andelsbolig-oplysningspligt",
+   "beskrivelse": "Lov om andelsboligforeninger og andre boligfællesskaber, som bekendtgørelsen er udstedt efter, hører under boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+     "citat": "§ 6 c, stk. 4, i lov om andelsboligforeninger og andre boligfællesskaber, jf. lovbekendtgørelse nr. 1281 af 28. august 2020"
+    }
+   ]
+  },
+  {
+   "from": "lov-friplejeboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-friplejeboliger-etablering",
+   "beskrivelse": "Udstedt i medfør af § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/611",
+     "citat": "I medfør af § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017, som ændret ved lov nr. 1704 af 30. december 2024"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-friplejeboliger-etablering",
+   "beskrivelse": "Friplejeboliger og ældreboliger er under Børne-, Ældre- og Boligministeriet efter BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "from": "bek-indsatsprogrammer",
+   "type": "henviser_til",
+   "to": "plan-vandomraadeplaner",
+   "beskrivelse": "Indsatsprogrambekendtgørelsen stiller krav for tredje vandområdeplanperiode (2021-2027). Det bindende indhold af vandplanlægningen står i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1669",
+     "citat": "Krav til antal foranstaltninger over for ukloakerede ejendomme i spredt bebyggelse, der som minimum skal gennemføres af kommunen per år i tredje vandområdeplanperiode, indtil alle foranstaltninger er gennemført."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027",
+     "citat": "Den 15. juni 2023 offentliggjorde Miljøministeriet vandområdeplanerne for tredje planperiode (2021-2027)."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+     "citat": "Det bindende indhold i implementeringen af vandrammedirektivet er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser."
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-sideaktiviteter-almene",
+   "beskrivelse": "BEK 953/2025 om sideaktiviteter i almene boligorganisationer er udstedt i medfør af almenboligloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/953",
+     "citat": "I medfør af § 32 og § 185, stk. 1, nr. 2, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1171 af 11. november 2024,"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-sideaktiviteter-almene",
+   "beskrivelse": "Almene boliger er overført ved BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/953",
+     "citat": "Bekendtgørelse om sideaktiviteter i almene boligorganisationer m.v. I medfør af § 32 og § 185, stk. 1, nr. 2, i lov om almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "fond-blandede-byer",
+   "beskrivelse": "L 18 (2026), som BÆBM fremsatte, ændrer fondens støtteordninger",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "Lov om ændring af lov om almene boliger m.v. og lov om leje af almene boliger m.v. (Ændring af støtteordninger i fonden for blandede byer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "Børne-, Ældre- og Boligmin., j.nr. 2026-1175 Børne-, Ældre- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "kilde-parallelsamfundslister",
+   "beskrivelse": "Ved BEK nr. 514 af 8/6/2026 blev ressortansvaret for bl.a. almene boliger overført fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet (tidligere Ældreministeriet). Ministeriet fremsatte 25/6/2026 L 18 (2025-26, 2. samling) om ændring af almenboligloven. Listen pr. 1/12/2026 efter almenboligloven § 61 a er udgivet af dette ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "I henhold til almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "udsteder",
+   "to": "kilde-parallelsamfundslister",
+   "beskrivelse": "Børne-, Ældre- og Boligministeriet har udgivet listerne over parallelsamfund og omdannelsesområder pr. 1. december 2026.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/parallelsamfund",
+     "citat": "Det fremgår af de årlige lister, som Børne-, Ældre- og Boligministeriet offentliggør i dag."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "Liste over parallelsamfund pr. 1. december 2026 I henhold til almenboliglovens § 61 a"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+     "citat": "Liste over omdannelsesområder pr. 1. december 2026 Efter almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "lov-byfornyelsesloven",
+   "beskrivelse": "Byfornyelse overført 3/6/2026",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/byggeri-og-boliglovgivning",
+     "citat": "Endelig varetager kontoret byfornyelsesloven, som giver kommunerne mulighed for at yde støtte til bl.a. bygningsfornyelse og områdefornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-ekspropriationsprocesloven",
+   "beskrivelse": "By-, Land- og Transportministeriet (indtil juni 2026 Transportministeriet) har ressortansvaret for loven, jf. LBK nr. 386/2023. Efter loven nedsætter transportministeren ekspropriations- og taksationskommissionerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1018",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse om anlægsmyndighedens betaling for reserveret merkapacitet ved ekspropriationssagers behandling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1018",
+     "citat": "jf. lovbekendtgørelse nr. 386 af 13. april 2023, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 5. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 7. Transportministeren nedsætter en eller flere taksationskommissioner til efterprøvelse af de i § 19, stk. 1, nævnte afgørelser."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "lov-friplejeboligloven",
+   "beskrivelse": "Friplejeboliger overført 3/6/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-indsatsprogrammer",
+   "beskrivelse": "Indsatsprogrambekendtgørelsen (BEK nr. 1669 af 8/12/2025) er udstedt i medfør af lov om vandplanlægning, § 19, stk. 1, § 20, stk. 4-7, og § 32.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1669",
+     "citat": "I medfør af § 19, stk. 1, § 20, stk. 4-7, og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "hjemmel_for",
+   "to": "plan-vandomraadeplaner",
+   "beskrivelse": "Hjemmel for vandområdeplaner og indsatsprogrammer",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Bekendtgørelse af lov om vandplanlægning 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 26. Miljø- og fødevareministeren udarbejder for hvert vandområdedistrikt en vandområdeplan, der skal informere myndigheder og offentligheden om planer for forbedring af miljøtilstanden i vandområdedistriktets vandforekomster"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 19. På baggrund af basisanalysen, overvågningsresultater og anden relevant viden fastsætter miljø- og fødevareministeren regler, som fastlægger et indsatsprogram for hvert vandområdedistrikt"
+    }
+   ]
+  },
+  {
+   "from": "lov-ekspropriationsprocesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-ekspropriationskommissionerne",
+   "beskrivelse": "Ekspropriationsprocesloven (LBK nr. 386 af 13/04/2023) giver transportministeren hjemmel til at nedsætte ekspropriationskommissioner og fastsætte deres forretningsområde. Loven regulerer også taksationskommissionerne (5 medlemmer), og efter § 7 a er begge kommissionstyper uafhængige.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 5. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 7. Transportministeren nedsætter en eller flere taksationskommissioner til efterprøvelse af de i § 19, stk. 1, nævnte afgørelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Stk. 2. En taksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 7 a. Ekspropriationskommissionerne og taksationskommissionerne er uafhængige instanser, hvis medlemmer ikke er undergivet instruktioner om den enkelte sags afgørelse."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "udsteder",
+   "to": "plan-vandomraadeplaner",
+   "beskrivelse": "Ministeren udarbejder vandområdeplanerne efter § 26 i lov om vandplanlægning. 2021-27-planerne blev udgivet af Miljøministeriet i 2023. Udgaven 'efter genbesøget' blev udgivet af SGAV i dec. 2025 under Ministeriet for Grøn Trepart, der ved kgl. resolution af 3/6/2026 skiftede navn til Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 26. Miljø- og fødevareministeren udarbejder for hvert vandområdedistrikt en vandområdeplan, der skal informere myndigheder og offentligheden om planer for forbedring af miljøtilstanden i vandområdedistriktets vandforekomster"
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027",
+     "citat": "Den 15. juni 2023 offentliggjorde Miljøministeriet vandområdeplanerne for tredje planperiode (2021-2027)."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027",
+     "citat": "Den 18. december 2025 offentliggjorde Styrelsen for Grøn Arealomlægning og Vandmiljø de opdaterede vandområdeplaner 2021-2027 efter genbesøget"
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "minister for grøn treparts planer for forbedring af miljøtilstanden i de konkrete vandforekomster"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "reg-affaldsregulativer",
+   "type": "henviser_til",
+   "to": "bek-affald",
+   "beskrivelse": "Regulativerne henviser til affaldsbekendtgørelsens regler om indsamlingsordninger og sortering; selve regulativhjemlen ligger i affaldsaktørbekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Bekendtgørelse om affald (affaldsbekendtgørelsen)."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Madaffald sorteres i overensstemmelse med sorteringskriterierne i bilag 6 til affaldsbekendtgørelsen."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Regulativet er udarbejdet i henhold til gældende miljølovgivning, herunder navnlig: Lov om miljøbeskyttelse (miljøbeskyttelsesloven). Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v. (affaldsaktørbekendtgørelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 3. Kommunalbestyrelsen skal udarbejde og vedtage regulativer om ordninger for affald produceret i kommunen af husholdninger og virksomheder, jf. § 8, stk. 1-4, jf. dog stk. 2 og § 9."
+    }
+   ]
+  },
+  {
+   "from": "vejl-tilsyn-almen-boligsektor",
+   "type": "henviser_til",
+   "to": "lov-almenboligloven",
+   "beskrivelse": "Vejleder om kommunalbestyrelsens tilsyn efter almenboligloven.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Kommunalbestyrelsen fører tilsyn med de almene boligorganisationer, jf. almenboliglovens § 164, stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "vejl-tilsyn-almen-boligsektor",
+   "beskrivelse": "Almenområdet ligger hos Børne-, Ældre- og Boligministeriet efter BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023 Publikationen er udgivet af Social- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-tilsyn-almen-boligsektor",
+   "beskrivelse": "SBST har udgivet vejledningen om tilsyn med den almene boligsektor (juni 2023).",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023 Publikationen er udgivet af Social- og Boligstyrelsen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-almen-stoette",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Gældende er BEK nr. 735 af 01/09/2026 (i kraft 4/9/2026), ændret ved BEK nr. 803 af 23/09/2026. Den ophævede BEK nr. 40 af 13/01/2026. § 1 omfatter etablering af almene familie-, ungdoms- og ældreboliger (§ 115), selvejende ungdomsboliger (§ 117), servicearealer (§ 140), støttelån (§ 73) og renovering af ungdomsboliger (§ 100). Efter § 30 skal kommunalbestyrelsen gøre bestemmelserne i bilag 4 om udbud, ansvar, kvalitetssikring, bygningsdrift og eftersyn til betingelse for tilsagnet."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/735",
+     "citat": "§ 1. Bekendtgørelsen gælder for 1) etablering af almene familieboliger, ungdomsboliger og ældreboliger i henhold til § 115 i lov om almene boliger m.v., 2) etablering af selvejende ungdomsboliger i henhold til § 117 i lov om almene boliger m.v., 3) etablering af servicearealer i henhold til § 140 i lov om almene boliger m.v., 4) lån med støtte i henhold til § 73 i lov om almene boliger m.v. og 5) renovering af ungdomsboliger i henhold til § 100 i lov om almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/735",
+     "citat": "§ 30. Kommunalbestyrelsen skal stille som betingelse for tilsagnet, at de bestemmelser om udbud, ansvar, kvalitetssikring, bygningsdrift og eftersyn m.v., der er nævnt i bilag 4, gælder for tilsagnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/735",
+     "citat": "§ 64. Bekendtgørelsen træder i kraft den 4. september 2026. Stk. 2. Bekendtgørelse nr. 40 af 13. januar 2026 om støtte til almene boliger m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/803",
+     "citat": "I bekendtgørelse nr. 735 af 1. september 2026 om støtte til almene boliger m.v. foretages følgende ændring: 1. Bilag 2 og 3 affattes som bilag 1 og 2 til denne bekendtgørelse."
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-stoette",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/735",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/735",
+     "citat": "Bekendtgørelse om støtte til almene boliger m.v. I medfør af § 73, stk. 4, § 100, stk. 4, § 102, stk. 1,"
+    }
+   ]
+  },
+  {
+   "id": "bek-andelsbolig-oplysningspligt",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+     "citat": "Bekendtgørelse om oplysningspligt ved salg af andelsboliger mv. samt om bestyrelsens pligt til at fremlægge skema over centrale nøgleoplysninger I medfør af § 6, stk. 2 og 4, 1. pkt."
+    }
+   ]
+  },
+  {
+   "id": "bek-andelsbolig-oplysningspligt",
+   "felt": "url",
+   "vaerdi": "https://www.lovtidende.dk/api/pdf/248837",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/248837",
+     "citat": "Nr. 336. Bekendtgørelse om oplysningspligt ved salg af andelsboliger mv. samt om bestyrelsens pligt til at fremlægge skema over centrale nøgleoplysninger"
+    }
+   ]
+  },
+  {
+   "id": "bek-friplejeboliger-etablering",
+   "felt": "hjemmel",
+   "tekst": "§ 25, stk. 3, § 27 og § 92 i lov om friplejeboliger, jf. LBK nr. 1162 af 26/10/2017 som ændret ved lov nr. 1704 af 30/12/2024, samt § 3 i BEK nr. 519 af 16/05/2023 (delegation til Social- og Boligstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/611",
+     "citat": "I medfør af § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017, som ændret ved lov nr. 1704 af 30. december 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/611",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 3 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  },
+  {
+   "id": "bek-friplejeboliger-etablering",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/611",
+     "citat": "Bekendtgørelse om etablering af friplejeboliger I medfør af § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger"
+    }
+   ]
+  },
+  {
+   "id": "bek-friplejeboliger-etablering",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/611/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/611",
+     "citat": "Bekendtgørelse om etablering af friplejeboliger I medfør af § 25, stk. 3, § 27 og § 92 i lov om friplejeboliger"
+    }
+   ]
+  },
+  {
+   "id": "bek-ressortoverfoersel-bolig-2026",
+   "felt": "hjemmel",
+   "tekst": "Kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 om forretningernes fordeling mellem ministrene. BEK nr. 514 af 08/06/2026 bekendtgør overførslen af sagsområder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+    }
+   ]
+  },
+  {
+   "id": "bek-sideaktiviteter-almene",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/953",
+     "citat": "Bekendtgørelse om sideaktiviteter i almene boligorganisationer m.v. I medfør af § 32 og § 185, stk. 1, nr. 2, i lov om almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "fond-blandede-byer",
+   "felt": "hjemmel",
+   "tekst": "Almenboligloven § 89 c (LBK nr. 207 af 25/01/2026, ændret ved § 1 i LOV nr. 724/2026, i kraft 4/9/2026). Fonden blev etableret ved LOV nr. 888 af 21/06/2022. Stk. 1: af de beløb, der efter § 89 a overføres til nybyggerifonden, overføres 10.000 mio. kr. fra 2022 til fonden for blandede byer, der har til formål at bidrage til skabelsen af blandede byer gennem fremme af billige almene boliger. Stk. 4: ministeren overfører beløb efter stk. 2, nr. 1-3, 8 og 9, til Landsbyggefonden, som udbetaler midlerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 89 c. Af de beløb, der efter § 89 a overføres til nybyggerifonden, overføres 10.000 mio. kr. fra 2022 til fonden for blandede byer. Fonden for blandede byer har til formål at bidrage til skabelsen af blandede byer gennem fremme af billige almene boliger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/888",
+     "citat": "(Etablering af fonden for blandede byer og anvendelse af fondens midler og Landsbyggefondens driftsstøtte m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Stk. 4. Social- og boligministeren overfører beløb, der kan anvendes efter stk. 2, nr. 1-3 og 8, til Landsbyggefonden. Landsbyggefonden udbetaler midlerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "15. I § 89 c, stk. 4, 1. pkt., ændres »8« til: »8 og 9«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 4. september 2026."
+    }
+   ]
+  },
+  {
+   "id": "fond-blandede-byer",
+   "felt": "identifikatorer",
+   "andet": "almenboliglovens § 89 c (LBK nr. 207 af 25/01/2026, ændret ved LOV nr. 724/2026); fonden etableret i loven ved LOV nr. 888 af 21/06/2022",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 89 c. Af de beløb, der efter § 89 a overføres til nybyggerifonden, overføres 10.000 mio. kr. fra 2022 til fonden for blandede byer. Fonden for blandede byer har til formål at bidrage til skabelsen af blandede byer gennem fremme af billige almene boliger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "§ 1 I lov om almene boliger m.v., jf. lovbekendtgørelse nr. 207 af 25. januar 2026, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/888",
+     "citat": "(Etablering af fonden for blandede byer og anvendelse af fondens midler og Landsbyggefondens driftsstøtte m.v.)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-parallelsamfundslister",
+   "felt": "hjemmel",
+   "tekst": "Almenboligloven § 61 a (boligministeren offentliggør listen hvert år den 1. december)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Stk. 5. Social- og boligministeren offentliggør den 1. december hvert år, hvilke områder der opfylder betingelserne i stk. 1, 2 og 4 og § 61 b."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "I henhold til almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
+    }
+   ]
+  },
+  {
+   "id": "kilde-parallelsamfundslister",
+   "felt": "url",
+   "vaerdi": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "belaeg": [
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "Liste over parallelsamfund pr. 1. december 2026 I henhold til almenboliglovens § 61 a"
+    }
+   ]
+  },
+  {
+   "id": "kilde-parallelsamfundslister",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Ministeriet offentliggør listerne pr. 1. december 2026 som PDF-filer på cdn.baebm.dk. Listen over omdannelsesområder pr. 1. december 2025 ligger som PDF på sbst.dk.",
+   "belaeg": [
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "Liste over parallelsamfund pr. 1. december 2026 I henhold til almenboliglovens § 61 a"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+     "citat": "Liste over omdannelsesområder pr. 1. december 2026 Efter almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/639001743344546896/Liste%20over%20omdannelsesomr%C3%A5der%20pr.%201.%20december%202025.pdf",
+     "citat": "Liste over omdannelsesområder pr. 1. december 2025 Efter almenboliglovens § 61 a, offentliggør boligministeren hvert år den 1. december"
+    }
+   ]
+  },
+  {
+   "id": "lov-byfornyelsesloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/222304",
+     "citat": "Bekendtgørelse af lov om byfornyelse og udvikling af byer Herved bekendtgøres lov om byfornyelse og udvikling af byer"
+    }
+   ]
+  },
+  {
+   "id": "lov-byfornyelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "LBK nr. 794 af 27/04/2021 (Lovtidende A 2021, offentliggjort 5/5/2021, udstedt af Indenrigs- og Boligministeriet). Ændret ved § 1 i LOV nr. 889 af 21/06/2022 og § 27 i LOV nr. 679 af 03/06/2023."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/222304",
+     "citat": "Lovtidende A 2021 Udgivet den 5. maj 2021 27. april 2021. Nr. 794. Bekendtgørelse af lov om byfornyelse og udvikling af byer"
+    },
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/222304",
+     "citat": "Indenrigs- og Boligministeriet, den 27. april 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/889",
+     "citat": "§ 1 I lov om byfornyelse og udvikling af byer, jf. lovbekendtgørelse nr. 794 af 27. april 2021, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/679",
+     "citat": "§ 27 I lov om byfornyelse og udvikling af byer, jf. lovbekendtgørelse nr. 794 af 27. april 2021, som ændret ved § 1 i lov nr. 889 af 21. juni 2022, foretages følgende ændring:"
+    }
+   ]
+  },
+  {
+   "id": "lov-ekspropriationsprocesloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov. Oprindelig lov nr. 186 af 4. juni 1964, i kraft 1. oktober 1964. Gældende konsolidering: LBK nr. 386 af 13/04/2023, som bekendtgør LBK nr. 1161 af 20/11/2008 med ændringerne i § 142 i lov nr. 1520 af 27/12/2014 og § 1 i lov nr. 1895 af 29/12/2015. § 1: loven gælder ekspropriation af fast ejendom for staten eller koncessionerede selskaber, når lovgivningen giver hjemmel til ekspropriation. Loven etablerer ekspropriationskommissioner og taksationskommissioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00017",
+     "citat": "Lovforslaget blev vedtaget og stadfæstet som lov nr. 186 af 4. juni 1964 om fremgangsmåden ved ekspropriation vedrørende fast ejendom."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Herved bekendtgøres lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 1161 af 20. november 2008, med de ændringer, der følger af § 142 i lov nr. 1520 af 27. december 2014 og § 1 i lov nr. 1895 af 29. december 2015."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 31. Loven træder i kraft den 1. oktober 1964."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 1. Lovens regler finder anvendelse ved ekspropriation vedrørende fast ejendom for staten eller for koncessionerede selskaber, når der i lovgivningen er hjemlet ekspropriation til formålet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 5. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 7. Transportministeren nedsætter en eller flere taksationskommissioner til efterprøvelse af de i § 19, stk. 1, nævnte afgørelser."
+    }
+   ]
+  },
+  {
+   "id": "lov-ekspropriationsprocesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Bekendtgørelse af lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom Herved bekendtgøres lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom"
+    }
+   ]
+  },
+  {
+   "id": "lov-ekspropriationsprocesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/386/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Bekendtgørelse af lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom Herved bekendtgøres lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom"
+    }
+   ]
+  },
+  {
+   "id": "lov-friplejeboligloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Bekendtgørelse af lov om friplejeboliger Herved bekendtgøres lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017"
+    }
+   ]
+  },
+  {
+   "id": "lov-friplejeboligloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "LBK nr. 1254 af 28/10/2025. Den konsoliderer LBK nr. 1162/2017 med ændringer til og med LOV nr. 1704 af 30/12/2024."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Bekendtgørelse af lov om friplejeboliger 2025 2025-10-28 2025-10-31"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Herved bekendtgøres lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017, med de ændringer, der følger af § 2 i lov nr. 1567 af 18. december 2018, § 3 i lov nr. 2077 af 21. december 2020, § 10 i lov nr. 2189 af 29. december 2020, § 5 i lov nr. 344 af 22. marts 2022 og § 1 i lov nr. 1704 af 30. december 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-friplejeboligloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1254/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Bekendtgørelse af lov om friplejeboliger Herved bekendtgøres lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandplanlaegningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Bekendtgørelse af lov om vandplanlægning 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandplanlaegningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    },
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Herved bekendtgøres lov nr. 1606 af 26. december 2013 om vandplanlægning, som ændret ved § 91 i lov nr. 1715 af 27. december 2016 og § 1 i lov nr. 1730 af 27. december 2016."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "hjemmel",
+   "tekst": "Ekspropriationsprocesloven (lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom), LBK nr. 386 af 13/04/2023. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde. Kendelser, hvorved erstatning gives eller nægtes, kan indbringes for vedkommende taksationskommission, og en taksationskommission består af 5 medlemmer. Ekspropriations- og taksationskommissionerne er uafhængige og ikke undergivet instruktioner i den enkelte sag (§ 7 a). For statslige anlæg formandskabes ekspropriationskommissionerne af kommissarierne ved statens ekspropriationer i Jylland og på Øerne. Taksationssekretariatet i Viborg sekretariatsbetjener de statslige taksationskommissioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Bekendtgørelse af lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom Herved bekendtgøres lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 5. Transportministeren nedsætter ekspropriationskommissioner og fastsætter deres forretningsområde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 19. Kendelse, hvorved erstatning gives eller nægtes, kan indbringes til efterprøvelse for vedkommende taksationskommission."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Stk. 2. En taksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 7 a. Ekspropriationskommissionerne og taksationskommissionerne er uafhængige instanser, hvis medlemmer ikke er undergivet instruktioner om den enkelte sags afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "§ 4. Ekspropriationer, der omfattes af denne lov, ledes af kommissarierne ved statens ekspropriationer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Formanden er en af de i § 4 nævnte kommissarier ved statens ekspropriationer."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/ekspropriationsmyndighedernes-adresser",
+     "citat": "Kommissarius ved Statens Ekspropriationer på Øerne Rentemestervej 8 2400 København NV"
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/ekspropriationsmyndighedernes-adresser",
+     "citat": "Kommissarius ved Statens Ekspropriationer i Jylland Lyseng Allé 1 8270 Højbjerg"
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/",
+     "citat": "Taksationssekretariatet sekretariatsbetjener de 7 kommunale overtaksationskommissioner og de 3 statslige taksationskommissioner i Danmark."
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/",
+     "citat": "Kontakt Taksationssekretariatet Toldboden 2 8800 Viborg"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "ekspropriationsbeslutning og erstatningskendelse (ekspropriationskommission)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "taksationskendelse (efterprøvelse af erstatning)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "forlig om erstatning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/vejledning/",
+     "citat": "Fra denne dato skal lodsejeren ligeledes respektere de begrænsninger (servitutter), der er blevet lagt på ejendommen. Alt dette gælder, uanset om der opnås enighed om erstatningsspørgsmålet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Stk. 6. I øvrigt skal udskrift af forlig og kendelser tilsendes enhver, der har retlig interesse deri"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Stk. 5. Taksationskommissionens afgørelse træffes ved kendelse i overensstemmelse med de i § 17, stk. 4, anførte regler."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/386/pdf",
+   "lovtidende": "LBK nr. 386 af 13/04/2023 (ekspropriationsprocesloven – hjemmelsgrundlag)",
+   "andet": "Forgænger: LBK nr. 1161 af 20/11/2008 (historisk).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Valid 386 Lovtidende A 2023-05-05"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Herved bekendtgøres lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 1161 af 20. november 2008, med de ændringer, der følger af § 142 i lov nr. 1520 af 27. december 2014 og § 1 i lov nr. 1895 af 29. december 2015."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/1161",
+     "citat": "2008-11-20 2008-12-10 2026-06-23 Historic 1161"
+    }
+   ]
+  },
+  {
+   "id": "plan-vandomraadeplaner",
+   "felt": "hjemmel",
+   "tekst": "Lov om vandplanlægning, jf. LBK nr. 126 af 26/01/2017, som fortsat citeres som gældende lovbekendtgørelse i BEK nr. 1667 af 08/12/2025. Efter § 26 udarbejder ministeren en vandområdeplan for hvert vandområdedistrikt, og efter § 27 revideres og ajourføres planerne hvert sjette år. De bindende dele gennemføres ved bekendtgørelser om miljømål og om indsatsprogrammer udstedt efter loven; indsatsprogram-BEK'en udstedes efter § 19, stk. 1, § 20, stk. 4-7, og § 32.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 26. Miljø- og fødevareministeren udarbejder for hvert vandområdedistrikt en vandområdeplan, der skal informere myndigheder og offentligheden om planer for forbedring af miljøtilstanden i vandområdedistriktets vandforekomster"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 27. Vandområdeplaner efter § 26 skal revideres og ajourføres hvert sjette år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1667",
+     "citat": "I medfør af § 4, 2. pkt., i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017"
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+     "citat": "Det bindende indhold i implementeringen af vandrammedirektivet er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1669",
+     "citat": "I medfør af § 19, stk. 1, § 20, stk. 4-7, og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "plan-vandomraadeplaner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "vejledende",
+     "note": "Vandområdeplanerne er informationsdokumenter og ikke retligt bindende; de bindende miljømål og indsatsprogrammer fastsættes i bekendtgørelser."
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/e0nnugtq/retningslinjer-for-udarbejdelse-af-vandomraadeplaner-2021-2027-efter-genbesoeget.pdf",
+     "citat": "Vandområdeplanerne er ikke retligt bindende. Bekendtgørelsen fastsætter regler om indholdet af vandområdeplanerne"
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Vandområdeplanerne er – som fastlagt i lov om vandplanlægning – informationsdokumenter og tjener til at informere myndigheder og offentligheden"
+    },
+    {
+     "url": "https://sgavmst.dk/media/e0nnugtq/retningslinjer-for-udarbejdelse-af-vandomraadeplaner-2021-2027-efter-genbesoeget.pdf",
+     "citat": "De bindende miljømål og indsatsprogrammer fastsættes i bekendtgørelser."
+    }
+   ]
+  },
+  {
+   "id": "plan-vandomraadeplaner",
+   "felt": "opdatering",
+   "frekvens": "6-årige planperioder (lovens § 27). Næste periode er 2027-2033 (VP4), og arbejdsprogrammet har været i høring.",
+   "versionshistorik": "Forløb: vandområdeplaner 2015-2021 (2. periode); 2021-2027 (3. periode), udgivet af Miljøministeriet 2023; revideret ved 'genbesøget' med høring 20/12/2024-20/06/2025 og endelig udgave fra SGAV i dec. 2025, revideret april 2026. Revisionen fulgtes af reviderede BEK'er om miljømål og indsatsprogrammer samt VEJ nr. 10254 af 18/12/2025, som erstatter vejledningen fra 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "§ 27. Vandområdeplaner efter § 26 skal revideres og ajourføres hvert sjette år."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+     "citat": "Arbejdsprogram for Vandområdeplanerne for 2027 - 2033 (VP4) Høringsnotat vedrørende arbejdsprogram for Vandområdeplanerne for 2027 - 2033 (VP4)"
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Vandområdeplanerne 2021-2027 efter genbesøget udgør en opdatering og videreførelse af vandområdeplanerne 2015-2021, jf. § 27 i lov om vandplanlægning."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027",
+     "citat": "Den 15. juni 2023 offentliggjorde Miljøministeriet vandområdeplanerne for tredje planperiode (2021-2027)."
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "blev sendt i offentlig høring fra den 20. december 2024 til den 20. juni 2025 sammen med dertilhørende opdaterede bekendtgørelser."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027",
+     "citat": "Den 18. december 2025 offentliggjorde Styrelsen for Grøn Arealomlægning og Vandmiljø de opdaterede vandområdeplaner 2021-2027 efter genbesøget"
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Vandområdeplanerne 2021-2027 efter genbesøget Revideret april 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "med bl.a. revideret bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster og revideret bekendtgørelse om indsatsprogrammer for vandområdedistrikter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Den foreliggende vejledning erstatter således vejledningen fra 2024."
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelsesloven og affaldsaktørbekendtgørelsen (BEK nr. 1743/2024). Efter § 3 skal kommunalbestyrelsen udarbejde og vedtage regulativer om affaldsordninger for husholdninger og virksomheder; efter § 15 fastsættes gebyrerne i et gebyrblad. Bekendtgørelsen hænger tæt sammen med affaldsbekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 3. Kommunalbestyrelsen skal udarbejde og vedtage regulativer om ordninger for affald produceret i kommunen af husholdninger og virksomheder, jf. § 8, stk. 1-4, jf. dog stk. 2 og § 9."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 15. Kommunalbestyrelsen skal i et gebyrblad fastsætte gebyrer for affaldsplanlægning, etablering, drift og administration af affaldsordninger, jf. miljøbeskyttelseslovens § 48, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 8. Kommunalbestyrelsen skal etablere ordninger for affald, jf. bekendtgørelse om affald,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1093 af 11. oktober 2024"
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "regulativ",
+     "bindende": "bindende"
+    },
+    {
+     "type": "gebyrblad",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 11. Når en kommunal ordning er fastlagt i regulativet for husholdningsaffald, jf. § 8, stk. 1, og regulativet er trådt i kraft, er borgere og grundejere forpligtet til at benytte ordningen som foreskrevet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "straffes med bøde den, der 1) overtræder forskrifter, der er fastsat af kommunalbestyrelsen i medfør af § 3, stk. 1 og 2,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Virksomheder, der benytter tilbuddet, skal betale gebyr efter kommunens gebyrblad for virksomheders benyttelse af genbrugspladser."
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "PDF på kommunernes websites; kommunerne offentliggør også regulativerne ved indrapportering til den nationale regulativdatabase (nstar.ens.dk, BEK nr. 1743/2024 § 3, stk. 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Stk. 4. Kommunalbestyrelsen skal offentliggøre de efter stk. 1 vedtagne regulativer ved indrapportering til den nationale regulativdatabase, der er tilgængelig på https://nstar.ens.dk/."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Frederiksberg Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 07-05-2026"
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "identifikatorer",
+   "andet": "'Regulativ for husholdningsaffald, [kommune], gældende fra [dato]'",
+   "belaeg": [
+    {
+     "url": "https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf",
+     "citat": "Randers Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 14-01-2026"
+    },
+    {
+     "url": "https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf",
+     "citat": "Hvidovre Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 26-02-2026"
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "opdatering",
+   "frekvens": "Gebyrbladet vedtages en gang årligt; et nyt regulativ ophæver det tidligere.",
+   "versionshistorik": "2026-udgaver: Aabenraa (1/1/2026), Randers (14/1/2026), Hvidovre (26/2/2026), Frederiksberg (7/5/2026), København erhverv (1/7/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Kommunalbestyrelsen vedtager efter affaldsaktørbekendtgørelsen én gang årligt et gebyrblad, der angiver størrelsen på ovennævnte gebyrer og priser."
+    },
+    {
+     "url": "https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf",
+     "citat": "Samtidig med ikrafttrædelsen af dette regulativ ophæves følgende: Regulativ for Husholdningsaffald for Randers kommune, godkendt 26-08-2024"
+    },
+    {
+     "url": "https://aabenraa.dk/media/gszfgb2r/regulativ-for-husholdningsaffald.pdf",
+     "citat": "Aabenraa Kommune Regulativ for Husholdningsaffald Gældende fra den 1. januar 2026"
+    },
+    {
+     "url": "https://www.randers.dk/media/ylhnj5xq/randers-husholdning-01-01-2026_wt.pdf",
+     "citat": "Randers Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 14-01-2026"
+    },
+    {
+     "url": "https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf",
+     "citat": "Hvidovre Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 26-02-2026"
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Frederiksberg Kommune REGULATIV FOR HUSHOLDNINGSAFFALD Gældende fra d. 07-05-2026"
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-07/REGULATIV%20FOR%20ERHVERVSAFFALD%2001-07-2026.pdf",
+     "citat": "Københavns Kommune REGULATIV FOR ERHVERVSAFFALD Gældende fra d. 01-07-2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-tilsyn-almen-boligsektor",
+   "felt": "hjemmel",
+   "tekst": "Almenboligloven – kommunalbestyrelsens tilsyn med almene boligorganisationer (§ 164 ff.) og efter § 169 med selvejende almene ungdoms- og ældreboliger, jf. LBK nr. 207 af 25/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 164. Kommunalbestyrelsen fører tilsyn med de almene boligorganisationer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 169. Bestemmelserne i dette kapitel finder med undtagelse af § 164, stk. 2 og 3, tilsvarende anvendelse på selvejende almene ungdoms- og ældreboliger."
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Kommunalbestyrelsen fører tilsyn med de almene boligorganisationer, jf. almenboliglovens § 164, stk. 1."
+    }
+   ]
+  },
+  {
+   "id": "vejl-tilsyn-almen-boligsektor",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023 Publikationen er udgivet af Social- og Boligstyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ressortet for indsatsen mod parallelsamfund gik 3/6/2026 til Udlændinge- og Integrationsministeriet (BEK 514/2026 § 20); listerne efter § 61 a udgives stadig af Børne-, Ældre- og Boligministeriet."
+}

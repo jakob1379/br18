@@ -1,0 +1,561 @@
+{
+ "batch": "29",
+ "plan": [
+  {
+   "id": "a17-0124",
+   "hvor": "bek-co2-kvoter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0125",
+   "hvor": "bek-co2-kvoter-henlaeggelse-erst.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0126",
+   "hvor": "bek-co2-kvoter-henlaeggelse-erst.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2793",
+   "hvor": "kant lov-co2-kvoteloven|hjemmel_for|bek-co2-kvoter-henlaeggelse-erst",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3245",
+   "hvor": "kant min-erhverv|udsteder|bek-co2-kvoter-henlaeggelse-erst",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0232",
+   "hvor": "bek-habitat.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2971",
+   "hvor": "kant bek-habitat|implementerer_EU|eu-dir-1992-43",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2972",
+   "hvor": "kant bek-habitat|implementerer_EU|eu-dir-2009-147",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen indeholdt arbejdsnotatet 'faglig viden'. Gennemførelsen står i bekendtgørelsens fodnote.",
+   "tredje_grund": "Rettelsen står: 'faglig viden' er et arbejdsnotat, ikke en oplysning på siden. Kernen i den gamle tekst var sand; fodnoten i BEK 1098/2023 bærer den nye. Ingen sænkning.",
+   "tredje_citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+  },
+  {
+   "id": "a17-3268",
+   "hvor": "kant min-natur-og-dyrevelfaerd|udsteder|bek-habitat",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant min-miljoe|udsteder|bek-habitat"
+   ],
+   "begrundelse": "Udsteder er den, i hvis navn dokumentet er udstedt: Miljøministeriet. Ministeriet for Natur og Dyrevelfærd fandtes ikke i 2023. Intet dokument udstedt af det ses.",
+   "tredje_grund": "Rettelsen står: BEK 1098/2023 er underskrevet i Miljøministeriets navn. Retsinformations ressortfelt (Natur og Dyrevelfærd) viser ressort, ikke udsteder; den gamle tekst handlede om ressort.",
+   "tredje_citat": "Magnus Heunicke Charlotte Brøndum Miljøministeriet Miljømin., j.nr.2022-4079"
+  },
+  {
+   "id": "a17-0315",
+   "hvor": "bek-oversvoemmelsesrisiko.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0316",
+   "hvor": "bek-oversvoemmelsesrisiko.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0317",
+   "hvor": "bek-oversvoemmelsesrisiko.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2849",
+   "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|bek-oversvoemmelsesrisiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2979",
+   "hvor": "kant bek-oversvoemmelsesrisiko|implementerer_EU|eu-dir-2007-60",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0611",
+   "hvor": "eu-dir-2003-87.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med botkontrol (tom side). Art. 175, stk. 1, ses kun på legislation.gov.uk, som ikke er en primær side; ingen anden uafhængig side kunne hentes.",
+   "dommer_grund": "Hjemlen ses kun på legislation.gov.uk, ikke en primær kilde; EUR-Lex gav botkontrol.",
+   "tredje_grund": "Står: hjemlen ses kun på legislation.gov.uk (én ikke-primær side); EUR-Lex-kopien er tom. Intet viser heller 'nu TEUF art. 192'. Obs: 'senere ændringer er vedtaget efter Lissabon' ser forkert ud, da CO2-kvotelovens fodnote (2012) nævner direktiv 2009/29/EF af 23. april 2009; Lissabondatoen (1.12.2009) står ikke på siden. Mærket sænkes ikke af kunne-ikke-kontrolleres.",
+   "tredje_citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+  },
+  {
+   "id": "a17-0612",
+   "hvor": "eu-dir-2003-87.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0613",
+   "hvor": "eu-dir-2003-87.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarer med botkontrol (tom side) på adressen; en url-påstand kræver citat fra samme domæne om selve siden.",
+   "dommer_grund": "Intet citat om selve siden; EUR-Lex gav botkontrol.",
+   "tredje_grund": "Står: kopien af https://eur-lex.europa.eu/eli/dir/2003/87/oj/eng er en tom side, så intet på domænet viser, at siden er direktivets. Ikke modbevist; mærket sænkes ikke af kunne-ikke-kontrolleres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0614",
+   "hvor": "eu-dir-2003-87.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "219/2009 (et af flere eksempler efter 'bl.a.') ses ikke på en åbnet officiel side; kerneoplysningerne er belagt."
+  },
+  {
+   "id": "a17-1316",
+   "hvor": "lov-co2-kvoteloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1317",
+   "hvor": "lov-co2-kvoteloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1318",
+   "hvor": "lov-co2-kvoteloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2794",
+   "hvor": "kant lov-co2-kvoteloven|hjemmel_for|sty-energistyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "'Efter § 10' kunne kun læses som lovens § 10, der handler om returnering af kvoter. Bestemmelsen er § 10 i BEK 1453/2025.",
+   "tredje_grund": "Rettelsen står: 'efter § 10' læses som lovens § 10, der handler om returnering; tilladelseskravet står i BEK 1453/2025 § 10. MEN belægget BEK 244/2026 § 4 er Historic pr. 19/12/2026. Skift til https://www.retsinformation.dk/eli/lta/2026/1439 (gældende fra 19/12/2026), § 4, nr. 9 'Lov om CO 2 -kvoter.', som bærer det samme.",
+   "tredje_citat": "§ 10. Driftsledere, luftfartsoperatører og søfartsoperatører skal i overensstemmelse med kvoteordningen hvert år senest den 30. september i EU-registeret, jf. § 12, returnere et antal kvoter"
+  },
+  {
+   "id": "a17-2795",
+   "hvor": "kant lov-co2-kvoteloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2991",
+   "hvor": "kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2023-959",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovforslagsnummeret L 81 (2023/24) ses ikke: eu.dk-bilagene kunne ikke hentes. Kernen er belagt."
+  },
+  {
+   "id": "a17-3113",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-co2-kvoteloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovforslagsnummeret L 81 og fremsættelsen ses ikke; loven er kontrasigneret af Lars Aagaard. Ressortet er belagt."
+  },
+  {
+   "id": "a17-1427",
+   "hvor": "lov-kontinentalsokkelloven.tidligere_navne[Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1428",
+   "hvor": "lov-kontinentalsokkelloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3118",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-kontinentalsokkelloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Betegnelsen 'Frederiksen III' ses ikke; ressort og minister er belagt."
+  },
+  {
+   "id": "a17-1429",
+   "hvor": "lov-kystbeskyttelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1430",
+   "hvor": "lov-kystbeskyttelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1431",
+   "hvor": "lov-kystbeskyttelsesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2850",
+   "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Sønderborg-tilladelsen er fra 2025, ikke 2026. Aabenraa-siden kunne ikke hentes og er udeladt. Undtagelsen for staten som bygherre manglede.",
+   "tredje_grund": "Rettelsen står: Sønderborg-tilladelsen er fra 2025, ikke 2026, og § 3, stk. 5, undtager staten som bygherre. Aabenraa-eksemplet har ingen kopi og er uverificeret, ikke modbevist. Kommunens kompetence var sand.",
+   "tredje_citat": "Tilladelsen må ikke udnyttes, før klagefristen er udløbet den 24. juli 2025."
+  },
+  {
+   "id": "a17-2851",
+   "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 16 er ophævet i LBK 245/2025. Arbejdsnotatet 'ifølge tidligere kilder' er fjernet. kyst.dk-afgørelsen kunne ikke hentes, og der ses ingen fra 2026.",
+   "tredje_grund": "Rettelsen står: den gamle tekst gjorde direktoratet til myndighed efter §§ 16 og 16 a, men § 16 er ophævet i LBK 245/2025. 'Ifølge tidligere kilder' er et arbejdsnotat.",
+   "tredje_citat": "§ 16. (Ophævet) § 16 a. På søterritoriet må der til andre formål end kystbeskyttelse kun efter tilladelse fra miljøministeren"
+  },
+  {
+   "id": "a17-3138",
+   "hvor": "kant min-miljoe|ressortansvar|lov-kystbeskyttelsesloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnotat om Lex.dk fjernet. 'Februar 2026' ses ikke på de åbnede sider og er udeladt.",
+   "tredje_grund": "Rettelsen står: Lex.dk er ikke belæg og skal ud af teksten. 'Februar 2026' er udeladt, fordi mim.dk-pressemeddelelsen ikke er hentet; den er uverificeret, ikke modbevist. Ressortet er uændret.",
+   "tredje_citat": "at bestemme at betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet"
+  },
+  {
+   "id": "a17-1503",
+   "hvor": "lov-oversvoemmelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1504",
+   "hvor": "lov-oversvoemmelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1505",
+   "hvor": "lov-oversvoemmelsesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2893",
+   "hvor": "kant lov-oversvoemmelsesloven|hjemmel_for|plan-risikostyringsplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3011",
+   "hvor": "kant lov-oversvoemmelsesloven|implementerer_EU|eu-dir-2007-60",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 894/2016 siger ikke, at direktivet er gennemført ved oversvømmelsesloven; dens fodnote nævner kun dens egen gennemførelse.",
+   "tredje_grund": "Rettelsen står: hele BEK 894/2016 nævner kun sin egen gennemførelse og siger intet om, at direktivet er gennemført ved oversvømmelsesloven.",
+   "tredje_citat": "Bekendtgørelsen indeholder bestemmelser der gennemfører dele af Det Europæiske Fællesskabs rådsdirektiv 2007/60EF"
+  },
+  {
+   "id": "a17-1971",
+   "hvor": "plan-risikostyringsplaner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1972",
+   "hvor": "plan-risikostyringsplaner.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1973",
+   "hvor": "plan-risikostyringsplaner.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1974",
+   "hvor": "plan-risikostyringsplaner.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Hedensteds plan har en anden titel end angivet, og eksemplerne følger ikke det opgivne mønster. Korsør-eksemplet har ingen kilde i registret og er udeladt.",
+   "tredje_grund": "Rettelsen står: Hedensteds plan har denne titel, ikke 'Risikostyringsplan 2021-2027', og titlerne følger ikke det opgivne mønster. Korsør-titlen er udeladt uden kilde i cachen; uverificeret, ikke modbevist.",
+   "tredje_citat": "Revurdering og ajourføring af risikostyringsplan for oversvømmelse, Juelsminde"
+  },
+  {
+   "id": "a17-1975",
+   "hvor": "plan-risikostyringsplaner.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2199",
+   "hvor": "sty-kystdirektoratet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2265",
+   "hvor": "tf-braendbare-faste-stoffer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2266",
+   "hvor": "tf-braendbare-faste-stoffer.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Noten sagde, at det ikke var verificeret, hvad der blev afløst; § 10, stk. 2, opregner det. Opdeling og eksempler er rettet efter bilag og vejledning (plastforarbejdning ses ikke som eksempel).",
+   "dommer_grund": "Noten opstiller lagerafsnit med støv/selvantændelige stoffer som selvstændig kategori; § 2, stk. 3, omfatter dem kun over mængdegrænserne.",
+   "tredje_grund": "Dommerens sænkning står. Den nye note opregner støv/selvantændelige lagerafsnit uden mængdegrænse og 'indendørs oplag over 1.000 m³' som egen kategori; efter § 2, stk. 2-3, er det ét og samme led, og andet indendørs oplag er ikke omfattet. Ret til: lagerafsnit med brændbart støv eller selvantændelige stoffer, når oplaget er over 1.000 m³ i bygning eller i siloer over 200/600 m³. Rettelsen væk fra den gamle note er ellers rigtig (§ 10, stk. 2).",
+   "tredje_citat": "Lagerafsnit, jf. stk. 2, er kun omfattet af bekendtgørelsen, hvis oplaget er placeret 1) i en bygning, dog ikke en silo, hvor oplaget er større end 1.000 m 3"
+  },
+  {
+   "id": "a17-2267",
+   "hvor": "tf-braendbare-faste-stoffer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2269",
+   "hvor": "tf-braendbare-faste-stoffer.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2768",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-braendbare-faste-stoffer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3164",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|tf-braendbare-faste-stoffer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnotatet '(slutning)' fjernet; ressortet er nu belagt.",
+   "tredje_grund": "Rettelsen står: '(slutning)' er et arbejdsnotat. Ressortet i den gamle tekst var sandt og er belagt af BEK 1005/2024 og mssb.dk. Ingen sænkning.",
+   "tredje_citat": "ressortansvaret for beredskabsområdet, herunder Beredskabsstyrelsen"
+  },
+  {
+   "id": "a17-3336",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-braendbare-faste-stoffer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2270",
+   "hvor": "tf-brandfarlig-virksomhed-og-oplag.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Dermed ikke længere bindende' modsiges af § 11 i BEK 1070/2020: eksisterende afsnit følger fortsat de hidtil gældende bestemmelser.",
+   "tredje_grund": "Rettelsen står: 'dermed ikke længere bindende' modsiges af § 11 i BEK 1070/2020; eksisterende afsnit følger fortsat de hidtidige bestemmelser.",
+   "tredje_citat": "ikke anvendelse på eksisterende produktionsafsnit og lagerafsnit, som er placeret, indrettet og benyttes i henhold til de hidtil gældende bestemmelser, jf. dog stk. 2."
+  },
+  {
+   "id": "a17-2271",
+   "hvor": "tf-brandfarlig-virksomhed-og-oplag.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ingen ELI fundet' er forkert: dokumentet har ELI-adressen retsinfo/1990/60227.",
+   "tredje_grund": "Rettelsen står: 'Ingen ELI fundet' er forkert; dokumentet ligger på https://www.retsinformation.dk/eli/retsinfo/1990/60227, hvor citatet står.",
+   "tredje_citat": "2026-02-20 Historic 60227"
+  },
+  {
+   "id": "a17-2272",
+   "hvor": "tf-brandfarlig-virksomhed-og-oplag.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnotatet '(slutning)' fjernet; § 9, stk. 1, er nu citeret.",
+   "tredje_grund": "Rettelsen står: '(slutning)' er et arbejdsnotat, og § 9, stk. 1, i LBK 1093/2023 (Valid) bærer den nye tekst. Indholdet er det samme som før. Ingen sænkning.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-2273",
+   "hvor": "tf-brandfarlig-virksomhed-og-oplag.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2368",
+   "hvor": "vejl-habitatvejledning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2369",
+   "hvor": "vejl-habitatvejledning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2370",
+   "hvor": "vejl-habitatvejledning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2662",
+   "hvor": "kant vejl-habitatvejledning|henviser_til|bek-habitat",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3360",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-habitatvejledning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "FIX BEFORE MORE BATCHES\n1. WebSearch is used up: the 200-call budget is shared by all agents in the turn. My only call was refused (0 searches run). The brief allows 40 per batch, so later finders will lower or give up claims they could have settled.\n2. Retsinformation marks BEK 244/2026 (Energistyrelsens opgaver) \"historisk\", but it is law until 1/1/2027; its successor BEK 1439/2026 starts then. BEK 1341/2026 and 1439/2026 appear as \"Valid\". Finders must read the commencement clause.\n3. `populate.py tekst` stores Retsinformation copies under the address plus /xml, so `vis` cannot find them from the ELI address. Ten `lov` calls ran past the 600 s foreground limit because of the shared rate limit.\n\nLEAST SURE\n- a17-3268: I replaced `min-natur-og-dyrevelfaerd|udsteder|bek-habitat` with `min-miljoe|udsteder|bek-habitat`, because Miljøministeriet issued the main order 1098/2023. The amending order 1058/2025 was issued by Grøn Trepart, which was renamed to the Nature ministry. Keeping the old edge with a corrected text is defensible, and removing it leaves no ministry edge from that ministry that I saw.\n- a17-2270: I kept \"bindende\" on the strength of BEK 1070/2020 § 11 (\"hidtil gældende bestemmelser\"), which is indirect. The old note \"ikke længere bindende\" was wrong for existing installations.\n- a17-2794: rettet only because \"efter § 10\" read as the act's § 10; it is § 10 of BEK 1453/2025.\n- a17-0614 (holder): regulation 219/2009 is not shown on an official page I opened. L 81 (a17-2991, a17-3113) is not shown either.\n\nNOT VERIFIED\n- a17-0611 and a17-0613: EUR-Lex returns an empty bot-check page. Art. 175(1) is shown only on legislation.gov.uk, which is not a primary source.\n- Dead pages: the Aabenraa and kyst.dk PDFs (their examples are dropped from a17-2850 and a17-2851), climatecasechart.com, and the two eu.dk L 81 annexes (empty).\n\nFOR A PERSON\n- Edge texts marked `haand` in the status file must be changed by hand (8, one of them the removal of the old edge).\n- The node name of bek-co2-kvoter is wrong: BEK 1453/2025 is a new main order that repealed BEK 1386/2024, not an amendment of it (also in `noter`).\n- I did not load or check the rest of the registry and did not run apply.",
+  "judge": "By finder outcome: holder 46 baerer; rettet 12 baerer, 1 delvist; kunne-ikke-kontrolleres 2 baerer-ikke, both undersoegt=ja (EUR-Lex bot check), so neither lowers a claim. undersoegt=nej: 0. The batch had no finder lowerings, so none upheld or restored.\n\nDelvist: a17-2266 (tf-braendbare-faste-stoffer.dokumenttyper). The rewritten note lists storage sections with combustible dust or self-igniting material as a category of their own. BEK 1070/2020 § 2, stk. 3, covers them only above the volume limits.\n\nNot lowered (side details), but worth fixing:\n1. a17-2199 (sty-kystdirektoratet.hjemmel): the sentence that BEK 580/2013 was amended by BEK 797/2016 has no evidence for \"580/2013\".\n2. a17-2199 and a17-2851: nothing shows that BEK 269/2020 is still in force. It places Kystdirektoratet under Naturstyrelsen, and the directorate moved to Miljøstyrelsen in 2024. Check its status on Retsinformation; this is the biggest risk in the batch.\n3. a17-0614 (eu-dir-2003-87.identifikatorer): \"forordning 219/2009\" appears in no quote or context.\n4. a17-1973 (plan-risikostyringsplaner.adgang): \"dagsordensbilag\" is not shown.\n\nJudged only from the findings and review files; no pages fetched and no outside knowledge used.",
+  "third": "Counts baerer/delvist/baerer_ikke are the judge's 61 verdicts, all left standing. 'Upheld 15' covers every change or lowering read (13 rettet, 2 kunne-ikke-kontrolleres); only a17-2266 and the two EUR-Lex claims are judge lowerings, and the latter two do not lower the mark.\n\nAct on these:\n(1) a17-2794 cites BEK 244/2026, which is Historic as of 2026-12-19. Both finder and judge missed it. Replace with https://www.retsinformation.dk/eli/lta/2026/1439 (§ 4, nr. 9). The findings files for batches 02, 03 and 49 also contain the 244 address and were not checked here.\n(2) a17-2266: the new note is wrong, not just thin. It presents indoor storage over 1,000 m3 and dust or self-igniting storage as separate categories. Under § 2, stk. 2-3, the threshold applies to those two storage types only. Fix before integrating.\n(3) a17-0611: 'senere ændringer er vedtaget efter Lissabon-traktaten' looks false. A cached 2012 act footnote names directive 2009/29/EF of 23 April 2009. The Lisbon date (1 December 2009) is my own knowledge, not from a page.\n\nNot verified: the Aabenraa example, the Korsør plan title and 'februar 2026' (no cached copy). These were dropped as unverified, not disproved. Nothing was fetched."
+ }
+}

@@ -1,0 +1,600 @@
+{
+ "batch": "06",
+ "plan": [
+  {
+   "id": "a17-0070",
+   "hvor": "bek-brandsyn.tidligere_navne[Bekendtgørelse om brandsyn, BEK nr. 1000 af 29/06/2016]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0071",
+   "hvor": "bek-brandsyn.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ændringsbekendtgørelsen er udstedt 27/11/2025, altså før den gældende lovbekendtgørelse af 19/12/2025, og siden viser ingen indledning for den. Sætningen om gældende lov er erstattet.",
+   "tredje_grund": "BEK 1435 er dateret 27/11/2025, før den gældende lovbekendtgørelse 1741 af 19/12/2025, så den gamle sætning 'udstedt under den gældende lov' er forkert. Resten af værdien bæres af indledningen i BEK 2341/2021.",
+   "tredje_citat": "Bekendtgørelse om ændring af bekendtgørelse om brandsyn 2025 2025-11-27"
+  },
+  {
+   "id": "a17-0072",
+   "hvor": "bek-brandsyn.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten indeholdt en arbejdsbemærkning om klagebestemmelser. Bekendtgørelsens tekst har ingen forekomst af klage.",
+   "tredje_grund": "Kun arbejdsbemærkningen om klagebestemmelser er fjernet; ordet klage findes hverken i BEK 2341/2021 eller 1435/2025. Finderens citat af § 21, stk. 2, er den gamle ordlyd (ændret ved BEK 1435), men noten holder.",
+   "tredje_citat": "§ 2. Kommunalbestyrelsen (det kommunale redningsberedskab) foretager brandsyn af de objekter, der fremgår af bilag 1 og 2, jf. dog stk. 3-6."
+  },
+  {
+   "id": "a17-0073",
+   "hvor": "bek-brandsyn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0075",
+   "hvor": "bek-brandsyn.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Frekvensordet ad hoc står ingen steder. Ændringen omskriver henvisningen fra bygningsreglementet til byggeloven; den flytter ikke områderne. Stavefejl rettet, og det er § 3, stk. 1.",
+   "tredje_grund": "'Ad hoc' står ingen steder. BEK 1435 skifter henvisningen fra bygningsreglementet til byggeloven og giver § 3, stk. 1, ny ordlyd; den gamle tekst sagde, at områderne blev overført.",
+   "tredje_citat": "beslutter i det enkelte tilfælde, om der skal foretages brandsyn af transportable konstruktioner og midlertidige camping- og salgsområder, der er omfattet af driftsmæssige krav vedrørende brand, jf. byggeloven og tilhørende bekendtgørelser."
+  },
+  {
+   "id": "a17-2516",
+   "hvor": "kant bek-brandsyn|henviser_til|bek-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2652",
+   "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-brandsyn",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde arbejdsbemærkningen (sandsynlig).",
+   "tredje_grund": "'(sandsynlig)' var en arbejdsbemærkning. Vejledningens titel nævner selv bekendtgørelsen.",
+   "tredje_citat": "Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn"
+  },
+  {
+   "id": "a17-2689",
+   "hvor": "kant bek-brandsyn|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2761",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brandsyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3159",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brandsyn",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Henvisningen til Lovguiden er en arbejdsbemærkning og ikke belæg. Resten står ved magt.",
+   "tredje_grund": "Kun henvisningen til lovguiden.dk, der ikke er belæg, er fjernet. MSSB's side fører i dag brandsyn under Beredskabsstyrelsen.",
+   "tredje_citat": "1) fra Forsvarsministeriet: ressortansvaret for beredskabsområdet, herunder Beredskabsstyrelsen"
+  },
+  {
+   "id": "a17-0076",
+   "hvor": "bek-brs-henlaeggelse.tidligere_navne[Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang, BEK nr. 1557 af 11/12/2009]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0077",
+   "hvor": "bek-brs-henlaeggelse.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0078",
+   "hvor": "bek-brs-henlaeggelse.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0079",
+   "hvor": "bek-brs-henlaeggelse.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2762",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-henlaeggelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1278",
+   "hvor": "lov-beredskabsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1279",
+   "hvor": "lov-beredskabsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1280",
+   "hvor": "lov-beredskabsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2765",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2766",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|kommune-redningsberedskaber",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3160",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-beredskabsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1703",
+   "hvor": "min-samfundssikkerhed-og-beredskab.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1704",
+   "hvor": "min-samfundssikkerhed-og-beredskab.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1705",
+   "hvor": "min-samfundssikkerhed-og-beredskab.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1706",
+   "hvor": "min-samfundssikkerhed-og-beredskab.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1707",
+   "hvor": "min-samfundssikkerhed-og-beredskab.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1708",
+   "hvor": "min-samfundssikkerhed-og-beredskab.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2130",
+   "hvor": "sty-beredskabsstyrelsen.tidligere_navne[Civilforsvarsstyrelsen]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode",
+   "begrundelse": "Perioden havde ca. og en arbejdsbemærkning om, at datoen ikke var set. Styrelsen oplyser selv datoen 1/1/1993.",
+   "tredje_grund": "Styrelsen oplyser selv datoen, så 'ca.' og 'den præcise dato er ikke set' er forkerte.",
+   "tredje_citat": "1. januar 1993 blev Civilforsvarsstyrelsen og Statens Brandinspektion lagt sammen"
+  },
+  {
+   "id": "a17-2131",
+   "hvor": "sty-beredskabsstyrelsen.tidligere_navne[Statens Brandinspektion]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetalje uden belæg fra en officiel kilde: direktøren Gunnar Haurum sad 1972-1992 (registret henviser til lex.dk)."
+  },
+  {
+   "id": "a17-2132",
+   "hvor": "sty-beredskabsstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2133",
+   "hvor": "sty-beredskabsstyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Meddelelse nr. 24 handler om brandsyn efter driftsmæssige forhold pr. 1/1/2021 og er historisk, ikke om opretholdelse af forskrifter. Arbejdsbemærkninger (ikke fundet, ikke efterprøvet) fjernet.",
+   "tredje_grund": "Nr. 24 handler om brandsyn, ikke om opretholdelse af forskrifter, og er markeret HISTORISK. Arbejdsbemærkninger er fjernet. 'Nationalt Risikobillede' ses kun som menupunkt, ikke som datasæt.",
+   "tredje_citat": "Meddelelse nr. 24 om orientering om brandsyn for så vidt angør driftsmæssige forhold pr. 1. januar 2021."
+  },
+  {
+   "id": "a17-2135",
+   "hvor": "sty-beredskabsstyrelsen.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningen Intet API er set er fjernet.",
+   "tredje_grund": "Kun arbejdsbemærkningen 'Intet API er set' er fjernet, og ordlyden om historiske meddelelser svarer til siden.",
+   "tredje_citat": "I de tilfælde hvor en meddelelse er forældet f.eks. på grund af ændret lovgivning, er meddelelsen markeret med"
+  },
+  {
+   "id": "a17-2136",
+   "hvor": "sty-beredskabsstyrelsen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2137",
+   "hvor": "sty-beredskabsstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2767",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|sty-beredskabsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde en arbejdsbemærkning om en udskrift af 16/6/2026.",
+   "tredje_grund": "Kun bemærkningen om en udskrift af 16/6/2026 er fjernet; resten bæres af §§ 4, 5, 14 og 33 a og BEK 1211/2025.",
+   "tredje_citat": "§ 5. Beredskabsstyrelsen leder det statslige redningsberedskab og rådgiver myndighederne i spørgsmål om redningsberedskabet."
+  },
+  {
+   "id": "a17-3100",
+   "hvor": "kant min-forsvar|ressortansvar|sty-beredskabsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde en arbejdsbemærkning i skarp parentes. Forløbet 2004 til 29/8/2024 står ved magt.",
+   "tredje_grund": "Kun arbejdsbemærkningen i skarp parentes er fjernet; forløbet 2004 til 29/8/2024 bæres.",
+   "tredje_citat": "Ved kongelig resolution af 19. januar 2004 blev ressortansvaret for det statslige redningsberedskab og forsvaret samlet under forsvarsministeren pr. 1. februar 2004."
+  },
+  {
+   "id": "a17-3161",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-beredskabsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 står ikke på siderne; de viser forholdet, som det er i dag."
+  },
+  {
+   "id": "a17-3192",
+   "hvor": "kant sty-beredskabsstyrelsen|tilsyn|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3193",
+   "hvor": "kant sty-beredskabsstyrelsen|tilsyn|kommune-redningsberedskaber",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3332",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-brandsyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3339",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|vejl-brs-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2248",
+   "hvor": "sty-styrelsen-for-forsyningssikkerhed.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2249",
+   "hvor": "sty-styrelsen-for-forsyningssikkerhed.identifikatorer",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "SFOS står ikke i teksten, kun i filnavnet på Justitsministeriets mål- og resultatplan 2024 (justitsministeriet.dk), som blev åbnet.",
+   "dommer_grund": "Forkortelsen SFOS i Justitsministeriets filnavne vises ikke i noget belæg; CIS-nummer, datoer og ELI-sti bæres.",
+   "tredje_grund": "SFOS står i filnavnet i adressen https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-SFOS.pdf, og PDF'en handler om Styrelsen for Forsyningssikkerhed. Øvrige dele bæres af CIS 9595. Forbehold: kun ét filnavn er set, og selve teksten skriver ikke SFOS.",
+   "tredje_citat": "Justitsministeriet består af departementet og en række underliggende myndigheder, herunder Styrelsen for Forsyningssikkerhed."
+  },
+  {
+   "id": "a17-3162",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-styrelsen-for-forsyningssikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2250",
+   "hvor": "sty-styrelsen-for-samfundssikkerhed.tidligere_navne[Styrelsen for Forsyningssikkerhed (forgænger; nedlagt, forsyningssikkerhedsopgaverne indgik i SAMSIK)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2251",
+   "hvor": "sty-styrelsen-for-samfundssikkerhed.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2252",
+   "hvor": "sty-styrelsen-for-samfundssikkerhed.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3163",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-styrelsen-for-samfundssikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljen om Aktstykke 193 er ikke kontrolleret: folketingstidende.dk svarede HTTP 403."
+  },
+  {
+   "id": "a17-2286",
+   "hvor": "tf-gasser.tidligere_navne[Bekendtgørelse nr. 160 af 26. april 1985 om F-gas (Flaskegas) med tekniske forskrifter af 15. juni 1985 for F-gas]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2287",
+   "hvor": "tf-gasser.tidligere_navne[Bekendtgørelse nr. 305 af 30. september 1944 om opbevaring af transportable beholdere med sammentrykkede, fordråbede eller under tryk opløste luftarter]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2288",
+   "hvor": "tf-gasser.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "§ 1 i BEK 1424/2010 er ikke delegationen; den var § 1 i BEK 1557/2009 (nu BEK 1913/2015), og 1424 handler om undtagelse fra Lovtidende. Gældende indledning er fra BEK 1421/2017. Arbejdsbemærkningen om BEK 918/2025 er fjernet.",
+   "tredje_grund": "Den gamle tekst henviste den nye indledning til LBK 660/2009 og kaldte BEK 1424 delegation; BEK 1421/2017 viser LBK 314/2017, og BEK 1424 er 'om undtagelse fra indførelse i Lovtidende'.",
+   "tredje_citat": "I medfør af § 33, stk. 1, § 33, stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven, jf. lovbekendtgørelse nr. 314 af 3. april 2017"
+  },
+  {
+   "id": "a17-2289",
+   "hvor": "tf-gasser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2290",
+   "hvor": "tf-gasser.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2291",
+   "hvor": "tf-gasser.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: adgang (ELI, PDF) for dokumenter på retsinformation.dk; hentningen giver XML og kan ikke vise PDF-adgang.",
+   "dommer_grund": "Intet belæg for adgang via ELI og PDF; XML-hentningen kan ikke vise PDF-adgang.",
+   "tredje_grund": "Ingen læst eller cachet side viser en PDF af BEK 1444/2010; hentningen er XML. Feltet udfyldes af en regel (kunne-ikke-kontrolleres), så vurderingen sænker ikke mærket.",
+   "tredje_citat": "Bekendtgørelse om tekniske forskrifter for gasser"
+  },
+  {
+   "id": "a17-2292",
+   "hvor": "tf-gasser.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2293",
+   "hvor": "tf-gasser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Frekvensordet ad hoc står ingen steder.",
+   "tredje_grund": "'Ad hoc' står ingen steder; siden viser seneste ændring BEK 918 af 19/06/2025 med ikrafttræden 1/7/2025.",
+   "tredje_citat": "§ 2 Bekendtgørelsen træder i kraft den 1. juli 2025."
+  },
+  {
+   "id": "a17-2770",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-gasser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3165",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|tf-gasser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3338",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-gasser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2350",
+   "hvor": "vejl-brs-vejledninger.hjemmel",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "dommer_grund": "Kernen 'ingen selvstændig hjemmel' er et fravær, som ingen tekst siger; kun formålet 'til forståelse og uddybelse' vises.",
+   "tredje_grund": "Kernen 'Ingen selvstændig hjemmel' er et fravær, som ingen af de læste sider udtaler; de viser kun formålet (uddybe og forklare). Resten af teksten bæres. Lavere mærke: sandsynlig.",
+   "tredje_citat": "Beredskabsstyrelsen har udgivet denne vejledning til forståelse og uddybelse af visse bestemmelser i bekendtgørelse 1444 af 15. december 2010"
+  },
+  {
+   "id": "a17-2351",
+   "hvor": "vejl-brs-vejledninger.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningen API eller RSS er ikke set er fjernet.",
+   "tredje_grund": "Kun arbejdsbemærkningen 'API eller RSS er ikke set' er fjernet; resten af noten holder.",
+   "tredje_citat": "Brandsynsvejledning (2017) 2. juni 2017 HISTORISK"
+  },
+  {
+   "id": "a17-2352",
+   "hvor": "vejl-brs-vejledninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2653",
+   "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-eksplosionsfarlige-omraader",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2654",
+   "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-risikobaseret-dimensionering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2655",
+   "hvor": "kant vejl-brs-vejledninger|henviser_til|tf-brandfarlige-vaesker",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2656",
+   "hvor": "kant vejl-brs-vejledninger|henviser_til|tf-gasser",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Meddelelse nr. 13/2015 er markeret historisk på styrelsens oversigt.",
+   "tredje_grund": "Den gamle tekst nævnte nr. 13/2015 som gældende på linje med nr. 19; oversigten markerer den historisk.",
+   "tredje_citat": "Meddelelse nr. 13 om flaskeautomat med F-gas 26. juni 2015 HISTORISK"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Quotes not found: 0. Waiting for Retsinformation: 0. WebSearch calls: 5. The one kunne-ikke is a17-2291 (Regel: access on retsinformation.dk).\n\nFOR THE INTEGRATOR\n- Needs hand work (tool leaves verified text unchanged): edge text on a17-2652, 3159, 2767, 3100, 2656; former-name period on a17-2130.\n- a17-2288 (tf-gasser hjemmel) was materially wrong: it called BEK 1424/2010 the delegation. The delegation was BEK 1557/2009, now BEK 1913/2015, and the current preamble comes from BEK 1421/2017. Check the kant lov-beredskabsloven -> tf-gasser wording against it (I marked that edge holder, since its own words are shown).\n\nLEAST SURE (marked holder with a side detail not shown, or a judgement call)\n- a17-2131: 'direktoeren Gunnar Haurum sad 1972-1992' has no official source (lex.dk only). It stays in public text unverified.\n- a17-3163: Aktstykke 193 is unchecked (folketingstidende.dk returned HTTP 403).\n- a17-2249: 'SFOS' appears only in the filename of the Justice Ministry PDF, not in its text.\n- a17-3161: the date 28/10/2026 in the edge text is not on any page.\n- a17-2133: 'afgoerelse = bindende' rests on beredskabsloven sections 46 and 70(2) (non-compliance is punishable), not on a sentence saying BRS decisions are binding.\n- a17-2656 corrected only to mark notice 13/2015 as historic; 'holder' would also be defensible.\n\nBRIEF / CONSISTENCY, before more batches\n- I treated frekvens 'ad hoc' as an unsupported frequency word and replaced it with the last amendment date (a17-0075, 2293). Tell other finders the same, or say 'ad hoc' may stand.\n- For today's ministry of emergency-management items, https://mssb.dk/ministeriet/beredskabsstyrelsen/ carries it (brandsyn, hazardous stores, municipal supervision), with https://mssb.dk/ministeriet/.\n- ft.dk and folketingstidende.dk return HTTP 403 to the fetcher; batches citing them should expect that.\n- audit.py vis raises BrokenPipeError when piped to head (cosmetic).\n\nNOT CHECKED: I did not read every quote's surrounding context in the review file, only the quotes and detected paragraphs. I changed nothing in the registry and ran no apply.",
+  "judge": "Per finder outcome: holder 49 baerer / 2 delvist; rettet 14 baerer; kunne-ikke-kontrolleres 1 baerer-ikke (undersoegt ja, rule-based). undersoegt nej: 0. The finder lowered nothing, so no wrong lowerings.\n\nDelvist: (1) sty-styrelsen-for-forsyningssikkerhed.identifikatorer: the abbreviation SFOS in Justice Ministry filenames has no evidence. (2) vejl-brs-vejledninger.hjemmel: 'Ingen selvstændig hjemmel' is an absence no text states.\n\nUnsupported side details I did not lower, but which should be fixed: 'Aktstykke 193 (juni 2026)' in the MSSB to SAMSIK edge appears in no evidence shown; 'Gunnar Haurum 1972-1992' under tidligere_navne (Statens Brandinspektion) is not shown; sty-beredskabsstyrelsen.dokumenttyper says brandsyn guide version 'okt. 2022' while the page evidence says 30 September 2022.\n\nNot checked: I did not open any source page; verdicts rest only on the quotes and context in the review file.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the judge's verdicts over all 66 claims after this third reading. Upheld and restored cover the 17 entries read again. The upheld ones are mostly corrections (finder \"rettet\"), not lowered marks.\n\n- Restored a17-2249 (SFOS), the weakest call. The abbreviation appears only in one file name in a justitsministeriet.dk address, not in the PDF text, while the claim says \"filnavne\" in the plural. The quote check cannot verify a file name, so the citat I gave is a sentence from that PDF naming the agency.\n- a17-2350 stays delvist: none of the pages read says the BRS guides have no legal basis of their own.\n- a17-2291 stays baerer-ikke because no PDF of BEK 1444/2010 was found, but it is a rule-filled field and must not lower the mark.\n- a17-0072: the finder's quote of § 21, stk. 2 is the wording from before BEK 1435/2025. The claim itself holds, but replace that quote before using it as evidence.\n- a17-2133: \"Nationalt Risikobillede\" is shown only as a menu item, not as a dataset.\n\nNothing was fetched; only cached copies were read, and only dom2.json was written."
+ }
+}

@@ -1,0 +1,729 @@
+{
+ "omraade": "audit17-31",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-elmateriel",
+   "beskrivelse": "BEK 2516/2021 har efter ændringen ved BEK nr. 487 af 28/5/2026 hjemmel i produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK nr. 22 af 8/1/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 1 I bekendtgørelse nr. 2516 af 14. december 2021 om sikkerhed for elektrisk materiel foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-energieffektivisering-offentlige",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsen fra 2025 gennemfører EED for den offentlige sektor",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "Bekendtgørelse om energieffektivisering i det offentlige 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet"
+    }
+   ]
+  },
+  {
+   "from": "eu-dec-2000-367",
+   "type": "henviser_til",
+   "to": "std-en-13501",
+   "beskrivelse": "Bilaget henviser til EN 13501-2 som klassifikationsstandard for brandmodstand (R, RE, REI m.fl.) for bærende og adskillende bygningsdele, branddøre og lukninger mv. Vedrører del 2 af EN 13501.",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2000/367?view=plain",
+     "citat": "The European standards EN 13501-2, EN 13501-3 [ F1 , EN 13501-4 ] (classification) and EN 1992-1.2, EN 1993-1.2"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2000/367?view=plain",
+     "citat": "Applies to fire doors and shutters (including those that incorporate glazing and hardware) and their closing devices Standard(s) EN 13501-2; EN 1634-1"
+    },
+    {
+     "url": "https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf",
+     "citat": "Load-bearing elements without a fire separating function Applies to walls, floors, roofs, beams, columns, balconies, stairs, walkways Standard(s) EN 13501-2"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2014-35",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "Art. 12: elektrisk materiel, der er i overensstemmelse med harmoniserede standarder (eller dele heraf), hvis referencer er offentliggjort i EUT, formodes at opfylde sikkerhedsmålene i art. 3. Referencerne er samlet i Kommissionens gennemførelsesafgørelse (EU) 2023/2723 med senere ændringer, og standarderne udarbejdes primært af CENELEC.",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2014/35/article/12/data.html",
+     "citat": "Electrical equipment which is in conformity with harmonised standards or parts thereof the references of which have been published in the Official Journal of the European Union shall be presumed to be in conformity with the safety objectives referred to in Article 3 and set out in Annex I"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "In accordance with Article 12 of Directive 2014/35/EU of the European Parliament and of the Council ( 2 ) , electrical equipment which is in conformity with harmonised standards or parts thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "the Commission made a request to the European Committee for Standardisation (CEN), the European Committee for Electrotechnical Standardisation (Cenelec) and the European Telecommunications Standards Institute (ETSI)"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en",
+     "citat": "Commission Implementing Decision (EU) 2023/2723 of 6 December 2023 on harmonised standards for electrical equipment drafted in support of Directive 2014/35/EU"
+    }
+   ]
+  },
+  {
+   "from": "bek-elmateriel",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2014-35",
+   "beskrivelse": "Bekendtgørelsen gennemfører direktiv 2014/35/EU (lavspændingsdirektivet), som ændret ved direktiv (EU) 2024/2749; det fremgår af titelfodnoten, affattet ved BEK nr. 487 af 28/5/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 1 I bekendtgørelse nr. 2516 af 14. december 2021 om sikkerhed for elektrisk materiel foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse på markedet af elektrisk materiel bestemt til anvendelse inden for visse spændingsgrænser, EF-Tidende 2014, nr. L 96, side 357, som er ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/2749 af 9. oktober 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2023-1791",
+   "type": "henviser_til",
+   "to": "eu-dir-2012-27",
+   "beskrivelse": "Omarbejdning: art. 38 i direktiv (EU) 2023/1791 ophæver 2012/27/EU (som ændret ved retsakterne i bilag XVI, del A) med virkning fra 12/10/2025, uden at det berører fristerne for gennemførelse i bilag XVI, del B.",
+   "belaeg": [
+    {
+     "url": "https://gesetze.legal/eu/rl_2023_1791_eu/38",
+     "citat": "Die Richtlinie (EU) 2012/27/EU, in der durch die in Anhang XVI Teil A aufgeführten Rechtsakte geänderten Fassung, wird unbeschadet der Verpflichtungen der Mitgliedstaaten hinsichtlich der in Anhang XVI Teil B genannten Fristen für die Umsetzung der dort genannten Richtlinien in nationales Recht mit Wirkung vom 12. Oktober 2025 aufgehoben."
+    },
+    {
+     "url": "https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector",
+     "citat": "The previous Energy Efficiency Directive (Directive 2012/27/EU) has been repealed with effect from 12 October 2025."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "the recast Energy Efficiency Directive ( Directive (EU) 2023/1791 ). The revised Directive was adopted in 2023, replacing the previous Directive 2012/27/EU."
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2024-1785",
+   "type": "henviser_til",
+   "to": "eu-dir-2010-75",
+   "beskrivelse": "Ændrer IE-direktivet",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald (IE-ændringsdirektivet)."
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2024-3019",
+   "type": "henviser_til",
+   "to": "eu-dir-1991-271",
+   "beskrivelse": "Omarbejdningen afløser direktiv 91/271/EØF; art. 32, stk. 1, ophæver det med virkning fra 1/8/2027.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "DIRECTIVE (EU) 2024/3019 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 concerning urban wastewater treatment (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Directive 91/271/EEC, as amended by the acts listed in Part A of Annex VII to this Directive, is repealed with effect from 1 August 2027"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2011-305",
+   "type": "hjemmel_for",
+   "to": "eu-reg-2024-1681",
+   "beskrivelse": "Delegeret forordning, der supplerer forordning (EU) nr. 305/2011 med ydeevneklasser for brandmodstand.",
+   "belaeg": [
+    {
+     "url": "https://lawplayer.com/eu/act/32024R1681",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    },
+    {
+     "url": "https://dinmedia.de/en/regulation/euv-2024-1681/382159816",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-elmateriel",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr 1093 af 01/06/2021 (historisk)",
+   "periode": "2021",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2516",
+     "citat": "Bekendtgørelse nr. 1093 af 1. juni 2021 om sikkerhed for elektrisk materiel ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1093",
+     "citat": "Bekendtgørelse om sikkerhed for elektrisk materiel 2021 2021-06-01 2021-06-02 2021-12-22 Historic 1093"
+    }
+   ]
+  },
+  {
+   "id": "bek-elmateriel",
+   "felt": "hjemmel",
+   "tekst": "Lov om produkter og markedsovervågning (produktloven) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK nr. 22 af 8/1/2026); indledningen er affattet ved BEK nr. 487 af 28/5/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 1 I bekendtgørelse nr. 2516 af 14. december 2021 om sikkerhed for elektrisk materiel foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-elmateriel",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2516",
+     "citat": "Bekendtgørelse om sikkerhed for elektrisk materiel 2021 2021-12-14 2021-12-21 2026-05-29 Valid 2516"
+    }
+   ]
+  },
+  {
+   "id": "bek-elmateriel",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/228212",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/228212",
+     "citat": "BEK nr 2516 af 14/12/2021 (Gældende) Bekendtgørelse om sikkerhed for elektrisk materiel Ministerium: Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "bek-energieffektivisering-offentlige",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "Bekendtgørelse om energieffektivisering i det offentlige 2025 2025-10-02 2025-10-07 2026-10-02 Valid 1193 Lovtidende A 2025-10-07"
+    }
+   ]
+  },
+  {
+   "id": "bek-energieffektivisering-offentlige",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1193/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "Bekendtgørelse om energieffektivisering i det offentlige 2025 2025-10-02 2025-10-07 2026-10-02 Valid 1193 Lovtidende A 2025-10-07"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2000-367",
+   "felt": "hjemmel",
+   "tekst": "Rådets direktiv 89/106/EØF (byggevaredirektivet), særlig art. 3, 6 og 20 – jf. præamblen. Ændringerne i 2003 er vedtaget efter art. 20, stk. 2",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2000/367/introduction",
+     "citat": "Having regard to Council Directive 89/106/EEC of 21 December 1988 on the approximation of laws, regulations and administrative provisions of the Member States relating to construction products( 1 ), as amended by Directive 93/68/EEC( 2 ), and in particular Articles 3, 6 and 20 thereof"
+    },
+    {
+     "url": "https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf",
+     "citat": "Having regard to Council Directive 89/106/EEC of 21 December 1988 on the approximation of laws, regulations and administrative provisions of the Member States relating to construction products (1), as amended by Directive 93/68/EEC (2), and in particular Articles 3, 6 and 20 thereof"
+    },
+    {
+     "url": "https://buildwise.be/media/y3mmjq3y/2003-629-ce_en.pdf",
+     "citat": "as amended by Directive 93/68/ EEC (2), and in particular Article 20(2) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2000-367",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2000/367/introduction",
+     "citat": "Commission Decision of 3 May 2000 implementing Council Directive 89/106/EEC as regards the classification of the resistance to fire performance of construction products"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En afgørelse er bindende i alle enkeltheder."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2000-60",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen), vedtaget efter fælles beslutningsproceduren i art. 251 EF. Svarer efter Lissabon-traktaten til art. 192, stk. 1, TEUF.",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2000/60/introduction/data.html",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2000/60/introduction/data.html",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    },
+    {
+     "url": "https://eu.vlex.com/vid/directive-2000-60-ec-843254705",
+     "citat": "vu le traité instituant la Communauté européenne, et notamment son article 175, paragraphe 1"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2000-60",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2000/60/EF af 23. oktober 2000 om fastlæggelse af en ramme for Fællesskabets vandpolitiske foranstaltninger"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2000-60",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://commission.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2000-60",
+   "felt": "opdatering",
+   "frekvens": "ændringsretsakter",
+   "versionshistorik": "Konsoliderede udgaver bl.a. 20/11/2014 og 10/05/2026 på EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1898288",
+     "citat": "LEGISLATIVE ACT: Directive (EU) 2026/805 of the European Parliament and of the Council amending Directive 2000/60/EC establishing a framework for Community action in the field of water policy"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1898288",
+     "citat": "ENTRY INTO FORCE: 10.5.2026."
+    },
+    {
+     "url": "https://eu.vlex.com/vid/directive-2000-60-ec-843254705",
+     "citat": "TEXTE consolidé: 32000L0060 — FR — 20.11.2014"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-18",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 192, stk. 1 – jf. præamblen",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2012/18",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+    },
+    {
+     "url": "https://umwelt-online.de/recht/eu/12/12_0018.htm",
+     "citat": "gestützt auf den Vertrag über die Arbeitsweise der Europäischen Union, insbesondere auf Artikel 192 Absatz 1"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195",
+     "citat": "LEGISLATIVE ACT: Directive 2012/18/EU of the European Parliament and Council"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-18",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://commission.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-27",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 194, stk. 2 (præamblen).",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2012/27/introduction",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof"
+    },
+    {
+     "url": "https://www.citepa.org/wp-content/uploads/veille/CITEPA_UE_ENERGIE_EE_Directive_2012_27_UE_251012.pdf",
+     "citat": "25 octobre 2012 L 315 du 14 novembre 2012 Article 194 du TFUE"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-27",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet, om ændring af direktiv 2009/125/EF og 2010/30/EU samt om ophævelse af direktiv 2004/8/EF og 2006/32/EF"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-27",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://commission.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-27",
+   "felt": "opdatering",
+   "frekvens": "ingen (ophævet med virkning fra 12/10/2025 ved direktiv (EU) 2023/1791)",
+   "versionshistorik": "Afløst af omarbejdningen 2023/1791",
+   "belaeg": [
+    {
+     "url": "https://gesetze.legal/eu/rl_2023_1791_eu/38",
+     "citat": "Die Richtlinie (EU) 2012/27/EU, in der durch die in Anhang XVI Teil A aufgeführten Rechtsakte geänderten Fassung, wird unbeschadet der Verpflichtungen der Mitgliedstaaten hinsichtlich der in Anhang XVI Teil B genannten Fristen für die Umsetzung der dort genannten Richtlinien in nationales Recht mit Wirkung vom 12. Oktober 2025 aufgehoben."
+    },
+    {
+     "url": "https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector",
+     "citat": "The previous Energy Efficiency Directive (Directive 2012/27/EU) has been repealed with effect from 12 October 2025."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "the recast Energy Efficiency Directive ( Directive (EU) 2023/1791 ). The revised Directive was adopted in 2023, replacing the previous Directive 2012/27/EU."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-35",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 (traktathjemmel angivet i præamblen)",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2014/35/introduction",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    },
+    {
+     "url": "https://eu.vlex.com/vid/directive-2014-35-eu-843374749",
+     "citat": "Visto el Tratado de Funcionamiento de la Unión Europea y, en particular, su artículo 114"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-35",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2516",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse på markedet af elektrisk materiel"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-35",
+   "felt": "opdatering",
+   "frekvens": "ændret ved direktiv af 9/10/2024",
+   "versionshistorik": "Direktiv 2014/35/EU af 26/2/2014, ændret ved direktiv (EU) 2024/2749 af 9/10/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "§ 1 I bekendtgørelse nr. 2516 af 14. december 2021 om sikkerhed for elektrisk materiel foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse på markedet af elektrisk materiel bestemt til anvendelse inden for visse spændingsgrænser, EF-Tidende 2014, nr. L 96, side 357, som er ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/2749 af 9. oktober 2024"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-1791",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1785",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald (IE-ændringsdirektivet)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1785",
+   "felt": "opdatering",
+   "frekvens": "gennemførelsesfrist 1/7/2026",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald (IE-ændringsdirektivet)."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "skal være gennemført senest den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-3019",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 192, stk. 1 (præamblen); jf. art. 193 TEUF om strengere nationale krav.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "In line with Article 193 of Treaty on the Functioning of the European Union (TFEU), Member States can go beyond the minimum requirements set out in this Directive."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-3019",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "DIRECTIVE (EU) 2024/3019 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 concerning urban wastewater treatment (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Article 35 Addressees This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-3019",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2024/3019/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "DIRECTIVE (EU) 2024/3019 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 concerning urban wastewater treatment (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2024/3019/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-3019",
+   "felt": "opdatering",
+   "frekvens": "direktiv af 27/11/2024, offentliggjort i EUT 12/12/2024",
+   "versionshistorik": "Omarbejdning af direktiv 91/271/EØF, som ophæves med virkning fra 1/8/2027.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "DIRECTIVE (EU) 2024/3019 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 concerning urban wastewater treatment (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Official Journal of the European Union EN L series 2024/3019 12.12.2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Directive 91/271/EEC, as amended by the acts listed in Part A of Annex VII to this Directive, is repealed with effect from 1 August 2027"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-1681",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (delegeret retsakt, der supplerer forordning (EU) nr. 305/2011)",
+   "belaeg": [
+    {
+     "url": "https://lawplayer.com/eu/act/32024R1681",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    },
+    {
+     "url": "https://dinmedia.de/en/regulation/euv-2024-1681/382159816",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-1681",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende",
+     "note": "Bilaget fastsætter ydeevneklasser i minutter for bærende elementer med og uden brandadskillende funktion m.v."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://lawplayer.com/eu/act/32024R1681",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    },
+    {
+     "url": "https://dinmedia.de/en/regulation/euv-2024-1681/382159816",
+     "citat": "Commission Delegated Regulation (EU) 2024/1681 of 6 March 2024 supplementing Regulation (EU) No 305/2011 of the European Parliament and of the Council by establishing classes of performance in relation to the resistance to fire of construction products"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En forordning er almengyldig. Den er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+    },
+    {
+     "url": "https://lawplayer.com/eu/act/32024R1681",
+     "citat": "The following classes of performance are expressed in minutes unless otherwise specified. 1. Load-bearing elements without a fire-separating function"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

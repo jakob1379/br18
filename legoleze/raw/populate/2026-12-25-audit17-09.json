@@ -1,0 +1,1214 @@
+{
+ "omraade": "audit17-09",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fyrvaerkeri",
+   "beskrivelse": "Fyrværkeribekendtgørelsen hører under Erhvervsministeriet. Området varetages af Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000034 Erhvervsministeriet"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-markedsovervaagning",
+     "citat": "Vi arbejder med tværgående politikudvikling, lovgivning og understøttelse af Erhvervsstyrelsens og Erhvervsministeriets opgaver inden for de områder, som afdelingen Markedsovervågning dækker."
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "bek-maskinforordning-supplerende",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2023-1230",
+   "beskrivelse": "Supplerende nationale bestemmelser til forordning (EU) 2023/1230 (sprogkrav, bemyndigede organer, straf). Bekendtgørelsen supplerer forordningen og gennemfører den ikke, da gengivne forordningsbestemmelser ikke berører forordningens umiddelbare gyldighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "§ 1. Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "Gengivelsen af forordningens bestemmelser i bekendtgørelsen er således udelukkende begrundet i praktiske hensyn og berører ikke forordningens umiddelbare gyldighed i Danmark."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2023-1230",
+   "type": "henviser_til",
+   "to": "eu-dir-2006-42",
+   "beskrivelse": "Erstatter og ophæver maskindirektivet fra 20/1/2027 uden parallel anvendelse.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Fra den 20. januar 2027 ophæves maskindirektivet, og maskinforordningen (EU) 2023/1230 gælder direkte i alle EU-lande."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Før den 20. januar 2027 kan du ikke erklære en maskine i overensstemmelse med maskinforordningen eller bringe den i omsætning efter forordningen."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2023-1230",
+   "type": "henviser_til",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Ifølge maskinforordningens betragtninger finder markedsovervågningsforordningen (EU) 2019/1020 anvendelse på produkter omfattet af maskinforordningen, i det omfang der ikke er mere specifikke bestemmelser med samme formål. Maskindirektivet var allerede opført i bilag I til 2019/1020.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-6-2023-INIT/en/pdf",
+     "citat": "As Directive 2006/42/EC is listed in Annex I of Regulation (EU) 2019/1020, that Regulation already applies to products within the scope of this Regulation. However, Regulation (EU) 2019/1020 applies to products within the scope of this Regulation insofar as there are no specific provisions with the same objective, which regulate in a more specific manner particular aspects of market surveillance and enforcement."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2023-1230",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "Harmoniserede standarder, hvis referencer er offentliggjort i EUT, giver ved anvendelse formodning om overensstemmelse med de væsentlige krav. Fælles specifikationer offentliggjort i EUT har samme virkning. Ikke alle harmoniserede standarder er opført i EUT.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-6-2023-INIT/en/pdf",
+     "citat": "harmonised standards or parts thereof the references of which have been published in the Official Journal of the European Union shall be presumed to be in conformity with the essential health and safety requirements set out in Annex III"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Europa-Kommissionen offentliggør listen over harmoniserede standarder."
+    }
+   ]
+  },
+  {
+   "from": "lov-fyrvaerkeriloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "§ 2, stk. 1, i LBK 23/2026: fyrværkeri og andre pyrotekniske artikler må ikke opbevares, overdrages, erhverves eller anvendes uden kommunalbestyrelsens tilladelse. Erhvervsstyrelsen fører kontrol og tilsyn (§ 3 a), og erhvervsministeren kan fastsætte nærmere regler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 2. Fyrværkeri og andre pyrotekniske artikler må ikke opbevares, overdrages, erhverves eller anvendes uden kommunalbestyrelsens tilladelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 3 a. Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 3. Erhvervsministeren kan fastsætte regler om"
+    }
+   ]
+  },
+  {
+   "from": "lov-fyrvaerkeriloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Fyrværkeriloven (LBK nr. 23 af 08/01/2026) § 1, stk. 1 og 2: fyrværkeri må ikke fremstilles (herunder monteres) eller indføres uden tilladelse fra Erhvervsstyrelsen eller den, styrelsen bemyndiger. Tilladelsen gives som en godkendelse til den, der fremstiller eller indfører. § 3 a: Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse. Opbevaring og anvendelse kræver derimod kommunalbestyrelsens tilladelse (§ 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 1. Fyrværkeri og andre pyrotekniske artikler må ikke fremstilles, herunder monteres, eller indføres uden tilladelse af Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Stk. 2. Tilladelse efter stk. 1 gives som en godkendelse til den, der fremstiller, herunder monterer, eller indfører"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 3 a. Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 2. Fyrværkeri og andre pyrotekniske artikler må ikke opbevares, overdrages, erhverves eller anvendes uden kommunalbestyrelsens tilladelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "henviser_til",
+   "to": "lov-visse-produkter",
+   "beskrivelse": "Produktlovens § 40 ophæver lov nr. 155 af 20/02/2013. BEK nr. 959 af 4/11/2026 sætter § 40 i kraft 1/1/2027; regler udstedt efter den gamle lov gælder, til de ophæves eller erstattes (§ 41).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 40. Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 41. Regler fastsat i medfør af lov om produktsikkerhed, jf. lovbekendtgørelse nr. 3 af 3. januar 2019, elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, gassikkerhedsloven, lov nr. 61 af 30. januar 2018, lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 2 af 3. januar 2019, og lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter forbliver i kraft, indtil de ophæves eller erstattes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Produktloven (LBK nr. 22 af 08/01/2026) § 9: Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2, og kontrolmyndigheden kontrollerer desuden, at produktforordninger og markedsovervågningsforordningen overholdes inden for lovens område. Ministerens beføjelser til at fastsætte regler er henlagt ved BEK nr. 1310/2021, som nævner Sikkerhedsstyrelsen (nu en del af Erhvervsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Kontrolmyndigheden fører desuden kontrol med, at regler fastsat i produktforordninger eller markedsovervågningsforordningen, for så vidt angår denne lovs anvendelsesområde, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "§ 1. Følgende beføjelser i lov om produkter og markedsovervågning er henlagt til Sikkerhedsstyrelsen: 1) Fastsættelse af regler"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Supplerer markedsovervågningsforordningen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 1. Loven supplerer Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og EU nr. 305/2011 (markedsovervågningsforordningen)."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-fyrvaerkeri-krav",
+   "beskrivelse": "BEK 1799/2021 er udstedt i medfør af §§ 8, 26, 31 og 37 i lov nr. 799/2020 om produkter og markedsovervågning (produktloven). Hjemlen er ikke fyrværkeriloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-markedsovervaagning",
+     "citat": "Vi arbejder med tværgående politikudvikling, lovgivning og understøttelse af Erhvervsstyrelsens og Erhvervsministeriets opgaver inden for de områder, som afdelingen Markedsovervågning dækker."
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-fyrvaerkeri",
+   "beskrivelse": "Afd. Markedsovervågning (tidl. Sikkerhedsstyrelsen) administrerer fyrværkerireglerne og fører kontrol og tilsyn med dem fra 1/1/2026 (fyrværkerilovens § 3 a; BEK nr. 1798/2021 § 65), herunder godkendelse til fremstilling og indførsel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 3 a. Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "§ 65. Sikkerhedsstyrelsen fører kontrol og tilsyn med overholdelse af bestemmelserne i denne bekendtgørelse, jf. lovens § 3 a, stk. 1."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 1. Fyrværkeri og andre pyrotekniske artikler må ikke fremstilles, herunder monteres, eller indføres uden tilladelse af Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-dir-2006-42",
+   "beskrivelse": "Markedsovervågning af maskiner (regime til 19/1/2027) blev ved ressortoverførsel efter 30/11/2018 flyttet fra Arbejdstilsynet til Sikkerhedsstyrelsen. Fra 1/1/2026 ligger den i Erhvervsstyrelsen, som fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201912L00179",
+     "citat": "Markedsovervågning af produkter efter den gældende lov om indretning m.v. af visse produkter blev indtil 30. november 2018 varetaget af Arbejdstilsynet, men varetages som følge af en ressortoverførsel nu af Sikkerhedsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Erhvervsstyrelsen er ressortmyndighed for maskiners indretning og dokumentation og fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Fra den 20. januar 2027 ophæves maskindirektivet, og maskinforordningen (EU) 2023/1230 gælder direkte i alle EU-lande."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-dir-2014-35",
+   "beskrivelse": "Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026) markedsovervåger el-produkter. Elektrisk materiel er omfattet af produktloven (LBK nr. 22/2026), og elmaterielbekendtgørelsen gennemfører lavspændingsdirektivet. Tilsynet gælder produkter og økonomiske aktører, ikke selve direktivet.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Stk. 2. Loven finder endvidere anvendelse på: 1) Elektrisk materiel, som ikke er omfattet af stk. 1, nr. 9."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/35/EU af 26. februar 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse på markedet af elektrisk materiel bestemt til anvendelse inden for visse spændingsgrænser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen« og »Sikkerhedsstyrelsens« ændres til: »Erhvervsstyrelsens«."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "Markedsovervågning af byggevarer efter forordning 305/2011 (bl.a. deklareret brandklassifikation efter eksisterende harmoniserede standarder) fra 1/1/2026; dansk supplerende regel er BEK 1832/2025. Tilsynet gælder byggevarer og økonomiske aktører, ikke forordningen.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Erhvervsstyrelsen fører tilsyn med, at byggevarer, der gøres tilgængelige på det danske marked, overholder byggevareforordningen og de danske sprogkrav."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Forordning (EU) 2024/3110 afløser gradvist byggevareforordningen fra den 8. januar 2026. Reglerne om ydeevnedeklaration, CE-mærkning og de erhvervsdrivendes pligter i forordning (EU) nr. 305/2011 gælder fortsat"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 305/2011-forordningen, § 3 i denne bekendtgørelse, og §§ 3-4 i bekendtgørelse nr. 1007 af 29. juni 2016 om markedsføring og salg af byggevarer i kontakt med drikkevand, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2016-425",
+   "beskrivelse": "Erhvervsstyrelsen (Markedsovervågning) fører markedsovervågning af bl.a. maskiner og personlige værnemidler (2026).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-personlige-vaernemidler",
+     "citat": "Et værnemiddel må kun markedsføres i Danmark, hvis det opfylder forordning 2016/425, er CE-mærket og har dansk brugsanvisning og EU-overensstemmelseserklæring. Som fabrikant, importør eller distributør skal du kende kravene, og Erhvervsstyrelsen kontrollerer, at de er opfyldt."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2023-1230",
+   "beskrivelse": "Erhvervsstyrelsen fører kontrol med maskiner, der bringes i omsætning, og er kontrolmyndighed efter produktloven (LBK nr. 22/2026). BEK nr. 727/2024 med supplerende bestemmelser til maskinforordningen er udstedt efter produktloven. Forordningen finder anvendelse fra 20/1/2027, hvor maskindirektivet ophæves; indtil da er tilsynet efter forordningen forventet.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Erhvervsstyrelsen er ressortmyndighed for maskiners indretning og dokumentation og fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Fra den 20. januar 2027 ophæves maskindirektivet, og maskinforordningen (EU) 2023/1230 gælder direkte i alle EU-lande."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2024-3110",
+   "beskrivelse": "Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen) markedsovervåger byggevarer fra 1/1/2026. BEK nr. 11/2026 overfører tilsynet efter BEK nr. 1831/2025 (2024/3110-ordningen) til Erhvervsstyrelsen fra 9/1/2026, og BEK nr. 10/2026 gør det samme for BEK nr. 1832/2025 (305/2011-ordningen). Tilsynet gælder byggevarer og økonomiske aktører.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Erhvervsstyrelsen fører tilsyn med, at byggevarer, der gøres tilgængelige på det danske marked, overholder byggevareforordningen og de danske sprogkrav."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Forordning (EU) 2024/3110 afløser gradvist byggevareforordningen fra den 8. januar 2026. Reglerne om ydeevnedeklaration, CE-mærkning og de erhvervsdrivendes pligter i forordning (EU) nr. 305/2011 gælder fortsat"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 2024/3110-forordningen og § 3 i denne bekendtgørelse overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-sik-vejledninger",
+   "beskrivelse": "Sikkerhedsstyrelsen ophørte 1/1/2026 som selvstændig styrelse og indgår nu i Erhvervsstyrelsen som afdelingen Markedsovervågning med de samme opgaver. Vejledningerne ligger på erhvervsstyrelsen.dk, efter at sik.dk lukkede 18/12/2026.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-af-fyrvaerkeri",
+     "citat": "Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet, efter at Sikkerhedsstyrelsen er blevet en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignloven",
+   "type": "hjemmel_for",
+   "to": "sty-sikkerhedsstyrelsen",
+   "beskrivelse": "Lovens § 10 lægger kontrollen hos erhvervsministeren eller den, ministeren bemyndiger hertil; § 6 i BEK 1321/2021 lagde den hos Sikkerhedsstyrelsen, der nu er afdelingen Markedsovervågning i Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "Erhvervsministeren eller den, ministeren bemyndiger hertil, fører endvidere kontrol med, at et energirelateret produkt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1321",
+     "citat": "§ 6. Sikkerhedsstyrelsen fører kontrol med, at energirelaterede produkter, som bringes i omsætning eller ibrugtages her i landet, er i overensstemmelse med regler om ecodesign."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "sty-sikkerhedsstyrelsen",
+   "beskrivelse": "Sikkerhedsstyrelsen hørte under Erhvervsministeriet til og med 31/12/2025. Fra 1/1/2026 indgår den i Erhvervsstyrelsen som afdelingen Markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-atex-produkter",
+   "beskrivelse": "BEK nr. 811 af 03/06/2022 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet. Sikkerhedsstyrelsen indgår fra 1/1/2026 i Erhvervsstyrelsen. Bekendtgørelsen blev ophævet 30/5/2026 ved BEK nr. 484 af 28/05/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "§ 53. Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-maskinforordning-supplerende",
+   "beskrivelse": "BEK nr. 727 af 13/06/2024 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet (historisk udsteder). Ændringen BEK nr. 486 af 28/05/2026 er udstedt i Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000069"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "Erhvervsstyrelsen Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 00-02-000022"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-sik-dk",
+   "beskrivelse": "Historisk udgiver (til 31/12/2025)",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-atex-produkter",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning (produktloven) med senere ændringer – ikke arbejdsmiljøloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "I medfør af § 8, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021 og lov nr. 2396 af 14. december 2021, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-atex-produkter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Materiel og sikringssystemer til eksplosionsfarlig atmosfære, sikkerheds-/kontrolanordninger og komponenter; undtager bl.a. medicinsk udstyr, værnemidler og skibe/offshoreenheder"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "§ 1. Denne bekendtgørelse finder anvendelse på følgende, som herefter benævnes produkter: 1) Materiel og sikringssystemer beregnet til anvendelse i en potentielt eksplosiv atmosfære. 2) Sikkerheds-, kontrol- og reguleringsanordninger beregnet til anvendelse uden for en potentielt eksplosiv atmosfære, men som er nødvendige, eller som bidrager til, at materiel og sikringssystemer kan fungere sikkert i forbindelse med eksplosionsrisici. 3) Komponenter beregnet til indbygning i materiel og sikringssystemer, som omhandlet i nr. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "1) Medicinsk udstyr beregnet til anvendelse i et medicinsk miljø."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "4) Personlige værnemidler, som er omfattet af Europa-Parlamentets og Rådets forordning om personlige værnemidler. 5) Søgående skibe og mobile offshore-enheder og udstyr om bord på sådanne skibe eller enheder."
+    }
+   ]
+  },
+  {
+   "id": "bek-atex-produkter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/811",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "§ 53. Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "I medfør af § 8, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021 og lov nr. 2396 af 14. december 2021, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-fyrvaerkeri",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Indførsel, fremstilling, opbevaring, overdragelse, erhvervelse og anvendelse (bl.a. salgsperiode 15.-31. december, anvendelse af konsumfyrværkeri 31. december og 1. januar og aldersgrænser). Produktkravene står i den særskilte BEK nr. 1799/2021."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "§ 23. Konsumfyrværkeri må kun sælges i detailsalg i perioden 15. - 31. december, jf. lovens § 2, stk. 3, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "§ 25. Konsumfyrværkeri må kun sælges til eller på anden måde stilles til rådighed for personer, der er fyldt 18 år"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Fyrværkeri beregnet til anvendelse af forbrugere må kun anvendes den 31. december og den 1. januar."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/730",
+     "citat": "§ 41 a. Detailsalgssteder og godkendte fest- eller scenefyrværkere må udover perioden i § 41, stk. 1, anvende konsumfyrværkeri i perioden fra den 27.-30. december til demonstration af fyrværkeriartikler, når det sker som led i salget af konsumfyrværkeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "Fyrværkeri og andre pyrotekniske artikler skal opfylde kravene i bekendtgørelse om krav til fyrværkeri"
+    }
+   ]
+  },
+  {
+   "id": "bek-fyrvaerkeri",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1798/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "Bekendtgørelse om indførsel, fremstilling, opbevaring, overdragelse, erhvervelse og anvendelse af fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  },
+  {
+   "id": "bek-fyrvaerkeri-krav",
+   "felt": "hjemmel",
+   "tekst": "§ 8, § 26, § 31 og § 37 i lov nr. 799 af 09/06/2020 om produkter og markedsovervågning (produktloven), som ændret ved lov nr. 782 af 04/05/2021. Hjemlen er produktloven, ikke fyrværkeriloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 6, i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 4. maj 2021, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-fyrvaerkeri-krav",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "BEK nr. 1799 af 09/09/2021 om krav til fyrværkeri og andre pyrotekniske artikler. Krav til konstruktion, funktion og mærkning og inddeling i kategorier (fyrværkeri F1-F4, andre pyrotekniske artikler P1-P2, herunder pyrotekniske artikler til køretøjer). Ændret ved BEK nr. 729 af 2024. Søsterbekendtgørelsen BEK 1798/2021 kræver, at artiklerne opfylder kravene i denne bekendtgørelse."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "indeholder krav til konstruktion, funktion og mærkning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "Andre pyrotekniske artikler udgøres af pyrotekniske artikler i kategori P1 og P2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+     "citat": "Fyrværkeri og andre pyrotekniske artikler skal opfylde kravene i bekendtgørelse om krav til fyrværkeri"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/729",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om krav til fyrværkeri"
+    }
+   ]
+  },
+  {
+   "id": "bek-maskinforordning-supplerende",
+   "felt": "hjemmel",
+   "tekst": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 08/01/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-maskinforordning-supplerende",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Supplerer forordning (EU) 2023/1230: sprogkrav (§§ 3-7, i kraft 20/1/2027), bemyndigede organer (§§ 8-11), administrative bestemmelser (§§ 12-13), straf (§ 14, i kraft 20/10/2026), ikrafttræden (§ 15; i øvrigt 1/7/2024). Gengivelser af forordningen berører ikke dens umiddelbare gyldighed."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "§ 1. Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "Stk. 2. § 14 træder i kraft den 20. oktober 2026. Stk. 3. §§ 3-7 træder i kraft den 20. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "Gengivelsen af forordningens bestemmelser i bekendtgørelsen er således udelukkende begrundet i praktiske hensyn og berører ikke forordningens umiddelbare gyldighed i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "bek-maskinforordning-supplerende",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/727",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "§ 15. Bekendtgørelsen træder i kraft den 1. juli 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-maskinforordning-supplerende",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Ændret ved BEK nr. 486 af 28/05/2026. BEK nr. 956/2026 træder i kraft 20/1/2027 og ophæver bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1230",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 – jf. præamblen",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-6-2023-INIT/en/pdf",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1230",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-6-2023-INIT/en/pdf",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1230",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/reg/2023/1230/oj",
+   "celex": "32023R1230",
+   "andet": "Vedtaget 14/6/2023; EUT L 165 af 29/6/2023; berigtigelse EUT L 169 af 4/7/2023; ophæver 73/361/EØF og fra 20/1/2027 2006/42/EF; ændret ved forordning (EU) 2024/2748 (nødprocedurer) og (EU) 2026/1744 (digital omnibus om AI)",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-30-2026-REV-1/en/pdf",
+     "citat": "Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (OJ L 165, 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "32023R1230 A20260002229"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+     "citat": "A corrigendum has been issued to address a clerical error as regards the application dates in the original version."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "som senest ændret ved Europa-Parlamentets og Rådets forordning (EU) 2024/2748"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-13206-2026-INIT/en/pdf",
+     "citat": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1230",
+   "felt": "opdatering",
+   "frekvens": "ved ændringsretsakter",
+   "versionshistorik": "I kraft 19/7/2023; anvendes fra 20/1/2027 uden parallel anvendelse (maskiner bragt i omsætning t.o.m. 19/1/2027 følger 2006/42/EF). Ændret ved (EU) 2024/2748 og (EU) 2026/1744",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Maskinforordningen trådte i kraft 20 dage efter offentliggørelsen i EU-Tidende den 29. juni 2023, men skal først anvendes fra den 20. januar 2027."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Maskiner, der er bragt i omsætning før den 20. januar 2027 efter maskindirektivet, må fortsat sælges efter denne dato."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "som senest ændret ved Europa-Parlamentets og Rådets forordning (EU) 2024/2748"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-13206-2026-INIT/en/pdf",
+     "citat": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230"
+    }
+   ]
+  },
+  {
+   "id": "kilde-sik-dk",
+   "felt": "hjemmel",
+   "tekst": "Sitet havde ingen selvstændig hjemmel. Det formidlede bl.a. regler efter elsikkerhedsloven (LBK nr. 57 af 19. januar 2026, hvor Erhvervsstyrelsen står som ansvarlig myndighed) samt gas-, autorisations- og produktsikkerhedsregler. Sik.dk lukkede 18/12/2026, og indholdet samles nu på erhvervsstyrelsen.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 13. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "§ 12. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    }
+   ]
+  },
+  {
+   "id": "lov-fyrvaerkeriloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "Gældende konsolidering: LBK nr. 23 af 08/01/2026 (Lovtidende 10/1/2026)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "2026 2026-01-08 2026-01-10 2026-01-11 Valid 23 Fyrværkeriloven Lovtidende A 2026-01-10"
+    }
+   ]
+  },
+  {
+   "id": "lov-fyrvaerkeriloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/23/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "2026 2026-01-08 2026-01-10 2026-01-11 Valid 23 Fyrværkeriloven Lovtidende A 2026-01-10"
+    }
+   ]
+  },
+  {
+   "id": "lov-produktloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Herved bekendtgøres lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "id": "lov-produktloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Herved bekendtgøres lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "id": "lov-produktloven",
+   "felt": "opdatering",
+   "frekvens": "ved lovændring",
+   "versionshistorik": "Ændret 2021, 2024 og 2025 (senest lov 708/2025); genbekendtgjort som LBK 22/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Herved bekendtgøres lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning med de ændringer, der følger af § 1 i lov nr. 782 af 4. maj 2021, § 2 i lov nr. 2396 af 14. december 2021, § 3 i lov nr. 412 af 23. april 2024, § 2 i lov nr. 637 af 11. juni 2024 og § 2 i lov nr. 708 af 20. juni 2025."
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "tidligere_navne",
+   "navn": "Erhvervs- og Vækstministeriet",
+   "periode": "2011-10 – 2016",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/wu3cg4fm/kgl_resolution_af_3_oktober_2011_1.pdf",
+     "citat": "det hidtidige Økonomi- og Erhvervsministerium omdannes til et Erhvervs- og Vækstministerium"
+    },
+    {
+     "url": "https://stm.dk/media/wu3cg4fm/kgl_resolution_af_3_oktober_2011_1.pdf",
+     "citat": "Statsministeriet, den 3. oktober 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1777",
+     "citat": "ved kongelig resolution af 28. november 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1777",
+     "citat": "Betegnelsen Erhvervs- og Vækstministeriet ændres til Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "hjemmel",
+   "tekst": "Kgl. resolution af 3. juni 2026 (ressortfordeling); ministeroverdragelse 3/6/2026 til Martin Lidegaard (RV), erhvervs- og konkurrencekraftsminister",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at udnævne forhenværende minister, medlem af Folketinget Martin Lidegaard til erhvervs- og konkurrencekraftsminister"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "Statsministeriet, den 3. juni 2026"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/ministeren",
+     "citat": "Martin Lidegaard er minister for erhverv og konkurrencekraft. Han tiltrådte den 3. juni 2026."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/ministeren",
+     "citat": "Folketingsmedlem for Radikale Venstre"
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovforslag/lov",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/ministeriet/love-og-regler",
+     "citat": "På Folketingets hjemmeside kan du følge behandlingen af Erhvervsministeriets lovforslag."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/love-og-regler",
+     "citat": "På Retsinformation kan du de lovforslag, bekendtgørelser m.m., der er gældende på Erhvervsministeriets område."
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "url",
+   "vaerdi": "https://www.em.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Erhvervsministeriet Vi arbejder for et stærkere dansk erhvervsliv"
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "em.dk har nyheder som HTML (fx juni 2026) og siden 'Love og regler', som henviser til Folketingets hjemmeside for lovforslag og til Høringsportalen for høringer. Dokumenter ligger som PDF under em.dk/Media (fx Finanslov 2026, § 8).",
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/aktuelt/nyheder/2026/jun/ministeroverdragelse-i-erhvervsministeriet",
+     "citat": "Publiceret 03-06-2026 Nyhed"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/love-og-regler",
+     "citat": "På Folketingets hjemmeside kan du følge behandlingen af Erhvervsministeriets lovforslag."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/love-og-regler",
+     "citat": "På Høringsportalen kan du finde de lovforslag"
+    },
+    {
+     "url": "https://www.em.dk/Media/639100416878509110/Finanslov%20for%20finansret%202026.pdf",
+     "citat": "Finanslov for finansåret 2026 Tekst og anmærkninger § 8. Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "identifikatorer",
+   "andet": "Minister: Martin Lidegaard (RV), erhvervs- og konkurrencekraftsminister",
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/ministeriet/ministeren",
+     "citat": "Martin Lidegaard er minister for erhverv og konkurrencekraft."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/ministeren",
+     "citat": "Folketingsmedlem for Radikale Venstre"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at udnævne forhenværende minister, medlem af Folketinget Martin Lidegaard til erhvervs- og konkurrencekraftsminister"
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "licens",
+   "tekst": "Ikke relevant for myndigheden som sådan. Ministeriets love, bekendtgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1. Øvrigt indhold på em.dk følger almindelig ophavsret, medmindre andet er angivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 1. Den, som frembringer et litterært eller kunstnerisk værk, har ophavsret til værket"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "min-erhverv",
+   "felt": "opdatering",
+   "frekvens": "løbende (nyhedsarkivet viser 144 nyheder for 2025)",
+   "versionshistorik": "ikke relevant (ingen versionshistorik på hjemmesiden)",
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/aktuelt/nyheder",
+     "citat": "Vælg år 2026 (43) 2025 (144)"
+    }
+   ]
+  },
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)",
+   "periode": "–2025-12-31",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-markedsovervaagning",
+     "citat": "Produkter Vi har ansvar for at markedsovervåge"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-markedsovervaagning",
+     "citat": "Esbjerg Sundhed På sundhedsområdet arbejder vi for at håndhæve regulering af sundhedsskadelige produkter"
+    }
+   ]
+  },
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Kompetencen på sikkerhedsområdet følger direkte af lovene. Elsikkerhedsloven (LBK nr. 57 af 19/01/2026) § 13: 'Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes'; dispensation efter § 6 og påbud efter § 22. Gassikkerhedsloven: LOV nr. 1637 af 16/12/2025 ændrede 'Sikkerhedsstyrelsen' til 'Erhvervsstyrelsen' overalt i loven med virkning 1/1/2026. Produktloven (LBK nr. 22 af 08/01/2026) § 9: Erhvervsstyrelsen er kontrolmyndighed, medmindre andet følger af stk. 2, og kontrollerer produktforordninger og markedsovervågningsforordningen inden for lovens område. Fyrværkeriloven (LBK nr. 23 af 08/01/2026): § 1 (tilladelse til fremstilling og indførsel) og § 3 a (kontrol og tilsyn). BEK nr. 1832/2025 (ændret ved BEK nr. 10/2026) og BEK nr. 1831/2025 (ændret ved BEK nr. 11/2026): markedsovervågning af byggevarer fra 9/1/2026. Erhvervsstyrelsen udsteder autorisationer til nedrivning af asbestholdige materialer. Autorisationsloven (LBK nr. 30/2019) nævner fortsat Sikkerhedsstyrelsen. Delegationsbekendtgørelsen BEK nr. 1310 af 14/06/2021 nævner Sikkerhedsstyrelsen, men Erhvervsstyrelsen anvender den stadig.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 13. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 6. Erhvervsstyrelsen kan i særlige tilfælde dispensere fra krav"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 22. Erhvervsstyrelsen kan påbyde den, der har fået meddelt en dispensation med vilkår efter § 6, stk. 1, at overholde disse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1637",
+     "citat": "2. Overalt i loven ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«, og »Sikkerhedsstyrelsens« ændres til: »Erhvervsstyrelsens«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1637",
+     "citat": "§ 2 Loven træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Kontrolmyndigheden fører desuden kontrol med, at regler fastsat i produktforordninger eller markedsovervågningsforordningen, for så vidt angår denne lovs anvendelsesområde, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 1. Fyrværkeri og andre pyrotekniske artikler må ikke fremstilles, herunder monteres, eller indføres uden tilladelse af Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "§ 3 a. Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-markedsovervaagning",
+     "citat": "Vi udsteder autorisationer og godkendelser til virksomheder, der ønsker at arbejde med installationer inden for el, vvs/gas og kloak samt nedrive asbestholdige materialer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "efter bemyndigelse i henhold til § 1, nr. 28 i bekendtgørelse nr. 1310 af 14. juni 2021 om henlæggelse af beføjelser til Sikkerhedsstyrelsen, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Tidligere myndighed efter elsikkerhedsloven, gassikkerhedsloven, autorisationsloven og produktloven; fusioneret ind i Erhvervsstyrelsen 1/1/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/26",
+     "citat": "§ 13. Sikkerhedsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/61",
+     "citat": "§ 12. Sikkerhedsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "§ 9. Sikkerhedsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "sik.dk",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ophørt 2025-12-31",
+   "versionshistorik": "Bekendtgørelser ændres løbende fra 'Sikkerhedsstyrelsen' til 'Erhvervsstyrelsen', fx tovbanebekendtgørelsen 28/5/2026.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "2026 2026-05-28 2026-05-28 2026-05-29 Valid 490 Lovtidende A"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Lov nr. 1288/2026 ændrer produktloven fra 1. januar 2027 og er ikke indarbejdet. Kravene i forordning (EU) 2024/3110 gælder endnu ikke for nogen varefamilie. BEK nr. 956/2026 om maskinforordningen træder i kraft 20. januar 2027. Sik.dk lukkede 18. december 2026."
+}

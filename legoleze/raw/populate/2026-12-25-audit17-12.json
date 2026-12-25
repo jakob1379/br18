@@ -1,0 +1,1348 @@
+{
+ "omraade": "audit17-12",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-byggevarer-cpr2024",
+   "beskrivelse": "BEK 1831/2025 er udstedt i medfør af byggelovens § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1, og § 31 D.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2024-3110",
+   "beskrivelse": "Supplerende regler til den reviderede CPR (art. 5, 6, 13, stk. 1)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "1) er omfattet af en harmoniseret ydeevnestandard, udstedt i henhold til 2024/3110-forordningens artikel 5,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-byggevarer-cpr2024",
+   "beskrivelse": "BEK 1831/2025 er udstedt af Social- og Boligstyrelsen i medfør af byggeloven (før ressortomlægningen 3/6/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2011-305",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "Harmoniserede standarder som grundlag for CE-mærkning",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "Harmonised standards shall be established by the European standardisation bodies listed in Annex I to Directive 98/34/EC on the basis of requests (hereinafter referred to as ‘mandates’) issued by the Commission"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "When a construction product is covered by a harmonised standard or conforms to a European Technical Assessment which has been issued for it, the manufacturer shall draw up a declaration of performance"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "The CE marking shall be affixed to those construction products for which the manufacturer has drawn up a declaration of performance in accordance with Articles 4 and 6."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "henviser_til",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "2024/3110 ophæver 305/2011 med virkning fra 8/1/2026, bortset fra opregnede bestemmelser, der gælder til 8/1/2040; henvisninger læses efter korrelationstabellen i bilag XI.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XI to this Regulation."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2011-305",
+   "type": "hjemmel_for",
+   "to": "eu-reg-2016-364",
+   "beskrivelse": "Delegeret forordning om klassificering af reaktion ved brand, vedtaget efter forordning (EU) nr. 305/2011 (art. 27).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Having regard to Regulation (EU) No 305/2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Legal basis: 32011R0305 - A27P1"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Delegated Regulation (EU) 2016/364 of 1 July 2015 on the classification of the reaction to fire performance of construction products pursuant to Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2012-1025",
+   "type": "hjemmel_for",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "Art. 10 i forordning (EU) nr. 1025/2012 (ændret ved (EU) 2022/2480) er grundlaget for Kommissionens standardiseringsanmodninger til CEN/CENELEC/ETSI og for offentliggørelse af referencer til harmoniserede standarder i EUT. Art. 11 regulerer formelle indsigelser mod harmoniserede standarder.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "the Commission shall publish a reference of such harmonised standard without delay in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "Article 11 Formal objections to harmonised standards"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-58-2022-INIT/da/pdf",
+     "citat": "om ændring af forordning (EU) nr. 1025/2012 for så vidt angår beslutninger truffet af europæiske standardiseringsorganisationer"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-58-2022-INIT/da/pdf",
+     "citat": "I artikel 10 i forordning (EU) nr. 1025/2012 foretages følgende ændringer:"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "ANNEX I EUROPEAN STANDARDISATION ORGANISATIONS 1. CEN — European Committee for Standardisation 2. Cenelec — European Committee for Electrotechnical Standardisation 3. ETSI"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2012-1025",
+   "type": "hjemmel_for",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "Definerer harmoniserede standarder i art. 2, nr. 1, litra c (europæisk standard vedtaget på grundlag af Kommissionens anmodning) og regulerer proceduren for standardiseringsanmodninger. Referencerne offentliggøres i EUT efter CPR 305/2011, art. 17.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "‘harmonised standard’ means a European standard adopted on the basis of a request made by the Commission for the application of Union harmonisation legislation;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "The Commission shall publish in the Official Journal of the European Union the list of references of harmonised standards which are in conformity with the relevant mandates."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "henviser_til",
+   "to": "eu-reg-2006-1907",
+   "beskrivelse": "Oplysninger efter art. 31 eller, i givet fald, art. 33 i REACH (forordning (EF) nr. 1907/2006) skal gives sammen med ydeevne- og overensstemmelseserklæringen.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "The information referred to in Article 31 or, as the case may be, in Article 33 of Regulation (EC) No 1907/2006 of the European Parliament and of the Council ( 27 ) shall be provided together with the declaration of performance and conformity."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "henviser_til",
+   "to": "eu-reg-2012-1025",
+   "beskrivelse": "Kommissionen anmoder de europæiske standardiseringsorganisationer om harmoniserede standarder efter art. 10 i forordning (EU) nr. 1025/2012. Frister, statusrapportering (art. 10, stk. 5) og vurdering af standarder følger 1025/2012.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "The Commission shall, in accordance with Article 10 of Regulation (EU) No 1025/2012, request one or more European standardisation organisations to draft harmonised standards"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "in accordance with Article 10(5) of Regulation (EU) No 1025/2012."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "the procedure for formal objections to harmonised standards as set out in Article 11 of Regulation (EU) No 1025/2012 shall apply."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "henviser_til",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Definitionen af 'risiko' henviser til art. 3, nr. 18, i forordning (EU) 2019/1020. Markedsovervågning af byggevarer sker inden for rammerne af 2019/1020.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "‘risk’ means ‘risk’ as defined in Article 3, point (18), of Regulation (EU) 2019/1020;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "the activities of market surveillance authorities under Regulation (EU) 2019/1020"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "Harmoniserede tekniske specifikationer",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "‘harmonised technical specifications’ means the performance harmonised standards which have been made mandatory for the purposes of the application of this Regulation"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Where a product is covered by a harmonised technical specification adopted in accordance with Articles 5 or 6, the manufacturer shall undergo the applicable assessment and verification system set out in Annex IX and draw up a declaration of performance and conformity"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-3110",
+   "type": "hjemmel_for",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "For byggevarer fastsætter CPR (EU) 2024/3110 rammen for harmoniserede standarder (art. 5), andre harmoniserede tekniske specifikationer (art. 6) og fælles specifikationer med formodningsvirkning (art. 8). Kommissionen har en fallback-beføjelse til selv at udarbejde specifikationer. Harmoniserede standarder under 305/2011 gælder videre i en overgangsperiode, senest til 8/1/2040.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "The Commission shall, in accordance with Article 10 of Regulation (EU) No 1025/2012, request one or more European standardisation organisations to draft harmonised standards"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "the Commission may adopt implementing acts laying down essential characteristics, their assessment methods and technical details pursuant to Article 5 of this Regulation"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Article 8 Common specifications conferring a presumption of conformity 1. The Commission may adopt implementing acts establishing common specifications"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    }
+   ]
+  },
+  {
+   "from": "std-cen",
+   "type": "udsteder",
+   "to": "std-eurocodes",
+   "beskrivelse": "Eurocodes udarbejdes af CEN/TC 250.",
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "The 59 Structural Eurocodes parts produced by CEN/TC 250 ‘Structural Eurocodes’ provide rules on principles of design"
+    },
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "In the frame of Standardization Request M/515 (Eurocodes), CEN has been requested to revise existing Eurocodes standards"
+    }
+   ]
+  },
+  {
+   "from": "std-cen",
+   "type": "udsteder",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "CEN udarbejder og vedtager harmoniserede standarder (hEN) på grundlag af Kommissionens standardiseringsanmodninger, bl.a. for byggevarer og maskiner. Hver hEN skal have et Annex ZA, der knytter den til retsakten.",
+   "belaeg": [
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "At EC’s request, CEN and CENELEC develop Harmonized Standards (hENs)"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "Annex ZA/ZZ obligatory for candidate harmonized standards (hENs)"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "Standardization Request = Commission Implementing Decision Regulation 1025/2012"
+    },
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "CEN and CENELEC develop harmonised European standards supporting the Construction Products Regulation (Regulation EU 305/2011 - CPR)"
+    }
+   ]
+  },
+  {
+   "from": "std-cen",
+   "type": "udsteder",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "Udarbejder og vedtager hEN under CPR i CEN's tekniske komitéer efter Kommissionens mandater/standardiseringsanmodninger. For elektrotekniske produkter (fx kabler) sker det sammen med CENELEC.",
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "CEN and CENELEC develop harmonised European standards supporting the Construction Products Regulation (Regulation EU 305/2011 - CPR)"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "At EC’s request, CEN and CENELEC develop Harmonized Standards (hENs)"
+    },
+    {
+     "url": "https://experts.cen.eu/media/CEN-CENELEC/Events/Webinars/2023/2023-06-29_webinar_hens_under_cpr.pdf",
+     "citat": "the CPD mandates (from the 90’s) were not updated (replaced by Standardization Requests)"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2014-34",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "Harmoniserede standarder for ATEX-udstyr giver formodning om overensstemmelse",
+   "belaeg": [
+    {
+     "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/496c6b44-4224-468b-abee-cdb5617f3f90/download",
+     "citat": "Products which are in conformity with harmonised standards or parts thereof the references of which have been published in the Official Journal of the European Union shall be presumed to be in conformity"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "harmonised standards for equipment and protective systems intended for use in potentially explosive atmospheres drafted in support of Directive 2014/34/EU"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-byggevarer-cpr2024",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1, og § 31 D (LBK 1178/2016 m. senere ændr.); udstedt af Social- og Boligstyrelsen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2024",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2024",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1831/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2024",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Ny i 2025; ændret ved BEK 11/2026 (i kraft 9/1/2026). Den reviderede CPR afløser gradvist 305/2011 fra 8/1/2026; de sidste bestemmelser i 305/2011 ophæves 8/1/2040.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Forordning (EU) 2024/3110 afløser gradvist byggevareforordningen fra den 8. januar 2026."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-305",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Europa-Parlamentets og Rådets forordning (EU) nr. 305/2011 af 9. marts 2011 om fastlæggelse af harmoniserede betingelser for markedsføring af byggevarer"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En forordning er almengyldig. Den er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-305",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32011R0305",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "REGULATION (EU) No 305/2011 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 9 March 2011 laying down harmonised conditions"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-305",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/reg/2011/305",
+   "celex": "32011R0305",
+   "andet": "Ophævet ved forordning (EU) 2024/3110 med virkning fra 8/1/2026, bortset fra opregnede artikler og bilag, der ophæves med virkning fra 8/1/2040. Konsolideret udgave 02011R0305-20260529.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "Document 02011R0305-20260529"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "ELI: http://data.europa.eu/eli/reg/2011/305/2026-05-29"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Legal basis: 32011R0305 - A27P1"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-305",
+   "felt": "opdatering",
+   "frekvens": "delvist ophævet fra 8/1/2026; resterende bestemmelser udløber 7/1/2040",
+   "versionshistorik": "Anvendes parallelt med 2024/3110 i overgangsperioden; dansk BEK 1832/2025 bygger på den, ændret ved BEK 10/2026 (i kraft 9/1/2026)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Reglerne om ydeevnedeklaration, CE-mærkning og de erhvervsdrivendes pligter i forordning (EU) nr. 305/2011 gælder fortsat for byggevarer, der er omfattet af de harmoniserede standarder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Europa-Parlamentets og Rådets forordning (EU) nr. 305/2011 af 9. marts 2011 om fastlæggelse af harmoniserede betingelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-1025",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 (traktathjemmel angivet i præamblen)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-1025",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "L 316/12 EN Official Journal of the European Union 14.11.2012 REGULATION (EU) No 1025/2012 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 25 October 2012"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-1025",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2012/1025/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "L 316/12 EN Official Journal of the European Union 14.11.2012 REGULATION (EU) No 1025/2012 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 25 October 2012"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-364",
+   "felt": "tidligere_navne",
+   "navn": "Kommissionens beslutning 2000/147/EF (reaktion ved brand)",
+   "periode": "2000 – 2016",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "References to the repealed Decision shall be construed as references to this Regulation."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Decision 2000/147/EC of 8 February 2000 implementing Council Directive 89/106/EEC as regards the classification of the reaction to fire performance"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Date of effect: 04/04/2016; Entry into force"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-364",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (delegeret retsakt efter forordning (EU) nr. 305/2011)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Delegated Regulation (EU) 2016/364 of 1 July 2015 on the classification of the reaction to fire performance of construction products pursuant to Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-364",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende",
+     "note": "Klassifikationssystemet i bilaget (Euroklasser) for reaktion ved brand. Erstattede klasserne F, FFL, FL og Fca ('ingen ydeevne bestemt') i beslutning 2000/147/EF."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "It is therefore necessary to replace the classes F, F FL , F L and F ca provided in Decision 2000/147/EC with new classes"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Delegated Regulation (EU) 2016/364 of 1 July 2015 on the classification of the reaction to fire performance of construction products pursuant to Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-364",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Delegated Regulation (EU) 2016/364 of 1 July 2015 on the classification of the reaction to fire performance of construction products pursuant to Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-364",
+   "felt": "identifikatorer",
+   "celex": "32016R0364",
+   "andet": "Kommissionens delegerede forordning af 1/7/2015, EUT L 68 af 15/3/2016, s. 4. Ophæver beslutning 2000/147/EF (henvisninger læses som henvisninger til forordningen).",
+   "eli": "http://data.europa.eu/eli/reg_del/2016/364/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Document 32016R0364 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "OJ L 68, 15.3.2016, pp. 4–11"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "In force ELI: http://data.europa.eu/eli/reg_del/2016/364/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "Commission Delegated Regulation (EU) 2016/364 of 1 July 2015 on the classification of the reaction to fire performance of construction products pursuant to Regulation (EU) No 305/2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+     "citat": "References to the repealed Decision shall be construed as references to this Regulation."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-3110",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 114)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "REGULATION (EU) 2024/3110 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 laying down harmonised rules for the marketing of construction products and repealing Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-3110",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "REGULATION (EU) 2024/3110 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 laying down harmonised rules for the marketing of construction products and repealing Regulation (EU) No 305/2011"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-3110",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R3110",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "REGULATION (EU) 2024/3110 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 laying down harmonised rules for the marketing of construction products and repealing Regulation (EU) No 305/2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "OJ L, 2024/3110, 18.12.2024, ELI: http://data.europa.eu/eli/reg/2024/3110/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-3110",
+   "felt": "identifikatorer",
+   "celex": "32024R3110",
+   "andet": "Forordning af 27/11/2024, offentliggjort i EUT 18/12/2024 (OJ:L_202403110). Ophæver 305/2011 fra 8/1/2026 med undtagelser til 8/1/2040; korrelationstabel i bilag XI.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Document 32024R3110 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "REGULATION (EU) 2024/3110 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 laying down harmonised rules for the marketing of construction products and repealing Regulation (EU) No 305/2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "OJ L, 2024/3110, 18.12.2024, ELI: http://data.europa.eu/eli/reg/2024/3110/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XI to this Regulation."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-3110",
+   "felt": "opdatering",
+   "frekvens": "ved ændringsretsakter og delegerede retsakter",
+   "versionshistorik": "Afløser 305/2011 gradvist; begge anvendes i en overgangsperiode (EUR-Lex; TRIS 2025/0520/DK)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "the Commission is empowered to adopt delegated acts in accordance with Article 89 to amend Annex III"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Forordning (EU) 2024/3110 afløser gradvist byggevareforordningen fra den 8. januar 2026."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/cpr-2024-revision_en",
+     "citat": "CPR-2011 and CPR-2024 will coexist for a significant period."
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "hjemmel",
+   "tekst": "Privat international non-profit forening (AISBL) efter belgisk ret med sæde i Bruxelles; anerkendt europæisk standardiseringsorganisation efter art. 2, nr. 8, og bilag I i forordning (EU) nr. 1025/2012 (sammen med CENELEC og ETSI). Kun disse organisationer kan udarbejde standarder efter Kommissionens anmodning (art. 10).",
+   "belaeg": [
+    {
+     "url": "https://boss.cen.eu/media/BOSS%20CEN/ref/cen_statutes_e.pdf",
+     "citat": "An international non-profit Association (AISBL) with enterprise number 0415.455.651 is set up, governed by the relevant Laws of Belgium on international non-profit associations."
+    },
+    {
+     "url": "https://boss.cen.eu/media/BOSS%20CEN/ref/cen_statutes_e.pdf",
+     "citat": "The registered office of the Association is located within the Brussels-Capital Region at 1040 Brussels, rue de la Science 23."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "‘European standardisation organisation’ means an organisation listed in Annex I;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "ANNEX I EUROPEAN STANDARDISATION ORGANISATIONS 1. CEN — European Committee for Standardisation 2. Cenelec — European Committee for Electrotechnical Standardisation 3. ETSI"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2022/01_cen-cenelec_standardization_system.pdf",
+     "citat": "Three distinct and private associations"
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "europæisk standard (EN), herunder harmoniserede standarder og Eurocodes",
+     "bindende": "blandet",
+     "note": "Frivillige, men harmoniserede standarder er grundlag for ydeevnedeklaration efter CPR. Eurocodes udarbejdes af CEN/TC 250."
+    },
+    {
+     "type": "teknisk specifikation (CEN/TS)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "teknisk rapport (CEN/TR)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "CEN Workshop Agreement (CWA)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "Guide",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/about-cen/",
+     "citat": "responsible for developing and defining voluntary standards at European level"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "When a construction product is covered by a harmonised standard or conforms to a European Technical Assessment which has been issued for it, the manufacturer shall draw up a declaration of performance"
+    },
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "The 59 Structural Eurocodes parts produced by CEN/TC 250 ‘Structural Eurocodes’ provide rules on principles of design"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A Technical Specification (TS) is a normative document"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A Technical Report (TR) is an informative document"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A CWA does not have the status of a European Standard . It involves no obligation at national level ."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A Guide is a document that gives rules , orientation , advice or recommendations relating to European standardization ."
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "url",
+   "vaerdi": "https://www.cencenelec.eu/about-cen/",
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/about-cen/",
+     "citat": "The European Committee for Standardization is one of three European Standardization Organizations (together with CENELEC and ETSI)"
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "CEN sælger og distribuerer ikke selv standarder. Salget varetages af de nationale standardiseringsorganer (DS i Danmark). Efter EU-Domstolens dom har Kommissionen pålagt CEN og CENELEC at gøre harmoniserede standarder tilgængelige i et digitalt læserum, og DS lægger dem i sit læserum.",
+   "belaeg": [
+    {
+     "url": "https://boss.cen.eu/developingdeliverables/managingwork/pages/pubdistechdel/",
+     "citat": "1.4 The CEN Members sell the publications according to their own sales policies and processes and in accordance with CEN-CENELEC Guide 10 ."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/buy-standards",
+     "citat": "Danish Standards sells standards, eco-labels, courses and consultancy services"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "Samtidig har Europa-Kommissionen pålagt de europæiske standardiseringsorganisationer CEN og CENELEC at stille harmoniserede standarder til rådighed i et digitalt læserum"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "I Dansk Standard gør vi de pågældende standarder tilgængelige i vores læserum, så snart vi får besked på dette fra Europa-Kommissionen."
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. CEN og CENELEC deler ophavsretten med deres nationale medlemmer, som har eksklusiv territorial ret til salg og reproduktion. Medlemmerne skal sikre copyright-påtegning og håndhæve ophavsretten efter national ret (CEN-CENELEC Guide 10). Efter EU-Domstolens dom i C-588/21 P kan harmoniserede standarder, som Kommissionen giver aktindsigt i, læses i digitale læserum.",
+   "belaeg": [
+    {
+     "url": "https://cencenelec.eu/european-standardization/ipr-and-patents/copyright",
+     "citat": "CEN and CENELEC Standards documents and other technical deliverables and publications are covered and protected by copyright."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/ipr-and-patents/copyright",
+     "citat": "enjoy, within their own territories, the full right to sell, reproduce, translate, and otherwise exploit the CEN and CENELEC copyrighted Standards documents"
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "A Member may only actively market in the National Territory of another Member where it has been given explicit consent by that Member."
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "adopt technical, organizational and contractual measures to prevent unauthorized Reproduction of the Content"
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "with a clearly visible copyright notice which indicates that the Content is protected by national copyright and related rights"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "Samtidig har Europa-Kommissionen pålagt de europæiske standardiseringsorganisationer CEN og CENELEC at stille harmoniserede standarder til rådighed i et digitalt læserum"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "I Dansk Standard gør vi de pågældende standarder tilgængelige i vores læserum, så snart vi får besked på dette fra Europa-Kommissionen."
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "opdatering",
+   "frekvens": "Systematisk revision: EN senest 5 år efter udgivelse (eller tidligere ved behov), CEN/TS senest hvert 3. år; CEN/TR har ingen fast frist, men bør gennemgås jævnligt.",
+   "versionshistorik": "Udgaver identificeres ved årstal (fx EN 13501-1:2018). Erstattede udgaver markeres som historiske.",
+   "belaeg": [
+    {
+     "url": "https://boss.cen.eu/reference-material/Guidancedoc/Pages/Del",
+     "citat": "An EN is reviewed at least within five years from its publication or earlier when requested or needed."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "the responsible Technical Body shall ensure that they are reviewed at intervals of not more than 3 years"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "No time limit is specified for the lifetime of TRs, but it is recommended that they are regularly reviewed by the responsible Technical Body"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "DS/EN 13501-1:2018, Fire classification of construction products and building elements"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "hjemmel",
+   "tekst": "Forordning (EU) nr. 1025/2012 om europæisk standardisering: art. 10 (Kommissionens standardiseringsanmodninger til CEN/CENELEC/ETSI og offentliggørelse af referencer i EUT, ændret ved forordning (EU) 2022/2480) og art. 11 (formelle indsigelser). Formodningen om overensstemmelse følger af den enkelte harmoniseringsretsakt (ATEX, lavspænding, maskiner, byggevarer m.fl.) og indtræder først, når Kommissionen har offentliggjort referencen i EUT ved gennemførelsesafgørelse, fx afgørelse (EU) 2023/2723 under direktiv 2014/35/EU.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "the Commission shall publish a reference of such harmonised standard without delay in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "Article 11 Formal objections to harmonised standards"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-58-2022-INIT/da/pdf",
+     "citat": "I artikel 10 i forordning (EU) nr. 1025/2012 foretages følgende ændringer:"
+    },
+    {
+     "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/496c6b44-4224-468b-abee-cdb5617f3f90/download",
+     "citat": "Products which are in conformity with harmonised standards or parts thereof the references of which have been published in the Official Journal of the European Union shall be presumed to be in conformity"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en",
+     "citat": "Commission Implementing Decision (EU) 2023/2723 of 6 December 2023 on harmonised standards for electrical equipment drafted in support of Directive 2014/35/EU"
+    },
+    {
+     "url": "https://www.ds.dk/da/i-fokus/lovgivning/harmoniserede-standarder",
+     "citat": "De harmoniserede standarder giver formodning om overensstemmelse med lovgivningen når de offentliggøres af Kommissionen i EU-tidende."
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard (hEN; nationalt fx DS/EN)",
+     "bindende": "vejledende",
+     "note": "Frivillige. Giver formodning om overensstemmelse først, når referencen er offentliggjort i EUT"
+    },
+    {
+     "type": "gennemførelsesafgørelse (Kommissionens offentliggørelse og tilbagetrækning af referencer i EUT)",
+     "bindende": "bindende",
+     "note": "Fx gennemførelsesafgørelse (EU) 2023/2723 (lavspænding) og (EU) 2024/1198"
+    },
+    {
+     "type": "standardiseringsanmodning (Kommissionens gennemførelsesafgørelse)",
+     "bindende": "ukendt",
+     "note": "Forudsætning for, at en hEN kan citeres i EUT. Har en tidsfrist. Tidligere kaldt mandater (M/nnn)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "The use of these standards remains voluntary."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "references in the Official Journal of the European Union is foreseen as a precondition for presumption of conformity or for other legal effect"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En afgørelse er bindende i alle enkeltheder."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en",
+     "citat": "Commission Implementing Decision (EU) 2023/2723 of 6 December 2023 on harmonised standards for electrical equipment drafted in support of Directive 2014/35/EU"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "Standardization Request = Commission Implementing Decision Regulation 1025/2012"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2021/2021-07-06_webinar_harmonized_standards.pdf",
+     "citat": "Standardization Request a precondition for citation of harmonized standards in OJEU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "request one or several European standardisation organisations to draft a European standard or European standardisation deliverable within a set"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "Harmonised standards shall be established by the European standardisation bodies listed in Annex I to Directive 98/34/EC on the basis of requests (hereinafter referred to as ‘mandates’) issued by the Commission"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "url",
+   "vaerdi": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "harmonised standards for equipment and protective systems intended for use in potentially explosive atmospheres drafted in support of Directive 2014/34/EU"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "Stay up to date with the references of harmonised standards for this Directive, published in the Official Journal"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI",
+    "betalingsmur"
+   ],
+   "note": "Kommissionen har en side pr. retsakt med oversigtslister over referencer, som kan downloades som PDF/XLS. Oversigterne har ingen retsvirkning; det er EUT-afgørelserne på EUR-Lex med ELI, der gælder. Standardteksterne sælges af de nationale standardiseringsorganer, i Danmark Dansk Standard som FileOpen-låst PDF. Efter EU-Domstolens dom i C-588/21 P (2024) kan der søges aktindsigt i harmoniserede standarder efter forordning 1049/2001.",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "The summary does not as such generate legal effects. Summary list as pdf file Summary list as xls file"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "harmonised standards for equipment and protective systems intended for use in potentially explosive atmospheres drafted in support of Directive 2014/34/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dec_impl/2019/1372/oj"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/buy-standards",
+     "citat": "Danish Standards sells standards, eco-labels, courses and consultancy services"
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+     "citat": "Danish Standards Foundation applies a DRM (Digital Rights Management) system to protect our copyright"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "the Court of Justice finds that there is an overriding public interest in the disclosure of the harmonised standards on the safety of toys"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Regulation (EC) No 1049/2001 of the European Parliament and of the Council of 30 May 2001 regarding public access"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "identifikatorer",
+   "andet": "EN-nummer med årstal (nationalt fx DS/EN …), plus reference til den gennemførelsesafgørelse i EUT, der offentliggør referencen, med ELI (fx eur-lex.europa.eu/eli/dec_impl/2023/2723/oj). Standardiseringsanmodninger/mandater nummereres M/nnn (fx M/511).",
+   "belaeg": [
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "Each European Standard is identified by a unique reference code which contains the letters 'EN'."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "DS/EN 13501-1:2018, Fire classification of construction products and building elements"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en",
+     "citat": "Commission Implementing Decision (EU) 2023/2723 of 6 December 2023 on harmonised standards for electrical equipment drafted in support of Directive 2014/35/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dec_impl/2019/1372/oj"
+    },
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/News/Publications/2023/workprog2023.pdf",
+     "citat": "• M/350 - Performance of buildings • M/515 – Eurocodes"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "licens",
+   "tekst": "Standardteksterne behandles som ophavsretligt beskyttede og sælges under brugerlicens via de nationale standardiseringsorganer (i DK Dansk Standard, FileOpen-DRM). EU-Domstolen (Store Afdeling) fastslog 5.3.2024 i C-588/21 P, Public.Resource.Org mod Kommissionen (ECLI:EU:C:2024:201), at der er en tungtvejende offentlig interesse i adgang til harmoniserede standarder efter forordning 1049/2001. Domstolen tog ikke direkte stilling til, om harmoniserede standarder kan være ophavsretligt beskyttede. Referencelister og gennemførelsesafgørelser i EUT er frit tilgængelige.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "CEN and CENELEC Standards documents, their national adoptions and other technical related deliverables and publications are covered and protected by copyright."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/buy-standards",
+     "citat": "Danish Standards sells standards, eco-labels, courses and consultancy services"
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+     "citat": "Danish Standards Foundation applies a DRM (Digital Rights Management) system to protect our copyright"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Judgment of the Court in Case C-588/21 P | Public.Resource.Org and Right to Know v Commission"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Luxembourg, 5 March 2024"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "the Court of Justice finds that there is an overriding public interest in the disclosure of the harmonised standards on the safety of toys"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Regulation (EC) No 1049/2001 of the European Parliament and of the Council of 30 May 2001 regarding public access"
+    },
+    {
+     "url": "https://www.ds.dk/da/i-fokus/lovgivning/harmoniserede-standarder",
+     "citat": "Domstolen sætter ikke spørgsmålstegn ved copy-right beskyttelsen af harmoniserede standarder"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "The summary does not as such generate legal effects. Summary list as pdf file Summary list as xls file"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder",
+   "felt": "opdatering",
+   "frekvens": "Løbende: nye referencer, ændringer og tilbagetrækninger offentliggøres i EUT ved Kommissionens gennemførelsesafgørelser. Kommissionens oversigtslister pr. retsakt opdateres løbende, men har ingen retsvirkning.",
+   "versionshistorik": "Hver gennemførelsesafgørelse tilføjer, ændrer eller tilbagetrækker referencer (EUT-referencer med ELI).",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Since 1 December 2018 the references of harmonised standards are published in, and withdrawn from the Official Journal of the European Union by means of 'Commission implementing decisions'."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "Although they take every possible precaution to ensure that the summary is updated regularly and is correct"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+     "citat": "The summary does not as such generate legal effects. Summary list as pdf file Summary list as xls file"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dec_impl/2019/1372/oj"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "hjemmel",
+   "tekst": "Forordning (EU) nr. 1025/2012, art. 2, nr. 1, litra c (definition: en harmoniseret standard er en europæisk standard vedtaget på grundlag af en anmodning fra Kommissionen med henblik på anvendelse af EU-harmoniseringslovgivning). Det sammenholdes med CPR (EU) nr. 305/2011, art. 17, hvorefter Kommissionen offentliggør referencerne i EUT: samlet i Kommissionens meddelelse i EUT C 92 af 9.3.2018 og i gennemførelsesafgørelse (EU) 2019/451 (bilag I) med senere ændringer, fx (EU) 2026/284. Efter CPR (EU) 2024/3110 (anvendes som hovedregel fra 8.1.2026) forbliver hEN, der var gældende pr. 8.1.2026, gyldige, indtil de trækkes tilbage.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "‘harmonised standard’ means a European standard adopted on the basis of a request made by the Commission for the application of Union harmonisation legislation;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "The Commission shall publish in the Official Journal of the European Union the list of references of harmonised standards which are in conformity with the relevant mandates."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "found in the Commission communication published in OJ C 092 of 9 March 2018 and in Commission Implementing Decision (EU) 2019/451 of 19 March 2019 (OJ L 77, 20 March 2019)"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Amendment of 6 February 2026 to Implementing Decision (EU) 2019/451"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "It shall apply from 8 January 2026, with the exception of"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "which shall apply from 7 January 2025, and of Article 92, which shall apply from 8 January 2027."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Reglerne om ydeevnedeklaration, CE-mærkning og de erhvervsdrivendes pligter i forordning (EU) nr. 305/2011 gælder fortsat for byggevarer, der er omfattet af de harmoniserede standarder"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "blandet",
+     "note": "Efter 305/2011, art. 4, skal fabrikanten udarbejde en ydeevnedeklaration, når produktet er omfattet af en hEN, og CE-mærke produktet efter art. 8. Under 2024/3110 erstattes ydeevnedeklarationen af en kombineret ydeevne- og overensstemmelseserklæring for produkter, der er omfattet af harmoniserede tekniske specifikationer."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "When a construction product is covered by a harmonised standard or conforms to a European Technical Assessment which has been issued for it, the manufacturer shall draw up a declaration of performance"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2011/305",
+     "citat": "The CE marking shall be affixed to those construction products for which the manufacturer has drawn up a declaration of performance in accordance with Articles 4 and 6."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/eng",
+     "citat": "Where a product is covered by a harmonised technical specification adopted in accordance with Articles 5 or 6, the manufacturer shall undergo the applicable assessment and verification system set out in Annex IX and draw up a declaration of performance and conformity"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "The use of these standards remains voluntary."
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "url",
+   "vaerdi": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "on Construction Products are found in the Commission communication published in OJ C 092 of 9 March 2018 and in Commission Implementing Decision (EU) 2019/451 of 19 March 2019"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "HTML"
+   ],
+   "note": "Standarderne købes hos Dansk Standard. Efter C-588/21 P har Kommissionen pålagt CEN/CENELEC at stille hEN til rådighed i en digital læsesal. DS lægger dem i sin read-only-læsesal (over 400 standarder pr. januar 2026), efterhånden som Kommissionen giver besked. Ifølge et folketingsspørgsmål fra januar 2026 var kun ca. 10 % af alle EU-harmoniserede standarder frigivet. Kommissionens side indeholder kun referencelister, ikke selve standardteksterne.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/our-services/buy-standards",
+     "citat": "Danish Standards sells standards, eco-labels, courses and consultancy services"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "Samtidig har Europa-Kommissionen pålagt de europæiske standardiseringsorganisationer CEN og CENELEC at stille harmoniserede standarder til rådighed i et digitalt læserum"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "I Dansk Standard gør vi de pågældende standarder tilgængelige i vores læserum, så snart vi får besked på dette fra Europa-Kommissionen."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "Portal for read-only access to national adoptions of specific harmonized European standards for European public access."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Summary list of titles and references of harmonised standards under Regulation (EU) No 305/2011 for Construction Products"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "identifikatorer",
+   "andet": "EN <nr>:<år> (evt. +A<n>:<år>) med reference i EUT. For CPR 305/2011: Kommissionens meddelelse i EUT C 92 af 9.3.2018 og gennemførelsesafgørelse (EU) 2019/451 af 19.3.2019 (ELI: eur-lex.europa.eu/eli/dec_impl/2019/451/oj), ændret løbende, fx ved gennemførelsesafgørelse (EU) 2026/284 (rumvarmeapparater).",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "found in the Commission communication published in OJ C 092 of 9 March 2018 and in Commission Implementing Decision (EU) 2019/451 of 19 March 2019 (OJ L 77, 20 March 2019)"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Amendment of 6 February 2026 to Implementing Decision (EU) 2019/451"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "DS/EN 13501-1:2018, Fire classification of construction products and building elements"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "DS/EN 50575:2014/A1:2016, Power, control and"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Efter C-588/21 P er der en overordnet offentlig interesse i aktindsigt hos Kommissionen (forordning 1049/2001, art. 4, stk. 2); læseadgang via digitale læsesale.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "CEN and CENELEC Standards documents, their national adoptions and other technical related deliverables and publications are covered and protected by copyright."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "the Court of Justice finds that there is an overriding public interest in the disclosure of the harmonised standards on the safety of toys"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Regulation (EC) No 1049/2001 of the European Parliament and of the Council of 30 May 2001 regarding public access"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2026/01/dansk-standard-er-forpligtet-til-at-sikre-ophavsretten-paa-standarder",
+     "citat": "Samtidig har Europa-Kommissionen pålagt de europæiske standardiseringsorganisationer CEN og CENELEC at stille harmoniserede standarder til rådighed i et digitalt læserum"
+    }
+   ]
+  },
+  {
+   "id": "std-harmoniserede-standarder-cpr",
+   "felt": "opdatering",
+   "frekvens": "Løbende. Kommissionen offentliggør nye og reviderede referencer i EUT via gennemførelsesafgørelser, senest fx (EU) 2026/284.",
+   "versionshistorik": "hEN, der var gældende under 305/2011 pr. 8.1.2026, forbliver gyldige efter 2024/3110, indtil de trækkes tilbage eller ophæves. De forventes gradvist at blive erstattet af harmoniserede tekniske specifikationer efter 2024/3110. Når en ny hEN er citeret under CPR-2024, skal produktfamilien følge den nye forordning.",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Since 1 December 2018 the references of harmonised standards are published in, and withdrawn from the Official Journal of the European Union by means of 'Commission implementing decisions'."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+     "citat": "Although they take every possible precaution to ensure that the summary is updated regularly and is correct"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ce-maerkning-og-ydeevnedeklaration-byggevarer",
+     "citat": "Reglerne om ydeevnedeklaration, CE-mærkning og de erhvervsdrivendes pligter i forordning (EU) nr. 305/2011 gælder fortsat for byggevarer, der er omfattet af de harmoniserede standarder"
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/harmonised-standards_en",
+     "citat": "These standards will be replaced by performance harmonised standards under CPR-2024 as soon as they are made mandatory by implementing acts in accordance with Article 5(8)."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/cpr-2024-revision_en",
+     "citat": "Once a new performance harmonised standard is cited under CPR-2024, the product family must follow the new regulation."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Tre kanter fra byggevareforordningerne pegede på noden for standarder under produktdirektiverne; de hører på noden for byggevarestandarder."
+}

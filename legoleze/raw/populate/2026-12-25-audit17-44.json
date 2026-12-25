@@ -1,0 +1,1253 @@
+{
+ "omraade": "audit17-44",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "org-energinet",
+   "type": "udsteder",
+   "to": "kilde-energidataservice",
+   "beskrivelse": "Energi Data Service er Energinets portal for åbne energidata (API og download).",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is developed and run by Energinet"
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is a free and open data portal."
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Download data in xlsx, csv or json format from each dataset page."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-dir-2013-29",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 – jf. præamblen",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Directive 2013/29/EU of the European Parliament and of the Council of 12 June 2013 on the harmonisation of the laws of the Member States relating to the making available on the market of pyrotechnic articles (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-29",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende",
+     "note": "Væsentlige sikkerhedskrav (bilag I) til pyrotekniske artikler, der gøres tilgængelige på markedet. Undtaget er blandt andet artikler til ikke-kommerciel brug hos forsvaret, politiet og brandvæsenet, artikler til luftfarts- og rumfartsindustrien og ammunition (art. 2)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Member States shall adopt and publish, by 30 June 2015, the laws, regulations and administrative provisions necessary to comply with"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Those requirements are set out in Annex I."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "This Directive shall not apply to: (a) pyrotechnic articles intended for non-commercial use, in accordance with national law, by the armed forces, the police or fire departments;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "(c) pyrotechnic articles intended for use in the aerospace industry;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "(f) ammunition; (g) fireworks which are built by a manufacturer for his own use"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-29",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Directive 2013/29/EU of the European Parliament and of the Council of 12 June 2013 on the harmonisation of the laws of the Member States relating to the making available on the market of pyrotechnic articles (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-29",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2013/29/oj",
+   "celex": "32013L0029",
+   "andet": "Direktiv af 12/6/2013; EUT L 178 af 28.6.2013, s. 27-65; i kraft 29/6/2013; gennemførelsesfrist 30/6/2015 (for bilag I, punkt 4, dog 3/10/2013); reglerne anvendt fra 1/7/2015",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/29/oj",
+     "citat": "In force ELI: http://data.europa.eu/eli/dir/2013/29/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Document 32013L0029 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "OJ L 178, 28.6.2013, pp. 27–65"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "This Directive shall enter into force on the day following that of its publication in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Member States shall adopt and publish, by 30 June 2015, the laws, regulations and administrative provisions necessary to comply with"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "Member States shall adopt and publish by 3 October 2013 the laws, regulations and administrative provisions necessary to comply with point 4 of Annex I."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/29/oj/eng",
+     "citat": "They shall apply those measures from 1 July 2015."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-30",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 192",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Directive 2013/30/EU of the European Parliament and of the Council of 12 June 2013 on safety of offshore oil and gas operations and amending Directive 2004/35/EC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-30",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Member States shall bring into force the laws, regulations, and administrative provisions necessary to comply with this Directive by 19 July 2015."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Directive 2013/30/EU of the European Parliament and of the Council of 12 June 2013 on safety of offshore oil and gas operations and amending Directive 2004/35/EC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-30",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Directive 2013/30/EU of the European Parliament and of the Council of 12 June 2013 on safety of offshore oil and gas operations and amending Directive 2004/35/EC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-30",
+   "felt": "identifikatorer",
+   "eli": "eli/dir/2013/30/oj (https://eur-lex.europa.eu/eli/dir/2013/30/oj)",
+   "celex": "32013L0030",
+   "andet": "EUT L 178 af 28.6.2013, s. 66-106; i kraft 18.7.2013; gennemførelsesfrist 19.7.2015; konsolideret version 1.1.2021; delvis gennemført ved lov nr. 1499/2014",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "In force: This act has been changed. Current consolidated version: 01/01/2021 ELI: http://data.europa.eu/eli/dir/2013/30/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "Document 32013L0030 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "OJ L 178, 28.6.2013, pp. 66–106"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2013/30/oj",
+     "citat": "necessary to comply with this Directive by 19 July 2015."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1499",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2013/30/EU af 12. juni 2013"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-30",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 (traktathjemmel i præamblen; vedtaget efter den almindelige lovgivningsprocedure, art. 294)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Acting in accordance with the ordinary legislative procedure"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-30",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Member States shall adopt and publish, by 19 April 2016, the laws, regulations and administrative provisions necessary to comply with"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-30",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-30",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2014/30/oj",
+   "celex": "32014L0030",
+   "andet": "EUT L 96 af 29/3/2014, s. 79; omarbejdning af 2004/108/EF; anvendt fra 20/4/2016.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/30/oj/lav",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2014/30/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Document 32014L0030 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "OJ L 96, 29.3.2014, pp. 79–106"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Directive 2004/108/EC is repealed with effect from 20 April 2016"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "They shall apply those measures from 20 April 2016."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0030",
+     "citat": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-68",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 – jf. præamblen",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-68",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Member States shall adopt and publish, by 28 February 2015, the laws, regulations and administrative provisions necessary to comply with Article 13."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-68",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-68",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+   "celex": "32014L0068",
+   "andet": "EUT L 189 af 27.6.2014, s. 164. Gældende konsolideret version er 02014L0068-20260530 (https://eur-lex.europa.eu/eli/dir/2014/68/2026-05-30/eng), ændret ved direktiv (EU) 2024/2749. Afløste direktiv 97/23/EF. Gennemførelsesafgørelse (EU) 2019/1616 om harmoniserede standarder for trykbærende udstyr er ophævet ved gennemførelsesafgørelse (EU) 2025/165; dens sidste gyldighedsdag var 31/7/2026.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Document 32014L0068 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "OJ L 189, 27.6.2014, pp. 164–259"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "In force: This act has been changed. Current consolidated version: 30/05/2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/2026-05-30/eng",
+     "citat": "Document 02014L0068-20260530"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/2026-05-30/eng",
+     "citat": "►M1 DIRECTIVE (EU) 2024/2749 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 9 October 2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng",
+     "citat": "Directive 97/23/EC, as amended by the acts listed in Annex V, Part A, is repealed with effect from 19 July 2016"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1616/oj",
+     "citat": "Commission Implementing Decision (EU) 2019/1616 of 27 September 2019 on the harmonised standards for pressure equipment drafted in support of Directive 2014/68/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1616/oj",
+     "citat": "No longer in force, Date of end of validity: 31/07/2026; Repealed by 32025D0165"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-844",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 194, stk. 2)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Directive (EU) 2018/844 of the European Parliament and of the Council of 30 May 2018 amending Directive 2010/31/EU on the energy performance of buildings and Directive 2012/27/EU on energy efficiency"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-844",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv (ændringsdirektiv)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Directive 2010/31/EU is amended as follows:"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 10 March 2020."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Directive (EU) 2018/844 of the European Parliament and of the Council of 30 May 2018 amending Directive 2010/31/EU on the energy performance of buildings and Directive 2012/27/EU on energy efficiency"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-844",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Directive (EU) 2018/844 of the European Parliament and of the Council of 30 May 2018 amending Directive 2010/31/EU on the energy performance of buildings and Directive 2012/27/EU on energy efficiency"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-844",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2018/844/oj",
+   "celex": "32018L0844",
+   "andet": "Direktiv af 30/5/2018, EUT L 156 af 19/6/2018, s. 75-91. I kraft 9/7/2018, gennemførelsesfrist 10/3/2020.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "In force ELI: http://data.europa.eu/eli/dir/2018/844/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "Document 32018L0844 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "OJ L 156, 19.6.2018, pp. 75–91"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2018.156.01.0075.01.ENG",
+     "citat": "necessary to comply with this Directive by 10 March 2020."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-1024",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 114)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-1024",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv (omarbejdning)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 17 July 2021."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-1024",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-1024",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+   "celex": "32019L1024",
+   "andet": "Direktiv af 20/6/2019 (omarbejdning af 2003/98/EF), EUT L 172 af 26/6/2019, s. 56-83. I kraft 16/7/2019, gennemførelsesfrist 17/7/2021, og 2003/98/EF er ophævet fra 17/7/2021. Hjemmel for gennemførelsesforordning (EU) 2023/138 om datasæt af høj værdi.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "In force ELI: http://data.europa.eu/eli/dir/2019/1024/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "Document 32019L1024 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "OJ L 172, 26.6.2019, pp. 56–83"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "necessary to comply with this Directive by 17 July 2021."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
+     "citat": "is repealed with effect from 17 July 2021"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Having regard to Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2020-2184",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 192, stk. 1 (traktathjemmel angivet i præamblen)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "DIRECTIVE (EU) 2020/2184 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 December 2020 on the quality of water intended for human consumption (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2020-2184",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Articles 1 to 18, Article 23 and Annexes I to V by 12 January 2023."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "DIRECTIVE (EU) 2020/2184 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 December 2020 on the quality of water intended for human consumption (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2020-2184",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32020L2184",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj/fin",
+     "citat": "Document 32020L2184 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "DIRECTIVE (EU) 2020/2184 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 December 2020 on the quality of water intended for human consumption (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2020-2184",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2020/2184/oj",
+   "celex": "32020L2184",
+   "andet": "EUT L 435/1 af 23/12/2020. Parameterværdier i bilag I del B (bl.a. bisphenol A, chlorat, PFAS, uran) skal overholdes fra 12/1/2026; krom 25 µg/l fra 12/1/2036.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj/fin",
+     "citat": "In force ELI: http://data.europa.eu/eli/dir/2020/2184/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj/fin",
+     "citat": "Document 32020L2184 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "23.12.2020 Official Journal of the European Union L 435/1"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "By 12 January 2026, Member States shall take the measures necessary to ensure that water intended for human consumption complies with the parametric values set out in Part B of Annex I for Bisphenol A, Chlorate, Chlorite, Haloacetic Acids, Microcystin-LR, PFAS Total, Sum of PFAS and Uranium."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32020L2184",
+     "citat": "The parametric value of 25 μg/l shall be met, at the latest, by 12 January 2036."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1788",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt). Traktatgrundlag: TEUF art. 194, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://data.europarl.europa.eu/distribution/doc/TA-9-2024-0283_en.pdf",
+     "citat": "having regard to Article 294(2) and Article 194(2) of the Treaty on the Functioning of the European Union"
+    },
+    {
+     "url": "https://data.europarl.europa.eu/distribution/doc/TA-9-2024-0283_en.pdf",
+     "citat": "Parliament's position corresponds to the final legislative act, Directive (EU) 2024/1788."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1788",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "National transposition measures communicated by the Member States concerning: Europa-Parlamentets og Rådets direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint, om ændring af direktiv (EU) 2023/1791 og om ophævelse af direktiv 2009/73/EF (omarbejdning)"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-takes-action-ensure-complete-and-timely-transposition-eu-directives-key-decisions-energy-2026-09-25_en",
+     "citat": "for failure to communicate the full transposition of the recast Hydrogen and Decarbonised Gas Directive (EU) 2024/1788"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1788",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2024/1788/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint, om ændring af direktiv (EU) 2023/1791 og om ophævelse af direktiv 2009/73/EF (omarbejdning)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2024/1788/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1788",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2024/1788/oj/eng",
+   "celex": "32024L1788",
+   "andet": "Vedtaget 13/6/2024; offentliggjort i EUT L-serien 15/7/2024 (EUT L 2024/1788); i kraft 4/8/2024; gennemførelsesfrist 5/8/2026. Omarbejdning, der ophæver 2009/73/EF og ændrer (EU) 2023/1791. Del af brint- og gaspakken sammen med forordning (EU) 2024/1789.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "OJ L, 2024/1788, , ELI: http://data.europa.eu/eli/dir/2024/1788/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "Transposition deadline(s): 05/08/2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32024L1788",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint, om ændring af direktiv (EU) 2023/1791 og om ophævelse af direktiv 2009/73/EF (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "Lovtidende A 2026-12-15 32024L1788"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "om ophævelse af direktiv 2009/73/EF (omarbejdning), EU-Tidende, L af 15. juli 2024."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-takes-action-ensure-complete-and-timely-transposition-eu-directives-key-decisions-energy-2026-09-25_en",
+     "citat": "The Directive was adopted in 2024 as part of the EU's hydrogen and decarbonised gas package , which also includes Regulation (EU) 2024/1789"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2025-2360",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: TEUF art. 192, stk. 1 (EU-retsakt; ingen dansk hjemmel endnu; gennemførelsesfrist 17/12/2028)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202502360",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202502360",
+     "citat": "necessary to comply with this Directive by 17 December 2028."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202502360",
+     "citat": "DIRECTIVE (EU) 2025/2360 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 12 November 2025 on soil monitoring and resilience (Soil Monitoring Law)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2025-2360",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202502360",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 17 December 2028."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202502360",
+     "citat": "This Directive is addressed to the Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2025-2360",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+     "citat": "Directive (EU) 2025/2360 of the European Parliament and of the Council of 12 November 2025 on soil monitoring and resilience (Soil Monitoring Law)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2025-2360",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj/eng",
+   "celex": "32025L2360",
+   "andet": "Vedtaget 12/11/2025; EUT L-serie 2025/2360 af 26/11/2025. I kraft 16/12/2025 og gennemførelsesfrist 17/12/2028. Forslag COM(2023) 416.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+     "citat": "Document 32025L2360 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+     "citat": "OJ L, 2025/2360, 26.11.2025, ELI: http://data.europa.eu/eli/dir/2025/2360/oj"
+    },
+    {
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-healthy-soils",
+     "citat": "the final act, signed on 12 November, was published on 26 November 2025 in the EU Official Journal"
+    },
+    {
+     "url": "https://mission-soil-platform.ec.europa.eu/news-events/latest-news/soil-monitoring-law-published-eu-official-journal",
+     "citat": "The directive will enter into force on 16 December 2025 (20 days after publication in the Official Journal)"
+    },
+    {
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-healthy-soils",
+     "citat": "Member States have until 17 December 2028 to transpose it into national law."
+    },
+    {
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-healthy-soils",
+     "citat": "Proposal for a directive on soil monitoring and resilience (soil monitoring law) , COM(2023) 416"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2008-1272",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: EF-traktatens art. 95 (nu TEUF art. 114), vedtaget efter proceduren i art. 251 (EU-retsakt; ingen dansk hjemmel)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32008R1272",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 95 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32008R1272",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2008-1272",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32008R1272",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+     "citat": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2008-1272",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+     "citat": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2008-1272",
+   "felt": "identifikatorer",
+   "celex": "32008R1272",
+   "andet": "I kraft 20/1/2009; afsnit II, III og IV anvendes på stoffer fra 1/12/2010 og på blandinger fra 1/6/2015. Gældende konsolideret version er 02008R1272-20260701.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+     "citat": "Document 32008R1272 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+     "citat": "Date of effect: 20/01/2009; Entry into force"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32008R1272",
+     "citat": "Titles II, III and IV shall apply in respect of substances from 1 December 2010 and in respect of mixtures from 1 June 2015."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32008R1272",
+     "citat": "Access current version (01/07/2026)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02008R1272-20260701",
+     "citat": "02008R1272 — EN — 01.07.2026"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2017-1369",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt, gælder umiddelbart). Traktatgrundlag: TEUF art. 194, stk. 2, som også direktiv 2010/30/EU byggede på.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2010/30/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof,"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2010/30/oj",
+     "citat": "No longer in force, Date of end of validity: 31/07/2017; Repealed by 32017R1369"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2017-1369",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "Regulation (EU) 2017/1369 of the European Parliament and of the Council of 4 July 2017 setting a framework for energy labelling and repealing Directive 2010/30/EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2017-1369",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "Regulation (EU) 2017/1369 of the European Parliament and of the Council of 4 July 2017 setting a framework for energy labelling and repealing Directive 2010/30/EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2017-1369",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/reg/2017/1369/oj",
+   "celex": "32017R1369",
+   "andet": "Vedtaget 4/7/2017; EUT L 198 af 28/7/2017, s. 1-23; anvendes fra 1/8/2017. Ophæver direktiv 2010/30/EU og er ændret ved forordning (EU) 2020/740 (M1). Procedure 2015/0149(COD).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "In force: This act has been changed. Current consolidated version: 01/05/2021 ELI: http://data.europa.eu/eli/reg/2017/1369/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "Document 32017R1369 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "OJ L 198, 28.7.2017, pp. 1–23"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "It shall apply from 1 August 2017."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2017/1369/oj/eng",
+     "citat": "Directive 2010/30/EU is repealed with effect from 1 August 2017."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02017R1369-20210501",
+     "citat": "►M1 REGULATION (EU) 2020/740 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 25 May 2020"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "hjemmel",
+   "tekst": "Miljøtilsynsbekendtgørelsen §§ 11-12 (tilsynsrapporter og offentliggørelse af dem) og § 14, stk. 2 (indberetning af håndhævelse til Miljøstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/02768e9d-fe6c-41fb-9b0a-312933e5d0bb",
+     "citat": "I henhold til tilsynsbekendtgørelsen (Bekendtgørelse om miljøtilsyn, BEK nr. 1536 af 9. december 2019) § 11, skal tilsynsmyndigheden udarbejde og offentliggøre en tilsynsrapport på Miljøstyrelsens Digitale Miljø Administration (DMA)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+     "citat": "§ 12. Tilsynsmyndigheden offentliggør de oplysninger, der fremgår af § 11, stk. 1, nr. 1-8, samt dato for offentliggørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+     "citat": "Stk. 2. Tilsynsmyndigheden skal endvidere til Miljøstyrelsen for hver virksomhed og husdyrbrug m.v. oplyse, når der er meddelt påbud, forbud, indskærpelser og henstillinger samt datoen herfor."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+     "citat": "§ 19. Afgivelsen af de i §§ 14, 15, 17 og 18 nævnte oplysninger skal ske ved anvendelse af den digitale løsning og i det format, som Miljøstyrelsen stiller til rådighed."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (miljøgodkendelse, påbud)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "tilsynsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "I DMA kan du hente virksomhedens tilsynsrapporter, miljøgodkendelser og tilladelser."
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøgodkendelser, revurderinger og miljøtilsyn offentliggøres på Miljøstyrelsens hjemmeside Digital Miljø Administration (DMA)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Medmindre højere straf er forskyldt efter den øvrige lovgivning, straffes med bøde den, der 1) overtræder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "2) undlader at efterkomme forbud eller påbud efter loven, herunder påbud om at berigtige et ulovligt forhold"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "4) tilsidesætter vilkår knyttet til en tilladelse, dispensation eller en godkendelse efter loven,"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/02768e9d-fe6c-41fb-9b0a-312933e5d0bb",
+     "citat": "Miljøtilsynsrapport til offentliggørelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Forsiden linker en WFS-tjeneste med registerdata (laget DMA:Miljoeaktoerer) og nævner en listeservice; værdien API gælder den tjeneste. Enkeltdokumenter følger mønstret dma.mst.dk/vis-sag/download/<uuid>.",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "Find miljømyndighedernes offentliggørelse af tilsynsrapporter, tilsynsplaner, afgørelser mv."
+    },
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "WFS-service Listeservice Se data der udstilles i MST's listeservice"
+    },
+    {
+     "url": "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+     "citat": "DMA:Miljoeaktoerer Miljoeaktoerer features"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/02768e9d-fe6c-41fb-9b0a-312933e5d0bb",
+     "citat": "Miljøtilsynsrapport til offentliggørelse"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "De seneste tilsynsrapporter for virksomheder/landbrug er offentligt tilgængelige på det af Miljøministeriets oprettede DMA"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "identifikatorer",
+   "andet": "UUID pr. dokument",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/02768e9d-fe6c-41fb-9b0a-312933e5d0bb",
+     "citat": "Miljøtilsynsrapport til offentliggørelse"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøtilsynsplanen er udarbejdet i henhold til Miljøtilsynsbekendtgørelsen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-energidataservice",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (el- og gasdata, priser, CO2-emission)",
+     "bindende": "ukendt",
+     "note": "data, ikke retsakt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Here, anyone can get data about the Danish energy system such as CO2 emissions and consumption and production data."
+    },
+    {
+     "url": "https://energidataservice.dk/",
+     "citat": "Open energy data from Energinet to society Electricity Ancillary Services Electricity Market Environment and Declarations Gas"
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Day-Ahead Prices Elspot Prices Imbalance Price Gas Daily Balancing Price Gas Monthly Neutral Price"
+    }
+   ]
+  },
+  {
+   "id": "kilde-energidataservice",
+   "felt": "url",
+   "vaerdi": "https://energidataservice.dk/",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/",
+     "citat": "Welcome to Energi Data Service Open energy data from Energinet to society"
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is developed and run by Energinet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-energidataservice",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "bulk"
+   ],
+   "note": "Maskine-til-maskine-API med en API Guide om rate limits. Data kan også downloades som CSV, XLSX eller JSON. Energinet garanterer ikke, at tjenesten fortsat er tilgængelig, og yder gratis support uden serviceniveau.",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Retrieve data using API - Machine-to-machine exchange of data that makes it easy for you to use data in applications and services."
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Download data in xlsx, csv or json format from each dataset page."
+    },
+    {
+     "url": "https://energidataservice.dk/",
+     "citat": "Read our API Guide where you find information about rate limits and best practices for use of data."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Energinet provides no guarantee for the continued availability of the data."
+    },
+    {
+     "url": "https://energidataservice.dk/support-service",
+     "citat": "Data is provided free of charge, and with no guaranteed level of support."
+    }
+   ]
+  },
+  {
+   "id": "lov-christianialoven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1989/399",
+     "citat": "Lov om anvendelse af Christianiaområdet 1989 1989-06-07"
+    }
+   ]
+  },
+  {
+   "id": "lov-christianialoven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende",
+     "note": "LOV nr. 399 af 07/06/1989, ændret ved LOV nr. 431 af 09/06/2004 og LOV nr. 1541 af 21/12/2010; ophævet med virkning fra 15/07/2013 (historisk)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1989/399",
+     "citat": "Lov om anvendelse af Christianiaområdet 1989 1989-06-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "§ 1 I lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet, som ændret ved lov nr. 431 af 9. juni 2004, foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "2010 2010-12-21 2010-12-21 2023-04-29 Historic 1541"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/643",
+     "citat": "Lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet ophæves den 15. juli 2013."
+    }
+   ]
+  },
+  {
+   "id": "lov-christianialoven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/1989/399",
+   "lovtidende": "LOV nr. 399 af 07/06/1989",
+   "andet": "Ændret ved LOV nr. 431 af 09/06/2004 og LOV nr. 1541 af 21/12/2010. Ophævet pr. 15/07/2013 ved LOV nr. 643 af 12/06/2013 om ophævelse af lov om anvendelse af Christianiaområdet (https://www.retsinformation.dk/eli/lta/2013/643), fremsat som L 179 (folketingsåret 2012-13) den 13/3/2013 af klima-, energi- og bygningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1989/399",
+     "citat": "Lov om anvendelse af Christianiaområdet 1989 1989-06-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "§ 1 I lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet, som ændret ved lov nr. 431 af 9. juni 2004, foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "2010 2010-12-21 2010-12-21 2023-04-29 Historic 1541"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/643",
+     "citat": "Lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet ophæves den 15. juli 2013."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/643",
+     "citat": "Lov om ophævelse af lov om anvendelse af Christianiaområdet 2013 2013-06-12"
+    },
+    {
+     "url": "https://socialstyrelsen.dk:443/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+     "citat": "Lovforslag nr. L 179 Folketinget 2012-13 Fremsat den 13. marts 2013 af klima-, energi- og bygningsminister"
+    }
+   ]
+  },
+  {
+   "id": "lov-christianialoven",
+   "felt": "opdatering",
+   "frekvens": "ophævet",
+   "versionshistorik": "Vedtaget 1989, ændret 2004 og 2010, ophævet 15/7/2013",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1989/399",
+     "citat": "Lov om anvendelse af Christianiaområdet 1989 1989-06-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "§ 1 I lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet, som ændret ved lov nr. 431 af 9. juni 2004, foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1541",
+     "citat": "2010 2010-12-21 2010-12-21 2023-04-29 Historic 1541"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/643",
+     "citat": "Lov nr. 399 af 7. juni 1989 om anvendelse af Christianiaområdet ophæves den 15. juli 2013."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Noten på bek-miljoetilsyn lægger indberetning af håndhævelse i § 12, men den står i § 14, stk. 2. EUR-Lex viser, at direktiv 2010/31/EU, som direktiv (EU) 2018/844 ændrer, ikke længere er i kraft, så status for eu-dir-2018-844 bør vurderes."
+}

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "a17-2268",
+  "batch": "P2",
+  "hvor": "tf-braendbare-faste-stoffer.adgang",
+  "handling": "uaendret",
+  "grund": "PDF-udgaven kan ikke ses på nogen åbnet side; kun ELI-adressen er vist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3143",
+  "batch": "P2",
+  "hvor": "sty-kystdirektoratet.status",
+  "handling": "ret",
+  "grund": "Kystdirektoratets status og navn er ikke ændret: Miljøstyrelsens nyhed viser den fælles identitet, men ingen kilde hos Retsinformation nedlægger direktoratet."
+ },
+ {
+  "id": "a17-1156",
+  "batch": "01",
+  "hvor": "kilde-kommunale-dagsordener.adgang",
+  "handling": "bekraeft",
+  "grund": "Adressemønstret dagsordener.<kommune>.dk/pdf/GetDagsorden/<uuid> og fraværet af en national samling er taget ud af noten, fordi siderne ikke kunne læses."
+ },
+ {
+  "id": "a17-3016",
+  "batch": "01",
+  "hvor": "kant lov-vandforsyningsloven|implementerer_EU|eu-dir-2020-2184",
+  "handling": "bekraeft",
+  "grund": "Sætningen om, at resten af direktivet gennemføres via drikkevandsbekendtgørelsen, er taget ud, fordi den ikke er vist på de citerede sider."
+ },
+ {
+  "id": "a17-2500",
+  "batch": "04",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|delegation|sty-arbejdstilsynet",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: kun parentesen om arbejdsmiljøloven manglede belæg, og den er fjernet. Delegationen efter offshoresikkerhedsloven er vist i BEK nr. 1354/2019 § 2."
+ },
+ {
+  "id": "a17-2306",
+  "batch": "05",
+  "hvor": "tilsyn-forsyningstilsynet.licens",
+  "handling": "uaendret",
+  "grund": "Vilkårene står i en database, hvis sider ikke kan læses. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2297",
+  "batch": "05",
+  "hvor": "tilsyn-energitilsynet.opdatering",
+  "handling": "bekraeft",
+  "grund": "Belægget kommer kun fra et domæne, der ikke regnes som en myndigheds eget, så citaterne er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2300",
+  "batch": "05",
+  "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet]",
+  "handling": "bekraeft",
+  "grund": "Forsyningstilsynet har Energitilsynet som tidligere navn to gange, med og uden sekretariatet. De er ikke lagt sammen."
+ },
+ {
+  "id": "a17-2291",
+  "batch": "06",
+  "hvor": "tf-gasser.adgang",
+  "handling": "uaendret",
+  "grund": "PDF-udgaven kan ikke ses på nogen læst side; feltet følger registrets regel for Retsinformation. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3163",
+  "batch": "06",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-styrelsen-for-samfundssikkerhed",
+  "handling": "bekraeft",
+  "grund": "Sætningen om Aktstykke 193 (juni 2026) er taget ud af teksten, fordi folketingstidende.dk ikke kunne læses."
+ },
+ {
+  "id": "a17-2131",
+  "batch": "06",
+  "hvor": "sty-beredskabsstyrelsen.tidligere_navne[Statens Brandinspektion]",
+  "handling": "bekraeft",
+  "grund": "Oplysningen om, at direktøren Gunnar Haurum sad 1972-1992, er taget ud, fordi den kun står i lex.dk."
+ },
+ {
+  "id": null,
+  "batch": "P2",
+  "hvor": "bek-klagenaevn-sagsbehandlingslofter.navn",
+  "handling": "uaendret",
+  "grund": "Navnet siger 'præcis titel ikke set'. Titlen er vist ('mål for sagsbehandlingstider'), men navne var ikke med i efterprøvningen. Teksten er uændret."
+ },
+ {
+  "id": null,
+  "batch": "P2",
+  "hvor": "bek-varme-prisregulering-indberetning.navn",
+  "handling": "uaendret",
+  "grund": "Navnet har en bemærkning om titelændring i parentes; navne var ikke med i efterprøvningen. Teksten er uændret."
+ },
+ {
+  "id": "a17-3228",
+  "batch": "01",
+  "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at kommunen håndhæver planen. Teksten er uændret."
+ },
+ {
+  "id": "a17-3239",
+  "batch": "01",
+  "hvor": "kant kommune-alle|udsteder|reg-byggesagsgebyr",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at instruksen er vedtaget i kommunalbestyrelsen. Teksten er uændret."
+ },
+ {
+  "id": "a17-2891",
+  "batch": "02",
+  "hvor": "kant lov-ombudsmandsloven|hjemmel_for|kilde-fob-database",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: henvisningen til FOB 2013. Teksten er uændret."
+ },
+ {
+  "id": "a17-2930",
+  "batch": "03",
+  "hvor": "kant lov-undergrundsloven|hjemmel_for|sty-energistyrelsen",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: ordet rettighedsmyndighed. Teksten er uændret."
+ },
+ {
+  "id": "a17-3289",
+  "batch": "03",
+  "hvor": "kant org-energinet|udsteder|tf-energinet-forskrifter",
+  "handling": "bekraeft",
+  "grund": "At netvirksomhederne administrerer forskrifterne, er kun vist i en historisk udgave (TF 3.2.3). Teksten er uændret."
+ },
+ {
+  "id": "a17-3168",
+  "batch": "04",
+  "hvor": "kant min-social|ressortansvar|sty-ankestyrelsen",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3187",
+  "batch": "04",
+  "hvor": "kant sty-ankestyrelsen|tilsyn|kommune-redningsberedskaber",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplet Frederiksborg Brand & Redning. Teksten er uændret."
+ },
+ {
+  "id": "a17-3128",
+  "batch": "05",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-energitilsynet",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3161",
+  "batch": "06",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-beredskabsstyrelsen",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ }
+]

@@ -1,0 +1,547 @@
+{
+ "batch": "42",
+ "plan": [
+  {
+   "id": "a17-0026",
+   "hvor": "bek-amkn-forretningsorden.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0027",
+   "hvor": "bek-amkn-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0028",
+   "hvor": "bek-amkn-forretningsorden.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2734",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-amkn-forretningsorden",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3241",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|bek-amkn-forretningsorden",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0225",
+   "hvor": "bek-gst-opgaver.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde en arbejdsnote om, at udstykningsloven ikke var set. Indledningen nævner den ikke; opgaverne efter loven henlægges i §§ 4 og 5.",
+   "tredje_grund": "Den gamle tekst har arbejdsnoten \"ikke set\". Indledningen nævner kun § 18, § 14 a og den ulovbestemte adgang; §§ 4 og 5 henlægger opgaverne. Indholdet var rigtigt, kun formuleringen ændres.",
+   "tredje_citat": "i medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes:"
+  },
+  {
+   "id": "a17-0226",
+   "hvor": "bek-gst-opgaver.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0227",
+   "hvor": "bek-gst-opgaver.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1296",
+   "hvor": "lov-boligstoetteloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1297",
+   "hvor": "lov-boligstoetteloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2777",
+   "hvor": "kant lov-boligstoetteloven|hjemmel_for|org-udbetaling-danmark",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3048",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-boligstoetteloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ubelagt sidedetalje: at registreringen er set i oktober 2026."
+  },
+  {
+   "id": "a17-1438",
+   "hvor": "lov-landinspektoerloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1439",
+   "hvor": "lov-landinspektoerloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2852",
+   "hvor": "kant lov-landinspektoerloven|hjemmel_for|naevn-landinspektoernaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1455",
+   "hvor": "lov-masteloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1456",
+   "hvor": "lov-masteloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2615",
+   "hvor": "kant lov-masteloven|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2856",
+   "hvor": "kant lov-masteloven|hjemmel_for|naevn-planklagenaevnet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Klagereglen for bygningsmyndighedens afgørelser står i § 23 i den gældende tekst, ikke i en ældre affattelse.",
+   "tredje_grund": "Reglen står i den gældende tekst, ikke i en ældre affattelse; lov 1555/2023 og 698/2025 ændrer ikke § 23. LBK 420 ophæves først 1. januar 2027 ved lov 1274/2026 § 51.",
+   "tredje_citat": "§ 23. Klage over bygningsmyndighedens afgørelser efter § 3, stk. 1 og 2, § 8, stk. 1, og § 11, stk. 1 og 2, indgives til klima-, energi- og forsyningsministeren."
+  },
+  {
+   "id": "a17-1523",
+   "hvor": "lov-radioudstyrsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1525",
+   "hvor": "lov-radioudstyrsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3013",
+   "hvor": "kant lov-radioudstyrsloven|implementerer_EU|eu-dir-2014-30",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3014",
+   "hvor": "kant lov-radioudstyrsloven|implementerer_EU|eu-dir-2014-53",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1532",
+   "hvor": "lov-retssikkerhedsloven-tvangsindgreb.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ubelagte sidedetaljer: at indgrebene sker uden forudgående retskendelse, og eksemplerne med tilsynsmyndigheder."
+  },
+  {
+   "id": "a17-1533",
+   "hvor": "lov-retssikkerhedsloven-tvangsindgreb.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1534",
+   "hvor": "lov-retssikkerhedsloven-tvangsindgreb.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3105",
+   "hvor": "kant min-justits|ressortansvar|lov-retssikkerhedsloven-tvangsindgreb",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ubelagt sidedetalje: den årlige redegørelse."
+  },
+  {
+   "id": "a17-1538",
+   "hvor": "lov-sommerhusloven.tidligere_navne[Lov om sommerhuse og campering m.v.]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1539",
+   "hvor": "lov-sommerhusloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1540",
+   "hvor": "lov-sommerhusloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1541",
+   "hvor": "lov-sommerhusloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1575",
+   "hvor": "lov-videreanvendelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1576",
+   "hvor": "lov-videreanvendelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3019",
+   "hvor": "kant lov-videreanvendelsesloven|implementerer_EU|eu-dir-2019-1024",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om, at ikke alle undtagelser er medtaget, er forældet: lov nr. 748 af 2023 indsatte flere.",
+   "tredje_grund": "Bemærkningen \"ikke alle undtagelser er medtaget\" vises ikke af nogen side og gælder ikke uforandret efter lov 748/2023, der indsatte tre undtagelser. Ingen side siger, at alle nu er med; den nye tekst påstår det heller ikke.",
+   "tredje_citat": "3. I § 2, stk. 2, indsættes som nr. 3-5:"
+  },
+  {
+   "id": "a17-3099",
+   "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-videreanvendelsesloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten havde en arbejdsnote. Ressortet er angivet med overførslen ved kongelig resolution.",
+   "tredje_grund": "Den gamle tekst indledes med arbejdsnoten \"Slutning:\". Ressortet holder; BEK 514/2026 § 4 og § 5 viser overførslen. Kun formuleringen ændres.",
+   "tredje_citat": "§ 4. Digitaliseringsministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Uddannelses- og Forskningsministeriet."
+  },
+  {
+   "id": "a17-1797",
+   "hvor": "naevn-landinspektoernaevnet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1798",
+   "hvor": "naevn-landinspektoernaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bekendtgørelsen omtaler ikke indførsel i en kendelsesbog, og det fremgår ikke, at en afvisning binder.",
+   "tredje_grund": "Ingen kendelsesbog i BEK 1138/2024, LBK 680/2013 eller nævnets side. § 4 siger kun, at nævnet ved beslutning kan afvise; intet sted står, at afvisningen binder. LBK 680 § 10, stk. 5, gælder kun sanktionsafgørelser.",
+   "tredje_citat": "§ 8. Når en kendelse er afsagt, sendes udskrifter af den snarest til Geodatastyrelsen og til den indklagede og klager."
+  },
+  {
+   "id": "a17-1799",
+   "hvor": "naevn-landinspektoernaevnet.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3177",
+   "hvor": "kant naevn-landinspektoernaevnet|tilsyn|org-praktiserende-landinspektoerer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Lovens § 4, stk. 2, angår udøvere fra andre EU/EØS-lande, ikke ministerens tilladelse. Tilladelsen gives efter § 4, stk. 7 eller 9.",
+   "tredje_grund": "Den gamle tekst henfører tilladelsen til § 4, stk. 2, som angår midlertidige udøvere fra andre EU/EØS-lande. Tilladelsen gives efter stk. 7 eller 9.",
+   "tredje_citat": "Nævnet kan behandle sager om landinspektører, der med tilladelse fra klima-, energi- og forsyningsministeren i henhold til § 4, stk. 7 eller 9, i lov om landinspektørvirksomhed udfører matrikulære arbejder, jf. lovens § 14."
+  },
+  {
+   "id": "a17-1847",
+   "hvor": "org-bl.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1848",
+   "hvor": "org-bl.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Vidensblade og publikationen om flere lærlinge blev ikke fundet på siderne. Bindende virkning fremgår ikke for de fleste typer.",
+   "tredje_grund": "Ingen hentet side har vidensblade eller \"Flere lærlinge på byggepladsen\", og ingen siger vejledende eller ikke bindende om håndbøger, høringssvar, analyser eller BL Informerer. \"Guide\" og \"værktøj\" er ikke et udsagn om bindende virkning.",
+   "tredje_citat": "Her finder du alt, hvad der er værd at vide om opgaver og ansvar som medlem af organisationsbestyrelsen samlet i én guide."
+  },
+  {
+   "id": "a17-1849",
+   "hvor": "org-bl.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1850",
+   "hvor": "org-bl.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Almene Mål 2024-2026 er afløst af Almene Mål 2026-2028.",
+   "tredje_grund": "Almene Mål 2024-2026 er afløst. Siden linker PDF for 2026-2028 under bl.dk/media/.",
+   "tredje_citat": "De almene mål 2026-2028 sætter retningen for BL og den almene boligsektors arbejde i de kommende to år"
+  },
+  {
+   "id": "a17-2642",
+   "hvor": "kant vejl-boligstoette-satser|henviser_til|lov-boligstoetteloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3242",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|vejl-boligstoette-satser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2366",
+   "hvor": "vejl-forvaltningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2367",
+   "hvor": "vejl-forvaltningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2661",
+   "hvor": "kant vejl-forvaltningsloven|henviser_til|lov-forvaltningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ubelagte sidedetaljer: eksemplerne vejledningspligt, partshøring og begrundelse; vejledningens egen tekst kan ikke læses."
+  },
+  {
+   "id": "a17-3256",
+   "hvor": "kant min-justits|udsteder|vejl-forvaltningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2418",
+   "hvor": "vejl-naturbeskyttelse-vejledninger.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Der blev ikke fundet en FAQ.",
+   "tredje_grund": "Ingen FAQ om § 3 eller byggelinjer fundet på siden eller blandt dens undersider i menuen. Ingen tekst siger, at fagsiderne er vejledende; lovkvalitet.dk handler kun om vejledninger.",
+   "tredje_citat": "På denne side er samlet en oversigt over links til brug for kommunernes administration af naturbeskyttelseslovens § 3."
+  },
+  {
+   "id": "a17-2419",
+   "hvor": "vejl-naturbeskyttelse-vejledninger.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Værdien havde en forkortet dato, en arbejdsnote og forkert afløsningsrækkefølge.",
+   "tredje_grund": "Vejledningen fra 2019 afløser selv både kapitel 3 (1993) og 2009-vejledningen; intet viser, at 2009 afløste kapitel 3. Udskriften er dateret december 2026, ikke 2025, og \"ikke efterprøvet her\" er en arbejdsnote.",
+   "tredje_citat": "Denne vejledning afløser kapitel 3 i Vejledning om naturbeskyttelsesloven udgivet af Miljøministeriet, Skov- og Naturstyrelsen i 1993 samt Vejledning om naturbeskyttelseslovens § 3 beskyttede naturtyper udgivet af Miljøministeriet, By- og Landskabsstyrelsen i juni 2009."
+  },
+  {
+   "id": "a17-2673",
+   "hvor": "kant vejl-naturbeskyttelse-vejledninger|henviser_til|lov-naturbeskyttelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3394",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-naturbeskyttelse-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2436",
+   "hvor": "vejl-save.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2437",
+   "hvor": "vejl-save.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2438",
+   "hvor": "vejl-save.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ubelagt sidedetalje: at PDF-filen er gratis."
+  },
+  {
+   "id": "a17-2439",
+   "hvor": "vejl-save.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Der er ikke kun to udgaver: vejledningen udkom i 1992, 1993, 1997 og 2011.",
+   "tredje_grund": "Der er ikke to udgaver: 1992, 1993, 1997 (3. reviderede) og 2011.",
+   "tredje_citat": "Den første vejledning udkom i 1992, men allerede i 1993 kom den 2. reviderede udgave i et forbedret layout."
+  },
+  {
+   "id": "a17-2442",
+   "hvor": "vejl-udstykningskontrol.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2443",
+   "hvor": "vejl-udstykningskontrol.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Påstanden havde ingen identifikator. Sat til vejledningens version og tilknyttede bekendtgørelse.",
+   "tredje_grund": "Den gamle påstand havde ingen værdi. Version 7. juli 2025, offentliggørelsen 17. juni 2021 og BEK 601/2025 står i vejledningen. Bemærk: kapitel 1 i samme PDF nævner stadig BEK 1447/2018.",
+   "tredje_citat": "Vejledningen knytter sig til reglerne i bekendtgørelse nr. 601 af 28. maj 2025 om udstykningskontrollen"
+  },
+  {
+   "id": "a17-2682",
+   "hvor": "kant vejl-udstykningskontrol|henviser_til|lov-udstykningsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kontrollen føres af Geodatastyrelsen, ikke af kommunerne.",
+   "tredje_grund": "Udstykningskontrollen er Geodatastyrelsens, ikke kommunernes; kommunalbestyrelsen afgiver kun en erklæring. LBK 53/2024 § 24 siger det samme (undtaget ekspropriation og jordfordeling).",
+   "tredje_citat": "Geodatastyrelsen er matrikelmyndigheden og er efter udstykningslovens § 24 pålagt at føre kontrol med, at § 20 overholdes"
+  },
+  {
+   "id": "a17-3355",
+   "hvor": "kant sty-geodatastyrelsen|udsteder|vejl-udstykningskontrol",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "1. No web search was possible: the turn's shared search budget (200) was already used up, so the one call was refused. Sources come from the cache, known addresses and links in fetched pages. Fix the budget before more batches run if search matters.\n2. folketingstidende.dk and ft.dk answered 403 and were not tried further. So the annual report to Folketinget in a17-3105 is unquoted (named in begrundelse).\n3. a17-2443 is an identifikatorer claim with no value keys. I delivered it as rettet with an \"andet\" value. The batch builder could flag empty claims.\n4. review.json gives paragraf \"§ 10 c\" for the commencement quote from LOV 368/2019 (a17-1538). The quoted text itself reads § 4, so the tool's paragraph detection is off for amending acts.\n5. The text of VEJ 11740/1986 is not readable (249 characters of metadata only). a17-2661 holds on the title and link metadata, and its examples are unquoted. a17-2366 takes lov 571/1985 from /eli/lta/1985/571, an address found in a cached page.\n6. Judgement calls for the checker: a17-3099 rests on the transfer of all of Digitaliseringsministeriet's business (BEK 514/2026) plus a 2023 ministry header, not on a PSI document dated after June 2026. In a17-1848, \"vejledende\" for hvidbog rests on the page calling it a source of inspiration.\n7. The findings note says masteloven is repealed on 1 January 2027 by LOV 1274/2026 § 51. No claim or quote carries that note, so the integrator should check it.",
+  "judge": "Verdicts by finder outcome: holder 48 baerer, rettet 13 baerer. No delvist, baerer-ikke or kunne-ikke-kontrolleres entries, so no undersoegt and no lowerings. No unnecessary corrections.\n\nNo core element is missing, but these side details are not shown and passed only because the core holds:\n- min-justits to lov-retssikkerhedsloven-tvangsindgreb: the yearly report to Folketinget is not evidenced.\n- hjemmel for the same law: \"uden forudgående retskendelse\" and the agency examples are not evidenced.\n- The four /pdf url values (bek-amkn, landinspektoerloven, radioudstyrsloven, retssikkerhedsloven): only the base ELI page is evidenced; the /pdf address is not shown as fetched.\n\nTime risk: the finder's note says masteloven is repealed on 2027-01-01 (lov nr. 1274 af 15/12/2026, § 51). The masteloven claims hold today, 2026-12-25, but go stale in one week. I did not verify that note; no evidence for it is in the review file.\n\nThe status file was not opened and nothing was fetched.",
+  "third": "How to read the counts: baerer/delvist/baerer_ikke are the judge's 61 verdicts, none of which I changed. The 13 \"lowerings\" are all finder outcome \"rettet\" (no delvist or baerer-ikke in this batch), and all 13 changes stand.\n1) a17-0225 and a17-3099 only remove working notes (\"ikke set\", \"Slutning:\"). The old substance was correct, so they are not factual errors.\n2) The dropped \"vidensblade\", \"Flere lærlinge på byggepladsen\" (a17-1848) and \"FAQ\" (a17-2418) rest on absence in the cached pages only. I fetched nothing.\n3) LBK 420/2021 (masteloven) is repealed on 2027-01-01 by lov 1274/2026 § 51. The masteloven claims are current for only six more days. The registry already lists the new act under later changes.\n4) a17-2443: the guide's front matter cites BEK 601/2025, but chapter 1 of the same PDF still cites BEK 1447/2018."
+ }
+}

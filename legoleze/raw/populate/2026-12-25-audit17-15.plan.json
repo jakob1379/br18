@@ -1,0 +1,552 @@
+{
+ "batch": "15",
+ "plan": [
+  {
+   "id": "a17-0110",
+   "hvor": "bek-bygningsfredning-arbejder.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0111",
+   "hvor": "bek-bygningsfredning-arbejder.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0112",
+   "hvor": "bek-bygningsfredning-arbejder.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2789",
+   "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|bek-bygningsfredning-arbejder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0385",
+   "hvor": "bek-slks-henlaeggelse.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0386",
+   "hvor": "bek-slks-henlaeggelse.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0387",
+   "hvor": "bek-slks-henlaeggelse.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2790",
+   "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|bek-slks-henlaeggelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3259",
+   "hvor": "kant min-kultur|udsteder|bek-slks-henlaeggelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Titlen 'kulturminister' for underskriveren ses ikke i bekendtgørelsen; øvrige led er belagt."
+  },
+  {
+   "id": "a17-1214",
+   "hvor": "kilde-slks-fredningsafgoerelser.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1215",
+   "hvor": "kilde-slks-fredningsafgoerelser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Klageafgørelsens bindende virkning hviler på stadfæstelsen og fredningens respektvirkning; ingen side siger udtrykkeligt, at klageafgørelsen er bindende."
+  },
+  {
+   "id": "a17-1216",
+   "hvor": "kilde-slks-fredningsafgoerelser.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1217",
+   "hvor": "kilde-slks-fredningsafgoerelser.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Feltet var tomt; afgørelserne bærer journalnumre.",
+   "tredje_grund": "Rettelsen står. To afgørelser fra Slots- og Kulturstyrelsen viser journalnummer (22/06502 her, 'Jour.nr.: 15/00727' i afgørelsen om Brahesborgvej 29). Feltet var tomt.",
+   "tredje_citat": "29. maj 2026 Jour. nr.: 22/06502"
+  },
+  {
+   "id": "a17-1218",
+   "hvor": "kilde-slks-fredningsafgoerelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Løbende', 'ingen' versionshistorik og 'mindst 2016 og frem' står ingen steder; erstattet med de datoer og forhold, siderne viser.",
+   "tredje_grund": "Rettelsen står: ingen åbnet side siger 'løbende', 'ingen' versionshistorik eller '2016 og frem'. Upræcist, også i den gamle tekst: BEK 1566/2024 § 7 regner fristen fra meddelelsen og kun ved offentlig bekendtgørelse fra denne.",
+   "tredje_citat": "Opdateret 06. oktober 2026"
+  },
+  {
+   "id": "a17-2605",
+   "hvor": "kant kilde-slks-fredningsafgoerelser|henviser_til|lov-bygningsfredningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1306",
+   "hvor": "lov-bygningsfredningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1307",
+   "hvor": "lov-bygningsfredningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1308",
+   "hvor": "lov-bygningsfredningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1310",
+   "hvor": "lov-bygningsfredningsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ad hoc' står ingen steder, og versionshistorikken indeholdt en arbejdsnote om kontrol af adressen.",
+   "tredje_grund": "Rettelsen står: 'ad hoc' og arbejdsnoten om adressekontrol står på ingen side. LBK 219/2018 er markeret Valid, og dens indledning viser, at den afløste LBK 970 af 28. august 2014.",
+   "tredje_citat": "jf. lovbekendtgørelse nr. 219 af 6. marts 2018, fastsættes:"
+  },
+  {
+   "id": "a17-2608",
+   "hvor": "kant lov-bygningsfredningsloven|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2791",
+   "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At forbuddet følges op af en lokalplan inden et år er udledt af planlovens etårsgrænse for forbud."
+  },
+  {
+   "id": "a17-2792",
+   "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|raad-det-saerlige-bygningssyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3130",
+   "hvor": "kant min-kultur|ressortansvar|lov-bygningsfredningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1673",
+   "hvor": "min-kultur.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ikke beskrevet nærmere' er ikke en oplysning; grundlaget kan beskrives.",
+   "tredje_grund": "Rettelsen står: 'Ikke beskrevet nærmere' var ingen oplysning. Oprettelsen ses på kum.dk, og bemyndigelse og klageadgang i bygningsfredningslovens § 24, stk. 1 og 3 (LBK 219/2018).",
+   "tredje_citat": "Ministeriet blev oprettet som Ministeriet for Kulturelle Anliggender den 19. september 1961."
+  },
+  {
+   "id": "a17-1674",
+   "hvor": "min-kultur.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Bindende virkning hviler på stadfæstelsen og fredningens respektvirkning; siden siger ikke udtrykkeligt, at klageafgørelsen er bindende."
+  },
+  {
+   "id": "a17-1675",
+   "hvor": "min-kultur.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1676",
+   "hvor": "min-kultur.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Set' var en arbejdsnote; noten er skrevet som oplysning.",
+   "tredje_grund": "Rettelsen står: kun arbejdsordet 'set' er fjernet. Listen på slks.dk linker Kulturministeriets klageafgørelse som PDF.",
+   "tredje_citat": "Se Kulturministeriets afgørelse af 6. juni 2025 (pdf)"
+  },
+  {
+   "id": "a17-1677",
+   "hvor": "min-kultur.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Siden skriver (R), ikke (RV); partiet er det samme."
+  },
+  {
+   "id": "a17-1678",
+   "hvor": "min-kultur.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Herunder klageafgørelser' er en egen juridisk slutning, og resten var en note om søgningen.",
+   "tredje_grund": "Rettelsen står: loven nævner ikke 'klageafgørelser', og resten var en note om søgningen.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1679",
+   "hvor": "min-kultur.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1891",
+   "hvor": "org-kl.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'Ingen myndighedskompetence' ses ikke ordret; øvrige led er belagt."
+  },
+  {
+   "id": "a17-1892",
+   "hvor": "org-kl.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at høringssvar og temasider er vejledende. GeoFA-siden nævner ikke bevaringsværdige bygninger.",
+   "tredje_grund": "Rettelsen står: ingen side kalder høringssvar eller temasider vejledende, og GeoFA-siden nævner ikke bevaring. Registrets egen PDF om bevaringsværdige bygninger i GeoFA (backoffice.kl.dk) har ingen kopi og er ikke læst.",
+   "tredje_citat": "Det er gratis og frivilligt for kommunerne at benytte databasen"
+  },
+  {
+   "id": "a17-1893",
+   "hvor": "org-kl.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1894",
+   "hvor": "org-kl.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Aftaler som PDF under kl.dk/media ses ikke; økonomiaftalen for 2027 linkes på oem.dk.",
+   "tredje_grund": "Rettelsen står: aftalen ligger som PDF på oem.dk, ikke under kl.dk/media. Høringssvar og statusrapport ses som PDF under kl.dk/media.",
+   "tredje_citat": "Aftale om kommunernes økonomi for 2027 (oem.dk)"
+  },
+  {
+   "id": "a17-1895",
+   "hvor": "org-kl.identifikatorer",
+   "finder": "delvist",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "LEI-nummeret 549300JPSS751SZPFP41 står kun på én ikke-officiel side (Bloomberg).",
+   "begrundelse": "CVR og adresse står på kl.dk. LEI ses hos Bloomberg, men ikke på kl.dk eller en anden uafhængig side.",
+   "dommer_grund": "Sand påstand sænket: LEI-nummeret står i Bloomberg-sidens adresse, samme side viser KL's CVR og adresse, og begge dele står også på kl.dk.",
+   "tredje_grund": "Sænkningen står: LEI ses kun hos Bloomberg, ét ikke-officielt sted. kl.dk og danskcvrapi.dk viser CVR og adresse, men ikke LEI. Reglen kræver officiel kilde eller to uafhængige. topograph.co har ingen kopi.",
+   "tredje_citat": "KL LEI: 549300JPSS751SZPFP41"
+  },
+  {
+   "id": "a17-2003",
+   "hvor": "raad-det-saerlige-bygningssyn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2004",
+   "hvor": "raad-det-saerlige-bygningssyn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2005",
+   "hvor": "raad-det-saerlige-bygningssyn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2006",
+   "hvor": "raad-det-saerlige-bygningssyn.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ingen API/RSS fundet' var en note om søgningen.",
+   "tredje_grund": "Rettelsen står: kun søgenoten 'Ingen API/RSS fundet' er fjernet. Siden er HTML, og referaterne linkes som PDF under slks.dk/fileadmin.",
+   "tredje_citat": "Referat af møde den 22. oktober 2026 Referat af møde den 27. august 2026"
+  },
+  {
+   "id": "a17-2007",
+   "hvor": "raad-det-saerlige-bygningssyn.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2008",
+   "hvor": "raad-det-saerlige-bygningssyn.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3131",
+   "hvor": "kant min-kultur|ressortansvar|raad-det-saerlige-bygningssyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 er registreringens dato og står ikke på siden; ressortforholdet gælder i dag."
+  },
+  {
+   "id": "a17-2192",
+   "hvor": "sty-kulturarvsstyrelsen.hjemmel",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "At styrelsen blev oprettet i forbindelse med museumsloven, at Statens Museumsnævn samtidig blev nedlagt, og at navnet 'Museumsstyrelsen' aldrig blev officielt.",
+   "begrundelse": "Oprettelse i Kulturministeriet, BEK 1442 og fusionen 2012 er belagt; museumslov, Museumsnævn og arbejdsnavn ses ikke.",
+   "dommer_grund": "Oprettelsen i forbindelse med museumsloven, Statens Museumsnævns nedlæggelse og arbejdsnavnet Museumsstyrelsen vises ingen steder i belægget.",
+   "tredje_grund": "Sænkningen står: hverken årsberetning 2001, årsrapport 2014, BEK 1442/2010 eller LBK 1505/2006 knytter oprettelsen til museumsloven eller nævner Statens Museumsnævn eller 'Museumsstyrelsen'. Årsberetningen knytter flytningen til regeringsskiftet.",
+   "tredje_citat": "Bygningsfredning- og Bevaring, der med regeringsskiftet flyttede fra Skov- og Naturstyrelsen i Miljø- og Energiministeriet til den ny Kulturarvsstyrelse i Kulturministeriet"
+  },
+  {
+   "id": "a17-2193",
+   "hvor": "sty-kulturarvsstyrelsen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2194",
+   "hvor": "sty-kulturarvsstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2195",
+   "hvor": "sty-kulturarvsstyrelsen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3132",
+   "hvor": "kant min-kultur|ressortansvar|sty-kulturarvsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2196",
+   "hvor": "sty-kulturstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2197",
+   "hvor": "sty-kulturstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2198",
+   "hvor": "sty-kulturstyrelsen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3133",
+   "hvor": "kant min-kultur|ressortansvar|sty-kulturstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2234",
+   "hvor": "sty-slots-og-kulturstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2235",
+   "hvor": "sty-slots-og-kulturstyrelsen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2236",
+   "hvor": "sty-slots-og-kulturstyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2237",
+   "hvor": "sty-slots-og-kulturstyrelsen.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Løbende' står ingen steder på de åbnede sider; erstattet med de viste datoer.",
+   "tredje_grund": "Rettelsen står: hverken slks.dk's forside, listen over beslutninger eller de tre afgørelser siger 'løbende'. De viser kun datoer.",
+   "tredje_citat": "Opdateret 06. oktober 2026"
+  },
+  {
+   "id": "a17-2238",
+   "hvor": "sty-slots-og-kulturstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2505",
+   "hvor": "kant min-kultur|delegation|sty-slots-og-kulturstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3024",
+   "hvor": "kant min-kultur|klageinstans|sty-slots-og-kulturstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3045",
+   "hvor": "kant sty-slots-og-kulturstyrelsen|klageinstans|org-statsanerkendte-museer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Fjernet note om søgningen og en udokumenteret oplysning om praksis fra 2020. BEK 1744 er mærket historisk, men ophæves først 1/1/2027 (BEK 1091/2026 § 9).",
+   "tredje_grund": "Rettelsen står: § 7 bærer resten, og intet belæg viser praksis fra 2020. BEK 1091/2026 § 9 ophæver nr. 1744 fra 1. januar 2027, dog under titlen på en henlæggelsesbekendtgørelse.",
+   "tredje_citat": "Budgettet for en større forundersøgelse kan indbringes for Slots- og Kulturstyrelsen af den økonomisk ansvarlige inden for 4 uger efter"
+  },
+  {
+   "id": "a17-3134",
+   "hvor": "kant min-kultur|ressortansvar|sty-slots-og-kulturstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 er registreringens dato og står ikke på siden; ressortforholdet gælder i dag."
+  },
+  {
+   "id": "a17-3378",
+   "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-slks-fredningsafgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Quotes not found: 0. Claims waiting for Retsinformation: 0.\n\nDelvist: a17-1895 (LEI only seen on Bloomberg) and a17-2192 (museum act link, Statens Museumsnævn and the name 'Museumsstyrelsen' not shown).\n\nLeast sure:\n- a17-1215 and a17-1674: no page says a ministry complaint decision is binding. I inferred it from the upholding plus the duty to respect the listing.\n- a17-2791: the 'lokalplan within a year' follow-up is derived from the one-year limit on a forbud.\n- a17-2235: the guide quote is the guide's navigation heading.\n- a17-1891: 'Ingen myndighedskompetence' is not stated verbatim.\n- a17-1217: the field was empty, and I counted filling it as rettet.\n\nFor the orchestrator:\n1. BEK 1744/2024 is marked historic on Retsinformation, but BEK 1091/2026 § 9 repeals it only from 2027-01-01, and calls it an order 'om henlæggelse' (1746 is the delegation order). I treated 1744 § 7 as law today (a17-3045, a17-2235). Someone should check which order 1091 means to repeal.\n2. a17-3045 needs a manual edit of the edge text (haand: beskrivelse).\n3. a17-3131 and a17-3134 carry 'pr. 28/10/2026' in the edge text. It looks like a working note; a rule for such dates would help.\n4. The brief does not say whether filling an empty field is 'rettet'.\n\nTools and sources:\n- The shared WebSearch budget for the turn ran out. I got 2 answered searches, then refusals, and did not work around it.\n- ft.dk returned 403.\n- The cited kl.dk vedtægter address, a GeoFA PDF and an stm.dk government page returned 404, and topograph returned 410.\n- find-15 already held files from other batches; I left them.\n- git status fails in the sandbox (git-lfs not found), so I did not confirm through git that nothing else changed.\n\nNot checked: whether any verificeret claim outside this batch depends on the same points.",
+  "judge": "Verdicts by finder outcome: holder 48/48 baerer; rettet 11/11 baerer; delvist 2 = 1 baerer, 1 delvist. undersoegt \"nej\": 0.\n\nLowered wrongly: org-kl.identifikatorer. The LEI number is in the Bloomberg page's own address, and that page shows KL's CVR number and address, which kl.dk also shows.\nLowering upheld: sty-kulturarvsstyrelsen.hjemmel. The Museum Act as the basis for founding the agency, the abolition of Statens Museumsnævn and the working name \"Museumsstyrelsen\" are not shown.\n\nRisks in claims I passed:\n1. BEK 1744/2024 (the edge sty-slots-og-kulturstyrelsen klageinstans org-statsanerkendte-museer, and the budget decision in SLKS dokumenttyper): no quote shows it is in force today. The finder says Retsinformation marks it historic and that BEK 1091/2026 § 9 repeals it only from 1/1/2027, but neither point is quoted. The finder's note also says § 9 calls it a delegation order, which may be a mix-up with BEK 1746. Check this before relying on either claim.\n2. raad-det-saerlige-bygningssyn.adgang: the note says meeting minutes are PDFs. Only the 2019-2023 report is shown as a PDF.\n3. raad-det-saerlige-bygningssyn.hjemmel: \"secretariat in SLKS\" rests only on a c/o address.\n4. org-kl.hjemmel: \"Ingen myndighedskompetence\" has no text that says so. I treated it as a side clause.\n5. \"pr. 28/10/2026\" in two ressortansvar edges is not shown in the evidence.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the state of all 61 claims after this reading (the judge had 60/1/0). lowerings_upheld = 13 covers 2 finder \"delvist\" and 11 \"rettet\".\n\n1. a17-1895 (KL LEI): I side with the finder against the judge. The LEI is shown only by Bloomberg, one non-official site. The judge's brief does not contain the primary-source rule. topograph.co has no cached copy, so a second source is not ruled out.\n2. a17-1892: the finder removed \"bevaringsværdige bygninger\" from the GeoFA type without disproving it. The registry's own source for it (backoffice.kl.dk/.../bevaringsvaerdige-bygninger-i-geofa.pdf) has no cached copy. Read it before treating the removal as settled.\n3. a17-1218: the kept wording \"4 uger fra offentliggørelsen på hjemmesiden\" is too broad. BEK 1566/2024 § 7 counts from notification, and from publication only when the decision is published. The KUM Sandvej 7 decision shows a case that was not published. The integrator should tighten the text.\n4. a17-3045: BEK 1091/2026 § 9 repeals \"nr. 1744\" from 2027-01-01 but under the title of a henlæggelse order. Retsinformation's cached reference data for 1091 also lists BEK 1744 (arkæologisk virksomhed) as amended or repealed, so I treat it as in force today.\n5. a17-2192: the text still holds the working remark \"Oprettelsesåret 2002 er en slutning\". Remove it when the claim is lowered.\n\nNo pages were fetched. I also opened cached pages outside the batch source list (quote pages, BEK 1091/2026 and its reference data)."
+ }
+}

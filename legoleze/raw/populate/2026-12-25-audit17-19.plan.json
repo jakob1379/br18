@@ -1,0 +1,551 @@
+{
+ "batch": "19",
+ "plan": [
+  {
+   "id": "a17-0094",
+   "hvor": "bek-bygge-og-anlaeg.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0095",
+   "hvor": "bek-bygge-og-anlaeg.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0096",
+   "hvor": "bek-bygge-og-anlaeg.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2639",
+   "hvor": "kant vejl-at-bygge-og-anlaeg|henviser_til|bek-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2737",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3317",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0247",
+   "hvor": "bek-kemiske-agenser.tidligere_navne[BEK nr. 381 af 12/04/2023 om arbejde med stoffer og materialer (kemiske agenser) (ophævet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0248",
+   "hvor": "bek-kemiske-agenser.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0249",
+   "hvor": "bek-kemiske-agenser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0250",
+   "hvor": "bek-kemiske-agenser.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0252",
+   "hvor": "bek-kemiske-agenser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser en fast frekvens \"efter EU-ændringer\"; erstattet af de datoer, siden viser.",
+   "tredje_grund": "BEK 581/2026 siger intet om, hvor ofte den ændres. Direktivfodnoten er ikke en frekvens, så \"efter EU-ændringer\" står ingen steder. De nye datoer står på siden.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 27. juni 2026. Stk. 2. Bekendtgørelse nr. 381 af 12. april 2023 om arbejde med stoffer og materialer (kemiske agenser) ophæves."
+  },
+  {
+   "id": "a17-2742",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kemiske-agenser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0378",
+   "hvor": "bek-skiftende-arbejdssteder.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0379",
+   "hvor": "bek-skiftende-arbejdssteder.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2534",
+   "hvor": "kant bek-skiftende-arbejdssteder|henviser_til|bek-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Undtagelsen har en modundtagelse for kapitel 9 ved kortvarigt arbejde; sidedetalje."
+  },
+  {
+   "id": "a17-2746",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-skiftende-arbejdssteder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0400",
+   "hvor": "bek-systematisk-arbejdsmiljoearbejde.tidligere_navne[BEK nr. 65 af 22/01/2024 om systematisk arbejdsmiljøarbejde (ophævet)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 65/2024 trådte i kraft 1. februar 2024, ikke i januar.",
+   "tredje_grund": "BEK 65/2024 er dateret 22/01/2024 men gjaldt først fra 1/2/2024. Perioden er en gyldighedsperiode (slutdatoen følger ophævelsen), så start i 2024-01 er forkert.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 1. februar 2024."
+  },
+  {
+   "id": "a17-0401",
+   "hvor": "bek-systematisk-arbejdsmiljoearbejde.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Indledningen nævner også § 6 e og § 7 a og har stk.-angivelser; arbejdsnoten fjernet.",
+   "tredje_grund": "Indledningen har også § 6 e og § 7 a, stk. 3, samt stk.-angivelser. Den gamle tekst udelod dem og indeholdt en arbejdsnote.",
+   "tredje_citat": "I medfør af § 6, § 6 d, stk. 4, § 6 e, § 7, stk. 3, § 7 a, stk. 3, § 8 a, § 9, stk. 2, § 12, § 15 a, stk. 7, § 20, stk. 2, § 22 a og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-0402",
+   "hvor": "bek-systematisk-arbejdsmiljoearbejde.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0403",
+   "hvor": "bek-systematisk-arbejdsmiljoearbejde.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2747",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-systematisk-arbejdsmiljoearbejde",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kantens paragraffer manglede § 6 e og § 7 a samt stk.-angivelser.",
+   "tredje_grund": "Den gamle kanttekst manglede § 6 e og § 7 a samt stk.-angivelser, som indledningen har.",
+   "tredje_citat": "I medfør af § 6, § 6 d, stk. 4, § 6 e, § 7, stk. 3, § 7 a, stk. 3, § 8 a, § 9, stk. 2, § 12, § 15 a, stk. 7, § 20, stk. 2, § 22 a og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-3324",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-systematisk-arbejdsmiljoearbejde",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Den gamle tekst gjorde ministeriet til formel udsteder; bekendtgørelsen er underskrevet i Arbejdstilsynet.",
+   "tredje_grund": "BEK 608/2026 er underskrevet i Arbejdstilsynet. Ministerfeltet viser ressort, ikke formel udsteder, så \"Formel udsteder er ministeriet\" holder ikke.",
+   "tredje_citat": "Marianne Sørensen Sofie Bisbjerg Arbejdstilsynet"
+  },
+  {
+   "id": "a17-0408",
+   "hvor": "bek-tekniske-hjaelpemidler-indretning.tidligere_navne[BEK nr. 429 af 05/04/2022 om indretning af tekniske hjælpemidler (ophævet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0409",
+   "hvor": "bek-tekniske-hjaelpemidler-indretning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Noten \"Luftfart er undtaget\" er forenklet: udstyr, der anvendes på landjorden, er ikke undtaget."
+  },
+  {
+   "id": "a17-0410",
+   "hvor": "bek-tekniske-hjaelpemidler-indretning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0412",
+   "hvor": "bek-tekniske-hjaelpemidler-indretning.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser frekvensen \"sjælden\". Sag 65179 var en høring med frist 25/06/2021, ikke et udkast til ændring; den er fjernet.",
+   "tredje_grund": "Ingen side siger \"sjælden\". Sag 65179 findes, men er en høring fra 2021 og ikke et trin i den gældende udgaves historik; at fjerne den er forsvarligt, selv om henvisningen ikke var usand.",
+   "tredje_citat": "Høringsfrist 25-06-2021 Arkiveringsdato 25-08-2021 Ikrafttrædelsesdato 01-07-2021"
+  },
+  {
+   "id": "a17-3325",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-indretning",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Udstederen var angivet som udledt; underskriften viser Arbejdstilsynet, ikke ministeriet som formel udsteder.",
+   "tredje_grund": "BEK 595/2026 er underskrevet i Arbejdstilsynet. At udstederen var \"udledt\", og at ministeriet var formel udsteder, holder ikke.",
+   "tredje_citat": "Marianne Sørensen Thomas Bugge Arbejdstilsynet"
+  },
+  {
+   "id": "a17-1233",
+   "hvor": "kilde-virk-nye-regler.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"Ingen lovhjemmel\" og \"regeringens ordning\" ses ikke på nogen side og er udeladt. Virk-punktet er 3.5.2.4. pilot.virk.dk svarede 403.",
+   "tredje_grund": "Hverken VEJ 9964 pkt. 3.5.2 eller Virks sider siger, at oversigten ingen lovhjemmel har, eller at ordningen er regeringens. Virk-kravet står i pkt. 3.5.2.4.",
+   "tredje_citat": "3.5.2.4. Offentliggørelse på Virk.dk Senest 4 uger før en fælles ikrafttrædelsesdato skal det enkelte ministerium have lagt følgende information på Virk.dk:"
+  },
+  {
+   "id": "a17-1234",
+   "hvor": "kilde-virk-nye-regler.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1235",
+   "hvor": "kilde-virk-nye-regler.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1236",
+   "hvor": "kilde-virk-nye-regler.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplet idx=780 ligger ud over listens 601 resultater; eksemplerne og bemærkningen om ikke set API/RSS er fjernet.",
+   "tredje_grund": "Listen har 601 resultater på 61 sider (sidste idx=600), så eksemplet idx=780 peger ud over den. \"API og RSS er ikke set\" er en arbejdsnote.",
+   "tredje_citat": "Din søgning matcher 601 resultater"
+  },
+  {
+   "id": "a17-1237",
+   "hvor": "kilde-virk-nye-regler.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1238",
+   "hvor": "kilde-virk-nye-regler.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"Løbende\" ses ikke. Spejlingen på businessindenmark.virk.dk er udeladt, ikke kontrolleret. Virks vejledningsside siger seks måneder, oversigten 12.",
+   "tredje_grund": "Ingen side siger \"Løbende\", og ingen siger, at oversigten spejles på businessindenmark.virk.dk/nye-regler (kun et generelt sidefodslink). Bemærk: vejledningssiden siger seks måneder, oversigten 12.",
+   "tredje_citat": "De nye regler bliver offentliggjort på Virk en måned før, så du kan få et samlet overblik."
+  },
+  {
+   "id": "a17-1246",
+   "hvor": "lov-1656-2024-arbejdsmarkedsraad.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1247",
+   "hvor": "lov-1656-2024-arbejdsmarkedsraad.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1248",
+   "hvor": "lov-1656-2024-arbejdsmarkedsraad.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2606",
+   "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|henviser_til|lov-arbejdsmiljoeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1583",
+   "hvor": "min-beskaeftigelse-og-ligestilling.tidligere_navne[Beskæftigelsesministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1584",
+   "hvor": "min-beskaeftigelse-og-ligestilling.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1585",
+   "hvor": "min-beskaeftigelse-og-ligestilling.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1586",
+   "hvor": "min-beskaeftigelse-og-ligestilling.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1587",
+   "hvor": "min-beskaeftigelse-og-ligestilling.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten \"Ingen API eller RSS set\" fjernet.",
+   "tredje_grund": "Kun arbejdsnoten \"Ingen API eller RSS set\" er fjernet. De læste bm.dk-sider tilbyder hverken API eller RSS-feed; resten af noten er uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1588",
+   "hvor": "min-beskaeftigelse-og-ligestilling.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1589",
+   "hvor": "min-beskaeftigelse-og-ligestilling.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoter og en egen retlig slutning om øvrigt indhold på bm.dk fjernet. LOV 1302/2026 ændrer ophavsretsloven fra 1/1/2027.",
+   "tredje_grund": "§ 9 bærer resten. Intet vist vilkår siger, at øvrigt indhold på bm.dk følger almindelig ophavsret; det var egen slutning med arbejdsnoter.",
+   "tredje_citat": "Retten til videre udnyttelse afhænger af de i øvrigt gældende regler."
+  },
+  {
+   "id": "a17-1590",
+   "hvor": "min-beskaeftigelse-og-ligestilling.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"Løbende\", lovforslagsoversigternes hyppighed og \"senest set okt. 2026\" er erstattet af sidens datoer.",
+   "tredje_grund": "bm.dk siger ikke \"løbende\", og \"senest set okt. 2026\" er en forældet arbejdsnote; forsiden har nyheder til 21/12/2026.",
+   "tredje_citat": "Nyhed / 21-12-2026 Lønmodtagerbeskæftigelsen i oktober 2026"
+  },
+  {
+   "id": "a17-1591",
+   "hvor": "min-beskaeftigelse-og-ligestilling.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1994",
+   "hvor": "raad-arbejdsmarkedsraadet.tidligere_navne[Arbejdsmiljørådet (nedlagt ved lov nr. 1656 af 30/12/2024; opgaverne samlet med Beskæftigelsesrådets i Arbejdsmarkedsrådet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Rådet erstattede også Tilsynsrådet; navnetekstens opregning er ikke udtømmende."
+  },
+  {
+   "id": "a17-1995",
+   "hvor": "raad-arbejdsmarkedsraadet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1996",
+   "hvor": "raad-arbejdsmarkedsraadet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1997",
+   "hvor": "raad-arbejdsmarkedsraadet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1998",
+   "hvor": "raad-arbejdsmarkedsraadet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ikke fundne referater og dagsordener fjernet.",
+   "tredje_grund": "Kun arbejdsnoten er fjernet. Forretningsordenen nævner beslutningsreferater, men hverken den eller rådets side viser, at de offentliggøres.",
+   "tredje_citat": "Sekretariatet udarbejder kort beslutningsreferat efter hvert møde i rådet."
+  },
+  {
+   "id": "a17-1999",
+   "hvor": "raad-arbejdsmarkedsraadet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Henvisningen til themis.dk er erstattet af BEK 218. ELI-adressen uden /pdf.",
+   "tredje_grund": "Datoerne var rigtige, men stod på themis.dk, der ikke er evidens. BEK 218 sætter netop de dele i § 13, stk. 2, i kraft 1/3/2025. Øvrigt er kun ELI-formen ændret.",
+   "tredje_citat": "§ 2. Bekendtgørelsen træder i kraft den 1. marts 2025."
+  },
+  {
+   "id": "a17-2720",
+   "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|hjemmel_for|raad-arbejdsmarkedsraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2754",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmarkedsraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3052",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|raad-arbejdsmarkedsraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2000",
+   "hvor": "raad-arbejdsmiljoeraadet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2001",
+   "hvor": "raad-arbejdsmiljoeraadet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "§ 66 nævner ikke indstilling om midlernes anvendelse eller om tværgående aktiviteter (dem iværksætter rådet selv).",
+   "tredje_grund": "§ 66 og § 68 a giver indstilling om fordeling af midler (også rammen til tværgående aktiviteter), ikke om anvendelsen: den fastlægger ministeren. Tværgående aktiviteter iværksætter rådet selv (§ 66, stk. 6).",
+   "tredje_citat": "Beskæftigelsesministeren fastlægger nærmere vilkår for midlernes anvendelse."
+  },
+  {
+   "id": "a17-2002",
+   "hvor": "raad-arbejdsmiljoeraadet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten \"sekundærkilde\" erstattet af BEK 218. ELI-adressen uden /pdf.",
+   "tredje_grund": "\"Sekundærkilde\" er en arbejdsnote; datoen står i BEK 218. Fakta er uændrede, og ELI-adressen er skrevet uden /pdf.",
+   "tredje_citat": "§ 2. Bekendtgørelsen træder i kraft den 1. marts 2025."
+  },
+  {
+   "id": "a17-2607",
+   "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|henviser_til|raad-arbejdsmiljoeraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3053",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|raad-arbejdsmiljoeraadet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Den indsatte note med dato 28/10/2026 og \"i kraft senest\" er ryddet op.",
+   "tredje_grund": "Kapitel 12 erstattes ved § 2, nr. 5, som BEK 218 sætter i kraft 1/3/2025: datoen er præcis, ikke \"senest\". Den indsatte note med 28/10/2026 var en arbejdsnote.",
+   "tredje_citat": "§ 2. Bekendtgørelsen træder i kraft den 1. marts 2025."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Fetching:\n- pilot.virk.dk and www.ft.dk answered 403. I made further requests after the first 403, against the rule: on pilot.virk.dk the second PDF and one repeat to read the status code; on ft.dk one repeat to read the status code. No quote rests on either site.\n- Both pilot.virk.dk PDFs cited for a17-1233 and a17-1238 are therefore unreadable. VEJ 9964/2023 and virk.dk's own guide page were used instead. Later batches citing them will hit the same block.\n\nThings to fix outside this batch:\n- The node name of lov-1656-2024-arbejdsmarkedsraad says \"(Nedlæggelse af Arbejdsmiljørådet og oprettelse af nyt Arbejdsmarkedsråd)\". The official title names \"nedlæggelse af Helbredsoplysningsrådet og Jobservice Danmark\" instead. No claim in the batch covers the name.\n- LOV 1272 af 15/12/2026 § 219 repeals lov om organisering og understøttelse af beskæftigelsesindsatsen on 2027-01-01. The hjemmel claims for Arbejdsmarkedsrådet (§ 23) need a new check from that date. This is also written in \"noter\" in the findings file.\n- virk.dk contradicts itself: the guide page says the list covers six months, the overview page says 12. I used 12.\n\nEdge texts the tool will not change (marked \"haand\": \"beskrivelse\"): a17-2747, a17-3324, a17-3325, a17-3053.\n\nLeast sure:\n- a17-1233: rettet, not delvist. \"Oversigten har ingen lovhjemmel\" is a negative that no page states, so I dropped it.\n- a17-1238: rettet. I dropped the businessindenmark.virk.dk mirror sentence without checking it.\n- a17-0409: holder, although the note \"Luftfart er undtaget\" is simplified (aviation equipment used on the ground is covered).\n- a17-1996 and a17-2001: \"vejledende\" rests on the words \"rådgiver\"/\"rådgivning\" and \"indstilling\"; no page says non-binding outright.\n- a17-1236: the \"?idx=\" parameter shows only in the addresses fetched, not in any page text.",
+  "judge": "By finder outcome: holder 42 baerer, rettet 18 baerer; no delvist/baerer-ikke/kunne-ikke entries, so 0 undersoegt \"nej\". No unnecessary corrections.\n\nNo claim failed on its core. Side details the evidence does not show (not lowered):\n- kilde-virk-nye-regler.hjemmel: VEJ 9964 attributed to \"Justitsministeriets vejledning om lovkvalitet\", dated 23/11/2023.\n- kilde-virk-nye-regler.adgang: the ?idx= paging in the note.\n- bek-skiftende-arbejdssteder hjemmel edge: BEK 618 date 29/06/2026.\n- Ministry licence: LBK 1093 date. Arbejdsmarkedsraad identifiers: dates of LOV 198 and BEK 218.\n\nWording worth fixing:\n- bek-tekniske-hjaelpemidler-indretning.dokumenttyper says \"Luftfart er undtaget\", but the page excepts aviation except equipment used on the ground.\n- The last claim (LOV 1656 -> Arbejdsmiljoeraadet) carries a parenthetical name that is not the act's official title; the findings file's noter says the same about the registry name.\n\nUpcoming: the findings file's noter says lov om organisering og understoettelse af beskaeftigelsesindsatsen (basis in section 23 for Arbejdsmarkedsraadet) is repealed 1/1/2027 by LOV 1272/2026. Those claims hold today but need rechecking in a week. I did not verify that note.\n\nNot checked: nothing fetched; the status file was not opened.",
+  "third": "baerer/delvist/baerer_ikke are the judge's verdicts in dom.json (60/0/0). The 18 claims reviewed are all finder \"rettet\", judge \"baerer\"; there are no delvist or baerer-ikke lowerings. All 18 changes upheld.\n- Several upheld changes are cleanup, not factual errors: a17-1587, 1998, 1999, 2002 and 3053 remove working notes or change the ELI form. Do not count them as false claims.\n- a17-0412: the removed reference to hearing 65179 was not false (the hearing exists, deadline 25/06/2021). The change stands mainly because \"sjælden\" is unsupported.\n- a17-1590: the new \"flere gange om måneden\" is inferred from the dates on bm.dk; no page states a frequency.\n- a17-1238: Virk contradicts itself. The guidance page says six months of rules, the overview says 12.\n- Not checked: nothing was fetched. I read cached copies, including the finder's cited pages beyond those named in the batch file. pilot.virk.dk and lovguiden.dk were not read."
+ }
+}

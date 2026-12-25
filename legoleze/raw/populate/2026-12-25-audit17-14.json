@@ -1,0 +1,1230 @@
+{
+ "omraade": "audit17-14",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-indtaegtsrammer-el",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Forsyningstilsynet fastsætter og justerer netvirksomhedernes indtægtsrammer, og justeringsgrundene er udtømmende.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "§ 5. Forsyningstilsynet træffer afgørelse om en netvirksomheds årlige indtægtsramme, som består af summen af en omkostningsramme, der beregnes efter § 6, og en forrentningsramme, der beregnes efter § 7, hvortil der foretages følgende beløbsmæssige justeringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Priser for ydelser fra netvirksomheder fastsættes i overensstemmelse med en indtægtsramme, som Forsyningstilsynet årligt fastsætter for hver netvirksomhed"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-indtaegtsrammer-el",
+   "beskrivelse": "Energistyrelsen (Klima-, Energi- og Forsyningsministeriet) udsteder indtægtsrammebekendtgørelsen. Den gældende version er BEK nr. 168 af 27/01/2026, j.nr. 2025-11705, og forgængeren BEK 1737/2024 var udstedt på samme måde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 5, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "Stine Leth Rasmussen Lars Nielsen Energistyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1737",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 1705 af 30. december 2024 om Energistyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1737",
+     "citat": "Stine Leth Rasmussen Lars Nielsen Energistyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-indtaegtsrammer-el",
+   "beskrivelse": "Elforsyningsloven § 69 bemyndiger ministeren til at fastsætte regler om indtægtsrammer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Stk. 5. Klima-, energi- og forsyningsministeren fastsætter regler om indtægtsrammen og de elementer, som indgår heri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "§ 69. Priser for ydelser fra netvirksomheder fastsættes i overensstemmelse med en indtægtsramme"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "Bekendtgørelse om indtægtsrammer for netvirksomheder I medfør af § 69, stk. 5, 6 og 8, § 78, stk. 6, § 88, stk. 1, og § 90, nr. 1, i lov om elforsyning"
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "tf-energinet-forskrifter",
+   "beskrivelse": "Elforsyningsloven § 26, stk. 3 (ministeren kan bestemme, at tekniske standarder og krav for adgang til nettet fastsættes af Energinet), og § 28, stk. 1, nr. 12, 13 og 21 (Energinet udarbejder forskrifter for netvirksomhedernes målinger, for elmarkedets funktion og for serielle operatørmålinger). Metoder for priser og betingelser for brug af nettet skal godkendes af Forsyningstilsynet (§ 73 a, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "herunder bestemme, at visse tekniske standarder og krav for adgang til og benyttelse af det kollektive elforsyningsnet skal fastsættes af Energinet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "§ 28. Energinet skal udføre følgende opgaver:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "13) Udarbejde forskrifter, som er nødvendige for elmarkedets funktion, herunder forskrifter om aktørernes pligter og rettigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "12) Udarbejde forskrifter for netvirksomhedernes målinger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "21) Udarbejde forskrifter for serielle operatørmålinger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "fastsættes af de kollektive elforsyningsvirksomheder efter offentliggjorte metoder, som er godkendt af Forsyningstilsynet."
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Forsyningstilsynets opgaver efter elforsyningsloven (lov om Forsyningstilsynet § 3)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "en indtægtsramme, som Forsyningstilsynet årligt fastsætter for hver netvirksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "§ 3. Forsyningstilsynet varetager opgaver og beføjelser i medfør af denne lov og sektorlovgivningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1557",
+     "citat": "lov om fremme af vedvarende energi og lov om fremme af besparelser i energiforbruget eller i regler fastsat i medfør heraf« til: »på forsyningsområdet for el, gas, varme og affald«."
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "Fodnoten i LBK 544/2026 angiver, at loven gennemfører dele af direktiv (EU) 2018/2001 som ændret ved direktiv (EU) 2023/2413 (samt direktiv 2019/944 som ændret ved 2024/1711). § 9 bemyndiger ministeren til at fastsætte regler om VE-fællesskaber, borgerenergifællesskaber og aggregatorer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2018/2001/EU af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder, EU-Tidende 2018, nr. L 328, side 82, som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2023/2413"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "§ 9. Klima-, energi- og forsyningsministeren kan fastsætte regler vedrørende aktive kunder, energideling, VE-egenforbrugere, borgerenergifællesskaber, VE-fællesskaber og aggregatorvirksomheder"
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2019-944",
+   "beskrivelse": "Elmarkedsdirektivet er gennemført ved ændringslove til elforsyningsloven: L 67 (2020-21, vedtaget 18/12/2020), LOV nr. 2605 af 28/12/2021 (fodnote: gennemfører dele af direktiv 2019/944) og LOV nr. 1677 af 30/12/2024 ('Gennemførelse af elmarkedsdirektivet …', også ændringsdirektiv 2024/1711). Alle er indarbejdet i LBK 544/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2019/944/EU af 5. juni 2019 om fælles regler for det indre marked for elektricitet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2196",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2019/944/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2196",
+     "citat": "(Gennemførelse af elmarkedsdirektivet, ensretning af udløbsdatoer for netbevillinger m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2605",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2019/944/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+     "citat": "(Gennemførelse af elmarkedsdirektivet og fremtidssikret regulering af netvirksomheder m.v.)"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-elforsyningsloven",
+   "beskrivelse": "Elforsyningsloven blev genbekendtgjort af KEFM (LBK 544/2026, 16/6/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 2026 2026-06-16 2026-06-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-forsyningstilsynsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Lov om Forsyningstilsynet (LOV nr. 690 af 08/06/2018): Forsyningstilsynet skal efter § 1 sikre et stærkt og effektivt tilsyn med forsyningssektorerne og er efter § 2, stk. 2, uafhængigt. Efter § 3 har det opgaver efter sektorlovgivningen på forsyningsområdet for CO2-fangst, el, gas, varme og affald og efter lov om rørført transport af CO2; det behandler ikke klager om civilretlige tvister.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "§ 1. Forsyningstilsynet skal sikre et stærkt og effektivt tilsyn med forsyningssektorerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Forsyningstilsynet og Forsyningstilsynets direktør og personale er uafhængigt og kan ikke modtage eller søge instruktion fra andre."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Forsyningstilsynet behandler ikke klager om civilretlige tvister."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1557",
+     "citat": "lov om fremme af vedvarende energi og lov om fremme af besparelser i energiforbruget eller i regler fastsat i medfør heraf« til: »på forsyningsområdet for el, gas, varme og affald«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/612",
+     "citat": "Forsyningstilsynet varetager herudover opgaver og beføjelser i medfør af lov om rørført transport af CO 2 og regler udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1647",
+     "citat": "I § 3, stk. 1, 1. pkt., indsættes efter »forsyningsområdet for«: »CO 2 -fangst,«."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-forsyningstilsynsloven",
+   "beskrivelse": "Lov om Forsyningstilsynet hører under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1060",
+     "citat": "Bekendtgørelse om betaling for myndighedsbehandling efter lov om Forsyningstilsynet 2026 2026-11-25 2026-11-27"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1060",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-varme-prisregulering-indberetning",
+   "beskrivelse": "Indberetningsbekendtgørelsen henviser til varmeforsyningsloven som ændret 2024/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "I medfør af § 21, stk. 1, § 22, stk. 1-3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 1647 af 30. december 2024 og lov nr. 738 af 20. juni 2025, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen står for varmeplanlægningen (§ 3) og godkender projekter for kollektive varmeforsyningsanlæg (§ 4). Adgangen til at pålægge ny tilslutningspligt blev ophævet fra 1. januar 2019 ved lov nr. 1712 af 27/12/2018.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 3. Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 4. Kommunalbestyrelsen godkender projekter for etablering af nye kollektive varmeforsyningsanlæg eller udførelsen af større ændringer i eksisterende anlæg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Lov nr. 1712 af 27. december 2018 (Ophævelse af adgangen til at pålægge ny tilslutningspligt, indregning af overskud for varmepumper m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. januar 2019. Stk. 2. For sager om tilslutnings- og bidragspligt, hvor kommunalbestyrelsen har truffet beslutning inden den 1. januar 2019"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "plan-varmeplanlaegning",
+   "beskrivelse": "§ 3, stk. 1: kommunal varmeforsyningsplanlægning",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 3. Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Forsyningstilsynets opgaver efter varmeforsyningsloven (lov om Forsyningstilsynet § 3). Afgørelseskompetencen i varmeforsyningslovens § 21, stk. 4 og 5, blev ændret ved lov nr. 737 af 20/06/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "træffer Forsyningstilsynet afgørelse herom og kan desuden give pålæg om ændring af tariffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "§ 3. Forsyningstilsynet varetager opgaver og beføjelser i medfør af denne lov og sektorlovgivningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1557",
+     "citat": "lov om fremme af vedvarende energi og lov om fremme af besparelser i energiforbruget eller i regler fastsat i medfør heraf« til: »på forsyningsområdet for el, gas, varme og affald«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/737",
+     "citat": "I § 21, stk. 4, 1. pkt., ændres »giver tilsynet, såfremt forholdet ikke gennem forhandling kan bringes til ophør,« til: »træffer Forsyningstilsynet afgørelse herom og kan desuden give«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/737",
+     "citat": "I § 21, stk. 5, ændres »kan tilsynet efter forhandling som nævnt i stk. 4« til: »kan Forsyningstilsynet træffe afgørelse herom og kan desuden«."
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "Fodnoten i LBK 465 af 07/05/2026 angiver, at loven indeholder bestemmelser, der gennemfører dele af direktiv (EU) 2018/2001 og direktiv (EU) 2023/2413 (RED II som ændret ved RED III).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2023/2413"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Fodnoten i LBK 465 af 07/05/2026 henviser også til dele af direktiv (EU) 2023/1791 om energieffektivitet (EED). Loven gennemfører altså dele af EED, bl.a. på fjernvarmeområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "VE-lovens § 66: Energiklagenævnet behandler klager over ministerens og Forsyningstilsynets afgørelser efter loven, og klagefristen er 4 uger (§ 66, stk. 3). § 66, stk. 4, om formandsafgørelser blev ophævet fra 1. juli 2025 ved lov nr. 468 af 14/05/2025; formandens adgang til at afgøre sager står nu i lov om Energiklagenævnet § 6. Formandsbemyndigelsen af 19/12/2025 dækker afgørelser fra Energinet eller Energistyrelsen om pristillæg efter § 47 og ophæver bemyndigelsen af 26/4/2019. En bemyndigelse af 5/2/2025 dækker sager om tilbagebetaling efter § 51, stk. 4, og § 56, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 66. Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler fastsat i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Stk. 3. Klage skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "1. § 66, stk. 4, ophæves. Stk. 5 bliver herefter stk. 4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "§ 18. Loven træder i kraft den 1. juli 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "§ 6. Formanden kan på Energiklagenævnets vegne afvise klager, jf. § 8."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+     "citat": "Nævnsformanden kan på nævnets vegne træffe afgørelse i sager, hvor Energinet eller Energistyrelsen har truffet afgørelse vedrørende pristillæg efter § 47"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+     "citat": "ophæves den hidtil gældende formandsbemyndigelse af 26. april 2019 efter lov om fremme af vedvarende energi."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/v1ohdojp/formandsbemyndigelse-af-5-februar-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+     "citat": "Energistyrelsen har truffet afgørelse om opkrævning af beløb til dækning af for meget udbetalt pristillæg eller anden ydelse efter § 51, stk. 4, og § 56, stk. 1, i lovbekendtgørelse nr. 1791"
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "hjemmel_for",
+   "to": "org-energinet",
+   "beskrivelse": "VE-lovens § 23, stk. 3: Energinet foretager forundersøgelser (bl.a. til havvindmølleparker), og udgifterne har hidtil skullet afholdes af indehaveren af etableringstilladelsen. LOV nr. 1640 af 16/12/2025 (L 7, FT 2025-26; i kraft 1/1/2026) indsætter et nyt stk. 4, hvorefter klima-, energi- og forsyningsministeren helt eller delvist kan afholde Energinets udgifter til forundersøgelser. Det tidligere stk. 4 bliver stk. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Stk. 3. Klima-, energi- og forsyningsministeren kan bestemme, at Energinet i nærmere angivet omfang gennemfører forundersøgelser vedrørende arealer, som er reserveret efter § 22, stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "afholder modtageren af etableringstilladelsen Energinets omkostninger ved forundersøgelserne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1640",
+     "citat": "2. I § 23 indsættes efter stk. 3 som nyt stykke: Stk. 4. Klima-, energi- og forsyningsministeren kan helt eller delvis afholde Energinets omkostninger ved forundersøgelser, som gennemføres efter stk. 3. Stk. 4 bliver herefter stk. 5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1640",
+     "citat": "§ 2 Loven træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Forsyningstilsynets opgaver efter VE-loven: ministeren kan fastsætte regler om tilsynets opgaver (§ 61), og tilsynet kan behandle sager af egen drift, efter anmeldelse eller klage (§ 62).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 61. Klima-, energi- og forsyningsministeren kan fastsætte nærmere regler for, hvilke opgaver Forsyningstilsynet skal varetage."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 62. Forsyningstilsynet kan behandle og afgøre sager på eget initiativ eller på grundlag af en anmeldelse eller en klage."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 3. Loven gælder på land- og søterritoriet og i den eksklusive økonomiske zone."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ve-loven",
+   "beskrivelse": "VE-loven hører under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+     "citat": "Lov om ændring af lov om fremme af vedvarende energi, lov om elforsyning og lov om styrket beredskab i energisektoren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "sty-plan-og-landdistriktsstyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet",
+     "citat": "Kommissarius ved Statens Ekspropriationer på Øerne Plan- og Landdistriktsstyrelsen Trafikstyrelsen Vejdirektoratet"
+    }
+   ]
+  },
+  {
+   "from": "sty-plan-og-landdistriktsstyrelsen",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Statsligt plantilsyn: Plan- og Landdistriktsstyrelsen fremsætter på ministerens vegne indsigelse mod forslag til kommuneplaner og ændringer af dem (planlovens § 29, stk. 1, henlagt ved BEK 470/2023). Planforslaget kan derefter først vedtages, når der er opnået enighed. Lov nr. 203 af 25/02/2025 ophævede fra 1. marts 2025 ministerens pligt til at gøre indsigelse mod lokalplanforslag i kystnærhedszonen (tidligere § 29, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "6) Fremsætte indsigelse over for forslag til en kommuneplan og ændringer til en kommuneplan, jf. lovens § 29, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Et planforslag kan ikke vedtages endeligt, hvis en myndighed efter reglerne i §§ 29, 29 a, 29 b eller 29 c har modsat sig dette skriftligt over for kommunalbestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Stk. 2. Ministeren for byer og landdistrikter skal fremsætte indsigelse mod forslag til lokalplaner for arealer i kystnærhedszonen uden for udviklingsområderne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/203",
+     "citat": "I § 29, stk. 1, 1. pkt., ændres »Ministeren for byer og landdistrikter« til: »En minister«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/203",
+     "citat": "3. § 29, stk. 2, ophæves. Stk. 3 bliver herefter stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/203",
+     "citat": "§ 3 Loven træder i kraft den 1. marts 2025."
+    }
+   ]
+  },
+  {
+   "from": "sty-plan-og-landdistriktsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-plandata",
+   "beskrivelse": "Plan- og Landdistriktsstyrelsen fører Plandata.dk og har haft opgaven siden 15/12/2022. Opgaven fulgte planområdet: Erhvervsstyrelsen (indtil 21/1/2021) → Bolig- og Planstyrelsen (2021 til 15/12/2022) → Plan- og Landdistriktsstyrelsen. Plandata-bekendtgørelsen fra 2018 blev i 2025 afløst af BEK nr. 508 af 16/05/2025, som også omfatter øudviklingsplaner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "§ 1. Plan- og Landdistriktsstyrelsen fører Plandata.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "4) De offentliggjorte forslag til og endeligt vedtagne øudviklingsplaner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk ophæves."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sites/default/files/2022-03/Erhvervsstyrelsens%20%C3%A5rsrapport%202021%20-%20underskrevet%20FINAL-a.pdf",
+     "citat": "DUT-midler vedrørende Plandata.dk blevet ressortomlagt til Bolig- og Planstyrelsen i 2021."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sites/default/files/2022-03/Erhvervsstyrelsens%20%C3%A5rsrapport%202021%20-%20underskrevet%20FINAL-a.pdf",
+     "citat": "Styrelsen har i 2021 som følge af den kongelige resolution fra d. 21. januar 2021 overdraget opgaver og personale til Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-plan-og-landdistriktsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-planloven-vejledninger",
+   "beskrivelse": "Nuværende ansvarlig styrelse og udsteder af nyere planlovsvejledninger: VEJ nr. 10038 af 06/12/2024 (planlovsændringer om klima, grøn omstilling og natur) og VEJ nr. 10198 af 04/12/2025 (lovlige hensyn ved planlægning for VE). Ældre vejledninger har historiske afsendere (Erhvervsstyrelsen, By- og Landskabsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/10038",
+     "citat": "Nej Christian Vind Plan- og Landdistriktsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/10038",
+     "citat": "Vejledning om klima og bæredygtighed i planlægning 2024 2024-12-06"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10198",
+     "citat": "Nej Christian Vind Plan- og Landdistriktsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10198",
+     "citat": "Vejledning om lovlige hensyn ved planlægning for VE 2025 2025-12-04"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 2018-1177"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "tf-brandfarlige-vaesker",
+   "beskrivelse": "BEK 1639/2016 om brandfarlige og brændbare væsker er udstedt i medfør af beredskabslovens § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Bekendtgørelse om brandfarlige og brændbare væsker 1)"
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "udsteder",
+   "to": "tf-brandfarlige-vaesker",
+   "beskrivelse": "Ændringsbekendtgørelsen BEK 1433/2025 (i kraft 1/1/2026) er underskrevet af Beredskabsstyrelsen 24/11/2025 efter henlæggelse. Grundbekendtgørelsen fra 2016 er udstedt af Forsvarsministeriet/BRS.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "Nej Kenneth Pedersen Ane-Kirstine Birnbaum Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om brandfarlige og brændbare væsker 2025 2025-11-24"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "efter bemyndigelse i henhold til § 1 i bekendtgørelse nr. 1913 af 15. december 2015 om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Henning Thiesen Susan Nissen Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Forsvarsmin.,\\nBeredskabsstyrelsen, j.nr.2016/051215"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-indtaegtsrammer-el",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "Bekendtgørelse om indtægtsrammer for netvirksomheder I medfør af § 69, stk. 5, 6 og 8, § 78, stk. 6, § 88, stk. 1, og § 90, nr. 1, i lov om elforsyning"
+    }
+   ]
+  },
+  {
+   "id": "bek-indtaegtsrammer-el",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/168/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/168",
+     "citat": "Bekendtgørelse om indtægtsrammer for netvirksomheder 2026 2026-01-27 2026-01-28"
+    }
+   ]
+  },
+  {
+   "id": "bek-varme-prisregulering-indberetning",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse om anmeldelse af tariffer, omkostningsfordelinger og andre betingelser for levering af fjernvarme samt varmeproduktionsomkostninger til brug for fastsættelse af prisloft m.v.",
+   "periode": "22/06/2022 (BEK nr. 951) – 30/06/2025; titlen blev ændret pr. 01/07/2025 ved BEK nr. 852 af 24/06/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/951",
+     "citat": "Bekendtgørelse om anmeldelse af tariffer, omkostningsfordelinger og andre betingelser for levering af fjernvarme samt varmeproduktionsomkostninger til brug for fastsættelse af prisloft m.v. 2022 2022-06-22"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "1. Bekendtgørelsens titel affattes således: Bekendtgørelse om anmeldelse af oplysninger til brug for tilsyn med varmeforsyningslovens prisregulering, fastsættelse af prisloft m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. juli 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-varme-prisregulering-indberetning",
+   "felt": "hjemmel",
+   "tekst": "Udstedt af Forsyningstilsynet i medfør af § 21, stk. 1, § 22, stk. 1-3, og § 34, stk. 2, i lov om varmeforsyning, jf. LBK nr. 124 af 02/02/2024, som ændret ved lov nr. 1647 af 30/12/2024 og lov nr. 738 af 20/06/2025 (ændringsbekendtgørelse BEK nr. 852 af 24/06/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "I medfør af § 21, stk. 1, § 22, stk. 1-3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 1647 af 30. december 2024 og lov nr. 738 af 20. juni 2025, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "Carsten Smidt Henriette Bytoft Flügge Forsyningstilsynet"
+    }
+   ]
+  },
+  {
+   "id": "bek-varme-prisregulering-indberetning",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2022/951",
+   "lovtidende": "BEK nr. 951 af 22/06/2022 (hovedbekendtgørelse), senest ændret ved BEK nr. 852 af 24/06/2025 (udgivet 26/06/2025, i kraft 01/07/2025)",
+   "journalnr": "Forsyningstilsynet j.nr. 25/00797 (ændringsbekendtgørelsen)",
+   "andet": "ELI-feltet peger på hovedbekendtgørelsen 951/2022. Ændringsbekendtgørelsen har ELI https://www.retsinformation.dk/eli/lta/2025/852.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "Valid 852 Lovtidende A 2025-06-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "j.nr. 25/00797 Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. juli 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/951",
+     "citat": "Valid 951 Lovtidende A 2022-06-22"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-944",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt). Traktatgrundlag: TEUF art. 194, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-944",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-944",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Directive (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the internal market for electricity and amending Directive 2012/27/EU (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-944",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "celex": "32019L0944",
+   "andet": "Vedtaget 5/6/2019; EUT L 158 af 14/6/2019, s. 125-199. Omarbejder direktiv 2009/72/EF og ændrer 2012/27/EU. Procedure 2016/0380(COD). Konsolideret version af 12/10/2025 på EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Document 32019L0944 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "OJ L 158, 14.6.2019, pp. 125–199"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Directive (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the internal market for electricity and amending Directive 2012/27/EU (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Directive 2009/72/EC is repealed with effect from 1 January 2021"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "Current consolidated version: 12/10/2025 ELI: http://data.europa.eu/eli/dir/2019/944/oj"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1585000",
+     "citat": "Common rules for the internal market in electricity. Recast 2016/0380(COD)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2019-944",
+   "felt": "opdatering",
+   "frekvens": "ved ændringer",
+   "versionshistorik": "Ændret ved direktiv (EU) 2024/1711 (elmarkedsreformen). Ændringen er gennemført i dansk ret ved LOV nr. 1677 af 30/12/2024, hvis fodnote henviser til 2019/944 som ændret ved 2024/1711.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+     "citat": "In force: This act has been changed. Current consolidated version: 12/10/2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+     "citat": "indsættes efter »Europa-Parlamentets og Rådets direktiv 2019/944/EU af 5. juni 2019 om fælles regler for det indre marked for elektricitet"
+    }
+   ]
+  },
+  {
+   "id": "lov-elforsyningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    }
+   ]
+  },
+  {
+   "id": "lov-elforsyningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    }
+   ]
+  },
+  {
+   "id": "lov-elforsyningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/544/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 2026 2026-06-16 2026-06-19"
+    }
+   ]
+  },
+  {
+   "id": "lov-elforsyningsloven",
+   "felt": "opdatering",
+   "frekvens": "ved lovændring",
+   "versionshistorik": "Genbekendtgjort af KEFM 16/6/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Herved bekendtgøres lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, med de ændringer, der følger af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Bekendtgørelse af lov om elforsyning 2026 2026-06-16 2026-06-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "lov-forsyningstilsynsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Lov om Forsyningstilsynet 2018 2018-06-08 2018-06-08"
+    }
+   ]
+  },
+  {
+   "id": "lov-forsyningstilsynsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Lov om Forsyningstilsynet 2018 2018-06-08 2018-06-08"
+    }
+   ]
+  },
+  {
+   "id": "lov-forsyningstilsynsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2018/690/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Lov om Forsyningstilsynet 2018 2018-06-08 2018-06-08"
+    }
+   ]
+  },
+  {
+   "id": "lov-varmeforsyningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    }
+   ]
+  },
+  {
+   "id": "lov-varmeforsyningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 1) Loven indeholder bestemmelser, der gennemfører dele af"
+    }
+   ]
+  },
+  {
+   "id": "lov-varmeforsyningsloven",
+   "felt": "opdatering",
+   "frekvens": "ved lovændring",
+   "versionshistorik": "LBK nr. 124 af 02/02/2024 → LBK nr. 465 af 07/05/2026, der indarbejder ændringslove fra 2024 og 2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Herved bekendtgøres lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, med de ændringer, der følger af § 4 i lov nr. 673 af 11. juni 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 3 i lov nr. 736 af 20. juni 2025, lov nr. 737 af 20. juni 2025 og lov nr. 738 af 20. juni 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 2026 2026-05-07 2026-05-19"
+    }
+   ]
+  },
+  {
+   "id": "lov-ve-loven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Bekendtgørelse af lov om fremme af vedvarende energi 2024 2024-09-06 2024-09-12"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Herved bekendtgøres lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 132 af 6. februar 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-ve-loven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Bekendtgørelse af lov om fremme af vedvarende energi 2024 2024-09-06 2024-09-12"
+    }
+   ]
+  },
+  {
+   "id": "lov-ve-loven",
+   "felt": "opdatering",
+   "frekvens": "ved lovændring",
+   "versionshistorik": "LBK 125/2020 → LBK 1791/2021 → LBK 132/2024 → LBK 1031/2024. Visse ændringer (LOV 1705/2016 og dele af LOV 328/2023) er ikke indarbejdet, fordi de ikke var sat i kraft.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1791",
+     "citat": "Herved bekendtgøres lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 125 af 7. februar 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/132",
+     "citat": "Herved bekendtgøres lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1791 af 2. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Herved bekendtgøres lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 132 af 6. februar 2024, med de ændringer, der følger af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "De ændringer, der følger af § 1, nr. 11, 14, 16 og 18, i lov nr. 1705 af 23. december 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "De ændringer, der følger af § 1, nr. 13-15, i lov nr. 328 af 28. marts 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "er ikke indarbejdet i denne lovbekendtgørelse, da tidspunktet for ikrafttræden af disse ændringer fastsættes af klima-, energi- og forsyningsministeren, jf. § 2, stk. 2, i lov nr. 328"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Bolig- og Planstyrelsen (planområdet)",
+   "periode": "2021 – 2022-12-15",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse nr. 331 af 22. februar 2021 om henlæggelse af visse opgaver og beføjelser til Bolig- og Planstyrelsen efter lov om planlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
+     "citat": "til Indenrigs- og Boligministeriet med delegation til Bolig- og Planstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Erhvervsstyrelsen (planområdet)",
+   "periode": "2015 – 2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1529",
+     "citat": "Erhvervs- og Vækstmin.,\\nErhvervsstyrelsen, j.nr. NST-100-00105"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1529",
+     "citat": "Bekendtgørelse af lov om planlægning 1) Loven indeholder bestemmelser"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sites/default/files/2022-03/Erhvervsstyrelsens%20%C3%A5rsrapport%202021%20-%20underskrevet%20FINAL-a.pdf",
+     "citat": "Styrelsen har i 2021 som følge af den kongelige resolution fra d. 21. januar 2021 overdraget opgaver og personale til Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/331",
+     "citat": "Bekendtgørelse nr. 187 af 6. marts 2018 om henlæggelse af visse opgaver og beføjelser til Erhvervsstyrelsen efter lov om planlægning"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "By- og Landskabsstyrelsen (planområdet)",
+   "periode": "2007-10-01 – 2010-12-31",
+   "belaeg": [
+    {
+     "url": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/2/F/vandplaner.pdf",
+     "citat": "Herefter hørte miljøcentrene under By- og Landskabsstyrelsen frem til oprettelsen af Naturstyrelsen i januar 2011."
+    },
+    {
+     "url": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/2/F/vandplaner.pdf",
+     "citat": "Miljøcentrene hørte under Skov- og Naturstyrelsen (4 centre) og Miljøstyrelsen (3 centre) frem til 1. oktober 2007."
+    },
+    {
+     "url": "https://edit.mst.dk/media/jhpp2mnd/er-der-beskyttet-3-natur-paa-din-ejendom-pjece.pdf",
+     "citat": "udgør en sammenlægning af Skov- og Naturstyrelsen og By- og Landskabsstyrelsen med virkning fra 1. januar 2011."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/424",
+     "citat": "By- og Landskabsstyrelsen Bekendtgørelse om ophævelse af bekendtgørelse om kommunalbestyrelsens afgivelse af oplysninger om helårsbeboelse i sommerhusområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/424",
+     "citat": "Bekendtgørelse af lov om planlægning"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Kgl. resolution af 15/12/2022. Ressortflytning til BLTM ved kgl. res. 3/6/2026 (BEK 514/2026). Opgaver og beføjelser henlagt ved BEK nr. 470/2023 (i kraft 11/5/2023): administration af bl.a. planloven, lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v. og lov om kolonihaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
+     "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "ved kongelig resolution af 3. juni 2026"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "§ 1. Plan- og Landdistriktsstyrelsen varetager administrationen af lov om planlægning, lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., lov om kolonihaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelsen træder i kraft den 11. maj 2023."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse om brandfarlige væsker (BEK nr. 17 af 04/01/2010) med tekniske forskrifter",
+   "periode": "2010 – 31/12/2016",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Følgende regler ophæves: 1) Bekendtgørelse nr. 17 af 4. januar 2010 om brandfarlige væsker. 2) Bekendtgørelse nr. 28 af 4. januar 2010 om tekniske forskrifter for brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "§ 12. Bekendtgørelsen træder i kraft den 1. januar 2017."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse nr. 28 af 4. januar 2010 om tekniske forskrifter for brandfarlige væsker",
+   "periode": "2010 – 31/12/2016",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "2) Bekendtgørelse nr. 28 af 4. januar 2010 om tekniske forskrifter for brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "§ 12. Bekendtgørelsen træder i kraft den 1. januar 2017."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "hjemmel",
+   "tekst": "Beredskabsloven § 33, stk. 1 og stk. 6, nr. 2, samt § 70, stk. 4, jf. LBK nr. 660 af 10/06/2009 som ændret ved lov nr. 514 af 26/05/2014 (jf. indledningen til BEK 1639/2016).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven, jf. lovbekendtgørelse nr. 660 af 10. juni 2009, som ændret ved lov nr. 514 af 26. maj 2014"
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (teknisk forskrift)",
+     "bindende": "bindende",
+     "note": "Produktions- og lagerafsnit med brandfarlige væsker, tanke, salgs-, forbrugs- og depottankanlæg samt påfyldning fra jernbanetankvogne, tankkøretøjer og tankskibe. Kommunalbestyrelsen kan efter § 4 fastsætte krav til bygninger og arealer, der ikke er omfattet af § 3."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "§ 3. De tekniske forskrifter i bilaget finder anvendelse for følgende, jf. dog § 2, stk. 2: 1) Produktionsafsnit med brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "3) Lagerafsnit med brandfarlige og brændbare væsker i tanke. 4) Salgs-, forbrugs- og depottankanlæg med brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "7) Påfyldning af tankanlæg fra jernbanetankvogne, tankkøretøjer og tankskibe."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "§ 4. Kommunalbestyrelsen kan bestemme, at bygninger, grundarealer og flydende konstruktioner, der er omfattet af § 2, men ikke af § 3"
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1639/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Bekendtgørelse om brandfarlige og brændbare væsker 2016 2016-12-06 2016-12-20"
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2016/1639/pdf",
+   "lovtidende": "BEK nr. 1639 af 06/12/2016 (i kraft 1/1/2017); ændret ved BEK nr. 715 af 29/05/2020, BEK nr. 1544 af 29/10/2020 og BEK nr. 1433 af 2025 (underskrevet af BRS 24/11/2025, i kraft 1/1/2026)",
+   "andet": "Ophævede BEK nr. 17 af 04/01/2010 om brandfarlige væsker.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Bekendtgørelse om brandfarlige og brændbare væsker 2016 2016-12-06 2016-12-20"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Følgende regler ophæves: 1) Bekendtgørelse nr. 17 af 4. januar 2010 om brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "§ 12. Bekendtgørelsen træder i kraft den 1. januar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "som ændret ved bekendtgørelse nr. 715 af 29. maj 2020 og bekendtgørelse nr. 1544 af 29. oktober 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "Valid 1433 Lovtidende A 2025-12-01"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlige-vaesker",
+   "felt": "opdatering",
+   "frekvens": "ved ændringsbekendtgørelser",
+   "versionshistorik": "BEK nr. 17 af 04/01/2010 afløst af BEK nr. 1639 af 06/12/2016, ændret ved BEK nr. 715 af 29/05/2020, nr. 1544 af 29/10/2020 og nr. 1433 af 24/11/2025 (i kraft 1/1/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Følgende regler ophæves: 1) Bekendtgørelse nr. 17 af 4. januar 2010 om brandfarlige væsker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "I bekendtgørelse nr. 1639 af 6. december 2016 om brandfarlige og brændbare væsker, som ændret ved bekendtgørelse nr. 715 af 29. maj 2020 og bekendtgørelse nr. 1544 af 29. oktober 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2026."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Noden bek-varme-prisregulering-indberetning hedder efter BEK 852/2025 'anmeldelse af oplysninger', ikke 'indberetning'. VE-lovens § 23, stk. 3-5, og lov om elforsyning får nye ændringer fra 1/1/2027 (LOV nr. 1298 af 15/12/2026)."
+}

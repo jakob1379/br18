@@ -1,0 +1,608 @@
+{
+ "batch": "22",
+ "plan": [
+  {
+   "id": "a17-0233",
+   "hvor": "bek-husdyrgodkendelse.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Værdien sagde, at præamblens fulde paragrafliste ikke var set, og nævnte kun et udsnit. Hele listen fra præamblen i BEK 1089/2024 er indsat.",
+   "tredje_grund": "Rettelsen står: præamblen i BEK 1089/2024 har hele listen, som den gamle værdi sagde ikke var set. Den nye liste svarer til præamblen.",
+   "tredje_citat": "I medfør af § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk. 1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, § 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug"
+  },
+  {
+   "id": "a17-0234",
+   "hvor": "bek-husdyrgodkendelse.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2831",
+   "hvor": "kant lov-husdyrbrugloven|hjemmel_for|bek-husdyrgodkendelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0298",
+   "hvor": "bek-miljoemaal.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0299",
+   "hvor": "bek-miljoemaal.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0300",
+   "hvor": "bek-miljoemaal.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2978",
+   "hvor": "kant bek-miljoemaal|implementerer_EU|eu-dir-2000-60",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3148",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-miljoemaal",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1146",
+   "hvor": "kilde-kgl-res-2024-08-29.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1147",
+   "hvor": "kilde-kgl-res-2024-08-29.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1148",
+   "hvor": "kilde-kgl-res-2024-08-29.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1149",
+   "hvor": "kilde-kgl-res-2024-08-29.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "haand": "Fjern '(set som pdf-variant)' fra noten.",
+   "begrundelse": "Regel: ELI og PDF på retsinformation.dk er en regel i registeret og kan ikke ses i hentningen. PDF på stm.dk er set.",
+   "dommer_grund": "Intet citat at bedømme; værdien beror på en registerregel.",
+   "tredje_grund": "Ingen citeret tekst viser ELI eller PDF på retsinformation.dk; værdien bygger på en registerregel, som ikke afgøres her. Efter JUDGE.md sænker dommen ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2586",
+   "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "at resolutionen henviser til husdyrbrugloven ved navn",
+   "begrundelse": "Resolutionen overfører sagsområdet miljøregulering af husdyrbrug til Ministeriet for Grøn Trepart, men husdyrbrugloven nævnes ikke ved navn.",
+   "dommer_grund": "Resolutionen overfører miljøregulering af husdyrbrug, men nævner ikke husdyrbrugloven, så henvisningen til loven er ikke vist.",
+   "tredje_grund": "Resolutionen nævner sagsområdet, men hverken BEK 1005/2024 eller stm.dk-udgaven nævner husdyrbrugloven. Henvisningen til loven er ikke vist.",
+   "tredje_citat": "sager vedrørende implementering af vandrammedirektivet samt sager vedrørende miljøregulering af husdyrbrug"
+  },
+  {
+   "id": "a17-2587",
+   "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|min-groen-trepart",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1399",
+   "hvor": "lov-husdyrbrugloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Udgivelsesdatoen i Lovtidende A er 29/8/2025, ikke 30/8/2025.",
+   "tredje_grund": "Rettelsen står: udgivet i Lovtidende A 29/8/2025, ikke 30/8/2025.",
+   "tredje_citat": "2025 2025-08-21 2025-08-29 2026-12-16 Valid 1065 Husdyrbrugloven Lovtidende A 2025-08-29"
+  },
+  {
+   "id": "a17-1400",
+   "hvor": "lov-husdyrbrugloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1401",
+   "hvor": "lov-husdyrbrugloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2832",
+   "hvor": "kant lov-husdyrbrugloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3149",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-husdyrbrugloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1646",
+   "hvor": "min-groen-trepart.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1647",
+   "hvor": "min-groen-trepart.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Typerne og bindende/vejledende er vist. Eksemplet i vejledningsnoten (Vejledning om konditionalitet 2025 – miljø) er ikke set som titel."
+  },
+  {
+   "id": "a17-1648",
+   "hvor": "min-groen-trepart.url",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "begrundelse": "lex.dk er et leksikon og ikke ministeriets egen side. Ministeriets organisationsside viser nu Ministeriet for Natur og Dyrevelfærd uden navnet Grøn Trepart.",
+   "dommer_grund": "Intet citat; lex.dk er et leksikon og ikke vist som ministeriets egen side.",
+   "tredje_grund": "lex.dk er et leksikon og ikke ministeriets egen side; ingen citeret officiel side bærer adressen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1649",
+   "hvor": "min-groen-trepart.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: ELI og PDF på retsinformation.dk er en regel i registeret. PDF på lbst.dk fra underliggende styrelser er ikke afprøvet som del af værdien.",
+   "dommer_grund": "Intet citat at bedømme; værdien beror på en registerregel.",
+   "tredje_grund": "Ingen citeret tekst viser ELI og PDF (eller PDF på lbst.dk); værdien bygger på en registerregel, som ikke afgøres her. Efter JUDGE.md sænker dommen ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1650",
+   "hvor": "min-groen-trepart.identifikatorer",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "begrundelse": "Feltet har ingen identifikator, så der er intet, et citat kan bære.",
+   "dommer_grund": "Feltet har ingen værdi og intet citat.",
+   "tredje_grund": "Feltet har kun kilder og ingen værdi, men er mærket verificeret. Der er intet, et citat kan bære.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1651",
+   "hvor": "min-groen-trepart.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen 'Øvrige webvilkår er ikke fundet' handlede om søgningen og er fjernet.",
+   "tredje_grund": "Rettelsen står: kun søgebemærkningen om webvilkår er fjernet; resten bæres af ophavsretslovens § 9.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1652",
+   "hvor": "min-groen-trepart.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Retsinformations ministeriefelt viser det nye navn, ikke den oprindelige ressortbetegnelse; det oprindelige navn står i underskrift og journalnummer.",
+   "tredje_grund": "Rettelsen står: ministeriefeltet viser det nye navn; det gamle står kun i underskrift og journalnummer.",
+   "tredje_citat": "Ministeriet for Grøn Trepart, j.nr. 2025 – 2123 Ministeriet for Natur og Dyrevelfærd"
+  },
+  {
+   "id": "a17-2144",
+   "hvor": "sty-by-og-landskabsstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "Oprettelse 1/10/2007 og sammenlægning 1/1/2011 er vist. Formålet (amternes opgaver) og beslutningen i juni 2010 har intet citat.",
+   "dommer_grund": "Intet citat viser administrativ oprettelse, at styrelsen fik amternes opgaver ved kommunalreformen, eller at sammenlægningen blev besluttet i juni 2010.",
+   "tredje_grund": "Datoerne 1/10/2007 og 1/1/2011 er vist. Ikke vist: 'administrativt oprettet', formålet med amternes opgaver og beslutningen i juni 2010.",
+   "tredje_citat": "(fra 1. oktober 2007 By- og Landskabsstyrelsen)"
+  },
+  {
+   "id": "a17-2145",
+   "hvor": "sty-by-og-landskabsstyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'nu under Erhvervsministeriet' gælder ikke i dag; det er det forældede ministeriefelt på 9922. Transportministeriet har overtaget By-, Land- og Kirkeministeriets opgaver.",
+   "tredje_grund": "Rettelsen står: 'nu under Erhvervsministeriet' byggede på ministeriefeltet på et dokument fra 2009 og gælder ikke efter ressortændringerne.",
+   "tredje_citat": "By- og Landskabsstyrelsen, j.nr. BLS-100-00001 Erhvervsministeriet"
+  },
+  {
+   "id": "a17-2146",
+   "hvor": "sty-by-og-landskabsstyrelsen.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: HTML og PDF på retsinformation.dk er en regel i registeret. At styrelsens egen hjemmeside er inaktiv, er ikke kontrolleret.",
+   "dommer_grund": "Intet citat at bedømme; værdien beror på en registerregel.",
+   "tredje_grund": "Ingen citeret tekst viser HTML og PDF, eller at egen hjemmeside er inaktiv; værdien bygger på en registerregel, som ikke afgøres her. Efter JUDGE.md sænker dommen ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2147",
+   "hvor": "sty-by-og-landskabsstyrelsen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3142",
+   "hvor": "kant min-miljoe|ressortansvar|sty-by-og-landskabsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3341",
+   "hvor": "kant sty-by-og-landskabsstyrelsen|udsteder|vejl-planloven-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2200",
+   "hvor": "sty-landbrugsstyrelsen.tidligere_navne[NaturErhvervstyrelsen]",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Omdøbningen fra NaturErhvervstyrelsen er vist. Slutdatoen 31/1/2017 er ikke set på en officiel side.",
+   "dommer_grund": "Navnet er vist, men periodens slutdato 31. januar 2017 står ingen steder.",
+   "tredje_grund": "Navn og omdøbning er vist, det bærer et tidligere navn efter BRIEF.md. Slutdatoen 31/1/2017 står på ingen læst officiel side; sidedetalje, ikke modsagt.",
+   "tredje_citat": "Overalt i bekendtgørelsen ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen«"
+  },
+  {
+   "id": "a17-2201",
+   "hvor": "sty-landbrugsstyrelsen.tidligere_navne[Landbrugs- og Fiskeristyrelsen (2017-udgaven, LFST)]",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Navnet og ophøret i 2017 er vist. Startdatoen 1/2/2017 er ikke set på en officiel side.",
+   "dommer_grund": "Navnet og ophøret i 2017 er vist, men periodens startdato 1. februar 2017 står ingen steder.",
+   "tredje_grund": "Navn og ophør i 2017 er vist. Startdatoen 1/2/2017 står kun på lex.dk, som ikke er belæg; sidedetalje, ikke modsagt.",
+   "tredje_citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+  },
+  {
+   "id": "a17-2203",
+   "hvor": "sty-landbrugsstyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2204",
+   "hvor": "sty-landbrugsstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3155",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|sty-landbrugsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Styrelsen blev ikke som helhed omdøbt til SGAV: opgaverne blev delt mellem SGAV og Landbrugs- og Fiskeristyrelsen. BEK 1086/2024 ændrer kun navnet i én bekendtgørelse.",
+   "tredje_grund": "Rettelsen står: styrelsen blev ikke som helhed omdøbt til SGAV; opgaverne blev delt mellem to styrelser.",
+   "tredje_citat": "Landbrugsstyrelsens opgaver er overgået til: Styrelsen for Grøn Arealomlægning og Vandmiljø Landbrugs- og Fiskeristyrelsen"
+  },
+  {
+   "id": "a17-2215",
+   "hvor": "sty-naturstyrelsen.tidligere_navne[Skov- og Naturstyrelsen]",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Navnet og overgangen til Naturstyrelsen pr. 1/1/2011 er vist. Startåret 1987 har intet citat.",
+   "dommer_grund": "Startåret 1987 er ikke vist; bekendtgørelsen om opgaver til Skov- og Naturstyrelsen er dateret december 1986.",
+   "tredje_grund": "Navn og overgang til Naturstyrelsen er vist. Startåret 1987 står på ingen officiel side; BEK 844 af 11/12/1986 nævner allerede styrelsen, men udelukker ikke start 1/1/1987.",
+   "tredje_citat": "Skov- og Naturstyrelsen (fra 1. januar 2011 Naturstyrelsen)"
+  },
+  {
+   "id": "a17-2216",
+   "hvor": "sty-naturstyrelsen.tidligere_navne[By- og Landskabsstyrelsen (delvis forgænger)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2217",
+   "hvor": "sty-naturstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Resolutionen nævner ikke Naturstyrelsen; styrelsen selv daterer overførslen til 25/9/2024. 'Administrativt oprettet' har intet citat.",
+   "dommer_grund": "Ressortoverførslen er vist, men intet citat bærer, at styrelsen er administrativt oprettet, altså selve oprettelsesgrundlaget.",
+   "tredje_grund": "Sænkningen til delvist står: overførslen er vist, men ingen officiel tekst siger, at styrelsen er 'administrativt oprettet', som er selve hjemmelspåstanden.",
+   "tredje_citat": "Naturstyrelsen er i forbindelse med en ressortomlægning overført til Ministeriet for Natur og Dyrevelfærd den 25. september 2024."
+  },
+  {
+   "id": "a17-2218",
+   "hvor": "sty-naturstyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2219",
+   "hvor": "sty-naturstyrelsen.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ingen API fundet' handlede om søgningen og er fjernet. Sætningen om Høringsportalen har intet citat.",
+   "tredje_grund": "Rettelsen står: 'Ingen API fundet' var en søgebemærkning. Sætningen om Høringsportalen har fortsat intet citat.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2220",
+   "hvor": "sty-naturstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3156",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|sty-naturstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3145",
+   "hvor": "kant min-miljoe|ressortansvar|sty-planstyrelsen",
+   "finder": "delvist",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "oprettelsen ved planreformen, nedlæggelsen i 1992 og Landsplanafdelingens placering i departementet",
+   "begrundelse": "Planstyrelsen under Miljøministeriet og virke frem til 1992 er vist. Oprettelsen, nedlæggelsen og Landsplanafdelingens placering er ikke. Sætningen 'nedlagt pr. 2026-10-28' siger noget andet end 1992.",
+   "dommer_grund": "Relationen er vist: Miljømin.-bekendtgørelse om Planstyrelsen 1986 og virke til 1992. Oprettelsesår og Landsplanafdelingens placering er sidedetaljer.",
+   "tredje_grund": "Relationen 1986-1992 er vist. Ikke vist: oprettelse ved planreformen (1975/77), nedlæggelse 1992, Landsplanafdelingens placering. 'Nedlagt pr. 2026-10-28' strider mod 1992 og bør ud.",
+   "tredje_citat": "Afgørelser og vejledende udtalelser fra Planstyrelsen, som Planstyrelsen udsendte fra 1986 til oktober 1992."
+  },
+  {
+   "id": "a17-2384",
+   "hvor": "vejl-landzoneadministration.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2385",
+   "hvor": "vejl-landzoneadministration.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2386",
+   "hvor": "vejl-landzoneadministration.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2387",
+   "hvor": "vejl-landzoneadministration.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2388",
+   "hvor": "vejl-landzoneadministration.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2389",
+   "hvor": "vejl-landzoneadministration.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "haand": "status: ophævet 2018-07-17 ved https://www.retsinformation.dk/eli/retsinfo/2019/10076"
+  },
+  {
+   "id": "a17-2664",
+   "hvor": "kant vejl-landzoneadministration|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3395",
+   "hvor": "kant min-miljoe|udsteder|vejl-landzoneadministration",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2393",
+   "hvor": "vejl-lokalplanlaegning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2394",
+   "hvor": "vejl-lokalplanlaegning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2395",
+   "hvor": "vejl-lokalplanlaegning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2396",
+   "hvor": "vejl-lokalplanlaegning.opdatering",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "'Ikke opdateret siden 2009' hviler på, at 2009-teksten fortsat står som gældende.",
+   "dommer_grund": "Versionshistorikken er vist, men ingen tekst siger, at vejledningen ikke er opdateret siden 2009.",
+   "tredje_grund": "Siden viser 2009-udgaven og status Valid, men ingen tekst siger 'ikke opdateret siden 2009'. Frekvensen bør erstattes af datoerne.",
+   "tredje_citat": "Redaktionen er afsluttet den 18. juni 2009"
+  },
+  {
+   "id": "a17-2666",
+   "hvor": "kant vejl-lokalplanlaegning|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2667",
+   "hvor": "kant vejl-lokalplanlaegning|henviser_til|plan-lokalplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3266",
+   "hvor": "kant min-miljoe|udsteder|vejl-lokalplanlaegning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2426",
+   "hvor": "vejl-planloven-vejledninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2429",
+   "hvor": "vejl-planloven-vejledninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2430",
+   "hvor": "vejl-planloven-vejledninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'ad hoc' er et frekvensord uden kilde, og 'udskrift juli 2026' og 'udskrift januar 2026' var arbejdsbemærkninger.",
+   "tredje_grund": "Rettelsen står: ingen side siger 'ad hoc', og 'udskrift juli/januar 2026' var arbejdsbemærkninger.",
+   "tredje_citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922"
+  },
+  {
+   "id": "a17-3352",
+   "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-planloven-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "1) The shared WebSearch limit (200 per turn) was used up: my 3 attempts were refused and no search ran. The delvist and baerer-ikke results rest only on addresses already in data or on fetched pages, and were not worked around. 2) ft.dk answered 403, so it was closed for the rest of this batch. elov.dk betaenkning gave 404. byplanlab PDF returned a page without 'Planstyrelsen'. 3) a17-1650 is an empty 'identifikatorer' field in the batch: there is no value a quote can carry (put as baerer-ikke). Empty fields should be filtered out of later batches. 4) a17-1648 (url on lex.dk) is a source the brief bans as evidence: a claim whose value is a lex.dk address needs its own rule. 5) Node vejl-landzoneadministration is status aktiv, but the 2002 guide was replaced by VEJ 10076 (haand set on a17-2389; the date 2018-07-17 rests on the VEJ 10076 revision table '1.0.0 17/7 2018'; VEJ 9563 carries a historic mark of 2019-11-27, so the orchestrator should check which date the registry wants). 6) a17-3145: the edge says Planstyrelsen was abolished in 1992 and also 'nedlagt pr. 2026-10-28'; I recall the node note saying the abolition date is unknown, not re-checked. The 1992 abolition has no direct quote. 7) Holder results with a side detail that has no quote (named in begrundelse): a17-1647, 2144, 2200, 2201, 2215, 2396. a17-2217 is rettet on the transfer date, but 'administrativt oprettet' has no quote; the orchestrator may judge that rettelse too strict (the original wording is not directly contradicted). 8) The primary working directory given to me (.wt-eval2/legoleze) differs from the MAIN paths in the task; I wrote to the MAIN paths as the task says.",
+  "judge": "Per finder outcome: holder 43 baerer / 5 delvist; rettet 8 / 1; delvist 1 delvist / 1 baerer; baerer-ikke 2 / 2 baerer-ikke; kunne-ikke 3 baerer-ikke. undersoegt nej: 0.\n\nWrongly lowered: min-miljoe ressortansvar sty-planstyrelsen. The relation is shown (1986 order with Miljømin. reference, activity until 1992); only side details are missing.\n\nMost serious:\n(1) sty-naturstyrelsen.hjemmel: the finder's own begrundelse says 'Administrativt oprettet' has no quote, yet the new value keeps it. The adgang note does the same with the Høringsportalen sentence (judged baerer as a side detail).\n(2) sty-by-og-landskabsstyrelsen.hjemmel asserts county tasks and a June 2010 decision that no quote shows.\n(3) Former-name periods with unshown start or end dates: NaturErhvervstyrelsen, LFST 2017, Skov- og Naturstyrelsen 1987 (an order to it is dated December 1986).\n(4) vejl-lokalplanlaegning.opdatering 'ikke opdateret siden 2009' is an absence no text states.\n(5) Kept as baerer but unshown examples: min-groen-trepart.dokumenttyper names a 'Vejledning om konditionalitet 2025' no quote shows; the date of BEK 580 in opdatering is not shown.\n\nNot checked: nothing fetched, so the /pdf URL values were judged from the ELI page without the /pdf suffix.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the final verdicts for all 64 claims. upheld/restored cover the 21 entries in dom2.json; \"upheld\" includes corrections (rettet) that stand, not only lowerings.\n\nRestored a17-2200, a17-2201, a17-2215 (former names): only because BRIEF.md lets name plus merger or rename carry the claim. The exact dates (31/1/2017, 1/2/2017, start year 1987) are on no official page I searched; 1/2/2017 is only on lex.dk. Trim or mark those dates. JUDGE.md lacks this rule, so judges will lower such claims again.\n\na17-1149, a17-1649, a17-2146 are upheld only as \"no quote exists\": they are registry-rule claims and, per JUDGE.md, must not be lowered on this basis.\n\na17-3145: the edge text holds \"Instansen er nedlagt pr. 2026-10-28\" next to a 1992 closure. It looks like a working note and reads as false; remove it. The 1975/77 creation, 1992 closure and Landsplanafdelingen placement have no quote.\n\na17-1650: the field has no value but is marked verificeret.\n\na17-2219: the Høringsportalen sentence still has no quote.\n\na17-2144: the clause about tasks taken over from the amter has no source.\n\nMethod: fetched nothing; searched only cached pages (12838 of 13360 converted to text), so \"not found\" means not found in the cache."
+ }
+}

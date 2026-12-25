@@ -1,0 +1,317 @@
+[
+ {
+  "hvor": "kant org-dbi|udsteder|bv-dbi-vejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden-bygningsfornyelse",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|kilde-brs-dk",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-miljoeportal|henviser_til|lov-naturbeskyttelsesloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-tilbudsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|naevn-klagenaevnet-for-udbud",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|implementerer_EU|eu-dir-2007-66",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-klagenaevn-for-udbud-loven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-miljoeportal",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-klagenaevn-for-udbud-loven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-klagenaevn-for-udbud-loven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.adgang",
+  "dom": "delvist",
+  "grund": "CC0 1.0-licensen, dkjord-7 som downloadkilde, ændret Arealeditering-adresse og kravet fra 1/5-2027 vises intet sted."
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-danva.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dbi.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "bv-dbi-vejledninger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Molio-produktkoderne dbvr<nr> vises ikke i nogen af kilderne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "bv-dbi-vejledninger.opdatering",
+  "dom": "delvist",
+  "grund": "2009-udgaverne af 001/002 og klausulen fjernet i 2011 efter tilsagn til Konkurrencerådet vises intet sted.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-miljoeportal.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg: miljoeportal.dk svarer 403, så adressen er ikke kontrolleret.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-miljoeportal.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg: URN-formen vises ikke, og datakatalogets sider er tomme uden scripts.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+  "dom": "delvist",
+  "grund": "Forsidens liste over seneste kendelser, værdien HTML og datoen 22/9/2026 er ikke vist; kun PDF og årsberetninger.",
+  "undersoegt": "ja"
+ }
+]

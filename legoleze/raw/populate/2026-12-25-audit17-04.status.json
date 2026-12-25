@@ -1,0 +1,427 @@
+[
+ {
+  "id": "a17-1041",
+  "hvor": "kilde-ast-tilsynsudtalelser.tidligere_navne[Statsforvaltningens tilsynsudtalelser (kommunaltilsynet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1042",
+  "hvor": "kilde-ast-tilsynsudtalelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Regionslovens paragraffer manglede og stod som ikke efterprøvet; tilsynet står i §§ 30-31."
+ },
+ {
+  "id": "a17-1044",
+  "hvor": "kilde-ast-tilsynsudtalelser.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3314",
+  "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-tilsynsudtalelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1045",
+  "hvor": "kilde-at-dk.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1046",
+  "hvor": "kilde-at-dk.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side kalder de tre typer vejledende; bindende sat til ukendt."
+ },
+ {
+  "id": "a17-1047",
+  "hvor": "kilde-at-dk.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1048",
+  "hvor": "kilde-at-dk.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten havde en bemærkning om skrabning og et internt node-id; værdierne holder."
+ },
+ {
+  "id": "a17-1268",
+  "hvor": "lov-arbejdsmiljoeloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1269",
+  "hvor": "lov-arbejdsmiljoeloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1272",
+  "hvor": "lov-arbejdsmiljoeloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Versionshistorikken indeholdt en note om en udskrift; hyppigheden var sat uden belæg og er skrevet som datoer."
+ },
+ {
+  "id": "a17-2740",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-eksplosiv-atmosfaere",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2743",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kraeftrisiko",
+  "udfald": "rettet",
+  "begrundelse": "BEK 582/2026 henviser til LBK 442/2026, ikke 1108/2025, og indledningen nævner paragrafferne.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2748",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-tekniske-hjaelpemidler-anvendelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2749",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-unges-arbejde",
+  "udfald": "rettet",
+  "begrundelse": "Hjemlen er ikke kun kap. 10; indledningen nævner også § 17, stk. 3, § 39, § 46 og § 84.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2750",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-vibrationer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2751",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|naevn-arbejdsmiljoeklagenaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2752",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere",
+  "udfald": "rettet",
+  "begrundelse": "§ 21, stk. 2, er gældende lov, ikke kun et lovforslag fra 2023.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2753",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|org-bfa-bygge-og-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2756",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|sty-arbejdstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "Noten om kun sekundærkilder fjernet; § 77 a står i loven. Ministerienavnet skrevet som i § 70.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2757",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2988",
+  "hvor": "kant lov-arbejdsmiljoeloven|implementerer_EU|eu-dir-1989-391",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om faglig viden fjernet; loven nævner selv direktivet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3047",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-arbejdsmiljoeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1750",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1751",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger bindende eller vejledende; bindende sat til ukendt for alle tre typer."
+ },
+ {
+  "id": "a17-1753",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg",
+    "citat": "Her finder du en oversigt over råd, nævn og udvalg på ministeriets område."
+   },
+   {
+    "url": "https://www.bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg",
+    "citat": "Arbejdsmiljøklagenævnet ATP's Ankenævn"
+   },
+   {
+    "url": "https://bm.dk/",
+    "citat": "Beskæftigelses- og Ligestillingsministeriet Holmens Kanal 20"
+   }
+  ]
+ },
+ {
+  "id": "a17-3049",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-arbejdsmiljoeklagenaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3273",
+  "hvor": "kant naevn-arbejdsmiljoeklagenaevnet|udsteder|kilde-ast-amkn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2118",
+  "hvor": "sty-ankestyrelsen.tidligere_navne[Statsforvaltningen (tilsynsfunktionen; forgænger med eget opslag i registeret: org-statsforvaltningen)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet indeholdt en intern bemærkning om et andet opslag.",
+  "haand": "Fjern det gamle navn med den interne bemærkning; det rettede navn er 'Statsforvaltningen (tilsynsfunktionen)'.",
+  "ny_hvor": [
+   "sty-ankestyrelsen.tidligere_navne[Statsforvaltningen (tilsynsfunktionen)]"
+  ]
+ },
+ {
+  "id": "a17-2119",
+  "hvor": "sty-ankestyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Uafhængigheden gælder kun i tilsynet; § 76 handler om koordinering, offentliggørelsen står i forretningsordenens § 20."
+ },
+ {
+  "id": "a17-2120",
+  "hvor": "sty-ankestyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Principafgørelser er bindende, ikke blandet; for almindelige afgørelser siger ingen side bindende."
+ },
+ {
+  "id": "a17-2121",
+  "hvor": "sty-ankestyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten sluttede med en arbejdsbemærkning om et ukendt API."
+ },
+ {
+  "id": "a17-2122",
+  "hvor": "sty-ankestyrelsen.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Nummerering, KEN og journalnummer ses. Løbenumrene 338 og 342 står kun i filnavne, ikke i teksten.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "citat": "KEN nr 10072 af 19/12/2023 (Gældende)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "citat": "Journalnummer: 23­4643"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "citat": "59-16: Retssikkerhedslovens almindelige regler om klage gælder også for Udbetaling Danmarks afgørelser."
+   }
+  ],
+  "mangler": "Løbenummeret på tilsynsudtalelser i udtalelsesdatabasen (nr. 338 og 342)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/api/pdf/241255",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "https://www.ast.dk/Media/639306728128011668/541_koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud.pdf",
+   "https://www.ast.dk/Media/639293806299958284/535_frederikshavn-kommune-praksis-for-placering-af-borgere-i-ikke-godkendte-tilbud-ud-over-den-lovbestemte-maksimale-udstraekning-paa-tre-uger.pdf",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/aug/en-kommunes-kolonihaveindsats"
+  ],
+  "haand": "Fjern 'gældende pr. udskrift 27/12/2025' fra teksten."
+ },
+ {
+  "id": "a17-2124",
+  "hvor": "sty-ankestyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen"
+   },
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+   }
+  ]
+ },
+ {
+  "id": "a17-3043",
+  "hvor": "kant sty-ankestyrelsen|klageinstans|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "§ 58 c omfatter også § 62 a, stk. 4, § 74 a og § 86, stk. 8, 1. pkt.; de stod som ikke efterprøvet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3168",
+  "hvor": "kant min-social|ressortansvar|sty-ankestyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen pr. 28/10/2026 er ikke set."
+ },
+ {
+  "id": "a17-3174",
+  "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|sty-ankestyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Ministeren er ikke afskåret fra sagen; det er normalt en forudsætning. § 47, stk. 2, om forskrifter findes.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3187",
+  "hvor": "kant sty-ankestyrelsen|tilsyn|kommune-redningsberedskaber",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet Frederiksborg Brand & Redning har intet citat; kommunens PDF gav 404."
+ },
+ {
+  "id": "a17-3188",
+  "hvor": "kant sty-ankestyrelsen|tilsyn|region-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3312",
+  "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-amkn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2125",
+  "hvor": "sty-arbejdstilsynet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2126",
+  "hvor": "sty-arbejdstilsynet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "BEK 602 er ikke blandt de 19, og bekendtgørelserne udstedes af Arbejdstilsynet. Flere typer var sat bindende/vejledende uden belæg."
+ },
+ {
+  "id": "a17-2127",
+  "hvor": "sty-arbejdstilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Formen ÅÅÅÅ-NNNNN passer ikke på 2025-142269, der har seks cifre."
+ },
+ {
+  "id": "a17-2128",
+  "hvor": "sty-arbejdstilsynet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at ændringer typisk kommer 1/1 og 1/7."
+ },
+ {
+  "id": "a17-2129",
+  "hvor": "sty-arbejdstilsynet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "citat": "§ 70. Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet og består af en central afdeling samt et antal lokale afdelinger."
+   },
+   {
+    "url": "https://bm.dk/",
+    "citat": "Ministeriets styrelser Arbejdstilsynet"
+   }
+  ]
+ },
+ {
+  "id": "a17-2500",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|delegation|sty-arbejdstilsynet",
+  "udfald": "delvist",
+  "begrundelse": "Offshore-delegationen ses. For arbejdsmiljøloven ses ingen delegation; § 73 bemyndiger kun ministeren til at delegere.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1354",
+    "citat": "§ 2. Hvor beskæftigelsesministeren i henhold til offshoresikkerhedsloven tillægges beføjelser, udøver Arbejdstilsynet disse beføjelser på ministerens vegne, jf. dog stk. 2."
+   }
+  ],
+  "mangler": "Delegation af ministerens beføjelser efter arbejdsmiljøloven",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2019/1354",
+   "https://www.retsinformation.dk/eli/lta/2026/442",
+   "https://www.retsinformation.dk/eli/lta/2025/243",
+   "https://www.retsinformation.dk/api/pdf/225967"
+  ],
+  "haand": "Overvej at fjerne '(og arbejdsmiljøloven)' fra beskrivelsen."
+ },
+ {
+  "id": "a17-3189",
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|eu-dir-2006-42",
+  "udfald": "rettet",
+  "begrundelse": "Overdragelsen skete 1. december 2018, ikke i efteråret.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3190",
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|eu-reg-2006-1907",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3319",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-eksplosiv-atmosfaere",
+  "udfald": "rettet",
+  "begrundelse": "BEK 478/2003 er ikke afløst, men ændret ved BEK 1878/2023.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3320",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-faste-arbejdssteder",
+  "udfald": "rettet",
+  "begrundelse": "Kildeangivelsen Virk.dk fjernet; Arbejdstilsynets egen side viser udstedelsen (BEK 607/2026).",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3322",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-kraeftrisiko",
+  "udfald": "holder",
+  "begrundelse": "Det citerede regelliste-navn er set på Arbejdstilsynets engelske side."
+ },
+ {
+  "id": "a17-3326",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-udvinding-mineralske-materialer",
+  "udfald": "rettet",
+  "begrundelse": "Kildeangivelsen Lovguiden fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3329",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-bygge-og-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3331",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-vejledninger",
+  "udfald": "rettet",
+  "begrundelse": "Kun 12 af de 14 trådte i kraft 15/12/2025.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2332",
+  "hvor": "vejl-at-vejledninger.tidligere_navne[Ældre At-vejledninger med bogstav-/talnummerering (ca. 180, langt de fleste ophævet 15/12/2025)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2333",
+  "hvor": "vejl-at-vejledninger.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2334",
+  "hvor": "vejl-at-vejledninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2335",
+  "hvor": "vejl-at-vejledninger.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: adgang til dokumenter på retsinformation.dk (ELI, PDF, HTML) følger registerets regel; batchen har ingen regel_kandidat."
+ },
+ {
+  "id": "a17-2336",
+  "hvor": "vejl-at-vejledninger.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2337",
+  "hvor": "vejl-at-vejledninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoter (Lovguiden, ikke efterprøvet) fjernet; 1/7-udstedelsen gjaldt bekendtgørelser, ikke vejledningerne."
+ },
+ {
+  "id": "a17-2641",
+  "hvor": "kant vejl-at-vejledninger|henviser_til|lov-arbejdsmiljoeloven",
+  "udfald": "holder"
+ }
+]

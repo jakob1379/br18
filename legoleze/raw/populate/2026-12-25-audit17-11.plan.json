@@ -1,0 +1,569 @@
+{
+ "batch": "11",
+ "plan": [
+  {
+   "id": "a17-0015",
+   "hvor": "bek-almen-drift.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Hjemlen manglede §§ 13, 31, 42 og 51 i lov om leje af almene boliger (LBK 928/2019), som indledningen også nævner.",
+   "tredje_grund": "Indledningen nævner også lejelovens §§ 13, 31, 42 og 51; den gamle hjemmel udelod dem.",
+   "tredje_citat": "og § 13, § 31, § 42 og § 51 i lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019"
+  },
+  {
+   "id": "a17-0016",
+   "hvor": "bek-almen-drift.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0017",
+   "hvor": "bek-almen-drift.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2723",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-drift",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3056",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-drift",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3270",
+   "hvor": "kant min-social|udsteder|bek-almen-drift",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant sty-social-og-boligstyrelsen|udsteder|bek-almen-drift"
+   ],
+   "begrundelse": "Bekendtgørelsen er underskrevet i Social- og Boligstyrelsen efter delegation, ikke i ministeriet.",
+   "tredje_grund": "Underskrevet i Social- og Boligstyrelsen, ikke i ministeriet. Den nye kant bærer; den gamle skal fjernes.",
+   "tredje_citat": "Lise Aaen Kobberholm Astrid Damgaard Ravnsbæk Social- og Boligstyrelsen Social-, Bolig- og Ældremin."
+  },
+  {
+   "id": "a17-0022",
+   "hvor": "bek-almen-udlejning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0023",
+   "hvor": "bek-almen-udlejning.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lovtidendedatoen var 26/8, ikke 27/8/2024. Bemærkningen om en udskrift fra december 2025 var en søgenote.",
+   "tredje_grund": "Lovtidendedatoen er 26/8/2024, ikke 27/8. Bemærkningen om en udskrift var en søgenote.",
+   "tredje_citat": "2024-08-21 2024-08-26 2026-01-31 Valid 977 Lovtidende A 2024-08-26"
+  },
+  {
+   "id": "a17-0024",
+   "hvor": "bek-almen-udlejning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2637",
+   "hvor": "kant vejl-almen-vejledninger|henviser_til|bek-almen-udlejning",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt søgenoten om, at en opdatering af vejledningen ikke var set.",
+   "tredje_grund": "Henvisningen står i vejledningen. \"Ikke set opdateret\" var en søgenote, som ingen side bærer.",
+   "tredje_citat": "Reglerne om udlejning og anvisning af almene boliger findes i §§ 51-63 b-e og § 143 o og § 143 r i almenboligloven og bekendtgørelse om udlejning af almene boliger m.v."
+  },
+  {
+   "id": "a17-2725",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-udlejning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3058",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-udlejning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3271",
+   "hvor": "kant min-social|udsteder|bek-almen-udlejning",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant sty-social-og-boligstyrelsen|udsteder|bek-almen-udlejning"
+   ],
+   "begrundelse": "Bekendtgørelsen er underskrevet i Social- og Boligstyrelsen efter delegation, ikke i ministeriet. Lovtidendedatoen var 26/8, ikke 27/8/2024.",
+   "tredje_grund": "Underskrevet i styrelsen efter delegation (BEK 519/2023 § 8, stk. 1); Lovtidende 26/8/2024. Den gamle kant skal fjernes.",
+   "tredje_citat": "Lise Aaen Kobberholm Astrid Damgaard Ravnsbæk Social- og Boligstyrelsen Social-, Bolig- og Ældremin."
+  },
+  {
+   "id": "a17-0067",
+   "hvor": "bek-br18.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0068",
+   "hvor": "bek-br18.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2508",
+   "hvor": "kant bek-br18|henviser_til|bek-certificering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2509",
+   "hvor": "kant bek-br18|henviser_til|bv-build-anvisning-213",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt søgenoten \"faglig viden\"; § 251 og anvisningens indhold er nu belagt.",
+   "tredje_grund": "Står under § 251. Den gamle tekst hvilede på \"faglig viden\"; Be18 er vist på anvisninger.dk/sbi/213.",
+   "tredje_citat": "Eftervisning skal ske på grundlag af SBi-anvisning 213 Bygningers energibehov."
+  },
+  {
+   "id": "a17-2510",
+   "hvor": "kant bek-br18|henviser_til|bv-roercenter-anvisninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2511",
+   "hvor": "kant bek-br18|henviser_til|eu-dir-2015-1535",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten byggede på et filnavn og \"faglig viden\"; notifikationsfodnoten står i bekendtgørelsen.",
+   "tredje_grund": "Fodnoten bærer henvisningen; filnavn og \"faglig viden\" skulle ud. Forbehold: \"og ændringer af det notificeres\" rækker videre end fodnoten på BR18s titel; BEK 1673/2023 har ingen egen.",
+   "tredje_citat": "Bekendtgørelsen har som udkast været notificeret i overensstemmelse med Europa-Parlamentets og Rådets direktiv 2015/1535/EU"
+  },
+  {
+   "id": "a17-2512",
+   "hvor": "kant bek-br18|henviser_til|std-ds-418",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt søgenoten \"faglig viden\"; henvisningen står i BR18.",
+   "tredje_grund": "Står i § 256, nr. 1. Den gamle tekst hvilede på \"faglig viden\".",
+   "tredje_citat": "1) Ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes."
+  },
+  {
+   "id": "a17-2513",
+   "hvor": "kant bek-br18|henviser_til|std-ds-439",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2514",
+   "hvor": "kant bek-br18|henviser_til|std-ds-en-1717",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kravet om DS/EN 1717 står i § 407, stk. 3, ikke § 405.",
+   "tredje_grund": "Kravet står i § 407, stk. 3, ikke i § 405.",
+   "tredje_citat": "Sikring mod tilbagestrømning skal ske i overensstemmelse med DS/EN 1717 Sikring mod forurening af drikkevand i vandinstallationer"
+  },
+  {
+   "id": "a17-2515",
+   "hvor": "kant bek-br18|henviser_til|std-ds-standarder-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2688",
+   "hvor": "kant bek-br18|hjemmel_for|reg-byggesagsgebyr",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "dommer_grund": "Gældende § 39, stk. 2 siger 'fast gebyr', ikke 'mindre fast gebyr'; 'mindre' stammer fra ældre vejledning om småbygninger.",
+   "tredje_grund": "Vejledningen: byggelovens § 28 \"mindre, fast gebyr\" er udmøntet i BR18 § 39, og siden 2016 for alle sagstyper. § 39 selv skriver \"fast gebyr\"; gældende byggelov er ikke efterset.",
+   "tredje_citat": "kan kommunalbestyrelsen opgøre gebyrerne efter tidsforbrug eller opkræve et mindre, fast gebyr”. De nærmere regler er udmøntet i bygningsreglementets"
+  },
+  {
+   "id": "a17-3380",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3389",
+   "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|bek-br18",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bekendtgørelsen er underskrevet i styrelsen alene, ikke sammen med ministeriet.",
+   "tredje_grund": "Underskriftsstedet er styrelsen alene; ministeriet står kun i journallinjen. \"Sammen med ministeriet\" er ikke vist.",
+   "tredje_citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen Transport- og Boligmin.,"
+  },
+  {
+   "id": "a17-1059",
+   "hvor": "kilde-bygningsreglementet-dk.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1060",
+   "hvor": "kilde-bygningsreglementet-dk.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1061",
+   "hvor": "kilde-bygningsreglementet-dk.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Legacy-stien er ikke belagt (den prøvede adresse er død); bemærkningen om API og bulk var en søgenote.",
+   "tredje_grund": "Samme tekst ligger på /media/sgpdo2bl/ og /media/xiyls03n/. Ingen side viser samme dokument på legacy-stien; kun et dødt dev-link til en anden anvisning. \"API/bulk ikke set\" var søgenote.",
+   "tredje_citat": "Bygningsreglementets vejledning om vand"
+  },
+  {
+   "id": "a17-1062",
+   "hvor": "kilde-bygningsreglementet-dk.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siden viser datoversioner, men siger ikke, at opdateringer følger ændringsbekendtgørelser.",
+   "tredje_grund": "Siden viser datoversioner, men siger intet om, at de følger ændringsbekendtgørelser.",
+   "tredje_citat": "BR18 (Aktuelt) BR18 (1/7-31/12 2025) BR18 (1/1-30/6 2025) BR18 (1/7- 31/12 2024)"
+  },
+  {
+   "id": "a17-2138",
+   "hvor": "sty-bolig-og-planstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; sty-trafik-bygge-og-boligstyrelsen)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2139",
+   "hvor": "sty-bolig-og-planstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2140",
+   "hvor": "sty-bolig-og-planstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 176/2023 ændrer kun betegnelsen i én bekendtgørelse, ikke i regelsæt generelt.",
+   "tredje_grund": "BEK 176/2023 ændrer kun én bekendtgørelse. Forbehold: \"de enkelte regelsæt er siden ændret\" generaliserer stadig fra ét eksempel.",
+   "tredje_citat": "I bekendtgørelse nr. 1375 af 30. september 2022 om særlig støtte til almene boligorganisationers erhvervelse af erhvervsejendomme foretages følgende ændringer"
+  },
+  {
+   "id": "a17-2142",
+   "hvor": "sty-bolig-og-planstyrelsen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2143",
+   "hvor": "sty-bolig-og-planstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3101",
+   "hvor": "kant min-indenrigs-og-bolig|ressortansvar|sty-bolig-og-planstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "\"Pr. 28/10/2026\" var forkert; ministeriet blev nedlagt i december 2022.",
+   "tredje_grund": "Ministeriet blev nedlagt ved kgl. res. 15/12/2022; \"ressortansvar pr. 28/10/2026\" er forkert.",
+   "tredje_citat": "Det hidtidige Indenrigs- og Boligministerium nedlægges"
+  },
+  {
+   "id": "a17-2239",
+   "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Socialstyrelsen]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2240",
+   "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, eget opslag i registeret: sty-bolig-og-planstyrelsen)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2241",
+   "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2242",
+   "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2243",
+   "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2244",
+   "hvor": "sty-social-og-boligstyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 10/2026 stod i Lovtidende 7/1, ikke 8/1/2026. Intet viser, om spørgsmål og svar og høringsudkast er vejledende.",
+   "tredje_grund": "Lovtidende 7/1, ikke 8/1/2026. Ingen kilde i filen siger, at spørgsmål og svar eller høringsudkast er vejledende; \"ukendt\" er rigtigt.",
+   "tredje_citat": "2026-01-06 2026-01-07 2026-01-08 Valid 10 Lovtidende A 2026-01-07"
+  },
+  {
+   "id": "a17-2245",
+   "hvor": "sty-social-og-boligstyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2246",
+   "hvor": "sty-social-og-boligstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2247",
+   "hvor": "sty-social-og-boligstyrelsen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3207",
+   "hvor": "kant sty-social-og-boligstyrelsen|tilsyn|fond-danak",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt søgenoten \"søgeopsummering\"; tilsynet gælder efter § 4 DANAK's overholdelse af bestemte artikler.",
+   "tredje_grund": "Tilsynet gælder de nævnte krav (§ 4), ikke de delegerede opgaver generelt; \"søgeopsummering\" skulle ud.",
+   "tredje_citat": "Social- og Boligstyrelsen fører tilsyn med, at DANAK overholder kravene i 305/2011-forordningen artikel 40, stk. 3, og kravene i 2024/3110-forordningen artikel 43, stk. 3, og artikel 44."
+  },
+  {
+   "id": "a17-3381",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-byggevarer-cpr2011",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 10/2026 stod i Lovtidende 7/1, ikke 8/1/2026. BEK 1832/2025 er også underskrevet i styrelsen; søgenoten er fjernet.",
+   "tredje_grund": "Grundbekendtgørelsen er også underskrevet i styrelsen, og BEK 10/2026 stod i Lovtidende 7/1, ikke 8/1.",
+   "tredje_citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen Social- og Boligmin.,"
+  },
+  {
+   "id": "a17-3384",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "haand": "beskrivelse",
+   "begrundelse": "Sætningen om sm.dk og søgenoten er fjernet; styrelsen står som kilde også i 2026, mens ministeren offentliggør.",
+   "dommer_grund": "Styrelsen står kun som datakilde. Listerne offentliggøres ifølge teksten af boligministeren, 2026-listen på ministeriets domæne; udgiverrollen er ikke vist.",
+   "tredje_grund": "Udsteder er ikke vist: styrelsen står kun som datakilde (\"Kilde:\"), ministeren offentliggør, og 2026-listen er ministeriets. 2025-listen på sbst.dk siger også \"boligministeren\".",
+   "tredje_citat": "offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
+  },
+  {
+   "id": "a17-2253",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.tidligere_navne[Trafikstyrelsen]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2254",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2255",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 2118/2020 gjaldt boligområdet, ikke bolig- og byggeområdet; BR18 er ikke underskrevet sammen med ministeriet.",
+   "tredje_grund": "BEK 2118/2020 gjaldt boligområdet, ikke bolig- og byggeområdet. Medunderskrift fra ministeriet på BR18 er ikke vist.",
+   "tredje_citat": "Bekendtgørelse nr. 2118 af 11. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser samt klageadgang på boligområdet ophæves."
+  },
+  {
+   "id": "a17-2256",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2257",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2258",
+   "hvor": "sty-trafik-bygge-og-boligstyrelsen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2322",
+   "hvor": "vejl-almen-vejledninger.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2323",
+   "hvor": "vejl-almen-vejledninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2324",
+   "hvor": "vejl-almen-vejledninger.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2325",
+   "hvor": "vejl-almen-vejledninger.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2638",
+   "hvor": "kant vejl-almen-vejledninger|henviser_til|lov-almenboligloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3386",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Fix before apply or before more batches:\n1. a17-2254: from reading populate.py (apply not run), apply will stop with SystemExit, even though the claim is holder. \"Trafik- og Byggestyrelsen\" is also a former name on sty-trafikstyrelsen.\n2. Former names a17-2138 and a17-2240 to 2243 carry internal registry remarks and ids, and repeat the same predecessors (2138/2139; 2240/2241/2243). I left them holder; they need cleanup by hand.\n3. Brief/tool: `populate.py hosts` does not list redirect hosts. sbst.dk media redirects to cdn2.gopublic.dk and www.sm.dk to sm.dk, and both must be in allowed_domains.\n\nLeast sure:\n- a17-3270 and a17-3271: I moved the udsteder edge from min-social to sty-social-og-boligstyrelsen because both orders are signed in the agency (ny_hvor, old edge to be removed by hand).\n- a17-3384: rettet, but the minister publishes the lists and the agency is only named as data source. The udsteder edge itself is questionable, and min-social already has one.\n- a17-2244: \"vejledende\" for vejledninger rests on a guide from the predecessor agency (TBST) on bygningsreglementet.dk. FAQ and hearing drafts are set to \"ukendt\".\n\nFetch limits: ft.dk and admin.plst.dk answered 403 and were not retried. The sm.dk UA PDF cited for a17-3384 and a sm.dk parallel-society list PDF now return 404. The latter is still cited by the existing edges lov-almenboligloven hjemmel_for and min-social udsteder kilde-parallelsamfundslister, so those links are dead.\n\nWaiting on Retsinformation: none. WebSearch calls: about 19 of 40. Edited edge texts carry `haand: beskrivelse`, because the tool will not change verified edge text.",
+  "judge": "Finder outcomes: 41 holder, 19 rettet, no lowerings, so 0 undersoegt \"nej\". Verdicts: holder 40 baerer and 1 delvist; rettet 18 baerer and 1 delvist.\n\nDelvist:\n1. bek-br18 -> reg-byggesagsgebyr says \"mindre fast gebyr\". The current § 39, stk. 2 says \"fast gebyr\"; \"mindre\" comes from older guidance about small buildings.\n2. SBST -> kilde-parallelsamfundslister (udsteder): SBST is shown only as the data source. The text says the minister publishes the lists, and the 2026 list is on the ministry's domain.\n\nPassed as baerer but should be cleaned up:\n- vejl-almen-vejledninger -> bek-almen-udlejning: the claim dates the guide 11/07/2024 (the PDF says July 2024), before BEK 977 of 21/08/2024. The guide names the order without a number.\n- SBST tidligere_navne (a17-2241) says the name was changed \"i regelsæt\" from 27/2/2023. Only one order (BEK 176/2023) shows this, and the finder corrected the same overstatement in a17-2140.\n- SBST dokumenttyper: by the finder's own note, the \"vejledende\" evidence is a guide from a predecessor agency.\n- \"pr. september 2025\" (a17-2247) and the materialebank URL (a17-2246) appear in no evidence. Both are side details.\n\nJudged only from the findings and review files; status file not opened, no web pages fetched.",
+  "third": "Counting: baerer/delvist/baerer_ikke are all 60 claims of the batch after the third reading (the judge had 58/2/0). Upheld/restored cover the 20 claims read again (19 rettet, 1 judge-only lowering).\n\na17-3384 (upheld as delvist): the agency is shown only as data source (\"Kilde:\"). The minister publishes the lists and the 2026 list is the ministry's. The corrected edge text should not go in as a verified udsteder edge.\n\na17-2688 (restored): \"mindre, fast gebyr\" rests on the July 2018 guide quoting byggelovens § 28. BR18 § 39 itself says \"fast gebyr\". The current byggelov was not checked. Dropping \"mindre\" would be more precise.\n\nTwo corrections still say more than the quotes show:\n- a17-2511: \"og ændringer af det notificeres\". The notification footnote sits on BR18's title, and BEK 1673/2023 has none of its own.\n- a17-2140: \"de enkelte regelsæt er siden ændret\" generalises from one order (BEK 176/2023).\n\na17-3270 and a17-3271: the old min-social udsteder edges must be removed by hand.\n\nNothing was fetched; only cached copies were read. All 20 quotes in dom2 were matched against the cached page text."
+ }
+}

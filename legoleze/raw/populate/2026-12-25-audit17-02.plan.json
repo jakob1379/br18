@@ -1,0 +1,591 @@
+{
+ "batch": "02",
+ "plan": [
+  {
+   "id": "a17-1123",
+   "hvor": "kilde-fob-database.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1124",
+   "hvor": "kilde-fob-database.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet fundet sted siger, om beretningen er bindende eller vejledende; den værdi er sat til ukendt. Udtalelser kan ikke ændre myndighedernes afgørelser.",
+   "tredje_grund": "Kun beretningens 'vejledende' er ændret til 'ukendt'. Hverken § 11 (citatet) eller ombudsmandens sider og beretningen 2025 kalder beretningen vejledende eller bindende.",
+   "tredje_citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+  },
+  {
+   "id": "a17-1125",
+   "hvor": "kilde-fob-database.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkninger om søgningen er fjernet, og sammenfaldet med FOB 2009 4-6 er bekræftet på samme titel.",
+   "tredje_grund": "Værdierne er uændrede. Kun arbejdsbemærkninger er fjernet: 'efter alt at dømme' er afklaret (samme titel og nummer 2009 4-6), og 'API, RSS og bulk er ikke set' er ikke et faktum. Find viden siger 'Tilsynsrapporter', ikke inspektionsrapporter.",
+   "tredje_citat": "Socialt nævn skulle realitetsbehandle klage over manglende partshøring i inddrivelsessag"
+  },
+  {
+   "id": "a17-1126",
+   "hvor": "kilde-fob-database.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1127",
+   "hvor": "kilde-fob-database.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at udtalelserne udgives løbende, eller at de er statiske; teksten viser nu daterede eksempler, og at opfølgninger kan tilføjes.",
+   "tredje_grund": "'statisk' modsiges af citatet. Intet ombudsmandssted i cachen siger, at udtalelser udgives løbende; frekvensordet har intet citat, og de daterede eksempler træder i stedet.",
+   "tredje_citat": "Opfølgning 04-04-2025 Opfølgning er tilføjet i den vedhæftede PDF."
+  },
+  {
+   "id": "a17-2583",
+   "hvor": "kant kilde-fob-database|henviser_til|lov-forvaltningsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om faglig viden er erstattet af et eksempel.",
+   "tredje_grund": "Ingen sænkning: den gamle tekst bar kun arbejdsbemærkningen 'faglig viden'; det nye eksempel står ordret.",
+   "tredje_citat": "Dermed er Væksthus Nordjylland også omfattet af forvaltningslovens § 1, stk. 2, nr. 2."
+  },
+  {
+   "id": "a17-2584",
+   "hvor": "kant kilde-fob-database|henviser_til|lov-miljoeoplysningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2585",
+   "hvor": "kant kilde-fob-database|henviser_til|lov-offentlighedsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1194",
+   "hvor": "kilde-pkn-afgoerelser.tidligere_navne[Natur- og Miljøklagenævnets afgørelser (plansager)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1195",
+   "hvor": "kilde-pkn-afgoerelser.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1196",
+   "hvor": "kilde-pkn-afgoerelser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ingen kilde bruger ordene bindende eller vejledende; det bindende vises af afgørelsens retsvirkning, det vejledende af at PKNO bruges til at orientere."
+  },
+  {
+   "id": "a17-1197",
+   "hvor": "kilde-pkn-afgoerelser.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1198",
+   "hvor": "kilde-pkn-afgoerelser.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1199",
+   "hvor": "kilde-pkn-afgoerelser.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Egne retlige slutninger og den uafklarede bemærkning er fjernet; tilbage står ophavsretslovens ordlyd.",
+   "tredje_grund": "Loven nævner hverken Planklagenævnets afgørelser, kortbilag eller årsberetninger. 'afgørelserne er omfattet' og kortbilagseksemplet er egne retlige slutninger; ingen side i cachen oplyser vilkår for nævnets afgørelser.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1200",
+   "hvor": "kilde-pkn-afgoerelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Afgørelserne er ikke uforanderlige: åbenlyse skrivefejl kan berigtiges (forretningsordenens § 7, stk. 3).",
+   "tredje_grund": "'statiske afgørelser' er forkert: efter § 7, stk. 3, kan skrivefejl berigtiges, og den berigtigede afgørelse træder i stedet for den oprindelige.",
+   "tredje_citat": "Formanden kan til enhver tid berigtige åbenlyse skrivefejl i nævnsafgørelser"
+  },
+  {
+   "id": "a17-2602",
+   "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-miljoevurderingsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Screeningsafgørelser om visse projekter på havet påklages til Energiklagenævnet, ikke til MFKN.",
+   "tredje_grund": "Den gamle tekst sender alle § 21-afgørelser til MFKN. BEK 576/2025 § 1 (gældende, i kraft 1/7-2025) sender screeningsafgørelser for havprojekter omfattet af § 17, stk. 4, nr. 1 og 2, til Energiklagenævnet.",
+   "tredje_citat": "vedrørende projekter på havet omfattet af § 17, stk. 4, nr. 1 og 2 kan påklages til Energiklagenævnet, for så vidt angår retlige spørgsmål."
+  },
+  {
+   "id": "a17-2603",
+   "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "§ 60, stk. 1 er vist i planloven, ikke i en afgørelse."
+  },
+  {
+   "id": "a17-3280",
+   "hvor": "kant naevn-planklagenaevnet|udsteder|kilde-pkn-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3367",
+   "hvor": "kant sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Fjern bemærkningen 'forside set' fra kantens beskrivelse.",
+   "mangler": "Intet citat viser, at sekretariatet offentliggør afgørelserne eller udgiver kilden.",
+   "begrundelse": "Nævnenes Hus er vist som sekretariat, men efter forretningsordenen er det nævnet, der offentliggør afgørelserne.",
+   "dommer_grund": "§ 8 siger, at nævnet selv offentliggør afgørelserne; § 2 viser kun Nævnenes Hus som sekretariat. Intet viser, at sekretariatet offentliggør eller udgiver dem.",
+   "tredje_grund": "Ingen side siger, at sekretariatet/Nævnenes Hus offentliggør afgørelserne eller udgiver eller driver portalen; § 8 lægger offentliggørelsen hos nævnet. Årsberetningen 2022 viser kun, at Nævnenes Hus arbejder med forbedring af portalen. 'sandsynlig' er rimelig; 'forside set' skal ud.",
+   "tredje_citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form"
+  },
+  {
+   "id": "a17-1473",
+   "hvor": "lov-miljoevurderingsloven.tidligere_navne[Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1474",
+   "hvor": "lov-miljoevurderingsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1475",
+   "hvor": "lov-miljoevurderingsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2620",
+   "hvor": "kant lov-miljoevurderingsloven|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2879",
+   "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|naevn-planklagenaevnet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Screeningsafgørelser efter § 21 om visse projekter på havet påklages til Energiklagenævnet, ikke til MFKN.",
+   "tredje_grund": "Den gamle tekst sender al screening efter § 21 til MFKN; BEK 576/2025 gør en undtagelse for visse havprojekter. Resten af teksten er uændret.",
+   "tredje_citat": "vedrørende projekter på havet omfattet af § 17, stk. 4, nr. 1 og 2 kan påklages til Energiklagenævnet, for så vidt angår retlige spørgsmål."
+  },
+  {
+   "id": "a17-2880",
+   "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|sty-energistyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Ændringen af § 17, stk. 4, nr. 2 skete ved lov nr. 499/2025, ikke lov nr. 612/2024. Delegationen står i BEK nr. 244/2026; Hesselø viser kun miljøvurdering af planen.",
+   "tredje_grund": "Ændringen af § 17, stk. 4, nr. 2, skete ved lov nr. 499/2025, ikke 612/2024. ens.dk viser kun miljøvurdering af planen for Hesselø, ikke af anlæg. OBS: den nye teksts BEK 244/2026 står på Retsinformation som Historic med slutdato 2026-12-19; henvisningen må ikke indføres uden afløseren.",
+   "tredje_citat": "ændres »vand og vind« til: »vedvarende energikilder«"
+  },
+  {
+   "id": "a17-3006",
+   "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2001-42",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3007",
+   "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2011-92",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3008",
+   "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2014-52",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1493",
+   "hvor": "lov-ombudsmandsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1494",
+   "hvor": "lov-ombudsmandsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1495",
+   "hvor": "lov-ombudsmandsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2891",
+   "hvor": "kant lov-ombudsmandsloven|hjemmel_for|kilde-fob-database",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "§ 11 er vist; henvisningen til FOB 2013 er ikke set, da PDF-filen svarede 403."
+  },
+  {
+   "id": "a17-2892",
+   "hvor": "kant lov-ombudsmandsloven|hjemmel_for|ombud-folketingets-ombudsmand",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1694",
+   "hvor": "min-natur-og-dyrevelfaerd.tidligere_navne[Ministeriet for Grøn Trepart]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1695",
+   "hvor": "min-natur-og-dyrevelfaerd.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK nr. 1005/2024 nævner hverken naturbeskyttelse generelt eller Naturstyrelsen, men bestemte sagsområder; teksten gengiver dem nu.",
+   "tredje_grund": "BEK 1005/2024 § 2 overfører de opregnede sagsområder og nævner hverken Naturstyrelsen eller naturbeskyttelse som helhed. At Naturstyrelsen i dag hører under ministeriet (mndv.dk) viser ikke, at den blev overført ved denne resolution.",
+   "tredje_citat": "sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje, sager vedrørende skove"
+  },
+  {
+   "id": "a17-1697",
+   "hvor": "min-natur-og-dyrevelfaerd.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1698",
+   "hvor": "min-natur-og-dyrevelfaerd.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om, hvad der ikke er fundet, er fjernet.",
+   "tredje_grund": "Ingen sænkning: kun søgebemærkningen 'Særskilte vilkår ... er ikke fundet' er fjernet; resten står i § 9, stk. 1 og 2.",
+   "tredje_citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+  },
+  {
+   "id": "a17-1699",
+   "hvor": "min-natur-og-dyrevelfaerd.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1821",
+   "hvor": "naevn-planklagenaevnet.tidligere_navne[Natur- og Miljøklagenævnet (planlovssager)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1822",
+   "hvor": "naevn-planklagenaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om søgeuddrag er fjernet; intet sted siger, om årsberetningen er bindende eller vejledende, så den er sat til ukendt.",
+   "tredje_grund": "Kun årsberetningens 'vejledende' er ændret til 'ukendt': hverken forretningsordenen eller årsberetningerne 2022-2024 siger, om beretningen er vejledende eller bindende. Noten om § 8 holder.",
+   "tredje_citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+  },
+  {
+   "id": "a17-1823",
+   "hvor": "naevn-planklagenaevnet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1824",
+   "hvor": "naevn-planklagenaevnet.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Fjern sætningen 'API og bulk-adgang er ikke set' fra noten.",
+   "mangler": "HTML-visning af afgørelser, søgefunktion og adresser for afgørelses- og nyhedssider.",
+   "begrundelse": "PDF er vist. Portalens HTML-sider kunne kun hentes som tom skal, så HTML og søgefunktionen er ikke set.",
+   "dommer_grund": "HTML-visning af afgørelser, søgefunktionen og adresserne /afgoerelse/ og /nyhed/ vises intet sted; kun portalens omtale og PDF-adresser ses.",
+   "tredje_grund": "Ingen læsbar side viser HTML-visning af afgørelser, søgefunktionen /soeg med filtrering og sortering eller /afgoerelse/<UUID> på pkn; portalsiderne er tomme skaller. Dog findes /nyhed/<UUID> som link på praksissiden og i NoMO-oversigten, så den del af begrundelsen er for streng.",
+   "tredje_citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser"
+  },
+  {
+   "id": "a17-1825",
+   "hvor": "naevn-planklagenaevnet.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Formatet NMK-NN-NNNNN, HTML-adresser med UUID og 'Planklagenævnet orienterer' nr. 53 af 22/6/2026.",
+   "begrundelse": "Formatet ÅÅ/NNNNN og PDF-adresserne er vist; formatet NMK-NN-NNNNN og nummereringen af orienteringer er ikke set.",
+   "dommer_grund": "NMK-formatet, HTML-adresser med UUID og orientering nr. 53 af 22/6/2026 vises intet sted; kun ÅÅ/NNNNN og PDF-adresser ses.",
+   "tredje_grund": "Kun ÅÅ/NNNNN og PDF-adresser ses. 'NMK' findes på ingen læsbar naevneneshus-side, heller ikke /afgoerelse/<UUID> på pkn eller orientering nr. 53 af 22/6/2026.",
+   "tredje_citat": "17. december 2021 Sagsnr.: 21/10713"
+  },
+  {
+   "id": "a17-1826",
+   "hvor": "naevn-planklagenaevnet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Seneste sete datoer og numre for orienteringer er fjernet, da de ikke kunne ses; afgørelser kan desuden berigtiges og er derfor ikke uforanderlige.",
+   "tredje_grund": "'Statiske enkeltafgørelser' modsiges af § 7, stk. 3. Datoerne 5/10 og 21.-30/9/2026 og orientering nr. 52 og 53 findes på ingen læsbar side. 'løbende' er bevaret.",
+   "tredje_citat": "Den berigtigede afgørelse træder i stedet for den oprindelige."
+  },
+  {
+   "id": "a17-1836",
+   "hvor": "ombud-folketingets-ombudsmand.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1837",
+   "hvor": "ombud-folketingets-ombudsmand.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet fundet sted siger, om beretningen er bindende eller vejledende; den værdi er sat til ukendt.",
+   "tredje_grund": "Kun beretningens 'vejledende' er ændret til 'ukendt'; intet sted siger, om den er vejledende eller bindende.",
+   "tredje_citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+  },
+  {
+   "id": "a17-1838",
+   "hvor": "ombud-folketingets-ombudsmand.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1839",
+   "hvor": "ombud-folketingets-ombudsmand.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Siden kalder inspektionsrapporterne tilsynsrapporter."
+  },
+  {
+   "id": "a17-1840",
+   "hvor": "ombud-folketingets-ombudsmand.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Formen FOB ÅÅÅÅ-NN gælder kun fra 2012; tidligere sager har andre numre.",
+   "tredje_grund": "Formen FOB ÅÅÅÅ-NN gælder kun fra 2012; siden viser FOB ÅÅÅÅ.SS til og med 2008 og FOB år-område-løbenr. 2009-2011.",
+   "tredje_citat": "I disse år har beretningsnumrene følgende syntaks: FOB 2009 9-4 (FOB år-ministerområdenr.-løbenr.)."
+  },
+  {
+   "id": "a17-1841",
+   "hvor": "ombud-folketingets-ombudsmand.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger 'løbende' eller 'statiske'; udtalelser kan få tilføjet opfølgninger, og kun beretningen for 1982 hos jura.ku.dk er set.",
+   "tredje_grund": "'statiske dokumenter' modsiges af citatet, 'Løbende' har intet citat, og cachen viser kun beretningen for 1982 hos jura.ku.dk, ikke 1981-87.",
+   "tredje_citat": "Opfølgning 04-04-2025 Opfølgning er tilføjet i den vedhæftede PDF."
+  },
+  {
+   "id": "a17-1842",
+   "hvor": "ombud-folketingets-ombudsmand.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3178",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3179",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-byggeklageenheden",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om faglig viden er erstattet af en konkret sag.",
+   "tredje_grund": "Ingen sænkning: 'faglig viden' er erstattet af FOB 2022-29, hvor ombudsmanden prøver Byggeklageenhedens afgørelse efter en klage.",
+   "tredje_citat": "Dermed har I ikke fået en rigtig begrundelse i sagen, før den blev indbragt for mig."
+  },
+  {
+   "id": "a17-3180",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-konkurrenceankenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ministersvaret fra 2021 på ft.dk kunne ikke hentes; tilsynet vises af loven og en udtalelse om nævnet."
+  },
+  {
+   "id": "a17-3181",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-miljoe-og-foedevareklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3182",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-planklagenaevnet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om faglig viden er erstattet af et konkret grundlag.",
+   "tredje_grund": "Ingen sænkning: 'faglig viden' er erstattet af nævnets eget grundlag og udtalelsen af 15. april 2020 om sagsbehandlingstiden.",
+   "tredje_citat": "Planklagenævnets afgørelser kan påklages til Folketingets Ombudsmand, som kan behandle klager over offentlige myndigheder."
+  },
+  {
+   "id": "a17-3183",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|org-udbetaling-danmark",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om faglig slutning er erstattet af en konkret sag.",
+   "tredje_grund": "Ingen sænkning: slutningen 'faglig slutning' er erstattet af FOB 2025-2 om Udbetaling Danmark; beretningen 2025 nævner også klager over Udbetaling Danmark.",
+   "tredje_citat": "henstillede til Udbetaling Danmark at genoptage sagen."
+  },
+  {
+   "id": "a17-3184",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|region-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3185",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-miljoestyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3186",
+   "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-naevnenes-hus",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om faglig viden er erstattet af en konkret sag.",
+   "tredje_grund": "Ingen sænkning: 'faglig viden' er erstattet af § 7 og udtalelsen af 15. april 2020 til Byggeklageenheden i Nævnenes Hus.",
+   "tredje_citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+  },
+  {
+   "id": "a17-3281",
+   "hvor": "kant ombud-folketingets-ombudsmand|udsteder|kilde-fob-database",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "FETCHING\n- admin.ombudsmanden.dk answered 403 on four PDFs. All four were fetched in one loop before I saw the first 403. None was retried or fetched elsewhere. Because of this, the 'jf. FOB 2013' detail on a17-2891 is unverified.\n- Three ft.dk addresses returned 'ukendt'. I treated them as blocked and did not retry. The ministerial answer cited in a17-3180 is therefore unverified.\n- The brk.dk source link is dead.\n- The shared WebSearch budget for the turn ran out (about 16 searches by me, the last refused). No workaround was used. Later batches in the same turn will have no search.\n- I built one Retsinformation address (eli/retsinfo/2025/10247) from the document number, against the rule. populate.py lov on the older guidance confirmed it afterwards.\n\nWEAKEST CALLS, check these first\n- a17-1196 and a17-1822: no source uses the words 'bindende' or 'vejledende' about board decisions or PKNO. I inferred them from the decision's legal effect and from 'PKNO'erne anvendes til at orientere'. A strict judge may say delvist.\n- a17-1825 and a17-1824 are delvist. a17-3367 is delvist because the order says the board publishes, not the secretariat.\n- a17-2603, a17-2891 and a17-3180 are holder with one side detail unverified, named in begrundelse.\n- a17-3186 rests on a 2020 ombudsman statement about Byggeklageenheden i Nævnenes Hus.\n- The last sentence of a17-2879 (landsplandirektiver to MFKN) is in the unchanged part and has no separate quote.\n- a17-1125: I checked the ELI access value rather than applying pilot ruling 1, because it belongs to an ombudsmanden.dk database.\n\nBRIEF AND BATCH\n- Many batch sources are not evidence (lovguiden, lex.dk, danskelove) or could not be read. pkn.naevneneshus.dk is a JavaScript shell (only its PDFs are readable), so HTML-access claims about it cannot be shown. Expect delvist in other batches.\n- BEK 244/2026 (Energistyrelsen delegation) is marked Historic on Retsinformation but is in force until 1 January 2027. The corrected text of a17-2880 cites it and will need updating then.\n- populate.py check does not catch quotes under 20 characters in the findings file. audit.py does, so run it early.\n- Seven corrected edges need the haand step 'beskrivelse' or similar, because the tool does not change the text of verified edges. Read the haand fields before applying.",
+  "judge": "By finder outcome: holder 38 baerer; rettet 20 baerer; delvist 3 upheld as delvist; undersoegt \"nej\": 0. No claim was lowered wrongly.\n\nUpheld lowerings:\n- a17-3367: forretningsordenen § 8 says the board, not Nævnenes Hus as secretariat, publishes the decisions.\n- a17-1824: HTML view, search function and /afgoerelse/ and /nyhed/ addresses are not shown.\n- a17-1825: NMK number format, UUID addresses and orientation no. 53 are not shown.\n\nPassed as baerer, but with side details the evidence does not show (my judgement, worth fixing):\n- a17-1694 and a17-1695: the date 29/8/2024 appears in no quote or context.\n- a17-3180: \"ministersvar til Folketinget 2021\" is unsupported; the claim stands on ombudsmandsloven § 7 and a 1990 FOB case.\n- a17-2879: that landsplandirektiv cases go to MFKN under § 48(4) is not visible in the text shown.\n- a17-1839: the note still says \"inspektionsrapporter\", while a17-1125 corrected the same term to \"tilsynsrapporter\".\n- a17-1195: the date 11/01/2024 is not clearly shown; the page metadata may give it as the publication date.\n\nNot checked: nothing outside the findings and review files; no pages fetched.",
+  "third": "Tal: baerer/delvist/baerer_ikke gælder alle 61 påstande efter tredje læsning. Upheld/restored gælder de 23, der blev læst igen (3 delvist, 20 rettet).\n\n1. a17-2880 må ikke indføres uændret. Den nye tekst henviser til BEK 244/2026, som den gemte Retsinformation-side viser som Historic med slutdato 2026-12-19, altså før i dag. Både finder og dommer overså det. Ret fra lov 612/2024 til 499/2025 holder. Afløseren og ophævelsesbestemmelsen er ikke kontrolleret. En søgning viser, at 244/2026 også står i audit17-filer for batch 03, 21, 29 og 49; de bør tjekkes.\n\n2. a17-1824: begrundelsen er delvis for streng. /nyhed/<UUID> på pkn findes som link på praksissiden og i NoMO-oversigten (tekstudtrækket fjerner links). HTML-visning, søgefunktion og /afgoerelse/<UUID> mangler stadig, så delvist holder.\n\n3. Kun gemte sider er læst, intet er hentet. Portalen pkn.naevneneshus.dk er kun tomme skaller, så a17-1824 og a17-1825 kan være sande uden at kunne vises.\n\n4. Manuelle rettelser (haand) for a17-3367 og a17-1824 gælder stadig: fjern 'forside set' og 'API og bulk-adgang er ikke set'."
+ }
+}

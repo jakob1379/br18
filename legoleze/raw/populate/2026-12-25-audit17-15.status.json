@@ -1,0 +1,410 @@
+[
+ {
+  "id": "a17-0110",
+  "hvor": "bek-bygningsfredning-arbejder.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0111",
+  "hvor": "bek-bygningsfredning-arbejder.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0112",
+  "hvor": "bek-bygningsfredning-arbejder.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2789",
+  "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|bek-bygningsfredning-arbejder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0385",
+  "hvor": "bek-slks-henlaeggelse.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0386",
+  "hvor": "bek-slks-henlaeggelse.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0387",
+  "hvor": "bek-slks-henlaeggelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2790",
+  "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|bek-slks-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3259",
+  "hvor": "kant min-kultur|udsteder|bek-slks-henlaeggelse",
+  "udfald": "holder",
+  "begrundelse": "Titlen 'kulturminister' for underskriveren ses ikke i bekendtgørelsen; øvrige led er belagt."
+ },
+ {
+  "id": "a17-1214",
+  "hvor": "kilde-slks-fredningsafgoerelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1215",
+  "hvor": "kilde-slks-fredningsafgoerelser.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Klageafgørelsens bindende virkning hviler på stadfæstelsen og fredningens respektvirkning; ingen side siger udtrykkeligt, at klageafgørelsen er bindende."
+ },
+ {
+  "id": "a17-1216",
+  "hvor": "kilde-slks-fredningsafgoerelser.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1217",
+  "hvor": "kilde-slks-fredningsafgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Feltet var tomt; afgørelserne bærer journalnumre."
+ },
+ {
+  "id": "a17-1218",
+  "hvor": "kilde-slks-fredningsafgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Løbende', 'ingen' versionshistorik og 'mindst 2016 og frem' står ingen steder; erstattet med de datoer og forhold, siderne viser."
+ },
+ {
+  "id": "a17-2605",
+  "hvor": "kant kilde-slks-fredningsafgoerelser|henviser_til|lov-bygningsfredningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1306",
+  "hvor": "lov-bygningsfredningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1307",
+  "hvor": "lov-bygningsfredningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1308",
+  "hvor": "lov-bygningsfredningsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1310",
+  "hvor": "lov-bygningsfredningsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ad hoc' står ingen steder, og versionshistorikken indeholdt en arbejdsnote om kontrol af adressen."
+ },
+ {
+  "id": "a17-2608",
+  "hvor": "kant lov-bygningsfredningsloven|henviser_til|lov-planloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2791",
+  "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder",
+  "begrundelse": "At forbuddet følges op af en lokalplan inden et år er udledt af planlovens etårsgrænse for forbud."
+ },
+ {
+  "id": "a17-2792",
+  "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|raad-det-saerlige-bygningssyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3130",
+  "hvor": "kant min-kultur|ressortansvar|lov-bygningsfredningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1673",
+  "hvor": "min-kultur.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "'Ikke beskrevet nærmere' er ikke en oplysning; grundlaget kan beskrives."
+ },
+ {
+  "id": "a17-1674",
+  "hvor": "min-kultur.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Bindende virkning hviler på stadfæstelsen og fredningens respektvirkning; siden siger ikke udtrykkeligt, at klageafgørelsen er bindende."
+ },
+ {
+  "id": "a17-1675",
+  "hvor": "min-kultur.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1676",
+  "hvor": "min-kultur.adgang",
+  "udfald": "rettet",
+  "begrundelse": "'Set' var en arbejdsnote; noten er skrevet som oplysning."
+ },
+ {
+  "id": "a17-1677",
+  "hvor": "min-kultur.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Siden skriver (R), ikke (RV); partiet er det samme."
+ },
+ {
+  "id": "a17-1678",
+  "hvor": "min-kultur.licens",
+  "udfald": "rettet",
+  "begrundelse": "'Herunder klageafgørelser' er en egen juridisk slutning, og resten var en note om søgningen."
+ },
+ {
+  "id": "a17-1679",
+  "hvor": "min-kultur.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/english/",
+    "citat": "MINISTRY OF CULTURE Nybrogade 2 DK-1203 Copenhagen K"
+   },
+   {
+    "url": "https://kum.dk/ministeriet/kulturministeren-1-1",
+    "citat": "Zenia Stampe (R) fik overdraget posten som kulturminister den 3. juni 2026"
+   }
+  ]
+ },
+ {
+  "id": "a17-1891",
+  "hvor": "org-kl.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "'Ingen myndighedskompetence' ses ikke ordret; øvrige led er belagt."
+ },
+ {
+  "id": "a17-1892",
+  "hvor": "org-kl.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at høringssvar og temasider er vejledende. GeoFA-siden nævner ikke bevaringsværdige bygninger."
+ },
+ {
+  "id": "a17-1893",
+  "hvor": "org-kl.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1894",
+  "hvor": "org-kl.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Aftaler som PDF under kl.dk/media ses ikke; økonomiaftalen for 2027 linkes på oem.dk."
+ },
+ {
+  "id": "a17-1895",
+  "hvor": "org-kl.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/om-kl/kontakt-til-kl",
+    "citat": "KL Adresse: Weidekampsgade 10, Postboks 3370, 2300 København S"
+   },
+   {
+    "url": "https://www.kl.dk/om-kl/kontakt-til-kl",
+    "citat": "Mail: kl@kl.dk Telefonnummer: 33 70 33 70 CVR:-nummer: 62547413"
+   },
+   {
+    "url": "https://lei.bloomberg.com/leis/view/549300JPSS751SZPFP41",
+    "citat": "Registration Authority Entity ID 62547413"
+   }
+  ],
+  "mangler": "LEI-nummeret 549300JPSS751SZPFP41 står kun på én ikke-officiel side (Bloomberg).",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.kl.dk/om-kl/kontakt-til-kl",
+   "https://lei.bloomberg.com/leis/view/549300JPSS751SZPFP41",
+   "https://danskcvrapi.dk/en/virksomhed/kl-62547413"
+  ],
+  "begrundelse": "CVR og adresse står på kl.dk. LEI ses hos Bloomberg, men ikke på kl.dk eller en anden uafhængig side."
+ },
+ {
+  "id": "a17-2003",
+  "hvor": "raad-det-saerlige-bygningssyn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2004",
+  "hvor": "raad-det-saerlige-bygningssyn.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2005",
+  "hvor": "raad-det-saerlige-bygningssyn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2006",
+  "hvor": "raad-det-saerlige-bygningssyn.adgang",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen API/RSS fundet' var en note om søgningen."
+ },
+ {
+  "id": "a17-2007",
+  "hvor": "raad-det-saerlige-bygningssyn.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2008",
+  "hvor": "raad-det-saerlige-bygningssyn.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+    "citat": "Det Særlige Bygningssyn er kulturministerens, og derigennem styrelsens, rådgivende udvalg i spørgsmål om bygningsfredning og -bevaring."
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+    "citat": "Referat af møde den 22. oktober 2026 Referat af møde den 27. august 2026"
+   }
+  ]
+ },
+ {
+  "id": "a17-3131",
+  "hvor": "kant min-kultur|ressortansvar|raad-det-saerlige-bygningssyn",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 er registreringens dato og står ikke på siden; ressortforholdet gælder i dag."
+ },
+ {
+  "id": "a17-2192",
+  "hvor": "sty-kulturarvsstyrelsen.hjemmel",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarsberetning/2001/2001.pdf",
+    "citat": "Bygningsfredning- og Bevaring, der med regeringsskiftet flyttede fra Skov- og Naturstyrelsen i Miljø- og Energiministeriet til den ny Kulturarvsstyrelse i Kulturministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+    "citat": "§ 1. Kulturarvsstyrelsen varetager, medmindre andet bestemmes, administrationen af lov om bygningsfredning og bevaring af bygninger og bymiljøer samt museumsloven."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+    "citat": "Per Stig Møller Katrine Tarp Kulturministeriet"
+   },
+   {
+    "url": "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/AArsrapport_2014._Kulturstyrelsen.pdf",
+    "citat": "Kulturstyrelsen hører under Kulturministeriet og er oprettet pr. 1. januar 2012 som en fusion af Kunststyrelsen, Kulturarvsstyrelsen og Styrelsen for Bibliotek og medier."
+   }
+  ],
+  "mangler": "At styrelsen blev oprettet i forbindelse med museumsloven, at Statens Museumsnævn samtidig blev nedlagt, og at navnet 'Museumsstyrelsen' aldrig blev officielt.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarsberetning/2001/2001.pdf",
+   "https://www.retsinformation.dk/eli/lta/2010/1442",
+   "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/AArsrapport_2014._Kulturstyrelsen.pdf",
+   "https://www.retsinformation.dk/eli/lta/2006/1505"
+  ],
+  "begrundelse": "Oprettelse i Kulturministeriet, BEK 1442 og fusionen 2012 er belagt; museumslov, Museumsnævn og arbejdsnavn ses ikke."
+ },
+ {
+  "id": "a17-2193",
+  "hvor": "sty-kulturarvsstyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2194",
+  "hvor": "sty-kulturarvsstyrelsen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2195",
+  "hvor": "sty-kulturarvsstyrelsen.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3132",
+  "hvor": "kant min-kultur|ressortansvar|sty-kulturarvsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2196",
+  "hvor": "sty-kulturstyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2197",
+  "hvor": "sty-kulturstyrelsen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2198",
+  "hvor": "sty-kulturstyrelsen.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3133",
+  "hvor": "kant min-kultur|ressortansvar|sty-kulturstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2234",
+  "hvor": "sty-slots-og-kulturstyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2235",
+  "hvor": "sty-slots-og-kulturstyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2236",
+  "hvor": "sty-slots-og-kulturstyrelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2237",
+  "hvor": "sty-slots-og-kulturstyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Løbende' står ingen steder på de åbnede sider; erstattet med de viste datoer."
+ },
+ {
+  "id": "a17-2238",
+  "hvor": "sty-slots-og-kulturstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/slots-og-kulturstyrelsen",
+    "citat": "Slots- og Kulturstyrelsen yder faglig rådgivning til kulturministeren og bidrager til udformning og gennemførelse af regeringens målsætninger på kulturområdet."
+   },
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/slots-og-kulturstyrelsen",
+    "citat": "Slots- og Kulturstyrelsen blev dannet 1. januar 2016 ved en sammenlægning af Kulturstyrelsen og Styrelsen for Slotte og Kulturejendomme."
+   }
+  ]
+ },
+ {
+  "id": "a17-2505",
+  "hvor": "kant min-kultur|delegation|sty-slots-og-kulturstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3024",
+  "hvor": "kant min-kultur|klageinstans|sty-slots-og-kulturstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3045",
+  "hvor": "kant sty-slots-og-kulturstyrelsen|klageinstans|org-statsanerkendte-museer",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet note om søgningen og en udokumenteret oplysning om praksis fra 2020. BEK 1744 er mærket historisk, men ophæves først 1/1/2027 (BEK 1091/2026 § 9).",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3134",
+  "hvor": "kant min-kultur|ressortansvar|sty-slots-og-kulturstyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 er registreringens dato og står ikke på siden; ressortforholdet gælder i dag."
+ },
+ {
+  "id": "a17-3378",
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-slks-fredningsafgoerelser",
+  "udfald": "holder"
+ }
+]

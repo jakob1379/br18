@@ -1,0 +1,1217 @@
+{
+ "omraade": "audit17-13",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "eu-dir-2023-2413",
+   "type": "henviser_til",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "Ændringsdirektiv (RED III) til direktiv (EU) 2018/2001 (EUR-Lex-titel og -resumé).",
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1764146",
+     "citat": "Directive (EU) 2023/2413 of the European Parliament and of the Council amending Directive (EU) 2018/2001, Regulation (EU) 2018/1999 and Directive 98/70/EC as regards the promotion of energy from renewable sources, and repealing Council Directive (EU) 2015/652."
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0218%28COD%29",
+     "citat": "Amending Directive 2018/2001 2016/0382(COD)"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2024-1275",
+   "type": "henviser_til",
+   "to": "eu-dir-2010-31",
+   "beskrivelse": "Omarbejdning; art. 36 ophæver 2010/31/EU med virkning fra 30/5/2026, og henvisninger læses efter sammenligningstabellen i bilag X.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "Directive 2010/31/EU, as amended by the acts listed in Part A of Annex IX, is repealed with effect from"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "[the day after 24 months from the date of entry into force of this Directive], without prejudice to the obligations of the Member States"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en",
+     "citat": "The revised Energy Performance of Buildings Directive (EU/2024/1275) entered into force on 28 May 2024, with a deadline to be transposed into national laws by 29 May 2026."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex X."
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0426%28COD%29",
+     "citat": "Legislative instrument Directive Amendments and repeals Repealing Directive 2010/31 2008/0223(COD)"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2024-1275",
+   "type": "henviser_til",
+   "to": "eu-reg-2023-1804",
+   "beskrivelse": "Art. 2, nr. 33, definerer 'ladepunkt' ved henvisning til art. 2, nr. 48, i forordning (EU) 2023/1804 (AFIR). Definitionen bruges i art. 14 om infrastruktur for bæredygtig mobilitet (ladepunkter, forkabling og føringsveje).",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "(33) ‘recharging point’ means a recharging point as defined in Article 2, point (48), of Regulation (EU) 2023/1804 of the European Parliament and of the Council"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "on the energy performance of buildings (recast) (Text with EEA relevance)"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "With regard to new non-residential buildings with more than five car parking spaces and non-residential buildings undergoing major renovation, with more than five car parking spaces, Member States shall ensure: (a) the installation of at least one recharging point"
+    }
+   ]
+  },
+  {
+   "from": "eu-publikationskontoret",
+   "type": "udsteder",
+   "to": "kilde-cellar",
+   "beskrivelse": "Publikationskontoret driver Cellar, der kan tilgås gennem SPARQL og REST.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/eu-vocabularies/cellar",
+     "citat": "Cellar is the main dissemination repository of the Publication Office."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql ."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data",
+     "citat": "Cellar's EU publications can be retrieved directly from Cellar using the HTTP RESTful web services, dedicated to publications"
+    }
+   ]
+  },
+  {
+   "from": "eu-publikationskontoret",
+   "type": "udsteder",
+   "to": "kilde-eu-tidende",
+   "beskrivelse": "Publikationskontoret udgiver den elektroniske EUT og garanterer dens autenticitet.",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "With regard to the electronic edition of the Official Journal, the Publications Office shall be responsible for: (a) publishing it and guaranteeing its authenticity;"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Official Journal of the European Union (published in the official languages of the EU, currently 24) Published by: Publications Office of the European Union"
+    }
+   ]
+  },
+  {
+   "from": "eu-publikationskontoret",
+   "type": "udsteder",
+   "to": "kilde-eurlex",
+   "beskrivelse": "Publikationskontoret har ansvaret for EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EU's Publikationskontor ​ ​ har ansvaret for EUR-Lex."
+    }
+   ]
+  },
+  {
+   "from": "eu-publikationskontoret",
+   "type": "udsteder",
+   "to": "kilde-eurlex-nim",
+   "beskrivelse": "Oplysninger om nationale gennemførelsesforanstaltninger offentliggøres på EUR-Lex på grundlag af medlemsstaternes meddelelser til Kommissionen.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "The transposition of European directives into national law is notified by Member States through a notification system managed by the Secretariat-General of the European Commission."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "Part of these metadata is transmitted to the Publications Office for dissemination on EUR-Lex but for the time being not the text itself."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EU's Publikationskontor ​ ​ har ansvaret for EUR-Lex."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2013-216",
+   "type": "hjemmel_for",
+   "to": "kilde-eu-tidende",
+   "beskrivelse": "Forordningen gør den elektroniske udgave af EU-Tidende autentisk og retligt bindende fra 01/07/2013.",
+   "belaeg": [
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Rådets forordning (EU) nr. 216/2013 af 7. marts 2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2025-656",
+   "type": "henviser_til",
+   "to": "eu-reg-2023-1804",
+   "beskrivelse": "Ændrer bilag II til AFIR (standarder for trådløs opladning, elektriske vejsystemer, køretøj-net-kommunikation (ISO 15118-20) og brint); indgår i AFIR's konsoliderede udgave 8/1/2026.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "KOMMISSIONENS DELEGEREDE FORORDNING (EU) …/… af 2.4.2025 om ændring af Europa-Parlamentets og Rådets forordning (EU) 2023/1804 for så vidt angår standarder for trådløs opladning, elektrisk vejsystem, kommunikation mellem køretøj og net og brintforsyning til køretøjer til vejtransport"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "Bilag II til forordning (EU) 2023/1804 ændres som angivet i bilaget til nærværende forordning."
+    },
+    {
+     "url": "https://transport.ec.europa.eu/transport-themes/clean-transport/alternative-fuels-sustainable-mobility-europe/alternative-fuels-infrastructure/questions-and-answers-regulation-deployment-alternative-fuels-infrastructure-eu-20231804_en",
+     "citat": "as amended by Commission Delegated Regulation (EU) 2025/656, require that from 8 January 2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Current consolidated version: 08/01/2026"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2023-1804",
+   "type": "hjemmel_for",
+   "to": "eu-reg-2025-656",
+   "beskrivelse": "Delegeret forordning 2025/656 er vedtaget med hjemmel i AFIR art. 21, stk. 3 (EUR-Lex).",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "KOMMISSIONENS DELEGEREDE FORORDNING (EU) …/… af 2.4.2025 om ændring af Europa-Parlamentets og Rådets forordning (EU) 2023/1804 for så vidt angår standarder for trådløs opladning, elektrisk vejsystem, kommunikation mellem køretøj og net og brintforsyning til køretøjer til vejtransport"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "Nærværende delegerede forordning er baseret på artikel 21, stk. 3, litra a) og b), i forordning (EU) 2023/1804."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "I henhold til artikel 21, stk. 3, i forordning (EU) 2023/1804 kan Kommissionen ændre bilag II for at indføre nye tekniske specifikationer"
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-reg-2025-656",
+   "beskrivelse": "Kommissionens delegerede forordning (EU) 2025/656 af 2/4/2025 (EUR-Lex).",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "KOMMISSIONENS DELEGEREDE FORORDNING (EU) …/… af 2.4.2025 om ændring af Europa-Parlamentets og Rådets forordning (EU) 2023/1804 for så vidt angår standarder for trådløs opladning, elektrisk vejsystem, kommunikation mellem køretøj og net og brintforsyning til køretøjer til vejtransport"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "Udfærdiget i Bruxelles, den 2.4.2025. På Kommissionens vegne Formand Ursula VON DER LEYEN"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-COR-1/fr/pdf",
+     "citat": "RECTIFICATIF au règlement délégué (UE) 2025/656 de la Commission du 2 avril 2025 modifiant le règlement (UE) 2023/1804"
+    }
+   ]
+  },
+  {
+   "from": "kilde-eurlex",
+   "type": "henviser_til",
+   "to": "kilde-eu-tidende",
+   "beskrivelse": "Den autentiske elektroniske EUT er gratis tilgængelig på EUR-Lex. Konsoliderede tekster på EUR-Lex har ingen retsvirkning.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "Den elektroniske udgave af EU-Tidende, der er blevet offentliggjort i EUR-Lex siden den 1. juli 2013, er autentisk og har retsvirkning."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "The electronic edition of the Official Journal shall be made available to the public on the EUR-Lex website in a non-obsolete format and for an unlimited period. Its consultation shall be free of charge."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Status of the consolidated texts Consolidation is for information purposes only."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-dir-2010-31",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 194, stk. 2)",
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1107545",
+     "citat": "Energy performance of buildings. Recast 2008/0223(COD) 15/04/2010"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1107545",
+     "citat": "the co-legislators agreed to change the legal basis to Article 194 (2) TFEU."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/736",
+     "citat": "direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne (omarbejdning), EU-Tidende 2010, nr. L 153, side 13"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-31",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv (omarbejdning af direktiv 2002/91/EF)",
+     "bindende": "bindende",
+     "note": "ophævet med virkning fra 30/5/2026 ved art. 36 i (EU) 2024/1275"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/736",
+     "citat": "direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne (omarbejdning), EU-Tidende 2010, nr. L 153, side 13"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/313",
+     "citat": "direktiv 2002/91/EF af 16. december 2002 om bygningers energimæssige ydeevne, som omarbejdet ved artikel 17 i Europa-Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "Directive 2010/31/EU, as amended by the acts listed in Part A of Annex IX, is repealed with effect from"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "[the day after 24 months from the date of entry into force of this Directive], without prejudice to the obligations of the Member States"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en",
+     "citat": "The revised Energy Performance of Buildings Directive (EU/2024/1275) entered into force on 28 May 2024, with a deadline to be transposed into national laws by 29 May 2026."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2413",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt). Traktatgrundlag: TEUF art. 114, art. 192, stk. 1, og art. 194, stk. 2. Art. 192, stk. 1, blev tilføjet under lovgivningsproceduren (REPowerEU-elementer).",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-36-2023-INIT/es/pdf",
+     "citat": "Visto el Tratado de Funcionamiento de la Unión Europea, y en particular su artículo 114, su artículo 192, apartado 1, y su artículo 194, apartado 2,"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-36-2023-INIT/es/pdf",
+     "citat": "por la que se modifican la Directiva (UE) 2018/2001, el Reglamento (UE) 2018/1999 y la Directiva 98/70/CE en lo que respecta a la promoción de la energía procedente de fuentes renovables"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2413",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1764146",
+     "citat": "Directive (EU) 2023/2413 of the European Parliament and of the Council amending Directive (EU) 2018/2001, Regulation (EU) 2018/1999 and Directive 98/70/EC as regards the promotion of energy from renewable sources, and repealing Council Directive (EU) 2015/652."
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2413",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2023/2413/oj",
+   "celex": "32023L2413",
+   "andet": "Ændrer direktiv (EU) 2018/2001, forordning (EU) 2018/1999 og direktiv 98/70/EF og ophæver Rådets direktiv (EU) 2015/652; berigtigelse 10/1/2025.",
+   "belaeg": [
+    {
+     "url": "http://publications.europa.eu/resource/cellar/20530115-4242-11ef-865a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUT L, 2023/2413, 31.10.2023, ELI: http://data.europa.eu/eli/dir/2023/2413/oj"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/673",
+     "citat": "Lovtidende A 2024-06-11 32023L2413"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/673",
+     "citat": "direktiv (EU) 2023/2413 af 18. oktober 2023 om ændring af direktiv (EU) 2018/2001"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1764146",
+     "citat": "Directive (EU) 2023/2413 of the European Parliament and of the Council amending Directive (EU) 2018/2001, Regulation (EU) 2018/1999 and Directive 98/70/EC as regards the promotion of energy from renewable sources, and repealing Council Directive (EU) 2015/652."
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0218%28COD%29",
+     "citat": "Final act Directive 2023/2413 OJ L 000 31.10.2023, p. 0000 Summary Corrigendum to final act 32023L2413R(02) OJ OJ L 10.01.2025"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2413",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "only the Official Journal published in electronic form (hereinafter ‘the electronic edition of the Official Journal’) shall be authentic and shall produce legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2413",
+   "felt": "opdatering",
+   "frekvens": "Offentliggjort i EU-Tidende 31/10/2023; berigtigelse offentliggjort 10/1/2025",
+   "versionshistorik": "Ændrer direktiv (EU) 2018/2001; berigtiget 10/1/2025.",
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0218%28COD%29",
+     "citat": "Final act Directive 2023/2413 OJ L 000 31.10.2023, p. 0000 Summary Corrigendum to final act 32023L2413R(02) OJ OJ L 10.01.2025"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1764146",
+     "citat": "Directive (EU) 2023/2413 of the European Parliament and of the Council amending Directive (EU) 2018/2001, Regulation (EU) 2018/1999 and Directive 98/70/EC as regards the promotion of energy from renewable sources, and repealing Council Directive (EU) 2015/652."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1275",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 194, stk. 2)",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "DIRECTIVE (EU) 2024/… OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of … on the energy performance of buildings (recast) (Text with EEA relevance)"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0426%28COD%29",
+     "citat": "Treaty on the Functioning of the European Union TFEU 194-p2"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1275",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende",
+     "note": "gennemførelsesfrist 29/5/2026 (art. 17, stk. 15 dog 1/1/2025)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning), EU-Tidende, L af 8. maj 2024."
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "Member States had to notify their national transposition measures by 29 May 2026, except for Article 17(15) on the prohibition of financial incentives for the installation of fossil fuel boilers, which had to be transposed by 1 Ja"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1275",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2024/1275/oj",
+   "celex": "32024L1275",
+   "andet": "Direktiv af 24/4/2024 (PE-CONS 102/23), EUT L, 2024/1275 af 8/5/2024, i kraft 28/5/2024. Art. 36 ophæver 2010/31/EU, som ændret ved retsakterne i bilag IX, del A, med virkning fra 30/5/2026.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2024/1275, 8.5.2024, ELI: http://data.europa.eu/eli/dir/2024/1275/oj"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "Lovtidende A 2025-12-16 32024L1275"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning), EU-Tidende, L af 8. maj 2024."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en",
+     "citat": "The revised Energy Performance of Buildings Directive (EU/2024/1275) entered into force on 28 May 2024, with a deadline to be transposed into national laws by 29 May 2026."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "PE-CONS 102/23 GP/NT/cc,di TREE.2"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "Directive 2010/31/EU, as amended by the acts listed in Part A of Annex IX, is repealed with effect from"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-102-2023-INIT/en/pdf",
+     "citat": "[the day after 24 months from the date of entry into force of this Directive], without prejudice to the obligations of the Member States"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1275",
+   "felt": "opdatering",
+   "frekvens": "Gennemførelsesfristen udløb 29/5/2026. Kommissionen sendte i juli 2026 åbningsskrivelser til 27 medlemsstater og besluttede 16/12/2026 at sende begrundede udtalelser til 10 lande, herunder Danmark",
+   "versionshistorik": "Vedtaget 24/4/2024 og i kraft 28/5/2024; omarbejdning af 2010/31/EU",
+   "belaeg": [
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "In July 2026, the Commission sent letters of formal notice to 27 Member States for failing to fully transpose the Directive into national law."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 ), Germany ( INFR(2026)0325 ), Estonia ( INFR(2026)0338 ), Greece ( INFR(2026)0344 ), Italy ( INFR(2026)0411 ), Latvia ( INFR(2026)0433 ), Malta ( INFR(2026)0444 ), Portugal ( INFR(2026)0478 ) and Romania ( INFR(2026)0490 )"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "Publication date 16 December 2026 Author Directorate-General for Energy"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en",
+     "citat": "The revised Energy Performance of Buildings Directive (EU/2024/1275) entered into force on 28 May 2024, with a deadline to be transposed into national laws by 29 May 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning), EU-Tidende, L af 8. maj 2024."
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021%2F0426%28COD%29",
+     "citat": "Legislative instrument Directive Amendments and repeals Repealing Directive 2010/31 2008/0223(COD)"
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "hjemmel",
+   "tekst": "Interinstitutionel afgørelse 2009/496/EF, Euratom af 26/6/2009 om Publikationskontorets organisation og funktion (EUT L 168 af 30.6.2009, s. 41-47), gældende fra 1/7/2009. Ændret ved afgørelse 2012/368/EU, Euratom (tilpasning til Lissabontraktaten; Det Europæiske Råd tilføjet som underskriver). Afgørelsen afløste afgørelse 2000/459/EF, EKSF, Euratom.",
+   "belaeg": [
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1079033",
+     "citat": "Decision 2009/496/EC, Euratom of the European Parliament, the Council, the Commission, the Court of Justice, the Court of Auditors, the European Economic and Social Committee and the Committee of the Regions on the organisation and operation of the Publications Office of the European Union."
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1079033",
+     "citat": "with a view to replacing the current Decision (2000/459/EC)"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1079033",
+     "citat": "DATE OF EFFECT: 1 July 2009."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2012/368/adopted/data.htm",
+     "citat": "in order to adapt it to the provisions of the Treaties as amended by the Treaty of Lisbon and, in particular, to add the European Council as a signatory institution."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2012/368/adopted/data.htm",
+     "citat": "OJ L 168, 30.6.2009, p. 41"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudn/2012/368/adopted/data.htm",
+     "citat": "Committee of the Regions of 26 June 2009 on the organisation and operation of the Publications Office of the European Union"
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "Den Europæiske Unions Tidende (EUT), L-serien (lovgivning) og C-serien (meddelelser og oplysninger); den elektroniske udgave på EUR-Lex er autentisk",
+     "bindende": "bindende"
+    },
+    {
+     "type": "EUR-Lex, Cellar",
+     "bindende": "ukendt",
+     "note": "ikke relevant: platform"
+    },
+    {
+     "type": "forum for nationale officielle tidender (inkl. Danmark)",
+     "bindende": "ukendt",
+     "note": "ikke relevant: informationsside"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/help/oj/series-and-subseries.html",
+     "citat": "Since January 1968 the Official Journal has been composed of two series: L – Legislation C – Information and notices"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Access and price Free Legally binding"
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/users",
+     "citat": "Information systems of the Publication Office of the EU (such as EUR-Lex and OP Portal"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/users",
+     "citat": "Cellar is the storage base of EUR-Lex, from where EUR-Lex retrieves the EU Legal publications and their metadata."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Official Journal of the European Union - European Forum of Official Gazettes - Publications Office of the EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "url",
+   "vaerdi": "https://op.europa.eu/en/web/about-us/",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/about-us/",
+     "citat": "About us - About Us - Publications Office of the EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API",
+    "bulk",
+    "RSS"
+   ],
+   "note": "Cellars udgivelser kan hentes med REST-webservices, og metadata kan forespørges gennem SPARQL-endpointet publications.europa.eu/webapi/rdf/sparql. Cellar har RSS- og Atom-feeds. Alle gældende retsakter (CELEX-sektor 3) kan hentes samlet pr. sprog som data-dump fra EUR-Lex; det kræver EU Login.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Functionalities Download Awareness system under construction (LexAlert) Format description PDF TIFF HTML"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data",
+     "citat": "Cellar's EU publications can be retrieved directly from Cellar using the HTTP RESTful web services, dedicated to publications"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql ."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data",
+     "citat": "Cellar provides also an RSS and Atom feeds API, in order to allow (re)users to receive information about new publications that have been stored into the repository or updates of existing ones."
+    },
+    {
+     "url": "https://data.europa.eu/en/ELDS",
+     "citat": "EUR-Lex data dump It allows downloading in bulk all legal acts in force per language ( CELEX sector 3 ) . To access the data dump an EU login account is required."
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "identifikatorer",
+   "andet": "EUT-referencer. Siden 1/10/2023 offentliggøres EUT akt for akt som autentiske PDF'er med referencen 'EUT L, ÅÅÅÅ/NNNN' (fx OJ L 2024/1987) eller 'EUT C, ÅÅÅÅ/NNNN'. EUR-Lex bruger URI-mønstret uri=OJ:{serie}_{år}{nnnnn} (fx OJ:C_202402900). Cellar-identifikatorer har formen oj:C_202300002 med signatur-id oj:C_202300002_SIG. Underserierne LI og LM er udgået.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/the-official-journal-act-by-act",
+     "citat": "As of 1 October 2023, the Official Journal will no longer be published as a collection of acts but individually as an authentic Official Journal in PDF format."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2024/1275, 8.5.2024, ELI: http://data.europa.eu/eli/dir/2024/1275/oj"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-COR-1/fr/pdf",
+     "citat": "(\"Journal officiel de l'Union européenne\" L, 2025/656, 18 juin 2025)"
+    },
+    {
+     "url": "https://publications.europa.eu/resource/cellar/b8080047-dbb9-11f0-8da2-01aa75ed71a1.0006.01/DOC_1",
+     "citat": "/legal-content/EN/TXT/?uri=OJ:L_202402481"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/the-official-journal-act-by-act",
+     "citat": "where an act has an identifier like oj:C_202300002 For each act, the electronic signature, with an identifier like oj:C_202300002_SIG"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/help/oj/series-and-subseries.html",
+     "citat": "but they were discontinued with the publication of the Official Journal act by act."
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "opdatering",
+   "frekvens": "løbende: siden 1/10/2023 offentliggøres hver retsakt i EUT, så snart den er klar, uafhængigt af andre retsakter (akt for akt)",
+   "versionshistorik": "Siden 1/10/2023 udkommer EU-Tidende ikke længere som en samling af retsakter med indholdsfortegnelse.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/webpub/op/annual-management-report-2023/en/",
+     "citat": "each act is published as soon as it is ready for publication, independently of other acts."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/development/development_2023-02.html",
+     "citat": "the Official Journal is no longer a collation of acts with a table of contents."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2013-216",
+   "felt": "hjemmel",
+   "tekst": "EU-forordning. Gør den elektroniske udgave af EU-Tidende autentisk og retligt bindende fra 01/07/2013. Ændret ved 2018/2056 (kvalificeret e-signatur/segl) og 2024/741.",
+   "belaeg": [
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "only the Official Journal published in electronic form (hereinafter ‘the electronic edition of the Official Journal’) shall be authentic and shall produce legal effects."
+    },
+    {
+     "url": "https://op.europa.eu/documents/10530/1406391/Annual+Management+Report+2018.pdf",
+     "citat": "Council Regulation (EU) 2018/2056 ( 11) was adopted at the end of the year, introducing the possibility to authenticate the Official Journal with an electronic seal."
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Siden forordning 2024/741 trådte i kraft den 14. marts 2024, har den trykte udgave af EU-Tidende, som offentliggøres i forbindelse med en uforudset og ekstraordinær forstyrrelse af IT-systemerne, haft retsvirkning"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Rådets forordning (EU) nr. 216/2013 af 7. marts 2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2013-216",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Rådets forordning (EU) nr. 216/2013 af 7. marts 2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Regulations are legal acts that are binding in their entirety. They are directly and uniformly applicable to all EU Member States as soon as they enter into force, without needing to be transposed into national law."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2013-216",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32013R0216",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Document 32013R0216 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Rådets forordning (EU) nr. 216/2013 af 7. marts 2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2013-216",
+   "felt": "identifikatorer",
+   "celex": "32013R0216",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Document 32013R0216 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Rådets forordning (EU) nr. 216/2013 af 7. marts 2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2025-656",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (delegeret retsakt vedtaget med hjemmel i AFIR art. 21, stk. 3)",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "KOMMISSIONENS DELEGEREDE FORORDNING (EU) …/… af 2.4.2025 om ændring af Europa-Parlamentets og Rådets forordning (EU) 2023/1804 for så vidt angår standarder for trådløs opladning, elektrisk vejsystem, kommunikation mellem køretøj og net og brintforsyning til køretøjer til vejtransport"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "Nærværende delegerede forordning er baseret på artikel 21, stk. 3, litra a) og b), i forordning (EU) 2023/1804."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2025-656",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende",
+     "note": "delegeret forordning; gælder umiddelbart"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "KOMMISSIONENS DELEGEREDE FORORDNING (EU) …/… af 2.4.2025 om ændring af Europa-Parlamentets og Rådets forordning (EU) 2023/1804 for så vidt angår standarder for trådløs opladning, elektrisk vejsystem, kommunikation mellem køretøj og net og brintforsyning til køretøjer til vejtransport"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-7773-2025-INIT/da/pdf",
+     "citat": "Denne forordning er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2025-656",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "only the Official Journal published in electronic form (hereinafter ‘the electronic edition of the Official Journal’) shall be authentic and shall produce legal effects."
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "hjemmel",
+   "tekst": "Cellar er Den Europæiske Unions Publikationskontors fælles lager (common repository) for metadata og indhold. EUR-Lex henter de viste oplysninger fra Cellar, og Cellar rummer også data ud over EUR-Lex-dokumenterne. Metadata styres af Common Data Model (CDM).",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/eu-vocabularies/cellar",
+     "citat": "Cellar is the main dissemination repository of the Publication Office. It supports major public services, such as EUR-Lex, EU Publications and EU Vocabularies"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/users",
+     "citat": "Cellar is the storage base of EUR-Lex, from where EUR-Lex retrieves the EU Legal publications and their metadata."
+    },
+    {
+     "url": "https://op.europa.eu/web/eu-vocabularies/cdm",
+     "citat": "The Common Data Model (CDM) is an ontology which governs the respective metadata instances for the documents incorporated in the Common Repository (Cellar)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (RDF-metadata efter Common Data Model) og manifestationer (XML, PDF, HTML) af EU-retsakter",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/web/eu-vocabularies/cdm",
+     "citat": "The Common Data Model (CDM) is an ontology which governs the respective metadata instances for the documents incorporated in the Common Repository (Cellar)"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "The complete metadata associated with a work can be extracted in XML or RDF format using the Cellar dissemination RESTFul interface."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A publication can be available in different languages and different formats."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "application/octet-stream application/pdf application/pdf;type=pdf1x"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "text/css text/csv text/html text/html;type=simplified"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "This SPARQL query retrieves work Cellar Id, expression Cellar Id, manifestation Cellar Id, item Cellar Id, language code and format."
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "url",
+   "vaerdi": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "Cellar metadata is stored in a knowledge graph, and more specifically in a triple store."
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "bulk"
+   ],
+   "note": "Offentligt SPARQL-endpoint https://publications.europa.eu/webapi/rdf/sparql (Common Data Model) og et REST-interface, hvor både enkelte publikationer og samlinger af publikationer kan hentes. SPARQL-editoren Flint kan bruges via op.europa.eu.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql ."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A collection of publications can be requested via a RESTful interface."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "allows end users to access collections through the the Flint SPARQL editor"
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "opdatering",
+   "frekvens": "EUR-Lex, der henter sine udgivelser fra Cellar, opdateres dagligt",
+   "versionshistorik": "Cellar har RSS- og Atom-feeds om nye publikationer og opdateringer af eksisterende.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/users",
+     "citat": "The website and its content is available in all of the EU’s 24 official languages and is updated daily. Cellar is the storage base of EUR-Lex"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data",
+     "citat": "Cellar provides also an RSS and Atom feeds API, in order to allow (re)users to receive information about new publications that have been stored into the repository or updates of existing ones."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eu-tidende",
+   "felt": "hjemmel",
+   "tekst": "Forordning (EU) nr. 216/2013. Udgives af Publikationskontoret og er gratis tilgængelig på EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk og haft retsvirkning i medfør af forordning 216/2013 om elektronisk offentliggørelse af Den Europæiske Unions Tidende som ændret."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Published by: Publications Office of the European Union"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "The electronic edition of the Official Journal shall be made available to the public on the EUR-Lex website in a non-obsolete format and for an unlimited period. Its consultation shall be free of charge."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eu-tidende",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF",
+    "ELI"
+   ],
+   "note": "Siden 1/10/2023 offentliggøres hver retsakt enkeltvis som sin egen autentiske EUT-udgave i PDF. Retsakterne har hver deres ELI. Ægtheden kan kontrolleres med CheckLex (checklex.publications.europa.eu). Det er gratis at læse den elektroniske udgave på EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/development/development_2023-02.html",
+     "citat": "each act is published individually as an authentic Official Journal in PDF format."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2024/1275, 8.5.2024, ELI: http://data.europa.eu/eli/dir/2024/1275/oj"
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "CheckLex giver dig mulighed for at kontrollere ægtheden af den elektroniske udgave af Den Europæiske Unions Tidende."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eur/2013/216/2020-12-31/data.xht?view=snippet&wrap=true",
+     "citat": "The electronic edition of the Official Journal shall be made available to the public on the EUR-Lex website in a non-obsolete format and for an unlimited period. Its consultation shall be free of charge."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eu-tidende",
+   "felt": "identifikatorer",
+   "andet": "Siden 1/10/2023 har hver retsakt i EU-Tidende sin egen identifikator af formen oj:C_202300002 og en elektronisk signatur af formen oj:C_202300002_SIG.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/the-official-journal-act-by-act",
+     "citat": "where an act has an identifier like oj:C_202300002 For each act, the electronic signature, with an identifier like oj:C_202300002_SIG"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/the-official-journal-act-by-act",
+     "citat": "As of 1 October 2023, the Official Journal will no longer be published as a collection of acts but individually as an authentic Official Journal in PDF format."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "hjemmel",
+   "tekst": "Drives af Den Europæiske Unions Publikationskontor (OP). OP udgiver også EU-Tidende, hvis elektroniske udgave har været autentisk siden 1/7/2013, og udarbejder løbende de konsoliderede versioner af retsakterne i EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EU's Publikationskontor ​ ​ har ansvaret for EUR-Lex."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "Den elektroniske udgave af EU-Tidende, der er blevet offentliggjort i EUR-Lex siden den 1. juli 2013, er autentisk og har retsvirkning."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Body carrying out consolidation Publications Office of the European Union"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "EU-forordning/direktiv",
+     "bindende": "bindende"
+    },
+    {
+     "type": "resumé",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Regulations are legal acts that are binding in their entirety. They are directly and uniformly applicable to all EU Member States as soon as they enter into force, without needing to be transposed into national law."
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "over 2 000 resuméer af EU-lovgivningen , som forklarer lovteksterne på en klar, letlæselig og præcis måde."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/homepage.html",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EUR-Lex er din onlineindgang til EU-lovgivningen. Det er den officielle og mest omfattende adgang til EU's retsakter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI",
+    "API",
+    "bulk",
+    "RSS"
+   ],
+   "note": "Retsakterne kan hentes på EUR-Lex i bl.a. HTML og PDF og har hver deres ELI. Cellar, som EUR-Lex henter fra, kan tilgås med REST-webservices og et SPARQL-endpoint. Alle gældende retsakter (CELEX-sektor 3) kan hentes samlet pr. sprog som data-dump, der kræver EU Login. EUR-Lex har RSS-advisering.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/reg/2023/1804/oj Expand all Collapse all Languages, formats and link to OJ"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "BG ES CS DA DE ET EL EN FR GA HR IT LV LT HU MT NL PL PT RO SK SL FI SV HTML EN"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "PDF EN Toggle Dropdown"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2013/216/oj/dan",
+     "citat": "Create an email alert Create an RSS alert"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/users",
+     "citat": "Cellar is the storage base of EUR-Lex, from where EUR-Lex retrieves the EU Legal publications and their metadata."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data",
+     "citat": "Cellar's EU publications can be retrieved directly from Cellar using the HTTP RESTful web services, dedicated to publications"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+     "citat": "The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql ."
+    },
+    {
+     "url": "https://data.europa.eu/en/ELDS",
+     "citat": "EUR-Lex data dump It allows downloading in bulk all legal acts in force per language ( CELEX sector 3 ) . To access the data dump an EU login account is required."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "identifikatorer",
+   "andet": "CELEX-nummer (sektor 3 = retsakter); EUT-reference OJ:<serie>_<ÅÅÅÅNNNNN> (fx OJ:C_202600391); URL-mønster eur-lex.europa.eu/legal-content/<SPROG>/TXT/[PDF/]?uri=<CELEX:...> eller ?uri=<OJ:...>",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "Sector Documents in EUR-Lex fall into one of 12 sectors. 1. Treaties 2. International agreements 3. Legal acts"
+    },
+    {
+     "url": "https://publications.europa.eu/resource/cellar/b8080047-dbb9-11f0-8da2-01aa75ed71a1.0006.01/DOC_1",
+     "citat": "/legal-content/EN/TXT/?uri=OJ:L_202402481"
+    },
+    {
+     "url": "https://publications.europa.eu/resource/cellar/b8080047-dbb9-11f0-8da2-01aa75ed71a1.0006.01/DOC_1",
+     "citat": "TXT/ HTML/?uri=OJ:C_202301553"
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Fra den 1. juli 2013 har den elektroniske udgave af Den Europæiske Unions Tidende været autentisk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår).",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "opdatering",
+   "frekvens": "dagligt (EU-Tidende udkommer mandag–fredag, i hastetilfælde også lørdag, søndag og helligdage)",
+   "versionshistorik": "Konsoliderede versioner med dato; den gældende version vises øverst med fed. Siden marts 2024 angives det, hvis ændringer eller berigtigelser endnu ikke er indarbejdet. EU-Tidende er tilgængelig fra første udgave.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EUR-Lex findes på alle EU's 24 officielle sprog og opdateres dagligt."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EUR-Lex giver dig adgang til alle udgaver af Den Europæiske Unions Tidende (EUT) helt tilbage fra det første nummer fra december 1952."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Access current version (08/01/2026) 08/01/2026 All consolidated versions"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Updating of the texts is carried out immediately after the publication of an amending act"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex-nim",
+   "felt": "hjemmel",
+   "tekst": "Nationale gennemførelsesforanstaltninger er de retsakter, som medlemsstaterne vedtager for at gennemføre EU-retsakter (hovedsageligt direktiver) i national ret. EUR-Lex, som drives af Publikationskontoret, offentliggør oplysninger om dem. Har medlemsstaten givet tilsagn, offentliggøres også teksten eller et link til det nationale websted. Publikationskontorets lager Cellar og dets datamodel er tilpasset til NIM-data.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "Henvisninger til de nationale gennemførelsesforanstaltninger og for de medlemslande, der har indvilliget i det, gennemførelsesforanstaltningernes tekst."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EU's Publikationskontor ​ ​ har ansvaret for EUR-Lex."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "the Publications Office repository — CELLAR — and its data model have been adapted to make it possible to see texts, links and transposition status on EUR-Lex."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "The transposition of European directives into national law is notified by Member States"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex-nim",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "metadata om nationale gennemførelsesforanstaltninger (titel, offentliggørelsesdato, gennemførte direktiver)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "national tekst eller link til nationalt websted (kun med medlemsstatens tilsagn)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "as well as a set of metadata on the act, its transposition and its publication."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+     "citat": "if the Member State agrees, a) the possibility of accessing the full text directly or via a hyperlink to the national website"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32019L0944",
+     "citat": "Official publication: Lovtidende A ; Number: 1067 ; Publication date: 2022-05-28"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex-nim",
+   "felt": "identifikatorer",
+   "celex": "Sektor 7 (national gennemførelse): De første 10 tegn er de samme som i den gennemførte retsakts CELEX-nummer, bortset fra sektorcifferet, hvor 3 erstattes af 7. Derefter følger en landekode på tre bogstaver og efter en understregning et løbenummer fra Kommissionens generalsekretariat, fx 72018L2002POL_285543.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "The first 10 characters are identical to those of the CELEX number of the transposed act, with the exception of the first one, which represents the CELEX sector: 3 (‘Legal acts’) and is replaced by 7 (‘National transposition’)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "After the first 10 characters, a 3-letter country code indicates the Member State that is the author of the national transposition measure."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "At the end of the CELEX number, the number following the underscore is the unique identifier from the database of the Secretariat-General of the Commission."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "Examples: 72018L2002POL_ 285543 72013L0032AUT_ 202103576"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

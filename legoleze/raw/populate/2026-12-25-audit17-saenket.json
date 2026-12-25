@@ -1,0 +1,155 @@
+[
+ {
+  "id": "a17-1949",
+  "batch": "P1",
+  "element": "plan-kyst-sommerhusomraader-2025",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF-udgaven af bekendtgørelse nr. 1152/2025 ses ikke på de citerede sider; kun ELI-adressen er vist."
+ },
+ {
+  "id": "a17-1987",
+  "batch": "P1",
+  "element": "plan-vandforsyningsplan",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnemønstret og tre eksempler er vist, men eksemplerne fra Samsø og Herlev står ikke på nogen citeret side."
+ },
+ {
+  "id": "a17-2141",
+  "batch": "P1",
+  "element": "sty-bolig-og-planstyrelsen",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At årsrapporterne for 2021 og 2022 ligger som PDF på admin.plst.dk og plst.dk, er ikke vist på de citerede sider."
+ },
+ {
+  "id": "a17-1240",
+  "batch": "01",
+  "element": "kommune-alle",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At kommunens vandløbsregulativ er bindende, er ikke vist på de citerede sider; de øvrige dokumenttyper er vist."
+ },
+ {
+  "id": "a17-1157",
+  "batch": "01",
+  "element": "kilde-kommunale-dagsordener",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Mødedato og punktnummer er vist, men et system-uuid som identifikator er ikke vist på nogen læsbar side."
+ },
+ {
+  "id": "a17-1941",
+  "batch": "01",
+  "element": "plan-indsatsplan-grundvand",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "De kommunale plannavne og regelgrundlaget er vist, men ingen side siger, at den enkelte plan mangler en national identifikator."
+ },
+ {
+  "id": "a17-3367",
+  "batch": "02",
+  "element": "sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nævnenes Hus er vist som sekretariat, men efter forretningsordenens § 8 er det nævnet, der offentliggør afgørelserne."
+ },
+ {
+  "id": "a17-1824",
+  "batch": "02",
+  "element": "naevn-planklagenaevnet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "HTML-visning af afgørelser, søgefunktionen og afgørelsernes adresser er ikke vist; kun PDF-udgaverne er vist."
+ },
+ {
+  "id": "a17-1825",
+  "batch": "02",
+  "element": "naevn-planklagenaevnet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Kun formatet ÅÅ/NNNNN og PDF-adresserne er vist; formatet NMK-NN-NNNNN, adresser med UUID og nummereringen af orienteringer er ikke vist."
+ },
+ {
+  "id": "a17-1882",
+  "batch": "03",
+  "element": "org-energinet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Kun PDF er vist; Energinets HTML-sider viser ikke tekst, der kan læses."
+ },
+ {
+  "id": "a17-1883",
+  "batch": "03",
+  "element": "org-energinet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CVR-nummeret er vist, men vedtægternes dato og dokumentnummer er ikke vist på nogen læsbar side."
+ },
+ {
+  "id": "a17-2179",
+  "batch": "03",
+  "element": "sty-klimadatastyrelsen",
+  "felt": "tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Startmåneden juni 2022 er vist, men slutdatoen 15/8/2024 er ikke; ministeriet angiver kun året 2024."
+ },
+ {
+  "id": "a17-2122",
+  "batch": "04",
+  "element": "sty-ankestyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nummereringen af principmeddelelser er vist, men tilsynsudtalelsernes løbenumre 338 og 342 står ikke på nogen side."
+ },
+ {
+  "id": "a17-2304",
+  "batch": "05",
+  "element": "tilsyn-forsyningstilsynet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Databasen, PDF-udgaverne og nyhederne er vist, men databasens egne sider kan ikke læses."
+ },
+ {
+  "id": "a17-2307",
+  "batch": "05",
+  "element": "tilsyn-forsyningstilsynet",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nyheder og nyhedsbrev er vist, men ingen læsbar side siger, at afgørelser offentliggøres løbende."
+ },
+ {
+  "id": "a17-1772",
+  "batch": "05",
+  "element": "naevn-energiklagenaevnet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF-udgaverne er vist, men portalens HTML-sider, søgning og antal afgørelser kan ikke læses."
+ },
+ {
+  "id": "a17-2350",
+  "batch": "06",
+  "element": "vejl-brs-vejledninger",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Formålet med vejledningerne er vist, men ingen side siger, at de mangler en selvstændig hjemmel."
+ }
+]

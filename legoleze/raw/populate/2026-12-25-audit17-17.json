@@ -1,0 +1,1427 @@
+{
+ "omraade": "audit17-17",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-byggevarer-cpr2011",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "BEK 10/2026 erstatter 'Sikkerhedsstyrelsen' med 'Erhvervsstyrelsen' som markedsovervågningsmyndighed, med virkning 9/1/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 305/2011-forordningen, § 3 i denne bekendtgørelse, og §§ 3-4 i bekendtgørelse nr. 1007 af 29. juni 2016 om markedsføring og salg af byggevarer i kontakt med drikkevand, overholdes."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2011",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "BEK 1832/2025 supplerer forordning 305/2011 for byggevarer, der ikke er omfattet af BEK 1831/2025; definitionerne henviser til forordningens art. 2, nr. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "2) 305/2011-forordningen: Europa-Parlamentets og Rådets forordning (EU) nr. 305/2011 af 9. marts 2011 om fastlæggelse af harmoniserede betingelser for markedsføring af byggevarer og om ophævelse af Rådets direktiv 89/106/EØF."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 1. Bekendtgørelsen omfatter tilgængeliggørelsen af byggevarer på markedet, bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning. § 2. I denne bekendtgørelse forstås ved: 1) Byggevare: Som defineret i 305/2011-forordningens artikel 2, nr. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning 2025 2025-12-22 2026-01-02 2026-01-08 Valid 1831"
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-dec-2025-2630",
+   "beskrivelse": "Kommissionens afgørelse (EU) 2025/2630 af 16/12/2025 (SGEI), som afløser 2012/21/EU",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "THE EUROPEAN COMMISSION, Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2015-1535",
+   "type": "hjemmel_for",
+   "to": "kilde-tris",
+   "beskrivelse": "Informationsproceduren er grundlaget for TRIS-databasen og notifikationerne.",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "The Single Market Transparency Directive (EU) 2015/1535 (SMTD) procedure aims to prevent the emergence of barriers in the internal market before they materialize."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "The Technical Regulation Information System: helps you to be informed about new draft technical regulations and allows you to participate in the SMTD procedure."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/the-20151535-and-you/being-informed",
+     "citat": "Draft technical regulations are communicated by uploading in the TRIS database notification message (message 001) accompanied by draft text."
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-dec-2012-21",
+   "beskrivelse": "Kommissionens afgørelse 2012/21/EU af 20. december 2011",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "11.1.2012 EN Official Journal of the European Union L 7/3 COMMISSION DECISION of 20 December 2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "THE EUROPEAN COMMISSION, Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "kilde-tris",
+   "beskrivelse": "TRIS er Europa-Kommissionens database over notificerede udkast; notifikationerne kommer fra Kommissionens generaldirektorat for det indre marked, industri, iværksætteri og SMV'er (DG GROW).",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "EUROPEAN COMMISSION Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "Member States notify their legislative projects regarding products and Information Society services to the Commission which analyses these projects in the light of EU legislation."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "email: grow-dir2015-1535-central@ec.europa.eu"
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "CEN, CENELEC og ETSI udarbejder de harmoniserede standarder efter anmodning fra Europa-Kommissionen; Kommissionen offentliggør henvisningerne til dem i EU-Tidende ved gennemførelsesafgørelser.",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "A harmonised standard is a European standard developed by a recognised European Standards Organisation: CEN, CENELEC, or ETSI. It is created following a request from the European Commission to one of these organisations."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+     "citat": "The references of harmonised standards must be published in the Official Journal of the European Union (OJEU)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "THE EUROPEAN COMMISSION, Having regard to the Treaty on the Functioning of the European Union, Having regard to Regulation (EU) No 1025/2012"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "COMMISSION IMPLEMENTING DECISION (EU) 2023/2723 of 6 December 2023 on harmonised standards for electrical equipment drafted in support of Directive 2014/35/EU"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2023-1804",
+   "type": "henviser_til",
+   "to": "eu-dir-2014-94",
+   "beskrivelse": "AFIR erstatter (ophæver) direktiv 2014/94/EU (AFID).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "1. Directive 2014/94/EU and Delegated Regulations (EU) 2019/1745 and (EU) 2021/1444 are repealed with effect from 13 April 2024."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Regulation (EU) 2023/1804 of the European Parliament and of the Council of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU"
+    }
+   ]
+  },
+  {
+   "from": "std-cenelec",
+   "type": "udsteder",
+   "to": "std-harmoniserede-standarder",
+   "beskrivelse": "CENELEC udarbejder harmoniserede standarder på elområdet (fx under lavspændingsdirektivet).",
+   "belaeg": [
+    {
+     "url": "https://experts.cenelec.eu/media/Experts/Trainings/2021/2021-06-29_webinar_harmonized_standards.pdf",
+     "citat": "At EC’s request, CEN and CENELEC develop Harmonized Standards (hENs)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "By letter M/511 of 8 November 2012, the Commission made a request to the European Committee for Standardisation (CEN), the European Committee for Electrotechnical Standardisation (Cenelec) and the European Telecommunications Standards Institute (ETSI) for providing the first full list of the titles of harmonised standards and for the drafting, revision and the completion of harmonised standards, for electrical equipment designed for use within certain voltage limits in support of Directive 2014/35/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "(4) The Commission, together with CEN and Cenelec, has assessed whether the standards and amendments thereto, drafted by CEN and Cenelec, comply with the request."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-byggevarer-cpr2011",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer I medfør af § 30, stk. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 10. Bekendtgørelsen træder i kraft den 8. januar 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-personlige-vaernemidler-indretning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (supplerende til forordning)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/210",
+     "citat": "Bekendtgørelse om indretning m.v. af personlige værnemidler 2018 2018-03-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "§ 1. Denne bekendtgørelse fastsætter supplerende krav til Europa-Parlamentets og Rådets forordning (EU) 2016/425 af 9. marts 2016 om personlige værnemidler og om ophævelse af Rådets direktiv 89/686/EØF med senere ændringer (forordning 2016/425)."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2012-21",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 106, stk. 3 – jf. præamblen; afgørelsen vedrører anvendelsen af TEUF art. 106, stk. 2, og fritager fra anmeldelsespligten i art. 108, stk. 3",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "lays down the conditions under which State aid in the form of compensation for a service of general economic interest is not subject to the prior notification requirement of Article 108(3) of the Treaty as it can be deemed compatible with Article 106(2) of the Treaty."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2012-21",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "fritog SGEI-kompensation, herunder social boligforsyning, fra anmeldelse efter TEUF art. 108, stk. 3"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "lays down the conditions under which State aid in the form of compensation for a service of general economic interest is not subject to the prior notification requirement of Article 108(3) of the Treaty as it can be deemed compatible with Article 106(2) of the Treaty."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "Accordingly, undertakings in charge of social services, including the provision of social housing for disadvantaged citizens or socially less advantaged groups, who due to solvency constraints are unable to obtain housing at market conditions, should also benefit from the exemption from notification"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Decisions are binding in their entirety. A decision which specifies those to whom it is addressed shall be binding only on them."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2012-21",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dec/2012/21(1)",
+   "celex": "32012D0021",
+   "andet": "EUT L 7 af 11.1.2012, s. 3. Ophævet og afløst af Kommissionens afgørelse (EU) 2025/2630 af 16/12/2025.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/it/publication-detail/-/publication/4158ddf0-dc57-45ba-bc8b-09969d3214c2/language-da",
+     "citat": "CELEX : 32012D0021 ELI : dec/2012/21(1)/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "11.1.2012 EN Official Journal of the European Union L 7/3 COMMISSION DECISION of 20 December 2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2012-21",
+   "felt": "opdatering",
+   "frekvens": "ikke relevant (ophævet)",
+   "versionshistorik": "Ophævet ved afgørelse (EU) 2025/2630 af 16/12/2025, offentliggjort i EUT 19/12/2025",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2025/2630, 19.12.2025, ELI: http://data.europa.eu/eli/dec/2025/2630/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "tidligere_navne",
+   "navn": "Kommissionens afgørelse 2012/21/EU",
+   "periode": "2012 – 2026-01 (ophævet pr. 8/1 2026 ved afgørelse 2025/2630)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Repeal 32012D0021 08/01/2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "This Decision shall enter into force on 31 January 2012."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "Fritager SGEI-kompensation, herunder social og overkommelig boligforsyning, fra anmeldelsespligten. Fritagelsestærsklen er hævet fra 15 til 20 mio. EUR pr. SGEI, kontrollen med overkompensation er gjort mere fleksibel, og pligten til at indsende rapporter til Kommissionen hvert andet år er afskaffet."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "(a) compensation not exceeding an annual amount of EUR 20 million for the provision of SGEI in areas other than transport and transport infrastructure, including social services not referred to in point (c) and critical medicines;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "(a) compensation not exceeding an annual amount of EUR 15 million for the provision of services of general economic interest in areas other than transport and transport infrastructure"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "the obligation to have ex post controls of overcompensation should be adjusted to lighten the administrative burden for Member States. Therefore, their frequency should be reduced"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "the reporting obligations imposed by Decision 2012/21/EU should be removed."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "Each Member State shall submit a report on the implementation of this Decision to the Commission every 2 years."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "compensation for the provision of affordable housing SGEI where affordable housing services meet the requirements set out in the Annex"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Decisions are binding in their entirety. A decision which specifies those to whom it is addressed shall be binding only on them."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2025/2630, 19.12.2025, ELI: http://data.europa.eu/eli/dec/2025/2630/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dec/2025/2630/oj",
+   "celex": "32025D2630",
+   "andet": "Kommissionens dokumentnr. C/2025/8820 (DG COMP). Vedtaget 16/12/2025, offentliggjort i EUT L-serien 19/12/2025 (OJ L, 2025/2630). Trådt i kraft 8/1/2026. Ophæver 2012/21/EU.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "services of general economic interest and repealing Decision 2012/21/EU C/2025/8820 OJ L, 2025/2630, 19.12.2025"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Author: European Commission , Directorate-General for Competition"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Document 32025D2630 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Date of document: 16/12/2025; Date of adoption Date of effect: 08/01/2026; Entry into force"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2025/2630, 19.12.2025, ELI: http://data.europa.eu/eli/dec/2025/2630/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "opdatering",
+   "frekvens": "ikke relevant",
+   "versionshistorik": "I kraft (EUR-Lex: 'In force')",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "(BG, ES, CS, DA, DE, ET, EL, EN, FR, GA, HR, IT, LV, LT, HU, MT, NL, PL, PT, RO, SK, SL, FI, SV) In force ELI: http://data.europa.eu/eli/dec/2025/2630/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 91 (præamblen; uden stykangivelse).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION, Having regard to the Treaty on the Functioning of the European Union, and in particular Article 91 thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "Directive 2014/94/EU of the European Parliament and of the Council of 22 October 2014 on the deployment of alternative fuels infrastructure"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "Directive 2014/94/EU of the European Parliament and of the Council of 22 October 2014 on the deployment of alternative fuels infrastructure"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2014/94/oj",
+   "celex": "32014L0094",
+   "andet": "Direktiv af 22/10/2014, EUT L 307 af 28.10.2014, s. 1-20; ophævet ved forordning (EU) 2023/1804 (AFIR).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "No longer in force, Date of end of validity: 12/04/2024; Repealed by 32023R1804 ELI: http://data.europa.eu/eli/dir/2014/94/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "OJ L 307, 28.10.2014, pp. 1–20"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "Document 32014L0094 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "Directive 2014/94/EU of the European Parliament and of the Council of 22 October 2014"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/documents/2050822/2140623/Access+to+and+Reuse+of+EU+Legal+Information+-+event+brochure.pdf/",
+     "citat": "Reuse from EUR-Lex and TED Both EUR-Lex and TED offer a number of web services and search functionalities which can be used to locate the required documents. Once found, the documents can simply be downloaded and reused free of charge, provided that the source is acknowledged."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "1. The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-94",
+   "felt": "opdatering",
+   "frekvens": "ingen (ophævet ved AFIR, forordning (EU) 2023/1804, som anvendes fra 13/4/2024)",
+   "versionshistorik": "AFIR's titel: '... and repealing Directive 2014/94/EU'",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "1. Directive 2014/94/EU and Delegated Regulations (EU) 2019/1745 and (EU) 2021/1444 are repealed with effect from 13 April 2024."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Regulation (EU) 2023/1804 of the European Parliament and of the Council of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/94/oj/eng",
+     "citat": "No longer in force, Date of end of validity: 12/04/2024; Repealed by 32023R1804 ELI: http://data.europa.eu/eli/dir/2014/94/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-1535",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 43, 114 og 337)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Articles 114, 337 and 43 thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-1535",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv (kodifikation af direktiv 98/34/EF)",
+     "bindende": "bindende",
+     "note": "3 måneders standstill for notificerede udkast til tekniske forskrifter"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "laying down a procedure for the provision of information in the field of technical regulations and of rules on Information Society services (codification)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "(1) Directive 98/34/EC of the European Parliament and of the Council ( 3 ) has been substantially amended several times ( 4 ) . In the interests of clarity and rationality, that Directive should be codified."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "1. Member States shall postpone the adoption of a draft technical regulation for three months from the date of receipt by the Commission of the communication referred to in Article 5(1)."
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-1535",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "Directive (EU) 2015/1535 of the European Parliament and of the Council of 9 September 2015 laying down a procedure for the provision of information in the field of technical regulations"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-1535",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2015/1535/oj",
+   "celex": "32015L1535",
+   "andet": "Vedtaget 9/9/2015; EUT L 241 af 17.9.2015, s. 1-15; i kraft 7/10/2015; kodifikation af direktiv 98/34/EF.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "OJ L 241, 17.9.2015, pp. 1–15"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "In force ELI: http://data.europa.eu/eli/dir/2015/1535/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32015L1535",
+     "citat": "Date of document: 09/09/2015; Date of adoption Date of effect: 07/10/2015; Entry into force"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "Document 32015L1535 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj/eng",
+     "citat": "(1) Directive 98/34/EC of the European Parliament and of the Council ( 3 ) has been substantially amended several times ( 4 ) . In the interests of clarity and rationality, that Directive should be codified."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-1535",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/documents/2050822/2140623/Access+to+and+Reuse+of+EU+Legal+Information+-+event+brochure.pdf/",
+     "citat": "Reuse from EUR-Lex and TED Both EUR-Lex and TED offer a number of web services and search functionalities which can be used to locate the required documents. Once found, the documents can simply be downloaded and reused free of charge, provided that the source is acknowledged."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "1. The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 194, stk. 2 (præamblen).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "Directive (EU) 2018/2001 of the European Parliament and of the Council of 11 December 2018 on the promotion of the use of energy from renewable sources (recast)"
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Directives set binding objectives upon EU Member States to achieve a certain result, but leave them free to choose how to achieve these objectives."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "Directive (EU) 2018/2001 of the European Parliament and of the Council of 11 December 2018 on the promotion of the use of energy from renewable sources (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2018/2001/oj",
+   "celex": "32018L2001",
+   "andet": "Direktiv af 11/12/2018, EUT L 328 af 21.12.2018, s. 82; konsolideret udgave 16/07/2024 (CELEX 02018L2001-20240716) med bl.a. ændringerne ved direktiv (EU) 2023/2413 og 2024/1711.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "OJ L 328, 21.12.2018, pp. 82–209"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "In force: This act has been changed. Current consolidated version: 16/07/2024 ELI: http://data.europa.eu/eli/dir/2018/2001/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "Document 32018L2001 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018L2001-20240716",
+     "citat": "Amended by: Official Journal No page date ►M1 COMMISSION DELEGATED REGULATION (EU) 2022/759 of 14 December 2021 L 139 1 18.5.2022 ►M2 DIRECTIVE (EU) 2023/2413 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 18 October 2023 L 2413 1 31.10.2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018L2001-20240716",
+     "citat": "►M3 COMMISSION DELEGATED DIRECTIVE (EU) 2024/1405 of 14 March 2024 L 1405 1 17.5.2024 ►M4 DIRECTIVE (EU) 2024/1711 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 L 1711 1 26.6.2024"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "licens",
+   "tekst": "EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/documents/2050822/2140623/Access+to+and+Reuse+of+EU+Legal+Information+-+event+brochure.pdf/",
+     "citat": "Reuse from EUR-Lex and TED Both EUR-Lex and TED offer a number of web services and search functionalities which can be used to locate the required documents. Once found, the documents can simply be downloaded and reused free of charge, provided that the source is acknowledged."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "1. The reuse of documents shall in principle be free of charge."
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2018-2001",
+   "felt": "opdatering",
+   "frekvens": "ved ændringsretsakter",
+   "versionshistorik": "Ændret ved delegeret forordning (EU) 2022/759, direktiv (EU) 2023/2413, delegeret direktiv (EU) 2024/1405 og direktiv (EU) 2024/1711; gældende konsoliderede udgave er fra 16/07/2024.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018L2001-20240716",
+     "citat": "Amended by: Official Journal No page date ►M1 COMMISSION DELEGATED REGULATION (EU) 2022/759 of 14 December 2021 L 139 1 18.5.2022 ►M2 DIRECTIVE (EU) 2023/2413 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 18 October 2023 L 2413 1 31.10.2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018L2001-20240716",
+     "citat": "►M3 COMMISSION DELEGATED DIRECTIVE (EU) 2024/1405 of 14 March 2024 L 1405 1 17.5.2024 ►M4 DIRECTIVE (EU) 2024/1711 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 L 1711 1 26.6.2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj/eng",
+     "citat": "In force: This act has been changed. Current consolidated version: 16/07/2024 ELI: http://data.europa.eu/eli/dir/2018/2001/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "hjemmel",
+   "tekst": "TEU art. 17, stk. 1 (sikrer anvendelsen af traktaterne og fører tilsyn med anvendelsen af EU-retten); TEUF art. 258 og 260 (traktatbrudsprocedure, som kun Kommissionen kan indlede); TEUF art. 106, stk. 3 (SGEI-afgørelser, jf. afgørelse (EU) 2025/2630); TEUF art. 290–291 (delegerede retsakter og gennemførelsesretsakter)",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/webpub/eca/lr-eu-law/en/",
+     "citat": "The European Commission has an obligation under Article 17(1) of the Treaty on European Union to oversee that Member States apply EU law."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/EN/legal-content/glossary/enforcement-of-eu-law.html",
+     "citat": "Article 17 of the Treaty on European Union (TEU) states that the European Commission, as the guardian of the EU treaties, has the task of enforcing EU law, by monitoring the application of EU primary and secondary law and ensuring its uniform application throughout the EU."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/EN/legal-content/glossary/enforcement-of-eu-law.html",
+     "citat": "However, it is only the Commission that may initiate the procedure under Articles 258 and 260 TFEU."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "THE EUROPEAN COMMISSION, Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "the power to adopt acts in accordance with Article 290 of the Treaty on the Functioning of the European Union (TFEU) should be delegated to the Commission"
+    },
+    {
+     "url": "https://www.europarl.europa.eu/factsheets/en/sheet/6/Sources%20and%20scope%20of%20European%20Union%20law",
+     "citat": "Where uniform conditions for implementing legally binding Union acts are needed, the Commission exercises its implementing powers (Article 291(2) TFEU)."
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "fx SGEI-afgørelsen (EU) 2025/2630"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Decisions are binding in their entirety. A decision which specifies those to whom it is addressed shall be binding only on them."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "THE EUROPEAN COMMISSION, Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "url",
+   "vaerdi": "https://commission.europa.eu/index_en",
+   "belaeg": [
+    {
+     "url": "https://commission.europa.eu/index_en",
+     "citat": "European Commission, official website - European Commission"
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI"
+   ],
+   "note": "Kommissionens retsakter offentliggøres i EUT og på EUR-Lex med ELI (fx eli/dec/2025/2630/oj med DG COMP som forfatter) og via Publikationskontoret (op.europa.eu)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L, 2025/2630, 19.12.2025, ELI: http://data.europa.eu/eli/dec/2025/2630/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Author: European Commission , Directorate-General for Competition"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dec/2025/2630/oj Expand all Collapse all Languages, formats and authentic version"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "HTML EN Toggle Dropdown BG ES CS DA DE ET EL EN FR GA HR IT LV LT HU MT NL PL PT RO SK SL FI SV PDF - authentic OJ"
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "identifikatorer",
+   "andet": "Kommissionens afgørelser har CELEX i sektor 3 med typekode D (fx 32012D0021, 32025D2630) og et dokumentnummer C/ÅÅÅÅ/nnnn (fx C/2025/8820 for afgørelse 2025/2630); ældre afgørelser har formen C(ÅÅÅÅ) nnnn (fx C(2011) 9380). Traktatbrudssager har INFR-numre; Danmarks nummer i EPBD-sagen er INFR(2026)0331",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "Document 32025D2630 Help Print"
+    },
+    {
+     "url": "https://op.europa.eu/it/publication-detail/-/publication/4158ddf0-dc57-45ba-bc8b-09969d3214c2/language-da",
+     "citat": "CELEX : 32012D0021 ELI : dec/2012/21(1)/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+     "citat": "services of general economic interest and repealing Decision 2012/21/EU C/2025/8820 OJ L, 2025/2630, 19.12.2025"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+     "citat": "(notified under document C(2011) 9380)"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 )"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "for failing to fully transpose the provisions of the Directive (EU) 2024/1275 on the energy performance of buildings (EPBD)."
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "licens",
+   "tekst": "Kommissionens dokumenter må genbruges efter Kommissionens afgørelse 2011/833/EU af 12/12/2011 (EUT L 330 af 14.12.2011, s. 39). Standardlicensen er CC BY 4.0 med kildeangivelse; logoer, varemærker o.l. er undtaget",
+   "belaeg": [
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "The Commission's reuse policy is implemented by the Commission Decision of 12 December 2011 on the reuse of Commission documents"
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence"
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "Software or documents covered by industrial property rights, such as patents, trade marks, registered designs, logos and names, are excluded from the Commission's reuse policy and are not licensed to you."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "OJ L 330, 14.12.2011, pp. 39–42"
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "This means that reuse is allowed, provided appropriate credit is given and changes are indicated."
+    }
+   ]
+  },
+  {
+   "id": "eu-kommissionen",
+   "felt": "opdatering",
+   "frekvens": "løbende; traktatbrudsafgørelser samles i periodiske pakker (2026 bl.a. marts, juni, juli og oktober)",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "In its regular package of infringement decisions, the European Commission pursues legal action against Member States for failing to comply with their obligations under EU law."
+    },
+    {
+     "url": "https://malta.representation.ec.europa.eu/news/march-infringements-package-2026-03-12_en",
+     "citat": "News article 12 March 2026 Representation in Malta"
+    },
+    {
+     "url": "https://malta.representation.ec.europa.eu/news/march-infringements-package-2026-03-12_en",
+     "citat": "The European Commission decided to open infringement procedures by sending a letter of formal notice to Belgium (INFR(2026)2014)"
+    },
+    {
+     "url": "https://www.lexisnexis.co.uk/legal/news/european-commission-releases-june-2026-infringement-package",
+     "citat": "The European Commission has published the June 2026 infringement package"
+    },
+    {
+     "url": "https://www.lexisnexis.co.uk/legal/news/european-commission-releases-july-2026-infringement-package",
+     "citat": "The European Commission has published the July 2026 infringement package"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/october-infringements-package-key-decisions-energy-2026-10-01_en",
+     "citat": "News announcement 1 October 2026"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-425",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-425",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en",
+     "citat": "Regulations are legal acts that are binding in their entirety. They are directly and uniformly applicable to all EU Member States as soon as they enter into force, without needing to be transposed into national law."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-425",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "on personal protective equipment and repealing Council Directive 89/686/EEC (Text with EEA relevance) OJ L 81, 31.3.2016, pp. 51–98"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-425",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/reg/2016/425/oj",
+   "celex": "32016R0425",
+   "andet": "EUT L 81 af 31.3.2016, s. 51-98; ophævede direktiv 89/686/EØF",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "OJ L 81, 31.3.2016, pp. 51–98"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "Directive 89/686/EEC is repealed with effect from 21 April 2018."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "ELI: http://data.europa.eu/eli/reg/2016/425/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "Document 32016R0425 Help Print"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1804",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt, gælder umiddelbart). Traktatgrundlag: TEUF art. 91 (uden angivelse af stykke).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 91 thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1804",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "AFI-forordningen opstiller forskellige krav til offentligt tilgængelige ladepunkter."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1804",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Regulation (EU) 2023/1804 of the European Parliament and of the Council of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-1804",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+   "celex": "32023R1804",
+   "andet": "Vedtaget 13/9/2023; EUT L 234 af 22/9/2023, s. 1-47; i kraft 12/10/2023; anvendes fra 13/4/2024. Ophæver direktiv 2014/94/EU. Procedure 2021/0223(COD). Seneste konsoliderede version 8/1/2026 (ændret ved delegeret forordning (EU) 2025/656 og 2025/671 af 2/4/2025).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1804",
+     "citat": "Date of document: 13/09/2023; Date of signature Date of effect: 12/10/2023; Entry into force"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1804",
+     "citat": "Date of effect: 13/04/2024; Application See Art 26"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "OJ L 234, 22.9.2023, pp. 1–47"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "1. Directive 2014/94/EU and Delegated Regulations (EU) 2019/1745 and (EU) 2021/1444 are repealed with effect from 13 April 2024."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1804",
+     "citat": "Procedure number: 2021/0223/COD"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Access current version (08/01/2026) 08/01/2026 All consolidated versions Hide consolidated versions 08/01/2026 14/04/2025 22/09/2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02023R1804-20260108",
+     "citat": "Amended by: Official Journal No page date ►M1 COMMISSION DELEGATED REGULATION (EU) 2025/656 of 2 April 2025 L 656 1 18.6.2025 ►M2 COMMISSION DELEGATED REGULATION (EU) 2025/671 of 2 April 2025 L 671 1 18.6.2025"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "hjemmel",
+   "tekst": "Direktiv (EU) 2015/1535 (informationsproceduren)",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "The Technical Regulation Information System: helps you to be informed about new draft technical regulations and allows you to participate in the SMTD procedure."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "The Single Market Transparency Directive (EU) 2015/1535 (SMTD) procedure aims to prevent the emergence of barriers in the internal market before they materialize."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/the-20151535-and-you/being-informed",
+     "citat": "Draft technical regulations are communicated by uploading in the TRIS database notification message (message 001) accompanied by draft text."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "notificerede udkast til tekniske forskrifter (fx bekendtgørelser) med begrundelse og bemærkninger",
+     "bindende": "vejledende",
+     "note": "udkast, ikke endelig retsakt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/the-20151535-and-you/being-informed",
+     "citat": "Draft technical regulations are communicated by uploading in the TRIS database notification message (message 001) accompanied by draft text."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/the-20151535-and-you/being-informed",
+     "citat": "All the notification messages and draft texts with the exception of confidential ones are available to you in the TRIS database."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/node/17",
+     "citat": "text of the technical regulation should be at a stage of preparation at which substantial amendments can still be made (Article 1(1)g of Directive (EU) 2015/1535)."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "Notiﬁkation af et udkast fra en medlemsstat"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "8. Bekendtgørelsen har afsæt i byggevareforordningen fra 2011. Bekendtgørelsen opdateres i forbindelse med den reviderede byggevareforordning fra 2024."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "url",
+   "vaerdi": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "The Technical Regulation Information System: helps you to be informed about new draft technical regulations and allows you to participate in the SMTD procedure."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+     "citat": "Prevention of technical barriers to trade | TRIS - European Commission"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Databasen kan søges på siden. Udkastenes tekst og en udskrift af den enkelte notifikation kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/search",
+     "citat": "We invite you to search the TRIS database using the options below."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "Kommissionens meddelelse - TRIS/(2025) 2535 Direktiv (EU) 2015/1535"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/26444/text/D/DA",
+     "citat": "Bekendtgørelse om ikrafttræden af § 2, stk. 3-6, og § 6, stk. 5 og 6"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/the-20151535-and-you/being-informed",
+     "citat": "All the notification messages and draft texts with the exception of confidential ones are available to you in the TRIS database."
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "hjemmel",
+   "tekst": "Privat non-profit-organisation efter belgisk ret med sæde i Bruxelles (rue de la Science 23), jf. CENELEC's statutter. Medlemmerne er de nationale elektrotekniske standardiseringsorganer. CENELEC er anerkendt europæisk standardiseringsorganisation, jf. art. 2, nr. 8, og bilag I til forordning (EU) nr. 1025/2012 om europæisk standardisering.",
+   "belaeg": [
+    {
+     "url": "https://boss.cenelec.eu/media/BOSS%20CENELEC/ref/clc_statutes_e.pdf",
+     "citat": "An international non-profit Association with enterprise number 0412.958.890 has been formed, governed by the coordinated laws on non-profit associations"
+    },
+    {
+     "url": "https://boss.cenelec.eu/media/BOSS%20CENELEC/ref/clc_statutes_e.pdf",
+     "citat": "The registered office of the Association is located within the Brussels-Capital Region at 1040 Brussels, rue de la Science 23."
+    },
+    {
+     "url": "https://boss.cenelec.eu/media/BOSS%20CENELEC/ref/clc_statutes_e.pdf",
+     "citat": "made available to all Members by the Director General in accordance with the laws of Belgium."
+    },
+    {
+     "url": "https://boss.cenelec.eu/media/BOSS%20CENELEC/ref/clc_statutes_e.pdf",
+     "citat": "of which the Members are: − either the National Electrotechnical Committee"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R1025-20230709",
+     "citat": "(8) ‘European standardisation organisation’ means an organisation listed in Annex I;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R1025-20230709",
+     "citat": "1. CEN — European Committee for Standardisation 2. Cenelec — European Committee for Electrotechnical Standardisation"
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "europæisk standard (EN), herunder harmoniserede standarder, fx under lavspændingsdirektivet og EMC-direktivet",
+     "bindende": "blandet",
+     "note": "Frivillig, men medlemmerne skal implementere den nationalt. Harmoniserede standarder giver formodning om overensstemmelse."
+    },
+    {
+     "type": "harmoniseringsdokument (HD), kun CENELEC (fx HD 60364 om lavspændingsinstallationer)",
+     "bindende": "blandet"
+    },
+    {
+     "type": "teknisk specifikation (TS)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "teknisk rapport (TR)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "CEN/CENELEC Workshop Agreement (CWA)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/about-cenelec/",
+     "citat": "CENELEC prepares voluntary standards in the electrotechnical field"
+    },
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2022/01_cen-cenelec_standardization_system.pdf",
+     "citat": "Identical adoption as a national standard  Conflicting national standards must be withdrawn  Standstill applies"
+    },
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "applying a harmonized standard whose reference has been published in the Official Journal of the European Union provides a presumption of conformity"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A Harmonization Document (HD) is a normative document made available by CENELEC in the three official languages."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "The Harmonization Document is announced at national level and every conflicting national standard is withdrawn ."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "It may be adopted as a national standard, but conflicting national standards may continue to exist."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A Technical Report (TR) is an informative document"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "It involves no obligation at national level. No time limit is specified for the lifetime of TRs"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "A CWA does not have the status of a European Standard . It involves no obligation at national level ."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng",
+     "citat": "equipment drafted in support of Directive 2014/35/EU of the European Parliament and of the Council"
+    },
+    {
+     "url": "https://www.cencenelec.eu/media/CEN-CENELEC/Events/Webinars/2021/qa_2021-05-04_emc-matters.pdf",
+     "citat": "It is created following a request from the European Commission (e.g. Mandate M/552 for EMC)"
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "url",
+   "vaerdi": "https://www.cencenelec.eu/about-cenelec/",
+   "belaeg": [
+    {
+     "url": "https://www.cencenelec.eu/about-cenelec/",
+     "citat": "CENELEC, the European Committee for Electrotechnical Standardization, is an association that brings together the National Electrotechnical Committees of 34 European countries"
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "CEN og CENELEC sælger ikke selv standarder. De købes mod betaling hos de nationale medlemmer (i Danmark Dansk Standard), og salg og distribution reguleres af CEN-CENELEC Guide 10. Dansk Standard har en læseportal med de fire harmoniserede CEN-standarder, som EU-Domstolens dom i C-588/21 P (5/3/2024) angår (legetøj og nikkel). Efter anmodning til Kommissionen kan der være gratis læseadgang til visse andre standarder, som EU-lovgivningen henviser til.",
+   "belaeg": [
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "CEN and CENELEC do not sell or distribute Standards or any other deliverables."
+    },
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "European Standards are distributed by the CEN and CENELEC national members under their applicable commercial terms . They can be purchased from:"
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "This Guide sets out the policy for the distribution, sale, copyright and therefore any Reproduction of Content."
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "The case C-588/21 P concerns four harmonized standards – three CEN standards on toys and one CEN standard on testing of nickel"
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "On 5 March 2024, it was determined that the European Commission should provide access to the four harmonized standards covered by case C-588/21 P."
+    },
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "However, free access may be available for certain standards referenced in European legislation, upon request to the European Commission."
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "Danish Standards sells standards, eco-labels, courses and consultancy services"
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "the harmonized standards related to the EU ruling in case C-588/21 P are now available to the public in Denmark."
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "identifikatorer",
+   "andet": "EN NNNNN[-n]:ÅÅÅÅ og HD NNNNN-n:ÅÅÅÅ (fx HD 60364-6:2016) med ændrings- og rettelsesblade (A1/A11/A12/AC). Nationale udgaver hedder DS/EN … og DS/HD … (fx DS/HD 60364-6+A11+A12+AC, 2022). HD 60364-serien svarer til IEC 60364.",
+   "belaeg": [
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "Each European Standard is identified by a unique reference code which contains the letters 'EN'."
+    },
+    {
+     "url": "https://store.sfs.fi/en/hd-60364-6-2016",
+     "citat": "HD 60364-6:2016/AC:2017 Open product Please wait... HD 60364-6:2016/A12:2017 Open product Please wait... HD 60364-6:2016/A11:2017"
+    },
+    {
+     "url": "https://store.sfs.fi/en/hd-60364-6-2016",
+     "citat": "Standard HD 60364-6:2015 Low voltage electrical installations - Part 6: Verification Sept 2015 Withdrawn"
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "DS/EN 71-12:2013 – Safety of toys"
+    },
+    {
+     "url": "https://ds.dk/en/news/2024/public-access-portal-related-to-case-c-588-21-p-is-now-accessible",
+     "citat": "DS/EN 71-4:2013 – Safety of toys"
+    },
+    {
+     "url": "https://standards.globalspec.com/std/14534318/ds-hd-60364-6-a11-a12-ac-ret-1-sik",
+     "citat": "DS/HD 60364-6+A11+A12+AC+RET.1 (SIK) Low voltage electrical installations – Part 6: Verification active"
+    },
+    {
+     "url": "https://standards.globalspec.com/std/14534318/ds-hd-60364-6-a11-a12-ac-ret-1-sik",
+     "citat": "Publication Date: 31 May 2022 Status: active"
+    },
+    {
+     "url": "https://store.sfs.fi/en/hd-60364-6-2016",
+     "citat": "IEC 60364-6:2016 provides requirements for initial and periodic verification of an electrical installation."
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Det gælder også nationale udgaver og harmoniserede standarder. De nationale medlemmer håndhæver ophavsretten i deres territorium efter CEN-CENELEC Guide 10, som er obligatorisk for medlemmer, distributører og licenstagere. Offentlig læseadgang til enkelte harmoniserede standarder gives uden at tilsidesætte ophavsretten.",
+   "belaeg": [
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "The Content is protected by national copyrights and related rights (e.g. literary works, illustrations, computer programs, databases). Therefore, any Reproduction of the Content requires the consent (licence) of the holder of those rights."
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "Compliance with this Guide is mandatory for CEN, CENELEC, their respective Members, Organizations having a cooperation framework or partnership agreement with CEN or CENELEC"
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "To bind every recipient of the Content with an appropriate agreement that safeguards compliance with this Guide"
+    },
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "All CEN and CENELEC publications are protected by copyright and associated exploitation rights. European Standards are distributed by the CEN and CENELEC Members—the National Standards Bodies and National Committees—which manage the applicable copyright and licensing conditions in their respective territories."
+    },
+    {
+     "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
+     "citat": "This access allows users to consult the relevant standards free of charge,while protecting copyright"
+    }
+   ]
+  },
+  {
+   "id": "std-cenelec",
+   "felt": "opdatering",
+   "frekvens": "Løbende. EN og HD revurderes systematisk mindst hvert 5. år, TS mindst hvert 3. år, og TR har ingen fast levetid.",
+   "versionshistorik": "Udgaver identificeres ved årstal (fx HD 60364-6:2016, der har afløst en tidligere udgave) samt ændrings- og rettelsesblade (A11, A12, AC). De nationale organer markerer udgaver som aktuelle eller historiske.",
+   "belaeg": [
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2022/01_cen-cenelec_standardization_system.pdf",
+     "citat": "Reviewed maximum every five years"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "The preparation, the approval and the review of an HD follow the same procedure as that given for an EN ."
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "they are reviewed at intervals of not more than 3 years"
+    },
+    {
+     "url": "https://cencenelec.eu/european-standardization/european-standards/types-of-deliverables",
+     "citat": "No time limit is specified for the lifetime of TRs"
+    },
+    {
+     "url": "https://store.sfs.fi/en/hd-60364-6-2016",
+     "citat": "Replaces: HD 60364-6:2015"
+    },
+    {
+     "url": "https://store.sfs.fi/en/hd-60364-6-2016",
+     "citat": "HD 60364-6:2016/AC:2017 Open product Please wait... HD 60364-6:2016/A12:2017 Open product Please wait... HD 60364-6:2016/A11:2017"
+    },
+    {
+     "url": "https://boss.cen.eu/media/Guides/CEN-CLC/cenclcguide10.pdf",
+     "citat": "national adoptions of current and historical (excluding drafts) Publications"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanten 'Kommissionen udsteder harmoniserede standarder' bør vurderes: CEN, CENELEC og ETSI udarbejder standarderne, Kommissionen offentliggør kun henvisningerne."
+}

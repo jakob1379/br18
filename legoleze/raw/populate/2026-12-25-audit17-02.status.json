@@ -1,0 +1,508 @@
+[
+ {
+  "id": "a17-1123",
+  "hvor": "kilde-fob-database.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1124",
+  "hvor": "kilde-fob-database.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet fundet sted siger, om beretningen er bindende eller vejledende; den værdi er sat til ukendt. Udtalelser kan ikke ændre myndighedernes afgørelser.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1125",
+  "hvor": "kilde-fob-database.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkninger om søgningen er fjernet, og sammenfaldet med FOB 2009 4-6 er bekræftet på samme titel.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1126",
+  "hvor": "kilde-fob-database.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1127",
+  "hvor": "kilde-fob-database.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at udtalelserne udgives løbende, eller at de er statiske; teksten viser nu daterede eksempler, og at opfølgninger kan tilføjes.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2583",
+  "hvor": "kant kilde-fob-database|henviser_til|lov-forvaltningsloven",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om faglig viden er erstattet af et eksempel.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2584",
+  "hvor": "kant kilde-fob-database|henviser_til|lov-miljoeoplysningsloven",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2585",
+  "hvor": "kant kilde-fob-database|henviser_til|lov-offentlighedsloven",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1194",
+  "hvor": "kilde-pkn-afgoerelser.tidligere_navne[Natur- og Miljøklagenævnets afgørelser (plansager)]",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1195",
+  "hvor": "kilde-pkn-afgoerelser.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1196",
+  "hvor": "kilde-pkn-afgoerelser.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Ingen kilde bruger ordene bindende eller vejledende; det bindende vises af afgørelsens retsvirkning, det vejledende af at PKNO bruges til at orientere.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1197",
+  "hvor": "kilde-pkn-afgoerelser.url",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1198",
+  "hvor": "kilde-pkn-afgoerelser.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1199",
+  "hvor": "kilde-pkn-afgoerelser.licens",
+  "udfald": "rettet",
+  "begrundelse": "Egne retlige slutninger og den uafklarede bemærkning er fjernet; tilbage står ophavsretslovens ordlyd.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1200",
+  "hvor": "kilde-pkn-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Afgørelserne er ikke uforanderlige: åbenlyse skrivefejl kan berigtiges (forretningsordenens § 7, stk. 3).",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2602",
+  "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "rettet",
+  "begrundelse": "Screeningsafgørelser om visse projekter på havet påklages til Energiklagenævnet, ikke til MFKN.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2603",
+  "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-planloven",
+  "udfald": "holder",
+  "begrundelse": "§ 60, stk. 1 er vist i planloven, ikke i en afgørelse.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3280",
+  "hvor": "kant naevn-planklagenaevnet|udsteder|kilde-pkn-afgoerelser",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3367",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+  "udfald": "delvist",
+  "begrundelse": "Nævnenes Hus er vist som sekretariat, men efter forretningsordenen er det nævnet, der offentliggør afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+    "citat": "§ 2. Nævnenes Hus varetager nævnets sekretariatsopgaver"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+    "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+   }
+  ],
+  "mangler": "Intet citat viser, at sekretariatet offentliggør afgørelserne eller udgiver kilden.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2024/20",
+   "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+   "https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf",
+   "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf"
+  ],
+  "haand": "Fjern bemærkningen 'forside set' fra kantens beskrivelse."
+ },
+ {
+  "id": "a17-1473",
+  "hvor": "lov-miljoevurderingsloven.tidligere_navne[Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)]",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1474",
+  "hvor": "lov-miljoevurderingsloven.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1475",
+  "hvor": "lov-miljoevurderingsloven.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2620",
+  "hvor": "kant lov-miljoevurderingsloven|henviser_til|lov-planloven",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2879",
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|naevn-planklagenaevnet",
+  "udfald": "rettet",
+  "begrundelse": "Screeningsafgørelser efter § 21 om visse projekter på havet påklages til Energiklagenævnet, ikke til MFKN.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2880",
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|sty-energistyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Ændringen af § 17, stk. 4, nr. 2 skete ved lov nr. 499/2025, ikke lov nr. 612/2024. Delegationen står i BEK nr. 244/2026; Hesselø viser kun miljøvurdering af planen.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3006",
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2001-42",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3007",
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2011-92",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3008",
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2014-52",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1493",
+  "hvor": "lov-ombudsmandsloven.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1494",
+  "hvor": "lov-ombudsmandsloven.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1495",
+  "hvor": "lov-ombudsmandsloven.url",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2891",
+  "hvor": "kant lov-ombudsmandsloven|hjemmel_for|kilde-fob-database",
+  "udfald": "holder",
+  "begrundelse": "§ 11 er vist; henvisningen til FOB 2013 er ikke set, da PDF-filen svarede 403.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2892",
+  "hvor": "kant lov-ombudsmandsloven|hjemmel_for|ombud-folketingets-ombudsmand",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1694",
+  "hvor": "min-natur-og-dyrevelfaerd.tidligere_navne[Ministeriet for Grøn Trepart]",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1695",
+  "hvor": "min-natur-og-dyrevelfaerd.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK nr. 1005/2024 nævner hverken naturbeskyttelse generelt eller Naturstyrelsen, men bestemte sagsområder; teksten gengiver dem nu.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1697",
+  "hvor": "min-natur-og-dyrevelfaerd.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1698",
+  "hvor": "min-natur-og-dyrevelfaerd.licens",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om, hvad der ikke er fundet, er fjernet.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1699",
+  "hvor": "min-natur-og-dyrevelfaerd.baseline",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   },
+   {
+    "url": "https://www.mndv.dk/",
+    "citat": "Ministeriets institutioner Styrelsen for Grøn Arealomlægning og Vandmiljø Naturstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a17-1821",
+  "hvor": "naevn-planklagenaevnet.tidligere_navne[Natur- og Miljøklagenævnet (planlovssager)]",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1822",
+  "hvor": "naevn-planklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om søgeuddrag er fjernet; intet sted siger, om årsberetningen er bindende eller vejledende, så den er sat til ukendt.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1823",
+  "hvor": "naevn-planklagenaevnet.url",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1824",
+  "hvor": "naevn-planklagenaevnet.adgang",
+  "udfald": "delvist",
+  "begrundelse": "PDF er vist. Portalens HTML-sider kunne kun hentes som tom skal, så HTML og søgefunktionen er ikke set.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+    "citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser"
+   },
+   {
+    "url": "https://pkn.naevneneshus.dk/media/documents/21-01733-8_Afgørelse_2102142_4_0_anonymiseret.pdf",
+    "citat": "Planklagenævnet Toldboden 2 8800 Viborg Tlf. 72 40 56 00 CVR-nr. 37 79 55 26 www.naevneneshus.dk Planklagenævnet har modtaget en klage over afgørelsen."
+   }
+  ],
+  "mangler": "HTML-visning af afgørelser, søgefunktion og adresser for afgørelses- og nyhedssider.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://pkn.naevneneshus.dk/",
+   "https://pkn.naevneneshus.dk/soeg?sort=desc&types=ruling",
+   "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+   "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf"
+  ],
+  "haand": "Fjern sætningen 'API og bulk-adgang er ikke set' fra noten."
+ },
+ {
+  "id": "a17-1825",
+  "hvor": "naevn-planklagenaevnet.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Formatet ÅÅ/NNNNN og PDF-adresserne er vist; formatet NMK-NN-NNNNN og nummereringen af orienteringer er ikke set.",
+  "belaeg": [
+   {
+    "url": "https://pkn.naevneneshus.dk/media/documents/Afgørelse_2608951_18_0_anonymiseret.pdf",
+    "citat": "17. december 2021 Sagsnr.: 21/10713"
+   },
+   {
+    "url": "https://pkn.naevneneshus.dk/media/documents/21-00725-10_Afgørelse_2041757_7_0_anonymiseret.pdf",
+    "citat": "8. februar 2021 Sagsnr.: 21/00725"
+   }
+  ],
+  "mangler": "Formatet NMK-NN-NNNNN, HTML-adresser med UUID og 'Planklagenævnet orienterer' nr. 53 af 22/6/2026.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://pkn.naevneneshus.dk/",
+   "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+   "https://naevneneshus.dk/media/wvcimu0w/nomo-oversigt-pkn.pdf",
+   "https://naevneneshus.dk/media/y14dj5ke/nko-oversigt-pkn.pdf"
+  ]
+ },
+ {
+  "id": "a17-1826",
+  "hvor": "naevn-planklagenaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Seneste sete datoer og numre for orienteringer er fjernet, da de ikke kunne ses; afgørelser kan desuden berigtiges og er derfor ikke uforanderlige.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1836",
+  "hvor": "ombud-folketingets-ombudsmand.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1837",
+  "hvor": "ombud-folketingets-ombudsmand.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet fundet sted siger, om beretningen er bindende eller vejledende; den værdi er sat til ukendt.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1838",
+  "hvor": "ombud-folketingets-ombudsmand.url",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1839",
+  "hvor": "ombud-folketingets-ombudsmand.adgang",
+  "udfald": "holder",
+  "begrundelse": "Siden kalder inspektionsrapporterne tilsynsrapporter.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1840",
+  "hvor": "ombud-folketingets-ombudsmand.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Formen FOB ÅÅÅÅ-NN gælder kun fra 2012; tidligere sager har andre numre.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1841",
+  "hvor": "ombud-folketingets-ombudsmand.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger 'løbende' eller 'statiske'; udtalelser kan få tilføjet opfølgninger, og kun beretningen for 1982 hos jura.ku.dk er set.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1842",
+  "hvor": "ombud-folketingets-ombudsmand.baseline",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/",
+    "citat": "Folketingets Ombudsmand Ombudsmanden er valgt af Folketinget."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "§ 10. Ombudsmanden er i udøvelsen af sit hverv uafhængig af Folketinget."
+   }
+  ]
+ },
+ {
+  "id": "a17-3178",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|kommune-alle",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3179",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-byggeklageenheden",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om faglig viden er erstattet af en konkret sag.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3180",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-konkurrenceankenaevnet",
+  "udfald": "holder",
+  "begrundelse": "Ministersvaret fra 2021 på ft.dk kunne ikke hentes; tilsynet vises af loven og en udtalelse om nævnet.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3181",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-miljoe-og-foedevareklagenaevnet",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3182",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-planklagenaevnet",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om faglig viden er erstattet af et konkret grundlag.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3183",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|org-udbetaling-danmark",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om faglig slutning er erstattet af en konkret sag.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3184",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|region-alle",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3185",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-miljoestyrelsen",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3186",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-naevnenes-hus",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om faglig viden er erstattet af en konkret sag.",
+  "belaeg": [],
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3281",
+  "hvor": "kant ombud-folketingets-ombudsmand|udsteder|kilde-fob-database",
+  "udfald": "holder",
+  "begrundelse": "",
+  "belaeg": []
+ }
+]

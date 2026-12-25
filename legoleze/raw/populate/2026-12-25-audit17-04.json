@@ -1,0 +1,1324 @@
+{
+ "omraade": "audit17-04",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-ast-tilsynsudtalelser",
+   "beskrivelse": "Offentliggør tilsynsudtalelser på siden 'Tilsynets udtalelser' på ast.dk",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Tilsynet behandler mange forskellige sager og udtaler sig vejledende i nogle af dem. Her kan du søge på tilsynsudtalelser tilbage fra 2007."
+    },
+    {
+     "url": "https://www.ast.dk/Media/639306728128011668/541_koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud.pdf",
+     "citat": "Ankestyrelsens tilsyn med kommuner og regioner (herefter tilsynet)"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-eksplosiv-atmosfaere",
+   "beskrivelse": "§ 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 39, stk. 1, nr. 1 og 3, § 43 og § 84 (hjemmel angivet i ændringsbekendtgørelse BEK 1878/2023; jf. LBK 2062/2021 som ændret ved lov 1540/2023)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 39, stk. 1, nr. 1 og 3, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-kraeftrisiko",
+   "beskrivelse": "BEK nr. 582 af 25/06/2026 er udstedt i medfør af § 15 a, stk. 7, § 17, stk. 3, § 22, stk. 1, § 35, stk. 1, § 39, § 40, § 41, nr. 1, § 43, § 49, § 49 c, § 57, § 63, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026. Den afløste BEK nr. 1347/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 22, stk. 1, § 35, stk. 1, § 39, § 40, § 41, nr. 1, § 43, § 49, § 49 c, § 57, § 63, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "Bekendtgørelse nr. 1347 af 24. november 2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer ophæves."
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-tekniske-hjaelpemidler-anvendelse",
+   "beskrivelse": "Bl.a. § 17, stk. 3, § 41, nr. 1, § 41 b, § 46, § 74, stk. 2, og § 84 i lov om arbejdsmiljø",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/428",
+     "citat": "I medfør af § 17, stk. 3, § 41, nr. 1, § 41 b, § 46, § 74, stk. 2 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-unges-arbejde",
+   "beskrivelse": "Ungebekendtgørelsen (BEK nr. 1713 af 18/12/2025) er udstedt i medfør af § 17, stk. 3, § 39, § 46, § 60, stk. 3-6, § 61, stk. 5, § 62, stk. 3, § 62 a og § 84 i lov om arbejdsmiljø; §§ 60-62 a står i lovens kap. 10 om unge under 18 år.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "I medfør af § 17, stk. 3, § 39, § 46, § 60, stk. 3-6, § 61, stk. 5, § 62, stk. 3, § 62 a og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Kapitel 10 Unge under 18 år § 59. Reglerne i dette kapitel finder anvendelse på unges arbejde for en arbejdsgiver"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-vibrationer",
+   "beskrivelse": "Vibrationsbekendtgørelsen hviler på arbejdsmiljøloven (ændring 1882/2023 ændrer hjemmelsbestemmelser).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+     "citat": "1. Indledningen affattes således: I medfør af § 15 a, stk. 7, § 39, § 43, § 46, § 63 og § 84 i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "naevn-arbejdsmiljoeklagenaevnet",
+   "beskrivelse": "§ 81 a (nævnet) og § 81 (klageadgang over Arbejdstilsynet); forretningsorden BEK 2026/25",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 81. Klage over en afgørelse truffet af Arbejdstilsynet i henhold til denne lov, jf. dog stk. 6, eller i henhold til en EU-forordning vedrørende forhold omfattet af denne lov kan indbringes for Arbejdsmiljøklagenævnet, inden 4 uger efter at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 81 a. Arbejdsmiljøklagenævnet består af en formand og af følgende beskikkede medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/25",
+     "citat": "I medfør af § 81 a, stk. 12, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "org-autoriserede-arbejdsmiljoeraadgivere",
+   "beskrivelse": "Autorisationsordningen for rådgivningsvirksomheder på arbejdsmiljøområdet har hjemmel i lovens § 13 c (sammen med §§ 12 og 74, stk. 5) ifølge indledningen til BEK nr. 1867/2023. Forgængeren BEK nr. 622/2021 havde hjemmel i §§ 12, 13 c, 39 og 74, stk. 6. § 21, stk. 2, giver ministeren adgang til at fastsætte regler om, at undersøgelser, som Arbejdstilsynet har forlangt, skal foretages af en autoriseret arbejdsmiljørådgiver, men er ikke grundlaget for selve autorisationen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+     "citat": "I medfør af § 12, § 13 c, og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/622",
+     "citat": "I medfør af § 12, § 13 c, § 39, og § 74, stk. 6, i lov om arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 13 c. Beskæftigelsesministeren fastsætter regler om autorisation af arbejdsmiljørådgivere."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Stk. 2. Beskæftigelsesministeren kan fastsætte nærmere regler om, at undersøgelser m.v., der er forlangt af Arbejdstilsynet efter stk. 1, skal foretages af en autoriseret arbejdsmiljørådgiver."
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "org-bfa-bygge-og-anlaeg",
+   "beskrivelse": "Arbejdsmiljølovens kapitel 3 om branchefællesskaber for arbejdsmiljø (§§ 14-14 a; LBK nr. 442 af 24/04/2026). Beskæftigelsesministeren godkender branchefællesskaberne efter BEK nr. 209 af 2025, udstedt i medfør af § 14 a, stk. 2, § 68, stk. 8, og § 68 a.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Kapitel 3 Branchefællesskaber for arbejdsmiljø § 14. Beskæftigelsesministeren godkender, et antal branchefællesskaber for arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/209",
+     "citat": "I medfør af § 14 a, stk. 2, § 68, stk. 8, § 68 a, stk. 2, 4, og 5, i lov om arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/209",
+     "citat": "§ 1. Beskæftigelsesministeren godkender et antal branchefællesskaber for arbejdsmiljø samt de enkelte branchefællesskaber."
+    },
+    {
+     "url": "https://bfa-ba.dk/",
+     "citat": "Branchefællesskabet for arbejdsmiljø i Bygge & Anlæg, Bygmestervej 5"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "sty-arbejdstilsynet",
+   "beskrivelse": "Loven fastslår, at Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet med en central afdeling og lokale afdelinger. Beføjelser bl.a. efter § 77 (påbud) og § 77 a (entreprenørstop).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 70. Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet og består af en central afdeling samt et antal lokale afdelinger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 77. Arbejdstilsynet kan træffe afgørelse om forhold, der strider mod loven eller mod regler eller afgørelser i medfør af loven, og kan herunder påbyde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 77 a. Arbejdstilsynet kan påbyde en entreprenør, der har indgået aftale med en bygherre om udførelse af arbejde på en byggeplads, at standse alt arbejde"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Autorisation af virksomheder til asbestnedrivning efter arbejdsmiljølovens kap. 8 a (§ 49 e), krav fra 1/1/2025; autorisationen udstedes af Erhvervsstyrelsen (tidl. Sikkerhedsstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 49 e. Nedrivning af asbestholdigt materiale må kun udføres af virksomheder, der er autoriseret hertil af Sikkerhedsstyrelsen"
+    },
+    {
+     "url": "https://at.dk/faa-viden/asbest/autorisation-for-nedrivning-af-asbest/saadan-faar-i-en-autorisation/",
+     "citat": "Nedrivning af asbestholdigt materiale må kun udføres af virksomheder, der er autoriseret til det af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://at.dk/faa-viden/asbest/autorisation-for-nedrivning-af-asbest/saadan-faar-i-en-autorisation/",
+     "citat": "Fra 1. januar 2025 skal virksomheder være autoriseret for at nedrive asbestholdigt materiale"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1989-391",
+   "beskrivelse": "Arbejdsmiljøloven (LBK nr. 442 af 24/04/2026) gennemfører rammedirektivet 89/391/EØF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører Rådets direktiv 89/391/EØF af 12. juni 1989 om iværksættelse af foranstaltninger til forbedring af arbejdstagernes sikkerhed og sundhed under arbejdet"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "LBK 442/2026 er registreret under ministeriet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse af lov om arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1279",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Lov om ændring af lov om arbejdsmiljø og lov om kemikalier (Nedlæggelse af Produktregisteret)"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "naevn-arbejdsmiljoeklagenaevnet",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg",
+     "citat": "Her finder du en oversigt over råd, nævn og udvalg på ministeriets område."
+    },
+    {
+     "url": "https://www.bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg",
+     "citat": "Arbejdsmiljøklagenævnet ATP's Ankenævn"
+    },
+    {
+     "url": "https://bm.dk/",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Holmens Kanal 20"
+    }
+   ]
+  },
+  {
+   "from": "naevn-arbejdsmiljoeklagenaevnet",
+   "type": "udsteder",
+   "to": "kilde-ast-amkn",
+   "beskrivelse": "Nævnets nyhedsbreve og afgørelsesreferater på ast.dk",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Arbejdsmiljøklagenævnet udsender nyhedsbreve med principielle afgørelser og afgørelser af almen interesse."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Afgørelserne offentliggøres som resumé i nævnets nyhedsbreve, hvor der er et link til afgørelsen i Retsinformation."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Almenboligloven § 58 c (LBK nr. 207 af 25/01/2026): kommunalbestyrelsens afgørelser om anvisning af ledige boliger efter §§ 54, 56 a, 57, 58, 58 a, 58 b og 62 a, om opsigelse efter § 62 a, stk. 4, om kommunens afholdelse af istandsættelsesudgifter efter § 74 a og om anvisning til anden bolig efter § 86, stk. 8, 1. pkt., i lov om leje af almene boliger kan indbringes for Ankestyrelsen. Retssikkerhedslovens kap. 10 finder tilsvarende anvendelse (jf. også § 24 i BEK nr. 977 af 21/08/2024 om udlejning af almene boliger).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 58 c. Kommunalbestyrelsens afgørelser om anvisning af ledige boliger i henhold til §§ 54, 56 a, 57, 58, 58 a, 58 b og 62 a, afgørelser om opsigelse efter § 62 a, stk. 4, og afgørelser om kommunens afholdelse af istandsættelsesudgifter efter § 74 a samt kommunalbestyrelsens afgørelse om anvisning til anden bolig efter § 86, stk. 8, 1. pkt., i lov om leje af almene boliger, kan indbringes for Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Kapitel 10 i lov om retssikkerhed og administration på det sociale område finder tilsvarende anvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "§ 24. Kommunalbestyrelsens afgørelser om anvisning af ledige boliger i henhold til § 54, §§ 57-58 b og § 143 r i almenboligloven kan indbringes for Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation",
+     "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen"
+    },
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "tilsyn",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Ministerens kontrol med Ankestyrelsens tilsyn med kommuner og regioner efter kommunestyrelseslovens kap. VII (LBK nr. 13 af 05/01/2026). Efter § 53, stk. 1 kan ministeren tage spørgsmål op, som Ankestyrelsen har udtalt sig om, hvis de er af principiel eller generel betydning eller af alvorlig karakter. Efter § 53, stk. 2 kan ministeren pålægge Ankestyrelsen at genoptage en sag, og efter § 54 kan ministeren pålægge Ankestyrelsen at tage en sag op. Efter § 53 a kan ministeren af egen drift tage spørgsmål om lovligheden af Ankestyrelsens egne dispositioner eller undladelser op. Ministeriet er ikke almindelig klageinstans for Ankestyrelsens tilsynsafgørelser, og det er normalt en forudsætning for ministerens behandling, at Ankestyrelsen har behandlet sagen eller afvist at behandle den (ministeriets redegørelse fra 2020). Efter § 47, stk. 2 kan ministeren fastsætte generelle forskrifter for Ankestyrelsens tilsyn. Ressorten ligger hos Økonomi- og Indenrigsministeriet fra 3/6/2026, da indenrigsområdet blev overført ved kgl. resolution. LBK nr. 13/2026 nævner endnu indenrigs- og sundhedsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 53. Indenrigs- og sundhedsministeren kan af egen drift tage spørgsmål om lovligheden af kommunale dispositioner eller undladelser, som Ankestyrelsen har udtalt sig om efter § 50, op til behandling, når ministeren skønner, at sagen er af principiel eller generel betydning eller har alvorlig karakter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Indenrigs- og sundhedsministeren kan også pålægge Ankestyrelsen at tage sagen op til ny behandling efter §§ 50-50 d."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 53 a. Indenrigs- og sundhedsministeren kan af egen drift"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Indenrigs- og sundhedsministeren kan fastsætte generelle forskrifter for udøvelsen af Ankestyrelsens beføjelser som led i tilsynet."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigsområdet, inklusive de til området hørende institutioner"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "det hidtidige Økonomiministerium omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://resumedatabase.im.dk/Media/637940922575734098/20.8.1.C.%20Social-%20og%20Indenrigsministeriets%20evaluering%20af%2012.%20august%202020%20it.pdf",
+     "citat": "Det er normalt en forudsætning for, at Social- og Indenrigsministeriet kan tage en sag op til behandling, at Ankestyrelsen har behandlet eller truffet beslutning om at afvise at behandle sagen."
+    },
+    {
+     "url": "https://resumedatabase.im.dk/Media/637940922575734098/20.8.1.C.%20Social-%20og%20Indenrigsministeriets%20evaluering%20af%2012.%20august%202020%20it.pdf",
+     "citat": "Social- og Indenrigsministeriet er herudover ikke i almindelighed klageinstans over for Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 54. Indenrigs- og sundhedsministeren kan pålægge Ankestyrelsen at tage en sag op til behandling efter §§ 50-50 d."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "tilsyn",
+   "to": "kommune-redningsberedskaber",
+   "beskrivelse": "Ankestyrelsen godkender vedtægter og vedtægtsændringer for fælleskommunale redningsberedskaber efter kommunestyrelseslovens § 60 (fx forhåndsgodkendelse for Frederiksborg Brand & Redning). Fællesskaber efter § 60 a er undtaget fra godkendelseskravet. Fællesskaberne er desuden omfattet af det almindelige kommunaltilsyn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Stk. 3. Samordning af kommuners redningsberedskab er omfattet af § 60 i lov om kommunernes styrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 60. Aftaler om samarbejde mellem kommuner, som vil medføre indskrænkning i de enkelte deltagende kommunalbestyrelsers beføjelser efter denne lov, kræver, medmindre andet særligt er hjemlet i lovgivningen, godkendelse fra Ankestyrelsen, jf. dog § 60 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 60 a. Aftaler om kommunale fællesskaber, jf. § 60, stk. 1, der opfylder kriterierne i revisorlovens § 1 a, stk. 1, nr. 4, kræver ikke godkendelse fra Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 48. Ankestyrelsen fører tilsyn med, at kommunerne og kommunale fællesskaber, jf. § 60, overholder den lovgivning, der særligt gælder for offentlige myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Regionaltilsyn (legalitetstilsyn) siden 1/4/2017 efter kommunestyrelseslovens tilsynsregler via regionsloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§ 30. Tilsynet med regionerne varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§ 31. Lov om kommunernes styrelse kapitel VI og VII om tilsynet med kommunerne finder i øvrigt tilsvarende anvendelse for Ankestyrelsens tilsyn med regionerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Lov om ændring af lov om kommunernes styrelse og regionsloven (Overførsel af det kommunale og regionale tilsyn til Ankestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. april 2017."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-ast-amkn",
+   "beskrivelse": "Ankestyrelsen er nævnets sekretariat og udgiver årsberetninger og nyhedsbreve for Arbejdsmiljøklagenævnet på ast.dk (seks nyhedsbreve med 23 afgørelser i 2025)",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Sekretariatsbetjening af nævnet bliver varetaget af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Sekretariatet for nævnet har udsendt seks nyhedsbreve i 2025 med offentliggørelse af 23 af nævnets afgørelser fra 2025 i anonymiseret form."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Arbejdsmiljøklagenævnet udsender nyhedsbreve med principielle afgørelser og afgørelser af almen interesse."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "to": "eu-dir-2006-42",
+   "beskrivelse": "Efter samarbejdsaftalen med Sikkerhedsstyrelsen (fra januar 2026 en del af Erhvervsstyrelsen), som har ressortansvaret for maskindirektivet, har Arbejdstilsynet ansvaret for markedsovervågning af maskiner fremstillet til eget brug, sammenbygning af maskiner til eget brug og import fra tredjelande af ikke-CE-mærkede maskiner til eget brug samt af maskiner, der fremstilles efter bestilling eller importeres fra tredjelande til brug ved offshore olie- og gasaktivitet. Sikkerhedsstyrelsen overtog ressortansvaret 1. december 2018. Direktivet afløses af maskinforordningen (EU) 2023/1230 fra 20/1/2027.",
+   "belaeg": [
+    {
+     "url": "https://offshore.at.dk/media/21587/samarbejdsaftale-sikkerhedsstyrelsen.pdf",
+     "citat": "Sikkerhedsstyrelsen har ressortansvaret for maskindirektivet."
+    },
+    {
+     "url": "https://offshore.at.dk/media/21587/samarbejdsaftale-sikkerhedsstyrelsen.pdf",
+     "citat": "Arbejdstilsynet har ansvaret for markedsovervågning af maskiner, som er fremstillet til eget brug, sammenbygning af maskiner til eget brug og import fra tredjelande af ikke CE-mærkede maskiner til eget brug"
+    },
+    {
+     "url": "https://offshore.at.dk/media/21587/samarbejdsaftale-sikkerhedsstyrelsen.pdf",
+     "citat": "Aftalen er indgået i forbindelse med, at Sikkerhedsstyrelsen den 1. december 2018 overager ressortvansvaret"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Fra den 20. januar 2027 ophæves maskindirektivet, og maskinforordningen (EU) 2023/1230 gælder direkte i alle EU-lande."
+    },
+    {
+     "url": "https://offshore.at.dk/media/21587/samarbejdsaftale-sikkerhedsstyrelsen.pdf",
+     "citat": "markedsovervågning af maskiner, som fremstilles efter bestilling eller som importeres fra tredjeland til brug i forbindelse med offshore olie- og gasaktivitet"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "to": "eu-reg-2006-1907",
+   "beskrivelse": "BEK nr. 985 af 20/09/2019 (i kraft 1/10/2019, ophævede BEK 815/2009) fordeler REACH-tilsynet. Miljøstyrelsen har det generelle tilsyn (§ 2, stk. 1). Arbejdstilsynet fører tilsyn med bl.a. art. 14, stk. 6, og forordningens afsnit IV og V (med visse undtagelser) samt begrænsningerne i bilag XVII nr. 6 (asbestfibre) og nr. 47, pkt. 1-4 (chrom(VI)). Søfartsstyrelsen har et delområde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "§ 2. Miljøstyrelsen fører tilsyn med overholdelsen af reglerne i den i § 1 nævnte forordning, jf. dog stk. 2-6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "Stk. 2. Arbejdstilsynet fører tilsyn med overholdelsen af reglerne i forordningens artikel 14, stk. 6, og forordningens afsnit IV og V med undtagelse af artikel 33, stk. 2, og artikel 38, stk. 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "asbestfibre i henhold til forordningens bilag XVII, nr. 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "chrom (VI) forbindelser i henhold til forordningens bilag XVII, nr. 47, pkt. 1-4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "Stk. 6. Søfartsstyrelsen fører tilsyn med overholdelsen af reglerne i forordningens artikel 31"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "§ 4. Bekendtgørelsen træder i kraft den 1. oktober 2019. Stk. 2. Bekendtgørelse nr. 815 af 26. august 2009"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-eksplosiv-atmosfaere",
+   "beskrivelse": "Arbejdstilsynets BEK nr. 478 af 10/06/2003, ændret ved BEK nr. 1878 af 19/12/2023",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/478",
+     "citat": "Jens Jensen Charlotte Skjoldager Arbejdstilsynet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "Sine Frederiksen Sofie Bisbjerg Arbejdstilsynet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-faste-arbejdssteder",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK nr. 607 af 29/06/2026, en sammenskrevet bekendtgørelse om faste arbejdssteders indretning, i kraft 1/7/2026.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Bekendtgørelse nr. 607 af 29. juni 2026 om faste arbejdssteders indretning"
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Liste over sammenskrevne bekendtgørelser, der træder i kraft d. 1. juli 2026"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-kraeftrisiko",
+   "beskrivelse": "Arbejdstilsynet fører bekendtgørelsen på sin regelliste som 'Bekendtgørelse 582 - 2026' (forgænger BEK 1347/2025).",
+   "belaeg": [
+    {
+     "url": "https://at.dk/en/regulations/executive-orders/executive-order-on-measures-to-protect-workers-from-the-risks-related-to-exposure-to-carcinogenic-substances-and-materials-at-work/",
+     "citat": "Executive Order No. 582 of 2026 on Measures to Protect Workers from the Risks related to Exposure to Carcinogenic Substances and Materials at Work"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "Bekendtgørelse nr. 1347 af 24. november 2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer ophæves."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-udvinding-mineralske-materialer",
+   "beskrivelse": "BEK nr. 603 af 29/06/2026",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Bekendtgørelse nr. 603 af 29. juni 2026 om arbejde med udvinding af mineralske materialer"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "vejl-at-bygge-og-anlaeg",
+   "beskrivelse": "VEJ nr. 10135 af 01/10/2026 (før VEJ nr. 10211 af 09/12/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "Arbejdstilsynet AT-vejledning om bygge- og anlægsarbejde Gældende fra den 15. december 2025 Opdateret 1. oktober 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "AT-vejledningens angivelser om administrativ praksis er udtryk for, at Arbejdstilsynet har vurderet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10211",
+     "citat": "2025-12-09 2025-12-10 2026-10-02 Historic 10211"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "2026-10-01 2026-10-02 2026-10-02 Valid 10135"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "vejl-at-vejledninger",
+   "beskrivelse": "14 nye AT-vejledninger, heraf de første 12 i kraft 15/12/2025, offentliggjort på Retsinformation",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Arbejdstilsynet udkommer nu med nye AT-vejledninger"
+    }
+   ]
+  },
+  {
+   "from": "vejl-at-vejledninger",
+   "type": "henviser_til",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "AT-vejledninger fortolker loven og bekendtgørelserne",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygherrens pligter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "Bygherrens pligter er primært reguleret i lov om arbejdsmiljø og bekendtgørelse om bygherrens pligter."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "tidligere_navne",
+   "navn": "Statsforvaltningens tilsynsudtalelser (kommunaltilsynet)",
+   "periode": "–2017-04-01",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Lov om ændring af lov om kommunernes styrelse og regionsloven (Overførsel af det kommunale og regionale tilsyn til Ankestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. april 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Sager i Statsforvaltningen vedrørende det kommunale og regionale tilsyn, der ved lovens ikrafttræden ikke er færdigbehandlet, færdigbehandles af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Her kan du søge på tilsynsudtalelser tilbage fra 2007."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "hjemmel",
+   "tekst": "Kommunestyrelseslovens kapitel VI om tilsyn (LBK nr. 13 af 5/1/2026): § 48, stk. 1 (Ankestyrelsen fører tilsyn med, at kommunerne overholder den lovgivning, der særligt gælder for offentlige myndigheder) og § 50 (Ankestyrelsen kan udtale sig om lovligheden af kommunale dispositioner eller undladelser); opfølgende reaktionsmidler i §§ 50 a-51. For regionerne varetager Ankestyrelsen tilsynet efter regionslovens § 30, og kommunestyrelseslovens kapitel VI og VII finder tilsvarende anvendelse, jf. regionslovens § 31 (LBK nr. 1031 af 10/07/2025). Tilsynet overgik fra Statsforvaltningen til Ankestyrelsen ved lov nr. 176 af 21/2/2017 med virkning fra 1/4/2017.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 48. Ankestyrelsen fører tilsyn med, at kommunerne og kommunale fællesskaber, jf. § 60, overholder den lovgivning, der særligt gælder for offentlige myndigheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 50. Ankestyrelsen kan udtale sig om lovligheden af kommunale dispositioner eller undladelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 50 a. Har kommunalbestyrelsen truffet en beslutning, der strider mod lovgivningen, kan Ankestyrelsen sætte beslutningen ud af kraft."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§ 30. Tilsynet med regionerne varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§ 31. Lov om kommunernes styrelse kapitel VI og VII om tilsynet med kommunerne finder i øvrigt tilsvarende anvendelse for Ankestyrelsens tilsyn med regionerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Lov om ændring af lov om kommunernes styrelse og regionsloven (Overførsel af det kommunale og regionale tilsyn til Ankestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. april 2017."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "identifikatorer",
+   "andet": "Udtalelserne bærer et journalnummer (fx J.nr. 25-20806 og J.nr. 26-83805).",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/Media/639306728128011668/541_koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud.pdf",
+     "citat": "Tel +45 3341 1200 J.nr. 25-20806"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639293806299958284/535_frederikshavn-kommune-praksis-for-placering-af-borgere-i-ikke-godkendte-tilbud-ud-over-den-lovbestemte-maksimale-udstraekning-paa-tre-uger.pdf",
+     "citat": "19. oktober 2026 J.nr. 26-83805"
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "hjemmel",
+   "tekst": "Lov om arbejdsmiljø er hjemmel for Arbejdstilsynets bekendtgørelser. Gældende udgave er LBK nr. 442 af 24/04/2026, der konsoliderer LBK nr. 1108 af 15/09/2025 med ændringerne i lov nr. 1624 af 16/12/2025 og § 1 i lov nr. 302 af 24/02/2026. Bekendtgørelser udstedt derefter angiver 'lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026' som hjemmel, fx BEK nr. 605 af 29/06/2026. AT-vejledningerne er ikke bindende, men bygger på bindende lov og bekendtgørelser; de har ingen selvstændig hjemmel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://at.dk/en/regulations/guidelines/what-is-wea-guidelines/",
+     "citat": "Arbejdstilsynet's guidelines are not binding upon enterprises, safety organisations or other bodies, but they are based on regulations (acts and executive orders) that are binding."
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "nyheder om regelændringer",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "'Få viden'-sider/FAQ",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/nye-regler-paa-asbestomraadet-traeder-i-kraft-21-december-2025/",
+     "citat": "Fra 21. december 2025 gælder der nye regler på asbestområdet i tre af Arbejdstilsynets bekendtgørelser"
+    },
+    {
+     "url": "https://at.dk/faa-viden/fysisk-arbejde/tekniske-hjaelpemidler/vedligeholdelse-af-tekniske-hjaelpemidler/",
+     "citat": "Forside Få viden Fysisk arbejde Tekniske hjælpemidler Vedligeholdelse af tekniske hjælpemidler"
+    },
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Mål- og resultatplan 2026 Arbejdstilsynet Strategisk målbillede"
+    },
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Mål- og resultatplanen er gældende fra 1. januar 2026 til og med 31. december 2026."
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "url",
+   "vaerdi": "https://at.dk/",
+   "belaeg": [
+    {
+     "url": "https://at.dk/",
+     "citat": "Kontakt Arbejdstilsynet Landskronagade 33 2100 København Ø at@at.dk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI"
+   ],
+   "note": "Nye AT-vejledninger og bekendtgørelser ligger med ELI på Retsinformation (eli/retsinfo hhv. eli/lta). regler.at.dk er nu en samling af domme.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "ligesom der nu linkes direkte fra Arbejdstilsynets hjemmeside til den officielle version af bekendtgørelsen på Retsinformation"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation"
+    },
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    },
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Mål- og resultatplanen er gældende fra 1. januar 2026 til og med 31. december 2026."
+    }
+   ]
+  },
+  {
+   "id": "lov-arbejdsmiljoeloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Bekendtgørelse af lov om arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026."
+    }
+   ]
+  },
+  {
+   "id": "lov-arbejdsmiljoeloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Bekendtgørelse af lov om arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026."
+    }
+   ]
+  },
+  {
+   "id": "lov-arbejdsmiljoeloven",
+   "felt": "opdatering",
+   "frekvens": "Ændringslove bl.a. i december 2025, februar 2026 og december 2026; ny lovbekendtgørelse i september 2025 og april 2026",
+   "versionshistorik": "Forrige lovbekendtgørelse var LBK nr. 1108 af 15/09/2025 (afløst af LBK nr. 442/2026; forretningsordenen BEK 2026/25 henviser til den). Historiske lovbekendtgørelser findes på Retsinformation. LBK nr. 442/2026 er den gældende lovbekendtgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "2026-04-24 2026-04-28 2026-12-19 Valid 442"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "2025-09-15 2025-09-19 2026-07-04 Historic 1108"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/25",
+     "citat": "I medfør af § 81 a, stk. 12, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1279",
+     "citat": "Lov om ændring af lov om arbejdsmiljø og lov om kemikalier (Nedlæggelse af Produktregisteret)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljølovens § 81 a. Klage over Arbejdstilsynets afgørelser efter § 81: fristen er 4 uger, og klagen indgives via Arbejdstilsynet, som genvurderer afgørelsen. Forretningsorden: BEK 2026/25 med hjemmel i § 81 a, stk. 12. Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 81. Klage over en afgørelse truffet af Arbejdstilsynet i henhold til denne lov, jf. dog stk. 6, eller i henhold til en EU-forordning vedrørende forhold omfattet af denne lov kan indbringes for Arbejdsmiljøklagenævnet, inden 4 uger efter at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Stk. 2. Klagen sendes til Arbejdstilsynet. Hvis Arbejdstilsynet fastholder afgørelsen, videresendes klagen til behandling i Arbejdsmiljøklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Stk. 5. Afgørelser truffet af Arbejdsmiljøklagenævnet kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 81 a. Arbejdsmiljøklagenævnet består af en formand og af følgende beskikkede medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/25",
+     "citat": "I medfør af § 81 a, stk. 12, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes"
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "nyhedsbrev med principielle afgørelser (anonymiseret)",
+     "bindende": "ukendt",
+     "note": "27 afgørelser fra 2024 offentliggjort i 8 nyhedsbreve"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Arbejdsmiljøklagenævnet udsender nyhedsbreve med principielle afgørelser og afgørelser af almen interesse."
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Titel Arbejdsmiljøklagenævnet Undertitel Årsberetning 2025"
+    },
+    {
+     "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638809239445844925/arbejdsmiljoeklagenaevnet-aarsberetning-2024-webtilgaengelig.pdf",
+     "citat": "Sekretariatet for Arbejdsmiljøklagenævnet har udsendt otte nyhedsbreve med offentliggørelse af 27 af nævnets afgørelser fra 2024 i anonymiseret form."
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Statsforvaltningen (tilsynsfunktionen)",
+   "periode": "–2017-03-31",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Lov om ændring af lov om kommunernes styrelse og regionsloven (Overførsel af det kommunale og regionale tilsyn til Ankestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. april 2017."
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Kommunestyrelseslovens kapitel VI (LBK nr. 13 af 05/01/2026): Efter § 47 varetager Ankestyrelsen tilsynet med kommuner og kommunale fællesskaber. Styrelsen er i udøvelsen af tilsynet ikke undergivet ministerens instruktioner, men ministeren kan fastsætte generelle forskrifter. Kapitel VII (§§ 52-56) regulerer ministerens tilsyn, herunder kontrollen med Ankestyrelsen. Tilsynet blev overført fra statsforvaltningerne ved lov nr. 176 (2017). Efter retssikkerhedslovens § 76 står styrelsen for praksiskoordineringen, og efter § 20 i forretningsordenen (BEK nr. 1366/2023) offentliggør den afgørelser, der har principiel eller generel betydning, og som er egnet som vejledning. Styrelsen hører organisatorisk under Socialministeriet, mens tilsynsressorten fra 3/6/2026 ligger hos Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "§ 47. Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Ankestyrelsen er i udøvelsen af tilsynet ikke undergivet indenrigs- og sundhedsministerens instruktioner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Indenrigs- og sundhedsministeren kan fastsætte generelle forskrifter for udøvelsen af Ankestyrelsens beføjelser som led i tilsynet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Kapitel VII Indenrigs- og sundhedsministerens tilsyn § 52."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 76. Ankestyrelsen har pligt til på landsplan at koordinere, at afgørelser, som kan indbringes for Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg, træffes i overensstemmelse med lovgivningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "§ 20. Ankestyrelsen offentliggør i anonymiseret og eventuel resumeret form afgørelser, der har principiel eller generel betydning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/176",
+     "citat": "Lov om ændring af lov om kommunernes styrelse og regionsloven (Overførsel af det kommunale og regionale tilsyn til Ankestyrelsen"
+    },
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation",
+     "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen"
+    },
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigsområdet, inklusive de til området hørende institutioner"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "det hidtidige Økonomiministerium omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "klagesager, bl.a. om boligstøtte"
+    },
+    {
+     "type": "principafgørelse",
+     "bindende": "bindende",
+     "note": "principmeddelelser, fx 34-23 om genvurdering af boligstøtte"
+    },
+    {
+     "type": "udtalelse",
+     "bindende": "vejledende",
+     "note": "tilsynsudtalelser, fx om kriterier for boligsocial anvisning"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "En principiel afgørelse er en bindende retskilde, som kommunerne og andre myndigheder skal bruge, når de afgør tilsvarende sager."
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Tilsynet behandler mange forskellige sager og udtaler sig vejledende i nogle af dem."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241255",
+     "citat": "Ankestyrelsens principmeddelelse 34-23 om boligstøtte - genvurdering - helt eller delvist medhold - ophævelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Tilsynsudtalelser er offentlige på siden 'Tilsynets udtalelser' (www.ast.dk/tilsyn/tilsynets-udtalelser) som HTML-sider med PDF. Nyheder om tilsynssager findes også på ast.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Her kan du søge på tilsynsudtalelser tilbage fra 2007."
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/aug/en-kommunes-kolonihaveindsats",
+     "citat": "ikke var i strid med planloven og retssikkerhedsloven (tvangsindgreb m.v.). Download PDF"
+    },
+    {
+     "url": "https://www.ast.dk/nyhedsarkiv/2026/maj/ankestyrelsen-afslutter-tilsynssager-mod-langeland-kommune",
+     "citat": "Ankestyrelsens tilsyn har netop meddelt Langeland Kommune, at opfølgningen på to tilsynssager mod kommunen afsluttes."
+    }
+   ]
+  },
+  {
+   "id": "sty-arbejdstilsynet",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljøloven (LBK nr. 442 af 24/04/2026): 'Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet og består af en central afdeling samt et antal lokale afdelinger' (lovteksten bruger stadig det gamle ministerienavn). Beføjelser: påbud m.v. efter § 77; entreprenørstop efter § 77 a, indsat ved lov nr. 340 af 3/4/2025 med virkning 1/1/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 70. Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet og består af en central afdeling samt et antal lokale afdelinger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 77. Arbejdstilsynet kan træffe afgørelse om forhold, der strider mod loven eller mod regler eller afgørelser i medfør af loven, og kan herunder påbyde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 77 a. Arbejdstilsynet kan påbyde en entreprenør, der har indgået aftale med en bygherre om udførelse af arbejde på en byggeplads, at standse alt arbejde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Stk. 2. § 1, nr. 1-5 og 7, træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "4. Efter § 77 indsættes: § 77 a. Arbejdstilsynet kan påbyde en entreprenør"
+    }
+   ]
+  },
+  {
+   "id": "sty-arbejdstilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Udstedes af Arbejdstilsynet efter bemyndigelse. 19 sammenskrevne bekendtgørelser af 29/06/2026 (nr. 594-601, 603-612 og 618) trådte i kraft 1/7/2026 (fx BEK 605, 608 og 609 af 29/06/2026)"
+    },
+    {
+     "type": "AT-vejledning",
+     "bindende": "vejledende",
+     "note": "Nyt vejledningskoncept i dec. 2025: nye AT-vejledninger udgivet og en række ældre ophævet. AT-vejledninger er ikke bindende, men bygger på bindende regler"
+    },
+    {
+     "type": "afgørelse (påbud, strakspåbud, rådgivningspåbud, forbud)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "tilladelse til afvigelse/dispensation (Direktøren for Arbejdstilsynet kan tillade afvigelser efter bekendtgørelserne)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet (BEK nr. 1867/2023, 4-årig autorisation)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "entreprenørstop (byggepladser, fra 1/1/2026)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "viden-/FAQ-sider på at.dk",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "høringsudkast",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Liste over sammenskrevne bekendtgørelser, der træder i kraft d. 1. juli 2026"
+    },
+    {
+     "url": "https://at.dk/en/regulations/guidelines/what-is-wea-guidelines/",
+     "citat": "Arbejdstilsynet's guidelines are not binding upon enterprises, safety organisations or other bodies, but they are based on regulations (acts and executive orders) that are binding."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "3) ikke efterkommer påbud efter § 77, 77 a eller"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 77 a. Arbejdstilsynet kan påbyde en entreprenør, der har indgået aftale med en bygherre om udførelse af arbejde på en byggeplads, at standse alt arbejde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/609",
+     "citat": "§ 27. Direktøren for Arbejdstilsynet kan, hvor særlige forhold foreligger, tillade afvigelser fra bestemmelserne i denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+     "citat": "Autorisation meddeles for en 4-årig periode."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71605",
+     "citat": "Høring over udkast til ny bekendtgørelse om anvendelse af tekniske hjælpemidler"
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Bekendtgørelse nr. 611 af 29. juni 2026 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø Bekendtgørelse nr. 612 af 29. juni 2026 om anvendelse af personlige værnemidler Bekendtgørelse nr. 618 af 29. juni 2026 om skiftende arbejdssteders indretning"
+    }
+   ]
+  },
+  {
+   "id": "sty-arbejdstilsynet",
+   "felt": "identifikatorer",
+   "journalnr": "Arbejdstilsynets j.nr. har formen år-løbenummer med 5-6 cifre (fx 2025-81382 på asbestbekendtgørelsen BEK nr. 1328/2025 og 2025-142269 på BEK nr. 609/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/252542",
+     "citat": "Arbejdstilsynet, j.nr. 2025­81382"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/609",
+     "citat": "Arbejdstilsynet, j.nr. 2025-142269"
+    }
+   ]
+  },
+  {
+   "id": "sty-arbejdstilsynet",
+   "felt": "opdatering",
+   "frekvens": "Fx nye asbestregler 21/12/2025 og 19 sammenskrevne bekendtgørelser 1/7/2026",
+   "versionshistorik": "Retsinformation markerer historiske versioner. Dec. 2025: 14 nye AT-vejledninger, og langt de fleste af de ca. 180 ældre vejledninger ophævet. 1/7/2026: 19 sammenskrevne bekendtgørelser uden materielle ændringer.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/nye-regler-paa-asbestomraadet-traeder-i-kraft-21-december-2025/",
+     "citat": "Fra 21. december 2025 gælder der nye regler på asbestområdet i tre af Arbejdstilsynets bekendtgørelser"
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Der er ikke ændret i det materielle indhold af reglerne."
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft og langt de fleste af de eksisterende vejledninger bliver ophævet."
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Tidligere havde Arbejdstilsynet ca. 180 vejledninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/252542",
+     "citat": "BEK nr 1328 af 19/11/2025 (Historisk)"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "tidligere_navne",
+   "navn": "Ældre At-vejledninger med bogstav-/talnummerering (ca. 180, langt de fleste ophævet 15/12/2025)",
+   "periode": "–2025-12-15",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft og langt de fleste af de eksisterende vejledninger bliver ophævet."
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Tidligere havde Arbejdstilsynet ca. 180 vejledninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10233",
+     "citat": "Følgende bortfalder den 15. december 2025"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "AT-vejledning om ikke undervisningspligtige unges arbejde (E.0.2-3) AT-meddelelse om arbejdsmiljølovgivningens anvendelse for elever i erhvervspraktik (4.01.6-1)"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "hjemmel",
+   "tekst": "Ingen selvstændig hjemmel. Fortolker arbejdsmiljøloven og bekendtgørelserne",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygherrens pligter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "Bygherrens pligter er primært reguleret i lov om arbejdsmiljø og bekendtgørelse om bygherrens pligter."
+    },
+    {
+     "url": "https://at.dk/en/regulations/guidelines/what-is-wea-guidelines/",
+     "citat": "Arbejdstilsynet's guidelines are not binding upon enterprises, safety organisations or other bodies, but they are based on regulations (acts and executive orders) that are binding."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning (VEJ)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "vejleder alene om de regler, hvor det er vurderet, at der kan være behov for at forklare"
+    },
+    {
+     "url": "https://at.dk/en/regulations/guidelines/what-is-wea-guidelines/",
+     "citat": "Arbejdstilsynet's guidelines are not binding upon enterprises, safety organisations or other bodies, but they are based on regulations (acts and executive orders) that are binding."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "identifikatorer",
+   "andet": "VEJ-numre på Retsinformation (fx VEJ nr. 10135 af 01/10/2026 og VEJ nr. 10212 af 09/12/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "2026-10-01 2026-10-02 2026-10-02 Valid 10135"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "2025-12-09 2025-12-10 2026-06-23 Valid 10212"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "Nye AT-vejledninger udkom i december 2025, og vejledningen om bygge- og anlægsarbejde er opdateret 1. oktober 2026",
+   "versionshistorik": "Reform: ca. 180 ældre At-vejledninger er reduceret til 25 rent juridiske vejledninger, heraf 14 nye AT-vejledninger. De første 12 nye trådte i kraft 15/12/2025, hvor langt de fleste ældre vejledninger blev ophævet. Vejledningen om unges arbejde, elevers praktiske øvelser samt gravide og ammendes arbejde trådte i kraft 1/1/2026; de ældre vejledninger på området blev ophævet 15/12/2025. De juridiske vejledninger ligger på Retsinformation, mens øvrig information og inspiration ligger på at.dk.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "Tidligere havde Arbejdstilsynet ca. 180 vejledninger"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "De gamle vejledninger på områderne ophæves d. 15. december 2025."
+    },
+    {
+     "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/januar/14-nye-at-vejledninger-fra-arbejdstilsynet---se-hvad-du-skal-vide/",
+     "citat": "Den nye AT-vejledning om Unges arbejde, elevers praktiske øvelser samt gravide og ammendes arbejde trådte i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.danskindustri.dk/medlemsforeninger/dfl/nyhedsarkiv/2025/180-vejledninger-bliver-til-25/",
+     "citat": "antallet af vejledninger reduceret markant fra ca. 180 til blot 25"
+    },
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "Opdateret 1. oktober 2026"
+    },
+    {
+     "url": "https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-om-arbejdsmiljo/2025/12/nye-vejledninger-fra-arbejdstilsynet/",
+     "citat": "Unges arbejde, elevers praktiske øvelser samt gravide og ammendes arbejdsmiljø (træder i kraft 1.1.2026)"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "ELI",
+    "PDF",
+    "HTML"
+   ],
+   "note": "De nye AT-vejledninger ligger på Retsinformation under eli/retsinfo/ÅÅÅÅ/NNNNN",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2025/12/arbejdstilsynet-offentliggoer-nye-at-vejledninger/",
+     "citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/257845",
+     "citat": "VEJ nr 10135 af 01/10/2026 (Gældende)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Rettede kanttekster kræver håndrettelse, fordi kanterne allerede står som verificeret. Belæg for bekendtgørelse nr. 611, 612 og 618 og for de ældre vejledningers bogstav- og talnumre er tilføjet. Teksten om bekendtgørelsernes hjemmel er begrænset til dem, der er udstedt efter lovbekendtgørelse nr. 442/2026. Ministerens adgang til at pålægge Ankestyrelsen en sag efter § 54 er tilføjet, og kilden fra 2020 er nævnt. Betingelsen i forretningsordenens § 20 om, at afgørelsen skal være egnet som vejledning, er tilføjet. Arbejdstilsynets ansvar for maskiner til offshore olie- og gasaktivitet er føjet til teksten om maskindirektivet. Endnu et belæg for, at vejledningen om unges arbejde trådte i kraft 1/1/2026, er tilføjet. Belæg for adgangen til AT-vejledninger på Retsinformation er tilføjet. Perioden for Statsforvaltningens tilsynsfunktion er sat ind; tilsynet overgik 1. april 2017."
+}

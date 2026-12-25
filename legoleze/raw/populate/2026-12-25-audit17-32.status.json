@@ -1,0 +1,405 @@
+[
+ {
+  "id": "a17-2685",
+  "hvor": "kant bek-affaldsaktoer|hjemmel_for|reg-affaldsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3110",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affaldsaktoer",
+  "udfald": "holder",
+  "begrundelse": "Ressortet ses. Orienteringen af udvalget (sidedetalje i beskrivelsen) er ikke efterset: ft.dk svarede 403."
+ },
+ {
+  "id": "a17-0019",
+  "hvor": "bek-almen-stoette.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten var en arbejdsnote (gennemgangen byggede på forgængeren BEK 40/2026). Indholdet er nu set i BEK 735/2026."
+ },
+ {
+  "id": "a17-0020",
+  "hvor": "bek-almen-stoette.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2724",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-stoette",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3057",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-stoette",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0030",
+  "hvor": "bek-andelsbolig-oplysningspligt.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0031",
+  "hvor": "bek-andelsbolig-oplysningspligt.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3059",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-andelsbolig-oplysningspligt",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen indeholdt et internt id.",
+  "haand": "beskrivelse: Lov om andelsboligforeninger og andre boligfællesskaber, som bekendtgørelsen er udstedt efter, hører under boligministeriet."
+ },
+ {
+  "id": "a17-0201",
+  "hvor": "bek-friplejeboliger-etablering.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0202",
+  "hvor": "bek-friplejeboliger-etablering.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0203",
+  "hvor": "bek-friplejeboliger-etablering.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2820",
+  "hvor": "kant lov-friplejeboligloven|hjemmel_for|bek-friplejeboliger-etablering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3061",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-friplejeboliger-etablering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2528",
+  "hvor": "kant bek-indsatsprogrammer|henviser_til|plan-vandomraadeplaner",
+  "udfald": "rettet",
+  "begrundelse": "Indsatsprogrammerne er ikke den eneste bindende del; miljømål og andre bekendtgørelser er også bindende.",
+  "haand": "beskrivelse: Indsatsprogrambekendtgørelsen stiller krav for tredje vandområdeplanperiode (2021-2027). Det bindende indhold af vandplanlægningen står i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser."
+ },
+ {
+  "id": "a17-0353",
+  "hvor": "bek-ressortoverfoersel-bolig-2026.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen bygger også på kongelig resolution af 5. juni 2026."
+ },
+ {
+  "id": "a17-2532",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+  "udfald": "delvist",
+  "begrundelse": "BEK 514 overfører sagsområdet almene boliger, men nævner ikke almenboligloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+   }
+  ],
+  "mangler": "Bekendtgørelsen nævner ikke almenboligloven, kun sagsområdet",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+  ]
+ },
+ {
+  "id": "a17-2533",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+  "udfald": "delvist",
+  "begrundelse": "BEK 514 overfører sagsområdet byfornyelse, men nævner ikke byfornyelsesloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+   }
+  ],
+  "mangler": "Bekendtgørelsen nævner ikke byfornyelsesloven, kun sagsområdet",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+  ]
+ },
+ {
+  "id": "a17-0376",
+  "hvor": "bek-sideaktiviteter-almene.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2728",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-sideaktiviteter-almene",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3062",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-sideaktiviteter-almene",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1010",
+  "hvor": "fond-blandede-byer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1011",
+  "hvor": "fond-blandede-byer.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3063",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-blandede-byer",
+  "udfald": "holder",
+  "begrundelse": "Ressortet ses i lov 724/2026. Lovforslagsnummeret L 18 er ikke efterset: folketingstidende.dk svarede 403."
+ },
+ {
+  "id": "a17-1190",
+  "hvor": "kilde-parallelsamfundslister.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1191",
+  "hvor": "kilde-parallelsamfundslister.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1192",
+  "hvor": "kilde-parallelsamfundslister.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnote om søgning fjernet; de gamle PDF-filer på sm.dk findes ikke længere (404)."
+ },
+ {
+  "id": "a17-1193",
+  "hvor": "kilde-parallelsamfundslister.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Påstanden har ingen værdi: feltet har kun kilder, så der er intet at finde citat for. Kilderne på sm.dk svarer 404.",
+  "haand": "Fjern feltet identifikatorer på kilde-parallelsamfundslister"
+ },
+ {
+  "id": "a17-3067",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|kilde-parallelsamfundslister",
+  "udfald": "holder",
+  "begrundelse": "Ressortet ses. Fremsættelsesdatoen for L 18 (sidedetalje) er ikke efterset: folketingstidende.dk svarede 403."
+ },
+ {
+  "id": "a17-3272",
+  "hvor": "kant min-social|udsteder|kilde-parallelsamfundslister",
+  "udfald": "rettet",
+  "begrundelse": "Listerne udgives nu af Børne-, Ældre- og Boligministeriet. Kilden for 2025-listen på sm.dk svarer 404.",
+  "haand": "fjern den gamle kant",
+  "ny_hvor": [
+   "kant min-boern-aeldre-og-bolig|udsteder|kilde-parallelsamfundslister"
+  ]
+ },
+ {
+  "id": "a17-1299",
+  "hvor": "lov-byfornyelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1300",
+  "hvor": "lov-byfornyelsesloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ikke fundet nyere LBK er fjernet; paragraffen i LOV 679/2023 er tilføjet."
+ },
+ {
+  "id": "a17-3072",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-byfornyelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1335",
+  "hvor": "lov-ekspropriationsprocesloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoter fjernet (afvigende dato fra et lovforslag, 'se noten'). Den ventede nye lov fra 2028 er udeladt: kun lovforslaget L 17 er set, og den er ikke gældende ret."
+ },
+ {
+  "id": "a17-1336",
+  "hvor": "lov-ekspropriationsprocesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1337",
+  "hvor": "lov-ekspropriationsprocesloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3079",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-ekspropriationsprocesloven",
+  "udfald": "rettet",
+  "begrundelse": "Den nye lov, ministeriet 'forbereder', er udeladt: forventet fremtidig ændring uden officiel kilde.",
+  "haand": "beskrivelse: By-, Land- og Transportministeriet (indtil juni 2026 Transportministeriet) har ressortansvaret for loven, jf. LBK nr. 386/2023. Efter loven nedsætter transportministeren ekspropriations- og taksationskommissionerne."
+ },
+ {
+  "id": "a17-1376",
+  "hvor": "lov-friplejeboligloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1377",
+  "hvor": "lov-friplejeboligloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Udstedelsesdatoen er 28/10/2025; arbejdsnoten 'ikke set' er fjernet."
+ },
+ {
+  "id": "a17-1378",
+  "hvor": "lov-friplejeboligloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3074",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-friplejeboligloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1556",
+  "hvor": "lov-vandplanlaegningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1557",
+  "hvor": "lov-vandplanlaegningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2938",
+  "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|bek-indsatsprogrammer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten 'Angivelsen er læst i præamblen' er fjernet.",
+  "haand": "beskrivelse: Indsatsprogrambekendtgørelsen (BEK nr. 1669 af 8/12/2025) er udstedt i medfør af lov om vandplanlægning, § 19, stk. 1, § 20, stk. 4-7, og § 32."
+ },
+ {
+  "id": "a17-2940",
+  "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|plan-vandomraadeplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1766",
+  "hvor": "naevn-ekspropriationskommissionerne.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Udeladt: forventet ny lov 2028 (kun høring), 'gældende pr. juni 2026' og datoen 1/9/2016 for sekretariatet, som ingen hentet side viser."
+ },
+ {
+  "id": "a17-1767",
+  "hvor": "naevn-ekspropriationskommissionerne.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen hentet side siger, at taksationskendelser og forlig er bindende (kun 'endeligt fastsat'); ft.dk svarede 403."
+ },
+ {
+  "id": "a17-1768",
+  "hvor": "naevn-ekspropriationskommissionerne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Udeladt: forventet ny lov 2028 og arbejdsnoten 'nummer ikke fundet'."
+ },
+ {
+  "id": "a17-2800",
+  "hvor": "kant lov-ekspropriationsprocesloven|hjemmel_for|naevn-ekspropriationskommissionerne",
+  "udfald": "rettet",
+  "begrundelse": "Den forventede afløsning 1/1/2028 er udeladt: ikke gældende ret og ingen hentet officiel kilde.",
+  "haand": "beskrivelse: Ekspropriationsprocesloven (LBK nr. 386 af 13/04/2023) giver transportministeren hjemmel til at nedsætte ekspropriationskommissioner og fastsætte deres forretningsområde. Loven regulerer også taksationskommissionerne (5 medlemmer), og efter § 7 a er begge kommissionstyper uafhængige."
+ },
+ {
+  "id": "a17-1988",
+  "hvor": "plan-vandomraadeplaner.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1989",
+  "hvor": "plan-vandomraadeplaner.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Planen er ikke 'blandet': styrelsen skriver, at vandområdeplanerne ikke er retligt bindende."
+ },
+ {
+  "id": "a17-1990",
+  "hvor": "plan-vandomraadeplaner.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3269",
+  "hvor": "kant min-natur-og-dyrevelfaerd|udsteder|plan-vandomraadeplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2023",
+  "hvor": "reg-affaldsregulativer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2024",
+  "hvor": "reg-affaldsregulativer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2025",
+  "hvor": "reg-affaldsregulativer.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ikke undersøgte databaseformater er fjernet."
+ },
+ {
+  "id": "a17-2026",
+  "hvor": "reg-affaldsregulativer.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2027",
+  "hvor": "reg-affaldsregulativer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ofte årligt' ses ikke for regulativer, kun for gebyrbladet. Køges høringsudkast er udeladt (udkast)."
+ },
+ {
+  "id": "a17-2633",
+  "hvor": "kant reg-affaldsregulativer|henviser_til|bek-affald",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2440",
+  "hvor": "vejl-tilsyn-almen-boligsektor.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om, at vejledningen ikke er bindende, ses ikke og strider mod dokumenttypens 'ukendt'; § 169 om de selvejende er tilføjet."
+ },
+ {
+  "id": "a17-2441",
+  "hvor": "vejl-tilsyn-almen-boligsektor.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2680",
+  "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|lov-almenboligloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2681",
+  "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|naevn-beboerklagenaevn",
+  "udfald": "holder",
+  "begrundelse": "Vejledningens kapitel 2 handler om forholdet til beboerklagenævnet.",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+    "citat": "2. Det kommunale tilsyns stedlige kompetence og forholdet til beboerklagenævnet 2.1 Det kommunale tilsyns kompetence"
+   },
+   {
+    "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+    "citat": "2.3 Snitflader mellem beboerklagenævn og kommunalt tilsyn I sager hvor både beboerklagenævnet og det kommunale tilsyn har kompetence til at tage stilling til sagen,"
+   }
+  ]
+ },
+ {
+  "id": "a17-3076",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-tilsyn-almen-boligsektor",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3388",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-tilsyn-almen-boligsektor",
+  "udfald": "holder"
+ }
+]

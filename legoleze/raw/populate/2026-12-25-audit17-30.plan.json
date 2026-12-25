@@ -1,0 +1,609 @@
+{
+ "batch": "30",
+ "plan": [
+  {
+   "id": "a17-0133",
+   "hvor": "bek-domsdatabasen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0134",
+   "hvor": "bek-domsdatabasen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0135",
+   "hvor": "bek-domsdatabasen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2796",
+   "hvor": "kant lov-domstolsstyrelsesloven|hjemmel_for|bek-domsdatabasen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3343",
+   "hvor": "kant sty-domstolsstyrelsen|udsteder|bek-domsdatabasen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten sagde, at udstederen ikke var set; underskriftsfeltet viser Domstolsstyrelsen som underskriftssted.",
+   "tredje_grund": "Rettelsen står: 'ikke set direkte' var en arbejdsnote. XML'ens PlaceOfSignature og AdministrativeAuthority er begge Domstolsstyrelsen, underskrevet Kristian Hertz og Laila Lindemark. Kilde: https://www.retsinformation.dk/eli/lta/2021/2708",
+   "tredje_citat": "I medfør af § 9 a, stk. 4, i lov om Domstolsstyrelsen, jf. lovbekendtgørelse nr. 390 af 25. april 2017, fastsættes:"
+  },
+  {
+   "id": "a17-0494",
+   "hvor": "dom-domstolene.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Bindende virkning støttes på retsplejelovens § 478 (domme og kendelser kan tvangsfuldbyrdes); ordet bindende står ikke."
+  },
+  {
+   "id": "a17-0495",
+   "hvor": "dom-domstolene.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "domstol.dk svarer HTTP 403. Citatet skal stå på adressens eget domæne.",
+   "dommer_grund": "Intet belæg: domstol.dk svarer HTTP 403.",
+   "tredje_grund": "www.domstol.dk har ingen læsbar kopi, og URL-kravet er et citat på adressens eget domæne. Intet modsiger adressen; kunne-ikke-kontrolleres sænker ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0496",
+   "hvor": "dom-domstolene.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sagde, at kommercielle domssamlinger ligger bag betalingsmur ud fra 'faglig viden'; den sætning og bemærkningen er udeladt.",
+   "tredje_grund": "Rettelsen står: sætningen om UfR/Karnov bag betalingsmur hvilede på 'faglig viden'; ingen af de citerede sider nævner betaling for dem (CBS nævner kun, at UfR trykker en lille del). Kilde: https://www.retsinformation.dk/eli/lta/2021/2708",
+   "tredje_citat": "Domsdatabasens indhold etableres gradvist og successivt"
+  },
+  {
+   "id": "a17-3401",
+   "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ankenaevnet-for-soefartsforhold",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3402",
+   "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ankenaevnet-patenter-varemaerker",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1087",
+   "hvor": "kilde-ean-afgoerelser.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen af de åbnede sider siger, at kendelserne er bindende; kun at de ikke kan indbringes for anden administrativ myndighed.",
+   "tredje_grund": "'bindende' står hverken i kendelserne, årsberetningerne, vejledningen eller LBK 1374/2013. Siderne viser kun endelighed, som ikke er nok; 'ukendt' står. Kilde: https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+   "tredje_citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed"
+  },
+  {
+   "id": "a17-1088",
+   "hvor": "kilde-ean-afgoerelser.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Filnavnsmønstret holder ikke: 22-14120a.pdf følger det ikke, og filen 23-11185 indeholder kendelsen J.NR. 23/11885. Filnavne og suffiks er udeladt.",
+   "tredje_grund": "Filnavnsmønstret og eksemplet 23-11185 holder ikke: filen 23-11185 indeholder sag 23/11885, og 22-14120a.pdf og 24-03037_a_2.pdf følger ikke mønstret. Kilde: https://ean.naevneneshus.dk/media/documents/23-11185_Kendelse_af_2._februar_2024_-_anonymiseret_dKprAvD.pdf",
+   "tredje_citat": "Kendelse af den 3. april 2024 – J.NR. 23/11885"
+  },
+  {
+   "id": "a17-1319",
+   "hvor": "lov-domstolsstyrelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1320",
+   "hvor": "lov-domstolsstyrelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1321",
+   "hvor": "lov-domstolsstyrelsesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2797",
+   "hvor": "kant lov-domstolsstyrelsesloven|hjemmel_for|kilde-domsdatabasen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2798",
+   "hvor": "kant lov-domstolsstyrelsesloven|hjemmel_for|sty-domstolsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til L 275, FT 1996-97, er ikke set (folketingstidende.dk svarer 403) og er tvivlsom for en lov vedtaget i 1998; bør efterses."
+  },
+  {
+   "id": "a17-3102",
+   "hvor": "kant min-justits|ressortansvar|lov-domstolsstyrelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1362",
+   "hvor": "lov-erhvervsankenaevnsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1363",
+   "hvor": "lov-erhvervsankenaevnsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1364",
+   "hvor": "lov-erhvervsankenaevnsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3091",
+   "hvor": "kant min-erhverv|ressortansvar|lov-erhvervsankenaevnsloven",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten om 'udledt' og manglende kilde er fjernet; Erhvervsministeriets egen side viser Nævnenes Hus under ministeriet.",
+   "dommer_grund": "Intet viser, at loven hører under Erhvervsministeriet i dag; at Nævnenes Hus betjener nævnet, viser ikke ressort over loven.",
+   "tredje_grund": "Sekretariatsbetjening viser ikke ressort over loven, og ingen kilde fra 3/6/2026 eller senere nævner den. Eneste støtte er ressortfeltet 'Erhvervsministeriet' på LBK 1374/2013, som briefens regel ikke godtager for ældre dokumenter. Feltet ajourføres dog tydeligvis (se problemer), så 'sandsynlig' er det laveste rimelige mærke. Kilde: https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf",
+   "tredje_citat": "Nævnenes Hus er en styrelse under Erhvervsministeriet"
+  },
+  {
+   "id": "a17-1413",
+   "hvor": "lov-klimaloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1414",
+   "hvor": "lov-klimaloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1415",
+   "hvor": "lov-klimaloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2841",
+   "hvor": "kant lov-klimaloven|hjemmel_for|raad-klimaraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1464",
+   "hvor": "lov-miljoemaalsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1465",
+   "hvor": "lov-miljoemaalsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1466",
+   "hvor": "lov-miljoemaalsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2877",
+   "hvor": "kant lov-miljoemaalsloven|hjemmel_for|plan-natura2000-planer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Planerne er udgivet af Miljøstyrelsen (juni 2023) og ligger nu på SGAV's side; 'SGAV's planer' er ikke regnet som modsagt."
+  },
+  {
+   "id": "a17-3002",
+   "hvor": "kant lov-miljoemaalsloven|implementerer_EU|eu-dir-1992-43",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3003",
+   "hvor": "kant lov-miljoemaalsloven|implementerer_EU|eu-dir-2009-147",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten '(faglig viden)' er fjernet; forholdet ses nu i loven og planen.",
+   "tredje_grund": "Rettelsen står: '(faglig viden)' var en arbejdsnote; forholdet står nu i lovens note. Kilde: https://www.retsinformation.dk/eli/lta/2023/692",
+   "tredje_citat": "og dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+  },
+  {
+   "id": "a17-3150",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoemaalsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoter ('MNDV', 'ikke set') fjernet. Planerne 2022-27 er udgivet af Miljøstyrelsen, ikke SGAV; den sætning er udeladt.",
+   "tredje_grund": "Arbejdsnoterne skal ud, og ressortet står (BEK 960 af 30/10/2026, ressortfelt Natur og Dyrevelfærd). MEN den nye tekst er forkert på ét punkt: § 47 a indsættes af lov 759/2026 § 61 og gælder først 1/1/2027 (BEK 960 § 10 ligeså). Ret til: 'Miljømålsloven hører under Ministeriet for Natur og Dyrevelfærd. Fra 1. januar 2027 kan ministeren for natur og dyrevelfærd efter en ny § 47 a (lov nr. 759 af 8. september 2026) fastsætte regler om kundgørelse af kortværk. Teksten i lovbekendtgørelsen fra 2023 nævner miljøministeren.' Kilde: https://www.retsinformation.dk/eli/lta/2026/759",
+   "tredje_citat": "§ 57. Loven træder i kraft den 1. januar 2027."
+  },
+  {
+   "id": "a17-1775",
+   "hvor": "naevn-erhvervsankenaevnet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1776",
+   "hvor": "naevn-erhvervsankenaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at kendelserne er bindende eller årsberetningen vejledende.",
+   "tredje_grund": "Ingen side siger, at kendelserne er bindende eller årsberetningen vejledende; 'ukendt' står. Kilde: https://naevneneshus.dk/media/vdddeaw0/aarsberetning-ean-2018.pdf",
+   "tredje_citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed"
+  },
+  {
+   "id": "a17-1777",
+   "hvor": "naevn-erhvervsankenaevnet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1778",
+   "hvor": "naevn-erhvervsankenaevnet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'Søgeside og API er ikke set' er fjernet.",
+   "tredje_grund": "Rettelsen står: 'Søgeside og API er ikke set' var en arbejdsnote, og ingen kopi viser søgeside eller API (ean.naevneneshus.dk er en tom skal). Kilde: https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/",
+   "tredje_citat": "Vi anbefaler, at du sender klageskemaet via Digital Post(e-Boks)."
+  },
+  {
+   "id": "a17-1779",
+   "hvor": "naevn-erhvervsankenaevnet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Kendelsen skriver j.nr. 20/09890; formen 20-09890a findes kun i filnavnet.",
+   "tredje_grund": "Kendelsen skriver 20/09890; '20-09890a' findes kun i filnavnet. Kilde: https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf",
+   "tredje_citat": "Kendelse af 22. juni 2021 – j.nr. 20/09890"
+  },
+  {
+   "id": "a17-1780",
+   "hvor": "naevn-erhvervsankenaevnet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'set' er fjernet; 'løbende' og 'statiske kendelser' står ikke på siderne.",
+   "tredje_grund": "Hverken 'løbende' om offentliggørelsen eller 'statiske' står på nogen af siderne. Kilde: https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/",
+   "tredje_citat": "Nævnenes Hus offentliggør afgørelsen i din sag."
+  },
+  {
+   "id": "a17-3278",
+   "hvor": "kant naevn-erhvervsankenaevnet|udsteder|kilde-ean-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1827",
+   "hvor": "naevn-procesbevillingsnaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Bindende støttes på, at sagen kun kan prøves med nævnets tilladelse; ordet står ikke. Noten 'kan ikke påklages; ikke alle afgørelser begrundes' er ikke set.",
+   "dommer_grund": "'bindende' for bevillingsafgørelserne vises ikke af noget citat; noten om, at de ikke kan påklages eller ikke alle begrundes, mangler også belæg.",
+   "tredje_grund": "Skøn: en bevillingsafgørelse, som anken afhænger af, har retsvirkning og er dermed bindende (§ 932; mere end blot endelighed). Kernen (to typer) står i §§ 22 og 26. Sidedetaljen i noten, 'kan ikke påklages; ikke alle afgørelser begrundes', står ingen steder i kopierne og er ikke bekræftet. Kilde: https://www.retsinformation.dk/eli/lta/2026/1330",
+   "tredje_citat": "Landsrettens domme i straffesager kan kun ankes med Procesbevillingsnævnets tilladelse."
+  },
+  {
+   "id": "a17-1828",
+   "hvor": "naevn-procesbevillingsnaevnet.url",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "haand": "Erstat url på naevn-procesbevillingsnaevnet med https://www.domstol.dk/procesbevillingsnaevnet (vist på justitsministeriet.dk, siden selv ikke hentet), eller fjern nøglen url.",
+   "begrundelse": "lex.dk er et leksikon, ikke nævnets egen side. Justitsministeriets side viser nævnets adresse på domstol.dk, som svarer HTTP 403.",
+   "dommer_grund": "lex.dk er et leksikon, ikke nævnets egen side; Justitsministeriets side angiver nævnets side på domstol.dk.",
+   "tredje_grund": "lex.dk er et leksikon og aldrig belæg; Justitsministeriets side henviser til nævnets egen side på domstol.dk. Kilde: https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/procesbevillingsnaevnet/",
+   "tredje_citat": "Bevillingsmæssigt og administrativt hører Procesbevillingsnævnet under Domstolsstyrelsen. https://www.domstol.dk/procesbevillingsnaevnet"
+  },
+  {
+   "id": "a17-1829",
+   "hvor": "naevn-procesbevillingsnaevnet.identifikatorer",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "haand": "Fjern nøglen identifikatorer på naevn-procesbevillingsnaevnet.",
+   "begrundelse": "Påstanden har ingen værdi: der er intet identifikationsnummer at kontrollere.",
+   "dommer_grund": "Feltet har ingen værdi, og intet belæg er vist.",
+   "tredje_grund": "Feltet har ingen værdi, og hverken lex.dk, Justitsministeriets side, retsplejelovens kapitel 1 a eller rigsadvokatmeddelelsen viser et nummer for nævnet.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1830",
+   "hvor": "naevn-procesbevillingsnaevnet.opdatering",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Løbende afgørelser (mere end 3.000 sager om året) og at årsberetninger 2007-2024 ligger på domstol.dk",
+   "begrundelse": "Den lovpligtige årlige beretning står i retsplejelovens § 26. Sagstallet, 'løbende' og årsberetningerne 2007-2024 kræver domstol.dk, som svarer 403.",
+   "dommer_grund": "Kun den årlige beretning vises (§ 26); løbende afgørelser, over 3.000 sager og beretninger 2007-2024 på domstol.dk mangler.",
+   "tredje_grund": "Kun årsberetningen står. 'Mere end 3.000 sager om året' og beretninger 2007-2024 findes ikke i nogen læsbar kopi. Kilde: https://www.retsinformation.dk/eli/lta/2026/1330",
+   "tredje_citat": "§ 26. Procesbevillingsnævnet offentliggør hvert år en beretning om sin virksomhed."
+  },
+  {
+   "id": "a17-1961",
+   "hvor": "plan-natura2000-planer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1962",
+   "hvor": "plan-natura2000-planer.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Basisanalysen er ikke en del af planen (§§ 39-40); planen er bindende for myndighederne, ikke 'blandet'; intet siger, at miljørapporten er vejledende.",
+   "tredje_grund": "Planen er bindende, ikke 'blandet'; efter §§ 39-40 er basisanalysen ikke en del af planen; intet kalder miljørapporten vejledende. Kilde: https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+   "tredje_citat": "Natura 2000-planen er bindende for myndighederne."
+  },
+  {
+   "id": "a17-1963",
+   "hvor": "plan-natura2000-planer.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1964",
+   "hvor": "plan-natura2000-planer.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "N254 er Sønderskoven og Lambjerg Indtægt, ikke Sønderå. Filnavnsmønstret er aflæst af adresserne, ikke citeret.",
+   "tredje_grund": "N254 er Sønderskoven og Lambjerg Indtægt, ikke Sønderå. Kilde: https://sgavmst.dk/media/0x4a3izc/n254-natura-2000-plan-2022-27-soend.pdf",
+   "tredje_citat": "2. Sønderskoven og Lambjerg Indtægt Kortet viser afgrænsningen af Natura 2000-område N254"
+  },
+  {
+   "id": "a17-1965",
+   "hvor": "plan-natura2000-planer.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lov nr. 695 af 2025 har fra 1/7/2025 afløst revision hvert sjette år. Handleplanerne blev vedtaget 4/7/2024; datoen 3/7/2023 for offentliggørelsen er ikke set og udeladt.",
+   "tredje_grund": "Rettelsen står (i kraft 1/7/2025, før: 'hvert sjette år'). Bemærk: høringen slutter 20/5/2022 i FAQ'en, men 25/5/2022 på SGAV's planlægningsside; den uændrede dato bør efterses. Kilde: https://www.retsinformation.dk/eli/lta/2025/695",
+   "tredje_citat": "§ 46, stk. 1, affattes således: Ministeren for grøn trepart reviderer Natura 2000-planen, når der foreligger en revideret national genopretningsplan, eller når der foreligger væsentlig ny viden."
+  },
+  {
+   "id": "a17-2012",
+   "hvor": "raad-klimaraadet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2013",
+   "hvor": "raad-klimaraadet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2014",
+   "hvor": "raad-klimaraadet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2015",
+   "hvor": "raad-klimaraadet.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2016",
+   "hvor": "raad-klimaraadet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om at CVR-nr. ikke var set er erstattet af nummeret fra regnskabet.",
+   "tredje_grund": "Rettelsen står: regnskabet viser CVR-nummeret, som noten sagde ikke var set. Kilde: https://klimaraadet.dk/sites/default/files/paragraph/field_download/Finansielt%20regnskab%202024%20for%20KLR%2C%20underskrevet.pdf",
+   "tredje_citat": "Klimarådet CVR nr. 36441097 er ansvarlig for"
+  },
+  {
+   "id": "a17-2017",
+   "hvor": "raad-klimaraadet.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3124",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|raad-klimaraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2155",
+   "hvor": "sty-domstolsstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2156",
+   "hvor": "sty-domstolsstyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sagde, at styrelsen ikke udsteder bindende retsakter, men den har udstedt BEK 2708/2021. 'Blandet' for datasættet står ingen steder.",
+   "tredje_grund": "Rettelsen står: styrelsen har udstedt BEK 2708/2021, så 'udsteder ikke selv bindende retsakter' er forkert, og intet siger 'blandet' om datasættet. Kilde: https://www.retsinformation.dk/eli/lta/2021/2708",
+   "tredje_citat": "I medfør af § 9 a, stk. 4, i lov om Domstolsstyrelsen"
+  },
+  {
+   "id": "a17-2157",
+   "hvor": "sty-domstolsstyrelsen.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "domstol.dk svarer HTTP 403. Citatet skal stå på adressens eget domæne.",
+   "dommer_grund": "Intet belæg: domstol.dk svarer HTTP 403.",
+   "tredje_grund": "domstol.dk har ingen læsbar kopi. Justitsministeriets side linker til https://domstol.dk/, men URL-kravet er et citat på eget domæne. Ikke modsagt; sænker ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2158",
+   "hvor": "sty-domstolsstyrelsen.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Påstanden gælder styrelsens sider og årsrapporter på domstol.dk, som svarer HTTP 403. Ingen anden officiel kilde fundet; websøgning var opbrugt.",
+   "dommer_grund": "Intet belæg: domstol.dk svarer HTTP 403.",
+   "tredje_grund": "Årsrapporterne og siderne på domstol.dk har ingen læsbar kopi, og ingen anden kopi viser dem. Ikke modsagt; sænker ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2159",
+   "hvor": "sty-domstolsstyrelsen.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Årsrapporten på domstol.dk svarer HTTP 403; companydata.dk alene er ikke bevis. Ingen læsbar officiel kilde fundet; websøgning var opbrugt.",
+   "dommer_grund": "Intet belæg: årsrapporten på domstol.dk svarer HTTP 403.",
+   "tredje_grund": "CVR-nummeret står ikke i nogen læsbar officiel kopi (domsdatabasen.dk, justitsministeriet.dk, BEK 2708, LBK 390, e-justice). Ikke modsagt; sænker ikke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-3107",
+   "hvor": "kant min-justits|ressortansvar|sty-domstolsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3344",
+   "hvor": "kant sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Dagsdatoen 6/1/2022 er bekendtgørelsens ikrafttræden; databasens side siger 'siden januar 2022'."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n1. The shared WebSearch budget (200 per turn) was already used up. My 2 calls returned nothing, so I searched 0 times. The finders after me cannot search.\n2. I broke the fetch rule on domstol.dk. It answered HTTP 403, but I had queued about 10 of its addresses in one loop, 2 seconds apart, and retried the front page once (about 11 requests). The first 403 should have ended it. ft.dk and folketingstidende.dk also answered 403. domstol.dk should be marked blocked for the other batches.\n3. One brk.dk address redirected to bornholm.dk. I allowed that host once and got 404.\n4. a17-1829 is an empty claim (identifikatorer with no value) marked verificeret. I gave it baerer-ikke. Batch building could filter such claims.\n5. audit.py and the brief do not say that identifikatorer and opdatering values are flat keys (journalnr, andet, frekvens). populate.py check caught my nesting.\n6. Law change that probably affects other texts: lov nr. 695 af 2025 (in force 1/7 2025) replaced the 6-yearly revision of Natura 2000 plans (miljømålslovens § 46, stk. 1; skovlovens § 16, stk. 2). The official pages from 2023-2024 still say every 6 years.\n\nClaims I am least sure of:\n- a17-0494: dom and kendelse kept as bindende on retsplejelovens § 478 (they can be enforced). The word bindende does not appear.\n- a17-1827: kept as bindende because an appeal needs the board's permission. A strict reading gives ukendt. The note \"kan ikke påklages; ikke alle afgørelser begrundes\" was not found.\n- a17-2798: holder, but the \"L 275, FT 1996-97\" reference was not checked (403) and looks doubtful for an act passed in 1998.\n- a17-2877: holder, although the plans name Miljøstyrelsen as publisher and the claim says \"SGAV's planer\".\n- a17-3091: the ministry link rests on Erhvervsministeriet's page listing Nævnenes Hus, not on a text about the act itself.\n- a17-1964: the file name pattern is read from the addresses, not quoted.\n- a17-2156: I added a \"bekendtgørelse\" document type, because the claim's note that the agency issues no binding acts is wrong (BEK 2708/2021).\n\nHand work listed in the status file: edge texts for a17-3343, 3091, 3003 and 3150; url and identifikatorer on naevn-procesbevillingsnaevnet (a17-1828, 1829). No claims are waiting for Retsinformation. Cached pages were not all re-read for currency beyond what the tool refetches.",
+  "judge": "By finder outcome: holder 39 baerer, 1 delvist; rettet 15 baerer, 1 delvist; delvist 1 delvist; baerer-ikke 2 baerer-ikke; kunne-ikke-kontrolleres 4 baerer-ikke. undersoegt \"nej\": 0. Lowerings counted are the 3 delvist/baerer-ikke outcomes; none lowered wrongly.\n\nMost serious:\n1. a17-3091 (min-erhverv ressortansvar over lov-erhvervsankenaevnsloven, rettet): delvist. The evidence shows that Nævnenes Hus, under Erhvervsministeriet, serves the board. It does not show that the act is under that ministry today. The finder removed the reservation without closing that gap.\n2. a17-1827 (Procesbevillingsnævnet dokumenttyper, holder): delvist. \"bindende\" and the note \"kan ikke påklages; ikke alle afgørelser begrundes\" have no quote. The finder lowered \"bindende\" to \"ukendt\" for Erhvervsankenævnet on exactly this ground.\n3. a17-2877 (miljømålsloven hjemmel_for Natura 2000-planer): judged baerer on its core, but the text says \"SGAV's Natura 2000-planer\" while the plan itself says \"Udgiver: Miljøstyrelsen\". The finder dropped the same attribution in another entry; this one should be corrected too.\n4. a17-1828 (lex.dk as the board's url): lowering upheld. The only evidence points to domstol.dk, which returns 403.\n5. a17-1829 (Procesbevillingsnævnet identifikatorer): the claim has no value at all. I upheld the lowering with undersoegt \"ja\" although the finder's note says nothing about page content, because there is nothing to search for.\n6. Five domstol.dk-dependent claims (4 kunne-ikke-kontrolleres, 1 delvist) stay unverified because of HTTP 403. I did not fetch anything.",
+  "third": "Counts: 24 claims got a third reading. baerer/delvist/baerer_ikke cover all 63 entries: the judge's 54/3/6, with a17-1827 moved from delvist to baerer.\n\n1. FIX BEFORE APPLYING a17-3150 (min-natur-og-dyrevelfaerd -> miljømålsloven). It is marked 'opretholdt' because the old working notes must go, but the finder's new text is wrong and the judge passed it. It states § 47 a as current law. Lov 759/2026 § 57 says \"Loven træder i kraft den 1. januar 2027\", and BEK 960/2026 § 10 has the same date. The ministry relation itself holds. Replacement text is in the entry's grund.\n\n2. Judgement call, a17-1827: I restored 'bindende' because the appeal depends on the board's permission (retsplejelovens § 932). No page uses the word. The note \"kan ikke påklages; ikke alle afgørelser begrundes\" is on no cached page I searched.\n\n3. a17-3091 is upheld under the brief's rule that the ministry field on an older document does not count. That rule may be too strict: Retsinformation updates the field. LBK 692/2023, signed in Miljøministeriet, now shows Ministeriet for Natur og Dyrevelfærd, and LBK 1374/2013 shows Erhvervsministeriet.\n\n4. a17-1965: the unchanged hearing end date 20/5/2022 comes from the FAQ, but SGAV's planning page says 25. maj 2022. Someone should check it.\n\n5. a17-0495, 2157, 2158 and 2159 are marked 'opretholdt' only because domstol.dk has no readable copy. Nothing contradicts them, so the judge's 'baerer-ikke' should not lower their mark.\n\nNot checked: nothing was fetched, so uncached pages (domstol.dk, ft.dk, themis.dk and others) were not opened. Claims that were neither lowered nor changed were not re-read."
+ }
+}

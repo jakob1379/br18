@@ -1,0 +1,588 @@
+{
+ "batch": "08",
+ "plan": [
+  {
+   "id": "a17-1023",
+   "hvor": "fond-danak.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Siden 1991' ses ikke (fonden er fra 2002, ordningen fra 1973). Aftalen kan være EA's eller IAF's, ikke kun EA's. Henvisning til lex.dk fjernet.",
+   "tredje_grund": "Ingen læst side viser 'siden 1991'; lex.dk tæller ikke som belæg. BEK 1693/2023 § 3 siger EA's eller IAF's aftale, ikke kun EA-MLA. Forbehold ved den nye tekst: danak.dk siger 'udpeget af Erhvervestyrelsen under Erhvervsministeriet'; at DANAK selv hører under ministeriet er en udlægning. (https://danak.dk/mappe-3)",
+   "tredje_citat": "Enheden havde siden 1973, under navnet Statens Tekniske Prøvenævn, godkendt laboratorier til prøvning og kalibrering"
+  },
+  {
+   "id": "a17-1024",
+   "hvor": "fond-danak.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at dokumenttyperne er bindende; kun at der træffes afgørelse.",
+   "tredje_grund": "BEK 1230/2009, BEK 1744/2025 og DANAK's side om akkreditering viser afgørelser og notifikation, men siger ingen steder, at de er bindende.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1025",
+   "hvor": "fond-danak.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1026",
+   "hvor": "fond-danak.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'API og bulkdownload er ikke set' er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten 'API og bulkdownload er ikke set' er fjernet. Ingen side siger det; indholdet er ellers uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1027",
+   "hvor": "fond-danak.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3169",
+   "hvor": "kant fond-danak|tilsyn|org-certificeringsorganer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "DANAK fører tilsyn (BEK 1230 § 2, stk. 2), modsat teksten. Aftalen er EA's eller IAF's. Akkrediteringsdatoerne ses ikke og er fjernet.",
+   "tredje_grund": "'Ikke egentligt tilsyn' modsiges af citatet. BEK 1693/2023 § 3 siger EA's eller IAF's aftale. Ingen læst side viser akkrediteringerne i december 2018 og juli 2019. (https://www.retsinformation.dk/eli/lta/2009/1230)",
+   "tredje_citat": "Stk. 2. DANAK varetager tilsynet med de akkrediterede virksomheder."
+  },
+  {
+   "id": "a17-1083",
+   "hvor": "kilde-ds-webshop.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1084",
+   "hvor": "kilde-ds-webshop.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1085",
+   "hvor": "kilde-ds-webshop.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten er bragt i overensstemmelse med siderne om læserummet.",
+   "tredje_grund": "Anmodningerne går til Kommissionen, ikke til CEN/CENELEC. 'Sekundærkilde' og 'formentlig frit synlige' er arbejdsnoter. Forbehold: DI's tal 'mere end 400' gælder læserummet, ikke udtrykkeligt harmoniserede standarder, som den nye note kan læses. (https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder)",
+   "tredje_citat": "har flere organisationer anmodet om aktindsigt i harmoniserede standarder hos EU-Kommissionen"
+  },
+  {
+   "id": "a17-1086",
+   "hvor": "kilde-ds-webshop.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplerne DS 383 og DS/EN 13967 er ikke set; mønstrene er vist med andre numre."
+  },
+  {
+   "id": "a17-3303",
+   "hvor": "kant std-dansk-standard|udsteder|kilde-ds-webshop",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2058",
+   "hvor": "std-dansk-standard.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Manglende indførelse i Lovtidende er kun set for BEK 1082 § 4."
+  },
+  {
+   "id": "a17-2059",
+   "hvor": "std-dansk-standard.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2060",
+   "hvor": "std-dansk-standard.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "DS' side siger én enhed pr. brugerlicens, ikke to. Antal previewsider er kun vist som 7-8.",
+   "tredje_grund": "Siden viser én enhed pr. brugerlicens, ikke to. Antal previewsider ses kun som '7-8' (ds.dk/da/ydelser/standard-distribute), ikke 7. (https://www.ds.dk/en/help-support/digital-rights-and-fileopen)",
+   "tredje_citat": "The document can be opened on one device per user license"
+  },
+  {
+   "id": "a17-2061",
+   "hvor": "std-dansk-standard.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet DS/ISO/TS 32002:2022 er ikke set; mønsteret er vist med andre numre."
+  },
+  {
+   "id": "a17-3304",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-432",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3305",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-439",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3306",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-469",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3307",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-en-iso-iec-17024",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten '(faglig viden)' er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten '(faglig viden)' er fjernet; ingen side siger det. Udgiverforholdet er uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-3308",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-hd-60364",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3309",
+   "hvor": "kant std-dansk-standard|udsteder|std-ds-standarder-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3310",
+   "hvor": "kant std-dansk-standard|udsteder|std-en-13501",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3311",
+   "hvor": "kant std-dansk-standard|udsteder|std-eurocodes",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2066",
+   "hvor": "std-ds-432.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2067",
+   "hvor": "std-ds-432.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Siden på webshop.ds.dk giver ingen læsbar tekst uden script, så adressen kan ikke bekræftes ud fra indholdet.",
+   "dommer_grund": "Intet belæg: webshopsiden giver ingen læsbar tekst uden script, så adressen kan ikke bekræftes.",
+   "tredje_grund": "DS' egen webshopside på netop adressen er varen DS 432:2020. Citatet står i sidens indlejrede data i den cachede kopi, ikke i synlig tekst, så citatkontrollen finder det ikke (genfundet=false). (https://webshop.ds.dk/standard/M336306/ds-432-2020)",
+   "tredje_citat": "\"id\":\"M336306\",\"title\":\"Afløbsinstallationer\",\"active\":true,\"name\":\"DS 432:2020\""
+  },
+  {
+   "id": "a17-2068",
+   "hvor": "std-ds-432.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2069",
+   "hvor": "std-ds-432.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Varenumrene M336306, M363520, M387100 og M231067, ændringen i pkt. 7.3.5 og tilbagetrækningen af 2009-, 2000- og 1994-udgaverne ses ikke",
+   "begrundelse": "Udgave og tillæg ses på ds.dk. Varenumre og tilbagetrækning står kun i webshoppen, som ikke giver læsbar tekst.",
+   "dommer_grund": "Udgave og tillæg vises; varenumrene, rettelsesbladet, ændringen i pkt. 7.3.5 og tilbagetrækningen af 2009-, 2000- og 1994-udgaverne vises ikke.",
+   "tredje_grund": "Mangler stadig: tilbagetrækning af 2000- og 1994-udgaverne, 'sokkelrender' og at Till.1 er et rettelsesblad (siden kalder den 'tillæg 1'). Varenumrene, pkt. 7.3.5 og ophævelsen af DS 432:2009 (M231067) står derimod i webshopsidernes indlejrede data; finder og dommer så dem ikke. (https://webshop.ds.dk/standard/M387100/ds-432-2020-till-2-2024)",
+   "tredje_citat": "Dette tillæg 2 til DS 432:2020 giver ændringer til 7.3.5, andet og tredje afsnit"
+  },
+  {
+   "id": "a17-2070",
+   "hvor": "std-ds-432.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2086",
+   "hvor": "std-ds-en-iso-iec-17024.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2087",
+   "hvor": "std-ds-en-iso-iec-17024.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2088",
+   "hvor": "std-ds-en-iso-iec-17024.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten '(faglig viden)' er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten '(faglig viden)' er fjernet; ds.dk/en/standards/copyright bærer resten.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2089",
+   "hvor": "std-ds-en-iso-iec-17024.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "CASCO-struktur og bilag B ses ikke (DANAK: samme indholdsmæssige struktur). EN-udgavens tilbagetrækning var tilskrevet forkert. Arbejdsnote fjernet.",
+   "tredje_grund": "CASCO-opbygningen og Annex B ses ikke, og arbejdsnoten om DS-udgaven hører ikke til. Forbehold: genorma viser 'PREVIOUSLY WITHDRAWN EN ISO/IEC 17024:2012'; den nye tekst har udeladt EN-udgavens tilbagetrækning, som kunne være bevaret. (https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf)",
+   "tredje_citat": "ISO 17024:2026 har samme hovedpunkter som i ISO/IEC 17024:2012 og har den samme indholdsmæssige struktur."
+  },
+  {
+   "id": "a17-2090",
+   "hvor": "std-ds-hd-60364.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2091",
+   "hvor": "std-ds-hd-60364.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2092",
+   "hvor": "std-ds-hd-60364.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "DS' liste viser del 8-82:2025+A11:2025, ikke 8-2:2018.",
+   "tredje_grund": "DS' liste viser del 8-82, ikke 8-2:2018; 8-2 er ikke fundet på nogen cachet side. De øvrige tre eksempler står ordret på siden. (https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen)",
+   "tredje_citat": "DS/HD 60364-8-82:2025+A11:2025"
+  },
+  {
+   "id": "a17-2097",
+   "hvor": "std-eurocodes.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2098",
+   "hvor": "std-eurocodes.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2099",
+   "hvor": "std-eurocodes.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2100",
+   "hvor": "std-eurocodes.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siden viser annekser for Eurocode 0-9, ikke kun 0-7, og 1995-1-1 i udgaven DK NA:2024, ikke rev. 2019.",
+   "tredje_grund": "Siden lister annekser for Eurocode 0-9, ikke kun 0-7, og 1995-1-1 i udgaven DK NA:2024. ds.dk's engelske liste viser dog stadig DK NA:2019. (https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll)",
+   "tredje_citat": "Eurocode 9 - Aluminiumkonstruktioner (EN 1999)"
+  },
+  {
+   "id": "a17-2101",
+   "hvor": "std-eurocodes.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2102",
+   "hvor": "std-eurocodes.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten '(vilkår for genbrug ikke set)' er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten '(vilkår for genbrug ikke set)' er fjernet; indholdet er uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2103",
+   "hvor": "std-eurocodes.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Arbejdets start i 2016 er ikke set på en kilde."
+  },
+  {
+   "id": "a17-3385",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|std-eurocodes",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2338",
+   "hvor": "vejl-br18-brandvejledninger.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "§ 490 står i kap. 27, som brandvejledningen også dækker. At vejledningerne ikke har egen hjemmel er ikke vist med citat."
+  },
+  {
+   "id": "a17-2339",
+   "hvor": "vejl-br18-brandvejledninger.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at vejledningerne eller svarene er vejledende. En qa.pdf om brand er ikke set, så filnavnet er fjernet.",
+   "tredje_grund": "Ingen af batchens sider siger, at brandvejledningerne eller spørgsmål og svar er vejledende. w3ofgjyo/qa.pdf handler om afløb, ikke brand.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2340",
+   "hvor": "vejl-br18-brandvejledninger.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2341",
+   "hvor": "vejl-br18-brandvejledninger.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoterne 'er set' og 'ikke set noget API eller RSS' er fjernet.",
+   "tredje_grund": "Kun arbejdsnoterne 'er set' og 'ikke set noget API eller RSS' er fjernet.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2342",
+   "hvor": "vejl-br18-brandvejledninger.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bilag 1 er erstattet af 1a og 1b; bilag 7, 11, 13, 15 og 16 manglede. Versionsnumre er 1.4 og 1.1, ikke 14 og 11. Ændringsmarkeringer ses ikke.",
+   "tredje_grund": "Bilag 1 er erstattet af 1a og 1b, bilag 7, 11, 13, 15 og 16 manglede, og versionerne hedder 1.4 og 1.1, ikke 14 og 11. Ændringsmarkeringer ses ikke. (https://bygningsreglementet.dk/media/kwdm5yqn/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv.pdf)",
+   "tredje_citat": "Erstattet af bilag 1a og 1b"
+  },
+  {
+   "id": "a17-2343",
+   "hvor": "vejl-br18-brandvejledninger.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2643",
+   "hvor": "kant vejl-br18-brandvejledninger|henviser_til|bek-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2344",
+   "hvor": "vejl-br18-vejledninger.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om den ikke efterprøvede skorstensfejervejledning er fjernet; vejledningen findes og er revideret januar 2024.",
+   "tredje_grund": "Kun arbejdsnoten om den ikke efterprøvede skorstensfejervejledning er fjernet.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2345",
+   "hvor": "vejl-br18-vejledninger.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at vejledningerne eller svarene er vejledende.",
+   "tredje_grund": "Ingen af batchens sider siger, at de nævnte vejledninger eller spørgsmål og svar er vejledende.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2346",
+   "hvor": "vejl-br18-vejledninger.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Adressen gik til vandvejledningen alene, ikke til samlingen af vejledninger.",
+   "tredje_grund": "Den gamle adresse er vandvejledningen alene; noden er samlingen af vejledninger. (https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/)",
+   "tredje_citat": "Samlet oversigt"
+  },
+  {
+   "id": "a17-2347",
+   "hvor": "vejl-br18-vejledninger.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2348",
+   "hvor": "vejl-br18-vejledninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2349",
+   "hvor": "vejl-br18-vejledninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'er set' er omskrevet.",
+   "tredje_grund": "Indholdet holder (vv1ciip3 og l21hcqw1 viser samme vejledning); kun arbejdsformuleringen 'er set' er omskrevet, og den rettelse bør blive.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2645",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2646",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-certificering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2647",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-skorstensfejer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2648",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|reg-byggesagsgebyr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2649",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|std-ds-432",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2650",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|std-ds-standarder-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2651",
+   "hvor": "kant vejl-br18-vejledninger|henviser_til|std-eurocodes",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "1. Goes stale on 1 January 2027: BEK 1693/2023 is replaced by BEK 1255/2026 that day. Claims 1023, 3169, 2087, 2338 and 2344 are stated under 1693 (law in force today) and need a re-check then.\n2. Needs hand edits: the edge texts for a17-3169 and a17-3307 are corrected in the findings, but the tool cannot change verified edge text (status field haand).\n3. Dead links in the batch and registry (404): the a32dk0qo intro, 2vkhby4b chapter 1 and ylopiebc annex 6 PDFs work with an '-a' suffix. The g4rpappd corrigendum PDF is 404, although the official certification page still lists the corrigendum.\n4. The w3ofgjyo/qa.pdf cited as a source for the fire guidance is about drainage (chapter 4), not fire.\n5. webshop.ds.dk gives no readable text without JavaScript. a17-2067 could not be checked and a17-2069 is only partly shown; other batches with webshop addresses will hit the same.\n6. webstore.ansi.org and www.iso.org returned 403 during this run, so I stopped requesting them. eurocodes.jrc.ec.europa.eu showed a temporary-outage notice until 3 January.\n7. I found no page stating that the BR18 guidance documents are 'vejledende', so a17-2339 and a17-2345 are lowered to 'ukendt' (as for DANAK in a17-1024). Other batches will do the same; decide on one rule for guidance documents before they are applied.\nNot checked: side details named in begrundelse (for example the DS example numbers and the 2016 start of the Eurocode annex work). The registry was not changed and nothing was applied.",
+  "judge": "Per udfald: holder 42/42 baerer; rettet 19/19 baerer; delvist 1 (std-ds-432.identifikatorer) fastholdt delvist; kunne-ikke-kontrolleres 1 (std-ds-432.url) baerer-ikke, sænker ikke påstanden. undersoegt \"nej\": 0. Ingen påstande er sænket forkert.\n\nBedømt baerer, men med sidedetaljer uden dækning, som bør rettes:\n1) sty-social-og-boligstyrelsen→std-eurocodes og std-eurocodes.opdatering: høringsfristen 1.9.2026 og listen (DS/EN 1990, beton, stål, kraner og maskiner) står i intet belæg. Kilden nævner kun \"de første fire\" annekser sendt 01-07-2026.\n2) kilde-ds-webshop.adgang: \"efter registrering\" vises ikke. Noten blander DS' 68 harmoniserede standarder sammen med DI's tal på over 400 standarder i læserummet.\n3) std-eurocodes.opdatering: \"EN 1990:2023 er publiceret\" er sandt, men den citerede genorma-side viser udgaven som trukket tilbage 18.3.2026. Det nævner påstanden ikke.\n4) vejl-br18-vejledninger.opdatering: frekvensen \"Løbende\" står ikke som ord; den er udledt af \"senest revideret januar 2024\". Det er den svageste baerer.\n5) std-eurocodes.adgang: \"letbeton og øvrige\" annekser vises ikke.",
+  "third": "Counts: baerer/delvist/baerer_ikke are all 63 claims after this third reading (the judge had 61/1/1). The 21 re-read claims: 20 opretholdt, 1 genoprettet (a17-2067, the DS 432 url). Many of the 20 only remove working notes and lower nothing.\n\n1. The a17-2067 quote will fail the tool's quote check (genfundet=false). The cached webshop.ds.dk pages look empty as visible text, but their HTML holds the product data (__NEXT_DATA__). Finder and judge never saw it. Other claims marked unreadable for webshop.ds.dk may be affected too; I did not check other batches.\n2. a17-2069 stays delvist, but for less than recorded. That embedded data shows the product numbers, the change to pkt. 7.3.5 and the withdrawal of DS 432:2009. Still not shown: withdrawal of the 2000 and 1994 editions, 'sokkelrender', and that Till.1 is a rettelsesblad.\n3. New texts to tighten (their changes are still upheld): a17-1023 'hører under Erhvervsministeriet' is an interpretation of danak.dk's wording; a17-1085 can be read as saying DI's 'over 400 standards' are all harmonised; a17-2089 dropped the withdrawal of EN ISO/IEC 17024:2012, which genorma does show.\n4. Lead, not used as evidence: a cached BR18 guide for chapters 8, 20 and 23, outside this batch and with no address found, says it is 'ikke juridisk bindende'. Look at it before 'bindende: ukendt' on a17-2345 is treated as final.\n5. git status fails in this worktree (git-lfs not found), so I did not confirm with git that only the dom2 file changed. I wrote no other file in the repository."
+ }
+}

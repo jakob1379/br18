@@ -1,0 +1,977 @@
+{
+ "omraade": "audit17-43",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-elektromagnetiske-felter",
+   "beskrivelse": "EMF-bekendtgørelsen er udstedt efter arbejdsmiljøloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1883",
+     "citat": "I medfør af § 15 a, stk. 7-9, § 39, § 43, § 46, § 63 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/472",
+     "citat": "Bekendtgørelse om eksponering for elektromagnetiske felter i forbindelse med arbejdet 2016 2016-05-25 2016-05-27"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-gasanlaeg",
+   "beskrivelse": "BEK 1702/2025 er udstedt efter gassikkerhedsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), som ændret ved lov nr. 799 af 9. juni 2020 og lov nr. 1637 af 16. december 2025, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-mfkn-loven",
+   "type": "hjemmel_for",
+   "to": "bek-mfkn-forretningsorden",
+   "beskrivelse": "Forretningsordenen (BEK 131 af 30/01/2017) er udstedt i medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27/12/2016 om Miljø- og Fødevareklagenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "I medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet og efter høring af miljø- og fødevareministeren fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-psykisk-arbejdsmiljoe",
+   "beskrivelse": "§ 2 a, § 17, stk. 3, § 39, stk. 1, § 41, nr. 2 og 3, § 43, stk. 1, og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "I medfør af § 2 a, § 17, stk. 3, § 39, stk. 1, § 41, nr. 2 og 3, § 43, stk. 1, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-psykisk-arbejdsmiljoe",
+   "beskrivelse": "BEK 605/2026, en af Arbejdstilsynets 19 sammenskrevne bekendtgørelser (at.dk)",
+   "belaeg": [
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Arbejdstilsynet har d. 1. juli 2026 udstedt følgende 19 sammenskrevne bekendtgørelser:"
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Bekendtgørelse nr. 605 af 29. juni 2026 om psykisk arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2026. Stk. 2. Bekendtgørelse nr. 1406 af 26. september 2020 om psykisk arbejdsmiljø ophæves."
+    }
+   ]
+  },
+  {
+   "from": "bek-risikobaseret-dimensionering",
+   "type": "hjemmel_for",
+   "to": "plan-risikobaseret-dimensionering",
+   "beskrivelse": "Risikoprofil, robusthedsprofil og serviceniveau",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Redegørelsen benævnes risikoprofilen, og analysen benævnes robusthedsprofilen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Stk. 2. På baggrund af de beredskabsmæssige behov skal kommunalbestyrelsen fastlægge serviceniveauet for det kommunale redningsberedskabs opgavevaretagelse, jf. § 1, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "§ 3. Kommunalbestyrelsen skal udarbejde en plan for det kommunale redningsberedskab, der skal beskrive de elementer m.v., der er nævnt i § 2."
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "bek-risikobaseret-dimensionering",
+   "beskrivelse": "§ 4, stk. 2, § 11, stk. 2, § 12, stk. 5, § 14, § 15, stk. 2, § 16, § 18, stk. 4, og § 33, stk. 6, nr. 2",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "I medfør af § 4, stk. 2, § 11, stk. 2, § 12, stk. 5, § 14, § 15, stk. 2, § 16, § 18, stk. 4, og § 33, stk. 6, nr. 2, i beredskabsloven, jf. lovbekendtgørelse nr. 314 af 3. april 2017, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-tilslutning-varme",
+   "beskrivelse": "BEK 1179 af 2/10/2025 er udstedt i medfør af varmeforsyningslovens § 2 a, § 14, stk. 2 og 3, § 14 a, § 15, § 26 a, nr. 1, og § 34, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "I medfør af § 2 a, § 14, stk. 2 og 3, § 14 a, § 15, § 26 a, nr. 1, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 468 af 14. maj 2025 og lov nr. 736 af 20. juni 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer 2025 2025-10-02 2025-10-03"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "bek-vindmoeller",
+   "beskrivelse": "Vindmøllebekendtgørelsen er udstedt i medfør af planlovens § 3, stk. 1. Vindmøller må kun opstilles i områder, der er udpeget i kommuneplanens retningslinjer, jf. § 11 a, stk. 1, nr. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "I medfør af § 3, stk. 1, i lov om planlægning, jf. lovbekendtgørelse nr. 287 af 16. april 2018, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "§ 2. Der må kun opstilles vindmøller inden for områder, der er udpeget hertil i kommuneplanens retningslinjer, jf. planlovens § 11a, stk. 1, nr. 5."
+    }
+   ]
+  },
+  {
+   "from": "lov-energiklagenaevnsloven",
+   "type": "henviser_til",
+   "to": "lov-energimaerkningsloven",
+   "beskrivelse": "LOV 468/2025 ændrede lov om fremme af energibesparelser i bygninger; ændringen er indarbejdet i LBK 2025/1253",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "§ 30. I lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, som ændret ved § 3 i lov nr. 673 af 11. juni 2024, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "Lov om Energiklagenævnet 2025 2025-05-14 2025-05-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Herved bekendtgøres lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, med de ændringer, der følger af § 3 i lov nr. 673 af 11. juni 2024, § 30 i lov nr. 468 af 14. maj 2025 og § 4 i lov nr. 736 af 20. juni 2025."
+    }
+   ]
+  },
+  {
+   "from": "lov-inspire-loven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2007-2",
+   "beskrivelse": "Lov nr. 1331/2008 gennemfører INSPIRE-direktivet 2007/2/EF",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/1331",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2007/2/EF af 14. marts 2007 om opbygning af en infrastruktur for geografisk information i Det Europæiske Fællesskab (Inspire)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "Herved bekendtgøres lov om infrastruktur for geografisk information i Den Europæiske Union, jf. lov nr. 1331 af 19. december 2008 med den ændring, der følger af § 20 i lov nr. 380 af 26. april 2017."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-elektromagnetiske-felter",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljøloven § 15 a, stk. 7-9, § 39, § 43, § 46, § 63 og § 84, jf. lovbekendtgørelse nr. 2062 af 16/11/2021 som ændret ved lov nr. 1540 af 12/12/2023. Indledningen i BEK nr. 472 af 25/05/2016 har fået denne ordlyd ved BEK nr. 1883 af 19/12/2023 (i kraft 1/2/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1883",
+     "citat": "1. Indledningen affattes således: I medfør af § 15 a, stk. 7-9, § 39, § 43, § 46, § 63 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1883",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. februar 2024."
+    }
+   ]
+  },
+  {
+   "id": "bek-elektromagnetiske-felter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/472",
+     "citat": "Bekendtgørelse om eksponering for elektromagnetiske felter i forbindelse med arbejdet 2016 2016-05-25 2016-05-27"
+    }
+   ]
+  },
+  {
+   "id": "bek-elektromagnetiske-felter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/472/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/472",
+     "citat": "Bekendtgørelse om eksponering for elektromagnetiske felter i forbindelse med arbejdet 2016 2016-05-25 2016-05-27"
+    }
+   ]
+  },
+  {
+   "id": "bek-gasanlaeg",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr 253 af 2018",
+   "periode": "2018–2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "§ 121. Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/253",
+     "citat": "§ 125. Bekendtgørelsen træder i kraft den 21. april 2018."
+    }
+   ]
+  },
+  {
+   "id": "bek-gasanlaeg",
+   "felt": "hjemmel",
+   "tekst": "Gassikkerhedsloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), som ændret ved lov nr. 799 af 9. juni 2020 og lov nr. 1637 af 16. december 2025, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "id": "bek-gasanlaeg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for gasanlæg I medfør af § 5, stk. 1, nr. 1 og 3"
+    }
+   ]
+  },
+  {
+   "id": "bek-kraeftrisiko",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen), ændret ved BEK nr. 363 af 18/04/2016, BEK nr. 255 af 19/03/2019 og BEK nr. 1478 af 13/12/2019",
+   "periode": "2015 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1795",
+     "citat": "Bekendtgørelse om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer 2015 2015-12-18 2015-12-23"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/822",
+     "citat": "§ 57. Bekendtgørelsen træder i kraft den 1. juli 2023. Stk. 2. Bekendtgørelse nr. 1795 af 18. december 2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-kraeftrisiko",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljøloven § 15 a, stk. 7, § 17, stk. 3, § 22, stk. 1, § 35, stk. 1, § 39, § 40, § 41, nr. 1, § 43, § 49, § 49 c, § 57, § 63, stk. 1 og 2, og § 84, jf. lovbekendtgørelse nr. 442 af 24/04/2026 (BEK nr. 582 af 25/06/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 22, stk. 1, § 35, stk. 1, § 39, § 40, § 41, nr. 1, § 43, § 49, § 49 c, § 57, § 63, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "id": "bek-kraeftrisiko",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "Bekendtgørelse om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer 2026 2026-06-25 2026-06-25 2026-06-26 Valid 582 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-kraeftrisiko",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/582",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+     "citat": "Bekendtgørelse om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer 2026 2026-06-25 2026-06-25 2026-06-26 Valid 582 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-mfkn-forretningsorden",
+   "felt": "hjemmel",
+   "tekst": "§ 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27/12/2016 om Miljø- og Fødevareklagenævnet (udstedt efter høring af miljø- og fødevareministeren)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "I medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet og efter høring af miljø- og fødevareministeren fastsættes"
+    }
+   ]
+  },
+  {
+   "id": "bek-mfkn-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Nævnenes Hus Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet I medfør af § 7, stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "bek-mfkn-forretningsorden",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/131/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet 2017 2017-01-30 2017-02-01"
+    }
+   ]
+  },
+  {
+   "id": "bek-olietanke",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr 724 af 01/07/2008 (Historisk)",
+   "periode": "2008 – marts 2010",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/724",
+     "citat": "§ 54. Bekendtgørelsen træder i kraft den 10. juli 2008."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/259",
+     "citat": "§ 54. Bekendtgørelsen træder i kraft den 29. marts 2010. § 55. Bekendtgørelse nr. 724 af 1. juli 2008 om indretning, etablering og drift af olietanke, rørsystemer og pipelines, ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-olietanke",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr 259 af 23/03/2010 (Historisk)",
+   "periode": "2010 – 31/12/2011 (afløst af BEK nr. 1321 af 21/12/2011, i kraft 1/1/2012)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/259",
+     "citat": "§ 54. Bekendtgørelsen træder i kraft den 29. marts 2010."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1321",
+     "citat": "§ 58. Bekendtgørelsen træder i kraft den 1. januar 2012."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1321",
+     "citat": "§ 59. Bekendtgørelse nr. 259 af 23. marts 2010 om indretning, etablering og drift af olietanke, rørsystemer og pipelines ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-olietanke",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines 1) Bekendtgørelsen har som udkast været notificeret"
+    }
+   ]
+  },
+  {
+   "id": "bek-olietanke",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/1257/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+     "citat": "Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines 2019 2019-11-27 2019-12-03"
+    }
+   ]
+  },
+  {
+   "id": "bek-psykisk-arbejdsmiljoe",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "Bekendtgørelse om psykisk arbejdsmiljø 2026 2026-06-29 2026-06-29 2026-06-30 Valid 605 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-psykisk-arbejdsmiljoe",
+   "felt": "opdatering",
+   "frekvens": "sammenskrevet udgave udstedt 29/06/2026, i kraft 1/7/2026",
+   "versionshistorik": "Sammenskrevet version i kraft 1/7/2026 uden materielle ændringer; forgænger hovedbekendtgørelse fra 2020 + ændringer",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "Bekendtgørelse om psykisk arbejdsmiljø 2026 2026-06-29 2026-06-29 2026-06-30 Valid 605 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2026. Stk. 2. Bekendtgørelse nr. 1406 af 26. september 2020 om psykisk arbejdsmiljø ophæves."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+    },
+    {
+     "url": "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+     "citat": "Arbejdstilsynet understreger, at der ikke er foretaget materielle ændringer i bekendtgørelserne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1406",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om psykisk arbejdsmiljø Psykisk arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "id": "bek-risikobaseret-dimensionering",
+   "felt": "hjemmel",
+   "tekst": "Beredskabslovens § 4, stk. 2, § 11, stk. 2, § 12, stk. 5, § 14, § 15, stk. 2, § 16, § 18, stk. 4, og § 33, stk. 6, nr. 2, jf. lovbekendtgørelse nr. 314 af 3/4/2017 (beredskabsloven er siden bekendtgjort som LBK nr. 1741 af 19/12/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "I medfør af § 4, stk. 2, § 11, stk. 2, § 12, stk. 5, § 14, § 15, stk. 2, § 16, § 18, stk. 4, og § 33, stk. 6, nr. 2, i beredskabsloven, jf. lovbekendtgørelse nr. 314 af 3. april 2017, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Bekendtgørelse af beredskabsloven 2025 2025-12-19 2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "bek-risikobaseret-dimensionering",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1211/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Bekendtgørelse om risikobaseret dimensionering og plan for det kommunale redningsberedskab 2025 2025-10-13 2025-10-13"
+    }
+   ]
+  },
+  {
+   "id": "bek-tilslutning-varme",
+   "felt": "hjemmel",
+   "tekst": "Varmeforsyningslovens § 2 a, § 14, stk. 2 og 3, § 14 a, § 15, § 26 a, nr. 1, og § 34, stk. 2, jf. LBK nr. 124 af 02/02/2024 som ændret i 2025. Udstedt af Energistyrelsen efter bemyndigelse i BEK nr. 840 af 25/06/2025 om Energistyrelsens opgaver og beføjelser og efter forhandling med de kommunale organisationer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "I medfør af § 2 a, § 14, stk. 2 og 3, § 14 a, § 15, § 26 a, nr. 1, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 468 af 14. maj 2025 og lov nr. 736 af 20. juni 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "fastsættes efter forhandling med de kommunale organisationer og efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "id": "bek-tilslutning-varme",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer 2025 2025-10-02 2025-10-03"
+    }
+   ]
+  },
+  {
+   "id": "bek-tilslutning-varme",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1179/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer 2025 2025-10-02 2025-10-03"
+    }
+   ]
+  },
+  {
+   "id": "bek-udvinding-mineralske-materialer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "Arbejdstilsynet Bekendtgørelse om arbejde med udvinding af mineralske materialer 1) Bekendtgørelsen indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "bek-vindmoeller",
+   "felt": "hjemmel",
+   "tekst": "Planlovens § 3, stk. 1, jf. lovbekendtgørelse nr. 287 af 16/04/2018. Vindmøller må kun opstilles i områder, der er udpeget i kommuneplanens retningslinjer, jf. planlovens § 11 a, stk. 1, nr. 5. Afløste BEK nr. 1590 af 10/12/2014.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "I medfør af § 3, stk. 1, i lov om planlægning, jf. lovbekendtgørelse nr. 287 af 16. april 2018, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "§ 2. Der må kun opstilles vindmøller inden for områder, der er udpeget hertil i kommuneplanens retningslinjer, jf. planlovens § 11a, stk. 1, nr. 5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1590 af 10. december 2014 om planlægning for og tilladelse til opstilling af vindmøller ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-vindmoeller",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "Bekendtgørelse om planlægning for og tilladelse til opstilling af vindmøller 2019 2019-09-06 2019-09-10"
+    }
+   ]
+  },
+  {
+   "id": "bek-vindmoeller",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/923/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/923",
+     "citat": "Bekendtgørelse om planlægning for og tilladelse til opstilling af vindmøller 2019 2019-09-06 2019-09-10"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-2",
+   "felt": "hjemmel",
+   "tekst": "EF-traktaten, artikel 175, stk. 1",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "DIRECTIVE 2007/2/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 14 March 2007"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-2",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "Article 26 This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-2",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2007/2/oj/eng",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "Directive 2007/2/EC of the European Parliament and of the Council of 14 March 2007 establishing an Infrastructure for Spatial Information in the European Community (INSPIRE)"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2007/2/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-2",
+   "felt": "identifikatorer",
+   "celex": "32007L0002",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "Document 32007L0002 Help Print Text"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2007/2/oj",
+     "citat": "Directive 2007/2/EC of the European Parliament and of the Council of 14 March 2007 establishing an Infrastructure for Spatial Information in the European Community (INSPIRE)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-35",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 153, stk. 2; 20. særdirektiv under rammedirektiv 89/391/EØF; ophævede direktiv 2004/40/EF",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 153(2) thereof,"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "This Directive, which is the 20th individual Directive within the meaning of Article 16(1) of Directive 89/391/EEC"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "Directive 2004/40/EC is repealed from 29 June 2013."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-35",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-35",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2013/35/oj",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "Directive 2013/35/EU of the European Parliament and of the Council of 26 June 2013 on the minimum health and safety requirements regarding the exposure of workers to the risks arising from physical agents (electromagnetic fields) (20th individual Directive within the meaning of Article 16(1) of Directive 89/391/EEC) and repealing Directive 2004/40/EC"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2013/35/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-35",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2013/35/oj",
+   "celex": "32013L0035",
+   "andet": "Offentliggjort i EUT 29.6.2013; gennemførelsesfrist 1.7.2016",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2013/35/oj"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "Document 32013L0035 Help Print Text"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "OJ L 179, 29.6.2013, pp. 1–21"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2013/35/oj",
+     "citat": "necessary to comply with this Directive by 1 July 2016."
+    }
+   ]
+  },
+  {
+   "id": "kilde-statstidende",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 419 af 31/05/2000 om Statstidende, ændret ved lov nr. 621 af 12/06/2013 (obligatorisk digital indsendelse). BEK nr. 349 af 04/04/2014 om forskellige forhold vedrørende Statstidende er udstedt i medfør af lovens § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9. Efter BEK'en sker udgivelsen alene elektronisk, og retsvirkningerne følger af offentliggørelsen på www.statstidende.dk. BEK'en nævner stadig Digitaliseringsstyrelsen, udpeget af finansministeren, som udgiver. I dag udgives Statstidende af Civilstyrelsen under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "I medfør af § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9 i lov nr. 419 af 31. maj 2000 om Statstidende, som ændret ved lov nr. 621 af 12. juni 2013, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "§ 1. Digitaliseringsstyrelsen er af finansministeren udpeget som udgiver af Statstidende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Hvor der er knyttet retsvirkninger til offentliggørelsen af en meddelelse i Statstidende, følger retsvirkningerne af offentliggørelsen på www.statstidende.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "§ 3. Udgivelsen af Statstidende sker alene elektronisk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/621",
+     "citat": "Stk. 6. Finansministeren kan fastsætte regler om, at levering af meddelelser til optagelse i Statstidende skal ske digitalt."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "på de civilretlige områder under Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-statstidende",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "officielle meddelelser (retsmeddelelser, advokatmeddelelser, offentlige og private meddelelser, fx konkurs, dødsbo, tvangsauktion, gældssanering, ekspropriation)",
+     "bindende": "ukendt",
+     "note": "Ikke regler. Offentliggørelsen kan have retsvirkning (fx proklama og frister), og retsvirkningen følger af offentliggørelsen på statstidende.dk, jf. BEK 349/2014."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+     "citat": "I Statstidende offentliggøres konkrete lovpligtige meddelelser med retsvirkning for borgere, virksomheder og myndigheder, samt visse ikke-pligtmæssige meddelelser."
+    },
+    {
+     "url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+     "citat": "Blandt andet offentliggøres meddelelser vedrørende dødsboer (f.eks. proklama), konkursboer (f.eks. konkursdekret), rekonstruktion, stævninger og lignende indkaldelser til retten, tvangsauktioner samt valg og folkeafstemninger."
+    },
+    {
+     "url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+     "citat": "Der offentliggøres meddelelser fra både domstole, advokater, offentlige institutioner og private virksomheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Gældssanering Indledning af gældssaneringssag"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Hvor der er knyttet retsvirkninger til offentliggørelsen af en meddelelse i Statstidende, følger retsvirkningerne af offentliggørelsen på www.statstidende.dk."
+    }
+   ]
+  },
+  {
+   "id": "lov-energimaerkningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2025 2025-10-22 2025-10-31"
+    }
+   ]
+  },
+  {
+   "id": "lov-energimaerkningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1253/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2025 2025-10-22 2025-10-31"
+    }
+   ]
+  },
+  {
+   "id": "lov-energimaerkningsloven",
+   "felt": "opdatering",
+   "frekvens": "seneste lovbekendtgørelse er nr. 1253 af 22/10/2025; de to foregående er fra 2020 og 2021",
+   "versionshistorik": "Gældende: LBK nr. 1253 af 22/10/2025. Tidligere og nu historiske: LBK nr. 1923 af 08/10/2021 og LBK nr. 1300 af 03/09/2020 m.fl.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2025 2025-10-22 2025-10-31"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Herved bekendtgøres lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, med de ændringer, der følger af § 3 i lov nr. 673 af 11. juni 2024, § 30 i lov nr. 468 af 14. maj 2025 og § 4 i lov nr. 736 af 20. juni 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1923",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2021 2021-10-08 2021-10-11 2025-11-01 Historic 1923"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1300",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2020 2020-09-03 2020-09-08 2021-10-12 Historic 1300"
+    }
+   ]
+  },
+  {
+   "id": "lov-inspire-loven",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 1331 af 19/12/2008 (i kraft 15/5/2009), senest bekendtgjort som LBK 2017 (eli lta/2017/746), ændret ved lov nr. 380 af 26/4/2017",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "Bekendtgørelse af lov om infrastruktur for geografisk information i Den Europæiske Union 2017 2017-06-15 2017-06-17"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "Herved bekendtgøres lov om infrastruktur for geografisk information i Den Europæiske Union, jf. lov nr. 1331 af 19. december 2008 med den ændring, der følger af § 20 i lov nr. 380 af 26. april 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "§ 13. Loven træder i kraft den 15. maj 2009."
+    }
+   ]
+  },
+  {
+   "id": "lov-inspire-loven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "Bekendtgørelse af lov om infrastruktur for geografisk information i Den Europæiske Union 2017 2017-06-15 2017-06-17"
+    }
+   ]
+  },
+  {
+   "id": "lov-inspire-loven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/746/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/746",
+     "citat": "Bekendtgørelse af lov om infrastruktur for geografisk information i Den Europæiske Union 2017 2017-06-15 2017-06-17"
+    }
+   ]
+  },
+  {
+   "id": "lov-mfkn-loven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov: Kapitel 1 Lovens anvendelsesområde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Lov om Miljø- og Fødevareklagenævnet 2016 2016-12-27 2016-12-27"
+    }
+   ]
+  },
+  {
+   "id": "lov-mfkn-loven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1715/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Lov om Miljø- og Fødevareklagenævnet 2016 2016-12-27 2016-12-27"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "hjemmel",
+   "tekst": "Beredskabslovens § 14, stk. 2, og dimensioneringsbekendtgørelsen (BEK 1211/2025). Vedtages af kommunalbestyrelsen eller af den fælles beredskabskommission ved delegation. Beredskabsstyrelsen afgiver forinden en rådgivende udtalelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Stk. 2. Ministeren for samfundssikkerhed og beredskab kan fastsætte regler om udarbejdelse af planer for den risikobaserede dimensionering af det kommunale redningsberedskab, herunder at Beredskabsstyrelsen skal udtale sig om forslaget til plan"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Stk. 3. Planen for det kommunale redningsberedskab skal vedtages af kommunalbestyrelsen i et møde, jf. dog stk. 4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Stk. 4. I et samordnet redningsberedskab kan de deltagende kommunalbestyrelser efter beredskabslovens § 14, stk. 2, henlægge kompetencen til at godkende planen til den fælles beredskabskommission"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/faktaark/-vejledning-om-risikobaseret-dimensionering-og-plan-for-det-kommunale-redningsberedskab---oktober-2025-.pdf",
+     "citat": "Beredskabsstyrelsens udtalelse er et led i styrelsens rådgivning, og styrelsen skal dermed ikke godkende dimensioneringen af det kommunale redningsberedskab."
+    }
+   ]
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Dagsordensbilag og beredskabernes egne sites",
+   "belaeg": [
+    {
+     "url": "https://www.frederikssund.dk/Dagsordener/Byraadet(2024)/18-12-2024/Dagsorden(ID4453)/Bilag/Punkt_214_Bilag_3_FBBR_RBD25_hoveddokument.pdf",
+     "citat": "RBD25 PLAN FOR RISIKOBASERET DIMENSIONERING"
+    },
+    {
+     "url": "https://www.beros.dk/downloads/RBD_2025_bilag_brs.pdf",
+     "citat": "Beredskabsstyrelsens udtalelse over udkast til plan for Beredskab Øst (risikobaseret dimensionering)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Teksten på flere kanter og to perioder på tidligere navne skal rettes i hånden."
+}

@@ -1,0 +1,349 @@
+[
+ {
+  "id": "a17-0015",
+  "hvor": "bek-almen-drift.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Hjemlen manglede §§ 13, 31, 42 og 51 i lov om leje af almene boliger (LBK 928/2019), som indledningen også nævner."
+ },
+ {
+  "id": "a17-0016",
+  "hvor": "bek-almen-drift.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0017",
+  "hvor": "bek-almen-drift.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2723",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-drift",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3056",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-drift",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3270",
+  "hvor": "kant min-social|udsteder|bek-almen-drift",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen er underskrevet i Social- og Boligstyrelsen efter delegation, ikke i ministeriet.",
+  "ny_hvor": [
+   "kant sty-social-og-boligstyrelsen|udsteder|bek-almen-drift"
+  ],
+  "haand": "fjern den gamle kant"
+ },
+ {
+  "id": "a17-0022",
+  "hvor": "bek-almen-udlejning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0023",
+  "hvor": "bek-almen-udlejning.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Lovtidendedatoen var 26/8, ikke 27/8/2024. Bemærkningen om en udskrift fra december 2025 var en søgenote."
+ },
+ {
+  "id": "a17-0024",
+  "hvor": "bek-almen-udlejning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2637",
+  "hvor": "kant vejl-almen-vejledninger|henviser_til|bek-almen-udlejning",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt søgenoten om, at en opdatering af vejledningen ikke var set.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2725",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-udlejning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3058",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-udlejning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3271",
+  "hvor": "kant min-social|udsteder|bek-almen-udlejning",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen er underskrevet i Social- og Boligstyrelsen efter delegation, ikke i ministeriet. Lovtidendedatoen var 26/8, ikke 27/8/2024.",
+  "ny_hvor": [
+   "kant sty-social-og-boligstyrelsen|udsteder|bek-almen-udlejning"
+  ],
+  "haand": "fjern den gamle kant"
+ },
+ {
+  "id": "a17-0067",
+  "hvor": "bek-br18.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0068",
+  "hvor": "bek-br18.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2508",
+  "hvor": "kant bek-br18|henviser_til|bek-certificering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2509",
+  "hvor": "kant bek-br18|henviser_til|bv-build-anvisning-213",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt søgenoten \"faglig viden\"; § 251 og anvisningens indhold er nu belagt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2510",
+  "hvor": "kant bek-br18|henviser_til|bv-roercenter-anvisninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2511",
+  "hvor": "kant bek-br18|henviser_til|eu-dir-2015-1535",
+  "udfald": "rettet",
+  "begrundelse": "Teksten byggede på et filnavn og \"faglig viden\"; notifikationsfodnoten står i bekendtgørelsen.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2512",
+  "hvor": "kant bek-br18|henviser_til|std-ds-418",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt søgenoten \"faglig viden\"; henvisningen står i BR18.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2513",
+  "hvor": "kant bek-br18|henviser_til|std-ds-439",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2514",
+  "hvor": "kant bek-br18|henviser_til|std-ds-en-1717",
+  "udfald": "rettet",
+  "begrundelse": "Kravet om DS/EN 1717 står i § 407, stk. 3, ikke § 405.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2515",
+  "hvor": "kant bek-br18|henviser_til|std-ds-standarder-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2688",
+  "hvor": "kant bek-br18|hjemmel_for|reg-byggesagsgebyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3380",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3389",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|bek-br18",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen er underskrevet i styrelsen alene, ikke sammen med ministeriet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1059",
+  "hvor": "kilde-bygningsreglementet-dk.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1060",
+  "hvor": "kilde-bygningsreglementet-dk.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1061",
+  "hvor": "kilde-bygningsreglementet-dk.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Legacy-stien er ikke belagt (den prøvede adresse er død); bemærkningen om API og bulk var en søgenote."
+ },
+ {
+  "id": "a17-1062",
+  "hvor": "kilde-bygningsreglementet-dk.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siden viser datoversioner, men siger ikke, at opdateringer følger ændringsbekendtgørelser."
+ },
+ {
+  "id": "a17-2138",
+  "hvor": "sty-bolig-og-planstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; sty-trafik-bygge-og-boligstyrelsen)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2139",
+  "hvor": "sty-bolig-og-planstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2140",
+  "hvor": "sty-bolig-og-planstyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 176/2023 ændrer kun betegnelsen i én bekendtgørelse, ikke i regelsæt generelt."
+ },
+ {
+  "id": "a17-2142",
+  "hvor": "sty-bolig-og-planstyrelsen.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2143",
+  "hvor": "sty-bolig-og-planstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+   },
+   {
+    "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+    "citat": "vores nye vicedirektør for bolig og byggeri, Lise Aaen Kobberholm, fra den tidligere Bolig- og Planstyrelse."
+   }
+  ]
+ },
+ {
+  "id": "a17-3101",
+  "hvor": "kant min-indenrigs-og-bolig|ressortansvar|sty-bolig-og-planstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "\"Pr. 28/10/2026\" var forkert; ministeriet blev nedlagt i december 2022.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2239",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Socialstyrelsen]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2240",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, eget opslag i registeret: sty-bolig-og-planstyrelsen)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2241",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2242",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2243",
+  "hvor": "sty-social-og-boligstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2244",
+  "hvor": "sty-social-og-boligstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "BEK 10/2026 stod i Lovtidende 7/1, ikke 8/1/2026. Intet viser, om spørgsmål og svar og høringsudkast er vejledende."
+ },
+ {
+  "id": "a17-2245",
+  "hvor": "sty-social-og-boligstyrelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2246",
+  "hvor": "sty-social-og-boligstyrelsen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2247",
+  "hvor": "sty-social-og-boligstyrelsen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3207",
+  "hvor": "kant sty-social-og-boligstyrelsen|tilsyn|fond-danak",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt søgenoten \"søgeopsummering\"; tilsynet gælder efter § 4 DANAK's overholdelse af bestemte artikler.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3381",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-byggevarer-cpr2011",
+  "udfald": "rettet",
+  "begrundelse": "BEK 10/2026 stod i Lovtidende 7/1, ikke 8/1/2026. BEK 1832/2025 er også underskrevet i styrelsen; søgenoten er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3384",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om sm.dk og søgenoten er fjernet; styrelsen står som kilde også i 2026, mens ministeren offentliggør.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2253",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.tidligere_navne[Trafikstyrelsen]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2254",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2255",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 2118/2020 gjaldt boligområdet, ikke bolig- og byggeområdet; BR18 er ikke underskrevet sammen med ministeriet."
+ },
+ {
+  "id": "a17-2256",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2257",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2258",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2322",
+  "hvor": "vejl-almen-vejledninger.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2323",
+  "hvor": "vejl-almen-vejledninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2324",
+  "hvor": "vejl-almen-vejledninger.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2325",
+  "hvor": "vejl-almen-vejledninger.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2638",
+  "hvor": "kant vejl-almen-vejledninger|henviser_til|lov-almenboligloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3386",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-vejledninger",
+  "udfald": "holder"
+ }
+]

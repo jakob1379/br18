@@ -1,0 +1,343 @@
+[
+ {
+  "id": "a17-0124",
+  "hvor": "bek-co2-kvoter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0125",
+  "hvor": "bek-co2-kvoter-henlaeggelse-erst.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0126",
+  "hvor": "bek-co2-kvoter-henlaeggelse-erst.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2793",
+  "hvor": "kant lov-co2-kvoteloven|hjemmel_for|bek-co2-kvoter-henlaeggelse-erst",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3245",
+  "hvor": "kant min-erhverv|udsteder|bek-co2-kvoter-henlaeggelse-erst",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0232",
+  "hvor": "bek-habitat.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2971",
+  "hvor": "kant bek-habitat|implementerer_EU|eu-dir-1992-43",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2972",
+  "hvor": "kant bek-habitat|implementerer_EU|eu-dir-2009-147",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen indeholdt arbejdsnotatet 'faglig viden'. Gennemførelsen står i bekendtgørelsens fodnote.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3268",
+  "hvor": "kant min-natur-og-dyrevelfaerd|udsteder|bek-habitat",
+  "udfald": "rettet",
+  "begrundelse": "Udsteder er den, i hvis navn dokumentet er udstedt: Miljøministeriet. Ministeriet for Natur og Dyrevelfærd fandtes ikke i 2023. Intet dokument udstedt af det ses.",
+  "haand": "fjern den gamle kant",
+  "ny_hvor": [
+   "kant min-miljoe|udsteder|bek-habitat"
+  ]
+ },
+ {
+  "id": "a17-0315",
+  "hvor": "bek-oversvoemmelsesrisiko.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0316",
+  "hvor": "bek-oversvoemmelsesrisiko.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0317",
+  "hvor": "bek-oversvoemmelsesrisiko.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2849",
+  "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|bek-oversvoemmelsesrisiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2979",
+  "hvor": "kant bek-oversvoemmelsesrisiko|implementerer_EU|eu-dir-2007-60",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0611",
+  "hvor": "eu-dir-2003-87.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med botkontrol (tom side). Art. 175, stk. 1, ses kun på legislation.gov.uk, som ikke er en primær side; ingen anden uafhængig side kunne hentes.",
+  "belaeg": [
+   {
+    "url": "https://www.legislation.gov.uk/eudr/2003/87/introduction/data.htm",
+    "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+   }
+  ]
+ },
+ {
+  "id": "a17-0612",
+  "hvor": "eu-dir-2003-87.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0613",
+  "hvor": "eu-dir-2003-87.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med botkontrol (tom side) på adressen; en url-påstand kræver citat fra samme domæne om selve siden."
+ },
+ {
+  "id": "a17-0614",
+  "hvor": "eu-dir-2003-87.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "219/2009 (et af flere eksempler efter 'bl.a.') ses ikke på en åbnet officiel side; kerneoplysningerne er belagt."
+ },
+ {
+  "id": "a17-1316",
+  "hvor": "lov-co2-kvoteloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1317",
+  "hvor": "lov-co2-kvoteloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1318",
+  "hvor": "lov-co2-kvoteloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2794",
+  "hvor": "kant lov-co2-kvoteloven|hjemmel_for|sty-energistyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "'Efter § 10' kunne kun læses som lovens § 10, der handler om returnering af kvoter. Bestemmelsen er § 10 i BEK 1453/2025.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2795",
+  "hvor": "kant lov-co2-kvoteloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2991",
+  "hvor": "kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2023-959",
+  "udfald": "holder",
+  "begrundelse": "Lovforslagsnummeret L 81 (2023/24) ses ikke: eu.dk-bilagene kunne ikke hentes. Kernen er belagt."
+ },
+ {
+  "id": "a17-3113",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-co2-kvoteloven",
+  "udfald": "holder",
+  "begrundelse": "Lovforslagsnummeret L 81 og fremsættelsen ses ikke; loven er kontrasigneret af Lars Aagaard. Ressortet er belagt."
+ },
+ {
+  "id": "a17-1427",
+  "hvor": "lov-kontinentalsokkelloven.tidligere_navne[Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1428",
+  "hvor": "lov-kontinentalsokkelloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3118",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-kontinentalsokkelloven",
+  "udfald": "holder",
+  "begrundelse": "Betegnelsen 'Frederiksen III' ses ikke; ressort og minister er belagt."
+ },
+ {
+  "id": "a17-1429",
+  "hvor": "lov-kystbeskyttelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1430",
+  "hvor": "lov-kystbeskyttelsesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1431",
+  "hvor": "lov-kystbeskyttelsesloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2850",
+  "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Sønderborg-tilladelsen er fra 2025, ikke 2026. Aabenraa-siden kunne ikke hentes og er udeladt. Undtagelsen for staten som bygherre manglede.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2851",
+  "hvor": "kant lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+  "udfald": "rettet",
+  "begrundelse": "§ 16 er ophævet i LBK 245/2025. Arbejdsnotatet 'ifølge tidligere kilder' er fjernet. kyst.dk-afgørelsen kunne ikke hentes, og der ses ingen fra 2026.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3138",
+  "hvor": "kant min-miljoe|ressortansvar|lov-kystbeskyttelsesloven",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnotat om Lex.dk fjernet. 'Februar 2026' ses ikke på de åbnede sider og er udeladt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1503",
+  "hvor": "lov-oversvoemmelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1504",
+  "hvor": "lov-oversvoemmelsesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1505",
+  "hvor": "lov-oversvoemmelsesloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2893",
+  "hvor": "kant lov-oversvoemmelsesloven|hjemmel_for|plan-risikostyringsplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3011",
+  "hvor": "kant lov-oversvoemmelsesloven|implementerer_EU|eu-dir-2007-60",
+  "udfald": "rettet",
+  "begrundelse": "BEK 894/2016 siger ikke, at direktivet er gennemført ved oversvømmelsesloven; dens fodnote nævner kun dens egen gennemførelse.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1971",
+  "hvor": "plan-risikostyringsplaner.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1972",
+  "hvor": "plan-risikostyringsplaner.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1973",
+  "hvor": "plan-risikostyringsplaner.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1974",
+  "hvor": "plan-risikostyringsplaner.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Hedensteds plan har en anden titel end angivet, og eksemplerne følger ikke det opgivne mønster. Korsør-eksemplet har ingen kilde i registret og er udeladt."
+ },
+ {
+  "id": "a17-1975",
+  "hvor": "plan-risikostyringsplaner.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2199",
+  "hvor": "sty-kystdirektoratet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2265",
+  "hvor": "tf-braendbare-faste-stoffer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2266",
+  "hvor": "tf-braendbare-faste-stoffer.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten sagde, at det ikke var verificeret, hvad der blev afløst; § 10, stk. 2, opregner det. Opdeling og eksempler er rettet efter bilag og vejledning (plastforarbejdning ses ikke som eksempel)."
+ },
+ {
+  "id": "a17-2267",
+  "hvor": "tf-braendbare-faste-stoffer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2269",
+  "hvor": "tf-braendbare-faste-stoffer.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2768",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-braendbare-faste-stoffer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3164",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|tf-braendbare-faste-stoffer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnotatet '(slutning)' fjernet; ressortet er nu belagt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3336",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-braendbare-faste-stoffer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2270",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "'Dermed ikke længere bindende' modsiges af § 11 i BEK 1070/2020: eksisterende afsnit følger fortsat de hidtil gældende bestemmelser."
+ },
+ {
+  "id": "a17-2271",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen ELI fundet' er forkert: dokumentet har ELI-adressen retsinfo/1990/60227."
+ },
+ {
+  "id": "a17-2272",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnotatet '(slutning)' fjernet; § 9, stk. 1, er nu citeret."
+ },
+ {
+  "id": "a17-2273",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2368",
+  "hvor": "vejl-habitatvejledning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2369",
+  "hvor": "vejl-habitatvejledning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2370",
+  "hvor": "vejl-habitatvejledning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2662",
+  "hvor": "kant vejl-habitatvejledning|henviser_til|bek-habitat",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3360",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-habitatvejledning",
+  "udfald": "holder"
+ }
+]

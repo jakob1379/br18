@@ -1,0 +1,383 @@
+[
+ {
+  "id": "a17-0330",
+  "hvor": "bek-plandata.tidligere_navne[Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk]",
+  "udfald": "rettet",
+  "begrundelse": "Datoen 2018-09 var forkert: BEK 1191/2018 trådte i kraft 1. oktober 2018; september er underskriftsmåneden.",
+  "haand": "periode på det tidligere navn: \"2018-10-01 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)\""
+ },
+ {
+  "id": "a17-0331",
+  "hvor": "bek-plandata.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0332",
+  "hvor": "bek-plandata.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0335",
+  "hvor": "bek-plandata.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at bekendtgørelsen opdateres sjældent; frekvensordet er erstattet af ikrafttrædelsesdatoen for den gældende udgave."
+ },
+ {
+  "id": "a17-2696",
+  "hvor": "kant bek-plandata|hjemmel_for|kilde-plandata",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2897",
+  "hvor": "kant lov-planloven|hjemmel_for|bek-plandata",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0392",
+  "hvor": "bek-stoejkortlaegning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0393",
+  "hvor": "bek-stoejkortlaegning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0394",
+  "hvor": "bek-stoejkortlaegning.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret på dokumentets ELI-side; adressen med /pdf er samme dokument."
+ },
+ {
+  "id": "a17-2870",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-stoejkortlaegning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2983",
+  "hvor": "kant bek-stoejkortlaegning|implementerer_EU|eu-dir-2002-49",
+  "udfald": "rettet",
+  "begrundelse": "Direktiv 2020/367 handler om metoder til vurdering af skadelige virkninger, ikke om fælles støjvurderingsmetoder; delegeret direktiv 2021/1226 manglede.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0418",
+  "hvor": "bek-udledning-forurenende-stoffer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner ikke § 28 som hjemmel, men en række andre bestemmelser i miljøbeskyttelsesloven."
+ },
+ {
+  "id": "a17-0419",
+  "hvor": "bek-udledning-forurenende-stoffer.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om ikke efterprøvede VEJ-numre var en arbejdsnote. VEJ 9368/2025 er den gældende vejledning med spørgsmål og svar og har afløst udgaven fra 2024."
+ },
+ {
+  "id": "a17-0420",
+  "hvor": "bek-udledning-forurenende-stoffer.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret på dokumentets ELI-side; adressen med /pdf er samme dokument."
+ },
+ {
+  "id": "a17-2535",
+  "hvor": "kant bek-udledning-forurenende-stoffer|henviser_til|bek-miljoemaal",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2871",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-udledning-forurenende-stoffer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0596",
+  "hvor": "eu-dir-2002-49.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til IEEP var en kildenote, ikke en del af hjemlen."
+ },
+ {
+  "id": "a17-0597",
+  "hvor": "eu-dir-2002-49.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0598",
+  "hvor": "eu-dir-2002-49.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0600",
+  "hvor": "eu-dir-2002-49.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0601",
+  "hvor": "eu-dir-2002-49.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"25.03.2020 set\" var en arbejdsnote, og den seneste konsoliderede udgave er 29/07/2021."
+ },
+ {
+  "id": "a17-0660",
+  "hvor": "eu-dir-2008-56.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0661",
+  "hvor": "eu-dir-2008-56.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0662",
+  "hvor": "eu-dir-2008-56.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0664",
+  "hvor": "eu-dir-2008-56.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1136",
+  "hvor": "kilde-fredningsregister.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "1.720 og registreringsnumre ses; ca. 5.000 ses ikke, og ft.dk svarede 403. Rapporten tæller de fredninger, der blev vurderet med henblik på CDDA-indberetning.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+    "citat": "Det samlede antal fredninger opgjort som unikke registreringsnumre blev på i alt på 1720 fredninger."
+   },
+   {
+    "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+    "citat": "med henblik på at sikre korrekt indrapportering til CDDA/EIONET1 og dermed til WDPA (World Database on Protected Areas)"
+   }
+  ],
+  "mangler": "At Miljøstyrelsen samlet regner med ca. 5.000 fredninger",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+   "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+   "https://fredningsnaevn.dk/",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+   "https://ft.dk/samling/20201/almdel/MOF/bilag/367/2340861.pdf"
+  ],
+  "haand": "\"1.720 fredninger ... i EU-indberetningen (CDDA)\" bør lyde: 1.720 fredninger vurderet med henblik på indberetning til CDDA"
+ },
+ {
+  "id": "a17-1182",
+  "hvor": "kilde-mst-dk.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Kun vejledningernes vejledende karakter er vist. Ingen side siger, at FAQ-svar eller støjhandlingsplaner er vejledende; de er sat til ukendt."
+ },
+ {
+  "id": "a17-1184",
+  "hvor": "kilde-mst-dk.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3359",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-mst-dk",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1201",
+  "hvor": "kilde-plandata.tidligere_navne[PlansystemDK]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1202",
+  "hvor": "kilde-plandata.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1203",
+  "hvor": "kilde-plandata.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1204",
+  "hvor": "kilde-plandata.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1205",
+  "hvor": "kilde-plandata.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til en PLST-vejledning og de i 2025 varslede ændringer hører ikke til versionshistorikken; kun dagens ordning er beskrevet."
+ },
+ {
+  "id": "a17-1228",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1229",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at indholdet er blandet eller vejledende, og indekseringsårene 1988 og 1868-1987 ses ikke."
+ },
+ {
+  "id": "a17-1230",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1231",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.adgang",
+  "udfald": "holder",
+  "begrundelse": "Abonnement vises af udgiverens årsrapport, campusadgang og sidetal af bibliotekssiderne."
+ },
+ {
+  "id": "a17-1232",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Citationsformen ses. ISSN og \"Uges Retsv\" ses ikke (cardiff og research.cbs.dk svarede 403, cbs.dk-siden 404).",
+  "belaeg": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0509/9529/8464/files/Juristen_-_Manuskriptvejledning.pdf",
+    "citat": "Domme fra Ugeskrift for Retsvæsen skal citeres med UfR eller U, årstal, sidetal og instans, f.eks. ”U2004.1234H”"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+    "citat": "Anders Jørgensen, De folkekirkelige forvaltningsmyndigheder og deres indbyrdes kompetencemæssige forhold, trykt i U 2016B. 15 (22)"
+   },
+   {
+    "url": "https://libguides.cbs.dk/blogs/newsletter/5426/domsdatabasen-a-fata-morgana-in-the-flesh",
+    "citat": "Ugeskrift for Retsvæsen gennem 150 år (U.2017B.1)"
+   },
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "citat": "The page numbering always matches the printed version – both on screen and in print."
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "citat": "Ugeskrift for Retsvaesen (UfR) with decisions of Højesteret (the Supreme Court)."
+   }
+  ],
+  "mangler": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\"",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://cdn.shopify.com/s/files/1/0509/9529/8464/files/Juristen_-_Manuskriptvejledning.pdf",
+   "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+   "https://libguides.cbs.dk/blogs/newsletter/5426/domsdatabasen-a-fata-morgana-in-the-flesh",
+   "https://www.retsinformation.dk/eli/fob/2025/1",
+   "https://databaser.ub.gu.se/karnov-danmark/188669",
+   "https://legalabbrevs.cardiff.ac.uk/titles/tview/id/8197/tsearch//ttype/Exact",
+   "https://research.cbs.dk/en/publications/en-international-%C3%A6gteskabsreform/",
+   "https://cbs.dk/en/node/203645"
+  ],
+  "haand": "Fjern arbejdsnoten \"Ø/V for landsretterne er faglig viden\" fra teksten"
+ },
+ {
+  "id": "a17-1397",
+  "hvor": "lov-havstrategiloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1398",
+  "hvor": "lov-havstrategiloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2996",
+  "hvor": "kant lov-havstrategiloven|implementerer_EU|eu-dir-2008-56",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1886",
+  "hvor": "org-karnov-group.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Hjemmel er ikke relevant: citaterne viser, at der er tale om et privat selskab."
+ },
+ {
+  "id": "a17-1887",
+  "hvor": "org-karnov-group.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at udgivelserne er vejledende; bindende karakter er sat til ukendt."
+ },
+ {
+  "id": "a17-1888",
+  "hvor": "org-karnov-group.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1889",
+  "hvor": "org-karnov-group.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1890",
+  "hvor": "org-karnov-group.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Registreringsdatoen 15.08.1986 står kun i et firmaregister (krak.dk), ikke på en officiel side; den er en bioplysning."
+ },
+ {
+  "id": "a17-3290",
+  "hvor": "kant org-karnov-group|udsteder|kilde-ugeskrift-for-retsvaesen",
+  "udfald": "rettet",
+  "begrundelse": "\"(faglig viden)\" var en arbejdsnote.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1956",
+  "hvor": "plan-lokalplan.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Planen binder, når den endeligt vedtagne plan er offentligt bekendtgjort, ikke blot efter vedtagelsen."
+ },
+ {
+  "id": "a17-1957",
+  "hvor": "plan-lokalplan.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1958",
+  "hvor": "plan-lokalplan.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1959",
+  "hvor": "plan-lokalplan.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet \"Lokalplan 624\" er ikke genfundet; nummer og plan-id vises af de citerede sider."
+ },
+ {
+  "id": "a17-1960",
+  "hvor": "plan-lokalplan.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2630",
+  "hvor": "kant plan-lokalplan|henviser_til|plan-kommuneplan",
+  "udfald": "holder",
+  "begrundelse": "Kravet om tillæg følger af § 13 sammen med § 23 c; loven siger det ikke i én sætning."
+ },
+ {
+  "id": "a17-1981",
+  "hvor": "plan-stoejhandlingsplaner.url",
+  "udfald": "rettet",
+  "begrundelse": "Adressen var én kommunes plan (Rødovre); noden dækker alle støjhandlingsplaner. Miljøstyrelsens samleside er sat i stedet."
+ },
+ {
+  "id": "a17-1982",
+  "hvor": "plan-stoejhandlingsplaner.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1983",
+  "hvor": "plan-stoejhandlingsplaner.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1984",
+  "hvor": "plan-stoejhandlingsplaner.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2706",
+  "hvor": "kant bek-stoejkortlaegning|hjemmel_for|plan-stoejhandlingsplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3235",
+  "hvor": "kant kommune-alle|udsteder|plan-stoejhandlingsplaner",
+  "udfald": "holder"
+ }
+]

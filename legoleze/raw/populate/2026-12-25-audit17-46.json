@@ -1,0 +1,965 @@
+{
+ "omraade": "audit17-46",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-affaldsvarmeprisloft",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Forsyningstilsynet fastsætter hvert år prisloftet i hele kroner pr. GJ efter § 7 (forskelligt for anlæg med og uden elproduktion). For 2026-2029 indekserer tilsynet 2025-prisloftet for anlæg omfattet af § 15, og for 2026 forhøjes prisloftet med 6 kr./GJ (§ 12). 2026-prisloftet blev udmeldt 31/10/2025 efter den tidligere BEK nr. 1066/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Forsyningstilsynet fastsætter årligt et prisloft i hele antal kroner pr. GJ."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Forsyningstilsynet fastsætter prisloftet for affaldsforbrændingsanlæg uden elproduktion til gennemsnittet i stk. 1, nr. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "§ 8. Forsyningstilsynet fastsætter for affaldsforbrændingsanlæg omfattet af § 15 et prisloft for kalenderårene 2026-2029 i hele antal kroner pr. GJ ved at indeksere det i 2025 fastsatte prisloft"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "For kalenderåret 2026 forhøjes det af Forsyningstilsynet fastsatte prisloft efter §§ 7-9 eller § 11 med 6 kr. pr. GJ."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "citat": "31. oktober 2025 Udmelding af prisloft for affaldsvarme 2026"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "citat": "Prisloftet udmeldes i medfør af bekendtgørelse nr. 1066 af 27. september 2024 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-affaldsvarmeprisloft",
+   "beskrivelse": "Prisloftet for affaldsvarme er fastsat efter varmeforsyningsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "I medfør af § 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, fastsættes efter bemyndigelse i henhold til § 5, stk. 1,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg"
+    }
+   ]
+  },
+  {
+   "from": "bek-bekaempelsesmidler",
+   "type": "henviser_til",
+   "to": "eu-reg-2012-528",
+   "beskrivelse": "Supplerer biocidforordningen (direkte gældende)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Bekendtgørelsen fastsætter regler, der supplerer biocidforordningens og plantebeskyttelsesmiddelforordningens regler om godkendelse, produktion, import, salg, anvendelse og besiddelse af samt tilsyn med bekæmpelsesmidler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Biocidforordningen: Europa-Parlamentets og Rådets forordning (EU) Nr. 528/2012 af 22. maj 2012 om tilgængeliggørelse på markedet og anvendelse af biocidholdige produkter."
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-eksisterende-elevatorer",
+   "beskrivelse": "BEK nr 1448 af 16/06/2021 (afløser BEK 459/2016) er udstedt i medfør af arbejdsmiljølovens § 35, stk. 1, § 43, § 46, § 74, stk. 1 og 2, § 76, stk. 4, og § 84.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+     "citat": "I medfør af § 35, stk. 1, § 43, § 46, § 74, stk. 1 og 2, § 76, stk. 4, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 674 af 25. maj 2020, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+     "citat": "Bekendtgørelse nr. 459 af 23. maj 2016 om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket ophæves."
+    }
+   ]
+  },
+  {
+   "from": "lov-energinetloven",
+   "type": "hjemmel_for",
+   "to": "bek-energinet-oekonomi",
+   "beskrivelse": "Den økonomiske regulering af Energinet og helejede datterselskaber er fastsat i BEK 1559/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "I medfør af § 12, stk. 4, i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023, § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, § 54 i lov om gasforsyning"
+    }
+   ]
+  },
+  {
+   "from": "bek-faste-arbejdssteder",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1989-654",
+   "beskrivelse": "Arbejdsstedsdirektivet gennemført ved bekendtgørelse om faste arbejdssteders indretning (præciseret 2001 efter Kommissionens kritik).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv nr. 89/654/EØF af 30. november 1989 om minimumsforskrifter for sikkerhed og sundhed i forbindelse med arbejdsstedet"
+    }
+   ]
+  },
+  {
+   "from": "bek-projektbekendtgoerelsen",
+   "type": "henviser_til",
+   "to": "kilde-plandata",
+   "beskrivelse": "BEK 1091/2025 kræver digital indberetning på plandata.dk, jf. bekendtgørelse om det digitale planregister Plandata.dk (BEK 508/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Kommunalbestyrelsen skal indberette oplysninger om godkendte projektforslag truffet i medfør af denne bekendtgørelse inden 4 uger efter godkendelsen af projektforslaget. Indberetningen skal ske digitalt på adressen http://plandata.dk, jf. bekendtgørelse om det digitale planregister Plandata.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Bekendtgørelse om det digitale planregister Plandata.dk 2025 2025-05-16 2025-05-20 2026-11-10 Valid 508"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-projektbekendtgoerelsen",
+   "beskrivelse": "§ 3, stk. 2 m.fl.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "§ 3, stk. 2, § 4, stk. 2, § 5, stk. 1, § 9, stk. 1, § 15, § 23 p, § 26 a og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024"
+    }
+   ]
+  },
+  {
+   "from": "bek-unges-arbejde",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1994-33",
+   "beskrivelse": "Ministersvar: ungebekendtgørelsen gennemfører direktiv 94/33/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 94/33/EF af 22. juni 1994 om beskyttelse af unge på arbejdspladsen"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "sty-vurderingsstyrelsen",
+   "beskrivelse": "Vurderingsstyrelsen er en del af Skatteforvaltningen i Skatte- og Vækstministeriets koncern (oprettet 1/7/2018, jf. BEK nr. 804 af 20/06/2018). Ansvaret for BBR gik 1/11/2026 til Klimadatastyrelsen, nu DMI, Kort og Grunddata.",
+   "belaeg": [
+    {
+     "url": "https://svmn.dk/ministeriet",
+     "citat": "består af et departement og ti styrelser: Skattestyrelsen, Vurderingsstyrelsen, Motorstyrelsen"
+    },
+    {
+     "url": "https://vurdst.dk/om-styrelsen",
+     "citat": "Vurderingsstyrelsen er en del af Skatte- og Vækstministeriets koncern"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. juli 2018."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/okt/bbr-flytter-ind-hos-klimdatastyrelsen",
+     "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/okt/bbr-flytter-ind-hos-klimdatastyrelsen",
+     "citat": "idet DMI og Klimadatastyrelsen den 1. december bliver til DMI, Kort og Grunddata"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-affaldsvarmeprisloft",
+   "felt": "hjemmel",
+   "tekst": "§ 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "I medfør af § 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, fastsættes efter bemyndigelse i henhold til § 5, stk. 1,"
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsvarmeprisloft",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg"
+    }
+   ]
+  },
+  {
+   "id": "bek-bekaempelsesmidler",
+   "felt": "hjemmel",
+   "tekst": "Kemikalieloven (LBK nr. 1200 af 25/09/2025) og miljøbeskyttelsesloven (LBK nr. 1093 af 11/10/2024)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "§ 56 og § 59, stk. 4 og 5, i lov om kemikalier, jf. lovbekendtgørelse nr. 1200 af 25. september 2025, og § 7, stk. 1, nr. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1093 af 11. oktober 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Bekendtgørelse om bekæmpelsesmidler 2025 2025-12-02 2025-12-05"
+    }
+   ]
+  },
+  {
+   "id": "bek-bekaempelsesmidler",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Bekendtgørelse om bekæmpelsesmidler 2025 2025-12-02 2025-12-05"
+    }
+   ]
+  },
+  {
+   "id": "bek-bekaempelsesmidler",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1516",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1516",
+     "citat": "Bekendtgørelse om bekæmpelsesmidler 2025 2025-12-02 2025-12-05"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksisterende-elevatorer",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljøloven § 35, stk. 1, § 43, § 46, § 74, stk. 1 og 2, § 76, stk. 4, og § 84 (jf. BEK nr 1448 af 16/06/2021)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+     "citat": "I medfør af § 35, stk. 1, § 43, § 46, § 74, stk. 1 og 2, § 76, stk. 4, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 674 af 25. maj 2020, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksisterende-elevatorer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+     "citat": "Bekendtgørelse om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket 2021 2021-06-16"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksisterende-elevatorer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1448/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+     "citat": "Bekendtgørelse om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket 2021 2021-06-16"
+    }
+   ]
+  },
+  {
+   "id": "bek-energinet-oekonomi",
+   "felt": "hjemmel",
+   "tekst": "§ 12, stk. 4, i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023, § 92 i lov om elforsyning, § 54 i lov om gasforsyning og § 4, stk. 6, i lov nr. 2211 af 29. december 2020",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "I medfør af § 12, stk. 4, i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023, § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, § 54 i lov om gasforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "§ 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1100 af 16. august, 2023 og § 4, stk. 6, i lov nr. 2211 af 29. december 2020, som ændret ved lov nr. 1594 af 28. december 2022, fastsættes"
+    }
+   ]
+  },
+  {
+   "id": "bek-energinet-oekonomi",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "Bekendtgørelse om økonomisk regulering af Energinet og dennes helejede datterselskaber 2024 2024-12-06"
+    }
+   ]
+  },
+  {
+   "id": "bek-energinet-oekonomi",
+   "felt": "url",
+   "vaerdi": "https://www.lovtidende.dk/api/pdf/246961",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/246961",
+     "citat": "6. december 2024. Nr. 1559. Bekendtgørelse om økonomisk regulering af Energinet og dennes helejede datterselskaber"
+    }
+   ]
+  },
+  {
+   "id": "bek-faste-arbejdssteder",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "Bekendtgørelse om faste arbejdssteders indretning 2026 2026-06-29"
+    }
+   ]
+  },
+  {
+   "id": "bek-projektbekendtgoerelsen",
+   "felt": "hjemmel",
+   "tekst": "Varmeforsyningslovens § 3, stk. 2, m.fl.; udstedt efter forhandling med de kommunale organisationer",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "I medfør af § 2, stk. 6, § 2 a, § 3, stk. 2, § 4, stk. 2, § 5, stk. 1, § 9, stk. 1, § 15, § 23 p, § 26 a og § 34, stk. 2, i lov om varmeforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "fastsættes efter forhandling med de kommunale organisationer og efter bemyndigelse i henhold til § 5, stk. 1,"
+    }
+   ]
+  },
+  {
+   "id": "bek-projektbekendtgoerelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg 2025 2025-09-08"
+    }
+   ]
+  },
+  {
+   "id": "bek-unges-arbejde",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsmiljøloven, jf. LBK nr. 1108 af 15/09/2025: §§ 17, stk. 3, 39, 46, 60, stk. 3-6, 61, stk. 5, 62, stk. 3, 62 a og 84 (reglerne om unge står i lovens kap. 10)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "I medfør af § 17, stk. 3, § 39, § 46, § 60, stk. 3-6, § 61, stk. 5, § 62, stk. 3, § 62 a og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Kapitel 10 Unge under 18 år § 59. Reglerne i dette kapitel finder anvendelse på unges arbejde for en arbejdsgiver"
+    }
+   ]
+  },
+  {
+   "id": "bek-unges-arbejde",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "Bekendtgørelse om unges arbejde 2025 2025-12-18 2025-12-18"
+    }
+   ]
+  },
+  {
+   "id": "bek-unges-arbejde",
+   "felt": "url",
+   "vaerdi": "https://www.lovtidende.dk/api/pdf/254571",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/254571",
+     "citat": "18. december 2025. Nr. 1713. Bekendtgørelse om unges arbejde"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-391",
+   "felt": "hjemmel",
+   "tekst": "Traktaten om oprettelse af Det Europæiske Økonomiske Fællesskab, særlig artikel 118 A (indsat ved Den Europæiske Fælles Akt)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular Article 118a thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-391",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 31 December 1992."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "This Directive is addressed to the Member States. Done at Luxembourg, 12 June 1989."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-391",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Council Directive 89/391/EEC of 12 June 1989 on the introduction of measures to encourage improvements in the safety and health of workers at work OJ L 183, 29.6.1989"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1989/391/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-391",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/1989/391/oj",
+   "celex": "31989L0391",
+   "andet": "EFT L 183 af 29.6.1989, s. 1-8; berigtigelse EFT L 275 af 5.10.1990, s. 42; seneste konsoliderede udgave 11/12/2008 (ændret ved forordning 1882/2003, direktiv 2007/30/EF og forordning 1137/2008)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1989/391/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Document 31989L0391 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "OJ L 183, 29.6.1989, pp. 1–8 (ES, DA, DE, EL, EN, FR, IT, NL, PT)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Current consolidated version: 11/12/2008"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+     "citat": "Rådets direktiv 89/391/EØF af 12. juni 1989 om iværksættelse af foranstaltninger til forbedring af arbejdstagernes sikkerhed og sundhed under arbejdet, EF-Tidende 1989, nr. L 183, side 1, som ændret ved Europa-Parlamentets og Rådets forordning nr. 1882/2003/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2007/30/EF af 20. juni 2007, EU-Tidende 2007, nr. L 165, side 21, og Europa-Parlamentets og Rådets forordning nr. 1137/2008/EF"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-654",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: EØF-traktatens art. 118 A. Direktivet er 1. særdirektiv efter art. 16, stk. 1, i rammedirektiv 89/391/EØF, som finder fuld anvendelse.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular Article 118 a thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "concerning the minimum safety and health requirements for the workplace (first individual directive within the meaning of Article 16 (1) of Directive 89/391/EEC)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "whereas the provisions of the latter are therefore fully applicable to the workplace without prejudice to more stringent and/or specific provisions contained in the present Directive"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-654",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 31 December 1992."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "This Directive is addressed to the Member States. Done at Brussels, 30 November 1989."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-654",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1989/654/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "Council Directive 89/654/EEC of 30 November 1989 concerning the minimum safety and health requirements for the workplace"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-654",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+   "celex": "31989L0654",
+   "andet": "Rådets direktiv af 30.11.1989; EFT L 393 af 30.12.1989, s. 1-12. Ændret ved direktiv 2007/30/EF og forordning (EU) 2019/1243; seneste konsoliderede version 26.7.2019.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "Document 31989L0654 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "OJ L 393, 30.12.1989, pp. 1–12 (ES, DA, DE, EL, EN, FR, IT, NL, PT)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/654/oj/eng",
+     "citat": "Current consolidated version: 26/07/2019 ELI: http://data.europa.eu/eli/dir/1989/654/oj"
+    },
+    {
+     "url": "https://umwelt-online.de/recht/eu/85_89/89_654a.htm",
+     "citat": "ABl. Nr. L 393 vom 30.12.1989 S. 1; RL 2007/30 /EG - ABl. Nr. L 165 vom 27.06.2007 S. 21; VO (EU) 2019/1243 - ABl. L 198 vom 25.07.2019 S. 241"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudr/1989/654",
+     "citat": "Substituted by Regulation (EU) 2019/1243 of the European Parliament and of the Council of 20 June 2019 adapting a number of legal acts"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-656",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: EØF-traktatens art. 118 A. Direktivet er 3. særdirektiv efter art. 16, stk. 1, i rammedirektiv 89/391/EØF, som finder fuld anvendelse.",
+   "belaeg": [
+    {
+     "url": "https://lawplayer.com/eu/act/31989L0656",
+     "citat": "Having regard to the Treaty establishing the European Economic Community and in particular Article 118a thereof,"
+    },
+    {
+     "url": "https://eu.vlex.com/vid/843518166",
+     "citat": "Visto el Tratado constitutivo de la Comunidad Económica Europea , y en particular su artículo 118 A,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/425/oj",
+     "citat": "on the minimum health and safety requirements for the use by workers of personal protective equipment at the workplace (third individual directive within the meaning of Article 16(1) of Directive 89/391/EEC)"
+    },
+    {
+     "url": "https://lawplayer.com/eu/act/31989L0656",
+     "citat": "The provisions of Directive 89/391/EEC are fully applicable to the whole scope referred to in paragraph 1"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-656",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://osha.europa.eu/en/legislation/directives/workplaces-equipment-signs-personal-protective-equipment/osh-directives/4",
+     "citat": "The Directive lays down minimum requirements for personal protective equipment (PPE) used by workers at work and sets out the obligations for employers."
+    },
+    {
+     "url": "https://lawplayer.com/eu/act/31989L0656",
+     "citat": "This Directive is addressed to the Member States. Done at Brussels, 30 November 1989."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1991-271",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt). Traktatgrundlag: EØF-traktatens art. 130 S.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular 130s thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Council Directive 91/271/EEC of 21 May 1991 concerning urban waste-water treatment"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1991-271",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive no later than 30 June 1993."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "This Directive is addressed to the Member States. Done at Brussels, 21 May 1991."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1991-271",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Council Directive 91/271/EEC of 21 May 1991 concerning urban waste-water treatment"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1991/271/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1991-271",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/1991/271/oj",
+   "celex": "31991L0271",
+   "andet": "EFT L 135 af 30.5.1991, s. 40-52; konsolideret udgave 1/1/2014 (/eli/dir/1991/271/2014-01-01); ændret bl.a. ved direktiv 98/15/EF, forordning 1882/2003 og 1137/2008 samt direktiv 2013/64/EU",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1991/271/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Document 31991L0271 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "OJ L 135, 30.5.1991, pp. 40–52 (ES, DA, DE, EL, EN, FR, IT, NL, PT)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1991/271/oj/eng",
+     "citat": "Current consolidated version: 01/01/2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Commission Directive 98/15/EC ( OJ L 67, 7.3.1998, p. 29 ) Regulation (EC) No 1882/2003 of the European Parliament and of the Council ( OJ L 284, 31.10.2003, p. 1 ) only Annex III, point 21 Regulation (EC) No 1137/2008"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+     "citat": "Council Directive 2013/64/EU ( OJ L 353, 28.12.2013, p. 8 ) only Article 1"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-43",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant som dansk hjemmel (EU-retsakt). Traktatgrundlag: EØF-traktatens art. 130 S.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular Article 130s thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-43",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive within two years of its notification."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "This Directive is addressed to the Member States. Done at Brussels, 21 May 1992."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-43",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1992/43/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-43",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/1992/43/oj",
+   "celex": "31992L0043",
+   "andet": "EFT L 206 af 22.7.1992, s. 7-50; konsoliderede udgaver bl.a. 1/7/2013 og 14/7/2025 (seneste); ændret bl.a. ved direktiv 97/62/EF og 2013/17/EU",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1992/43/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "Document 31992L0043 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "OJ L 206, 22.7.1992, pp. 7–50 (ES, DA, DE, EL, EN, FR, IT, NL, PT)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng",
+     "citat": "All consolidated versions Hide consolidated versions 14/07/2025 01/07/2013 01/01/2007"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/ALL/?uri=CELEX%3A32001L0042",
+     "citat": "EFT L 206 af 22.7.1992, s. 7. Direktivet er senest ændret ved direktiv 97/62/EF (EFT L 305 af 8.11.1997, s. 42)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1461",
+     "citat": "EF-Tidende 1992, nr. L 206, side 7, som ændret senest ved Rådets direktiv 2013/17/EU af 13. maj 2013"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-57",
+   "felt": "hjemmel",
+   "tekst": "EØF-traktaten, særlig artikel 118 A. Ottende særdirektiv efter artikel 16, stk. 1, i direktiv 89/391/EØF.",
+   "belaeg": [
+    {
+     "url": "https://lawplayer.com/eu/act/31992L0057",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular Article 118a thereof,"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudr/1992/57/introduction/data.html",
+     "citat": "Having regard to the Treaty establishing the European Economic Community, and in particular Article 118a thereof,"
+    },
+    {
+     "url": "https://osha.europa.eu/et/legislation/directives/15",
+     "citat": "is the eighth individual Directive within the meaning of Article 16 (1) of the OSH Framework Directive 89/391/EEC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1992-57",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/1992/57",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 31 December 1993 at the latest."
+    },
+    {
+     "url": "https://osha.europa.eu/et/legislation/directives/15",
+     "citat": "This Directive lays down minimum safety and health requirements for temporary or mobile construction sites"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1994-33",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://osha.europa.eu/en/legislation/directives/18",
+     "citat": "Member States shall take the necessary measures to prohibit work by children."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 94/33/EF af 22. juni 1994 om beskyttelse af unge på arbejdspladsen"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-33",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "Member States shall adopt and publish, by 19 April 2016, the laws, regulations and administrative provisions necessary to comply with points 4 to 21 of Article 2"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "This Directive is addressed to the Member States. Done at Strasbourg, 26 February 2014."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-33",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2014/33/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-33",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+   "celex": "32014L0033",
+   "andet": "EUT L 96 af 29.3.2014, s. 251 (omarbejdning, afløste direktiv 95/16/EF)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2014/33/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "Document 32014L0033 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "OJ L 96, 29.3.2014, pp. 251–308"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "relating to lifts and safety components for lifts (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/33/oj",
+     "citat": "Directive 95/16/EC, as amended by the acts listed in Annex XIII, Part A, is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "ejendomsvurdering (afgørelse efter ejendomsvurderingsloven)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "deklaration (partshøring før vurderingen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://vurdst.dk/media/Vurderingsstyrelsen/PDF/B%C3%B8gle%201A/vurdering.pdf",
+     "citat": "Du får her vores afgørelse om den offentlige ejendomsvurdering af din ejendom"
+    },
+    {
+     "url": "https://vurdst.dk/media/Vurderingsstyrelsen/PDF/B%C3%B8gle%201A/vurdering.pdf",
+     "citat": "Reglerne om ejendomsvurdering står i ejendomsvurderingsloven"
+    },
+    {
+     "url": "https://vurdst.dk/om-styrelsen",
+     "citat": "ejendomsvurderinger, og på det grundlag beregner vi den løbende ejendomsskat."
+    },
+    {
+     "url": "https://vurdst.dk/media/Vurderingsstyrelsen/PDF/B%C3%B8gle%201A/vurdering.pdf",
+     "citat": "Det er deklarationen. Det er en særlig form for partshøring, som vi sender til ejere, før vi vurderer deres ejendom."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/okt/bbr-flytter-ind-hos-klimdatastyrelsen",
+     "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://vurdst.dk/",
+   "belaeg": [
+    {
+     "url": "https://vurdst.dk/",
+     "citat": "Velkommen til Vurderingsstyrelsen Vores opgave er at sikre retvisende, ensartede og gennemskuelige vurderinger og beskatning af landets ca. 2,4 mio. ejendomme."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}
