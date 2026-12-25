@@ -14,8 +14,9 @@ from data import Data, udstedt
 from etiketter import etiket
 
 IKRAFTTRAEDEN = re.compile(
-    r"(?m)^(?!>)(?:<span.*?</span> )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Vejledningen) træder i kraft den "
-    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (\d{{4}})\.)"
+    r"(?m)^(?!>)(?:.*?[.>] )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Cirkulæreskrivelsen|Vejledningen|Skrivelsen|Dette cirkulære"
+    r"|Denne (?:lov|bekendtgørelse|vejledning|cirkulæreskrivelse|skrivelse|BL)) (?:(?:afløser|erstatter) [^,§\n]*? og )?(?:træder i kraft|(?:er gældende|gælder|finder anvendelse|har virkning) fra(?: og med)?) (?:den )?"
+    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (?:i )?(\d{{4}})\b.*?\.)(?=(?:</\w+>)*(?:\s+[A-ZÆØÅ<]|$))"
 )
 AENDRINGSTYPER = {
     "ændringslov": ("ændringslov", "ændringslove"),
@@ -62,7 +63,8 @@ def ikrafttraeden(dok: dict, tekst: str) -> str:
     """Retsinformation fører også et dokument som gældende, før det er trådt i kraft."""
     for saetning, dag, maaned, aar in IKRAFTTRAEDEN.findall(tekst):
         if f"{aar}-{lister.MAANEDER.index(maaned) + 1:02}-{int(dag):02}" > dok["status"]["pr"]:
-            return f" · **Ifølge teksten: »{saetning}«**"
+            ren = re.sub(r"<[^>]+>|\[\^n\d+\]", "", saetning).replace('"', "&quot;")
+            return f" · **Ifølge teksten: »{ren}«**"
     return ""
 
 

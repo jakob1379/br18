@@ -358,6 +358,8 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
                 e["affattet_ved"] in (e.get("senere_aendret_ved") or []) if e.get("metode") == "bestemmelse"
                 else e.get("type") in ("hjemmel_for", "implementerer_EU") and e["affattet_ved"] != e.get("to" if e["type"] == "hjemmel_for" else "from"))):
             err(f"katalog-kant {label}: affattet_ved skal være et andet dokument i kataloget på en hjemmel_for- eller implementerer_EU-kant, eller på en bestemmelse-kant et dokument i senere_aendret_ved")
+        if "gyldig_fra" in e and not (e.get("type") == "hjemmel_for" and re.fullmatch(r"\d{4}-\d\d-\d\d", str(e["gyldig_fra"])) and e["gyldig_fra"] > ((docs.get(e["from"], {}).get("status") or {}).get("pr") or "")):
+            err(f"katalog-kant {label}: gyldig_fra skal være en dag efter statusdatoen på en hjemmel_for-kant")
         if "dokumentstatus" in e and e["dokumentstatus"] != "historisk":
             err(f"katalog-kant {label}: dokumentstatus skal være 'historisk', fik {e['dokumentstatus']!r}")
         elif e.get("to") in docs and ("dokumentstatus" in e) != (e.get("metode") == "bestemmelse" and (docs[e["to"]].get("status") or {}).get("vaerdi") != "gældende"):
@@ -774,6 +776,9 @@ def selftest() -> None:
     assert "verificeret" in "".join(validate_katalog(reg, kat(**oplyst))) and validate_katalog(reg, kat(**oplyst, sikkerhed="verificeret", kilder=["https://x.dk"])) == [] == validate_katalog(reg, kat(**{**oplyst, "metode": "arvet"}))
     eu = {"id": "eu-dir-1992-43", "identifikatorer": {"celex": "31992L0043", "kilde_note": "Læst 2026-12-25."}}
     assert "arbejdsnote" in "".join(validate_katalog(reg, {**kat(), "eu": [eu]}))
+    assert validate_katalog(reg, kat(type="hjemmel_for", gyldig_fra="2099-01-01")) == []
+    for galt in ({"type": "hjemmel_for", "gyldig_fra": "2099"}, {"gyldig_fra": "2099-01-01"}):
+        assert "gyldig_fra" in "".join(validate_katalog(reg, kat(**galt))), galt
     for galt in ("lta-2018-734", [], ["lta-2099-1"], [["lta-2018-734"]]):
         fejl = validate_katalog(reg, kat(senere_aendret_ved=galt))
         assert len(fejl) == 1 and "senere_aendret_ved" in fejl[0], (galt, fejl)
