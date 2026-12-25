@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 140 · kanter: 263
+Noder: 140 · kanter: 264
 
 ```mermaid
 flowchart LR
@@ -406,6 +406,7 @@ flowchart LR
     lov_plantesundhedsloven -.->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_hold_af_dyr -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     min_miljoe -->|udsteder| bek_habitat
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_habitat
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4

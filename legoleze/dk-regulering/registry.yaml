@@ -884,20 +884,22 @@ meta:
     med her, men er med i tallene for runde 14: med det er tallene 9.074, 1.098 og 1.546). Filerne er raw/populate/2026-12-24-noter16-*; triagen
     af alle 468 noter (2026-12-24-noter16-triage.json) er arbejdslisten, det, der stadig er åbent, står i 2026-12-24-noter16-rest.json, og det,
     agenterne så af fejl uden for deres noter, i 2026-12-24-noter16-run-noter.json (ikke kontrolleret).'
-  - 'Efterprøvning af verificerede påstande (2026-12-25): 3.403 påstande stod som verificeret, uden at nogen havde noteret, hvilke ord på siden der
-    viser dem. 3.082 af dem er nu holdt op mod kilden: 862 kanter, 2.060 felter, 113 tidligere navne og grundoplysningerne om 47 organer. For hver
-    påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og en tredje læser
-    har gennemgået hver rettelse og hver sænkning igen. De tre er sprogmodeller; intet menneske har læst dommene. 2.055 påstande holdt og er uændrede.
-    820 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert udsteder eller en bemærkning uden belæg er rettet, og resten af
-    påstanden er vist. 89 er sat ned, 83 til sandsynlig og 6 til ukendt, fordi kilden ikke viser det hele; det betyder ikke, at de er forkerte. 113 er
-    uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især
-    EUR-Lex), og for 22 er citatet ikke godtaget som belæg, fx fordi det kun står på en side, der ikke er officiel. 5 var allerede ændret eller
-    fjernet, da resultatet skulle føres ind. De sidste 321 af de 3.403 er ikke gennemgået: 221 om adgang følger en fælles regel for dokumenter på
-    Retsinformation og EUR-Lex, og 100 var netop behandlet i runde 16. 11 kanter er fjernet og 7 kommet til, de fleste fordi udstederen eller
-    ministeriet var forkert. Registry''et har 1.664 noder og 389 huller som før og gik fra 3.837 til 3.833 kanter (verificeret 3.425 til 3.411,
-    sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til 8.953 verificeret, fra 1.075 til 1.143 sandsynlig og fra 1.546 til 1.552
-    ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra 61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet,
-    men flere af de verificerede påstande har nu et citat bag sig.'
+  - 'Efterprøvning af verificerede påstande (2026-12-25): 3.403 påstande stod som verificeret, uden at nogen havde noteret, hvilke ord på siden
+    der viser dem. 3.082 af dem er nu holdt op mod kilden: 862 kanter, 2.060 felter, 113 tidligere navne og grundoplysningerne om 47 organer.
+    For hver påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og
+    en tredje læser har gennemgået hver rettelse og hver sænkning igen. Til sidst har tre læsere set det samlede resultat efter; for 19 påstande
+    er den del, der ikke var vist, taget ud eller rettet, og resten beholdt mærket, for de fleste uden en ny dom. De tre er sprogmodeller; intet
+    menneske har læst dommene. 2.054 påstande holdt og er uændrede. 819 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
+    udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 98 er sat ned, 92 til sandsynlig og 6 til ukendt, fordi
+    kilden ikke viser det hele; det betyder ikke, at de er forkerte. 106 er uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne
+    ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især EUR-Lex), og for 15 er citatet ikke godtaget som belæg, fx fordi
+    det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. De sidste 321 af de 3.403
+    er ikke gennemgået: 221 om adgang følger en fælles regel for dokumenter på Retsinformation og EUR-Lex, og 100 var netop behandlet i runde
+    16. 11 kanter er fjernet og 8 kommet til, de fleste fordi udstederen eller ministeriet var forkert. Registry''et har 1.664 noder og 389 huller
+    som før og gik fra 3.837 til 3.834 kanter (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027
+    til 8.944 verificeret, fra 1.075 til 1.152 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og
+    fra 61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat
+    bag sig.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -917,8 +919,9 @@ meta:
   begraensninger:
   - WebFetch var blokeret af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk, eur-lex.europa.eu og ministeriernes
     sider. Al evidens stammer derfor fra WebSearch-resultater (titel, URL, uddrag). En URL markeret verificeret er set i et søgeresultat, men
-    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er de gamle påstande efterprøvet
-    på kilden, bortset fra dem, der er nævnt under metode.
+    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.082 af de 3.403 påstande, der
+    stod som verificeret uden et noteret citat, holdt op mod kilden (se metode). Ældre påstande med mærket sandsynlig eller ukendt indgik ikke
+    i den efterprøvning.
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.
   - ELI'erne for 16 love/bekendtgørelser stammer fra jakob1379/br18 xref-laws.toml, tjekket mod retsinformation 2026-10-26.
   - 'Katalog-laget har kun tekstudtræk for Lovtidende A og for tekstlagets udsnit (meta.katalog.tekst). Dokumentliste, status og hjemmel_for-kanter
@@ -2130,10 +2133,11 @@ nodes:
     vaerdi: 5
     besvaer: 2
     begrundelse: Central udfyldende bekendtgørelse på Retsinformation; besvær 2, fordi API/bulk og licens ikke er dokumenteret
-  note: 'Udstedt 7/12/2023 af Social-, Bolig- og Ældreministeriet (nu min-social); ressorten ligger hos BÆBM fra 3/6/2026. Indholdet af BEK 734/2026
-    er afklaret: den handler om fortætningsbidrag og er en selvstændig bekendtgørelse. SGEI-afgørelsen 2012/21/EU, som driftsbekendtgørelsen henviser
-    til, er ophævet ved (EU) 2025/2630 af 16/12/2025. Om bekendtgørelsen er tilpasset, er ikke set. Driftsbekendtgørelsen (BEK 1642/2023) § 131:
-    kommunalbestyrelsens eller regionrådets afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed.'
+  note: 'Udstedt 7/12/2023 af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet. Ressorten
+    ligger hos Børne-, Ældre- og Boligministeriet fra 3/6/2026. Indholdet af BEK 734/2026 er afklaret: den handler om fortætningsbidrag og er
+    en selvstændig bekendtgørelse. SGEI-afgørelsen 2012/21/EU, som driftsbekendtgørelsen henviser til, er ophævet ved (EU) 2025/2630 af 16/12/2025.
+    Om bekendtgørelsen er tilpasset, er ikke set. Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets afgørelser
+    efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed.'
   katalog_id: lta-2023-1642
 - id: bek-almen-stoette
   navn: Støttebekendtgørelsen (bekendtgørelse om støtte til almene boliger m.v.)
@@ -2335,8 +2339,8 @@ nodes:
     vaerdi: 4
     besvaer: 3
     begrundelse: Central for anvisning og udlejning, men gældende version og URL er ikke fundet
-  note: Udsteder er min-social (som Social-, Bolig- og Ældreministeriet eller Social- og Boligministeriet, uanset den præcise dato i 2024); ressort
-    hos BÆBM fra 3/6/2026.
+  note: Udstedt 21/8/2024 af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet. Ressorten
+    ligger hos Børne-, Ældre- og Boligministeriet fra 3/6/2026.
   katalog_id: lta-2024-977
 - id: bek-amkn-forretningsorden
   navn: Bekendtgørelse om forretningsorden for Arbejdsmiljøklagenævnet (2026)
@@ -29493,7 +29497,7 @@ nodes:
     - https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf
     - https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf
     - https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ukendt
     kilder: []
@@ -45055,7 +45059,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: Afgørelser dateret bl.a. 15. november 2024 og 29. april 2026
+    frekvens: ikke angivet; afgørelser dateret bl.a. 15. november 2024 og 29. april 2026
     kilder:
     - https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf
     - https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf
@@ -45484,7 +45488,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: kommunale medlemmer vælges for 2026-2029 (fx København)
+    frekvens: ikke angivet; kommunale medlemmer vælges for 2026-2029 (fx København)
     kilder:
     - https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-05122025/referat/punkt-43
     - https://www.retsinformation.dk/eli/lta/2024/927
@@ -50742,7 +50746,6 @@ nodes:
       bindende: vejledende
     - type: forretningsorden (fastsat af rådet, godkendt af ministeren)
       bindende: ukendt
-      note: kun internt for rådet
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1170
     sikkerhed: verificeret
@@ -50781,10 +50784,10 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - Rådet for El- og Gasteknisk Sikkerhed
-  note: Giver råd ved nye el- og gasforskrifter. Hjemlen er identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen
-    oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar
-    2027 ved BEK nr. 962 af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, læst 2026-11-12); elsikkerhedslovens § 25 er en kan-bestemmelse,
-    og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.
+  note: Hjemlen er identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen oplyser, at ophævelsen
+    vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar 2027 ved BEK nr. 962
+    af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, læst 2026-11-12); elsikkerhedslovens § 25 er en kan-bestemmelse, og ophævelsesbekendtgørelsen
+    siger ikke, om rådet nedlægges.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -51733,7 +51736,7 @@ nodes:
     kilder:
     - https://webshop.ds.dk/standard/M379300/ds-418-2026
     - https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - betalingsmur
@@ -51751,7 +51754,7 @@ nodes:
     - https://webshop.ds.dk/standard/M379300/ds-418-2026
     - https://webshop.ds.dk/standard/M251829/ds-418-2011
     - https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Ophavsretligt beskyttet (Dansk Standard); gengivelse, tilpasning og elektronisk adgang for flere brugere kræver DS'' tilladelse; betalingsbelagt.
       DS'' AI-vilkår: brug af danske standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute; standarderne
@@ -51808,7 +51811,7 @@ nodes:
     vaerdi: https://webshop.ds.dk/standard/M336306/ds-432-2020
     kilder:
     - https://webshop.ds.dk/standard/M336306/ds-432-2020
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - betalingsmur
@@ -51873,7 +51876,7 @@ nodes:
     vaerdi: https://webshop.ds.dk/standard/M377847/ds-439-2024
     kilder:
     - https://webshop.ds.dk/standard/M377847/ds-439-2024
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - betalingsmur
@@ -51892,7 +51895,7 @@ nodes:
     - https://webshop.ds.dk/standard/M231064/ds-439-2009
     - https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand
     - https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Ophavsretligt beskyttet
     kilder:
@@ -51937,7 +51940,7 @@ nodes:
     vaerdi: https://webshop.ds.dk/standard/M253996/ds-469-2013
     kilder:
     - https://webshop.ds.dk/standard/M253996/ds-469-2013
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - betalingsmur
@@ -51955,7 +51958,7 @@ nodes:
     - https://webshop.ds.dk/standard/M253996/ds-469-2013
     - https://webshop.ds.dk/standard/M220162/ds-469-till-2-2007
     - https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Ophavsretligt beskyttet
     kilder:
@@ -53722,14 +53725,14 @@ nodes:
       med kildeangivelse, men indholdet må ikke ændres, og billeder, figurer og illustrationer kræver tilladelse.
   note: 'Administrerer energimærkning af bygninger, herunder kvalitetskontrol og tilsyn med energikonsulenter: stikprøvekontrol og siden 2019
     risikobaseret tilsyn (kilder fra 2017–2019). Driver energimærkningssystemet EMO (emo-info@ens.dk). Administrerer desuden energieffektivitet,
-    el, gas, varme, VE og vandsektorloven. Har siden juni 2026 også den generelle affaldsregulering; affaldsbekendtgørelsen BEK 810 af 22/09/2026
-    har Energistyrelsen som administrerende myndighed. Historisk administrerede styrelsen byggeloven og bygningsreglementet indtil 28. juni 2015
-    under Klima-, Energi- og Bygningsministeriet, så ældre retsakter, vejledninger og EKN-praksis kan nævne Energistyrelsen som byggemyndighed.
-    Efter faglig viden har styrelsen overtaget administrationen af VE-støtte fra Energinet; tidspunktet er ikke efterprøvet (se huller). Snitflade
-    til Miljøstyrelsen: Som følge af ressortomlægningen overflyttes Miljøstyrelsens Center for cirkulær økonomi til Energistyrelsen, som også
-    har overtaget ansvaret for miljøreguleringen af affaldsområdet, Affaldsdatasystemet og Indsamleruddannelsen. Relevant indhold overføres fra
-    Miljøstyrelsens hjemmeside i den kommende periode. Energistyrelsen kan inden for sine delegerede områder fremsætte indsigelse mod kommuneplanforslag
-    efter planlovens § 29, stk. 1 (BEK nr. 244/2026 § 8). BEK nr. 1439/2026, der træder i kraft 1/1/2027, har samme bestemmelse i § 8.'
+    el, gas, varme, VE og vandsektorloven. Har også den generelle affaldsregulering; affaldsbekendtgørelsen BEK 810 af 22/09/2026 har Energistyrelsen
+    som administrerende myndighed. Historisk administrerede styrelsen byggeloven og bygningsreglementet indtil 28. juni 2015 under Klima-, Energi-
+    og Bygningsministeriet, så ældre retsakter, vejledninger og EKN-praksis kan nævne Energistyrelsen som byggemyndighed. Efter faglig viden har
+    styrelsen overtaget administrationen af VE-støtte fra Energinet; tidspunktet er ikke efterprøvet (se huller). Snitflade til Miljøstyrelsen:
+    Som følge af ressortomlægningen overflyttes Miljøstyrelsens Center for cirkulær økonomi til Energistyrelsen, som også har overtaget ansvaret
+    for miljøreguleringen af affaldsområdet, Affaldsdatasystemet og Indsamleruddannelsen. Relevant indhold overføres fra Miljøstyrelsens hjemmeside
+    i den kommende periode. Energistyrelsen kan inden for sine delegerede områder fremsætte indsigelse mod kommuneplanforslag efter planlovens
+    § 29, stk. 1 (BEK nr. 244/2026 § 8). BEK nr. 1439/2026, der træder i kraft 1/1/2027, har samme bestemmelse i § 8.'
   baseline:
     kilder:
     - https://www.kefm.dk/kontakt
@@ -54409,9 +54412,9 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: Oprettet i forbindelse med museumsloven (i kraft 1/1/2002). Statens Museumsnævn blev samtidig nedlagt, og arbejdsnavnet 'Museumsstyrelsen'
-      blev aldrig officielt. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK nr. 1442 af 12/12/2010 om henlæggelse
-      af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen
-      for Bibliotek og Medier til Kulturstyrelsen.
+      blev aldrig officielt. Oprettelsesåret 2002 er en slutning. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK
+      nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved
+      fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.
     kilder:
     - https://lex.dk/Museumsstyrelsen
     - https://www.retsinformation.dk/eli/lta/2010/1442/pdf
@@ -54931,6 +54934,7 @@ nodes:
     - https://naevneneshus.dk/afgoerelsesportaler/
     - https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf
     - https://naevneneshus.dk/
+    - https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/
     sikkerhed: verificeret
   identifikatorer:
     journalnr: Sagsnumre på formen 'ÅÅ/NNNNN', undertiden med løbenummer efter bindestreg (fx 20/10774 i Planklagenævnet og 19/07216-45 i Energiklagenævnet)
@@ -59888,7 +59892,7 @@ nodes:
     - https://jurabibliotek.dk/forarbejder/lovforslag-som-fremsat-1991-01-30-19902-lsf-103
     - https://jurabibliotek.dk/forarbejder/aendringslov-2025-06-20-722
     - https://jurabibliotek.ai/hvidvaskloven/paragraf/6a
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Lukket og kommerciel. De generelle betingelser forbyder brug af indhold til tekst- og datamining, træning af sprogmodeller, embeddings
       og anden AI-brug samt enhver maskinel tilgang til indholdet.
@@ -136965,9 +136969,9 @@ edges:
     henlægger ministerens beføjelser til Energistyrelsen, for så vidt de ikke er delegeret til Forsyningstilsynet. Det gælder bl.a. el-, gas-,
     VE-, fjernvarme-, energieffektivitets-, undergrunds-, vandsektor- og CO2-lovgivningen samt energiberedskab. Efter § 5, stk. 1, udøver Energistyrelsen
     også ministerens beføjelser til at fastsætte regler efter lovene i § 4, for så vidt de ikke er delegeret til Forsyningstilsynet; § 5, stk.
-    3, undtager regler efter lov om miljøbeskyttelse. Visse beføjelser, bl.a. visse tilladelser, forbliver hos ministeren (§§ 9-18). Fra juni
-    2026 er styrelsen desuden administrerende myndighed for affaldsbekendtgørelsen BEK 810/2026. BEK 244/2026 afløses 1/1/2027 af BEK nr. 1439
-    af 08/12/2026.
+    3, undtager regler efter lov om miljøbeskyttelse. Visse beføjelser, bl.a. visse tilladelser, forbliver hos ministeren (§§ 9-18). Efter affaldsbekendtgørelsen
+    (BEK nr. 810 af 22/09/2026) § 4 træffer Energistyrelsen desuden afgørelse om, hvorvidt et stof eller en genstand er affald. BEK 244/2026 afløses
+    1/1/2027 af BEK nr. 1439 af 08/12/2026.
   gyldig_fra: '2026-02-06'
   kilder:
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-energistyrelsens-opgaver-og-beføjelser
@@ -177401,6 +177405,19 @@ edges:
   sikkerhed: verificeret
   domaener:
   - kritik:byggeri-bolig
+- type: ressortansvar
+  from: min-natur-og-dyrevelfaerd
+  to: bek-habitat
+  beskrivelse: Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) hører under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt.
+    BEK nr. 1058 af 22/08/2025 ændrede miljøministeren til ministeren for grøn trepart i bl.a. §§ 9 og 11, og Ministeriet for Grøn Trepart hedder
+    siden 3. juni 2026 Ministeriet for Natur og Dyrevelfærd.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2023/1098
+  - https://www.retsinformation.dk/eli/lta/2025/1058
+  - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
+  sikkerhed: verificeret
+  domaener:
+  - natur-vand-kyst
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
@@ -183549,10 +183566,11 @@ huller:
 - emne: Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet
   type: andet
   beskrivelse: 'Reglen er afgjort: for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet
-    som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 1006/2026, BEK 895/2026, BEK 810/2026 og BEK 372/2016. Åbent: fire angivelser strider mod
-    reglen og skal fjernes: sty-miljoestyrelsen som udsteder af bek-olietanke, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og
-    sty-energistyrelsen som udsteder af bek-affald og bek-affald-import-eksport. Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning
-    kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.'
+    som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 895/2026, BEK 810/2026 og BEK 372/2016. For bek-affald-import-eksport (BEK 1365/2024, fra
+    1/1/2027 BEK 1006/2026) er der ikke angivet nogen udsteder. Åbent: tre angivelser strider mod reglen og skal fjernes: sty-miljoestyrelsen
+    som udsteder af bek-olietanke, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og sty-energistyrelsen som udsteder af bek-affald.
+    Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen
+    har udgivet.'
   noder:
   - bek-olietanke
   - bek-elinstallationer

@@ -591,29 +591,6 @@
   },
   {
    "id": "kilde-jurabibliotek",
-   "felt": "identifikatorer",
-   "andet": "Adressen bruger lovens populærnavn eller titel (æ→ae, ø→oe, å→aa); Lovtidende-nr. og dato i headeren; lovforslag som <samling> LSF/LSV <nr> af <dato>.",
-   "belaeg": [
-    {
-     "url": "https://jurabibliotek.ai/strafberegningsbekendtgoerelsen",
-     "citat": "Strafberegningsbekendtgørelsen Bekendtgørelse om beregning af straffetiden m.v.. Bekendtgørelse nr. 271 af 11. februar 2026"
-    },
-    {
-     "url": "https://jurabibliotek.ai/cirkulaere-om-vaaben-og-ammunition-mv/paragraf/8",
-     "citat": "Cirkulære om våben og ammunition m.v.. Cirkulære nr. 10066 af 29. oktober 2025"
-    },
-    {
-     "url": "https://jurabibliotek.dk/forarbejder/lovforslag-som-fremsat-1991-01-30-19902-lsf-103",
-     "citat": "Lovforslag som fremsat nr. 1990/2 LSF 103 af 30. januar 1991"
-    },
-    {
-     "url": "https://jurabibliotek.dk/forarbejder/aendringslov-2025-06-20-722",
-     "citat": "Indhold Sagsforløb 2024/1 LSF 184 Skriftlig fremsættelse af lovforslag"
-    }
-   ]
-  },
-  {
-   "id": "kilde-jurabibliotek",
    "felt": "licens",
    "tekst": "Lukket og kommerciel. De generelle betingelser forbyder brug af indhold til tekst- og datamining, træning af sprogmodeller, embeddings og anden AI-brug samt enhver maskinel tilgang til indholdet.",
    "belaeg": [
@@ -1137,5 +1114,5 @@
   }
  ],
  "huller": [],
- "noter": "Jurabiblioteks identifikatorer beholder LSF/LSV: LSV står som titel på et link på den citerede side om ændringslov nr. 722 og kan derfor ikke citeres som sidetekst. Non-profit og KL's udpegning af KOMBITs bestyrelse er sat ind igen med belæg fra KOMBITs vilkår fra 2019. Belæg for, at Statsforvaltningens tilsynsudtalelser var vejledende, er tilføjet fra vejledning nr. 10464 af 07/04/2016. Eksemplet nr. 4/2007 'Støj fra veje' er sat ind igen med belæg."
+ "noter": "Jurabiblioteks identifikatorer beholder LSF/LSV: LSV står som titel på et link på den citerede side om ændringslov nr. 722 og kan derfor ikke citeres som sidetekst. Non-profit og KL's udpegning af KOMBITs bestyrelse er sat ind igen med belæg fra KOMBITs vilkår fra 2019. Belæg for, at Statsforvaltningens tilsynsudtalelser var vejledende, er tilføjet fra vejledning nr. 10464 af 07/04/2016. Eksemplet nr. 4/2007 'Støj fra veje' er sat ind igen med belæg. Eftersyn: identifikatorerne for kilde-jurabibliotek er taget ud af fundet, fordi en del af værdien kun står i siders skjulte data; mærket er sat til sandsynlig."
 }

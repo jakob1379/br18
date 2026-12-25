@@ -2143,16 +2143,6 @@
   ]
  },
  {
-  "id": "a17-2192",
-  "batch": "15",
-  "element": "sty-kulturarvsstyrelsen",
-  "felt": "hjemmel.tekst",
-  "aendring": "Arbejdsbemærkning fjernet; mærket er sat ned",
-  "fra": "Oprettet i forbindelse med museumsloven (i kraft 1/1/2002). Statens Museumsnævn blev samtidig nedlagt, og arbejdsnavnet 'Museumsstyrelsen' blev aldrig officielt. Oprettelsesåret 2002 er en slutning. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.",
-  "til": "Oprettet i forbindelse med museumsloven (i kraft 1/1/2002). Statens Museumsnævn blev samtidig nedlagt, og arbejdsnavnet 'Museumsstyrelsen' blev aldrig officielt. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.",
-  "belaeg": []
- },
- {
   "id": "a17-3055",
   "batch": "16",
   "element": "min-boern-aeldre-og-bolig|ressortansvar|bek-administration-private-udlejningsejendomme",
@@ -4525,6 +4515,141 @@
   "belaeg": [
    "https://www.retsinformation.dk/eli/lta/2024/727",
    "https://www.retsinformation.dk/eli/lta/2026/956"
+  ]
+ },
+ {
+  "id": "a17-1135",
+  "batch": "47",
+  "element": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "identifikatorer.journalnr",
+  "aendring": "Eksemplerne er skiftet ud med numre, der står på tilsynets sider",
+  "fra": "ÅÅ/NNNNN (fx J.nr. 24/00937; sagsnr. 26/02333)",
+  "til": "ÅÅ/NNNNN (fx J.nr. 24/02323 og 25/01237)",
+  "belaeg": [
+   "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf",
+   "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf"
+  ]
+ },
+ {
+  "id": "a17-2010",
+  "batch": "33",
+  "element": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "dokumenttyper.liste",
+  "aendring": "Bemærkningen ved forretningsordenen har intet belæg",
+  "fra": "kun internt for rådet",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1170"
+  ]
+ },
+ {
+  "id": "a17-1765",
+  "batch": "10",
+  "element": "naevn-byggeklageenheden",
+  "felt": "opdatering.frekvens",
+  "aendring": "To datoer er ikke en frekvens; feltet siger nu, at den ikke er angivet",
+  "fra": "Afgørelser dateret bl.a. 15. november 2024 og 29. april 2026",
+  "til": "ikke angivet; afgørelser dateret bl.a. 15. november 2024 og 29. april 2026",
+  "belaeg": [
+   "https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf",
+   "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf"
+  ]
+ },
+ {
+  "id": "a17-2010",
+  "batch": "33",
+  "element": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "note",
+  "aendring": "Sætningen er fjernet; den er ikke vist på nogen læst side",
+  "fra": "Giver råd ved nye el- og gasforskrifter.",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1170"
+  ]
+ },
+ {
+  "id": "a17-1783",
+  "batch": "07",
+  "element": "naevn-fredningsnaevn",
+  "felt": "opdatering.frekvens",
+  "aendring": "En valgperiode er ikke en frekvens; feltet siger nu, at den ikke er angivet",
+  "fra": "kommunale medlemmer vælges for 2026-2029 (fx København)",
+  "til": "ikke angivet; kommunale medlemmer vælges for 2026-2029 (fx København)",
+  "belaeg": [
+   "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-05122025/referat/punkt-43",
+   "https://www.retsinformation.dk/eli/lta/2024/927"
+  ]
+ },
+ {
+  "id": "a17-3357",
+  "batch": "18",
+  "element": "Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "felt": "hul.beskrivelse",
+  "aendring": "Optællingen følger de angivelser, der findes: ingen er angivet som udsteder af importbekendtgørelsen",
+  "fra": "Reglen er afgjort: for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 1006/2026, BEK 895/2026, BEK 810/2026 og BEK 372/2016. Åbent: fire angivelser strider mod reglen og skal fjernes: sty-miljoestyrelsen som udsteder af bek-olietanke, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og sty-energistyrelsen som udsteder af bek-affald og bek-affald-import-eksport. Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "til": "Reglen er afgjort: for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 895/2026, BEK 810/2026 og BEK 372/2016. For bek-affald-import-eksport (BEK 1365/2024, fra 1/1/2027 BEK 1006/2026) er der ikke angivet nogen udsteder. Åbent: tre angivelser strider mod reglen og skal fjernes: sty-miljoestyrelsen som udsteder af bek-olietanke, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og sty-energistyrelsen som udsteder af bek-affald. Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3268",
+  "batch": "29",
+  "element": "min-natur-og-dyrevelfaerd|ressortansvar|bek-habitat",
+  "felt": "kant",
+  "aendring": "Ny kant: ministeriets ansvar for bekendtgørelsen stod kun i den fjernede udstederkant",
+  "fra": null,
+  "til": "Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) hører under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt. BEK nr. 1058 af 22/08/2025 ændrede miljøministeren til ministeren for grøn trepart i bl.a. §§ 9 og 11, og Ministeriet for Grøn Trepart hedder siden 3. juni 2026 Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/1098",
+   "https://www.retsinformation.dk/eli/lta/2025/1058",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+  ]
+ },
+ {
+  "id": "a17-3271",
+  "batch": "11",
+  "element": "bek-almen-udlejning",
+  "felt": "note",
+  "aendring": "Udstederen følger underskriften; styrelsen udstedte bekendtgørelsen, ikke ministeriet",
+  "fra": "Udsteder er min-social (som Social-, Bolig- og Ældreministeriet eller Social- og Boligministeriet, uanset den præcise dato i 2024); ressort hos BÆBM fra 3/6/2026.",
+  "til": "Udstedt 21/8/2024 af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet. Ressorten ligger hos Børne-, Ældre- og Boligministeriet fra 3/6/2026.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/977"
+  ]
+ },
+ {
+  "id": "a17-3270",
+  "batch": "11",
+  "element": "bek-almen-drift",
+  "felt": "note",
+  "aendring": "Udstederen følger underskriften; styrelsen udstedte bekendtgørelsen, ikke ministeriet",
+  "fra": "Udstedt 7/12/2023 af Social-, Bolig- og Ældreministeriet (nu min-social); ressorten ligger hos BÆBM fra 3/6/2026.",
+  "til": "Udstedt 7/12/2023 af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet. Ressorten ligger hos Børne-, Ældre- og Boligministeriet fra 3/6/2026.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/1642"
+  ]
+ },
+ {
+  "id": "a17-2160",
+  "batch": "03",
+  "element": "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
+  "felt": "beskrivelse",
+  "aendring": "Samme rettelse som i styrelsens hjemmel: tidspunktet juni 2026 er ikke vist",
+  "fra": "Fra juni 2026 er styrelsen desuden administrerende myndighed for affaldsbekendtgørelsen BEK 810/2026.",
+  "til": "Efter affaldsbekendtgørelsen (BEK nr. 810 af 22/09/2026) § 4 træffer Energistyrelsen desuden afgørelse om, hvorvidt et stof eller en genstand er affald.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/810"
+  ]
+ },
+ {
+  "id": "a17-2160",
+  "batch": "03",
+  "element": "sty-energistyrelsen",
+  "felt": "note",
+  "aendring": "Tidspunktet juni 2026 er ikke vist",
+  "fra": "Har siden juni 2026 også den generelle affaldsregulering",
+  "til": "Har også den generelle affaldsregulering",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/810"
   ]
  }
 ]

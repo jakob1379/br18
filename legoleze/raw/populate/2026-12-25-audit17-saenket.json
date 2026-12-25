@@ -799,5 +799,86 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Navn, type og nedlæggelse er vist, men ministeriet ved nedlæggelsen var Erhvervsministeriet, ikke Miljøministeriet."
+ },
+ {
+  "id": "a17-2067",
+  "batch": "08",
+  "element": "std-ds-432",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2063",
+  "batch": "33",
+  "element": "std-ds-418",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2065",
+  "batch": "33",
+  "element": "std-ds-418",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2072",
+  "batch": "33",
+  "element": "std-ds-439",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2074",
+  "batch": "33",
+  "element": "std-ds-439",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2078",
+  "batch": "33",
+  "element": "std-ds-469",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2080",
+  "batch": "33",
+  "element": "std-ds-469",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2457",
+  "batch": "38",
+  "element": "kilde-jurabibliotek",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Adresser, headere og forkortelsen LSF er vist, men forkortelsen LSV står kun i en links titel, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-1135",
+  "batch": "47",
+  "element": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Journalnummerets form er vist med to eksempler, men dokumentadressens form ses kun i links på tilsynets nyhed, ikke i den synlige tekst."
  }
 ]
