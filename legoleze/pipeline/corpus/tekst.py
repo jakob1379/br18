@@ -3,6 +3,7 @@
 
     python3 tekst.py plan             # udsnittet pr. trin: dokumenter i alt og hvor mange der er hentet
     python3 tekst.py hent [MINUTTER]  # hent manglende dokumenter i højst MINUTTER (105) -> intermediate/corpus/xml/<samling>/<resten af id>.xml.gz
+    python3 tekst.py hent [MINUTTER] ID [ID ...]  # hent kun de nævnte katalog-id'er (fx lta-2026-956), i den rækkefølge, også uden for udsnittet
     python3 tekst.py tidslinjer [MIN] # hent Retsinformations tidslinje pr. lov i højst MIN (105) minutter -> intermediate/corpus/tidslinjer.jsonl
     python3 tekst.py indeks           # katalog/tekst.jsonl: sti, hentedato, omfang, præambel, fodnoter, nævnte retsakter, underskriftssted, EU-retsakter og indsatte indledninger og titelfodnoter pr. hentet dokument
     python3 tekst.py fuld             # hele teksten som JSON-linjer på stdout: id, paragraf og tekst, én linje pr. paragraf
@@ -100,13 +101,21 @@ def aaben(nu: datetime.datetime | None = None) -> bool:
     return H.OPEN <= (nu.hour, nu.minute) < H.CLOSE
 
 
-def hent(minutter: float) -> dict:
-    """Henter de dokumenter, der mangler, i planens rækkefølge. Efter en fejl ventes der dobbelt så længe for hver fejl i træk (fra et minut)."""
+def hentevalg(argumenter: list[str]) -> tuple[float, list[str]]:
+    """(minutter, katalog-id'er) af argumenterne til hent: et tal først er minutterne (ellers 105), resten er katalog-id'er. Et argument af en anden form stopper kørslen, så det ikke bliver til en gættet adresse."""
+    minutter, ids = (float(argumenter[0]), argumenter[1:]) if argumenter and re.fullmatch(r"\d+(?:\.\d+)?", argumenter[0]) else (105, argumenter)
+    if galt := [i for i in ids if not re.fullmatch(rf"(?:{'|'.join(E.SAMLINGER)})-[\w-]+", i)]:
+        raise SystemExit(f"ikke et katalog-id: {', '.join(galt)}")
+    return minutter, ids
+
+
+def hent(minutter: float, valgte: list[str] = ()) -> dict:
+    """Henter de dokumenter, der mangler, i planens rækkefølge, eller kun de valgte, når der er nogen. Efter en fejl ventes der dobbelt så længe for hver fejl i træk (fra et minut)."""
     journal, start = XML / "hentet.jsonl", time.monotonic()
     XML.mkdir(parents=True, exist_ok=True)
     opgivet = {r["id"] for r in map(json.loads, journal.open(encoding="utf-8")) if r["status"] in ("død", "ikke-xml")} if journal.exists() else set()
     tal, fejl = collections.Counter(), 0
-    for i in (i for ids in plan().values() for i in ids):
+    for i in valgte or (i for ids in plan().values() for i in ids):
         if sti(i).exists() or i in opgivet:
             continue
         if time.monotonic() - start >= minutter * 60 or fejl >= 5 or not aaben():
@@ -221,6 +230,14 @@ def selftest() -> None:
     kanter = [{"senere_aendret_ved": ["lta-2018-1", "lta-2019-1"]}, {"senere_aendret_ved": ["lta-2017-1"], "dokumentstatus": "historisk"}, {}]
     assert aendringer(ids, kanter) == ["lta-2019-1", "lta-2018-1", "lta-2021-1", "lta-2024-1", "lta-2023-1"]
     assert sti("lta-2019-1399") == XML / "lta" / "2019-1399.xml.gz" and sti("ft-202523LB0017") == XML / "ft" / "202523LB0017.xml.gz"
+    assert hentevalg([]) == (105, []) and hentevalg(["30"]) == (30, []) and hentevalg(["30", "lta-2026-956", "ft-202523LB0017"]) == (30, ["lta-2026-956", "ft-202523LB0017"]) and hentevalg(["mt-2026-1"]) == (105, ["mt-2026-1"])
+    for galt in (["lta/2026/956"], ["30", "x-2026-1"]):
+        try:
+            hentevalg(galt)
+        except SystemExit as e:
+            assert galt[-1] in str(e)
+        else:
+            raise AssertionError(galt)
     assert aaben(datetime.datetime(2026, 11, 2, 12, 0)) and not aaben(datetime.datetime(2026, 11, 2, 23, 50)) and not aaben(datetime.datetime(2026, 11, 3, 1, 0))
     xml = """<Dokument><Meta><DocumentTitle>Bekendtgørelse om æbler</DocumentTitle><EuReferences>32010L0031</EuReferences><PlaceOfSignature>Æblestyrelsen</PlaceOfSignature>
 </Meta><DokumentIndhold><Indledning><Exitus><Linea><Char>I medfør af § 5, stk. 2, i lov om æbler,</Char><Nota><Explicatus>1)</Explicatus><Exitus><Linea>
@@ -266,7 +283,7 @@ if __name__ == "__main__":
     elif kommando == "plan":
         print(json.dumps({t: {"dokumenter": len(ids), "hentet": sum(sti(i).exists() for i in ids)} for t, ids in plan().items()}, ensure_ascii=False, indent=1))
     elif kommando == "hent":
-        print(json.dumps(hent(float(sys.argv[2]) if len(sys.argv) > 2 else 105), ensure_ascii=False))
+        print(json.dumps(hent(*hentevalg(sys.argv[2:])), ensure_ascii=False))
     elif kommando == "tidslinjer":
         print(json.dumps(tidslinjer(float(sys.argv[2]) if len(sys.argv) > 2 else 105), ensure_ascii=False))
     elif kommando == "indeks":
