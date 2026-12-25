@@ -405,6 +405,22 @@ class RelationerTest(unittest.TestCase):
         self.assertEqual(indhold.count("bygger på, at Retsinformation fører forskriften blandt dem, der gennemfører direktivet."), 1)
         self.assertNotIn("bygger på, at Retsinformation fører forskriften", tekst(artikel(bygget(), "eu/eu-dir-2007-60")))
 
+    def test_den_faste_saetning_om_direktivet_gaelder_kun_nogle_raekker_naar_en_raekke_staar_uden_begrundelse(self) -> None:
+        fast = "Retsinformation fører forskriften blandt dem, der implementerer direktivet."
+
+        def ret(data: Path) -> None:
+            def aendr(register: dict) -> None:
+                kant = next(e for e in register["edges"] if e["type"] == "implementerer_EU")
+                register["edges"].append({**kant, "from": "lov-ejerlejlighedsloven", "beskrivelse": ""})
+                kant.update(beskrivelse=fast)
+
+            ret_register(data, aendr)
+
+        resultat, ud = byg_aendret(ret)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        self.assertIn("Nogle rækker bygger på, at Retsinformation fører forskriften blandt dem, der gennemfører direktivet.", tekst(artikel(ud, "eu/eu-dir-2007-60")))
+
     def test_ressort_i_oplysningerne_siger_altid_kilden_eller_at_den_mangler(self) -> None:
         proevet = uden_kilde = 0
         for id, dok in DOKUMENTER.items():

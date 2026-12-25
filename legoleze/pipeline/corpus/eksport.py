@@ -939,9 +939,12 @@ def anden_instans(titel: str, node: str, instanser: dict) -> bool:
     return navngivet != node and not any(x.startswith("min-") for x in (navngivet, node))
 
 
-def ressortkant(d: dict) -> dict:
-    """ressortansvar fra dokumentets ministerium (klassificer). Metoden er Retsinformations eksport, når ministeriet er læst i dens felt, og ellers den, ministeriet er fundet med (UDEN_FELT)."""
+def ressortkant(d: dict) -> dict | None:
+    """ressortansvar fra dokumentets ministerium (klassificer). Metoden er Retsinformations eksport, når ministeriet er læst i dens felt, og ellers den, ministeriet er fundet med (UDEN_FELT).
+    Et ministerium fundet på anden vis (fx fra registeret) giver ingen kant her: den ville stå som oplyst af Retsinformation."""
     m = d["ministerium"]
+    if m["metode"] not in ("retsinformation", *UDEN_FELT):
+        return None
     return {"from": m["vaerdi"], "type": "ressortansvar", "to": d["id"], "beskrivelse": f"Nuværende ressort, {UDEN_FELT[m['metode']]}" if m["metode"] in UDEN_FELT else f"Nuværende ressort ({m['metode']})",
             "kilder": d["kilder"] if m["sikkerhed"] == "verificeret" else [], "sikkerhed": m["sikkerhed"], "metode": m["metode"] if m["metode"] in UDEN_FELT else METODE}
 
@@ -1893,7 +1896,7 @@ def katalog() -> dict:
     for d in alle:
         m = d.get("ministerium") or {}
         if d["status"]["vaerdi"] == "gældende" and m.get("vaerdi") and (d["id"] in ri or d["id"] in nye_ids):
-            kanter.append(ressortkant(d))
+            kanter += filter(None, [ressortkant(d)])
     stats["hjemmel_for-kanter"] = sum(e["type"] == "hjemmel_for" for e in kanter)
     for d in docs:
         d.pop("registry_ids", None)
@@ -2899,6 +2902,7 @@ def selftest() -> None:
                                                         "sikkerhed": "verificeret", "metode": METODE}
     assert [(k["metode"], k["sikkerhed"], k["kilder"], "(" in k["beskrivelse"]) for k in (r_kant("arvet", "sandsynlig"), r_kant("haiku", "sandsynlig"))] == [
         ("arvet", "sandsynlig", [], False), ("haiku", "sandsynlig", [], False)]
+    assert r_kant("registry", "sandsynlig") is None
     lig = {"ligebehandlingsnævnet": ("naevn-lig", True), "ankenævnet for su": ("naevn-su", True), "æbleministeriet": ("min-ae", True)}
     assert anden_instans("Ligebehandlingsnævnets afgørelse om alder", "naevn-su", lig) and not any(anden_instans(t, n, lig) for t, n in (
         ("Ligebehandlingsnævnets afgørelse om alder", "naevn-lig"), ("Ligebehandlingsnævnets afgørelse om alder", "min-ae"), ("Æbleministeriets afgørelse om alder", "naevn-su"),
