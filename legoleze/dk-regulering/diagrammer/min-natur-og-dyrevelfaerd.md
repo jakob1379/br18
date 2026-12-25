@@ -254,7 +254,7 @@ flowchart LR
     sty_miljoestyrelsen -->|udsteder| vejl_mst_vejledninger
     sty_miljoestyrelsen -->|udsteder| vejl_naturbeskyttelse_vejledninger
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyrevelfaerdsloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
+    min_natur_og_dyrevelfaerd -->|ressortansvar| raad_det_dyreetiske_raad
     min_natur_og_dyrevelfaerd -->|ressortansvar| tilsyn_dyreforsoegstilsynet
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyreforsoegsloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_landbrugsstoetteloven
@@ -394,7 +394,7 @@ flowchart LR
     lov_miljoevurderingsloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
     bek_miljoevurdering -->|henviser_til| lov_kystbeskyttelsesloven
     bek_spildevand -->|henviser_til| bek_miljoevurdering
-    sty_miljoestyrelsen -.->|tilsyn| lov_fiskeriloven
+    sty_miljoestyrelsen -->|tilsyn| lov_fiskeriloven
     min_miljoe -->|delegation| sty_naturstyrelsen
     bek_indsatsprogrammer -->|implementerer_EU| eu_dir_2006_118
     lov_husdyrbrugloven -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser

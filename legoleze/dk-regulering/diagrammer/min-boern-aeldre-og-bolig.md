@@ -371,12 +371,12 @@ flowchart LR
     bek_sbst_opgaver -->|hjemmel_for| bek_friplejeboliger_etablering
     bek_sbst_opgaver -->|hjemmel_for| bek_sideaktiviteter_almene
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
-    sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
     kommune_alle -->|tilsyn| bek_skorstensfejer
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggeskadeforsikring
     lov_byggeloven -->|hjemmel_for| bek_byggeskadeforsikring
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_ab18
-    sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abt18

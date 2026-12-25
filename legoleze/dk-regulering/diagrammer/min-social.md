@@ -247,7 +247,7 @@ flowchart LR
     sty_ankestyrelsen -->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
     dom_domstolene -->|domstolsproevelse| sty_ankestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_familieretshuset
-    sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
     min_social -->|ressortansvar| naevn_adoptionssamraadet
     lov_adoptionsloven -->|hjemmel_for| naevn_adoptionssamraadet
     naevn_adoptionsnaevnet -->|klageinstans| naevn_adoptionssamraadet

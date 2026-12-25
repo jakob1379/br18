@@ -305,7 +305,7 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_unges_arbejde
     sty_arbejdstilsynet -->|udsteder| bek_vibrationer
     sty_arbejdstilsynet -->|udsteder| kilde_at_dk
-    sty_arbejdstilsynet -.->|udsteder| kilde_regler_at_dk
+    sty_arbejdstilsynet -->|udsteder| kilde_regler_at_dk
     sty_arbejdstilsynet -->|udsteder| vejl_at_bygge_og_anlaeg
     sty_arbejdstilsynet -->|udsteder| vejl_at_bygherrens_pligter
     sty_arbejdstilsynet -->|udsteder| vejl_at_vejledninger

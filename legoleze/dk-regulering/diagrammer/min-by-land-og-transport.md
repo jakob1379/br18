@@ -298,7 +298,7 @@ flowchart LR
     sty_havarikommissionen -->|udsteder| kilde_havarikommissionen_undersoegelsesresultater
     lov_luftfartsloven -->|hjemmel_for| sty_havarikommissionen
     sty_trafikstyrelsen -->|klageinstans| sty_faerdselsstyrelsen
-    sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
     bek_planlov_habitat -->|implementerer_EU| eu_dir_2009_147

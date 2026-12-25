@@ -517,7 +517,7 @@ flowchart LR
     bek_retslaegeraadets_forretningsorden -->|hjemmel_for| raad_retslaegeraadet
     lov_retsplejeloven -.->|hjemmel_for| bek_dommerudnaevnelsesraadets_forretningsorden
     bek_dommerudnaevnelsesraadets_forretningsorden -->|hjemmel_for| raad_dommerudnaevnelsesraadet
-    sty_danmarks_faengsler -.->|klageinstans| sty_politikredsene
+    sty_danmarks_faengsler -->|klageinstans| sty_politikredsene
     sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
     naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
     lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats

@@ -314,7 +314,7 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_by_og_landskabsstyrelsen
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
-    min_miljoe -.->|ressortansvar| sty_planstyrelsen
+    min_miljoe -->|ressortansvar| sty_planstyrelsen
     fond_danak -->|tilsyn| org_certificeringsorganer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_miljoestyrelsen
     sty_kystdirektoratet -.->|tilsyn| kommune_alle
@@ -333,7 +333,7 @@ flowchart LR
     min_miljoe -->|udsteder| bek_godkendelse
     min_miljoe -->|udsteder| bek_jordflytning
     min_miljoe -.->|udsteder| bek_miljoeaktiviteter
-    min_miljoe -.->|udsteder| bek_miljoetilsyn
+    min_miljoe -->|udsteder| bek_miljoetilsyn
     min_miljoe -.->|udsteder| bek_oversvoemmelsesrisiko
     min_miljoe -->|udsteder| bek_risiko
     min_miljoe -->|udsteder| bek_selektiv_nedrivning
@@ -537,7 +537,7 @@ flowchart LR
     lov_miljoevurderingsloven -->|henviser_til| lov_kystbeskyttelsesloven
     bek_miljoevurdering -->|henviser_til| lov_kystbeskyttelsesloven
     bek_spildevand -->|henviser_til| bek_miljoevurdering
-    sty_miljoestyrelsen -.->|tilsyn| lov_fiskeriloven
+    sty_miljoestyrelsen -->|tilsyn| lov_fiskeriloven
     min_miljoe -->|delegation| sty_naturstyrelsen
     bek_spildevand -->|implementerer_EU| eu_dir_2006_118
     lov_kontinentalsokkelloven -->|hjemmel_for| bek_fiskeristyrelsens_opgaver_og_befoejelser

@@ -401,7 +401,7 @@ flowchart LR
     eu_kommissionen -.->|tilsyn| min_klima_energi_og_forsyning
     naevn_landinspektoernaevnet -->|tilsyn| org_praktiserende_landinspektoerer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_energistyrelsen
-    ombud_folketingets_ombudsmand -.->|tilsyn| tilsyn_forsyningstilsynet
+    ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_forsyningstilsynet
     sty_energistyrelsen -->|tilsyn| org_energimaerkningsfirmaer
     sty_geodatastyrelsen -->|tilsyn| org_praktiserende_landinspektoerer
     tilsyn_forsyningstilsynet -->|tilsyn| eu_reg_2011_1227
@@ -638,7 +638,7 @@ flowchart LR
     bek_restprodukter -->|hjemmel_for| kommune_alle
     bek_affald -->|hjemmel_for| sty_energistyrelsen
     min_klima_energi_og_forsyning -->|ressortansvar| lov_bbr_loven
-    lov_bbr_loven -.->|hjemmel_for| sty_dmi_kort_og_grunddata
+    lov_bbr_loven -->|hjemmel_for| sty_dmi_kort_og_grunddata
     bek_ressortoverfoersel_bbr_2026 -->|henviser_til| lov_bbr_loven
     lov_fjernkoelingsloven -->|hjemmel_for| bek_ens_opgaver
     lov_kontinentalsokkelloven -->|hjemmel_for| bek_fiskeristyrelsens_opgaver_og_befoejelser
