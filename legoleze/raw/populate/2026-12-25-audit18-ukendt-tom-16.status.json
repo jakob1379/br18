@@ -1,0 +1,426 @@
+[
+ {
+  "id": "a18-1644",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1645",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Udvalgets eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+   "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/"
+  ],
+  "begrundelse": "CVR og EAN på siderne er Justitsministeriets og Advokatsamfundets, ikke udvalgets."
+ },
+ {
+  "id": "a18-1647",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte udvalgets retningslinjer eller sider opdateres",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+   "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/"
+  ],
+  "begrundelse": "Kun opdateringsdato for Advokatsamfundets side om udvalget og udgivelsesdatoer på enkelte retningslinjer.",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/",
+    "citat": "Publiceret: 1. marts 2021 Opdateret: 24. september 2026"
+   }
+  ]
+ },
+ {
+  "id": "a18-1316",
+  "hvor": "naevn-kvalifikationsnaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder beretningerne; de enkelte afgørelser er ikke fundet offentliggjort."
+ },
+ {
+  "id": "a18-1317",
+  "hvor": "naevn-kvalifikationsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/"
+  ],
+  "begrundelse": "Siderne henviser kun til styrelsens EAN- og CVR-numre."
+ },
+ {
+  "id": "a18-1319",
+  "hvor": "naevn-kvalifikationsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2288",
+  "hvor": "naevn-medicintilskudsnaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2289",
+  "hvor": "naevn-medicintilskudsnaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2291",
+  "hvor": "naevn-medicintilskudsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2207",
+  "hvor": "naevn-medienaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2208",
+  "hvor": "naevn-medienaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "soegt": [
+   "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet",
+   "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+   "https://www.retsinformation.dk/eli/lta/2025/1027"
+  ],
+  "begrundelse": "CVR-nummeret på siderne er Slots- og Kulturstyrelsens."
+ },
+ {
+  "id": "a18-2210",
+  "hvor": "naevn-medienaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2016",
+  "hvor": "naevn-mudp-bestyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF er udeladt: ingen af bestyrelsens PDF-filer er åbnet."
+ },
+ {
+  "id": "a18-2017",
+  "hvor": "naevn-mudp-bestyrelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestyrelsens eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "soegt": [
+   "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp",
+   "https://mudp.dk/",
+   "https://mudp.dk/om-mudp/bestyrelsen"
+  ],
+  "begrundelse": "CVR-nummeret på mudp.dk står under Miljøstyrelsens adresse."
+ },
+ {
+  "id": "a18-2019",
+  "hvor": "naevn-mudp-bestyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2546",
+  "hvor": "naevn-plantenyhedsnaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2547",
+  "hvor": "naevn-plantenyhedsnaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2549",
+  "hvor": "naevn-plantenyhedsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1581",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1582",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "soegt": [
+   "https://rltn.dk/",
+   "https://rltn.dk/moeder",
+   "https://rltn.dk/media/2744/forretningsorden-for-regionernes-loennings-og-takstnaevn.pdf"
+  ],
+  "begrundelse": "Hverken forsiden, mødesiden eller forretningsordenen viser et nummer."
+ },
+ {
+  "id": "a18-1584",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for hyppigheden. Versionshistorik er ikke fundet."
+ },
+ {
+  "id": "a18-0794",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "En samling eller liste over nævnets afgørelser eller udtalelser",
+  "soegt": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/faq/"
+  ],
+  "begrundelse": "Siderne beskriver nævnets opgaver; afgørelser sendes til parterne, og ingen offentliggjorte udtalelser er vist.",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+    "citat": "Nævnet skal derudover afgive og offentliggøre principielle udtalelser om anvendelse af tryghedsskabende velfærdsteknologi."
+   }
+  ]
+ },
+ {
+  "id": "a18-0795",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "soegt": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/faq/"
+  ],
+  "begrundelse": "CVR og EAN på siderne er Familieretshusets."
+ },
+ {
+  "id": "a18-0797",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte nævnets materiale opdateres eller hvilken periode det dækker",
+  "soegt": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/faq/"
+  ],
+  "begrundelse": "Ingen oplysning om opdatering eller periode."
+ },
+ {
+  "id": "a18-2275",
+  "hvor": "naevn-sydslesvigudvalget.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Udvalgets side på ft.dk er ikke åbnet."
+ },
+ {
+  "id": "a18-2276",
+  "hvor": "naevn-sydslesvigudvalget.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Udvalgets eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "soegt": [
+   "https://kum.dk/kulturomraader/det-dansk-tyske-graenseland/sydslesvigudvalget",
+   "https://kum.dk/kulturomraader/kultursamarbejde-og-aftaler/sydslesvigudvalget/tilskudsordning",
+   "https://www.retsinformation.dk/eli/lta/2016/725"
+  ],
+  "begrundelse": "CVR-nummeret på siderne er Kulturministeriets."
+ },
+ {
+  "id": "a18-2278",
+  "hvor": "naevn-sydslesvigudvalget.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0930",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ]
+ },
+ {
+  "id": "a18-0931",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ]
+ },
+ {
+  "id": "a18-0933",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ]
+ },
+ {
+  "id": "a18-1520",
+  "hvor": "naevn-valgnaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1521",
+  "hvor": "naevn-valgnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "soegt": [
+   "https://www.valg.im.dk/valg/valgnaevnet",
+   "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/637753355588097733/Valgnævnets%20beretning%202014-2020.pdf",
+   "https://www.retsinformation.dk/eli/lta/2020/1257"
+  ],
+  "begrundelse": "CVR og EAN på siden er ministeriets; beretningens ISBN nummererer kun den ene publikation."
+ },
+ {
+  "id": "a18-1523",
+  "hvor": "naevn-valgnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for perioderne. Ingen kilde siger, hvor ofte der udgives beretning."
+ },
+ {
+  "id": "a18-1303",
+  "hvor": "naevn-videnskabelig-uredelighed.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1304",
+  "hvor": "naevn-videnskabelig-uredelighed.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1306",
+  "hvor": "naevn-videnskabelig-uredelighed.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2565",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2566",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nævnets CVR-nummer eller nummerering af afgørelser",
+  "soegt": [
+   "https://www.feriehusklage.dk/",
+   "https://www.feriehusklage.dk/om-ankenaevnet/",
+   "https://www.feriehusklage.dk/tidligere-afgoerelser/rengoering/",
+   "https://media.feriehusudlejerne.dk/media/egfby0xd/2025_ankenaevn_aarsberetning.pdf",
+   "https://media.feriehusudlejerne.dk/media/gf3fmvws/vedtaegter_-dk-_ankenaevnet-for-feriehusudlejning-122025.pdf"
+  ],
+  "begrundelse": "Hverken siderne, årsberetningen for 2025 eller vedtægterne viser et nummer; listen over de enkelte afgørelser kræver scripts."
+ },
+ {
+  "id": "a18-2568",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2191",
+  "hvor": "org-astra.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2192",
+  "hvor": "org-astra.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2194",
+  "hvor": "org-astra.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte Astras materiale opdateres, eller hvilken periode det dækker",
+  "soegt": [
+   "https://astra.dk/",
+   "https://astra.dk/viden-fokus/sog-vidensressourcer/"
+  ],
+  "begrundelse": "Forsiden og siden med vidensressourcer siger intet om opdatering eller periode."
+ },
+ {
+  "id": "a18-1973",
+  "hvor": "org-dansk-producentansvar.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1974",
+  "hvor": "org-dansk-producentansvar.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1976",
+  "hvor": "org-dansk-producentansvar.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2220",
+  "hvor": "org-det-danske-filminstitut.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2221",
+  "hvor": "org-det-danske-filminstitut.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2223",
+  "hvor": "org-det-danske-filminstitut.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2266",
+  "hvor": "org-det-kgl-bibliotek.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2267",
+  "hvor": "org-det-kgl-bibliotek.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. CVR-nummer står ikke på siderne."
+ },
+ {
+  "id": "a18-2269",
+  "hvor": "org-det-kgl-bibliotek.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte bibliotekets samlinger eller data opdateres",
+  "soegt": [
+   "https://www.kb.dk/om-os",
+   "https://www.kb.dk/om-os/presse",
+   "https://www.kb.dk/en/services/cultural-heritage-research-and-study/access-data"
+  ],
+  "begrundelse": "Kun nyhedsoversigten siges at blive opdateret løbende; det gælder ikke samlingerne eller dataene.",
+  "belaeg": [
+   {
+    "url": "https://www.kb.dk/om-os/presse",
+    "citat": "Find en oversigt over nye og gamle nyheder om en lang række af vores aktiviteter på Det Kgl. Bibliotek. Siden opdateres løbende."
+   }
+  ]
+ }
+]

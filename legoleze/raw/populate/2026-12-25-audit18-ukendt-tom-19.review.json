@@ -1,0 +1,901 @@
+[
+ {
+  "hvor": "rettelse kilde-akkrediteringsraadet-afgoerelser.adgang",
+  "paastand": "kilde-akkrediteringsraadet-afgoerelser: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Oversigten over institutionsakkrediteringer står som tekst på websiden; afgørelsesbreve og akkrediteringsrapporter kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://akkrediteringsraadet.dk/database/status-institutionsakkrediteringer/",
+    "citat": "I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse samt datoen for akkrediteringsperiodens udløb.",
+    "genfundet": true,
+    "kontekst": "kkrediteringsråd Europæiske standarder og internationalt samarbejde Europæiske standarder og international anerkendelse af Akkrediteringsområdet Internationalt samarbejde Afgørelser Søg i afgørelsesbasen Status over institutionsakkrediteringer Main Navigation Status over institutionsakkrediteringer I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse samt datoen for akkrediteringsperiodens udløb. Oversigten er opdelt efter institutionstype og opdateres, når Akkrediteringsrådet træffer nye afgørelser Afgørelser om institutionsakkreditering af videregående uddannelsesinstitutioner under Forsknings-, Uddannelses- og Digitaliseringsministeriet Erhvervsakademier Institution Dato for Akkrediteri"
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/database/",
+    "citat": "vil du kunne downloade Akkrediteringsrådets afgørelsesbrev og den tilhørende akkrediteringsrapport.",
+    "genfundet": true,
+    "kontekst": "r ikke sket en oversættelse fra første rundes 5 kriterier til anden rundes 3 kriterier, så du kan ikke se på tværs af kriterierne i de to runder. For uddannelsesakkrediteringer er ældre kriteriesæt oversat til de gældende. Ud for hver enkelt institution eller uddannelse, der vises i søgeresultatet, vil du kunne downloade Akkrediteringsrådets afgørelsesbrev og den tilhørende akkrediteringsrapport. Hvis du ikke laver en specifik søgning, vil fanen vise Akkrediteringsrådets seneste afgørelser. Institutionsakkrediteringer Denne fane viser Akkrediteringsrådets afgørelser af alle gennemførte institutionsakkrediteringer. Du kan også søge på institutionsakkrediteringer under fanen Søgefiltre. Søg "
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/wp-content/filer/afgoerelser/Afgoerelsesbrev%20og%20rapport%20-%20IA%20-%20Dania%202024.pdf",
+    "citat": "Akkrediteringsrådet forlænger på den baggrund gyldigheden af jeres seneste positive institutionsakkreditering med 2 år",
+    "genfundet": true,
+    "kontekst": " institutionsakkrediteringer. CVR-nr. 3060 3907 Erhvervsakademi Dania har modtaget positive institutionsakkrediteringer 21. juni 2018 og 12. marts 2024. Ref.-nr. 1151438 Tidemandsvej 1 4300 Holbæk Tel. 7231 7800 www.akkrediteringsraadet.dk Sagsbehandler Malene Hyldekrog Tel. 72 31 88 08 mahy@ufm.dk Akkrediteringsrådet forlænger på den baggrund gyldigheden af jeres seneste positive institutionsakkreditering med 2 år og akkrediteringen er dermed gældende til og med 12. marts 2032, jf. akkrediteringsbekendtgørelsens § 5, stk. 1. Konsekvenser af den positive institutionsakkreditering En positiv institutionsakkreditering medfører, at uddannelsesinstitutionen kan oprette nye uddannelser og uddannelsesudbud, når dis"
+   }
+  ],
+  "id": "a18-1313",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-akkrediteringsraadet-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet: oversigt som tekst på websiden og afgørelsesbrev som PDF (ét åbnet). API eller dataudtræk er ikke undersøgt ud over sidens tekst."
+ },
+ {
+  "hvor": "rettelse kilde-akkrediteringsraadet-afgoerelser.identifikatorer",
+  "paastand": "kilde-akkrediteringsraadet-afgoerelser: identifikatorer = {\"andet\": \"Afgørelsesbrevene bærer et referencenummer (Ref.-nr.), fx 1151438 og 1238006.\"}",
+  "belaeg": [
+   {
+    "url": "https://akkrediteringsraadet.dk/wp-content/filer/afgoerelser/Afgoerelsesbrev%20og%20rapport%20-%20IA%20-%20Dania%202024.pdf",
+    "citat": "Ref.-nr. 1151438 Tidemandsvej 1 4300 Holbæk",
+    "genfundet": true,
+    "kontekst": "fgørelse om at forlænge en positiv institutionsakkreditering med to år for de institutioner, der forinden den 1. juli 2025 har modtaget to positive institutionsakkrediteringer. CVR-nr. 3060 3907 Erhvervsakademi Dania har modtaget positive institutionsakkrediteringer 21. juni 2018 og 12. marts 2024. Ref.-nr. 1151438 Tidemandsvej 1 4300 Holbæk Tel. 7231 7800 www.akkrediteringsraadet.dk Sagsbehandler Malene Hyldekrog Tel. 72 31 88 08 mahy@ufm.dk Akkrediteringsrådet forlænger på den baggrund gyldigheden af jeres seneste positive institutionsakkreditering med 2 år og akkrediteringen er dermed gældende til og med 12. marts 2032, jf. akkredit"
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/wp-content/filer/afgoerelser/Afgoerelsesbrev_og_rapport_IA_AARCH_2026.pdf",
+    "citat": "Ref.-nr. 1238006 Rådet gør opmærksom på, at akkrediteringsrapporten",
+    "genfundet": true,
+    "kontekst": "vurdering” på siderne 8 og 9. Rådet finder således, at institutionens kvalitetssikringsarbejde er velovervejet, systematisk og velfungerende i praksis. Tidemandsvej 1 4300 Holbæk Tel. 7231 7800 www.akkrediteringsraadet.dk CVR-nr. 3404 2012 Sagsbehandler Malene Hyldekrog Tel. 72 31 88 08 mahy@ufm.dk Ref.-nr. 1238006 Rådet gør opmærksom på, at akkrediteringsrapporten ud over afgørelsesgrundlaget, der er beskrevet ovenfor, indeholder en refleksions- og udviklingsdel, hvor akkrediteringspanelet peger på mulige udviklingsområder af institutionens kvalitetssikringsarbejde. Akkrediteringen gælder til og med 17. marts 2034, jf. akkrediteringslovens § 9. 1 Lov om akkr"
+   }
+  ],
+  "id": "a18-1314",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-akkrediteringsraadet-afgoerelser",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet i to afgørelsesbreve. Brevene bærer Akkrediteringsrådets adresse."
+ },
+ {
+  "hvor": "rettelse kilde-biblioteksafgiftsnaevnets-kendelser.hjemmel",
+  "paastand": "kilde-biblioteksafgiftsnaevnets-kendelser: hjemmel = {\"tekst\": \"Biblioteksafgiftslovens § 7, stk. 1, og biblioteksafgiftsbekendtgørelsens § 24, stk. 1 (BEK nr. 1448 af 30/11/2017): Biblioteksafgiftsnævnet træffer den endelige administrative afgørelse i klager over Slots- og Kulturstyrelsens afgørelser.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1448",
+    "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 23 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven.",
+    "genfundet": true,
+    "kontekst": "ksafgiftsloven, og meddelelse om eventuelle fejl eller mangler skal indgives til Slots- og Kulturstyrelsen senest 8 uger efter meddelelse om afgiftens fordeling det pågældende år. Stk. 2. Klagefristen efter stk. 1 offentliggøres hvert år den 1. januar på Slots- og Kulturstyrelsens hjemmeside. § 24. Afgørelser truffet af Slots- og Kulturstyrelsen efter § 23 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven. Klage skal være Biblioteksafgiftsnævnet i hænde senest førstkommende hverdag 8 uger efter, at Slots- og Kulturstyrelsen har meddelt endelig afgørelse. Stk. 2. Nævnet består af 4 medlemmer. Kulturministeren udpeger formanden, som skal have administrativ og juridisk sagkundskab, og et medlem, som sk",
+    "paragraf": "§ 24"
+   },
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "citat": "Biblioteksafgiftsnævnet træffer den endelige administrative afgørelse vedrørende klager over afgørelser truffet af Slots- og Kulturstyrelsen om fordelingen af biblioteksafgift.",
+    "genfundet": true,
+    "kontekst": "ftsnævnet Biblioteksafgiften er en kulturstøtteordning, som udløser bibliotekspenge til bl.a. forfattere oversættere og illustratorer. Støtten fordeles af Slots- og Kulturstyrelsen ud fra en bestemt beregningsnøgle. Klager over fordelingen af biblioteksafgiften rettes til Slots- og Kulturstyrelsen. Biblioteksafgiftsnævnet træffer den endelige administrative afgørelse vedrørende klager over afgørelser truffet af Slots- og Kulturstyrelsen om fordelingen af biblioteksafgift. Læs om biblioteksafgift og søg på Slots- og Kulturstyrelsens hjemmeside Se lovgivning for biblioteksafgiftsområdet Se listen over nævn under Kulturministeriet Sekretariat Kulturministeriet er sekretariat for Biblioteksafgiftsnævnet. Kontakt Kulturministeriet Nævnets medlemmer Navn Stilling/titel B"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1448 af 30. november 2017 om biblioteksafgift ophæves.",
+    "genfundet": true,
+    "kontekst": ". § 38, i et givet finansår skal være Slots- og Kulturstyrelsen i hænde senest førstkommende hverdag 8 uger efter udbetalingen. Stk. 2. Afgørelser truffet af Slots- og Kulturstyrelsen om fordelingen af rådighedsbeløbet for billedkunst kan påklages til Kulturministeriet. Kapitel 9 Ikrafttræden § 44. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1448 af 30. november 2017 om biblioteksafgift ophæves.",
+    "paragraf": "§ 44"
+   }
+  ],
+  "id": "a18-2259",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-biblioteksafgiftsnaevnets-kendelser",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet: reglen, som kendelserne træffes efter. BEK 1448/2017 er vist som historisk, men ophæves først 1. januar 2027."
+ },
+ {
+  "hvor": "rettelse kilde-biblioteksafgiftsnaevnets-kendelser.adgang",
+  "paastand": "kilde-biblioteksafgiftsnaevnets-kendelser: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Kendelserne står på en liste på nævnets side på kum.dk og hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "citat": "Kendelser Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch)",
+    "genfundet": true,
+    "kontekst": "Jeppe Bjørn (suppleant) Bibliotekschef 01.01.2024 31.12.2027 2.400 kr. pr. møde (niveau 31. marts 2012) Kaare Øster (suppleant) Forfatter 01.01.2024 31.12.2027 2.400 pr. møde (niveau 31. marts 2012) Benjamin Lamberth (suppleant) Forfatter 01.01.2024 31.12.2027 2.400 pr. møde (niveau 31. marts 2012) Kendelser Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch) 2024 Biblioteksafgiftsnævnets afgørelse i sag nr. 2024-3142 (Klage over biblioteksafgift fra Matilde Digmann) Biblioteksafgiftsnævnets afgørelse i sag nr. 2024-3746 (Klage over biblioteksafgift fra Tom Thinggaard Pedersen) 2023 Biblioteksafgiftsnævnets afgørelse i sag nr. 2023-3266 (Genoptagelse a"
+   },
+   {
+    "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf",
+    "citat": "Sagen vedrører en klage af 20. december 2024 fra Ole Færch over Slots- og Kulturstyrelsens afgørelse af 12. november 2024",
+    "genfundet": true,
+    "kontekst": "~ l\"< '- \\ :;:..~ MINISTERIET 30. maj 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch) Sagen vedrører en klage af 20. december 2024 fra Ole Færch over Slots- og Kulturstyrelsens afgørelse af 12. november 2024 om afslag på biblioteksafgift for titlen Nørholm Birks Tingbøger 1670-1685. Resume Ole Færch har klaget over Slots- og Kulturstyrelsens afgørelse om afslag på biblioteksafgift for titlen Nørholm Birks Tingbøger 1670-1685. Biblioteksafgiftsnævnet Sekretariatet: Kulturministeriet Nybrogade 2 1203 Køb"
+   }
+  ],
+  "id": "a18-2260",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-biblioteksafgiftsnaevnets-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet: liste på siden og én PDF åbnet."
+ },
+ {
+  "hvor": "rettelse kilde-digst-frekvenstilladelser.hjemmel",
+  "paastand": "kilde-digst-frekvenstilladelser: hjemmel = {\"tekst\": \"Frekvenslovens § 10, stk. 4, § 11, stk. 4, og § 12, stk. 4 (LBK nr. 119 af 21/01/2026): Digitaliseringsstyrelsen udsteder tilladelser efter auktion og offentligt udbud.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+    "citat": "Digitaliseringsstyrelsen udsteder tilladelser efter at have afholdt auktion som nævnt i stk. 1.",
+    "genfundet": true,
+    "kontekst": "ere fastsat dato, 3) vilkår for betaling for tilladelserne, herunder betaling i forbindelse med eventuel efterfølgende overdragelse, og 4) at §§ 23, stk. 1, stk. 2, 1. pkt., og stk. 3, og 24, stk. 1, i en nærmere afgrænset periode ikke finder anvendelse på tilladelser udstedt efter auktion. Stk. 4. Digitaliseringsstyrelsen udsteder tilladelser efter at have afholdt auktion som nævnt i stk. 1. Digitaliseringsstyrelsen fastsætter vilkår i tilladelserne i overensstemmelse med de beslutninger, der er truffet om auktionen, jf. stk. 1 og § 9 stk. 3, nr. 3 og 6. Digitaliseringsstyrelsen kan endvidere fastsætte vilkår efter § 14 i tilladelserne. § 11. For offentligt udbud, som gennemføres på b",
+    "paragraf": "§ 10 / § 12"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+    "citat": "Digitaliseringsstyrelsen udsteder tilladelser efter at have gennemført offentligt udbud som nævnt i stk. 1.",
+    "genfundet": true,
+    "kontekst": ", stk. 2, 1. pkt., og stk. 3, og 24, stk. 1, i en nærmere afgrænset periode ikke finder anvendelse på tilladelser udstedt efter offentligt udbud, og 4) vilkår på baggrund af de tilbud, der afgives, hvis antallet af disse tilbud svarer til eller overstiger det antal tilladelser, der udbydes. Stk. 4. Digitaliseringsstyrelsen udsteder tilladelser efter at have gennemført offentligt udbud som nævnt i stk. 1. Digitaliseringsstyrelsen fastsætter vilkår i tilladelserne i overensstemmelse med de beslutninger, der er truffet om udbuddet, jf. stk. 1 og § 9, stk. 3, nr. 3 og 6. Digitaliseringsstyrelsen kan endvidere fastsætte vilkår efter § 14 i tilladelserne. Anden udstedelse af tilladelser i tilfælde af fr",
+    "paragraf": "§ 11"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1422",
+    "citat": "som udstedes i medfør af lovens § 7, stk. 1, § 10, stk. 4, § 11, stk. 4, eller § 12, stk. 4,",
+    "genfundet": true,
+    "kontekst": "delse udstedt efter auktion eller offentligt udbud kan fastsættes i forbindelse med auktionen eller det offentlige udbud, jf. lovens § 10, stk. 3, nr. 1, § 11, stk. 3, nr. 1, og § 12, stk. 3. Stk. 5. En tilladelse til at anvende radiofrekvenser harmoniseret til brug for trådløse bredbåndstjenester, som udstedes i medfør af lovens § 7, stk. 1, § 10, stk. 4, § 11, stk. 4, eller § 12, stk. 4, udstedes med en varighed på 20 år, jf. dog stk. 6-9. Stk. 6. En tilladelse som nævnt i stk. 5, der udstedes i medfør af lovens § 10, stk. 4, § 11, stk. 4, eller § 12, stk. 4, kan undtagelsesvis udstedes med en længere varighed end 20 år. Det kan ske i tilfælde, hvor 1) tilladelsesindehaveren skal ",
+    "paragraf": "§ 1"
+   },
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "citat": "Styrelsen udsteder frekvenstilladelser til vinderne, når en auktion eller et udbud er slut.",
+    "genfundet": true,
+    "kontekst": "tlige samfundsmæssige hensyn bedst varetages gennem et udbud eller ved at udstede en først-til-mølle tilladelse. Styrelsen holder auktion, hvis der er frekvensknaphed, men hvor der ikke er behov for at varetage væsentlige samfundsmæssige hensyn. Frekvenstilladelser udstedt efter auktion eller udbud Styrelsen udsteder frekvenstilladelser til vinderne, når en auktion eller et udbud er slut. En frekvenstilladelse udstedt efter auktion eller udbud kan indeholde særlige vilkår, som ikke findes i andre almindelige frekvenstilladelser. De særlige vilkår indsættes i frekvenstilladelser, hvis der er behov for at varetage væsentlige samfundsmæssige hensyn med frekvenserne. Det kan f.eks. vær"
+   }
+  ],
+  "id": "a18-2408",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-digst-frekvenstilladelser",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet: reglen, som tilladelserne udstedes efter. Styrelsens side nævner ikke paragrafferne."
+ },
+ {
+  "hvor": "rettelse kilde-familieretshuset-lovsamling.identifikatorer",
+  "paastand": "kilde-familieretshuset-lovsamling: identifikatorer = {\"andet\": \"Forskrifterne anføres med type, nummer og dato, fx LBK nr. 663 af 01/07/2026 og BEK nr. 289 af 20/03/2019.\"}",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/lovsamling/proevelse-af-aegteskabsbetingelser/",
+    "citat": "Ægteskabsloven , LBK nr. 663 af 01/07/2026",
+    "genfundet": true,
+    "kontekst": "Deutsch LGBTfamilie.dk For børn Forside Lovsamling Prøvelse af ægteskabsbetingelser Prøvelse af ægteskabsbetingelser Lovsamling prøvelse af ægteskabsbetingelser. Her kan du finde en samling af alle love, bekendtgørelser, cirkulæreskrivelser og konventioner for prøvelse af ægteskabsbetingelser. Love Ægteskabsloven , LBK nr. 663 af 01/07/2026 Familieretshusloven , LBK nr. 766 af 07/08/2019 Udlændingeloven , LBK nr. 953 af 04/10/2026 Bekendtgørelser Ægteskabsbekendtgørelsen , BEK nr. 289 af 20/03/2019 Familieretshusbekendtgørelsen , BEK nr. 286 af 20/03/2019 Bekendtgørelse om størrelsen af gebyrer på det familieretlige område i 2027 , BE"
+   },
+   {
+    "url": "https://familieretshuset.dk/lovsamling/proevelse-af-aegteskabsbetingelser/",
+    "citat": "Ægteskabsbekendtgørelsen , BEK nr. 289 af 20/03/2019",
+    "genfundet": true,
+    "kontekst": "tingelser. Her kan du finde en samling af alle love, bekendtgørelser, cirkulæreskrivelser og konventioner for prøvelse af ægteskabsbetingelser. Love Ægteskabsloven , LBK nr. 663 af 01/07/2026 Familieretshusloven , LBK nr. 766 af 07/08/2019 Udlændingeloven , LBK nr. 953 af 04/10/2026 Bekendtgørelser Ægteskabsbekendtgørelsen , BEK nr. 289 af 20/03/2019 Familieretshusbekendtgørelsen , BEK nr. 286 af 20/03/2019 Bekendtgørelse om størrelsen af gebyrer på det familieretlige område i 2027 , BEK nr. 977 af 09/11/2026 Vejledninger Ægteskabsvejledningen , VEJ nr. 10410 af 19/12/2022 Udlændinge- og Integrationsministeriets oversigt over rejsedokumenter , "
+   }
+  ],
+  "id": "a18-1047",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-familieretshuset-lovsamling",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet: forskrifternes officielle numre, ikke et eget nummersystem."
+ },
+ {
+  "hvor": "rettelse kilde-koebenhavn-borgerraadgiver-beretninger.hjemmel",
+  "paastand": "kilde-koebenhavn-borgerraadgiver-beretninger: hjemmel = {\"tekst\": \"Funktionsbeskrivelsen for Den Uafhængige Kontrol- og Rådgivningsfunktion § 17 (gælder fra 1. januar 2026): Borgerrådgiverfunktionen afgiver via Kontrol- og Rådgivningsudvalget en årlig beretning til Borgerrepræsentationen, og beretningen skal offentliggøres.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-01/Funktionsbeskrivelse%20for%20Den%20Uafh%C3%A6ngige%20Kontrol-%20og%20R%C3%A5dgivningsfunktion.pdf",
+    "citat": "§ 17. Borgerrådgiverfunktionen afgiver via Kontrol- og Rådgivningsudvalget en årlig beretning til Borgerrepræsentationen",
+    "genfundet": true,
+    "kontekst": "jeningen af borgerne. Opgaver pålagt af Borgerrepræsentationen eller Kontrol- og Rådgivningsudvalget § 16. Borgerrepræsentationen og Kontrol- og Rådgivningsudvalget kan pålægge Borgerrådgiverfunktionen at gennemføre undersøgelser af et forvaltningsområde. Afrapportering til Borgerrepræsentationen § 17. Borgerrådgiverfunktionen afgiver via Kontrol- og Rådgivningsudvalget en årlig beretning til Borgerrepræsentationen, hvor Borgerrådgiverfunktionen redegør for sin virksomhed, herunder efter § 15 og § 20, stk. 4. Borgerrådgiverfunktionen kan i beretningen fremkomme med forslag og anbefalinger om forhold, der ligger inden for Borgerrådgiverfunktionens overordnede funktion og opgaver efter §§ 8-16 til kommunens udv"
+   },
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-01/Funktionsbeskrivelse%20for%20Den%20Uafh%C3%A6ngige%20Kontrol-%20og%20R%C3%A5dgivningsfunktion.pdf",
+    "citat": "Beretningen skal offentliggøres.",
+    "genfundet": true,
+    "kontekst": "ør for sin virksomhed, herunder efter § 15 og § 20, stk. 4. Borgerrådgiverfunktionen kan i beretningen fremkomme med forslag og anbefalinger om forhold, der ligger inden for Borgerrådgiverfunktionens overordnede funktion og opgaver efter §§ 8-16 til kommunens udvalg, borgmestre eller forvaltninger. Beretningen skal offentliggøres. Sagens oplysning § 18. Forvaltningen er forpligtet til at meddele Borgerrådgiverfunktionen oplysninger og udlevere dokumenter mv., som forlanges af denne. Stk. 2. Borgerrådgiverfunktionen kan afkræve forvaltningen skriftlige udtalelser. Stk. 3. Borgerrådgiverfunktionen kan besigtige enhver lokalit"
+   },
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-01/Funktionsbeskrivelse%20for%20Den%20Uafh%C3%A6ngige%20Kontrol-%20og%20R%C3%A5dgivningsfunktion.pdf",
+    "citat": "Denne funktionsbeskrivelse træder i kraft den 1. januar 2026.",
+    "genfundet": true,
+    "kontekst": "telsesloven, offentlighedsloven og arkivloven. Stk. 2. Anmodninger om aktindsigt behandles af Den Uafhængige Kontrol- og Rådgivningsfunktion, hvis anmodningen vedrører sager i funktionen. Sagerne koordineres i fornødent omfang med den eller de relevante forvaltninger. Kapitel 8 – Ikrafttræden § 57. Denne funktionsbeskrivelse træder i kraft den 1. januar 2026. Stk. 2. Samtidig ophæves Vedtægt for Borgerrådgiverfunktionen af 17. december 2021 og Funktionsbeskrivelse for Intern Revision og Databeskyttelsesrådgiveren godkendt af Borgerrepræsentationen den 5. maj 2022."
+   },
+   {
+    "url": "https://www.kk.dk/om-kommunen/borgerraadgiveren/om-borgerraadgiveren",
+    "citat": "Borgerrådgiverens overordnede forhold er reguleret i Funktionsbeskrivelse for Den Uafhængige Kontrol- og Rådgivningsfunktion.",
+    "genfundet": true,
+    "kontekst": "sfunktion. Virksomheden følges af Kontrol- og Rådgivningsudvalget, der er et rådgivende udvalg under Borgerrepræsentationen. Udvalget består af syv medlemmer af Borgerrepræsentationen, som ikke må være borgmestre. Læs mere om Kontrol- og Rådgivningsudvalget Funktionsbeskrivelse for Borgerrådgiveren Borgerrådgiverens overordnede forhold er reguleret i Funktionsbeskrivelse for Den Uafhængige Kontrol- og Rådgivningsfunktion. Læs Funktionsbeskrivelsen for Den Uafhængige Kontrol- og Rådgivningsfunktion (PDF) Whistleblowerordningen Whistleblowerordningen i Københavns Kommune er vedtaget af Borgerrepræsentationen og er etableret i den Uafhængige Kontrol- og Rådgivningsfunktion. Her kan ansatte i kommunen og kommunens sama"
+   }
+  ],
+  "id": "a18-1578",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-koebenhavn-borgerraadgiver-beretninger",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet i funktionsbeskrivelsen, som kommunens side om Borgerrådgiveren linker til."
+ },
+ {
+  "hvor": "rettelse kilde-kommunernes-loenningsnaevn-udtalelser.identifikatorer",
+  "paastand": "kilde-kommunernes-loenningsnaevn-udtalelser: identifikatorer = {\"andet\": \"Udtalelsesbrevene bærer nævnets nummer (KLN.NR.), fx 4002, 84700 - KLN156/10a (2012) og 00100/00110 (2018).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.lnaevn.dk/sites/default/files/inline-files/Uhjemlet%20direkt%C3%B8rl%C3%B8n-KLN156.pdf",
+    "citat": "KLN.NR. : 4002, 84700 - KLN156/10a",
+    "genfundet": true,
+    "kontekst": "KOMMUNERNES LØNNINGSNÆVN ØRESTADS BOULEVARD 61F, 6. TH. 2300 KØBENHAVN S TELEFON 3388 8050 E-MAIL: kln@lnaevn.dk www.lnaevn.dk Statsforvaltningen Sjælland Dronningensgade 30 4800 Nykøbing F DATO : 24. februar 2012 KLN.NR. : 4002, 84700 - KLN156/10a AD J.NR. : Lønningsnævnet tilskrev ved brev af 1. maj 2009 Statsforvaltningen Sjælland om en række sager (i alt 9) vedrørende ansættelsesforhold i A Kommune, herunder også om uhjemlet udbetalte løn- og fratrædelsesbeløb til en tidligere direktør. Nævnet lagde til grund, at A Kommune ved en mere kor"
+   },
+   {
+    "url": "https://www.lnaevn.dk/sites/default/files/inline-files/Uhjemlet%20fratr%C3%A6delsesgodtg%C3%B8relse%20-%20KLN179.pdf",
+    "citat": "KLN.NR 00100/00110 AD J.NR.:",
+    "genfundet": true,
+    "kontekst": "KOMMUNERNES LØNNINGSNÆVN WEIDEKAMPSGADE 10 2300 KØBENHAVN S TELEFON 3388 8050 E-MAIL: kln@lnaevn.dk www.lnaevn.dk DATO: 6. juli 2018 Ankestyrelsen, Tilsynet 7998 Statsservice KLN.NR 00100/00110 AD J.NR.: [ast@ast.dk] KL har i 2013 forelagt en sag for Kommunernes Lønningsnævn, KLN, om uhjemlet lokalt aftalt aflønning mv. af en tidligere direktør i et fælleskommunalt forsyningsselskab, A. Ansættelsen af direktøren i A var oprindeligt fra 2003 baseret på en tidsbegrænset kontraktansættelse, som KL's"
+   }
+  ],
+  "id": "a18-1540",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kommunernes-loenningsnaevn-udtalelser",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet i to udtalelser fra listen."
+ },
+ {
+  "hvor": "kilde-afgoerelsesdatabasen.adgang",
+  "paastand": "Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser): {\"id\": \"kilde-afgoerelsesdatabasen\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+    "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen.",
+    "genfundet": true,
+    "kontekst": "du? Søg Skriv ikke personlige oplysninger (fx dit cpr-nr.). Vi gemmer søgninger til statistik, så vi løbende kan forbedre søgefunktionen. Se Privatlivspolitik Offentliggjorte afgørelser Du kan finde offentliggjorte afgørelser fra skatteområdet i Afgørelsesdatabasen og på skat.dk Afgørelsesdatabasen Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen. Gå til Afgørelsesdatabasen Søger du efter retningsgivende afgørelser? De retningsgivende afgørelser på skatteområdet offentliggøres på skat.dk. Gå til afgørelser på skat.dk Skatteankestyrelsen – Vi sikrer uafhængig behandling af din klage Kontakt os Kontakt Digital kontakt Send en klage Tilføj nyt"
+   }
+  ],
+  "id": "a18-0683",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke adgangsformen."
+ },
+ {
+  "hvor": "kilde-afgoerelsesdatabasen.licens",
+  "paastand": "Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser): {\"id\": \"kilde-afgoerelsesdatabasen\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0684",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke vilkår for genbrug."
+ },
+ {
+  "hvor": "kilde-afgoerelsesdatabasen.opdatering",
+  "paastand": "Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser): {\"id\": \"kilde-afgoerelsesdatabasen\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0685",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke hvor ofte der opdateres."
+ },
+ {
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.licens",
+  "paastand": "Akkrediteringsrådets database over afgørelser og akkrediteringsrapporter: {\"id\": \"kilde-akkrediteringsraadet-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1315",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://akkrediteringsraadet.dk/database/",
+   "https://akkrediteringsraadet.dk/cookies/"
+  ],
+  "begrundelse": "Hverken databasesiden eller cookiesiden nævner ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.licens",
+  "paastand": "Biblioteksafgiftsnævnets kendelser (kum.dk): {\"id\": \"kilde-biblioteksafgiftsnaevnets-kendelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2261",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+   "https://kum.dk/kontakt/cookies"
+  ],
+  "begrundelse": "Ingen tekst om genbrug af kum.dk's indhold på nævnssiden eller cookiesiden."
+ },
+ {
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.hjemmel",
+  "paastand": "Danske Beredskabers arbejdsdokumenter (fælles modeller for de kommunale redningsberedskaber): {\"id\": \"kilde-danske-beredskaber-arbejdsdokumenter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/arbejdsdokumenter/",
+    "citat": "Danske Beredskaber vil løbende tilføje nye arbejdsdokumenter, der skal være med til at sikre en ensretning i de kommunale beredskaber.",
+    "genfundet": true,
+    "kontekst": " Beredskabsugen i Danske Beredskaber Til borgere og virksomheder Til beredskaber og brandfolk Beredskabsaftalen Lær børn om Brand Nyhedsbrev Om Danske Beredskaber Bliv Medlem Hæderspris Seniorklubben Vedtægter Kontakt Sekretariat Bestyrelse Beredskaber Ledige stillinger Presse Søg Arbejdsdokumenter Danske Beredskaber vil løbende tilføje nye arbejdsdokumenter, der skal være med til at sikre en ensretning i de kommunale beredskaber. Herunder vil du derfor kunne se de arbejdsdokumenter, der er tilgængelige for alle. Denne side er senest opdateret den 27. september 2024. Her blev der tilføjet tekst og link om Tilslutningsbestemmelser for opkobling af ABA Redningsberedskabets Informationssystem Redningsberedskabernes Information"
+   }
+  ],
+  "id": "a18-2388",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel, der knytter arbejdsdokumenterne til en hjemmel)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/vedtaegter/"
+  ],
+  "begrundelse": "Privat forening. Vedtægterne nævner publikationer generelt, ikke arbejdsdokumenterne eller en lovregel om dem."
+ },
+ {
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.identifikatorer",
+  "paastand": "Danske Beredskabers arbejdsdokumenter (fælles modeller for de kommunale redningsberedskaber): {\"id\": \"kilde-danske-beredskaber-arbejdsdokumenter\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2389",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/vedtaegter/"
+  ],
+  "begrundelse": "Dokumenterne står med titel og nogle med versionsnummer, ikke med et nummersystem."
+ },
+ {
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.licens",
+  "paastand": "Danske Beredskabers arbejdsdokumenter (fælles modeller for de kommunale redningsberedskaber): {\"id\": \"kilde-danske-beredskaber-arbejdsdokumenter\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/arbejdsdokumenter/",
+    "citat": "Brug af data fra ressourcedatabasen skal ske med kildehenvisning til Danske Beredskaber.",
+    "genfundet": true,
+    "kontekst": " at kunne trække på hinandens udstyr. De enkelte beredskaber har ansvaret for, og opgaven med, at ajourføre oplysninger om køretøjer, materiel og mandskab. Hjemmesiden er tilgængelig for offentligheden – dog er en mindre del forbeholdt alarmcentralerne samt ledelsen i beredskaberne og kræver login. Brug af data fra ressourcedatabasen skal ske med kildehenvisning til Danske Beredskaber. Administration af hjemmesiden i øvrigt varetages af Beredskab Øst på vegne af Danske Beredskaber. Redningsberedskabets Informationssystem kan tilgås her Danske Beredskabers Grunddatamodel Danske Beredskaber har indledt ensretningen af data til udveksling mellem beredskaberne. Ensretningen har til "
+   }
+  ],
+  "id": "a18-2390",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug af arbejdsdokumenterne)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/privatlivspolitik/"
+  ],
+  "begrundelse": "Kravet om kildehenvisning på siden gælder ressourcedatabasen, ikke arbejdsdokumenterne. Privatlivspolitikken har intet om genbrug."
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.hjemmel",
+  "paastand": "Dataetisk Råds pressemeddelelser (Via Ritzau): {\"id\": \"kilde-dataetisk-raad-pressemeddelelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1705",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at meddelelserne udsendes eller offentliggøres)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://via.ritzau.dk/pressemeddelelse/15309638/dataetisk-rad-det-skal-vaere-klart-hvem-der-har-ansvaret-nar-kommunerne-bruger-ai-pa-socialomradet?publisherId=13562145&lang=da",
+   "https://ritzau.com/forretningsbetingelser/"
+  ],
+  "begrundelse": "Nyhedsrummet beskriver rådets formål, men nævner ingen regel."
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.identifikatorer",
+  "paastand": "Dataetisk Råds pressemeddelelser (Via Ritzau): {\"id\": \"kilde-dataetisk-raad-pressemeddelelser\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1706",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://via.ritzau.dk/pressemeddelelse/15309638/dataetisk-rad-det-skal-vaere-klart-hvem-der-har-ansvaret-nar-kommunerne-bruger-ai-pa-socialomradet?publisherId=13562145&lang=da"
+  ],
+  "begrundelse": "Meddelelserne har kun løbenummer i adressen; sidernes tekst beskriver ingen nummerering."
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.licens",
+  "paastand": "Dataetisk Råds pressemeddelelser (Via Ritzau): {\"id\": \"kilde-dataetisk-raad-pressemeddelelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "citat": "Pressemeddelelser er videreformidlet af Ritzau på vegne af tredjepart. Ritzau er derfor ikke ansvarlig for indholdet.",
+    "genfundet": true,
+    "kontekst": "0 København S dataetiskraad.dk Lad os fortælle dig om Via Ritzau Kontakt os for en samtale eller læs mere om Via Ritzau Besøgsadresse Ritzaus Bureau Store Kongensgade 14, 1264 København K Danmark Følg Via Ritzau pressemeddelelser på SOME LinkedIn Facebook X © Via Ritzau, Ritzaus pressetjeneste 2026 Pressemeddelelser er videreformidlet af Ritzau på vegne af tredjepart. Ritzau er derfor ikke ansvarlig for indholdet. Kontakt afsender af pressemeddelelsen med hensyn til spørgsmål om indholdet. Vælg sprog Dansk Engelsk Norsk Svensk Finsk World Globe A line styled icon from Orion Icon Library. Hidden A line styled icon from Orion Icon Library. Eye"
+   }
+  ],
+  "id": "a18-1707",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://ritzau.com/forretningsbetingelser/"
+  ],
+  "begrundelse": "Sidefoden siger kun, at Ritzau ikke er ansvarlig for indholdet; forretningsbetingelserne giver ingen læser ret til genbrug."
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.licens",
+  "paastand": "Digitaliseringsstyrelsens side med frekvenstilladelser udstedt efter auktion eller udbud: {\"id\": \"kilde-digst-frekvenstilladelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2410",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/om-os/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på siden eller på styrelsens 'Om os'."
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.opdatering",
+  "paastand": "Digitaliseringsstyrelsens side med frekvenstilladelser udstedt efter auktion eller udbud: {\"id\": \"kilde-digst-frekvenstilladelser\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2411",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte siden opdateres)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/tele/frekvenser/"
+  ],
+  "begrundelse": "Kun enkelte bilag er mærket med opdateringsdato; intet om sidens opdatering."
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.hjemmel",
+  "paastand": "Resuméer af konkrete sager i Erhvervssygdomsudvalget (aes.dk): {\"id\": \"kilde-erhvervssygdomsudvalget-resumeer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+    "citat": "Beskæftigelsesministeren fastsætter udvalgets forretningsorden, herunder regler om udvalgets indstillinger og offentliggørelse heraf.",
+    "genfundet": true,
+    "kontekst": "e, 2 medlemmer efter indstilling fra Dansk Arbejdsgiverforening og 3 medlemmer efter indstilling fra Fagbevægelsens Hovedorganisation. Stk. 4. Medlemmer af Erhvervssygdomsudvalget kan ikke samtidig være medlemmer af bestyrelsen for Arbejdsmarkedets Erhvervssikring eller bestyrelsen for ATP. Stk. 5. Beskæftigelsesministeren fastsætter udvalgets forretningsorden, herunder regler om udvalgets indstillinger og offentliggørelse heraf. Skader som følge af krig og terror § 10. Hvis Danmark er i krig, bliver skader, der opstår som følge af krigshandlinger, ikke anset for at være arbejdsskader. Personer, der udfører arbejde om bord på fartøjer af enhver art, der sædvanligvis anvendes i søfarts- eller fiskerierhverv, er dog berettig",
+    "paragraf": "§ 9"
+   },
+   {
+    "url": "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+    "citat": "Efter hvert møde offentliggør AES et antal sager for at vise, hvordan praksis er.",
+    "genfundet": true,
+    "kontekst": "kedets Erhvervssikring (AES) ikke kan anerkende en sygdom efter fortegnelsen over erhvervssygdomme, kan vi i stedet lade Erhvervssygdomsudvalget vurdere den konkrete sag. Udvalget mødes omkring 11 gange om året for at vurdere de konkrete sager. I alt vurderer medlemmerne hvert år omkring 300 sager. Efter hvert møde offentliggør AES et antal sager for at vise, hvordan praksis er. Du finder resuméerne af de konkrete sager herunder. Sagerne er fordelt i årstal og emner. Du kan også finde samme resuméer i venstremenuen. 2026 PTSD, herunder veteransager Resuméer af konkrete sager om PTSD, herunder veteransager Anerkendelse af posttraumatisk belastningsreaktion (PTSD) hos en so"
+   }
+  ],
+  "id": "a18-1808",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at AES offentliggør resuméer af sagerne)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.retsinformation.dk/eli/lta/2025/1376",
+   "https://www.retsinformation.dk/eli/lta/2026/667"
+  ],
+  "begrundelse": "Loven lader ministeren fastsætte regler om offentliggørelse af udvalgets indstillinger, men forretningsordenen (BEK 1376/2025) har ingen regel om resuméer, og AES' side nævner ingen."
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.identifikatorer",
+  "paastand": "Resuméer af konkrete sager i Erhvervssygdomsudvalget (aes.dk): {\"id\": \"kilde-erhvervssygdomsudvalget-resumeer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1809",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget"
+  ],
+  "begrundelse": "Resuméerne har titler og mødedato; numrene er kun rækkefølge inden for et emne."
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.licens",
+  "paastand": "Resuméer af konkrete sager i Erhvervssygdomsudvalget (aes.dk): {\"id\": \"kilde-erhvervssygdomsudvalget-resumeer\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1810",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på de to sider."
+ },
+ {
+  "hvor": "kilde-familieretshuset-lovsamling.hjemmel",
+  "paastand": "Familieretshusets lovsamling: {\"id\": \"kilde-familieretshuset-lovsamling\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1046",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at lovsamlingen føres)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/lovsamling/proevelse-af-aegteskabsbetingelser/",
+   "https://familieretshuset.dk/om-familieretshuset/"
+  ],
+  "begrundelse": "Siderne beskriver samlingens indhold og husets opgaver, ingen regel om lovsamlingen."
+ },
+ {
+  "hvor": "kilde-familieretshuset-lovsamling.licens",
+  "paastand": "Familieretshusets lovsamling: {\"id\": \"kilde-familieretshuset-lovsamling\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1048",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/om-familieretshuset/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug; sidefoden har kun tilgængelighedserklæring."
+ },
+ {
+  "hvor": "kilde-frekvensregistret.hjemmel",
+  "paastand": "Frekvensregistret: {\"id\": \"kilde-frekvensregistret\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+    "citat": "Disse oplysninger offentliggøres af Digitaliseringsstyrelsen.",
+    "genfundet": true,
+    "kontekst": "nsbånd omfattet af en tilladelse eller af dele af en tilladelses geografiske anvendelsesområde. Tilladelser kan i samme omfang tilbageleveres til Digitaliseringsstyrelsen. Stk. 2. En tilladelsesindehaver skal underrette Digitaliseringsstyrelsen, straks efter at en aftale om overdragelse er indgået. Disse oplysninger offentliggøres af Digitaliseringsstyrelsen. Stk. 3. Digitaliseringsstyrelsen kan fastsætte regler om, at en tilladelsesindehavers planer om hel eller delvis udlejning af tilladelser og overdragelse efter stk. 1 samt eventuelle oplysninger, som måtte blive fastlagt af Europa-Kommissionen i en gennemførelsesretsakt, skal meddeles Digitaliseri",
+    "paragraf": "§ 21"
+   }
+  ],
+  "id": "a18-2412",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at registret føres)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://www.retsinformation.dk/eli/lta/2026/119",
+   "https://www.retsinformation.dk/eli/lta/2025/1422",
+   "https://digst.dk/media/agxo2frz/vejledning_til_soegning_i_frekvensregisteret.pdf"
+  ],
+  "begrundelse": "Frekvensloven § 21 kræver kun, at visse oplysninger om overdragelse offentliggøres; ingen regel, der er fundet, nævner Frekvensregistret."
+ },
+ {
+  "hvor": "kilde-frekvensregistret.licens",
+  "paastand": "Frekvensregistret: {\"id\": \"kilde-frekvensregistret\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2413",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/media/agxo2frz/vejledning_til_soegning_i_frekvensregisteret.pdf"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på søgesiden eller i vejledningen."
+ },
+ {
+  "hvor": "kilde-frekvensregistret.opdatering",
+  "paastand": "Frekvensregistret: {\"id\": \"kilde-frekvensregistret\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2414",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte registret opdateres)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/"
+  ],
+  "begrundelse": "Hverken søgesiden eller styrelsens side om tilladelser siger noget om opdatering."
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.hjemmel",
+  "paastand": "Kirkeministeriets offentliggjorte afgørelser (nyhedssider med PDF): {\"id\": \"kilde-kirkeministeriets-afgoerelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2583",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at afgørelserne offentliggøres)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Nyheden omtaler to afgørelser, men ingen regel om offentliggørelse."
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.url",
+  "paastand": "Kirkeministeriets offentliggjorte afgørelser (nyhedssider med PDF): {\"id\": \"kilde-kirkeministeriets-afgoerelser\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-2584",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (adresse for en samlet side med afgørelserne)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Kun enkelte nyhedssider; søgning på skim.dk viser ingen samlet oversigt. Et tidligere nyhedslink på km.dk er dødt."
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.licens",
+  "paastand": "Kirkeministeriets offentliggjorte afgørelser (nyhedssider med PDF): {\"id\": \"kilde-kirkeministeriets-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2585",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Hverken nyheden eller 'Om hjemmesiden' nævner genbrug."
+ },
+ {
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.identifikatorer",
+  "paastand": "Københavns Kommunes Borgerrådgiver: årsberetninger: {\"id\": \"kilde-koebenhavn-borgerraadgiver-beretninger\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1579",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+   "https://www.kk.dk/sites/default/files/2026-05/Borgerr%C3%A5dgiverens%20Beretning%202025-a.pdf"
+  ],
+  "begrundelse": "Beretningerne betegnes med årstal; intet nummersystem."
+ },
+ {
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.licens",
+  "paastand": "Københavns Kommunes Borgerrådgiver: årsberetninger: {\"id\": \"kilde-koebenhavn-borgerraadgiver-beretninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1580",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+   "https://www.kk.dk/om-hjemmesiden"
+  ],
+  "begrundelse": "'Om hjemmesiden' nævner ikke ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.hjemmel",
+  "paastand": "Kommunernes Lønningsnævns tilsynsudtalelser: {\"id\": \"kilde-kommunernes-loenningsnaevn-udtalelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+    "citat": "Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår.",
+    "genfundet": true,
+    "kontekst": "mer Nævnets stedfortrædere Nævnets sekretariat Retsgrundlag Den kommunale styrelseslov § 67 Bekendtgørelse om Kommunernes Lønningsnævn Nævnets forretningsorden Opgaver Godkendte forhandlingsresultater Tilsynsudtalelser Delegation Mødeplan Nævnets møder Sekretariatsrådets møder Søg Tilsynsudtalelser Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår. Anledningen kan være en klage fra en borger eller en bemærkning fra revisionen til et kommunalt regnskab. Nævnet fortolker ikke selv indgåede aftaler om løn- og ansættelsesvilkår, og der indhentes derfor oftest en udtalelse fra arbejdsgiverparten (KL), som også bistår med tilvejebringelsen af de n"
+   },
+   {
+    "url": "https://www.lnaevn.dk/retsgrundlag",
+    "citat": "Fundamentet for Kommunernes Lønningsnævns virksomhed findes i den kommunale styrelseslov (i § 67).",
+    "genfundet": true,
+    "kontekst": "edlemmer Nævnets stedfortrædere Nævnets sekretariat Retsgrundlag Den kommunale styrelseslov § 67 Bekendtgørelse om Kommunernes Lønningsnævn Nævnets forretningsorden Opgaver Godkendte forhandlingsresultater Tilsynsudtalelser Delegation Mødeplan Nævnets møder Sekretariatsrådets møder Søg Retsgrundlag Fundamentet for Kommunernes Lønningsnævns virksomhed findes i den kommunale styrelseslov (i § 67). Detaljerede regler om nævnet er fastsat af social- og indenrigsministeren i bekendtgørelsen om Kommunernes Lønningsnævn. Nævnets forretningsorden er vedtaget af nævnet selv. KOMMUNERNES LØNNINGSNÆVN Weidekampsgade 10 2300 København S Tlf.: 3388 8050 E-mail: kln@lnaevn.dk CVR: 29055963 EAN: 5798 0"
+   }
+  ],
+  "id": "a18-1539",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at nævnet afgiver tilsynsudtalelser)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/retsgrundlag",
+   "https://www.lnaevn.dk/sites/default/files/inline-files/Bekendtg%C3%B8relse%20om%20Kommunernes%20L%C3%B8nningsn%C3%A6vn_1.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/13"
+  ],
+  "begrundelse": "Siden beskriver udtalelserne; hverken styrelseslovens § 67 eller BEK 648/2022 nævner dem. § 67 er kun nævnets eget grundlag."
+ },
+ {
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.licens",
+  "paastand": "Kommunernes Lønningsnævns tilsynsudtalelser: {\"id\": \"kilde-kommunernes-loenningsnaevn-udtalelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1541",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/retsgrundlag"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.hjemmel",
+  "paastand": "MÆRKs publikationer og materialer: {\"id\": \"kilde-maerk-publikationer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2137",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at MÆRK udgiver materialerne)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/om-os/"
+  ],
+  "begrundelse": "Ingen regel nævnt."
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.identifikatorer",
+  "paastand": "MÆRKs publikationer og materialer: {\"id\": \"kilde-maerk-publikationer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2138",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/om-os/"
+  ],
+  "begrundelse": "Intet nummer på siderne."
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.licens",
+  "paastand": "MÆRKs publikationer og materialer: {\"id\": \"kilde-maerk-publikationer\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2139",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på publikationssiden eller cookiesiden."
+ },
+ {
+  "hvor": "kilde-medieraadets-filmvurderinger.adgang",
+  "paastand": "Medierådets filmdatabase (aldersvurderinger af film): {\"id\": \"kilde-medieraadets-filmvurderinger\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.medieraadet.dk/film/find-filmvurdering",
+    "citat": "Søg i Medierådets filmdatabase herunder.",
+    "genfundet": true,
+    "kontekst": "svurderinger Medierådet for Børn og Unge aldersvurderer, om film kan antages at være skadelige for børn eller unge inden for en given aldersgruppe (alle, 7, 11 eller 15 år). For hver aldersvurdering følger en begrundelse, så alle har en mulighed for at vurdere, om den enkelte film er noget for dem. Søg i Medierådets filmdatabase herunder. Kontakt Medierådet for Børn og Unge Hammerichsgade 14 DK-1611 København V E: medieraadet@slks.dk En del af: Slots- og Kulturstyrelsen Linkedin Genveje Nyhedsbrev Medierådets etiske retningslinjer Medierådets høringssvar Sikker Internet Center Danmark Om os Om Medierådet Medlemmer i Medierådet Aktu"
+   }
+  ],
+  "id": "a18-2216",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (at vurderingerne eller listen over dem står som tekst, fil eller API)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Søgesiden indlæser databasen med script. filmvurdering.medieraadet.dk afviste hentningen og er ikke brugt."
+ },
+ {
+  "hvor": "kilde-medieraadets-filmvurderinger.licens",
+  "paastand": "Medierådets filmdatabase (aldersvurderinger af film): {\"id\": \"kilde-medieraadets-filmvurderinger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2218",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "hvor": "kilde-medieraadets-filmvurderinger.opdatering",
+  "paastand": "Medierådets filmdatabase (aldersvurderinger af film): {\"id\": \"kilde-medieraadets-filmvurderinger\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2219",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte databasen opdateres)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Intet om opdatering."
+ },
+ {
+  "hvor": "kilde-mst-stoejvejledninger.hjemmel",
+  "paastand": "Miljøstyrelsens oversigt over støjvejledninger og støjbekendtgørelser: {\"id\": \"kilde-mst-stoejvejledninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2670",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at oversigten føres)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Siderne oplister vejledninger og bekendtgørelser, men nævner ingen regel om oversigten."
+ },
+ {
+  "hvor": "kilde-mst-stoejvejledninger.licens",
+  "paastand": "Miljøstyrelsens oversigt over støjvejledninger og støjbekendtgørelser: {\"id\": \"kilde-mst-stoejvejledninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2671",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Ingen vilkårstekst; søgning på mst.dk gav ingen side om genbrug."
+ },
+ {
+  "hvor": "kilde-mst-stoejvejledninger.opdatering",
+  "paastand": "Miljøstyrelsens oversigt over støjvejledninger og støjbekendtgørelser: {\"id\": \"kilde-mst-stoejvejledninger\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2672",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte oversigten opdateres)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Femårsfristen på siderne gælder støjkort og handlingsplaner, ikke oversigten."
+ },
+ {
+  "hvor": "kilde-nidc-landenotater.hjemmel",
+  "paastand": "Nationalt ID-centers landespecifikke notater: {\"id\": \"kilde-nidc-landenotater\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+    "citat": "Centeret blev etableret ved lov den 1. januar 2018 med støtte fra et enstemmigt Folketing.",
+    "genfundet": true,
+    "kontekst": "et uafhængigt kompetencecenter på ekspertniveau, hvis formål er at styrke sikkerheds- og kontrolindsatsen på udlændingeområdet. Nationalt ID-center er organisatorisk en del af Hjemrejsestyrelsen, som hører under Udlændinge- og Integrationsministeriet, men udøver sine funktioner i fuld uafhængighed. Centeret blev etableret ved lov den 1. januar 2018 med støtte fra et enstemmigt Folketing. Nationalt ID-centers primære opgave er at yde rådgivning og bistand til danske myndigheder i forhold til spørgsmål om fastlæggelse og kontrol af udlændinges identitet. Denne opgave varetages bl.a. igennem dokumenttekniske undersøgelser af konkrete dokumenter i Nationalt ID-centers laboratorium og "
+   }
+  ],
+  "id": "a18-2127",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at notaterne udarbejdes eller udgives)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Om-Nationalt-ID-center"
+  ],
+  "begrundelse": "Centerets side nævner lovetableringen og opgaver, men ikke en regel om de landespecifikke notater."
+ },
+ {
+  "hvor": "kilde-nidc-landenotater.identifikatorer",
+  "paastand": "Nationalt ID-centers landespecifikke notater: {\"id\": \"kilde-nidc-landenotater\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2129",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Om-Nationalt-ID-center"
+  ],
+  "begrundelse": "Notaterne står med titel og dato; intet nummer."
+ },
+ {
+  "hvor": "kilde-nidc-landenotater.licens",
+  "paastand": "Nationalt ID-centers landespecifikke notater: {\"id\": \"kilde-nidc-landenotater\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "citat": "Bemærk at visning af landespecifikke notater kræver login.",
+    "genfundet": true,
+    "kontekst": "lish Dokumentundersøgelser Biometriske undersøgelser Notater & guides Kurser & e-læring Forside Notater & guides Landespecifikke notater Notater & guides Landespecifikke notater Landespecifikke dokumentguides Alerts Generelle guides og information Internationale ID-databaser Landespecifikke notater Bemærk at visning af landespecifikke notater kræver login. Afghanistan - Troværdighedsvurdering af afghanske dokumenter 02-12-2026 Notatet belyser nogle af de væsentligste udfordringer ved afghanske dokumenter, herunder forhold af betydning for konkrete troværdighedsvurderinger af identitetsdokumenter, civile dokumenter og uddannelsesdokumenter. Tyrkiet -"
+   }
+  ],
+  "id": "a18-2130",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Cookies"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "hvor": "kilde-nyidanmark.hjemmel",
+  "paastand": "Nyidanmark.dk (Udlændingestyrelsen og SIRI): {\"id\": \"kilde-nyidanmark\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0782",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at indholdet offentliggøres på portalen)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark",
+   "https://www.nyidanmark.dk/da/Lovstof"
+  ],
+  "begrundelse": "Ingen regel om portalen som samlet kilde."
+ },
+ {
+  "hvor": "kilde-nyidanmark.identifikatorer",
+  "paastand": "Nyidanmark.dk (Udlændingestyrelsen og SIRI): {\"id\": \"kilde-nyidanmark\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0783",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Intet nummersystem for portalens sider eller nyheder."
+ },
+ {
+  "hvor": "kilde-nyidanmark.licens",
+  "paastand": "Nyidanmark.dk (Udlændingestyrelsen og SIRI): {\"id\": \"kilde-nyidanmark\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0784",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "hvor": "kilde-us-sanktionsliste-forkyndere.licens",
+  "paastand": "Den nationale sanktionsliste over religiøse forkyndere: {\"id\": \"kilde-us-sanktionsliste-forkyndere\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2136",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på listen eller på 'Om nyidanmark'."
+ }
+]

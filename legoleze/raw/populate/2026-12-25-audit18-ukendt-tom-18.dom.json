@@ -1,0 +1,287 @@
+[
+ {
+  "hvor": "rettelse kilde-odense-bevillingsnaevn-sagsoversigter.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pandektesbyg.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-parkeringsklagenaevnet-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-parkeringsklagenaevnet-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-partinavneregistret.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pav.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-praekvalifikation-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-praekvalifikation-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun én rundes oversigt (forår 2026) er vist; at oversigterne for øvrige ansøgningsrunder nummereres på samme måde, er ikke vist."
+ },
+ {
+  "hvor": "rettelse kilde-retsforskrifter-paa-groenlandsk.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-reu-moeder.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-reu-moeder.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-rigsarkivet-bevaringsbestemmelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-rigsarkivet-bevaringsbestemmelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-rigsretten-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-statens-it-raad-statusrapporter.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-statens-it-raad-statusrapporter.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-statens-kunstfonds-tildelinger.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-abortankenaevnet-resumeer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-klageafgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-publikationer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-styrelsen-for-patientklager.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.hjemmel",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-oeav.hjemmel",
+  "dom": "delvist",
+  "grund": "Citaterne viser kun hjemmel for statens bogføringsregler, ikke for ØAV som vejledning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-oeav.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem i ØAV.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-oeav.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem for kendelserne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet om daglig opdatering gælder hele Pandektes' database, ikke Voldgiftsnævnets kendelser.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet viser kun, at udvalgte afgørelser offentliggøres; hverken frekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-partinavneregistret.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem for partinavnene.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-partinavneregistret.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-pav.hjemmel",
+  "dom": "baerer-ikke",
+  "grund": "Citatet beskriver PAV's indhold, men nævner intet retsgrundlag.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-pav.licens",
+  "dom": "delvist",
+  "grund": "Citatet viser kun fri adgang, ikke vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-praekvalifikation-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "dom": "delvist",
+  "grund": "Citatet beskriver praksis for oversættelser, ikke en bestemmelse der er grundlag.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-reu-moeder.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-rigsretten-afgoerelser.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem for afgørelserne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-rigsretten-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-statens-it-raad-statusrapporter.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-statens-kunstfonds-tildelinger.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem for tildelingerne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-statens-kunstfonds-tildelinger.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-klageafgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-publikationer.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om et nummersystem for publikationerne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-publikationer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Værdien «ikke undersøgt» bæres ikke; intet belæg vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om numre for nævnet eller dets afgørelser.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-det-psykiatriske-patientklagenaevn.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg om numre for nævnet eller dets afgørelser.",
+  "undersoegt": "ja"
+ }
+]

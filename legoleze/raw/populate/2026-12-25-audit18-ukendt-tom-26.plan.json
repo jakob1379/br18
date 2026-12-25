@@ -1,0 +1,830 @@
+[
+ {
+  "id": "a18-2375",
+  "hvor": "kilde-christiania-aftaler.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun rammeaftalen siges indgået \"med udgangspunkt i christianialoven\"; det viser ikke hjemlen for aftalerne. En scannet aftale kunne ikke læses.",
+  "mangler": "En regel, som de fem aftaler og tillæggene er indgået efter.",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638206967879785501/37_22-juni-aftaletekst%20(1).pdf",
+    "citat": "Staten og Christiania har med udgangspunkt i christianialoven indgået følgende rammeaftale med henblik på overdragelse af Christianiaområdet til en ny fond."
+   }
+  ],
+  "grunde": [
+   "Kun rammeaftalen siges indgået med udgangspunkt i christianialoven; hjemlen for de øvrige aftaler og tillæg er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0121",
+  "hvor": "kilde-curia.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sætningen om løbende opdatering handler om forbedringer af platformen, ikke om indholdet.",
+  "mangler": "Hvor ofte indholdet i InfoCuria opdateres, og hvilken periode det dækker.",
+  "belaeg": [
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+    "citat": "Den nye platform vil blive opdateret løbende som led i Domstolens bestræbelser på at forbedre den service, den leverer."
+   }
+  ],
+  "grunde": [
+   "Sætningen om løbende opdatering gælder platformen; hyppighed for indholdet og dækket periode er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0908",
+  "hvor": "kilde-datatilsynet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2545",
+  "hvor": "kilde-det-veterinaere-sundhedsraads-sagsarkiv.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1344",
+  "hvor": "kilde-dff-bevillinger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven kræver offentliggørelse af kriterier, forretningsorden, strategi og beretning, ikke af bevillingerne.",
+  "mangler": "En regel om, at Danmarks Frie Forskningsfond offentliggør oversigten over støttet forskning.",
+  "grunde": [
+   "Intet citat viser en regel om, at oversigten over støttet forskning offentliggøres."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1173",
+  "hvor": "kilde-dkbb-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen kræver scripts og viser ingen tekst; naevneneshus.dk har ingen vilkårstekst.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1025",
+  "hvor": "kilde-dnfe-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen kræver scripts og viser ingen tekst; naevneneshus.dk har ingen vilkårstekst.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0141",
+  "hvor": "kilde-fbb.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Reglerne står på FBB's om-side under \"Regler for brug\". Kilden er nedlagt; lukkeåret er ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0748",
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0988",
+  "hvor": "kilde-fkn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen kræver scripts og viser ingen tekst; naevneneshus.dk har ingen vilkårstekst.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1213",
+  "hvor": "kilde-fln-aarsrapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0781",
+  "hvor": "kilde-fln-baggrundsmateriale.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1211",
+  "hvor": "kilde-fln-beretninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0780",
+  "hvor": "kilde-fln-praksis.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0984",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0981",
+  "hvor": "kilde-forbrugerombudsmanden-sager.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2153",
+  "hvor": "kilde-fordelingssekretariatet-servicenyt.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne nævner friskoleloven om sekretariatets tilskud, ikke om nyhedsbrevet.",
+  "mangler": "En regel om, at ServiceNyt udgives.",
+  "grunde": [
+   "Intet citat viser en regel om, at ServiceNyt udgives."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0149",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Databasens FAQ kræver scripts og kunne ikke læses; nyheden om databasen har ingen vilkårstekst. En søgning antyder, at FAQ'en tillader deling: se den i en browser.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0154",
+  "hvor": "kilde-fredningsregister.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne siger intet om opdatering af kortet; tallet om fredninger siden 1917 gælder fredningerne, ikke registeret.",
+  "mangler": "Hvor ofte registeret opdateres, og hvilken periode det dækker.",
+  "grunde": [
+   "Intet citat viser opdateringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0160",
+  "hvor": "kilde-huslejenaevn-dk.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1191",
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0859",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1039",
+  "hvor": "kilde-k-meddelelser-specialundervisning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2492",
+  "hvor": "kilde-kom-traktatbrudsregister.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Siden nævner traktaterne, ikke en bestemt artikel; ingen artikel er sat på.",
+  "grunde": [
+   "Siden giver retsgrundlaget for selve proceduren, ikke for registeret: ingen regel om offentliggørelse eller registerføring nævnes, og traktaterne er ikke angivet med artikel. Sætningen om offentliggørelse nævner ingen hjemmel."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0960",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0170",
+  "hvor": "kilde-lovguiden.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lovguiden.dk hentes aldrig, og kun udgiverens egne vilkår kan vise værdien.",
+  "grunde": [
+   "Intet belæg; udgiverens vilkår er ikke læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2653",
+  "hvor": "kilde-mad.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Privat udgiver; ingen regel nævnt.",
+  "mangler": "En regel, som databasen udgives efter.",
+  "grunde": [
+   "Intet citat viser en regel, som databasen udgives efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2325",
+  "hvor": "kilde-medicintilskudsnaevnet-referater.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. januar 2026.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2211",
+  "hvor": "kilde-medienaevnets-aarsrapporter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ændringslovene 472/2017, 1558/2023, 675/2024, 741/2025 og 1747/2025 er søgt for § 16; ingen ændrer paragraffen (1558/2023 indsætter § 16 a).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1790",
+  "hvor": "kilde-ombudsmanden-tilsynsbesoeg.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1205",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Retsplejelovens § 118 f gælder kun årsberetningen. Referaterne nævnes ikke ved navn; bindeleddet er retningslinjernes \"gengivelse af praksis\".",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1789",
+  "hvor": "kilde-rigsrevisionen-beretninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1019",
+  "hvor": "kilde-rn-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårstekst på portalens forside eller naevneneshus.dk.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0739",
+  "hvor": "kilde-stps-tilsynsrapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2352",
+  "hvor": "kilde-tilsynsindblikket.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0779",
+  "hvor": "kilde-udln-aarsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0778",
+  "hvor": "kilde-udln-praksis.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0192",
+  "hvor": "kilde-virk-nye-regler.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1553",
+  "hvor": "kilde-vive-udgivelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0198",
+  "hvor": "kommune-redningsberedskaber.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fælleskommunale beredskaber; der er ikke søgt videre.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet citat viser opdateringshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0210",
+  "hvor": "min-by-land-og-kirke.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. EAN-nummer ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0218",
+  "hvor": "min-indenrigs-og-bolig.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "im.dk og ism.dk kunne ikke læses. En søgning viser CVR 42107190 i departementets regnskab for 2021 på ism.dk: se det i en browser.",
+  "mangler": "CVR- eller EAN-nummer på en officiel side.",
+  "grunde": [
+   "Intet citat viser CVR- eller EAN-nummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0228",
+  "hvor": "min-skat-og-vaekst.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1073",
+  "hvor": "naevn-advokatnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden siger ikke, om nummeret også er Advokatsamfundets.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0237",
+  "hvor": "naevn-ankenaevnet-paa-energiomraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har ingen tekst om ophavsret, licens eller genbrug.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg viser licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0239",
+  "hvor": "naevn-beboerklagenaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af kommunale nævn; der er ikke søgt videre.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet citat viser nogen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1140",
+  "hvor": "naevn-byfornyelsesnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne siger intet om opdatering eller periode.",
+  "mangler": "Hvor ofte nævnets sider eller afgørelser opdateres, og hvilken periode de dækker.",
+  "grunde": [
+   "Intet citat viser opdateringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0927",
+  "hvor": "naevn-erstatningsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Sidens CVR-nummer (11570119) står ved Civilstyrelsen og er ikke taget med.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1147",
+  "hvor": "naevn-miljoemaerkenaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidens CVR-nummer (11733212) hører til Miljømærkning Danmark/Fonden Dansk Standard, ikke til nævnet.",
+  "mangler": "Et nummersystem eller et CVR-/EAN-nummer for Miljømærkenævnet.",
+  "grunde": [
+   "Intet citat viser et nummersystem eller CVR-/EAN-nummer for nævnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0295",
+  "hvor": "naevn-procesbevillingsnaevnet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "domstol.dk afviser værktøjet, og kun sidens egne vilkår kan vise værdien.",
+  "grunde": [
+   "Intet belæg; sidens vilkår er ikke læst."
+  ],
+  "handling": "uaendret"
+ }
+]

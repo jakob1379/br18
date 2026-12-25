@@ -1,0 +1,278 @@
+[
+ {
+  "id": "a18-0059",
+  "hvor": "bv-videncentret-selektiv-nedrivning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Arbejdsbemærkningen erstattet. Mærkningen står på værdibyg.dk, ikke i selve PDF'en, som ikke har nogen ©- eller vilkårstekst, der blev fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0901",
+  "hvor": "eu-dir-2016-680.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Direktivets tekst viser adressaterne; bindingen følger af Kommissionens side om EU-retsakter.",
+  "tredje_citat": "Binding legal acts are adopted following one of the legislative procedures set out in the EU treaties (ordinary or special legislative procedure). These acts are regulations , directives and decisions .",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0085",
+  "hvor": "eu-echa.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "echa.europa.eu afviste hentningen. EU's profilside og to udbudsbekendtgørelser viser intet moms-, CVR- eller andet nummer.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; hverken en værdi eller et nummer for ECHA er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2397",
+  "hvor": "eu-reg-2008-765.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. EUR-Lex afviste hentningen; præamblen er citeret fra to uafhængige offentlige gengivelser (britiske legislation.gov.uk, byggeministeriet i Bremen).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0897",
+  "hvor": "eu-reg-2016-679.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0100",
+  "hvor": "fond-danak.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårstekst; kun publiceringssystemet Plones egen varemærketekst i sidefoden.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0101",
+  "hvor": "fond-grundejernes-investeringsfond.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst for webstedet på de åbnede sider.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0103",
+  "hvor": "fond-landsbyggefonden.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårstekst på de sider, der kunne læses; siden om regnskabsdatabasen kunne ikke hentes.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1228",
+  "hvor": "fond-loenmodtagernes-feriemidler.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun den dataansvarlige LD Fondes CVR-nummer er vist; det er ikke fondens eget nummer.",
+  "mangler": "Fondens eget CVR-, EAN- eller andet nummer.",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/loenmodtagernes-feriemidler/lfm-indberetning/lfm-behandling-af-personoplysninger-indberetning/",
+    "citat": "Dataansvarlig for Lønmodtagernes Feriemidler er LD Fonde, CVR-nr. 61552812."
+   }
+  ],
+  "grunde": [
+   "Kun den dataansvarlige LD Fondes CVR-nummer er vist; fondens eget nummer fremgår ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0818",
+  "hvor": "fond-loenmodtagernes-garantifond.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0860",
+  "hvor": "kilde-abtm-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1255",
+  "hvor": "kilde-adoptionsnaevnets-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst; en søgning på ast.dk gav heller ingen.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1095",
+  "hvor": "kilde-advokatnaevnet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1013",
+  "hvor": "kilde-apv-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalens forside viser kun ordet Afgørelsesportal; søgningen fandt ingen vilkårsside.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0957",
+  "hvor": "kilde-arbejdsretten-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0106",
+  "hvor": "kilde-ast-amkn.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst; en søgning på ast.dk gav heller ingen.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0110",
+  "hvor": "kilde-autorisationsregister.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne tilbyder udtræk, men angiver ingen vilkår for genbrug; en søgning på erhvervsstyrelsen.dk gav ingen.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst om webstedets vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ }
+]

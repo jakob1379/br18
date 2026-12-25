@@ -1,0 +1,786 @@
+[
+ {
+  "id": "a18-1644",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1645",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR og EAN på siderne er Justitsministeriets og Advokatsamfundets, ikke udvalgets.",
+  "mangler": "Udvalgets eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "grunde": [
+   "Intet belæg; hverken eget CVR-, EAN-nummer eller dokumentnummerering er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1647",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun opdateringsdato for Advokatsamfundets side om udvalget og udgivelsesdatoer på enkelte retningslinjer.",
+  "mangler": "Ord om, hvor ofte udvalgets retningslinjer eller sider opdateres",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/",
+    "citat": "Publiceret: 1. marts 2021 Opdateret: 24. september 2026"
+   }
+  ],
+  "grunde": [
+   "Kun sidens udgivelses- og opdateringsdato; intet om, hvor ofte udvalgets materiale opdateres, eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1316",
+  "hvor": "naevn-kvalifikationsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Gælder beretningerne; de enkelte afgørelser er ikke fundet offentliggjort.",
+  "grunde": [
+   "Noten omtaler søgningen: \"der er ikke fundet en samling af de enkelte afgørelser\". Det er en arbejdsbemærkning og et fravær, som intet citat viser."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1317",
+  "hvor": "naevn-kvalifikationsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne henviser kun til styrelsens EAN- og CVR-numre.",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1319",
+  "hvor": "naevn-kvalifikationsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2288",
+  "hvor": "naevn-medicintilskudsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Værdien PDF vises ikke: referatlinket ender på .ashx, og intet citat eller kontekst siger, at referaterne er PDF."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2289",
+  "hvor": "naevn-medicintilskudsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2291",
+  "hvor": "naevn-medicintilskudsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Formanden underskriver det godkendte referat. Herefter bliver det offentliggjort her på hjemmesiden.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2207",
+  "hvor": "naevn-medienaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2208",
+  "hvor": "naevn-medienaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-nummeret på siderne er Slots- og Kulturstyrelsens.",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2210",
+  "hvor": "naevn-medienaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2016",
+  "hvor": "naevn-mudp-bestyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF er udeladt: ingen af bestyrelsens PDF-filer er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2017",
+  "hvor": "naevn-mudp-bestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-nummeret på mudp.dk står under Miljøstyrelsens adresse.",
+  "mangler": "Bestyrelsens eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "grunde": [
+   "Intet belæg for bestyrelsens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2019",
+  "hvor": "naevn-mudp-bestyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2546",
+  "hvor": "naevn-plantenyhedsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2547",
+  "hvor": "naevn-plantenyhedsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2549",
+  "hvor": "naevn-plantenyhedsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1581",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1582",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken forsiden, mødesiden eller forretningsordenen viser et nummer.",
+  "mangler": "Nævnets CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1584",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for hyppigheden. Versionshistorik er ikke fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0794",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne beskriver nævnets opgaver; afgørelser sendes til parterne, og ingen offentliggjorte udtalelser er vist.",
+  "mangler": "En samling eller liste over nævnets afgørelser eller udtalelser",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+    "citat": "Nævnet skal derudover afgive og offentliggøre principielle udtalelser om anvendelse af tryghedsskabende velfærdsteknologi."
+   }
+  ],
+  "grunde": [
+   "Citatet om offentliggørelse af principielle udtalelser viser ikke, om eller i hvilket format de kan tilgås."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0795",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR og EAN på siderne er Familieretshusets.",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0797",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen oplysning om opdatering eller periode.",
+  "mangler": "Ord om, hvor ofte nævnets materiale opdateres eller hvilken periode det dækker",
+  "grunde": [
+   "Intet belæg om opdatering eller periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2275",
+  "hvor": "naevn-sydslesvigudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Udvalgets side på ft.dk er ikke åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2276",
+  "hvor": "naevn-sydslesvigudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-nummeret på siderne er Kulturministeriets.",
+  "mangler": "Udvalgets eget CVR-nummer, EAN-nummer eller dokumentnummerering",
+  "grunde": [
+   "Intet belæg for udvalgets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2278",
+  "hvor": "naevn-sydslesvigudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0930",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Kun henvisning til nævnets hjemmeside; intet om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0931",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Kun henvisning til nævnets hjemmeside; intet om identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0933",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets hjemmeside viderestiller til domstol.dk, som ikke må hentes. Justitsministeriets side og ungdomskriminalitetsloven giver ikke værdien.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+    "citat": "Læs mere på Ungdomskriminalitetsnævnets hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Kun henvisning til nævnets hjemmeside; intet om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1520",
+  "hvor": "naevn-valgnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Noten omtaler søgningen: \"Der er ikke fundet en samlet database over afgørelser\". Det er en arbejdsbemærkning og et fravær, som intet citat viser."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1521",
+  "hvor": "naevn-valgnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR og EAN på siden er ministeriets; beretningens ISBN nummererer kun den ene publikation.",
+  "mangler": "Nævnets eget CVR-nummer, EAN-nummer eller nummerering af afgørelser",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1523",
+  "hvor": "naevn-valgnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for perioderne. Ingen kilde siger, hvor ofte der udgives beretning.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1303",
+  "hvor": "naevn-videnskabelig-uredelighed.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1304",
+  "hvor": "naevn-videnskabelig-uredelighed.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1306",
+  "hvor": "naevn-videnskabelig-uredelighed.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Kilden siger, at nævnet \"skal\" udgive én årlig beretning og udgiver \"løbende\"; ikke at det sker hvert år. Nævnets liste har ingen beretning efter 2017-2018, og flere dækker flere år."
+  ],
+  "tredje_citat": "Årsberetninger fra før 2019 Årsberetning 2017- 2018 (pdf) Årsberetning 2017-2018 Tvivlsom forskningspraksis (pdf) Årsberetning 2016 - 2017 (pdf) Årsberetning 2014-2015 (pdf) Årsberetning 2011-2014 (pdf)",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2565",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2566",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siderne, årsberetningen for 2025 eller vedtægterne viser et nummer; listen over de enkelte afgørelser kræver scripts.",
+  "mangler": "Nævnets CVR-nummer eller nummerering af afgørelser",
+  "grunde": [
+   "Intet belæg for nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2568",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2191",
+  "hvor": "org-astra.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Læs evalueringsrapporten og bliv klogere på, hvilke udfordringer lærerne oplever",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2192",
+  "hvor": "org-astra.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2194",
+  "hvor": "org-astra.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden og siden med vidensressourcer siger intet om opdatering eller periode.",
+  "mangler": "Ord om, hvor ofte Astras materiale opdateres, eller hvilken periode det dækker",
+  "grunde": [
+   "Intet belæg om opdatering eller periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1973",
+  "hvor": "org-dansk-producentansvar.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "DPA-vejledninger , DPA , 2026 Download title Vejledning til indberetning af miljøbehandling af udtjente og skrottede biler",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1974",
+  "hvor": "org-dansk-producentansvar.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1976",
+  "hvor": "org-dansk-producentansvar.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2220",
+  "hvor": "org-det-danske-filminstitut.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Intet viser, at API’et kræver login; kilden siger blot, at data er tilgængelige via API og frit kan bruges."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2221",
+  "hvor": "org-det-danske-filminstitut.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2223",
+  "hvor": "org-det-danske-filminstitut.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Årsrapporter og -beretninger Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2266",
+  "hvor": "org-det-kgl-bibliotek.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2267",
+  "hvor": "org-det-kgl-bibliotek.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. CVR-nummer står ikke på siderne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2269",
+  "hvor": "org-det-kgl-bibliotek.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun nyhedsoversigten siges at blive opdateret løbende; det gælder ikke samlingerne eller dataene.",
+  "mangler": "Ord om, hvor ofte bibliotekets samlinger eller data opdateres",
+  "belaeg": [
+   {
+    "url": "https://www.kb.dk/om-os/presse",
+    "citat": "Find en oversigt over nye og gamle nyheder om en lang række af vores aktiviteter på Det Kgl. Bibliotek. Siden opdateres løbende."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder nyhedsoversigten, ikke bibliotekets samlinger eller data."
+  ],
+  "handling": "uaendret"
+ }
+]

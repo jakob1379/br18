@@ -1,0 +1,747 @@
+[
+ {
+  "id": "a18-0991",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden og dens cookie- og privatlivssider har ingen ophavsrets- eller genbrugsvilkår.",
+  "mangler": "Vilkår for genbrug af listen ses ikke",
+  "grunde": [
+   "Intet belæg; ingen tekst om vilkår for genbrug af listen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0992",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siden eller bekendtgørelsen siger, hvornår listen ajourføres.",
+  "mangler": "Opdateringshyppighed og versionshistorik for listen ses ikke",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "Erhvervsministeriet skal offentliggøre en liste over tvistløsningsorganer, der opfylder kravene i Forbrugerklageloven og ATB-direktivet."
+   }
+  ],
+  "grunde": [
+   "Citatet viser pligten til at offentliggøre listen, ikke opdateringshyppighed eller versionshistorik; 'hvert fjerde år' gælder en rapport."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1478",
+  "hvor": "org-diis.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Publikationssiden er ikke åbnet (botkontrol noteret i registeret).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1479",
+  "hvor": "org-diis.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1481",
+  "hvor": "org-diis.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder kun årsrapporten; kilden er vedtægten fra 2014, som DIIS' side linker til.",
+  "tredje_citat": "Direktøren skal lade udarbejde årlige regnskaber og budgetter, der forelægges bestyrelsen til godkendelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2613",
+  "hvor": "org-djoef.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Djøf Forlags sider er brugt for Kendelser om fast ejendom.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2614",
+  "hvor": "org-djoef.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2616",
+  "hvor": "org-djoef.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder tidsskriftet, ikke djoef.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2247",
+  "hvor": "org-dr.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. RSS bygger på vilkårssiden; intet feed er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2248",
+  "hvor": "org-dr.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet (kolofonen i årsrapporten 2025).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2249",
+  "hvor": "org-dr.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun opdateringsstempel; ingen hyppighed.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1871",
+  "hvor": "org-dsb.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF'en ligger på cdn.skyfish.com, som dsb.dk linker til.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1872",
+  "hvor": "org-dsb.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1874",
+  "hvor": "org-dsb.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder kun servicekvalitetsrapporten.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1326",
+  "hvor": "org-erhvervsakademierne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "mangler": "En fælles adgang til erhvervsakademiernes dokumenter ses ikke",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ],
+  "grunde": [
+   "Siden lister kun de syv akademier; intet om adgang til dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1327",
+  "hvor": "org-erhvervsakademierne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "mangler": "En fælles nummerering eller et CVR-nummer for gruppen ses ikke",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ],
+  "grunde": [
+   "Siden lister kun de syv akademier; ingen nummerering eller CVR-nummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1329",
+  "hvor": "org-erhvervsakademierne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "mangler": "Opdateringshyppighed for erhvervsakademiernes dokumenter ses ikke",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ],
+  "grunde": [
+   "Siden lister kun de syv akademier; intet om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2423",
+  "hvor": "org-evida.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2424",
+  "hvor": "org-evida.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2426",
+  "hvor": "org-evida.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder udviklingsplanen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0742",
+  "hvor": "org-finansiel-stabilitet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0743",
+  "hvor": "org-finansiel-stabilitet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0744",
+  "hvor": "org-finansiel-stabilitet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2308",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2309",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2311",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne lister årsrapporter og publikationer med årstal, men siger intet om opdatering.",
+  "mangler": "Opdateringshyppighed eller dækket periode er ikke beskrevet",
+  "belaeg": [
+   {
+    "url": "https://www.fkuv.dk/om-fuv/strategi-aarsrapporter-og-resultataftaler",
+    "citat": "Årsrapporter og resultataftaler for Folkekirkens Uddannelses- og Videnscenter kan hentes her."
+   }
+  ],
+  "grunde": [
+   "Siden lister årsrapporter med årstal, men siger intet om opdateringshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2149",
+  "hvor": "org-fordelingssekretariatet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2150",
+  "hvor": "org-fordelingssekretariatet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2152",
+  "hvor": "org-fordelingssekretariatet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1409",
+  "hvor": "org-forsvarsakademiet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Forskningsdatabasen er ikke medtaget.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1410",
+  "hvor": "org-forsvarsakademiet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1412",
+  "hvor": "org-forsvarsakademiet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser nyheder og henviser til en forskningsdatabase, men siger intet om opdatering.",
+  "mangler": "Opdateringshyppighed eller dækket periode for akademiets dokumenter ses ikke",
+  "grunde": [
+   "Intet belæg om opdatering eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1978",
+  "hvor": "org-geus.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1979",
+  "hvor": "org-geus.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1981",
+  "hvor": "org-geus.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder mål- og resultatplanerne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0972",
+  "hvor": "org-godkendte-private-ankenaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Bygger på pligten i § 38; de enkelte nævns sider er ikke åbnet.",
+  "grunde": [
+   "Noden dækker alle godkendte private ankenævn under ét og har intet eget websted. Citaterne viser kun en pligt til at have en hjemmeside, ikke at nævnenes dokumenter faktisk ligger som HTML."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0973",
+  "hvor": "org-godkendte-private-ankenaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken listen eller bekendtgørelsen nævner nummerering; de enkelte nævn er selvstændige.",
+  "mangler": "En fælles nummerering eller identifikator for de private ankenævns dokumenter ses ikke",
+  "grunde": [
+   "Intet belæg om nummerering eller identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0975",
+  "hvor": "org-godkendte-private-ankenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Gælder årsrapporten.",
+  "grunde": [
+   "Noden dækker alle godkendte private ankenævn under ét. Pligten til at udarbejde en årsrapport siger intet om, hvor ofte nævnenes afgørelser eller sider opdateres."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1005",
+  "hvor": "org-godkendte-revisorer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side.",
+  "grunde": [
+   "Intet belæg; kredsen har efter søgningen ingen egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1006",
+  "hvor": "org-godkendte-revisorer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side.",
+  "grunde": [
+   "Intet belæg; Erhvervsstyrelsens sider om revisorerne blev fundet, men ikke brugt, og ingen hindring er nævnt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1008",
+  "hvor": "org-godkendte-revisorer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side.",
+  "grunde": [
+   "Intet belæg; Erhvervsstyrelsens sider om revisorerne blev fundet, men ikke brugt, og ingen hindring er nævnt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2781",
+  "hvor": "org-metroselskabet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF'en ligger på den vært, selskabets side linker til.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2782",
+  "hvor": "org-metroselskabet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2784",
+  "hvor": "org-metroselskabet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun den dækkede periode; ingen hyppighed.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1982",
+  "hvor": "org-miljoemaerkning-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "PDF-formatet ses hverken i sidetekst, citat eller adresse for kriteriedokumentet; kun HTML er vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1983",
+  "hvor": "org-miljoemaerkning-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Dokumentet angives som 089/4.10, men svanemaerket.dk viser version 4.11 som den gældende. Siden sætter desuden CVR-nummeret ved Fonden Dansk Standard; at det er Miljømærkning Danmarks eget, står der ikke."
+  ],
+  "tredje_citat": "Kriteriedokument version 4.11 ( Dansk ) Gyldig til 15-05-2028 , Publiceringsdato 11-11-2026",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1985",
+  "hvor": "org-miljoemaerkning-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Set på ét kriteriedokument (nybyggeri).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2251",
+  "hvor": "org-nationalmuseet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2252",
+  "hvor": "org-nationalmuseet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2254",
+  "hvor": "org-nationalmuseet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsrapportsiden lister kun rapporter med årstal; intet om opdatering.",
+  "mangler": "Opdateringshyppighed eller en udtrykt dækket periode ses ikke",
+  "belaeg": [
+   {
+    "url": "https://natmus.dk/organisation/nationalmuseet-som-organisation/opgaver-maal-og-historie/aarsrapporter/",
+    "citat": "Årsrapporter - Nationalmuseet Årsrapport 2025 (pdf) Årsrapport 2024 (pdf)"
+   }
+  ],
+  "grunde": [
+   "Siden lister årsrapporter med årstal, men siger intet om opdateringshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ }
+]

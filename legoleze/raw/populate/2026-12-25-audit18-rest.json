@@ -2371,5 +2371,614 @@
   "hvor": "raad-dansk-tegnsprogsraad.opdatering",
   "handling": "sidefund",
   "grund": "Offentliggjorte referater er ikke set på rådets side; værdien bygger på forretningsordenen."
+ },
+ {
+  "id": "a18-0972",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-godkendte-private-ankenaevn.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget dækker alle godkendte private ankenævn under ét og har intet eget websted. Citaterne viser kun en pligt til at have en hjemmeside, ikke at nævnenes dokumenter faktisk ligger som HTML. Grupper uden fælles websted bør afgøres ens."
+ },
+ {
+  "id": "a18-0975",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-godkendte-private-ankenaevn.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget dækker alle godkendte private ankenævn under ét. Pligten til at udarbejde en årsrapport siger intet om, hvor ofte nævnenes afgørelser eller sider opdateres. Grupper uden fælles websted bør afgøres ens."
+ },
+ {
+  "id": "a18-1982",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-miljoemaerkning-danmark.adgang",
+  "handling": "afvist-dommer",
+  "grund": "PDF-formatet ses hverken i sidetekst, citat eller adresse for kriteriedokumentet; kun HTML er vist. Kan formentlig hæves: den hentede kriteriefil er en PDF, og sidens kildedata mærker kriteriedokumenterne som PDF; det skal vises med et citat."
+ },
+ {
+  "id": "a18-1983",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-miljoemaerkning-danmark.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Dokumentet angives som 089/4.10, men svanemaerket.dk viser version 4.11 som den gældende. Siden sætter desuden CVR-nummeret ved Fonden Dansk Standard; at det er Miljømærkning Danmarks eget, står der ikke. Kræver et citat, der viser, at CVR-nummeret er Miljømærkning Danmarks eget, og det gældende versionsnummer."
+ },
+ {
+  "id": "a18-1316",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-kvalifikationsnaevnet.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten omtaler søgningen: \"der er ikke fundet en samling af de enkelte afgørelser\". Det er en arbejdsbemærkning og et fravær, som intet citat viser. Kan formentlig hæves, når det sidste led af noten om en manglende samling slettes; HTML og PDF er vist."
+ },
+ {
+  "id": "a18-2288",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-medicintilskudsnaevnet.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Værdien PDF vises ikke: referatlinket ender på .ashx, og intet citat eller kontekst siger, at referaterne er PDF. Kan hæves, når filtypen på et referat er vist."
+ },
+ {
+  "id": "a18-1520",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-valgnaevnet.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten omtaler søgningen: \"Der er ikke fundet en samlet database over afgørelser\". Det er en arbejdsbemærkning og et fravær, som intet citat viser. Kan formentlig hæves, når sætningen om en manglende database slettes; HTML og PDF er vist."
+ },
+ {
+  "id": "a18-1306",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-videnskabelig-uredelighed.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Kilden siger, at nævnet \"skal\" udgive én årlig beretning og udgiver \"løbende\"; ikke at det sker hvert år. Nævnets liste har ingen beretning efter 2017-2018, og flere dækker flere år. De dækkede år er vist. Frekvensen bør i stedet sige, at nævnet har pligt til at udgive en årlig beretning om hvert emne."
+ },
+ {
+  "id": "a18-2220",
+  "batch": "ukendt-tom-16",
+  "hvor": "org-det-danske-filminstitut.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Intet viser, at API’et kræver login; kilden siger blot, at data er tilgængelige via API og frit kan bruges. Kan formentlig hæves, når teksten om krav om login udgår eller belægges."
+ },
+ {
+  "id": "a18-2600",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-pandektesbyg.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Intet siger, at § 43, stk. 2, er grundlag for samlingen hos Pandektes. Reglen gælder kun sager efter AB-18-regelsættet og kræver blot, at ingen part modsætter sig; Pandektes kræver parternes tilsagn. Koblingen er læserens slutning. Et menneske bør afgøre, om en kommerciel samling skal have en hjemmel; reglerne for AB-92-sager (§ 31) har en anden regel om offentliggørelse."
+ },
+ {
+  "id": "a18-2773",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Numrene er fra listen over afgørelser, som selskaber ikke efterlever, ikke fra de udvalgte afgørelser, som kilden er. At de udvalgte afgørelser bærer sagsnummer, er ikke vist. Listen over udvalgte afgørelser vises først i en browser. Numrene kan måske bruges, når teksten siger, at de står på siden om efterlevelse."
+ },
+ {
+  "id": "a18-1366",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-praekvalifikation-afgoerelser.identifikatorer",
+  "handling": "afvist-dommer",
+  "grund": "Kun én rundes oversigt (forår 2026) er vist; at oversigterne for øvrige ansøgningsrunder nummereres på samme måde, er ikke vist. Kan hæves, når en oversigt fra en anden ansøgningsrunde viser samme nummerering."
+ },
+ {
+  "id": "a18-2206",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Datoerne er udstedelsesdatoer på de opførte bekendtgørelser, ikke oplysninger om oversigtens opdatering eller versioner. Frekvensen er fortsat ukendt; feltets kerne er ikke vist. Kræver en kilde, der siger, hvor ofte oversigten opdateres."
+ },
+ {
+  "id": "a18-0287",
+  "batch": "ukendt-tom-21",
+  "hvor": "naevn-naturklagenaevnet.identifikatorer",
+  "handling": "afvist-dommer",
+  "grund": "Generel NKN-form er ikke vist; to eksempler fra 2008-2009, og finderen oplyser selv, at ældre numre har andet format. En tekst, der kun giver de to numre som eksempler, kan formentlig hæves, som det er gjort for Miljøklagenævnet."
+ },
+ {
+  "id": "a18-1648",
+  "batch": "ukendt-tom-22",
+  "hvor": "bek-offererstatning-groenland.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Ingen ord på siden siger, at anordning nr. 472 bygger på § 20; anordningens indledning er ikke gengivet. § 20 giver kun muligheden, og koblingen er læserens egen slutning. Forslag til sidste sætning: \"Lovens § 20 siger, at loven kan sættes i kraft for Grønland ved kongelig anordning.\""
+ },
+ {
+  "id": "a18-0656",
+  "batch": "ukendt-tom-22",
+  "hvor": "sty-administrations-og-servicestyrelsen.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden kalder både CVR- og EAN-nummer Skatteforvaltningens. Værdien sætter kun det mærke ved CVR og fremstiller dermed SE- og EAN-nummer som styrelsens egne; det siger siden ikke. Forslag til tekst: \"Styrelsens side oplyser for Skatteforvaltningen: CVR-nr. 19 55 21 01, SE-nr. 39 90 72 32, EAN-nr. 5798000054042\"."
+ },
+ {
+  "id": "a18-0496",
+  "batch": "ukendt-tom-22",
+  "hvor": "sty-dataforsyning-og-infrastruktur.licens",
+  "handling": "afvist-anden-laeser",
+  "grund": "Styrelsen er omdøbt og findes ikke længere under navnet, men værdien står i nutid uden slutår. Intet viser, at vilkårene fra 2022 gælder i dag; GeoDanmarks side henviser til Klimadatastyrelsens vilkår. Kan formentlig hæves i datid og med slutår; navneskiftet til Klimadatastyrelsen skal vises med et citat."
+ },
+ {
+  "id": "a18-1914",
+  "batch": "ukendt-tom-24",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.hjemmel",
+  "handling": "afvist-dommer",
+  "grund": "Paragraffen § 7 vises hverken i citat eller kontekst; kun stk. 8 og hjemlen i lovens § 10, stk. 4, ses. Kan formentlig hæves, når paragraffens nummer er vist med et citat fra forretningsordenen."
+ },
+ {
+  "id": "a18-2631",
+  "batch": "ukendt-tom-24",
+  "hvor": "kilde-kulturarvskortet.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Intet citat siger, at Kulturarvskortet er det centrale register efter § 39, eller at Slots- og Kulturstyrelsen fører det for kulturministeren. Koblingen mellem reglen og kilden er læserens egen slutning. Kan formentlig hæves med et citat fra https://slks.dk/omraader/kulturarv/databaserne/fund-og-fortidsminder/: \"Fund og Fortidsminder er det centrale register over fortidsminder og arkæologiske fundsteder i Danmark.\""
+ },
+ {
+  "id": "a18-2577",
+  "batch": "ukendt-tom-25",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.opdatering",
+  "handling": "afvist-dommer",
+  "grund": "Hverken citater eller kontekst nævner Klagenævnet for Ejendomsformidling; domænet ejendomsmaeglernaevnet.dk viser ikke, at siden tilhører netop dette nævn. Kræver et citat, der viser, at siden på ejendomsmaeglernaevnet.dk tilhører dette nævn."
+ },
+ {
+  "id": "a18-0653",
+  "batch": "ukendt-tom-25",
+  "hvor": "sty-udviklings-og-forenklingsstyrelsen.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten siger, at vejledninger vises som tekst på siden. Siden viser ingen vejledningstekst, kun omtale af én vejledning, der ligger hos Vurderingsstyrelsen, og et link dertil. Kan formentlig hæves med en note om, at siden omtaler vejledningen og linker til Vurderingsstyrelsen, og at årsrapporten for 2024 er en PDF."
+ },
+ {
+  "id": "a18-2492",
+  "batch": "ukendt-tom-26",
+  "hvor": "kilde-kom-traktatbrudsregister.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden giver retsgrundlaget for selve proceduren, ikke for registeret: ingen regel om offentliggørelse eller registerføring nævnes, og traktaterne er ikke angivet med artikel. Sætningen om offentliggørelse nævner ingen hjemmel. Kræver en regel om at føre eller offentliggøre registeret."
+ },
+ {
+  "id": "a18-2616",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-djoef.opdatering",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på djoefforlag.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. Forlaget sælger tidsskriftet, men opslagets egen adresse er djoef.dk."
+ },
+ {
+  "id": "a18-1985",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-miljoemaerkning-danmark.opdatering",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på svanemaerket.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. svanemaerket.dk er Miljømærkning Danmarks eget websted for mærket; opslagets adresse er miljomaerkning.dk."
+ },
+ {
+  "id": "a18-2251",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-nationalmuseet.adgang",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på natmus.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. natmus.dk er museets eget websted, men opslagets adresse er i dag nationalmuseet.dk."
+ },
+ {
+  "id": "a18-2252",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-nationalmuseet.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på natmus.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. natmus.dk er museets eget websted, men opslagets adresse er i dag nationalmuseet.dk."
+ },
+ {
+  "id": "a18-1523",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-valgnaevnet.opdatering",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på gopublic.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. Filen ligger hos ministeriets webudbyder, og ministeriets valgside linker til den."
+ },
+ {
+  "id": "a18-0543",
+  "batch": "ukendt-tom-25",
+  "hvor": "sty-landbrugsstyrelsen.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på fvm.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før. fvm.dk var ministeriets eget websted, da årsrapporten blev offentliggjort."
+ },
+ {
+  "id": "a18-1314",
+  "batch": "ukendt-tom-19",
+  "hvor": "hul Nummersystem for Akkrediteringsrådets afgørelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: afgørelsesbrevene bærer et referencenummer, fx 1151438 og 1238006."
+ },
+ {
+  "id": "a18-2565",
+  "batch": "ukendt-tom-16",
+  "hvor": "hul Ankenævnet for Feriehusudlejning: hjemmeside, vedtægter og afgørelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: udvalgte afgørelser og årsberetninger ligger på https://www.feriehusklage.dk/. Åbent: opslagets adressefelt, vedtægterne og nummersystemet."
+ },
+ {
+  "id": "a18-2260",
+  "batch": "ukendt-tom-19",
+  "hvor": "hul Adgang, vilkår og frekvens for Biblioteksafgiftsnævnets kendelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: kendelserne hentes som PDF, så sætningen om filformatet passer ikke længere. Åbent: vilkår og frekvens."
+ },
+ {
+  "id": "a18-1249",
+  "batch": "ukendt-tom-24",
+  "hvor": "hul Tidender og PVSonline: vilkår, nummersystem og websted",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: sagerne i PVSonline har et ansøgningsnummer, der kan søges. Åbent: vilkår for genbrug og numrene i Tidender."
+ },
+ {
+  "id": "a18-1525",
+  "batch": "ukendt-tom-17",
+  "hvor": "hul Nummersystem for Valgnævnets og Lønningsnævnets afgørelser og udtalelser og for ministeriets valgskrivelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: Valgnævnets breve og ministeriets nyere valgskrivelser har sagsnummer og dokumentnummer, og Lønningsnævnets udtalelser har nævnets eget nummer. Åbent: en side, der beskriver nummereringen, og numre i Partinavneregistret."
+ },
+ {
+  "id": "a18-1733",
+  "batch": "ukendt-tom-18",
+  "hvor": "hul Vilkår for genbrug af og nummersystem i rigsombudsmændenes lovregistre og retsforskrifter",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: de grønlandske retsforskrifter står med art, nummer og dato. Åbent: vilkår for begge og numre i lovregisteret for Færøerne."
+ },
+ {
+  "id": "a18-1060",
+  "batch": "ukendt-tom-23",
+  "hvor": "hul Afgørelsesportal: adgangsform, licens og sagsnummer",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: nævnets sager har sagsnumre som 19/02584 og 20/08027 ifølge årsberetningen for 2023. Åbent: API og licens."
+ },
+ {
+  "id": "a18-2275",
+  "batch": "ukendt-tom-16",
+  "hvor": "hul Sydslesvigudvalgets beretninger, resultataftaler og tilskudspolitik",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: resultataftalerne for 2024-2026 ligger som PDF på Kulturministeriets side. Åbent: beretninger, årsregnskab og udvalgets side på ft.dk."
+ },
+ {
+  "id": "a18-2360",
+  "batch": "ukendt-tom-20",
+  "hvor": "hul Arbejdsmiljø- og produktdirektiver, der ikke er med i registeret",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: adresser for 2014/29/EU og 92/58/EØF, så sætningen om, at de ikke er sat, passer ikke længere. Åbent: resten af hullet."
+ },
+ {
+  "id": "a18-2428",
+  "batch": "ukendt-tom-21",
+  "hvor": "hul Godkendelse af materialer i kontakt med drikkevand (GDV og DWD art. 11)",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: adresser på alle fem retsakter hos EU-Publikationskontoret, så sætningen om, at adressen mangler, passer ikke længere. Åbent: CELEX-numrene og forordning (EU) 2024/371."
+ },
+ {
+  "id": "a18-2259",
+  "batch": "ukendt-tom-19",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.hjemmel",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: BEK nr. 1262 af 02/12/2026 afløser BEK nr. 1448/2017, og klagereglen flyttes fra § 24, stk. 1, til § 26. Listen over ændringer pr. 1. januar 2027 har ingen post om feltet."
+ },
+ {
+  "id": "a18-2391",
+  "batch": "ukendt-tom-24",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.hjemmel",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: BEK nr. 1255 af 02/12/2026 giver certificeringsbekendtgørelsen en ny titel; § 10 ændres ikke. Listen over ændringer pr. 1. januar 2027 har ingen post om feltet."
+ },
+ {
+  "id": "a18-2614",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-djoef.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Kendelser om fast ejendom udgives af Djøf Forlag, der trykker sit eget CVR-nummer, 19526585; værdien er Djøfs eget nummer og siger det. Det bør afgøres, om opslaget skal være forlaget eller bære begge numre."
+ },
+ {
+  "id": "a18-1985",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-miljoemaerkning-danmark.opdatering",
+  "handling": "sidefund",
+  "grund": "Linket mærket version 4.11 åbner en fil, der selv er mærket version 4.10 af 1. september 2026; citatet er fra den fil."
+ },
+ {
+  "id": "a18-2247",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-dr.adgang",
+  "handling": "sidefund",
+  "grund": "Værdien RSS hviler kun på vilkårssiden for dr.dk; intet feed er åbnet."
+ },
+ {
+  "id": "a18-1874",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-dsb.opdatering",
+  "handling": "sidefund",
+  "grund": "Frekvensen gælder kun én udgivelse, servicekvalitetsrapporten. Det samme gælder DIIS (årsrapport), Evida (udviklingsplan) og GEUS (mål- og resultatplaner); teksterne siger det."
+ },
+ {
+  "id": "a18-1410",
+  "batch": "ukendt-tom-15",
+  "hvor": "org-forsvarsakademiet.identifikatorer",
+  "handling": "sidefund",
+  "grund": "CVR-nummeret 16287180 er det samme, som står på siderne for flere andre myndigheder under Forsvarsministeriet; det udpeger ikke akademiet alene."
+ },
+ {
+  "id": "a18-2267",
+  "batch": "ukendt-tom-16",
+  "hvor": "org-det-kgl-bibliotek.identifikatorer",
+  "handling": "sidefund",
+  "grund": "EAN-nummeret er læst i sidefoden ved siden af ordet Pressekontakt; CVR-nummeret er ikke fundet på siderne."
+ },
+ {
+  "id": "a18-2278",
+  "batch": "ukendt-tom-16",
+  "hvor": "naevn-sydslesvigudvalget.opdatering",
+  "handling": "sidefund",
+  "grund": "Hviler på LBK nr. 725/2016, som Retsinformation fører som gældende; senere ændringer er ikke undersøgt."
+ },
+ {
+  "id": "a18-2565",
+  "batch": "ukendt-tom-16",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.url",
+  "handling": "sidefund",
+  "grund": "Nævnets websted i dag er https://www.feriehusklage.dk/; opslaget har ingen adresse."
+ },
+ {
+  "id": "a18-2171",
+  "batch": "ukendt-tom-17",
+  "hvor": "kilde-veu-udtalelser.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Sagsnummeret 24/05696-3 står på to forskellige udtalelser (26. april og 18. juni 2024) og udpeger altså ikke ét dokument."
+ },
+ {
+  "id": "a18-1989",
+  "batch": "ukendt-tom-17",
+  "hvor": "naevn-eudp-bestyrelsen.opdatering",
+  "handling": "sidefund",
+  "grund": "To sider på eudp.dk er uenige om, hvor ofte strategien revideres; begge er gengivet. De viste versioner er fra 2020, 2024 og 2026."
+ },
+ {
+  "id": "a18-1941",
+  "batch": "ukendt-tom-17",
+  "hvor": "naevn-helbredsnaevnet.adgang",
+  "handling": "sidefund",
+  "grund": "Forretningsordenens filnavn siger 1993, og filen har ingen læsbar tekst; om den gælder i dag, er ikke efterprøvet."
+ },
+ {
+  "id": "a18-1264",
+  "batch": "ukendt-tom-17",
+  "hvor": "naevn-bibeskaeftigelsesnaevnet.opdatering",
+  "handling": "sidefund",
+  "grund": "Teksten følger af retsplejeloven; nævnets egne oversigter på domstol.dk er ikke læst."
+ },
+ {
+  "id": "a18-1733",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.url",
+  "handling": "sidefund",
+  "grund": "Statsministeriets vejledning nr. 9001/2023 siger, at oversættelserne fra 2023 gøres tilgængelige på nalunaarutit.gl; registeret har allerede et hul om det."
+ },
+ {
+  "id": "a18-2162",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-reu-moeder.hjemmel",
+  "handling": "sidefund",
+  "grund": "Bestemmelsen er grundlaget for rådet, ikke en regel om at offentliggøre dokumenterne. Det samme gælder a18-2238 (Statens Kunstfond), a18-0733 (Styrelsen for Patientklager), a18-1297 (Rigsretten), a18-2170 og a18-2173 (VEU-rådet), a18-1208 (Patienterstatningen), a18-2160 (REU) og a18-0962 (Tvistighedsnævnet). Teksterne siger det ikke som en pligt; det bør afgøres, om det er det, feltet skal vise for en dokumentkilde."
+ },
+ {
+  "id": "a18-0736",
+  "batch": "ukendt-tom-18",
+  "hvor": "kilde-stpk-publikationer.hjemmel",
+  "handling": "sidefund",
+  "grund": "Dækker kun nævnenes årsberetninger, ikke styrelsens egne årsrapporter eller praksissammenfatningerne."
+ },
+ {
+  "id": "a18-2408",
+  "batch": "ukendt-tom-19",
+  "hvor": "kilde-digst-frekvenstilladelser.hjemmel",
+  "handling": "sidefund",
+  "grund": "Viser reglen i dag; mange af tilladelserne på siden er fra 2010-2021 og er udstedt efter ældre regler."
+ },
+ {
+  "id": "a18-1047",
+  "batch": "ukendt-tom-19",
+  "hvor": "kilde-familieretshuset-lovsamling.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Numrene er forskrifternes officielle numre, ikke et nummersystem for samlingen selv."
+ },
+ {
+  "id": "a18-2235",
+  "batch": "ukendt-tom-20",
+  "hvor": "fond-statens-kunstfond.identifikatorer",
+  "handling": "sidefund",
+  "grund": "CVR 34072191 og EAN 5798000793248 er formentlig Slots- og Kulturstyrelsens; de må ikke bruges som fondens egne numre."
+ },
+ {
+  "id": "a18-2732",
+  "batch": "ukendt-tom-20",
+  "hvor": "eu-dir-2018-1972.url",
+  "handling": "sidefund",
+  "grund": "Adressen er EU-Publikationskontorets side, som selv siger, at der findes en nyere udgave; om direktivet gælder, fremgår ikke af siden."
+ },
+ {
+  "id": "a18-2802",
+  "batch": "ukendt-tom-20",
+  "hvor": "eu-dec-2012-32.url",
+  "handling": "sidefund",
+  "grund": "Adressen er den engelske side hos EUR-Lex; andre EU-retsakter har den danske. Det samme gælder a18-2690."
+ },
+ {
+  "id": "a18-2116",
+  "batch": "ukendt-tom-20",
+  "hvor": "fond-den-sociale-investeringsfond.opdatering",
+  "handling": "sidefund",
+  "grund": "Svag: \"årlige\" bygger på overskriften over listen med redegørelser og én redegørelse pr. år 2020-2026."
+ },
+ {
+  "id": "a18-0298",
+  "batch": "ukendt-tom-21",
+  "hvor": "naevn-taksationskommissionen.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Svag: ét eksempel fra juni 1990, læst fra en skannet fil og truffet efter den tidligere naturfredningslov."
+ },
+ {
+  "id": "a18-1076",
+  "batch": "ukendt-tom-21",
+  "hvor": "dom-soe-og-handelsretten.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Kun sager med bogstaverne BS er vist; retten kan have andre nummerserier."
+ },
+ {
+  "id": "a18-2559",
+  "batch": "ukendt-tom-21",
+  "hvor": "eu-reg-2002-178.identifikatorer",
+  "handling": "sidefund",
+  "grund": "ELI er skrevet i kort form (reg/2002/178/oj); de fleste andre opslag har den fulde adresse."
+ },
+ {
+  "id": "a18-2428",
+  "batch": "ukendt-tom-21",
+  "hvor": "eu-dec-2024-365.identifikatorer",
+  "handling": "sidefund",
+  "grund": "EU-Publikationskontorets side viser CELEX og ELI, så CELEX kan formentlig sættes ind her og på 2024/367, 2024/368, 2024/369 og 2024/370."
+ },
+ {
+  "id": "a18-2353",
+  "batch": "ukendt-tom-21",
+  "hvor": "eu-dir-2026-2450.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Rådets tekst har endnu ikke nummeret; at det er samme direktiv, bygger på dato, titel, procedure og Europa-Parlamentets side om sagen."
+ },
+ {
+  "id": "a18-0590",
+  "batch": "ukendt-tom-22",
+  "hvor": "sty-vurderingsstyrelsen.identifikatorer",
+  "handling": "sidefund",
+  "grund": "CVR-nummeret 19 55 21 01 er fælles for skattemyndighederne; værdien kalder det overordnet."
+ },
+ {
+  "id": "a18-1225",
+  "batch": "ukendt-tom-22",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.identifikatorer",
+  "handling": "sidefund",
+  "grund": "AUB's egen side trykker 11043798; atp.dk trykker ATP's nummer, 43405810, i sidefoden."
+ },
+ {
+  "id": "a18-2112",
+  "batch": "ukendt-tom-22",
+  "hvor": "raad-socialt-udsatte.opdatering",
+  "handling": "sidefund",
+  "grund": "Svag: \"løbende\" bygger på en hensigt i årsrapporten for 2021; rådets forside viser udgivelser fra oktober og november 2026."
+ },
+ {
+  "id": "a18-2760",
+  "batch": "ukendt-tom-22",
+  "hvor": "vejl-registrering-af-behandlingssteder.note",
+  "handling": "sidefund",
+  "grund": "Retsinformation knytter nu vejledningen til BEK nr. 1057/2026; hvornår den bekendtgørelse træder i kraft, er ikke undersøgt."
+ },
+ {
+  "id": "a18-0496",
+  "batch": "ukendt-tom-22",
+  "hvor": "sty-dataforsyning-og-infrastruktur.hjemmel",
+  "handling": "sidefund",
+  "grund": "Adressen klimadatastyrelsen.dk/om-klimadatastyrelsen/lovstof, som opslaget henviser til, findes ikke længere."
+ },
+ {
+  "id": "a18-2755",
+  "batch": "ukendt-tom-22",
+  "hvor": "vejl-gratis-vaccination.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Syv vejledninger har ingen angivet hjemmel, fordi teksten kun nævner de regler, den forklarer; andre vejledninger i registeret har \"Vejledning til ...\" som hjemmel. Der bør vælges én regel."
+ },
+ {
+  "id": "a18-2664",
+  "batch": "ukendt-tom-23",
+  "hvor": "kilde-mst-bref.hjemmel",
+  "handling": "sidefund",
+  "grund": "Listen har også tværgående BREF-dokumenter og dokumenter under revision uden for de to overskrifter, teksten nævner."
+ },
+ {
+  "id": "a18-1307",
+  "batch": "ukendt-tom-23",
+  "hvor": "kilde-nvu-afgoerelser.hjemmel",
+  "handling": "sidefund",
+  "grund": "Reglen gælder kun NVU; samlingen har også afgørelser fra de tidligere udvalg (2011-2015)."
+ },
+ {
+  "id": "a18-2160",
+  "batch": "ukendt-tom-23",
+  "hvor": "kilde-reu-udtalelser.hjemmel",
+  "handling": "sidefund",
+  "grund": "Lov nr. 1312/2026 ændrer § 35, nr. 8 og 16, fra 1. januar 2027; den del, teksten gengiver, ændres ikke."
+ },
+ {
+  "id": "a18-2245",
+  "batch": "ukendt-tom-24",
+  "hvor": "hul Identifikatorer for de autoriserede stednavne",
+  "handling": "sidefund",
+  "grund": "Excel-filen er åbnet under gennemgangen og havde ingen kolonne med en fast identifikator; der er intet citat, for filen kan ikke gengives som tekst."
+ },
+ {
+  "id": "a18-2245",
+  "batch": "ukendt-tom-24",
+  "hvor": "kilde-autoriserede-stednavne.hjemmel",
+  "handling": "sidefund",
+  "grund": "Bekendtgørelsen fra 1978 er nævnt uden nummer på udvalgets side; nummeret mangler stadig."
+ },
+ {
+  "id": "a18-1413",
+  "batch": "ukendt-tom-24",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.hjemmel",
+  "handling": "sidefund",
+  "grund": "Dækker kun masteruddannelsen; reglerne for akademiets øvrige studieordninger er ikke fundet."
+ },
+ {
+  "id": "a18-0543",
+  "batch": "ukendt-tom-25",
+  "hvor": "sty-landbrugsstyrelsen.identifikatorer",
+  "handling": "sidefund",
+  "grund": "lbst.dk viser i dag samme CVR-nummer for Styrelsen for Grøn Arealomlægning og Vandmiljø; nummeret udpeger ikke den nedlagte styrelse alene."
+ },
+ {
+  "id": "a18-0404",
+  "batch": "ukendt-tom-25",
+  "hvor": "plan-national-bygningsrenoveringsplan.url",
+  "handling": "sidefund",
+  "grund": "Vilkårene er dem, der gælder for hele ens.dk, og dokumentet er udkastet af 26. februar 2026; værdien skal ses efter, når en endelig plan offentliggøres."
+ },
+ {
+  "id": "a18-1091",
+  "batch": "ukendt-tom-25",
+  "hvor": "raad-retslaegeraadet.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Nummeret er Civilstyrelsens; om rådet har sit eget, er ikke vist."
+ },
+ {
+  "id": "a18-1031",
+  "batch": "ukendt-tom-25",
+  "hvor": "sty-stil.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Nummeret er læst i en tabel, hvor CVR-nummeret står før styrelsens navn; opstillingen er ikke entydig."
+ },
+ {
+  "id": "a18-1205",
+  "batch": "ukendt-tom-26",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.hjemmel",
+  "handling": "sidefund",
+  "grund": "Svag: retningslinjerne nævner \"gengivelse af praksis\", ikke referaterne ved navn."
+ },
+ {
+  "id": "a18-0210",
+  "batch": "ukendt-tom-26",
+  "hvor": "min-by-land-og-kirke.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Ingen side siger, om nummeret er ophørt eller gået videre til et af de nye ministerier."
+ },
+ {
+  "id": "a18-1073",
+  "batch": "ukendt-tom-26",
+  "hvor": "naevn-advokatnaevnet.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Siden siger ikke, om nummeret er Advokatsamfundets; samme nummer er vist dér."
+ },
+ {
+  "id": "a18-0059",
+  "batch": "ukendt-tom-27",
+  "hvor": "bv-videncentret-selektiv-nedrivning.licens",
+  "handling": "sidefund",
+  "grund": "Ophavsretsmærket står på vaerdibyg.dk, ikke i selve vejledningen, og er ikke en licens til den."
+ },
+ {
+  "id": "a18-2397",
+  "batch": "ukendt-tom-27",
+  "hvor": "eu-reg-2008-765.hjemmel",
+  "handling": "sidefund",
+  "grund": "Den danske ordlyd er oversat fra den engelske og den tyske præambel, fordi EUR-Lex ikke kunne læses."
  }
 ]

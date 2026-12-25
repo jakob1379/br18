@@ -1,0 +1,170 @@
+[
+ {
+  "hvor": "rettelse kilde-autoriserede-stednavne.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stednavneudvalget.ku.dk/autorisering/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-certificerede-brandraadgivere-statikere.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://certificering.sbst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-pvsonline.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/helpfiles/en/generel.htm",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/helpfiles/en/generel.htm",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dors-rapporter.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dors.dk/vismandsrapporter/offentliggoerelsesprocedure",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dors.dk/vismandsrapporter/offentliggoerelsesprocedure",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-forsvarsakademiet-studieordninger.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kommissarius-jylland-protokoller.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/wp-content/uploads/2026/10/H-97-Besigtigelsesforretningen-den-16.09.2026-1.-haefte.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-komoe-protokoller.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-komoe-protokoller.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/besigtigelsesprotokoller/2026-besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kvalifikationsnaevnet-beretninger.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

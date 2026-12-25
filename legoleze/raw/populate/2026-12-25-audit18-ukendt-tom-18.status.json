@@ -1,0 +1,516 @@
+[
+ {
+  "id": "a18-1565",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, der er grundlag for Odense Bevillingsnævns behandling og offentliggørelse af sagsoversigterne.",
+  "soegt": [
+   "https://www.odense.dk/politik/dagsordner-og-referater/bevillingsnaevnet",
+   "https://www.odense.dk/-/media/images/politik/dagsordner-og-referater/bevillingsnævn/oversigt-over-behandlede-sager-den-14,-d-,-december-2026.pdf",
+   "WebSearch: Odense Bevillingsnævn forretningsorden, offentliggørelse, restaurationsloven"
+  ],
+  "begrundelse": "Siden og den åbnede oversigt nævner ingen lov eller paragraf."
+ },
+ {
+  "id": "a18-1566",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Sagsnummeret er det samme på begge åbnede oversigter og nummererer altså sagen, ikke det enkelte møde."
+ },
+ {
+  "id": "a18-1567",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kommunens egne vilkår for genbrug af oversigterne.",
+  "soegt": [
+   "https://www.odense.dk/politik/dagsordner-og-referater/bevillingsnaevnet",
+   "https://www.odense.dk/om-kommunen/om-hjemmesiden"
+  ],
+  "begrundelse": "Siden Om hjemmesiden har ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1920",
+  "hvor": "kilde-oeav.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der er grundlag for selve vejledningen (ØAV); vist er kun grundlaget for bogføringsreglerne.",
+  "soegt": [
+   "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+   "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+   "https://www.retsinformation.dk/eli/lta/2026/830"
+  ],
+  "begrundelse": "Regnskabsbekendtgørelsen nævner ikke ØAV. Siden om regnskabsregler angiver kun hjemmel for bogføringsreglerne.",
+  "belaeg": [
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+    "citat": "Bogføringsreglerne i staten er hjemlet i henholdsvis statsregnskabsloven og bekendtgørelse om statens regnskabsvæsen mv."
+   },
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+    "citat": "Økonomisk Administrativ Vejledning ØAV er en samling af alle Finansministeriets bevillings- og regnskabsregler samt Statens kontoplan."
+   }
+  ]
+ },
+ {
+  "id": "a18-1921",
+  "hvor": "kilde-oeav.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for dokumenterne i ØAV.",
+  "soegt": [
+   "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+   "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/"
+  ],
+  "begrundelse": "Vejledningerne står med titel og udgivelsesmåned, uden numre."
+ },
+ {
+  "id": "a18-1922",
+  "hvor": "kilde-oeav.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på oes.dk.",
+  "soegt": [
+   "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+   "https://oes.dk/om-os/",
+   "https://oes.dk/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på de åbnede sider."
+ },
+ {
+  "id": "a18-2600",
+  "hvor": "kilde-pandektesbyg.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Grundlaget er Voldgiftsnævnets egne procesregler om offentliggørelse, ikke en lov om Pandektes; reglerne gælder AB-18-sager; regelsættet for AB-92 har en anden regel om offentliggørelse."
+ },
+ {
+  "id": "a18-2603",
+  "hvor": "kilde-pandektesbyg.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for kendelserne hos Pandektes.",
+  "soegt": [
+   "https://pandektes.com/da/partnerships/voldgiftsnaevnet",
+   "https://voldgift.dk/en/om-voldgiftsnaevnet/",
+   "https://voldgift.dk/wp-content/uploads/2026/11/Procesregler-samlet_WEB.pdf"
+  ],
+  "begrundelse": "Ingen af siderne viser sagsnumre eller beskriver en nummerering."
+ },
+ {
+  "id": "a18-2604",
+  "hvor": "kilde-pandektesbyg.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte Voldgiftsnævnets kendelser lægges ind hos Pandektes.",
+  "soegt": [
+   "https://pandektes.com/da/partnerships/voldgiftsnaevnet",
+   "https://pandektes.com/da/product/legal-database"
+  ],
+  "begrundelse": "Pandektes skriver kun om hele databasen, at den opdateres dagligt; intet om nævnets kendelser.",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/da/product/legal-database",
+    "citat": "Over 6 million verdicts and the laws behind them, connected to each other, kept up to date and traced to the original source."
+   }
+  ]
+ },
+ {
+  "id": "a18-2772",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2773",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Numrene står på listen over afgørelser, som selskaber ikke efterlever; selve listen over udvalgte afgørelser vises ikke uden script."
+ },
+ {
+  "id": "a18-2774",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte de udvalgte afgørelser opdateres, eller datoer på dem.",
+  "soegt": [
+   "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+   "https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2025.pdf",
+   "https://www.parkeringsklagenaevnet.dk/da/om-parkeringsklagenaevnet/vedtaegter/"
+  ],
+  "begrundelse": "Årsrapporten siger kun, at udvalgte afgørelser offentliggøres; ingen frekvens eller datoer for listen.",
+  "belaeg": [
+   {
+    "url": "https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2025.pdf",
+    "citat": "Udvalgte afgørelser fra Parkeringsklagenævnet offentliggøres i anonymiseret form på hjemmesiden."
+   }
+  ]
+ },
+ {
+  "id": "a18-1527",
+  "hvor": "kilde-partinavneregistret.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1528",
+  "hvor": "kilde-partinavneregistret.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for partinavnene i fortegnelsen.",
+  "soegt": [
+   "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+   "https://www.valg.im.dk/Media/639332010822254260/godkendte-partinavne-kronologisk-18122026.pdf",
+   "https://www.valg.im.dk/partier-og-kandidater/partinavne/kronologisk-oversigt-webtilgaengelig"
+  ],
+  "begrundelse": "Oversigterne har kun linjenumre og datoer; ingen blivende numre for navnene."
+ },
+ {
+  "id": "a18-1529",
+  "hvor": "kilde-partinavneregistret.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på valg.im.dk.",
+  "soegt": [
+   "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+   "https://www.valg.im.dk/service/cookies"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1929",
+  "hvor": "kilde-pav.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der er grundlag for vejledningen PAV.",
+  "soegt": [
+   "https://pav.medst.dk/pav/",
+   "https://pav.medst.dk/pav/om-pav/"
+  ],
+  "begrundelse": "Siden Om PAV beskriver indholdet, men nævner ingen lov eller paragraf.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+   }
+  ]
+ },
+ {
+  "id": "a18-1930",
+  "hvor": "kilde-pav.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1931",
+  "hvor": "kilde-pav.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af PAV; siden oplyser kun, at adgangen er fri.",
+  "soegt": [
+   "https://pav.medst.dk/pav/",
+   "https://pav.medst.dk/pav/om-pav/"
+  ],
+  "begrundelse": "Fri adgang siger ikke noget om genbrug.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV er frit tilgængelig på internettet, og det er således ikke nødvendigt at tegne abonnement. Adgang til teksten kræver ikke password."
+   }
+  ]
+ },
+ {
+  "id": "a18-1365",
+  "hvor": "kilde-praekvalifikation-afgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1366",
+  "hvor": "kilde-praekvalifikation-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1367",
+  "hvor": "kilde-praekvalifikation-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "soegt": [
+   "https://ufsn.dk/institutioner-og-drift/styring-af-uddannelsesudbud/praekvalifikation/ruvus-afgoerelser/ruvus-afgoerelser-ved-praekvalifikation-siden-2013/",
+   "https://ufsn.dk/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1731",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der er grundlag for den grønlandske version af retsforskrifterne.",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+   "https://retsinformation.dk/api/pdf/234217",
+   "https://www.retsinformation.dk/eli/lta/2016/1098",
+   "WebSearch: grønlandske versioner af retsforskrifter, Lovtidende, Rigsombudsmanden"
+  ],
+  "begrundelse": "Statsministeriets vejledning 9001/2023 beskriver praksis, ikke hjemmel, og skriver, at oversættelserne fra 2023 ligger på nalunaarutit.gl. Det bør en person se på.",
+  "belaeg": [
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Rigsombudsmandens oversættelser til grønlandsk af dansk lovgivning, der gælder for Grønland, lægges løbende på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl)."
+   }
+  ]
+ },
+ {
+  "id": "a18-1733",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1734",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på rigsombudsmanden.gl.",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+   "https://rigsombudsmanden.gl/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2162",
+  "hvor": "kilde-reu-moeder.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bestemmelsen nedsætter rådet; en særskilt regel om at offentliggøre dagsordener og referater er ikke angivet."
+ },
+ {
+  "id": "a18-2163",
+  "hvor": "kilde-reu-moeder.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2164",
+  "hvor": "kilde-reu-moeder.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på uvm.dk.",
+  "soegt": [
+   "https://uvm.dk/uddannelse-til-unge/erhvervsuddannelser/ansvar-og-aktoerer/raad-og-udvalg/reu/moeder/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2204",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Grundlaget er arkivlovens regel om bevaring og kassation; selve oversigten har ingen egen bestemmelse."
+ },
+ {
+  "id": "a18-2205",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på rigsarkivet.dk.",
+  "soegt": [
+   "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+   "https://www.rigsarkivet.dk/aabenhed-persondata-og-politikker/cookiepolitik/",
+   "https://www.rigsarkivet.dk/aabenhed-persondata-og-politikker/privatlivspolitik/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2206",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: kun datoerne på de opførte bestemmelser. Siden oplyser ingen opdateringsfrekvens."
+ },
+ {
+  "id": "a18-1297",
+  "hvor": "kilde-rigsretten-afgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1298",
+  "hvor": "kilde-rigsretten-afgoerelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for Rigsrettens afgørelser.",
+  "soegt": [
+   "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+   "https://rigsretten.dk/media/laqle122/rigsrettens-kendelse-af-19-februar-2021.pdf",
+   "https://rigsretten.dk/media/of4lp4dn/rigsrettens-dom-af-13-december-2021.pdf"
+  ],
+  "begrundelse": "Afgørelserne betegnes med type, dato og sagens navn; intet sagsnummer set."
+ },
+ {
+  "id": "a18-1299",
+  "hvor": "kilde-rigsretten-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af afgørelserne på rigsretten.dk.",
+  "soegt": [
+   "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+   "https://rigsretten.dk/alle-emner/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1956",
+  "hvor": "kilde-statens-it-raad-statusrapporter.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1957",
+  "hvor": "kilde-statens-it-raad-statusrapporter.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1958",
+  "hvor": "kilde-statens-it-raad-statusrapporter.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af rapporterne.",
+  "soegt": [
+   "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+   "https://oes.dk/om-os/",
+   "https://oes.dk/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2238",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bestemmelsen giver grundlaget for tildelingerne; en særskilt regel om at offentliggøre listen er ikke angivet."
+ },
+ {
+  "id": "a18-2239",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for tildelingerne.",
+  "soegt": [
+   "https://www.kunst.dk/for-ansoegere/tildelinger",
+   "https://www.retsinformation.dk/eli/lta/2013/458",
+   "https://www.retsinformation.dk/eli/lta/2019/469"
+  ],
+  "begrundelse": "Listen viser modtager, projekt, pulje og beløb uden sags- eller journalnummer; loven og bekendtgørelsen nævner ingen nummerering."
+ },
+ {
+  "id": "a18-2240",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet på kunst.dk.",
+  "soegt": [
+   "https://www.kunst.dk/for-ansoegere/tildelinger",
+   "https://www.kunst.dk/cookiepolitik"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1239",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1240",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+   "https://www.stpk.dk/cookiepolitik/",
+   "https://www.stpk.dk/om-os/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne."
+ },
+ {
+  "id": "a18-2771",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+   "https://www.stpk.dk/cookiepolitik/",
+   "https://www.stpk.dk/om-os/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne."
+ },
+ {
+  "id": "a18-0725",
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+   "https://www.stpk.dk/cookiepolitik/",
+   "https://www.stpk.dk/om-os/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne."
+ },
+ {
+  "id": "a18-0733",
+  "hvor": "kilde-stpk-klageafgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bestemmelsen giver grundlaget for afgørelserne; en særskilt regel om at offentliggøre dem er ikke angivet."
+ },
+ {
+  "id": "a18-0734",
+  "hvor": "kilde-stpk-klageafgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+   "https://www.stpk.dk/cookiepolitik/",
+   "https://www.stpk.dk/om-os/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne."
+ },
+ {
+  "id": "a18-0736",
+  "hvor": "kilde-stpk-publikationer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for nævnenes årsberetninger; for styrelsens årsrapporter og praksissammenfatningerne er ingen bestemmelse angivet."
+ },
+ {
+  "id": "a18-0737",
+  "hvor": "kilde-stpk-publikationer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for publikationerne.",
+  "soegt": [
+   "https://www.stpk.dk/viden/publikationer/",
+   "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+   "https://www.stpk.dk/media/fpcdeauo/ppkn-aarsberetning-2025.pdf"
+  ],
+  "begrundelse": "Publikationerne betegnes med udgiver og år; intet ISBN eller andet nummer i de åbnede beretninger."
+ },
+ {
+  "id": "a18-0738",
+  "hvor": "kilde-stpk-publikationer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "soegt": [
+   "https://www.stpk.dk/viden/publikationer/",
+   "https://www.stpk.dk/cookiepolitik/",
+   "https://www.stpk.dk/om-os/databeskyttelse/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne."
+ },
+ {
+  "id": "a18-0710",
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummer for nævnet eller dets afgørelser.",
+  "soegt": [
+   "https://www.stpk.dk/om-os/naevn/ankenaevnet-for-patienterstatningen/",
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf"
+  ],
+  "begrundelse": "Hverken nævnets side eller årsberetningen for 2025 viser sags-, journal- eller CVR-nummer for nævnet; sidefodens numre er styrelsens."
+ },
+ {
+  "id": "a18-0717",
+  "hvor": "naevn-det-psykiatriske-patientklagenaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummer for nævnet eller dets afgørelser.",
+  "soegt": [
+   "https://www.stpk.dk/om-os/naevn/",
+   "https://www.stpk.dk/media/fpcdeauo/ppkn-aarsberetning-2025.pdf"
+  ],
+  "begrundelse": "Hverken siden eller årsberetningen for 2025 viser sags-, journal- eller CVR-nummer for nævnet; sidefodens numre er styrelsens."
+ },
+ {
+  "id": "a18-0697",
+  "hvor": "sty-styrelsen-for-patientklager.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ }
+]
