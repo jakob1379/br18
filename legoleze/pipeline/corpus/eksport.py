@@ -435,7 +435,7 @@ def ret_navnekanter(kanter: list[dict], ids: dict, eks: dict, laes, bekendtgjort
     """Kanterne med de henvisninger rettet, som bulk-høsten har læst alene af et navn (NAVNEMETODER), og antallet pr. udfald. En henvisning til en lov flyttes til den version, der gjaldt, da dokumentet blev udstedt
     (versionsvaelger), og står, som den er, når det ikke kan afgøres. Er det dokumentet selv, fjernes kanten, når den gik til en version udstedt efter dokumentet, eller når den hentede tekst ikke nævner
     nummeret; uden hentet tekst står den, for en lovbekendtgørelse nævner selv sin forgænger. En titelkant fra en ændringsforskrift står også, når ÆndrerI nævner den version, den går til, eller en
-    tredje, og en fra en ikrafttrædelsesforskrift, når loven siden har skiftet det navn, der står i titlen, for titlen gengiver en ældre ændringslovs titel; til andet end en lov flyttes den til den ene forskrift med samme titel, ÆndrerI nævner, når hverken ÆndrerI eller SenereAendringer kobler de to. En kant læst af lovens navn i teksten fjernes, når den hentede
+    tredje, og en fra en ikrafttrædelsesforskrift, når loven siden har skiftet det navn, der står i titlen, for titlen gengiver en ældre ændringslovs titel; til andet end en lov flyttes den til den ene forskrift med samme titel, ÆndrerI nævner, udstedt senest samme dag som ændringsforskriften, når hverken ÆndrerI eller SenereAendringer kobler de to. En kant læst af lovens navn i teksten fjernes, når den hentede
     tekst alle steder sætter en anden versions nummer på navnet, og dokumentet har kanten til den version (kun_nummereret). Findes kanten, der flyttes til, i forvejen, bliver den stående, og omtalerne
     og metoderne lægges sammen, når den også er læst af navnet; en titelkant går dog forud, for ret_aendrer læser titlens dokumenter ved den."""
     vaelg, tal = versionsvaelger(ids, laes, bekendtgjort), collections.Counter()
@@ -447,7 +447,8 @@ def ret_navnekanter(kanter: list[dict], ids: dict, eks: dict, laes, bekendtgjort
         fra, til = e["from"], e["to"]
         felt = henvist(eks.get(fra, {}).get("ÆndrerI"), ids) if e["metode"] == TITELMATCH else []
         if ids[til]["type"] not in LOVE:
-            samme = [m for m in felt if ids[m]["type"] not in LOVE and ids[m].get("dokumentrolle") == "hoved" and kerne(m) == kerne(til)]
+            samme = [m for m in felt if ids[m]["type"] not in LOVE and ids[m].get("dokumentrolle") == "hoved" and kerne(m) == kerne(til)
+                     and "" < ids[m]["datoer"].get("udstedt", "") <= ids[fra]["datoer"].get("udstedt", "")]
             if len(samme) != 1 or ids[fra].get("dokumentrolle") != "ændring" or fra in henvist(eks.get(til, {}).get("SenereAendringer"), ids):
                 return til
             tal["titelkanter flyttet til den forskrift, ÆndrerI nævner"] += 1
@@ -2140,7 +2141,8 @@ def selftest() -> None:
                                        lovpost("lta-2018-2", "Anordning om ikrafttræden af lov om ændring af lov om nøddeselskaber", "2018-01-01", "ikrafttrædelsesanordning") | {"dokumentrolle": "ikrafttræden"},
                                        lovpost("lta-2018-3", "Bekendtgørelse om ikrafttræden af lov om ændring af nøddeselskabsloven", "2018-01-01", "ikrafttrædelsesbekendtgørelse") | {"dokumentrolle": "ikrafttræden"},
                                        lovpost("lta-2018-4", "Anordning om ikrafttræden af lov om ændring af lov om frugtens pleje", "2018-01-01", "ikrafttrædelsesanordning") | {"dokumentrolle": "ikrafttræden"},
-                                       lovpost("lta-2003-1", "Bekendtgørelse om saft", "2003-01-01", "bekendtgørelse"), lovpost("lta-2016-8", "Bekendtgørelse om plukning", "2016-10-13", "bekendtgørelse"))}
+                                       lovpost("lta-2003-1", "Bekendtgørelse om saft", "2003-01-01", "bekendtgørelse"), lovpost("lta-2016-8", "Bekendtgørelse om plukning", "2016-10-13", "bekendtgørelse"),
+                                       lovpost("lta-2021-1", "Bekendtgørelse om personel", "2021-01-01", "bekendtgørelse"))}
 
     def rettet(*kanter, eks=None, tekst=None):
         return [(e["to"], e["metode"]) for e in ret_navnekanter([navnekant(*k) for k in kanter], navne_ids, eks or {}, (tekst or {}).get, lambda i: None)[0]]
@@ -2158,6 +2160,7 @@ def selftest() -> None:
     assert rettet(("lta-2016-8", "lta-1992-9", "kort")) == [("lta-2005-9", "kort")]
     personel = ("lta-2019-1", "lta-1994-1", TITELMATCH), {"lta-2019-1": {"ÆndrerI": "BEK nr 1 af 01/01/1998"}}
     assert rettet(personel[0], eks=personel[1]) == [("lta-1998-1", TITELMATCH)] and rettet(personel[0], eks=personel[1] | {"lta-1994-1": {"SenereAendringer": "BEK nr 1 af 01/01/2019"}}) == [("lta-1994-1", TITELMATCH)]
+    assert rettet(personel[0], eks={"lta-2019-1": {"ÆndrerI": "BEK nr 1 af 01/01/2021"}}) == [("lta-1994-1", TITELMATCH)]
     to_numre = {"lta-2017-2": "<Char>I frugtplejeloven, jf. lovbekendtgørelse nr. 9 af 10. november 1992, og i frugtplejeloven, jf. lovbekendtgørelse nr. 9 af 1. januar 2005, ændres.</Char>"}
     assert rettet(("lta-2017-2", "lta-2016-9", "kort"), ("lta-2017-2", "lta-1992-9", "nr+dato"), tekst=to_numre) == [("lta-2016-9", "kort"), ("lta-1992-9", "nr+dato")]
     hindbaer = navnekant("lta-2003-1", "lta-1990-7", "lovom") | {"beskrivelse": "nævner loven 1 gang(e) i teksten (navnematch; versionen der gjaldt ved udstedelsen)"}
