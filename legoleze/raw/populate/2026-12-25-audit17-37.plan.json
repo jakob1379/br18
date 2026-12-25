@@ -1,0 +1,561 @@
+{
+ "batch": "37",
+ "plan": [
+  {
+   "id": "a17-0105",
+   "hvor": "bek-bygherrens-pligter.tidligere_navne[BEK nr. 1416 af 27/12/2008 om bygherrens pligter (historisk)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret periode på bek-bygherrens-pligter.tidligere_navne til 2009-01-01 – 2013-02-15.",
+   "begrundelse": "Bekendtgørelsen er dateret 27/12/2008, men trådte først i kraft 1/1/2009 (§ 20).",
+   "tredje_grund": "Lille præcisering, men berettiget: perioden slutter ved afløsningen og må begynde ved ikrafttræden. BEK 1416 gjaldt først fra 2009-01-01; kun underskriftsåret er 2008.",
+   "tredje_citat": "§ 20. Bekendtgørelsen træder i kraft den 1. januar 2009. Stk. 2. Samtidig ophæves bekendtgørelse nr. 576 af 21. juni 2001 om bygherrens pligter."
+  },
+  {
+   "id": "a17-0106",
+   "hvor": "bek-bygherrens-pligter.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0107",
+   "hvor": "bek-bygherrens-pligter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0108",
+   "hvor": "bek-bygherrens-pligter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2738",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-bygherrens-pligter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3318",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-bygherrens-pligter",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Bekendtgørelsen er underskrevet i Arbejdstilsynet.",
+   "begrundelse": "Intet viser, at ministeren formelt har udstedt den: underskriverne er to fra Arbejdstilsynet, og underskriftsstedet er Arbejdstilsynet.",
+   "tredje_grund": "Ingen side siger, at bekendtgørelsen formelt er udstedt af beskæftigelsesministeren. Den er underskrevet i Arbejdstilsynet. Selve kanten udsteder holder.",
+   "tredje_citat": "Jens Jensen Eva Jensen Arbejdstilsynet"
+  },
+  {
+   "id": "a17-0192",
+   "hvor": "bek-energisyn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0193",
+   "hvor": "bek-energisyn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0301",
+   "hvor": "bek-miljoetilsyn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0302",
+   "hvor": "bek-miljoetilsyn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0303",
+   "hvor": "bek-miljoetilsyn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2529",
+   "hvor": "kant bek-miljoetilsyn|henviser_til|bek-godkendelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2530",
+   "hvor": "kant bek-miljoetilsyn|henviser_til|kilde-dma",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: § 12, stk. 6: tilsynsmyndighedens offentliggørelse af oplysninger fra tilsynsrapporter sker i den digitale løsning, som Miljøstyrelsen stiller til rådighed (DMA); § 14, stk. 2, og § 19: oplysninger om påbud, forbud, indskærpelser og henstillinger indberettes til Miljøstyrelsen på samme måde.",
+   "begrundelse": "Offentliggørelsen står i § 12, ikke § 11, og indberetning af håndhævelse i § 14, stk. 2, og § 19. Bekendtgørelsen nævner ikke DMA ved navn; koblingen bygger på tilsynsplanen og Miljøstyrelsens side.",
+   "tredje_grund": "§ 11 handler om tilsynsrapportens indhold; offentliggørelse står i § 12 og indberetning af håndhævelse i § 14, stk. 2, og § 19. Bekendtgørelsen nævner ikke DMA; koblingen bygger på mst.dk og en kommunal tilsynsplan.",
+   "tredje_citat": "§ 12. Tilsynsmyndigheden offentliggør de oplysninger, der fremgår af § 11, stk. 1, nr. 1-8 | § 19. Afgivelsen af de i §§ 14, 15, 17 og 18 nævnte oplysninger skal ske ved anvendelse af den digitale løsning og i det format, som Miljøstyrelsen stiller til rådighed."
+  },
+  {
+   "id": "a17-0354",
+   "hvor": "bek-restprodukter.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Listen over bestemmelser var ufuldstændig og indeholdt en arbejdsnote.",
+   "tredje_grund": "Den gamle værdi indeholdt en arbejdsnote ('heraf er kun ... set'). Indledningen viser hele listen; det oprindelige indhold i øvrigt var rigtigt.",
+   "tredje_citat": "I medfør af § 7, stk. 1, nr. 3 og 8, § 7 a, stk. 1, § 16, § 19, stk. 5, § 27, stk. 3, § 44, stk. 1, § 46 a, stk. 2, § 67, § 80, stk. 1 og 2, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1189 af 27. september 2016"
+  },
+  {
+   "id": "a17-0355",
+   "hvor": "bek-restprodukter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0356",
+   "hvor": "bek-restprodukter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2833",
+   "hvor": "kant lov-jordforureningsloven|hjemmel_for|bek-restprodukter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2866",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-restprodukter",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Hjemmel i § 7, stk. 1, nr. 3 og 8, § 7 a, stk. 1, § 16, § 19, stk. 5, § 27, stk. 3, § 44, stk. 1, § 46 a, stk. 2, § 67, § 80, stk. 1 og 2, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse (dagældende LBK nr. 1189 af 27/09/2016).",
+   "begrundelse": "Listen over bestemmelser var ufuldstændig og indeholdt en arbejdsnote.",
+   "tredje_grund": "Den gamle beskrivelse indeholdt en arbejdsnote ('som ikke er set fuldt'). Indledningen viser alle bestemmelser.",
+   "tredje_citat": "I medfør af § 7, stk. 1, nr. 3 og 8, § 7 a, stk. 1, § 16, § 19, stk. 5, § 27, stk. 3, § 44, stk. 1, § 46 a, stk. 2, § 67, § 80, stk. 1 og 2, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1189 af 27. september 2016"
+  },
+  {
+   "id": "a17-0396",
+   "hvor": "bek-systemansvar.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0397",
+   "hvor": "bek-systemansvar.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2802",
+   "hvor": "kant lov-elforsyningsloven|hjemmel_for|bek-systemansvar",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2817",
+   "hvor": "kant lov-energinetloven|hjemmel_for|bek-systemansvar",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2950",
+   "hvor": "kant lov-ve-loven|hjemmel_for|bek-systemansvar",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0421",
+   "hvor": "bek-udstykningskontrol.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0422",
+   "hvor": "bek-udstykningskontrol.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0423",
+   "hvor": "bek-udstykningskontrol.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Henvisningen til et høringsbrev fra 2018 som kilde er fjernet; afløsningen står i BEK 1447/2018 § 4.",
+   "tredje_grund": "Fakta var rigtige. Kun kildehenvisningen til et høringsbrev fra 2018 (kopi på et privat site, ikke læst) er fjernet; afløsningen står direkte i BEK 1447/2018 § 4.",
+   "tredje_citat": "Stk. 2. Bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen ophæves. | Bekendtgørelse nr. 1089 af 17. september 2010 om udstykningskontrollen ophæves, jf. dog stk. 3."
+  },
+  {
+   "id": "a17-0619",
+   "hvor": "eu-dir-2004-35.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0620",
+   "hvor": "eu-dir-2004-35.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0621",
+   "hvor": "eu-dir-2004-35.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0623",
+   "hvor": "eu-dir-2004-35.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ordet 'fundet' om den konsoliderede version var en bemærkning om søgningen.",
+   "tredje_grund": "Ordet 'fundet' var en bemærkning om søgningen. Identifikatorerne er uændrede.",
+   "tredje_citat": "Access current version (26/06/2019)"
+  },
+  {
+   "id": "a17-1327",
+   "hvor": "lov-effektiv-energianvendelse.tidligere_navne[Lov om fremme af besparelser i energiforbruget]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1328",
+   "hvor": "lov-effektiv-energianvendelse.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1329",
+   "hvor": "lov-effektiv-energianvendelse.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1331",
+   "hvor": "lov-effektiv-energianvendelse.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at teksten opdateres ved lovændring; frekvensordet er erstattet af de viste datoer.",
+   "tredje_grund": "Ingen side siger, at teksten opdateres 'ved lovændring'. Siderne viser kun datoer, og de nye datoer stemmer.",
+   "tredje_citat": "A20240164730 2024-12-30 Lov om CO2-fangstaktiviteter i forsyningssektoren A20250046830 2025-05-14 Lov om Energiklagenævnet A20250073630 2025-06-20"
+  },
+  {
+   "id": "a17-2993",
+   "hvor": "kant lov-effektiv-energianvendelse|implementerer_EU|eu-dir-2023-1791",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1372",
+   "hvor": "lov-forvaltningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1373",
+   "hvor": "lov-forvaltningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1374",
+   "hvor": "lov-forvaltningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3103",
+   "hvor": "kant min-justits|ressortansvar|lov-forvaltningsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Justitsministeriet har ansvaret for forvaltningsloven.",
+   "begrundelse": "Beskrivelsen var kun en arbejdsnote ('faglig viden').",
+   "tredje_grund": "'faglig viden' var en arbejdsnote. Kanten holder; kun beskrivelsen er skiftet ud.",
+   "tredje_citat": "Forvaltningsretskontoret er blandet andet ansvarlig for: Forvaltningsloven. Offentlighedsloven."
+  },
+  {
+   "id": "a17-1470",
+   "hvor": "lov-miljoeskadeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1471",
+   "hvor": "lov-miljoeskadeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1472",
+   "hvor": "lov-miljoeskadeloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2618",
+   "hvor": "kant lov-miljoeskadeloven|henviser_til|lov-jordforureningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3005",
+   "hvor": "kant lov-miljoeskadeloven|implementerer_EU|eu-dir-2004-35",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1479",
+   "hvor": "lov-museumsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2881",
+   "hvor": "kant lov-museumsloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2882",
+   "hvor": "kant lov-museumsloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Klagebestemmelsen er museumslovens § 29 t (gældende LBK nr. 1017 af 07/07/2025). Kommunalbestyrelsens afgørelser efter kapitlet om bl.a. beskyttede sten- og jorddiger, herunder digedispensationer (§ 29 j, stk. 2), kan påklages til Miljø- og Fødevareklagenævnet. Kulturministerens dispensationer efter § 29 j, stk. 1, om fortidsminder kan også påklages dertil, dog ikke tilladelser til arkæologiske undersøgelser (§ 29 t, stk. 2). Klagen indgives digitalt til den myndighed, der traf afgørelsen, som videresender den, hvis den fastholder afgørelsen (§ 29 v). Søgsmålsfristen er 6 måneder (§ 29 x).",
+   "begrundelse": "Loven lader ikke ministeren bestemme, at visse afgørelser efter § 29 j kan påklages; § 29 t, stk. 2, giver selv klageadgang for dispensationer efter § 29 j, stk. 1.",
+   "tredje_grund": "Den gamle tekst var forkert om ministerens bemyndigelse. MEN den nye er for bred: klage gælder kun dispensationer fra § 29 e, stk. 1, 1. pkt., og § 29 g, stk. 1 og 2, ikke fra § 29 f. Ret før indlæsning.",
+   "tredje_citat": "Tilsvarende kan afgørelser efter § 29 j, stk. 1, påklages til Miljø- og Fødevareklagenævnet , som behandler sagen i afdelingen omhandlet af § 3, stk. 1, nr. 9, i lov om Miljø- og Fødevareklagenævnet, for så vidt angår dispensationer fra bestemmelserne i § 29 e, stk. 1, 1. pkt., og § 29 g, stk.1 og 2,"
+  },
+  {
+   "id": "a17-1487",
+   "hvor": "lov-offentlighedsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1488",
+   "hvor": "lov-offentlighedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1489",
+   "hvor": "lov-offentlighedsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1490",
+   "hvor": "lov-offentlighedsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at teksten opdateres ved ændringslove; frekvensordet er erstattet af de viste datoer.",
+   "tredje_grund": "Ingen side siger, at teksten opdateres ved ændringslove eller ny LBK. Siderne viser kun datoer, og de nye datoer stemmer.",
+   "tredje_citat": "A20240065530 2024-06-11 Lov om ændring af lov om offentlighed i forvaltningen"
+  },
+  {
+   "id": "a17-3104",
+   "hvor": "kant min-justits|ressortansvar|lov-offentlighedsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Justitsministeriet har ansvaret for offentlighedsloven.",
+   "begrundelse": "Beskrivelsen var en arbejdsnote om en udskrift af en ældre lovbekendtgørelse.",
+   "tredje_grund": "Den gamle beskrivelse var en note om en udskrift og viste ikke dagens ressort. Kanten holder på Justitsministeriets egen side.",
+   "tredje_citat": "Forvaltningsretskontoret er blandet andet ansvarlig for: Forvaltningsloven. Offentlighedsloven."
+  },
+  {
+   "id": "a17-1535",
+   "hvor": "lov-skovloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1536",
+   "hvor": "lov-skovloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1537",
+   "hvor": "lov-skovloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2925",
+   "hvor": "kant lov-skovloven|hjemmel_for|plan-natura2000-planer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3152",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-skovloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "haand": "beskrivelse: Styrelsen for Grøn Arealomlægning og Vandmiljø, som hører under Ministeriet for Natur og Dyrevelfærd (oprettet 3. juni 2026), administrerer skovloven.",
+   "begrundelse": "Siden siger, at ministeriet blev oprettet 3. juni 2026, ikke at det blev omdøbt. Historik uden kilde er taget ud.",
+   "tredje_grund": "Den gamle tekst holder; findernes begrundelse er forkert. BEK 514/2026 § 3 (kgl. res. 3. juni 2026) omdøbte ministeriet, og BEK 1005/2024 § 2 flyttede skove. LOV 695/2025 kom fra Grøn Trepart; L 160 ses i Retsinformations referenceliste. Indfør ikke 'oprettet 3. juni 2026'.",
+   "tredje_citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd. | § 2. Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder | sager vedrørende skove | Ministeriet for Grøn Trepart, j.nr. 2024-134"
+  },
+  {
+   "id": "a17-1547",
+   "hvor": "lov-udstykningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1548",
+   "hvor": "lov-udstykningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1549",
+   "hvor": "lov-udstykningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2927",
+   "hvor": "kant lov-udstykningsloven|hjemmel_for|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: BEK 601/2025 om udstykningskontrollen er udstedt i medfør af udstykningslovens §§ 29 og 47 a (LBK 53/2024). Før udstykning, matrikulering, arealoverførsel eller sammenlægning skal der for Geodatastyrelsen foreligge en erklæring fra kommunalbestyrelsen. Landinspektøren hører kommunen digitalt via udstykningskontrolskemaet på Ejendomsregistreringsportalen, og kommunen erklærer sig om forholdet til bl.a. planloven, naturbeskyttelsesloven, museumsloven, byggeloven og vejloven.",
+   "begrundelse": "Skovloven er ikke blandt de love, kommunens erklæring omfatter (§ 1); den hører under § 2. 'Matrikulær omlægning' hedder 'matrikulering' i bekendtgørelsen.",
+   "tredje_grund": "Skovloven står ikke i § 1's liste for kommunens erklæring, kun i § 2 (tilladelse fra anden myndighed). Bekendtgørelsen siger 'matrikulering', ikke 'matrikulær omlægning'.",
+   "tredje_citat": "§ 1. Før udstykning, matrikulering, arealoverførsel eller sammenlægning skal der for Geodatastyrelsen foreligge en erklæring fra kommunalbestyrelsen | anden myndighed end kommunalbestyrelsen eller Geodatastyrelsen meddeler tilladelse til en udstykning | 6) lov om skove,"
+  },
+  {
+   "id": "a17-2928",
+   "hvor": "kant lov-udstykningsloven|hjemmel_for|sty-geodatastyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Geodatastyrelsen er matrikelmyndighed (§ 10). Styrelsens afgørelser efter loven kan ikke påklages til anden administrativ myndighed (§ 12); dog kan dens beslutning om, at staten betaler omkostninger ved en skelforretning, påklages til ministeren (§ 40, stk. 2).",
+   "begrundelse": "Påstanden om ingen klage gælder ikke uden undtagelse: § 40, stk. 2, giver klage til ministeren.",
+   "tredje_grund": "Den generelle påstand om ingen administrativ klage modsiges for § 40, stk. 2 (statens betaling af skelforretning).",
+   "tredje_citat": "Stk. 2. Geodatastyrelsens beslutning kan påklages til klima-, energi- og forsyningsministeren."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Claims waiting for Retsinformation: none. Quotes not found: 0.\nWebSearch: 1 attempt, refused because the shared turn budget of 200 was already used up. No other search route was tried. The orchestrator should fix this before more batches run.\nWrong source in the batch/registry: https://www.retsinformation.dk/api/pdf/122592 is cited for the bygherrens pligter claims (a17-0105, 0106, 2738), but it is the repealed BEK 1416/2008, not BEK 117/2013.\nBEK 117/2013 and BEK 1138/2025 are marked Historic on Retsinformation but apply through 2026-12-31. They are replaced on 2027-01-01 by BEK 1003/2026 and BEK 1092/2026, so node status aktiv is correct today.\nft.dk and folketingstidende.dk returned 403, and I stopped trying both. L 211 and L 26 were read on Retsinformation instead.\nLeast sure: a17-2530 (the order does not name DMA; the link comes from DMA-hosted material and mst.dk). a17-3318 (issuer rests on the signature block/metadata). a17-0620 (binding shown through the transposition and addressee articles, not the word binding). a17-3152 (set to rettet because mndv.dk says the ministry was established 3 June 2026, not renamed; the 2024 transfer and L 160 history were removed as unsourced, so restore them if a source is found). a17-0105 (period start changed from 2008 to 2009-01-01, the commencement date).\nNot examined: LOV 1274 of 15/12/2026, which amends lov 1555/2023; it does not obviously affect any claim.\nNot run: populate.py apply. The registry was not changed.\naudit.py vis raises BrokenPipeError when piped to head (cosmetic).",
+  "judge": "By finder outcome: holder 47 of 47 baerer; rettet 15 of 15 baerer. No delvist, baerer-ikke or kunne-ikke entries, so 0 undersoegt \"nej\" and nothing lowered. No unnecessary corrections.\n\nNone of these lowers a verdict, but check them:\n1. The quoted Retsinformation pages mark BEK 117/2013 (bek-bygherrens-pligter) and BEK 1138/2025 (bek-energisyn) \"Historic\". The finder's noter say both apply until 31/12/2026, and nothing in the evidence I read shows that. Settle it before either is shown as in force or repealed.\n2. The opdatering corrections for lov-effektiv-energianvendelse and lov-offentlighedsloven put a list of past dates in \"frekvens\". The dates are shown, but they are not a frequency. \"ukendt\" would be the honest value.\n3. The four /pdf url values (restprodukter, udstykningskontrol, miljoeskadeloven, skovloven) rest on quotes from the HTML page. The evidence does not show that the /pdf address itself was fetched.\n4. bek-miljoetilsyn to kilde-dma: the order does not name DMA. The link rests on a tilsyn document on dma.mst.dk and an mst.dk page.\n\nNot checked: nothing beyond the findings and review files (no status file, registry or web), as instructed.",
+  "third": "Counts baerer/delvist/baerer_ikke are the judge's verdicts over all 62 claims. The third read covered the 15 'rettet' claims; there were no delvist or baerer-ikke.\n\nFix before apply:\n1. a17-3152 is restored. The finder's reason is false: BEK 514/2026 § 3 says the Grøn Trepart ministry was renamed to MNDV. Do not apply its haand or the new edge text ('oprettet 3. juni 2026'). The L 160 number rests only on a cached Retsinformation reference list, not on document text.\n2. a17-2882: the change stands against the old text, but the new text is too broad. § 29 t, stk. 2 allows appeal of § 29 j, stk. 1 dispensations only as to § 29 e, stk. 1, 1. pkt. and § 29 g, stk. 1 and 2, not § 29 f. Correct the wording in both the findings and haand.\n\nWeakest upheld: a17-0105 (2008 versus 2009-01-01 is only precision, since 2008 is the signature year) and a17-0423 (only a source attribution was removed).\n\nOutside my scope but urgent: BEK 1003/2026 § 26 repeals BEK 117/2013 from 2027-01-01. The bek-bygherrens-pligter claims that hold today (url, hjemmel, edges) will be stale in a week.\n\nNothing was fetched. Only the dom2 file and scratch files were written."
+ }
+}

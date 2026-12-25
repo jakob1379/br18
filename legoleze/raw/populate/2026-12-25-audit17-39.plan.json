@@ -1,0 +1,620 @@
+{
+ "batch": "39",
+ "plan": [
+  {
+   "id": "a17-0218",
+   "hvor": "bek-gasmateriel.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0219",
+   "hvor": "bek-gasmateriel.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen ender på /pdf og er kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-3374",
+   "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-gasmateriel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret beskrivelse på kanten (den gamle tekst bliver ellers stående).",
+   "begrundelse": "Beskrivelsen siger, at Sikkerhedsstyrelsen administrerer bekendtgørelsen. BEK 485/2026 ændrer overalt til Erhvervsstyrelsen og mangler i beskrivelsen. Udstedelsen i 2018 holder.",
+   "tredje_grund": "Rettelsen står: BEK 485/2026 (i kraft 30. maj 2026) erstatter overalt Sikkerhedsstyrelsen, så den gamle tekst \"administreret af Sikkerhedsstyrelsen\" er forkert. Udstedelsen i 2018 ses af underskriften i BEK 239/2018.",
+   "tredje_citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+  },
+  {
+   "id": "a17-0707",
+   "hvor": "eu-dir-2011-92.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0708",
+   "hvor": "eu-dir-2011-92.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0709",
+   "hvor": "eu-dir-2011-92.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Læst på EUR-Lex under dokumentets ELI-adresse, som viser dokument 32011L0092."
+  },
+  {
+   "id": "a17-0711",
+   "hvor": "eu-dir-2011-92.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "NIM-sidens adresse er ikke åbnet; EUR-Lex-siden har et punkt om national gennemførelse."
+  },
+  {
+   "id": "a17-0712",
+   "hvor": "eu-dir-2011-92.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0748",
+   "hvor": "eu-dir-2014-34.tidligere_navne[Direktiv 94/9/EF (afløst)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0749",
+   "hvor": "eu-dir-2014-34.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0750",
+   "hvor": "eu-dir-2014-34.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0751",
+   "hvor": "eu-dir-2014-34.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Selve /eng-adressen gav tom side. Kopien via ELI-adressen er EUR-Lex-siden, hvis kanoniske adresse er den påståede."
+  },
+  {
+   "id": "a17-0753",
+   "hvor": "eu-dir-2014-34.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0759",
+   "hvor": "eu-dir-2014-52.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "EUR-Lex ikke læst; to uafhængige kopier af direktivteksten."
+  },
+  {
+   "id": "a17-0760",
+   "hvor": "eu-dir-2014-52.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0761",
+   "hvor": "eu-dir-2014-52.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst, og ingen anden side på europa.eu viser den.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Adressen har ingen gemt kopi, og der er ikke hentet noget; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0763",
+   "hvor": "eu-dir-2014-52.identifikatorer",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "Berigtigelsen 32014L0052R(01) af 13/6/2014 er ikke efterset (sidedetalje). Sidetallet 1-18 fremgår af sidehovederne i EU-Tidende-kopien.",
+   "dommer_grund": "Rettelsen 32014L0052R(01) af 13/6/2014, og at den ikke vedrører engelsk, vises intet sted.",
+   "tredje_grund": "Ingen åbnet side nævner berigtigelsen 32014L0052R(01) af 13/6/2014 eller at den ikke vedrører engelsk; EUR-Lex-berigtigelsen er ikke gemt. Resten af værdien bæres.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2547",
+   "hvor": "kant eu-dir-2014-52|henviser_til|eu-dir-2011-92",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0764",
+   "hvor": "eu-dir-2014-53.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0765",
+   "hvor": "eu-dir-2014-53.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0766",
+   "hvor": "eu-dir-2014-53.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Læst på EUR-Lex under dokumentets ELI-adresse."
+  },
+  {
+   "id": "a17-0768",
+   "hvor": "eu-dir-2014-53.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Konsolideret udgave 28/12/2024 er forældet; EUR-Lex viser 30/05/2026 som gældende udgave.",
+   "tredje_grund": "Rettelsen står: siden viser 30/05/2026 som gældende konsoliderede udgave, ikke 28/12/2024.",
+   "tredje_citat": "In force: This act has been changed. Current consolidated version: 30/05/2026"
+  },
+  {
+   "id": "a17-0769",
+   "hvor": "eu-dir-2014-53.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Seneste konsolidering er 30/05/2026, ikke 28/12/2024. Ordet sjælden står ingen steder.",
+   "tredje_grund": "Rettelsen står: seneste udgave er 30/05/2026, og siden siger intet om, at opdatering er sjælden.",
+   "tredje_citat": "30/05/2026 All consolidated versions Hide consolidated versions 30/05/2026 28/12/2024 01/10/2023 27/12/2022 11/09/2018 11/06/2014"
+  },
+  {
+   "id": "a17-0828",
+   "hvor": "eu-dir-2023-2668.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0829",
+   "hvor": "eu-dir-2023-2668.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0830",
+   "hvor": "eu-dir-2023-2668.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Læst på EUR-Lex-siden for dokumentet under data.europa.eu; dens kanoniske adresse er ELI-adressen på eur-lex."
+  },
+  {
+   "id": "a17-0832",
+   "hvor": "eu-dir-2023-2668.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten rummer søgebemærkninger (eumonitor, lawplayer-URL). Fristen i 2029 gælder flere led, ikke én bestemmelse.",
+   "tredje_grund": "Rettelsen står: fristen i 2029 gælder flere led, ikke én bestemmelse, og søgebemærkningerne hører ikke til værdien.",
+   "tredje_citat": "necessary to comply with Article 1, point (6)(c) and (d) (as regards Article 7(7), second subparagraph, of Directive 2009/148/EC) and point (7) (as regards Article 8(2) and (3) of Directive 2009/148/EC) by 21 December 2029."
+  },
+  {
+   "id": "a17-2550",
+   "hvor": "kant eu-dir-2023-2668|henviser_til|eu-dir-2009-148",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0833",
+   "hvor": "eu-dir-2023-959.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side. Kun en privat fonds analyse siger, at ETS-direktivet og dets reformer bygger på art. 192, stk. 1.",
+   "dommer_grund": "Kun en privat fonds analyse; præamblen er ikke læst.",
+   "tredje_grund": "Kun én privat analyse nævner art. 192, stk. 1; ingen åbnet side viser præamblen til direktiv 2023/959.",
+   "tredje_citat": "The EU Emissions Trading Directive – and its reforms – have so far been based on Art. 192 par. 1 TFEU"
+  },
+  {
+   "id": "a17-0834",
+   "hvor": "eu-dir-2023-959.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0835",
+   "hvor": "eu-dir-2023-959.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Sidens kopi er tom (botværn), og ingen anden gemt side på adressen viser dokumentet; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0837",
+   "hvor": "eu-dir-2023-959.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "haand": "Fjern arbejdsbemærkningen »(iflg. sekundærkilde)« i eu-dir-2023-959.identifikatorer.",
+   "begrundelse": "CELEX, ELI og berigtigelser er ikke set på en læsbar side; EUR-Lex gav tom side, lawplayer 403, eumonitor er lukket. Dato, EUT L 130 s. 134 og de ændrede retsakter står i CO2-kvoteloven.",
+   "dommer_grund": "CELEX, ELI og berigtigelser er ikke set på en læsbar side.",
+   "tredje_grund": "Dato og ændret direktiv ses, men CELEX 32023L0959, ELI-adressen og berigtigelserne 22/3 og 19/12/2024 står på ingen åbnet side.",
+   "tredje_citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF"
+  },
+  {
+   "id": "a17-2551",
+   "hvor": "kant eu-dir-2023-959|henviser_til|eu-dir-2003-87",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0892",
+   "hvor": "eu-reg-2001-1049.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side, og ingen anden læst side nævner art. 255 for forordningen.",
+   "dommer_grund": "Intet belæg for art. 255, stk. 2.",
+   "tredje_grund": "Ingen åbnet side nævner art. 255 (søgt to gange); EUR-Lex-siden med præamblen er ikke gemt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0893",
+   "hvor": "eu-reg-2001-1049.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0894",
+   "hvor": "eu-reg-2001-1049.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Adressen har ingen gemt kopi, og der er ikke hentet noget; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0895",
+   "hvor": "eu-reg-2001-1049.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "haand": "Fjern arbejdsbemærkningen om aggregator i eu-reg-2001-1049.identifikatorer.",
+   "begrundelse": "CELEX og ELI er ikke set på en læsbar officiel side; EUR-Lex gav tom side. Dato og EFT L 145 s. 43 står i en fodnote hos Publications Office.",
+   "dommer_grund": "CELEX og ELI vises ikke i belægget.",
+   "tredje_grund": "Dato og EFT L 145 s. 43 ses, men CELEX, ELI, s. 43-48, afgørelse 2001/937/EF som gennemførelsesbestemmelser og ikrafttræden ifølge EUR-Lex vises ikke.",
+   "tredje_citat": "Europa-Parlamentets og Rådets forordning (EF) nr. 1049/2001 af 30. maj 2001 om aktindsigt i Europa-Parlamentets, Rådets og Kommissionens dokumenter ( EFT L 145 af 31.5.2001, s. 43 )"
+  },
+  {
+   "id": "a17-0896",
+   "hvor": "eu-reg-2001-1049.opdatering",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Status i kraft bygger på EUR-Lex, som gav tom side. Ældre henvisninger i andre retsakter viser ikke status i dag.",
+   "dommer_grund": "Intet belæg for, at forordningen er i kraft i dag.",
+   "tredje_grund": "Værdien tilskriver EUR-Lex status i kraft, men ingen EUR-Lex-side om forordningen er læst; en fodnote i en retsakt fra 2016 viser ikke status i dag.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0897",
+   "hvor": "eu-reg-2006-1907.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0898",
+   "hvor": "eu-reg-2006-1907.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0899",
+   "hvor": "eu-reg-2006-1907.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); den konsoliderede udgave 20260511 er ikke set nogen steder.",
+   "dommer_grund": "Den konsoliderede udgave og adressen er ikke set.",
+   "tredje_grund": "Sidens kopi er tom (botværn), og ingen anden gemt side på adressen viser dokumentet; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0900",
+   "hvor": "eu-reg-2006-1907.identifikatorer",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Bemærkningen om nyeste sete konsoliderede udgave er en søgenote og er taget ud. Betegnelsen R(01) for berigtigelsen er ikke efterset.",
+   "dommer_grund": "Berigtigelsesidentifikatoren 32006R1907R(01) vises ikke; kun corrigenda med EUT-henvisninger, og finderen har selv ikke efterset betegnelsen.",
+   "tredje_grund": "Fjernelsen af søgenoten om konsolideret udgave står. Siden viser berigtigelser med EUT-henvisning, men ingen åbnet side bruger betegnelsen 32006R1907R(01), som stadig står i den rettede værdi.",
+   "tredje_citat": "Corrigendum, OJ L 136, 29.5.2007, p. 3 (1907/2006)"
+  },
+  {
+   "id": "a17-2711",
+   "hvor": "kant eu-reg-2006-1907|hjemmel_for|eu-echa",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0938",
+   "hvor": "eu-reg-2016-426.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side, og gasbekendtgørelsen og Sikkerhedsstyrelsens side nævner ikke art. 114.",
+   "dommer_grund": "Intet belæg for TEUF art. 114.",
+   "tredje_grund": "Ingen åbnet side nævner art. 114 for forordning 2016/426; EUR-Lex-siderne er tomme eller ikke gemt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0939",
+   "hvor": "eu-reg-2016-426.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0940",
+   "hvor": "eu-reg-2016-426.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Sidens kopi er tom (botværn), og ingen anden gemt side på adressen viser dokumentet; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0942",
+   "hvor": "eu-reg-2016-426.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "haand": "Fjern arbejdsbemærkningen »(ifølge EUR-Lex-resuméet)« i eu-reg-2016-426.identifikatorer.",
+   "begrundelse": "ELI-adressen er ikke set på en læsbar side; EUR-Lex gav tom side. CELEX, dato, ophævelse og ændringen ved 2024/2748 står hos Retsinformation; anvendelsesdatoerne er ikke set for selve forordningen.",
+   "dommer_grund": "ELI-adressen og anvendelsesdatoerne vises ikke.",
+   "tredje_grund": "CELEX, dato og ophævelse ses, men ELI-adressen og forordningens anvendelsesdatoer 21/10/2016, 21/4/2018 og 29/5/2026 vises ikke (21. april 2018 på siden er bekendtgørelsens egen ikrafttræden).",
+   "tredje_citat": "Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof og om ophævelse af direktiv 2009/142/EF"
+  },
+  {
+   "id": "a17-0943",
+   "hvor": "eu-reg-2016-426.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ordet sjælden står ingen steder. Anvendelsesdatoen 29/5/2026 er ikke set (sidedetalje).",
+   "tredje_grund": "Rettelsen står: siden viser ændringen ved 2024/2748, men ingen åbnet side siger, at opdatering er sjælden. Anvendelsesdatoen 29/5/2026 i versionshistorikken ses ikke.",
+   "tredje_citat": "som ændret ved Europa-Parlamentets og Rådets forordning (EU) 2024/2748 af 9. oktober 2024"
+  },
+  {
+   "id": "a17-0949",
+   "hvor": "eu-reg-2019-1020.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Præamblen (art. 33 og 114) står kun på en privat sides kopi af EU-Tidende; EUR-Lex gav tom side, og legislation.gov.uk-adressen var tom.",
+   "dommer_grund": "Kun en privat sides kopi af EU-Tidende bærer art. 33 og 114.",
+   "tredje_grund": "Artiklerne står kun på en privat sides kopi af EU-Tidende; der er ikke et officielt eller et andet uafhængigt sted.",
+   "tredje_citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Articles 33 and 114 thereof"
+  },
+  {
+   "id": "a17-0950",
+   "hvor": "eu-reg-2019-1020.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0951",
+   "hvor": "eu-reg-2019-1020.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Sidens kopi er tom (botværn), og ingen anden gemt side på adressen viser dokumentet; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0953",
+   "hvor": "eu-reg-2019-1020.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om seneste sete konsolidering er en søgenote og er taget ud. Anvendelsesdatoerne er kun set i en privat sides kopi af EU-Tidende.",
+   "tredje_grund": "Kun søgenoten \"Seneste konsolidering set: 02019R1020-20240523\" er fjernet; ingen åbnet side viser den udgave, og EUR-Lex-siden med den er tom.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2560",
+   "hvor": "kant eu-reg-2019-1020|henviser_til|eu-reg-2011-305",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0969",
+   "hvor": "eu-reg-2023-138.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0970",
+   "hvor": "eu-reg-2023-138.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0971",
+   "hvor": "eu-reg-2023-138.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Læst på EUR-Lex under CELEX-adressen; dens kanoniske adresse er ELI-adressen."
+  },
+  {
+   "id": "a17-0972",
+   "hvor": "eu-reg-2023-138.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2710",
+   "hvor": "kant eu-dir-2019-1024|hjemmel_for|eu-reg-2023-138",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0978",
+   "hvor": "eu-reg-2024-1106.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side. De citerede ACER-sider, ACERs lovgrundlagsside og et rådsdokument nævner ikke art. 194.",
+   "dommer_grund": "Intet belæg for TEUF art. 194.",
+   "tredje_grund": "Ingen åbnet side nævner art. 194 for forordning 2024/1106; forekomsten af art. 194, stk. 2, gælder forordning 1227/2011.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0979",
+   "hvor": "eu-reg-2024-1106.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0980",
+   "hvor": "eu-reg-2024-1106.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst.",
+   "dommer_grund": "Adressen er ikke læst; intet belæg.",
+   "tredje_grund": "Adressen har ingen gemt kopi, og der er ikke hentet noget; intet belæg for, at adressen er dokumentets egen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0981",
+   "hvor": "eu-reg-2024-1106.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "CELEX 32024R1106 er ikke set på en læsbar side; EUR-Lex gav tom side. ELI, EUT-nummer og dato står i et rådsdokument.",
+   "dommer_grund": "CELEX 32024R1106 vises ikke i belægget.",
+   "tredje_grund": "EUT-nummer, ELI og dato ses, men CELEX 32024R1106 og betegnelsen OJ:L_202401106 står på ingen åbnet side.",
+   "tredje_citat": "EUT L, 2024/1106, 17.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1106/oj"
+  },
+  {
+   "id": "a17-2565",
+   "hvor": "kant eu-reg-2024-1106|henviser_til|eu-reg-2011-1227",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Outcome notes\n- All 17 kunne-ikke are EU acts whose decisive page is on EUR-Lex: 7 url, 5 hjemmel (2023/959, 1049/2001, 2016/426, 2019/1020, 2024/1106), 4 identifikatorer, 1 opdatering. They are not evidence that the claims are wrong. Rerun them when EUR-Lex answers.\n- 7 rettet: the gas order edge text (BEK 485/2026 replaces Sikkerhedsstyrelsen with Erhvervsstyrelsen throughout; the edge text needs a hand edit, see haand), 2014/53 identifikatorer and opdatering (consolidation is 30/05/2026, not 28/12/2024), 2023/2668, REACH and 2019/1020 identifikatorer (search remarks removed), GAR opdatering.\n- Least sure: a17-0751 (the /eng address itself gave an empty page; judged on a cached EUR-Lex copy fetched through data.europa.eu, whose canonical link is that address), a17-0759 (two non-primary copies: legislation.gov.uk and aglaw.psu.edu), a17-0763 (corrigendum R(01) not checked), a17-0943 (application date 29/5/2026 not seen).\n\nFetching\n- EUR-Lex gave 3 pages, then an empty page on both 2014/34 addresses. I made no more EUR-Lex requests. For 2014/34, 2023/2668 and 2023/138 I read copies that other agents had put in the shared cache between 04:37 and 04:47.\n- echa.europa.eu answered 403 and one lawplayer.com page answered 403. eumonitor.eu is discontinued.\n- WebSearch: the shared budget of 200 calls was already used up. My 4 calls ran no search, and I did not work around it. So 'no other official source' means: the batch addresses, the shared cache and the Retsinformation documents the registry points to.\n\nFix before more batches run\n1. populate.get stores an empty bot-check response as 'ok' for 7 days (0-byte .raw files). Every agent and the review then see 'tom side' and cannot retry. Empty responses should not be cached.\n2. RULES/task says a bot check ends the attempt for the site; the brief says try the other EUR-Lex or publications.europa.eu address once. State which applies.\n3. The WebSearch limit is shared by the whole turn, so later finders get none. Later batches should not rely on it, or the cap (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION) needs raising.\n\nOutside my batch, not checked further: the asbestos order behind bek-asbest (api/pdf/252542, BEK 1328/2025) is marked Historic from 2026-11-17 on Retsinformation.\n\nNothing in the registry was changed and populate.py apply was not run.",
+  "judge": "63 verdicts. By finder outcome: holder 39 = 38 baerer, 1 delvist; rettet 7 = 6 baerer, 1 delvist; kunne-ikke-kontrolleres 17 = 17 baerer-ikke, all undersoegt ja (0 nej). The finder lowered nothing with delvist or baerer-ikke, so 0 upheld and 0 restored.\n\nThe two delvist: (1) eu-dir-2014-52 identifikatorer: the correction 32014L0052R(01) of 13/6/2014, and that it does not concern the English version, appear in no evidence. (2) eu-reg-2006-1907 identifikatorer: the designation 32006R1907R(01) is not shown, and the finder's own begrundelse says it was not checked, yet the value was kept in a 'rettet'.\n\nJudgement calls I passed as baerer; tighten them if you want a stricter line:\n- bek-gasmateriel url ends in /pdf, but only the HTML ELI page was read.\n- eu-dir-2011-92 identifikatorer contains a NIM page address that no evidence shows.\n- Application dates in eu-reg-2019-1020 identifikatorer and eu-reg-2016-426 opdatering are not shown. The finder admits this; I treated them as side details.\n\nMost of the 17 unchecked claims rest on one obstacle: EUR-Lex returned an empty page for the finder, while other EUR-Lex pages in the same batch were read. Re-fetch those before treating the fields as unverifiable.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the verdicts over all 63 claims after the third reading (nothing restored). The 25 re-read entries are 7 'rettet', 1 judge-only 'delvist' (a17-0763) and 17 'kunne-ikke-kontrolleres'.\n\n1. The 17 'kunne-ikke-kontrolleres' are marked 'opretholdt' only because no saved page states them, not because anything shows them false. The brief says the judge's 'baerer-ikke' does not lower these, so do not downgrade their marks on this file. Most depend on EUR-Lex copies that are empty or were never saved. For those I had no page to open, and I fetched nothing.\n2. Two values that would be applied still carry unverified identifiers: 32006R1907R(01) (a17-0900, corrected value) and 32014L0052R(01) of 13/6/2014, including 'does not concern the English version' (a17-0763, finder said 'holder'). Remove them or lower the mark.\n3. The corrected value of a17-0943 keeps 'anvendelse fra 29/5/2026', which no page I searched shows.\n4. a17-3374: the old edge text stays in the registry unless it is corrected by hand, as the status file says.\n5. a17-0832: 'i kraft 20/12/2023' follows from the twentieth-day rule; the date itself is not in the quotes."
+ }
+}

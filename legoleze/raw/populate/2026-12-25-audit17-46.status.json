@@ -1,0 +1,427 @@
+[
+ {
+  "id": "a17-0013",
+  "hvor": "bek-affaldsvarmeprisloft.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "BEK 1479/2025 er stadig gældende: BEK 1131/2026 ophæver den først 1/1/2027 (§ 13), selv om Retsinformation markerer den historisk."
+ },
+ {
+  "id": "a17-0014",
+  "hvor": "bek-affaldsvarmeprisloft.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "BEK 1479/2025 er stadig gældende: BEK 1131/2026 ophæver den først 1/1/2027 (§ 13), selv om Retsinformation markerer den historisk."
+ },
+ {
+  "id": "a17-2686",
+  "hvor": "kant bek-affaldsvarmeprisloft|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "holder",
+  "begrundelse": "BEK 1479/2025 er stadig gældende: BEK 1131/2026 ophæver den først 1/1/2027 (§ 13), selv om Retsinformation markerer den historisk."
+ },
+ {
+  "id": "a17-2943",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|bek-affaldsvarmeprisloft",
+  "udfald": "holder",
+  "begrundelse": "BEK 1479/2025 er stadig gældende: BEK 1131/2026 ophæver den først 1/1/2027 (§ 13), selv om Retsinformation markerer den historisk."
+ },
+ {
+  "id": "a17-0062",
+  "hvor": "bek-bekaempelsesmidler.hjemmel",
+  "udfald": "rettet",
+  "haand": "Navnet på bek-bekaempelsesmidler nævner stadig BEK nr. 952 af 2025, mens url og identifikatorer peger på BEK nr. 1516 af 02/12/2025: ret navnet.",
+  "begrundelse": "Teksten var indledningen til BEK 952/2025, som er historisk. Gældende BEK 1516/2025 bygger på kemikalieloven LBK 1200/2025."
+ },
+ {
+  "id": "a17-0063",
+  "hvor": "bek-bekaempelsesmidler.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret mod gældende BEK 1516/2025; navnet nævner stadig 952."
+ },
+ {
+  "id": "a17-0064",
+  "hvor": "bek-bekaempelsesmidler.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen viser gældende BEK 1516/2025; navnet nævner stadig 952, se a17-0062."
+ },
+ {
+  "id": "a17-2507",
+  "hvor": "kant bek-bekaempelsesmidler|henviser_til|eu-reg-2012-528",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0156",
+  "hvor": "bek-eksisterende-elevatorer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0157",
+  "hvor": "bek-eksisterende-elevatorer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0158",
+  "hvor": "bek-eksisterende-elevatorer.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen på /pdf er kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-2739",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-eksisterende-elevatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0189",
+  "hvor": "bek-energinet-oekonomi.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om gasforsyningsloven er fjernet; indledningen nævner også § 54 i gasforsyningsloven og § 4, stk. 6, i lov nr. 2211/2020."
+ },
+ {
+  "id": "a17-0190",
+  "hvor": "bek-energinet-oekonomi.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0191",
+  "hvor": "bek-energinet-oekonomi.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2816",
+  "hvor": "kant lov-energinetloven|hjemmel_for|bek-energinet-oekonomi",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0196",
+  "hvor": "bek-faste-arbejdssteder.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2969",
+  "hvor": "kant bek-faste-arbejdssteder|implementerer_EU|eu-dir-1989-654",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen om præciseringen i 2001 er ikke belagt (eu.dk-bilaget kunne ikke hentes)."
+ },
+ {
+  "id": "a17-0342",
+  "hvor": "bek-projektbekendtgoerelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0343",
+  "hvor": "bek-projektbekendtgoerelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2531",
+  "hvor": "kant bek-projektbekendtgoerelsen|henviser_til|kilde-plandata",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2944",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|bek-projektbekendtgoerelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0425",
+  "hvor": "bek-unges-arbejde.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0426",
+  "hvor": "bek-unges-arbejde.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0427",
+  "hvor": "bek-unges-arbejde.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2985",
+  "hvor": "kant bek-unges-arbejde|implementerer_EU|eu-dir-1994-33",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0534",
+  "hvor": "eu-dir-1989-391.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen om, at artikel 118 A blev indsat ved Fællesakten, er ikke belagt."
+ },
+ {
+  "id": "a17-0535",
+  "hvor": "eu-dir-1989-391.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0536",
+  "hvor": "eu-dir-1989-391.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0538",
+  "hvor": "eu-dir-1989-391.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen om berigtigelsen i EFT L 275 af 5.10.1990 er ikke belagt."
+ },
+ {
+  "id": "a17-0539",
+  "hvor": "eu-dir-1989-654.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0540",
+  "hvor": "eu-dir-1989-654.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0541",
+  "hvor": "eu-dir-1989-654.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0542",
+  "hvor": "eu-dir-1989-654.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten \"sidetal ikke set\" er fjernet; EUR-Lex viser s. 1-12."
+ },
+ {
+  "id": "a17-0543",
+  "hvor": "eu-dir-1989-656.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "EUR-Lex gav tom side; art. 118 A er set på to uafhængige gengivelser af direktivet."
+ },
+ {
+  "id": "a17-0544",
+  "hvor": "eu-dir-1989-656.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0545",
+  "hvor": "eu-dir-1989-656.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botkontrol), og adressen står ikke som tekst på en anden officiel side."
+ },
+ {
+  "id": "a17-0546",
+  "hvor": "eu-dir-1989-656.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "om minimumsforskrifter for sikkerhed og sundhed i forbindelse med arbejdstagernes brug af personlige værnemidler under arbejdet, EF-Tidende 1989, nr. L 393, side 18, som ændret ved Europa-Parlamentets og Rådets direktiv 2007/30/EF"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Kommissionens direktiv (EU) 2019/1832 af 24. oktober 2019 om ændring af bilag I, II og III til Rådets direktiv 89/656/EØF"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Lovtidende A 2026-06-29 31989L0656"
+   },
+   {
+    "url": "https://eu.vlex.com/vid/843518166",
+    "citat": "ELI http://data.europa.eu/eli/dir/1989/656/oj"
+   },
+   {
+    "url": "https://eu.vlex.com/vid/843518166",
+    "citat": "Diario Oficial n° L 393 de 30/12/1989 p. 0018 - 0028"
+   }
+  ],
+  "mangler": "ELI-adressen på en officiel side; berigtigelsen i EFT L 59 af 6.3.1991; konsolideret version 20.11.2019",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/eli/dir/1989/656/oj",
+   "https://eur-lex.europa.eu/eli/dir/1989/656/2019-11-20/eng",
+   "https://osha.europa.eu/en/legislation/directives/workplaces-equipment-signs-personal-protective-equipment/osh-directives/4",
+   "https://www.retsinformation.dk/eli/lta/2026/612",
+   "https://lawplayer.com/eu/act/31989L0656",
+   "https://eu.vlex.com/vid/843518166"
+  ],
+  "begrundelse": "CELEX, EFT-henvisning og ændringer er vist. ELI ses kun som tekst på én ikke-officiel side; berigtigelse og konsolideret version ses ikke."
+ },
+ {
+  "id": "a17-0547",
+  "hvor": "eu-dir-1991-271.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet: \"svarer i dag til TEUF art. 192 – faglig viden\"; sammenhængen er ikke belagt."
+ },
+ {
+  "id": "a17-0548",
+  "hvor": "eu-dir-1991-271.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0549",
+  "hvor": "eu-dir-1991-271.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0551",
+  "hvor": "eu-dir-1991-271.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Gælder endnu: direktiv 2024/3019 ophæver 91/271 med virkning fra 1/8/2027."
+ },
+ {
+  "id": "a17-0552",
+  "hvor": "eu-dir-1992-43.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet: \"svarer i dag til TEUF art. 192 – faglig viden\"; sammenhængen er ikke belagt."
+ },
+ {
+  "id": "a17-0553",
+  "hvor": "eu-dir-1992-43.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0554",
+  "hvor": "eu-dir-1992-43.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0556",
+  "hvor": "eu-dir-1992-43.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "EUR-Lex viser ingen udgave 2023-09-21 blandt de konsoliderede; seneste er 14/07/2025. Arbejdsnoten om sprogversioner er fjernet."
+ },
+ {
+  "id": "a17-0557",
+  "hvor": "eu-dir-1992-57.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "EUR-Lex gav tom side; art. 118 A er set på to uafhængige gengivelser af direktivet."
+ },
+ {
+  "id": "a17-0558",
+  "hvor": "eu-dir-1992-57.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0559",
+  "hvor": "eu-dir-1992-57.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side på begge adresser (botkontrol); dokumentets egen side kunne ikke læses."
+ },
+ {
+  "id": "a17-0561",
+  "hvor": "eu-dir-1992-57.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2107",
+    "citat": "om minimumsforskrifter for sikkerhed og sundhed på midlertidige eller mobile byggepladser, EF-Tidende 1992, nr. L 245, side 6, som ændret ved Europa-Parlamentets og Rådets direktiv 2007/30/EF"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2107",
+    "citat": "Lovtidende A 2021-11-25 31992L0057"
+   },
+   {
+    "url": "https://lawplayer.com/eu/act/31992L0057",
+    "citat": "26.8.1992 EN Official Journal of the European Communities L 245/6"
+   },
+   {
+    "url": "https://osha.europa.eu/et/legislation/directives/15",
+    "citat": "is the eighth individual Directive within the meaning of Article 16 (1) of the OSH Framework Directive 89/391/EEC"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/eudr/1992/57",
+    "citat": "Substituted by Regulation (EU) 2019/1243 of the European Parliament and of the Council of 20 June 2019 adapting a number of legal acts"
+   }
+  ],
+  "mangler": "ELI-stien; forordning (EU) 2019/1243 på en officiel side; konsolideret udgave 26/7/2019",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/eli/dir/1992/57/oj",
+   "https://eur-lex.europa.eu/eli/dir/1992/57",
+   "https://osha.europa.eu/et/legislation/directives/15",
+   "https://www.retsinformation.dk/eli/lta/2021/2107",
+   "https://lawplayer.com/eu/act/31992L0057",
+   "https://www.legislation.gov.uk/eudr/1992/57"
+  ],
+  "begrundelse": "CELEX, EFT L 245, nr. 8 og direktiv 2007/30 er vist. ELI-stien ses ikke som tekst, og 2019/1243 kun på én ikke-officiel side."
+ },
+ {
+  "id": "a17-0562",
+  "hvor": "eu-dir-1994-33.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex og ft.dk kunne ikke læses. Kun én ikke-officiel gengivelse (legislation.gov.uk) viser art. 118 A og art. 15; OSHA nævner intet traktatgrundlag.",
+  "belaeg": [
+   {
+    "url": "https://www.legislation.gov.uk/eudr/1994/33/introduction/data.html",
+    "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 118a thereof,"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/eudr/1994/33/introduction/data.html",
+    "citat": "Article 15 of Council Directive 89/391/EEC of 12 June 1989 on the introduction of measures to encourage improvements in the safety and health of workers at work"
+   }
+  ]
+ },
+ {
+  "id": "a17-0563",
+  "hvor": "eu-dir-1994-33.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0564",
+  "hvor": "eu-dir-1994-33.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botkontrol); dokumentets egen side kunne ikke læses."
+ },
+ {
+  "id": "a17-0565",
+  "hvor": "eu-dir-1994-33.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+    "citat": "EF-Tidende 1994, nr. L 216, side 12, som senest ændret ved Europa-Parlamentets og Rådets direktiv 2014/27/EU af 26. februar 2014"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+    "citat": "Ungebekendtgørelsen Lovtidende A 2025-12-18 31994L0033"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Europa-Parlamentets og Rådets direktiv 2007/30/EF af 20. juni 2007 om ændring af Rådets direktiv 89/391/EØF, dets særdirektiver og Rådets direktiv 83/477/EØF, 91/383/EØF, 92/29/EØF og 94/33/EF"
+   }
+  ],
+  "mangler": "ELI-adressen; konsolideret version 26.7.2019",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/eli/dir/1994/33/oj/eng",
+   "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=celex%3A31994L0033",
+   "https://osha.europa.eu/en/legislation/directives/18",
+   "https://www.retsinformation.dk/eli/lta/2025/1713",
+   "https://www.legislation.gov.uk/eudr/1994/33/introduction/data.html"
+  ],
+  "begrundelse": "CELEX, EFT L 216 og ændringerne er vist. EUR-Lex gav tom side, så ELI og konsolideret version er ikke set."
+ },
+ {
+  "id": "a17-0744",
+  "hvor": "eu-dir-2014-33.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0745",
+  "hvor": "eu-dir-2014-33.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0747",
+  "hvor": "eu-dir-2014-33.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2263",
+  "hvor": "sty-vurderingsstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "BBR-datasæt og BBR-tilsyn er flyttet fra styrelsen 1/11/2026. BBR-meddelelse og \"vejledende\" for deklarationen er ikke belagt."
+ },
+ {
+  "id": "a17-2264",
+  "hvor": "sty-vurderingsstyrelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3166",
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|sty-vurderingsstyrelsen",
+  "udfald": "holder"
+ }
+]

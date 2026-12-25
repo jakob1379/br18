@@ -168,8 +168,8 @@ flowchart LR
     bek_byggevarer_cpr2024 -->|henviser_til| std_harmoniserede_standarder_cpr
     bek_certificering -->|henviser_til| std_ds_en_iso_iec_17024
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| bek_br18
-    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_almenboligloven
-    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byfornyelsesloven
+    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_almenboligloven
+    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_byfornyelsesloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
     bv_sbi_anvisninger -->|henviser_til| bek_br18
@@ -329,9 +329,6 @@ flowchart LR
     kommune_alle -->|udsteder| reg_byggesagsgebyr
     min_indenrigs_og_bolig -->|udsteder| bek_administration_private_udlejningsejendomme
     min_indenrigs_og_bolig -->|udsteder| bek_vedligeholdelsesplaner
-    min_social -->|udsteder| bek_almen_drift
-    min_social -->|udsteder| bek_almen_udlejning
-    min_social -->|udsteder| kilde_parallelsamfundslister
     naevn_byggeklageenheden -->|udsteder| kilde_bke_afgoerelser
     naevn_byggeklageenheden -->|udsteder| kilde_naevneneshus_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_bke_afgoerelser
@@ -341,7 +338,7 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering
     sty_social_og_boligstyrelsen -->|udsteder| bek_danak_byggevarer
     sty_social_og_boligstyrelsen -->|udsteder| kilde_bygningsreglementet_dk
-    sty_social_og_boligstyrelsen -->|udsteder| kilde_parallelsamfundslister
+    sty_social_og_boligstyrelsen -.->|udsteder| kilde_parallelsamfundslister
     sty_social_og_boligstyrelsen -->|udsteder| std_eurocodes
     sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_vejledninger
     sty_social_og_boligstyrelsen -->|udsteder| vejl_br18_brandvejledninger
@@ -445,6 +442,9 @@ flowchart LR
     lov_friplejeboligloven -->|hjemmel_for| bek_friplejeboligleverandoerer_certificering
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_friplejeboligleverandoerer_certificering
     lov_almenboligloven -.->|henviser_til| eu_dec_2025_2630
+    sty_social_og_boligstyrelsen -->|udsteder| bek_almen_drift
+    sty_social_og_boligstyrelsen -->|udsteder| bek_almen_udlejning
+    min_boern_aeldre_og_bolig -->|udsteder| kilde_parallelsamfundslister
 ```
 
 [← Overblik](oversigt.md)

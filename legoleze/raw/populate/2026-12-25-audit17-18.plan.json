@@ -1,0 +1,564 @@
+{
+ "batch": "18",
+ "plan": [
+  {
+   "id": "a17-0235",
+   "hvor": "bek-individuel-maaling.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten var en søgenote (ressort, sagsbehandler) og manglede hjemmelsparagrafferne. Indledningen nævner byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2.",
+   "tredje_grund": "Den gamle tekst var en søgenote uden paragraffer. Den nye svarer ordret til indledningen; BEK 1383/2020 gentager den, og BEK 1147/2025 ændrer kun fodnoten.",
+   "tredje_citat": "I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes:"
+  },
+  {
+   "id": "a17-0236",
+   "hvor": "bek-individuel-maaling.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0237",
+   "hvor": "bek-individuel-maaling.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2663",
+   "hvor": "kant vejl-individuel-maaling|henviser_til|bek-individuel-maaling",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2782",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-individuel-maaling",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 1291/2014 har ingen egen indledning med hjemmel i byggeloven; den er udstedt efter bemyndigelse og affatter indledningen til BEK 563/2014 på ny.",
+   "tredje_grund": "BEK 1291/2014 har ingen egen indledning med byggeloven; den ændrer indledningen i BEK 563/2014. Den nye tekst, der lægger hjemlen på 563 og nævner 1291 og 1383 som nyaffattelser, følger siderne.",
+   "tredje_citat": "I bekendtgørelse nr. 563 af 2. juni 2014 om individuel måling af el, gas, vand, varme og køling foretages efter bemyndigelse følgende ændringer: 1. Indledningen affattes således:"
+  },
+  {
+   "id": "a17-2973",
+   "hvor": "kant bek-individuel-maaling|implementerer_EU|eu-dir-2012-27",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Vejledningen til bekendtgørelsen angiver kun artikel 9 som formålet; artikel 10-11 ses ikke på en officiel side. Teknologisk Instituts oplæg fra 2014 siger også artikel 9. ft.dk-kilden svarede 403.",
+   "tredje_grund": "Artikel 10-11 står hverken i BEK 563/2014 eller vejledning 9880/2020; kun artikel 9 og 'dele af' direktivet. Siderne modsiger ikke 10-11, men viser dem ikke. ft.dk-bilaget er ikke læst.",
+   "tredje_citat": "Ændringerne har til formål at implementere energieffektiviseringsdirektivets artikel 9."
+  },
+  {
+   "id": "a17-2974",
+   "hvor": "kant bek-individuel-maaling|implementerer_EU|eu-dir-2023-1791",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0266",
+   "hvor": "bek-kontrol-risiko-stoerre-uheld.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0267",
+   "hvor": "bek-kontrol-risiko-stoerre-uheld.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3321",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-kontrol-risiko-stoerre-uheld",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0358",
+   "hvor": "bek-risiko.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0359",
+   "hvor": "bek-risiko.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2745",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-risiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2763",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-risiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2822",
+   "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|bek-risiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2867",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-risiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2982",
+   "hvor": "kant bek-risiko|implementerer_EU|eu-dir-2012-18",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 370/2016 er ophævet og afløst af BEK 600/2026 den 1. juli 2026. Miljøstyrelsens notat ligger på ft.dk, der svarede 403, og henvisningen er udeladt.",
+   "tredje_grund": "BEK 370/2016 er ophævet fra 1. juli 2026 (BEK 600/2026 § 14), så den gamle tekst gælder ikke i dag.",
+   "tredje_citat": "Stk. 2. Bekendtgørelse nr. 370 af 19. april 2016 om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer ophæves."
+  },
+  {
+   "id": "a17-3135",
+   "hvor": "kant min-miljoe|ressortansvar|bek-risiko",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Søgenote om udskriftsdato fjernet. Ressortet bygger nu på overførslen til miljøministeren i 2015 og navneskiftet ved den kongelige resolution af 3. juni 2026.",
+   "tredje_grund": "Rettelsen fjerner en søgenote: siden viser ikke 'udskrift 21/12/2025'. Ministerium og myndighed står på siden, og navneskiftet 3/6/2026 er belagt med den kongelige resolution.",
+   "tredje_citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer"
+  },
+  {
+   "id": "a17-3265",
+   "hvor": "kant min-miljoe|udsteder|bek-risiko",
+   "finder": "rettet",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "haand": "beskrivelse",
+   "begrundelse": "Søgenote om udskrift og tidligere ministerienavn fjernet.",
+   "dommer_grund": "Intet belæg. Teksten har stadig udskriftsnoten fra dec. 2025, som begrundelsen siger er fjernet.",
+   "tredje_grund": "Rettelsen står: 'udskrift dec. 2025' ses ikke. Sænk ikke kanten: dommerens 'intet belæg' skyldes, at to påstande deler nøgle; den nye tekst og dens fire citater står under a17-3357.",
+   "tredje_citat": "Nej Esben Lunde Larsen Michel Schilling Miljø- og Fødevareministeriet"
+  },
+  {
+   "id": "a17-3357",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|bek-risiko",
+   "finder": "rettet",
+   "dommer": null,
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant min-miljoe|udsteder|bek-risiko"
+   ],
+   "begrundelse": "Miljøstyrelsen står kun med journalnummer og som myndighed; bekendtgørelsen er underskrevet for Miljø- og Fødevareministeriet, som allerede har sin egen udsteder-kant.",
+   "tredje_grund": "Underskriverne og ministeriet er Miljø- og Fødevareministeriet; Miljøstyrelsen står kun med journalnummer og som myndighed, og det gør den ikke til udsteder. Kanten fra styrelsen fjernes.",
+   "tredje_citat": "Nej Esben Lunde Larsen Michel Schilling Miljø- og Fødevareministeriet"
+  },
+  {
+   "id": "a17-0371",
+   "hvor": "bek-selektiv-nedrivning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0372",
+   "hvor": "bek-selektiv-nedrivning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2868",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-selektiv-nedrivning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1158",
+   "hvor": "kilde-lovguiden.dokumenttyper",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Påstanden om sidens dokumenttyper kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det.",
+   "dommer_grund": "Kun lovguiden.dk, som ikke må hentes; intet belæg.",
+   "tredje_grund": "Udfaldet 'kunne ikke kontrolleres' står ved magt, men sænker ikke mærket: eneste kilde er lovguiden.dk, som ikke må hentes, og ingen officiel side i batchen viser sidens dokumenttyper.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1159",
+   "hvor": "kilde-lovguiden.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Påstanden om sidens adresse kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det.",
+   "dommer_grund": "Kun lovguiden.dk, som ikke må hentes; intet belæg.",
+   "tredje_grund": "Udfaldet 'kunne ikke kontrolleres' står ved magt, men sænker ikke mærket: eneste kilde er lovguiden.dk, som ikke må hentes, og ingen officiel side i batchen viser sidens adresse.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1160",
+   "hvor": "kilde-lovguiden.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Påstanden om sidens adresseformer kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det.",
+   "dommer_grund": "Kun lovguiden.dk, som ikke må hentes; intet belæg.",
+   "tredje_grund": "Udfaldet 'kunne ikke kontrolleres' står ved magt, men sænker ikke mærket: eneste kilde er lovguiden.dk, som ikke må hentes, og ingen officiel side i batchen viser sidens adresseformer.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2593",
+   "hvor": "kant kilde-lovguiden|henviser_til|kilde-bke-afgoerelser",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Påstanden om sidens gengivelse af afgørelser kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det.",
+   "dommer_grund": "Kun lovguiden.dk, som ikke må hentes; intet belæg.",
+   "tredje_grund": "Udfaldet 'kunne ikke kontrolleres' står ved magt, men sænker ikke mærket: eneste kilde er lovguiden.dk, som ikke må hentes, og ingen officiel side i batchen viser at Lovguiden gengiver Byggeklageenhedens afgørelser.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1467",
+   "hvor": "lov-miljoeoplysningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1468",
+   "hvor": "lov-miljoeoplysningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1469",
+   "hvor": "lov-miljoeoplysningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2616",
+   "hvor": "kant lov-miljoeoplysningsloven|henviser_til|lov-forvaltningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3004",
+   "hvor": "kant lov-miljoeoplysningsloven|implementerer_EU|eu-dir-2003-4",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2316",
+   "hvor": "vejl-administrative-forskrifter.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2317",
+   "hvor": "vejl-administrative-forskrifter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2318",
+   "hvor": "vejl-administrative-forskrifter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2320",
+   "hvor": "vejl-administrative-forskrifter.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2321",
+   "hvor": "vejl-administrative-forskrifter.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet sted står der ad hoc eller fast cyklus; kun udgavernes datoer ses. Søgenoten om udskrift er fjernet.",
+   "tredje_grund": "Ingen tekst siger 'ad hoc' eller 'ingen fast revisionscyklus'; kun udgaverne fra 1987 og 2021 ses.",
+   "tredje_citat": "Den nye udgave bygger på den seneste udgave af vejledningen fra 1987, men er på en lang række områder udbygget og revideret."
+  },
+  {
+   "id": "a17-2634",
+   "hvor": "kant vejl-administrative-forskrifter|henviser_til|kilde-lovtidende",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2635",
+   "hvor": "kant vejl-administrative-forskrifter|henviser_til|kilde-retsinformation",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2636",
+   "hvor": "kant vejl-administrative-forskrifter|henviser_til|lov-lovtidendeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3255",
+   "hvor": "kant min-justits|udsteder|vejl-administrative-forskrifter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2377",
+   "hvor": "vejl-individuel-maaling.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2378",
+   "hvor": "vejl-individuel-maaling.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2379",
+   "hvor": "vejl-individuel-maaling.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2381",
+   "hvor": "vejl-individuel-maaling.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3390",
+   "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-individuel-maaling",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2397",
+   "hvor": "vejl-lovkvalitet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ordene intern statslig står ikke på siden; resten er vist."
+  },
+  {
+   "id": "a17-2398",
+   "hvor": "vejl-lovkvalitet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2399",
+   "hvor": "vejl-lovkvalitet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2401",
+   "hvor": "vejl-lovkvalitet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger ad hoc eller ved behov; der er givet udgavernes datoer. Tilføjelsen om januar 2026 er fjernet.",
+   "tredje_grund": "Hverken 9539/2018 eller 9964/2023 siger 'ad hoc' eller 'ved behov' om nye udgaver; kun udgavernes datoer ses. 'Pr. januar 2026' står ikke på siden.",
+   "tredje_citat": "Den første vejledning, der udkom i 2000, blev revideret og opdateret i 2005."
+  },
+  {
+   "id": "a17-2668",
+   "hvor": "kant vejl-lovkvalitet|henviser_til|vejl-administrative-forskrifter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3257",
+   "hvor": "kant min-justits|udsteder|vejl-lovkvalitet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2403",
+   "hvor": "vejl-miljoeoplysningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2404",
+   "hvor": "vejl-miljoeoplysningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2669",
+   "hvor": "kant vejl-miljoeoplysningsloven|henviser_til|lov-miljoeoplysningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3361",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-miljoeoplysningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2421",
+   "hvor": "vejl-offentlighedsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2422",
+   "hvor": "vejl-offentlighedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2423",
+   "hvor": "vejl-offentlighedsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2425",
+   "hvor": "vejl-offentlighedsloven.opdatering",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "ft.dk svarede 403, så ministersvarene om en udskudt opdatering kunne ikke læses. Retsinformation viser kun, at vejledningen fra 2013 gælder.",
+   "dommer_grund": "ft.dk svarede 403; ministersvarene kunne ikke læses.",
+   "tredje_grund": "Udfaldet står ved magt, men sænker ikke mærket: VEJ 9847/2013 står som gældende, men viser hverken 'ad hoc', evalueringen i 2017 eller ministersvarene; ft.dk-svarene er ikke gemt (403).",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2674",
+   "hvor": "kant vejl-offentlighedsloven|henviser_til|lov-offentlighedsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3258",
+   "hvor": "kant min-justits|udsteder|vejl-offentlighedsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches:\n1. WebSearch: the 200-call budget is shared by all agents in the turn and is used up (my 4th call was refused; 3 ran). The brief's \"40 calls per batch\" is not true in practice. I did not work around it.\n2. ft.dk answered 403 on the first fetch (ft.dk/samling/20131/almdel/KEB/bilag/319/1380652.pdf). I fetched nothing more from ft.dk, and no ft.dk file in this batch was cached. Other batches that cite ft.dk will hit the same.\n3. Minor: audit.py vis prints a BrokenPipe traceback when piped to head.\n\nIntegrator hand work (in the status file, field haand): the text of 5 verificeret edges must be changed by hand (a17-2782, 2973, 2982, 3135, 3265), and the edge sty-miljoestyrelsen|udsteder|bek-risiko must be removed (a17-3357). Miljøstyrelsen appears on the order only with a journal number and as authority; the ministry's udsteder edge already exists.\n\nNot settled (5): the four lovguiden claims (a17-1158, 1159, 1160, 2593), since the site may not be fetched and I know of no official source (not searched); and a17-2425 (planned update of the offentlighed guide), which rests on ft.dk answers. I left it whole rather than lowering it or cutting the planned-update part.\n\nLeast sure:\n- a17-2973: changed \"artikel 9-11\" to \"herunder artikel 9\". The official guide names only article 9.\n- a17-3135: the ministry today is inferred from the 2015 transfer to the environment minister, the 3 June 2026 rename, and LBK 842/2026. No page names the risk order and Miljøministeriet together after June 2026, apart from Retsinformation's metadata field.\n- a17-2397: held, although the words \"intern statslig\" are not on the page.\n- a17-3361: the publisher line \"Vejledning fra Miljøstyrelsen\" comes from a copy on albertslund.dk, backed by Retsinformation's metadata.\n- The dokumenttyper \"vejledende\" claims for vejledninger rest on the Justice Ministry's general statement in VEJ 9594/2021, not on each guide.",
+  "judge": "62 verdicts, same order and same `hvor` as the review file. By finder outcome: holder 48 = 48 baerer. rettet 9 = 8 baerer and 1 baerer-ikke. kunne-ikke-kontrolleres 5 = 5 baerer-ikke, all undersoegt \"ja\" (lovguiden.dk must not be fetched; ft.dk answered 403), so none undersoegt \"nej\". The finder proposed no lowerings, so none were upheld or restored.\n\n1. a17-3265 (`kant min-miljoe|udsteder|bek-risiko`, hand-edited description) is the one real failure. It has no evidence at all. Its `paastand` still says \"står ved udskrift dec. 2025 under Miljø- og Ligestillingsministeriet\", although `begrundelse` says that note was removed. It may be the old text shown instead of the new one; I could not tell from the two files. The same `hvor` also appears as a17-3357, which is evidenced and carries. Check which description reaches the registry: use the a17-3357 text and drop this entry.\n\nMinor points that did not lower a verdict:\n- a17-2320 and a17-2381 store guidance numbers under the key `lovtidende`, but the source for a17-2320 says guidance documents are not published in Lovtidende. Check whether the key is only a schema convention.\n- a17-2397: \"Intern statslig\" is not stated literally in the evidence.\n- a17-3258: the issuer rests on Retsinformation's ministry and authority fields, not on a signature line.\n- The `/pdf` URL variants were not fetched; the evidence quotes the ELI page without `/pdf`.",
+  "third": "1) Do not lower the edge min-miljoe|udsteder|bek-risiko. a17-3265 and a17-3357 (ny_hvor) share that key. In review.json the a17-3265 entry has no quotes and shows the old text, which is why the judge said baerer-ikke. It is marked \"opretholdt\" only in the sense that the text correction stands. The new text and its quotes are in the findings file. `audit.py saml` will probably do the same wherever two claims share a key.\n2) The 5 \"kunne-ikke-kontrolleres\" claims (4 lovguiden, 1 vejl-offentlighedsloven.opdatering) are \"opretholdt\" as unverifiable. They are not lowerings and the mark should not move.\n3) How to read the counts: baerer, delvist and baerer_ikke are the final verdicts over all 62 review entries. These are the judge's verdicts with a17-3265 counted as baerer; the 48 \"holder\" claims were not re-read. lowerings_upheld counts all 14 entries read, of which 9 are corrections and 5 unverifiable.\n4) To check the corrections I also opened cached copies of pages quoted in the findings that the batch file does not list (e.g. BEK 600/2026, VEJ 9880/2020, VEJ 9539/2018). Nothing was fetched.\n5) a17-2973: articles 10-11 of 2012/27/EU are not shown, but no page contradicts them. The ft.dk attachment was never read."
+ }
+}

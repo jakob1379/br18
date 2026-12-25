@@ -1,0 +1,367 @@
+[
+ {
+  "id": "a17-1023",
+  "hvor": "fond-danak.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "'Siden 1991' ses ikke (fonden er fra 2002, ordningen fra 1973). Aftalen kan være EA's eller IAF's, ikke kun EA's. Henvisning til lex.dk fjernet."
+ },
+ {
+  "id": "a17-1024",
+  "hvor": "fond-danak.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at dokumenttyperne er bindende; kun at der træffes afgørelse."
+ },
+ {
+  "id": "a17-1025",
+  "hvor": "fond-danak.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1026",
+  "hvor": "fond-danak.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten 'API og bulkdownload er ikke set' er fjernet."
+ },
+ {
+  "id": "a17-1027",
+  "hvor": "fond-danak.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3169",
+  "hvor": "kant fond-danak|tilsyn|org-certificeringsorganer",
+  "udfald": "rettet",
+  "begrundelse": "DANAK fører tilsyn (BEK 1230 § 2, stk. 2), modsat teksten. Aftalen er EA's eller IAF's. Akkrediteringsdatoerne ses ikke og er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1083",
+  "hvor": "kilde-ds-webshop.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1084",
+  "hvor": "kilde-ds-webshop.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1085",
+  "hvor": "kilde-ds-webshop.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten er bragt i overensstemmelse med siderne om læserummet."
+ },
+ {
+  "id": "a17-1086",
+  "hvor": "kilde-ds-webshop.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Eksemplerne DS 383 og DS/EN 13967 er ikke set; mønstrene er vist med andre numre."
+ },
+ {
+  "id": "a17-3303",
+  "hvor": "kant std-dansk-standard|udsteder|kilde-ds-webshop",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2058",
+  "hvor": "std-dansk-standard.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Manglende indførelse i Lovtidende er kun set for BEK 1082 § 4."
+ },
+ {
+  "id": "a17-2059",
+  "hvor": "std-dansk-standard.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2060",
+  "hvor": "std-dansk-standard.adgang",
+  "udfald": "rettet",
+  "begrundelse": "DS' side siger én enhed pr. brugerlicens, ikke to. Antal previewsider er kun vist som 7-8."
+ },
+ {
+  "id": "a17-2061",
+  "hvor": "std-dansk-standard.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet DS/ISO/TS 32002:2022 er ikke set; mønsteret er vist med andre numre."
+ },
+ {
+  "id": "a17-3304",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-432",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3305",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-439",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3306",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-469",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3307",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-en-iso-iec-17024",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten '(faglig viden)' er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3308",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-hd-60364",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3309",
+  "hvor": "kant std-dansk-standard|udsteder|std-ds-standarder-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3310",
+  "hvor": "kant std-dansk-standard|udsteder|std-en-13501",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3311",
+  "hvor": "kant std-dansk-standard|udsteder|std-eurocodes",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2066",
+  "hvor": "std-ds-432.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2067",
+  "hvor": "std-ds-432.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden på webshop.ds.dk giver ingen læsbar tekst uden script, så adressen kan ikke bekræftes ud fra indholdet."
+ },
+ {
+  "id": "a17-2068",
+  "hvor": "std-ds-432.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2069",
+  "hvor": "std-ds-432.identifikatorer",
+  "udfald": "delvist",
+  "mangler": "Varenumrene M336306, M363520, M387100 og M231067, ændringen i pkt. 7.3.5 og tilbagetrækningen af 2009-, 2000- og 1994-udgaverne ses ikke",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://webshop.ds.dk/standard/M336306/ds-432-2020",
+   "https://webshop.ds.dk/standard/M231067/ds-432-2009",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/kloak-og-afloebspakken"
+  ],
+  "begrundelse": "Udgave og tillæg ses på ds.dk. Varenumre og tilbagetrækning står kun i webshoppen, som ikke giver læsbar tekst.",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+    "citat": "DS 432:2020/Till.2:2024 – Afløbsinstallationer"
+   },
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+    "citat": "DS 432:2020/Till.1:2022 – Afløbsinstallationer"
+   },
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2020/9/nye-regler-for-afloeb-ds-432-i-ny-version",
+    "citat": "DS 432 er senest revideret i 2009"
+   }
+  ]
+ },
+ {
+  "id": "a17-2070",
+  "hvor": "std-ds-432.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2086",
+  "hvor": "std-ds-en-iso-iec-17024.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2087",
+  "hvor": "std-ds-en-iso-iec-17024.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2088",
+  "hvor": "std-ds-en-iso-iec-17024.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten '(faglig viden)' er fjernet."
+ },
+ {
+  "id": "a17-2089",
+  "hvor": "std-ds-en-iso-iec-17024.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "CASCO-struktur og bilag B ses ikke (DANAK: samme indholdsmæssige struktur). EN-udgavens tilbagetrækning var tilskrevet forkert. Arbejdsnote fjernet."
+ },
+ {
+  "id": "a17-2090",
+  "hvor": "std-ds-hd-60364.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2091",
+  "hvor": "std-ds-hd-60364.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2092",
+  "hvor": "std-ds-hd-60364.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "DS' liste viser del 8-82:2025+A11:2025, ikke 8-2:2018."
+ },
+ {
+  "id": "a17-2097",
+  "hvor": "std-eurocodes.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2098",
+  "hvor": "std-eurocodes.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2099",
+  "hvor": "std-eurocodes.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2100",
+  "hvor": "std-eurocodes.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Siden viser annekser for Eurocode 0-9, ikke kun 0-7, og 1995-1-1 i udgaven DK NA:2024, ikke rev. 2019."
+ },
+ {
+  "id": "a17-2101",
+  "hvor": "std-eurocodes.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2102",
+  "hvor": "std-eurocodes.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten '(vilkår for genbrug ikke set)' er fjernet."
+ },
+ {
+  "id": "a17-2103",
+  "hvor": "std-eurocodes.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Arbejdets start i 2016 er ikke set på en kilde."
+ },
+ {
+  "id": "a17-3385",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|std-eurocodes",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2338",
+  "hvor": "vejl-br18-brandvejledninger.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "§ 490 står i kap. 27, som brandvejledningen også dækker. At vejledningerne ikke har egen hjemmel er ikke vist med citat."
+ },
+ {
+  "id": "a17-2339",
+  "hvor": "vejl-br18-brandvejledninger.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at vejledningerne eller svarene er vejledende. En qa.pdf om brand er ikke set, så filnavnet er fjernet."
+ },
+ {
+  "id": "a17-2340",
+  "hvor": "vejl-br18-brandvejledninger.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2341",
+  "hvor": "vejl-br18-brandvejledninger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoterne 'er set' og 'ikke set noget API eller RSS' er fjernet."
+ },
+ {
+  "id": "a17-2342",
+  "hvor": "vejl-br18-brandvejledninger.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Bilag 1 er erstattet af 1a og 1b; bilag 7, 11, 13, 15 og 16 manglede. Versionsnumre er 1.4 og 1.1, ikke 14 og 11. Ændringsmarkeringer ses ikke."
+ },
+ {
+  "id": "a17-2343",
+  "hvor": "vejl-br18-brandvejledninger.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2643",
+  "hvor": "kant vejl-br18-brandvejledninger|henviser_til|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2344",
+  "hvor": "vejl-br18-vejledninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om den ikke efterprøvede skorstensfejervejledning er fjernet; vejledningen findes og er revideret januar 2024."
+ },
+ {
+  "id": "a17-2345",
+  "hvor": "vejl-br18-vejledninger.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at vejledningerne eller svarene er vejledende."
+ },
+ {
+  "id": "a17-2346",
+  "hvor": "vejl-br18-vejledninger.url",
+  "udfald": "rettet",
+  "begrundelse": "Adressen gik til vandvejledningen alene, ikke til samlingen af vejledninger."
+ },
+ {
+  "id": "a17-2347",
+  "hvor": "vejl-br18-vejledninger.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2348",
+  "hvor": "vejl-br18-vejledninger.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2349",
+  "hvor": "vejl-br18-vejledninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten 'er set' er omskrevet."
+ },
+ {
+  "id": "a17-2645",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2646",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-certificering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2647",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|bek-skorstensfejer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2648",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|reg-byggesagsgebyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2649",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|std-ds-432",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2650",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|std-ds-standarder-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2651",
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|std-eurocodes",
+  "udfald": "holder"
+ }
+]

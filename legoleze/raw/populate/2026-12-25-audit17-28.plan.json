@@ -1,0 +1,611 @@
+{
+ "batch": "28",
+ "plan": [
+  {
+   "id": "a17-0262",
+   "hvor": "bek-konkurrenceankenaevnet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0263",
+   "hvor": "bek-konkurrenceankenaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0264",
+   "hvor": "bek-konkurrenceankenaevnet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2846",
+   "hvor": "kant lov-konkurrenceloven|hjemmel_for|bek-konkurrenceankenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0434",
+   "hvor": "bek-vandsektortilsynet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bekendtgørelsen og lovens § 10 handler om en afgift, ikke gebyrer.",
+   "tredje_grund": "Loven kalder det en afgift, ikke gebyrer; BEK 792/2024 § 1 siger det samme.",
+   "tredje_citat": "§ 10. Til dækning af udgifter forbundet med Vandsektortilsynets drift og opgavevaretagelse betaler vandselskaberne årligt en afgift."
+  },
+  {
+   "id": "a17-0435",
+   "hvor": "bek-vandsektortilsynet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0436",
+   "hvor": "bek-vandsektortilsynet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2708",
+   "hvor": "kant bek-vandsektortilsynet|hjemmel_for|tilsyn-vandsektortilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Efter § 10 opkræves en afgift, ikke et gebyr.",
+   "tredje_grund": "Bekendtgørelsen regulerer en afgift, ikke gebyropkrævning.",
+   "tredje_citat": "regler om betaling og opkrævning af afgift efter lovens § 10."
+  },
+  {
+   "id": "a17-2941",
+   "hvor": "kant lov-vandsektorloven|hjemmel_for|bek-vandsektortilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2444",
+   "hvor": "kilde-danish-law-mcp.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2445",
+   "hvor": "kilde-danish-law-mcp.dokumenttyper",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2446",
+   "hvor": "kilde-danish-law-mcp.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2447",
+   "hvor": "kilde-danish-law-mcp.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2448",
+   "hvor": "kilde-danish-law-mcp.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2449",
+   "hvor": "kilde-danish-law-mcp.licens",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2450",
+   "hvor": "kilde-danish-law-mcp.opdatering",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-3397",
+   "hvor": "kant kilde-danish-law-mcp|henviser_til|kilde-retsinformation",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Claimet hviler på et arkiv på GitHub, som ikke må hentes, og søgekvoten var opbrugt, så ingen anden side om projektet er åbnet.",
+   "dommer_grund": "Intet belæg: GitHub-arkivet må ikke hentes, og ingen anden side om projektet er åbnet.",
+   "tredje_grund": "Intet belæg: github.com må ikke hentes, der er ingen cachet kopi, og ingen anden side i cachen nævner projektet. Ikke modsagt; bør ikke sænke mærket alene af den grund.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1282",
+   "hvor": "lov-betalingsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1284",
+   "hvor": "lov-betalingsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3112",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-betalingsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten om side og tidspunkt er fjernet, og ministeriet er nævnt.",
+   "tredje_grund": "Redaktionel: 'ca. juni 2026' står ikke på siden og er en arbejdsnote. Relationen er uændret og vist.",
+   "tredje_citat": "Klima-, Energi og Forsyningsministeriet, og herunder Energistyrelsen, har ansvaret for den økonomiske regulering af vandselskaber, regler om takster og betalingsvilkår."
+  },
+  {
+   "id": "a17-1424",
+   "hvor": "lov-konkurrenceloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1425",
+   "hvor": "lov-konkurrenceloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1426",
+   "hvor": "lov-konkurrenceloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2848",
+   "hvor": "kant lov-konkurrenceloven|hjemmel_for|sty-konkurrence-og-forbrugerstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2488",
+   "hvor": "lov-lov-om-betalinger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1559",
+   "hvor": "lov-vandsektorloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1560",
+   "hvor": "lov-vandsektorloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1561",
+   "hvor": "lov-vandsektorloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2942",
+   "hvor": "kant lov-vandsektorloven|hjemmel_for|tilsyn-vandsektortilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten 'senest fundne' er fjernet; LBK 265/2025 er ifølge Retsinformation den gældende.",
+   "tredje_grund": "Redaktionel: 'Senest fundne' er en arbejdsnote. LBK 265/2025 står som Valid i Retsinformations metadata.",
+   "tredje_citat": "Bekendtgørelse af lov om vandsektorens organisering og økonomiske forhold (vandsektorloven)"
+  },
+  {
+   "id": "a17-3121",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-vandsektorloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1793",
+   "hvor": "naevn-konkurrenceankenaevnet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Fra 1/1/2027 udpeger direktøren for Nævnenes Hus medlemmerne (BEK 1115/2026); i dag gælder ministeren."
+  },
+  {
+   "id": "a17-1794",
+   "hvor": "naevn-konkurrenceankenaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen åbnet side siger, at kendelserne er bindende. Eksemplerne fra lovguiden og BDO er erstattet af dem, kfst.dk viser.",
+   "tredje_grund": "Ingen side siger bindende; kun 'endelig', og lovens § 20 siger det heller ikke. Aalborg Kloak, Vejle Spildevand og BIOFOS ses ikke som kendelser på nogen officiel side i cachen.",
+   "tredje_citat": "Hvis ankenævnets afgørelse ikke indbringes for domstolene, er den endelig."
+  },
+  {
+   "id": "a17-1795",
+   "hvor": "naevn-konkurrenceankenaevnet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoterne 'er set' og 'ikke set' om en portal er fjernet.",
+   "tredje_grund": "Fjernelsen af 'er set'/'ikke set' står. Nævnenes Hus' side henviser endda til nævnets tidligere afgørelser, så portalnoten var tvivlsom.",
+   "tredje_citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+  },
+  {
+   "id": "a17-1796",
+   "hvor": "naevn-konkurrenceankenaevnet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'kendelser set' er erstattet af de datoer, kfst.dk viser; ingen side siger 'løbende'.",
+   "tredje_grund": "Ingen officiel side i cachen viser kendelser fra september 2025, maj eller juni 2026, og ingen siger 'løbende'.",
+   "tredje_citat": "10. november 2026 Konkurrenceankenævnet blåstempler metode i sag om HOFOR Vand Herlev"
+  },
+  {
+   "id": "a17-3031",
+   "hvor": "kant naevn-konkurrenceankenaevnet|klageinstans|sty-konkurrence-og-forbrugerstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3032",
+   "hvor": "kant naevn-konkurrenceankenaevnet|klageinstans|tilsyn-vandsektortilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "De tre nævnte kendelser (Aalborg Kloak, Vejle Spildevand, BIOFOS) er eksempler, som ikke er set på en officiel side."
+  },
+  {
+   "id": "a17-2018",
+   "hvor": "raad-konkurrenceraadet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 399/2021 er afløst af BEK 791/2026 (1/10/2026). Klagefristen står i § 20, stk. 2, ikke stk. 1. Perioden er 'op til' 4 år.",
+   "tredje_grund": "BEK 399/2021 er ophævet fra 1/10/2026. LBK 1150/2024: klagefristen står i § 20, stk. 2, og § 14, stk. 3, siger 'op til 4 år'.",
+   "tredje_citat": "Bekendtgørelse nr. 399 af 11. marts 2021 om forretningsorden for Konkurrencerådet ophæves."
+  },
+  {
+   "id": "a17-2019",
+   "hvor": "raad-konkurrenceraadet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at beretningen er vejledende.",
+   "tredje_grund": "Siden viser beretningen, men hverken den eller loven siger, at den er vejledende.",
+   "tredje_citat": "Læs Konkurrencerådets beretning 2026 (pdf)"
+  },
+  {
+   "id": "a17-2021",
+   "hvor": "raad-konkurrenceraadet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Arbejdsnoten om API og RSS er fjernet; at afgørelserne er PDF under kfst.dk/media, er ikke vist.",
+   "tredje_grund": "Rådsafgørelser udgives faktisk som PDF under kfst.dk/media/<id>/ (adressen er https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf, allerede i registret). Sætningen om API/RSS er en arbejdsnote og skal fortsat ud.",
+   "tredje_citat": "Konkurrencerå dsafgørelse den 28. februar 2024 Norlys’ erhvervelse af Telia Company AB’s danske aktiviteter"
+  },
+  {
+   "id": "a17-2022",
+   "hvor": "raad-konkurrenceraadet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Beretningen er ikke altid udgivet i juni: den seneste, forsiden viser, er fra januar 2026.",
+   "tredje_grund": "Beretningen udkommer ikke altid i juni; den seneste er fra januar 2026.",
+   "tredje_citat": "Konkurrencerådets beretning januar 2026"
+  },
+  {
+   "id": "a17-2847",
+   "hvor": "kant lov-konkurrenceloven|hjemmel_for|raad-konkurrenceraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2184",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "LBK 463/2026 er historisk og afløst af LBK 1410/2026. Arbejdsnoten om, at retsgrundlaget ikke er fundet, er fjernet.",
+   "tredje_grund": "LBK 463/2026 står som Historic (2026-12-18) og er afløst af LBK 1410/2026. Noten om ikke fundet retsgrundlag er en arbejdsnote.",
+   "tredje_citat": "§ 145 a. Konkurrencerådet har det overordnede ansvar for Konkurrence- og Forbrugerstyrelsens administration efter denne lov"
+  },
+  {
+   "id": "a17-2185",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at styrelsens analyser og rapporter er vejledende.",
+   "tredje_grund": "Analyser nævnes, men ingen side siger, at analyser eller rapporter er vejledende.",
+   "tredje_citat": "som udgiver analyser, vejledninger og træffer afgørelser i henhold til konkurrenceloven"
+  },
+  {
+   "id": "a17-2186",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2187",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om API og RSS er fjernet.",
+   "tredje_grund": "Redaktionel: 'API og RSS er ikke set' er en arbejdsnote. Resten er uændret.",
+   "tredje_citat": "Herudover kan du bl.a. finde vejledning om konkurrencereglerne, analyser og redegørelser samt spørgsmål og svar om konkurrencereglerne."
+  },
+  {
+   "id": "a17-2188",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "CVR-nummeret, der stod som ikke fundet, står i årsrapporten.",
+   "tredje_grund": "'CVR-nummer ikke fundet' er forkert; nummeret står i årsrapporten.",
+   "tredje_citat": "Konkurrence- og Forbrugerstyrelsen (CVR- nr. 10 29 48 19)"
+  },
+  {
+   "id": "a17-2189",
+   "hvor": "sty-konkurrence-og-forbrugerstyrelsen.opdatering",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Dannelsen i 2010 ved fusion af Konkurrencestyrelsen og Forbrugerstyrelsen, beslutningen af 24/9/2025 og at afgørelser og nyheder publiceres 'løbende'",
+   "begrundelse": "Publikationerne og overtagelsen 1/10/2025 ses. Fusionen i 2010, beslutningen 24/9/2025 og 'løbende' ses ikke på kfst.dk, i årsrapporten eller planen.",
+   "dommer_grund": "Frekvensordet 'løbende', fusionen i 2010 og beslutningen 24/9/2025 er ikke vist.",
+   "tredje_grund": "Kun overtagelsen 1/10/2025 ses. Fusionen i 2010, beslutningen 24/9/2025 og at afgørelser og nyheder publiceres 'løbende' står ikke på nogen kfst-side i cachen.",
+   "tredje_citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+  },
+  {
+   "id": "a17-2309",
+   "hvor": "tilsyn-vandsektortilsynet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'senest fundne' er fjernet, og 'gebyr' er rettet til afgift.",
+   "tredje_grund": "'Gebyropkrævningen' er forkert (afgift), og 'senest fundne' er en arbejdsnote.",
+   "tredje_citat": "betaler vandselskaberne årligt en afgift."
+  },
+  {
+   "id": "a17-2310",
+   "hvor": "tilsyn-vandsektortilsynet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at beretning, arbejdsplan eller vejledninger er vejledende; revisorinstruksen fastsætter minimumsarbejder for revisor.",
+   "tredje_grund": "Hverken BEK 792/2024, årsberetningerne eller de to kfst-vejledninger kalder beretning, arbejdsplan eller vejledninger vejledende.",
+   "tredje_citat": "§ 3. Vandsektortilsynet offentliggør inden årets udgang arbejdsplanen for det kommende kalenderår"
+  },
+  {
+   "id": "a17-2311",
+   "hvor": "tilsyn-vandsektortilsynet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2313",
+   "hvor": "tilsyn-vandsektortilsynet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten om, hvordan nummeret var kontrolleret, og at lovteksten ikke var set, er erstattet; teksten viser omdøbningen.",
+   "tredje_grund": "Den gamle note ('teksten er ikke set', 'kun sandsynligt') er forkert; lovteksten viser omdøbningen.",
+   "tredje_citat": "Overalt i loven ændres »Forsyningssekretariatet« til: »Vandsektortilsynet«"
+  },
+  {
+   "id": "a17-2314",
+   "hvor": "tilsyn-vandsektortilsynet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Løbende' er ikke vist; kilden siger årlige afgørelser. Datoerne 11/4/2025 og juni 2026 er ikke vist.",
+   "tredje_grund": "'Løbende' og datoen 11/4 (kun 'April 2025') ses ikke. MEN '2025-beretningen juni 2026' var sand og bør sættes ind igen i den nye tekst (kilde https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf).",
+   "tredje_citat": "Årsberetning for Vandsektortilsynet 2025 Juni 2026"
+  },
+  {
+   "id": "a17-2315",
+   "hvor": "tilsyn-vandsektortilsynet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3098",
+   "hvor": "kant min-erhverv|ressortansvar|tilsyn-vandsektortilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 er ikke selv vist; tilhørsforholdet ses i dag."
+  },
+  {
+   "id": "a17-2413",
+   "hvor": "vejl-nationale-interesser.tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "At navnet blev brugt til og med 2017-udgaven",
+   "begrundelse": "Det gamle og det nye navn ses i planloven. At netop 2017-udgaven bar det gamle navn, ses ikke; Allerøds kopi og Folketingets bilag kunne ikke hentes.",
+   "dommer_grund": "Lovteksten viser betegnelsen, men ikke at oversigten bar navnet til og med 2017-udgaven.",
+   "tredje_grund": "Lovene viser begge betegnelser, men ingen side viser en 2017-udgave med det gamle navn; den viste 2018-udgave hedder 'nationale interesser'.",
+   "tredje_citat": "Udgivet af Erhvervsstyrelsen, marts 2018"
+  },
+  {
+   "id": "a17-2414",
+   "hvor": "vejl-nationale-interesser.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Nu for byer og landdistrikter' siger mere end kilderne: titlen er lovens, ikke vist som den nuværende ministers.",
+   "tredje_grund": "Titlen er lovens ordlyd; ingen side viser en nuværende minister med den titel ('nu'). Lov 203/2025 ændrer § 29, ikke § 2 a.",
+   "tredje_citat": "§ 2 a. Ministeren for byer og landdistrikter offentliggør hvert fjerde år en oversigt over nationale interesser"
+  },
+  {
+   "id": "a17-2415",
+   "hvor": "vejl-nationale-interesser.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Hverken oversigten eller styrelsens side siger, at den er vejledende.",
+   "tredje_grund": "Hverken oversigten eller styrelsens side kalder den vejledende.",
+   "tredje_citat": "Oversigten er ikke udtømmende for indholdet af de nationale interesser"
+  },
+  {
+   "id": "a17-2416",
+   "hvor": "vejl-nationale-interesser.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2417",
+   "hvor": "vejl-nationale-interesser.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2672",
+   "hvor": "kant vejl-nationale-interesser|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3369",
+   "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|vejl-nationale-interesser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "FOR THE ORCHESTRATOR\n1. WebSearch is used up for the whole turn (limit 200, shared by all agents). Both of my calls were refused, so later batches cannot search although the brief allows 40 each. I did not work around it.\n2. All 8 kilde-danish-law-mcp claims are kunne-ikke-kontrolleres. The only source is a github.com repository, which the brief forbids, and no search was available. Any batch with such claims will end the same way without a rule or a user decision.\n3. Dead links (404) cited by the registry: kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025.pdf (several Vandsektortilsynet claims) and kfst.dk/media/jtgn4uy5/sagsprocesvejledning_2021_final-a.pdf. Not reachable (status \"ukendt\", not retried): ft.dk L121 and the ULØ bilag, folketingstidende.dk L116, kommuneplan.alleroed.dk.\n4. The shared Retsinformation lock is heavily queued: one run of a few calls passed the 600 s command timeout and finished about 20 minutes later.\n\nHAND WORK (haand = beskrivelse on edges the tool will not change): a17-2708, a17-3112, a17-2942.\n\nLAW CHANGES FOUND\n- BEK 1115/2026: from 2027-01-01 Nævnenes Hus, not the minister, appoints Konkurrenceankenævnet's members. It is noted in the findings \"noter\" and not stated as current law.\n- BEK 399/2021 (Konkurrencerådet's rules of procedure) was replaced by BEK 791/2026.\n- LBK 463/2026 (lov om betalinger) is historic; LBK 1410/2026 replaces it.\n\nLEAST SURE\n- a17-1794, a17-2019, a17-2310 and a17-2415 (also part of a17-2185) set \"bindende\" to \"ukendt\" only because no opened page says binding or guiding. Konkurrenceankenævnet's kendelser are very likely binding.\n- a17-2185 keeps \"vejledning = vejledende\" on the wording \"Vejledningen giver information om\", which is weak.\n- a17-2414 drops \"nu for byer og landdistrikter\": the Planning Act uses that title, but I saw nothing on the current minister's title.\n- a17-0434 and related: \"gebyr\" changed to \"afgift\", which is the word in § 10.\n- a17-3032 is \"holder\" although its three named rulings are not seen on any official page (side detail).\n- a17-2189 (2010 merger, 24/9/2025 decision, \"løbende\") and a17-2413 (the 2017 edition carried the old name) are delvist, forslag sandsynlig.\n\nNOT DONE: no registry change, no apply, no commit. git status failed in the sandbox (git-lfs not found), so I did not confirm the tree through git.",
+  "judge": "By finder outcome: holder 30 baerer; rettet 21 baerer; delvist 2 delvist; kunne-ikke-kontrolleres 8 baerer-ikke. undersoegt \"nej\": 0. No claim lowered wrongly; no unnecessary corrections.\n\nPassed as baerer on the core, but carrying unsupported details worth fixing:\n(1) kant naevn-konkurrenceankenaevnet|klageinstans|tilsyn-vandsektortilsynet: the examples \"Kendelser fra 2025-2026: Aalborg Kloak, Vejle Spildevand og BIOFOS\" appear in no evidence. The finder removed the same examples from the node's dokumenttyper because they came from lovguiden and BDO, but kept them on the edge as \"holder\".\n(2) raad-konkurrenceraadet.hjemmel (rettet): the new date \"BEK nr. 791 af 25/03/2026\" is shown nowhere. It also looks doubtful, since the context shows Lovtidende dated 2026-09-17 and BEK 688 is dated 2026-08-13. Check it before writing it into the registry.\n\nJudgement call: the 8 danish-law-mcp entries got undersoegt \"ja\" because \"the GitHub archive must not be fetched\" counts as blocked. The begrundelse has no Regel: key and no other source was searched (search quota used up), so a stricter reading would send them back.\n\nNot checked: no pages fetched; verdicts rest only on the two files.",
+  "third": "31 claims read a third time. baerer/delvist/baerer_ikke are the judge's verdicts over all 61 claims; the third reading does not change them.\n\n1) Restored, a17-2021 (raad-konkurrenceraadet.adgang): the finder dropped a true statement. Konkurrencerådet decisions are published as PDF under kfst.dk/media (https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf, already in the registry). Restore only that; the API/RSS working note stays removed, so do not restore the old text whole.\n\n2) a17-2314 is upheld but needs a hand edit: '2025-beretningen juni 2026' was true and was removed. It stands in https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf ('Juni 2026'). The finder cited the address without '-a', which has no cached copy.\n\n3) The 8 danish-law-mcp claims (a17-2444 to 2450, a17-3397) are 'opretholdt' only in the sense that nothing readable shows them. They are unverified, not contradicted (finder: kunne-ikke-kontrolleres), and should not be lowered on the judge's 'baerer-ikke' alone.\n\n4) Several upheld 'rettet' cases only remove working notes (e.g. a17-2942, 2187, 3112). They are not lowerings, so do not count them as errors found in the registry.\n\nNot checked: nothing was fetched and github.com was not opened. 'Not found' means not found in the local cache."
+ }
+}

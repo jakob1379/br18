@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 38 · kanter: 57
+Noder: 37 · kanter: 56
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,6 @@ flowchart LR
     naevn_valgbestyrelser["Valgbestyrelser (kommunal- og regionalvalg)"]:::klage
     naevn_valgnaevnet["Valgnævnet"]:::klage
     min_indenrigs_og_bolig["Indenrigs- og Boligministeriet (nedlagt)"]:::nedlagt
-    org_statsforvaltningen["Statsforvaltningen (nedlagt)"]:::nedlagt
     bek_kommunernes_loenningsnaevn["Bekendtgørelse om Kommunernes Lønningsnævn"]:::retsakt
     bek_valgnaevnet_forretningsorden["Bekendtgørelse om forretningsorden for Valgnævnet"]:::retsakt
     lov_europaparlamentsvalgloven["Europa-Parlamentsvalgloven (bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet)"]:::retsakt
@@ -60,7 +59,6 @@ flowchart LR
     lov_regionsloven -->|hjemmel_for| sty_ankestyrelsen
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_kommunestyrelsesloven
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_regionsloven
-    min_oekonomi_og_indenrigs -->|ressortansvar| org_statsforvaltningen
     min_oekonomi_og_indenrigs -->|tilsyn| kommune_alle
     min_oekonomi_og_indenrigs -->|tilsyn| region_alle
     min_oekonomi_og_indenrigs -->|tilsyn| sty_ankestyrelsen

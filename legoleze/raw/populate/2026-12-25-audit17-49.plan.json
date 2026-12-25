@@ -1,0 +1,193 @@
+{
+ "batch": "49",
+ "plan": [
+  {
+   "id": "a17-0195",
+   "hvor": "bek-ens-opgaver.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "BEK 244/2026 står som historisk fra 18/12/2026, men gælder til 1/1/2027, hvor BEK 1439/2026 (§ 21) ophæver den."
+  },
+  {
+   "id": "a17-2476",
+   "hvor": "bek-forretningsorden-disciplinaernaevn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2496",
+   "hvor": "bek-forretningsorden-flygtningenaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2480",
+   "hvor": "bek-forretningsorden-psykiatriske-ankenaevn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2479",
+   "hvor": "bek-forretningsorden-psykiatriske-patientklagenaevn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2495",
+   "hvor": "bek-forretningsorden-udlaendingenaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2484",
+   "hvor": "bek-ikke-autoriserede-persongrupper-disciplinaernaevn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2466",
+   "hvor": "bek-landsskatteretten-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0289",
+   "hvor": "bek-matrikel.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2469",
+   "hvor": "bek-motorankenaevn-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0308",
+   "hvor": "bek-offentliggoerelse-arbejdsmiljoe.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen på /pdf er kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-2483",
+   "hvor": "bek-patientklager-screening-af-klager.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2467",
+   "hvor": "bek-skatteankenaevn-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2463",
+   "hvor": "bek-skatteankestyrelsen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2464",
+   "hvor": "bek-skatteankestyrelsen-visse-klager.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "BEK 967/2023 står som historisk fra 1/12/2026, men gælder til 1/1/2027, hvor BEK 1094/2026 (§ 2) ophæver den."
+  },
+  {
+   "id": "a17-2465",
+   "hvor": "bek-skatteraadet-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Retsinformations tekst har kun dokumentets stamdata; status Valid."
+  },
+  {
+   "id": "a17-2481",
+   "hvor": "bek-vedtaegter-patienterstatningen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2468",
+   "hvor": "bek-vurderingsankenaevn-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1122",
+   "hvor": "kilde-fbb.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "FBB's egen side siger ca. 355.000 vurderede bygninger, ikke 360.000, og nævner ikke SAVE for dem. Ingen set kilde bærer 'blandet'; sat til ukendt. KL-pdf og Randers-dagsorden kunne ikke hentes.",
+   "tredje_grund": "Siden viser ca. 355.000, ikke 360.000, nævner ikke SAVE og siger intet om, hvorvidt indholdet er bindende. Forbehold: FBB-siden vedligeholdes ikke længere, så tallet kan være gammelt.",
+   "tredje_citat": "Foreløbig har ca. 355.000 bygninger fået vurderet deres bevaringsværdi."
+  },
+  {
+   "id": "a17-1145",
+   "hvor": "kilde-huslejenaevn-dk.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1175",
+   "hvor": "kilde-ministerialtidende.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2472",
+   "hvor": "lov-autorisation-sundhedspersoner.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Claims waiting for Retsinformation: 0.\n\nWebSearch: the limit of 200 calls per turn, shared by all agents, was already used up. I tried 2 calls, neither ran, and I did not work around it. The brief still promises 40 per batch, so tell later batches, or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION.\n\nLeast sure:\n1. a17-1122 (kilde-fbb, the one 'rettet'). FBB's own page says about 355,000 assessed buildings, not 360,000, and does not call them SAVE-assessed. I set 'bindende' to 'ukendt' because no page I opened supports 'blandet'; listed buildings are clearly regulated, so a reviewer could argue for it. That page says it is no longer maintained (node status is 'nedlagt'). The KL PDF and the Randers agenda could not be fetched.\n2. a17-1175 (Ministerialtidende). That 2008-2012 are still available rests only on an undated EU Publications Office page, which the value itself names. ministerialtidende.dk is an empty shell.\n\nFor the integrator:\n- BEK 244/2026 (bek-ens-opgaver) and BEK 967/2023 are marked Historic but stay in force until 1 January 2027, when BEK 1439/2026 § 21 and BEK 1094/2026 § 2 repeal them. Both claims are 'holder' today. Node names and addresses need updating on 1 January.\n- BEK 1035/2005 (Skatterådet) has only metadata in the text copy; status is Valid.\n\nTool quirks:\n- audit.py vis prints the JSON source for cms.huslejenaevn.dk with \\uXXXX escapes, so quotes there must avoid Danish letters.\n- The review output labels the 'loven træder i kraft' quote from LOV 1245/2012 as § 6, although the text is § 5, stk. 1. No claim depends on it.",
+  "judge": "By finder outcome: holder 21 baerer, rettet 1 baerer (kilde-fbb). No delvist, baerer-ikke or kunne-ikke-kontrolleres entries, so no lowerings and 0 undersoegt=nej. No claim fails, but follow up on these: (1) bek-skatteankestyrelsen-visse-klager (lta/2023/967) is marked Historic in the evidence. Its type claim passes only because the brief says Historic is no reason to lower a claim that does not say it is in force. Check the registry for a successor and a historic flag. (2) kilde-fbb: the source page says it is no longer maintained and points to kulturarv.slks.dk, so the count of ca. 355,000 may be stale. (3) Several contexts show no Valid/Historic status (e.g. Energistyrelsen 2026/244, the two psychiatric boards, matrikel, lov 2024/1008), so current validity was not established; the claims only assert type and binding. Not checked: any page beyond the review file.",
+  "third": "Only one claim was lowered or changed (a17-1122, kilde-fbb.dokumenttyper), and only that one was re-read; the baerer count is the judge's verdicts. The change stands, but it rests on a page that says it is no longer maintained, so ca. 355.000 may be an old figure. The two sources the registry cites (KL pdf, Randers agenda) have no cached copy and were not fetched, so the old 360.000 and SAVE wording was not tested against them."
+ }
+}

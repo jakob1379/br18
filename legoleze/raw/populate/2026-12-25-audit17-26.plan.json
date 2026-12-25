@@ -1,0 +1,562 @@
+{
+ "batch": "26",
+ "plan": [
+  {
+   "id": "a17-0032",
+   "hvor": "bek-arbejdets-udfoerelse.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0033",
+   "hvor": "bek-arbejdets-udfoerelse.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0034",
+   "hvor": "bek-arbejdets-udfoerelse.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2735",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-arbejdets-udfoerelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3315",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-arbejdets-udfoerelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0036",
+   "hvor": "bek-asbest.tidligere_navne[BEK nr. 744 af 18/06/2024 (ophævet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Startmåneden 2024-06 er udstedelsesmåneden; ikrafttrædelsesdatoen for BEK 744 er ikke set."
+  },
+  {
+   "id": "a17-0037",
+   "hvor": "bek-asbest.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Hjemmelslisten var ufuldstændig og havde arbejdsnoter og henvisning til Lovguiden; nu hele indledningen. BEK 1328 gælder til 1/1/2027.",
+   "tredje_grund": "Indledningen har også § 20, stk. 2, § 35, stk. 1, § 39, § 40, § 41, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57 og § 63; den gamle tekst udelod dem med '…' og bar arbejdsnoter. 'nu Erhvervsstyrelsen' står ikke i BEK 1328, som i § 7 siger Sikkerhedsstyrelsen. BEK 1328 er mærket Historic, men ophæves først 1/1/2027.",
+   "tredje_citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 41, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-0038",
+   "hvor": "bek-asbest.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0039",
+   "hvor": "bek-asbest.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2736",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-asbest",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde en forkortet hjemmelsliste med udeladelsestegn og en arbejdsnote.",
+   "tredje_grund": "Den gamle beskrivelse var en forkortet hjemmelsliste med '…' og noten 'listen er kun delvist set'. Den nye gengiver indledningen fuldt ud.",
+   "tredje_citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 41, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-2956",
+   "hvor": "kant bek-asbest|implementerer_EU|eu-dir-2009-148",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2957",
+   "hvor": "kant bek-asbest|implementerer_EU|eu-dir-2023-2668",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Parentesen om direktivets frist 21/12/2025 har intet citat (EUR-Lex gav tom side); ikrafttrædelsen 21/12/2025 er vist."
+  },
+  {
+   "id": "a17-3316",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-asbest",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0253",
+   "hvor": "bek-klagenaevn-sagsbehandlingslofter.tidligere_navne[BEK nr. 346 af 03/04/2025 om mål for sagsbehandlingstid i klagenævnene (tidligere version)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0254",
+   "hvor": "bek-klagenaevn-sagsbehandlingslofter.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Paragrafferne for Planklagenævnet og Energiklagenævnet manglede, og teksten havde en arbejdsnote.",
+   "tredje_grund": "Indledningen til BEK 1555 nævner de paragraffer, den gamle tekst kaldte 'ikke set'. LOV 640/2024 viser, at § 22, stk. 2, og § 9, stk. 2, blev indsat dér.",
+   "tredje_citat": "§ 9, stk. 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet, som ændret ved lov nr. 640 af 11. juni 2024, og § 12, stk. 3, i lov nr. 468 af 14. maj 2025 om Energiklagenævnet, fastsættes:"
+  },
+  {
+   "id": "a17-2857",
+   "hvor": "kant lov-mfkn-loven|hjemmel_for|bek-klagenaevn-sagsbehandlingslofter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3247",
+   "hvor": "kant min-erhverv|udsteder|bek-klagenaevn-sagsbehandlingslofter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0322",
+   "hvor": "bek-pkn-forretningsorden.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0324",
+   "hvor": "bek-pkn-forretningsorden.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2894",
+   "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-pkn-forretningsorden",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3248",
+   "hvor": "kant min-erhverv|udsteder|bek-pkn-forretningsorden",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0326",
+   "hvor": "bek-pkn-gebyr.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0327",
+   "hvor": "bek-pkn-gebyr.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0328",
+   "hvor": "bek-pkn-gebyr.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2895",
+   "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-pkn-gebyr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3249",
+   "hvor": "kant min-erhverv|udsteder|bek-pkn-gebyr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0428",
+   "hvor": "bek-vandindvinding.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0429",
+   "hvor": "bek-vandindvinding.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0430",
+   "hvor": "bek-vandindvinding.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2931",
+   "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-vandindvinding",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3267",
+   "hvor": "kant min-miljoe-og-ligestilling|udsteder|bek-vandindvinding",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1161",
+   "hvor": "kilde-lovtidende.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1162",
+   "hvor": "kilde-lovtidende.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1163",
+   "hvor": "kilde-lovtidende.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1164",
+   "hvor": "kilde-lovtidende.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ikke fundne genbrugsvilkår er fjernet.",
+   "tredje_grund": "Den juridiske tekst er uændret og båret. Kun arbejdsnoten om ikke fundne genbrugsvilkår er fjernet; ingen side bærer den. LBK 1093 har en ændringslov af 15/12/2026, som ikke er åbnet.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1165",
+   "hvor": "kilde-lovtidende.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Frekvensen står som alle hverdage. Lovtidende kundgør også lovbekendtgørelser, så 'ikke konsoliderede' var for bredt.",
+   "tredje_grund": "'ikke konsoliderede' er for bredt: Lovtidende kundgør også lovbekendtgørelser. BEK 1395/2007 § 2 siger 'alle hverdage' (Valid; teksten nævner stadig ministerialtidende.dk).",
+   "tredje_citat": "There is no systematic consolidation of legislation. However, the legal gazette publishes primary legislation in its original form (i.e. amending acts separately) as well as in an official ‘restatement’ (published in the form of a Lovbekendtgørelse )"
+  },
+  {
+   "id": "a17-2594",
+   "hvor": "kant kilde-lovtidende|henviser_til|kilde-retsinformation",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovtidendes egne PDF-filer nævner ikke Retsinformation; navnet står i bekendtgørelsen om Lovtidende i elektronisk form."
+  },
+  {
+   "id": "a17-1383",
+   "hvor": "lov-gasforsyningsloven.tidligere_navne[Lov om naturgasforsyning (naturgasforsyningsloven)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode",
+   "begrundelse": "Navneskiftet trådte i kraft 1/7/2021 (LOV 923, § 1, nr. 1), ikke ved LOV 1594/2022; arbejdsnoten om Lovguiden er fjernet.",
+   "tredje_grund": "LOV 923 § 10, stk. 2, sætter § 1, nr. 1 (titlen) i kraft 1/7/2021. Den gamle periode '–2021/2022' og koblingen til LOV 1594/2022 efter Lovguiden har intet belæg.",
+   "tredje_citat": "Stk. 2. § 1, nr. 1-12, 14, 15 og 17,"
+  },
+  {
+   "id": "a17-1384",
+   "hvor": "lov-gasforsyningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1385",
+   "hvor": "lov-gasforsyningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1449",
+   "hvor": "lov-lovtidendeloven.tidligere_navne[Lov om udgivelsen af en Lovtidende og en Ministerialtidende]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1451",
+   "hvor": "lov-lovtidendeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1452",
+   "hvor": "lov-lovtidendeloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2855",
+   "hvor": "kant lov-lovtidendeloven|hjemmel_for|kilde-lovtidende",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1507",
+   "hvor": "lov-planklagenaevnsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1508",
+   "hvor": "lov-planklagenaevnsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1510",
+   "hvor": "lov-planklagenaevnsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'ad hoc' har intet belæg; nu ændringsårene. LTA 2023/417 er en ændringslov. Arbejdsnoten om manglende lovbekendtgørelse er fjernet.",
+   "tredje_grund": "Ingen side siger 'ad hoc'. Metadata for LOV 1658 viser netop tre ændringer (25/4/2023, 28/12/2023, 11/6/2024). Noten 'En LBK er ikke fundet' er en arbejdsnote.",
+   "tredje_citat": "§ 2 I lov nr. 1658 af 20. december 2016 om Planklagenævnet, som ændret ved § 2 i lov nr. 417 af 25. april 2023 og § 8 i lov nr. 1790 af 28. december 2023, foretages følgende ændringer:"
+  },
+  {
+   "id": "a17-2896",
+   "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|naevn-planklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1630",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.tidligere_navne[Uddannelses- og Forskningsministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1631",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1632",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Et lovforslag er ikke bindende; typen 'lovforslag/lov' er delt i to.",
+   "tredje_grund": "Siden viser lovforslag som forslag; intet siger, at et lovforslag er bindende. Den sammenlagte type 'lovforslag/lov: bindende' kan ikke stå.",
+   "tredje_citat": "Lovforslaget har bl.a. til formål at tilvejebringe hjemmel til"
+  },
+  {
+   "id": "a17-1633",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om PDF, API og RSS er fjernet. Viderestillingen fra ufm.dk kunne ikke ses (ufm.dk afbrød forbindelsen).",
+   "tredje_grund": "Værdien HTML er uændret. Den gamle note havde 'PDF, API og RSS er ikke set', og ingen gemt side viser viderestilling fra ufm.dk.",
+   "tredje_citat": "Pressemeddelelser 2026 2026"
+  },
+  {
+   "id": "a17-1634",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.identifikatorer",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Sidedetaljer uden citat: partibogstavet (M), at fudm.dk er brugt 'fra okt. 2026', og finanslovens § 19.",
+   "dommer_grund": "Intet citat eller kontekst viser finanslovens § 19 med det gamle navn, en identifikator i værdien; heller ikke at fudm.dk gælder fra oktober 2026.",
+   "tredje_grund": "Kernen er vist: sammenlægningen, ministeren udnævnt 3/6/2026 (fudm.dk/ministeriet/ministeren), domænerne fudm.dk og ufm.dk (presse@ufm.dk). Kun sidedetaljer mangler citat: finanslovens § 19, 'fra okt. 2026' og '(M)'. De bør skæres væk eller få en kilde.",
+   "tredje_citat": "§ 4. Digitaliseringsministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Uddannelses- og Forskningsministeriet. § 5. Betegnelsen for Uddannelses- og Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+  },
+  {
+   "id": "a17-1635",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoter og en vurdering af øvrigt webindhold uden belæg er fjernet.",
+   "tredje_grund": "Ingen gemt side viser vilkår for øvrigt indhold på ufm.dk/fudm.dk; den gamle tekst sagde selv 'ikke undersøgt'.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1636",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'løbende' og 'flere gange om måneden' har intet citat; nu sidens datoer. Seneste er 17/12, ikke 5/10.",
+   "tredje_grund": "'senest set 5/10/2026' er en forældet arbejdsnote. Men finderens 'løbende har intet citat' er forkert: fudm.dk/ministeriet/kommunikation/om-fudmdk skriver 'De nævnte oplysninger vil løbende blive ajourført' (herunder aktuelle nyheder). Frekvensen bør være 'løbende', ikke en datoliste.",
+   "tredje_citat": "Regeringen afsætter 79 millioner kroner til at klæde undervisere bedre på til at bruge AI Publiceret 17. december 2026"
+  },
+  {
+   "id": "a17-1637",
+   "hvor": "min-forskning-uddannelse-og-digitalisering.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1689",
+   "hvor": "min-miljoe-og-ligestilling.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1690",
+   "hvor": "min-miljoe-og-ligestilling.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1691",
+   "hvor": "min-miljoe-og-ligestilling.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1692",
+   "hvor": "min-miljoe-og-ligestilling.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Feltet var tomt, selv om det var markeret verificeret.",
+   "tredje_grund": "Det gamle felt var tomt. Årsrapporten 2025 giver CVR-nummeret, og kgl. resolution af 3/6/2026 giver navneskiftet til Miljøministeriet.",
+   "tredje_citat": "Miljø- og Ligestillingsministeriets departement, CVR nr. 12854358"
+  },
+  {
+   "id": "a17-1693",
+   "hvor": "min-miljoe-og-ligestilling.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om øvrige webvilkår er fjernet.",
+   "tredje_grund": "Den juridiske tekst er uændret. Kun arbejdsnoten 'Øvrige webvilkår er ikke fundet' er fjernet.",
+   "tredje_citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+  },
+  {
+   "id": "a17-1985",
+   "hvor": "plan-vandforsyningsplan.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1986",
+   "hvor": "plan-vandforsyningsplan.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n1. WebSearch: the limit of 200 calls per turn, shared by all agents, is used up. My one call was refused, so 0 searches ran. Later batches cannot count on the brief's 40 calls.\n2. a17-1692 (min-miljoe-og-ligestilling.identifikatorer) had no value at all, only sources, yet was marked verificeret. I marked it rettet and added the CVR number. Similar empty claims may sit in other batches.\n3. ufm.dk drops the TLS connection, both through populate.py and curl. fudm.dk works.\n4. 'git status' outside the devshell fails in MAIN because git-lfs is missing. I did not rerun it, and I ran no git command that changes anything.\n5. Registry issues outside my claims: the name of bek-klagenaevn-sagsbehandlingslofter still says 'præcis titel ikke set' (real title is in the findings' noter). retsinformation.dk/api/pdf/248919 is amending act LOV 341/2025, not the gas supply act, but is cited on lov-gasforsyningsloven.hjemmel and .dokumenttyper.\n\nEdits in status 'haand' that need a person or the integrator: the edge text for lov-arbejdsmiljoeloven -> bek-asbest, and the period of the former name on lov-gasforsyningsloven (title change took effect 1/7/2021).\n\nLeast sure:\n- a17-2594 (henviser_til): holder, although Lovtidende's own PDFs do not name Retsinformation. The naming is in BEK 1395/2007 on Lovtidende.\n- a17-1634: holder, but the party letter (M), the 'fra okt. 2026' for fudm.dk and finance act § 19 have no quote.\n- a17-2957: the directive's 21/12/2025 deadline has no quote (EUR-Lex returned an empty page).\n- a17-1632: I split 'lovforslag/lov' into two types, with lovforslag as 'ukendt'.\n- a17-1636 and a17-1510: the frequency wording is now a list of observed dates.\n\nAsbestos: Retsinformation shows BEK 1328/2025 as historic, but BEK 1002/2026 takes effect only on 1/1/2027, so I treated 1328 as current law.\n\nNot checked: whether later acts changed LBK 1149 §§ 14 and 14 a beyond a text scan of the amending sections.",
+  "judge": "Finder outcomes: 50 holder, 13 rettet, 0 lowerings or uncheckable, so no undersoegt fields. Delvist: min-forskning-uddannelse-og-digitalisering.identifikatorer; no evidence for finanslov § 19 under the old name, nor for fudm.dk from October 2026. Judgement calls passed as baerer: (1) kilde-lovtidende->kilde-retsinformation number scheme has one example of its own (244795); the further examples (248919, 252542) come from other entries with different URLs, so a stricter reading gives delvist. (2) The '/pdf' url values were never fetched; only the ELI page without '/pdf' is shown. Also: BEK 1328/2025 (asbestos) is already marked 'Historisk' on Retsinformation, though BEK 1002/2026 repeals it only from 2027-01-01; no claim judged here states it wrongly.",
+  "third": "Counts are the end state of the 63 claims after the third reading (the judge had 62 baerer, 1 delvist). The 13 upheld are all the finder's \"rettet\"; several only strip working notes and leave the substance unchanged.\n\nAct on these before applying:\n1. a17-1634 (restored on the side-detail rule): finanslovens § 19, \"fra okt. 2026\" and \"(M)\" have no quote on any page read. Cut or source them, do not publish them as verified.\n2. a17-1636 (change upheld): the finder's reason \"'løbende' has no quote\" is wrong. fudm.dk/ministeriet/kommunikation/om-fudmdk says \"De nævnte oplysninger vil løbende blive ajourført\". The new frekvens is a list of dates; set it to \"løbende\". The tool will not do this by itself.\n3. a17-0037: the correction drops \"nu Erhvervsstyrelsen\". BEK 1328 § 7 still says Sikkerhedsstyrelsen; I did not check whether the task has moved.\n4. Not opened: the amending act of 15/12/2026 to ophavsretsloven (affects a17-1164, 1635, 1693 only if it changes § 9). BEK 1395/2007 (a17-1165) is marked Valid but still names ministerialtidende.dk.\n\nNothing was fetched. Only the dom2.json file was written; its quotes are checked against the cached pages."
+ }
+}

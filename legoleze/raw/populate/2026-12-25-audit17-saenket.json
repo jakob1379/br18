@@ -1,0 +1,884 @@
+[
+ {
+  "id": "a17-1949",
+  "batch": "P1",
+  "element": "plan-kyst-sommerhusomraader-2025",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF-udgaven af bekendtgørelse nr. 1152/2025 ses ikke på de citerede sider; kun ELI-adressen er vist."
+ },
+ {
+  "id": "a17-1987",
+  "batch": "P1",
+  "element": "plan-vandforsyningsplan",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnemønstret og tre eksempler er vist, men eksemplerne fra Samsø og Herlev står ikke på nogen citeret side."
+ },
+ {
+  "id": "a17-2141",
+  "batch": "P1",
+  "element": "sty-bolig-og-planstyrelsen",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At årsrapporterne for 2021 og 2022 ligger som PDF på admin.plst.dk og plst.dk, er ikke vist på de citerede sider."
+ },
+ {
+  "id": "a17-1240",
+  "batch": "01",
+  "element": "kommune-alle",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At kommunens vandløbsregulativ er bindende, er ikke vist på de citerede sider; de øvrige dokumenttyper er vist."
+ },
+ {
+  "id": "a17-1157",
+  "batch": "01",
+  "element": "kilde-kommunale-dagsordener",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Mødedato og punktnummer er vist, men et system-uuid som identifikator er ikke vist på nogen læsbar side."
+ },
+ {
+  "id": "a17-1941",
+  "batch": "01",
+  "element": "plan-indsatsplan-grundvand",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "De kommunale plannavne og regelgrundlaget er vist, men ingen side siger, at den enkelte plan mangler en national identifikator."
+ },
+ {
+  "id": "a17-3367",
+  "batch": "02",
+  "element": "sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nævnenes Hus er vist som sekretariat, men efter forretningsordenens § 8 er det nævnet, der offentliggør afgørelserne."
+ },
+ {
+  "id": "a17-1824",
+  "batch": "02",
+  "element": "naevn-planklagenaevnet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "HTML-visning af afgørelser, søgefunktionen og afgørelsernes adresser er ikke vist; kun PDF-udgaverne er vist."
+ },
+ {
+  "id": "a17-1825",
+  "batch": "02",
+  "element": "naevn-planklagenaevnet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Kun formatet ÅÅ/NNNNN og PDF-adresserne er vist; formatet NMK-NN-NNNNN, adresser med UUID og nummereringen af orienteringer er ikke vist."
+ },
+ {
+  "id": "a17-1882",
+  "batch": "03",
+  "element": "org-energinet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Kun PDF er vist; Energinets HTML-sider viser ikke tekst, der kan læses."
+ },
+ {
+  "id": "a17-1883",
+  "batch": "03",
+  "element": "org-energinet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CVR-nummeret er vist, men vedtægternes dato og dokumentnummer er ikke vist på nogen læsbar side."
+ },
+ {
+  "id": "a17-2179",
+  "batch": "03",
+  "element": "sty-klimadatastyrelsen",
+  "felt": "tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Startmåneden juni 2022 er vist, men slutdatoen 15/8/2024 er ikke; ministeriet angiver kun året 2024."
+ },
+ {
+  "id": "a17-2122",
+  "batch": "04",
+  "element": "sty-ankestyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nummereringen af principmeddelelser er vist, men tilsynsudtalelsernes løbenumre 338 og 342 står ikke på nogen side."
+ },
+ {
+  "id": "a17-2304",
+  "batch": "05",
+  "element": "tilsyn-forsyningstilsynet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Databasen, PDF-udgaverne og nyhederne er vist, men databasens egne sider kan ikke læses."
+ },
+ {
+  "id": "a17-2307",
+  "batch": "05",
+  "element": "tilsyn-forsyningstilsynet",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nyheder og nyhedsbrev er vist, men ingen læsbar side siger, at afgørelser offentliggøres løbende."
+ },
+ {
+  "id": "a17-1772",
+  "batch": "05",
+  "element": "naevn-energiklagenaevnet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF-udgaverne er vist, men portalens HTML-sider, søgning og antal afgørelser kan ikke læses."
+ },
+ {
+  "id": "a17-2350",
+  "batch": "06",
+  "element": "vejl-brs-vejledninger",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Formålet med vejledningerne er vist, men ingen side siger, at de mangler en selvstændig hjemmel."
+ },
+ {
+  "id": "a17-2208",
+  "batch": "07",
+  "element": "sty-miljoestyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Journalformatet og styrelsens CVR-nummer er vist, men Kystdirektoratets tidligere CVR-nummer kan ikke ses, fordi årsrapporterne ikke kan hentes."
+ },
+ {
+  "id": "a17-2069",
+  "batch": "08",
+  "element": "std-ds-432",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaven og de to tillæg er vist på ds.dk, men varenumrene og tilbagetrækningen af de ældre udgaver kan ikke ses."
+ },
+ {
+  "id": "a17-1212",
+  "batch": "09",
+  "element": "kilde-sik-dk",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Reglerne, tilsynsmyndigheden og lukningen er vist, men ingen side siger, at stedet ikke havde en selvstændig hjemmel."
+ },
+ {
+  "id": "a17-1213",
+  "batch": "09",
+  "element": "kilde-sik-dk",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Domænet og lukningen 18/12/2026 er vist, men underdomænet pp.sik.dk og adresseformerne kan ikke ses, fordi stedet er lukket."
+ },
+ {
+  "id": "a17-3350",
+  "batch": "09",
+  "element": "sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsens dataansvar er vist, men samarbejdsaftalen fra 2021 og hvem der driver siden 'Nye regler', er ikke vist."
+ },
+ {
+  "id": "a17-2174",
+  "batch": "10",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At styrelsen er dannet af dele af de to styrelser, er vist, men året 2024 og oprettelsesmåden står ikke på en officiel side, der kan læses."
+ },
+ {
+  "id": "a17-3384",
+  "batch": "11",
+  "element": "sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsen står som kilde til opgørelsen, men det er ministeren, der offentliggør listerne; at styrelsen udsteder dem, er kun delvist vist."
+ },
+ {
+  "id": "a17-0918",
+  "batch": "12",
+  "element": "eu-reg-2012-1025",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Dato, EUT-sted og anvendelse er vist, men CELEX-nummeret, ELI-adressen og de konsoliderede udgaver står ikke som tekst på nogen læst side."
+ },
+ {
+  "id": "a17-0700",
+  "batch": "13",
+  "element": "eu-dir-2010-31",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT-sted, frister og ophævelse er vist, men ELI-adressen og slutsiden 35 står ikke som tekst på nogen læst side."
+ },
+ {
+  "id": "a17-0890",
+  "batch": "13",
+  "element": "eu-publikationskontoret",
+  "felt": "licens",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Genbrugsretten og afgørelse 2011/833/EU er vist, men forbuddet mod forvanskning, samtykket til logoet og C(2019) 1655 er ikke vist som EUR-Lex' vilkår."
+ },
+ {
+  "id": "a17-1008",
+  "batch": "13",
+  "element": "eu-reg-2025-656",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, vedtagelse, hjemmel, EUT-sted og anvendelse er vist, men ELI-adressen og berigtigelsens dato 10/3/2026 står kun i skjulte data."
+ },
+ {
+  "id": "a17-1110",
+  "batch": "13",
+  "element": "kilde-eu-tidende",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgivelsen akt for akt og signaturen er vist, men de tre trykte autentiske udgaver og de tidligere daglige numre er ikke vist."
+ },
+ {
+  "id": "a17-1117",
+  "batch": "13",
+  "element": "kilde-eurlex",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At EUR-Lex opdateres dagligt, er vist, men udgivelsesdagene, visningen med fed og markeringen siden marts 2024 er ikke vist."
+ },
+ {
+  "id": "a17-1895",
+  "batch": "15",
+  "element": "org-kl",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CVR-nummer og adresse er vist på kl.dk, men LEI-nummeret står kun på én ikke-officiel side."
+ },
+ {
+  "id": "a17-2192",
+  "batch": "15",
+  "element": "sty-kulturarvsstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsens placering, BEK 1442/2010 og fusionen i 2012 er vist, men oprettelsen i forbindelse med museumsloven, Statens Museumsnævns nedlæggelse og navnet 'Museumsstyrelsen' er ikke vist."
+ },
+ {
+  "id": "a17-2262",
+  "batch": "21",
+  "element": "sty-vejdirektoratet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men HTML-siderne giver kun titel og sti, så HTML er ikke vist."
+ },
+ {
+  "id": "a17-2586",
+  "batch": "22",
+  "element": "kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Resolutionen overfører miljøregulering af husdyrbrug, men nævner ikke husdyrbrugloven."
+ },
+ {
+  "id": "a17-2144",
+  "batch": "22",
+  "element": "sty-by-og-landskabsstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Datoerne 1/10/2007 og 1/1/2011 er vist, men oprettelsesgrundlaget og beslutningen fra juni 2010 er det ikke."
+ },
+ {
+  "id": "a17-2396",
+  "batch": "22",
+  "element": "vejl-lokalplanlaegning",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Redaktionens afslutning og de erstattede vejledninger er vist, men ikke, at vejledningen er uændret siden 2009."
+ },
+ {
+  "id": "a17-3145",
+  "batch": "22",
+  "element": "min-miljoe|ressortansvar|sty-planstyrelsen",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Planstyrelsens virke under Miljøministeriet frem til 1992 er vist, men ikke oprettelsen, nedlæggelsen og Landsplanafdelingens placering."
+ },
+ {
+  "id": "a17-1648",
+  "batch": "22",
+  "element": "min-groen-trepart",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Adressen er et leksikonopslag og ikke ministeriets egen side."
+ },
+ {
+  "id": "a17-1650",
+  "batch": "22",
+  "element": "min-groen-trepart",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-2217",
+  "batch": "22",
+  "element": "sty-naturstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Overførslen i 2024 og omdøbningen i 2026 er vist, men ikke, at styrelsen er oprettet administrativt."
+ },
+ {
+  "id": "a17-1131",
+  "batch": "23",
+  "element": "kilde-folketingstidende",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "ELI-mønstret og nummereringen er vist, men ikke adressemønstrene på ft.dk og folketingstidende.dk eller rådet om ikke at henvise med webadresser."
+ },
+ {
+  "id": "a17-1132",
+  "batch": "23",
+  "element": "kilde-folketingstidende",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaverne som fremsat og som vedtaget er vist, men ikke udgaven efter 2. behandling og ordet 'løbende'."
+ },
+ {
+  "id": "a17-2360",
+  "batch": "23",
+  "element": "vejl-fob-myndighedsguiden",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Overblikkene og deres numre er vist, men ikke, at guiden mangler et nummer på Retsinformation."
+ },
+ {
+  "id": "a17-1653",
+  "batch": "24",
+  "element": "min-indenrigs-og-bolig",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nedlæggelsen i 2022 er vist, men ikke, at ministeriet blev oprettet ved resolutionen 21/1/2021."
+ },
+ {
+  "id": "a17-1655",
+  "batch": "24",
+  "element": "min-indenrigs-og-bolig",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Adressen findes ikke længere, og ingen læst side viser den som ministeriets egen."
+ },
+ {
+  "id": "a17-1851",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet og overgangen til BUILD 1/1/2020 er vist, men ikke perioden 1947-2006, fusionen 1/1/2007 og flytningen i 2012."
+ },
+ {
+  "id": "a17-1852",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Instituttet ved Aalborg Universitet er vist, men ikke stiftelsen i 1947, ministeriet før 2007 og fusionen 1/1/2007."
+ },
+ {
+  "id": "a17-1853",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At anvisningerne er vejledende, er vist, men ikke, at forskningsrapporterne er det."
+ },
+ {
+  "id": "a17-1905",
+  "batch": "25",
+  "element": "org-molio",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, CVR-nummer og adresse er vist, men ikke startdato, binavne og produktionsenhed."
+ },
+ {
+  "id": "a17-2189",
+  "batch": "28",
+  "element": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Årsrapport, plan, beretninger og overtagelsen 1/10/2025 er vist, men ikke fusionen i 2010, beslutningen 24/9/2025 og ordet 'løbende'."
+ },
+ {
+  "id": "a17-2413",
+  "batch": "28",
+  "element": "vejl-nationale-interesser",
+  "felt": "tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Lovene viser begge betegnelser, men ingen side viser, at 2017-udgaven bar det gamle navn."
+ },
+ {
+  "id": "a17-3091",
+  "batch": "30",
+  "element": "min-erhverv|ressortansvar|lov-erhvervsankenaevnsloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At Nævnenes Hus under Erhvervsministeriet betjener nævnet, er vist, men ikke, at loven hører under ministeriet i dag."
+ },
+ {
+  "id": "a17-1828",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Justitsministeriets side viser adressen, men siden selv svarer HTTP 403 og er ikke læst."
+ },
+ {
+  "id": "a17-1829",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-1830",
+  "batch": "30",
+  "element": "naevn-procesbevillingsnaevnet",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Den lovpligtige årsberetning er vist, men ikke de 3.000 sager om året og årsberetningerne fra 2007 til 2024."
+ },
+ {
+  "id": "a17-0518",
+  "batch": "31",
+  "element": "eu-dec-2000-367",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "EFT L 133 og ændringen i 2003 er vist, men ikke CELEX, ELI, den konsoliderede udgave, berigtigelsens nummer og EUT L 97."
+ },
+ {
+  "id": "a17-0586",
+  "batch": "31",
+  "element": "eu-dir-2000-60",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaven af 20/11/2014 er vist, men ikke en konsolideret udgave af 10/05/2026; den dato er ændringsdirektivets ikrafttræden."
+ },
+ {
+  "id": "a17-0717",
+  "batch": "31",
+  "element": "eu-dir-2012-18",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT L 197 og afløsningen af 96/82/EF er vist, men ikke ELI, den konsoliderede udgave og slutsiden 37."
+ },
+ {
+  "id": "a17-0723",
+  "batch": "31",
+  "element": "eu-dir-2012-27",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EUT L 315, ændringer, ophævelse og tre af udgaverne er vist, men ikke ELI, udgaven af 01/01/2021 og slutsiden 56."
+ },
+ {
+  "id": "a17-0820",
+  "batch": "31",
+  "element": "eu-dir-2023-1791",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, datoer og ophævelse er vist, men ikke ELI-adressen i den angivne form."
+ },
+ {
+  "id": "a17-0848",
+  "batch": "31",
+  "element": "eu-dir-2024-1785",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, datoer og de ændrede direktiver er vist, men ikke ELI, EUT-nummeret og direktivets nye navn."
+ },
+ {
+  "id": "a17-0859",
+  "batch": "31",
+  "element": "eu-dir-2024-3019",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Titel, frist og artikler er vist, men CELEX-nummeret kun på én side, der ikke er officiel."
+ },
+ {
+  "id": "a17-2532",
+  "batch": "32",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Bekendtgørelsen overfører sagsområdet almene boliger, men nævner ikke almenboligloven."
+ },
+ {
+  "id": "a17-2533",
+  "batch": "32",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Bekendtgørelsen overfører sagsområdet byfornyelse, men nævner ikke byfornyelsesloven."
+ },
+ {
+  "id": "a17-2035",
+  "batch": "33",
+  "element": "reg-forskrifter-bygge-anlaeg",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Adressen er Næstved Kommunes eget regulativ og kun et eksempel på kommunernes forskrifter."
+ },
+ {
+  "id": "a17-1136",
+  "batch": "34",
+  "element": "kilde-fredningsregister",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "De 1.720 fredninger og registreringsnumrene er vist, men ikke tallet ca. 5.000."
+ },
+ {
+  "id": "a17-1232",
+  "batch": "34",
+  "element": "kilde-ugeskrift-for-retsvaesen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Citationsformen og sidetallene er vist, men ikke ISSN 0108-2353 og forkortelsen 'Uges Retsv'."
+ },
+ {
+  "id": "a17-0464",
+  "batch": "35",
+  "element": "bv-dbi-vejledninger",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Retningslinjenumre og udgaver er vist, men ikke Molios produktkoder."
+ },
+ {
+  "id": "a17-0465",
+  "batch": "35",
+  "element": "bv-dbi-vejledninger",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Den løbende revision og udgaverne fra 2021 er vist, men ikke udgaverne fra 2009 og klausulen, der blev fjernet i 2011."
+ },
+ {
+  "id": "a17-1791",
+  "batch": "35",
+  "element": "naevn-klagenaevnet-for-udbud",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men HTML er ikke: forsiden er tom uden scripts."
+ },
+ {
+  "id": "a17-0869",
+  "batch": "36",
+  "element": "eu-dom-c-588-21-p",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Sagen, datoen, meddelelsen i EU-Tidende og pressemeddelelsen er vist, men ikke dommens CELEX-nummer og kun på en uofficiel side ECLI-nummeret."
+ },
+ {
+  "id": "a17-1070",
+  "batch": "36",
+  "element": "kilde-curia",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-1140",
+  "batch": "38",
+  "element": "kilde-ft-oda",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men ingen læst side viser dokumenterne som HTML. ft.dk svarer HTTP 403."
+ },
+ {
+  "id": "a17-1918",
+  "batch": "38",
+  "element": "org-statsforvaltningen",
+  "felt": "baseline",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, nedlæggelse og ministerium er vist, men ikke typen styrelse."
+ },
+ {
+  "id": "a17-2521",
+  "batch": "40",
+  "element": "bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Andre kilder knytter de to bekendtgørelser sammen, men ingen læst side viser, at BEK nr. 590/2003 selv henviser til BEK nr. 478/2003."
+ },
+ {
+  "id": "a17-0513",
+  "batch": "40",
+  "element": "eu-acer",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-0081",
+  "batch": "41",
+  "element": "bek-brs-ophaevelse-2021",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Ophævelsesbekendtgørelsen angiver ingen hjemmel. Kun en af de ophævede bekendtgørelser er vist udstedt efter beredskabsloven."
+ },
+ {
+  "id": "a17-0475",
+  "batch": "41",
+  "element": "bv-tekniq-vejledninger",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "TEKNIQs fagsider viser hverken typen branchevejledning eller en vejledende karakter."
+ },
+ {
+  "id": "a17-1921",
+  "batch": "41",
+  "element": "org-tekniq",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "TEKNIQs fagsider viser hverken typen branchevejledning eller en vejledende karakter."
+ },
+ {
+  "id": "a17-1919",
+  "batch": "41",
+  "element": "org-tekniq",
+  "felt": "tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet er vist på en officiel side, men fusionen og årstallet 2019 kun i en branchenyhed og et virksomhedsregister."
+ },
+ {
+  "id": "a17-1222",
+  "batch": "43",
+  "element": "kilde-statstidende",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Gratis læsning, søgning og PDF-udgaven er vist, men ikke REST-API'et; siderne på statstidende.dk er tomme uden JavaScript."
+ },
+ {
+  "id": "a17-1970",
+  "batch": "43",
+  "element": "plan-risikobaseret-dimensionering",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet RBD25 er vist. 'RBD 2025' og 'RBD 2021' for Beredskab Øst findes kun i filnavne."
+ },
+ {
+  "id": "a17-0685",
+  "batch": "45",
+  "element": "eu-dir-2009-147",
+  "felt": "licens",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Genbrug på vilkår og EU-Tidendes ægthed er vist, men ikke at genbrug er gratis."
+ },
+ {
+  "id": "a17-0546",
+  "batch": "46",
+  "element": "eu-dir-1989-656",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 393 og ændringerne er vist, men ikke berigtigelsen i EFT L 59 og den konsoliderede udgave. ELI er kun vist på en ikke-officiel side."
+ },
+ {
+  "id": "a17-0561",
+  "batch": "46",
+  "element": "eu-dir-1992-57",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 245 og direktiv 2007/30/EF er vist, men ikke ELI-stien. Forordning (EU) 2019/1243 og den konsoliderede udgave er kun vist på en ikke-officiel side."
+ },
+ {
+  "id": "a17-0565",
+  "batch": "46",
+  "element": "eu-dir-1994-33",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 216 og ændringerne er vist, men ikke ELI-adressen og den konsoliderede udgave."
+ },
+ {
+  "id": "a17-2190",
+  "batch": "47",
+  "element": "sty-kort-og-matrikelstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Loven og navneskiftet 1/1/2013 er vist, men ikke oprettelsen 1/1/1989 ved sammenlægning af tre institutioner og lovforslagsnummeret L 71."
+ },
+ {
+  "id": "a17-2191",
+  "batch": "47",
+  "element": "sty-kort-og-matrikelstyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Lovnummer, dato og ikrafttræden er vist, men ikke lovforslagsnummeret L 71 og folketingsåret."
+ },
+ {
+  "id": "a17-1817",
+  "batch": "10",
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "baseline",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, type og nedlæggelse er vist, men ministeriet ved nedlæggelsen var Erhvervsministeriet, ikke Miljøministeriet."
+ },
+ {
+  "id": "a17-2067",
+  "batch": "08",
+  "element": "std-ds-432",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2063",
+  "batch": "33",
+  "element": "std-ds-418",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2065",
+  "batch": "33",
+  "element": "std-ds-418",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2072",
+  "batch": "33",
+  "element": "std-ds-439",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2074",
+  "batch": "33",
+  "element": "std-ds-439",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2078",
+  "batch": "33",
+  "element": "std-ds-469",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2080",
+  "batch": "33",
+  "element": "std-ds-469",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oplysningen står kun i webshopsidens indlejrede data, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2457",
+  "batch": "38",
+  "element": "kilde-jurabibliotek",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Adresser, headere og forkortelsen LSF er vist, men forkortelsen LSV står kun i en links titel, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-1135",
+  "batch": "47",
+  "element": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Journalnummerets form er vist med to eksempler, men dokumentadressens form ses kun i links på tilsynets nyhed, ikke i den synlige tekst."
+ }
+]

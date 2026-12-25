@@ -429,13 +429,13 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_by_og_landskabsstyrelsen
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
-    min_miljoe -->|ressortansvar| sty_planstyrelsen
+    min_miljoe -.->|ressortansvar| sty_planstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_landbrugsstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_naturstyrelsen
-    min_oekonomi_og_indenrigs -->|ressortansvar| org_statsforvaltningen
+    min_social -.->|ressortansvar| org_statsforvaltningen
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_forsyningssikkerhed
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_samfundssikkerhed

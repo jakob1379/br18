@@ -1,0 +1,423 @@
+[
+ {
+  "id": "a17-0258",
+  "hvor": "bek-klagenaevnet-for-udbud.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0259",
+  "hvor": "bek-klagenaevnet-for-udbud.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0260",
+  "hvor": "bek-klagenaevnet-for-udbud.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0461",
+  "hvor": "bv-dbi-vejledninger.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at retningslinjerne eller rettelserne er vejledende. Bemærkningen om praktisk bindende virkning ses heller ikke, men modsiges ikke."
+ },
+ {
+  "id": "a17-0462",
+  "hvor": "bv-dbi-vejledninger.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0463",
+  "hvor": "bv-dbi-vejledninger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "DBI Retningslinje 027 og 234 har pris og er ikke gratis. Medlemmer kan kun hente nogle retningslinjer gratis."
+ },
+ {
+  "id": "a17-0464",
+  "hvor": "bv-dbi-vejledninger.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Retningslinjenummer og udgave med måned og år ses. Molio-produktkoder ses ikke på DBI's oversigt eller på Molios to produktsider.",
+  "mangler": "Molio-produktkoderne dbvr<nr>",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+   "https://molio.dk/boeger/brandsikringsanlaeg-certificering-af-personer-e-bog/c-23/p-3254",
+   "https://molio.dk/boeger/brandsikringsanlaeg-certificering-af-personer-e-bog/c-23/p-3255"
+  ],
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "citat": "DBI Retningslinje 002, Certificering af personer 6. udgave. Maj 2021 60 sider"
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "citat": "DBI Retningslinje 010-1 El-termografering. Udførelse. 2. udgave. Juli 2019 34 sider"
+   },
+   {
+    "url": "https://brandogsikring.dk/files/Pdf/tekniskeudvalg/sprinkler-%20og%20vandt%C3%A5gesystemer/Rettelser%20til%20RTL251_4001udg3.pdf",
+    "citat": "Rettelser DBI Retningslinje 251/4001 3. udgave December 2021"
+   }
+  ]
+ },
+ {
+  "id": "a17-0465",
+  "hvor": "bv-dbi-vejledninger.opdatering",
+  "udfald": "delvist",
+  "begrundelse": "Løbende revision, nummererede udgaver, rettelser og 2021-udgaverne ses. 2009-udgaverne og den fjernede klausul fra 2011 ses ikke; styrelsens engelske side kunne ikke hentes.",
+  "mangler": "Udgaverne fra 2009 og klausulen, der blev fjernet i 2011 efter tilsagn til Konkurrencerådet",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+   "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+   "https://brandogsikring.dk/nyhed/2021/opdaterede-versioner-af-dbi-retningslinjer-001-002-027/",
+   "https://en.kfst.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "citat": "Det tekniske udvalg vedr. brandalarmanlæg m.fl. udarbejder relevante nye retningslinjer, reviderer eksisterende retningslinjer og behandler spørgsmål vedr. fortolkning af retningslinjer og forskrifter."
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "citat": "kan du tilmelde dig DBI Teknisk Nyhedsmail"
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "citat": "Rettelser til tidligere udgaver"
+   },
+   {
+    "url": "https://brandogsikring.dk/nyhed/2021/opdaterede-versioner-af-dbi-retningslinjer-001-002-027/",
+    "citat": "Opdaterede versioner af DBI retningslinjer: 001, 002, 027"
+   }
+  ]
+ },
+ {
+  "id": "a17-3287",
+  "hvor": "kant org-dbi|udsteder|bv-dbi-vejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0655",
+  "hvor": "eu-dir-2007-66.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0656",
+  "hvor": "eu-dir-2007-66.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0657",
+  "hvor": "eu-dir-2007-66.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0659",
+  "hvor": "eu-dir-2007-66.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1018",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Kapitlet var 7 ved ophævelsen (LBK 144/2020). Kapitel 10 var nummeret i LBK 260/2003."
+ },
+ {
+  "id": "a17-1019",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1020",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1021",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1022",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "citat": "Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet"
+   }
+  ]
+ },
+ {
+  "id": "a17-3064",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden-bygningsfornyelse",
+  "udfald": "holder",
+  "begrundelse": "Fonden er nedlagt; ministeriet har området byfornyelse og almene boliger efter resolutionen i juni 2026. Datoen 28/10/2026 i teksten ses ikke."
+ },
+ {
+  "id": "a17-1053",
+  "hvor": "kilde-brs-dk.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1054",
+  "hvor": "kilde-brs-dk.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Statistikbanken er udfaset og afløst af IDUN. Intet viser, at udtalelser, statistik og datasæt er vejledende."
+ },
+ {
+  "id": "a17-1055",
+  "hvor": "kilde-brs-dk.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1056",
+  "hvor": "kilde-brs-dk.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1057",
+  "hvor": "kilde-brs-dk.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Redningsberedskabet i tal' ses for 2016-2025, ikke siden 2011, og Statistikbanken er udfaset."
+ },
+ {
+  "id": "a17-3335",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|kilde-brs-dk",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1170",
+  "hvor": "kilde-miljoeportal.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at datasættene generelt er vejledende; kun registreringen af § 3-naturtyper siges at være det, og DKjord kaldes det autoritative register."
+ },
+ {
+  "id": "a17-1171",
+  "hvor": "kilde-miljoeportal.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Adressen ligger på miljoeportal.dk, som svarer 403. Intet andet officielt sted kan belægge selve adressen."
+ },
+ {
+  "id": "a17-1172",
+  "hvor": "kilde-miljoeportal.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Endpoints er angivet på portalens hjælpeside, så arbejdsnoten var forkert. WMTS, omdøbningen af QGIS-pluginet og februarnyheden ses ikke. Selve pluginet ses kun på QGIS' pluginside."
+ },
+ {
+  "id": "a17-1173",
+  "hvor": "kilde-miljoeportal.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Datakatalogets sider på arealdata.miljoeportal.dk er tomme uden scripts, og hjælpecentret viser ikke URN-formen."
+ },
+ {
+  "id": "a17-1174",
+  "hvor": "kilde-miljoeportal.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ulæste vilkår er fjernet. At alle data er frit tilgængelige og tallet på over 150 dataleverandører ses ikke."
+ },
+ {
+  "id": "a17-2598",
+  "hvor": "kant kilde-miljoeportal|henviser_til|lov-naturbeskyttelsesloven",
+  "udfald": "holder",
+  "begrundelse": "Henvisningen til fredninger ses ikke på de åbnede sider."
+ },
+ {
+  "id": "a17-1411",
+  "hvor": "lov-klagenaevn-for-udbud-loven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1412",
+  "hvor": "lov-klagenaevn-for-udbud-loven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2614",
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-tilbudsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2840",
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|naevn-klagenaevnet-for-udbud",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2999",
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|implementerer_EU|eu-dir-2007-66",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3092",
+  "hvor": "kant min-erhverv|ressortansvar|lov-klagenaevn-for-udbud-loven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1542",
+  "hvor": "lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud i bygge- og anlægssektoren]",
+  "udfald": "rettet",
+  "begrundelse": "Titelskiftet var vendt om: navnet i posten er lovens nuværende. Det tidligere navn er det om offentlige og offentligt støttede kontrakter.",
+  "ny_hvor": [
+   "lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter]"
+  ],
+  "haand": "Fjern det tidligere navn 'Lov om indhentning af tilbud i bygge- og anlægssektoren' på lov-tilbudsloven; det er lovens nuværende navn."
+ },
+ {
+  "id": "a17-1543",
+  "hvor": "lov-tilbudsloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Titelskiftet 1/1/2016 gik til 'i bygge- og anlægssektoren', ikke til titlen om offentlige og offentligt støttede kontrakter."
+ },
+ {
+  "id": "a17-1544",
+  "hvor": "lov-tilbudsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1545",
+  "hvor": "lov-tilbudsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1789",
+  "hvor": "naevn-klagenaevnet-for-udbud.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at årsberetningen er vejledende. At kendelser er bindende, fremgår af, at det straffes ikke at efterkomme et påbud."
+ },
+ {
+  "id": "a17-1790",
+  "hvor": "naevn-klagenaevnet-for-udbud.url",
+  "udfald": "holder",
+  "begrundelse": "Forsiden er tom uden scripts; en kendelse på samme domæne viser, at det er nævnets."
+ },
+ {
+  "id": "a17-1791",
+  "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+  "udfald": "delvist",
+  "begrundelse": "PDF ses. HTML på forsiden kan ikke læses, og teksten rummede søgenoter.",
+  "mangler": "Værdien HTML: forsidens liste over kendelser",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://klfu.naevneneshus.dk/",
+   "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+   "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+    "citat": "Klagenævnet for Udbud J.nr.: 97–181.168"
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "citat": "Klagenævnets kendelser offentliggøres i øvrigt løbende på klagenævnets hjemmeside"
+   }
+  ],
+  "haand": "Ny note: 'Kendelserne ligger som PDF under /media/documents/ på klfu.naevneneshus.dk. Årsberetningerne (2024 og 2025) ligger på naevneneshus.dk.'"
+ },
+ {
+  "id": "a17-1792",
+  "hvor": "naevn-klagenaevnet-for-udbud.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensen rummede en søgenote om nyeste sete kendelse."
+ },
+ {
+  "id": "a17-1856",
+  "hvor": "org-danmarks-miljoeportal.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at datasættene generelt er vejledende; kun registreringen af § 3-naturtyper siges at være det, og DKjord kaldes det autoritative register."
+ },
+ {
+  "id": "a17-1857",
+  "hvor": "org-danmarks-miljoeportal.url",
+  "udfald": "holder",
+  "begrundelse": "Forsiden svarer selv 403; adressen ses i hjælpecentrets sidefod."
+ },
+ {
+  "id": "a17-1858",
+  "hvor": "org-danmarks-miljoeportal.adgang",
+  "udfald": "holder",
+  "begrundelse": "Ikke set: dkjord-7 som downloadkilde, CC0-licens, CSV/JSON for VanDa, URL-skiftet, rollekravet og kravet fra 1/5/2027."
+ },
+ {
+  "id": "a17-1859",
+  "hvor": "org-danmarks-miljoeportal.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3286",
+  "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-miljoeportal",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1868",
+  "hvor": "org-danva.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1869",
+  "hvor": "org-danva.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at vejledninger, statistik eller fagblad er vejledende."
+ },
+ {
+  "id": "a17-1870",
+  "hvor": "org-danva.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1871",
+  "hvor": "org-danva.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1872",
+  "hvor": "org-danva.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1873",
+  "hvor": "org-danva.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger 'løbende' eller 'årligt'; rettet til de viste udgaver og datoer."
+ },
+ {
+  "id": "a17-1874",
+  "hvor": "org-dbi.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Udskillelsen i 2013 ses ikke, og teksten rummede en arbejdsnote om sekundær kilde."
+ },
+ {
+  "id": "a17-1875",
+  "hvor": "org-dbi.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at retningslinjer og rettelser er vejledende. Døgnservice ses ikke; visiteringssiden viser kun telefontid på hverdage."
+ },
+ {
+  "id": "a17-1876",
+  "hvor": "org-dbi.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1877",
+  "hvor": "org-dbi.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Medlemmer kan kun hente nogle retningslinjer gratis. Bemærkningen om, at kun metadata registreres, er en arbejdsnote."
+ },
+ {
+  "id": "a17-1878",
+  "hvor": "org-dbi.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1879",
+  "hvor": "org-dbi.opdatering",
+  "udfald": "holder"
+ }
+]

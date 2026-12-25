@@ -1,0 +1,1149 @@
+{
+ "omraade": "audit17-34",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-plandata",
+   "type": "hjemmel_for",
+   "to": "kilde-plandata",
+   "beskrivelse": "Indberetningspligt (§ 3), datamodeller PlanDK2+/3/4 og OCR-læsbar PDF",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Kommunalbestyrelsen skal indberette de i § 2, stk. 1, nr. 1-9, nævnte planer, afgørelser og beslutninger m.v. digitalt i Plandata.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "vedlægge én samlet OCR-læsbar pdf-fil"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plandata.dk er bygget op efter datamodellerne PlanDK2+, PlanDK3 og PlanDK4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plan- og Landdistriktsstyrelsen fører Plandata.dk"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "bek-plandata",
+   "beskrivelse": "BEK 508/2025 udstedt i medfør af planloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "I medfør af § 31 a, § 52, stk. 3, og § 54 b, stk. 4–8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-stoejkortlaegning",
+   "beskrivelse": "MBL § 14 a",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "I medfør af § 14 a i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1218 af 25. november 2019, og efter forhandling med transportministeren, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner"
+    }
+   ]
+  },
+  {
+   "from": "bek-stoejkortlaegning",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2002-49",
+   "beskrivelse": "BEK 2092/2021 gennemfører direktiv 2002/49/EF om vurdering og styring af ekstern støj, direktiv (EU) 2015/996 om fælles støjvurderingsmetoder, direktiv (EU) 2020/367 om metoder til vurdering af skadelige virkninger af ekstern støj og delegeret direktiv (EU) 2021/1226 om tilpasning af de fælles støjvurderingsmetoder. Strategisk støjkortlægning hvert 5. år og efterfølgende handlingsplaner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "1) Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2002/49/EF af 25. juni 2002 om vurdering og styring af ekstern støj, EF-Tidende 2002, L 189, side 12, Kommissionens direktiv 2015/996/EU af 19. maj 2015 om fastlæggelse af fælles støjvurderingsmetoder i henhold til Europa-Parlamentets og Rådets direktiv 2002/49/EF, EF-Tidende 2015, L 168, side 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Kommissionen direktiv (EU) 2020/367 af 4. marts 2020 om ændring af bilag III til direktiv 2002/49/EF for så vidt angår fastsættelse af metoder til vurdering af skadelige virkninger af ekstern støj, EF-Tidende 2020, L 67, side 132 og Kommissionen delegerede direktiv (EU) 2021/1226 af 21. december 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Senest den 30. juni 2022 og herefter mindst hvert 5. år skal der være udarbejdet støjkort for større veje, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Senest den 18. juli 2024 og herefter hvert 5. år skal der være udarbejdet støjhandlingsplaner beregnet på håndtering af støjproblemer og -virkninger fra de større veje, der er udarbejdet støjkort for i medfør af § 3."
+    }
+   ]
+  },
+  {
+   "from": "bek-udledning-forurenende-stoffer",
+   "type": "henviser_til",
+   "to": "bek-miljoemaal",
+   "beskrivelse": "Udledningstilladelser efter BEK 1433/2017 skal sikre at miljøkvalitetskravene i bilag 2 til miljømålsbekendtgørelsen ikke overskrides. Et miljøkvalitetskrav gælder først, når det er optaget i bilag 2 (nu BEK 1668/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "at udledningen ikke medfører overskridelse i vandløb, søer, overgangsvande, kystvande eller havområder af de miljøkvalitetskrav, der fremgår af bilag 2 til bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand, jf. § 7, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "For forurenende stoffer, for hvilke der ikke er fastsat miljøkvalitetskrav i bilag 2 til bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand, skal kvalitetskriterier"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "anvendes ved beregningen i stk. 1-3, indtil miljøkvalitetskrav er fastsat."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+     "citat": "Miljøkvalitetskrav er fastsat i bilag 2 til bekendtgørelse om fastlæggelse af miljømål."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand 2025 2025-12-08 2025-12-17 2026-06-23 Valid 1668"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-udledning-forurenende-stoffer",
+   "beskrivelse": "Gælder tilladelser efter miljøbeskyttelseslovens § 27, stk. 2-3, og § 28, stk. 1-2",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "tilladelser efter lovens § 27, stk. 2 og 3, og § 28, stk. 1 og 2, til udledning af forurenende stoffer til vandløb, søer, overgangsvande, kystvande eller havområder, bortset fra"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "I medfør af § 7, stk. 1, nr. 1 og 3, § 13, stk. 1, § 14, stk. 2, § 27, stk. 3, § 29, § 35, stk. 2, § 40, § 73, stk. 3, § 80, stk. 1 og 2, og § 92 i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 966 af 23. juni 2017, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-mst-dk",
+   "beskrivelse": "Driver mst.dk",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/zrvmzkvr/20260225-avv-afgoerelse-om-ikke-miljoevurdering-inkl-bilag.pdf",
+     "citat": "Materialet kan tilgås på Miljøstyrelsens hjemmeside www.mst.dk."
+    }
+   ]
+  },
+  {
+   "from": "lov-havstrategiloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2008-56",
+   "beskrivelse": "Havstrategiloven gennemfører havstrategidirektivet (god miljøtilstand, havstrategier §§ 4-5)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Loven gennemfører dele af Europa-Parlamentets og Rådets direktiv 2008/56/EF af 17. juni 2008 om fastlæggelse af en ramme for Fællesskabets havmiljøpolitiske foranstaltninger (havstrategirammedirektivet)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Havstrategierne skal indeholde: 1) Basisanalyser, jf. § 6. 2) Beskrivelser af god miljøtilstand, jf. § 7. 3) Fastsættelse af miljømål og dertil knyttede indikatorer, jf. § 8. 4) Overvågningsprogrammer, jf. § 9. 5) Indsatsprogrammer, jf. § 10."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Miljøministeren udarbejder efter forudgående drøftelse med berørte statslige myndigheder havstrategier for havområderne i 1) Nordsøen, herunder Kattegat, og 2) Østersøen."
+    }
+   ]
+  },
+  {
+   "from": "org-karnov-group",
+   "type": "udsteder",
+   "to": "kilde-ugeskrift-for-retsvaesen",
+   "beskrivelse": "Forlag for UfR",
+   "belaeg": [
+    {
+     "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+     "citat": "Help us­ing UfR (part of Karnov)"
+    },
+    {
+     "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+     "citat": "Ugeskrift for Retsvaesen (UfR) with decisions of Højesteret (the Supreme Court)."
+    },
+    {
+     "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+     "citat": "Vendor: Karnov Group"
+    }
+   ]
+  },
+  {
+   "from": "plan-lokalplan",
+   "type": "henviser_til",
+   "to": "plan-kommuneplan",
+   "beskrivelse": "Lokalplaner må ikke stride mod kommuneplanen (planloven § 13, stk. 1, nr. 1); en lokalplan i strid med kommuneplanen kræver et kommuneplantillæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "En lokalplan må ikke stride mod 1) kommuneplanen,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe forslag til ændringer af kommuneplanen, der ikke er truffet beslutning om i en strategi, der er vedtaget og offentliggjort efter reglerne i § 23 a."
+    },
+    {
+     "url": "https://www.plandata.dk/vejledning-til-kommuneplaner/kommuneplantillaeg",
+     "citat": "Et kommuneplantillæg anses for at være en del af kommuneplanen, og vil i nogle tilfælde erstatte planlægning i den oprindelige kommuneplan."
+    }
+   ]
+  },
+  {
+   "from": "bek-stoejkortlaegning",
+   "type": "hjemmel_for",
+   "to": "plan-stoejhandlingsplaner",
+   "beskrivelse": "Støjkortlægning og handlingsplaner hvert 5. år",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Senest den 30. juni 2022 og herefter mindst hvert 5. år skal der være udarbejdet støjkort for større veje, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Senest den 18. juli 2024 og herefter hvert 5. år skal der være udarbejdet støjhandlingsplaner beregnet på håndtering af støjproblemer og -virkninger fra de større veje, der er udarbejdet støjkort for i medfør af § 3."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-stoejhandlingsplaner",
+   "beskrivelse": "Udvalgte kommuner (planperioden 2024-2029)",
+   "belaeg": [
+    {
+     "url": "https://aarhus.dk/media/ieyfyk3w/stoejhandlingsplan-2024_endelig.pdf",
+     "citat": "I henhold til EU-direktivet 2002/49/EF vedrørende vurdering og håndtering af ekstern støj skal der i udvalgte danske kommuner udarbejdes støjhandlingsplaner"
+    },
+    {
+     "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+     "citat": "STØJHANDLINGSPLAN 2024-2029 R Ø D OV R E KO M M U N E 2 Udgivet af: Rødovre Kommune - Marts 2025"
+    },
+    {
+     "url": "https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf",
+     "citat": "Støjhandlingsplan 2024 – 2029 (vejstøj)"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-plandata",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk",
+   "periode": "2018-10-01 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+     "citat": "Bekendtgørelsen træder i kraft den 1. oktober 2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Bekendtgørelsen træder i kraft den 19. juni 2025. Stk. 2. Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-plandata",
+   "felt": "hjemmel",
+   "tekst": "Planloven (LBK nr. 572 af 29/05/2024)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "I medfør af § 31 a, § 52, stk. 3, og § 54 b, stk. 4–8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-plandata",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "I medfør af § 31 a, § 52, stk. 3, og § 54 b, stk. 4–8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-plandata",
+   "felt": "opdatering",
+   "frekvens": "gældende udgave i kraft 19/06/2025",
+   "versionshistorik": "I kraft 19/6/2025; ophævede BEK nr. 1191/2018",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Bekendtgørelsen træder i kraft den 19. juni 2025. Stk. 2. Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-stoejkortlaegning",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelseslovens § 14 a",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "I medfør af § 14 a i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1218 af 25. november 2019, og efter forhandling med transportministeren, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-stoejkortlaegning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner"
+    }
+   ]
+  },
+  {
+   "id": "bek-stoejkortlaegning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/2092/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner"
+    }
+   ]
+  },
+  {
+   "id": "bek-udledning-forurenende-stoffer",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelsesloven § 7, stk. 1, nr. 1 og 3, § 13, stk. 1, § 14, stk. 2, § 27, stk. 3, § 29, § 35, stk. 2, § 40, § 73, stk. 3, § 80, stk. 1 og 2, og § 92 (LBK nr. 966 af 23/06/2017)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "I medfør af § 7, stk. 1, nr. 1 og 3, § 13, stk. 1, § 14, stk. 2, § 27, stk. 3, § 29, § 35, stk. 2, § 40, § 73, stk. 3, § 80, stk. 1 og 2, og § 92 i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 966 af 23. juni 2017, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-udledning-forurenende-stoffer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "Vejledning med ofte stillede spørgsmål og svar (VEJ nr. 9368 af 04/04/2025)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+     "citat": "Vejledning til bekendtgørelse om krav til udledning af visse forurenende stoffer til overfladevand og havområder med ofte stillede spørgsmål og svar"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+     "citat": "Denne vejledning indeholder svar på ofte stillede spørgsmål i forbindelse med regulering af - herunder tilladelser til - udledning af visse forurenede stoffer til vandmiljøet."
+    }
+   ]
+  },
+  {
+   "id": "bek-udledning-forurenende-stoffer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/1433/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+     "citat": "Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2002-49",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen); nu art. 192 TEUF.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192",
+     "citat": "Article 192 (ex Article 175 TEC)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2002-49",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "Directive 2002/49/EC of the European Parliament and of the Council of 25 June 2002 relating to the assessment and management of environmental noise"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2002-49",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "Directive 2002/49/EC of the European Parliament and of the Council of 25 June 2002 relating to the assessment and management of environmental noise"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2002-49",
+   "felt": "identifikatorer",
+   "celex": "32002L0049",
+   "andet": "Konsolideret udgave bl.a. 25.03.2020 (CELEX 02002L0049-20200325); indikatorerne Lden og Lnight",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "Document 32002L0049 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02002L0049-20200325",
+     "citat": "Document 02002L0049-20200325"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "The selected common noise indicators are Lden, to assess annoyance, and Lnight, to assess sleep disturbance."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2002-49",
+   "felt": "opdatering",
+   "frekvens": "bilag ændret",
+   "versionshistorik": "Ændret flere gange (bl.a. bilag); seneste konsoliderede udgave 29/07/2021",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+     "citat": "In force: This act has been changed. Current consolidated version: 29/07/2021"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-56",
+   "felt": "hjemmel",
+   "tekst": "EF-traktaten art. 175, stk. 1 (nu TEUF art. 192, stk. 1)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192",
+     "citat": "Article 192 (ex Article 175 TEC)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-56",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "EU-direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Directive 2008/56/EC of the European Parliament and of the Council of 17 June 2008 establishing a framework for community action in the field of marine environmental policy (Marine Strategy Framework Directive)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-56",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Directive 2008/56/EC of the European Parliament and of the Council of 17 June 2008 establishing a framework for community action in the field of marine environmental policy (Marine Strategy Framework Directive)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-56",
+   "felt": "identifikatorer",
+   "eli": "eli/dir/2008/56",
+   "celex": "32008L0056",
+   "andet": "EUT L 164, 2008, s. 19-40. Vedtaget 17.6.2008. Seneste konsoliderede version: 02008L0056-20170607.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Document 32008L0056 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "OJ L 164, 25.6.2008, pp. 19–40"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2008/56/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Directive 2008/56/EC of the European Parliament and of the Council of 17 June 2008 establishing a framework for community action in the field of marine environmental policy (Marine Strategy Framework Directive)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+     "citat": "Current consolidated version: 07/06/2017"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/56/2017-06-07",
+     "citat": "EUR-Lex - 02008L0056-20170607 - EN"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "FAQ/fortolkningsbidrag",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "plan (offentliggjorte støjhandlingsplaner)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+     "citat": "De vejledende grænseværdier for vejtrafikstøj er beskrevet i Miljøstyrelsens vejledning nr. 4/2007 \" Støj fra veje"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+     "citat": "Grænseværdierne er vejledende, og myndighederne kan lempe eller skærpe dem i konkrete afgørelser, hvis særlige forhold taler for det."
+    },
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/affaldstilsyn",
+     "citat": "Find svar på nogle af de mest stillede spørgsmål i vores FAQ."
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+     "citat": "Støjhandlingsplaner for kortlægningens fjerde fase 2024 - 2029 Vejstøj Albertslund Kommune Ballerup Kommune Brøndby Kommune Frederiksberg Kommune"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+     "citat": "Organisationsdiagram og enhedernes opgaver Miljø​styrelsen er organiseret"
+    },
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+     "citat": "Hent organisationsdiagrammet som pdf"
+    },
+    {
+     "url": "https://mst.dk/media/zrvmzkvr/20260225-avv-afgoerelse-om-ikke-miljoevurdering-inkl-bilag.pdf",
+     "citat": "Materialet kan tilgås på Miljøstyrelsens hjemmeside www.mst.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "tidligere_navne",
+   "navn": "PlansystemDK",
+   "periode": "– 2018-06-14 (BEK nr. 418 af 28/04/2014 om det digitale planregister PlansystemDK blev ophævet ved BEK nr. 776 af 13/06/2018 om Plandata.dk, i kraft 15/06/2018)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/776",
+     "citat": "Bekendtgørelsen træder i kraft den 15. juni 2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/776",
+     "citat": "Bekendtgørelse nr. 418 af 28. april 2014 om det digitale planregister PlansystemDK ophæves."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "Plandata.dk er bygget på det tidligere PlansystemDK."
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "hjemmel",
+   "tekst": "Planloven (§ 54 b); BEK nr. 508/2025 om Plandata.dk",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Ministeren for byer og landdistrikter opretter et landsdækkende digitalt register, der skal indeholde oplysninger om planer, der er tilvejebragt efter denne lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "I medfør af § 31 a, § 52, stk. 3, og § 54 b, stk. 4–8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan (kommuneplan, kommuneplantillæg, lokalplan, byplanvedtægt, landsplandirektiv, øudviklingsplan, planstrategi)",
+     "bindende": "blandet"
+    },
+    {
+     "type": "afgørelse (landzonetilladelser m.v. indberettes)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "datasæt (geodata efter PlanDK2+/PlanDK3/PlanDK4, anvendelse og udnyttelse pr. jordstykke)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "8) Landzonetilladelser meddelt efter lovens § 35, stk. 1, jf. dog bekendtgørelsens § 3, stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "2) Offentliggjorte forslag til og de endeligt vedtagne kommuneplaner, jf. lovens §§ 24 og 30, og kommuneplantillæg, jf. lovens § 23 c"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "3) De offentliggjorte forslag til og endeligt vedtagne lokalplaner, jf. lovens §§ 24 og 30, herunder eventuelle delområder og byggefelter. 4) De offentliggjorte forslag til og endeligt vedtagne øudviklingsplaner, jf. lovens §§ 24 og 30, jf. § 5 b, stk. 10."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "1) Strategier for kommuneplanlægningen, jf. lovens § 23 a, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen indberetter digitalt oplysninger om ophævede byplanvedtægter og lokalplaner til det register, som ministeren for byer og landdistrikter har oprettet i medfør af § 54 b."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Registeret indeholder dels de i stk. 1 nævnte planer, afgørelser og beslutninger m.v., der har retsvirkning efter planloven, og dels registrerede oplysninger af vejledende karakter om de pågældende planer, afgørelser og beslutninger m.v., jf. § 3."
+    },
+    {
+     "url": "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+     "citat": "Theme_lpd gruppen indeholder de statslige landsplandirektiver blandt andre asylcentre og sommerhusområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plandata.dk er bygget op efter datamodellerne PlanDK2+, PlanDK3 og PlanDK4."
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "url",
+   "vaerdi": "https://plandata.dk",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plandata.dk stiller planer og oplysninger til rådighed på internettet https://plandata.dk."
+    },
+    {
+     "url": "https://plandata.dk",
+     "citat": "Velkommen til Plandata.dk Tryk her for at finde planer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "opdatering",
+   "frekvens": "løbende (kommunerne indberetter ved forslag, vedtagelse og aflysning)",
+   "versionshistorik": "Status forslag/vedtaget/aflyst. Delvise aflysninger registreres. Ændringer for tredjeparter er varslet.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "kommunerne står for løbende at opdatere indholdet af systemet, ved indberetning af nye planer og opdatere gamle."
+    },
+    {
+     "url": "https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf",
+     "citat": "Vejledning til, hvordan lokalplaner aflyses i Plandata.dk, herunder delvise aflysninger samt aflysning uden vedtagelse af ny lokalplan."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "En plan er i status ”Forslag” under høringsperioden."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "En plan er i status ”Vedtaget”, når kommunalbestyrelsen har vedtaget planen."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "Endeligt kan planen aflyses, når den eventuelt erstattes af en ny plan eller kommunalbestyrelsen vedtager, at den ikke længere skal være gældende, og planen vil nu være i status ”Aflyst”."
+    },
+    {
+     "url": "https://www.plandata.dk/Media/638821343201526754/ndringer%20i%20Plandata_tredjeparter.pdf",
+     "citat": "Her er en orientering om, hvad vi forventer af ny udvikling på Plandata-systemet i den kommende tid, som kan have relevans for jeres systemer."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+     "citat": "Help us­ing UfR (part of Karnov)"
+    },
+    {
+     "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+     "citat": "Vendor: Karnov Group"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "domsreferat (udvalgte domme og kendelser fra Højesteret, landsretterne og Sø- og Handelsretten fra 1867; afdeling A)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "litteratur (juridiske artikler siden 1868; afdeling B)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/ugeskrift-retsvaesen",
+     "citat": "I UfR får du de væsentligste domme og afgørelser udvalgt af dommere fra Højesteret, landsretterne samt Sø- og Handelsretten – helt tilbage til 1867."
+    },
+    {
+     "url": "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/ugeskrift-retsvaesen",
+     "citat": "Dybdegående juridiske artikler offentliggjort i UfR siden 1868."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "url",
+   "vaerdi": "https://karnovgroup.dk",
+   "belaeg": [
+    {
+     "url": "https://karnovgroup.dk",
+     "citat": "Sankt Petri Passage 5, stuen 1165 København K CVR: 10 36 19 90"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura",
+     "citat": "Praksis, UfR seneste 50 år 30.000 domme samlet og søgbare – ét overblik over praksis."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Kræver abonnement via Karnovs onlineplatform (UfR Online/Karnov). Adgangen gives typisk via universitetsbiblioteker, nogle steder kun på campus. Sidetallene svarer til den trykte udgave.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+     "citat": "Karnov’s online offering consists of subscription-based products and solutions"
+    },
+    {
+     "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+     "citat": "Help us­ing UfR (part of Karnov)"
+    },
+    {
+     "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+     "citat": "Only access for CBS students."
+    },
+    {
+     "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+     "citat": "The page numbering always matches the printed version – both on screen and in print."
+    },
+    {
+     "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+     "citat": "The database is only available on campus."
+    }
+   ]
+  },
+  {
+   "id": "lov-havstrategiloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov (opr. lov nr. 522 af 26/05/2010, i kraft 15/7/2010); gældende LBK nr. 123 af 01/02/2024, som konsoliderer LBK nr. 1161 af 25/11/2019 med ændringer fra § 15 i lov nr. 900 af 21/06/2022. Gennemfører havstrategidirektivet 2008/56/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Herved bekendtgøres lov om havstrategi, jf. lovbekendtgørelse nr. 1161 af 25. november 2019, med de ændringer, der følger af § 15 i lov nr. 900 af 21. juni 2022."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/522",
+     "citat": "Loven træder i kraft den 15. juli 2010."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/522",
+     "citat": "Lov om havstrategi 2010 2010-05-26 2010-05-26 2026-11-24 Historic 522"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Loven gennemfører dele af Europa-Parlamentets og Rådets direktiv 2008/56/EF af 17. juni 2008 om fastlæggelse af en ramme for Fællesskabets havmiljøpolitiske foranstaltninger (havstrategirammedirektivet)"
+    }
+   ]
+  },
+  {
+   "id": "lov-havstrategiloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "havstrategier (basisanalyse, miljømål, overvågnings- og indsatsprogrammer)",
+     "bindende": "blandet"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Bekendtgørelse af lov om havstrategi"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Havstrategierne skal indeholde: 1) Basisanalyser, jf. § 6. 2) Beskrivelser af god miljøtilstand, jf. § 7. 3) Fastsættelse af miljømål og dertil knyttede indikatorer, jf. § 8. 4) Overvågningsprogrammer, jf. § 9. 5) Indsatsprogrammer, jf. § 10."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Statslige, regionale og kommunale myndigheder er ved udøvelse af beføjelser i medfør af lovgivningen bundet af de miljømål og indsatsprogrammer, der fastsættes efter §§ 12 og 13."
+    }
+   ]
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://shop.karnovgroup.dk/",
+     "citat": "Karnov Group Denmark A/S - Fagbøger inden for Jura & Revision"
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+     "citat": "Karnov Group Denmark A/S (2) 10 36 19 90 Copenhagen"
+    }
+   ]
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "annoteret lovsamling (Karnovs Lovsamling/Karnov Online)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "praksissamling (Ugeskrift for Retsvæsen, UfR)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "EU-Karnov, lovkommentarer og fagbøger",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://shop.karnovgroup.dk/",
+     "citat": "Karnovs Lovsamlinger Kredit- og formueret Lovkommentarer"
+    },
+    {
+     "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+     "citat": "Contains Danish legislation with comments and Ugeskrift for Retsvaesen (UfR) with decisions of Højesteret (the Supreme Court)."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura",
+     "citat": "EU-Karnov Overblik og indsigt i samspillet mellem EU- og dansk ret"
+    }
+   ]
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "url",
+   "vaerdi": "https://www.karnovgroup.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/",
+     "citat": "Sankt Petri Passage 5, stuen 1165 København K CVR: 10 36 19 90"
+    }
+   ]
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Abonnementsbaserede onlinetjenester (Karnov Online, Karnov Kommune som abonnementsbaseret researchværktøj til kommunale sagsbehandlere, AI-assistenten KAILA). Fagbøger sælges via shop.karnovgroup.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+     "citat": "Karnov’s online offering consists of subscription-based products and solutions"
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+     "citat": "Access to the databases is traded as subscriptions.  Products in Region North: JUNO, Karnov Online."
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/karnov-group-launches-legal-information-solution-for-municipalities-in-denmark/",
+     "citat": "Karnov Kommune is subscription-based and built specifically for the daily tasks of the municipality case worker"
+    },
+    {
+     "url": "https://karnovgroup.dk",
+     "citat": "KAILA til kommuner En AI-assistent til kommunal sagsbehandling"
+    },
+    {
+     "url": "https://shop.karnovgroup.dk/",
+     "citat": "Fagbøger inden for Jura & Revision"
+    }
+   ]
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "identifikatorer",
+   "andet": "Karnov Group Denmark A/S, CVR 10361990 (A/S, registreret 15.08.1986, forlag, 1165 København K, Sankt Petri Passage 5). Moderselskabet Karnov Group AB (publ) er noteret på Nasdaq Stockholm (Mid Cap, ticker KAR, ISIN SE0012323715) og var fortsat noteret i 2026 (Q2-rapport 20.8.2026).",
+   "belaeg": [
+    {
+     "url": "https://shop.karnovgroup.dk/",
+     "citat": "Karnov Group Denmark A/S - Fagbøger inden for Jura & Revision"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/",
+     "citat": "Sankt Petri Passage 5, stuen 1165 København K CVR: 10 36 19 90"
+    },
+    {
+     "url": "https://www.krak.dk/karnov+group+denmark+a%252fs+k%c3%b8benhavn+k/66608774/firma",
+     "citat": "Registreringsdato 15.08.1986 CVR-nr: 10361990"
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+     "citat": "Karnov Group’s share was listed on Nasdaq Stockholm on 11 April 2019, Mid Cap segment, under the ticker KAR."
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2025/05/karnov-group-ab-publ-prospectus-29-march-2019.pdf",
+     "citat": "Ordinary shares of Karnov Group AB (publ) (ISIN number SE0012323715)."
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/acquisitions-of-own-ordinary-shares-of-series-a-in-karnov-group-48/",
+     "citat": "The Karnov share is listed on Nasdaq Stockholm, Mid Cap segment under the ticker “KAR”."
+    },
+    {
+     "url": "https://www.karnovgroup.com/en/financials/financial-reports-and-presentations/",
+     "citat": "August 20, 2026 Interim report Q2 2026"
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "bindende",
+     "note": "Bindende for ejere, når den endeligt vedtagne plan er offentligt bekendtgjort"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "En lokalplans retsvirkninger indtræder ved den offentlige bekendtgørelse af den endeligt vedtagne plan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Når der er foretaget offentlig bekendtgørelse af en lokalplan efter § 30, må der ikke retligt eller faktisk etableres forhold i strid med planens bestemmelser, medmindre dispensation meddeles efter reglerne i §§ 5 u, 19 eller 40."
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "url",
+   "vaerdi": "https://www.plandata.dk",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "Formålet med Plandata.dk er at sikre let adgang til kommunernes planer mv., blandt andet kommuneplaner, lokalplaner og landzonetilladelser"
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF",
+    "API"
+   ],
+   "note": "PDF (OCR-læsbar efter BEK 508/2025) + geodata i Plandata. Kommunerne lægger også PDF'er på egne sites og høringsportaler (fx blivhoert.kk.dk).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "vedlægge én samlet OCR-læsbar pdf-fil"
+    },
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "Få vejledning til de tre typer webservices, der kan kommunikere med og hente data fra Plandata.dk: WMS, WMTS og WFS."
+    },
+    {
+     "url": "https://www.randers.dk/lokalplaner/plan216.pdf",
+     "citat": "Efter byrådets endelige vedtagelse og offentliggørelse af lokalplanen må ejendommene i følge Planlovens § 18 kun udstykkes, bebygges eller i øvrigt anvendes i overensstemmelse med planens bestemmelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plandata.dk stiller planer og oplysninger til rådighed på internettet https://plandata.dk."
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "identifikatorer",
+   "andet": "Kommunalt lokalplannummer (fx 'Lokalplan 184-510', 'Lokalplan 624') + Plandata plan-id",
+   "belaeg": [
+    {
+     "url": "https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf",
+     "citat": "Dette hæfte indeholder forslag til lokalplan nr. 184-510 og kommuneplantillæg nr. 151-510 for Skærbækcentret i Skærbæk."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "I trin 1 fremgår det gamle forslags planID, plannummer, plannavn og geografi."
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "opdatering",
+   "frekvens": "løbende (nye planer, tillæg, aflysninger)",
+   "versionshistorik": "Status forslag/vedtaget/aflyst (helt eller delvist) i Plandata",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "kommunerne står for løbende at opdatere indholdet af systemet, ved indberetning af nye planer og opdatere gamle."
+    },
+    {
+     "url": "https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf",
+     "citat": "Vejledning til, hvordan lokalplaner aflyses i Plandata.dk, herunder delvise aflysninger samt aflysning uden vedtagelse af ny lokalplan."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "En plan er i status ”Forslag” under høringsperioden."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "En plan er i status ”Vedtaget”, når kommunalbestyrelsen har vedtaget planen."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+     "citat": "Endeligt kan planen aflyses, når den eventuelt erstattes af en ny plan eller kommunalbestyrelsen vedtager, at den ikke længere skal være gældende, og planen vil nu være i status ”Aflyst”."
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "url",
+   "vaerdi": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+     "citat": "Kortlægningen er grundlaget for kommunernes og de statslige myndigheders udarbejdelse af støjhandlingsplaner, som beskriver hvilke tiltag der vil blive gjort imod støjen i de næste fem år."
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+     "citat": "Støjhandlingsplaner for kortlægningens fjerde fase 2024 - 2029 Vejstøj Albertslund Kommune Ballerup Kommune Brøndby Kommune Frederiksberg Kommune"
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+     "citat": "STØJHANDLINGSPLAN 2024-2029 R Ø D OV R E KO M M U N E 2 Udgivet af: Rødovre Kommune - Marts 2025"
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "identifikatorer",
+   "andet": "'Støjhandlingsplan 2024-2029'",
+   "belaeg": [
+    {
+     "url": "https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf",
+     "citat": "Støjhandlingsplan 2024 – 2029 (vejstøj)"
+    },
+    {
+     "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+     "citat": "STØJHANDLINGSPLAN 2024-2029 R Ø D OV R E KO M M U N E 2 Udgivet af: Rødovre Kommune - Marts 2025"
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "opdatering",
+   "frekvens": "hvert 5. år",
+   "versionshistorik": "Runde 2024-2029",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+     "citat": "Både støjkortet og støjhandlingsplanerne skal opdateres hvert femte år."
+    },
+    {
+     "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+     "citat": "STØJHANDLINGSPLAN 2024-2029 R Ø D OV R E KO M M U N E 2 Udgivet af: Rødovre Kommune - Marts 2025"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Varslet til tredjeparter er sat ind igen i Plandatas historik uden årstal."
+}

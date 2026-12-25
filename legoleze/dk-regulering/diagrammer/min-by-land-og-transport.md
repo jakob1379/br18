@@ -155,7 +155,6 @@ flowchart LR
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
     lov_planloven -->|henviser_til| lov_vejloven
     plan_fingerplan_2019 -->|henviser_til| kommune_alle
-    plan_fingerplan_2019 -->|henviser_til| plan_detailhandel_hovedstadsomraadet
     plan_klimatilpasning -->|henviser_til| plan_kommuneplan
     plan_lokalplan -->|henviser_til| plan_kommuneplan
     vejl_fingerplan_2019 -->|henviser_til| plan_fingerplan_2019
@@ -376,6 +375,7 @@ flowchart LR
     lov_metroselskabet -->|hjemmel_for| bek_trafikstyrelsen_opgaver
     dom_domstolene -->|domstolsproevelse| naevn_ekspropriationskommissionerne
     org_dsb -->|klageinstans| sty_banedanmark
+    vejl_fingerplan_2019 -->|henviser_til| plan_detailhandel_hovedstadsomraadet
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

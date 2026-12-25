@@ -1,0 +1,424 @@
+[
+ {
+  "id": "a17-1089",
+  "hvor": "kilde-ekn-afgoerelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1090",
+  "hvor": "kilde-ekn-afgoerelser.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Siderne viser begge typer, men siger ikke, at de er bindende."
+ },
+ {
+  "id": "a17-1091",
+  "hvor": "kilde-ekn-afgoerelser.url",
+  "udfald": "holder",
+  "begrundelse": "Forsiden viser kun portalens navn; adressen dokumenteres af nævnets egne afgørelser på samme domæne."
+ },
+ {
+  "id": "a17-1092",
+  "hvor": "kilde-ekn-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Sagsnumre trykkes med skråstreg, og ældre numre har ikke formen 'ÅÅÅÅ MMM-NNN'."
+ },
+ {
+  "id": "a17-1093",
+  "hvor": "kilde-ekn-afgoerelser.licens",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkningen 'faglig slutning' og sat den gældende lovbekendtgørelse på."
+ },
+ {
+  "id": "a17-1094",
+  "hvor": "kilde-ekn-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Undtagelsen for et repræsentativt udsnit gælder kun formandsafgørelser efter § 5, ikke alle formandsafgørelser."
+ },
+ {
+  "id": "a17-2580",
+  "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-energimaerkningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2581",
+  "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-varmeforsyningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1185",
+  "hvor": "kilde-naevneneshus-afgoerelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1186",
+  "hvor": "kilde-naevneneshus-afgoerelser.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Siderne viser typerne, men siger ikke, om de er bindende eller vejledende."
+ },
+ {
+  "id": "a17-1187",
+  "hvor": "kilde-naevneneshus-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Numrene trykkes med skråstreg; arbejdsbemærkningen om Byggeklageenheden er fjernet. Filnavnet 2008_1011-6 svarer til J.nr. 11-563 og er udeladt."
+ },
+ {
+  "id": "a17-1188",
+  "hvor": "kilde-naevneneshus-afgoerelser.licens",
+  "udfald": "holder",
+  "begrundelse": "Lovteksten er vist. At nævnsafgørelser er offentlige aktstykker, og eksemplerne, følger af anvendelsen af § 9."
+ },
+ {
+  "id": "a17-1189",
+  "hvor": "kilde-naevneneshus-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkningen om de øvrige nævn."
+ },
+ {
+  "id": "a17-1350",
+  "hvor": "lov-energiklagenaevnsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1351",
+  "hvor": "lov-energiklagenaevnsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1352",
+  "hvor": "lov-energiklagenaevnsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1354",
+  "hvor": "lov-energiklagenaevnsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at teksten opdateres ved lovændring; frekvensordet er erstattet."
+ },
+ {
+  "id": "a17-2609",
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-elforsyningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2611",
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-energinetloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2612",
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-varmeforsyningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2613",
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-ve-loven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2812",
+  "hvor": "kant lov-energiklagenaevnsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1769",
+  "hvor": "naevn-energiklagenaevnet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "De enkelte energilove giver stadig nævnet kompetence, ikke kun før 2025. Henvisningen til lovforslag L 125 kunne ikke efterprøves (ft.dk svarer 403) og er udeladt."
+ },
+ {
+  "id": "a17-1770",
+  "hvor": "naevn-energiklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at typerne er bindende. Domstolsfristen har et forbehold i § 14."
+ },
+ {
+  "id": "a17-1771",
+  "hvor": "naevn-energiklagenaevnet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1772",
+  "hvor": "naevn-energiklagenaevnet.adgang",
+  "udfald": "delvist",
+  "begrundelse": "PDF er vist. Portalen på ekn.naevneneshus.dk giver kun en tom ramme, så HTML-visning, søgning og antal kan ikke læses.",
+  "belaeg": [
+   {
+    "url": "https://ekn.naevneneshus.dk/media/documents/18-07647.pdf",
+    "citat": "ENERGIKLAGENÆVNETS AFGØRELSE Stadfæstelse af Energistyrelsens afgørelse af 11. september 2018 om afvisning af klage over energimærkning af ejendom"
+   },
+   {
+    "url": "https://ekn.naevneneshus.dk/media/documents/18-07647.pdf",
+    "citat": "Afgørelsen offentliggøres i anonymiseret form på hjemmesiden www.naevneneshus.dk/ under menupunktet Nævnene > Energiklagenævnet > Tidligere afgørelser."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+    "citat": "En klage til Energiklagenævnet indgives skriftligt til den myndighed, der har truffet afgørelsen."
+   }
+  ],
+  "mangler": "Værdien HTML (afgørelser eller liste over dem som tekst på en side)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://ekn.naevneneshus.dk",
+   "https://naevneneshus.dk/naevnsoversigt/energiklagenaevnet/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ],
+  "haand": "Noten bør uden arbejdsbemærkningen 'API og bulk-download er ikke set'."
+ },
+ {
+  "id": "a17-1773",
+  "hvor": "naevn-energiklagenaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Numrene trykkes uden årstal foran; 1011-225 er ikke set, og nyere numre har skråstreg."
+ },
+ {
+  "id": "a17-1774",
+  "hvor": "naevn-energiklagenaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet et øjebliksbillede af portalens forside, som ikke kan læses."
+ },
+ {
+  "id": "a17-3029",
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|sty-energistyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3030",
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|tilsyn-forsyningstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "Elforsyningslovens § 89 gælder stadig og er ikke afløst af lov om Energiklagenævnet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3276",
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-ekn-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3277",
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-naevneneshus-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2210",
+  "hvor": "sty-naevnenes-hus.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Siderne viser typerne, men siger ikke, om de er bindende eller vejledende."
+ },
+ {
+  "id": "a17-2211",
+  "hvor": "sty-naevnenes-hus.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2212",
+  "hvor": "sty-naevnenes-hus.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkningerne 'forsider set', 'formentlig' og 'API er ikke set'; ean. tilføjet."
+ },
+ {
+  "id": "a17-2213",
+  "hvor": "sty-naevnenes-hus.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Mønsteret '21-04464-8' i filnavne er ikke set; de viste numre har skråstreg."
+ },
+ {
+  "id": "a17-2214",
+  "hvor": "sty-naevnenes-hus.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3364",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-ekn-afgoerelser",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkningen 'forside set'.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3365",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-mfkn-afgoerelser",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkningen 'forside og søgning set'.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3366",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-naevneneshus-afgoerelser",
+  "udfald": "holder",
+  "begrundelse": "Retligt ansvar for offentliggørelsen ligger hos nævnene, som beskrivelsen siger."
+ },
+ {
+  "id": "a17-2294",
+  "hvor": "tilsyn-energitilsynet.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Lovforslagsnummeret L 164 er ikke efterprøvet; eu.dk svarer 403."
+ },
+ {
+  "id": "a17-2295",
+  "hvor": "tilsyn-energitilsynet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende."
+ },
+ {
+  "id": "a17-2296",
+  "hvor": "tilsyn-energitilsynet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet søgebemærkninger og henvisningen til en ikke-officiel side."
+ },
+ {
+  "id": "a17-2297",
+  "hvor": "tilsyn-energitilsynet.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2298",
+  "hvor": "tilsyn-energitilsynet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194875728426419/2018-aarsberetning.pdf",
+    "citat": "Forsyningstilsynet blev etableret 1. juli 2018, da Energitilsynet blev nedlagt og alle opgaver blev overført til det nydannede Forsyningstilsynet."
+   },
+   {
+    "url": "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194875728426419/2018-aarsberetning.pdf",
+    "citat": "Forsyningstilsynet er en uafhængig myndighed under Klima-, Energi- og Forsyningsministeriet."
+   }
+  ]
+ },
+ {
+  "id": "a17-3128",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-energitilsynet",
+  "udfald": "holder",
+  "begrundelse": "Ministeriet ses for efterfølgeren Forsyningstilsynet; datoen 28/10/2026 er ikke vist."
+ },
+ {
+  "id": "a17-2299",
+  "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet (med Sekretariatet for Energitilsynet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2300",
+  "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2301",
+  "hvor": "tilsyn-forsyningstilsynet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Uafhængigheden står i § 2, ikke § 1, og opremsningen i § 3 var forældet. Arbejdsbemærkningen om LBK er fjernet."
+ },
+ {
+  "id": "a17-2302",
+  "hvor": "tilsyn-forsyningstilsynet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; arbejdsbemærkning i noten fjernet."
+ },
+ {
+  "id": "a17-2303",
+  "hvor": "tilsyn-forsyningstilsynet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2304",
+  "hvor": "tilsyn-forsyningstilsynet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet søgebemærkninger om API, RSS og bulk-download. Databasens sider er tomme uden JavaScript, så detaljerne om søgning og adresser er ikke efterprøvet."
+ },
+ {
+  "id": "a17-2305",
+  "hvor": "tilsyn-forsyningstilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplerne er skiftet til numre, der ses på tilsynets sider; henvisningen til en ikke-officiel side er fjernet."
+ },
+ {
+  "id": "a17-2306",
+  "hvor": "tilsyn-forsyningstilsynet.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "FAQ'en ligger i afg.forsyningstilsynet.dk, der kun giver en tom side uden JavaScript. Ingen anden officiel side med vilkårene fundet."
+ },
+ {
+  "id": "a17-2307",
+  "hvor": "tilsyn-forsyningstilsynet.opdatering",
+  "udfald": "delvist",
+  "begrundelse": "Nyheder og nyhedsbrev er vist. Ingen læsbar side siger, at afgørelser offentliggøres løbende, eller beskriver databasens dækning fra 1/4/2022.",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/abonner-paa-nyhedsbrev",
+    "citat": "Med Forsyningstilsynets nyhedsbrev får du de vigtigste nyheder fra tilsynet samt relevante høringer. Vælg de emner, du ønsker at følge. Nyhedskategorier: * Affald El Gas Varme Presse"
+   },
+   {
+    "url": "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194830222411538/18-maj-2022-referat-af-moede-i-kontaktudvalget_web.pdf",
+    "citat": "Det sker nu bl.a. gennem Forsyningstilsynets nye afgørelsesdatabase"
+   }
+  ],
+  "mangler": "Frekvensordet 'løbende' for afgørelser og databasens dækning (versionshistorik)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://forsyningstilsynet.dk/nyheder",
+   "https://forsyningstilsynet.dk/om-os/kerneopgaver",
+   "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194830222411538/18-maj-2022-referat-af-moede-i-kontaktudvalget_web.pdf",
+   "https://afg.forsyningstilsynet.dk"
+  ]
+ },
+ {
+  "id": "a17-2308",
+  "hvor": "tilsyn-forsyningstilsynet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194875728426419/2018-aarsberetning.pdf",
+    "citat": "Forsyningstilsynet er en uafhængig myndighed under Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.kefm.dk/kontakt",
+    "citat": "Ministeriets styrelser og institutioner Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet"
+   }
+  ]
+ },
+ {
+  "id": "a17-3208",
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|eu-reg-2011-1227",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3209",
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energiforsyningsvirksomheder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3210",
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energinet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3392",
+  "hvor": "kant tilsyn-forsyningstilsynet|udsteder|vejl-forsyningstilsynet-vejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2362",
+  "hvor": "vejl-forsyningstilsynet-vejledninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Prisloftet for overskudsvarme er ophævet 1/7/2025; § 3 omfatter nu gas, affald og CO2-fangst. Omtalen af lovforslag L 189 er fjernet.",
+  "haand": "Knudens navn nævner stadig prisloft for overskudsvarme, som er ophævet."
+ },
+ {
+  "id": "a17-2363",
+  "hvor": "vejl-forsyningstilsynet-vejledninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2364",
+  "hvor": "vejl-forsyningstilsynet-vejledninger.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2365",
+  "hvor": "vejl-forsyningstilsynet-vejledninger.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2660",
+  "hvor": "kant vejl-forsyningstilsynet-vejledninger|henviser_til|eu-reg-2011-1227",
+  "udfald": "holder"
+ }
+]

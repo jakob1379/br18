@@ -1,0 +1,372 @@
+[
+ {
+  "id": "a17-1154",
+  "hvor": "kilde-kommunale-dagsordener.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "§ 20, stk. 7, gælder kun udvalgenes sagsliste. At offentliggørelsen kan ske alene på hjemmesiden, ses ikke; fremsættelsestalen kunne ikke hentes (403)."
+ },
+ {
+  "id": "a17-1155",
+  "hvor": "kilde-kommunale-dagsordener.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1156",
+  "hvor": "kilde-kommunale-dagsordener.adgang",
+  "udfald": "holder",
+  "begrundelse": "Mønstrene for dagsordener.<kommune>.dk og fraværet af en national samling er sidedetaljer uden citat (siderne svarede 302)."
+ },
+ {
+  "id": "a17-1157",
+  "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Mødedato og punktnummer ses på kk.dk; system-uuid ses ikke, da dagsordenssystemernes sider svarede 302.",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-13062001/referat/punkt-31",
+    "citat": "Mødedato: 13.06.2001, kl. 16:00"
+   },
+   {
+    "url": "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-13062001/referat/punkt-31",
+    "citat": "onsdag den 13. juni 2001 Nr. 31 BR 296/01."
+   }
+  ],
+  "mangler": "system-uuid som identifikator",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://dagsordener.randers.dk/pdf/GetDagsorden/e501690d-b43a-44f6-aefd-e8c372d6a81d",
+   "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-13062001/referat/punkt-31",
+   "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat"
+  ]
+ },
+ {
+  "id": "a17-1239",
+  "hvor": "kommune-alle.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Adgangen til at pålægge ny tilslutningspligt er ophævet ved lov nr. 1712 af 2018; teksten nævnte tilslutningspligt som gældende opgave."
+ },
+ {
+  "id": "a17-1240",
+  "hvor": "kommune-alle.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet citat siger, at tilsynsrapporter er vejledende; bindende sat til ukendt."
+ },
+ {
+  "id": "a17-1241",
+  "hvor": "kommune-alle.adgang",
+  "udfald": "holder",
+  "begrundelse": "Antallet af kommunale domæner er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-1242",
+  "hvor": "kommune-alle.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "DAGI bruger en 4-cifret kode, ikke den 3-cifrede."
+ },
+ {
+  "id": "a17-1243",
+  "hvor": "kommune-alle.licens",
+  "udfald": "rettet",
+  "begrundelse": "Selvstændige bidrag må ikke kun gengives i forbindelse med aktstykket; videre udnyttelse afhænger af de øvrige regler."
+ },
+ {
+  "id": "a17-2499",
+  "hvor": "kant kommune-alle|delegation|kommune-redningsberedskaber",
+  "udfald": "holder",
+  "begrundelse": "Henvisningen til Indenrigsministeriets svar fra 2024 er en sidedetalje uden citat; reglen ses af det citerede."
+ },
+ {
+  "id": "a17-3170",
+  "hvor": "kant kommune-alle|tilsyn|org-almene-boligorganisationer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3172",
+  "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Teksten henviste til en ministeriel skrivelse fra 2025; skrivelsen er fra 2018. Henvisningen er fjernet og ressortskiftet 3/6/2026 gengivet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3175",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3224",
+  "hvor": "kant kommune-alle|udsteder|kilde-dma",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3225",
+  "hvor": "kant kommune-alle|udsteder|kilde-kommunale-dagsordener",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3226",
+  "hvor": "kant kommune-alle|udsteder|kilde-plandata",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3227",
+  "hvor": "kant kommune-alle|udsteder|plan-affaldsplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3228",
+  "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+  "udfald": "holder",
+  "begrundelse": "Loven siger vedtager, gennemfører og lægger retningslinjerne til grund; ordet håndhæver bruges ikke."
+ },
+ {
+  "id": "a17-3229",
+  "hvor": "kant kommune-alle|udsteder|plan-klimatilpasning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3230",
+  "hvor": "kant kommune-alle|udsteder|plan-kommuneplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3231",
+  "hvor": "kant kommune-alle|udsteder|plan-lokalplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3232",
+  "hvor": "kant kommune-alle|udsteder|plan-risikobaseret-dimensionering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3233",
+  "hvor": "kant kommune-alle|udsteder|plan-risikostyringsplaner",
+  "udfald": "holder",
+  "begrundelse": "Eksemplerne Randers og Greve er sidedetaljer uden citat; Randers-dagsordenen svarede 302."
+ },
+ {
+  "id": "a17-3234",
+  "hvor": "kant kommune-alle|udsteder|plan-spildevandsplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3236",
+  "hvor": "kant kommune-alle|udsteder|plan-vandforsyningsplan",
+  "udfald": "rettet",
+  "begrundelse": "Herlev-eksemplet var et udkast, og planens senere vedtagelse kunne ikke kontrolleres (302). Eksemplet er udeladt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3237",
+  "hvor": "kant kommune-alle|udsteder|plan-varmeplanlaegning",
+  "udfald": "rettet",
+  "begrundelse": "Projektbekendtgørelsens kapitel 2 handler kun om planlægningen; godkendelsen står i kapitel 3 og 4.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3238",
+  "hvor": "kant kommune-alle|udsteder|reg-affaldsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3239",
+  "hvor": "kant kommune-alle|udsteder|reg-byggesagsgebyr",
+  "udfald": "holder",
+  "begrundelse": "Instruksen er udarbejdet af forvaltningen; vedtagelsen i kommunalbestyrelsen ses ikke særskilt."
+ },
+ {
+  "id": "a17-1244",
+  "hvor": "kommune-redningsberedskaber.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1245",
+  "hvor": "kommune-redningsberedskaber.adgang",
+  "udfald": "holder",
+  "begrundelse": "At der ingen fælles API findes, er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-3176",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-redningsberedskaber",
+  "udfald": "rettet",
+  "begrundelse": "Tilsynet står i § 4, stk. 2, ikke i § 3.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1419",
+  "hvor": "lov-kommunestyrelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1420",
+  "hvor": "lov-kommunestyrelsesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1421",
+  "hvor": "lov-kommunestyrelsesloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1423",
+  "hvor": "lov-kommunestyrelsesloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Delen om lovforslag i høring og planlagt ikrafttræden bygger kun på et udkast og er fjernet; frekvensordet ad hoc er erstattet af de viste datoer."
+ },
+ {
+  "id": "a17-2843",
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kilde-kommunale-dagsordener",
+  "udfald": "rettet",
+  "begrundelse": "§ 20, stk. 7, gælder kun sagslisten for udvalgenes møder.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2844",
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2845",
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-redningsberedskaber",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3157",
+  "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|lov-kommunestyrelsesloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten brugte interne koder og ikke ministeriernes navne.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1511",
+  "hvor": "lov-planloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1512",
+  "hvor": "lov-planloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1513",
+  "hvor": "lov-planloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2621",
+  "hvor": "kant lov-planloven|henviser_til|lov-vejloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en arbejdsnote om, at ordlyden ikke var set.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2901",
+  "hvor": "kant lov-planloven|hjemmel_for|kilde-plandata",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2905",
+  "hvor": "kant lov-planloven|hjemmel_for|plan-klimatilpasning",
+  "udfald": "rettet",
+  "begrundelse": "Delen om PlanAssist og lovforslag L 22 gælder ikke i dag og er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2906",
+  "hvor": "kant lov-planloven|hjemmel_for|plan-kommuneplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2909",
+  "hvor": "kant lov-planloven|hjemmel_for|plan-lokalplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3080",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-planloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten brugte interne koder og ikke ministeriernes navne.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1553",
+  "hvor": "lov-vandforsyningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1554",
+  "hvor": "lov-vandforsyningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2932",
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2933",
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-indsatsplan-grundvand",
+  "udfald": "rettet",
+  "begrundelse": "Regionsrådets mægling er ophævet pr. 1/1/2026 (lov nr. 1761 af 2025); ved uenighed afgør miljøministeren.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2934",
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-vandforsyningsplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3016",
+  "hvor": "kant lov-vandforsyningsloven|implementerer_EU|eu-dir-2020-2184",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3140",
+  "hvor": "kant min-miljoe|ressortansvar|lov-vandforsyningsloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsnoter.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1940",
+  "hvor": "plan-indsatsplan-grundvand.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Konfliktreglen står i § 13 a, stk. 2, ikke § 13, stk. 2; regionsrådets mægling er ophævet, ministeren afgør; arbejdsnoter fjernet."
+ },
+ {
+  "id": "a17-1941",
+  "hvor": "plan-indsatsplan-grundvand.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "At der ingen national identifikator findes, er en negativ sidedetalje uden citat."
+ },
+ {
+  "id": "a17-2628",
+  "hvor": "kant plan-indsatsplan-grundvand|henviser_til|plan-vandforsyningsplan",
+  "udfald": "rettet",
+  "begrundelse": "Konfliktreglen står i § 13 a, stk. 2, og gælder frivillige planer; den står ikke i § 13, stk. 2.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1942",
+  "hvor": "plan-kommuneplan.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1943",
+  "hvor": "plan-kommuneplan.adgang",
+  "udfald": "rettet",
+  "begrundelse": "PDF er ikke altid et krav: kommuneplaner og tillæg kan indberettes udelukkende digitalt uden pdf-fil."
+ },
+ {
+  "id": "a17-1944",
+  "hvor": "plan-kommuneplan.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Vardes 'Tillæg 5' er et tillæg til spildevandsplanen, ikke til kommuneplanen."
+ },
+ {
+  "id": "a17-1945",
+  "hvor": "plan-kommuneplan.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Registrering af aflysninger af kommuneplantillæg er en sidedetalje uden eget citat."
+ }
+]

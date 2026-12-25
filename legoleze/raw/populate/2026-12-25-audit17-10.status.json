@@ -1,0 +1,368 @@
+[
+ {
+  "id": "a17-1052",
+  "hvor": "kilde-bke-afgoerelser.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger, at afgørelserne er bindende; \"endelig\" er ikke nok."
+ },
+ {
+  "id": "a17-2579",
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|lov-byggeloven",
+  "udfald": "holder",
+  "begrundelse": "§ 13 (terrænregulering) er ikke set citeret i en afgørelse fra enheden; kun § 23 er vist."
+ },
+ {
+  "id": "a17-1166",
+  "hvor": "kilde-mfkn-afgoerelser.tidligere_navne[Natur- og Miljøklagenævnets afgørelser]",
+  "udfald": "holder",
+  "begrundelse": "Navnet er en beskrivelse af forgængerens afgørelser; nævnets navn, periode og afløsning er vist."
+ },
+ {
+  "id": "a17-1167",
+  "hvor": "kilde-mfkn-afgoerelser.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger, at afgørelserne er bindende."
+ },
+ {
+  "id": "a17-1168",
+  "hvor": "kilde-mfkn-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Numrene skrives med skråstreg, ikke bindestreg."
+ },
+ {
+  "id": "a17-2595",
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-miljoebeskyttelsesloven",
+  "udfald": "holder",
+  "begrundelse": "§ 32 (spildevandsplan) er ikke set citeret i en afgørelse; §§ 33, 69 og 101 er vist."
+ },
+ {
+  "id": "a17-2596",
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-naturbeskyttelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2597",
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-vandloebsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1176",
+  "hvor": "kilde-mrf.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1177",
+  "hvor": "kilde-mrf.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde kalder genudgivelserne vejledende."
+ },
+ {
+  "id": "a17-1179",
+  "hvor": "kilde-mrf.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt en søgebemærkning (\"Enkelte PDF'er set\")."
+ },
+ {
+  "id": "a17-1180",
+  "hvor": "kilde-mrf.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1181",
+  "hvor": "kilde-mrf.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en søgebemærkning (\"Der er ikke set en egentlig licens\")."
+ },
+ {
+  "id": "a17-2599",
+  "hvor": "kant kilde-mrf|henviser_til|kilde-mfkn-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2600",
+  "hvor": "kant kilde-mrf|henviser_til|kilde-pkn-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2601",
+  "hvor": "kant kilde-mrf|henviser_til|lov-byggeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1757",
+  "hvor": "naevn-byggeklageenheden.tidligere_navne[Statsforvaltningen (byggeklagefunktionen; forgænger med eget opslag i registeret: org-statsforvaltningen)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1758",
+  "hvor": "naevn-byggeklageenheden.tidligere_navne[Byggeklageenheden i Statsforvaltningen]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden indeholdt søgebemærkningen \"(startdato ikke set)\".",
+  "haand": "periode: –2018-12-31"
+ },
+ {
+  "id": "a17-1759",
+  "hvor": "naevn-byggeklageenheden.tidligere_navne[Statsforvaltningen (behandlede klager efter byggeloven)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1760",
+  "hvor": "naevn-byggeklageenheden.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1761",
+  "hvor": "naevn-byggeklageenheden.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger \"bindende\". Eksemplet er afgjort 29/4/2026; maj 2026 er notatets dato."
+ },
+ {
+  "id": "a17-1762",
+  "hvor": "naevn-byggeklageenheden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1763",
+  "hvor": "naevn-byggeklageenheden.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt søgebemærkninger (indekserede afgørelser set fra 2025, fuldstændighed ukendt)."
+ },
+ {
+  "id": "a17-1764",
+  "hvor": "naevn-byggeklageenheden.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "De tre eksempelnumre kunne ikke ses (portalsiderne er tomme uden script); erstattet af numre fra to kommunenotater."
+ },
+ {
+  "id": "a17-1765",
+  "hvor": "naevn-byggeklageenheden.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger \"løbende\", og værdien indeholdt \"set\". \"Versionshistorik: ingen\" er uden citat."
+ },
+ {
+  "id": "a17-2787",
+  "hvor": "kant lov-byggeloven|hjemmel_for|naevn-byggeklageenheden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3274",
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "udfald": "holder",
+  "begrundelse": "Genudgivelse hos Lovguiden er ikke kontrolleret (må ikke hentes)."
+ },
+ {
+  "id": "a17-3275",
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-naevneneshus-afgoerelser",
+  "udfald": "rettet",
+  "begrundelse": "KU-portalen optager ikke Byggeklageenhedens afgørelser; det citerede MRF 2024.265 er fra Planklagenævnet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1800",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.tidligere_navne[Natur- og Miljøklagenævnet (miljø- og natursagerne; eget opslag i registeret: naevn-natur-og-miljoeklagenaevnet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1801",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.tidligere_navne[Klagecenter for Fødevarer, Landbrug og Fiskeri (fødevare-, landbrugs- og fiskerisagerne; eget opslag i registeret: naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1802",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Loven § 2 siger høring af miljø- og fødevareministeren, ikke miljøministeren."
+ },
+ {
+  "id": "a17-1803",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger, at afgørelserne er bindende."
+ },
+ {
+  "id": "a17-1804",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1805",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt en søgebemærkning om API og bulk-adgang."
+ },
+ {
+  "id": "a17-1806",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Numrene skrives med skråstreg, ikke bindestreg."
+ },
+ {
+  "id": "a17-1807",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensen var en søgebemærkning (\"seneste set\"); bekendtgørelsen gælder sagsbehandlingstider, ikke \"lofter\"."
+ },
+ {
+  "id": "a17-2859",
+  "hvor": "kant lov-mfkn-loven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "udfald": "holder",
+  "begrundelse": "Lovforslag L 44 er ikke set (ft.dk svarer 403)."
+ },
+ {
+  "id": "a17-3033",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "udfald": "rettet",
+  "begrundelse": "Dispensationerne behandles i nævnets læge afdeling, ikke den retlige.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3035",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-groen-arealomlaegning-og-vandmiljoe",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3036",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-kystdirektoratet",
+  "udfald": "rettet",
+  "begrundelse": "Sidste sætning var en forudsigelse om organisationen med et internt id; den er ikke dokumenteret.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3279",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|udsteder|kilde-mfkn-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1808",
+  "hvor": "naevn-miljoeklagenaevnet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en søgebemærkning (\"Den præcise oprettelsesparagraf er ikke set\")."
+ },
+ {
+  "id": "a17-1809",
+  "hvor": "naevn-miljoeklagenaevnet.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1810",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet og Miljøklagenævnet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1811",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1812",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Miljøklagenævnet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1813",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt \"kun sandsynligt\"; overgangsreglerne viser overtagelsen."
+ },
+ {
+  "id": "a17-1814",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger \"bindende\"; \"endelig\" er ikke nok."
+ },
+ {
+  "id": "a17-1815",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1816",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1817",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.baseline",
+  "udfald": "holder",
+  "begrundelse": "Nævnet hørte til sidst under Erhvervsministeriet (ressortoverført pr. 1/1/2017); værdien er grundlinjen fra første register.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/483",
+    "citat": "§ 1. Natur- og Miljøklagenævnet er klagemyndighed for administrative afgørelser inden for natur- og miljøområdet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/483",
+    "citat": "§ 2. Nævnet nedsættes af miljøministeren."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Stk. 4. Lov om Natur- og Miljøklagenævnet, jf. lovbekendtgørelse nr. 1205 af 28. september 2016, ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "§ 24. Loven træder i kraft den 1. februar 2017."
+   }
+  ]
+ },
+ {
+  "id": "a17-3141",
+  "hvor": "kant min-miljoe|ressortansvar|naevn-natur-og-miljoeklagenaevnet",
+  "udfald": "rettet",
+  "begrundelse": "Nævnet blev nedlagt og delt, ikke omdøbt. Året 2015 er uden citat.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1818",
+  "hvor": "naevn-naturklagenaevnet.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "\"Lov nr. 9 af 3. januar 1992\" er set via lovbekendtgørelsen og metadata; 484 er følgeloven til lov 483."
+ },
+ {
+  "id": "a17-1819",
+  "hvor": "naevn-naturklagenaevnet.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1820",
+  "hvor": "naevn-naturklagenaevnet.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2174",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en søgebemærkning (\"præcis dato ikke fundet\"). \"Administrativt\" er uden citat."
+ },
+ {
+  "id": "a17-2175",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen set kilde siger, at afgørelserne er bindende."
+ },
+ {
+  "id": "a17-2176",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2177",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://sgav.dk/",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø arbejder med implementering af Grøn Trepart-aftalen."
+   },
+   {
+    "url": "https://mgtp.dk/ministeriet/organisationen",
+    "citat": "Ministeriet for Natur og Dyrevelfærd blev oprettet 3. juni 2026 og har Styrelsen for Grøn Arealomlægning og Vandmiljø og Naturstyrelsen som underliggende myndigheder."
+   }
+  ]
+ },
+ {
+  "id": "a17-3154",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 er kortlægningens skæringsdato; siden viser ressortet siden 3/6/2026."
+ }
+]

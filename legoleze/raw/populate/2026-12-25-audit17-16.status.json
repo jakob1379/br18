@@ -1,0 +1,422 @@
+[
+ {
+  "id": "a17-0001",
+  "hvor": "bek-administration-private-udlejningsejendomme.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0002",
+  "hvor": "bek-administration-private-udlejningsejendomme.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0003",
+  "hvor": "bek-administration-private-udlejningsejendomme.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2771",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|bek-administration-private-udlejningsejendomme",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3055",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-administration-private-udlejningsejendomme",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen indeholdt en intern bemærkning om registrets egen oversigt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3253",
+  "hvor": "kant min-indenrigs-og-bolig|udsteder|bek-administration-private-udlejningsejendomme",
+  "udfald": "holder",
+  "begrundelse": "Startdatoen 21/1/2021 for ministeriet ses ikke på de åbnede sider; udsteder og nedlæggelsen 15/12/2022 ses."
+ },
+ {
+  "id": "a17-1028",
+  "hvor": "fond-grundejernes-investeringsfond.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Lovens § 25 siger, at GI forestår administrationen (pligt), ikke at GI kan overtage den. En intern bemærkning om en uofficiel kilde er fjernet."
+ },
+ {
+  "id": "a17-1029",
+  "hvor": "fond-grundejernes-investeringsfond.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet sted står, at vedtægterne er bindende. Lånevilkår med ministergodkendelse står i § 68, stk. 2 (bevaringsværdige ejendomme), ikke i § 71. § 25 er en pligt til at administrere."
+ },
+ {
+  "id": "a17-1030",
+  "hvor": "fond-grundejernes-investeringsfond.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1031",
+  "hvor": "fond-grundejernes-investeringsfond.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Årsrapporterne og Bedre Boliger har HTML-sider, men selve udgaverne er PDF-filer. En intern bemærkning om API og RSS er fjernet."
+ },
+ {
+  "id": "a17-1032",
+  "hvor": "fond-grundejernes-investeringsfond.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3065",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-grundejernes-investeringsfond",
+  "udfald": "holder",
+  "begrundelse": "Ingen side nævner GI og ministeriet sammen: ansvaret følger af privat udlejning og lov om boligforhold. Datoen 28/10/2026 i beskrivelsen ses ikke."
+ },
+ {
+  "id": "a17-1265",
+  "hvor": "lov-andelsboligloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1267",
+  "hvor": "lov-andelsboligloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at loven genbekendtgøres sjældent. Udskriftsdatoen var en arbejdsbemærkning."
+ },
+ {
+  "id": "a17-3070",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-andelsboligloven",
+  "udfald": "rettet",
+  "begrundelse": "Citatet i beskrivelsen var ikke ordret: bekendtgørelsen siger 'sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber' og 'studie- og ungdomsboliger'.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1531",
+  "hvor": "lov-retssikkerhedsloven-social.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3167",
+  "hvor": "kant min-social|ressortansvar|lov-retssikkerhedsloven-social",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1622",
+  "hvor": "min-finans.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1623",
+  "hvor": "min-finans.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Finanslovforslag og lovforslag var mærket bindende; kun vedtagne love er det. Typerne er delt."
+ },
+ {
+  "id": "a17-1624",
+  "hvor": "min-finans.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1625",
+  "hvor": "min-finans.adgang",
+  "udfald": "rettet",
+  "begrundelse": "fm.dk tilbyder også RSS, som manglede."
+ },
+ {
+  "id": "a17-1626",
+  "hvor": "min-finans.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1627",
+  "hvor": "min-finans.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsbemærkninger og en ikke undersøgt påstand om ophavsretten til øvrigt indhold på fm.dk, som er fjernet."
+ },
+ {
+  "id": "a17-1628",
+  "hvor": "min-finans.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side angiver en hyppighed; teksten byggede på en arbejdsbemærkning. Erstattet af de datoer, siderne viser."
+ },
+ {
+  "id": "a17-1629",
+  "hvor": "min-finans.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/",
+    "citat": "Kontakt Finansministeriet Christiansborg Slotsplads 1 1218 København K"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "1) fra Finansministeriet: ressortansvaret for sager vedrørende aftalerne med kommuner og regioner om disses økonomi mv."
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Finansminister Peter Hummelgaard Justitsminister Nicolai Wammen"
+   }
+  ]
+ },
+ {
+  "id": "a17-1638",
+  "hvor": "min-forsvar.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1639",
+  "hvor": "min-forsvar.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Lovforslag og folketingsmateriale var mærket bindende sammen med love. Typerne er delt."
+ },
+ {
+  "id": "a17-1640",
+  "hvor": "min-forsvar.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1641",
+  "hvor": "min-forsvar.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Nyeste organisationsdiagram er pr. august 2026, ikke 01-26, og fmn.dk tilbyder også RSS."
+ },
+ {
+  "id": "a17-1642",
+  "hvor": "min-forsvar.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Kun én årsrapport (2023) er set med afvigende EAN."
+ },
+ {
+  "id": "a17-1643",
+  "hvor": "min-forsvar.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsbemærkninger og en ikke undersøgt påstand om ophavsretten til øvrigt indhold på fmn.dk, som er fjernet."
+ },
+ {
+  "id": "a17-1644",
+  "hvor": "min-forsvar.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side angiver en hyppighed. Erstattet af de datoer, nyhedsfeedet viser."
+ },
+ {
+  "id": "a17-1645",
+  "hvor": "min-forsvar.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.fmn.dk/en/",
+    "citat": "Ministry of Defence The Danish Ministry of Defence (ministerial department) deals with a wide range of functions"
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Forsvarsminister Jeppe Bruus Skatte- og vækstminister"
+   }
+  ]
+ },
+ {
+  "id": "a17-1700",
+  "hvor": "min-oekonomi-og-indenrigs.tidligere_navne[Økonomiministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1701",
+  "hvor": "min-oekonomi-og-indenrigs.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1702",
+  "hvor": "min-oekonomi-og-indenrigs.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.oim.dk/",
+    "citat": "Pia Olsen Dyhr er udnævnt økonomi- og indenrigsminister den 3. juni 2026."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 10. Økonomiministeriet omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71479",
+    "citat": "Myndighed Økonomi- og Indenrigsministeriet"
+   }
+  ]
+ },
+ {
+  "id": "a17-1714",
+  "hvor": "min-social.tidligere_navne[Social- og Boligministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1715",
+  "hvor": "min-social.tidligere_navne[Social-, Bolig- og Ældreministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1716",
+  "hvor": "min-social.tidligere_navne[Social- og Ældreministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1717",
+  "hvor": "min-social.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1718",
+  "hvor": "min-social.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1719",
+  "hvor": "min-social.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1720",
+  "hvor": "min-social.adgang",
+  "udfald": "rettet",
+  "begrundelse": "PDF manglede (organisationsdiagrammet), og en engelsk version findes ikke på english.sm.dk (404). Arbejdsbemærkninger er fjernet."
+ },
+ {
+  "id": "a17-1721",
+  "hvor": "min-social.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Ministeriets egne sider angiver i dag Vester Voldgade 123, 1552 København V, ikke Holmens Kanal 22."
+ },
+ {
+  "id": "a17-1723",
+  "hvor": "min-social.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side angiver en hyppighed. Erstattet af de datoer, nyhedssiden viser."
+ },
+ {
+  "id": "a17-1724",
+  "hvor": "min-social.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.sm.dk/ministeriet",
+    "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 12. Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "at udnævne medlem af Folketinget Monika Rubin til socialminister og minister for nordisk samarbejde"
+   }
+  ]
+ },
+ {
+  "id": "a17-1725",
+  "hvor": "min-statsministeriet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1726",
+  "hvor": "min-statsministeriet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1727",
+  "hvor": "min-statsministeriet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1728",
+  "hvor": "min-statsministeriet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "PDF manglede (den kongelige resolution ligger som PDF på stm.dk). Arbejdsbemærkningen om API og RSS er fjernet."
+ },
+ {
+  "id": "a17-1729",
+  "hvor": "min-statsministeriet.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1730",
+  "hvor": "min-statsministeriet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/statsministeriet/",
+    "citat": "Velkommen til Statsministeriet På denne side kan du finde en række oplysninger om Statsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Statsmin., j.nr. 2026-3343 Statsministeriet Statsministeriet Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+   }
+  ]
+ },
+ {
+  "id": "a17-1731",
+  "hvor": "min-sundhed-og-kirke.tidligere_navne[Indenrigs- og Sundhedsministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1732",
+  "hvor": "min-sundhed-og-kirke.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Folkekirken og trossamfund blev overført til Indenrigs- og Sundhedsministeriet, som skiftede navn, og det nedlagte ministerium hed By-, Land- og Kirkeministeriet, ikke By- og Kirkeministeriet."
+ },
+ {
+  "id": "a17-1733",
+  "hvor": "min-sundhed-og-kirke.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/",
+    "citat": "Sundheds- og Kirkeministeriet | Sundheds- og Kirkeministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 8. Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Sundhedsminister og kirkeminister Ida Auken"
+   }
+  ]
+ },
+ {
+  "id": "a17-1739",
+  "hvor": "min-undervisning.tidligere_navne[Børne- og Undervisningsministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1740",
+  "hvor": "min-undervisning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1741",
+  "hvor": "min-undervisning.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "L 7 er siden vedtaget, hvilket manglede. En arbejdsbemærkning om ufuldstændighed er fjernet."
+ },
+ {
+  "id": "a17-1742",
+  "hvor": "min-undervisning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1743",
+  "hvor": "min-undervisning.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1744",
+  "hvor": "min-undervisning.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/",
+    "citat": "Magnus Heunicke blev den 3. juni 2026 udnævnt til undervisningsminister."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 13. Betegnelsen for Børne- og Undervisningsministeriet ændres til Undervisningsministeriet."
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Undervisningsminister Magnus Heunicke Beskæftigelsesminister"
+   }
+  ]
+ }
+]

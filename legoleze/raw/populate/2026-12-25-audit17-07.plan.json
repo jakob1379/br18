@@ -1,0 +1,582 @@
+{
+ "batch": "07",
+ "plan": [
+  {
+   "id": "a17-0009",
+   "hvor": "bek-affaldstilsyn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0010",
+   "hvor": "bek-affaldstilsyn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0011",
+   "hvor": "bek-affaldstilsyn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3260",
+   "hvor": "kant min-miljoe|udsteder|bek-affaldstilsyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0388",
+   "hvor": "bek-spildevand.tidligere_navne[BEK nr. 866 af 20/06/2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "tidligere navn: periode skal være '2025-07-01 – 2025-12-31 (afløst af BEK 1446 af 27/11/2025)'",
+   "begrundelse": "BEK 866 gjaldt til udgangen af 2025: BEK 1446 ophævede den fra 1/1/2026. Perioden sluttede ikke i 2025-11.",
+   "tredje_grund": "BEK 866 gjaldt 1/7-31/12/2025. Den gamle periode sluttede i 2025-11, som kun er måneden for efterfølgerens underskrift.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 866 af 20. juni 2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves. | Bekendtgørelsen træder i kraft den 1. juli 2025."
+  },
+  {
+   "id": "a17-0389",
+   "hvor": "bek-spildevand.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Indledningen nævner bestemte paragraffer i miljøbeskyttelsesloven og frikommunelovens § 5, ikke kun kapitel 3 og 4. Bemærkningen '(fremgår af titlen)' er fjernet.",
+   "tredje_grund": "Indledningen hjemler i bestemte paragraffer, også uden for kapitel 3 og 4, og i frikommunelovens § 5. Titlen alene bærer ikke den gamle tekst.",
+   "tredje_citat": "I medfør af § 7, stk. 1, nr. 1-3, 5 og 8-9, § 7 a, stk. 1, § 16, § 18, stk. 1, § 19, stk. 4 og 5, § 27, stk. 3, § 29, § 32, stk. 5, § 67, § 73, stk. 1 og 3 | og § 5 i lov om frikommunenetværk, jf. lovbekendtgørelse nr. 831 af 25. juni 2018, fastsættes:"
+  },
+  {
+   "id": "a17-0390",
+   "hvor": "bek-spildevand.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0391",
+   "hvor": "bek-spildevand.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den ventede revision støttes kun af et udkast i høring og er udeladt. Rækken manglede BEK 2292/2020, 532/2024 og 866/2025; 1317/2019 blev ikke afløst direkte af 1393/2021.",
+   "tredje_grund": "Rækken er forkert: 1317 blev afløst af 2292, ikke 1393, og 532 og 866 mangler. Men revisionen er sand (mst.dk, tredje citat) og bør ikke slettes: sæt den tilbage i versionshistorik.",
+   "tredje_citat": "Bekendtgørelse nr. 1317 af 4. december 2019 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves. | Bekendtgørelse nr. 2292 af 30. december 2020 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves. | Miljøstyrelsen har igangsat en revision af Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+  },
+  {
+   "id": "a17-2705",
+   "hvor": "kant bek-spildevand|hjemmel_for|plan-spildevandsplan",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Tilslutningsretten og -pligten står i kapitel 5, ikke i kapitel 3, som handler om spildevandsplanen.",
+   "tredje_grund": "Tilslutningsretten og -pligten står i kapitel 5. Kapitel 3 er Spildevandsplanen.",
+   "tredje_citat": "Kapitel 5 Tilslutningsretten og -pligten | Kapitel 3 Spildevandsplanen Spildevandsplanens indhold § 4."
+  },
+  {
+   "id": "a17-1409",
+   "hvor": "lov-kemikalieloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1410",
+   "hvor": "lov-kemikalieloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2837",
+   "hvor": "kant lov-kemikalieloven|hjemmel_for|bek-bekaempelsesmidler",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "haand": "status: ophævet 2026-01-01 ved https://www.retsinformation.dk/eli/lta/2025/1516"
+  },
+  {
+   "id": "a17-2838",
+   "hvor": "kant lov-kemikalieloven|hjemmel_for|sty-miljoestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdstilsynet fører tilsyn med langt mere end én artikel (artikel 14, stk. 6, afsnit IV og V samt asbest og chrom VI), og Søfartsstyrelsen har også tilsyn.",
+   "tredje_grund": "Arbejdstilsynet har langt mere end en enkelt artikel, og Søfartsstyrelsen har også tilsyn.",
+   "tredje_citat": "Stk. 2. Arbejdstilsynet fører tilsyn med overholdelsen af reglerne i forordningens artikel 14, stk. 6, og forordningens afsnit IV og V med undtagelse af artikel 33, stk. 2, og artikel 38, stk. 4 | Stk. 6. Søfartsstyrelsen fører tilsyn med overholdelsen af reglerne i forordningens artikel 31, stk. 7"
+  },
+  {
+   "id": "a17-2998",
+   "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2006-1907",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen om valget af relationstype er en arbejdsnote og er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten om valg af relationstype er fjernet; den står på ingen side. Indholdet er uændret.",
+   "tredje_citat": "Bekendtgørelsen indeholder bestemmelser, der supplerer Europa-Parlamentets og Rådets forordning (EF) nr. 1907/2006"
+  },
+  {
+   "id": "a17-3137",
+   "hvor": "kant min-miljoe|ressortansvar|lov-kemikalieloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1460",
+   "hvor": "lov-miljoebeskyttelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1461",
+   "hvor": "lov-miljoebeskyttelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1462",
+   "hvor": "lov-miljoebeskyttelsesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2860",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-affaldstilsyn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2862",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-bekaempelsesmidler",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2869",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-spildevand",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2872",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2873",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|plan-affaldsplan",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Miljøbeskyttelsesloven gælder nu som LBK nr. 842 af 11/09/2026, ikke LBK nr. 1742 af 22/12/2025.",
+   "tredje_grund": "Gældende lovbekendtgørelse er nr. 842 af 11/09/2026, ikke nr. 1742 af 22/12/2025.",
+   "tredje_citat": "Bekendtgørelse af lov om miljøbeskyttelse 2026 2026-09-11 2026-09-30 2026-12-19 Valid 842 Miljøbeskyttelsesloven"
+  },
+  {
+   "id": "a17-2874",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|plan-spildevandsplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2875",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|reg-affaldsregulativer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2876",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Loven gælder nu som LBK nr. 842/2026, ikke 1742/2025. At Miljøstyrelsen fører tilsyn med hovedparten af bilag 1-virksomhederne, kunne ikke belægges og er udeladt.",
+   "tredje_grund": "LBK-nummeret var forældet. At Miljøstyrelsen fører tilsyn med hovedparten af bilag 1-virksomhederne, står hverken i BEK 1027 eller på de åbnede sider.",
+   "tredje_citat": "Bekendtgørelse af lov om miljøbeskyttelse 2026 2026-09-11 2026-09-30 2026-12-19 Valid 842 Miljøbeskyttelsesloven | Stk. 2. Miljøstyrelsen træffer afgørelse om godkendelse af listevirksomheder, der er mærket med (s) på listerne i bilag 1 og 2."
+  },
+  {
+   "id": "a17-3000",
+   "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2008-98",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; lovens fodnote belægger gennemførelsen.",
+   "tredje_grund": "Arbejdsnoten faglig viden er fjernet; fodnoten siger dele af direktivet og nævner ikke affaldskapitlet.",
+   "tredje_citat": "dele af Europa-Parlamentets og Rådets direktiv 2008/98/EF af 19. november 2008 om affald og om ophævelse af visse direktiver"
+  },
+  {
+   "id": "a17-3001",
+   "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2010-75",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3139",
+   "hvor": "kant min-miljoe|ressortansvar|lov-miljoebeskyttelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1483",
+   "hvor": "lov-naturbeskyttelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2885",
+   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-fredningsnaevn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2886",
+   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-taksationskommissionen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Forretningsordenen og de 4-årige udpegninger står i § 46, stk. 4 og 5, ikke i stk. 1.",
+   "tredje_grund": "Forretningsorden og 4-årige udpegninger står i § 46, stk. 5 og 4, ikke i stk. 1.",
+   "tredje_citat": "Stk. 4. Samtlige udpegninger og valg gælder for 4 år. | Stk. 5. Miljøministeren fastsætter en forretningsorden for Taksationskommissionen."
+  },
+  {
+   "id": "a17-2887",
+   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2888",
+   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3009",
+   "hvor": "kant lov-naturbeskyttelsesloven|implementerer_EU|eu-dir-1992-43",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; fodnoten og lovens kapitel 5 belægger gennemførelsen.",
+   "tredje_grund": "Kun arbejdsnoten faglig viden er fjernet; fodnoten bærer resten.",
+   "tredje_citat": "Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt vilde dyr og planter"
+  },
+  {
+   "id": "a17-3151",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-naturbeskyttelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1680",
+   "hvor": "min-miljoe.tidligere_navne[Miljø- og Ligestillingsministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1681",
+   "hvor": "min-miljoe.tidligere_navne[Miljø- og Fødevareministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1682",
+   "hvor": "min-miljoe.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1683",
+   "hvor": "min-miljoe.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1684",
+   "hvor": "min-miljoe.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1685",
+   "hvor": "min-miljoe.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1686",
+   "hvor": "min-miljoe.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1687",
+   "hvor": "min-miljoe.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Sætningen om, at særskilte vilkår ikke er fundet, er en søgenote og er fjernet.",
+   "tredje_grund": "Sætningen om, at særskilte vilkår ikke er fundet, er en søgenote, som ingen side siger. Resten er uændret.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1688",
+   "hvor": "min-miljoe.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1781",
+   "hvor": "naevn-fredningsnaevn.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen 'En nyere lovbekendtgørelse er ikke set' er en søgenote og er fjernet.",
+   "tredje_grund": "Kun søgenoten om en nyere lovbekendtgørelse er fjernet.",
+   "tredje_citat": "Miljøministeren nedsætter to eller tre fredningsnævn i hver region."
+  },
+  {
+   "id": "a17-1782",
+   "hvor": "naevn-fredningsnaevn.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Intet sted står, at fredningsafgørelser er bindende; den værdi er sat til ukendt. For dispensationer står det om vilkårene (§ 50, stk. 1, jf. § 66).",
+   "tredje_grund": "Naturbeskyttelseslovens § 41, stk. 1, gør fredningsafgørelsens bestemmelser bindende for alle, og overtrædelse straffes (§ 89). Erstatningen udbetales efter § 49. Behold bindende.",
+   "tredje_citat": "Når der er sket offentlig bekendtgørelse efter § 40, stk. 2, skal fredningsbestemmelserne overholdes af alle og enhver, jf. dog § 50 a."
+  },
+  {
+   "id": "a17-1783",
+   "hvor": "naevn-fredningsnaevn.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Fjern nøglen versionshistorik på naevn-fredningsnaevn.opdatering",
+   "begrundelse": "Intet sted står 'løbende'; frekvensen er rettet til den valgperiode, siderne viser. 'statiske afgørelser' i versionshistorik har intet citat og fjernes; Lemvig kunne ikke hentes.",
+   "tredje_grund": "Hverken løbende eller statiske afgørelser står på fredningsnaevn.dk, i loven eller hos Københavns Kommune; Lemvig-siden er ikke læst.",
+   "tredje_citat": "Borgerrepræsentationen skal udpege ét medlem og én suppleant til Fredningsnævnet for København for funktionsperioden 2026-2029."
+  },
+  {
+   "id": "a17-1831",
+   "hvor": "naevn-taksationskommissionen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1832",
+   "hvor": "naevn-taksationskommissionen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siderne siger 'endelige afgørelse', men ikke at afgørelsen er bindende; værdien er sat til ukendt.",
+   "tredje_grund": "Borger.dk siger endelig, ikke bindende. §§ 45-49 og 88 i loven og den cachede kendelse bruger heller ikke ordet om kommissionens afgørelser.",
+   "tredje_citat": "Taksationskommissionen er en ankeinstans, der træffer den endelige afgørelse om erstatning i fredningssager"
+  },
+  {
+   "id": "a17-3041",
+   "hvor": "kant naevn-taksationskommissionen|klageinstans|naevn-miljoe-og-foedevareklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3153",
+   "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-taksationskommissionen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten byggede på lovguiden, lex.dk og borger.dk og indeholdt søgenoter. Ingen side nævner nævnet under ministeriet; ressortet følger af loven og overførslen af fredede områder.",
+   "tredje_grund": "Den gamle tekst byggede på lovguiden og lex.dk og rummede søgenoter. Den nye bæres af ressortoverførslen og navneskiftet.",
+   "tredje_citat": "1) fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje | § 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+  },
+  {
+   "id": "a17-1978",
+   "hvor": "plan-spildevandsplan.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1979",
+   "hvor": "plan-spildevandsplan.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Den ventede revision støttes kun af et udkast i høring og er udeladt.",
+   "tredje_grund": "Miljøstyrelsens eget notat på mst.dk siger både revision og høring, og påstanden selv nævner afgrænsningsnotatet. At notatet er et udkast, gør ikke den igangsatte revision usand.",
+   "tredje_citat": "Miljøstyrelsen har på baggrund af vedtagelsen af det reviderede byspildevandsdirektiv 2 i 2024 igangsat udarbejdelsen af en revision til spildevandsbekendtgørelsen. | Afgrænsningsnotatet er den 29. juni 2026 sendt i høring indtil den 17. august 2026"
+  },
+  {
+   "id": "a17-2632",
+   "hvor": "kant plan-spildevandsplan|henviser_til|lov-miljoevurderingsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Klagen efter § 48, stk. 3, gælder afgørelsen om ikke at miljøvurdere, og kun retlige spørgsmål."
+  },
+  {
+   "id": "a17-2206",
+   "hvor": "sty-miljoestyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet sted står, at DMA's tilsynsdata er vejledende; værdien er sat til ukendt.",
+   "tredje_grund": "DMA-siden fraskriver ansvar, men kalder ikke data vejledende.",
+   "tredje_citat": "Data stilles til rådighed, som de er, og Miljøstyrelsen har - som systemadministrator - intet ansvar for hverken indhold"
+  },
+  {
+   "id": "a17-2208",
+   "hvor": "sty-miljoestyrelsen.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Kystdirektoratets tidligere CVR-nummer 36876115 (årsrapporterne 2014 og 2017) ses ikke",
+   "begrundelse": "Alle fire årsrapporter fra kyst.dk gav ikke-fundet. Journalformatet og CVR 25798376 er belagt. 'formentlig ikke længere i brug' er en gætnote, der bør fjernes.",
+   "dommer_grund": "Kystdirektoratets tidligere CVR 36876115 og årsrapporterne 2014/2017 vises ingen steder; CVR 25798376 og journalformatet er belagt.",
+   "tredje_grund": "Årsrapporterne 2014/2017 er ikke læst, og intet siger, at 36876115 er ude af brug. Nummeret står dog skjult i virk.dk/nye-regler (option-værdi) som Kystdirektoratets, altså ikke vist som sidetekst.",
+   "tredje_citat": "Miljøstyrelsen, CVR-nummer 25798376"
+  },
+  {
+   "id": "a17-2209",
+   "hvor": "sty-miljoestyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3144",
+   "hvor": "kant min-miljoe|ressortansvar|sty-miljoestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Organisationsdiagrammet gælder nu pr. 1/12/2026, ikke pr. 28/10/2026.",
+   "tredje_grund": "Diagrammet er dateret 1/12/2026; ingen side viser 28/10/2026. Selve relationen holder.",
+   "tredje_citat": "Organisationsdiagram for Miljøstyrelsen gældende pr. 1. december 2026."
+  },
+  {
+   "id": "a17-3204",
+   "hvor": "kant sty-miljoestyrelsen|tilsyn|eu-reg-2006-1907",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; tilsynet står i BEK 985/2019 § 2.",
+   "tredje_grund": "Arbejdsnoten faglig viden er fjernet; tilsynet og undtagelserne står i BEK 985 § 2.",
+   "tredje_citat": "§ 2. Miljøstyrelsen fører tilsyn med overholdelsen af reglerne i den i § 1 nævnte forordning, jf. dog stk. 2-6."
+  },
+  {
+   "id": "a17-3358",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-dma",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n1. Node bek-bekaempelsesmidler is status aktiv and named after the repealed BEK 952/2025, but its addresses point to BEK 1516/2025. So a17-2837 (holder against 952, haand sets status ophævet) and a17-2862 (holder against 1516) rest on different documents. The node needs a decision before apply.\n2. The kyst.dk annual-report addresses tried for a17-2208 are all dead, and ft.dk answered 403.\n3. Several official sites redirect (e.g. mgtp.dk to www.mgtp.dk), so allowed_domains must include the redirect targets; the brief does not say this.\n4. Addresses with unencoded spaces or æ are rejected by populate.py check ('belaeg uden gyldig url'); percent-encode them.\n5. Manual work is listed in 'haand' in the status file (edge texts, one former name, one status). a17-1783 also asks to remove the key versionshistorik from naevn-fredningsnaevn.opdatering, because it has no quote; it is left out of the findings entry.\n6. Least certain: a17-1782, a17-1832 and a17-2206 (set to 'ukendt' because no page says binding/advisory), a17-3153 (no page names the board under the ministry; it is inferred from the act and the transfer of the subject area), a17-2632.\n7. BEK 514/2026 § 2 also moved fisheries to Miljøministeriet; min-miljoe.hjemmel (a17-1682, holder) does not mention it. Noted in 'noter'.\nWebSearch calls: 10. Claims waiting for Retsinformation: none. The roster of claims in the batch file itself showed no errors that block further batches.",
+  "judge": "By finder outcome: holder 39 baerer; rettet 21 baerer; delvist 1 delvist; undersoegt \"nej\": 0; wrongly lowered: none.\n\nOnly lowering upheld: sty-miljoestyrelsen.identifikatorer. The former CVR 36876115 is shown nowhere, and \"formentlig ikke længere i brug\" is a guess to remove. Its journal number format rests on Kystdirektoratet numbers, while other entries show \"MST-<år>-<nr>\" for Miljøstyrelsen.\n\nPassed as baerer but worth fixing:\n1. kemikalieloven -> bek-bekaempelsesmidler still names BEK 952/2025. The findings noter say it is repealed and 1516/2025 is current. The review evidence does not itself show the repeal.\n2. The miljøbeskyttelsesloven -> bek-spildevand description keeps the working note \"(fremgår af titlen)\".\n3. min-miljoe.hjemmel omits that fiskeri moved to Miljøministeriet (findings noter, BEK 514/2026 § 2).\n4. The kystdirektoratet edge rests on BEK 269/2020, which places Kystdirektoratet under Naturstyrelsen. No excerpt shows that order's status.\n5. naevn-fredningsnaevn dispensation \"bindende\" rests only on § 66 saying the conditions are binding, the weakest of the baerer calls.\n6. The sty-miljoestyrelsen edge under naturbeskyttelsesloven words § 15 a, stk. 3 as if dispensations are decided under it; the quote says no dispensation is needed there.\n\nI did not open the status file or fetch anything.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the judge's verdicts over all 61 claims. 22 were re-read: 20 opretholdt, 2 genoprettet. All quotes in dom2 were matched against the cached page text. Nothing was fetched. The dom2 file changes nothing by itself, so the integrator must act on these:\n1) a17-1782 (naevn-fredningsnaevn.dokumenttyper): do not apply 'ukendt'. Naturbeskyttelsesloven § 41, stk. 1 makes the conservation terms binding on everyone, and § 89 punishes breaches. Keep 'bindende'. The quote covers the fredning part; no text was found that calls the compensation part binding.\n2) a17-1979 (plan-spildevandsplan.opdatering): keep the old version history on the revision. The finder dropped it only because the mst.dk note is a draft. The note itself says the revision has started and was in consultation from 29/6 to 17/8 2026. This departs from a strict reading of the brief's 'a draft is never evidence' rule.\n3) a17-0391 (bek-spildevand.opdatering): upheld only because the old order chain is wrong. The dropped revision text is equally true, so put it back.\n4) a17-2208: virk.dk/nye-regler lists Kystdirektoratet with CVR 36876115, but only in hidden option values and script data, not as page text. Virk still lists it, which speaks against 'ikke længere i brug'. The kyst.dk annual reports are not cached and were not read.\n5) a17-1783: the new 'frekvens' value (the municipal members' term) is supported but is not an update frequency. Consider dropping the field.\ngit status fails in this worktree because git-lfs is missing, so I could not confirm that dom2 is the only changed file. It is the only file I wrote in the repository."
+ }
+}

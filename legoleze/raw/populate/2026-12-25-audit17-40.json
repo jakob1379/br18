@@ -1,0 +1,1157 @@
+{
+ "omraade": "audit17-40",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-badevand",
+   "beskrivelse": "Badevandsbekendtgørelsen udstedt efter miljøbeskyttelsesloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "I medfør af § 16, § 18, stk. 1, § 73, § 80, stk. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1317 af 19. november 2015, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "Bekendtgørelse om badevand og badeområder 2016 2016-06-27"
+    }
+   ]
+  },
+  {
+   "from": "bek-eksplosiv-atmosfaere",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1999-92",
+   "beskrivelse": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK nr. 478 af 10. juni 2003) gennemfører ATEX-brugerdirektivet sammen med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "I Danmark er direktivet, der alene retter sig mod virksomheder, hvor der er arbejdstagere, gennemført ved to bekendtgørelser."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "Pligten til at udarbejde en udvidet arbejdspladsvurdering er gennemført med Arbejdstilsynets bekendtgørelse nr. 478 af 10. juni 2003."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/478",
+     "citat": "Valid 478 Lovtidende A 2006-01-19 31999L0092"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2011-1227",
+   "type": "hjemmel_for",
+   "to": "eu-acer",
+   "beskrivelse": "REMIT giver ACER opgaver med markedsovervågning og dataindsamling.",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/reg/2011/1227/oj",
+     "citat": "Article 7 Market monitoring 1. The Agency shall monitor trading activity in wholesale energy products to detect and prevent trading based on inside information and market manipu"
+    },
+    {
+     "url": "https://www.acer.europa.eu/2-legal-framework",
+     "citat": "Article 8(1) of REMIT imposes an obligation on market participants, or a person or an entity listed in paragraph 4, points (b) to (f) acting on their behalf, to provide the Agency with a record of wholesale energy market transactions, including orders to trade."
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-dec-2011-833",
+   "beskrivelse": "Kommissionens afgørelse om videreanvendelse af dokumenter.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "COMMISSION DECISION of 12 December 2011 on the reuse of Commission documents (2011/833/EU) THE EUROPEAN COMMISSION,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "Done at Brussels, 12 December 2011. For the Commission The President José Manuel BARROSO"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-1999-92",
+   "type": "henviser_til",
+   "to": "eu-dir-2014-34",
+   "beskrivelse": "1999/92/EF henviser til ATEX-produktdirektivet 94/9/EF (bl.a. i betragtningerne). 94/9/EF er ophævet pr. 20/4/2016 ved 2014/34/EU, og efter art. 43 i 2014/34/EU skal henvisninger til det ophævede direktiv læses som henvisninger til 2014/34/EU (sammenligningstabel i bilag XII).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "Directive 94/9/EC of the European Parliament and of the Council of 23 March 1994 on the approximation of the laws of the Member States concerning equipment and protective systems intended for use in potentially explosive atmospheres"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "is repealed with effect from 20 April 2016, without prejudice to the obligations of the Member States relating to the time limits for transposition into national law"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII."
+    }
+   ]
+  },
+  {
+   "from": "bek-badevand",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2006-7",
+   "beskrivelse": "Gennemfører dele af badevandsdirektivet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2006/7/EF af 15. februar 2006, om forvaltning af badevandskvalitet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "Bekendtgørelse om badevand og badeområder 2016 2016-06-27"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-badevand",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelsesloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "I medfør af § 16, § 18, stk. 1, § 73, § 80, stk. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1317 af 19. november 2015, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-badevand",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "Bekendtgørelse om badevand og badeområder 2016 2016-06-27"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2006/7/EF af 15. februar 2006, om forvaltning af badevandskvalitet"
+    }
+   ]
+  },
+  {
+   "id": "bek-badevand",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/917/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917/pdf",
+     "citat": "Bekendtgørelse om badevand og badeområder 2016 2016-06-27"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/917/pdf",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2006/7/EF af 15. februar 2006, om forvaltning af badevandskvalitet"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksplosiv-atmosfaere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/478",
+     "citat": "Bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære 2003 2003-06-10"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "I bekendtgørelse nr. 478 af 10. juni 2003 om arbejde i forbindelse med eksplosiv atmosfære foretages følgende ændringer:"
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "tidligere_navne",
+   "navn": "Agentur for Samarbejde mellem Energireguleringsmyndigheder (Agency for the Cooperation of Energy Regulators), oprettet ved forordning (EF) nr. 713/2009",
+   "periode": "2009–2019 (forordning 713/2009 ophævet og omarbejdet ved forordning (EU) 2019/942, i kraft 4.7.2019; navnet blev derefter 'Den Europæiske Unions Agentur for Samarbejde mellem Energireguleringsmyndigheder')",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2009/713/oj",
+     "citat": "of 13 July 2009 establishing an Agency for the Cooperation of Energy Regulators"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2009/713/oj",
+     "citat": "Date of end of validity: 03/07/2019; Repealed by 32019R0942"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32014L0065",
+     "citat": "underretter den kompetente myndighed også Agenturet for Samarbejde mellem Energireguleringsmyndigheder (ACER), der blev nedsat ved forordning (EF) nr. 713/2009."
+    },
+    {
+     "url": "http://data.europa.eu/eli/reg/2019/942/oj",
+     "citat": "Article 46 Repeal Regulation (EC) No 713/2009 is repealed."
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/20530115-4242-11ef-865a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "Den Europæiske Unions Agentur for Samarbejde mellem Energireguleringsmyndigheder (ACER), der er oprettet ved Europa-Parlamentets og Rådets forordning (EU) 2019/942"
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "hjemmel",
+   "tekst": "Forordning (EU) 2019/942; opgaver efter REMIT (1227/2011, ændret 2024/1106)",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/reg/2019/942/oj",
+     "citat": "Regulation (EU) 2019/942 of the European Parliament and of the Council of 5 June 2019 establishing a European Union Agency for the Cooperation of Energy Regulators (recast)"
+    },
+    {
+     "url": "http://data.europa.eu/eli/reg/2019/942/oj",
+     "citat": "monitor wholesale markets, collect and share data and establish a European register of market participants in accordance with Articles 7 to 12 of Regulation (EU) No 1227/2011;"
+    },
+    {
+     "url": "https://www.acer.europa.eu/2-legal-framework",
+     "citat": "amending Regulations (EU) No 1227/2011 and (EU) 2019/942 as regards improving the Union's protection against market manipulation on the wholesale energy market has entered into force on 7 May 2024."
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "url",
+   "vaerdi": "https://www.acer.europa.eu/2-legal-framework",
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/2-legal-framework",
+     "citat": "2 Legal framework In December 2011, the EU adopted a dedicated market integrity and transparency regulation for the gas and electricity wholesale markets with an EU-wide monitoring scheme"
+    },
+    {
+     "url": "https://www.acer.europa.eu/2-legal-framework",
+     "citat": "2 Legal framework | www.acer.europa.eu Skip to main content THE AGENCY"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2011-833",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (EU-retsakt; traktathjemmel TEUF art. 249)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 249 thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2011-833",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "bindende for Kommissionen; fastlægger vilkår for genbrug"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "2011/833/EU: Commission Decision of 12 December 2011 on the reuse of Commission documents"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "This Decision determines the conditions for the reuse of documents held by the Commission or on its behalf by the Publications Office of the European Union"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En afgørelse er bindende i alle enkeltheder. Når den angiver, hvem den er rettet til, er den kun bindende for disse."
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2011-833",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "2011/833/EU: Commission Decision of 12 December 2011 on the reuse of Commission documents"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "In force ELI: http://data.europa.eu/eli/dec/2011/833/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2011-833",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dec/2011/833/oj",
+   "celex": "32011D0833",
+   "andet": "EUT L 330 af 14.12.2011, s. 39-42; afløste afgørelse 2006/291/EF, Euratom",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "In force ELI: http://data.europa.eu/eli/dec/2011/833/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "Document 32011D0833 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "OJ L 330, 14.12.2011, pp. 39–42"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+     "citat": "Article 14 Repeal Decision 2006/291/EC, Euratom is repealed."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1999-92",
+   "felt": "hjemmel",
+   "tekst": "Traktaten om oprettelse af Det Europæiske Fællesskab, særlig artikel 137 (procedure efter art. 251, fælles udkast godkendt af Forligsudvalget 21/10/1999). 15. særdirektiv efter art. 16, stk. 1, i direktiv 89/391/EØF.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 137 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "Acting in accordance with the procedure referred to in Article 251 of the Treaty, in the light of the joint text approved by the Conciliation Committee on 21 October 1999"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "This Directive, which is the 15th individual Directive within the meaning of Article 16(1) of Directive 89/391/EEC,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1999-92",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1999/92",
+     "citat": "Directive 1999/92/EC of the European Parliament and of the Council of 16 December 1999 on minimum requirements for improving the safety and health protection of workers potentially at risk from explosive atmospheres"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1999-92",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "Directive 1999/92/EC of the European Parliament and of the Council of 16 December 1999 on minimum requirements for improving the safety and health protection of workers potentially at risk from explosive atmospheres"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1999-92",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/1999/92 (konsolideret udgave 27/06/2007: https://eur-lex.europa.eu/eli/dir/1999/92/2007-06-27/eng)",
+   "celex": "31999L0092",
+   "andet": "Vedtaget 16/12/1999, offentliggjort i EFT L 23 af 28/01/2000, s. 57-64. 15. særdirektiv under 89/391/EØF. Konsolideret version CELEX 01999L0092-20070627 (ændret ved direktiv 2007/30/EF). Berigtigelse CELEX 31999L0092R(01).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:31999L0092",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1999/92/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:31999L0092",
+     "citat": "Date of document: 16/12/1999 Date of effect: 28/01/2000; Entry into force"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:31999L0092",
+     "citat": "Corrected by 31999L0092R(01) Modified by 32007L0030"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "OJ L 23, 28.1.2000, pp. 57–64"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "Document 31999L0092 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31999L0092",
+     "citat": "within the meaning of Article 16(1) of Directive 89/391/EEC"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1999/92/2007-06-27/eng",
+     "citat": "Document 01999L0092-20070627"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1999/92/2007-06-27/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/1999/92/2007-06-27"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-42",
+   "felt": "hjemmel",
+   "tekst": "EF-traktaten art. 95 (nu TEUF art. 114) – jf. præamblen ('Having regard to the Treaty establishing the European Community, and in particular Article 95 thereof'); vedtaget efter fælles beslutningsprocedure (EF art. 251)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 95 thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj/eng",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-42",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42",
+     "citat": "Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-42",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2006/42",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42",
+     "citat": "Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2006/42/2026-05-30"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-42",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2006/42",
+   "celex": "32006L0042",
+   "andet": "Seneste konsoliderede udgave 30/05/2026.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj/eng",
+     "citat": "Document 32006L0042 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj/eng",
+     "citat": "Current consolidated version: 30/05/2026 ELI: http://data.europa.eu/eli/dir/2006/42/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/2026-05-30/eng",
+     "citat": "Document 02006L0042-20260530"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-42",
+   "felt": "opdatering",
+   "frekvens": "senest konsolideret 30/05/2026; erstattes af forordning (EU) 2023/1230",
+   "versionshistorik": "Gælder for maskiner bragt i omsætning t.o.m. 19/1/2027; ophæves fra 20/1/2027. Seneste konsoliderede udgave 30/05/2026",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+     "citat": "the new Machinery Regulation (EU) 2023/1230 that replaces the current Machinery Directive 2006/42/EC from 20 January 2027."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Fra den 20. januar 2027 ophæves maskindirektivet, og maskinforordningen (EU) 2023/1230 gælder direkte i alle EU-lande."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj/eng",
+     "citat": "Current consolidated version: 30/05/2026"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-7",
+   "felt": "hjemmel",
+   "tekst": "EF-traktaten",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2006/7/oj",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/7/2014-01-01/dan",
+     "citat": "under henvisning til traktaten om oprettelse af Det Europæiske Fællesskab, særlig artikel 175, stk. 1,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-7",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "EU-direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/7/2014-01-01/dan",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2006/7/EF af 15. februar 2006 om forvaltning af badevandskvalitet og om ophævelse af direktiv 76/160/EØF"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-7",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2006/7/2014-01-01/dan",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/7/2014-01-01/dan",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2006/7/EF af 15. februar 2006 om forvaltning af badevandskvalitet og om ophævelse af direktiv 76/160/EØF"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-7",
+   "felt": "identifikatorer",
+   "eli": "eli/dir/2006/7",
+   "celex": "32006L0007",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2006/7/oj",
+     "citat": "Document 32006L0007 Help Print Text Document information"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2006/7/oj",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2006/7/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-98",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen). Svarer nu til art. 192, stk. 1, TEUF.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-98",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "of 19 November 2008 on waste and repealing certain Directives (Text with EEA relevance)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-98",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "of 19 November 2008 on waste and repealing certain Directives (Text with EEA relevance)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2008/98/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-98",
+   "felt": "identifikatorer",
+   "celex": "32008L0098",
+   "andet": "EUT L 312 af 22.11.2008, s. 3-30; ændret bl.a. ved direktiv (EU) 2018/851; seneste konsoliderede udgave 16.10.2025 (CELEX 02008L0098-20251016)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "OJ L 312, 22.11.2008, pp. 3–30"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "Current consolidated version: 16/10/2025"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02008L0098-20251016&qid=1782200573316",
+     "citat": "02008L0098 — EN — 16.10.2025 — 005.001"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02008L0098-20251016&qid=1782200573316",
+     "citat": "DIRECTIVE (EU) 2018/851 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 30 May 2018"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "Document 32008L0098 Help Print Text Document information"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-98",
+   "felt": "opdatering",
+   "frekvens": "ændret flere gange",
+   "versionshistorik": "Konsolideret på EUR-Lex; seneste konsoliderede udgave 16.10.2025 (bl.a. fødevareaffald og separat indsamling af tekstiler)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02008L0098-20251016&qid=1782200573316",
+     "citat": "►M4 DIRECTIVE (EU) 2018/851 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 30 May 2018 L 150 109 14.6.2018 ►M5 REGULATION (EU) 2023/1542"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02008L0098-20251016&qid=1782200573316",
+     "citat": "‘food waste’ means all food as defined in Article 2 of Regulation (EC) No 178/2002"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02008L0098-20251016&qid=1782200573316",
+     "citat": "‘producer of textile, textile-related or footwear products listed in Annex IVc’"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng",
+     "citat": "Current consolidated version: 16/10/2025"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-148",
+   "felt": "hjemmel",
+   "tekst": "EF-traktaten art. 137, stk. 2 (nu TEUF art. 153, stk. 2) – jf. præamblen; fælles beslutningsprocedure (EF art. 251). Ændringsdirektivet (EU) 2023/2668 bygger på TEUF art. 153, stk. 2",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148/oj/eng",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 137(2) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148/oj/eng",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 153(2), point (b), in conjunction with Article 153(1), point (a), thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-148",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "of 30 November 2009 on the protection of workers from the risks related to exposure to asbestos at work (codified version)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-148",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2009/148",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "of 30 November 2009 on the protection of workers from the risks related to exposure to asbestos at work (codified version)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2009/148/2023-12-20"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-148",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2009/148",
+   "celex": "32009L0148",
+   "andet": "Kodificeret direktiv; konsolideret udgave 20/12/2023 med ændringerne forordning (EU) 2019/1243 og direktiv (EU) 2023/2668.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148/oj/eng",
+     "citat": "Document 32009L0148 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148/oj/eng",
+     "citat": "of 30 November 2009 on the protection of workers from the risks related to exposure to asbestos at work (Codified version)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148/oj/eng",
+     "citat": "Current consolidated version: 20/12/2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "►M1 REGULATION (EU) 2019/1243 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2019 L 198 241 25.7.2019 ►M2 DIRECTIVE (EU) 2023/2668"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-148",
+   "felt": "opdatering",
+   "frekvens": "senest konsolideret 20/12/2023",
+   "versionshistorik": "Ændret ved forordning (EU) 2019/1243 og direktiv (EU) 2023/2668 (konsolideret 20/12/2023). Kommissionens meddelelse C/2025/6743 (22/12/2025) om gennemførelsen",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "►M1 REGULATION (EU) 2019/1243 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2019 L 198 241 25.7.2019 ►M2 DIRECTIVE (EU) 2023/2668"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2009/148",
+     "citat": "ELI: http://data.europa.eu/eli/dir/2009/148/2023-12-20"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/C/2025/6743/oj",
+     "citat": "C/2025/6743, 22.12.2025, ELI: http://data.europa.eu/eli/C/2025/6743/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/C/2025/6743/oj",
+     "citat": "Communication from the Commission on supporting the implementation of Directive 2009/148/EC on the protection of workers from the risks related to exposure to asbestos at work, as amended by Directive 2023/2668"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-75",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 192, stk. 1 (præamblen); jf. betragtning 10 om art. 193 TEUF (strengere nationale foranstaltninger).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "In accordance with Article 193 of the Treaty on the Functioning of the European Union (TFEU), this Directive does not prevent Member States from maintaining or introducing more stringent protective measures"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-75",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-75",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial emissions (integrated pollution prevention and control) (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-75",
+   "felt": "identifikatorer",
+   "celex": "32010L0075",
+   "andet": "EUT L 334 af 17.12.2010, s. 17-119; konsolideret udgave 2024-08-04 (efter ændring ved 2024/1785)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Document 32010L0075 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "OJ L 334, 17.12.2010, pp. 17–119"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Current consolidated version: 04/08/2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/2024-08-04/eng",
+     "citat": "►M1 DIRECTIVE (EU) 2024/1785 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 24 April 2024"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2010-75",
+   "felt": "opdatering",
+   "frekvens": "ændret ved 2024/1785",
+   "versionshistorik": "Konsolideret på EUR-Lex; seneste konsoliderede udgave 04.08.2024 (CELEX 02010L0075-20240804)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/2024-08-04/eng",
+     "citat": "Document 02010L0075-20240804"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/2024-08-04/eng",
+     "citat": "►M1 DIRECTIVE (EU) 2024/1785 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 24 April 2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj/eng",
+     "citat": "Current consolidated version: 04/08/2024"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-1227",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 194",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/reg/2011/1227/oj",
+     "citat": "Having regard to the Treaty on Functioning of European Union, and in particular Article 194(2) thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-1227",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/reg/2011/1227/oj",
+     "citat": "Regulation (EU) No 1227/2011 of the European Parliament and of the Council of 25 October 2011 on wholesale energy market integrity and transparency"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "En forordning er almengyldig. Den er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-1227",
+   "felt": "url",
+   "vaerdi": "http://data.europa.eu/eli/reg/2011/1227/oj",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/reg/2011/1227/oj",
+     "citat": "In force: This act has been changed. Current consolidated version: 05/02/2025 ELI: http://data.europa.eu/eli/reg/2011/1227/oj"
+    },
+    {
+     "url": "http://data.europa.eu/eli/reg/2011/1227/oj",
+     "citat": "Regulation (EU) No 1227/2011 of the European Parliament and of the Council of 25 October 2011 on wholesale energy market integrity and transparency"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-528",
+   "felt": "hjemmel",
+   "tekst": "TEUF",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-528",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "EU-forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "of 22 May 2012 concerning the making available on the market and use of biocidal products (Text with EEA relevance)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-528",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "of 22 May 2012 concerning the making available on the market and use of biocidal products (Text with EEA relevance)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "ELI: http://data.europa.eu/eli/reg/2012/528/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-528",
+   "felt": "identifikatorer",
+   "eli": "eli/reg/2012/528/oj",
+   "celex": "32012R0528",
+   "andet": "Gældende konsoliderede version: 02012R0528-20261123. Berigtigelse i EUT L 280 af 28.10.2017, s. 57.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "Document 32012R0528 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2012/528/oj/eng",
+     "citat": "Current consolidated version: 23/11/2026 ELI: http://data.europa.eu/eli/reg/2012/528/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02012R0528-20261123",
+     "citat": "Document 02012R0528-20261123"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02012R0528-20261123",
+     "citat": "Corrected by: ►C1 Corrigendum, OJ L 280, 28.10.2017, p. 57 (528/2012)"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1021",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: TEUF art. 192, stk. 1 (EU-retsakt; ingen dansk hjemmel). Omarbejdning, der ophævede forordning (EF) nr. 850/2004.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof,"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Article 21 Repeal Regulation (EC) No 850/2004 is repealed."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1021",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic pollutants (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1021",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic pollutants (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1021",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+   "celex": "32019R1021",
+   "andet": "Vedtaget 20/6/2019 (omarbejdning); EUT L 169 af 25/6/2019; gældende konsoliderede version: 02019R1021-20261216; ændret bl.a. ved forordning (EU) 2025/2457 (anvendt fra 1/1/2026)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Document 32019R1021 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "OJ L 169, 25.6.2019, pp. 45–77"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Done at Brussels, 20 June 2019."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng",
+     "citat": "Current consolidated version: 16/12/2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02019R1021-20261216",
+     "citat": "Document 02019R1021-20261216"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02019R1021-20261216",
+     "citat": "►M17 REGULATION (EU) 2025/2457 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 November 2025 L 2457 1 12.12.2025"
+    },
+    {
+     "url": "http://data.europa.eu/eli/reg/2025/2457/oj",
+     "citat": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union ."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-943",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 194, stk. 2",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 194(2) thereof,"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-943",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Regulation (EU) 2019/943 of the European Parliament and of the Council of 5 June 2019 on the internal market for electricity (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-943",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Regulation (EU) 2019/943 of the European Parliament and of the Council of 5 June 2019 on the internal market for electricity (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-943",
+   "felt": "identifikatorer",
+   "eli": "eli/reg/2019/943/oj",
+   "celex": "32019R0943",
+   "andet": "EUT L 158 af 14.6.2019, s. 54-124. Vedtaget 5.6.2019 (omarbejdning). Ændret ved forordning (EU) 2022/869 og (EU) 2024/1747. Gældende konsoliderede version: 02019R0943-20240716.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Document 32019R0943 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "OJ L 158, 14.6.2019, pp. 54–124"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Done at Brussels, 5 June 2019."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj/eng",
+     "citat": "Current consolidated version: 16/07/2024 ELI: http://data.europa.eu/eli/reg/2019/943/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/2024-07-16/eng",
+     "citat": "Document 02019R0943-20240716"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2019/943/2024-07-16/eng",
+     "citat": "►M1 REGULATION (EU) 2022/869 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 30 May 2022 L 152 45 3.6.2022 ►M2 REGULATION (EU) 2024/1747"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksplosionsfarlige-omraader",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Zoneklassifikation (zone 0/1/2 og 20/21/22) efter hyppighed og varighed af eksplosiv atmosfære. Gælder virksomheder med eksplosionsfarlige områder, der er omfattet af Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære. Klassifikationen skal kun godkendes af det kommunale redningsberedskab, når virksomheden også er omfattet af reglerne om brandfarlig virksomhed."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt for disse virksomheder til at foretage identifikation og afmærkning af eksplosionsfarlige områder."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "De eksplosionsfarlige områder skal klassificeres i zoner på grundlag af hyppigheden og varigheden af forekomsten af eksplosiv atmosfære."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "Bekendtgørelsen indeholder definitionen af de 6 zoner, som eksplosionsfarlige områder inddeles i."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "der derfor alene er krav om kommunalbestyrelsens (redningsberedskabets) godkendelse af klassifikationsplaner såfremt den aktuelle aktivitet/lokalitet i øvrigt er omfattet af lovgivningen om brandfarlige virksomheder"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Flere EU-retsakter har fået nye konsoliderede udgaver i løbet af 2026; versionsnumre i registret skal kontrolleres løbende. Dokumenttypen for bekendtgørelsen om eksplosionsfarlige områder er leveret med belæg; undtagelsen for eksplosivstoffer og mineraler er udeladt, fordi ingen læst side viser den."
+}

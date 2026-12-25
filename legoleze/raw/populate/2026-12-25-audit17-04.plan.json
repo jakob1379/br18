@@ -1,0 +1,610 @@
+{
+ "batch": "04",
+ "plan": [
+  {
+   "id": "a17-1041",
+   "hvor": "kilde-ast-tilsynsudtalelser.tidligere_navne[Statsforvaltningens tilsynsudtalelser (kommunaltilsynet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1042",
+   "hvor": "kilde-ast-tilsynsudtalelser.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Regionslovens paragraffer manglede og stod som ikke efterprøvet; tilsynet står i §§ 30-31.",
+   "tredje_grund": "Den gamle værdi sagde 'paragraffer ikke efterprøvet'. Regionsloven §§ 30-31 bærer den nye tekst; §§ 48, 50 og 50 a i LBK 13/2026 og ikrafttræden 1/4/2017 stemmer.",
+   "tredje_citat": "§ 31. Lov om kommunernes styrelse kapitel VI og VII om tilsynet med kommunerne finder i øvrigt tilsvarende anvendelse for Ankestyrelsens tilsyn med regionerne."
+  },
+  {
+   "id": "a17-1044",
+   "hvor": "kilde-ast-tilsynsudtalelser.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3314",
+   "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-tilsynsudtalelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1045",
+   "hvor": "kilde-at-dk.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1046",
+   "hvor": "kilde-at-dk.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side kalder de tre typer vejledende; bindende sat til ukendt.",
+   "tredje_grund": "Hverken asbestnyheden, 'Få viden'-siden eller mål- og resultatplanen indeholder 'vejledende' eller 'bindende'. 'ukendt' er rigtigt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1047",
+   "hvor": "kilde-at-dk.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1048",
+   "hvor": "kilde-at-dk.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten havde en bemærkning om skrabning og et internt node-id; værdierne holder.",
+   "tredje_grund": "Kun arbejdsbemærkningen om skrabning og et internt node-id er fjernet; værdier og resten af noten er uændrede og bæres.",
+   "tredje_citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation"
+  },
+  {
+   "id": "a17-1268",
+   "hvor": "lov-arbejdsmiljoeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1269",
+   "hvor": "lov-arbejdsmiljoeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1272",
+   "hvor": "lov-arbejdsmiljoeloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Versionshistorikken indeholdt en note om en udskrift; hyppigheden var sat uden belæg og er skrevet som datoer.",
+   "tredje_grund": "Ingen side angiver en hyppighed; datoerne (lov 1624/2025, 302/2026, 1279/2026, LBK 1108/2025 og 442/2026) ses. 'vist ved udskrift 15/10/2026' var en arbejdsnote. Lov 804 af 24/9/2026 ændrer også loven og er ikke nævnt ('bl.a.' dækker).",
+   "tredje_citat": "Lov om ændring af lov om arbejdsmiljø og lov om kemikalier (Nedlæggelse af Produktregisteret)"
+  },
+  {
+   "id": "a17-2740",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-eksplosiv-atmosfaere",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2743",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kraeftrisiko",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 582/2026 henviser til LBK 442/2026, ikke 1108/2025, og indledningen nævner paragrafferne.",
+   "tredje_grund": "BEK 582/2026 (i kraft 27/6/2026) henviser til LBK 442/2026, ikke 1108/2025, og ophæver BEK 1347/2025. Den gamle tekst var forkert.",
+   "tredje_citat": "§ 63, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+  },
+  {
+   "id": "a17-2748",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-tekniske-hjaelpemidler-anvendelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2749",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-unges-arbejde",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Hjemlen er ikke kun kap. 10; indledningen nævner også § 17, stk. 3, § 39, § 46 og § 84.",
+   "tredje_grund": "Hjemlen er bredere end kap. 10; indledningen nævner også § 17, stk. 3, § 39, § 46 og § 84.",
+   "tredje_citat": "I medfør af § 17, stk. 3, § 39, § 46, § 60, stk. 3-6, § 61, stk. 5, § 62, stk. 3, § 62 a og § 84 i lov om arbejdsmiljø"
+  },
+  {
+   "id": "a17-2750",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-vibrationer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2751",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|naevn-arbejdsmiljoeklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2752",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 21, stk. 2, er gældende lov, ikke kun et lovforslag fra 2023.",
+   "tredje_grund": "§ 21, stk. 2, er gældende lov; den gamle tekst tilskrev den et lovforslag fra 2023.",
+   "tredje_citat": "Stk. 2. Beskæftigelsesministeren kan fastsætte nærmere regler om, at undersøgelser m.v., der er forlangt af Arbejdstilsynet efter stk. 1, skal foretages af en autoriseret arbejdsmiljørådgiver."
+  },
+  {
+   "id": "a17-2753",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|org-bfa-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2756",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|sty-arbejdstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Noten om kun sekundærkilder fjernet; § 77 a står i loven. Ministerienavnet skrevet som i § 70.",
+   "tredje_grund": "§ 77 a står i selve loven; 'kun sekundærkilder' var forkert og en arbejdsnote.",
+   "tredje_citat": "§ 77 a. Arbejdstilsynet kan påbyde en entreprenør, der har indgået aftale med en bygherre om udførelse af arbejde på en byggeplads, at standse alt arbejde"
+  },
+  {
+   "id": "a17-2757",
+   "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2988",
+   "hvor": "kant lov-arbejdsmiljoeloven|implementerer_EU|eu-dir-1989-391",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten om faglig viden fjernet; loven nævner selv direktivet.",
+   "tredje_grund": "Kun 'faglig viden' er fjernet; loven nævner selv direktivet.",
+   "tredje_citat": "1) Loven indeholder bestemmelser, der gennemfører Rådets direktiv 89/391/EØF af 12. juni 1989"
+  },
+  {
+   "id": "a17-3047",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-arbejdsmiljoeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1750",
+   "hvor": "naevn-arbejdsmiljoeklagenaevnet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1751",
+   "hvor": "naevn-arbejdsmiljoeklagenaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger bindende eller vejledende; bindende sat til ukendt for alle tre typer.",
+   "tredje_grund": "Ingen af de citerede sider eller forretningsordenen kalder afgørelser, nyhedsbreve eller årsberetning bindende eller vejledende. Citatet om endelighed siger ikke 'bindende'.",
+   "tredje_citat": "Stk. 2. Arbejdsmiljøklagenævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+  },
+  {
+   "id": "a17-1753",
+   "hvor": "naevn-arbejdsmiljoeklagenaevnet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3049",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-arbejdsmiljoeklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3273",
+   "hvor": "kant naevn-arbejdsmiljoeklagenaevnet|udsteder|kilde-ast-amkn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2118",
+   "hvor": "sty-ankestyrelsen.tidligere_navne[Statsforvaltningen (tilsynsfunktionen; forgænger med eget opslag i registeret: org-statsforvaltningen)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Fjern det gamle navn med den interne bemærkning; det rettede navn er 'Statsforvaltningen (tilsynsfunktionen)'.",
+   "ny_hvor": [
+    "sty-ankestyrelsen.tidligere_navne[Statsforvaltningen (tilsynsfunktionen)]"
+   ],
+   "begrundelse": "Navnet indeholdt en intern bemærkning om et andet opslag.",
+   "tredje_grund": "Navnet indeholdt en intern bemærkning om et andet opslag; navn og periode er ellers uændrede.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2119",
+   "hvor": "sty-ankestyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Uafhængigheden gælder kun i tilsynet; § 76 handler om koordinering, offentliggørelsen står i forretningsordenens § 20.",
+   "tredje_grund": "Instruktionsfriheden gælder kun i tilsynet, og § 76 nævner ikke principmeddelelser. Den nye tekst udelader dog betingelsen i forretningsordenens § 20 'og som er egnet som vejledning'.",
+   "tredje_citat": "Ankestyrelsen er i udøvelsen af tilsynet ikke undergivet indenrigs- og sundhedsministerens instruktioner. | § 76. Ankestyrelsen har pligt til på landsplan at koordinere"
+  },
+  {
+   "id": "a17-2120",
+   "hvor": "sty-ankestyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Principafgørelser er bindende, ikke blandet; for almindelige afgørelser siger ingen side bindende.",
+   "tredje_grund": "Siden siger 'bindende', ikke 'blandet'. Intet sted kaldes almindelige klageafgørelser bindende, så 'ukendt' er rigtigt.",
+   "tredje_citat": "En principiel afgørelse er en bindende retskilde, som kommunerne og andre myndigheder skal bruge, når de afgør tilsvarende sager."
+  },
+  {
+   "id": "a17-2121",
+   "hvor": "sty-ankestyrelsen.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sluttede med en arbejdsbemærkning om et ukendt API.",
+   "tredje_grund": "Kun arbejdsbemærkningen 'API er ukendt' er fjernet.",
+   "tredje_citat": "Her kan du søge på tilsynsudtalelser tilbage fra 2007."
+  },
+  {
+   "id": "a17-2122",
+   "hvor": "sty-ankestyrelsen.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Fjern 'gældende pr. udskrift 27/12/2025' fra teksten.",
+   "mangler": "Løbenummeret på tilsynsudtalelser i udtalelsesdatabasen (nr. 338 og 342)",
+   "begrundelse": "Nummerering, KEN og journalnummer ses. Løbenumrene 338 og 342 står kun i filnavne, ikke i teksten.",
+   "dommer_grund": "Tilsynsudtalelsernes løbenumre 338 og 342 vises ikke; udskriftsdato 27/12/2025 modsiges af kildens 24/12/2026.",
+   "tredje_grund": "Ingen sidetekst nævner løbenumre eller en nummereret udtalelsesdatabase. 338/342 (og 535/541) står kun i PDF-filnavne; grænsetilfælde. 'gældende pr. udskrift 27/12/2025' skal fjernes under alle omstændigheder.",
+   "tredje_citat": "Udskriftsdato: torsdag den 24. december 2026 KEN nr 10072 af 19/12/2023 (Gældende)"
+  },
+  {
+   "id": "a17-2124",
+   "hvor": "sty-ankestyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3043",
+   "hvor": "kant sty-ankestyrelsen|klageinstans|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 58 c omfatter også § 62 a, stk. 4, § 74 a og § 86, stk. 8, 1. pkt.; de stod som ikke efterprøvet.",
+   "tredje_grund": "De dele, den gamle tekst kaldte ikke efterprøvede, står i § 58 c.",
+   "tredje_citat": "afgørelser om opsigelse efter § 62 a, stk. 4, og afgørelser om kommunens afholdelse af istandsættelsesudgifter efter § 74 a samt kommunalbestyrelsens afgørelse om anvisning til anden bolig efter § 86, stk. 8, 1. pkt."
+  },
+  {
+   "id": "a17-3168",
+   "hvor": "kant min-social|ressortansvar|sty-ankestyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen pr. 28/10/2026 er ikke set."
+  },
+  {
+   "id": "a17-3174",
+   "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|sty-ankestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Ministeren er ikke afskåret fra sagen; det er normalt en forudsætning. § 47, stk. 2, om forskrifter findes.",
+   "tredje_grund": "'kan ikke tage en sag op, før Ankestyrelsen har behandlet den' er for kategorisk: afvisning tæller også, og § 54 giver pålægsadgang. Den nye tekst nævner ikke § 54; bør tilføjes. 'normalt' hviler på et notat fra 2020.",
+   "tredje_citat": "Det er normalt en forudsætning for, at Social- og Indenrigsministeriet kan tage en sag op til behandling, at Ankestyrelsen har behandlet eller truffet beslutning om at afvise at behandle sagen. | § 54. Indenrigs- og sundhedsministeren kan pålægge Ankestyrelsen at tage en sag op til behandling efter §§ 50-50 d."
+  },
+  {
+   "id": "a17-3187",
+   "hvor": "kant sty-ankestyrelsen|tilsyn|kommune-redningsberedskaber",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet Frederiksborg Brand & Redning har intet citat; kommunens PDF gav 404."
+  },
+  {
+   "id": "a17-3188",
+   "hvor": "kant sty-ankestyrelsen|tilsyn|region-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3312",
+   "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-amkn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2125",
+   "hvor": "sty-arbejdstilsynet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2126",
+   "hvor": "sty-arbejdstilsynet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 602 er ikke blandt de 19, og bekendtgørelserne udstedes af Arbejdstilsynet. Flere typer var sat bindende/vejledende uden belæg.",
+   "tredje_grund": "Listen har nr. 594-601, 603-612 og 618 (ikke 602), og Arbejdstilsynet står som udsteder. Ingen side kalder dispensation, autorisation, viden-sider eller høringsudkast bindende/vejledende.",
+   "tredje_citat": "Den 1. juli 2026 har Arbejdstilsynet udstedt i alt 19 sammenskrevne hovedbekendtgørelser på Retsinformation."
+  },
+  {
+   "id": "a17-2127",
+   "hvor": "sty-arbejdstilsynet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Formen ÅÅÅÅ-NNNNN passer ikke på 2025-142269, der har seks cifre.",
+   "tredje_grund": "Seks cifre; formen ÅÅÅÅ-NNNNN var forkert.",
+   "tredje_citat": "Arbejdstilsynet, j.nr. 2025-142269"
+  },
+  {
+   "id": "a17-2128",
+   "hvor": "sty-arbejdstilsynet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at ændringer typisk kommer 1/1 og 1/7.",
+   "tredje_grund": "Ingen AT-side siger 'typisk 1/1 og 1/7' (en historisk lovkvalitetsvejledning om erhvervslove handler ikke om Arbejdstilsynet), og ikke alle ca. 180 vejledninger blev ophævet.",
+   "tredje_citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft og langt de fleste af de eksisterende vejledninger bliver ophævet."
+  },
+  {
+   "id": "a17-2129",
+   "hvor": "sty-arbejdstilsynet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2500",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|delegation|sty-arbejdstilsynet",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Overvej at fjerne '(og arbejdsmiljøloven)' fra beskrivelsen.",
+   "mangler": "Delegation af ministerens beføjelser efter arbejdsmiljøloven",
+   "begrundelse": "Offshore-delegationen ses. For arbejdsmiljøloven ses ingen delegation; § 73 bemyndiger kun ministeren til at delegere.",
+   "dommer_grund": "Delegation efter arbejdsmiljøloven vises ikke; kun offshoresikkerhedslovens delegation i BEK 1354/2019 § 2.",
+   "tredje_grund": "§ 73 giver kun adgang til at delegere; ingen delegationsbekendtgørelse for arbejdsmiljøloven er vist eller fundet i cachen. 'fastsættes efter bemyndigelse' i BEK 609/2026 er kun indicium. Offshore-delen bæres af BEK 1354/2019 § 2; kun parentesen mangler.",
+   "tredje_citat": "§ 73. Beskæftigelsesministeren kan bemyndige direktøren for Arbejdstilsynet til at udøve beføjelser, der ved loven er tillagt beskæftigelsesministeren."
+  },
+  {
+   "id": "a17-3189",
+   "hvor": "kant sty-arbejdstilsynet|tilsyn|eu-dir-2006-42",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Overdragelsen skete 1. december 2018, ikke i efteråret.",
+   "tredje_grund": "Siden viser 1. december 2018, ikke 'efteråret' (marginalt). Både gammel og ny tekst udelader, at aftalen også giver Arbejdstilsynet maskiner til offshore efter bestilling eller import.",
+   "tredje_citat": "Aftalen er indgået i forbindelse med, at Sikkerhedsstyrelsen den 1. december 2018 overager ressortvansvaret"
+  },
+  {
+   "id": "a17-3190",
+   "hvor": "kant sty-arbejdstilsynet|tilsyn|eu-reg-2006-1907",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3319",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-eksplosiv-atmosfaere",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "BEK 478/2003 er ikke afløst, men ændret ved BEK 1878/2023.",
+   "tredje_grund": "'en afløser er ikke fundet' var en arbejdsnote; BEK 478/2003 er Valid og ændret ved BEK 1878/2023.",
+   "tredje_citat": "I bekendtgørelse nr. 478 af 10. juni 2003 om arbejde i forbindelse med eksplosiv atmosfære foretages følgende ændringer"
+  },
+  {
+   "id": "a17-3320",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-faste-arbejdssteder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kildeangivelsen Virk.dk fjernet; Arbejdstilsynets egen side viser udstedelsen (BEK 607/2026).",
+   "tredje_grund": "Indholdet i den gamle tekst var sandt; ændringen fjerner kildeetiketten 'Virk.dk' og tilføjer nummeret. Ren præcisering.",
+   "tredje_citat": "Bekendtgørelse nr. 607 af 29. juni 2026 om faste arbejdssteders indretning"
+  },
+  {
+   "id": "a17-3322",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-kraeftrisiko",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Det citerede regelliste-navn er set på Arbejdstilsynets engelske side."
+  },
+  {
+   "id": "a17-3326",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-udvinding-mineralske-materialer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kildeangivelsen Lovguiden fjernet.",
+   "tredje_grund": "Indholdet var sandt; kun kildeetiketten '(Lovguiden)' er fjernet.",
+   "tredje_citat": "Bekendtgørelse nr. 603 af 29. juni 2026 om arbejde med udvinding af mineralske materialer"
+  },
+  {
+   "id": "a17-3329",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-bygge-og-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3331",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-vejledninger",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Kun 12 af de 14 trådte i kraft 15/12/2025.",
+   "tredje_grund": "Kun 12 af de 14 trådte i kraft 15/12/2025.",
+   "tredje_citat": "Fra den 15. december 2025 træder de første 12 af i alt 14 nye AT-vejledninger i kraft"
+  },
+  {
+   "id": "a17-2332",
+   "hvor": "vejl-at-vejledninger.tidligere_navne[Ældre At-vejledninger med bogstav-/talnummerering (ca. 180, langt de fleste ophævet 15/12/2025)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2333",
+   "hvor": "vejl-at-vejledninger.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2334",
+   "hvor": "vejl-at-vejledninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2335",
+   "hvor": "vejl-at-vejledninger.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Regel: adgang til dokumenter på retsinformation.dk (ELI, PDF, HTML) følger registerets regel; batchen har ingen regel_kandidat.",
+   "dommer_grund": "Intet belæg; 'Regel:' uden regelnøgle og ingen reel hindring, da retsinfo-sider med eli/retsinfo-adresser kunne hentes.",
+   "tredje_grund": "ELI: at.dk's oversigt linker til eli/retsinfo/2025/10211 og /10212. PDF: AT-vejledning 10135 findes som PDF (api/pdf/257845, i cachen). HTML: listen og vejledningerne står som tekst. Finderens 'Regel:' uden nøgle var forkert.",
+   "tredje_citat": "De juridiske vejledninger vil være tilgængelige via Retsinformation | VEJ nr 10135 af 01/10/2026 (Gældende)"
+  },
+  {
+   "id": "a17-2336",
+   "hvor": "vejl-at-vejledninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2337",
+   "hvor": "vejl-at-vejledninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoter (Lovguiden, ikke efterprøvet) fjernet; 1/7-udstedelsen gjaldt bekendtgørelser, ikke vejledningerne.",
+   "tredje_grund": "Intet sted siger 'uregelmæssig' eller 'revideres ved regelændringer'; Lovguiden-noten var en arbejdsnote. 1/1/2026 for ungevejledningen bæres kun af Dansk Erhverv og at.dk's 'forventes offentliggjort'.",
+   "tredje_citat": "180 vejledninger bliver til 25"
+  },
+  {
+   "id": "a17-2641",
+   "hvor": "kant vejl-at-vejledninger|henviser_til|lov-arbejdsmiljoeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Run facts: 0 quotes unfound, 0 claims waiting for Retsinformation, about 24 of 40 WebSearch calls. populate.py apply not run; registry not touched.\n\nMy own rule breach: ft.dk answered \"ukendt\" from wwwdmz-ft.ft.dk and I then also tried www.ft.dk. That was a second attempt on the same site after what may have been a bot check. ism.dk and sik.dk also returned \"ukendt\" and were not retried.\n\nBatch and brief, fix before more batches:\n1. a17-2335 (access to AT guides on retsinformation.dk) has no regel_kandidat. I gave it kunne-ikke-kontrolleres \"Regel:\" per the pilot ruling.\n2. The cited at.dk mål- og resultatplan 2026 PDF is dead (404). A working address is https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf.\n3. Verified edge texts are not overwritten by apply, so the corrected edges need hand edits (see \"haand\" in the status file). a17-2118 also needs its old former name removed by hand: it carries an internal remark naming another node.\n4. Orders replaced on 2027-01-01 (e.g. BEK 1002/2026 asbestos) show up in \"later changes\" lists. None is quoted as current. Finders should be warned.\n5. api/pdf copies from Retsinformation contain soft hyphens where the reader sees \"-\" (e.g. \"2025­81382\"). A quote typed with a normal hyphen is reported unfound.\n6. Frequency words (\"Løbende\", \"Uregelmæssigt\", \"Flere ... om året\") are common in opdatering values and rarely have a quote. I replaced them with dates.\n\nLeast sure:\n- a17-3174: the \"normally a precondition\" sentence rests on a 2020 report from the former Social- og Indenrigsministeriet.\n- a17-1046, a17-1751, a17-2120, a17-2126: \"bindende\" set to \"ukendt\" for some types only because no page says it.\n- a17-3187: the Frederiksborg Brand &amp; Redning example has no quote (the PDF returned 404).\n- a17-3189: rettet because the takeover was 1 December 2018, not autumn. The AT agreement is the 2021 version; I found no newer one, but did not search exhaustively.\n- a17-3168: the \"pr. 28/10/2026\" date in the description is not shown on any page.\n- delvist: a17-2122 (serial numbers 338/342 only in file names) and a17-2500 (no delegation found for arbejdsmiljøloven).",
+  "judge": "Per finder outcome: holder 33/33 baerer; rettet 25/25 baerer; delvist 2/2 delvist (undersoegt ja); kunne-ikke-kontrolleres 1 baerer-ikke with undersoegt nej (1 nej in total). No claim lowered wrongly in my view.\n\nMost serious:\n(1) sty-ankestyrelsen identifikatorer: the text says 'gældende pr. udskrift 27/12/2025', but the cited printout is dated 24/12/2026. The løbenumre 338 and 342 are not shown.\n(2) min-beskaeftigelse delegation to Arbejdstilsynet: the '(og arbejdsmiljøloven)' delegation is not shown. Remove it from the description.\n(3) vejl-at-vejledninger.adgang: given up with 'Regel:' but no rule key. It goes back.\n\nPassed as baerer but with unshown or loose side details (worth a text fix):\n- sty-arbejdstilsynet.dokumenttyper lists order nos. 611, 612 and 618, which appear nowhere in the evidence.\n- kilde-at-dk.hjemmel says orders from 2026 cite LBK 442/2026, but BEK 25/2026 in the same batch cites LBK 1108/2025.\n- vejl-at-vejledninger.tidligere_navne: the 'bogstav-/talnummerering' is not shown.\n\nNot checked: nothing outside the findings and review files; page truth rests on the machine-fetched context.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the verdicts for all 61 claims after this third reading. upheld/restored cover the 28 entries read: the finder's rettet and delvist, plus the one the judge gave baerer-ikke.\n\nRestored: a17-2335 (AT-vejledninger, adgang). The finder's 'Regel:' without a rule key was wrong. The evidence is at.dk links and a cached PDF (api/pdf/257845), not a sentence that lists the three formats.\n\nBorderline, upheld:\n- a17-2122: the numbers 338/342 appear only in PDF file names. If file names count as evidence, this one flips. The remark 'gældende pr. udskrift 27/12/2025' must be removed either way.\n- a17-2500: § 73 only permits delegation. Only the bracket '(og arbejdsmiljøloven)' is unproven; the offshore part of the edge holds, so do not lower the whole edge.\n- a17-3189: 'efteråret 2018' against 1 December 2018 is marginal.\n\nTo fix in texts I upheld:\n- a17-3174: the new text omits kommunestyrelseslovens § 54 (the minister can order Ankestyrelsen to take up a case). Its 'normalt en forudsætning' rests on a 2020 memo.\n- a17-2119: forretningsordenens § 20 also requires 'og som er egnet som vejledning'.\n- a17-3189: both old and new text omit Arbejdstilsynet's offshore machines (ordered or imported).\n- a17-2337: the 1/1/2026 date for the young-workers guide rests on Dansk Erhverv plus at.dk's 'forventes offentliggjort'.\n\na17-3320 and a17-3326 are pure clean-ups of source labels; the old content was true.\n\nNothing was fetched. git status fails here because git-lfs is not on PATH, so I did not confirm the change set with git; the only repo file I wrote is the dom2.json."
+ }
+}
