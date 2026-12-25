@@ -10776,6 +10776,7 @@ nodes:
       januar 2026 (indledningen som affattet ved BEK nr. 494/2026) – ikke arbejdsmiljøloven
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/494
+    - https://www.retsinformation.dk/eli/lta/2026/961
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -19054,7 +19055,7 @@ nodes:
     - https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en
     - https://eur-lex.europa.eu/eli/dir/2000/60
     - https://eur-lex.europa.eu/eli/dir/2000/60/ojv
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
@@ -21045,6 +21046,10 @@ nodes:
       og forordning (EU) 2019/1010); berigtigelse 3/11/2025 (vedrører ikke den engelske udgave).
     kilder:
     - https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv
+    - https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1099930
+    - https://environment.ec.europa.eu/document/download/41ecc2d5-f8d4-4a0e-9291-a9b2b1456f96_en?filename=C_2026_2274_1_EN_annexe_acte_autonome_cp_part1_v3.pdf
+    - https://www.retsinformation.dk/eli/lta/2021/1791
+    - https://data.consilium.europa.eu/doc/document/ST-12848-2025-INIT/en/pdf
     - https://eur-lex.europa.eu/eli/dir/2009/147/oj
     - https://eur-lex.europa.eu/eli/dir/2009/147/corrigendum/2025-11-03/oj/eng/pdf
     - https://eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj3ecgdjkizv
@@ -28083,6 +28088,7 @@ nodes:
       og journalnr. (fx KEN nr. 10072 af 19/12/2023, j.nr. 23-4643), markeret gældende eller historisk.
     kilder:
     - https://www.retsinformation.dk/api/pdf/241255
+    - https://www.retsinformation.dk/api/pdf/232191
     sikkerhed: verificeret
   licens:
     tekst: Efter ophavsretslovens § 9, stk. 1, er retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret. At principmeddelelser
@@ -31101,12 +31107,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: løbende (den nyeste fundne er fra 23/10/2026)
+    frekvens: løbende
     versionshistorik: 'Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen. Nævnenes Hus har desuden samlede oversigter
       over tidligere afgørelser: fredningsafgørelser og principielle afgørelser fra Naturklagenævnet, Natur- og Miljøklagenævnet og Overfredningsnævnet.'
     kilder:
-    - https://mfkn.naevneneshus.dk/#content
     - https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/
+    - https://www.retsinformation.dk/eli/lta/2017/131
     sikkerhed: verificeret
   krydsref_moenstre:
   - MFKN j.nr. 20-06822
@@ -46070,11 +46076,13 @@ nodes:
     note: Nyhedsbrevene på ast.dk har resuméer og links til Retsinformation, hvor de offentliggjorte afgørelser kan læses i deres helhed med ELI-adresse,
       fx eli/retsinfo/2026/9036. Årsberetningerne er PDF.
   identifikatorer:
-    andet: 'Forretningsorden: BEK (Lovtidende A 2026 nr. 25, eli/lta/2026/25), udstedt efter § 81 a, stk. 12, i kraft 1/2/2026 (Lovguiden). Formanden
-      er som udgangspunkt en ankechef i Ankestyrelsen. Nyhedsbrev nr. X/ÅÅÅÅ; Årsberetning ÅÅÅÅ.'
+    andet: 'Forretningsorden: BEK (Lovtidende A 2026 nr. 25, eli/lta/2026/25), udstedt efter § 81 a, stk. 12, i kraft 1/2/2026. Formanden er som
+      udgangspunkt en ankechef i Ankestyrelsen. Nyhedsbrev X/ÅÅÅÅ; Årsberetning ÅÅÅÅ.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2026/25/pdf
-    - https://www.lovguiden.dk/loven/bekendtgørelse-om-forretningsorden-for-arbejdsmiljøklagenævnet
+    - https://www.retsinformation.dk/eli/lta/2026/25
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-1-2026
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-2-2026
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet
     sikkerhed: verificeret
   licens:
     tekst: 'Slutning af ophavsretsloven, ikke et vilkår fra nævnet eller Ankestyrelsen: nævnets afgørelser er efter § 9, stk. 1, ikke genstand
@@ -50407,13 +50415,17 @@ nodes:
       eli/lta/2022/1087. Vejledninger: VEJ nr. 9281 af 27/03/2019 (markeret gældende) og VEJ nr. 9790 af 27/06/2022 (til ændringen i 2022). Plan-
       og Landdistriktsstyrelsen forventer at sende et forslag til en mindre ændring af fingerplanen i offentlig høring i starten af 2027.'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/312
+    - https://www.retsinformation.dk/eli/lta/2022/1087
+    - https://www.retsinformation.dk/eli/retsinfo/2019/9281
+    - https://www.retsinformation.dk/eli/retsinfo/2022/9790
+    - https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen
     - https://www.retsinformation.dk/eli/lta/2019/312/pdf
     - https://www.retsinformation.dk/eli/lta/2022/1087/pdf
     - https://www.retsinformation.dk/eli/retsinfo/2019/9281/pdf
     - https://www.retsinformation.dk/eli/retsinfo/2022/9790/pdf
     - https://www.ft.dk/samling/20211/almdel/BOU/bilag/148/2602977.pdf
     - https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-03062025/referat/punkt-9
-    - https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen
     sikkerhed: verificeret
   licens:
     tekst: 'Retsinformations vilkår: ''Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation.''
@@ -51441,6 +51453,8 @@ nodes:
     note: Kommunen offentliggør den vedtagne plan, evt. udelukkende på sin hjemmeside (BEK 1446/2025 § 11). Eksisterende og planlagte kloakoplande
       og områder, hvor tilslutningsretten og -pligten ophæves, indberettes digitalt til Plandata.dk (§ 12).
     kilder:
+    - https://greve.dk/media/lzrdwajb/greve-spildevandsplan-august-2023.pdf
+    - https://spildevandsplan.slagelse.dk/da/kort-fakta-om-spildevandsplanen/
     - https://www.retsinformation.dk/eli/lta/2025/1446
     sikkerhed: verificeret
   identifikatorer:
@@ -54808,7 +54822,7 @@ nodes:
     - https://www.civilstyrelsen.dk/sagsomraader/fonde
     - https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter
     - https://www.retsinformation.dk/eli/retsinfo/2026/10243
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: kundgørelse i Lovtidende (tidligere også Ministerialtidende)
@@ -57972,6 +57986,7 @@ nodes:
     - https://energinet.dk:443/media/j3nd2c2r/tf-3-2-3-rev-1-termiske-anlaeg-over-11-kw-nettilsluttet-inden-27-04-2019.pdf
     - https://energinet.dk:443/media/ijkfe1wl/tf-3_2_4-version-4_1.pdf
     - https://energinet.dk/media/dnskatid/20_05945-10-hoeringsbrev-teknisk-forskrift-3-4-2.pdf
+    - https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026
     sikkerhed: verificeret
   identifikatorer:
     andet: TF 3.x.x-nummerering (fx TF 3.2.1, 3.2.3, 3.2.4, 3.3.1 og 3.4.2) med versions- og revisionsnumre
@@ -149321,12 +149336,17 @@ edges:
 - type: klageinstans
   from: naevn-miljoe-og-foedevareklagenaevnet
   to: sty-miljoestyrelsen
-  beskrivelse: Afgørelser efter miljøbeskyttelsesloven og miljøvurderingsloven (delegerede VVM-sager) – faglig slutning. Afgørelser efter affaldsbekendtgørelsen
-    (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72).
+  beskrivelse: Miljøstyrelsens afgørelser kan påklages til Miljø- og Fødevareklagenævnet i det omfang, det er fastsat i lovgivningen (BEK nr.
+    1514/2021 § 47, stk. 2), bl.a. visse afgørelser efter miljøbeskyttelsesloven (§ 91) og afgørelser efter miljøvurderingslovens §§ 21 (retlige
+    spørgsmål), 25 og 46 (§ 49). Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§
+    72).
   kilder:
   - https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet
   - https://mfkn.naevneneshus.dk/media/documents/Afgørelse_18-07967_anonymiseret.pdf
   - https://www.retsinformation.dk/eli/lta/2026/810
+  - https://www.retsinformation.dk/eli/lta/2021/1514
+  - https://www.retsinformation.dk/eli/lta/2026/842
+  - https://www.retsinformation.dk/eli/lta/2023/4
   sikkerhed: verificeret
   domaener:
   - klage-tilsyn-praksis
@@ -152475,11 +152495,13 @@ edges:
   from: min-by-land-og-transport
   to: kommune-alle
   beskrivelse: Statsligt tilsyn med kommunernes fysiske planlægning, primært gennem indsigelse med vetovirkning mod kommuneplan- og lokalplanforslag
-    (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (L 116, vedtaget 20/2/2025, i kraft 1/3/2025), der netop hedder 'Tilpasning
-    af det statslige tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden
-    for udviklingsområderne bort, men indsigelse kan fortsat gøres frivilligt. Efter LOV nr. 203/2025 kan en minister fremsætte indsigelse (§
-    29, stk. 1), og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026
-    § 16), Vejdirektoratet (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Før 3/6/2026 lå beføjelsen hos min-by-land-og-kirke.
+    (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (i kraft 1/3/2025), der netop hedder 'Tilpasning af det statslige
+    tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden for udviklingsområderne
+    bort, men en minister kan fortsat gøre indsigelse mod et lokalplanforslag. Efter LOV nr. 203/2025 skal en minister fremsætte indsigelse mod
+    kommuneplanforslag, der ikke er i overensstemmelse med nationale interesser, medmindre forholdet er af underordnet betydning (§ 29, stk. 1),
+    og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet
+    (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Ved kongelig resolution i juni 2026 blev By-, Land- og Kirkeministeriet nedlagt,
+    og dets forretninger overført til Transportministeriet, der fik navnet By-, Land- og Transportministeriet.
   gyldig_fra: '2026-06-03'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/203/pdf
@@ -152494,6 +152516,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/169
   - https://www.retsinformation.dk/eli/lta/2025/845
   - https://www.retsinformation.dk/eli/lta/2025/289
+  - https://www.retsinformation.dk/eli/lta/2024/572
   sikkerhed: verificeret
   domaener:
   - plan

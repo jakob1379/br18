@@ -1,0 +1,343 @@
+{
+ "omraade": "audit17-55",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-affald",
+   "beskrivelse": "Ressortansvaret for sager vedrørende affald blev overført fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet ved kgl. res. af 3/6/2026. Affaldsbekendtgørelsen (BEK 810/2026) hører derfor under KEFM; efter § 4 træffer Energistyrelsen afgørelse om, hvorvidt et stof eller en genstand er affald.",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om affald"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "§ 4. Energistyrelsen træffer afgørelse, om et stof eller en genstand er affald."
+    }
+   ]
+  },
+  {
+   "from": "bek-almen-drift",
+   "type": "implementerer_EU",
+   "to": "eu-dec-2012-21",
+   "beskrivelse": "§ 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen. Afgørelsen gælder direkte, så forholdet er snarere en henvisning end en gennemførelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "De love og administrative forskrifter, der er nævnt i stk. 1, indeholder bestemmelser om overdragelse af tjenesteydelser af almindelig økonomisk interesse til virksomheder, jf. Kommissionens afgørelse af 20. december 2011 om anvendelse af bestemmelserne i artikel 106, stk. 2, i traktaten om den Europæiske Unions funktionsmåde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Bekendtgørelse nr. 70 af 26. januar 2018 om drift af almene boliger m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/70",
+     "citat": "ydet til visse virksomheder, der har fået overdraget at udføre tjenesteydelser af almindelig økonomisk interesse 2012/21/EU (EUT L 7 af 11.1. 2012, s. 3)."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-atex-produkter",
+   "beskrivelse": "BEK nr. 484 af 28/05/2026 hører ifølge Retsinformation under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære"
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-driftsmaessige-forskrifter",
+   "beskrivelse": "HISTORISK: BEK 212/2008 (driftsmæssige forskrifter) er udstedt af Beredskabsstyrelsen efter bemyndigelsen i § 3, stk. 1, i BEK 174/2008. BRS udstedte også ophævelsesbekendtgørelsen BEK 2340/2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/116228",
+     "citat": "samt efter bemyndigelse, jf. § 3, stk. 1, i Forsvarsministeriets bekendtgørelse nr. 174 af 25. februar 2008 om brandværnsforanstaltninger i hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/116228",
+     "citat": "Beredskabsstyrelsen, den 27. marts 2008 Frederik Chr. Schydt"
+    },
+    {
+     "url": "https://brs.dk/link/d49469d9aafa45b0b705439492fdab18.aspx",
+     "citat": "Beredskabsstyrelsens bekendtgørelse nr. 212 af 27. marts 2008 driftsmæssige forskrifter for hoteller m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+     "citat": "Laila Reenberg Susan Nissen Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+     "citat": "Bekendtgørelse nr. 212 af 27. marts 2008 om driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker."
+    }
+   ]
+  },
+  {
+   "from": "bek-personlige-vaernemidler-indretning",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2016-425",
+   "beskrivelse": "Supplerende bestemmelser til PPE-forordningen (2016/425).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/210",
+     "citat": "Denne bekendtgørelse fastsætter supplerende krav til Europa-Parlamentets og Rådets forordning (EU) 2016/425 af 9. marts 2016 om personlige værnemidler"
+    }
+   ]
+  },
+  {
+   "from": "bek-projektbekendtgoerelsen",
+   "type": "hjemmel_for",
+   "to": "plan-varmeplanlaegning",
+   "beskrivelse": "§ 1: kommunalbestyrelsens planlægning og forudsætninger for projektgodkendelse",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "§ 1. Bekendtgørelsen omhandler kommunalbestyrelsens planlægning for varmeforsyningen, forudsætninger for kommunalbestyrelsens godkendelse af projekter for kollektive varmeforsyningsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "§ 3. Kommunalbestyrelsen skal udføre en planlægning for varmeforsyningen i kommunen"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-sik-dk",
+   "beskrivelse": "Erhvervsstyrelsen drev sik.dk efter fusionen 1/1/2026, til sitet lukkede 18/12/2026.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-atex-produkter",
+   "beskrivelse": "BEK nr. 484 af 28/05/2026 er udstedt i medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i produktloven, jf. LBK nr. 22 af 8. januar 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22. af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-tilbudsloven",
+   "beskrivelse": "Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "Erhvervsministeriet Lov om ændring af udbudsloven og lov om Klagenævnet for Udbud og om ophævelse af lov om indhentning af tilbud i bygge- og anlægssektoren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 3 Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 4 Stk. 1. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2 og 3. Stk. 2. § 1, nr. 12, og § 2, nr. 6, træder i kraft den 1. januar 2027. Stk. 3. § 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027."
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    },
+    {
+     "url": "https://kfst.dk/pressemeddelelser/2026/20261210-folketinget-ophaever-tilbudsloven-og-indfoerer-krav-om-loen-og-arbejdsvilkaar",
+     "citat": "Konkurrence- og Forbrugerstyrelsen, der har stået for det lovforberedende arbejde, vejleder om de nye regler."
+    }
+   ]
+  },
+  {
+   "from": "naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "to": "org-energinet",
+   "beskrivelse": "LOV 1667/2017 § 13, stk. 4: de tidligere klageregler i VE-lovens § 66, stk. 2-6, gælder for Energinets afgørelser truffet før 1/1/2018, som påklages efter den dato. Den gældende § 66, stk. 1, nævner kun klima-, energi- og forsyningsministeren og Forsyningstilsynet. Formandsbemyndigelsen af 19/12/2025 omfatter sager, hvor Energinet eller Energistyrelsen har truffet afgørelse om pristillæg efter § 47.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+     "citat": "§ 66, stk. 2-6, i lov om fremme af vedvarende energi, jf. lovbekendtgørelse 1288 af 27. oktober 2016, finder anvendelse på Energinets afgørelser, som er truffet før den 1. januar 2018, og som påklages efter den 1. januar 2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+     "citat": "Energinets afgørelser efter § 4, stk. 10, i lov nr. 900 af 4. juli 2013 om ændring af lov om fremme af vedvarende energi truffet før den 1. januar 2018 kan ikke indbringes for anden administrativ myndighed end Energiklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 66. Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler fastsat i medfør af loven."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+     "citat": "Nævnsformanden kan på nævnets vegne træffe afgørelse i sager, hvor Energinet eller Energistyrelsen har truffet afgørelse vedrørende pristillæg efter § 47 i lov om fremme af vedvarende energi."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-dir-2009-147",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2009/147/oj",
+   "celex": "32009L0147",
+   "andet": "Direktiv af 30/11/2009 (kodifikation af 79/409/EØF); EUT L 20 af 26.1.2010, s. 7-25; konsolideret udgave 26/06/2019 (ændret ved 2013/17/EU og forordning (EU) 2019/1010); berigtigelse 3/11/2025 (vedrører ikke den engelske udgave).",
+   "belaeg": [
+    {
+     "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+     "citat": "\"32009L0147\",\"http://data.europa.eu/eli/dir/2009/147/oj\""
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1099930",
+     "citat": "30/11/2009 PURPOSE: to codify Council Directive 79/409/EEC of 2 April 1979 on the conservation of wild birds (codification)."
+    },
+    {
+     "url": "https://environment.ec.europa.eu/document/download/41ecc2d5-f8d4-4a0e-9291-a9b2b1456f96_en?filename=C_2026_2274_1_EN_annexe_acte_autonome_cp_part1_v3.pdf",
+     "citat": "on the conservation of wild birds (Codified version), OJ L 20, 26.1.2010, pp. 7–25. https://eur-lex.europa.eu/legalcontent/EN/TXT/?uri=CELEX%3A02009L0147-20190626"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1791",
+     "citat": "som ændret ved Rådets direktiv 2013/17/EU af 13. maj 2013, EU-Tidende 2013, nr. L 158, side 193, og Europa-Parlamentets og Rådets forordning 1010/2019/EU af 5. juni 2019"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-12848-2025-INIT/en/pdf",
+     "citat": "(Official Journal of the European Union L 20 of 26 January 2010) LANGUAGE concerned: SV"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mfkn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen. Nævnenes Hus har desuden samlede oversigter over tidligere afgørelser: fredningsafgørelser og principielle afgørelser fra Naturklagenævnet, Natur- og Miljøklagenævnet og Overfredningsnævnet.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Oversigt over fredningsafgørelser Oversigt over Naturklagenævnets principielle afgørelser Oversigt over Natur- og miljøklagenævets principielle afgørelser Overfredningsnævnets principielle afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "§ 15. Nævnet offentliggør løbende nævnets afgørelser og redegør herunder særskilt for nævnets principielle afgørelser."
+    }
+   ]
+  },
+  {
+   "id": "min-skat-og-vaekst",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "Økonomisk Redegørelse (publikation)",
+     "bindende": "ukendt",
+     "note": "Udgivelsen er flyttet fra Økonomiministeriet til ministeriet, jf. BEK nr. 514/2026 § 14."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+     "citat": "Skatte- og Vækstministeriet Skatte- og Vækstministeriet Bekendtgørelse om undtagelse fra regulering for Den Europæiske Investeringsbanks virke i Grønland"
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+     "citat": "Skatte- og Vækstministeriet Aktuelt Publikationer Rapporter Økonomisk Redegørelse December 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Økonomiministeriet: ressortansvaret for sager vedrørende udarbejdelse af konjunkturovervågning og -vurdering og sager vedrørende udgivelse af Økonomisk Redegørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Skatteministeriet ændres til Skatte- og Vækstministeriet."
+    }
+   ]
+  },
+  {
+   "id": "naevn-beboerklagenaevn",
+   "felt": "hjemmel",
+   "tekst": "Almenlejeloven (LBK 928/2019) § 96: i kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter loven; flere kommuner kan i fællesskab etablere fælleskommunale nævn. § 97: en formand og to andre medlemmer. Formanden beskikkes efter indstilling fra kommunalbestyrelsen (lovteksten nævner Transport- og Boligministeriet) og skal have juridisk kandidateksamen; de to medlemmer udpeges af kommunalbestyrelsen efter indstilling fra de almene boligorganisationer og de større lejerforeninger. I sager efter kapitel 13 tiltrædes nævnet af en socialt sagkyndig uden stemmeret. Afgørelsesfristen står i § 105 og indbringelse for boligretten i § 106.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "Bekendtgørelse af lov om leje af almene boliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "Stk. 3. De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "I sager om tvister efter kapitel 13 tiltrædes nævnet af en person, der er sagkyndig med hensyn til sociale forhold."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "Den socialt sagkyndige har ikke stemmeret, jf. § 105, stk. 3, i nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 105. Beboerklagenævnet skal træffe afgørelse senest 4 uger fra det tidspunkt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 106. Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Miljø- og Fødevareklagenævnets afgørelser: hyppigheden er løbende, som nævnets forretningsorden (BEK nr. 131 af 30/01/2017 § 15) siger; den leverede tekst om anonymisering sagde intet om hyppigheden."
+}

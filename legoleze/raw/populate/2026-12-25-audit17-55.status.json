@@ -1,0 +1,124 @@
+[
+ {
+  "id": "a17-3109",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affald",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2955",
+  "hvor": "kant bek-almen-drift|implementerer_EU|eu-dec-2012-21",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen \"Afgørelsen gælder direkte\" er en vurdering uden citat."
+ },
+ {
+  "id": "a17-3087",
+  "hvor": "kant min-erhverv|ressortansvar|bek-atex-produkter",
+  "udfald": "holder",
+  "begrundelse": "Retsinformations felt står på en bekendtgørelse fra 28/5/2026. At ministeriet er det samme i dag, bygger på em.dk (Erhvervsstyrelsen under Erhvervsministeriet) og Erhvervsstyrelsens side om Markedsovervågning."
+ },
+ {
+  "id": "a17-3334",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-driftsmaessige-forskrifter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2980",
+  "hvor": "kant bek-personlige-vaernemidler-indretning|implementerer_EU|eu-reg-2016-425",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2697",
+  "hvor": "kant bek-projektbekendtgoerelsen|hjemmel_for|plan-varmeplanlaegning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0584",
+  "hvor": "eu-dir-2000-60.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "CELEX, ELI og EUT-henvisningen er vist. Konsolideret udgave 10/05/2026 og version 008.001 ses kun på EUR-Lex, som giver tom side. Sideområdet 1-73 er ikke citeret.",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+    "citat": "\"32000L0060\",\"http://data.europa.eu/eli/dir/2000/60/oj\""
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+    "citat": "OJ L 327, 22.12.2000, p. 1 , ELI: http://data.europa.eu/eli/dir/2000/60/oj"
+   }
+  ],
+  "mangler": "Den seneste konsoliderede udgave (10/05/2026, version 008.001 og ELI for den)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/eli/dir/2000/60",
+   "http://data.europa.eu/eli/dir/2000/60/oj",
+   "http://data.europa.eu/eli/dir/2000/60/2026-05-10",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv"
+  ]
+ },
+ {
+  "id": "a17-0684",
+  "hvor": "eu-dir-2009-147.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Datoen 3/11/2025 for berigtigelsen er ikke citeret (sidedetalje); Rådets dokument viser, at den kun gælder den svenske udgave."
+ },
+ {
+  "id": "a17-2557",
+  "hvor": "kant eu-domstolen|henviser_til|eu-dir-1992-43",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.02/DOC_1",
+    "citat": "Dom af 12.4.2018 – Sag C-323/17 People Over Wind og Peter Sweetman"
+   },
+   {
+    "url": "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.02/DOC_1",
+    "citat": "Artikel 6, stk. 3, i Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt vilde dyr og planter skal fortolkes således"
+   },
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3cca0fe4-7ccc-11eb-9ac9-01aa75ed71a1.0005.02/DOC_1",
+    "citat": "Dom af 4.3.2021 – forenede sager C-473/19 og C-474/19 Föreningen Skydda Skogen DOMSTOLENS DOM (Anden Afdeling) 4. marts 2021 ( * ) »Præjudiciel forelæggelse – miljø – direktiv 92/43/EØF – bevaring af naturtyper samt vilde dyr og planter – artikel 12, stk. 1"
+   },
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3cca0fe4-7ccc-11eb-9ac9-01aa75ed71a1.0005.02/DOC_1",
+    "citat": "på arten Rana arvalis, der er almindelig kendt som den spidssnudede frø og nævnt i bilag IV, litra a), til habitatdirektivet, og som nyder den strenge beskyttelse, der er fastsat i dette direktiv"
+   }
+  ]
+ },
+ {
+  "id": "a17-1169",
+  "hvor": "kilde-mfkn-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"løbende\" står ikke på siderne, og \"den nyeste fundne er fra 23/10/2026\" er en arbejdsnote om søgningen."
+ },
+ {
+  "id": "a17-3349",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-sik-dk",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2911",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-atex-produkter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3093",
+  "hvor": "kant min-erhverv|ressortansvar|lov-tilbudsloven",
+  "udfald": "holder",
+  "begrundelse": "At styrelsen \"administrerer\" loven er kun vist indirekte: den har forberedt ophævelsen og vejleder."
+ },
+ {
+  "id": "a17-1711",
+  "hvor": "min-skat-og-vaekst.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1754",
+  "hvor": "naevn-beboerklagenaevn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3028",
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|org-energinet",
+  "udfald": "holder"
+ }
+]

@@ -3386,5 +3386,523 @@
   "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|naevn-beboerklagenaevn",
   "handling": "bekraeft",
   "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2623",
+  "batch": "54",
+  "hvor": "kant naevn-procesbevillingsnaevnet|henviser_til|dom-hoejesteret",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2981",
+  "batch": "54",
+  "hvor": "kant bek-planlov-habitat|implementerer_EU|eu-dir-1992-43",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: flytningen af planreglerne fra habitatbekendtgørelsen i 2016 (Folketingets side kunne ikke hentes). Teksten er uændret."
+ },
+ {
+  "id": "a17-3054",
+  "batch": "54",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3051",
+  "batch": "54",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3034",
+  "batch": "54",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle",
+  "handling": "bekraeft",
+  "grund": "Eksemplerne fra 2023 og 2025 er kun set for én råstofplan hver, og kun på Københavns Universitets portal og i Region Sjællands miljørapport. Teksten er uændret."
+ },
+ {
+  "id": "a17-2283",
+  "batch": "54",
+  "hvor": "tf-energinet-forskrifter.adgang",
+  "handling": "bekraeft",
+  "grund": "Høringsbrevet er set for TF 3.4.2; at der også ligger høringsnotater for 3.2-serien, er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-3171",
+  "batch": "54",
+  "hvor": "kant min-by-land-og-transport|tilsyn|kommune-alle",
+  "handling": "ret",
+  "grund": "Lovforslagets nummer (L 116) og vedtagelsesdatoen er taget ud, fordi ingen læst side viser dem. BEK nr. 244/2026, 169/2026 og 845/2025, som teksten nævner, ophæves 1/1/2027; teksten skal ses efter da."
+ },
+ {
+  "id": "a17-0281",
+  "batch": "54",
+  "hvor": "bek-maskiner.hjemmel",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 961/2026 ophæver bekendtgørelsen 20/1/2027; hjemlen skal ses efter da."
+ },
+ {
+  "id": "a17-2913",
+  "batch": "54",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-maskiner",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 961/2026 ophæver bekendtgørelsen 20/1/2027; relationen skal ses efter da."
+ },
+ {
+  "id": "a17-2557",
+  "batch": "55",
+  "hvor": "kant eu-domstolen|henviser_til|eu-dir-1992-43",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen og står i filen med udfald. Henvisninger kan kun leveres som fund mellem to dokumenter, og her er den ene ende en myndighed; kanten er derfor ikke i kontroljournalen. Teksten og mærket er uændret."
+ },
+ {
+  "id": "a17-2955",
+  "batch": "55",
+  "hvor": "kant bek-almen-drift|implementerer_EU|eu-dec-2012-21",
+  "handling": "bekraeft",
+  "grund": "At afgørelsen gælder direkte, og at forholdet snarere er en henvisning end en gennemførelse, er en vurdering uden citat. Om relationen skal have en anden type, er ikke afgjort. Teksten er uændret."
+ },
+ {
+  "id": "a17-0684",
+  "batch": "55",
+  "hvor": "eu-dir-2009-147.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 3/11/2025 for berigtigelsen. Teksten er uændret."
+ },
+ {
+  "id": "a17-3093",
+  "batch": "55",
+  "hvor": "kant min-erhverv|ressortansvar|lov-tilbudsloven",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at Konkurrence- og Forbrugerstyrelsen administrerer loven, er kun vist indirekte gennem lovforberedelsen og vejledningen. Teksten er uændret."
+ },
+ {
+  "id": "a17-3087",
+  "batch": "55",
+  "hvor": "kant min-erhverv|ressortansvar|bek-atex-produkter",
+  "handling": "bekraeft",
+  "grund": "Retsinformations ministeriefelt er fra 28/5/2026, før regeringsdannelsen. At ministeriet er det samme i dag, bygger på, at Erhvervsstyrelsen hører under Erhvervsministeriet (em.dk). Teksten er uændret."
+ },
+ {
+  "id": "a17-3334",
+  "batch": "55",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-driftsmaessige-forskrifter",
+  "handling": "bekraeft",
+  "grund": "At Beredskabsstyrelsen udstedte ophævelsesbekendtgørelsen BEK nr. 2340/2021, bygger på dokumentets underskrivere og myndighedsfelt; underskriftsfeltet i teksten er tomt. Teksten er uændret."
+ },
+ {
+  "id": "a17-0120",
+  "batch": "54",
+  "hvor": "bek-certificering.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-byggeri.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0204",
+  "batch": "54",
+  "hvor": "bek-fyrvaerkeri.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-brand-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0338",
+  "batch": "54",
+  "hvor": "bek-planlov-habitat.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-plan-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1038",
+  "batch": "54",
+  "hvor": "kilde-ast-principmeddelelser.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-bolig-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1050",
+  "batch": "54",
+  "hvor": "kilde-autorisationsregister.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-arbejdsmiljoe-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1051",
+  "batch": "54",
+  "hvor": "kilde-autorisationsregister.identifikatorer",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-arbejdsmiljoe-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1183",
+  "batch": "54",
+  "hvor": "kilde-mst-dk.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-datakilder-standarder-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1270",
+  "batch": "54",
+  "hvor": "lov-arbejdsmiljoeloven.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-arbejdsmiljoe-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2577",
+  "batch": "54",
+  "hvor": "kant kilde-ast-principmeddelelser|henviser_til|lov-kommunestyrelsesloven",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p171 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-1477",
+  "batch": "54",
+  "hvor": "lov-museumsloven.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1478",
+  "batch": "54",
+  "hvor": "lov-museumsloven.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1484",
+  "batch": "54",
+  "hvor": "lov-naturbeskyttelsesloven.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1485",
+  "batch": "54",
+  "hvor": "lov-naturbeskyttelsesloven.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2501",
+  "batch": "54",
+  "hvor": "kant min-by-land-og-kirke|delegation|sty-plan-og-landdistriktsstyrelsen",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-3077",
+  "batch": "54",
+  "hvor": "kant min-by-land-og-kirke|ressortansvar|sty-plan-og-landdistriktsstyrelsen",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-1788",
+  "batch": "54",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.opdatering",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-3039",
+  "batch": "54",
+  "hvor": "kant naevn-natur-og-miljoeklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-2624",
+  "batch": "54",
+  "hvor": "kant naevn-procesbevillingsnaevnet|henviser_til|dom-landsretterne",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p209 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-2755",
+  "batch": "54",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmiljoeraadet",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-2041",
+  "batch": "54",
+  "hvor": "region-alle.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2042",
+  "batch": "54",
+  "hvor": "region-alle.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-3328",
+  "batch": "54",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-at-dk",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-arbejdsmiljoe-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2134",
+  "batch": "54",
+  "hvor": "sty-beredskabsstyrelsen.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-brand-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2149",
+  "batch": "54",
+  "hvor": "sty-civilstyrelsen.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-3146",
+  "batch": "54",
+  "hvor": "kant min-miljoe-og-ligestilling|ressortansvar|sty-kystdirektoratet",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-2202",
+  "batch": "54",
+  "hvor": "sty-landbrugsstyrelsen.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-2205",
+  "batch": "54",
+  "hvor": "sty-miljoestyrelsen.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-datakilder-standarder-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2207",
+  "batch": "54",
+  "hvor": "sty-miljoestyrelsen.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-datakilder-standarder-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-3147",
+  "batch": "54",
+  "hvor": "kant min-miljoe-og-ligestilling|ressortansvar|sty-miljoestyrelsen",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-3206",
+  "batch": "54",
+  "hvor": "kant sty-sikkerhedsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
+ },
+ {
+  "id": "a17-3391",
+  "batch": "54",
+  "hvor": "kant tilsyn-forsyningstilsynet|udsteder|kilde-forsyningstilsynet-afgoerelser",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2312",
+  "batch": "54",
+  "hvor": "tilsyn-vandsektortilsynet.adgang",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-natur-vand-kyst.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2383",
+  "batch": "54",
+  "hvor": "vejl-indsatsprogrammer.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-blandet-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2409",
+  "batch": "54",
+  "hvor": "vejl-mst-vejledninger.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-2427",
+  "batch": "54",
+  "hvor": "vejl-planloven-vejledninger.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-plan-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0008",
+  "batch": "55",
+  "hvor": "bek-affaldsaktoer.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0060",
+  "batch": "55",
+  "hvor": "bek-bbr-ajourfoering.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-plan-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0147",
+  "batch": "55",
+  "hvor": "bek-drikkevand.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-miljoe-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0169",
+  "batch": "55",
+  "hvor": "bek-elevatorer.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-arbejdsmiljoe-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-0244",
+  "batch": "55",
+  "hvor": "bek-jordflytning.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-0373",
+  "batch": "55",
+  "hvor": "bek-selektiv-nedrivning.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-miljoe-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-3021",
+  "batch": "55",
+  "hvor": "kant dom-landsretterne|klageinstans|dom-boligretten",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-bolig-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1035",
+  "batch": "55",
+  "hvor": "fond-landsbyggefonden.identifikatorer",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-bolig-1.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1043",
+  "batch": "55",
+  "hvor": "kilde-ast-tilsynsudtalelser.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2578",
+  "batch": "55",
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-1142",
+  "batch": "55",
+  "hvor": "kilde-hoeringsportalen.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-1178",
+  "batch": "55",
+  "hvor": "kilde-mrf.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-byggeri.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1257",
+  "batch": "55",
+  "hvor": "lov-almenboligloven.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-bolig-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2733",
+  "batch": "55",
+  "hvor": "kant lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-bolig-3.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1264",
+  "batch": "55",
+  "hvor": "lov-andelsboligloven.hjemmel",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1323",
+  "batch": "55",
+  "hvor": "lov-domstolsstyrelsesloven.licens",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-2830",
+  "batch": "55",
+  "hvor": "kant lov-grundloven|hjemmel_for|ombud-folketingets-ombudsmand",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-klage-tilsyn-praksis.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1448",
+  "batch": "55",
+  "hvor": "lov-lejeloven-1979.opdatering",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1454",
+  "batch": "55",
+  "hvor": "lov-lovtidendeloven.licens",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1497",
+  "batch": "55",
+  "hvor": "lov-ombudsmandsloven.licens",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1578",
+  "batch": "55",
+  "hvor": "lov-videreanvendelsesloven.licens",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-kommunalt-2.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1595",
+  "batch": "55",
+  "hvor": "min-boern-aeldre-og-bolig.url",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Citatet blev kontrolleret i runde 16 (raw/populate/2026-12-24-noter16-byggeri.kontrol.json), og værdien i registeret er den samme i dag."
+ },
+ {
+  "id": "a17-1696",
+  "batch": "55",
+  "hvor": "min-natur-og-dyrevelfaerd.dokumenttyper",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Mærket blev sat til sandsynlig i runde 16; der er ingen verificeret påstand at efterprøve."
+ },
+ {
+  "id": "a17-3040",
+  "batch": "55",
+  "hvor": "kant naevn-naturklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "handling": "ikke-gennemgaaet",
+  "grund": "Kanten blev fjernet i runde 16 (p120 i raw/populate/2026-12-24-noter16-anvendt.json)."
  }
 ]

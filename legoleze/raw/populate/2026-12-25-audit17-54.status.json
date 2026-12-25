@@ -1,0 +1,192 @@
+[
+ {
+  "id": "a17-0052",
+  "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2821",
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|bek-fyrvaerkeri",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0281",
+  "hvor": "bek-maskiner.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2913",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-maskiner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2981",
+  "hvor": "kant bek-planlov-habitat|implementerer_EU|eu-dir-1992-43",
+  "udfald": "holder",
+  "begrundelse": "Flytningen i 2016 fra habitatbekendtgørelsen er en sidedetalje uden citat: ft.dk svarer 403, og habitatvejledningen nævner den ikke. Fodnoten viser relationen."
+ },
+ {
+  "id": "a17-1039",
+  "hvor": "kilde-ast-principmeddelelser.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3171",
+  "hvor": "kant min-by-land-og-transport|tilsyn|kommune-alle",
+  "udfald": "rettet",
+  "haand": "beskrivelse: Statsligt tilsyn med kommunernes fysiske planlægning, primært gennem indsigelse med vetovirkning mod kommuneplan- og lokalplanforslag (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (L 116, vedtaget 20/2/2025, i kraft 1/3/2025), der netop hedder 'Tilpasning af det statslige tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden for udviklingsområderne bort, men en minister kan fortsat gøre indsigelse mod et lokalplanforslag. Efter LOV nr. 203/2025 skal en minister fremsætte indsigelse mod kommuneplanforslag, der ikke er i overensstemmelse med nationale interesser, medmindre forholdet er af underordnet betydning (§ 29, stk. 1), og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Før 3/6/2026 lå beføjelsen hos By-, Land- og Kirkeministeriet.",
+  "begrundelse": "§ 29, stk. 1, siger skal, ikke kan. Intern nøgle min-by-land-og-kirke erstattet af ministeriets navn. Datoen 20/2/2025 ses kun i BEK 289/2025's henvisning til 'lov nr. 116'. Nye delegationsbekendtgørelser gælder først 1/1/2027."
+ },
+ {
+  "id": "a17-2884",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3054",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 er en statusdato uden eget citat; ministeriets side viser det samme i dag."
+ },
+ {
+  "id": "a17-1752",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten '(Lovguiden)' er fjernet; ikrafttrædelsen står i bekendtgørelsens § 15. Siderne skriver 'Nyhedsbrev 1/2026' uden 'nr.'."
+ },
+ {
+  "id": "a17-3027",
+  "hvor": "kant naevn-arbejdsmiljoeklagenaevnet|klageinstans|sty-arbejdstilsynet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3034",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle",
+  "udfald": "holder",
+  "begrundelse": "Eksemplerne fra 2023 og 2025 er sidedetaljer; de står kun på KU's portal og i Region Sjællands miljørapport. Kun én råstofplan er set, ikke flere."
+ },
+ {
+  "id": "a17-3037",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-miljoestyrelsen",
+  "udfald": "rettet",
+  "haand": "beskrivelse: Miljøstyrelsens afgørelser kan påklages til Miljø- og Fødevareklagenævnet i det omfang, det er fastsat i lovgivningen (BEK nr. 1514/2021 § 47, stk. 2), bl.a. visse afgørelser efter miljøbeskyttelsesloven (§ 91) og afgørelser efter miljøvurderingslovens §§ 21 (retlige spørgsmål), 25 og 46 (§ 49). Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72).",
+  "begrundelse": "'faglig slutning' er en arbejdsnote. Påklage af Miljøstyrelsens afgørelser følger kun, hvor loven fastsætter det, ikke generelt efter miljøbeskyttelsesloven."
+ },
+ {
+  "id": "a17-3038",
+  "hvor": "kant naevn-natur-og-miljoeklagenaevnet|klageinstans|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2623",
+  "hvor": "kant naevn-procesbevillingsnaevnet|henviser_til|dom-hoejesteret",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 371. Domme, der er afsagt af en landsret som 2. instans, kan ikke ankes. Procesbevillingsnævnet kan dog meddele tilladelse til prøvelse i 3. instans, hvis sagen er af principiel karakter."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Hvis tilladelse skal gives til at indbringe en afgørelse for Højesteret som 3. instans, skal sagen desuden angå spørgsmål af principiel karakter, jf. § 371, stk. 1, og § 392, stk. 3."
+   }
+  ]
+ },
+ {
+  "id": "a17-3051",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 er en statusdato uden eget citat; lovbekendtgørelsen af 5/11/2026 viser det samme."
+ },
+ {
+  "id": "a17-1939",
+  "hvor": "plan-fingerplan-2019.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sætningen om forventet høring i 2027 er bevaret: den står på styrelsens egen side om ændringen, ikke i et udkast."
+ },
+ {
+  "id": "a17-1955",
+  "hvor": "plan-lokalplan.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1977",
+  "hvor": "plan-spildevandsplan.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3313",
+  "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3191",
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|org-autoriserede-arbejdsmiljoeraadgivere",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2506",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|delegation|sty-beredskabsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2148",
+  "hvor": "sty-civilstyrelsen.hjemmel",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1098",
+    "citat": "§ 1 a. Justitsministeren forestår drift af Lovtidende i elektronisk form."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Vores kerneopgaver er navnlig juridisk sagsbehandling af f.eks. sager om fonde, fri proces, advokatbeskikkelser og udlændinges erhvervelse af fast ejendom."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "yde sekretariatsbetjening til Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+    "citat": "Civilstyrelsen er fondsmyndighed for alle ikke-erhvervsdrivende fonde."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+    "citat": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "blev overført til Civilstyrelsen fra den 1. januar 2019."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "således at Civilstyrelsen fra den 15. november 2026 varetager følgende opgaver på arveområdet"
+   }
+  ],
+  "mangler": "Oprettelsen som ny styrelse under Justitsministeriet ved ressortomlægningen i 2004, med Sekretariatet for Retsinformation og Erstatningsnævnets sekretariat",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://themis.dk/synopsis/docs/Ressortomlaegning_i_Civilretsdirektoratet.html",
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.retsinformation.dk/eli/lta/2016/1098",
+   "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/0/F/jur04-04.pdf",
+   "WebSearch: Civilstyrelsen oprettet 2004 (retsinformation.dk, civilstyrelsen.dk, justitsministeriet.dk)"
+  ],
+  "begrundelse": "Oprettelsen i 2004 er kun set på themis.dk (ikke belæg); intet officielt opslag fundet. Opgaverne i dag er vist."
+ },
+ {
+  "id": "a17-3096",
+  "hvor": "kant min-erhverv|ressortansvar|sty-naevnenes-hus",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2283",
+  "hvor": "tf-energinet-forskrifter.adgang",
+  "udfald": "holder",
+  "begrundelse": "Høringsbrev er set for TF 3.4.2; høringsnotater for 3.2-serien er en sidedetalje uden citat."
+ }
+]

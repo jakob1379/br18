@@ -1,0 +1,151 @@
+{
+ "batch": "55",
+ "plan": [
+  {
+   "id": "a17-3109",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affald",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2955",
+   "hvor": "kant bek-almen-drift|implementerer_EU|eu-dec-2012-21",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljen \"Afgørelsen gælder direkte\" er en vurdering uden citat."
+  },
+  {
+   "id": "a17-3087",
+   "hvor": "kant min-erhverv|ressortansvar|bek-atex-produkter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Retsinformations felt står på en bekendtgørelse fra 28/5/2026. At ministeriet er det samme i dag, bygger på em.dk (Erhvervsstyrelsen under Erhvervsministeriet) og Erhvervsstyrelsens side om Markedsovervågning."
+  },
+  {
+   "id": "a17-3334",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-driftsmaessige-forskrifter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2980",
+   "hvor": "kant bek-personlige-vaernemidler-indretning|implementerer_EU|eu-reg-2016-425",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2697",
+   "hvor": "kant bek-projektbekendtgoerelsen|hjemmel_for|plan-varmeplanlaegning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0584",
+   "hvor": "eu-dir-2000-60.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Den seneste konsoliderede udgave (10/05/2026, version 008.001 og ELI for den)",
+   "begrundelse": "CELEX, ELI og EUT-henvisningen er vist. Konsolideret udgave 10/05/2026 og version 008.001 ses kun på EUR-Lex, som giver tom side. Sideområdet 1-73 er ikke citeret.",
+   "dommer_grund": "Seneste konsoliderede udgave (10/05/2026, version 008.001, dens ELI) og sideområdet 1-73 vises ikke; kun ELI, CELEX og EUT L 327 s. 1.",
+   "tredje_grund": "ELI, CELEX og EUT L 327 s. 1 er vist. Den konsoliderede udgave (10/05/2026, version 008.001, ELI .../2026-05-10) og sideområdet 1-73 står på ingen af de læste sider; EUR-Lex-kopierne og ELI-adressen for udgaven er tomme.",
+   "tredje_citat": "OJ L 327, 22.12.2000, p. 1 , ELI: http://data.europa.eu/eli/dir/2000/60/oj"
+  },
+  {
+   "id": "a17-0684",
+   "hvor": "eu-dir-2009-147.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 3/11/2025 for berigtigelsen er ikke citeret (sidedetalje); Rådets dokument viser, at den kun gælder den svenske udgave."
+  },
+  {
+   "id": "a17-2557",
+   "hvor": "kant eu-domstolen|henviser_til|eu-dir-1992-43",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1169",
+   "hvor": "kilde-mfkn-afgoerelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"løbende\" står ikke på siderne, og \"den nyeste fundne er fra 23/10/2026\" er en arbejdsnote om søgningen.",
+   "tredje_grund": "Hverken vejledningen, siden om tidligere afgørelser eller portalens skal siger \"løbende\" eller nævner 23/10/2026; datoen var en arbejdsnote. Den nye tekst bæres af citatet, men angiver ingen hyppighed.",
+   "tredje_citat": "Nævnenes Hus offentliggør afgørelsen i din sag. Hvis afgørelsen indeholder oplysninger om privatpersoner, bliver de anonymiseret, inden vi offentliggør den."
+  },
+  {
+   "id": "a17-3349",
+   "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-sik-dk",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2911",
+   "hvor": "kant lov-produktloven|hjemmel_for|bek-atex-produkter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3093",
+   "hvor": "kant min-erhverv|ressortansvar|lov-tilbudsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At styrelsen \"administrerer\" loven er kun vist indirekte: den har forberedt ophævelsen og vejleder."
+  },
+  {
+   "id": "a17-1711",
+   "hvor": "min-skat-og-vaekst.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1754",
+   "hvor": "naevn-beboerklagenaevn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3028",
+   "hvor": "kant naevn-energiklagenaevnet|klageinstans|org-energinet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Results:\n- rettet a17-1169 (MFKN opdatering): no page says 'løbende', and 'den nyeste fundne er fra 23/10/2026' was a search note. The new frekvens states only that Nævnenes Hus publishes the decisions, with personal data anonymised. versionshistorik is unchanged.\n- delvist a17-0584 (2000/60 identifikatorer): CELEX, ELI and the OJ reference are shown. The consolidated version 10/05/2026, its number 008.001 and its ELI were not found: the EUR-Lex pages came back empty. forslag: sandsynlig.\n\nLeast sure:\n- a17-3087 (ATEX ressort): Retsinformation's ministry field is on a document from 28/5/2026, before the new government. Today's ministry rests on em.dk (Erhvervsstyrelsen under Erhvervsministeriet) plus Erhvervsstyrelsen's Markedsovervågning page.\n- Holder with a side detail not quoted: a17-2955 ('Afgørelsen gælder direkte' is an assessment), a17-3093 (that KFST 'administrerer' the act is only shown indirectly), a17-0684 (the corrigendum date 3/11/2025; page 1-73 is likewise unquoted in a17-0584).\n- a17-3334: the signature block of BEK 2340/2021 is empty in the XML, so that BRS issued the repeal order rests on the metadata signatories and title.\n\nProcess:\n- After the first EUR-Lex address came back empty, the same command also tried a second EUR-Lex address and data.europa.eu ones. That is more than the 'bot check ends the attempt for that site' rule allows. Quote for a17-0584 also uses a EUR-Lex page already in the cache (eli/dir/2025/2360/oj).\n- WebSearch: 7 calls, none used as evidence. No claims waited for Retsinformation.\n\nTool and batch notes:\n- The batch marks the publications.europa.eu SPARQL copies as tom_side, but fetching them again gave the CELEX/ELI rows.\n- The review tool labels the quote of § 3 in lov 1290/2026 as '§ 193 b', which is wrong paragraph detection in an amending act. The claim's § 3 is correct.",
+  "judge": "By finder outcome: holder 14 baerer; rettet 1 baerer; delvist 1 delvist (undersoegt ja); 0 undersoegt nej; no claim lowered wrongly.\nOnly lowering: eu-dir-2000-60.identifikatorer. The latest consolidated version (10/05/2026, 008.001, its ELI) and pages 1-73 are shown nowhere.\nPassed, but weakest (a third reader may want them):\n- min-erhverv -> bek-atex-produkter: the Retsinformation ministry field is dated 2026-05-28, before the 3 June government. Today's ministry rests on a chain: em.dk lists Erhvervsstyrelsen, which issued the order. No page quoted places the ATEX order itself.\n- eu-dir-2009-147.identifikatorer: the corrigendum date 3/11/2025 is not shown; treated as a side detail, since ELI and CELEX are shown.\n- min-erhverv -> lov-tilbudsloven: that KFST \"administers\" the act is only inferred from the case number and preparatory work.\n- bek-almen-drift -> eu-dec-2012-21: the claim itself says this is a reference rather than implementation, so the edge type implementerer_EU is doubtful.\nNot opened: status file, registry, web.",
+  "third": "Counts: baerer/delvist/baerer_ikke cover all 16 claims; only 2 were re-read, the other 14 were not. 'lowerings_upheld' = 2 means 1 lowering (a17-0584, delvist) plus 1 correction (a17-1169, rettet).\na17-0584: the consolidated version (10/05/2026, 008.001, its ELI) and page range 1-73 were not found in the cached pages; EUR-Lex copies are empty, so this means 'not shown', not 'false'.\na17-1169: the new 'frekvens' text is about publication and anonymisation and states no frequency; someone should decide whether that field should hold it.\nPages were read from the local cache only; nothing was fetched."
+ }
+}
