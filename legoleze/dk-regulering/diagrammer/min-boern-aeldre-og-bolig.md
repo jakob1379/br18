@@ -252,7 +252,7 @@ flowchart LR
     lov_friplejeboligloven -->|hjemmel_for| bek_friplejeboliger_etablering
     lov_lejeloven -->|hjemmel_for| bek_vedligeholdelsesplaner
     lov_lejeloven -->|hjemmel_for| dom_boligretten
-    bek_almen_drift -->|implementerer_EU| eu_dec_2012_21
+    bek_almen_drift -->|henviser_til| eu_dec_2012_21
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_byggevarer_cpr2011 -->|implementerer_EU| eu_reg_2011_305

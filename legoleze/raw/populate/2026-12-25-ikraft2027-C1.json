@@ -1,0 +1,210 @@
+[
+ {
+  "akt": "LOV nr. 1279 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1279",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1279",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-arbejdsmiljoeloven",
+   "lov-kemikalieloven"
+  ],
+  "aendringer": [
+   {
+    "node": "bek-biologiske-agenser",
+    "felt": "hjemmel.tekst",
+    "hvad_er_forkert_fra_2027": "En af de hjemler, feltet opregner, arbejdsmiljølovens § 49 a, ophæves 1/1/2027. Feltet gengiver fortsat indledningen rigtigt, men paragraffen findes ikke længere i loven; bekendtgørelsens øvrige hjemler er ikke berørt.",
+    "ny_vaerdi_eller_kant": "Tilføj til hjemmel.tekst: \"§ 49 a i lov om arbejdsmiljø er ophævet fra 1. januar 2027 ved lov nr. 1279 af 15/12/2026.\" Kanten lov-arbejdsmiljoeloven|hjemmel_for|bek-biologiske-agenser beholdes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1279",
+     "citat": "§ 1 I lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, som ændret ved § 17 i lov nr. 804 af 24. september 2026, foretages følgende ændring: 1. § 49 a ophæves."
+    },
+    "citat_bekendtgoerelse": {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1270",
+     "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3, § 22, stk. 1, § 39, § 40, § 41, § 43, § 49, § 49 a, § 49 c, § 63, stk. 1 og 2, § 75, stk. 1, og § 84 i lov om arbejdsmiljø"
+    }
+   }
+  ],
+  "ingen_aendring": [
+   "lov-kemikalieloven"
+  ],
+  "aabne": [
+   "LOV 1279 har ingen overgangsregel for regler udstedt efter § 49 a; om nogen bestemmelse i BEK 1270/2024 alene hviler på § 49 a og derfor bortfalder, er ikke afgjort. Ingen afløser eller ændringsbekendtgørelse er søgt.",
+   "Kemikalielovens § 38 f, stk. 3, skifter fra Produktregistret til miljøministeren. Registry'et har ingen node, kant eller tekst om Produktregistret."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1280 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1280",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1280",
+    "citat": "§ 23 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-aktiv-socialpolitik",
+   "lov-arbejdsloeshedsforsikring",
+   "lov-arbejdsmiljoeloven",
+   "lov-atp",
+   "lov-erhvervsuddannelser",
+   "lov-integrationsloven",
+   "lov-retssikkerhedsloven-social",
+   "lov-social-pension",
+   "lov-sygedagpenge",
+   "lov-udbetaling-danmark"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-aktiv-socialpolitik",
+   "lov-arbejdsloeshedsforsikring",
+   "lov-arbejdsmiljoeloven",
+   "lov-atp",
+   "lov-erhvervsuddannelser",
+   "lov-integrationsloven",
+   "lov-retssikkerhedsloven-social",
+   "lov-social-pension",
+   "lov-sygedagpenge",
+   "lov-udbetaling-danmark"
+  ],
+  "aabne": [
+   "Konsekvensændringer til den nye lov om en aktiv beskæftigelsesindsats. Nye bemyndigelser (bl.a. kunstig intelligens) og adgang for kommunen til at overlade opgaver til andre aktører (sygedagpengelovens § 19) er ikke ført i registry'et og kræver ingen rettelse."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1281 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1281",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1281",
+    "citat": "§ 14 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-aktiv-socialpolitik",
+   "lov-arbejdsloeshedsforsikring",
+   "lov-arbejdsskadesikring",
+   "lov-retssikkerhedsloven-social",
+   "lov-social-pension",
+   "lov-su-loven",
+   "lov-sygedagpenge"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-aktiv-socialpolitik",
+   "lov-arbejdsloeshedsforsikring",
+   "lov-arbejdsskadesikring",
+   "lov-retssikkerhedsloven-social",
+   "lov-social-pension",
+   "lov-su-loven",
+   "lov-sygedagpenge"
+  ],
+  "aabne": [
+   "§ 3, nr. 2 og 4, og § 4, nr. 1, har virkning bagud (§ 14, stk. 2-3); intet af det står i registry'et. Jobafklaringsforløb med ressourceforløbsydelse (aktivlovens kapitel 6 b) ophæves med overgangsregel; registry'et nævner det ikke."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1083 af 01/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1083",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1083",
+    "citat": "§§ 2 og 3 træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-aktiv-beskaeftigelsesindsats"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-aktiv-beskaeftigelsesindsats"
+  ],
+  "aabne": [
+   "Noden ophæves samme dag efter registry'ets katalog_note (lov nr. 1272 af 15/12/2026 § 219, stk. 2); den lov hører ikke til denne gruppe og er ikke læst her."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1291 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1291",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1291",
+    "citat": "§ 4 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-universitetsloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-universitetsloven"
+  ],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1292 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1292",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1292",
+    "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-su-loven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-su-loven"
+  ],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1312 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1312",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1312",
+    "citat": "Loven træder i kraft den 1. januar 2027, jf. dog stk. 2."
+   },
+   "flere_citater": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1312",
+     "citat": "Undervisningsministeren fastsætter tidspunktet for ikrafttrædelse af § 1, nr. 4-6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1317",
+     "citat": "§ 1. § 1, nr. 4-6, i lov nr. 1312 af 15. december 2026 om ændring af lov om erhvervsuddannelser, lov om elevers og studerendes undervisningsmiljø, lov om institutioner for erhvervsrettet uddannelse og lov om Arbejdsgivernes Uddannelsesbidrag (En markant styrkelse af erhvervsuddannelserne i form af ændrede rammer for udbud og dimensionering, mulighed for at ophæve uddannnelsesaftalen og for skoleoplæring ved krænkelser og erhvervsuddannelse på udstrakt tid m.v.), sættes i kraft."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1317",
+     "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  "lovnoder": [
+   "lov-erhvervsuddannelser",
+   "lov-undervisningsmiljoeloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-erhvervsuddannelser",
+   "lov-undervisningsmiljoeloven"
+  ],
+  "aabne": [
+   "§ 1, nr. 4-6, sættes i kraft af BEK 1317/2026 og rører kun erhvervsuddannelsesloven, ikke undervisningsmiljøloven (den ændres af § 2, som følger § 5, stk. 1).",
+   "De faglige udvalgs fortegnelse over godkendte virksomheder (§ 46, stk. 5, 1. pkt.) består; kun redegørelsespligten udgår. Hullet \"Fortegnelsen over godkendte læresteder\" er fortsat rigtigt.",
+   "§ 3 og § 4 ændrer institutionsloven og AUB-loven, som ikke er lovnoder. AUB får fra 1/1/2027 et lærepladsløntillæg at administrere; om noden org-arbejdsgivernes-uddannelsesbidrag bør nævne det, er ikke en fejlrettelse og er ikke vurderet."
+  ]
+ }
+]

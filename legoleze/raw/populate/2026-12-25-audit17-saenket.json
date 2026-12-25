@@ -880,5 +880,23 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Journalnummerets form er vist med to eksempler, men dokumentadressens form ses kun i links på tilsynets nyhed, ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-2148",
+  "batch": "54",
+  "element": "sty-civilstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Oprettelsen som ny styrelse under Justitsministeriet i 2004 er ikke vist på en officiel side; opgaverne i dag er vist."
+ },
+ {
+  "id": "a17-0584",
+  "batch": "55",
+  "element": "eu-dir-2000-60",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Den seneste konsoliderede udgave (10/05/2026, version 008.001 og dens ELI-adresse) og sideområdet 1-73 er ikke vist på nogen læst side; EUR-Lex gav en tom side. CELEX, ELI og EUT-henvisningen er vist."
  }
 ]

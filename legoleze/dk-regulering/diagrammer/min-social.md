@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 131 · kanter: 220
+Noder: 130 · kanter: 219
 
 ```mermaid
 flowchart LR
@@ -76,7 +76,6 @@ flowchart LR
     min_oekonomi_og_indenrigs["Økonomi- og Indenrigsministeriet"]:::ministerium
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
-    eu_dec_2012_21["Kommissionens afgørelse 2012/21/EU af 20. december 2011 om SGEI-kompensation (ophævet)"]:::nedlagt
     org_statsforvaltningen["Statsforvaltningen (nedlagt)"]:::nedlagt
     lov_adoptionsloven["Adoptionsloven"]:::retsakt
     lov_barnets_lov["Barnets lov"]:::retsakt
@@ -351,7 +350,6 @@ flowchart LR
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
-    bek_almen_drift -->|implementerer_EU| eu_dec_2012_21
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_byggevarer_cpr2011 -->|implementerer_EU| eu_reg_2011_305

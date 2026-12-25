@@ -1,0 +1,358 @@
+[
+ {
+  "node": "bek-a-kassers-vejledningspligt",
+  "i_dag": {
+   "dokument": "BEK nr. 34 af 09/01/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/34",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+    "citat": "Stk. 2. Bekendtgørelse nr. 34 af 9. januar 2026 om en a-kasses pligt til at vejlede m.v. ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1372 af 16/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1372",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+    "citat": "§ 32. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om en a-kasses pligt til at vejlede m.v.",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1372",
+    "lovtidende": "BEK nr. 1372 af 16/12/2026"
+   },
+   "katalog_id": "lta-2026-1372",
+   "note": "I kraft 1/1/2027 (§ 32)."
+  },
+  "kanter": [
+   {
+    "kant": "lov-arbejdsloeshedsforsikring|hjemmel_for|bek-a-kassers-vejledningspligt",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelser (§ 65, stk. 6 og 7, og § 91, stk. 11); indledningen henviser nu til lovbekendtgørelse nr. 808 af 22/09/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+     "citat": "I medfør af § 65, stk. 6 og 7, og § 91, stk. 11, i lov om arbejdsløshedsforsikring m.v., jf. lovbekendtgørelse nr. 808 af 22. september 2026"
+    }
+   },
+   {
+    "kant": "lov-sygedagpenge|hjemmel_for|bek-a-kassers-vejledningspligt",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelse (§ 35, stk. 4) og samme lovbekendtgørelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+     "citat": "og § 35, stk. 4, i lov om sygedagpenge, jf. lovbekendtgørelse nr. 1221 af 9. oktober 2025, fastsættes efter bemyndigelse"
+    }
+   },
+   {
+    "kant": "sty-star|udsteder|bek-a-kassers-vejledningspligt",
+    "afgoerelse": "beholdes",
+    "grund": "Retsinformation fører Styrelsen for Arbejdsmarked og Rekruttering som udstedende myndighed.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1372",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Styrelsen for Arbejdsmarked og Rekruttering Bekendtgørelse om en a-kasses pligt til at vejlede m.v."
+    }
+   }
+  ],
+  "aabne": [
+   "Bekendtgørelsen fra 16/12/2026 er endnu ikke med i den lokale dokumentfortegnelse, så katalog_id lta-2026-1372 er dannet efter mønsteret og kan først bruges, når fortegnelsen er hentet på ny.",
+   "Retsinformation fører vejledning nr. 10445 af 21/12/2026 til den nye bekendtgørelse; den er ikke åbnet, og der er ikke taget stilling til, om den skal med i registeret."
+  ]
+ },
+ {
+  "node": "lov-aktiv-beskaeftigelsesindsats",
+  "i_dag": {
+   "dokument": "LBK nr. 280 af 01/03/2024 med senere ændringer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/280",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Stk. 2. Lov om en aktiv beskæftigelsesindsats, jf. lovbekendtgørelse nr. 280 af 1. marts 2024, ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "LOV nr. 1272 af 15/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1272",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "§ 219. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "relationen lov-aktiv-beskaeftigelsesindsats|henviser_til|lov-retssikkerhedsloven-social: beskrivelse",
+    "staar": "§ 204, stk. 1: kommunens (jobcenterets) afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. retssikkerhedslovens § 59 a.",
+    "boer_staa": "§ 204, stk. 1: kommunens afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. retssikkerhedslovens § 59 a.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "124. I § 204, stk. 1, udgår », herunder jobcenterets,«."
+    },
+    "citat_ikrafttraeden": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "§ 20 Stk. 1. Loven træder i kraft den 1. februar 2026, jf. dog stk. 2."
+    }
+   },
+   {
+    "felt": "note",
+    "staar": "Kapitel 34 (§ 204-205) er klagekapitlet.",
+    "boer_staa": "Kapitel 34 (§ 204-207) er klagekapitlet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/280",
+     "citat": "Klage over arbejdsløshedskassens afgørelser § 207. Arbejdsløshedskassens afgørelser om henvisning af egne ledige medlemmer til et konkret job"
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Lov om en aktiv beskæftigelsesindsats (LAB)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "lovtidende": "LOV nr. 1272 af 15/12/2026"
+   },
+   "katalog_id": "lta-2026-1272",
+   "note": "I kraft 1/1/2027 (§ 219). Klagereglerne står i kapitel 37 (§ 215-218). Loven afløser både den tidligere lov om en aktiv beskæftigelsesindsats og loven om organisering og understøttelse af beskæftigelsesindsatsen. For visse personer og udgifter gælder de tidligere regler fortsat efter overgangsreglerne i § 220 og § 221."
+  },
+  "kanter": [
+   {
+    "kant": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-aktiv-beskaeftigelsesindsats",
+    "afgoerelse": "beholdes",
+    "grund": "Den nye lov hører under samme ministerium.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet driver i den forbindelse en række it- og datasystemer, som understøtter beskæftigelsesindsatsen efter arbejdsmarkedslovgivningen."
+    }
+   },
+   {
+    "kant": "lov-aktiv-beskaeftigelsesindsats|henviser_til|lov-retssikkerhedsloven-social",
+    "afgoerelse": "beholdes",
+    "grund": "Ny beskrivelse: § 215, stk. 1: kommunens afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. retssikkerhedslovens § 59 a.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "§ 215. Kommunens afgørelser efter denne lov kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. § 59 a i lov om retssikkerhed og administration på det sociale område."
+    }
+   },
+   {
+    "kant": "lov-aktiv-beskaeftigelsesindsats|hjemmel_for|raad-regionale-beskaeftigelsesraad",
+    "afgoerelse": "ny",
+    "grund": "Overtager relationen fra organiseringsloven. Rådenes hjemmeltekst skal samtidig henvise til § 159 i lov nr. 1272 af 15/12/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "§ 159. Beskæftigelsesministeren nedsætter de regionale beskæftigelsesråd, som har til opgave at følge beskæftigelsesindsatsen på tværs af kommuner"
+    }
+   },
+   {
+    "kant": "lov-aktiv-beskaeftigelsesindsats|hjemmel_for|raad-arbejdsmarkedsraadet",
+    "afgoerelse": "ny",
+    "grund": "Rådet nedsættes fra 1/1/2027 efter den nye lov. Rådets hjemmeltekst henviser i dag til organiseringslovens § 23 og skal henvise til § 156.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "§ 156. Beskæftigelsesministeren nedsætter Arbejdsmarkedsrådet, som har til opgave at rådgive om og drøfte forhold og aktuelle udfordringer på arbejdsmarkedet"
+    }
+   }
+  ],
+  "aabne": [
+   "Overgangsreglerne holder dele af de tidligere regler i kraft for nogle personer, bl.a. jobafklaringsforløb, ressourceforløb og revalidering (§ 220-221). Ejeren skal afgøre, om den ophævede lovbekendtgørelse skal kunne findes ved siden af den nye lov.",
+   "Den nye lov giver klageveje fra kommunen og arbejdsløshedskassen (§ 215 og § 218). Registeret har ingen klagerelation fra Ankestyrelsens Beskæftigelsesudvalg til kommunerne; det er en mangel allerede i dag og ikke en følge af skiftet.",
+   "lta-2026-1272 er ikke med i den lokale dokumentfortegnelse endnu.",
+   "Bekendtgørelserne til de to ophævede love er ikke gennemgået."
+  ]
+ },
+ {
+  "node": "lov-organisering-beskaeftigelsesindsatsen",
+  "i_dag": {
+   "dokument": "LBK nr. 254 af 01/03/2024 med senere ændringer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/254",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Stk. 3. Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024, ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "LOV nr. 1272 af 15/12/2026 (lov om en aktiv beskæftigelsesindsats)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1272",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "§ 219. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "note",
+    "staar": "Kapitel 3 a (skærpet tilsyn med kommunerne, § 22 a-d) og kapitel 4 a (Tilsynsrådet, § 26 a-c; udgået 1/3/2025).",
+    "boer_staa": "Reglerne om skærpet tilsyn med kommunerne (kapitel 3 a) er ophævet 1/2/2026, og Tilsynsrådet udgik 1/3/2025. § 4 om et stående udvalg for beskæftigelsesindsatsen gælder fra 1/2/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "22. Kapitel 3 a ophæves. 23. Kapitel 4 a ophæves."
+    },
+    "citat_ikrafttraeden": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "§ 20 Stk. 1. Loven træder i kraft den 1. februar 2026, jf. dog stk. 2."
+    }
+   },
+   {
+    "felt": "relationen sty-star|tilsyn|kommune-alle: beskrivelse",
+    "staar": "LOB § 26 a omtaler STAR's tilsynsvirksomhed, herunder med kommunerne; skærpet tilsyn med kommunernes beskæftigelsesindsats (kapitel 3 a) fastsættes af ministeren.",
+    "boer_staa": "Beskrivelsen må ikke bygge på § 26 a (udgået 1/3/2025) eller kapitel 3 a (ophævet 1/2/2026). Ny hjemmel for styrelsens tilsyn i dag er ikke fundet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "22. Kapitel 3 a ophæves. 23. Kapitel 4 a ophæves."
+    },
+    "citat_ikrafttraeden": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1750",
+     "citat": "§ 20 Stk. 1. Loven træder i kraft den 1. februar 2026, jf. dog stk. 2."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. (LOB)",
+   "url": "https://www.retsinformation.dk/eli/lta/2024/254",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/254",
+    "lovtidende": "LBK nr. 254 af 01/03/2024",
+    "andet": "Ophævet 1/1/2027 ved § 219, stk. 3, i lov nr. 1272 af 15/12/2026. Kommunerne skal dog følge § 4 til og med 31/12/2029, jf. § 221, stk. 5."
+   },
+   "katalog_id": "lta-2024-254",
+   "status": "ophævet",
+   "note": "Ophævet 1/1/2027. Reglerne om råd, statens opfølgning og it-systemer er videreført i lov om en aktiv beskæftigelsesindsats, lov nr. 1272 af 15/12/2026.",
+   "citat_videre_anvendelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Stk. 5. § 4 i lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024 med senere ændringer, finder anvendelse for kommunerne til og med den 31. december 2029."
+   }
+  },
+  "kanter": [
+   {
+    "kant": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-organisering-beskaeftigelsesindsatsen",
+    "afgoerelse": "udgaar",
+    "grund": "Loven ophæves. Om relationen skal stå på den ophævede lov, følger valget om at beholde eller slette noden.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "Stk. 3. Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024, ophæves."
+    }
+   },
+   {
+    "kant": "lov-organisering-beskaeftigelsesindsatsen|hjemmel_for|raad-tilsynsraadet",
+    "afgoerelse": "udgaar",
+    "grund": "Tilsynsrådet udgik allerede 1/3/2025, da afsnit III blev nyaffattet, og den nye lov opretter det ikke. Relationen kan fjernes nu, medmindre registeret skal bevare historiske hjemler for nedlagte råd.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+     "citat": "Bekendtgørelsen træder i kraft den 1. marts 2025."
+    }
+   },
+   {
+    "kant": "lov-organisering-beskaeftigelsesindsatsen|hjemmel_for|raad-regionale-beskaeftigelsesraad",
+    "afgoerelse": "flyttes",
+    "grund": "Til lov-aktiv-beskaeftigelsesindsats. Rådene fortsætter som regionale beskæftigelsesråd efter § 159-163.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "Rådene overgår ved lovens ikrafttræden til at være regionale beskæftigelsesråd efter §§ 159-163 i denne lov."
+    }
+   },
+   {
+    "kant": "sty-star|tilsyn|kommune-alle",
+    "afgoerelse": "flyttes",
+    "grund": "Relationen bygger på den ophævede lov. Den nye lov har kun resultatopfølgning (§ 165, stk. 2), ikke et skærpet tilsyn; ejeren skal afgøre, om det bærer en tilsynsrelation.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "Styrelsen for Arbejdsmarked og Rekruttering opgør de enkelte kommuners og arbejdsløshedskassers resultater og følger op på resultaterne"
+    }
+   }
+  ],
+  "aabne": [
+   "Ejeren skal afgøre, om loven bliver stående med status ophævet eller slettes, og om den nye lov dermed er eneste efterfølger. § 4 finder anvendelse til og med 31/12/2029, hvilket taler for at beholde noden.",
+   "Relationen raad-arbejdsmarkedsraadet|klageinstans|raad-regionale-beskaeftigelsesraad bygger på BEK nr. 220/2025 § 8, udstedt efter den ophævede lov. Lov nr. 1272 har ingen regel, der udtrykkeligt holder forskrifter i kraft (søgt efter 'forbliver i kraft'). Retsinformation henfører dog bekendtgørelsen til lov nr. 1272. Om den afløses 1/1/2027, er ikke fastslået.",
+   "Tilsynsrelationen mellem Styrelsen for Arbejdsmarked og Rekruttering og kommunerne har også en side på star.dk som kilde; den er ikke åbnet."
+  ]
+ },
+ {
+  "node": "bek-skatteankestyrelsen-visse-klager",
+  "i_dag": {
+   "dokument": "BEK nr. 967 af 28/06/2023",
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/967",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+    "citat": "Stk. 2. Bekendtgørelse nr. 967 af 28. juni 2023 om afgørelse af visse klager i Skatteankestyrelsen ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1094 af 27/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1094",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+    "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 1094 af 27/11/2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1094",
+    "lovtidende": "BEK nr. 1094 af 27/11/2026"
+   },
+   "katalog_id": "lta-2026-1094"
+  },
+  "kanter": [
+   {
+    "kant": "lov-skatteforvaltningsloven|hjemmel_for|bek-skatteankestyrelsen-visse-klager",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelse (§ 35 b, stk. 3, 1. pkt.); indledningen henviser nu til lovbekendtgørelse nr. 1228 af 13/10/2025.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+     "citat": "I medfør af § 35 b, stk. 3, 1. pkt., i skatteforvaltningsloven, jf. lovbekendtgørelse nr. 1228 af 13. oktober 2025, og efter inddragelse af Skatteankestyrelsen, fastsættes"
+    }
+   },
+   {
+    "kant": "bek-skatteankestyrelsen-visse-klager|hjemmel_for|sty-skatteankestyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 1 er uændret i sit indhold som kompetenceregel; listen over love er justeret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+     "citat": "§ 1. Skatteankestyrelsen afgør klager over afgørelser truffet efter de nedenfor nævnte love m.v., jf. dog skatteforvaltningslovens § 35 b, stk. 1, 2. og 3. pkt."
+    }
+   },
+   {
+    "kant": "sty-skatteankestyrelsen|klageinstans|sty-gaeldsstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "Samme regel i § 1, stk. 2. Beskrivelse og kilde skifter til BEK 1094/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+     "citat": "Stk. 2. Klage over afgørelser, der kan påklages til Landsskatteretten efter § 17 i lov om inddrivelse af gæld til det offentlige, afgøres af Skatteankestyrelsen."
+    }
+   },
+   {
+    "kant": "sty-skatteankestyrelsen|klageinstans|sty-toldstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "Toldloven står i § 1, stk. 1, nu som nr. 141 (før nr. 142), med samme undtagelser. Beskrivelse og kilde skifter til BEK 1094/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+     "citat": "141) Toldloven bortset fra afgørelser om fastlæggelse af told og afgifter, varers tarifering, bindende tariferingsoplysninger, varers oprindelse"
+    }
+   },
+   {
+    "kant": "sty-skatteankestyrelsen|klageinstans|sty-skatteforvaltningen",
+    "afgoerelse": "beholdes",
+    "grund": "Beskrivelsen skal fra 1/1/2027 kun nævne BEK 1094/2026. Citatet bærer kun delen om visse afgiftsafgørelser; resten bygger på skatteforvaltningsloven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+     "citat": "§ 1. Skatteankestyrelsen afgør klager over afgørelser truffet efter de nedenfor nævnte love m.v., jf. dog skatteforvaltningslovens § 35 b, stk. 1, 2. og 3. pkt."
+    }
+   }
+  ],
+  "aabne": [
+   "Skatteankestyrelsens dokumenttyper henviser til BEK nr. 967 af 28/06/2023 i tekst og kilde; fra 1/1/2027 skal det være BEK nr. 1094 af 27/11/2026.",
+   "Den nye bekendtgørelse gælder også klager indgivet før 1/1/2027, som ikke er afgjort, dog kun hvis sagstypen var omfattet af den gamle (§ 2, stk. 3).",
+   "Registeret har ingen udsteder-relation til bekendtgørelsen. Hjemlen ligger hos Landsskatterettens ledende retsformand, mens Retsinformations myndighedsfelt for den nye bekendtgørelse siger Skatteankestyrelsen; ejeren skal afgøre, om en relation skal tilføjes.",
+   "lta-2026-1094 er ikke med i den lokale dokumentfortegnelse endnu."
+  ]
+ }
+]

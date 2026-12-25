@@ -1,0 +1,525 @@
+[
+ {
+  "akt": "LOV nr. 1764 af 29/12/2025",
+  "eli": "https://www.retsinformation.dk/eli/lta/2025/1764",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-sundhedsloven"
+  ],
+  "aendringer": [
+   {
+    "node": "naevn-praksisklagenaevnet",
+    "hvad_er_forkert_fra_2027": "Nævnet findes ikke i registeret, men oprettes med virkning fra 1. januar 2027 (nyt kapitel 72 a i sundhedsloven).",
+    "ny_vaerdi_eller_kant": "Ny node: Praksisklagenævnet, type klagenævn, ministerium min-erhverv, status aktiv. Hjemmel: sundhedslovens §§ 233 a-233 f. Note: Nævnenes Hus er sekretariat (§ 233 f); afgørelser kan ikke indbringes for anden administrativ myndighed (§ 233 e, stk. 1). Hullet 'Praksisklagenævnet fra 1. januar 2027' kan lukkes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+     "citat": "Praksisklagenævnet behandler klager over administrative afgørelser truffet af regionsrådet i forhold til driften af almenmedicinske tilbud ved private erhvervsdrivende, jf. § 276 b, og afgørelser truffet efter §§ 206 b og 227 c."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+      "citat": "Afgørelser truffet af Praksisklagenævnet kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/997",
+      "citat": "Nævnenes Hus varetager Praksisklagenævnets sekretariatsopgaver"
+     }
+    ]
+   },
+   {
+    "kant": "lov-sundhedsloven|hjemmel_for|naevn-praksisklagenaevnet",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "lov-sundhedsloven hjemmel_for naevn-praksisklagenaevnet (§§ 233 a-233 b).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+     "citat": "Praksisklagenævnet behandler klager over administrative afgørelser truffet af regionsrådet i forhold til driften af almenmedicinske tilbud ved private erhvervsdrivende, jf. § 276 b, og afgørelser truffet efter §§ 206 b og 227 c."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|naevn-praksisklagenaevnet",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "min-erhverv ressortansvar naevn-praksisklagenaevnet. Lovteksten siger erhvervsministeren; BEK nr. 997/2026 siger erhvervs- og konkurrencekraftsministeren, og Retsinformations ministeriefelt for den er Erhvervsministeriet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/997",
+     "citat": "Sagkyndige medlemmer udnævnes af erhvervs- og konkurrencekraftsministeren"
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+      "citat": "Praksisklagenævnets medlemmer udnævnes af erhvervsministeren."
+     }
+    ]
+   },
+   {
+    "kant": "naevn-praksisklagenaevnet|klageinstans|region-alle",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "naevn-praksisklagenaevnet klageinstans region-alle: regionsrådets administrative afgørelser om driften af private almenmedicinske tilbud (§ 276 b) og efter §§ 206 b og 227 c samt klager over overholdelse af aftaler og frister (§ 233 a, stk. 1-2); frist 20 hverdage (§ 233 c).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+     "citat": "Praksisklagenævnet behandler klager over administrative afgørelser truffet af regionsrådet i forhold til driften af almenmedicinske tilbud ved private erhvervsdrivende, jf. § 276 b, og afgørelser truffet efter §§ 206 b og 227 c."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+      "citat": "Klage til Praksisklagenævnet efter § 233 a, stk. 1, indgives skriftligt til det regionsråd, som har truffet afgørelsen, der ligger til grund for klagen, inden 20 hverdage efter at afgørelsen er meddelt ejeren af det almenmedicinske tilbud."
+     }
+    ]
+   },
+   {
+    "kant": "dom-domstolene|domstolsproevelse|naevn-praksisklagenaevnet",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "dom-domstolene domstolsproevelse naevn-praksisklagenaevnet: søgsmål inden 6 måneder (§ 233 e, stk. 2-3).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1764",
+     "citat": "Praksisklagenævnets afgørelser kan af parterne indbringes for domstolene. Stk. 3. Søgsmål til prøvelse af en afgørelse truffet af Praksisklagenævnet skal være anlagt, inden 6 måneder efter at afgørelsen er meddelt."
+    }
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "Styrelsen for Patientklagers kant til region-alle nævner praksissektoren. LBK nr. 1250/2025 § 6 gælder behandling efter sundhedslovens §§ 60, 64-72 og 73 a, ikke §§ 206 b, 227 c og 276 b, så kanten er vurderet uændret; klageloven er ikke ændret af denne lov."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1760 af 29/12/2025 (kun § 1, nr. 18 og 22)",
+  "eli": "https://www.retsinformation.dk/eli/lta/2025/1760",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1316",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   },
+   "flere_citater": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1760",
+     "citat": "Indenrigs- og sundhedsministeren fastsætter tidspunktet for ikrafttræden af § 1, nr. 18 og 22."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1316",
+     "citat": "§ 1, nr. 18 og 22, i lov nr. 1760 af 29. december 2025 om ændring af sundhedsloven og forskellige andre love (National planlægningskompetence for digitalisering og data i sundhedsvæsenet, nye regler for fælles digital infrastruktur, ændringer som følge af lov om Digital Sundhed Danmark og Statens Serum Instituts infrastrukturer, databaser m.v.) sættes i kraft."
+    }
+   ]
+  },
+  "lovnoder": [
+   "lov-sundhedsloven"
+  ],
+  "aendringer": [
+   {
+    "node": "sty-sundhedsdatastyrelsen",
+    "hvad_er_forkert_fra_2027": "Hjemlen (sundhedslovens § 220 a) ophæves, og styrelsens aktiver, pligter og ansatte overføres til den selvejende institution Digital Sundhed Danmark. Status 'aktiv', hjemmel, url og noten om, at ministeren endnu skal fastsætte tidspunktet, er forkerte.",
+    "ny_vaerdi_eller_kant": "Status nedlagt (eller noden omdøbes), og 'Sundhedsdatastyrelsen' føres som tidligere navn på efterfølgeren org-digital-sundhed-danmark. Noten om ikrafttrædelsen er forældet allerede i dag (BEK nr. 1316 af 27/11/2026).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1760",
+     "citat": "Overskriften til kapitel 66 affattes således: Kapitel 66 Sundhedsstyrelsen, Styrelsen for Patientsikkerhed og Styrelsen for Patientklager 18. § 220 a ophæves."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1316",
+      "citat": "I medfør af § 8, stk. 2, i lov nr. 1760 af 29. december 2025"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+      "citat": "Efter lov om Digital Sundhed Danmarks § 29, stk. 1, overføres den 1. januar 2027 alle aktiver, passiver, rettigheder, pligter og ansatte fra Sundhedsdatastyrelsen til Digital Sundhed Danmark"
+     }
+    ]
+   },
+   {
+    "node": "org-digital-sundhed-danmark",
+    "hvad_er_forkert_fra_2027": "Institutionen findes ikke som node, men etableres 1. januar 2027.",
+    "ny_vaerdi_eller_kant": "Ny node: Digital Sundhed Danmark, selvejende institution i den offentlige forvaltning (type offentlig-virksomhed), ministerium min-sundhed-og-kirke, tidligere navn Sundhedsdatastyrelsen; lov-digital-sundhed-danmark hjemmel_for noden; min-sundhed-og-kirke ressortansvar noden.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+     "citat": "Digital Sundhed Danmark etableres den 1. januar 2027."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+      "citat": "Med denne lov oprettes Digital Sundhed Danmark som en selvejende institution."
+     }
+    ]
+   },
+   {
+    "kant": "min-sundhed-og-kirke|klageinstans|org-digital-sundhed-danmark",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "min-sundhed-og-kirke klageinstans org-digital-sundhed-danmark: kun retlige spørgsmål (lov nr. 1758/2025 § 26, stk. 1).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+     "citat": "Digital Sundhed Danmarks afgørelser kan indbringes for Indenrigs- og Sundhedsministeriet. Indenrigs- og Sundhedsministeriet kan kun efterprøve retlige spørgsmål."
+    }
+   },
+   {
+    "kant": "min-sundhed-og-kirke|tilsyn|org-digital-sundhed-danmark",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "min-sundhed-og-kirke tilsyn org-digital-sundhed-danmark: tilsyn med bestyrelsen (lov nr. 1758/2025 § 25).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+     "citat": "fører tilsyn med, at bestyrelsen for Digital Sundhed Danmark udfører sit hverv i overensstemmelse med lovgivningen"
+    }
+   },
+   {
+    "kant": "min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+    "hvad_er_forkert_fra_2027": "Styrelsen består ikke længere.",
+    "ny_vaerdi_eller_kant": "Kanten udgår sammen med den aktive node og afløses af ressortansvar til org-digital-sundhed-danmark.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+     "citat": "Efter lov om Digital Sundhed Danmarks § 29, stk. 1, overføres den 1. januar 2027 alle aktiver, passiver, rettigheder, pligter og ansatte fra Sundhedsdatastyrelsen til Digital Sundhed Danmark"
+    }
+   },
+   {
+    "node": "org-det-forberedende-digital-sundhed-danmark",
+    "hvad_er_forkert_fra_2027": "Status 'aktiv' er forkert: funktionsperioden ophører med den endelige etablering (følger af lov nr. 1758/2025 og BEK nr. 1261/2026, ikke af ændringsloven).",
+    "ny_vaerdi_eller_kant": "Status nedlagt, efterfølger org-digital-sundhed-danmark.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+     "citat": "Det Forberedende Digital Sundhed Danmarks funktionsperiode ophører med den endelige etablering"
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+      "citat": "Digital Sundhed Danmark etableres den 1. januar 2027."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "sty-sundhedsdatastyrelsen har to tilsynskanter (NIS 2, til region-alle og sty-styrelsen-for-samfundssikkerhed) efter BEK nr. 620/2025 §§ 2, der navngiver Sundhedsdatastyrelsen; styrelsen er efter § 4 også kompetent myndighed for sundhedssektoren. Hvem der har kompetencen fra 1. januar 2027, er ikke fundet: BEK nr. 591/2026 overfører rettigheder og pligter, og lov nr. 1758/2025 § 9, stk. 3, lader ministeren tillægge Digital Sundhed Danmark NIS 2-opgaver. En ændring af BEK nr. 620/2025 er ikke søgt fuldt ud.",
+   "§ 1, nr. 22 ophæver sundhedslovens § 223 (Nationalt Genomcenter); registeret har ingen node for centret."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1308 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1308",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1308",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-sundhedsloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-sundhedsloven"
+  ],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1305 af 15/12/2026 (uden § 4)",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1305",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1305",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-komiteloven",
+   "lov-videnskabsetik-medicinsk-udstyr"
+  ],
+  "aendringer": [
+   {
+    "node": "naevn-regionale-videnskabsetiske-komiteer",
+    "hvad_er_forkert_fra_2027": "Hjemmelsteksten siger, at projekter ikke må påbegyndes uden komiteens tilladelse. Fra 2027 er tilladelse fra den kompetente afgørelsesmyndighed ved projekter med lavere risiko (underudvalg, formand eller sekretariat) også nok.",
+    "ny_vaerdi_eller_kant": "'§ 13: projekter må ikke påbegyndes uden tilladelse fra komiteen eller, ved projekter med lavere risiko, fra den kompetente afgørelsesmyndighed (§ 17, stk. 4, og § 21 a, stk. 4).' Klage- og tilsynskanter er uændrede: § 26, stk. 1, finder tilsvarende anvendelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1305",
+     "citat": "indsættes efter »tilladelse«: »eller tilladelse fra den kompetente afgørelsesmyndighed ved projekter med lavere risiko«."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1305",
+      "citat": "Uanset stk. 1 kan den videnskabsetiske bedømmelse af sundhedsvidenskabelige forskningsprojekter med lavere risiko foretages efter procedurer for risikobaseret bedømmelse af et underudvalg, formanden eller sekretariatet, som udgør den kompetente afgørelsesmyndighed ved projekter med lavere risiko."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1305",
+      "citat": "Foretages bedømmelsen efter 1. pkt., finder stk. 2 og 3 og § 1, stk. 4, § 5 a, § 16, stk. 1, § 18, stk. 2, § 23, stk. 1 og 3, § 25, stk. 1, § 26, stk. 1 og 2, og § 26 a, stk. 1, tilsvarende anvendelse."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [
+   "lov-videnskabsetik-medicinsk-udstyr"
+  ],
+  "aabne": [
+   "§ 4 (ophævelse af § 16 i lov nr. 719/2025) er ikke vurderet her.",
+   "§ 2 giver De Videnskabsetiske Medicinske Komitéer 9 medlemmer og to indstillet af Nationalt Center for Etik; registeret siger intet om sammensætningen.",
+   "§ 3 ændrer lov om kliniske forsøg med lægemidler, som ikke er blandt de opgivne lovnoder."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1302 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1302",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1302",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-ophavsretsloven"
+  ],
+  "aendringer": [
+   {
+    "node": "lov-ophavsretsloven",
+    "hvad_er_forkert_fra_2027": "Lovens titel ændres.",
+    "ny_vaerdi_eller_kant": "navn: 'Lov om ophavsret m.v. (ophavsretsloven)'. url og identifikatorer er uændrede, indtil der udstedes en ny lovbekendtgørelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1302",
+     "citat": "I lovens titel indsættes efter »ophavsret«: »m.v.«"
+    }
+   },
+   {
+    "node": "naevn-ophavsretslicensnaevnet",
+    "hvad_er_forkert_fra_2027": "Noten henviser til ophavsretslovens § 47, stk. 3, som hjemmel for reglerne om nævnet; bestemmelsen bliver § 47, stk. 6.",
+    "ny_vaerdi_eller_kant": "'... efter ophavsretslovens § 47, stk. 6 (tidligere stk. 3), i BEK nr. 809 af 19/06/2025', som forbliver i kraft.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1302",
+     "citat": "Regler udstedt i medfør af § 47, stk. 3, i lov om ophavsret, jf. lovbekendtgørelse nr. 1093 af 20. august 2023, forbliver i kraft, indtil de ophæves eller afløses af regler udstedt i medfør af § 47, stk. 6, i lov om ophavsret m.v., jf. denne lovs § 1, nr. 4."
+    }
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "Nyt § 47, stk. 3: sag kan ikke anlægges ved domstolene, mens nævnet behandler spørgsmålet. Det er ikke en prøvelse af nævnets afgørelser og giver ingen domstolsproevelse-kant; kan eventuelt nævnes i nævnets note."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1303 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1303",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-integritet-i-idraetten"
+  ],
+  "aendringer": [
+   {
+    "node": "naevn-dopingnaevnet",
+    "hvad_er_forkert_fra_2027": "Nævnet oprettet ved lov findes ikke i registeret.",
+    "ny_vaerdi_eller_kant": "Ny node: Dopingnævnet, type klagenævn eller nævn, ministerium min-kultur, uafhængigt (§§ 9 c-9 d).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Dopingnævnet."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+      "citat": "Dopingnævnet er et uafhængigt nævn, der ikke er underlagt instruktionsbeføjelser fra nogen i sin sagsbehandling eller afgørelsesvirksomhed."
+     }
+    ]
+   },
+   {
+    "node": "naevn-appelinstansen-for-dopingsager",
+    "hvad_er_forkert_fra_2027": "Instansen findes ikke i registeret.",
+    "ny_vaerdi_eller_kant": "Ny node: Appelinstansen for dopingsager, type nævn, ministerium min-kultur, uafhængig (§§ 9 e-9 f).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Appelinstansen for dopingsager."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+      "citat": "Appelinstansen for dopingsager er et uafhængigt nævn, der ikke er underlagt instruktionsbeføjelser fra nogen i sin sagsbehandling eller afgørelsesvirksomhed."
+     }
+    ]
+   },
+   {
+    "kant": "min-kultur|ressortansvar|naevn-dopingnaevnet",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "min-kultur ressortansvar naevn-dopingnaevnet (Retsinformations ministeriefelt for loven er Kulturministeriet).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Dopingnævnet."
+    }
+   },
+   {
+    "kant": "min-kultur|ressortansvar|naevn-appelinstansen-for-dopingsager",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "min-kultur ressortansvar naevn-appelinstansen-for-dopingsager.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Appelinstansen for dopingsager."
+    }
+   },
+   {
+    "kant": "lov-integritet-i-idraetten|hjemmel_for|naevn-dopingnaevnet",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "lov-integritet-i-idraetten hjemmel_for naevn-dopingnaevnet (§ 9 c).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Dopingnævnet."
+    }
+   },
+   {
+    "kant": "lov-integritet-i-idraetten|hjemmel_for|naevn-appelinstansen-for-dopingsager",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "lov-integritet-i-idraetten hjemmel_for naevn-appelinstansen-for-dopingsager (§ 9 e).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren nedsætter Appelinstansen for dopingsager."
+    }
+   },
+   {
+    "kant": "naevn-dopingnaevnet|klageinstans|org-anti-doping-danmark",
+    "hvad_er_forkert_fra_2027": "Kanten mangler.",
+    "ny_vaerdi_eller_kant": "naevn-dopingnaevnet klageinstans org-anti-doping-danmark: klager over afgørelser truffet på vegne af kommercielle fitnesscentre (§ 9 d, stk. 2); øvrig klageadgang fastsættes af ministeren (§ 3, stk. 2).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Dopingnævnet træffer afgørelse i sager om klager over afgørelser truffet af Anti Doping Danmark på vegne af kommercielle fitnesscentre i henhold til samarbejdsaftaler om antidopingindsats mellem Anti Doping Danmark og de pågældende fitnesscentre."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+      "citat": "Kulturministeren fastsætter regler om Anti Doping Danmarks afgørelsesvirksomhed, herunder klageadgang til Dopingnævnet, Appelinstansen for dopingsager og den internationale sportsdomstol, CAS (Court of Arbitration for Sport), klageberettigede og klagefrister."
+     }
+    ]
+   },
+   {
+    "node": "org-anti-doping-danmark",
+    "hvad_er_forkert_fra_2027": "Noten siger, at sagen indbringes for Dopingnævnet, hvis kendelser offentliggøres på Danmarks Idrætsforbunds hjemmeside. Fra 2027 går nye sager til det lovbestemte Dopingnævn; DIF's nævn færdigbehandler kun gamle sager. Hjemmelstekstens gengivelse af § 3 mangler 'afgørelse'.",
+    "ny_vaerdi_eller_kant": "Note: nye sager indbringes for Dopingnævnet efter lovens § 9 d; afgørelser offentliggøres efter regler fastsat af kulturministeren (§ 9 i). Hjemmel: '§ 3 (dopingkontrol samt anmeldelse, afgørelse og indbringelse af dopingsager)'. Hullet 'Nye afgørelsesinstanser i dopingsager fra 1. januar 2027' kan lukkes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Loven finder ikke anvendelse på sager, som er indbragt for Motionsdopingnævnet og det af Danmarks Idrætsforbund nedsatte Dopingnævn før lovens ikrafttræden."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+      "citat": "indsættes efter »anmeldelse«: », afgørelse«."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+      "citat": "Dopingnævnet træffer afgørelse i sager, der indbringes for nævnet, i overensstemmelse med de nationale antidopingregler."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "Appelinstansens kant til Dopingnævnet er ikke foreslået: loven siger ikke udtrykkeligt, at Dopingnævnets afgørelser kan indbringes for appelinstansen (§ 9 d, stk. 4, overlader klageadgangen til ministeren). Nogen bekendtgørelse udstedt efter lov nr. 1303/2026 er ikke fundet i Retsinformations henvisninger på LBK nr. 1168/2015 og lov nr. 1303/2026.",
+   "org-anti-doping-danmark, dokumenttypen 'administrativ afgørelse i dopingsag' har noten 'kan ikke appelleres af udøveren'; efter nyt § 3, stk. 2, fastsætter ministeren klageadgangen. Om noten holder, kan kun afgøres af den bekendtgørelse.",
+   "Om Dopingnævnet bør have typen klagenævn eller nævn er et valg: det træffer både førsteinstans- og klageafgørelser."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1309 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1309",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1309",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   },
+   "flere_citater": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1309",
+     "citat": "§ 1, nr. 30 og 31, har virkning fra den 1. juli 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1309",
+     "citat": "§ 1, nr. 1, 2, 4, 6-9, 14-17, 20, 21, 23-29, 32, 33, 36, 37 og 43-56, og § 3 har virkning fra den 1. oktober 2027, jf. dog stk. 5."
+    }
+   ]
+  },
+  "lovnoder": [
+   "lov-spilleloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-spilleloven"
+  ],
+  "aabne": [
+   "De fleste dele, bl.a. forhandlertilladelser og § 1, nr. 49-52 om klage og opsættende virkning, har først virkning 1. juli eller 1. oktober 2027. De dele, der virker fra 1. januar 2027 (bl.a. eftersyn ved pyramidespil og bødeforelæg), ændrer intet, registeret siger om Spillemyndigheden, klagevejen eller domstolsprøvelsen."
+  ]
+ },
+ {
+  "akt": "LOV nr. 765 af 08/09/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/765",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/765",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-udlaendingeloven"
+  ],
+  "aendringer": [
+   {
+    "kant": "naevn-udlaendingenaevnet|klageinstans|sty-siri",
+    "hvad_er_forkert_fra_2027": "Beskrivelsen siger, at SIRI's afgørelser kan påklages til Udlændingenævnet, uden undtagelse. Fra 2027 kan visse afslag på og inddragelser af certificering efter § 9 a, stk. 21, ikke påklages (§ 46 a, stk. 6, nr. 11).",
+    "ny_vaerdi_eller_kant": "Tilføj til beskrivelsen: 'Undtaget er afgørelser om afslag på eller inddragelse af certificering efter § 9 a, stk. 21, på grund af overtrædelse af overenskomst, manglende adgang til kontrol eller idømt bod for underbetaling (§ 46 a, stk. 6, nr. 11).'",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/765",
+     "citat": "11) Styrelsen for International Rekruttering og Integrati‍ons afgørelser om afslag på eller inddragelse af certificering efter § 9 a, stk. 21, hvis afgørelsen træffes efter § 9 a, stk. 25, 2. pkt., på grund af overtrædelse af overenskomst eller som følge af manglende adgang til kontrol, jf. § 9 a, stk. 21, litra a eller b, eller på grund af idømt bod for underbetaling af udenlandsk arbejdskraft, jf. § 9 a, stk. 21, litra c."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/765",
+      "citat": "I § 46 a, stk. 6, indsættes som nr. 11:"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "Følgende afgørelser kan ikke påklages:"
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1285 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1285",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1285",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-lejeloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-lejeloven"
+  ],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1282 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1282",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1282",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-taxiloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-taxiloven"
+  ],
+  "aabne": []
+ }
+]

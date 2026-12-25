@@ -885,21 +885,22 @@ meta:
     af alle 468 noter (2026-12-24-noter16-triage.json) er arbejdslisten, det, der stadig er åbent, står i 2026-12-24-noter16-rest.json, og det,
     agenterne så af fejl uden for deres noter, i 2026-12-24-noter16-run-noter.json (ikke kontrolleret).'
   - 'Efterprøvning af verificerede påstande (2026-12-25): 3.403 påstande stod som verificeret, uden at nogen havde noteret, hvilke ord på siden
-    der viser dem. 3.082 af dem er nu holdt op mod kilden: 862 kanter, 2.060 felter, 113 tidligere navne og grundoplysningerne om 47 organer.
+    der viser dem. 3.123 af dem er nu holdt op mod kilden: 889 kanter, 2.074 felter, 113 tidligere navne og grundoplysningerne om 47 organer.
     For hver påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og
     en tredje læser har gennemgået hver rettelse og hver sænkning igen. Til sidst har tre læsere set det samlede resultat efter; for 19 påstande
     er den del, der ikke var vist, taget ud eller rettet, og resten beholdt mærket, for de fleste uden en ny dom. De tre er sprogmodeller; intet
-    menneske har læst dommene. 2.054 påstande holdt og er uændrede. 819 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
-    udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 98 er sat ned, 92 til sandsynlig og 6 til ukendt, fordi
+    menneske har læst dommene. 2.086 påstande holdt og er uændrede. 826 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
+    udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 100 er sat ned, 94 til sandsynlig og 6 til ukendt, fordi
     kilden ikke viser det hele; det betyder ikke, at de er forkerte. 106 er uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne
     ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især EUR-Lex), og for 15 er citatet ikke godtaget som belæg, fx fordi
-    det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. De sidste 321 af de 3.403
-    er ikke gennemgået: 221 om adgang følger en fælles regel for dokumenter på Retsinformation og EUR-Lex, og 100 var netop behandlet i runde
-    16. 11 kanter er fjernet og 8 kommet til, de fleste fordi udstederen eller ministeriet var forkert. Registry''et har 1.664 noder og 389 huller
-    som før og gik fra 3.837 til 3.834 kanter (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027
-    til 8.944 verificeret, fra 1.075 til 1.152 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og
-    fra 61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat
-    bag sig.'
+    det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. Af de sidste 280 følger
+    221 om adgang en fælles regel for dokumenter på Retsinformation og EUR-Lex og er ikke gennemgået. 59 krævede ikke en ny gennemgang efter runde
+    16: 41 havde allerede et kontrolleret citat, 10 kanter var fjernet, og 8 var ikke længere verificeret. 11 kanter er fjernet og 8 kommet til,
+    de fleste fordi udstederen eller ministeriet var forkert. Efterprøvningen ændrede ikke antallet af noder (1.664) og huller (389); registry''et
+    gik ved den fra 3.837 til 3.834 kanter (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til
+    8.942 verificeret, fra 1.075 til 1.154 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra
+    61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag
+    sig.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -919,7 +920,7 @@ meta:
   begraensninger:
   - WebFetch var blokeret af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk, eur-lex.europa.eu og ministeriernes
     sider. Al evidens stammer derfor fra WebSearch-resultater (titel, URL, uddrag). En URL markeret verificeret er set i et søgeresultat, men
-    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.082 af de 3.403 påstande, der
+    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.123 af de 3.403 påstande, der
     stod som verificeret uden et noteret citat, holdt op mod kilden (se metode). Ældre påstande med mærket sandsynlig eller ukendt indgik ikke
     i den efterprøvning.
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.
@@ -1728,7 +1729,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id077
+  domaener: &id076
   - kommunalt
   - miljoe
   tidligere_navne: []
@@ -1947,7 +1948,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id100
+  domaener: &id099
   - kritik:energi-forsyning
   tidligere_navne: []
   hjemmel:
@@ -2163,7 +2164,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id094
+  domaener: &id093
   - bolig
   tidligere_navne: []
   hjemmel:
@@ -2272,7 +2273,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id095
+  domaener: &id094
   - bolig
   tidligere_navne: []
   hjemmel:
@@ -2470,7 +2471,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id120
+  domaener: &id119
   - kritik:byggeri-bolig
   tidligere_navne: []
   hjemmel:
@@ -4106,7 +4107,10 @@ nodes:
   hjemmel:
     tekst: Lov om miljøbeskyttelse § 73, stk. 3, § 79 b, stk. 1, nr. 17 og 18, § 79 c, stk. 2, § 88, stk. 1, og § 92 (LBK nr. 1093 af 11/10/2024,
       ændret ved lov nr. 1683 af 30/12/2024) og husdyrbrugslovens § 54, stk. 3, § 69, stk. 1, § 69 a, § 72, stk. 1, og § 78 (LBK nr. 1065 af 21/08/2025).
-      Bekendtgørelsen dækker også godkendelse efter § 16 a i lov om husdyrbrug og anvendelse af gødning m.v.
+      Bekendtgørelsen dækker også godkendelse efter § 16 a i lov om husdyrbrug og anvendelse af gødning m.v. Behandling af en ansøgning om tilladelse
+      efter § 16 b er kun omfattet, når tilladelsen har vilkår efter § 27, stk. 2, om reduktion af en ammoniakemission på mere end 750 kg NH3-N
+      pr. år. Miljøtilsynet med husdyrbrug, der har tilladelse efter § 16 b, er omfattet uanset dette (§ 1, stk. 1, nr. 7, og § 2, stk. 1, nr.
+      2).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/1466
     sikkerhed: verificeret
@@ -4396,7 +4400,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id096
+  domaener: &id095
   - byggeri
   tidligere_navne: []
   hjemmel:
@@ -4871,11 +4875,13 @@ nodes:
   - koordinator (P)
   - koordinator (B)
   note: 'Afløses 1/1/2027 af BEK nr. 1003 af 12/11/2026. Bekendtgørelsen er ikke blandt de kendte numre i de 19 sammenskrevne bekendtgørelser.
-    Hjemmel: arbejdsmiljølovens § 37 (Lovguiden). Gennemfører formentlig byggepladsdirektivet 92/57/EØF. AT-vejledning VEJ 10212/2025 fortolker
-    den.'
+    Hjemmel: arbejdsmiljølovens § 37 (Lovguiden). Gennemfører byggepladsdirektivet 92/57/EØF. AT-vejledning VEJ 10212/2025 fortolker den.'
   katalog_id: lta-2013-117
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - note
 - id: bek-bygningsfredning-arbejder
@@ -6054,7 +6060,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id078
+  domaener: &id077
   - el-gas-vvs
   tidligere_navne:
   - navn: Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)
@@ -6294,7 +6300,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id121
+  domaener: &id120
   - kritik:energi-forsyning
   tidligere_navne: []
   hjemmel:
@@ -7647,7 +7653,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id101
+  domaener: &id100
   - energi
   tidligere_navne: []
   hjemmel:
@@ -7754,7 +7760,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id133
+  domaener: &id132
   - energi
   tidligere_navne: []
   hjemmel:
@@ -7808,8 +7814,8 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     lovtidende: BEK nr. 244 af 3. februar 2026 (i kraft 6/2/2026; ophæves 1/1/2027 ved BEK nr. 1439 af 08/12/2026)
-    andet: 'Tidligere udgaver: eli/lta/2017/1512, eli/lta/2022/1366, eli/lta/2024/910 og eli/lta/2025/259. FAOLEX-titel: ''Order No. 244 on the
-      Energy Agency''s functions and powers''.'
+    andet: 'Tidligere udgaver: eli/lta/2017/1512, eli/lta/2022/1366, eli/lta/2024/910, eli/lta/2025/259 og eli/lta/2025/840. FAOLEX-titel: ''Order
+      No. 244 on the Energy Agency''s functions and powers''.'
     eli: https://www.retsinformation.dk/eli/lta/2026/244
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
@@ -8106,7 +8112,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id097
+  domaener: &id096
   - kritik:byggeri-bolig
   tidligere_navne: []
   hjemmel:
@@ -8744,7 +8750,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id080
+  domaener: &id079
   - miljoe
   tidligere_navne:
   - navn: BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)
@@ -9160,7 +9166,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id081
+  domaener: &id080
   - eu
   - miljoe
   - natur-vand-kyst
@@ -9296,13 +9302,13 @@ nodes:
   hjemmel:
     tekst: Husdyrbrugloven (lov om husdyrbrug og anvendelse af gødning m.v.) § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk.
       1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, §
-      69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111, jf. LBK nr. 520 af 1/5/2019 med senere ændringer
-      (nu konsolideret som LBK nr. 1065 af 21/8/2025); desuden miljøbeskyttelseslovens § 78 b, stk. 2 og 3, og jordforureningslovens § 38 k, stk.
-      4 og 5, og § 38 m, stk. 3. §§ 16 a og 16 b er de materielle godkendelses- og tilladelsesbestemmelser, som bekendtgørelsen udfylder, ikke
-      hjemmelsbestemmelser.
+      69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111, jf. LBK nr. 1065 af 21/8/2025; desuden miljøbeskyttelseslovens
+      § 78 b, stk. 2 og 3, og jordforureningslovens § 38 k, stk. 4 og 5, og § 38 m, stk. 3. §§ 16 a og 16 b er de materielle godkendelses- og
+      tilladelsesbestemmelser, som bekendtgørelsen udfylder, ikke hjemmelsbestemmelser.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1089
     - https://www.retsinformation.dk/eli/lta/2025/1065
+    - https://www.retsinformation.dk/eli/lta/2026/721
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -9621,7 +9627,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id104
+  domaener: &id103
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -10768,7 +10774,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id170
+  domaener: &id169
   - arbejdsmiljoe
   tidligere_navne: []
   hjemmel:
@@ -10776,6 +10782,7 @@ nodes:
       januar 2026 (indledningen som affattet ved BEK nr. 494/2026) – ikke arbejdsmiljøloven
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/494
+    - https://www.retsinformation.dk/eli/lta/2026/961
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -10820,7 +10827,8 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-adgang
   identifikatorer:
-    lovtidende: BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023)
+    lovtidende: BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023) og BEK nr. 494 af 28/05/2026
+      (i kraft 30/5/2026)
     andet: Udstedt af Erhvervsministeriet med Sikkerhedsstyrelsen som myndighed. Ophævede 2013-bekendtgørelserne om maskiner og klinger til buskryddere.
       BEK nr. 494 af 28/05/2026 (i kraft 30/5/2026) ændrer maskinbekendtgørelsen.
     eli: https://www.retsinformation.dk/eli/lta/2021/1094
@@ -10841,6 +10849,7 @@ nodes:
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-maskiner/1
     - https://www.lovguiden.dk/loven/bek-nr-494-af-28-05-2026
     - https://www.retsinformation.dk/eli/lta/2026/961
+    - https://www.retsinformation.dk/eli/lta/2026/494
     sikkerhed: verificeret
   licens:
     tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
@@ -11306,7 +11315,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id105
+  domaener: &id104
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -11414,7 +11423,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id082
+  domaener: &id081
   - kommunalt
   - miljoe
   tidligere_navne: []
@@ -12039,7 +12048,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id083
+  domaener: &id082
   - kritik:arbejdsmiljoe-brand-elgasvvs
   tidligere_navne: []
   hjemmel:
@@ -13702,7 +13711,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id098
+  domaener: &id097
   - kritik:byggeri-bolig
   tidligere_navne: []
   hjemmel:
@@ -14133,7 +14142,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id084
+  domaener: &id083
   - eu
   - kommunalt
   - miljoe
@@ -14935,10 +14944,6 @@ nodes:
     - betegnelse: BEK nr 959 af 04/11/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/959
     aendringer_kontrolleret: '2026-12-23'
-    katalog_note: 'Retsinformation markerer BEK nr. 190 af 19/02/2015 som historisk (2026-11-04). Hjemmelsloven, lov nr. 155 af 20/02/2013 om
-      indretning m.v. af visse produkter, ophæves 1. januar 2027: BEK nr. 959 af 04/11/2026 sætter § 40 i lov om produkter og markedsovervågning
-      (LBK nr. 22 af 08/01/2026) i kraft den dag. Efter lovens § 41 forbliver regler udstedt efter den ophævede lov i kraft, indtil de ophæves
-      eller erstattes. En afløser er ikke fundet. Oplysningerne er fra 13/11/2026.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/190
     - https://www.retsinformation.dk/eli/lta/2026/493
@@ -14984,11 +14989,9 @@ nodes:
   - bekendtgørelse nr. 190 af 19. februar 2015 om indretning m.v. af trykbærende udstyr
   - direktiv 2014/68/EU
   - trykbærende udstyr
-  note: 'Nummer fundet: BEK 190/2015 gennemfører direktiv 2014/68/EU (Folketingsnotat og Lovguiden). Hjemlen er ikke efterprøvet, og elevatorbekendtgørelsen
-    fra samme periode har en anden hjemmel end arbejdsmiljøloven. Anvendelsen af trykbærende udstyr ligger hos Arbejdstilsynet (BEK om anvendelse
-    af trykbærende udstyr, eli/lta/2024/498 – ikke med i registeret). Retsinformation har ''Bekendtgørelse om ændring af bekendtgørelse om indretning
-    m.v. af trykbærende udstyr'' (BEK nr. 493 af 28/05/2026), og siden angiver BEK nr. 190 af 19/02/2015 med status ''GÆLDENDE''. Ifølge Retsinformation
-    (pr. 12/11/2026): BEK nr. 190 af 19/02/2015 er markeret historisk, men er ikke ophævet endnu.'
+  note: Bekendtgørelsen gennemfører direktiv 2014/68/EU og har siden 30/05/2026 hjemmel i lov om produkter og markedsovervågning. Erhvervsstyrelsen
+    er trådt i stedet for Arbejdstilsynet. Anvendelsen af trykbærende udstyr reguleres for sig i bekendtgørelsen om anvendelse af trykbærende
+    udstyr, som hører til Arbejdstilsynets område.
   katalog_id: lta-2015-190
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -14999,13 +15002,17 @@ nodes:
     - adgang.note
     - identifikatorer.katalog_note
     - note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - identifikatorer.katalog_note
+    - note
 - id: bek-udledning-forurenende-stoffer
   navn: Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr.
     1433 af 21/11/2017)
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id106
+  domaener: &id105
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -15849,13 +15856,14 @@ nodes:
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/kapitel-13
     sikkerhed: verificeret
   hjemmel:
-    tekst: Henlægger transportministerens beføjelser til Vejdirektoratet efter lov om offentlige veje, lov om private fællesveje (bl.a. § 25,
-      stk. 2, § 27, stk. 3, § 87 og § 97), færdselsloven, planloven og lov om vejafgift (§ 11, stk. 1 og 3, og § 12). Præamblen i BEK 845/2025
-      er ikke set. Forgængeren BEK 1541/2024 var udstedt i medfør af bl.a. vejlovens § 6, stk. 3, §§ 130 og 131 og privatvejslovens §§ 90 og 97.
+    tekst: Udstedt i medfør af vejlovens § 6, stk. 3, §§ 130 og 131, privatvejslovens § 90, færdselslovens § 134 a, stk. 1 og 2, jernbanelovens
+      § 112, stk. 1, og § 113, stk. 1, § 13 i lov om vejafgift og den ulovbestemte delegationsadgang. Planloven står ikke i indledningen, men
+      beføjelser efter den er delegeret i § 12.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/845/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser
     - https://www.retsinformation.dk/eli/lta/2024/1541/pdf
+    - https://www.retsinformation.dk/eli/lta/2025/845
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
@@ -19054,7 +19062,7 @@ nodes:
     - https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en
     - https://eur-lex.europa.eu/eli/dir/2000/60
     - https://eur-lex.europa.eu/eli/dir/2000/60/ojv
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
@@ -21045,6 +21053,10 @@ nodes:
       og forordning (EU) 2019/1010); berigtigelse 3/11/2025 (vedrører ikke den engelske udgave).
     kilder:
     - https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv
+    - https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1099930
+    - https://environment.ec.europa.eu/document/download/41ecc2d5-f8d4-4a0e-9291-a9b2b1456f96_en?filename=C_2026_2274_1_EN_annexe_acte_autonome_cp_part1_v3.pdf
+    - https://www.retsinformation.dk/eli/lta/2021/1791
+    - https://data.consilium.europa.eu/doc/document/ST-12848-2025-INIT/en/pdf
     - https://eur-lex.europa.eu/eli/dir/2009/147/oj
     - https://eur-lex.europa.eu/eli/dir/2009/147/corrigendum/2025-11-03/oj/eng/pdf
     - https://eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj3ecgdjkizv
@@ -28083,6 +28095,7 @@ nodes:
       og journalnr. (fx KEN nr. 10072 af 19/12/2023, j.nr. 23-4643), markeret gældende eller historisk.
     kilder:
     - https://www.retsinformation.dk/api/pdf/241255
+    - https://www.retsinformation.dk/api/pdf/232191
     sikkerhed: verificeret
   licens:
     tekst: Efter ophavsretslovens § 9, stk. 1, er retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret. At principmeddelelser
@@ -31101,12 +31114,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: løbende (den nyeste fundne er fra 23/10/2026)
+    frekvens: løbende
     versionshistorik: 'Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen. Nævnenes Hus har desuden samlede oversigter
       over tidligere afgørelser: fredningsafgørelser og principielle afgørelser fra Naturklagenævnet, Natur- og Miljøklagenævnet og Overfredningsnævnet.'
     kilder:
-    - https://mfkn.naevneneshus.dk/#content
     - https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/
+    - https://www.retsinformation.dk/eli/lta/2017/131
     sikkerhed: verificeret
   krydsref_moenstre:
   - MFKN j.nr. 20-06822
@@ -35098,7 +35111,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id035
+  domaener:
   - energi
   tidligere_navne:
   - navn: Lov om fremme af besparelser i energiforbruget
@@ -35183,15 +35196,18 @@ nodes:
   - lov om fremme af effektiv energianvendelse og drivhusgasreduktion
   - lov om fremme af besparelser i energiforbruget
   - energispareloven
-  note: Rammelov for energieffektivitet og energisyn (EED). Loven er hjemmel for energisynsbekendtgørelsen BEK 1138/2025 (verificeret) og sandsynligvis
-    for bekendtgørelsen om energieffektivisering i det offentlige. Den tidligere titel ('lov om fremme af besparelser i energiforbruget') er ikke
-    underbygget med en kilde.
+  note: Rammelov for energieffektivitet og energisyn (EED). Loven er hjemmel for energisynsbekendtgørelsen BEK 1138/2025 (verificeret) og for
+    bekendtgørelsen om energieffektivisering i det offentlige (BEK 1193/2025). Den tidligere titel ('lov om fremme af besparelser i energiforbruget')
+    er ikke underbygget med en kilde.
   katalog_id: lta-2024-1036
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - note
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: lov-ejerlejlighedsloven
   navn: Lov om ejerlejligheder (ejerlejlighedsloven)
   type: lov
@@ -35397,7 +35413,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id036
+  domaener: &id035
   - el-gas-vvs
   - energi
   tidligere_navne: []
@@ -35712,7 +35728,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id037
+  domaener: &id036
   - energi
   tidligere_navne: []
   hjemmel:
@@ -35807,7 +35823,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id038
+  domaener: &id037
   - energi
   tidligere_navne: []
   hjemmel:
@@ -36519,7 +36535,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id085
+  domaener: &id084
   - energi
   tidligere_navne:
   - navn: Lov om naturgasforsyning (naturgasforsyningsloven)
@@ -36583,9 +36599,9 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     lovtidende: LBK nr. 1286 af 03/11/2025
-    andet: Titlen blev ændret fra 'lov om naturgasforsyning' til 'lov om gasforsyning' ved LOV nr. 923 af 18/05/2021 (L 171, 2020-21). Lovforslag
-      om gennemførelse af EU's brint- og gasmarkedspakke (dir. 2024/1788) fremsat 25/2/2026 af klima-, energi- og forsyningsministeren, udvalgsbehandling
-      25/3/2026, foreslået ikrafttræden 5/8/2026 (Lovguiden); vedtagelse og lovnummer ikke fundet.
+    andet: Titlen blev ændret fra 'lov om naturgasforsyning' til 'lov om gasforsyning' ved LOV nr. 923 af 18/05/2021 (L 171, 2020-21). Gennemførelsen
+      af gasdirektivet (EU) 2024/1788 er vedtaget som LOV nr. 1300 af 15/12/2026, der træder i kraft 1/1/2027 (§ 45 b, stk. 2, dog først når ministeren
+      bestemmer det).
     gaeldende_i_katalog: lta-2025-1286
     katalog_note: 'Ifølge et udtræk af Retsinformation pr. 12/6/2026 (kilde-danish-law-mcp) er LBK nr. 1100 af 16/08/2023 historisk (markeret
       11/11/2025). Gældende version i udtrækket: LBK nr. 1286 af 03/11/2025 (lta-2025-1286).'
@@ -36609,6 +36625,7 @@ nodes:
     - https://www.lovguiden.dk/folketinget/sager/lovforslag/104756
     - https://www.retsinformation.dk/eli/lta/2023/1100/xml
     - https://www.retsinformation.dk/eli/lta/2025/1286/xml
+    - https://www.retsinformation.dk/eli/lta/2026/1300
     sikkerhed: verificeret
   licens:
     tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
@@ -36648,9 +36665,8 @@ nodes:
   - naturgasforsyningslovens §
   - lovbekendtgørelse nr. 1100 af 16. august 2023
   note: LOV 341/2025 (L 121 A, 2024/25) indførte ensartede tilslutningsregler for metan og brint, præciserede rollerne i gasforsyningssikkerheden
-    og indførte certificering af gaslagre. Energistyrelsen offentliggjorde 17/11/2025 et lovforslag om ændring af gasforsyningsloven til gennemførelse
-    af gasdirektivet (EU) 2024/1788. Forslaget omfatter selvstændig regulering af brintinfrastruktur, en ramme for nedlukning af dele af metandistributionen
-    og styrket forbrugerbeskyttelse, med forventet ikrafttræden 5/8/2026 (Lovguiden). L 121 bygger på LBK 1100/2023. Loven hed tidligere naturgasforsyningsloven;
+    og indførte certificering af gaslagre. Gennemførelsen af gasdirektivet (EU) 2024/1788 er vedtaget som LOV nr. 1300 af 15/12/2026, der træder
+    i kraft 1/1/2027 (§ 45 b, stk. 2, dog først når ministeren bestemmer det). L 121 bygger på LBK 1100/2023. Loven hed tidligere naturgasforsyningsloven;
     den første LBK under navnet gasforsyningsloven var LBK 423/2023 (Lovguiden). LBK nr. 1286 af 03/11/2025 er gældende ifølge Retsinformation
     (pr. 13/11/2026). Fra 1/1/2027 ændrer LOV nr. 1300 af 15/12/2026 § 1, nr. 131, lovens § 41 a, stk. 2, så den henviser til EU's forordning
     om de indre markeder for vedvarende gas, naturgas og brint (forordning (EU) 2024/1789) i stedet for forordningen om adgang til naturgastransmissionsnet.
@@ -36664,6 +36680,9 @@ nodes:
     felter:
     - adgang.note
     - identifikatorer.katalog_note
+    - note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
     - note
 - id: lov-gassikkerhedsloven
   navn: Gassikkerhedsloven (lov om sikkerhed ved gasanlæg, gasinstallationer og rørledninger til gas)
@@ -36857,7 +36876,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id039
+  domaener: &id038
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -37089,7 +37108,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id040
+  domaener: &id039
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -37313,7 +37332,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id041
+  domaener: &id040
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -37420,7 +37439,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id086
+  domaener: &id085
   - kommunalt
   - miljoe
   tidligere_navne: []
@@ -38245,7 +38264,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id042
+  domaener: &id041
   - kritik:energi-forsyning
   tidligere_navne:
   - navn: Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet
@@ -38576,7 +38595,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id043
+  domaener: &id042
   - plan
   tidligere_navne: []
   hjemmel:
@@ -38929,7 +38948,7 @@ nodes:
   note: Den tidligere lejelov er en selvstændig, ophævet lov (som boligreguleringsloven) og ikke blot et tidligere navn. Ældre praksis henviser
     til den. Almenlejelovens § 107, stk. 2, henviste til dens kapitel XVIII om boligretten, indtil LOV 344/2022 ændrede henvisningen til kapitel
     10 i lov om boligforhold. Der er med vilje ingen forbindelser til andre dele af registeret. Det angivne ministerium er ressortefterfølgeren.
-  katalog_id: lta-2022-341
+  katalog_id: lta-2019-927
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -39045,13 +39064,14 @@ nodes:
   type: lov
   ministerium: min-forskning-uddannelse-og-digitalisering
   status: aktiv
-  domaener: &id136
+  domaener: &id135
   - kritik:plan-kultur-kommunalt
   tidligere_navne: []
   hjemmel:
     tekst: 'Selvstændig lov. Konsolideret i LBK nr. 420 af 10/03/2021 (forrige konsolidering LBK nr. 1039 af 11/10/2019). § 22, stk. 1: klage
       over landzonemyndighedens afgørelser efter § 3, stk. 1-2, § 8, stk. 1, og § 11, stk. 1-2, indgives til Planklagenævnet, jf. planlovens §
-      58. Energistyrelsen afgiver radiotekniske udtalelser efter § 18, stk. 1.'
+      58. § 23: klage over bygningsmyndighedens afgørelser efter de samme bestemmelser indgives til ministeren. § 24: klage over visse af Energistyrelsens
+      afgørelser kan indbringes for Teleklagenævnet. Energistyrelsen afgiver radiotekniske udtalelser efter § 18, stk. 1.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/420
     - https://www.lovguiden.dk/loven/masteloven/22
@@ -39304,7 +39324,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id044
+  domaener: &id043
   - el-gas-vvs
   - kommunalt
   - miljoe
@@ -39658,7 +39678,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id046
+  domaener: &id045
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -40120,7 +40140,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id047
+  domaener: &id046
   - kommunalt
   - miljoe
   - natur-vand-kyst
@@ -40352,7 +40372,7 @@ nodes:
   type: lov
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
-  domaener: &id088
+  domaener: &id087
   - kritik:energi-forsyning
   tidligere_navne: []
   hjemmel:
@@ -40659,7 +40679,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id048
+  domaener: &id047
   - kommunalt
   - natur-vand-kyst
   tidligere_navne: []
@@ -41120,7 +41140,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id049
+  domaener: &id048
   - el-gas-vvs
   tidligere_navne: []
   hjemmel:
@@ -41215,7 +41235,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id089
+  domaener: &id088
   - kommunalt
   tidligere_navne: []
   hjemmel:
@@ -41477,7 +41497,7 @@ nodes:
     lovtidende: 'LBK nr. 1031 af 10/07/2025 (Lovguiden: Gældende; ansvarligt ministerium vist som Indenrigs- og Sundhedsministeriet). Den konsoliderer
       LBK nr. 70 af 23/01/2024 med ændringerne i LOV nr. 699 og LOV nr. 719 af 20/06/2025.'
     andet: 'Dele af LOV 719/2025 træder i kraft 1/1/2026 (bl.a. §§ 6, 7, 21, stk. 2-4) og 1/1/2027. Pr. 1/1/2027 får loven titlen ''Regionsloven'',
-      og § 1 ændres. Overgangslov: LBK nr. 56 af 15/01/2026. Historiske LBK: 70/2024, 1032/2018, 319/2017, 900/2012, 693/2009, 1401/2010.'
+      og § 1 ophæves. Overgangslov: LBK nr. 56 af 15/01/2026. Historiske LBK: 70/2024, 1032/2018, 319/2017, 900/2012, 693/2009, 1401/2010.'
     eli: https://www.retsinformation.dk/eli/lta/2025/1031
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
@@ -41531,8 +41551,8 @@ nodes:
     besvaer: 1
     begrundelse: Grundlag for regionernes kompetence og for tilsynet med regionerne; regionernes opgaver i scope er få (råstof og jordforurening).
   note: 'Ressort: min-oekonomi-og-indenrigs efter ressortomlægningen 3/6/2026 (indenrigsområdet). LOV 719/2025 og overgangsloven (LBK 56/2026)
-    er udstedt af Indenrigs- og Sundhedsministeriet før omlægningen. Gældende LBK-nummer pr. 28/10/2026 og ELI er ikke fundet. Regionslovens tilsynsregler
-    henviser formentlig til kommunestyrelseslovens tilsynsregler (ikke efterprøvet).'
+    er udstedt af Indenrigs- og Sundhedsministeriet før omlægningen. Regionslovens tilsynsregler henviser formentlig til kommunestyrelseslovens
+    tilsynsregler (ikke efterprøvet).'
   katalog_id: lta-2025-1031
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -41542,6 +41562,9 @@ nodes:
     felter:
     - note
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: lov-retsplejeloven
   navn: Retsplejeloven
   type: lov
@@ -41882,7 +41905,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id050
+  domaener: &id049
   - natur-vand-kyst
   tidligere_navne: []
   hjemmel:
@@ -42377,7 +42400,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id051
+  domaener: &id050
   - kritik:energi-forsyning
   tidligere_navne: []
   hjemmel:
@@ -42496,7 +42519,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id052
+  domaener: &id051
   - el-gas-vvs
   - kommunalt
   - miljoe
@@ -42631,7 +42654,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id091
+  domaener: &id090
   - kommunalt
   - natur-vand-kyst
   tidligere_navne: []
@@ -42764,7 +42787,7 @@ nodes:
   type: lov
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id053
+  domaener: &id052
   - eu
   - natur-vand-kyst
   tidligere_navne: []
@@ -42970,7 +42993,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id054
+  domaener: &id053
   - energi
   - kommunalt
   tidligere_navne: []
@@ -43063,7 +43086,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id055
+  domaener: &id054
   - energi
   tidligere_navne: []
   hjemmel:
@@ -43153,13 +43176,16 @@ nodes:
   - VE-lovens § 23
   - lovbekendtgørelse nr. 1031 af 6. september 2024
   note: Der er ikke fundet nogen LBK fra 2026. LBK 1031/2024 er den gældende LBK; de senere ændringslove står under »Senere ændringer« blandt
-    lovens identifikatorer. Energinet foretager forundersøgelser efter § 23. Hvor langt RED III-gennemførelsen (accelerationsområder, tilladelsesfrister)
-    er nået, er ikke efterprøvet. § 3, stk. 6, nr. 3, omfatter regler om udpegning af områder til fremskyndelse af vedvarende energi; loven definerer
-    et sådant område som en lokalitet, en medlemsstat har udpeget som særlig egnet til anlæg til produktion af energi fra vedvarende energikilder
-    (§ 5, nr. 9).
+    lovens identifikatorer. Efter § 23, stk. 3, kan ministeren bestemme, at Energinet gennemfører forundersøgelser vedrørende reserverede arealer.
+    Hvor langt RED III-gennemførelsen (accelerationsområder, tilladelsesfrister) er nået, er ikke efterprøvet. § 3, stk. 6, nr. 3, omfatter regler
+    om udpegning af områder til fremskyndelse af vedvarende energi; loven definerer et sådant område som en lokalitet, en medlemsstat har udpeget
+    som særlig egnet til anlæg til produktion af energi fra vedvarende energikilder (§ 5, nr. 9).
   katalog_id: lta-2024-1031
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - note
 - id: lov-vejloven
@@ -43167,7 +43193,7 @@ nodes:
   type: lov
   ministerium: min-by-land-og-transport
   status: aktiv
-  domaener: &id092
+  domaener: &id091
   - plan
   tidligere_navne: []
   hjemmel:
@@ -43394,10 +43420,11 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter. Den ophæves af § 40 i lov om produkter og markedsovervågning,
-      som er sat i kraft fra den 1. januar 2027.
+      som er sat i kraft fra den 1. januar 2027. §§ 1, 4, 5 og 11-27 blev ophævet allerede 1/7/2020 ved § 45 i lov nr. 799 af 09/06/2020.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/22
     - https://www.retsinformation.dk/eli/lta/2026/959
+    - https://www.retsinformation.dk/eli/lta/2020/799
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -43471,13 +43498,16 @@ nodes:
   krydsref_moenstre: []
   note: Oprindelig AT-administreret produktlov (elevatorer, PPE, maskiner m.m.). Ressort ved kgl. res. 2018 overført (markedsovervågning til Sikkerhedsstyrelsen
     1/12/2018). Bekendtgørelser udstedt efter loven gælder indtil de afløses af regler efter produktloven – vigtig for hjemmelskæden for bek-elevatorer
-    m.fl. Loven ophæves først den 1. januar 2027, hvor BEK nr. 959 sætter § 40 i lov om produkter og markedsovervågning (LBK nr. 22 af 8. januar
-    2026) i kraft.
+    m.fl. §§ 1, 4, 5 og 11-27 blev ophævet 1/7/2020 ved § 45 i lov nr. 799 af 09/06/2020. Resten ophæves den 1. januar 2027, hvor BEK nr. 959
+    sætter § 40 i lov om produkter og markedsovervågning (LBK nr. 22 af 8. januar 2026) i kraft.
   katalog_id: lta-2013-155
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: min-beskaeftigelse-og-ligestilling
   navn: Beskæftigelses- og Ligestillingsministeriet
   type: ministerium
@@ -46070,11 +46100,13 @@ nodes:
     note: Nyhedsbrevene på ast.dk har resuméer og links til Retsinformation, hvor de offentliggjorte afgørelser kan læses i deres helhed med ELI-adresse,
       fx eli/retsinfo/2026/9036. Årsberetningerne er PDF.
   identifikatorer:
-    andet: 'Forretningsorden: BEK (Lovtidende A 2026 nr. 25, eli/lta/2026/25), udstedt efter § 81 a, stk. 12, i kraft 1/2/2026 (Lovguiden). Formanden
-      er som udgangspunkt en ankechef i Ankestyrelsen. Nyhedsbrev nr. X/ÅÅÅÅ; Årsberetning ÅÅÅÅ.'
+    andet: 'Forretningsorden: BEK (Lovtidende A 2026 nr. 25, eli/lta/2026/25), udstedt efter § 81 a, stk. 12, i kraft 1/2/2026. Formanden er som
+      udgangspunkt en ankechef i Ankestyrelsen. Nyhedsbrev X/ÅÅÅÅ; Årsberetning ÅÅÅÅ.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2026/25/pdf
-    - https://www.lovguiden.dk/loven/bekendtgørelse-om-forretningsorden-for-arbejdsmiljøklagenævnet
+    - https://www.retsinformation.dk/eli/lta/2026/25
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-1-2026
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-2-2026
+    - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet
     sikkerhed: verificeret
   licens:
     tekst: 'Slutning af ophavsretsloven, ikke et vilkår fra nævnet eller Ankestyrelsen: nævnets afgørelser er efter § 9, stk. 1, ikke genstand
@@ -49127,9 +49159,9 @@ nodes:
     begrundelse: Tekniske forskrifter er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst.
       robots.txt på energinet.dk afviser bl.a. ClaudeBot og CCBot og tager forbehold mod AI-træning og efter DSM-direktivets art. 4.
   note: Selvejende offentlig virksomhed og TSO for el og gas. Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand, og den nye
-    bestyrelse tiltrådte 15/8/2026. Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager Energinet forundersøgelser. Vindstød A/S
-    udbetaler på vegne af Energinet markedsprisen for overskudsproduktion fra støttede VE-anlæg, mens Energistyrelsen afregner forskellen mellem
-    markedsprisen og den faste afregningspris.
+    bestyrelse tiltrådte 15/8/2026. Efter VE-lovens § 23, stk. 3, kan ministeren bestemme, at Energinet gennemfører forundersøgelser vedrørende
+    reserverede arealer. Vindstød A/S udbetaler på vegne af Energinet markedsprisen for overskudsproduktion fra støttede VE-anlæg, mens Energistyrelsen
+    afregner forskellen mellem markedsprisen og den faste afregningspris.
   baseline:
     kilder:
     - https://www.kefm.dk/kontakt
@@ -49138,6 +49170,9 @@ nodes:
     sikkerhed: verificeret
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - note
 - id: org-karnov-group
@@ -50407,13 +50442,17 @@ nodes:
       eli/lta/2022/1087. Vejledninger: VEJ nr. 9281 af 27/03/2019 (markeret gældende) og VEJ nr. 9790 af 27/06/2022 (til ændringen i 2022). Plan-
       og Landdistriktsstyrelsen forventer at sende et forslag til en mindre ændring af fingerplanen i offentlig høring i starten af 2027.'
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/312
+    - https://www.retsinformation.dk/eli/lta/2022/1087
+    - https://www.retsinformation.dk/eli/retsinfo/2019/9281
+    - https://www.retsinformation.dk/eli/retsinfo/2022/9790
+    - https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen
     - https://www.retsinformation.dk/eli/lta/2019/312/pdf
     - https://www.retsinformation.dk/eli/lta/2022/1087/pdf
     - https://www.retsinformation.dk/eli/retsinfo/2019/9281/pdf
     - https://www.retsinformation.dk/eli/retsinfo/2022/9790/pdf
     - https://www.ft.dk/samling/20211/almdel/BOU/bilag/148/2602977.pdf
     - https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-03062025/referat/punkt-9
-    - https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen
     sikkerhed: verificeret
   licens:
     tekst: 'Retsinformations vilkår: ''Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation.''
@@ -51441,6 +51480,8 @@ nodes:
     note: Kommunen offentliggør den vedtagne plan, evt. udelukkende på sin hjemmeside (BEK 1446/2025 § 11). Eksisterende og planlagte kloakoplande
       og områder, hvor tilslutningsretten og -pligten ophæves, indberettes digitalt til Plandata.dk (§ 12).
     kilder:
+    - https://greve.dk/media/lzrdwajb/greve-spildevandsplan-august-2023.pdf
+    - https://spildevandsplan.slagelse.dk/da/kort-fakta-om-spildevandsplanen/
     - https://www.retsinformation.dk/eli/lta/2025/1446
     sikkerhed: verificeret
   identifikatorer:
@@ -54808,7 +54849,7 @@ nodes:
     - https://www.civilstyrelsen.dk/sagsomraader/fonde
     - https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter
     - https://www.retsinformation.dk/eli/retsinfo/2026/10243
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: kundgørelse i Lovtidende (tidligere også Ministerialtidende)
@@ -57972,6 +58013,7 @@ nodes:
     - https://energinet.dk:443/media/j3nd2c2r/tf-3-2-3-rev-1-termiske-anlaeg-over-11-kw-nettilsluttet-inden-27-04-2019.pdf
     - https://energinet.dk:443/media/ijkfe1wl/tf-3_2_4-version-4_1.pdf
     - https://energinet.dk/media/dnskatid/20_05945-10-hoeringsbrev-teknisk-forskrift-3-4-2.pdf
+    - https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026
     sikkerhed: verificeret
   identifikatorer:
     andet: TF 3.x.x-nummerering (fx TF 3.2.1, 3.2.3, 3.2.4, 3.3.1 og 3.4.2) med versions- og revisionsnumre
@@ -58609,7 +58651,7 @@ nodes:
   type: vejledning
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
-  domaener: &id056
+  domaener: &id055
   - arbejdsmiljoe
   tidligere_navne: []
   hjemmel:
@@ -59532,7 +59574,7 @@ nodes:
   type: vejledning
   ministerium: min-justits
   status: aktiv
-  domaener: &id124
+  domaener: &id123
   - kritik:klage-praksis-kilder-eu
   tidligere_navne: []
   hjemmel:
@@ -59607,7 +59649,7 @@ nodes:
   type: vejledning
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id103
+  domaener: &id102
   - miljoe
   - natur-vand-kyst
   tidligere_navne: []
@@ -59823,7 +59865,7 @@ nodes:
   type: vejledning
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id122
+  domaener: &id121
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -60181,7 +60223,7 @@ nodes:
   type: vejledning
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id045
+  domaener: &id044
   - kritik:miljoe-natur
   tidligere_navne: []
   hjemmel:
@@ -60249,7 +60291,7 @@ nodes:
   type: vejledning
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id125
+  domaener: &id124
   - plan
   tidligere_navne: []
   hjemmel:
@@ -60568,7 +60610,7 @@ nodes:
   type: vejledning
   ministerium: min-justits
   status: aktiv
-  domaener: &id087
+  domaener: &id086
   - kritik:klage-praksis-kilder-eu
   tidligere_navne: []
   hjemmel:
@@ -62770,7 +62812,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-skat-og-vaekst
   status: aktiv
-  domaener: &id140
+  domaener: &id139
   - skat
   tidligere_navne: []
   hjemmel:
@@ -64119,12 +64161,15 @@ nodes:
     herunder i reglen om videregivelse fra Lægemiddelstatistikregisteret. Den gamle hjemmeside, sundhedsdatastyrelsen.dk, opdateres ikke længere
     og lukker 1/1/2027; den nye er digitalsundheddanmark.dk. Ikke led i klage- eller tilsynskæden. Hjemlen er sundhedslovens § 220 a. Bestemmelsen
     (LBK nr. 896 af 05/10/2026) bruger navnet Digital Sundhed Danmark, som er en styrelse under sundhedsministeren. Lov nr. 1760 af 29. december
-    2025 § 1, nr. 18, ophæver sundhedslovens § 220 a, men ministeren fastsætter, hvornår nr. 18 træder i kraft (§ 8, stk. 2), og ændringen er
-    ikke indarbejdet i LBK nr. 896 af 05/10/2026.
+    2025 § 1, nr. 18, ophæver sundhedslovens § 220 a. Nr. 18 træder i kraft den 1. januar 2027 (BEK nr. 1316 af 27/11/2026). Ophævelsen er ikke
+    indarbejdet i LBK nr. 896 af 05/10/2026.
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - hjemmel.tekst
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: sty-statens-serum-institut
   navn: Statens Serum Institut
   type: offentlig-virksomhed
@@ -67001,7 +67046,7 @@ nodes:
   type: lov
   ministerium: min-skat-og-vaekst
   status: aktiv
-  domaener: &id057
+  domaener: &id056
   - finansiel
   tidligere_navne: []
   hjemmel:
@@ -67432,7 +67477,7 @@ nodes:
   type: lov
   ministerium: min-skat-og-vaekst
   status: aktiv
-  domaener: &id058
+  domaener: &id057
   - finansiel
   tidligere_navne: []
   hjemmel:
@@ -69580,7 +69625,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-social
   status: aktiv
-  domaener: &id059
+  domaener: &id058
   - social
   tidligere_navne: []
   hjemmel:
@@ -70857,7 +70902,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Gældende LBK ifølge Retsinformation; LOV 1750/2025, 303/2026 og 616/2026 er ændringslove efter LBK'en. Kapitel 34 (§ 204-205) er klagekapitlet.
+  note: Gældende LBK ifølge Retsinformation; LOV 1750/2025, 303/2026 og 616/2026 er ændringslove efter LBK'en. Kapitel 34 (§ 204-207) er klagekapitlet.
     Lov nr. 1750/2025 afskaffer jobcentrekravet; ændringerne er ikke alle indarbejdet i LBK 280/2024.
   katalog_id: lta-2024-280
   proveniens:
@@ -70867,6 +70912,9 @@ nodes:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: lov-organisering-beskaeftigelsesindsatsen
   navn: Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. (LOB)
   type: lov
@@ -70972,13 +71020,18 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Kapitel 3 a (skærpet tilsyn med kommunerne, § 22 a-d) og kapitel 4 a (Tilsynsrådet, § 26 a-c; udgået 1/3/2025). Lov nr. 1750/2025 ændrer
-    loven; ikke alle ændringer er indarbejdet.
+  note: Reglerne om skærpet tilsyn med kommunerne (kapitel 3 a) og om en central pulje (kapitel 4 a, § 26) er ophævet 1/2/2026. Tilsynsrådet udgik
+    1/3/2025. Efter § 4 skal kommunalbestyrelsen til og med 31/12/2029 placere beskæftigelsesindsatsen samlet i ét stående udvalg; for kommuner,
+    der styres efter § 64 eller § 65 a i lov om kommunernes styrelse, gælder egne regler (§ 4, stk. 2 og 3). Lov nr. 1750/2025 ændrer loven; ikke
+    alle ændringer er indarbejdet.
   katalog_id: lta-2024-254
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: lov-sygedagpenge
   navn: Lov om sygedagpenge (sygedagpengeloven)
   type: lov
@@ -72677,11 +72730,12 @@ nodes:
   type: bekendtgørelse
   ministerium: min-by-land-og-transport
   status: aktiv
-  domaener: &id060
+  domaener: &id059
   - transport
   tidligere_navne: []
   hjemmel:
-    tekst: Vejlovens § 131 samt bestemmelser i jernbane-, luftfarts-, færdsels-, trafikselskabs-, post-, havne- og metrolovene (delegation).
+    tekst: Vejlovens § 131, § 17, stk. 1 og 5, i lov om en Cityring samt bestemmelser i jernbane-, luftfarts-, færdsels-, trafikselskabs-, post-,
+      havne- og metrolovene (delegation).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/169
     sikkerhed: sandsynlig
@@ -73079,7 +73133,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-by-land-og-transport
   status: aktiv
-  domaener: &id099
+  domaener: &id098
   - transport
   tidligere_navne: []
   hjemmel:
@@ -73181,7 +73235,7 @@ nodes:
   type: lov
   ministerium: min-by-land-og-transport
   status: aktiv
-  domaener: &id061
+  domaener: &id060
   - transport
   tidligere_navne: []
   hjemmel:
@@ -74477,7 +74531,7 @@ nodes:
   type: lov
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id062
+  domaener: &id061
   - foedevarer
   - fiskeri
   tidligere_navne: []
@@ -76088,7 +76142,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-samfundssikkerhed-og-beredskab
   status: aktiv
-  domaener: &id063
+  domaener: &id062
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -76188,7 +76242,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id064
+  domaener: &id063
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -76293,7 +76347,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id065
+  domaener: &id064
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -76400,7 +76454,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id066
+  domaener: &id065
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -81604,7 +81658,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id068
+  domaener: &id067
   - forbruger-konkurrence
   tidligere_navne: []
   hjemmel:
@@ -81702,7 +81756,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id067
+  domaener: &id066
   - forbruger-konkurrence
   tidligere_navne: []
   hjemmel:
@@ -82823,7 +82877,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id069
+  domaener: &id068
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -83031,7 +83085,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id071
+  domaener: &id070
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -83243,7 +83297,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id072
+  domaener: &id071
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -83638,7 +83692,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id070
+  domaener: &id069
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -84380,7 +84434,7 @@ nodes:
   type: lov
   ministerium: min-undervisning
   status: aktiv
-  domaener: &id073
+  domaener: &id072
   - undervisning
   tidligere_navne: []
   hjemmel:
@@ -86046,7 +86100,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-social
   status: aktiv
-  domaener: &id074
+  domaener: &id073
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -86502,7 +86556,7 @@ nodes:
   type: lov
   ministerium: min-forskning-uddannelse-og-digitalisering
   status: aktiv
-  domaener: &id157
+  domaener: &id156
   - digitalisering-tele
   tidligere_navne: []
   hjemmel:
@@ -86698,7 +86752,7 @@ nodes:
   type: lov
   ministerium: min-forskning-uddannelse-og-digitalisering
   status: aktiv
-  domaener: &id158
+  domaener: &id157
   - digitalisering-tele
   tidligere_navne: []
   hjemmel:
@@ -87102,7 +87156,7 @@ nodes:
   type: lov
   ministerium: min-samfundssikkerhed-og-beredskab
   status: aktiv
-  domaener: &id075
+  domaener: &id074
   - digitalisering-tele
   tidligere_navne: []
   hjemmel:
@@ -87985,7 +88039,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-justits
   status: aktiv
-  domaener: &id090
+  domaener: &id089
   - retspleje
   tidligere_navne: []
   hjemmel:
@@ -89077,7 +89131,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id093
+  domaener: &id092
   - kirke
   tidligere_navne: []
   hjemmel:
@@ -89176,7 +89230,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id076
+  domaener: &id075
   - kirke
   tidligere_navne: []
   hjemmel:
@@ -91707,7 +91761,7 @@ nodes:
   type: vejledning
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id102
+  domaener: &id101
   - bolig
   tidligere_navne: []
   hjemmel:
@@ -92015,7 +92069,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id113
+  domaener: &id112
   - bolig
   tidligere_navne: []
   hjemmel:
@@ -92388,7 +92442,7 @@ nodes:
   type: vejledning
   ministerium: min-boern-aeldre-og-bolig
   status: aktiv
-  domaener: &id107
+  domaener: &id106
   - byggeri
   tidligere_navne: []
   hjemmel:
@@ -92582,7 +92636,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id114
+  domaener: &id113
   - byggeri
   tidligere_navne: []
   hjemmel:
@@ -93289,7 +93343,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id115
+  domaener: &id114
   - el-gas-vvs
   tidligere_navne: []
   hjemmel:
@@ -93884,7 +93938,7 @@ nodes:
   type: lov
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id116
+  domaener: &id115
   - energi
   tidligere_navne: []
   hjemmel:
@@ -93981,7 +94035,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id117
+  domaener: &id116
   - energi
   tidligere_navne: []
   hjemmel:
@@ -94204,7 +94258,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id160
+  domaener: &id159
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -94302,7 +94356,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id161
+  domaener: &id160
   - erhvervsret
   tidligere_navne: []
   hjemmel:
@@ -94497,7 +94551,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id108
+  domaener: &id107
   - eu
   - energi
   tidligere_navne: []
@@ -94652,7 +94706,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id112
+  domaener: &id111
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -95956,19 +96010,22 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Udstedt af Miljøstyrelsen, som anmeldelser efter § 3 sendes til. Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1006 af 16/11/2026, hvor
-    Energistyrelsen er kompetent myndighed (§ 3).
+  note: Udstedt af Miljø- og Ligestillingsministeriet. Anmeldelser efter § 3 sendes til Miljøstyrelsen. Fra 1/1/2027 afløses bekendtgørelsen af
+    BEK nr. 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3).
   katalog_id: lta-2024-1365
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - note
 - id: bek-delegation-miljoestyrelsen
   navn: Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id109
+  domaener: &id108
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -96070,7 +96127,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id111
+  domaener: &id110
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -97119,7 +97176,7 @@ nodes:
   type: lov
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id118
+  domaener: &id117
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -97424,7 +97481,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-justits
   status: aktiv
-  domaener: &id110
+  domaener: &id109
   - strafferet-politi
   tidligere_navne: []
   hjemmel:
@@ -97534,7 +97591,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-justits
   status: aktiv
-  domaener: &id119
+  domaener: &id118
   - strafferet-politi
   tidligere_navne: []
   hjemmel:
@@ -99170,7 +99227,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id129
+  domaener: &id128
   - natur-vand-kyst
   tidligere_navne: []
   hjemmel:
@@ -99419,7 +99476,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id130
+  domaener: &id129
   - plan
   tidligere_navne: []
   hjemmel:
@@ -101396,7 +101453,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-forskning-uddannelse-og-digitalisering
   status: aktiv
-  domaener: &id131
+  domaener: &id130
   - forskning-videregaaende
   tidligere_navne: []
   hjemmel:
@@ -113965,7 +114022,7 @@ nodes:
   type: lov
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
-  domaener: &id132
+  domaener: &id131
   - arbejdsmarked
   tidligere_navne: []
   hjemmel:
@@ -118682,7 +118739,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id123
+  domaener: &id122
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -121897,7 +121954,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-undervisning
   status: aktiv
-  domaener: &id126
+  domaener: &id125
   - undervisning
   tidligere_navne: []
   hjemmel:
@@ -125575,7 +125632,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id128
+  domaener: &id127
   - kirke
   tidligere_navne: []
   hjemmel:
@@ -125672,7 +125729,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id127
+  domaener: &id126
   - kirke
   tidligere_navne: []
   hjemmel:
@@ -126617,7 +126674,7 @@ nodes:
   type: vejledning
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
-  domaener: &id143
+  domaener: &id142
   - arbejdsmarked
   tidligere_navne: []
   hjemmel:
@@ -129739,7 +129796,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id159
+  domaener: &id158
   - el-gas-vvs
   tidligere_navne: []
   hjemmel:
@@ -131847,7 +131904,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id164
+  domaener: &id163
   - eu
   - energi
   tidligere_navne: []
@@ -131947,7 +132004,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id166
+  domaener: &id165
   - eu
   - energi
   tidligere_navne: []
@@ -132046,7 +132103,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id167
+  domaener: &id166
   - eu
   - energi
   tidligere_navne: []
@@ -132302,7 +132359,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id145
+  domaener: &id144
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132378,7 +132435,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id148
+  domaener: &id147
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132454,7 +132511,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id150
+  domaener: &id149
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132530,7 +132587,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id149
+  domaener: &id148
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132606,7 +132663,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id151
+  domaener: &id150
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132682,7 +132739,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id152
+  domaener: &id151
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132758,7 +132815,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id154
+  domaener: &id153
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132836,7 +132893,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id155
+  domaener: &id154
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132912,7 +132969,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id153
+  domaener: &id152
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -132988,7 +133045,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id156
+  domaener: &id155
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -133064,7 +133121,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id146
+  domaener: &id145
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -133140,7 +133197,7 @@ nodes:
   type: vejledning
   ministerium: min-social
   status: aktiv
-  domaener: &id147
+  domaener: &id146
   - familie-person
   tidligere_navne: []
   hjemmel:
@@ -133624,7 +133681,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
-  domaener: &id134
+  domaener: &id133
   - foedevarer
   - landbrug-dyr
   tidligere_navne: []
@@ -133724,7 +133781,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id135
+  domaener: &id134
   - foedevarer
   - landbrug-dyr
   tidligere_navne: []
@@ -135441,7 +135498,7 @@ nodes:
   type: vejledning
   ministerium: min-klima-energi-og-forsyning
   status: aktiv
-  domaener: &id163
+  domaener: &id162
   - kommunalt
   tidligere_navne: []
   hjemmel:
@@ -135982,7 +136039,7 @@ nodes:
   type: vejledning
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id138
+  domaener: &id137
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -136061,7 +136118,7 @@ nodes:
   type: vejledning
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id137
+  domaener: &id136
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -136137,7 +136194,7 @@ nodes:
   type: vejledning
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id139
+  domaener: &id138
   - miljoe
   tidligere_navne: []
   hjemmel:
@@ -136730,7 +136787,7 @@ nodes:
   type: vejledning
   ministerium: min-miljoe
   status: aktiv
-  domaener: &id165
+  domaener: &id164
   - natur-vand-kyst
   tidligere_navne: []
   hjemmel:
@@ -136910,7 +136967,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id162
+  domaener: &id161
   - persondata
   tidligere_navne: []
   hjemmel:
@@ -137405,7 +137462,7 @@ nodes:
   type: vejledning
   ministerium: min-justits
   status: aktiv
-  domaener: &id144
+  domaener: &id143
   - persondata
   tidligere_navne: []
   hjemmel:
@@ -138210,7 +138267,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id168
+  domaener: &id167
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -138308,7 +138365,7 @@ nodes:
   type: bekendtgørelse
   ministerium: min-erhverv
   status: aktiv
-  domaener: &id169
+  domaener: &id168
   - soefart
   tidligere_navne: []
   hjemmel:
@@ -138406,7 +138463,7 @@ nodes:
   type: vejledning
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id142
+  domaener: &id141
   - sundhed
   tidligere_navne: []
   hjemmel:
@@ -138626,7 +138683,7 @@ nodes:
   type: vejledning
   ministerium: min-sundhed-og-kirke
   status: aktiv
-  domaener: &id141
+  domaener: &id140
   - sundhed
   tidligere_navne: []
   hjemmel:
@@ -140483,6 +140540,48 @@ nodes:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+- id: eu-dec-2012-32
+  navn: Kommissionens afgørelse 2012/32/EU om forbud mod skæreudstyr af slagletypen til bærbare håndholdte buskryddere
+  type: eu-afgørelse
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    andet: Kommissionens afgørelse 2012/32/EU af 19. januar 2012 (EU-Tidende 2012, nr. L 18, side 5)
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/494
+    sikkerhed: verificeret
+  licens:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre:
+  - 2012/32/EU
+  note: Den danske maskinbekendtgørelse gennemfører afgørelsen.
 edges:
 - type: delegation
   from: kommune-alle
@@ -144589,7 +144688,7 @@ edges:
 - type: hjemmel_for
   from: lov-byggeloven
   to: bek-byggesagsgebyr
-  beskrivelse: Byggelovens § 28, stk. 1 (gebyr; maksimum for fast gebyr fastsættes i bekendtgørelse)
+  beskrivelse: Byggelovens § 25 F, stk. 4, og § 28, stk. 2 og 7 (gebyrer til styrelsen og loftet over kommunens faste byggesagsgebyr)
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1455
   - https://www.hedensted.dk/hedensted_data/dagsorden/Oekonomiudvalget_2022/12-12-2022/ID3468/Bilag/Punkt_299_Bilag_3_Bilag_a_til_indstillingsnotat.pdf
@@ -144597,6 +144696,10 @@ edges:
   sikkerhed: verificeret
   domaener:
   - byggeri
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: hjemmel_for
   from: lov-byggeloven
   to: bek-byggevarer-cpr2011
@@ -145375,17 +145478,22 @@ edges:
 - type: hjemmel_for
   from: lov-husdyrbrugloven
   to: bek-husdyrgodkendelse
-  beskrivelse: Husdyrgodkendelsesbekendtgørelsen (BEK nr. 1089 af 16/10/2024) er udstedt i medfør af husdyrbrugloven (LBK 520/2019 med ændringer),
-    bl.a. §§ 69 a, 75, 78, 92 og 111. Den udfylder ansøgnings- og miljøkonsekvensrapportkravene til godkendelser og tilladelser efter §§ 16 a
-    og 16 b.
+  beskrivelse: Husdyrgodkendelsesbekendtgørelsen (BEK nr. 1089 af 16/10/2024, indledningen affattet ved BEK nr. 721/2026) er udstedt i medfør
+    af husdyrbrugloven, jf. LBK nr. 1065/2025, bl.a. §§ 69 a, 75, 78, 92 og 111. Den udfylder ansøgnings- og miljøkonsekvensrapportkravene til
+    godkendelser og tilladelser efter §§ 16 a og 16 b.
   kilder:
   - https://www.retsinformation.dk/api/pdf/245449
   - https://www.retsinformation.dk/api/pdf/237069
   - https://www.retsinformation.dk/eli/lta/2025/1065/pdf
   - https://www.retsinformation.dk/eli/lta/2024/176/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/721
   sikkerhed: verificeret
   domaener:
   - kritik:miljoe-natur
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: hjemmel_for
   from: lov-husdyrbrugloven
   to: kommune-alle
@@ -145777,15 +145885,21 @@ edges:
   from: lov-masteloven
   to: naevn-planklagenaevnet
   beskrivelse: Efter mastelovens § 22, stk. 1 (LBK nr. 420 af 10/03/2021) indgives klage over landzonemyndighedens afgørelser efter § 3, stk.
-    1 og 2, § 8, stk. 1, og § 11, stk. 1 og 2, til Planklagenævnet, jf. planlovens § 58. Efter § 23 indgives klage over bygningsmyndighedens afgørelser
-    efter de samme bestemmelser til ministeren; loven nævner klima-, energi- og forsyningsministeren.
+    1 og 2, § 8, stk. 1, og § 11, stk. 1 og 2, til Planklagenævnet, jf. planlovens § 58. Klagen skal være indgivet skriftligt inden 4 uger (§
+    22, stk. 2). Efter § 23 indgives klage over bygningsmyndighedens afgørelser efter de samme bestemmelser til ministeren; loven nævner klima-,
+    energi- og forsyningsministeren.
   kilder:
   - https://www.lovguiden.dk/loven/masteloven/22
   - https://danskelove.dk/masteloven/22
   - https://www.retsinformation.dk/eli/lta/2021/420
+  - https://www.retsinformation.dk/eli/lta/2023/1555
   sikkerhed: verificeret
   domaener:
   - kritik:plan-kultur-kommunalt
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: hjemmel_for
   from: lov-mfkn-loven
   to: bek-klagenaevn-sagsbehandlingslofter
@@ -147219,18 +147333,23 @@ edges:
 - type: hjemmel_for
   from: lov-ve-loven
   to: org-energinet
-  beskrivelse: 'VE-lovens § 23, stk. 3: Energinet foretager forundersøgelser (bl.a. til havvindmølleparker), og udgifterne har hidtil skullet
-    afholdes af indehaveren af etableringstilladelsen. LOV nr. 1640 af 16/12/2025 (L 7, FT 2025-26; i kraft 1/1/2026) indsætter et nyt stk. 4,
-    hvorefter klima-, energi- og forsyningsministeren helt eller delvist kan afholde Energinets udgifter til forundersøgelser. Det tidligere stk.
-    4 bliver stk. 5.'
+  beskrivelse: 'VE-lovens § 23, stk. 3: ministeren kan bestemme, at Energinet gennemfører forundersøgelser vedrørende reserverede arealer, og
+    udgifterne har hidtil skullet afholdes af indehaveren af etableringstilladelsen. LOV nr. 1640 af 16/12/2025 (L 7, FT 2025-26; i kraft 1/1/2026)
+    indsætter et nyt stk. 4, hvorefter klima-, energi- og forsyningsministeren helt eller delvist kan afholde Energinets udgifter til forundersøgelser.
+    Det tidligere stk. 4 bliver stk. 5.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1640/pdf
   - https://www.ft.dk/samling/20251/lovforslag/L7/bilag/1/3077777.pdf
   - https://www.ft.dk/ripdf/samling/20251/lovforslag/l7/20251_l7_fremsaettelsestale.pdf
   - https://www.lovguiden.dk/loven/ve-loven/26
+  - https://www.retsinformation.dk/eli/lta/2024/1031
   sikkerhed: verificeret
   domaener:
   - energi
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: hjemmel_for
   from: lov-ve-loven
   to: tilsyn-forsyningstilsynet
@@ -147275,12 +147394,11 @@ edges:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - beskrivelse
-- type: implementerer_EU
+- type: henviser_til
   from: bek-almen-drift
   to: eu-dec-2012-21
   beskrivelse: § 2, stk. 2, henviser til reglerne om overdragelse af tjenesteydelser af almindelig økonomisk interesse og til Kommissionens afgørelse
-    af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen. Afgørelsen gælder
-    direkte, så forholdet er snarere en henvisning end en gennemførelse.
+    af 20/12/2011 om anvendelse af TEUF art. 106, stk. 2 (2012/21/EU). Forgængeren BEK 70/2018 henviste også til afgørelsen.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1642/pdf
   - https://www.retsinformation.dk/eli/lta/2018/70/pdf
@@ -147459,7 +147577,7 @@ edges:
 - type: implementerer_EU
   from: bek-bygherrens-pligter
   to: eu-dir-1992-57
-  beskrivelse: Koordinator, PSS og forhåndsmeddelelse efter byggepladsdirektivet (uden kilde)
+  beskrivelse: Koordinator, PSS og forhåndsmeddelelse efter byggepladsdirektivet
   kilder:
   - https://www.retsinformation.dk/eli/lta/2013/117
   sikkerhed: verificeret
@@ -147467,6 +147585,9 @@ edges:
   - arbejdsmiljoe
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - type: implementerer_EU
@@ -147601,8 +147722,7 @@ edges:
 - type: implementerer_EU
   from: bek-energisyn
   to: eu-dir-2023-1791
-  beskrivelse: BEK 1138/2025 (energiledelsessystemer og energisyn) trådte i kraft 11/10/2025, som er gennemførelsesfristen for EED, og afløste
-    BEK 761/2024. Den svarer til EED's krav om energiledelse og energisyn (art. 11; uden kilde). Fodnoten er ikke efterprøvet.
+  beskrivelse: Titelfodnoten til BEK nr. 1138 af 18/09/2025 angiver, at bekendtgørelsen gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1138
   - https://www.retsinformation.dk/eli/lta/2025/1138/pdf
@@ -147612,6 +147732,9 @@ edges:
   - energi
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - type: implementerer_EU
@@ -147894,14 +148017,12 @@ edges:
 - type: implementerer_EU
   from: bek-planlov-habitat
   to: eu-dir-1992-43
-  beskrivelse: Planreglerne for internationale naturbeskyttelsesområder blev i 2016 flyttet fra habitatbekendtgørelsen til denne bekendtgørelse,
-    så Danmarks forpligtelser efter habitat- og fuglebeskyttelsesdirektiverne fortsat er gennemført for den fysiske planlægning (Erhvervsstyrelsens
-    høringsmateriale). Bekendtgørelsens fodnote 1 nævner, at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).
+  beskrivelse: Bekendtgørelsen (planhabitatbekendtgørelsen) fastsætter reglerne, der gennemfører habitatdirektivet på planområdet. Fodnote 1 nævner,
+    at den gennemfører dele af direktiv 92/43/EØF (habitatdirektivet).
   kilder:
-  - https://ft.dk/samling/20151/almdel/ERU/bilag/346/1656565.pdf
-  - https://ft.dk/samling/20161/almdel/ERU/bilag/56/1695202.pdf
   - https://www.retsinformation.dk/eli/lta/2016/1383/pdf
   - https://www.retsinformation.dk/eli/lta/2016/1383
+  - https://www.retsinformation.dk/api/pdf/218512
   sikkerhed: verificeret
   domaener:
   - plan
@@ -148153,15 +148274,22 @@ edges:
   to: eu-dir-2023-1791
   beskrivelse: Lovforslag L 26 (2023-24) indsatte et kapitel om datacentre i loven for at give hjemmel til at gennemføre art. 12 i EED-omarbejdningen
     (EU) 2023/1791 (indberetning af datacentres energimæssige ydeevne ved installeret IT-effekt på mindst 500 kW). Senere ændringer, bl.a. LOV
-    736/2025, gennemfører yderligere dele.
+    736/2025, gennemfører yderligere dele. Siden 11/10/2025 nævner lovens titelfodnote kun direktiv (EU) 2023/1791 (LOV 736/2025 § 1, nr. 1);
+    før den dato nævnte den direktiv 2012/27/EU.
   kilder:
   - https://www.eu.dk/samling/20231/lovforslag/L26/bilag/1/2762270.pdf
   - https://www.ft.dk/samling/20231/lovforslag/L26/bilag/1/2762268.pdf
   - https://www.retsinformation.dk/eli/lta/2025/736/pdf
   - https://www.retsinformation.dk/api/pdf/248376
+  - https://www.retsinformation.dk/eli/lta/2025/736
+  - https://www.retsinformation.dk/eli/lta/2024/1036
   sikkerhed: verificeret
   domaener:
   - energi
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: implementerer_EU
   from: lov-elforsyningsloven
   to: eu-dir-2018-2001
@@ -148948,14 +149076,20 @@ edges:
   to: sty-vejdirektoratet
   beskrivelse: Klager over afgørelser, hvor Vejdirektoratet selv er part i sagen, afgøres af Transportministeriet (BEK nr. 845 af 25/06/2025 om
     Vejdirektoratets opgaver og beføjelser, i kraft 1/7/2025, udstedt bl.a. i medfør af privatvejslovens § 90). Ellers udøver Vejdirektoratet
-    ministerens klagekompetence efter vejloven og privatvejsloven (§ 87).
+    ministerens klagekompetence efter vejloven og privatvejsloven (§ 87). Medmindre andet følger af kapitel 9-12, kan Vejdirektoratets egne afgørelser
+    påklages til transportministeren inden 4 uger (BEK nr. 845/2025 § 27).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/845/pdf
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/34
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/3
+  - https://www.retsinformation.dk/eli/lta/2025/845
   sikkerhed: verificeret
   domaener:
   - kritik:plan-kultur-kommunalt
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: klageinstans
   from: min-kultur
   to: sty-slots-og-kulturstyrelsen
@@ -149321,12 +149455,17 @@ edges:
 - type: klageinstans
   from: naevn-miljoe-og-foedevareklagenaevnet
   to: sty-miljoestyrelsen
-  beskrivelse: Afgørelser efter miljøbeskyttelsesloven og miljøvurderingsloven (delegerede VVM-sager) – faglig slutning. Afgørelser efter affaldsbekendtgørelsen
-    (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72).
+  beskrivelse: Miljøstyrelsens afgørelser kan påklages til Miljø- og Fødevareklagenævnet i det omfang, det er fastsat i lovgivningen (BEK nr.
+    1514/2021 § 47, stk. 2), bl.a. visse afgørelser efter miljøbeskyttelsesloven (§ 91) og afgørelser efter miljøvurderingslovens §§ 21 (retlige
+    spørgsmål), 25 og 46 (§ 49). Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§
+    72).
   kilder:
   - https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet
   - https://mfkn.naevneneshus.dk/media/documents/Afgørelse_18-07967_anonymiseret.pdf
   - https://www.retsinformation.dk/eli/lta/2026/810
+  - https://www.retsinformation.dk/eli/lta/2021/1514
+  - https://www.retsinformation.dk/eli/lta/2026/842
+  - https://www.retsinformation.dk/eli/lta/2023/4
   sikkerhed: verificeret
   domaener:
   - klage-tilsyn-praksis
@@ -149748,16 +149887,19 @@ edges:
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: bek-byggesagsgebyr
-  beskrivelse: Gebyrbekendtgørelsen efter byggeloven (slutning). Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument,
-    pr. 20/12/2026.
+  beskrivelse: Gebyrbekendtgørelsen efter byggeloven hører under Børne-, Ældre- og Boligministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1164
   - https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf
+  - https://www.retsinformation.dk/eli/lta/2026/514
   sikkerhed: verificeret
   domaener:
   - byggeri
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - type: ressortansvar
@@ -150615,13 +150757,14 @@ edges:
 - type: ressortansvar
   from: min-erhverv
   to: lov-tilbudsloven
-  beskrivelse: Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026
-    ophæver loven fra 1/7/2027 (§ 4, stk. 3).
+  beskrivelse: Tilbudsloven hører under Erhvervsministeriet. Konkurrence- og Forbrugerstyrelsen har stået for det lovforberedende arbejde med
+    de nye udbudsregler, som afløser loven, og vejleder om dem. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).
   kilder:
   - https://www.lovguiden.dk/folketinget/sager/lovforslag/104642
   - https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf
   - https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf
   - https://www.retsinformation.dk/eli/lta/2026/1290
+  - https://kfst.dk/pressemeddelelser/2026/20261210-folketinget-ophaever-tilbudsloven-og-indfoerer-krav-om-loen-og-arbejdsvilkaar
   sikkerhed: verificeret
   domaener:
   - kritik:klage-praksis-kilder-eu
@@ -152475,11 +152618,14 @@ edges:
   from: min-by-land-og-transport
   to: kommune-alle
   beskrivelse: Statsligt tilsyn med kommunernes fysiske planlægning, primært gennem indsigelse med vetovirkning mod kommuneplan- og lokalplanforslag
-    (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (L 116, vedtaget 20/2/2025, i kraft 1/3/2025), der netop hedder 'Tilpasning
-    af det statslige tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden
-    for udviklingsområderne bort, men indsigelse kan fortsat gøres frivilligt. Efter LOV nr. 203/2025 kan en minister fremsætte indsigelse (§
-    29, stk. 1), og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026
-    § 16), Vejdirektoratet (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Før 3/6/2026 lå beføjelsen hos min-by-land-og-kirke.
+    (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (i kraft 1/3/2025), der netop hedder 'Tilpasning af det statslige
+    tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden for udviklingsområderne
+    bort, men en minister kan fortsat gøre indsigelse mod et lokalplanforslag. Efter LOV nr. 203/2025 skal en minister fremsætte indsigelse mod
+    kommuneplanforslag, der ikke er i overensstemmelse med nationale interesser, medmindre forholdet er af underordnet betydning (§ 29, stk. 1),
+    og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet
+    (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Ved kongelig resolution i juni 2026 blev By-, Land- og Kirkeministeriet nedlagt,
+    og dets forretninger, bortset fra folkekirken og trossamfund uden for folkekirken, blev overført til Transportministeriet, der fik navnet
+    By-, Land- og Transportministeriet.
   gyldig_fra: '2026-06-03'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/203/pdf
@@ -152494,6 +152640,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/169
   - https://www.retsinformation.dk/eli/lta/2025/845
   - https://www.retsinformation.dk/eli/lta/2025/289
+  - https://www.retsinformation.dk/eli/lta/2024/572
   sikkerhed: verificeret
   domaener:
   - plan
@@ -158638,13 +158785,17 @@ edges:
 - type: henviser_til
   from: lov-aktiv-beskaeftigelsesindsats
   to: lov-retssikkerhedsloven-social
-  beskrivelse: '§ 204, stk. 1: kommunens (jobcenterets) afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. retssikkerhedslovens
-    § 59 a.'
+  beskrivelse: '§ 204, stk. 1: kommunens afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. retssikkerhedslovens § 59 a.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/280
+  - https://www.retsinformation.dk/eli/lta/2025/1750
   sikkerhed: verificeret
   domaener:
   - arbejdsmarked
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: henviser_til
   from: lov-sygedagpenge
   to: lov-retssikkerhedsloven-social
@@ -158723,14 +158874,20 @@ edges:
 - type: tilsyn
   from: sty-star
   to: kommune-alle
-  beskrivelse: LOB § 26 a omtaler STAR's tilsynsvirksomhed, herunder med kommunerne; skærpet tilsyn med kommunernes beskæftigelsesindsats (kapitel
-    3 a) fastsættes af ministeren.
+  beskrivelse: STAR følger op på kommunernes beskæftigelsesindsats for at vide, om kommunerne indfrier Folketingets intentioner med gældende love
+    og regler. Efter § 21 i lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. er det Beskæftigelsesministeriet, der overvåger
+    beskæftigelsesindsatsen og følger op på den. Det skærpede tilsyn med kommunerne (lovens kapitel 3 a) er ophævet 1/2/2026.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/254
   - https://star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet
+  - https://www.retsinformation.dk/eli/lta/2025/1750
   sikkerhed: verificeret
   domaener:
   - arbejdsmarked
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: udsteder
   from: sty-star
   to: kilde-star-love-og-regler
@@ -160894,21 +161051,13 @@ edges:
   sikkerhed: verificeret
   domaener: *id034
 - type: implementerer_EU
-  from: lov-effektiv-energianvendelse
-  to: eu-dir-2012-27
-  beskrivelse: Retsinformation fører forskriften blandt dem, der implementerer direktivet.
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2024/1036
-  sikkerhed: verificeret
-  domaener: *id035
-- type: implementerer_EU
   from: lov-elforsyningsloven
   to: eu-dir-1992-43
   beskrivelse: Retsinformation fører forskriften blandt dem, der implementerer direktivet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/544
   sikkerhed: verificeret
-  domaener: *id036
+  domaener: *id035
 - type: implementerer_EU
   from: lov-elforsyningsloven
   to: eu-dir-2023-1791
@@ -160916,7 +161065,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/544
   sikkerhed: verificeret
-  domaener: *id036
+  domaener: *id035
 - type: implementerer_EU
   from: lov-energimaerkningsloven
   to: eu-dir-2005-36
@@ -160924,7 +161073,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1253
   sikkerhed: verificeret
-  domaener: *id037
+  domaener: *id036
 - type: implementerer_EU
   from: lov-energimaerkningsloven
   to: eu-dir-2018-2001
@@ -160932,7 +161081,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1253
   sikkerhed: verificeret
-  domaener: *id037
+  domaener: *id036
 - type: implementerer_EU
   from: lov-energimaerkningsloven
   to: eu-dir-2023-1791
@@ -160940,7 +161089,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1253
   sikkerhed: verificeret
-  domaener: *id037
+  domaener: *id036
 - type: implementerer_EU
   from: lov-energinetloven
   to: eu-dir-1992-43
@@ -160948,7 +161097,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/271
   sikkerhed: verificeret
-  domaener: *id038
+  domaener: *id037
 - type: implementerer_EU
   from: lov-energinetloven
   to: eu-dir-2018-2001
@@ -160956,7 +161105,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/271
   sikkerhed: verificeret
-  domaener: *id038
+  domaener: *id037
 - type: implementerer_EU
   from: lov-havmiljoeloven
   to: eu-dir-1992-43
@@ -160964,7 +161113,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/147
   sikkerhed: verificeret
-  domaener: *id039
+  domaener: *id038
 - type: implementerer_EU
   from: lov-havmiljoeloven
   to: eu-dir-2004-35
@@ -160972,7 +161121,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/147
   sikkerhed: verificeret
-  domaener: *id039
+  domaener: *id038
 - type: implementerer_EU
   from: lov-havmiljoeloven
   to: eu-dir-2009-31
@@ -160980,7 +161129,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/147
   sikkerhed: verificeret
-  domaener: *id039
+  domaener: *id038
 - type: implementerer_EU
   from: lov-havmiljoeloven
   to: eu-dir-2013-30
@@ -160988,7 +161137,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/147
   sikkerhed: verificeret
-  domaener: *id039
+  domaener: *id038
 - type: implementerer_EU
   from: lov-husdyrbrugloven
   to: eu-dir-1992-43
@@ -160996,7 +161145,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id040
+  domaener: *id039
 - type: implementerer_EU
   from: lov-husdyrbrugloven
   to: eu-dir-2004-35
@@ -161004,7 +161153,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id040
+  domaener: *id039
 - type: implementerer_EU
   from: lov-husdyrbrugloven
   to: eu-dir-2010-75
@@ -161012,7 +161161,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id040
+  domaener: *id039
 - type: implementerer_EU
   from: lov-husdyrbrugloven
   to: eu-dir-2011-92
@@ -161020,7 +161169,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id040
+  domaener: *id039
 - type: implementerer_EU
   from: lov-jagtloven
   to: eu-dir-1992-43
@@ -161028,7 +161177,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/639
   sikkerhed: verificeret
-  domaener: *id041
+  domaener: *id040
 - type: implementerer_EU
   from: lov-jagtloven
   to: eu-dir-2004-35
@@ -161036,7 +161185,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/639
   sikkerhed: verificeret
-  domaener: *id041
+  domaener: *id040
 - type: implementerer_EU
   from: lov-kontinentalsokkelloven
   to: eu-dir-1992-43
@@ -161044,7 +161193,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/199
   sikkerhed: verificeret
-  domaener: *id042
+  domaener: *id041
 - type: implementerer_EU
   from: lov-kontinentalsokkelloven
   to: eu-dir-2014-52
@@ -161052,7 +161201,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/199
   sikkerhed: verificeret
-  domaener: *id042
+  domaener: *id041
 - type: implementerer_EU
   from: lov-landinspektoerloven
   to: eu-dir-2005-36
@@ -161060,7 +161209,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2013/680
   sikkerhed: verificeret
-  domaener: *id043
+  domaener: *id042
 - type: implementerer_EU
   from: lov-miljoebeskyttelsesloven
   to: eu-dir-1992-43
@@ -161068,7 +161217,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id044
+  domaener: *id043
 - type: implementerer_EU
   from: lov-miljoebeskyttelsesloven
   to: eu-dir-2004-35
@@ -161076,7 +161225,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id044
+  domaener: *id043
 - type: implementerer_EU
   from: lov-miljoebeskyttelsesloven
   to: eu-dir-2011-92
@@ -161084,7 +161233,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id044
+  domaener: *id043
 - type: hjemmel_for
   from: lov-miljoeoplysningsloven
   to: vejl-miljoeoplysningsloven
@@ -161092,7 +161241,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/980
   sikkerhed: verificeret
-  domaener: *id045
+  domaener: *id044
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161104,7 +161253,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/923
   sikkerhed: verificeret
-  domaener: *id046
+  domaener: *id045
 - type: implementerer_EU
   from: lov-naturbeskyttelsesloven
   to: eu-dir-2004-35
@@ -161112,7 +161261,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/927
   sikkerhed: verificeret
-  domaener: *id047
+  domaener: *id046
 - type: implementerer_EU
   from: lov-oversvoemmelsesloven
   to: eu-dir-1992-43
@@ -161120,7 +161269,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/72
   sikkerhed: verificeret
-  domaener: *id048
+  domaener: *id047
 - type: hjemmel_for
   from: lov-produktloven
   to: bek-faerdselsstyrelsen-opgaver
@@ -161140,7 +161289,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2013-29
@@ -161148,7 +161297,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2014-33
@@ -161156,7 +161305,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2014-34
@@ -161164,7 +161313,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2014-35
@@ -161172,7 +161321,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2014-68
@@ -161180,7 +161329,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-produktloven
   to: eu-dir-2020-2184
@@ -161188,7 +161337,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: implementerer_EU
   from: lov-skovloven
   to: eu-dir-1992-43
@@ -161196,7 +161345,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/690
   sikkerhed: verificeret
-  domaener: *id050
+  domaener: *id049
 - type: implementerer_EU
   from: lov-skovloven
   to: eu-dir-2004-35
@@ -161204,7 +161353,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/690
   sikkerhed: verificeret
-  domaener: *id050
+  domaener: *id049
 - type: implementerer_EU
   from: lov-undergrundsloven
   to: eu-dir-1992-43
@@ -161212,7 +161361,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1461
   sikkerhed: verificeret
-  domaener: *id051
+  domaener: *id050
 - type: implementerer_EU
   from: lov-undergrundsloven
   to: eu-dir-2011-92
@@ -161220,7 +161369,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1461
   sikkerhed: verificeret
-  domaener: *id051
+  domaener: *id050
 - type: implementerer_EU
   from: lov-undergrundsloven
   to: eu-dir-2013-30
@@ -161228,7 +161377,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1461
   sikkerhed: verificeret
-  domaener: *id051
+  domaener: *id050
 - type: implementerer_EU
   from: lov-undergrundsloven
   to: eu-dir-2018-2001
@@ -161236,7 +161385,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1461
   sikkerhed: verificeret
-  domaener: *id051
+  domaener: *id050
 - type: implementerer_EU
   from: lov-vandforsyningsloven
   to: eu-dir-1992-43
@@ -161244,7 +161393,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1149
   sikkerhed: verificeret
-  domaener: *id052
+  domaener: *id051
 - type: implementerer_EU
   from: lov-vandforsyningsloven
   to: eu-dir-2004-35
@@ -161252,7 +161401,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1149
   sikkerhed: verificeret
-  domaener: *id052
+  domaener: *id051
 - type: implementerer_EU
   from: lov-vandplanlaegningsloven
   to: eu-dir-1992-43
@@ -161260,7 +161409,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/126
   sikkerhed: verificeret
-  domaener: *id053
+  domaener: *id052
 - type: implementerer_EU
   from: lov-varmeforsyningsloven
   to: eu-dir-2010-31
@@ -161268,7 +161417,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/465
   sikkerhed: verificeret
-  domaener: *id054
+  domaener: *id053
 - type: implementerer_EU
   from: lov-ve-loven
   to: eu-dir-2005-36
@@ -161276,7 +161425,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1031
   sikkerhed: verificeret
-  domaener: *id055
+  domaener: *id054
 - type: implementerer_EU
   from: lov-ve-loven
   to: eu-dir-2010-31
@@ -161284,7 +161433,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1031
   sikkerhed: verificeret
-  domaener: *id055
+  domaener: *id054
 - type: implementerer_EU
   from: lov-ve-loven
   to: eu-dir-2012-27
@@ -161292,7 +161441,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1031
   sikkerhed: verificeret
-  domaener: *id055
+  domaener: *id054
 - type: hjemmel_for
   from: lov-arbejdsmiljoeloven
   to: vejl-at-bygge-og-anlaeg
@@ -161300,7 +161449,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2025/10211
   sikkerhed: verificeret
-  domaener: *id056
+  domaener: *id055
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161312,7 +161461,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/432
   sikkerhed: verificeret
-  domaener: *id057
+  domaener: *id056
 - type: implementerer_EU
   from: lov-finansiel-virksomhed
   to: eu-dir-2014-65
@@ -161320,7 +161469,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/432
   sikkerhed: verificeret
-  domaener: *id057
+  domaener: *id056
 - type: implementerer_EU
   from: lov-finansiel-virksomhed
   to: eu-dir-2015-849
@@ -161328,7 +161477,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/432
   sikkerhed: verificeret
-  domaener: *id057
+  domaener: *id056
 - type: implementerer_EU
   from: lov-forsikringsvirksomhed
   to: eu-dir-2015-849
@@ -161336,7 +161485,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/461
   sikkerhed: verificeret
-  domaener: *id058
+  domaener: *id057
 - type: hjemmel_for
   from: lov-serviceloven
   to: bek-socialtilsyn
@@ -161344,7 +161493,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/641
   sikkerhed: verificeret
-  domaener: *id059
+  domaener: *id058
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161356,7 +161505,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161368,7 +161517,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161380,7 +161529,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161392,7 +161541,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161452,7 +161601,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1091
   sikkerhed: verificeret
-  domaener: *id061
+  domaener: *id060
 - type: implementerer_EU
   from: lov-fiskeriloven
   to: eu-dir-1992-43
@@ -161460,7 +161609,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/205
   sikkerhed: verificeret
-  domaener: *id062
+  domaener: *id061
 - type: implementerer_EU
   from: lov-fiskeriloven
   to: eu-dir-2004-35
@@ -161468,7 +161617,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/205
   sikkerhed: verificeret
-  domaener: *id062
+  domaener: *id061
 - type: hjemmel_for
   from: lov-dis-loven
   to: bek-soefartsstyrelsen-henlaeggelse
@@ -161476,7 +161625,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161488,7 +161637,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161500,7 +161649,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161512,7 +161661,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161524,7 +161673,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -161536,7 +161685,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-1989-656
@@ -161544,7 +161693,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-1994-33
@@ -161552,7 +161701,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-1998-24
@@ -161560,7 +161709,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-1999-92
@@ -161568,7 +161717,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2000-54
@@ -161576,7 +161725,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2002-44
@@ -161584,7 +161733,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2003-10
@@ -161592,7 +161741,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2004-37
@@ -161600,7 +161749,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2009-104
@@ -161608,7 +161757,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-sikkerhed-til-soes
   to: eu-dir-2009-148
@@ -161616,7 +161765,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
   sikkerhed: verificeret
-  domaener: *id064
+  domaener: *id063
 - type: implementerer_EU
   from: lov-soeloven
   to: eu-dir-2005-36
@@ -161624,7 +161773,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/776
   sikkerhed: verificeret
-  domaener: *id065
+  domaener: *id064
 - type: implementerer_EU
   from: lov-skibes-besaetning
   to: eu-dir-2005-36
@@ -161632,7 +161781,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1001
   sikkerhed: verificeret
-  domaener: *id066
+  domaener: *id065
 - type: ressortansvar
   from: min-erhverv
   to: ombud-forbrugerombudsmanden
@@ -162798,7 +162947,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2015/524
   sikkerhed: verificeret
-  domaener: *id067
+  domaener: *id066
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -162810,7 +162959,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2015/524
   sikkerhed: verificeret
-  domaener: *id068
+  domaener: *id067
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -162822,7 +162971,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/206
   sikkerhed: verificeret
-  domaener: *id069
+  domaener: *id068
 - type: hjemmel_for
   from: lov-ejendomsformidling
   to: bek-bygningssagkyndige-naevn
@@ -162831,7 +162980,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/510
   sikkerhed: sandsynlig
-  domaener: *id070
+  domaener: *id069
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -162846,7 +162995,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/331
   sikkerhed: verificeret
-  domaener: *id071
+  domaener: *id070
 - type: implementerer_EU
   from: lov-beskikkede-bygningssagkyndige
   to: eu-dir-2005-36
@@ -162854,7 +163003,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1532
   sikkerhed: verificeret
-  domaener: *id072
+  domaener: *id071
 - type: implementerer_EU
   from: lov-folkeskoleloven
   to: eu-dir-2005-36
@@ -162862,7 +163011,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/870
   sikkerhed: verificeret
-  domaener: *id073
+  domaener: *id072
 - type: hjemmel_for
   from: lov-foraeldreansvarsloven
   to: bek-adoption
@@ -162870,7 +163019,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/662
   sikkerhed: verificeret
-  domaener: *id074
+  domaener: *id073
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163743,7 +163892,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/432
   sikkerhed: verificeret
-  domaener: *id057
+  domaener: *id056
 - type: implementerer_EU
   from: lov-telesektoren-sikkerhed
   to: eu-dir-2022-2555
@@ -163751,7 +163900,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/435
   sikkerhed: verificeret
-  domaener: *id075
+  domaener: *id074
 - type: hjemmel_for
   from: lov-folkekirkens-oekonomi
   to: bek-provstiudvalgenes-og-budgetudvalgenes-virksomhed
@@ -163759,7 +163908,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/424
   sikkerhed: verificeret
-  domaener: *id076
+  domaener: *id075
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163771,7 +163920,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/676
   sikkerhed: verificeret
-  domaener: *id076
+  domaener: *id075
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163783,7 +163932,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1743
   sikkerhed: verificeret
-  domaener: *id077
+  domaener: *id076
 - type: hjemmel_for
   from: lov-sommerhusloven
   to: bek-campingreglement
@@ -163803,7 +163952,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1007
   sikkerhed: verificeret
-  domaener: *id078
+  domaener: *id077
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163815,7 +163964,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1007
   sikkerhed: verificeret
-  domaener: *id078
+  domaener: *id077
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163839,7 +163988,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: &id079
+  domaener: &id078
   - energi
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
@@ -163852,7 +164001,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163864,7 +164013,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163876,7 +164025,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163888,7 +164037,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163900,7 +164049,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163912,7 +164061,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163924,7 +164073,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163936,7 +164085,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163948,7 +164097,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163960,7 +164109,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163972,7 +164121,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163984,7 +164133,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -163996,7 +164145,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164008,7 +164157,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164020,7 +164169,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164032,7 +164181,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164044,7 +164193,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
 - type: implementerer_EU
   from: bek-godkendelse
   to: eu-dir-2008-98
@@ -164052,7 +164201,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
 - type: implementerer_EU
   from: bek-godkendelse
   to: eu-dir-2009-31
@@ -164060,7 +164209,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
 - type: implementerer_EU
   from: bek-godkendelse
   to: eu-dir-2011-92
@@ -164068,7 +164217,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
 - type: implementerer_EU
   from: bek-godkendelse
   to: eu-dir-2012-18
@@ -164076,7 +164225,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1027
   sikkerhed: verificeret
-  domaener: *id080
+  domaener: *id079
 - type: hjemmel_for
   from: lov-vandloebsloven
   to: bek-habitat
@@ -164084,7 +164233,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164096,7 +164245,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164108,7 +164257,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164120,7 +164269,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164132,7 +164281,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164144,7 +164293,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164156,7 +164305,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164168,7 +164317,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id081
+  domaener: *id080
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164192,7 +164341,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1536
   sikkerhed: verificeret
-  domaener: *id082
+  domaener: *id081
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164204,7 +164353,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1536
   sikkerhed: verificeret
-  domaener: *id082
+  domaener: *id081
 - type: hjemmel_for
   from: lov-produktloven
   to: bek-personlige-vaernemidler-indretning
@@ -164214,7 +164363,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/488
   - https://www.retsinformation.dk/eli/lta/2018/210
   sikkerhed: verificeret
-  domaener: *id083
+  domaener: *id082
 - type: hjemmel_for
   from: lov-andelsboligloven
   to: bek-sbst-opgaver
@@ -164246,7 +164395,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1446
   sikkerhed: verificeret
-  domaener: *id084
+  domaener: *id083
 - type: implementerer_EU
   from: bek-spildevand
   to: eu-dir-2018-2001
@@ -164254,7 +164403,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1446
   sikkerhed: verificeret
-  domaener: *id084
+  domaener: *id083
 - type: hjemmel_for
   from: lov-vejloven
   to: bek-vd-opgaver
@@ -164286,7 +164435,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1286
   sikkerhed: verificeret
-  domaener: *id085
+  domaener: *id084
 - type: implementerer_EU
   from: lov-gasforsyningsloven
   to: eu-dir-2023-1791
@@ -164294,7 +164443,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1286
   sikkerhed: verificeret
-  domaener: *id085
+  domaener: *id084
 - type: implementerer_EU
   from: lov-jordforureningsloven
   to: eu-dir-1992-43
@@ -164302,7 +164451,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/964
   sikkerhed: verificeret
-  domaener: *id086
+  domaener: *id085
 - type: implementerer_EU
   from: lov-jordforureningsloven
   to: eu-dir-2004-35
@@ -164310,7 +164459,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/964
   sikkerhed: verificeret
-  domaener: *id086
+  domaener: *id085
 - type: implementerer_EU
   from: lov-jordforureningsloven
   to: eu-dir-2010-75
@@ -164318,7 +164467,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/964
   sikkerhed: verificeret
-  domaener: *id086
+  domaener: *id085
 - type: hjemmel_for
   from: lov-lejeloven
   to: vejl-satsvejledning-leje-almen
@@ -164338,7 +164487,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/145
   sikkerhed: verificeret
-  domaener: *id087
+  domaener: *id086
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164350,7 +164499,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/794
   sikkerhed: verificeret
-  domaener: *id088
+  domaener: *id087
 - type: implementerer_EU
   from: lov-offshoresikkerhedsloven
   to: eu-dir-2003-88
@@ -164358,7 +164507,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/794
   sikkerhed: verificeret
-  domaener: *id088
+  domaener: *id087
 - type: implementerer_EU
   from: lov-offshoresikkerhedsloven
   to: eu-dir-2005-36
@@ -164366,7 +164515,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/794
   sikkerhed: verificeret
-  domaener: *id088
+  domaener: *id087
 - type: implementerer_EU
   from: lov-offshoresikkerhedsloven
   to: eu-dir-2006-42
@@ -164374,7 +164523,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/794
   sikkerhed: verificeret
-  domaener: *id088
+  domaener: *id087
 - type: implementerer_EU
   from: lov-raastofloven
   to: eu-dir-1992-43
@@ -164382,7 +164531,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1230
   sikkerhed: verificeret
-  domaener: *id089
+  domaener: *id088
 - type: implementerer_EU
   from: lov-raastofloven
   to: eu-dir-2004-35
@@ -164390,7 +164539,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1230
   sikkerhed: verificeret
-  domaener: *id089
+  domaener: *id088
 - type: hjemmel_for
   from: lov-retsplejeloven
   to: bek-advokatnaevnets-virksomhed
@@ -164398,7 +164547,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1330
   sikkerhed: verificeret
-  domaener: *id090
+  domaener: *id089
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164410,7 +164559,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1217
   sikkerhed: verificeret
-  domaener: *id091
+  domaener: *id090
 - type: implementerer_EU
   from: lov-vandloebsloven
   to: eu-dir-2004-35
@@ -164418,7 +164567,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1217
   sikkerhed: verificeret
-  domaener: *id091
+  domaener: *id090
 - type: implementerer_EU
   from: lov-vejloven
   to: eu-dir-2011-92
@@ -164426,7 +164575,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/435
   sikkerhed: verificeret
-  domaener: *id092
+  domaener: *id091
 - type: hjemmel_for
   from: lov-ansaettelse-i-stillinger-i-folkekirken
   to: bek-klageadgang-ansaettelse-praester-provster
@@ -164434,7 +164583,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/676
   sikkerhed: verificeret
-  domaener: *id093
+  domaener: *id092
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -164446,7 +164595,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/735
   sikkerhed: verificeret
-  domaener: *id094
+  domaener: *id093
 - type: hjemmel_for
   from: bek-sbst-opgaver
   to: bek-almen-udlejning
@@ -164454,7 +164603,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/977
   sikkerhed: verificeret
-  domaener: *id095
+  domaener: *id094
 - type: hjemmel_for
   from: bek-sbst-opgaver
   to: bek-byggesagsgebyr
@@ -164462,7 +164611,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1455
   sikkerhed: verificeret
-  domaener: *id096
+  domaener: *id095
 - type: hjemmel_for
   from: bek-sbst-opgaver
   to: bek-friplejeboliger-etablering
@@ -164470,7 +164619,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/611
   sikkerhed: verificeret
-  domaener: *id097
+  domaener: *id096
 - type: hjemmel_for
   from: bek-sbst-opgaver
   to: bek-sideaktiviteter-almene
@@ -164478,7 +164627,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/953
   sikkerhed: verificeret
-  domaener: *id098
+  domaener: *id097
 - type: hjemmel_for
   from: bek-faerdselsstyrelsen-opgaver
   to: bek-farligt-gods-vejtransport
@@ -164486,7 +164635,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/915
   sikkerhed: verificeret
-  domaener: *id099
+  domaener: *id098
 - type: klageinstans
   from: naevn-energiklagenaevnet
   to: sty-arbejdstilsynet
@@ -165126,11 +165275,18 @@ edges:
 - type: hjemmel_for
   from: bek-ens-opgaver
   to: bek-affaldsvarmeprisloft
-  beskrivelse: Forskriftens præambel nævner § 5, stk. 1 som hjemmel.
+  beskrivelse: Indledningen til BEK nr. 1479 af 02/12/2025 nævner § 5, stk. 1, i BEK nr. 840 af 25/06/2025 om Energistyrelsens opgaver og beføjelser,
+    som BEK nr. 244 af 03/02/2026 har afløst.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1131
+  - https://www.retsinformation.dk/eli/lta/2025/1479
+  - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id100
+  domaener: *id099
+  proveniens:
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
 - type: hjemmel_for
   from: bek-ens-opgaver
   to: bek-energisyn
@@ -165140,7 +165296,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2025/1138
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id101
+  domaener: *id100
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: lov-340-2025-arbejdsmiljoe-boeder
@@ -167130,7 +167286,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/977
   sikkerhed: verificeret
-  domaener: *id102
+  domaener: *id101
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167143,7 +167299,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/1439
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id079
+  domaener: *id078
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167155,7 +167311,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1098
   sikkerhed: verificeret
-  domaener: *id103
+  domaener: *id102
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167167,7 +167323,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1669
   sikkerhed: verificeret
-  domaener: *id104
+  domaener: *id103
 - type: implementerer_EU
   from: bek-miljoemaal
   to: eu-dir-2008-105
@@ -167175,7 +167331,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1668
   sikkerhed: verificeret
-  domaener: *id105
+  domaener: *id104
 - type: hjemmel_for
   from: lov-vaabenloven
   to: bek-risiko
@@ -167195,7 +167351,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/1433
   sikkerhed: verificeret
-  domaener: *id106
+  domaener: *id105
 - type: hjemmel_for
   from: lov-almenboligloven
   to: vejl-almen-udlejning
@@ -167203,7 +167359,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/207
   sikkerhed: verificeret
-  domaener: *id102
+  domaener: *id101
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167215,7 +167371,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/207
   sikkerhed: verificeret
-  domaener: *id107
+  domaener: *id106
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167227,7 +167383,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/544
   sikkerhed: verificeret
-  domaener: *id108
+  domaener: *id107
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167239,7 +167395,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/147
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167251,7 +167407,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/123
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167263,7 +167419,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167275,7 +167431,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/639
   sikkerhed: verificeret
-  domaener: *id110
+  domaener: *id109
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167287,7 +167443,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/639
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167299,7 +167455,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/639
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167311,7 +167467,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/964
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167323,7 +167479,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1200
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167335,7 +167491,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/245
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167347,7 +167503,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/114
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167359,7 +167515,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167371,7 +167527,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/692
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167383,7 +167539,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/923
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167395,7 +167551,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/4
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167407,7 +167563,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/4
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167419,7 +167575,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/685
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167431,7 +167587,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/927
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167443,7 +167599,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/927
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167455,7 +167611,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/72
   sikkerhed: verificeret
-  domaener: *id111
+  domaener: *id110
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167467,7 +167623,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1230
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167479,7 +167635,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/690
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167491,7 +167647,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1461
   sikkerhed: verificeret
-  domaener: *id108
+  domaener: *id107
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167503,7 +167659,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1149
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167515,7 +167671,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1217
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167527,7 +167683,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/126
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167539,7 +167695,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2020/9925
   sikkerhed: verificeret
-  domaener: *id103
+  domaener: *id102
 - type: hjemmel_for
   from: lov-fiskeriloven
   to: bek-delegation-miljoestyrelsen
@@ -167547,7 +167703,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/205
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167559,7 +167715,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167572,7 +167728,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2011/20
   sikkerhed: sandsynlig
-  domaener: *id070
+  domaener: *id069
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -167587,7 +167743,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/662
   sikkerhed: verificeret
-  domaener: *id112
+  domaener: *id111
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167600,7 +167756,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1273
   sikkerhed: sandsynlig
-  domaener: *id113
+  domaener: *id112
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -167615,7 +167771,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2009/1230
   sikkerhed: verificeret
-  domaener: *id114
+  domaener: *id113
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -167627,7 +167783,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2018/1415
   sikkerhed: verificeret
-  domaener: *id115
+  domaener: *id114
 - type: implementerer_EU
   from: lov-ecodesignproduktloven
   to: eu-dir-2009-125
@@ -167635,7 +167791,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/431
   sikkerhed: verificeret
-  domaener: *id116
+  domaener: *id115
 - type: implementerer_EU
   from: bek-betaling-ankenaevnet-energi
   to: eu-dir-2019-944
@@ -167643,7 +167799,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/278
   sikkerhed: verificeret
-  domaener: *id117
+  domaener: *id116
 - type: implementerer_EU
   from: bek-ve-tilladelsesproces
   to: eu-dir-2018-2001
@@ -167651,7 +167807,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/487
   sikkerhed: verificeret
-  domaener: *id108
+  domaener: *id107
 - type: implementerer_EU
   from: lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad
   to: eu-dir-1989-391
@@ -167659,7 +167815,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/389
   sikkerhed: verificeret
-  domaener: *id118
+  domaener: *id117
 - type: implementerer_EU
   from: bek-vagtvirksomhed
   to: eu-dir-2005-36
@@ -167667,7 +167823,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/1408
   sikkerhed: verificeret
-  domaener: *id119
+  domaener: *id118
 - type: hjemmel_for
   from: lov-beskikkede-bygningssagkyndige
   to: bek-tilstandsrapporter
@@ -167675,7 +167831,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/1587
   sikkerhed: verificeret
-  domaener: *id113
+  domaener: *id112
 - type: udsteder
   from: min-beskaeftigelse-og-ligestilling
   to: bek-skiftende-arbejdssteder
@@ -175648,7 +175804,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/336
   sikkerhed: verificeret
-  domaener: *id120
+  domaener: *id119
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175660,7 +175816,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/568
   sikkerhed: verificeret
-  domaener: *id121
+  domaener: *id120
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175681,7 +175837,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1669
   sikkerhed: verificeret
-  domaener: *id122
+  domaener: *id121
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175706,7 +175862,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2014/433
   - https://www.retsinformation.dk/eli/lta/2021/1277
   sikkerhed: verificeret
-  domaener: *id123
+  domaener: *id122
 - type: hjemmel_for
   from: lov-forvaltningsloven
   to: vejl-forvaltningsloven
@@ -175714,7 +175870,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/433
   sikkerhed: verificeret
-  domaener: *id124
+  domaener: *id123
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175726,7 +175882,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/4
   sikkerhed: verificeret
-  domaener: *id125
+  domaener: *id124
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175738,7 +175894,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2024/9094
   sikkerhed: verificeret
-  domaener: *id125
+  domaener: *id124
 - type: hjemmel_for
   from: lov-havneloven
   to: bek-trafikstyrelsen-opgaver
@@ -175746,7 +175902,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175758,7 +175914,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/261
   sikkerhed: verificeret
-  domaener: *id063
+  domaener: *id062
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175770,7 +175926,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/381
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175782,7 +175938,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/870
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175794,7 +175950,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/700
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175806,7 +175962,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/624
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175818,7 +175974,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/366
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175830,7 +175986,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/424
   sikkerhed: verificeret
-  domaener: *id127
+  domaener: *id126
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175842,7 +175998,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/424
   sikkerhed: verificeret
-  domaener: *id128
+  domaener: *id127
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175854,7 +176010,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/330
   sikkerhed: verificeret
-  domaener: *id127
+  domaener: *id126
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175866,7 +176022,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/676
   sikkerhed: verificeret
-  domaener: *id128
+  domaener: *id127
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175878,7 +176034,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1514
   sikkerhed: verificeret
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175891,7 +176047,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1514
   sikkerhed: sandsynlig
-  domaener: *id109
+  domaener: *id108
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -175906,7 +176062,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1670
   sikkerhed: verificeret
-  domaener: *id129
+  domaener: *id128
 - type: implementerer_EU
   from: bek-beskikkelse-landinspektoer
   to: eu-dir-2005-36
@@ -175914,7 +176070,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/63
   sikkerhed: verificeret
-  domaener: *id130
+  domaener: *id129
 - type: hjemmel_for
   from: lov-vurdering-af-udenlandske-uddannelseskvalifikationer
   to: bek-delegation-uddannelses-og-forskningsstyrelsen
@@ -175922,7 +176078,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175934,7 +176090,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175946,7 +176102,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175958,7 +176114,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175970,7 +176126,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175982,7 +176138,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -175994,7 +176150,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -176006,7 +176162,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   sikkerhed: verificeret
-  domaener: *id131
+  domaener: *id130
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -176018,7 +176174,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/152
   sikkerhed: verificeret
-  domaener: *id132
+  domaener: *id131
 - type: hjemmel_for
   from: lov-arbejdsmarkedsuddannelser
   to: bek-afskaering-klageadgang-stuk-stil
@@ -176026,7 +176182,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/970
   sikkerhed: verificeret
-  domaener: *id126
+  domaener: *id125
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181049,7 +181205,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/244
   sikkerhed: verificeret
-  domaener: *id133
+  domaener: *id132
 - type: implementerer_EU
   from: bek-indsatsprogrammer
   to: eu-dir-2006-118
@@ -181057,7 +181213,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1669
   sikkerhed: verificeret
-  domaener: *id104
+  domaener: *id103
 - type: implementerer_EU
   from: bek-spildevand
   to: eu-dir-2006-118
@@ -181065,7 +181221,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1446
   sikkerhed: verificeret
-  domaener: *id084
+  domaener: *id083
 - type: hjemmel_for
   from: lov-husdyrbrugloven
   to: bek-landbrugsstyrelsens-opgaver-og-befoejelser
@@ -181073,7 +181229,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1065
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181085,7 +181241,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/199
   sikkerhed: verificeret
-  domaener: *id135
+  domaener: *id134
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181097,7 +181253,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/114
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181109,7 +181265,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/420
   sikkerhed: verificeret
-  domaener: *id136
+  domaener: *id135
 - type: hjemmel_for
   from: lov-miljoebeskyttelsesloven
   to: vejl-stoej-jernbaner
@@ -181117,7 +181273,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id137
+  domaener: *id136
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181129,7 +181285,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id138
+  domaener: *id137
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181141,7 +181297,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/842
   sikkerhed: verificeret
-  domaener: *id139
+  domaener: *id138
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181153,7 +181309,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/572
   sikkerhed: verificeret
-  domaener: *id137
+  domaener: *id136
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181165,7 +181321,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/22
   sikkerhed: verificeret
-  domaener: *id049
+  domaener: *id048
 - type: hjemmel_for
   from: lov-inddrivelsesloven
   to: bek-skatteankestyrelsen
@@ -181173,7 +181329,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/2372
   sikkerhed: verificeret
-  domaener: *id140
+  domaener: *id139
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181185,7 +181341,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/896
   sikkerhed: verificeret
-  domaener: *id141
+  domaener: *id140
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181197,7 +181353,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/896
   sikkerhed: verificeret
-  domaener: *id142
+  domaener: *id141
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181209,7 +181365,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/808
   sikkerhed: verificeret
-  domaener: *id143
+  domaener: *id142
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181221,7 +181377,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
   sikkerhed: verificeret
-  domaener: *id060
+  domaener: *id059
 - type: hjemmel_for
   from: lov-foedevareloven
   to: bek-landbrugsstyrelsens-opgaver-og-befoejelser
@@ -181229,7 +181385,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/32
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181241,7 +181397,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/116
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181254,7 +181410,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/289
   sikkerhed: sandsynlig
-  domaener: *id144
+  domaener: *id143
 - type: hjemmel_for
   from: lov-retshaandhaevelsesloven
   to: vejl-personoplysninger-rocker-bandeindsats
@@ -181262,7 +181418,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/410
   sikkerhed: verificeret
-  domaener: *id144
+  domaener: *id143
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181274,7 +181430,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/766
   sikkerhed: verificeret
-  domaener: *id145
+  domaener: *id144
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181286,7 +181442,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/766
   sikkerhed: verificeret
-  domaener: *id146
+  domaener: *id145
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181298,7 +181454,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/766
   sikkerhed: verificeret
-  domaener: *id147
+  domaener: *id146
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181310,7 +181466,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/662
   sikkerhed: verificeret
-  domaener: *id145
+  domaener: *id144
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181322,7 +181478,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/662
   sikkerhed: verificeret
-  domaener: *id147
+  domaener: *id146
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181334,7 +181490,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/663
   sikkerhed: verificeret
-  domaener: *id148
+  domaener: *id147
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181346,7 +181502,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/663
   sikkerhed: verificeret
-  domaener: *id149
+  domaener: *id148
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181358,7 +181514,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/663
   sikkerhed: verificeret
-  domaener: *id150
+  domaener: *id149
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181370,7 +181526,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/772
   sikkerhed: verificeret
-  domaener: *id151
+  domaener: *id150
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181382,7 +181538,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/772
   sikkerhed: verificeret
-  domaener: *id152
+  domaener: *id151
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181394,7 +181550,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/669
   sikkerhed: verificeret
-  domaener: *id153
+  domaener: *id152
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181406,7 +181562,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/669
   sikkerhed: verificeret
-  domaener: *id154
+  domaener: *id153
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181418,7 +181574,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/669
   sikkerhed: verificeret
-  domaener: *id155
+  domaener: *id154
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181430,7 +181586,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/773
   sikkerhed: verificeret
-  domaener: *id149
+  domaener: *id148
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181442,7 +181598,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1074
   sikkerhed: verificeret
-  domaener: *id156
+  domaener: *id155
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181454,7 +181610,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/681
   sikkerhed: verificeret
-  domaener: *id157
+  domaener: *id156
 - type: implementerer_EU
   from: lov-radiofrekvenser
   to: eu-dir-2018-1972
@@ -181462,7 +181618,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/119
   sikkerhed: verificeret
-  domaener: *id158
+  domaener: *id157
 - type: implementerer_EU
   from: lov-telesektoren-sikkerhed
   to: eu-dir-2018-1972
@@ -181470,7 +181626,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/435
   sikkerhed: verificeret
-  domaener: *id075
+  domaener: *id074
 - type: hjemmel_for
   from: lov-forbrugerbeskyttelse-fast-ejendom
   to: bek-sikkerhedsstyrelsen-henlaeggelse
@@ -181478,7 +181634,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2015/1123
   sikkerhed: verificeret
-  domaener: *id159
+  domaener: *id158
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181490,7 +181646,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1519
   sikkerhed: verificeret
-  domaener: *id160
+  domaener: *id159
 - type: hjemmel_for
   from: lov-brugsmodelloven
   to: bek-pvs-haandhaevelse
@@ -181498,7 +181654,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1578
   sikkerhed: verificeret
-  domaener: *id161
+  domaener: *id160
 - type: hjemmel_for
   from: lov-komiteloven
   to: bek-tilbagemelding-helbredsmaessige-fund-forskning
@@ -181506,7 +181662,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1268
   sikkerhed: verificeret
-  domaener: *id162
+  domaener: *id161
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181518,7 +181674,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1051
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181530,7 +181686,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/1853
   sikkerhed: verificeret
-  domaener: *id162
+  domaener: *id161
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181543,7 +181699,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/471
   sikkerhed: sandsynlig
-  domaener: *id143
+  domaener: *id142
 - type: hjemmel_for
   from: bek-fjernkoelingsprojekter
   to: vejl-koelebekendtgoerelsen
@@ -181551,7 +181707,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1090
   sikkerhed: verificeret
-  domaener: *id163
+  domaener: *id162
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181563,7 +181719,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/631
   sikkerhed: verificeret
-  domaener: *id164
+  domaener: *id163
 - type: hjemmel_for
   from: lov-plantesundhedsloven
   to: bek-landbrugsstyrelsens-opgaver-og-befoejelser
@@ -181572,7 +181728,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/1273
   sikkerhed: sandsynlig
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -181587,7 +181743,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/1273
   sikkerhed: verificeret
-  domaener: *id134
+  domaener: *id133
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -181599,7 +181755,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2026/10056
   sikkerhed: verificeret
-  domaener: *id163
+  domaener: *id162
 - type: implementerer_EU
   from: vejl-kystbeskyttelse-fravigelse
   to: eu-dir-1992-43
@@ -181607,7 +181763,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2021/10023
   sikkerhed: verificeret
-  domaener: *id165
+  domaener: *id164
 - type: hjemmel_for
   from: lov-beskikkede-bygningssagkyndige
   to: bek-sikkerhedsstyrelsen-henlaeggelse
@@ -181615,7 +181771,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1310
   sikkerhed: verificeret
-  domaener: *id159
+  domaener: *id158
 - type: hjemmel_for
   from: bek-ens-opgaver
   to: bek-gas-certificering-tredjelande
@@ -181623,7 +181779,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/631
   sikkerhed: verificeret
-  domaener: *id164
+  domaener: *id163
 - type: hjemmel_for
   from: bek-ens-opgaver
   to: bek-gasforordningen-supplerende
@@ -181631,7 +181787,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/632
   sikkerhed: verificeret
-  domaener: *id166
+  domaener: *id165
 - type: hjemmel_for
   from: bek-ens-opgaver
   to: bek-gas-intern-overvaagning
@@ -181639,7 +181795,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/633
   sikkerhed: verificeret
-  domaener: *id167
+  domaener: *id166
 - type: hjemmel_for
   from: bek-soefartsstyrelsen-henlaeggelse
   to: bek-fritidsfartoejer-sejladssikkerhed
@@ -181647,7 +181803,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/765
   sikkerhed: verificeret
-  domaener: *id168
+  domaener: *id167
 - type: hjemmel_for
   from: bek-soefartsstyrelsen-henlaeggelse
   to: bek-fritidsfartoejer-personlige-fartoejer
@@ -181655,7 +181811,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1548
   sikkerhed: verificeret
-  domaener: *id169
+  domaener: *id168
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: bek-bbr-finansiering-kombit
@@ -182044,6 +182200,44 @@ edges:
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
+- type: implementerer_EU
+  from: bek-maskiner
+  to: eu-dec-2012-32
+  beskrivelse: 'Titelfodnoten, som affattet ved BEK nr. 494 af 28/05/2026: bekendtgørelsen gennemfører Kommissionens afgørelse 2012/32/EU om forbud
+    mod skæreudstyr af slagletypen til bærbare håndholdte buskryddere.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/494
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: klageinstans
+  from: min-by-land-og-transport
+  to: sty-trafikstyrelsen
+  beskrivelse: Visse af Trafikstyrelsens afgørelser på jernbaneområdet, bl.a. om helbredsmæssige og faglige kvalifikationer, kan påklages til
+    ministeren inden 4 uger (BEK 169/2026 § 20, stk. 2-5).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/169
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: ressortansvar
+  from: min-erhverv
+  to: bek-trykbaerende-udstyr
+  beskrivelse: Retsinformation fører bekendtgørelsen under Erhvervsministeriet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2015/190
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: udsteder
+  from: sty-energistyrelsen
+  to: bek-affaldsvarmeprisloft
+  beskrivelse: Energistyrelsen udsteder bekendtgørelsen efter delegation (BEK 1479/2025, indledningen).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1479
+  sikkerhed: verificeret
+  domaener:
+  - energi
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
@@ -184393,11 +184587,11 @@ huller:
 - emne: Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald
   type: ikke-fundet
   beskrivelse: 'Affaldsaktører: BEK 1743/2024 er gældende og udstedt af Klima-, Energi- og Forsyningsministeriet. Import og eksport: BEK 1365/2024,
-    udstedt af Miljøstyrelsen, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder
-    i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024 (pr. 23/12/2026).
-    Ikke afklaret: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær økonomi overflyttes.
-    Det er heller ikke afklaret, om Energistyrelsen eller ministeriet skal stå som udsteder af affaldsbekendtgørelsen (BEK 810/2026); at det er
-    styrelsen, er kun sandsynligt.'
+    udstedt af Miljø- og Ligestillingsministeriet, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed
+    (§ 3), træder i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024
+    (pr. 23/12/2026). Ikke afklaret: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær
+    økonomi overflyttes. Det er heller ikke afklaret, om Energistyrelsen eller ministeriet skal stå som udsteder af affaldsbekendtgørelsen (BEK
+    810/2026); at det er styrelsen, er kun sandsynligt.'
   noder:
   - bek-affaldsaktoer
   - sty-energistyrelsen
@@ -184412,6 +184606,7 @@ huller:
   - https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet
   - https://www.retsinformation.dk/eli/lta/2026/810
   - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2024/1365
   domaener:
   - miljoe
   - kommunalt
@@ -184423,6 +184618,9 @@ huller:
     felter:
     - beskrivelse
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - emne: Arbejdsmiljø- og produktdirektiver, der ikke er med i registeret
@@ -188019,7 +188217,7 @@ huller:
   - https://www.retsinformation.dk/eli/lta/2021/1094
   - https://www.retsinformation.dk/eli/lta/2026/494
   - https://www.retsinformation.dk/eli/lta/2023/709
-  domaener: *id170
+  domaener: *id169
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -188898,9 +189096,9 @@ huller:
   type: andet
   beskrivelse: 'BEK 1182/2026 træder i kraft 1. januar 2027 og ophæver BEK 169/2026; ajourføringen kan først ske da. Navn, hjemmel, kilder til
     relationerne og paragrafnumre skal rettes på bek-trafikstyrelsen-opgaver, sty-trafikstyrelsen og kilde-trafikstyrelsen-bl-bj. Nye numre: RID
-    § 18, BJ § 19, BL § 20; klage § 21 (jernbane), § 22 (Cityring, ny), § 23 (luftfart), § 24 (færdsel), § 25 (trafikselskaber), § 26 (post),
-    § 27 (havne), § 28 (Metroselskabet og By & Havn) og § 29 (veje). § 1 siger By-, Land- og Transportministeriet. I dag gælder BEK 169/2026 med
-    RID § 17, BJ § 18 og BL § 19.'
+    § 18, BJ § 19, BL § 20; klage § 21 (jernbane), § 22 (Cityring, i dag § 21), § 23 (luftfart), § 24 (færdsel), § 25 (trafikselskaber), § 26
+    (post), § 27 (havne), § 28 (Metroselskabet og By & Havn) og § 29 (veje). § 1 siger By-, Land- og Transportministeriet. I dag gælder BEK 169/2026
+    med RID § 17, BJ § 18 og BL § 19.'
   noder:
   - bek-trafikstyrelsen-opgaver
   - sty-trafikstyrelsen
@@ -188914,6 +189112,9 @@ huller:
   - Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - emne: Landsbyggefondens gældende renoveringsregulativ
@@ -191833,8 +192034,9 @@ huller:
     bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027.
     bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter
     (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som
-    gældende version, og det er en anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder
-    og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.'
+    gældende version, og det er en anden lov. bek-trykbaerende-udstyr: Retsinformation fører BEK 190/2015 som gældende (pr. 20/12/2026), og en
+    afløser er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser,
+    som ikke er de samme dokumenter.'
   noder:
   - bek-asbest
   - bek-bygherrens-pligter
@@ -191872,6 +192074,9 @@ huller:
     - emne
     - beskrivelse
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
 - emne: Ressort for ældreministerens tilskud efter BEK 163/2026

@@ -1,0 +1,401 @@
+[
+ {
+  "id": "bek-asbest",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1328 af 19. november 2025 om asbest i arbejdsmiljøet ophæves.",
+  "grund": "Citatet står ordret i BEK 1002/2026 § 44. BEK 1328/2025 § 44: 'Bekendtgørelsen træder i kraft den 21. december 2025', så den gælder i dag og til og med 31/12/2026."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Hele bekendtgørelsens ikrafttræden; § 44 har ingen senere frister for enkelte bestemmelser."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "Nedrivning må kun udføres af virksomheder, der er autoriseret af Erhvervsstyrelsen hertil",
+  "grund": "Hjemmel, j.nr., dato og § 6 (autorisation, undtagelse i stk. 2) stemmer med siden; A2 har intet citat for § 6-udsagnet, men det står der. Mangler: tidligere_navne får ingen post for BEK 1328/2025, selv om noden fører afløste bekendtgørelser dér (744/2024); krydsref_moenstre og note er heller ikke med i skiftet."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-asbest",
+  "dom": "holder",
+  "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3 og 4, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse",
+  "grund": "Indledningen ordret. Sammenholdt med BEK 1328/2025: § 17, stk. 4, er kommet til og § 41, nr. 1, er udgået; øvrige bestemmelser er ens."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "kant bek-asbest|implementerer_EU|eu-dir-2009-148",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 2009/148/EF af 30. november 2009 om beskyttelse af arbejdstagere mod farerne ved under arbejde at være udsat for asbest",
+  "grund": "Står i titelfodnoten i BEK 1002/2026."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "kant bek-asbest|implementerer_EU|eu-dir-2023-2668",
+  "dom": "holder",
+  "citat": "som senest ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2023/2668 af 22. november 2023 om ændring af direktiv 2009/148/EF",
+  "grund": "Står i titelfodnoten i BEK 1002/2026."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "kant sty-arbejdstilsynet|udsteder|bek-asbest",
+  "dom": "holder",
+  "citat": "Arbejdstilsynet, j.nr. 2026-6917 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet",
+  "grund": "Ordret, men strengen er tre metadatafelter (JournalNumber, Ministry, AdministrativeAuthority) i træk, ikke en sætning i teksten. Den viser Arbejdstilsynet som myndighed."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "aabne[0] klagevej",
+  "dom": "holder",
+  "citat": "§ 42. Afgørelser truffet af Arbejdstilsynet efter denne bekendtgørelse kan påklages efter arbejdsmiljølovens § 81.",
+  "grund": "Samme ordlyd i § 42 i BEK 1328/2025."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "aabne[1] REACH-sætning",
+  "dom": "holder",
+  "citat": "I bekendtgørelsen er medtaget visse bestemmelser fra Europa-Parlamentets og Rådets forordning (EF) nr. 1907/2006",
+  "grund": "Sætningen findes i BEK 1328/2025 og ikke i BEK 1002/2026."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "aabne[2] arbejdsnoter",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Sammenholdt med registerets node: beskrivelserne er som gengivet. Noten slutter dog selv med, at opslaget 12/11/2026 viste BEK 1328/2025 som gældende, så 'status efter 22/6/2026 er ikke set' er allerede modsagt i samme felt."
+ },
+ {
+  "id": "bek-asbest",
+  "punkt": "aabne[3] i_kraft_til",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Forklaring af feltet, ikke et retligt udsagn."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "§ 26. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 117 af 5. februar 2013 om bygherrens pligter ophæves.",
+  "grund": "BEK 117/2013 § 26: i kraft 15/2/2013. BEK 1849/2023 ændrer kun § 11, nr. 9, og trådte i kraft 1/2/2024 (A2 har intet citat for ændringen; læst på siden). Gælder i dag."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "§ 26. Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Hele bekendtgørelsens ikrafttræden."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "I medfør af § 37, stk. 2, 3 og 5, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026",
+  "grund": "Hjemmel, j.nr., dato og direktiv stemmer. Mangler: ingen tidligere_navne-post for BEK 117/2013, selv om noden har en for BEK 1416/2008."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "kant vejl-at-bygherrens-pligter|henviser_til|bek-bygherrens-pligter",
+  "dom": "holder",
+  "citat": "Bygherrens pligter er primært reguleret i lov om arbejdsmiljø og bekendtgørelse om bygherrens pligter.",
+  "grund": "Ordret i VEJ 10212/2025; 'nr. 117' forekommer ikke i vejledningen. Citatet er fra den henvisende vejledning, ikke fra BEK 1003/2026; titlen er uændret i den nye."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-bygherrens-pligter",
+  "dom": "holder",
+  "citat": "I medfør af § 37, stk. 2, 3 og 5, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse",
+  "grund": "Sammenholdt med BEK 117/2013: § 37, stk. 6, og § 73, 1. pkt., er udgået, § 81 c, stk. 1 og 2, er kommet til."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "kant bek-bygherrens-pligter|implementerer_EU|eu-dir-1992-57",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 92/57/EØF af 24. juni 1992 om minimumsforskrifter for sikkerhed og sundhed på midlertidige eller mobile byggepladser",
+  "grund": "Står i titelfodnoten i BEK 1003/2026."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "kant sty-arbejdstilsynet|udsteder|bek-bygherrens-pligter",
+  "dom": "holder",
+  "citat": "Arbejdstilsynet, j.nr. 2026-6917 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet",
+  "grund": "Ordret; sammensat af metadatafelter. Viser Arbejdstilsynet som myndighed."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[0] direktivnummer",
+  "dom": "holder",
+  "citat": "31992L0245",
+  "grund": "BEK 1003/2026 har 31992L0245 i metadata, BEK 117/2013 har 31992L0057."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[1] ingen ny AT-vejledning",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Dokumentfortegnelsen har kun retsinfo-2025-10212 med den titel. Fortegnelsen rækker kun til november 2026, så en senere vejledning kan ikke udelukkes."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[2] klagevej",
+  "dom": "holder",
+  "citat": "§ 24. Arbejdstilsynets afgørelser efter bekendtgørelsen kan påklages efter lov om arbejdsmiljø § 81.",
+  "grund": "Samme i § 24 i BEK 117/2013."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[3] overgangsregel",
+  "dom": "holder",
+  "citat": "Stk. 3. Bilag 3, punkt 11 finder ikke anvendelse på resultater af analyser af prøver for asbest, der er rekvireret før den 1. januar 2027.",
+  "grund": "Står i § 26, stk. 3."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[4] note og EU-forbehold",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 92/57/EØF",
+  "grund": "Titelfodnoten bekræfter direktivet."
+ },
+ {
+  "id": "bek-bygherrens-pligter",
+  "punkt": "aabne[5] i_kraft_til",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Forklaring af feltet."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 613 af 29. juni 2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet ophæves.",
+  "grund": "BEK 613/2026 § 5: i kraft 1/7/2026. Ophæves først 1/1/2027. Gælder i dag."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Hele bekendtgørelsens ikrafttræden."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "I medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026",
+  "grund": "Hjemmel, j.nr. og dato stemmer. Mangler: ingen tidligere_navne-post for BEK 613/2026, selv om noden fører de afløste dér."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-graensevaerdier-kemiske-agenser",
+  "dom": "holder",
+  "citat": "I medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse",
+  "grund": "Indledningen er den samme i BEK 613/2026 og 1129/2026."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+  "dom": "holder",
+  "citat": "Rådets direktiv 98/24/EF af 7. april 1998 om beskyttelse af arbejdstagernes sikkerhed og sundhed under arbejdet mod risici i forbindelse med kemiske agenser",
+  "grund": "Citatet står i titelfodnoten ('Bekendtgørelsen indeholder bestemmelser, der gennemfører ...') i BEK 1129/2026."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+  "dom": "holder",
+  "citat": "Europa-Parlamentets og Rådets direktiv 2004/37/EF af 29. april 2004 om beskyttelse af arbejdstagerne mod risici for under arbejdet at være udsat for kræftfremkaldende stoffer eller mutagener",
+  "grund": "Citatet står i titelfodnoten ('Bekendtgørelsen indeholder bestemmelser, der gennemfører ...') i BEK 1129/2026."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-148",
+  "dom": "holder",
+  "citat": "Europa-Parlamentets og Rådets direktiv 2009/148/EF af 30. november 2009 om beskyttelse af arbejdstagere mod farerne ved under arbejdet at være udsat for asbest",
+  "grund": "Citatet står i titelfodnoten ('Bekendtgørelsen indeholder bestemmelser, der gennemfører ...') i BEK 1129/2026."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant sty-arbejdstilsynet|udsteder|bek-graensevaerdier-kemiske-agenser",
+  "dom": "holder",
+  "citat": "Arbejdstilsynet, j.nr. 2026-11269 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet",
+  "grund": "Ordret; sammensat af metadatafelter. Kantens beskrivelse i dag nævner allerede både 613 og 1129."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "kant bek-kemiske-agenser|henviser_til|bek-graensevaerdier-kemiske-agenser",
+  "dom": "holder",
+  "citat": "Stk. 3. Fastsatte grænseværdier skal overholdes, jf. bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet.",
+  "grund": "BEK 581/2026 (i kraft 27/6/2026) indeholder sætningen; ingen afløser af 581 er fundet."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[0] afløser",
+  "dom": "holder",
+  "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "BEK 1129/2026 har samme titel og ophæver 613."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[1] katalog_id",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Noden har intet katalog_id; fortegnelsen har lta-2026-613."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[2] øvrige direktiver",
+  "dom": "holder",
+  "citat": "Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024",
+  "grund": "De nævnte står der, men listen er ikke fuldstændig: titelfodnoten nævner også (EU) 2024/869 (ændrer 98/24 og 2004/37) og (EU) 2023/2668 (ændrer 2009/148); noden har heller ingen relation til dem."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[3] tidligere_navne 291/2024",
+  "dom": "holder",
+  "citat": "",
+  "grund": "lta-2024-1619, lta-2025-1329 og lta-2025-1356 står i fortegnelsen med samme titel. Perioden for 291/2024 er korrekt meldt som ikke efterprøvet."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[4] bilagsværdier",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Melding om, hvad der ikke er gjort."
+ },
+ {
+  "id": "bek-graensevaerdier-kemiske-agenser",
+  "punkt": "aabne[5] i_kraft_til",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Forklaring af feltet."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "BEK 1094/2021 § 33: i kraft 1/7/2021 (enkelte bestemmelser 1/1/2022); 709/2023 i kraft 1/7/2023; 494/2026 i kraft 30/5/2026. Ophæves 20/1/2027, gælder i dag."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "BEK 961/2026 indeholder kun § 1 (ophævelse) og § 2 (ikrafttræden)."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "forkert_i_dag hjemmel.tekst",
+  "dom": "holder",
+  "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse",
+  "grund": "Indledningen efter BEK 494/2026 (i kraft 30/5/2026) er § 37, stk. 3, og LBK 22/2026; registeret har den oprindelige. Den foreslåede tekst 'Produktlovens § 8 ... i lov om produkter og markedsovervågning' nævner loven to gange og bør rettes sprogligt."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "forkert_i_dag kant lov-produktloven|hjemmel_for|bek-maskiner: beskrivelse",
+  "dom": "holder",
+  "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse",
+  "grund": "Samme belæg; beskrivelsen i registeret bygger på den oprindelige indledning."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "forkert_i_dag identifikatorer.lovtidende",
+  "dom": "holder",
+  "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026.",
+  "grund": "494/2026 § 2 giver 30/5/2026."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "forkert_i_dag identifikatorer.andet",
+  "dom": "holder",
+  "citat": "I bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner, som ændret ved bekendtgørelse nr. 709 af 9. juni 2023, foretages følgende ændringer",
+  "grund": "494/2026 ændrer BEK 1094/2021; forbeholdet 'ikke bekræftet på Retsinformation' er forkert i dag."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "skifte (ophævelse 20/1/2027, status, supplering ved BEK 956/2026)",
+  "dom": "holder",
+  "citat": "§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "Dato og status følger af BEK 961/2026; 956/2026 supplerer forordningen fra 20/1/2027. Bemærk: 'gyldig_fra' bruges kun på kanter i registeret, ikke på noder; på en ophævet node læses feltet som 'gælder fra'. Brug det ikke ukritisk ved indsættelsen."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "skifte.identifikatorer.andet: forordning (EU) 2023/1230 anvendes fra 20/1/2027",
+  "dom": "ikke-vist",
+  "citat": "",
+  "grund": "A2 har intet citat for anvendelsesdatoen, og hverken BEK 961/2026 eller 956/2026 siger, at forordningen anvendes fra den dag (956 giver kun sin egen ikrafttræden). Registerets node eu-reg-2023-1230 har datoen fra andre kilder; udsagnet skal have et citat fra en officiel side, før det skrives."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "kant lov-produktloven|hjemmel_for|bek-maskiner",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "Ophævelsen 20/1/2027 står ordret. Bemærk: registeret beholder hjemmel_for og udsteder på mindst én anden ophævet bekendtgørelse (bek-driftsmaessige-forskrifter), og A2 beholder selv udsteder som historisk; at fjerne denne er et valg, ejeren skal tage."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "kant bek-maskiner|implementerer_EU|eu-dir-2006-42",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "Ophævelsen står ordret; samme forbehold om historiske kanter. BEK 956/2026 § 1 nævner, at forordningen ophæver direktivet."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "kant min-erhverv|ressortansvar|bek-maskiner",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "Ophævelsen står ordret; at fjerne ressortkanten er en registerbeslutning, ikke noget teksten siger."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+  "dom": "ikke-vist",
+  "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000020 Erhvervsministeriet Bekendtgørelse om maskiner",
+  "grund": "Forkert dokument som belæg: citatet er fra ændringsbekendtgørelsen 709/2023 og viser kun, hvem der udstedte den. Afgørelsen 'beholdes' er rimelig, og BEK 1094/2021's egen side har det her anførte citat."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "kant bek-ophaevelse-maskiner|henviser_til|bek-maskiner",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "BEK 961/2026 § 1 ophæver netop BEK 1094/2021."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "aabne[0] skiftedag",
+  "dom": "holder",
+  "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027.",
+  "grund": "Skiftet er 20/1/2027, ikke 1/1."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "aabne[1] ejerbeslutning, 956 gentager ikke alt",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230",
+  "grund": "956/2026 er kun en supplering af forordningen."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "aabne[2] bek-maskinforordning-supplerende",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves.",
+  "grund": "Bekræftet: registerets node peger i dag på 956/2026, der først træder i kraft 20/1/2027. BEK 727/2024 § 15: i kraft 1/7/2024 (§ 14 20/10/2026, §§ 3-7 20/1/2027), så den gælder i dag. Bør rettes nu, ikke ved skiftet."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "aabne[3] Erhvervsstyrelsens opgaver",
+  "dom": "holder",
+  "citat": "Stk. 2. Erhvervsstyrelsen udsteder tilladelser i henhold til bilag 1, artikel 21d.",
+  "grund": "Står i § 28 a; registeret har ingen kant mellem bek-maskiner og Erhvervsstyrelsen."
+ },
+ {
+  "id": "bek-maskiner",
+  "punkt": "aabne[4] direktiv 2024/2749",
+  "dom": "holder",
+  "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2024/2749 af 9. oktober 2024",
+  "grund": "Står i den bekendtgørelse, 494/2026 affatter."
+ }
+]
