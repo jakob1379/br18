@@ -568,7 +568,6 @@ nodes:
     kilder:
     - https://retsinformation.dk
     sikkerhed: verificeret
-    kilde_note: Forsiden er set i en søgning.
   adgang:
     vaerdier:
     - ELI
@@ -825,7 +824,7 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Den konsoliderede udskrift på Retsinformation (api/pdf/215128) er markeret som gældende. Værks-ELI'en er ikke set.
+    note: Den konsoliderede PDF-udgave på Retsinformation er markeret som gældende.
     kilder:
     - https://retsinformation.dk/api/pdf/215128
     sikkerhed: verificeret
@@ -1282,7 +1281,7 @@ nodes:
     - https://themis.dk/synopsis/docs/Lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyheder, pressemeddelelser og lovforslagsoversigter opdateres flere gange om måneden; senest set okt. 2026)
+    frekvens: løbende (nyheder, pressemeddelelser og lovforslagsoversigter opdateres flere gange om måneden; de seneste fundne er fra okt. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden; retsakternes versioner findes på Retsinformation)
     kilder:
     - https://bm.dk/nyheder/nyheder/2026/10/lovforslag-om-implementering-af-loengennemsigtighedsdirektiv-fremsaettes
@@ -1662,7 +1661,7 @@ nodes:
     - https://themis.dk/synopsis/docs/Lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (pressemeddelelser og lovforslag i høring flere gange om måneden; senest set sep. 2026)
+    frekvens: løbende (pressemeddelelser og lovforslag i høring flere gange om måneden; de seneste fundne er fra sep. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.justitsministeriet.dk/pressemeddelelse/nyt-lovforslag-justitsminister-nicolai-wammen-vil-stramme-grebet-om-kriminelle-familier-og-bander/
@@ -1736,7 +1735,7 @@ nodes:
     - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: pressemeddelelser og nyheder; seneste set 21. og 18. december 2026
+    frekvens: pressemeddelelser og nyheder; de seneste fundne er fra 21. og 18. december 2026
     versionshistorik: ukendt
     kilder:
     - https://kum.dk/aktuelt/nyheder
@@ -2201,7 +2200,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyheder flere gange om måneden; senest set sep. 2026)
+    frekvens: løbende (nyheder flere gange om måneden; de seneste fundne er fra sep. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.sm.dk/nyheder/nyhedsarkiv/2026/aug/socialminister-ny-hjemloesetaelling-er-nedslaaende
@@ -2645,7 +2644,6 @@ nodes:
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2025/9886
     lovtidende: VEJ nr. 9886 af 04/09/2025
-    andet: PDF-manifestation; værks-ELI ikke set
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
     kilder:
@@ -3372,7 +3370,7 @@ nodes:
     lovtidende: LBK nr. 929 af 04/09/2019 (sidste konsolidering; ophævet pr. 01/07/2022)
     andet: Ophævet ved § 207 i LOV nr. 341 af 22/03/2022 (lejeloven) med virkning fra 01/07/2022. De offentligretlige regler er videreført i lov
       om boligforhold (LOV nr. 342 af 22/03/2022). Loven blev senest ændret før ophævelsen ved en ændringslov fra 2020 om bopælspligt i nyetablerede
-      boliger. Kun PDF-manifestationen er set, ikke værks-ELI'en.
+      boliger.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2019/929/pdf
     - https://www.lovguiden.dk/loven/lejeloven/207
