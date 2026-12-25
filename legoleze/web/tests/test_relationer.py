@@ -300,7 +300,7 @@ class RelationerTest(unittest.TestCase):
             for fil in sorted((ud / "site/dok").glob("*/index.html")):
                 sti = f"dok/{fil.parent.name}"
                 html_ = artikel(ud, sti)
-                fundet = re.search(r'(?s)<(details|div) class="(?:admonition )?warning">(.*?)</\1>', html_)
+                fundet = re.search(r'(?s)<(details|div) class="(?:admonition )?warning">(?=\s*<[^>]*>Ændret af)(.*?)</\1>', html_)
                 advarsel = [(maal(r, sti), tekst(r)) for r in raekker(fundet[2])] if fundet else []
                 titel = tekst(re.search(r"(?s)<(summary|p)\b.*?</\1>", fundet[2])[0]) if fundet else ""
                 with self.subTest(sti):
