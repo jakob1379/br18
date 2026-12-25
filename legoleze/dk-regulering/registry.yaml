@@ -10883,7 +10883,7 @@ nodes:
   identifikatorer:
     lovtidende: BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023) og BEK nr. 494 af 28/05/2026
       (i kraft 30/5/2026)
-    andet: Udstedt af Erhvervsministeriet med Sikkerhedsstyrelsen som myndighed. Ophævede 2013-bekendtgørelserne om maskiner og klinger til buskryddere.
+    andet: Udstedt af Sikkerhedsstyrelsen (under Erhvervsministeriet). Ophævede 2013-bekendtgørelserne om maskiner og klinger til buskryddere.
       BEK nr. 494 af 28/05/2026 (i kraft 30/5/2026) ændrer maskinbekendtgørelsen.
     eli: https://www.retsinformation.dk/eli/lta/2021/1094
     senere_aendringer:
@@ -12741,7 +12741,7 @@ nodes:
   identifikatorer:
     lovtidende: BEK nr 1091 af 08/09/2025 (i kraft 11/10/2025; ophæver BEK nr. 697 af 06/06/2023)
     eli: https://www.retsinformation.dk/eli/lta/2025/1091
-    andet: Udstedt af Klima-, Energi- og Forsyningsministeriet. Verserende ansøgninger behandles efter de gamle regler.
+    andet: Udstedt af Energistyrelsen under Klima-, Energi- og Forsyningsministeriet. Verserende ansøgninger behandles efter de gamle regler.
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
     kilder:
@@ -14056,13 +14056,13 @@ nodes:
       med hjemmel i byggeloven.'
   note: 'Ejeren har ansvaret, og kommunen skal tilbyde fejning. Bekendtgørelsen er dateret 22/05/2017 og trådte i kraft 1/7/2017. SBST''s anerkendelse
     af skorstensfejere følger af bekendtgørelsen. Bekendtgørelsen hviler på byggelovens § 15 og hører derfor under byggeriets ressort (Børne-,
-    Ældre- og Boligministeriet, administreret af Social- og Boligstyrelsen). Den hører ikke under beredskabsloven og MSSB. Den præcise udsteder
-    i 2017 er ikke fundet; ressortet for byggeloven lå dengang hos Transport-, Bygnings- og Boligministeriet (TBST). Klager over kommunens afgørelser
-    efter byggeloven går til Byggeklageenheden (§ 23). Det er en slutning for netop denne bekendtgørelse. Pr. 28/10/2026: BEK 1245/2023 findes
-    på Retsinformation. Lovguiden registrerer BEK 541/2017 under Social- og Boligministeriet (fra før 3/6/2026). BEK nr. 144 af 22/01/2026 handler
-    om erhvervsuddannelsen til skorstensfejer (Børne- og Undervisningsministeriet) og ændrer ikke denne bekendtgørelse. Kommunalbestyrelsen afgør
-    selv, hvordan pligten til at tilbyde lovpligtigt skorstensfejerarbejde tilrettelægges, og kan samarbejde med andre kommuner (§ 1, stk. 2).
-    Borgerne har frit valg af skorstensfejer.'
+    Ældre- og Boligministeriet, administreret af Social- og Boligstyrelsen). Den hører ikke under beredskabsloven og MSSB. Den er udstedt af Trafik-,
+    Bygge- og Boligstyrelsen (TBST); ressortet for byggeloven lå dengang hos Transport-, Bygnings- og Boligministeriet. Klager over kommunens
+    afgørelser efter byggeloven går til Byggeklageenheden (§ 23). Det er en slutning for netop denne bekendtgørelse. Pr. 28/10/2026: BEK 1245/2023
+    findes på Retsinformation. Lovguiden registrerer BEK 541/2017 under Social- og Boligministeriet (fra før 3/6/2026). BEK nr. 144 af 22/01/2026
+    handler om erhvervsuddannelsen til skorstensfejer (Børne- og Undervisningsministeriet) og ændrer ikke denne bekendtgørelse. Kommunalbestyrelsen
+    afgør selv, hvordan pligten til at tilbyde lovpligtigt skorstensfejerarbejde tilrettelægges, og kan samarbejde med andre kommuner (§ 1, stk.
+    2). Borgerne har frit valg af skorstensfejer.'
   katalog_id: lta-2017-541
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -15700,8 +15700,8 @@ nodes:
     vaerdi: 3
     besvaer: 2
     begrundelse: Mellemled i hjemmelskæden vandløbsloven → regulativbekendtgørelsen → kommunalt vandløbsregulativ. ELI/PDF findes.
-  note: Bekendtgørelsen er hjemmel for reg-vandloebsregulativer. Den blev udstedt i 2016 af Miljø- og Fødevareministeriet. Det angivne ministerium
-    følger vandløbslovens formodede nuværende ressort (MNDV, sandsynlig).
+  note: Bekendtgørelsen er hjemmel for reg-vandloebsregulativer. Den blev udstedt i 2016 af Naturstyrelsen under Miljø- og Fødevareministeriet.
+    Det angivne ministerium følger vandløbslovens formodede nuværende ressort (MNDV, sandsynlig).
   katalog_id: lta-2016-919
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -19474,8 +19474,8 @@ nodes:
     besvaer: 1
     begrundelse: Åben EU-kilde (EUR-Lex) med verificeret CELEX/ELI-URL.
   note: 'EUR-Lex har en konsolideret udgave af 25.03.2020 og et resumé (pr. okt. 2026). Direktivet kræver støjkortlægning og handlingsplaner i
-    5-årige cyklusser (indikatorerne Lden og Lnight). Dansk gennemførelse: miljøbeskyttelsesloven § 14 a og støjbekendtgørelsen BEK 2092/2021
-    (ifølge støjhandlingsplaner fra MST og Aarhus 2024). Relevant for planlægning af støjfølsom anvendelse.'
+    5-årige cyklusser (indikatorerne Lden og Lnight). Dansk gennemførelse: støjbekendtgørelsen BEK 2092/2021, udstedt efter miljøbeskyttelseslovens
+    § 14 a. Relevant for planlægning af støjfølsom anvendelse.'
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -100364,13 +100364,14 @@ nodes:
     sikkerhed: verificeret
   dokumenttyper:
     liste:
-    - type: meddelelser om offentliggjorte rettigheder (patent, varemærke, design)
+    - type: meddelelser om offentliggjorte rettigheder (patent, brugsmodel, varemærke, design)
       bindende: ukendt
     - type: særtidende og årsregister
       bindende: ukendt
     kilder:
     - https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering
     - https://www.dkpto.dk/lovstof/tidender
+    - https://tidender.dkpto.dk/
     sikkerhed: verificeret
   url:
     vaerdi: https://tidender.dkpto.dk/
@@ -100380,7 +100381,7 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Tidendesiden har særtidender og årsregistre som PDF.
+    note: Siden dkpto.dk/lovstof/tidender har særtidender og årsregistre som PDF.
     kilder:
     - https://www.dkpto.dk/lovstof/tidender
     sikkerhed: verificeret
@@ -152714,10 +152715,11 @@ edges:
 - type: ressortansvar
   from: min-erhverv
   to: bek-maskiner
-  beskrivelse: BEK 1094/2021 er udstedt af Erhvervsministeriet med Sikkerhedsstyrelsen som myndighed (Retsinformation); administreres nu af Erhvervsstyrelsen
+  beskrivelse: BEK 1094/2021 er udstedt af Sikkerhedsstyrelsen (under Erhvervsministeriet); administreres nu af Erhvervsstyrelsen
   kilder:
   - https://www.retsinformation.dk/api/pdf/223619
   - https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen
+  - https://www.retsinformation.dk/eli/lta/2021/1094
   sikkerhed: verificeret
   domaener:
   - arbejdsmiljoe
@@ -157950,7 +157952,8 @@ edges:
 - type: udsteder
   from: sty-sikkerhedsstyrelsen
   to: bek-maskiner
-  beskrivelse: BEK 1094/2021 er udstedt af Erhvervsministeriet/Sikkerhedsstyrelsen. Den gælder til 20/1/2027, hvor BEK 961/2026 ophæver den.
+  beskrivelse: BEK 1094/2021 er udstedt af Sikkerhedsstyrelsen (under Erhvervsministeriet). Den gælder til 20/1/2027, hvor BEK 961/2026 ophæver
+    den.
   gyldig_fra: '2021-06-01'
   kilder:
   - https://www.retsinformation.dk/api/pdf/223619
@@ -158179,7 +158182,7 @@ edges:
   from: sty-trafik-bygge-og-boligstyrelsen
   to: bek-br18
   beskrivelse: Udstedte BEK 1399/2019, underskrevet i styrelsen under Transport- og Boligministeriet. Styrelsen er siden delt; Social- og Boligstyrelsen
-    udarbejder og udsteder nu ændringsbekendtgørelserne til BR18, senest BEK 1228/2026.
+    udarbejder og udsteder nu ændringsbekendtgørelserne til BR18, senest BEK 1228/2026 (i kraft 1/1/2027).
   gyldig_fra: '2019-12-12'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/1399/pdf
@@ -168479,7 +168482,7 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: bek-ve-tilladelsesproces
-  beskrivelse: Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.
+  beskrivelse: Bekendtgørelsen er udstedt af Energistyrelsen under Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/487
   sikkerhed: sandsynlig
@@ -186187,8 +186190,8 @@ huller:
   type: uklart
   beskrivelse: 'Hjemlen er byggelovens § 15 m.fl. (præamblen), og Social- og Boligstyrelsens anerkendelse af skorstensfejere er dokumenteret i
     bekendtgørelsen som ændret ved BEK 1245/2023. BEK 541/2017 nævner ikke distrikter; kommunalbestyrelsen tilrettelægger selv arbejdet (§ 1,
-    stk. 2), og BEK 1245/2023, den eneste ændring, rører ikke § 1. Ikke afklaret: udstederen af BEK 541/2017 er Trafik-, Bygge- og Boligstyrelsen,
-    som ikke er angivet, og Retsinformation fører stadig Social- og Boligministeriet som ressort (23/12/2026).'
+    stk. 2), og BEK 1245/2023, den eneste ændring, rører ikke § 1. Udstederen af BEK 541/2017 er Trafik-, Bygge- og Boligstyrelsen. Ikke afklaret:
+    Retsinformation fører stadig Social- og Boligministeriet som ressort (23/12/2026).'
   noder:
   - bek-skorstensfejer
   - org-skorstensfejere
@@ -190750,8 +190753,9 @@ huller:
     - beskrivelse
 - emne: 'Tidender og PVSonline: vilkår, nummersystem og websted'
   type: uklart
-  beskrivelse: Vilkår og nummerering for PVSonline er angivet. Arkivet med de ældre tidender ligger på tidender.dkpto.dk, og nyere publiceringer
-    ligger på tidender2.dkpto.dk. Der er ikke fundet vilkår for genbrug af Tidender eller en beskrivelse af nummersystemet i Tidender.
+  beskrivelse: Vilkår og nummerering for PVSonline er angivet. Publiceringer for danske patenter og brugsmodeller (fra 25/6/2018) og designs (fra
+    4/2/2025) ligger på tidender2.dkpto.dk; de øvrige og de ældre tidender ligger på tidender.dkpto.dk. Der er ikke fundet vilkår for genbrug
+    af Tidender eller en beskrivelse af nummersystemet i Tidender.
   noder:
   - kilde-dkpto-tidender
   - kilde-dkpto-pvsonline

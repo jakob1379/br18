@@ -46,7 +46,7 @@
   "batch": "sandsynlig-04",
   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
   "handling": "afvist-anden-laeser",
-  "grund": "Bekendtgørelsen er udstedt af Energistyrelsen efter bemyndigelse, ikke af ministeriet. Udstederen er påstandens eneste udsagn, og siden modsiger det. Forslag: \"udstedt af Energistyrelsen under Klima-, Energi- og Forsyningsministeriet\"."
+  "grund": "Bekendtgørelsen er udstedt af Energistyrelsen efter bemyndigelse, ikke af ministeriet. Udstederen er påstandens eneste udsagn, og siden modsiger det. Forslag: \"udstedt af Energistyrelsen under Klima-, Energi- og Forsyningsministeriet\". Teksten er rettet efter forslaget; mærket er fortsat sandsynlig."
  },
  {
   "id": "a18-2856",
@@ -4338,5 +4338,12 @@
   "hvor": "bek-kraeftrisiko.tidligere_navne",
   "handling": "sidefund",
   "grund": "BEK nr. 1795 af 2015 står fortsat i to poster. De er ikke slået sammen."
+ },
+ {
+  "id": "udsteder-side-2",
+  "batch": "gennemsyn",
+  "hvor": "bek-arbejdets-udfoerelse.identifikatorer.andet, bek-atex-produkter.identifikatorer.andet, bek-brandsyn.note, bek-personlige-vaernemidler-indretning.note og kanterne sty-arbejdstilsynet|udsteder|bek-arbejdets-udfoerelse, sty-beredskabsstyrelsen|udsteder|bek-brandsyn og sty-sikkerhedsstyrelsen|udsteder|bek-autorisation",
+  "handling": "sidefund",
+  "grund": "Teksterne nævner et ministerium som udsteder sammen med styrelsen (»udstedt af X med Y som myndighed« eller »X/Y«), men dokumenterne er underskrevet i styrelsen alene. Det er samme slags fejl som i de rettede tekster om maskinbekendtgørelsen. De er ikke ændret."
  }
 ]
