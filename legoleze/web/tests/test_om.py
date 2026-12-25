@@ -113,7 +113,7 @@ class OmTest(unittest.TestCase):
 
     def test_soegning_paa_et_ord_i_et_hul_aabner_hullet(self) -> None:
         sektioner = afsnit(artikel(self.ud, "om/huller"))
-        for ord_ in ("tidspunktskonsolidering", "rådgivnings"):
+        for ord_ in ("lovversion", "rådgivnings"):
             with self.subTest(ord_):
                 [hul] = [d for d in sektioner.values() if ord_ in tekst(d)]
                 anker = re.search(r'<h3 id="([^"]+)"', hul)[1]

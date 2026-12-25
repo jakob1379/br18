@@ -6826,5 +6826,63 @@
    "element": "konflikt: Metodebegrænsning: der kunne ikke søges mere, mens uoverenss",
    "grund": "Teksten står ikke længere i listen over uafklarede konflikter (rettet i runde 16)."
   }
+ ],
+ "kode": [
+  {
+   "nr": 0,
+   "hvor": "web/generator/dokument.py",
+   "aendring": "Udstedt af siger 'Ikke fastslået: A eller B', når dokumentets kode peger på flere ministerier."
+  },
+  {
+   "nr": 2,
+   "hvor": "pipeline/corpus/katalog.py, pipeline/corpus/eksport.py, web/generator/eu.py",
+   "aendring": "Et CELEX-nummer, der er dannet af år og nummer, er sandsynligt og ikke verificeret, og noten siger, at det ikke er slået op."
+  },
+  {
+   "nr": 8,
+   "hvor": "web/generator/relationer.py",
+   "aendring": "Den faste sætning om direktivet står én gang over rækkerne i stedet for under hver af dem."
+  },
+  {
+   "nr": 9,
+   "hvor": "web/generator/etiketter.py",
+   "aendring": "Feltet hedder Opdatering og versioner."
+  },
+  {
+   "nr": 10,
+   "hvor": "web/generator/data.py, web/generator/lister.py",
+   "aendring": "1. januar i ombudsmandens udtalelser og i vejledninger mv. vises som årstallet alene. Udtalelsen står fortsat to gange, fordi Retsinformation har to dokumenter."
+  },
+  {
+   "nr": 11,
+   "hvor": "web/generator/data.py, web/generator/lister.py",
+   "aendring": "Som nr. 10; listerne samler dem under årstallet med 'dag ikke angivet'."
+  },
+  {
+   "nr": 92,
+   "hvor": "web/generator/register.py",
+   "aendring": "Linjen Ministerium har samme markering som ressortkanten, når den ikke er verificeret."
+  },
+  {
+   "nr": 93,
+   "hvor": "pipeline/corpus/eksport.py",
+   "aendring": "Titlen 'X's afgørelse om' gør ikke et andet nævn til udsteder; tre kanter er faldet væk."
+  },
+  {
+   "nr": 94,
+   "hvor": "pipeline/corpus/eksport.py",
+   "aendring": "En lang bestemmelse forkortes ved et mellemrum og slutter med ' …'."
+  },
+  {
+   "nr": 96,
+   "hvor": "web/generator/register.py",
+   "aendring": "Som nr. 92."
+  }
+ ],
+ "aaben": [
+  {
+   "nr": 76,
+   "grund": "LBK nr. 1330 af 15/12/2026 findes ikke i dokumentfortegnelsen, som er fra før den blev udstedt. Den kræver en ny hentning; lov-retsplejeloven siger det i noten."
+  }
  ]
 }

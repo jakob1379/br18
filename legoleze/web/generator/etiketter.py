@@ -250,7 +250,7 @@ PAASTANDSDEL = {
     "retsgrundlag": "Retsgrundlag",
     "senere_aendringer": "Senere ændringer",
     "sprog": "Sprog",
-    "versionshistorik": "Versionshistorik",
+    "versionshistorik": "Opdatering og versioner",
 }
 
 ADGANG = {

@@ -301,6 +301,7 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
             err(f"eu_index {e.get('id')}: ugyldigt id")
         if not CELEX.match(str((e.get("identifikatorer") or {}).get("celex"))):
             err(f"eu_index {e.get('id')}: ugyldigt CELEX")
+        errors.extend(arbejdsnoter(f"eu_index {e.get('id')}", e.get("identifikatorer")))
         eus.add(e.get("id"))
     known = reg_ids | set(docs) | eus
     seen = set()
@@ -309,6 +310,8 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
         label = "|".join(map(str, key))
         if e.get("type") not in EDGE_TYPES:
             err(f"katalog-kant {label}: ukendt kanttype")
+        if e.get("type") == "ressortansvar" and e.get("metode") == "retsinformation-eksport" and e.get("sikkerhed") != "verificeret":
+            err(f"katalog-kant {label}: et ressort oplyst af Retsinformation skal være verificeret; brug den metode, ministeriet er fundet med")
         for end in ("from", "to"):
             if e.get(end) not in known:
                 err(f"katalog-kant {label}: {end}-node findes ikke")
@@ -742,6 +745,10 @@ def selftest() -> None:
     kant = {"from": "naevn-x", "type": "klageinstans", "to": "lta-2016-1178", "kilder": [], "sikkerhed": "sandsynlig"}
     kat = lambda **e: {"docs": [doc("lta-2016-1178"), doc("lta-2018-734")], "edges": [{**kant, **e}], "eu": [], "tekst": []}
     assert validate_katalog(reg, kat()) == [] and validate_katalog(reg, kat(senere_aendret_ved=["lta-2018-734"])) == []
+    oplyst = {"type": "ressortansvar", "metode": "retsinformation-eksport"}
+    assert "verificeret" in "".join(validate_katalog(reg, kat(**oplyst))) and validate_katalog(reg, kat(**oplyst, sikkerhed="verificeret", kilder=["https://x.dk"])) == [] == validate_katalog(reg, kat(**{**oplyst, "metode": "arvet"}))
+    eu = {"id": "eu-dir-1992-43", "identifikatorer": {"celex": "31992L0043", "kilde_note": "Læst 2026-12-25."}}
+    assert "arbejdsnote" in "".join(validate_katalog(reg, {**kat(), "eu": [eu]}))
     for galt in ("lta-2018-734", [], ["lta-2099-1"], [["lta-2018-734"]]):
         fejl = validate_katalog(reg, kat(senere_aendret_ved=galt))
         assert len(fejl) == 1 and "senere_aendret_ved" in fejl[0], (galt, fejl)

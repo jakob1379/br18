@@ -167,7 +167,12 @@ class ListerTest(unittest.TestCase):
                 sti = sted.partition("#")[0]
                 raekke = re.search(rf'(?s)<h3 id="{id}">.*?</p>', side(bygget(), sti))[0]
                 self.assertIn(f'href="{dok["kilder"][0].removesuffix("/xml")}"', raekke)
-                self.assertIn("Uden dato" if aar == "uden-dato" else "-".join(reversed(udstedt.split("-"))), tekst(raekke))
+                kun_aar = udstedt.endswith("-01-01") and id.startswith(("fob-", "retsinfo-"))
+                dato = "-".join(reversed(udstedt.split("-")))
+                self.assertIn("Uden dato" if aar == "uden-dato" else f"· {aar} ·" if kun_aar else dato, tekst(raekke))
+                if kun_aar and aar != "uden-dato":
+                    self.assertIn(f"{aar}, dag ikke angivet", tekst(side(bygget(), sti)))
+                    self.assertNotIn(dato, tekst(side(bygget(), sti)))
                 self.assertIn(f"{aar}/", links(bygget(), sti.removesuffix(f"{aar}/")))
 
     def test_lovforslag_vises_med_nummer_og_samling(self) -> None:

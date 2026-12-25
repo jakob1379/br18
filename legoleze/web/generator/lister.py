@@ -197,7 +197,9 @@ def aarsnavn(aar_: str) -> str:
 
 def maanedsnavn(maaned: str) -> str:
     aar_, _, nummer = maaned.partition("-")
-    return f"{MAANEDER[int(nummer) - 1].capitalize()} {aar_}" if nummer else "Uden dato"
+    if not nummer:
+        return f"{aar_}, dag ikke angivet" if aar_ else "Uden dato"
+    return f"{MAANEDER[int(nummer) - 1].capitalize()} {aar_}"
 
 
 def huller(data: Data, id: str, fra: str) -> str:

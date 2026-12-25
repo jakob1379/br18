@@ -224,6 +224,9 @@ def oversigt(data: Data, mappe: str, titel: str, ids: list[str]) -> str:
 def side(data: Data, node: dict, titel: str, fra: str) -> str:
     id, navn = node["id"], data.navn(node["id"])
     ministerium = data.link(node["ministerium"], fra) if node["ministerium"] in data.noder else "Intet ministerium"
+    for kant in data.kanter(id).get(("ressortansvar", "ind"), []):
+        if kant["from"] == node["ministerium"] and kant["sikkerhed"] != "verificeret":
+            ministerium += f" · {md.sikkerhed(kant['sikkerhed'], fra)}"
     dele = [
         md.forside(navn, titel),
         md.broedkrumme(f"[{titel}](index.md)", etiket("nodetype", node["type"])),

@@ -75,4 +75,4 @@ def uden_titel(post: dict, fra: str) -> str:
 
 
 def celex_belaeg(ident: dict, fra: str) -> str:
-    return f"CELEX-nummeret er {md.sikkerhed(ident['sikkerhed'], fra)}. {md.esc(ident.get('kilde_note', ''))} Kilde: {md.kilder(ident['kilder'])}."
+    return f"Sikkerhed for CELEX-nummeret: {md.sikkerhed(ident['sikkerhed'], fra)}. {md.esc(ident.get('kilde_note', ''))} Kilde: {md.kilder(ident['kilder'])}."
