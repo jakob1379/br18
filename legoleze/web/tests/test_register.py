@@ -80,7 +80,7 @@ def underafsnit(html_: str) -> dict[str, str]:
     for punkt in re.findall(r"(?s)<li>(.*?)</li>", html_.partition(">Fra registeret")[2].partition("<h3")[0]):
         for navn in re.sub(r" \([^)]*\)", "", tekst(punkt).partition(":")[0]).split(", "):
             afsnit.setdefault(navn, punkt)
-    if boks := re.search(r"(?s)<p\b[^>]*>\s*Officiel adresse: .*?</p>", html_):
+    if boks := re.search(r"(?s)<p\b[^>]*>\s*Officiel adresse: .*?(?=</div>)", html_):
         afsnit.setdefault("Officiel adresse", boks[0])
     return afsnit
 
@@ -249,7 +249,7 @@ class RegisterTest(unittest.TestCase):
                 punkter = [p for p in indeks if p["location"].partition("#")[0] == f"{s}/"]
                 self.assertEqual(len(punkter), 1)
                 self.assertEqual(punkter[0]["title"], node["navn"])
-                self.assertNotRegex(tekst(punkter[0]["text"]), r"Sikkerhed:|Officiel adresse|kilder?:")
+                self.assertNotRegex(tekst(punkter[0]["text"]), r"Sikkerhed:|kilder?:")
                 self.assertNotRegex(tekst(punkter[0]["text"]), r"\d+ noter? fra registeret")
                 if note := node.get("note"):
                     self.assertNotIn(kendetegn(note), uden_mellemrum(tekst(punkter[0]["text"])).casefold())

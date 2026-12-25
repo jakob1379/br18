@@ -55,7 +55,10 @@ def statusboks(node: dict, fra: str) -> str:
     boks = f'!!! {STATUSBOKS.get(node["status"], "warning")} "Status: {etiket("nodestatus", node["status"])} ifølge registeret"'
     if not har_adresse(url):
         return boks
-    return f"{boks}\n\n    Officiel adresse: {adresselinje(url, fra)}\n    {md.SKJUL}"
+    return (
+        f"{boks}\n\n    Officiel adresse: {md.kilde(url['vaerdi'])}\n\n"
+        f"    {md.sikkerhed(url['sikkerhed'], fra)} · {md.kildeliste(url.get('kilder') or [])}\n    {md.SKJUL}"
+    )
 
 
 def adresselinje(url: dict, fra: str) -> str:
