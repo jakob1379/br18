@@ -250,6 +250,7 @@ def ophaevesfejl(d: dict, docs: dict) -> str | None:
         (status.get("vaerdi") == "gældende", "står på et dokument, der ikke er gældende"),
         (dag(o.get("dag")) and o["dag"] > (status.get("pr") or "9"), "skal have en dag efter statusdatoen"),
         (o.get("vaerdi") != d["id"] and gaelder(o.get("vaerdi")), "skal pege på et gældende dokument"),
+        ("sat_i_kraft_ved" not in o or gaelder(o["sat_i_kraft_ved"]), "skal være sat i kraft ved et gældende dokument"),
         (dag(o.get("historisk_markeret")) and o["historisk_markeret"] == (d.get("datoer") or {}).get("historisk_markeret"), "skal have samme historisk_markeret som datoer"),
         (isinstance(o.get("kilder"), list) and o["kilder"] and all(URL_RE.match(str(k)) for k in o["kilder"]), "skal have kilder"),
         ({"ophaevelsesbestemmelse": o.get("sikkerhed") in ("verificeret", "sandsynlig") and bool(o.get("ophaevelse")) and "foelger" not in o,
@@ -831,7 +832,7 @@ def selftest() -> None:
     hkat = lambda *docs: {**kat(), "docs": [*docs, doc("lta-2018-734")]}
     assert validate_katalog(reg, hkat(holdt("lta-2016-1178", **felt), holdt("lta-2017-1", **foelger))) == []
     for galt, ord_ in ((holdt("lta-2016-1178", "historisk", **felt), "ikke er gældende"), (holdt("lta-2016-1178", **{**felt, "dag": "2026-12-25"}), "dag efter"), (holdt("lta-2016-1178", **{**felt, "dag": None}), "dag efter"),
-                       (holdt("lta-2016-1178", **{**felt, "vaerdi": "lta-2099-1"}), "gældende dokument"), (holdt("lta-2016-1178", **{**felt, "historisk_markeret": "2026-12-16"}), "historisk_markeret"),
+                       (holdt("lta-2016-1178", **{**felt, "vaerdi": "lta-2099-1"}), "gældende dokument"), (holdt("lta-2016-1178", **{**felt, "historisk_markeret": "2026-12-16"}), "historisk_markeret"), (holdt("lta-2016-1178", **{**felt, "sat_i_kraft_ved": "lta-2099-1"}), "sat i kraft ved"),
                        (holdt("lta-2016-1178", **{**felt, "kilder": []}), "kilder"), (holdt("lta-2016-1178", **{**felt, "ophaevelse": ""}), "ordlyd"), (holdt("lta-2016-1178", **{**felt, "sikkerhed": "ukendt"}), "ordlyd"),
                        (holdt("lta-2016-1178", **{**foelger, "foelger": "lta-2018-734"}), "følge den forskrift")):
         fejl = validate_katalog(reg, hkat(galt))
