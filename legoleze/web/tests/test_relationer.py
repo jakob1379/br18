@@ -42,6 +42,7 @@ KUN_I_SENERE = "lta-2017-472"
 METODER_UDEN_KILDE = ("maskinelt klassificeret", "overtaget fra den lovgivning, dokumentet hører under")
 UDEN_EGNE_REGLER = {25: "lta-2003-89", 26: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 MED_TEKST_UDEN_EGNE_REGLER = {10: "lta-2014-1249", 11: "lta-2025-1641"}
+KUN_NAEVNT = "Nævnt sammen med"
 REGLER = "Regler udstedt med hjemmel i denne"
 OVERSKRIFTER = {
     "delegation": ("Har delegeret til", "Har fået delegeret opgaver fra"),
@@ -64,7 +65,7 @@ def dokument_for(id: str) -> str:
 def overskrifter(kant: dict) -> tuple[str, str]:
     til = kant["to"]
     if kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt":
-        return "Nævnt sammen med", "Nævnt sammen med"
+        return KUN_NAEVNT, KUN_NAEVNT
     if kant["type"] != "hjemmel_for":
         return OVERSKRIFTER[kant["type"]]
     if til.startswith("lta-") or NODER.get(til, {}).get("type") in ("lov", "bekendtgørelse"):
@@ -82,8 +83,8 @@ def sted(ud: Path, id: str) -> str | None:
 
 
 def sektion(ud: Path, sti: str, titel: str) -> tuple[int, str] | None:
-    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)} \(([\d.]+)\).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
-    return (int(fundet[1].replace(".", "")), fundet[2]) if fundet else None
+    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)}(?: \(([\d.]+)\)|(?![^<]*\()).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
+    return (int((fundet[1] or "0").replace(".", "")), fundet[2]) if fundet else None
 
 
 def ressortfelt(ud: Path, sti: str) -> str | None:
@@ -138,6 +139,7 @@ def aendret() -> tuple[Path, list[str]]:
             {**skabelon, "from": "lta-2018-1142", "to": "lta-2017-472", "from_bestemmelse": ["§ 2"], "kilder": [], "sikkerhed": "sandsynlig"},
             {**henvisning, "from": "lta-2018-1518", "to": "lta-2023-1558"},
             {**henvisning, "from": "lta-1983-365", "to": "lta-2017-472"},
+            *({**henvisning, "from": fra, "to": "retsinfo-2025-9886"} for fra in ("lta-1983-365", "lta-2024-1170")),
         ]
         with (data / KANTER).open("a", encoding="utf-8") as fh:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
@@ -185,7 +187,10 @@ class RelationerTest(unittest.TestCase):
                     vist += 1
                     maerke = f"om#{ens[0]['sikkerhed']}"
                     i_oplysninger = raekke == ressortfelt(bygget(), sti)
-                    if ens[0]["sikkerhed"] != "verificeret" or i_oplysninger:
+                    if titel == KUN_NAEVNT:
+                        self.assertNotIn("ukendt", tekst(raekke))
+                        self.assertIn(f"Under »{KUN_NAEVNT}« er det ukendt, om det ene gennemfører det andet.", tekst(artikel(bygget(), sti)))
+                    elif ens[0]["sikkerhed"] != "verificeret" or i_oplysninger:
                         self.assertIn(maerke, maal(raekke, sti))
                     else:
                         self.assertFalse([m for m in maal(raekke, sti) if m.startswith("om#")])
@@ -433,6 +438,14 @@ class RelationerTest(unittest.TestCase):
 
         antal, indhold = sektion(ud, "dok/lta-2017-472", "Henvist til af")
         self.assertEqual((antal, tekst(indhold)), (0, udeladt))
+        self.assertNotIn("(0)", tekst(artikel(ud, "dok/lta-2017-472")))
+
+    def test_er_nogle_henvisninger_fra_ophaevede_dokumenter_vist_er_de_udeladte_andre(self) -> None:
+        antal, indhold = sektion(aendret()[0], "dok/retsinfo-2025-9886", "Henvist til af")
+
+        self.assertEqual(antal, 1)
+        self.assertIn("(ikke gældende)", tekst(raekker(indhold)[0]))
+        self.assertIn("1 anden henvisning fra dokumenter, der ikke er gældende, er ikke vist.", tekst(indhold))
 
     def test_en_raekkes_markering_efterfoelges_ikke_af_komma(self) -> None:
         markerede = [

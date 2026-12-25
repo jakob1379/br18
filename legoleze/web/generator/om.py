@@ -129,7 +129,9 @@ def udgaaede(data: Data, fra: str) -> list[str]:
         status = etiket("nodestatus", node["status"])
         if node["status"] == "aktiv":
             status = f"**{status} i registeret, selv om dokumentet ikke gælder**"
-        linjer.append(f"- {md.esc(md.titel(node['navn']))} ({status}): {data.link(node['id'], fra)}")
+        navn, link = md.titel(node["navn"]), data.link(node["id"], fra)
+        samme = data.navn(data.egen_id(node["id"])).casefold().startswith(navn.casefold())
+        linjer.append(f"- {link} · {status}" if samme else f"- {md.esc(navn)} ({status}): {link}")
     return [
         f"## Retskilder med et dokument, der ikke længere gælder {md.SKJUL}",
         (f"{antal(len(noder), 'retskilde', 'retskilder')} i registeret peger på et dokument, som Retsinformation har markeret som historisk. "

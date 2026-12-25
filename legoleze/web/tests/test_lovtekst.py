@@ -125,6 +125,14 @@ class AfsnitTest(unittest.TestCase):
         self.assertIn("syg¬dom", ud)
         self.assertIn("<td>75<br>400</td>", ud)
 
+    def test_en_figur_der_mangler_henviser_til_retsinformation_uden_filnavn(self) -> None:
+        figur = '<Image src="CK808_1_0.jpg"/>'
+        vist = f'<em>&#91;Figur ikke medtaget, se den på <a href="{URL}">Retsinformation</a>&#93;</em>'
+
+        ud = afsnit(f"<Exitus>{figur}</Exitus><Exitus><Table><Tr>{celle(f'<Exitus>{figur}</Exitus>')}</Tr></Table></Exitus>")
+
+        self.assertEqual(ud, f"{OVERSKRIFT}\n\n{vist}\n\n<table><tr><td>{vist}</td></tr></table>")
+
     def test_bog_og_stk_uden_punktum_faar_nummer_i_ankeret(self) -> None:
         boeger = "".join(f"<Bog><Explicatus>{b}</Explicatus></Bog>" for b in ("Første bog.", "Bog 2"))
 

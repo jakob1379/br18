@@ -154,7 +154,8 @@ class OmTest(unittest.TestCase):
 
         for node in udgaaede:
             with self.subTest(node["id"]):
-                [punkt] = [p for p in punkter if p.startswith(f"{node['navn']} (")]
+                [punkt] = [p for p in punkter if p.startswith(node["navn"])]
+                self.assertEqual(punkt.count(node["navn"]), 1)
                 self.assertEqual("selv om dokumentet ikke gælder" in punkt, node["status"] == "aktiv")
 
     def test_hver_markering_linker_til_sin_forklaring(self) -> None:
@@ -184,6 +185,37 @@ class OmTest(unittest.TestCase):
         self.assertIn("Se Evida.", tekst(sektion))
         self.assertIn("Kun domstolsprøvelse mangler; siden viderestiller til registry.danak.dk.", tekst(sektion))
         self.assertLessEqual({f"../#{m}" for m in MARKERINGER}, links(sektion))
+
+    def test_et_navn_foran_sit_eget_id_staar_en_gang_med_link(self) -> None:
+        note = "Lå hos Social- og Boligstyrelsen (sty-social-og-boligstyrelsen). Sagen gik til boligretten (dom-boligretten, sandsynlig)."
+        resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse=note)))
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        [afsnit_] = [p for p in re.findall(r"(?s)<p>.*?</p>", artikel(ud, "om/huller")) if "Lå hos" in p]
+
+        self.assertEqual(tekst(re.sub(r"</?a\b[^>]*>", "", afsnit_)), f"Lå hos {self.navne['sty-social-og-boligstyrelsen']}. Sagen gik til {self.navne['dom-boligretten']} (sandsynlig).")
+        self.assertLessEqual({f"../../myndigheder/{id}/" for id in ("sty-social-og-boligstyrelsen", "dom-boligretten")}, links(afsnit_))
+
+    def test_kilder_hos_samme_vaert_har_navne_en_laeser_forstaar(self) -> None:
+        ri, brs = "https://www.retsinformation.dk", "https://www.brs.dk"
+        navne = {
+            f"{ri}/eli/lta/2023/1093/dan/pdf": "Retsinformation (Lovtidende A 2023 nr. 1093, PDF)",
+            f"{ri}/eli/mt/1988/85": "Retsinformation (Ministerialtidende 1988 nr. 85)",
+            f"{ri}/eli/retsinfo/2018/9632": "Retsinformation (nr. 9632 af 2018)",
+            f"{ri}/eli/ft/202412L00116": "Retsinformation (lovforslag L 116 som fremsat, 1. samling 2024-2025)",
+            f"{ri}/eli/ft/20252XX00039": "Retsinformation (Folketingstidende, 2. samling 2025-2026)",
+            f"{ri}/api/pdf/218512": "Retsinformation nr. 1",
+            f"{ri}/api/pdf/228015": "Retsinformation nr. 2",
+            f"{brs}/link/f209cd2eb9e0492eb03de08c75cdf637.aspx": "brs.dk nr. 1",
+            f"{brs}/afgoerelse/537bfdc7-1a9c-4be1-ad5e-707c2ff35617": "brs.dk nr. 2",
+            f"{brs}/globalassets/default-7a06d3f81d.html": "brs.dk nr. 3",
+            f"{brs}/om-os": "brs.dk (om os)",
+            f"{brs}/boede-til-festjyden-for-overtraedelse-af-fyrvaerkeriloven": "brs.dk (boede til festjyden for overtraedelse af…)",
+        }
+        resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(kilder=list(navne))))
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        sektion = {tekst(h): d for h, d in afsnit(artikel(ud, "om/huller")).items()}[self.register["huller"][0]["emne"]]
+
+        self.assertEqual(dict(re.findall(r'<a href="(https:[^"]*)">([^<]*)</a>', sektion.partition("Kilder: ")[2])), navne)
 
     def test_en_arbejdsnote_i_registerets_tekst_stopper_bygget(self) -> None:
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse="Set i JGA-205. | Se raw/populate/x.json.")))

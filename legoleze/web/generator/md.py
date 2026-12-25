@@ -19,7 +19,20 @@ STOR_ENTITET = re.compile(r"&([A-Z])([A-Z]+;)")
 USYNLIG = re.compile(r"[\u00ad\u200b]")
 MARKUP = re.compile(r"([\\`*_{}\[\]#|])")
 LISTESTART = re.compile(r"^(\d*)([-+.)])")
+FORKORTELSE = re.compile(r"(?i)(?:\.\w*|\b(?:[a-zæøå]|mv|mm|mfl|fl|osv|etc|kr|lign|nr|stk|pkt|art|bil|tab|inc|ltd))\.$")
 MAKS_KILDENAVN = 40
+UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
+FILENDELSE = re.compile(r"(?i)\.(?:pdf|html?|as[hp]x|php|do|xml|txt)$")
+ORD_I_SIDENAVN = re.compile(r"(?<!\w)(?!(?i:default|index|html|eng|dan)\b)(?:[^\W\d_]{4,}|[a-zæøå]{3,})(?!\w)|^[a-zæøå]+(?: [a-zæøå]+)+$")
+ELI = {
+    "lta": "Lovtidende A {0} nr. {1}",
+    "ltb": "Lovtidende B {0} nr. {1}",
+    "ltc": "Lovtidende C {0} nr. {1}",
+    "mt": "Ministerialtidende {0} nr. {1}",
+    "fob": "Folketingets Ombudsmand {0} nr. {1}",
+    "retsinfo": "nr. {1} af {0}",
+}
+FOLKETINGSTIDENDE = re.compile(r"(\d{4})(\d)(?:([23])[KL]00(\d{3})|\w+)")
 
 
 def titel(tekst: str) -> str:
@@ -32,6 +45,12 @@ def titel(tekst: str) -> str:
 def esc(tekst: str) -> str:
     tekst = LISTESTART.sub(r"\1\\\2", MARKUP.sub(r"\\\1", " ".join(tekst.split())))
     return html.escape(tekst, quote=False)
+
+
+def uden_punktum(titel: str) -> str:
+    """Titlen til brug midt i en linje. Punktummet i en forkortelse som m.v. bliver stående."""
+    kort = titel.removesuffix(".").rstrip()
+    return titel if FORKORTELSE.search(titel) else kort or titel
 
 
 def forside(titel: str, maerke: str | None = None, soegbar: bool = True) -> str:
@@ -90,20 +109,38 @@ def kildelinks(urler: Iterable[str]) -> list[str]:
     """Et link pr. adresse. Flere adresser hos samme vært får det med, der skiller dem ad."""
     urler = list(dict.fromkeys(map(adresse, urler)))
     antal = Counter(map(vaert, urler))
-    navne = [f"{vaert(u)} ({sidenavn(u)})" if antal[vaert(u)] > 1 else vaert(u) for u in urler]
+    navne = [f"{vaert(u)} ({navn})" if antal[vaert(u)] > 1 and (navn := sidenavn(u)) else vaert(u) for u in urler]
     ens = Counter(navne)
     return [kilde(u, f"{navn} nr. {navne[:i].count(navn) + 1}" if ens[navn] > 1 else navn) for i, (u, navn) in enumerate(zip(urler, navne))]
 
 
 def sidenavn(url: str) -> str:
+    """Det sidste i adressen sagt med ord. Tomt, når det kun er et nummer eller en kode."""
     dele = [del_ for del_ in unquote(urlsplit(url).path).split("/") if del_]
     pdf = bool(dele) and dele[-1].lower() == "pdf"
     if fra_retsinformation(url) and dele[:1] == ["eli"]:
-        return f"{'/'.join(dele[1:-1])}, PDF" if pdf else "/".join(dele[1:])
+        return ", ".join(filter(None, [eli_navn(dele), "PDF" if pdf else ""]))
     if pdf:
         return "PDF"
-    navn = " ".join(re.split(r"[-_\s]+", re.sub(r"(?i)\.pdf$", "", dele[-1]))).strip() if dele else ""
-    return f"{navn[:MAKS_KILDENAVN].rstrip()}…" if len(navn) > MAKS_KILDENAVN else navn or "forside"
+    if not dele:
+        return "forside"
+    navn = " ".join(re.split(r"[-_\s]+", FILENDELSE.sub("", UUID.sub("", dele[-1])))).strip()
+    if not ORD_I_SIDENAVN.search(navn):
+        return ""
+    if len(navn) <= MAKS_KILDENAVN:
+        return navn
+    return f"{navn[: MAKS_KILDENAVN + 1].rpartition(' ')[0] or navn[:MAKS_KILDENAVN]}…"
+
+
+def eli_navn(dele: list[str]) -> str:
+    match dele:
+        case [_, samling, aar, nummer, *_] if samling in ELI:
+            return ELI[samling].format(aar, nummer)
+        case [_, "ft", kode, *_] if fundet := FOLKETINGSTIDENDE.fullmatch(kode):
+            aar, samling, trin, nummer = fundet.groups()
+            navn = f"lovforslag L {int(nummer)} som {'fremsat' if trin == '2' else 'vedtaget'}" if nummer else "Folketingstidende"
+            return f"{navn}, {samling}. samling {aar}-{int(aar) + 1}"
+    return ""
 
 
 def kilder(urler: Iterable[str]) -> str:

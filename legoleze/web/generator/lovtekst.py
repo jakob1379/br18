@@ -32,19 +32,20 @@ ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde 
 
 def afsnit(data: Data, id: str) -> str:
     post = data.tekst.get(id)
-    tekst = omsaet(data.rod / post["xml"], id) if post else ""
+    kilde = data.dokumenter[id]["kilder"][0]
+    tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
     grund = FOR_LANG if tekst else IKKE_HENTET
-    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(data.dokumenter[id]['kilder'][0], 'Retsinformation')}."
+    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(kilde, 'Retsinformation')}."
 
 
 def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
 
 
-def omsaet(fil: Path, id: str) -> str:
-    omsaetter = Omsaetter()
+def omsaet(fil: Path, id: str, kilde: str) -> str:
+    omsaetter = Omsaetter(kilde)
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
@@ -89,7 +90,8 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 
 class Omsaetter:
-    def __init__(self) -> None:
+    def __init__(self, kilde: str) -> None:
+        self.kilde = kilde
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
@@ -118,7 +120,8 @@ class Omsaetter:
                     tekst = f"<{tag}>{tekst}</{tag}>"
             return tekst
         if e.tag == "Image":
-            return f"<em>{esc(f'[Figur ikke medtaget: {e.get('src', '?')}]')}</em>"
+            link = f'<a href="{html.escape(md.adresse(self.kilde))}">Retsinformation</a>'
+            return f"<em>&#91;Figur ikke medtaget, se den på {link}&#93;</em>"
         if e.tag == "Table":
             return self.tabel(e)
         if e.tag == "Nota":
