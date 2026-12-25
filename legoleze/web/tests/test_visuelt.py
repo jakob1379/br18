@@ -200,7 +200,7 @@ class VisueltTest(unittest.TestCase):
                     self.assertEqual(len(tekster), len(set(tekster)))
 
     def test_kildelinks_er_ord_og_ikke_koder(self) -> None:
-        navne = {html.unescape(n) for sti in sider() for n in re.findall(r'href="https?://[^"]*">([\w.-]+ \([^<]*\)(?: nr\. \d+)?)</a>', artikel(bygget(), sti))}
+        navne = {html.unescape(n) for sti in sider() for n in re.findall(r'href="https?://[^"]*">([\w.-]+ \([^<]*\)(?:, link \d+)?)</a>', artikel(bygget(), sti))}
 
         self.assertIn("Retsinformation (Lovtidende A 2010 nr. 961, PDF)", navne)
         self.assertFalse([n for n in navne if re.search(r"\((?:\w+/|[\d ]+\))|\.(?:html?|aspx)\)|[0-9a-f]{8} [0-9a-f]{4}", n)])

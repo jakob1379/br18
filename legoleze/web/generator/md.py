@@ -26,12 +26,14 @@ FILENDELSE = re.compile(r"(?i)\.(?:pdf|html?|as[hp]x|php|do|xml|txt)$")
 ORD_I_SIDENAVN = re.compile(
     r"(?<!\w)(?!(?i:default|index|html|txt|all|lsu|nim|cellar1|doc|oj|eng|dan)\b|(?i:en|da)$)\d*[^\W\d_]{2,}\d*[^\W\d_]*(?!\w)"
 )
+# "43", "35 38" og et årstal siger først noget sammen med leddet foran; sagsnumre og datoer står alene.
+MED_LEDDET_FORAN = re.compile(r"(?:19|20)\d\d|\d{1,3}[a-zæøå]?(?: \d{1,3}[a-zæøå]?)?")
+STAAR_ALENE = re.compile(r"\d\d \d{4,6}\b.*|(?:19|20)\d\d(?: \d{1,3})+")
 ELI = {
     "lta": "Lovtidende A {0} nr. {1}",
     "ltb": "Lovtidende B {0} nr. {1}",
     "ltc": "Lovtidende C {0} nr. {1}",
     "mt": "Ministerialtidende {0} nr. {1}",
-    "fob": "Folketingets Ombudsmand {0} nr. {1}",
     "retsinfo": "nr. {1} af {0}",
 }
 FOLKETINGSTIDENDE = re.compile(r"(\d{4})(\d)(?:([23])[KL]00(\d{3})|\w+)")
@@ -113,11 +115,11 @@ def kildelinks(urler: Iterable[str]) -> list[str]:
     antal = Counter(map(vaert, urler))
     navne = [f"{vaert(u)} ({navn})" if antal[vaert(u)] > 1 and (navn := sidenavn(u)) else vaert(u) for u in urler]
     ens = Counter(navne)
-    return [kilde(u, f"{navn} nr. {navne[:i].count(navn) + 1}" if ens[navn] > 1 else navn) for i, (u, navn) in enumerate(zip(urler, navne))]
+    return [kilde(u, f"{navn}, link {navne[:i].count(navn) + 1}" if ens[navn] > 1 else navn) for i, (u, navn) in enumerate(zip(urler, navne))]
 
 
 def sidenavn(url: str) -> str:
-    """Det sidste i adressen sagt med ord. Tomt, når det kun er et nummer eller en kode."""
+    """Det sidste i adressen sagt med ord. Tomt, når det kun er et id eller en kode."""
     dele = [del_ for del_ in unquote(urlsplit(url).path).split("/") if del_]
     pdf = bool(dele) and dele[-1].lower() == "pdf"
     if fra_retsinformation(url) and dele[:1] == ["eli"]:
@@ -126,7 +128,11 @@ def sidenavn(url: str) -> str:
         return "PDF"
     if not dele:
         return "forside"
-    navn = " ".join(re.split(r"[-_\s]+", FILENDELSE.sub("", UUID.sub("", dele[-1])))).strip()
+    navn = led_som_ord(dele[-1])
+    if STAAR_ALENE.fullmatch(navn):
+        return navn
+    if MED_LEDDET_FORAN.fullmatch(navn):
+        return " ".join(led_som_ord(led) for led in dele[-2:] if not (led.isdigit() and len(led) > 4)).strip()
     if not ORD_I_SIDENAVN.search(navn):
         return ""
     if len(navn) <= MAKS_KILDENAVN:
@@ -134,8 +140,23 @@ def sidenavn(url: str) -> str:
     return f"{navn[: MAKS_KILDENAVN + 1].rpartition(' ')[0] or navn[:MAKS_KILDENAVN]}…"
 
 
+def led_som_ord(led: str) -> str:
+    return " ".join(re.split(r"[-_\s]+", FILENDELSE.sub("", UUID.sub("", led)))).strip()
+
+
+def fob_navn(aar: int, nummer: str) -> str:
+    # shortcut: 2009-2011 er sag og udtalelse skrevet ud i ét, men en inspektion har lige så mange cifre; slå dokumentet op, hvis en sådan bliver kilde.
+    if 2009 <= aar <= 2011 and len(nummer) == 4:
+        return f"Folketingets Ombudsmand {aar} {int(nummer[:2])}-{int(nummer[2:])}"
+    if aar >= 2012 and int(nummer) < 100:
+        return f"Folketingets Ombudsmand {aar} nr. {int(nummer)}"
+    return f"Folketingets Ombudsmand {aar}, dokument {int(nummer)}"
+
+
 def eli_navn(dele: list[str]) -> str:
     match dele:
+        case [_, "fob", aar, nummer, *_] if aar.isdigit() and nummer.isdigit():
+            return fob_navn(int(aar), nummer)
         case [_, samling, aar, nummer, *_] if samling in ELI:
             return ELI[samling].format(aar, nummer)
         case [_, "ft", kode, *_] if fundet := FOLKETINGSTIDENDE.fullmatch(kode):

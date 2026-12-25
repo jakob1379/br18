@@ -196,26 +196,38 @@ class OmTest(unittest.TestCase):
         self.assertLessEqual({f"../../myndigheder/{id}/" for id in ("sty-social-og-boligstyrelsen", "dom-boligretten")}, links(afsnit_))
 
     def test_kilder_hos_samme_vaert_har_navne_en_laeser_forstaar(self) -> None:
-        ri, brs = "https://www.retsinformation.dk", "https://www.brs.dk"
+        ri, brs, lg = "https://www.retsinformation.dk", "https://www.brs.dk", "https://www.lovguiden.dk/loven"
         navne = {
             f"{ri}/eli/lta/2023/1093/dan/pdf": "Retsinformation (Lovtidende A 2023 nr. 1093, PDF)",
             f"{ri}/eli/mt/1988/85": "Retsinformation (Ministerialtidende 1988 nr. 85)",
             f"{ri}/eli/retsinfo/2018/9632": "Retsinformation (nr. 9632 af 2018)",
             f"{ri}/eli/ft/202412L00116": "Retsinformation (lovforslag L 116 som fremsat, 1. samling 2024-2025)",
             f"{ri}/eli/ft/20252XX00039": "Retsinformation (Folketingstidende, 2. samling 2025-2026)",
-            f"{ri}/api/pdf/218512": "Retsinformation nr. 1",
-            f"{ri}/api/pdf/228015": "Retsinformation nr. 2",
-            f"{brs}/link/f209cd2eb9e0492eb03de08c75cdf637.aspx": "brs.dk nr. 1",
-            f"{brs}/afgoerelse/537bfdc7-1a9c-4be1-ad5e-707c2ff35617": "brs.dk nr. 2",
-            f"{brs}/globalassets/default-7a06d3f81d.html": "brs.dk nr. 3",
+            f"{ri}/eli/fob/2009/0901": "Retsinformation (Folketingets Ombudsmand 2009 9-1)",
+            f"{ri}/eli/fob/2011/1301/dan/pdf": "Retsinformation (Folketingets Ombudsmand 2011 13-1, PDF)",
+            f"{ri}/eli/fob/2011/12011": "Retsinformation (Folketingets Ombudsmand 2011, dokument 12011)",
+            f"{ri}/eli/fob/2014/0033": "Retsinformation (Folketingets Ombudsmand 2014 nr. 33)",
+            f"{ri}/eli/fob/2026/9066": "Retsinformation (Folketingets Ombudsmand 2026, dokument 9066)",
+            f"{ri}/api/pdf/218512": "Retsinformation, link 1",
+            f"{ri}/api/pdf/228015": "Retsinformation, link 2",
+            f"{brs}/link/f209cd2eb9e0492eb03de08c75cdf637.aspx": "brs.dk, link 1",
+            f"{brs}/afgoerelse/537bfdc7-1a9c-4be1-ad5e-707c2ff35617": "brs.dk, link 2",
+            f"{brs}/globalassets/default-7a06d3f81d.html": "brs.dk, link 3",
             f"{brs}/om-os": "brs.dk (om os)",
-            f"{brs}/en": "brs.dk nr. 4",
+            f"{brs}/en": "brs.dk, link 4",
             f"{brs}/standard/M379300/ds-418-2026": "brs.dk (ds 418 2026)",
             f"{brs}/standard/M251829/ds-418-2011": "brs.dk (ds 418 2011)",
             f"{brs}/en-13501-1-2018": "brs.dk (en 13501 1 2018)",
             f"{brs}/mrf/MRF_2024.144.pdf": "brs.dk (MRF 2024.144)",
             f"{brs}/FOB2011.pdf": "brs.dk (FOB2011)",
             f"{brs}/26ab312/": "brs.dk (26ab312)",
+            f"{lg}/naturbeskyttelsesloven/43": "lovguiden.dk (naturbeskyttelsesloven 43)",
+            f"{lg}/naturbeskyttelsesloven/35-38": "lovguiden.dk (naturbeskyttelsesloven 35 38)",
+            f"{lg}/almenboligloven/58c": "lovguiden.dk (almenboligloven 58c)",
+            f"{brs}/media/documents/18-07647.pdf": "brs.dk (18 07647)",
+            f"{brs}/eli/dir/2008/56/2024-11-26": "brs.dk (2024 11 26)",
+            f"{brs}/udtalelser/2025/2025-2": "brs.dk (2025 2)",
+            f"{brs}/rapporter/2010": "brs.dk (rapporter 2010)",
             f"{brs}/boede-til-festjyden-for-overtraedelse-af-fyrvaerkeriloven": "brs.dk (boede til festjyden for overtraedelse af…)",
         }
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(kilder=list(navne))))

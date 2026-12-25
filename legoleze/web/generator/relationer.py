@@ -124,7 +124,7 @@ def forklaring(data: Data, kanter: Collection[dict]) -> str:
     if any(map(kun_naevnt, kanter)):
         dele.append(f"Under »{KUN_NAEVNT}« er det ukendt, om det ene gennemfører det andet.")
     if metoder_uden_kilde := sorted({metoder(k) for k in kanter if udledt(k)}):
-        dele.append(f"En række, der er {' eller '.join(metoder_uden_kilde)}, har ingen kilde.")
+        dele.append(f"En række, der kun er {' eller '.join(metoder_uden_kilde)}, har ingen kilde.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
         dele.append(f"En række uden kilde bygger {'ellers ' if metoder_uden_kilde else ''}på dokumentets egen side på Retsinformation.")
     return " ".join(dele)

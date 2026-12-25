@@ -199,9 +199,9 @@ class RelationerTest(unittest.TestCase):
                     for kilde in kilder if fra_register or i_oplysninger else kilder - egne:
                         self.assertIn(kilde, [html.unescape(h) for h in re.findall(r'href="([^"]*)"', raekke)])
                     if not kilder:
-                        self.assertTrue(tekst(raekke).endswith(METODER_UDEN_KILDE), tekst(raekke))
+                        self.assertTrue(tekst(raekke).endswith("kilde ikke angivet" if i_oplysninger else METODER_UDEN_KILDE), tekst(raekke))
                         if not i_oplysninger:
-                            self.assertRegex(tekst(artikel(bygget(), sti)), r"En række, der er (?:maskinelt|overtaget) [^.]*, har ingen kilde\.")
+                            self.assertRegex(tekst(artikel(bygget(), sti)), r"En række, der kun er (?:maskinelt|overtaget) [^.]*, har ingen kilde\.")
                     elif not i_oplysninger and not fra_register and kilder <= egne:
                         self.assertRegex(tekst(artikel(bygget(), sti)), r"En række uden kilde bygger (?:ellers )?på dokumentets egen side")
         self.assertGreater(vist, len(samlet))
@@ -372,10 +372,10 @@ class RelationerTest(unittest.TestCase):
         synlig = tekst(artikel(bygget(), "myndigheder/min-boern-aeldre-og-bolig"))
 
         self.assertGreater(len(re.findall("sandsynlig (?:maskinelt|overtaget)", synlig)), 2)
-        self.assertEqual(synlig.count(f"En række, der er {' eller '.join(METODER_UDEN_KILDE)}, har ingen kilde."), 1)
+        self.assertEqual(synlig.count(f"En række, der kun er {' eller '.join(METODER_UDEN_KILDE)}, har ingen kilde."), 1)
         self.assertNotIn("kilde ikke angivet", synlig)
         self.assertIn(
-            "En række, der er maskinelt klassificeret, har ingen kilde. En række uden kilde bygger ellers på dokumentets egen side på Retsinformation.",
+            "En række, der kun er maskinelt klassificeret, har ingen kilde. En række uden kilde bygger ellers på dokumentets egen side på Retsinformation.",
             tekst(artikel(bygget(), "myndigheder/min-erhverv")),
         )
 
@@ -384,16 +384,18 @@ class RelationerTest(unittest.TestCase):
 
         self.assertEqual(tekst(felter["Udstedt af"]), "Ukendt")
 
-    def test_ressort_i_oplysningerne_har_altid_kilde_eller_en_metode_der_forklarer_den(self) -> None:
-        proevet = 0
+    def test_ressort_i_oplysningerne_siger_altid_kilden_eller_at_den_mangler(self) -> None:
+        proevet = uden_kilde = 0
         for id, dok in DOKUMENTER.items():
             if (felt := ressortfelt(bygget(), f"dok/{id}") if sted(bygget(), id) == f"dok/{id}" else None) and "myndigheder/" in felt:
                 with self.subTest(id):
                     proevet += 1
-                    self.assertRegex(tekst(felt), rf"kilder?: \S|(?:{'|'.join(METODER_UDEN_KILDE)})$")
+                    self.assertRegex(tekst(felt), r"kilder?: \S|kilde ikke angivet$")
+                    uden_kilde += tekst(felt).endswith("kilde ikke angivet") and any(m in tekst(felt) for m in METODER_UDEN_KILDE)
                     if dok["ministerium"]["metode"] == "retsinformation":
                         self.assertIn(f'href="{dok["kilder"][0].removesuffix("/xml")}"', felt)
         self.assertTrue(proevet)
+        self.assertTrue(uden_kilde)
 
     def test_forklaringen_om_markeringer_passer_paa_raekkerne(self) -> None:
         proevet = 0
