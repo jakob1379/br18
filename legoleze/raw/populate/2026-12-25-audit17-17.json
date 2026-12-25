@@ -94,7 +94,7 @@
    "from": "eu-kommissionen",
    "type": "udsteder",
    "to": "kilde-tris",
-   "beskrivelse": "TRIS er Europa-Kommissionens database over notificerede udkast; notifikationerne kommer fra Kommissionens generaldirektorat for det indre marked, industri, iværksætteri og SMV'er (DG GROW).",
+   "beskrivelse": "TRIS er Europa-Kommissionens database over notificerede udkast. Medlemsstaterne notificerer deres udkast til Kommissionen, og Kommissionens generaldirektorat for det indre marked, industri, iværksætteri og SMV'er (DG GROW) udsender dens meddelelser om notifikationerne.",
    "belaeg": [
     {
      "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
@@ -107,6 +107,10 @@
     {
      "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
      "citat": "email: grow-dir2015-1535-central@ec.europa.eu"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "Kommissionens meddelelse - TRIS/(2025) 2535 Direktiv (EU) 2015/1535"
     }
    ]
   },
@@ -255,7 +259,7 @@
   {
    "id": "eu-dec-2012-21",
    "felt": "identifikatorer",
-   "eli": "https://eur-lex.europa.eu/eli/dec/2012/21(1)",
+   "eli": "http://data.europa.eu/eli/dec/2012/21(1)/oj",
    "celex": "32012D0021",
    "andet": "EUT L 7 af 11.1.2012, s. 3. Ophævet og afløst af Kommissionens afgørelse (EU) 2025/2630 af 16/12/2025.",
    "belaeg": [
@@ -274,6 +278,10 @@
     {
      "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
      "citat": "Commission Decision (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty on the Functioning of the European Union to State aid in the form of public service compensation granted to certain undertakings entrusted with the operation of services of general economic interest"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "OJ L 7, 11.1.2012, p. 3 , ELI: http://data.europa.eu/eli/dec/2012/21(1)/oj"
     }
    ]
   },
@@ -831,7 +839,7 @@
   {
    "id": "eu-kommissionen",
    "felt": "identifikatorer",
-   "andet": "Kommissionens afgørelser har CELEX i sektor 3 med typekode D (fx 32012D0021, 32025D2630) og et dokumentnummer C/ÅÅÅÅ/nnnn (fx C/2025/8820 for afgørelse 2025/2630); ældre afgørelser har formen C(ÅÅÅÅ) nnnn (fx C(2011) 9380). Traktatbrudssager har INFR-numre; Danmarks nummer i EPBD-sagen er INFR(2026)0331",
+   "andet": "Kommissionens afgørelser har CELEX i sektor 3 med typekode D (fx 32012D0021, 32025D2630) og et dokumentnummer, der skrives C/ÅÅÅÅ/nnnn (fx C/2025/8820 for afgørelse 2025/2630) eller C(ÅÅÅÅ) nnnn (fx C(2011) 9380 for afgørelse 2012/21/EU). Traktatbrudssager har INFR-numre; Danmarks nummer i EPBD-sagen er INFR(2026)0331",
    "belaeg": [
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
@@ -856,6 +864,14 @@
     {
      "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
      "citat": "for failing to fully transpose the provisions of the Directive (EU) 2024/1275 on the energy performance of buildings (EPBD)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+     "citat": "(notified under document C(2019) 6026) (Text with EEA relevance.) C/2019/6026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/425",
+     "citat": "(meddelt under nummer C(2025) 5066)"
     }
    ]
   },
@@ -1283,7 +1299,7 @@
    "vaerdier": [
     "betalingsmur"
    ],
-   "note": "CEN og CENELEC sælger ikke selv standarder. De købes mod betaling hos de nationale medlemmer (i Danmark Dansk Standard), og salg og distribution reguleres af CEN-CENELEC Guide 10. Dansk Standard har en læseportal med de fire harmoniserede CEN-standarder, som EU-Domstolens dom i C-588/21 P (5/3/2024) angår (legetøj og nikkel). Efter anmodning til Kommissionen kan der være gratis læseadgang til visse andre standarder, som EU-lovgivningen henviser til.",
+   "note": "CEN og CENELEC sælger ikke selv standarder. De købes mod betaling hos de nationale medlemmer (i Danmark Dansk Standard), og salg og distribution reguleres af CEN-CENELEC Guide 10. Dansk Standard åbnede i 2024 en læseportal med de fire harmoniserede CEN-standarder, som EU-Domstolens dom i C-588/21 P (5/3/2024) angår (legetøj og nikkel). Efter anmodning til Kommissionen kan der være gratis læseadgang til visse andre standarder, som EU-lovgivningen henviser til.",
    "belaeg": [
     {
      "url": "https://cencenelec.eu/bottom-navigation-pages/faqs",
@@ -1423,5 +1439,5 @@
   }
  ],
  "huller": [],
- "noter": "Kanten 'Kommissionen udsteder harmoniserede standarder' bør vurderes: CEN, CENELEC og ETSI udarbejder standarderne, Kommissionen offentliggør kun henvisningerne."
+ "noter": "Kanten 'Kommissionen udsteder harmoniserede standarder' bør vurderes: CEN, CENELEC og ETSI udarbejder standarderne, Kommissionen offentliggør kun henvisningerne. ELI for afgørelse 2012/21/EU er rettet til adressen på data.europa.eu, og belæg er tilføjet. Dokumentnumrenes to former er beskrevet uden skel mellem ældre og nyere afgørelser, og to belæg er tilføjet. Teksten om TRIS siger nu, at medlemsstaterne notificerer, og at DG GROW udsender Kommissionens meddelelser. Dansk Standards læseportal er beskrevet som åbnet i 2024, fordi kilden er en nyhed fra juni 2024."
 }

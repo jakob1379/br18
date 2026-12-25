@@ -342,7 +342,7 @@
    "from": "lov-ve-loven",
    "type": "hjemmel_for",
    "to": "naevn-energiklagenaevnet",
-   "beskrivelse": "VE-lovens § 66: Energiklagenævnet behandler klager over ministerens og Forsyningstilsynets afgørelser efter loven, og klagefristen er 4 uger (§ 66, stk. 3). § 66, stk. 4, om formandsafgørelser blev ophævet fra 1. juli 2025 ved lov nr. 468 af 14/05/2025; formandens adgang til at afgøre sager står nu i lov om Energiklagenævnet § 6. Formandsbemyndigelsen af 19/12/2025 dækker afgørelser fra Energinet eller Energistyrelsen om pristillæg efter § 47 og ophæver bemyndigelsen af 26/4/2019. En bemyndigelse af 5/2/2025 dækker sager om tilbagebetaling efter § 51, stk. 4, og § 56, stk. 1.",
+   "beskrivelse": "VE-lovens § 66: Energiklagenævnet behandler klager over ministerens og Forsyningstilsynets afgørelser efter loven, og klagefristen er 4 uger (§ 66, stk. 3). § 66, stk. 4, om formandsafgørelser blev ophævet fra 1. juli 2025 ved lov nr. 468 af 14/05/2025; formandens adgang til at afgøre sager står nu i lov om Energiklagenævnet § 6. Formandsbemyndigelsen af 19/12/2025 dækker afgørelser fra Energinet eller Energistyrelsen om pristillæg efter § 47 og ophæver bemyndigelsen af 26/4/2019. En bemyndigelse af 5/2/2025 blev udstedt efter den nu ophævede § 66, stk. 4, og angår sager om tilbagebetaling efter § 51, stk. 4, og § 56, stk. 1.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
@@ -375,6 +375,10 @@
     {
      "url": "https://naevneneshus.dk/media/v1ohdojp/formandsbemyndigelse-af-5-februar-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
      "citat": "Energistyrelsen har truffet afgørelse om opkrævning af beløb til dækning af for meget udbetalt pristillæg eller anden ydelse efter § 51, stk. 4, og § 56, stk. 1, i lovbekendtgørelse nr. 1791"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/v1ohdojp/formandsbemyndigelse-af-5-februar-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+     "citat": "I medfør af lov om fremme af vedvarende energi § 66, stk. 4"
     }
    ]
   },
@@ -490,7 +494,7 @@
    "from": "sty-plan-og-landdistriktsstyrelsen",
    "type": "udsteder",
    "to": "kilde-plandata",
-   "beskrivelse": "Plan- og Landdistriktsstyrelsen fører Plandata.dk og har haft opgaven siden 15/12/2022. Opgaven fulgte planområdet: Erhvervsstyrelsen (indtil 21/1/2021) → Bolig- og Planstyrelsen (2021 til 15/12/2022) → Plan- og Landdistriktsstyrelsen. Plandata-bekendtgørelsen fra 2018 blev i 2025 afløst af BEK nr. 508 af 16/05/2025, som også omfatter øudviklingsplaner.",
+   "beskrivelse": "Plan- og Landdistriktsstyrelsen fører Plandata.dk og har haft opgaven siden 15/12/2022. Opgaven fulgte planområdet: Erhvervsstyrelsen (indtil 21/1/2021) → Bolig- og Planstyrelsen (2021 til 15/12/2022) → Plan- og Landdistriktsstyrelsen. Plandata-bekendtgørelsen fra 2018 (BEK nr. 1191) blev ændret ved en bekendtgørelse af 24/04/2024 og i 2025 afløst af BEK nr. 508 af 16/05/2025, som også omfatter øudviklingsplaner.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/508",
@@ -515,6 +519,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
      "citat": "Den 15. december 2022 er ressortansvaret ved kongelig resolution overført til Kirkeministeriet med delegation til Plan- og Landdistriktsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+     "citat": "2024-04-24 Bekendtgørelse om ændring af bekendtgørelse om det digitale planregister Plandata.dk"
     }
    ]
   },
@@ -905,8 +913,8 @@
   {
    "id": "lov-varmeforsyningsloven",
    "felt": "opdatering",
-   "frekvens": "ved lovændring",
-   "versionshistorik": "LBK nr. 124 af 02/02/2024 → LBK nr. 465 af 07/05/2026, der indarbejder ændringslove fra 2024 og 2025",
+   "frekvens": "hyppige ændringer (flere ændringslove om året)",
+   "versionshistorik": "LBK 124/2024 → LBK 465/2026",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/465",
@@ -919,6 +927,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/465",
      "citat": "Bekendtgørelse af lov om varmeforsyning 2026 2026-05-07 2026-05-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "med de ændringer, der følger af § 4 i lov nr. 673 af 11. juni 2024, § 29 i lov nr. 1647 af 30. december 2024, § 1 i lov nr. 1678 af 30. december 2024, § 42 i lov nr. 258 af 6. marts 2025, § 22 i lov nr. 468 af 14. maj 2025, § 21 i lov nr. 700 af 20. juni 2025, § 3 i lov nr. 736 af 20. juni 2025, lov nr. 737 af 20. juni 2025 og lov nr. 738 af 20. juni 2025."
     }
    ]
   },
@@ -957,7 +969,7 @@
    "id": "lov-ve-loven",
    "felt": "opdatering",
    "frekvens": "ved lovændring",
-   "versionshistorik": "LBK 125/2020 → LBK 1791/2021 → LBK 132/2024 → LBK 1031/2024. Visse ændringer (LOV 1705/2016 og dele af LOV 328/2023) er ikke indarbejdet, fordi de ikke var sat i kraft.",
+   "versionshistorik": "LBK 125/2020 → LBK 1791/2021 → LBK 132/2024 → LBK 1031/2024. Visse ændringer (dele af LOV 1705/2016 og af LOV 328/2023) er ikke indarbejdet, fordi de ikke var sat i kraft.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/1791",
@@ -1226,5 +1238,5 @@
   }
  ],
  "huller": [],
- "noter": "Noden bek-varme-prisregulering-indberetning hedder efter BEK 852/2025 'anmeldelse af oplysninger', ikke 'indberetning'. VE-lovens § 23, stk. 3-5, og lov om elforsyning får nye ændringer fra 1/1/2027 (LOV nr. 1298 af 15/12/2026)."
+ "noter": "Noden bek-varme-prisregulering-indberetning hedder efter BEK 852/2025 'anmeldelse af oplysninger', ikke 'indberetning'. VE-lovens § 23, stk. 3-5, og lov om elforsyning får nye ændringer fra 1/1/2027 (LOV nr. 1298 af 15/12/2026). Varmeforsyningslovens opdatering står som før, fordi indledningen til LBK 465/2026 viser flere ændringslove om året. Kun dele af LOV 1705/2016 er udeladt af VE-lovens lovbekendtgørelse, og teksten siger nu det. Bemyndigelsen af 5/2/2025 er beskrevet som udstedt efter den ophævede § 66, stk. 4, fordi det ikke er vist, at den stadig gælder. Ændringen af Plandata-bekendtgørelsen i 2024 er sat tilbage i teksten med belæg; afløsningen i 2025 er føjet til."
 }

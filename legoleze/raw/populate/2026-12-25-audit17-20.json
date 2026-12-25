@@ -1044,7 +1044,7 @@
   {
    "id": "reg-byggesagsgebyr",
    "felt": "hjemmel",
-   "tekst": "Byggelovens § 28 og BR18 § 39: kommunalbestyrelsen beslutter, hvilke sagstyper der er gebyrbelagt, og gebyret opkræves efter tidsforbrug eller som et mindre fast gebyr. Timeprisen fastsættes af kommunalbestyrelsen (BR18 § 39, stk. 4), er ens for alle tidsafregnede sagstyper og må ikke overstige omkostningerne. Loftet for faste gebyrer fastsættes særskilt i en ministeriel bekendtgørelse.",
+   "tekst": "Byggelovens § 28 og BR18 § 39: kommunalbestyrelsen beslutter, hvilke sagstyper der er gebyrbelagt, og gebyret opkræves efter tidsforbrug eller som et mindre fast gebyr. Timeprisen fastsættes af kommunalbestyrelsen (BR18 § 39, stk. 4), er ens for alle tidsafregnede sagstyper og må ikke overstige omkostningerne. Loftet for faste gebyrer fastsættes særskilt i en bekendtgørelse fra Social- og Boligstyrelsen (BEK nr. 1455 af 01/12/2025).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
@@ -1065,6 +1065,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
      "citat": "Kommunalbestyrelser, der opkræver et fast gebyr for behandlingen af ansøgninger i henhold til byggeloven, kan maksimalt opkræve gebyr efter satsen i denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen 2025 2025-12-01"
     }
    ]
   },
@@ -1124,7 +1128,7 @@
   {
    "id": "reg-byggesagsgebyr",
    "felt": "identifikatorer",
-   "andet": "Typiske titler er 'Takstblad for byggesagsbehandling [år]', 'Betalingsvedtægt for byggesagsbehandling' og 'gebyrvedtægt'; gebyrerne kan også stå i kommunens samlede takstoversigt for budgetåret. Eksempler: Horsens' 'Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026' (timepris 790 kr.), Syddjurs' 'Takstblad til Budget 2026', Frederikshavns takstoversigt for budget 2026 (timepris 750 kr.) og 'Takstblad for byggesagsbehandling i Rebild Kommune 2024'.",
+   "andet": "Typiske titler er 'Takstblad for byggesagsbehandling [år]', 'Betalingsvedtægt for byggesagsbehandling' og 'gebyrvedtægt'; gebyrerne kan også stå i kommunens samlede takstoversigt for budgetåret. Eksempler: Horsens' 'Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026' (timepris 790 kr.), Syddjurs' 'Takstblad til Budget 2026', Frederikshavns takstoversigt for budget 2026 (timepris 750 kr.), 'Takstblad for byggesagsbehandling i Rebild Kommune 2024' og 'Gebyrvedtægt for opkrævning af byggesagsgebyrer i Herlev Kommune for 2023'.",
    "belaeg": [
     {
      "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
@@ -1157,10 +1161,14 @@
     {
      "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
      "citat": "Takstblad for byggesagsbehandling i Rebild Kommune 2024 Inkl. instruks for opgørelse af sagsbehandlingstid"
+    },
+    {
+     "url": "https://admin.herlev.dk/media/10765/gebyrvedtaegt_pr._1._januar_2023.pdf",
+     "citat": "Gebyrvedtægt for opkrævning af byggesagsgebyrer i Herlev Kommune for 2023 pr. 1. januar 2023"
     }
    ]
   }
  ],
  "huller": [],
- "noter": "Flere af bekendtgørelserne ændres eller afløses pr. 1/1/2027; værdierne her beskriver retten før den dato."
+ "noter": "Flere af bekendtgørelserne ændres eller afløses pr. 1/1/2027; værdierne her beskriver retten før den dato. Eksemplet fra Herlev er sat tilbage med belæg. Loftet over faste byggesagsgebyrer er beskrevet som fastsat af Social- og Boligstyrelsen, der har udstedt bekendtgørelsen."
 }

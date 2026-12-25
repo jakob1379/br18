@@ -504,7 +504,7 @@
     {
      "type": "bekendtgørelse",
      "bindende": "bindende",
-     "note": "Indretning, mærkning, brugsanvisning, afprøvning og markedsføring af tekniske hjælpemidler (maskiner, beholdere, stiger, stilladser, installationer). Luftfart er undtaget"
+     "note": "Indretning, mærkning, brugsanvisning, afprøvning og markedsføring af tekniske hjælpemidler (maskiner, beholdere, stiger, stilladser, installationer). Udstyr inden for luftfart er undtaget, bortset fra det, der anvendes i arbejdet på landjorden"
     }
    ],
    "belaeg": [
@@ -569,6 +569,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
      "citat": "3.5.2.1. Fælles ikrafttrædelsesdatoer 3.5.2.2. Vedtagelse eller udstedelse mindst 4 uger før ikrafttrædelsestidspunktet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Justitsministeriet, den 23. november 2023"
     }
    ]
   },
@@ -644,7 +648,7 @@
    "id": "kilde-virk-nye-regler",
    "felt": "opdatering",
    "frekvens": "Ministerierne lægger senest 4 uger før en fælles ikrafttrædelsesdato (1. januar og 1. juli) oplysninger om de nye regler på Virk.dk.",
-   "versionshistorik": "Ingen versionshistorik angivet. Oversigten viser regler, der er på vej eller er trådt i kraft inden for de seneste 12 måneder; ældre regler findes på Retsinformation.dk.",
+   "versionshistorik": "Oversigten viser regler, der er på vej eller er trådt i kraft inden for de seneste 12 måneder; ældre regler findes på Retsinformation.dk.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
@@ -836,7 +840,7 @@
   {
    "id": "min-beskaeftigelse-og-ligestilling",
    "felt": "opdatering",
-   "frekvens": "Nyheder og pressemeddelelser udgives flere gange om måneden (fx 11/12, 18/12 og 21/12/2026)",
+   "frekvens": "Nyheder og pressemeddelelser dateret bl.a. 11/12, 18/12 og 21/12/2026",
    "versionshistorik": "Ikke relevant; retsakternes versioner findes på Retsinformation",
    "belaeg": [
     {
@@ -1109,5 +1113,5 @@
   }
  ],
  "huller": [],
- "noter": "Lov om organisering og understøttelse af beskæftigelsesindsatsen ophæves 1/1/2027 ved LOV nr. 1272 af 15/12/2026, § 219; hjemlen for Arbejdsmarkedsrådet skal ses efter fra den dato. Navnet på LOV nr. 1656 af 30/12/2024 i registret gengiver ikke lovens officielle titel."
+ "noter": "Lov om organisering og understøttelse af beskæftigelsesindsatsen ophæves 1/1/2027 ved LOV nr. 1272 af 15/12/2026, § 219; hjemlen for Arbejdsmarkedsrådet skal ses efter fra den dato. Navnet på LOV nr. 1656 af 30/12/2024 i registret gengiver ikke lovens officielle titel. Undtagelsen for luftfart er skrevet, som bekendtgørelsens ordlyd er. Belæg for udsteder og dato for vejledningen om lovkvalitet er tilføjet. Bemærkningen om manglende versionshistorik på Virk er udeladt, fordi fraværet ikke er vist. Hyppigheden af nyheder på bm.dk er erstattet af de datoer, siden viser."
 }

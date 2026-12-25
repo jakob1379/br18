@@ -1982,5 +1982,624 @@
   "belaeg": [
    "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1804"
   ]
+ },
+ {
+  "id": "a17-2803",
+  "batch": "14",
+  "element": "lov-elforsyningsloven|hjemmel_for|tf-energinet-forskrifter",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Elforsyningsloven § 26 (Energinet fastsætter tekniske krav til anlæg, der tilsluttes nettet). Et folketingsdokument angiver hjemmel i § 26, stk. 3, og § 28, stk. 3. Energinets metoder og markedsforskrifter metodegodkendes af Forsyningstilsynet (fx Forskrift H1).",
+  "til": "Elforsyningsloven § 26, stk. 3 (ministeren kan bestemme, at tekniske standarder og krav for adgang til nettet fastsættes af Energinet), og § 28, stk. 1, nr. 12, 13 og 21 (Energinet udarbejder forskrifter for netvirksomhedernes målinger, for elmarkedets funktion og for serielle operatørmålinger). Metoder for priser og betingelser for brug af nettet skal godkendes af Forsyningstilsynet (§ 73 a, stk. 1).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/544"
+  ]
+ },
+ {
+  "id": "a17-2819",
+  "batch": "14",
+  "element": "lov-forsyningstilsynsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Lov om Forsyningstilsynet (LOV nr. 690 af 08/06/2018): Efter § 1 er Forsyningstilsynet en uafhængig tilsynsmyndighed, og efter § 3 har det opgaver efter el-, naturgas-, varmeforsynings- og VE-loven, men behandler ikke civilretlige tvister. Der er ikke fundet nogen LBK.",
+  "til": "Lov om Forsyningstilsynet (LOV nr. 690 af 08/06/2018): Forsyningstilsynet skal efter § 1 sikre et stærkt og effektivt tilsyn med forsyningssektorerne og er efter § 2, stk. 2, uafhængigt. Efter § 3 har det opgaver efter sektorlovgivningen på forsyningsområdet for CO2-fangst, el, gas, varme og affald og efter lov om rørført transport af CO2; det behandler ikke klager om civilretlige tvister.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2018/690",
+   "https://www.retsinformation.dk/eli/lta/2023/1557",
+   "https://www.retsinformation.dk/eli/lta/2024/612",
+   "https://www.retsinformation.dk/eli/lta/2024/1647"
+  ]
+ },
+ {
+  "id": "a17-3116",
+  "batch": "14",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|lov-forsyningstilsynsloven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Lov om Forsyningstilsynet hører under KEFM (området 'Forsyningstilsyn', verificeret)",
+  "til": "Lov om Forsyningstilsynet hører under Klima-, Energi- og Forsyningsministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/1060"
+  ]
+ },
+ {
+  "id": "a17-2947",
+  "batch": "14",
+  "element": "lov-varmeforsyningsloven|hjemmel_for|kommune-alle",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Kommunalbestyrelsen står for varmeplanlægning, godkendelse af projektforslag og pålæg om tilslutnings-/forblivelsespligt",
+  "til": "Kommunalbestyrelsen står for varmeplanlægningen (§ 3) og godkender projekter for kollektive varmeforsyningsanlæg (§ 4). Adgangen til at pålægge ny tilslutningspligt blev ophævet fra 1. januar 2019 ved lov nr. 1712 af 27/12/2018.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/465"
+  ]
+ },
+ {
+  "id": "a17-2949",
+  "batch": "14",
+  "element": "lov-varmeforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Forsyningstilsynets opgaver efter varmeforsyningsloven (§ 3). Afgørelseskompetencen blev ændret ved LOV 737/2025.",
+  "til": "Forsyningstilsynets opgaver efter varmeforsyningsloven (lov om Forsyningstilsynet § 3). Afgørelseskompetencen i varmeforsyningslovens § 21, stk. 4 og 5, blev ændret ved lov nr. 737 af 20/06/2025.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/465",
+   "https://www.retsinformation.dk/eli/lta/2018/690",
+   "https://www.retsinformation.dk/eli/lta/2023/1557",
+   "https://www.retsinformation.dk/eli/lta/2025/737"
+  ]
+ },
+ {
+  "id": "a17-2951",
+  "batch": "14",
+  "element": "lov-ve-loven|hjemmel_for|naevn-energiklagenaevnet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Klagebestemmelsen er VE-lovens § 66. Klagefristen er 4 uger efter § 66, stk. 3 i ældre affattelse, og § 66, stk. 4 er hjemmel for formandsafgørelser. Formandsbemyndigelsen af 19/12/2025 er udstedt efter § 6, stk. 5 i LOV 468/2025, jf. VE-lovens § 66, stk. 4. Den dækker afgørelser fra Energinet eller Energistyrelsen om pristillæg efter § 47 og ophæver bemyndigelsen af 26/4/2019. Tidligere bemyndigelser (10/6/2024 og 5/2/2025) dækkede tilbagebetaling efter §§ 51 og 56.",
+  "til": "VE-lovens § 66: Energiklagenævnet behandler klager over ministerens og Forsyningstilsynets afgørelser efter loven, og klagefristen er 4 uger (§ 66, stk. 3). § 66, stk. 4, om formandsafgørelser blev ophævet fra 1. juli 2025 ved lov nr. 468 af 14/05/2025; formandens adgang til at afgøre sager står nu i lov om Energiklagenævnet § 6. Formandsbemyndigelsen af 19/12/2025 dækker afgørelser fra Energinet eller Energistyrelsen om pristillæg efter § 47 og ophæver bemyndigelsen af 26/4/2019. En bemyndigelse af 5/2/2025 blev udstedt efter den nu ophævede § 66, stk. 4, og angår sager om tilbagebetaling efter § 51, stk. 4, og § 56, stk. 1.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1031",
+   "https://www.retsinformation.dk/eli/lta/2025/468",
+   "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+   "https://naevneneshus.dk/media/v1ohdojp/formandsbemyndigelse-af-5-februar-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf"
+  ]
+ },
+ {
+  "id": "a17-2953",
+  "batch": "14",
+  "element": "lov-ve-loven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Forsyningstilsynets opgaver efter VE-loven (§ 3)",
+  "til": "Forsyningstilsynets opgaver efter VE-loven: ministeren kan fastsætte regler om tilsynets opgaver (§ 61), og tilsynet kan behandle sager af egen drift, efter anmeldelse eller klage (§ 62).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1031"
+  ]
+ },
+ {
+  "id": "a17-3122",
+  "batch": "14",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ve-loven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "VE-loven hører under KEFM (området 'El- og gasforsyning og vedvarende energi (VE)', verificeret).",
+  "til": "VE-loven hører under Klima-, Energi- og Forsyningsministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/1298"
+  ]
+ },
+ {
+  "id": "a17-3205",
+  "batch": "14",
+  "element": "sty-plan-og-landdistriktsstyrelsen|tilsyn|kommune-alle",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Statsligt plantilsyn: PLST fremsætter på ministerens vegne indsigelse med vetovirkning mod kommuneplanforslag efter planlovens § 29, stk. 1 (henlagt ved BEK 470/2023). Lovforslag L 116 (FT 2024-25, om ændring af det statslige plantilsyn m.v.) ophævede ministerens pligt til indsigelse mod lokalplanforslag og PLST's koordinerende rolle for samtlige statslige interesser; indsigelsespligten for kommuneplaner består. I 2024 blev der gjort indsigelse mod 25 af 424 forslag til kommuneplantillæg. Der er ikke noget generelt retligt tilsyn med kommunernes planadministration.",
+  "til": "Statsligt plantilsyn: Plan- og Landdistriktsstyrelsen fremsætter på ministerens vegne indsigelse mod forslag til kommuneplaner og ændringer af dem (planlovens § 29, stk. 1, henlagt ved BEK 470/2023). Planforslaget kan derefter først vedtages, når der er opnået enighed. Lov nr. 203 af 25/02/2025 ophævede fra 1. marts 2025 ministerens pligt til at gøre indsigelse mod lokalplanforslag i kystnærhedszonen (tidligere § 29, stk. 2).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/470",
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.retsinformation.dk/eli/lta/2025/203"
+  ]
+ },
+ {
+  "id": "a17-3368",
+  "batch": "14",
+  "element": "sty-plan-og-landdistriktsstyrelsen|udsteder|kilde-plandata",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Fører Plandata.dk som planmyndighed siden 15/12/2022. Opgaven fulgte planområdet: Erhvervsstyrelsen (–21/1/2021) → Bolig- og Planstyrelsen (2021–15/12/2022) → PLST. Ændringen af Plandata-bekendtgørelsen i 2024 var en revision (bl.a. øudviklingsplaner), ikke en myndighedsoverførsel.",
+  "til": "Plan- og Landdistriktsstyrelsen fører Plandata.dk og har haft opgaven siden 15/12/2022. Opgaven fulgte planområdet: Erhvervsstyrelsen (indtil 21/1/2021) → Bolig- og Planstyrelsen (2021 til 15/12/2022) → Plan- og Landdistriktsstyrelsen. Plandata-bekendtgørelsen fra 2018 (BEK nr. 1191) blev ændret ved en bekendtgørelse af 24/04/2024 og i 2025 afløst af BEK nr. 508 af 16/05/2025, som også omfatter øudviklingsplaner.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/508",
+   "https://erhvervsstyrelsen.dk/sites/default/files/2022-03/Erhvervsstyrelsens%20%C3%A5rsrapport%202021%20-%20underskrevet%20FINAL-a.pdf",
+   "https://www.retsinformation.dk/eli/ft/202312L00062",
+   "https://www.retsinformation.dk/eli/lta/2018/1191"
+  ]
+ },
+ {
+  "id": "a17-2769",
+  "batch": "14",
+  "element": "lov-beredskabsloven|hjemmel_for|tf-brandfarlige-vaesker",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 1639/2016 om brandfarlige og brændbare væsker er udstedt efter beredskabsloven (paragraf ikke set).",
+  "til": "BEK 1639/2016 om brandfarlige og brændbare væsker er udstedt i medfør af beredskabslovens § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1639"
+  ]
+ },
+ {
+  "id": "a17-3045",
+  "batch": "15",
+  "element": "sty-slots-og-kulturstyrelsen|klageinstans|org-statsanerkendte-museer",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Den økonomisk ansvarlige kan indbringe budgettet for en større arkæologisk forundersøgelse for SLKS inden 4 uger efter, at budgettet er meddelt (BEK nr. 1744 af 30/12/2024 om arkæologisk virksomhed efter museumsloven m.v., § 7). Det gælder, når den ansvarlige er fysisk person, enkeltmands- eller mikrovirksomhed, eller når budgettet er over 750.000 kr. inkl. moms. SLKS afgør sagen inden 6 uger. En generel klageadgang over museernes afgørelser efter museumslovens §§ 25/27 er ikke fundet. Ældre praksis (2020) henviste klage over SLKS' budgetgodkendelse til kulturministeren.",
+  "til": "Den økonomisk ansvarlige kan indbringe budgettet for en større arkæologisk forundersøgelse for SLKS inden 4 uger efter, at budgettet er meddelt (BEK nr. 1744 af 30/12/2024 om arkæologisk virksomhed efter museumsloven m.v., § 7). Det gælder, når den ansvarlige er fysisk person, enkeltmands- eller mikrovirksomhed, eller når budgettet er over 750.000 kr. inkl. moms. SLKS afgør sagen inden 6 uger.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1744",
+   "https://www.retsinformation.dk/eli/lta/2026/1091"
+  ]
+ },
+ {
+  "id": "a17-2192",
+  "batch": "15",
+  "element": "sty-kulturarvsstyrelsen",
+  "felt": "hjemmel.tekst",
+  "aendring": "Arbejdsbemærkning fjernet; mærket er sat ned",
+  "fra": "Oprettet i forbindelse med museumsloven (i kraft 1/1/2002). Statens Museumsnævn blev samtidig nedlagt, og arbejdsnavnet 'Museumsstyrelsen' blev aldrig officielt. Oprettelsesåret 2002 er en slutning. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.",
+  "til": "Oprettet i forbindelse med museumsloven (i kraft 1/1/2002). Statens Museumsnævn blev samtidig nedlagt, og arbejdsnavnet 'Museumsstyrelsen' blev aldrig officielt. Kompetencen efter bygningsfredningsloven og museumsloven var henlagt ved BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-3055",
+  "batch": "16",
+  "element": "min-boern-aeldre-og-bolig|ressortansvar|bek-administration-private-udlejningsejendomme",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Boligområdet, herunder privat udlejning, blev overført fra Social- og Boligministeriet til det omdøbte Børne-, Ældre- og Boligministerium ved kgl. resolution af 3/6/2026 (jf. BEK nr. 514 af 08/06/2026). I registerets egen oversigt over ministerier og myndigheder er BEK 750/2022 opført blandt de vigtigste retsakter.",
+  "til": "Boligområdet, herunder privat udlejning, blev overført fra Social- og Boligministeriet til det omdøbte Børne-, Ældre- og Boligministerium ved kgl. resolution af 3/6/2026 (jf. BEK nr. 514 af 08/06/2026).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2022/750"
+  ]
+ },
+ {
+  "id": "a17-3070",
+  "batch": "16",
+  "element": "min-boern-aeldre-og-bolig|ressortansvar|lov-andelsboligloven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK nr. 514 af 08/06/2026 (Statsministeriet, jf. kgl. res. 3/6/2026) ændrer Ældreministeriets betegnelse til Børne-, Ældre- og Boligministeriet. Fra Social- og Boligministeriet overføres bl.a. ældreboliger, almene boliger, ungdomsboliger, friplejeboliger, privat udlejning, byfornyelse og 'sager vedrørende andelsboligforeninger'.",
+  "til": "BEK nr. 514 af 08/06/2026 (Statsministeriet, jf. kgl. res. 3/6/2026) ændrer Ældreministeriets betegnelse til Børne-, Ældre- og Boligministeriet. Fra Social- og Boligministeriet overføres bl.a. ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning, byfornyelse og 'sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber'.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ]
+ },
+ {
+  "id": "a17-0527",
+  "batch": "17",
+  "element": "eu-dec-2012-21",
+  "felt": "identifikatorer.eli",
+  "aendring": "ELI-adressen er rettet, og en intern henvisning er fjernet",
+  "fra": "https://eur-lex.europa.eu/eli/dec/2012/21(1)",
+  "til": "http://data.europa.eu/eli/dec/2012/21(1)/oj",
+  "belaeg": [
+   "https://op.europa.eu/it/publication-detail/-/publication/4158ddf0-dc57-45ba-bc8b-09969d3214c2/language-da",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+   "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-0527",
+  "batch": "17",
+  "element": "eu-dec-2012-21",
+  "felt": "identifikatorer.andet",
+  "aendring": "ELI-adressen er rettet, og en intern henvisning er fjernet",
+  "fra": "EUT L 7 af 11.1.2012, s. 3. Ophævet og afløst af Kommissionens afgørelse (EU) 2025/2630 af 16/12/2025 (eu-dec-2025-2630).",
+  "til": "EUT L 7 af 11.1.2012, s. 3. Ophævet og afløst af Kommissionens afgørelse (EU) 2025/2630 af 16/12/2025.",
+  "belaeg": [
+   "https://op.europa.eu/it/publication-detail/-/publication/4158ddf0-dc57-45ba-bc8b-09969d3214c2/language-da",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+   "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-0882",
+  "batch": "17",
+  "element": "eu-kommissionen",
+  "felt": "identifikatorer.andet",
+  "aendring": "Dokumentnumrenes to former er beskrevet uden skel mellem ældre og nyere",
+  "fra": "Kommissionens afgørelser har CELEX i sektor 3 med typekode D (fx 32012D0021, 32025D2630) og et dokumentnummer C/ÅÅÅÅ/nnnn (fx C/2025/8820 for afgørelse 2025/2630). Traktatbrudssager har INFR-numre; Danmarks nummer i EPBD-sagen er INFR(2026)0331",
+  "til": "Kommissionens afgørelser har CELEX i sektor 3 med typekode D (fx 32012D0021, 32025D2630) og et dokumentnummer, der skrives C/ÅÅÅÅ/nnnn (fx C/2025/8820 for afgørelse 2025/2630) eller C(ÅÅÅÅ) nnnn (fx C(2011) 9380 for afgørelse 2012/21/EU). Traktatbrudssager har INFR-numre; Danmarks nummer i EPBD-sagen er INFR(2026)0331",
+  "belaeg": [
+   "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+   "https://op.europa.eu/it/publication-detail/-/publication/4158ddf0-dc57-45ba-bc8b-09969d3214c2/language-da",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+   "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+   "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+   "https://www.retsinformation.dk/eli/lta/2026/425"
+  ]
+ },
+ {
+  "id": "a17-3217",
+  "batch": "17",
+  "element": "eu-kommissionen|udsteder|kilde-tris",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "TRIS ligger på Kommissionens domæne (technical-regulation-information-system.ec.europa.eu); DG GROW ikke set.",
+  "til": "TRIS er Europa-Kommissionens database over notificerede udkast. Medlemsstaterne notificerer deres udkast til Kommissionen, og Kommissionens generaldirektorat for det indre marked, industri, iværksætteri og SMV'er (DG GROW) udsender dens meddelelser om notifikationerne.",
+  "belaeg": [
+   "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+   "https://technical-regulation-information-system.ec.europa.eu/en/home"
+  ]
+ },
+ {
+  "id": "a17-3218",
+  "batch": "17",
+  "element": "eu-kommissionen|udsteder|std-harmoniserede-standarder",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Kommissionen offentliggør referencer til harmoniserede standarder i EUT (gennemførelsesafgørelser) – faglig viden.",
+  "til": "CEN, CENELEC og ETSI udarbejder de harmoniserede standarder efter anmodning fra Europa-Kommissionen; Kommissionen offentliggør henvisningerne til dem i EU-Tidende ved gennemførelsesafgørelser.",
+  "belaeg": [
+   "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+   "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-3302",
+  "batch": "17",
+  "element": "std-cenelec|udsteder|std-harmoniserede-standarder",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "CENELEC udarbejder harmoniserede standarder på elområdet (fx under lavspændingsdirektivet) – faglig viden.",
+  "til": "CENELEC udarbejder harmoniserede standarder på elområdet (fx under lavspændingsdirektivet).",
+  "belaeg": [
+   "https://experts.cenelec.eu/media/Experts/Trainings/2021/2021-06-29_webinar_harmonized_standards.pdf",
+   "https://eur-lex.europa.eu/eli/dec_impl/2023/2723/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-0529",
+  "batch": "17",
+  "element": "eu-dec-2025-2630",
+  "felt": "tidligere_navne",
+  "aendring": "Navnet med en intern henvisning er fjernet; det rettede navn står",
+  "fra": "Kommissionens afgørelse 2012/21/EU (afløst; eu-dec-2012-21)",
+  "til": "Kommissionens afgørelse 2012/21/EU",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+   "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32025D2630",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012D0021",
+   "https://www.thelawyer.com/briefing/new-decision-applicable-to-companies-providing-services-of-general-economic-interest-in-the-european-union/"
+  ]
+ },
+ {
+  "id": "a17-2782",
+  "batch": "18",
+  "element": "lov-byggeloven|hjemmel_for|bek-individuel-maaling",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 563/2014 om individuel måling hører under byggeloven. Ændringsbekendtgørelsen BEK 1291/2014 er udstedt i medfør af byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2.",
+  "til": "BEK 563/2014 om individuel måling er udstedt i medfør af byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2. Ændringsbekendtgørelserne BEK 1291/2014 og BEK 1383/2020 har affattet indledningen på ny med de samme paragraffer.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2014/563",
+   "https://www.retsinformation.dk/eli/lta/2014/1291",
+   "https://www.retsinformation.dk/eli/lta/2020/1383"
+  ]
+ },
+ {
+  "id": "a17-2973",
+  "batch": "18",
+  "element": "bek-individuel-maaling|implementerer_EU|eu-dir-2012-27",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Den oprindelige 2014-bekendtgørelse om individuel måling gennemførte EED 2012/27/EU (artikel 9-11).",
+  "til": "Den oprindelige 2014-bekendtgørelse om individuel måling gennemførte dele af energieffektivitetsdirektivet 2012/27/EU, herunder artikel 9 om måling.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2014/563",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9880"
+  ]
+ },
+ {
+  "id": "a17-2982",
+  "batch": "18",
+  "element": "bek-risiko|implementerer_EU|eu-dir-2012-18",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 372/2016 er den danske gennemførelse af Seveso III sammen med BEK 370/2016 (arbejdsmiljø) og BEK 371/2016 (planlægning), jf. Miljøstyrelsens notat fra 2016.",
+  "til": "BEK 372/2016 gennemfører Seveso III-direktivet (2012/18/EU) sammen med bl.a. BEK 600/2026 om arbejdsmiljøet, der afløste BEK 370/2016, og BEK 371/2016 om planlægning omkring risikovirksomheder.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2026/600",
+   "https://www.retsinformation.dk/eli/lta/2016/371"
+  ]
+ },
+ {
+  "id": "a17-3135",
+  "batch": "18",
+  "element": "min-miljoe|ressortansvar|bek-risiko",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Retsinformation angiver Miljøstyrelsen som myndighed (udskrift 21/12/2025). Miljøbeskyttelse hører fortsat under Miljøministeriet efter 3/6/2026.",
+  "til": "Risikobekendtgørelsen hører under Miljøministeriet med Miljøstyrelsen som myndighed. Miljø- og Ligestillingsministeriet skiftede den 3. juni 2026 navn til Miljøministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/842"
+  ]
+ },
+ {
+  "id": "a17-3265",
+  "batch": "18",
+  "element": "min-miljoe|udsteder|bek-risiko",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 372/2016 er udstedt af Miljøministeriet (dengang Miljø- og Fødevareministeriet) og står ved udskrift dec. 2025 under Miljø- og Ligestillingsministeriet, nu Miljøministeriet.",
+  "til": "BEK 372/2016 er udstedt af Miljø- og Fødevareministeriet. Bekendtgørelsen hører i dag under Miljøministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+  ]
+ },
+ {
+  "id": "a17-3357",
+  "batch": "18",
+  "element": "sty-miljoestyrelsen|udsteder|bek-risiko",
+  "felt": "kant",
+  "aendring": "Kanten er fjernet; bekendtgørelsen er underskrevet i ministeriet, og ministeriets kant findes",
+  "fra": "BEK 372/2016 er udstedt med Miljøstyrelsen som myndighed (Retsinformation).",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/372"
+  ]
+ },
+ {
+  "id": "a17-3357",
+  "batch": "18",
+  "element": "Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "felt": "beskrivelse",
+  "aendring": "Angivelsen for risikobekendtgørelsen er fjernet, så fire er tilbage",
+  "fra": "Reglen er afgjort: for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 1006/2026, BEK 895/2026, BEK 810/2026 og BEK 372/2016. Åbent: fem angivelser strider mod reglen og skal fjernes: sty-miljoestyrelsen som udsteder af bek-olietanke og bek-risiko, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og sty-energistyrelsen som udsteder af bek-affald og bek-affald-import-eksport. Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "til": "Reglen er afgjort: for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 1006/2026, BEK 895/2026, BEK 810/2026 og BEK 372/2016. Åbent: fire angivelser strider mod reglen og skal fjernes: sty-miljoestyrelsen som udsteder af bek-olietanke, sty-sikkerhedsstyrelsen som udsteder af bek-elinstallationer og sty-energistyrelsen som udsteder af bek-affald og bek-affald-import-eksport. Angivelsen af sty-miljoestyrelsen som udsteder af vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/372"
+  ]
+ },
+ {
+  "id": "a17-0400",
+  "batch": "19",
+  "element": "bek-systematisk-arbejdsmiljoearbejde",
+  "felt": "tidligere_navne[BEK nr. 65 af 22/01/2024 om systematisk arbejdsmiljøarbejde (ophævet)].periode",
+  "aendring": "Perioden følger ikrafttrædelsen",
+  "fra": "2024-01 – 2026-06-30",
+  "til": "2024-02-01 – 2026-06-30",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/608",
+   "https://www.retsinformation.dk/eli/lta/2024/65"
+  ]
+ },
+ {
+  "id": "a17-2747",
+  "batch": "19",
+  "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-systematisk-arbejdsmiljoearbejde",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "§§ 6, 6 d, 7, 8 a, 9, 12, 15 a, 20, 22 a og 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026",
+  "til": "§ 6, § 6 d, stk. 4, § 6 e, § 7, stk. 3, § 7 a, stk. 3, § 8 a, § 9, stk. 2, § 12, § 15 a, stk. 7, § 20, stk. 2, § 22 a og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/608"
+  ]
+ },
+ {
+  "id": "a17-3324",
+  "batch": "19",
+  "element": "sty-arbejdstilsynet|udsteder|bek-systematisk-arbejdsmiljoearbejde",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 608/2026: virk.dk angiver Arbejdstilsynet som ansvarlig myndighed og ikrafttræden 1/7/2026. Formel udsteder er ministeriet (Retsinformation)",
+  "til": "BEK nr. 608 af 29/06/2026 er underskrevet i Arbejdstilsynet efter bemyndigelse og trådte i kraft 1/7/2026. Den hører under Beskæftigelses- og Ligestillingsministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/608",
+   "https://virk.dk/nye-regler/bekendtgoerelse-om-systematisk-arbejdsmiljoearbejde/"
+  ]
+ },
+ {
+  "id": "a17-3325",
+  "batch": "19",
+  "element": "sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-indretning",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 595/2026 er registreret under Beskæftigelses- og Ligestillingsministeriet (formel udsteder). At Arbejdstilsynet er ansvarlig myndighed, er udledt (som for BEK 608/2026, hvor virk.dk angiver Arbejdstilsynet)",
+  "til": "BEK nr. 595 af 29/06/2026 er underskrevet i Arbejdstilsynet efter bemyndigelse. Den hører under Beskæftigelses- og Ligestillingsministeriet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/595"
+  ]
+ },
+ {
+  "id": "a17-3053",
+  "batch": "19",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|raad-arbejdsmiljoeraadet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Historisk: Arbejdsmiljørådet rådgav beskæftigelsesministeren (§ 66); nedlagt ved LOV 1656/2024 (i kraft senest 1/3/2025) [HISTORISK – gælder ikke pr. 28/10/2026: Arbejdsmiljørådet nedlagt ved LOV nr 1656 af 30/12/2024 og erstattet af Arbejdsmarkedsrådet.]",
+  "til": "Historisk: Arbejdsmiljørådet rådgav beskæftigelsesministeren (§ 66) og blev nedlagt ved LOV nr. 1656 af 30/12/2024 med virkning fra 1/3/2025.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/2062",
+   "https://bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg/arbejdsmarkedsraadet",
+   "https://www.retsinformation.dk/eli/lta/2024/1656",
+   "https://www.retsinformation.dk/eli/lta/2025/218"
+  ]
+ },
+ {
+  "id": "a17-3324",
+  "batch": "19",
+  "element": "sty-arbejdstilsynet",
+  "felt": "note",
+  "aendring": "Bekendtgørelserne er underskrevet i Arbejdstilsynet, ikke i ministeriet",
+  "fra": "Ressort: min-beskaeftigelse-og-ligestilling (Retsinformation registrerer 2026-bekendtgørelserne under Beskæftigelses- og Ligestillingsministeriet, mens AT's egne 2026-plandokumenter og lovteksten stadig bruger 'Beskæftigelsesministeriet'). Tallet 19 sammenskrevne bekendtgørelser 1/7/2026 er nu bekræftet af Arbejdstilsynets egen nyhed; de er uden materielle ændringer, og asbest (BEK 1328/2025) samt bygge og anlæg (BEK 2107/2021) indgår ikke. Produktregler og markedsovervågning for elevatorer, tovbaner, maskiner, trykbærende udstyr og ATEX-produkter blev 1/12/2018 flyttet til Sikkerhedsstyrelsen (nu Erhvervsstyrelsen); Arbejdstilsynet beholder anvendelsesreglerne. Autorisation til asbestnedrivning udstedes af Erhvervsstyrelsen (tidl. Sikkerhedsstyrelsen), ikke Arbejdstilsynet. Klageinstans er Arbejdsmiljøklagenævnet (§ 81 a). Hvor Arbejdstilsynet er angivet som udsteder, betyder det ansvarlig myndighed; formel udsteder er ministeren. Ca. 630 ansatte (Lovguiden, sekundær).",
+  "til": "Ressort: min-beskaeftigelse-og-ligestilling (Retsinformation registrerer 2026-bekendtgørelserne under Beskæftigelses- og Ligestillingsministeriet, mens AT's egne 2026-plandokumenter og lovteksten stadig bruger 'Beskæftigelsesministeriet'). Tallet 19 sammenskrevne bekendtgørelser 1/7/2026 er nu bekræftet af Arbejdstilsynets egen nyhed; de er uden materielle ændringer, og asbest (BEK 1328/2025) samt bygge og anlæg (BEK 2107/2021) indgår ikke. Produktregler og markedsovervågning for elevatorer, tovbaner, maskiner, trykbærende udstyr og ATEX-produkter blev 1/12/2018 flyttet til Sikkerhedsstyrelsen (nu Erhvervsstyrelsen); Arbejdstilsynet beholder anvendelsesreglerne. Autorisation til asbestnedrivning udstedes af Erhvervsstyrelsen (tidl. Sikkerhedsstyrelsen), ikke Arbejdstilsynet. Klageinstans er Arbejdsmiljøklagenævnet (§ 81 a). Bekendtgørelserne om systematisk arbejdsmiljøarbejde (BEK 608/2026) og om indretning af tekniske hjælpemidler (BEK 595/2026) er underskrevet i Arbejdstilsynet efter bemyndigelse. Ca. 630 ansatte (Lovguiden, sekundær).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/608",
+   "https://www.retsinformation.dk/eli/lta/2026/595"
+  ]
+ },
+ {
+  "id": "a17-0117",
+  "batch": "20",
+  "element": "bek-certificering",
+  "felt": "tidligere_navne[BEK nr. 674 af 2019 (tidligere version)].periode",
+  "aendring": "Perioden følger ikrafttrædelsen",
+  "fra": "1/7/2019 – efterfulgt af BEK nr. 776 af 2/6/2020 og BEK nr. 1304 af 17/6/2021; BEK 1304/2021 ophævet ved BEK 1693/2023 pr. 1/1/2024 (certificeringer efter 674/2019, 776/2020 og 1304/2021 kan opretholdes, § 44)",
+  "til": "5/7/2019 – 30/6/2020 (BEK nr. 674 af 1/7/2019; afløst af BEK nr. 776 af 2/6/2020, der blev afløst af BEK nr. 1304 af 17/6/2021; BEK 1304/2021 blev ophævet ved BEK 1693/2023 pr. 1/1/2024; certificeringer efter 674/2019, 776/2020 og 1304/2021 kan opretholdes, jf. § 44, stk. 2, i BEK 1693/2023)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2019/674",
+   "https://www.retsinformation.dk/eli/lta/2020/776",
+   "https://www.retsinformation.dk/eli/lta/2021/1304",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ]
+ },
+ {
+  "id": "a17-0128",
+  "batch": "20",
+  "element": "bek-danak-byggevarer",
+  "felt": "tidligere_navne[Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer for byggevarer (BEK nr. 1420 af 2017, Trafik-, Bygge- og Boligstyrelsen, efter forordning 305/2011)].periode",
+  "aendring": "Perioden følger ikrafttrædelsen",
+  "fra": "4/12/2017 – 7/1/2026 (BEK nr. 1420 af 4/12/2017 om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer; ophævet ved BEK 1744/2025, i kraft 8/1/2026)",
+  "til": "1/1/2018 – 7/1/2026 (BEK nr. 1420 af 4/12/2017 om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer; ophævet ved BEK 1744/2025, i kraft 8/1/2026)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/1420",
+   "https://www.retsinformation.dk/eli/lta/2025/1744"
+  ]
+ },
+ {
+  "id": "a17-2644",
+  "batch": "20",
+  "element": "vejl-br18-brandvejledninger|henviser_til|bek-certificering",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Vejledning om certificering af statikere og brandrådgivere (version 22/01/2024) er i overensstemmelse med BEK nr. 1693 af 12/12/2023 om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet.",
+  "til": "Kapitel 1 i brandvejledningen (Generelt om sikkerhed ved brand) henviser til bekendtgørelsen om certificeringsordninger. Vejledningen om certificering af statikere og brandrådgivere (version 22/01/2024) er i overensstemmelse med BEK nr. 1693 af 12/12/2023.",
+  "belaeg": [
+   "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+   "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf"
+  ]
+ },
+ {
+  "id": "a17-2700",
+  "batch": "20",
+  "element": "bek-sbst-opgaver|hjemmel_for|bek-certificering",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 1693/2023 er udstedt i medfør af byggelovens §§ 15 B og 30, stk. 2, jf. BEK nr. 519/2023 (dateret 16/05/2023 ifølge andre Retsinformation-uddrag).",
+  "til": "BEK 1693/2023 er udstedt i medfør af byggelovens §§ 15 B og 30, stk. 2, efter bemyndigelse i § 12 i BEK nr. 519/2023.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "https://www.retsinformation.dk/eli/lta/2023/519"
+  ]
+ },
+ {
+  "id": "a17-3383",
+  "batch": "20",
+  "element": "sty-social-og-boligstyrelsen|udsteder|bek-certificering",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 1693/2023 er udstedt af Social- og Boligministeriet/Social- og Boligstyrelsen (Retsinformation-udskrift); 2017- og 2020-versionerne af TBST.",
+  "til": "BEK 1693/2023 er udstedt af Social- og Boligstyrelsen; 2017- og 2020-versionerne (BEK 1616/2017 og BEK 776/2020) af Trafik-, Bygge- og Boligstyrelsen.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "https://www.retsinformation.dk/eli/lta/2017/1616",
+   "https://www.retsinformation.dk/eli/lta/2020/776"
+  ]
+ },
+ {
+  "id": "a17-2780",
+  "batch": "20",
+  "element": "lov-byggeloven|hjemmel_for|bek-danak-byggevarer",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 1744/2025 er udstedt med hjemmel i byggeloven (konkrete §§ ikke set).",
+  "til": "BEK 1744/2025 er udstedt i medfør af byggelovens § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1744"
+  ]
+ },
+ {
+  "id": "a17-2785",
+  "batch": "20",
+  "element": "lov-byggeloven|hjemmel_for|bek-skorstensfejer",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 541/2017 er udstedt med hjemmel i byggelovens § 15 (bekræftet af SBST's vejledninger). De øvrige §§ (§ 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2, og § 30 C) er kun set i tidligere søgeuddrag af præamblen.",
+  "til": "BEK 541/2017 er udstedt med hjemmel i byggelovens § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2, og § 30 C.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/541"
+  ]
+ },
+ {
+  "id": "a17-2781",
+  "batch": "20",
+  "element": "lov-byggeloven|hjemmel_for|bek-drikkevand-byggevarer",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Ændringsbekendtgørelsen BEK 656/2023 er udstedt i medfør af § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven (LBK 1178/2016 som ændret) og af § 12 i BEK 519/2023 (SBST's opgaver). Indledningen til den oprindelige 2016-bekendtgørelse er ikke set.",
+  "til": "BEK 1007/2016 har efter ændringen ved BEK 656/2023 hjemmel i byggelovens § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, jf. § 12 i BEK 519/2023. Den oprindelige bekendtgørelse fra 2016 nævnte desuden byggelovens § 28, stk. 2, og § 31 D, stk. 1.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/656",
+   "https://www.retsinformation.dk/eli/lta/2016/1007"
+  ]
+ },
+ {
+  "id": "a17-2783",
+  "batch": "20",
+  "element": "lov-byggeloven|hjemmel_for|bek-ladestandere",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Byggelovens § 4 D (bemyndigelse om ladestandere og bygningsautomatik indført ved L 13, 2019-20), jf. SBST's vejledning om ladestandere.",
+  "til": "Bekendtgørelsen er udstedt i medfør af byggelovens § 4 D og § 30, stk. 2; § 4 D om ladestandere blev indsat ved lov nr. 1590 af 27/12/2019.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2020/181",
+   "https://www.retsinformation.dk/eli/lta/2019/1590"
+  ]
+ },
+ {
+  "id": "a17-3050",
+  "batch": "20",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|org-nfa",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "NFA er sektorforskningsinstitution under Beskæftigelsesministeriet; vedtægter fastsat af ministeren.",
+  "til": "NFA er en sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet; vedtægten er fastsat af beskæftigelsesministeren.",
+  "belaeg": [
+   "https://nfa.dk/om-nfa/hvem-er-nfa",
+   "https://nfa.dk/media/ie2njfe5/nfas-vedtaegter-8-oktober-2025.pdf"
+  ]
+ },
+ {
+  "id": "a17-3050",
+  "batch": "20",
+  "element": "org-nfa",
+  "felt": "note",
+  "aendring": "Ministeriets nuværende navn",
+  "fra": "Uafhængig sektorforskningsinstitution under Beskæftigelsesministeriet. Kerneopgaver: forskning, formidling, myndighedsbetjening, uddannelse. Leverer vidensgrundlag til AT-regler og vejledninger.",
+  "til": "Uafhængig sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet. Kerneopgaver: forskning, formidling, myndighedsbetjening, uddannelse. Leverer vidensgrundlag til AT-regler og vejledninger.",
+  "belaeg": [
+   "https://nfa.dk/om-nfa/hvem-er-nfa"
+  ]
+ },
+ {
+  "id": "a17-0384",
+  "batch": "20",
+  "element": "bek-skorstensfejer",
+  "felt": "note",
+  "aendring": "Datoerne står i bekendtgørelsen",
+  "fra": "Ejeren har ansvaret, og kommunen skal tilbyde fejning. Kilderne angiver datoen for udstedelse og ikrafttræden forskelligt, så datoen er udeladt. SBST's anerkendelse af skorstensfejere følger af bekendtgørelsen. Bekendtgørelsen hviler på byggelovens § 15 og hører derfor under byggeriets ressort (min-boern-aeldre-og-bolig, administreret af sty-social-og-boligstyrelsen). Den hører ikke under beredskabsloven og MSSB. Den præcise udsteder i 2017 er ikke set; ressortet for byggeloven lå dengang hos Transport-, Bygnings- og Boligministeriet (TBST). Klager over kommunens afgørelser efter byggeloven går til Byggeklageenheden (§ 23). Det er en slutning for netop denne bekendtgørelse. Kontrolleret 28/10/2026: BEK 1245/2023 set på Retsinformation. Lovguiden registrerer BEK 541/2017 under Social- og Boligministeriet (fra før 3/6/2026). BEK nr. 144 af 22/01/2026 handler om erhvervsuddannelsen til skorstensfejer (Børne- og Undervisningsministeriet) og ændrer ikke denne bekendtgørelse. Kommunalbestyrelsen afgør selv, hvordan pligten til at tilbyde lovpligtigt skorstensfejerarbejde tilrettelægges, og kan samarbejde med andre kommuner (§ 1, stk. 2). Borgerne har frit valg af skorstensfejer.",
+  "til": "Ejeren har ansvaret, og kommunen skal tilbyde fejning. Bekendtgørelsen er dateret 22/05/2017 og trådte i kraft 1/7/2017. SBST's anerkendelse af skorstensfejere følger af bekendtgørelsen. Bekendtgørelsen hviler på byggelovens § 15 og hører derfor under byggeriets ressort (min-boern-aeldre-og-bolig, administreret af sty-social-og-boligstyrelsen). Den hører ikke under beredskabsloven og MSSB. Den præcise udsteder i 2017 er ikke set; ressortet for byggeloven lå dengang hos Transport-, Bygnings- og Boligministeriet (TBST). Klager over kommunens afgørelser efter byggeloven går til Byggeklageenheden (§ 23). Det er en slutning for netop denne bekendtgørelse. Kontrolleret 28/10/2026: BEK 1245/2023 set på Retsinformation. Lovguiden registrerer BEK 541/2017 under Social- og Boligministeriet (fra før 3/6/2026). BEK nr. 144 af 22/01/2026 handler om erhvervsuddannelsen til skorstensfejer (Børne- og Undervisningsministeriet) og ændrer ikke denne bekendtgørelse. Kommunalbestyrelsen afgør selv, hvordan pligten til at tilbyde lovpligtigt skorstensfejerarbejde tilrettelægges, og kan samarbejde med andre kommuner (§ 1, stk. 2). Borgerne har frit valg af skorstensfejer.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/541",
+   "https://www.retsinformation.dk/eli/lta/2023/1245"
+  ]
  }
 ]

@@ -268,5 +268,23 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "At EUR-Lex opdateres dagligt, er vist, men udgivelsesdagene, visningen med fed og markeringen siden marts 2024 er ikke vist."
+ },
+ {
+  "id": "a17-1895",
+  "batch": "15",
+  "element": "org-kl",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CVR-nummer og adresse er vist på kl.dk, men LEI-nummeret står kun på én ikke-officiel side."
+ },
+ {
+  "id": "a17-2192",
+  "batch": "15",
+  "element": "sty-kulturarvsstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Styrelsens placering, BEK 1442/2010 og fusionen i 2012 er vist, men oprettelsen i forbindelse med museumsloven, Statens Museumsnævns nedlæggelse og navnet 'Museumsstyrelsen' er ikke vist."
  }
 ]

@@ -516,5 +516,341 @@
   "hvor": "eu-publikationskontoret.dokumenttyper",
   "handling": "bekraeft",
   "grund": "At forummet for nationale tidender omfatter Danmark, er ikke vist særskilt."
+ },
+ {
+  "id": "a17-2279",
+  "batch": "14",
+  "hvor": "tf-brandfarlige-vaesker.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2693",
+  "batch": "14",
+  "hvor": "kant bek-indtaegtsrammer-el|hjemmel_for|tilsyn-forsyningstilsynet",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at justeringsgrundene er udtømmende. Teksten er uændret."
+ },
+ {
+  "id": "a17-2995",
+  "batch": "14",
+  "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2019-944",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: lovforslagets nummer L 67 og vedtagelsesdatoen 18/12/2020. Teksten er uændret."
+ },
+ {
+  "id": "a17-3085",
+  "batch": "14",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-plan-og-landdistriktsstyrelsen",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-2223",
+  "batch": "14",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[By- og Landskabsstyrelsen (planområdet)]",
+  "handling": "bekraeft",
+  "grund": "At perioden for planområdet begynder 1/10/2007, er sluttet ud fra en oplysning om miljøcentrene. Teksten er uændret."
+ },
+ {
+  "id": "a17-2277",
+  "batch": "14",
+  "hvor": "tf-brandfarlige-vaesker.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "Noten er et sammendrag; bekendtgørelsens § 3 nævner også transport i rørledninger og aftapning. Teksten er uændret."
+ },
+ {
+  "id": "a17-2951",
+  "batch": "14",
+  "hvor": "kant lov-ve-loven|hjemmel_for|naevn-energiklagenaevnet",
+  "handling": "ret",
+  "grund": "Formandsbemyndigelsen af 10/6/2024 er taget ud af teksten uden at være slået efter, og det er ikke vist, om bemyndigelsen af 5/2/2025 stadig gælder."
+ },
+ {
+  "id": "a17-3205",
+  "batch": "14",
+  "hvor": "kant sty-plan-og-landdistriktsstyrelsen|tilsyn|kommune-alle",
+  "handling": "ret",
+  "grund": "Tallet 25 af 424 indsigelser i 2024, den koordinerende rolle og fraværet af et retligt tilsyn er taget ud, fordi folketingets sider ikke kunne læses. De er ikke modbevist."
+ },
+ {
+  "id": "a17-3368",
+  "batch": "14",
+  "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|kilde-plandata",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Indholdet af ændringen af Plandata-bekendtgørelsen i 2024 (øudviklingsplaner) er ikke læst og er taget ud; at bekendtgørelsen blev ændret, er vist."
+ },
+ {
+  "id": "a17-1892",
+  "batch": "15",
+  "hvor": "org-kl.dokumenttyper",
+  "handling": "ret",
+  "grund": "Leddet om bevaringsværdige bygninger i datamodellen er taget ud, men ikke modbevist: KL's egen PDF om bevaringsværdige bygninger i GeoFA er ikke læst."
+ },
+ {
+  "id": "a17-2235",
+  "batch": "15",
+  "hvor": "sty-slots-og-kulturstyrelsen.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 1744 af 30/12/2024 er mærket historisk hos Retsinformation, men ophæves først 1/1/2027 (BEK 1091/2026 § 9). Budgetafgørelsen skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-3045",
+  "batch": "15",
+  "hvor": "kant sty-slots-og-kulturstyrelsen|klageinstans|org-statsanerkendte-museer",
+  "handling": "ret",
+  "grund": "BEK 1091/2026 § 9 ophæver nr. 1744 under titlen på en bekendtgørelse om henlæggelse af opgaver. Det er ikke afklaret, om det er den rigtige; kanten skal ses efter fra 1/1/2027."
+ },
+ {
+  "id": "a17-2003",
+  "batch": "15",
+  "hvor": "raad-det-saerlige-bygningssyn.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at sekretariatet ligger i Slots- og Kulturstyrelsen, bygger kun på en c/o-adresse. Teksten er uændret."
+ },
+ {
+  "id": "a17-1891",
+  "batch": "15",
+  "hvor": "org-kl.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: 'Ingen myndighedskompetence' står ikke ordret i kilderne. Teksten er uændret."
+ },
+ {
+  "id": "a17-3131",
+  "batch": "15",
+  "hvor": "kant min-kultur|ressortansvar|raad-det-saerlige-bygningssyn",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3134",
+  "batch": "15",
+  "hvor": "kant min-kultur|ressortansvar|sty-slots-og-kulturstyrelsen",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-2791",
+  "batch": "15",
+  "hvor": "kant lov-bygningsfredningsloven|hjemmel_for|kommune-alle",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at et forbud følges op af en lokalplan inden et år, er udledt af etårsgrænsen for forbuddet. Teksten er uændret."
+ },
+ {
+  "id": "a17-1215",
+  "batch": "15",
+  "hvor": "kilde-slks-fredningsafgoerelser.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At en klageafgørelse er bindende, er sluttet ud fra stadfæstelsen og fredningens virkning; ingen side siger det udtrykkeligt. Teksten er uændret."
+ },
+ {
+  "id": "a17-1674",
+  "batch": "15",
+  "hvor": "min-kultur.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At en klageafgørelse er bindende, er sluttet ud fra stadfæstelsen og fredningens virkning; ingen side siger det udtrykkeligt. Teksten er uændret."
+ },
+ {
+  "id": "a17-3065",
+  "batch": "16",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-grundejernes-investeringsfond",
+  "handling": "bekraeft",
+  "grund": "Ingen side nævner fonden og ministeriet sammen; ansvaret følger af overførslen af privat udlejning og lov om boligforhold. Datoen 28/10/2026 er ikke vist. Teksten er uændret."
+ },
+ {
+  "id": "a17-1726",
+  "batch": "16",
+  "hvor": "min-statsministeriet.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At en kongelig resolution er bindende, hviler på grundlovens § 14 og ikke på et udtrykkeligt ord. Teksten er uændret."
+ },
+ {
+  "id": "a17-1642",
+  "batch": "16",
+  "hvor": "min-forsvar.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "At årsrapporter viser afvigende EAN-numre, er kun set i én årsrapport. Teksten er uændret."
+ },
+ {
+  "id": "a17-1029",
+  "batch": "16",
+  "hvor": "fond-grundejernes-investeringsfond.dokumenttyper",
+  "handling": "ret",
+  "grund": "Vedtægternes binding er sat til ukendt, fordi ingen tekst siger, at de er bindende; de har dog regler med 'skal'."
+ },
+ {
+  "id": "a17-1720",
+  "batch": "16",
+  "hvor": "min-social.adgang",
+  "handling": "ret",
+  "grund": "Henvisningen til en engelsk version af ministeriets side er taget ud, fordi ingen læst side fører til den."
+ },
+ {
+  "id": "a17-0527",
+  "batch": "17",
+  "hvor": "eu-dec-2012-21.identifikatorer",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg eller var forkert, er rettet, og resten er vist. ELI-adressen er nu den, EU-Tidende angiver."
+ },
+ {
+  "id": "a17-0882",
+  "batch": "17",
+  "hvor": "eu-kommissionen.identifikatorer",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg eller var forkert, er rettet, og resten er vist. Begge nummerformer er vist med to eksempler."
+ },
+ {
+  "id": "a17-3217",
+  "batch": "17",
+  "hvor": "kant eu-kommissionen|udsteder|kilde-tris",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg eller var forkert, er rettet, og resten er vist. Teksten siger nu, at medlemsstaterne notificerer, og at DG GROW udsender meddelelserne."
+ },
+ {
+  "id": "a17-3218",
+  "batch": "17",
+  "hvor": "kant eu-kommissionen|udsteder|std-harmoniserede-standarder",
+  "handling": "ret",
+  "grund": "CEN, CENELEC og ETSI udarbejder standarderne, og Kommissionen offentliggør kun henvisningerne. Teksten siger det nu, men det bør afgøres, om Kommissionen skal stå som udsteder."
+ },
+ {
+  "id": "a17-2057",
+  "batch": "17",
+  "hvor": "std-cenelec.opdatering",
+  "handling": "ret",
+  "grund": "At en tidligere udgave blev afløst, er vist, men kun på en finsk standardorganisations side; årstallet er udeladt."
+ },
+ {
+  "id": "a17-0780",
+  "batch": "17",
+  "hvor": "eu-dir-2014-94.licens",
+  "handling": "bekraeft",
+  "grund": "EUR-Lex' egne vilkår kunne ikke læses. Belægget er afgørelse 2011/833/EU og europa.eu's vilkår. Teksten er uændret."
+ },
+ {
+  "id": "a17-0787",
+  "batch": "17",
+  "hvor": "eu-dir-2015-1535.licens",
+  "handling": "bekraeft",
+  "grund": "EUR-Lex' egne vilkår kunne ikke læses. Belægget er afgørelse 2011/833/EU og europa.eu's vilkår. Teksten er uændret."
+ },
+ {
+  "id": "a17-0793",
+  "batch": "17",
+  "hvor": "eu-dir-2018-2001.licens",
+  "handling": "bekraeft",
+  "grund": "EUR-Lex' egne vilkår kunne ikke læses. Belægget er afgørelse 2011/833/EU og europa.eu's vilkår. Teksten er uændret."
+ },
+ {
+  "id": "a17-3265",
+  "batch": "18",
+  "hvor": "kant min-miljoe|udsteder|bek-risiko",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den rettede tekst og dens fire citater blev læst under a17-3357 og holder. Sænkningen gjaldt den gamle tekst."
+ },
+ {
+  "id": "a17-1158",
+  "batch": "18",
+  "hvor": "kilde-lovguiden.dokumenttyper",
+  "handling": "uaendret",
+  "grund": "Oplysningen kan kun ses på lovguiden.dk, som ikke må hentes. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1159",
+  "batch": "18",
+  "hvor": "kilde-lovguiden.url",
+  "handling": "uaendret",
+  "grund": "Oplysningen kan kun ses på lovguiden.dk, som ikke må hentes. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1160",
+  "batch": "18",
+  "hvor": "kilde-lovguiden.identifikatorer",
+  "handling": "uaendret",
+  "grund": "Oplysningen kan kun ses på lovguiden.dk, som ikke må hentes. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2593",
+  "batch": "18",
+  "hvor": "kant kilde-lovguiden|henviser_til|kilde-bke-afgoerelser",
+  "handling": "uaendret",
+  "grund": "Oplysningen kan kun ses på lovguiden.dk, som ikke må hentes. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2425",
+  "batch": "18",
+  "hvor": "vejl-offentlighedsloven.opdatering",
+  "handling": "uaendret",
+  "grund": "Ministersvarene om en udskudt opdatering ligger på ft.dk, som ikke kunne læses. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2397",
+  "batch": "18",
+  "hvor": "vejl-lovkvalitet.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: 'Intern statslig' står ikke på siden. Teksten er uændret."
+ },
+ {
+  "id": "a17-2973",
+  "batch": "18",
+  "hvor": "kant bek-individuel-maaling|implementerer_EU|eu-dir-2012-27",
+  "handling": "ret",
+  "grund": "At bekendtgørelsen også gennemførte artikel 10-11, er taget ud, fordi det ikke er vist. Det er ikke modbevist."
+ },
+ {
+  "id": null,
+  "batch": "19",
+  "hvor": "lov-1656-2024-arbejdsmarkedsraad.navn",
+  "handling": "uaendret",
+  "grund": "Navnet på lov nr. 1656 af 30/12/2024 gengiver ikke lovens officielle titel, som nævner nedlæggelse af Helbredsoplysningsrådet og Jobservice Danmark. Navne var ikke med i efterprøvningen. Teksten er uændret."
+ },
+ {
+  "id": "a17-1995",
+  "batch": "19",
+  "hvor": "raad-arbejdsmarkedsraadet.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Lov om organisering og understøttelse af beskæftigelsesindsatsen ophæves 1/1/2027 (LOV nr. 1272 af 15/12/2026, § 219). Hjemlen for Arbejdsmarkedsrådet skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-1238",
+  "batch": "19",
+  "hvor": "kilde-virk-nye-regler.opdatering",
+  "handling": "ret",
+  "grund": "Virk siger 12 måneder på oversigten og seks måneder på vejledningssiden; teksten følger oversigten. At oversigten spejles på et andet sted, er taget ud uden at være slået efter."
+ },
+ {
+  "id": "a17-2029",
+  "batch": "20",
+  "hvor": "reg-byggesagsgebyr.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "Citaterne ligger på én kommunes side, der ikke regnes som en myndigheds eget sted for alle kommuner, så de er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2989",
+  "batch": "20",
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2018-844",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: lovforslaget L 13 og fremsættelsestalen, som ikke kunne læses. Teksten er uændret."
+ },
+ {
+  "id": "a17-2704",
+  "batch": "20",
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|org-skorstensfejere",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at der ikke er nogen myndighedsdelegation. Teksten er uændret."
+ },
+ {
+  "id": "a17-2030",
+  "batch": "20",
+  "hvor": "reg-byggesagsgebyr.url",
+  "handling": "bekraeft",
+  "grund": "Adressen er den centrale vejledning om gebyr og ikke en kommunes takstblad. Teksten er uændret."
+ },
+ {
+  "id": "a17-0117",
+  "batch": "20",
+  "hvor": "bek-certificering.note",
+  "handling": "ret",
+  "grund": "Noden siger stadig i sin note, at ordlyden i BEK 1693/2023 ikke er set, og at datoen for BEK 519/2023 er sandsynlig. Bekendtgørelsen er nu læst. Noten er ikke ændret her."
  }
 ]
