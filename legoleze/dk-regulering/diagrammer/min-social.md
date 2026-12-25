@@ -262,7 +262,7 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| kilde_huslejenaevn_dk
     min_social -->|ressortansvar| naevn_ankenaevnet_for_su
     sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
-    sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
+    sty_social_og_boligstyrelsen -->|udsteder| bek_midlertidige_arrangementer
     lov_barnets_lov -->|hjemmel_for| org_dukh
     naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
