@@ -72,13 +72,12 @@ EMPTY = {
     "adgang": {"vaerdier": ["ukendt"]}, "identifikatorer": {}, "licens": {"tekst": "ikke undersøgt"},
     "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
 }
-RULES = {"adgang": "retsinformation-adgang", "licens": "ophavsret-9-forskrifter", "opdatering": "retsinformation-opdatering"}
 RULE_TEXT = {
     "retsinformation-adgang-vejledninger": {
         "vaerdier": ["ELI", "HTML", "PDF"],
         "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
                 "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives for hvert dokument.",
+                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen kan derfor være forskellig fra vejledning til vejledning.",
         "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
                    "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
                    "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
@@ -623,8 +622,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 out[c] = from_meta(nid, c, {"liste": doktype(meta)}, meta, None)
             elif c in n:
                 out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
-            elif on_ri and c in RULES:
-                out[c] = rule(c, RULES[c].removesuffix("-forskrifter") + "-vejledninger" if n["type"] == "vejledning" else RULES[c])
+            elif regel := B.regel_for(out, c):
+                out[c] = rule(c, regel)
             elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
                 out[c] = {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
             else:
@@ -1005,11 +1004,12 @@ def selftest() -> None:
     assert ri_meta(eli)["Status"] == "Historic" and ri_meta(eli + "/pdf")["Number"] == "275" and "§ 1. Tekst" in fetch(eli)[1]
     law = {"id": "lov-x", "navn": "Sundhedsloven", "type": "lov", "ministerium": "ingen", "status": "aktiv", "url": {"vaerdi": eli, "belaeg": []},
            "identifikatorer": {"lovtidende": "LBK nr. 999 af 01/01/2020", "belaeg": []}}
-    reg0 = {"nodes": [{"id": "t", "type": "lov", "adgang": {"regel": RULES["adgang"]}, "licens": {"regel": RULES["licens"]}, "opdatering": {"regel": RULES["opdatering"]}}], "edges": [], "huller": []}
+    lovregler, _, euregler = (regler for *_, regler in B.REGLER)
+    reg0 = {"nodes": [{"id": "t", "type": "lov", **{c: {"regel": r} for c, r in lovregler.items()}}], "edges": [], "huller": []}
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     got = reg0["nodes"][1]
     assert got["identifikatorer"]["lovtidende"] == "LBK nr. 275 af 12/03/2025" and "historisk" in got["identifikatorer"]["katalog_note"]
-    assert got["url"] == {"vaerdi": eli, "kilder": [eli], "sikkerhed": "verificeret"} and got["adgang"]["regel"] == RULES["adgang"]
+    assert got["url"] == {"vaerdi": eli, "kilder": [eli], "sikkerhed": "verificeret"} and got["adgang"]["regel"] == lovregler["adgang"]
     assert got["dokumenttyper"] == {"liste": [{"type": "lovbekendtgørelse", "bindende": "bindende"}], "kilder": [eli], "sikkerhed": "verificeret"}
     assert doktype({"DocumentType": "Bekendtgørelse"})[0]["type"] == "bekendtgørelse" and doktype({"DocumentType": "VEJ H#X"}) == doktype({}) == []
     felt = {"Status": "Valid", "Ministry": "X", "DiesSigni": "2026-06-02"}
@@ -1022,6 +1022,15 @@ def selftest() -> None:
     assert reg0["nodes"][2]["url"]["sikkerhed"] == "ukendt"
     assert reg0["nodes"][2]["opdatering"] == {"frekvens": "ukendt", "versionshistorik": "siden 2014", "kilder": [], "sikkerhed": "ukendt"}
     del law["opdatering"]
+
+    reg1 = {"nodes": [{"id": i, "type": t, **{c: {"regel": r, "vaerdier": ["ELI", "HTML", "PDF"], "kilder": [eli], "sikkerhed": "verificeret"} for c, r in regler.items()}}
+                      for i, t, regler in (("t", "lov", lovregler), ("u", "eu-direktiv", euregler))], "edges": [], "huller": []}
+    nye = [{**law, "id": i, "type": t, "url": {"vaerdi": u, "belaeg": []}} for i, t, u in (
+        ("eu-dir-2025-1", "eu-direktiv", "https://eur-lex.europa.eu/eli/dir/2025/1/oj"), ("eu-dom-c-1-25", "eu-afgørelse", "https://eur-lex.europa.eu/x"),
+        ("lov-lt", "lov", "https://www.lovtidende.dk/api/pdf/1"))]
+    merge({"omraade": "x", "noder": nye}, reg1, {}, set())
+    assert [[n[c].get("regel") for c in lovregler] for n in reg1["nodes"][2:]] == [[*euregler.values()], [None, *[*euregler.values()][1:]], [*lovregler.values()]]
+    assert B.regelfejl(reg1["nodes"][2:]) == []
 
     vejl = {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}
     regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": [eli], "sikkerhed": "verificeret"} for c, r in vejl.items()}} for i in ("v1", "v2")],
