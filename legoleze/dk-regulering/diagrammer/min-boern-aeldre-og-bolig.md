@@ -391,7 +391,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|tilsyn| bek_byggevarer_cpr2011
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_midlertidige_arrangementer
     lov_byggeloven -->|hjemmel_for| bek_midlertidige_arrangementer
-    sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
+    sty_social_og_boligstyrelsen -->|udsteder| bek_midlertidige_arrangementer
     bek_br18 -->|henviser_til| bek_midlertidige_arrangementer
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_andelsboligloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_ejerlejlighedsloven

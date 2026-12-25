@@ -622,7 +622,7 @@ flowchart LR
     min_justits -->|ressortansvar| raad_groenlands_retsvaesen
     min_justits -->|ressortansvar| raad_groenlandske_kriminalpraeventive_raad
     min_justits -->|ressortansvar| sty_politiets_efterretningstjeneste
-    min_sundhed_og_kirke -.->|ressortansvar| raad_det_etiske_raad
+    min_sundhed_og_kirke -->|ressortansvar| raad_det_etiske_raad
     min_statsministeriet -->|ressortansvar| sty_rigsombudsmanden_i_groenland
     min_statsministeriet -->|ressortansvar| sty_rigsombudsmanden_paa_faeroeerne
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_arbejdsmarkedets_fond_for_udstationerede

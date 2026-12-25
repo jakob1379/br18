@@ -1,0 +1,52 @@
+[
+ {
+  "hvor": "dom-groenlands-landsret.url",
+  "paastand": "Grønlands Landsret: {\"id\": \"dom-groenlands-landsret\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1265",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rettens side ligger på domstol.dk, som afviser værktøjet og ikke blev hentet. To søgninger viste ingen egen side på andet domæne. Søgningen peger på domstol.dk/groenlandslandsret/, som en person kan efterse i en browser."
+ },
+ {
+  "hvor": "dom-retten-i-groenland.url",
+  "paastand": "Retten i Grønland: {\"id\": \"dom-retten-i-groenland\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1270",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rettens side ligger på domstol.dk, som afviser værktøjet og ikke blev hentet. To søgninger viste ingen egen side på andet domæne. Søgningen peger på domstol.dk/rettenigroenland, som en person kan efterse i en browser."
+ },
+ {
+  "hvor": "kilde-eu-dk.licens",
+  "paastand": "eu.dk – Folketingets EU-Oplysning (grund- og nærhedsnotater, samlenotater, lovforslagsbilag): {\"id\": \"kilde-eu-dk\", \"felt\": \"licens\", \"tekst\": \"Folketingets dokumenter – licens ikke efterprøvet (formentlig som ft.dk)\"}",
+  "belaeg": [],
+  "id": "a18-0131",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "eu.dk afviste værktøjet ved tidligere læsning og blev ikke forsøgt igen. To søgninger viste ingen side med eu.dk's egne vilkår. Den nuværende tekst er en arbejdsnote, som ingen kilde bærer."
+ },
+ {
+  "hvor": "org-regionale-tv2-virksomheder.url",
+  "paastand": "De regionale TV 2-virksomheder: {\"id\": \"org-regionale-tv2-virksomheder\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+    "citat": "Der findes otte TV 2-regioner: TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD.",
+    "genfundet": true,
+    "kontekst": " 2s kanaler TV 2 (Hovedkanal med public service-forpligtelser). TV 2 News TV 2 Charlie TV 2 Echo TV 2 Fri TV 2 Sport TV 2 Sport X Derudover tilbyder TV 2 også indhold på streamingtjenesten TV 2 Play, samt tv2.dk og en række apps. Læs mere om TV 2 Danmark A/S på deres egen hjemmeside TV 2-regionerne Der findes otte TV 2-regioner: TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD. De regionale TV 2-virksomheder er selvstændige udbydere af regionalt public service-indhold. TV 2-regionerne samarbejder med TV 2 og udsender bl.a. regionale nyhedsprogrammer på TV 2s hovedkanal. De regionale TV 2-virksomheder er primært reguleret i radio- og fjernsynsloven, bekendtgørelse om de r"
+   },
+   {
+    "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+    "citat": "Du kan kontakte TV 2-regionerne via den konkrete TV 2-regions hjemmeside.",
+    "genfundet": true,
+    "kontekst": "ndige medier, som har ansvar for egen programvirksomhed samt den økonomiske og administrative ledelse. Kulturministeriet er derfor ikke klagemyndighed for public service-medierne. Hvis du ønsker at klage, skal du rette klagen til det pågældende medie. Du kan kontakte DR her Du kan kontakte TV 2 her Du kan kontakte TV 2-regionerne via den konkrete TV 2-regions hjemmeside. Du kan kontakte Radio4 her Du kan kontakte Huligennem her Opdateret 27. april 2026 KULTURMINISTERIET KULTURMINISTERIET Nybrogade 2 1203 København K 33 92 33 70 kum@ remove-this. kum.dk CVR-nr.: 67 85 50 19 SLOTS- OG KULTURSTYRELSEN www.slks.dk Søg tilskud Om styrelsen Kontakt FØLG OS LinkedIn Face"
+   }
+  ],
+  "id": "a18-2643",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://kum.dk/kulturomraader/film-og-medier/public-service",
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/"
+  ],
+  "begrundelse": "Noden dækker otte selvstændige virksomheder. Kulturministeriets og Slots- og Kulturstyrelsens sider omtaler dem, men er ikke virksomhedernes egne."
+ }
+]

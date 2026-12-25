@@ -248,8 +248,8 @@ flowchart LR
     lov_komiteloven -->|hjemmel_for| naevn_national_videnskabsetisk_komite
     naevn_national_videnskabsetisk_komite -->|klageinstans| naevn_regionale_videnskabsetiske_komiteer
     min_sundhed_og_kirke -->|klageinstans| naevn_national_videnskabsetisk_komite
-    min_sundhed_og_kirke -.->|ressortansvar| lov_det_etiske_raad
-    min_sundhed_og_kirke -.->|ressortansvar| raad_det_etiske_raad
+    min_sundhed_og_kirke -->|ressortansvar| lov_det_etiske_raad
+    min_sundhed_og_kirke -->|ressortansvar| raad_det_etiske_raad
     lov_det_etiske_raad -.->|hjemmel_for| raad_det_etiske_raad
     sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     min_sundhed_og_kirke -->|ressortansvar| lov_videnskabsetik_medicinsk_udstyr

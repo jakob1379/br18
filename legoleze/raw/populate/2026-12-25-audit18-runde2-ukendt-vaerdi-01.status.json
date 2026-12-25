@@ -1,0 +1,14 @@
+[
+ {"id": "a18-1265", "hvor": "dom-groenlands-landsret.url", "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rettens side ligger på domstol.dk, som afviser værktøjet og ikke blev hentet. To søgninger viste ingen egen side på andet domæne. Søgningen peger på domstol.dk/groenlandslandsret/, som en person kan efterse i en browser."},
+ {"id": "a18-1270", "hvor": "dom-retten-i-groenland.url", "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rettens side ligger på domstol.dk, som afviser værktøjet og ikke blev hentet. To søgninger viste ingen egen side på andet domæne. Søgningen peger på domstol.dk/rettenigroenland, som en person kan efterse i en browser."},
+ {"id": "a18-0131", "hvor": "kilde-eu-dk.licens", "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "eu.dk afviste værktøjet ved tidligere læsning og blev ikke forsøgt igen. To søgninger viste ingen side med eu.dk's egne vilkår. Den nuværende tekst er en arbejdsnote, som ingen kilde bærer."},
+ {"id": "a18-2643", "hvor": "org-regionale-tv2-virksomheder.url", "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker otte selvstændige virksomheder. Kulturministeriets og Slots- og Kulturstyrelsens sider omtaler dem, men er ikke virksomhedernes egne.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": ["https://kum.dk/kulturomraader/film-og-medier/public-service", "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/"],
+  "belaeg": [{"url": "https://kum.dk/kulturomraader/film-og-medier/public-service", "citat": "Der findes otte TV 2-regioner: TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD."},
+             {"url": "https://kum.dk/kulturomraader/film-og-medier/public-service", "citat": "Du kan kontakte TV 2-regionerne via den konkrete TV 2-regions hjemmeside."}]}
+]

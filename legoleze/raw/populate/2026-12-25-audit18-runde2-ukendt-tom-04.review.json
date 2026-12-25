@@ -1,0 +1,300 @@
+[
+ {
+  "hvor": "org-erhvervsakademierne.opdatering",
+  "paastand": "Erhvervsakademierne: {\"id\": \"org-erhvervsakademierne\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1329",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Syv institutioner under ét."
+ },
+ {
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.hjemmel",
+  "paastand": "Odense Kommunes Bevillingsnævn: oversigter over behandlede sager: {\"id\": \"kilde-odense-bevillingsnaevn-sagsoversigter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.odense.dk/politik/odense-byraad/udvalg-og-naevn/saerlige-udvalg-raad-og-naevn/bevillingsnaevnet",
+    "citat": "Der er i henhold til forretningsordenen for bevillingsnævnet ikke offentlig adgang til møderne.",
+    "genfundet": true,
+    "kontekst": "idsrummet kl. 02.00 til 05.00. Behandling af ansøgninger om forhåndstilsagn til alkoholbevilling på en bestemt adresse med et bestemt koncept (inden ansøger f.eks. investerer i ombygning eller lignende). Bevillingsnævnet holder som hovedregel ordinært møde én gang om måneden, dog ikke i juli måned. Der er i henhold til forretningsordenen for bevillingsnævnet ikke offentlig adgang til møderne. Det skyldes, at der behandles fortrolige oplysninger på møderne om blandt andet ansøgerens økonomiske forhold. Bevillingsnævnets sammensætning Odense Kommunes Bevillingsnævn består af en repræsentant for Fyns Politi, et sagkyndigt medlem med viden om virksomhedsøkonomi indstillet af en videregåend"
+   }
+  ],
+  "id": "a18-1565",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, der er grundlag for Odense Bevillingsnævns offentliggørelse af oversigter over behandlede sager.",
+  "soegt": [
+   "https://www.odense.dk/politik/dagsordner-og-referater/bevillingsnaevnet",
+   "https://www.odense.dk/politik/odense-byraad/udvalg-og-naevn/saerlige-udvalg-raad-og-naevn/bevillingsnaevnet",
+   "websøgning: forretningsorden for bevillingsnævnet Odense, offentliggørelse af oversigter"
+  ],
+  "begrundelse": "Nævnets side henviser til en forretningsorden om lukkede møder, men siger intet om grundlaget for oversigterne. Forretningsordenen er ikke fundet."
+ },
+ {
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "paastand": "Retsforskrifter på grønlandsk (rigsombudsmanden.gl): {\"id\": \"kilde-retsforskrifter-paa-groenlandsk\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Rigsombudsmanden lægger herefter oversættelsen til grønlandsk af de kundgjorte retsforskrifter på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl), jf. pkt. 3.1.",
+    "genfundet": true,
+    "kontekst": " henblik på at gøre forskrifterne offentligt tilgængelig på grønlandsk, jf. pkt. 3.1. Såfremt ministeriet har fået oversat retsforskrifter ved ekstern oversætter, skal ministeriet hurtigst muligt sende oversættelsen af den version af forskriften, som er kundgjort i Lovtidende, til Rigsombudsmanden. Rigsombudsmanden lægger herefter oversættelsen til grønlandsk af de kundgjorte retsforskrifter på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl), jf. pkt. 3.1. 6.5. Kontaktoplysninger Rigsombudsmanden i Grønlands adresse er: Indaleeqqap Aqq. 3, postboks 1030, 3900 Nuuk. Telefon: +299 32 10 01. E-mailadresse: ro@gl.stm.dk. Hjemmesideadresse: www.rigsombudsmanden.gl. 7. Besøg og rejser 7.1. Hvem skal orienteres? Ministeriet skal så tidligt som muligt orien"
+   },
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Fra 2023 gøres oversættelserne i stedet offentligt tilgængelige på Naalakkersuisuts hjemmeside for lovgivning (www.nalunaarutit.gl).",
+    "genfundet": true,
+    "kontekst": "lovtidende.dk. Dansk lovgivning for Grønland, som er kundgjort før den 1. januar 2008, kan findes i den trykte udgave af Lovtidende. Rigsombudsmandens oversættelser til grønlandsk af dansk lovgivning, der gælder for Grønland, lægges løbende på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl). Fra 2023 gøres oversættelserne i stedet offentligt tilgængelige på Naalakkersuisuts hjemmeside for lovgivning (www.nalunaarutit.gl). Selvstyrets lovgivning findes på www.nalunaarutit.gl. 3.2. Udkast til forslag til love og udkast til administrative forskrifter Når udkast til forslag til love eller administrative forskrifter udarbejdes, skal ministeriet være opmærksomt på det territoriale gyldighedsområde, dvs. om lovene eller "
+   }
+  ],
+  "id": "a18-1731",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der er grundlag for den grønlandske version af retsforskrifterne på rigsombudsmanden.gl.",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+   "https://retsinformation.dk/api/pdf/234217",
+   "websøgning: grønlandske oversættelser af love, kundgørelse, hjemmel"
+  ],
+  "begrundelse": "Kun vejledning 9001/2023 omtaler offentliggørelsen, og den er ikke en lov eller bekendtgørelse. Pkt. 3.1 (nalunaarutit.gl fra 2023) og pkt. 6.4 (rigsombudsmanden.gl) siger forskelligt; en person bør afgøre det."
+ },
+ {
+  "hvor": "kilde-kommunale-dagsordener.url",
+  "paastand": "Kommunale og regionale dagsordener og referater (beslutningsprotokoller): {\"id\": \"kilde-kommunale-dagsordener\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0164",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Kommuner og regioner udgiver hver for sig."
+ },
+ {
+  "hvor": "kommune-alle.url",
+  "paastand": "Kommunerne (98 kommunalbestyrelser): {\"id\": \"kommune-alle\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0194",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. 98 kommunalbestyrelser."
+ },
+ {
+  "hvor": "org-energiforsyningsvirksomheder.identifikatorer",
+  "paastand": "Energiforsyningsvirksomheder (net-, gas- og fjernvarmeselskaber, elhandlere): {\"id\": \"org-energiforsyningsvirksomheder\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0337",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen."
+ },
+ {
+  "hvor": "org-energimaerkningsfirmaer.identifikatorer",
+  "paastand": "Certificerede energimærkningsvirksomheder og energikonsulenter: {\"id\": \"org-energimaerkningsfirmaer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0342",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen."
+ },
+ {
+  "hvor": "org-ladepunktsoperatoerer.dokumenttyper",
+  "paastand": "Operatører af offentligt tilgængelige ladepunkter (ladepunktsoperatører): {\"id\": \"org-ladepunktsoperatoerer\", \"felt\": \"dokumenttyper\", \"liste\": []}",
+  "belaeg": [],
+  "id": "a18-0355",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien",
+  "soegt": [
+   "websøgning: ladepunktsoperatør, dokumentation, vilkår, bekendtgørelse om offentligt tilgængelige ladepunkter"
+  ],
+  "begrundelse": "Søgningen viste pligter om prisvisning, brugeroplysning og indberetning, men ingen dokumenttyper, som operatørerne udsteder."
+ },
+ {
+  "hvor": "plan-affaldsplan.url",
+  "paastand": "Kommunal affaldsplan (fx Affaldsplan 2025-2036): {\"id\": \"plan-affaldsplan\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0386",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan."
+ },
+ {
+  "hvor": "plan-affaldsplan.licens",
+  "paastand": "Kommunal affaldsplan (fx Affaldsplan 2025-2036): {\"id\": \"plan-affaldsplan\", \"felt\": \"licens\", \"tekst\": \"ukendt. Planen er ofte udarbejdet med konsulentbistand, så det er ikke givet, at den er undtaget ophavsret efter ophavsretslovens § 9, stk. 1; selvstændige bidrag bevarer ophavsretten (§ 9, stk. 2). Juridisk vurdering, ikke efterprøvet.\"}",
+  "belaeg": [],
+  "id": "a18-0388",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Der er ingen fælles vilkår for plantypen."
+ },
+ {
+  "hvor": "plan-indsatsplan-grundvand.url",
+  "paastand": "Indsatsplan for grundvandsbeskyttelse: {\"id\": \"plan-indsatsplan-grundvand\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0390",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan."
+ },
+ {
+  "hvor": "plan-raastofplan.url",
+  "paastand": "Regional råstofplan: {\"id\": \"plan-raastofplan\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0406",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver region udgiver sin egen plan."
+ },
+ {
+  "hvor": "plan-vandforsyningsplan.url",
+  "paastand": "Vandforsyningsplan: {\"id\": \"plan-vandforsyningsplan\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0414",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan."
+ },
+ {
+  "hvor": "reg-vandloebsregulativer.url",
+  "paastand": "Kommunale vandløbsregulativer: {\"id\": \"reg-vandloebsregulativer\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0437",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen ny søgning: noden er en gruppe uden eget websted"
+  ],
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sine egne regulativer."
+ },
+ {
+  "hvor": "org-ramboll-certificering.identifikatorer",
+  "paastand": "Rambøll, certificering (akkrediteret certificeringsorgan for brandrådgivere): {\"id\": \"org-ramboll-certificering\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.ramboll.com/da-dk/ramboll-accredited",
+    "citat": "Rambøll er akkrediteret af DANAK (nummer 9106) til inspektion i henhold til fælles sikkerhedsmetode (CSM-RA).",
+    "genfundet": true,
+    "kontekst": " Sweden UK & Ireland Danmark Sustainable change Indsigt Sektorer Ekspertise Careers Om os Kontakt Danmark Hjemmeside Ramboll Accredited Ramboll Accredited tilbyder uafhængig sikkerhedsvurdering af jernbaneprojekter inden for alle typer af jernbaneprojekter. Sikkerhedsvurdering Denne side har tags : Rambøll er akkrediteret af DANAK (nummer 9106) til inspektion i henhold til fælles sikkerhedsmetode (CSM-RA). Som CSM-RA vurderingsvirksomhed kan Rambøll udføre en uafhængig vurdering af jernbanens drift, sikkerhedsorganisation og tekniske undersystemer inden for jernbaneinfrastruktur , energi, signalsystemer og trafikstyring samt områder inden for rullende materiel. Med vores omfattende erfaring kan vi "
+   }
+  ],
+  "id": "a18-1157",
+  "udfald": "ikke-fundet",
+  "mangler": "akkrediteringsnummer, CVR-nummer eller anden nummerering for certificeringsorganet",
+  "soegt": [
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/ramboll-accredited",
+   "https://danak.org/database-of-accredited-companies",
+   "https://published.danak.dk/mikras_find.asp?lang=en",
+   "websøgning: DANAK akkrediteringsnummer Rambøll certificering"
+  ],
+  "begrundelse": "Rambølls nummer 9106 gælder inspektion af jernbaneprojekter, ikke certificering af brandrådgivere. DANAKs register kræver script og kunne ikke læses."
+ },
+ {
+  "hvor": "raad-raadgivende-udvalg-trossamfund.adgang",
+  "paastand": "Det Rådgivende Udvalg vedrørende Trossamfund: {\"id\": \"raad-raadgivende-udvalg-trossamfund\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1122",
+  "udfald": "ikke-fundet",
+  "mangler": "hvor og i hvilket format udvalgets udtalelser eller retningslinjer kan læses",
+  "soegt": [
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder/krav-til-anmodning-om-anerkendelse-som-trossamfund",
+   "https://www.blkm.dk/fileadmin/share/kursus/Vejledning_om_godkendelse_af_trossamfund.pdf",
+   "websøgning: Det Rådgivende Udvalg vedrørende Trossamfund, vejledende retningslinjer, udtalelser"
+  ],
+  "begrundelse": "Ministeriets sider viser ingen dokumenter fra udvalget. En søgning pegede på udvalgets retningslinjer fra 2011 som PDF på blkm.dk, men adressen giver en død side."
+ },
+ {
+  "hvor": "raad-raadgivende-udvalg-trossamfund.identifikatorer",
+  "paastand": "Det Rådgivende Udvalg vedrørende Trossamfund: {\"id\": \"raad-raadgivende-udvalg-trossamfund\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1123",
+  "udfald": "ikke-fundet",
+  "mangler": "nummerering af udvalgets sager eller udtalelser, CVR- eller EAN-nummer",
+  "soegt": [
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "https://www.blkm.dk/fileadmin/share/kursus/Vejledning_om_godkendelse_af_trossamfund.pdf",
+   "websøgning: Det Rådgivende Udvalg vedrørende Trossamfund, retningslinjer, udtalelser"
+  ],
+  "begrundelse": "Ingen numre for udvalget eller dets udtalelser set."
+ },
+ {
+  "hvor": "kilde-aes-love-og-praksis.hjemmel",
+  "paastand": "AES: Love og praksis: {\"id\": \"kilde-aes-love-og-praksis\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0832",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at AES skal offentliggøre lovstof, vejledninger og praksis",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "websøgning: arbejdsskadesikringsloven, AES, offentliggørelse af praksis og vejledninger"
+  ],
+  "begrundelse": "Siden nævner ingen regel om, at AES offentliggør lovstof og praksis. Søgningen viste kun offentliggørelse af tilsynsreaktioner og domme mod AES."
+ },
+ {
+  "hvor": "kilde-finanstilsynet-lovsamling.hjemmel",
+  "paastand": "Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger): {\"id\": \"kilde-finanstilsynet-lovsamling\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0749",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Finanstilsynet fører eller offentliggør en lovsamling",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "websøgning: Finanstilsynet lovsamling, hjemmel, offentliggørelse"
+  ],
+  "begrundelse": "Lovsamlingssiden og søgningen viste ingen regel om, at Finanstilsynet fører eller offentliggør samlingen."
+ },
+ {
+  "hvor": "kilde-medst-cirkulaerer.hjemmel",
+  "paastand": "Regler, aftaler og cirkulærer på statens område (cirkulaere.medst.dk): {\"id\": \"kilde-medst-cirkulaerer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1932",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at styrelsen offentliggør cirkulærer og aftaler i denne samling",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/2023/juni/012-23-medarbejder-og-kompetencestyrelsen/",
+   "websøgning: cirkulærer offentliggøres på cirkulaere.medst.dk"
+  ],
+  "begrundelse": "Hverken samlingens forside eller cirkulæret om styrelsen (012-23, resumé) nævner en pligt til at offentliggøre cirkulærer og aftaler her."
+ },
+ {
+  "hvor": "naevn-miljoemaerkenaevnet.identifikatorer",
+  "paastand": "Miljømærkenævnet: {\"id\": \"naevn-miljoemaerkenaevnet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1147",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller et CVR-/EAN-nummer for Miljømærkenævnet.",
+  "soegt": [
+   "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+   "websøgning: Miljømærkenævnet afgørelser, sagsnummer, CVR, EAN"
+  ],
+  "begrundelse": "Sidens CVR-nummer står i bundfeltet for Miljømærkning Danmark, ikke for nævnet. Intet sagsnummersystem set."
+ }
+]

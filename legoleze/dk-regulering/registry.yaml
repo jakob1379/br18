@@ -907,17 +907,19 @@ meta:
     ukendt, hvor registry''et havde en værdi eller et sted at lede, 1.345 med mærket ukendt uden en værdi, 61 på elementer, hvor en anden oplysning
     ændres den 1. januar 2027, og 4 ressortomlægninger. En læser har ledt efter ordene på en officiel side, en strengere kontrollant har dømt,
     om citatet bærer påstanden, og en anden læser har forsøgt at afvise hver hævning, kontrollanten godkendte. Mærket er kun hævet, når citatet
-    blev genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 1.224 påstande
-    er hævet til verificeret: 719 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 504 felter, som var ukendt og nu har en værdi,
-    og 1 tidligere navn. 10 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der ikke regnes
-    som officiel. 1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er suppleret med en ny, hvor udstederen
-    er vist, og 2 godkendte hævninger er ikke ført ind. 143 hævninger er afvist, 14 påstande modsiges af en officiel side og venter på en afgørelse,
-    910 er ikke fundet, og 278 kunne ikke kontrolleres; de beholder alle værdi og mærke. Intet mærke er sænket. 619 påstande er ikke læst: 587,
-    som følger en fælles regel eller siger, at noget ikke er relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi,
-    som skal rettes i hånden. Registry''et har fået 1 ny kant (3.837 til 3.838) og mistet 21 huller, som nu er besvaret (389 til 368); 40 andre
-    huller er skrevet om, så de kun spørger om det, der mangler. Kanternes mærker gik fra 3.415 til 3.701 verificeret og fra 422 til 137 sandsynlig;
-    felternes fra 8.943 til 9.821 verificeret, fra 1.154 til 790 sandsynlig og fra 1.558 til 1.044 ukendt; de tidligere navnes fra 131 til 173
-    verificeret og fra 67 til 26 sandsynlig; grundoplysningernes fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
+    blev genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 145 af de
+    påstande, der ikke blev fundet eller ikke kunne kontrolleres, er søgt igen med en søgemaskine: 9 er hævet, og 1 er afvist. I alt er 1.232
+    påstande hævet til verificeret: 725 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 506 felter, som var ukendt og nu har
+    en værdi, og 1 tidligere navn. 10 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der
+    ikke regnes som officiel. 1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er afløst af en ny, hvor udstederen
+    er vist, 2 godkendte hævninger er ikke ført ind, og 1 er sat tilbage, fordi datoerne på enkelte afgørelser ikke siger, hvor ofte en kilde
+    opdateres. 144 hævninger er afvist, 14 påstande modsiges af en officiel side og venter på en afgørelse, 896 er ikke fundet, og 282 kunne ikke
+    kontrolleres; de beholder alle værdi og mærke. Intet andet mærke er sænket. 619 påstande er ikke læst: 587, som følger en fælles regel eller
+    siger, at noget ikke er relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi, som skal rettes i hånden. Registry''et
+    har fået 1 ny kant og mistet 1 (3.837 som før) og mistet 21 huller, som nu er besvaret (389 til 368); 43 andre huller er skrevet om, så de
+    kun spørger om det, der mangler. Kanternes mærker gik fra 3.415 til 3.706 verificeret og fra 422 til 131 sandsynlig; felternes fra 8.943 til
+    9.824 verificeret, fra 1.154 til 789 sandsynlig og fra 1.558 til 1.042 ukendt; de tidligere navnes fra 131 til 173 verificeret og fra 67 til
+    26 sandsynlig; grundoplysningernes fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -51227,6 +51229,8 @@ nodes:
     begrundelse: Bindende for myndighedernes planlægning i og ved Natura 2000-områder. Mange PDF'er uden indeks.
   note: Et led i hjemmelskæden miljømålsloven → Natura 2000-plan → kommunal handleplan. Planerne ligger nu på SGAV's domæne. SMV-rapporten blev
     udgivet af Miljøstyrelsen (før 2024). Miljøstyrelsen, som dengang havde ansvaret for området, står som udgiver af planerne fra juni 2023.
+    I dag er det ifølge styrelsens egne sider Styrelsen for Grøn Arealomlægning og Vandmiljø, der udarbejder forslag til Natura 2000-planerne,
+    og den er handleplanmyndighed for de skovbevoksede, fredskovspligtige arealer.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -55616,11 +55620,11 @@ nodes:
     og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser
     og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Sgav.dk er styrelsens forside; styrelsen har også siden
     sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser
-    efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner,
-    er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV
-    træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens
-    § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation
-    fra miljøministeren af 16. september 2025.
+    efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). Den udarbejder forslag til Natura 2000-planerne og
+    er handleplanmyndighed for de skovbevoksede, fredskovspligtige arealer. At den er myndighed for vandplaner, er en slutning. Styrelsen har
+    overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation
+    fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning
+    efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.
   baseline:
     kilder:
     - https://via.ritzau.dk/pressemeddelelse/14056124/ministeriet-for-gron-trepart-pa-plads-og-far-to-styrelser?publisherId=13562216&lang=da
@@ -64343,16 +64347,15 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: den fælles side over afgørelser på stpk.dk viser under "Seneste afgørelser" bl.a. afgørelser fra 16., 17. og 21. december 2026;
-      listen er ikke opdelt på nævn
-    versionshistorik: en afgørelse offentliggjort 16. december 2000, truffet af Patientklagenævnet, ligger under nævnets afgørelser; afgørelser
-      med navn på sundhedspersonen ligger på hjemmesiden og på sundhed.dk i to år; årsberetninger for 2017 og 2020-2025
+    frekvens: seneste afgørelser på stpk.dk's samlede liste 21/12/2026, 17/12/2026 og 16/12/2026 (ikke opdelt på nævn)
+    versionshistorik: ældste sete afgørelse er offentliggjort 16/12/2000 og er truffet af forgængeren Patientklagenævnet; afgørelser med navn
+      ligger på siden i to år; årsberetninger 2017 og 2020-2025
     kilder:
     - https://www.stpk.dk/afgorelser-og-domme/
     - https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/
     - https://stpk.dk/media/cv5bzhhj/saadan-behandler-vi-din-sag_dn_januar2025.pdf
     - https://www.stpk.dk/viden/publikationer/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - Sundhedsvæsenets Disciplinærnævns afgørelse af [dato]
   - Disciplinærnævnet
@@ -72306,7 +72309,7 @@ nodes:
     - https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn
     sikkerhed: sandsynlig
   - navn: Trafik-, Bygge- og Boligstyrelsen
-    periode: 'dec. 2016–ca. 2021 (nuværende opslag i registeret: sty-trafik-bygge-og-boligstyrelsen)'
+    periode: dec. 2016–ca. 2021
     efterfoelger: sty-trafikstyrelsen
     kilder:
     - https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14
@@ -120155,17 +120158,22 @@ nodes:
     sikkerhed: verificeret
     note: Referater, forretningsorden og medlemsliste står på en liste på Miljøstyrelsens side om udvalget.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://mst.dk/media/qvsnnnwe/referat-af-7-udvalgsmoede-d-10-december-2025-002.pdf
+    - https://mst.dk/media/tite1qhi/referat-fra-moede-i-7-udvalget-den-27-maj-2025.pdf
+    sikkerhed: verificeret
+    journalnr: Udvalgets referater bærer et journalnummer, fx J.nr. 2025-2911 (mødet 10. december 2025) og J.nr. 2024-5083 (mødet 27. maj 2025)
   licens:
     tekst: ikke relevant (instans)
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Referat af udvalgets møder lægges ud, når udvalget har godkendt det
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://mst.dk/media/n20i4rql/forretningsorden-for-7-udvalget-18-september-2025.pdf
+    - https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner
     fødevareministeren.
@@ -127766,9 +127774,10 @@ nodes:
   identifikatorer:
     celex: 32004R0883
     kilder:
+    - https://op.europa.eu/en/publication-detail/-/publication/21eb3af6-32c2-4bb4-be0f-99f6c51e9278/language-en
     - http://publications.europa.eu/resource/cellar/21eb3af6-32c2-4bb4-be0f-99f6c51e9278.0001.01/DOC_1
     - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -127818,9 +127827,10 @@ nodes:
   identifikatorer:
     celex: 32009R0987
     kilder:
+    - https://op.europa.eu/en/publication-detail/-/publication/225fb4a7-3453-46f4-b1ed-ffe449c7ad43
     - http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0003.02/DOC_1
     - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -157388,21 +157398,6 @@ edges:
   domaener:
   - kritik:plan-kultur-kommunalt
 - type: udsteder
-  from: sty-groen-arealomlaegning-og-vandmiljoe
-  to: plan-natura2000-planer
-  beskrivelse: De 257 Natura 2000-planer for 2022-27 blev udarbejdet af Miljøstyrelsen, dateret juni 2023 og offentliggjort 3/7/2023. Efter SGAV
-    blev oprettet i 2024 (under Ministeriet for Grøn Trepart, fra 3/6/2026 MNDV), ligger planmaterialet på sgavmst.dk, og SGAV varetager området.
-    Den oprindelige udsteder var dermed Miljøstyrelsen, og SGAV er nuværende ansvarlig styrelse.
-  kilder:
-  - https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf
-  - https://dagsordener.holbaek.dk/pdf/GetDagsorden/f897f646-e717-42ad-ba27-93018b96e0a4
-  - https://fm.dk/media/pgkn2g4a/27-ministeriet-for-natur-og-dyrevelfaerd.pdf
-  - https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf
-  - https://sgavmst.dk/media/tevfre5q/n259-smv-for-natura-2000-plan-2022-27.pdf
-  sikkerhed: sandsynlig
-  domaener:
-  - natur-vand-kyst
-- type: udsteder
   from: sty-klimadatastyrelsen
   to: kilde-datafordeleren
   beskrivelse: Drev Datafordeleren til 1/12/2026; derefter 'DMI, Kort og Grunddata'
@@ -169966,7 +169961,7 @@ edges:
   beskrivelse: Underskrevet i Social- og Boligstyrelsen; i kraft 1/1/2027.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1320
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - byggeri
 - type: henviser_til
@@ -173741,7 +173736,8 @@ edges:
   beskrivelse: Retsakten hører under ministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2004/440
-  sikkerhed: sandsynlig
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  sikkerhed: verificeret
   domaener:
   - sundhed
 - type: ressortansvar
@@ -173752,7 +173748,7 @@ edges:
   kilder:
   - https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad
   - https://www.skim.dk/
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - sundhed
 - type: hjemmel_for
@@ -179468,7 +179464,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/2517
   - https://www.retsinformation.dk/eli/lta/2026/490
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - el-gas-vvs
 - type: tilsyn
@@ -179672,7 +179668,7 @@ edges:
   beskrivelse: Erhvervsministeriet udstedte bekendtgørelsen om henlæggelse af beføjelser til Sikkerhedsstyrelsen.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1310
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - el-gas-vvs
 - type: hjemmel_for
@@ -185964,9 +185960,9 @@ huller:
   type: uklart
   beskrivelse: 'Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen
     (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (bek-tovbaner) har produktloven som hjemmel i deres nuværende
-    affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen. Ikke
-    afklaret: Sikkerhedsstyrelsen som udsteder af bek-tovbaner er kun sandsynlig; ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen
-    har udstedt grundbekendtgørelserne (2026-12-23).'
+    affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen, og Sikkerhedsstyrelsen
+    udstedte tovbanebekendtgørelsen. Ikke afklaret: ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen har udstedt grundbekendtgørelserne
+    (2026-12-23).'
   noder:
   - sty-arbejdstilsynet
   - sty-erhvervsstyrelsen
@@ -186446,7 +186442,7 @@ huller:
   type: ikke-fundet
   beskrivelse: 'BEK nr. 1310 af 14/06/2021 var delegationsgrundlaget den 4. november 2026: Erhvervsstyrelsen udstedte BEK nr. 959 af 4. november
     2026 efter dens § 1, nr. 28. Den er med i registeret (bek-sikkerhedsstyrelsen-henlaeggelse) med hjemmel og med Erhvervsstyrelsen som modtager.
-    Det er ikke afklaret, om en ny delegation til Erhvervsstyrelsen er udstedt efter den dato, og at Erhvervsministeriet som udsteder er sandsynligt.'
+    Erhvervsministeriet udstedte den. Det er ikke afklaret, om en ny delegation til Erhvervsstyrelsen er udstedt efter den dato.'
   noder:
   - min-erhverv
   - sty-erhvervsstyrelsen
@@ -188112,8 +188108,8 @@ huller:
 - emne: EU-forordning (EF) nr. 883/2004 og nr. 987/2009
   type: andet
   beskrivelse: 'Begge forordninger er med i registeret (eu-reg-2004-883 og eu-reg-2009-987) med tekst fra Publikationskontorets Cellar. Udbetaling
-    Danmark-loven og lov om social pension henviser til 883/2004, og sygedagpengeloven til 987/2009. Ikke afklaret: forordningernes identifikatorer
-    er kun sandsynlige, og en henvisning fra sygedagpengeloven til 883/2004 selv er ikke fundet; den står kun i titlen på 987/2009 (2026-12-23).'
+    Danmark-loven og lov om social pension henviser til 883/2004, og sygedagpengeloven til 987/2009. Ikke afklaret: en henvisning fra sygedagpengeloven
+    til 883/2004 selv er ikke fundet; den står kun i titlen på 987/2009 (2026-12-23).'
   noder:
   - lov-udbetaling-danmark
   - lov-sygedagpenge
@@ -191490,7 +191486,7 @@ huller:
 - emne: Lovteksten til lov om Det Etiske Råd
   type: ikke-fundet
   beskrivelse: Retsinformations XML for lov nr. 440 af 9. juni 2004 rummer kun grundoplysninger. Bestemmelserne om nedsættelse og opgaver kan
-    derfor ikke citeres fra loven selv. Der er heller ikke fundet en side eller et dokument fra 3. juni 2026 eller senere, som viser rådets ministerium.
+    derfor ikke citeres fra loven selv.
   noder:
   - lov-det-etiske-raad
   - raad-det-etiske-raad

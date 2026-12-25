@@ -880,7 +880,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|klageinstans| org_kontrolorganer_elsikkerhed
     lov_produktloven -->|hjemmel_for| bek_tovbaner
     min_erhverv -->|ressortansvar| bek_tovbaner
-    sty_sikkerhedsstyrelsen -.->|udsteder| bek_tovbaner
+    sty_sikkerhedsstyrelsen -->|udsteder| bek_tovbaner
     sty_erhvervsstyrelsen -->|tilsyn| bek_tovbaner
     sty_erhvervsstyrelsen -->|tilsyn| bek_elevatorer
     sty_erhvervsstyrelsen -->|tilsyn| eu_dir_2014_33
@@ -895,7 +895,7 @@ flowchart LR
     org_evida -->|tilsyn| lov_gassikkerhedsloven
     sty_erhvervsstyrelsen -->|klageinstans| org_evida
     min_erhverv -->|ressortansvar| bek_sikkerhedsstyrelsen_henlaeggelse
-    min_erhverv -.->|udsteder| bek_sikkerhedsstyrelsen_henlaeggelse
+    min_erhverv -->|udsteder| bek_sikkerhedsstyrelsen_henlaeggelse
     lov_produktloven -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
     bek_sikkerhedsstyrelsen_henlaeggelse -->|hjemmel_for| sty_erhvervsstyrelsen
     min_erhverv -->|udsteder| bek_elinstallationer
