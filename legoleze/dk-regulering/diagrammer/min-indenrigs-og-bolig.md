@@ -30,7 +30,7 @@ flowchart LR
     min_indenrigs_og_bolig -->|udsteder| bek_valgnaevnet_forretningsorden
     min_indenrigs_og_bolig -->|udsteder| bek_kommunernes_loenningsnaevn
     bek_kommunernes_loenningsnaevn -->|hjemmel_for| naevn_kommunernes_loenningsnaevn
-    bek_valgnaevnet_forretningsorden -.->|hjemmel_for| naevn_valgnaevnet
+    bek_valgnaevnet_forretningsorden -->|hjemmel_for| naevn_valgnaevnet
 ```
 
 [← Overblik](oversigt.md)

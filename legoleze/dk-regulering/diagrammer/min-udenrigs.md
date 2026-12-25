@@ -41,15 +41,15 @@ flowchart LR
     min_udenrigs -->|ressortansvar| lov_udviklingssamarbejde
     min_udenrigs -->|ressortansvar| lov_eksportraadet
     min_udenrigs -.->|ressortansvar| lov_institut_for_menneskerettigheder
-    min_udenrigs -.->|ressortansvar| lov_diis
+    min_udenrigs -->|ressortansvar| lov_diis
     min_udenrigs -.->|ressortansvar| lov_flerpartisamarbejde
-    min_udenrigs -.->|ressortansvar| bek_aabenhed_udviklingssamarbejde
+    min_udenrigs -->|ressortansvar| bek_aabenhed_udviklingssamarbejde
     min_udenrigs -->|ressortansvar| sty_eksportraadet
     min_udenrigs -.->|ressortansvar| naevn_eksportfremmebevillingsudvalget
     min_udenrigs -.->|ressortansvar| fond_impact_fund_denmark
     min_udenrigs -.->|ressortansvar| org_institut_for_menneskerettigheder
     min_udenrigs -.->|ressortansvar| raad_for_menneskerettigheder
-    min_udenrigs -.->|ressortansvar| org_diis
+    min_udenrigs -->|ressortansvar| org_diis
     min_udenrigs -.->|ressortansvar| org_dipd
     min_udenrigs -->|ressortansvar| raad_eksternt_fagligt_panel
     min_udenrigs -->|ressortansvar| raad_partnerskab_for_global_udvikling
@@ -59,7 +59,7 @@ flowchart LR
     lov_udviklingssamarbejde -->|hjemmel_for| fond_impact_fund_denmark
     bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| raad_eksternt_fagligt_panel
     bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| raad_partnerskab_for_global_udvikling
-    bek_aabenhed_udviklingssamarbejde -.->|hjemmel_for| kilde_danida_transparency
+    bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| kilde_danida_transparency
     lov_eksportraadet -->|hjemmel_for| sty_eksportraadet
     lov_eksportraadet -->|hjemmel_for| naevn_eksportfremmebevillingsudvalget
     lov_eksportraadet -->|hjemmel_for| kilde_faelles_erhvervsfremstoed_retningslinjer

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 183 · kanter: 375
+Noder: 184 · kanter: 376
 
 ```mermaid
 flowchart LR
@@ -177,6 +177,7 @@ flowchart LR
     lov_vaabenloven["Lov om våben og eksplosivstoffer m.v. (våbenloven)"]:::retsakt
     vejl_kystbeskyttelsessager_manual["Manual til behandling af kystbeskyttelsessager (april 2018, opdateret juni 2021)"]:::retsakt
     vejl_mst_vejledninger["Miljøstyrelsens vejledninger (samling: godkendelse, tilsyn, støj, midlertidige aktiviteter, jord m.m.)"]:::retsakt
+    plan_natura2000_planer["Natura 2000-planer (3. planperiode 2022-2027)"]:::retsakt
     plan_raastofplan["Regional råstofplan"]:::retsakt
     plan_jordforurening_indsatsplaner["Regionale indsatsplaner for jordforurening"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
@@ -304,9 +305,9 @@ flowchart LR
     min_miljoe -->|ressortansvar| lov_kemikalieloven
     min_miljoe -->|ressortansvar| lov_kystbeskyttelsesloven
     min_miljoe -->|ressortansvar| lov_miljoebeskyttelsesloven
-    min_miljoe -.->|ressortansvar| lov_miljoeoplysningsloven
-    min_miljoe -.->|ressortansvar| lov_miljoeskadeloven
-    min_miljoe -.->|ressortansvar| lov_oversvoemmelsesloven
+    min_miljoe -->|ressortansvar| lov_miljoeoplysningsloven
+    min_miljoe -->|ressortansvar| lov_miljoeskadeloven
+    min_miljoe -->|ressortansvar| lov_oversvoemmelsesloven
     min_miljoe -->|ressortansvar| lov_raastofloven
     min_miljoe -->|ressortansvar| lov_vandforsyningsloven
     min_miljoe -->|ressortansvar| naevn_natur_og_miljoeklagenaevnet
@@ -411,17 +412,17 @@ flowchart LR
     kommune_alle -->|tilsyn| bek_olietanke
     sty_miljoestyrelsen -->|tilsyn| bek_olietanke
     kommune_alle -->|tilsyn| lov_vandforsyningsloven
-    min_miljoe -.->|ressortansvar| bek_oversvoemmelse_dk_tyskland
+    min_miljoe -->|ressortansvar| bek_oversvoemmelse_dk_tyskland
     lov_oversvoemmelsesloven -->|hjemmel_for| bek_oversvoemmelse_dk_tyskland
     bek_oversvoemmelse_dk_tyskland -->|implementerer_EU| eu_dir_2007_60
     lov_kemikalieloven -->|hjemmel_for| bek_pop_opgaver
-    min_miljoe -.->|ressortansvar| bek_pop_opgaver
+    min_miljoe -->|ressortansvar| bek_pop_opgaver
     bek_pop_opgaver -->|henviser_til| eu_reg_2019_1021
     bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
-    min_miljoe -.->|ressortansvar| bek_delegation_miljoestyrelsen
+    min_miljoe -->|ressortansvar| bek_delegation_miljoestyrelsen
     min_miljoe -->|ressortansvar| bek_udpegning_drikkevandsressourcer
     lov_vandforsyningsloven -->|hjemmel_for| bek_udpegning_drikkevandsressourcer
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb
@@ -467,15 +468,15 @@ flowchart LR
     lov_fiskeriloven -->|hjemmel_for| raad_paragraf_7_udvalget_fiskeri
     min_miljoe -->|ressortansvar| raad_eu_fiskeriudvalget
     lov_fiskeriloven -->|hjemmel_for| raad_eu_fiskeriudvalget
-    min_miljoe -.->|ressortansvar| lov_mudp
-    min_miljoe -.->|ressortansvar| naevn_mudp_bestyrelsen
+    min_miljoe -->|ressortansvar| lov_mudp
+    min_miljoe -->|ressortansvar| naevn_mudp_bestyrelsen
     lov_mudp -->|hjemmel_for| naevn_mudp_bestyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_mudp_bestyrelsen
-    min_miljoe -.->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
+    min_miljoe -->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
     lov_havmiljoeloven -->|hjemmel_for| raad_havnaturfondens_raadgivende_udvalg
     min_miljoe -->|ressortansvar| raad_kemikalieforum
     min_miljoe -->|ressortansvar| raad_miljoeskadeudvalget
-    min_miljoe -.->|ressortansvar| raad_kosmetikraadet
+    min_miljoe -->|ressortansvar| raad_kosmetikraadet
     min_miljoe -->|ressortansvar| bek_oversvoemmelsesrisiko
     lov_mudp -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_den_danske_klimaskovfond -.->|hjemmel_for| bek_delegation_miljoestyrelsen
@@ -484,15 +485,15 @@ flowchart LR
     bek_risiko -->|hjemmel_for| kommune_alle
     fond_danak -->|udsteder| kilde_danak_register
     sty_politikredsene -->|tilsyn| bek_risiko
-    sty_arbejdstilsynet -.->|tilsyn| bek_risiko
-    sty_erhvervsstyrelsen -.->|tilsyn| bek_risiko
+    sty_arbejdstilsynet -->|tilsyn| bek_risiko
+    sty_erhvervsstyrelsen -->|tilsyn| bek_risiko
     lov_produktloven -->|hjemmel_for| fond_danak
     sty_erhvervsstyrelsen -->|klageinstans| fond_danak
     naevn_klagenaevnet_for_udbud -->|klageinstans| fond_danak
     sty_erhvervsstyrelsen -->|tilsyn| fond_danak
     bek_delegation_danak_drikkevand -->|henviser_til| eu_reg_2024_370
     bek_bemyndigede_organer_drikkevand -->|henviser_til| eu_reg_2024_370
-    min_miljoe -.->|udsteder| bek_olietanke
+    min_miljoe -->|udsteder| bek_olietanke
     bek_spildevand -->|henviser_til| kilde_plandata
     fond_danak -->|tilsyn| org_certificerende_organer_energimaerkning
     min_miljoe -->|ressortansvar| bek_fiskeristyrelsens_opgaver_og_befoejelser
@@ -500,7 +501,7 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
     bek_selektiv_nedrivning -->|hjemmel_for| sty_miljoestyrelsen
     bek_affaldstilsyn -->|hjemmel_for| sty_miljoestyrelsen
-    min_natur_og_dyrevelfaerd -.->|delegation| sty_miljoestyrelsen
+    min_natur_og_dyrevelfaerd -->|delegation| sty_miljoestyrelsen
     sty_miljoestyrelsen -->|udsteder| kilde_mst_bref
     kilde_mst_bref -->|henviser_til| eu_dir_2010_75
     sty_miljoestyrelsen -->|udsteder| kilde_mst_delegationsbreve
@@ -510,9 +511,9 @@ flowchart LR
     kilde_mst_stoejvejledninger -->|henviser_til| bek_stoejkortlaegning
     kilde_mst_stoejvejledninger -->|henviser_til| bek_miljoeaktiviteter
     kilde_mst_stoejvejledninger -->|henviser_til| vejl_stoej_transformationsomraader
-    kilde_mst_stoejvejledninger -.->|henviser_til| vejl_stoej_beregning_virksomheder
+    kilde_mst_stoejvejledninger -->|henviser_til| vejl_stoej_beregning_virksomheder
     kilde_mst_stoejvejledninger -->|henviser_til| vejl_stoej_jernbaner
-    kilde_mst_stoejvejledninger -.->|henviser_til| vejl_stoej_virksomheder_1984
+    kilde_mst_stoejvejledninger -->|henviser_til| vejl_stoej_virksomheder_1984
     kilde_mst_stoejvejledninger -->|henviser_til| vejl_stoej_vindmoeller
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_beregning_virksomheder
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_jernbaner
@@ -520,8 +521,8 @@ flowchart LR
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_vindmoeller
     vejl_stoej_transformationsomraader -->|henviser_til| vejl_stoej_virksomheder_1984
     min_miljoe -->|ressortansvar| vejl_stoej_vindmoeller
-    min_miljoe -.->|ressortansvar| vejl_stoej_beregning_virksomheder
-    min_miljoe -.->|ressortansvar| vejl_stoej_jernbaner
+    min_miljoe -->|ressortansvar| vejl_stoej_beregning_virksomheder
+    min_miljoe -->|ressortansvar| vejl_stoej_jernbaner
     lov_naturbeskyttelsesloven -->|hjemmel_for| sty_naturstyrelsen
     sty_miljoestyrelsen -->|udsteder| vejl_groedeskaering
     sty_miljoestyrelsen -->|udsteder| vejl_spildevand
@@ -546,11 +547,12 @@ flowchart LR
     lov_planloven -->|hjemmel_for| vejl_stoej_jernbaner
     vejl_kystbeskyttelse_fravigelse -->|implementerer_EU| eu_dir_1992_43
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| fond_danak
-    min_miljoe -.->|ressortansvar| bek_stoej_vindmoeller
+    min_miljoe -->|ressortansvar| bek_stoej_vindmoeller
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     lov_havmiljoeloven -->|hjemmel_for| bek_stoej_vindmoeller
     vejl_stoej_vindmoeller -->|henviser_til| bek_stoej_vindmoeller
     min_miljoe -->|udsteder| bek_habitat
+    sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

@@ -69,7 +69,7 @@ flowchart LR
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_kommunal_og_regionalvalgloven
     min_oekonomi_og_indenrigs -->|ressortansvar| bek_valgnaevnet_forretningsorden
     min_oekonomi_og_indenrigs -->|ressortansvar| naevn_kommunernes_loenningsnaevn
-    min_oekonomi_og_indenrigs -.->|ressortansvar| bek_kommunernes_loenningsnaevn
+    min_oekonomi_og_indenrigs -->|ressortansvar| bek_kommunernes_loenningsnaevn
     min_oekonomi_og_indenrigs -->|ressortansvar| raad_de_oekonomiske_raad
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_de_oekonomiske_raad
     min_oekonomi_og_indenrigs -->|ressortansvar| org_vive
@@ -105,8 +105,8 @@ flowchart LR
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_folketingsvalg_faeroeerne
     lov_folketingsvalg_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     lov_folketingsvalg_faeroeerne -->|hjemmel_for| sty_rigsombudsmanden_paa_faeroeerne
-    bek_valgnaevnet_forretningsorden -.->|hjemmel_for| naevn_valgnaevnet
-    kilde_ast_tilsynsudtalelser -.->|henviser_til| lov_kommunestyrelsesloven
+    bek_valgnaevnet_forretningsorden -->|hjemmel_for| naevn_valgnaevnet
+    kilde_ast_tilsynsudtalelser -->|henviser_til| lov_kommunestyrelsesloven
 ```
 
 [← Overblik](oversigt.md)

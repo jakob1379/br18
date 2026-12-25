@@ -149,7 +149,7 @@ flowchart LR
     vejl_br18_brandvejledninger["Vejledninger til BR18 kapitel 5 Brand (brandvejledningerne: præaccepterede løsninger, brandklasser, certificerede brandrådgivere, brandteknisk dimensionering, kontrol)"]:::retsakt
     lov_aeldreloven["Ældreloven"]:::retsakt
     min_boern_aeldre_og_bolig -->|delegation| sty_social_og_boligstyrelsen
-    bek_almen_stoette -.->|henviser_til| bek_bsf_eftersyn
+    bek_almen_stoette -->|henviser_til| bek_bsf_eftersyn
     bek_br18 -->|henviser_til| bek_certificering
     bek_br18 -->|henviser_til| bv_build_anvisning_213
     bek_br18 -->|henviser_til| bv_roercenter_anvisninger
@@ -179,7 +179,7 @@ flowchart LR
     kilde_lovguiden -->|henviser_til| kilde_bke_afgoerelser
     kilde_mrf -->|henviser_til| lov_byggeloven
     lov_almenlejeloven -.->|henviser_til| lov_lejeloven
-    lov_erhvervslejeloven -.->|henviser_til| lov_lejeloven
+    lov_erhvervslejeloven -->|henviser_til| lov_lejeloven
     vejl_almen_vejledninger -->|henviser_til| bek_almen_udlejning
     vejl_almen_vejledninger -->|henviser_til| lov_almenboligloven
     vejl_br18_brandvejledninger -->|henviser_til| bek_br18
@@ -205,7 +205,7 @@ flowchart LR
     vejl_tilsyn_almen_boligsektor -->|henviser_til| naevn_beboerklagenaevn
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_sbst_opgaver -->|hjemmel_for| bek_byggevarer_cpr2011
@@ -263,7 +263,7 @@ flowchart LR
     bek_danak_byggevarer -->|implementerer_EU| eu_reg_2024_3110
     bek_individuel_maaling -->|implementerer_EU| eu_dir_2012_27
     bek_individuel_maaling -->|implementerer_EU| eu_dir_2023_1791
-    bek_ladestandere -.->|implementerer_EU| eu_dir_2010_31
+    bek_ladestandere -->|implementerer_EU| eu_dir_2010_31
     bek_ladestandere -->|implementerer_EU| eu_dir_2018_844
     lov_byggeloven -->|implementerer_EU| eu_dir_2018_844
     lov_byggeloven -.->|implementerer_EU| eu_dir_2024_1275
@@ -385,7 +385,7 @@ flowchart LR
     bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
     lov_almenboligloven -->|hjemmel_for| vejl_almen_udlejning
     lov_almenboligloven -->|hjemmel_for| vejl_ab18
-    lov_almenlejeloven -.->|henviser_til| lov_boligforholdsloven
+    lov_almenlejeloven -->|henviser_til| lov_boligforholdsloven
     sty_social_og_boligstyrelsen -->|udsteder| kilde_huslejenaevn_dk
     sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
     sty_erhvervsstyrelsen -->|tilsyn| bek_byggevarer_cpr2011
@@ -399,8 +399,8 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldreloven
     lov_aeldreloven -->|hjemmel_for| raad_aeldreraad
     lov_byfornyelsesloven -->|hjemmel_for| naevn_boligkommissioner
-    min_boern_aeldre_og_bolig -.->|ressortansvar| raad_aeldreraad
-    min_boern_aeldre_og_bolig -.->|ressortansvar| tilsyn_aeldretilsynet
+    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aeldreraad
+    min_boern_aeldre_og_bolig -->|ressortansvar| tilsyn_aeldretilsynet
     min_boern_aeldre_og_bolig -->|ressortansvar| raad_aldersvenligt_danmark
     min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldretilsynsloven
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_aeldretilsyn
@@ -408,12 +408,12 @@ flowchart LR
     lov_aeldretilsynsloven -->|hjemmel_for| bek_aeldretilsyn
     bek_aeldretilsyn -->|hjemmel_for| tilsyn_aeldretilsynet
     lov_danmarks_statistik -->|hjemmel_for| bek_andelsbolig_oplysningspligt
-    sty_social_og_boligstyrelsen -.->|udsteder| kilde_christiania_aftaler
+    sty_social_og_boligstyrelsen -->|udsteder| kilde_christiania_aftaler
     kilde_christiania_aftaler -->|henviser_til| lov_christianialoven
     fond_landsbyggefonden -->|udsteder| reg_lbf_renoveringsstoette
     lov_almenboligloven -->|hjemmel_for| reg_lbf_renoveringsstoette
     bek_skorstensfejer -->|hjemmel_for| sty_social_og_boligstyrelsen
-    bek_br18 -.->|henviser_til| vejl_br18_brandvejledninger
+    bek_br18 -->|henviser_til| vejl_br18_brandvejledninger
     sty_social_og_boligstyrelsen -->|udsteder| kilde_certificerede_brandraadgivere_statikere
     kilde_certificerede_brandraadgivere_statikere -->|henviser_til| bek_certificering
     kilde_tris -->|henviser_til| bek_byggevarer_cpr2011
@@ -423,7 +423,7 @@ flowchart LR
     bek_br18 -->|henviser_til| bek_bbr_ajourfoering
     bek_br18 -->|henviser_til| lov_bygningsfredningsloven
     bek_bbr_ajourfoering -->|henviser_til| lov_byggeloven
-    kommune_alle -.->|tilsyn| bek_br18
+    kommune_alle -->|tilsyn| bek_br18
     lov_lejeloven -->|implementerer_EU| eu_dir_2024_1275
     lov_almenlejeloven -->|implementerer_EU| eu_dir_2024_1275
     lov_ejerlejlighedsloven -->|implementerer_EU| eu_dir_2024_1275

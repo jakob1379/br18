@@ -250,7 +250,7 @@ flowchart LR
     bek_faste_arbejdssteder -->|implementerer_EU| eu_dir_1989_654
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_1998_24
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2004_37
-    bek_hvileperiode -.->|implementerer_EU| eu_dir_2003_88
+    bek_hvileperiode -->|implementerer_EU| eu_dir_2003_88
     bek_kemiske_agenser -->|implementerer_EU| eu_dir_1998_24
     bek_kontrol_risiko_stoerre_uheld -->|implementerer_EU| eu_dir_2012_18
     bek_kraeftrisiko -->|implementerer_EU| eu_dir_2004_37
@@ -288,7 +288,7 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_eksisterende_elevatorer
     sty_arbejdstilsynet -->|udsteder| bek_eksplosiv_atmosfaere
     sty_arbejdstilsynet -->|udsteder| bek_elektromagnetiske_felter
-    sty_arbejdstilsynet -.->|udsteder| bek_elevatorer
+    sty_arbejdstilsynet -->|udsteder| bek_elevatorer
     sty_arbejdstilsynet -->|udsteder| bek_faste_arbejdssteder
     sty_arbejdstilsynet -->|udsteder| bek_graensevaerdier_kemiske_agenser
     sty_arbejdstilsynet -->|udsteder| bek_kemiske_agenser
@@ -299,7 +299,7 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_psykisk_arbejdsmiljoe
     sty_arbejdstilsynet -.->|udsteder| bek_skiftende_arbejdssteder
     sty_arbejdstilsynet -->|udsteder| bek_systematisk_arbejdsmiljoearbejde
-    sty_arbejdstilsynet -.->|udsteder| bek_tekniske_hjaelpemidler_anvendelse
+    sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_anvendelse
     sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_indretning
     sty_arbejdstilsynet -->|udsteder| bek_udvinding_mineralske_materialer
     sty_arbejdstilsynet -->|udsteder| bek_unges_arbejde
@@ -313,9 +313,9 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_arbejdsloeshedsforsikring
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aktiv_socialpolitik
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_seniorpensionsenheden
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_seniorpensionsenheden
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_seniorpensionsenheden
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| sty_star
-    lov_arbejdsloeshedsforsikring -.->|hjemmel_for| org_a_kasser
+    lov_arbejdsloeshedsforsikring -->|hjemmel_for| org_a_kasser
     lov_seniorpensionsenheden -->|hjemmel_for| org_seniorpensionsenheden
     lov_seniorpensionsenheden -->|henviser_til| lov_retssikkerhedsloven_social
     sty_star -->|tilsyn| org_a_kasser
@@ -333,10 +333,10 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_atp
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_arbejdsmarkedets_erhvervssikring
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_garantifond
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_atp
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| naevn_ankenaevn_atp
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_atp
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ankenaevn_atp
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| raad_tilsynsraadet
-    lov_arbejdsskadesikring -.->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
+    lov_arbejdsskadesikring -->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
     lov_aes -->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
     lov_loenmodtagernes_garantifond -->|hjemmel_for| fond_loenmodtagernes_garantifond
     lov_atp -->|hjemmel_for| org_atp
@@ -388,8 +388,8 @@ flowchart LR
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| org_udbetaling_danmark
     sty_styrelsen_for_patientklager -->|klageinstans| org_udbetaling_danmark
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
     lov_340_2025_arbejdsmiljoe_boeder -->|henviser_til| lov_arbejdsmiljoeloven
     lov_302_2026_arbejdsmiljoe_faengsel -->|henviser_til| lov_arbejdsmiljoeloven
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
@@ -421,9 +421,9 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_ld_fonde
     lov_loenmodtagernes_dyrtidsfond -->|hjemmel_for| fond_ld_fonde
     sty_finanstilsynet -->|tilsyn| fond_ld_fonde
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| fond_arbejdsmarkedets_feriefond
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_arbejdsmarkedets_feriefond
     lov_ferieloven -->|hjemmel_for| fond_arbejdsmarkedets_feriefond
-    sty_ankestyrelsen -.->|klageinstans| fond_loenmodtagernes_feriemidler
+    sty_ankestyrelsen -->|klageinstans| fond_loenmodtagernes_feriemidler
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_erhvervssygdomsudvalget
     lov_arbejdsskadesikring -->|hjemmel_for| raad_erhvervssygdomsudvalget
     org_arbejdsmarkedets_erhvervssikring -->|udsteder| kilde_erhvervssygdomsudvalget_resumeer
@@ -458,7 +458,7 @@ flowchart LR
     vejl_klage_over_a_kassernes_afgoerelser -->|henviser_til| lov_arbejdsloeshedsforsikring
     sty_star -->|udsteder| kilde_star_arvid
     sty_star -->|udsteder| kilde_star_cka_aarsstatistik
-    dom_domstolene -.->|domstolsproevelse| naevn_ligebehandlingsnaevnet
+    dom_domstolene -->|domstolsproevelse| naevn_ligebehandlingsnaevnet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ligebehandlingsnaevnet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_adgangsveje_elevatorer
     sty_arbejdstilsynet -->|udsteder| bek_adgangsveje_elevatorer
@@ -485,7 +485,7 @@ flowchart LR
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_skurvogne
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_boedeforelaeg_rut
     sty_arbejdstilsynet -->|udsteder| bek_boedeforelaeg_rut
-    sty_arbejdstilsynet -.->|udsteder| kilde_tilsynsindblikket
+    sty_arbejdstilsynet -->|udsteder| kilde_tilsynsindblikket
     bek_offentliggoerelse_arbejdsmiljoe -->|hjemmel_for| kilde_tilsynsindblikket
     bek_sikkerhedsskiltning -->|implementerer_EU| eu_dir_1992_58
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_sikkerhedsskiltning
@@ -497,7 +497,7 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_anmeldelse_ulykker_arbejdsskade
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_offentliggoerelse_iso_45001
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_offentliggoerelse_iso_45001
-    sty_arbejdstilsynet -.->|tilsyn| bek_risiko
+    sty_arbejdstilsynet -->|tilsyn| bek_risiko
     kilde_at_dk -->|henviser_til| kilde_retsinformation
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kls
     sty_finanstilsynet -->|tilsyn| org_atp

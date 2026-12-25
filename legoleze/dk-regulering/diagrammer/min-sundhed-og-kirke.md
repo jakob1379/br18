@@ -152,19 +152,19 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_ankenaevnet_for_patienterstatningen
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_forretningsorden_tvangsbehandlingsnaevnet
     bek_forretningsorden_tvangsbehandlingsnaevnet -->|hjemmel_for| naevn_tvangsbehandlingsnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_tvangsbehandlingsnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_tvangsbehandlingsnaevnet
     lov_psykiatriloven -->|hjemmel_for| bek_forretningsorden_psykiatriske_patientklagenaevn
     bek_forretningsorden_psykiatriske_patientklagenaevn -->|hjemmel_for| naevn_det_psykiatriske_patientklagenaevn
     min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_psykiatriske_patientklagenaevn
     lov_psykiatriloven -->|hjemmel_for| bek_forretningsorden_psykiatriske_ankenaevn
     bek_forretningsorden_psykiatriske_ankenaevn -->|hjemmel_for| naevn_det_psykiatriske_ankenaevn
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_psykiatriske_ankenaevn
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_psykiatriske_ankenaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_vedtaegter_patienterstatningen
     bek_vedtaegter_patienterstatningen -->|hjemmel_for| org_patienterstatningen
     min_sundhed_og_kirke -->|ressortansvar| bek_vedtaegter_patienterstatningen
     lov_laegemiddelloven -->|hjemmel_for| bek_forretningsorden_laegemiddelnaevnet
     bek_forretningsorden_laegemiddelnaevnet -->|hjemmel_for| raad_laegemiddelnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_laegemiddelnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_laegemiddelnaevnet
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_patientklager_screening_af_klager
     bek_patientklager_screening_af_klager -->|hjemmel_for| sty_styrelsen_for_patientklager
     min_sundhed_og_kirke -->|ressortansvar| bek_patientklager_screening_af_klager
@@ -186,7 +186,7 @@ flowchart LR
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| kommune_alle
     sty_sundhedsdatastyrelsen -->|tilsyn| region_alle
     min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
-    min_sundhed_og_kirke -.->|ressortansvar| raad_kirkegaardsbestyrelser
+    min_sundhed_og_kirke -->|ressortansvar| raad_kirkegaardsbestyrelser
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_biskopperne
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_stiftsoevrighederne
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_provstiudvalgene
@@ -212,22 +212,22 @@ flowchart LR
     lov_trossamfundsloven -->|hjemmel_for| raad_raadgivende_udvalg_trossamfund
     lov_folkekirkens_oekonomi -->|hjemmel_for| tilsyn_provstiudvalgene
     bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed -->|hjemmel_for| tilsyn_provstiudvalgene
-    lov_bestyrelse_og_brug_af_folkekirkens_kirker -.->|hjemmel_for| tilsyn_biskopperne
+    lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| tilsyn_biskopperne
     lov_folkekirkens_oekonomi -->|hjemmel_for| bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_klageadgang_ansaettelse_praester_provster
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_abortnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_abortankenaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_abortnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_abortankenaevnet
     lov_sundhedsloven -->|hjemmel_for| naevn_abortnaevnet
     lov_sundhedsloven -->|hjemmel_for| naevn_abortankenaevnet
     naevn_abortankenaevnet -->|klageinstans| naevn_abortnaevnet
     min_sundhed_og_kirke -->|klageinstans| tilsyn_biskopperne
     sty_styrelsen_for_patientklager -->|klageinstans| org_udbetaling_danmark
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
+    min_sundhed_og_kirke -->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
     dom_domstolene -->|domstolsproevelse| naevn_ankenaevnet_for_patienterstatningen
     dom_domstolene -->|domstolsproevelse| sty_styrelsen_for_patientsikkerhed
     min_sundhed_og_kirke -->|udsteder| kilde_trossamfundsregistret
-    lov_trossamfundsloven -.->|hjemmel_for| kilde_trossamfundsregistret
+    lov_trossamfundsloven -->|hjemmel_for| kilde_trossamfundsregistret
     ombud_folketingets_ombudsmand -->|tilsyn| raad_menighedsraadene
     ombud_folketingets_ombudsmand -->|tilsyn| raad_kirkegaardsbestyrelser
     ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_stiftsoevrighederne
@@ -238,7 +238,7 @@ flowchart LR
     lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortankenaevnet
     naevn_abortankenaevnet -.->|udsteder| kilde_stpk_abortankenaevnet_resumeer
     min_sundhed_og_kirke -->|ressortansvar| lov_digital_sundhed_danmark
-    min_sundhed_og_kirke -.->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
+    min_sundhed_og_kirke -->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
     lov_digital_sundhed_danmark -->|hjemmel_for| org_det_forberedende_digital_sundhed_danmark
     lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| raad_kirkegaardsbestyrelser
     sty_styrelsen_for_patientklager -->|klageinstans| org_veterancentret
@@ -246,23 +246,23 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| naevn_national_videnskabsetisk_komite
     lov_komiteloven -->|hjemmel_for| naevn_regionale_videnskabsetiske_komiteer
     lov_komiteloven -->|hjemmel_for| naevn_national_videnskabsetisk_komite
-    naevn_national_videnskabsetisk_komite -.->|klageinstans| naevn_regionale_videnskabsetiske_komiteer
+    naevn_national_videnskabsetisk_komite -->|klageinstans| naevn_regionale_videnskabsetiske_komiteer
     min_sundhed_og_kirke -->|klageinstans| naevn_national_videnskabsetisk_komite
     min_sundhed_og_kirke -.->|ressortansvar| lov_det_etiske_raad
     min_sundhed_og_kirke -.->|ressortansvar| raad_det_etiske_raad
     lov_det_etiske_raad -.->|hjemmel_for| raad_det_etiske_raad
     sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
-    min_sundhed_og_kirke -.->|ressortansvar| lov_videnskabsetik_medicinsk_udstyr
-    min_sundhed_og_kirke -.->|ressortansvar| lov_epidemiloven
+    min_sundhed_og_kirke -->|ressortansvar| lov_videnskabsetik_medicinsk_udstyr
+    min_sundhed_og_kirke -->|ressortansvar| lov_epidemiloven
     min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_medicintilskudsnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_epidemikommissionen
-    min_sundhed_og_kirke -.->|ressortansvar| bek_mellemkirkeligt_arbejde
-    min_sundhed_og_kirke -.->|ressortansvar| bek_folkekirkens_uddannelses_og_videnscenter
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_epidemikommissionen
+    min_sundhed_og_kirke -->|ressortansvar| bek_mellemkirkeligt_arbejde
+    min_sundhed_og_kirke -->|ressortansvar| bek_folkekirkens_uddannelses_og_videnscenter
     min_sundhed_og_kirke -->|ressortansvar| bek_folkekirkens_enhed_for_middelalderkirker
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_videnskabsetiske_medicinske_komiteer
+    min_sundhed_og_kirke -->|ressortansvar| naevn_videnskabsetiske_medicinske_komiteer
     lov_videnskabsetik_medicinsk_udstyr -->|hjemmel_for| naevn_videnskabsetiske_medicinske_komiteer
     naevn_national_videnskabsetisk_komite -->|klageinstans| naevn_videnskabsetiske_medicinske_komiteer
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_medicintilskudsnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_medicintilskudsnaevnet
     lov_sundhedsloven -->|hjemmel_for| naevn_medicintilskudsnaevnet
     lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_medicintilskudsnaevnet
     min_sundhed_og_kirke -->|ressortansvar| raad_epidemikommissionen
@@ -286,7 +286,7 @@ flowchart LR
     lov_folkekirkens_oekonomi -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
     lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
-    bek_forretningsorden_medicintilskudsnaevnet -.->|hjemmel_for| naevn_medicintilskudsnaevnet
+    bek_forretningsorden_medicintilskudsnaevnet -->|hjemmel_for| naevn_medicintilskudsnaevnet
     bek_forretningsorden_epidemikommissionen -.->|hjemmel_for| raad_epidemikommissionen
     sty_ankestyrelsen -->|klageinstans| sty_sundhedsstyrelsen
     dom_domstolene -->|domstolsproevelse| sty_sundhedsstyrelsen
@@ -295,7 +295,7 @@ flowchart LR
     lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| org_nationalmuseet
     min_sundhed_og_kirke -->|udsteder| kilde_kirkeministeriets_afgoerelser
     min_sundhed_og_kirke -->|klageinstans| tilsyn_stiftsoevrighederne
-    min_sundhed_og_kirke -.->|ressortansvar| bek_tilbagemelding_helbredsmaessige_fund_forskning
+    min_sundhed_og_kirke -->|ressortansvar| bek_tilbagemelding_helbredsmaessige_fund_forskning
     lov_databeskyttelsesloven -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
     lov_sundhedsloven -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
     min_sundhed_og_kirke -->|klageinstans| sty_laegemiddelstyrelsen

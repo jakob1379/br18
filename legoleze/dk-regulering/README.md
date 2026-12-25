@@ -11,7 +11,7 @@ To lag:
 
 | Fil | Indhold |
 |-----|---------|
-| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1665 noder, 3837 kanter og 389 huller. |
+| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1665 noder, 3838 kanter og 368 huller. |
 | [`diagrammer/oversigt.md`](diagrammer/oversigt.md) | Mermaid-overblik over ministerier og instanser, med ét diagram pr. ministerområde (21 aktive ministerier plus nedlagte/omdøbte). |
 | [`datakilder.md`](datakilder.md) | Datakilder sorteret efter ingest-prioritet (værdi ÷ besvær) i tre tabeller: portaler/databaser, udstedende instanser og retsakter/samlinger. |
 | [`huller.md`](huller.md) | Betalingsmur, kun PDF, intet API, uklare forhold og ikke-fundne kilder. |
@@ -114,12 +114,12 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 
 ## Begrænsninger
 
-- **Fase 7 er kontrolleret mod selve siderne, og 2026-12-25 er 3.123 ældre påstande det også.** Af 3.403 påstande, der stod som `verificeret` uden et noteret citat, er 3.123 holdt op mod kilden; 221 om adgang er ikke, 59 var afgjort i en tidligere runde, og 106 af de gennemgåede har stadig mærket uden et nyt citat (`meta.metode` i registry). Ældre påstande med mærket `sandsynlig` eller `ukendt` indgik ikke. I første runde (skat, sundhed, finansiel, udlændinge) så kontrollanterne kun selve citatet og var ikke lige strenge: sundhed, finansiel og udlændinge er bedømt hårdere end skat, så `sandsynlig` betyder dér ofte kun, at en paragraf eller frist i påstanden ikke stod i citatet. Fra anden runde (social, arbejdsmarked, transport, fødevarer) får kontrollanten sidens tekst omkring citatet og paragraffen, så de to runders `sandsynlig` kan ikke sammenlignes direkte. Retsinformations ministeriefelt er ikke ført ajour for alle ældre dokumenter (fødevare- og sociallove står fx stadig under ministerienavne fra før 3/6/2026), så det bruges kun, når feltet med sikkerhed er sat efter regeringsdannelsen.
+- **Fase 7 er kontrolleret mod selve siderne, og 2026-12-25 er 3.123 ældre påstande det også.** Af 3.403 påstande, der stod som `verificeret` uden et noteret citat, er 3.123 holdt op mod kilden; 221 om adgang er ikke, 59 var afgjort i en tidligere runde, og 106 af de gennemgåede har stadig mærket uden et nyt citat (`meta.metode` i registry). Samme dag er 2.612 af de 3.231 påstande, der stod som `sandsynlig` eller `ukendt`, læst igen: 1.224 er hævet til `verificeret` med et citat, og resten står i registry's `meta.metode`. I første runde (skat, sundhed, finansiel, udlændinge) så kontrollanterne kun selve citatet og var ikke lige strenge: sundhed, finansiel og udlændinge er bedømt hårdere end skat, så `sandsynlig` betyder dér ofte kun, at en paragraf eller frist i påstanden ikke stod i citatet. Fra anden runde (social, arbejdsmarked, transport, fødevarer) får kontrollanten sidens tekst omkring citatet og paragraffen, så de to runders `sandsynlig` kan ikke sammenlignes direkte. Retsinformations ministeriefelt er ikke ført ajour for alle ældre dokumenter (fødevare- og sociallove står fx stadig under ministerienavne fra før 3/6/2026), så det bruges kun, når feltet med sikkerhed er sat efter regeringsdannelsen.
 - **Retsakterne er slået op hos Retsinformation, teksten er ikke.** `populate.py ajour` slår hver aktiv lov, bekendtgørelse og vejledning med en adresse på Retsinformation eller en katalogpost op (706 noder, senest 2026-12-23). Historiske versioner flyttes til den gældende, og `identifikatorer.senere_aendringer` lister de ændringer, Retsinformation fører efter den gældende version: 291 retsakter har mindst én, 819 i alt, så den konsoliderede tekst skal læses sammen med dem. Hjemmel- og EU-kanter, som Retsinformation selv fører mellem to noder i registry, er bekræftet eller tilføjet; kanter til retsakter uden for registry er ikke med. Hver kørsel skriver sin journal i `raw/populate/*-ajour.kontrol.json`.
 - **WebFetch var blokeret i fase 1–6** af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk og eur-lex.europa.eu. Al evidens er derfor søgeresultater (titel, URL og uddrag). `verificeret` betyder, at påstanden fremgår af et søgeresultat fra en officiel eller primær kilde, men siden var ikke åbnet direkte. De fleste af dem er holdt op mod kilden 2026-12-25, se første punkt.
 - **Katalog-lagets kilder er datasættets egne felter**, ikke søgeresultater: hver post citerer dokumentets ELI-XML-URL (for høstens dokumenter den, seed-filen selv angiver) og repoet. Status er Retsinformations markering pr. 2026-12-25 (søgeeksporten) og kan være ændret siden. Retsinformation markerer et dokument som historisk, når den ophævende forskrift udstedes. Dokumentet står stadig som gældende her, når den ophævende forskrifts tekst er hentet og viser, at ophævelsen først virker efter statusdagen (`status.ophaeves`); kan dagen ikke læses, følger det markeringen. Dokumenter udstedt efter 2026-02-12 og alle dokumenter uden for Lovtidende A er tilføjet fra eksporten og har kun metadata.
 - **URL'er er aldrig konstrueret.** Er en side ikke set i et søgeresultat, står der `ikke fundet`, også når ELI-mønsteret gør adressen forudsigelig. ELI'er for 16 love og bekendtgørelser stammer fra `jakob1379/br18/xref-laws.toml`, som var tjekket mod Retsinformation 2026-10-26.
-- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 80 %, sandsynlig 10 %, ukendt 10 %.
+- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 87 %, sandsynlig 6 %, ukendt 7 %.
 - Ressortforhold ændrer sig ofte. Kortlægningen afspejler 2026-10-28, og nedlagte eller omdøbte instanser har `status` samt `tidligere_navne` med perioder.
 
 ## Datamodel (`registry.yaml`)
@@ -139,7 +139,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - `krydsref_moenstre[]` med typiske henvisningsmønstre i teksten, nyttige som regex ved ingest.
 - `ingest` (værdi og besvær 1-5), `note` og `baseline`.
 
-**Kanter** (hjemmel_for 1252, ressortansvar 899, udsteder 508, henviser_til 384, implementerer_EU 312, klageinstans 201, tilsyn 186, domstolsproevelse 62, delegation 33) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
+**Kanter** (hjemmel_for 1252, ressortansvar 899, udsteder 509, henviser_til 384, implementerer_EU 312, klageinstans 201, tilsyn 186, domstolsproevelse 62, delegation 33) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
 
 | Kanttype | Betydning |
 |----------|-----------|
@@ -185,7 +185,7 @@ Id'erne er stabile og kan bruges som nøgler i korpusset.
 
 ## Huller (oversigt)
 
-ikke-fundet: 166, uklart: 132, andet: 67, ingen-api: 11, betalingsmur: 7, kun-pdf: 6. De vigtigste er:
+ikke-fundet: 159, uklart: 120, andet: 65, ingen-api: 11, betalingsmur: 7, kun-pdf: 6. De vigtigste er:
 
 - **Standarder og domspraksis står bag betalingsmur.** Det gælder DS/EN og Eurocodes (dog er de danske nationale annekser gratis på bygningsreglementet.dk), UfR/Karnov, BUILD/SBi, Molio og DBI.
 - **Afgørelsesportaler mangler API.** Nævnenes Hus' portaler (MFKN, PKN, EKN, Byggeklageenheden), Arbejdsmiljøklagenævnets afgørelser og Domsdatabasen (API kræver ansøgning) mangler API, bulk eller indeks. Mange afgørelser findes kun som PDF.

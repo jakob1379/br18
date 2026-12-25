@@ -249,7 +249,7 @@ flowchart LR
     plan_affaldsplan -->|henviser_til| lov_miljoevurderingsloven
     reg_affaldsregulativer -->|henviser_til| bek_affald
     vejl_forsyningstilsynet_vejledninger -->|henviser_til| eu_reg_2011_1227
-    vejl_udstykningskontrol -.->|henviser_til| bek_udstykningskontrol
+    vejl_udstykningskontrol -->|henviser_til| bek_udstykningskontrol
     vejl_udstykningskontrol -->|henviser_til| lov_udstykningsloven
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
@@ -266,7 +266,7 @@ flowchart LR
     lov_co2_kvoteloven -->|hjemmel_for| bek_co2_kvoter_henlaeggelse_erst
     lov_co2_kvoteloven -->|hjemmel_for| sty_energistyrelsen
     lov_co2_kvoteloven -->|hjemmel_for| sty_erhvervsstyrelsen
-    lov_ecodesignloven -.->|hjemmel_for| sty_erhvervsstyrelsen
+    lov_ecodesignloven -->|hjemmel_for| sty_erhvervsstyrelsen
     lov_ecodesignloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
     lov_effektiv_energianvendelse -->|hjemmel_for| bek_energieffektivisering_offentlige
     lov_effektiv_energianvendelse -->|hjemmel_for| bek_energisyn
@@ -342,7 +342,7 @@ flowchart LR
     lov_co2_kvoteloven -->|implementerer_EU| eu_dir_2003_87
     lov_co2_kvoteloven -->|implementerer_EU| eu_dir_2023_959
     lov_ecodesignloven -->|implementerer_EU| eu_dir_2009_125
-    lov_ecodesignloven -.->|implementerer_EU| eu_reg_2019_1020
+    lov_ecodesignloven -->|implementerer_EU| eu_reg_2019_1020
     lov_effektiv_energianvendelse -->|implementerer_EU| eu_dir_2023_1791
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2018_2001
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2019_944
@@ -361,7 +361,7 @@ flowchart LR
     lov_undergrundsloven -->|implementerer_EU| eu_dir_2009_31
     lov_varmeforsyningsloven -->|implementerer_EU| eu_dir_2018_2001
     lov_varmeforsyningsloven -->|implementerer_EU| eu_dir_2023_1791
-    lov_ve_loven -.->|implementerer_EU| eu_dir_2018_2001
+    lov_ve_loven -->|implementerer_EU| eu_dir_2018_2001
     lov_ve_loven -->|implementerer_EU| eu_dir_2023_2413
     naevn_energiklagenaevnet -->|klageinstans| org_energinet
     naevn_energiklagenaevnet -->|klageinstans| sty_energistyrelsen
@@ -501,7 +501,7 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| org_energinet
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_landinspektoernaevnet
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_landinspektoernaevnet
     lov_landinspektoerloven -->|hjemmel_for| bek_landinspektoernaevnet
     bek_landinspektoernaevnet -->|hjemmel_for| naevn_landinspektoernaevnet
     naevn_teleklagenaevnet -->|klageinstans| sty_energistyrelsen
@@ -510,7 +510,7 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| lov_ecodesignproduktloven
     lov_ecodesignproduktloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
     lov_ecodesignproduktloven -->|implementerer_EU| eu_reg_2024_1781
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_betaling_ankenaevnet_energi
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_betaling_ankenaevnet_energi
     lov_elforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_gasforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_varmeforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
@@ -525,13 +525,13 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affaldstilsyn
     bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
-    min_klima_energi_og_forsyning -.->|ressortansvar| vejl_bygge_anlaegsaffald_2019
+    min_klima_energi_og_forsyning -->|ressortansvar| vejl_bygge_anlaegsaffald_2019
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affald_import_eksport
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_pcb
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_pcb
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_vandsektortilsynet
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_vandsektortilsynet
     lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
     bek_bbr_finansiering_kombit -->|hjemmel_for| org_kombit
     lov_ecodesignproduktloven -->|hjemmel_for| bek_ens_opgaver
@@ -546,14 +546,14 @@ flowchart LR
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2024_1711
     dom_domstolene -->|domstolsproevelse| lov_ecodesignloven
     sty_dmi_kort_og_grunddata -->|tilsyn| kommune_alle
-    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
+    min_klima_energi_og_forsyning -->|ressortansvar| naevn_miljoemaerkenaevnet
     lov_landinspektoerloven -->|hjemmel_for| bek_beskikkelse_landinspektoer
     min_klima_energi_og_forsyning -->|ressortansvar| bek_beskikkelse_landinspektoer
     min_klima_energi_og_forsyning -->|ressortansvar| org_dansk_producentansvar
     min_klima_energi_og_forsyning -->|ressortansvar| org_geus
     min_klima_energi_og_forsyning -->|ressortansvar| lov_geus
     min_klima_energi_og_forsyning -.->|ressortansvar| org_miljoemaerkning_danmark
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_miljoemaerke
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_miljoemaerke
     min_klima_energi_og_forsyning -->|ressortansvar| naevn_eudp_bestyrelsen
     min_klima_energi_og_forsyning -->|ressortansvar| lov_eudp
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_dansk_producentansvar
@@ -628,7 +628,7 @@ flowchart LR
     lov_gasforsyningsloven -->|hjemmel_for| bek_gas_fakturering
     bek_gas_fakturering -->|implementerer_EU| eu_dir_2024_1788
     lov_miljoebeskyttelsesloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_fjernkoelingsprojekter
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_fjernkoelingsprojekter
     lov_fjernkoelingsloven -->|hjemmel_for| kommune_alle
     bek_fjernkoelingsprojekter -->|hjemmel_for| kommune_alle
     sty_energistyrelsen -->|udsteder| vejl_koelebekendtgoerelsen
@@ -651,7 +651,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_bbr_finansiering_kombit
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_bbr_finansiering_kombit
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     sty_energistyrelsen -->|udsteder| bek_affaldsvarmeprisloft
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg

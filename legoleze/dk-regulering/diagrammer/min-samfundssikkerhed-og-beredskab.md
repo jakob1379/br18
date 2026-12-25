@@ -80,7 +80,7 @@ flowchart LR
     bek_eksplosionsfarlige_omraader -.->|henviser_til| bek_eksplosiv_atmosfaere
     bek_risiko -->|henviser_til| lov_beredskabsloven
     vejl_brs_vejledninger -->|henviser_til| bek_brandsyn
-    vejl_brs_vejledninger -.->|henviser_til| bek_driftsmaessige_forskrifter
+    vejl_brs_vejledninger -->|henviser_til| bek_driftsmaessige_forskrifter
     vejl_brs_vejledninger -->|henviser_til| bek_eksplosionsfarlige_omraader
     vejl_brs_vejledninger -->|henviser_til| bek_risikobaseret_dimensionering
     vejl_brs_vejledninger -->|henviser_til| tf_brandfarlige_vaesker
@@ -102,8 +102,8 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| tf_gasser
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brandsyn
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_eksplosionsfarlige_omraader
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_eksplosionsfarlige_omraader
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_risikobaseret_dimensionering
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_beredskabsloven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
@@ -128,7 +128,7 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_lodsloven
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
@@ -137,8 +137,8 @@ flowchart LR
     lov_soefarendes_ansaettelsesforhold -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_soeloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_skibes_besaetning -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_nis2
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_telesektoren_sikkerhed
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_nis2
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_telesektoren_sikkerhed
     sty_styrelsen_for_samfundssikkerhed -->|tilsyn| kommune_alle
     lov_nis2 -->|implementerer_EU| eu_dir_2022_2555
     lov_telesektoren_sikkerhed -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
@@ -150,14 +150,14 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_delegation_cer_samsik
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_styrelsen_for_samfundssikkerhed
     bek_delegation_cer_samsik -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_cer_loven
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_cer_loven
     bek_delegation_cer_samsik -->|henviser_til| lov_cer_loven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_danpilot
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_dansk_dekommissionering
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_danpilot
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_danpilot
     lov_danpilot -->|hjemmel_for| org_danpilot
     lov_lodsloven -->|hjemmel_for| org_danpilot
     lov_beredskabsloven -->|hjemmel_for| naevn_disciplinaernaevnet_redningsberedskabet
@@ -166,10 +166,10 @@ flowchart LR
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     lov_ferieloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_tilsyn_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_tilsyn_henlaeggelse
     lov_beredskabsloven -.->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
     bek_brs_tilsyn_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_soesikkerhed_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_soesikkerhed_henlaeggelse
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_brs_soesikkerhed_henlaeggelse
     bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
@@ -181,7 +181,7 @@ flowchart LR
     tf_gasser -->|henviser_til| bek_eksplosionsfarlige_omraader
     lov_nis2 -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     sty_sundhedsdatastyrelsen -->|tilsyn| sty_styrelsen_for_samfundssikkerhed
-    lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen
+    lov_lodsloven -->|hjemmel_for| sty_beredskabsstyrelsen
     lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2018_1972
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer

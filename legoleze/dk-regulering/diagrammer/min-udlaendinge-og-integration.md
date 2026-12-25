@@ -77,7 +77,7 @@ flowchart LR
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_baggrundsmateriale
     sty_udlaendingestyrelsen -->|udsteder| kilde_nyidanmark
     sty_siri -->|udsteder| kilde_nyidanmark
-    min_udlaendinge_og_integration -.->|ressortansvar| lov_integrationsloven
+    min_udlaendinge_og_integration -->|ressortansvar| lov_integrationsloven
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_beretninger
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_aarsrapporter
     dom_byretterne -->|domstolsproevelse| lov_udlaendingeloven
@@ -100,7 +100,7 @@ flowchart LR
     min_udlaendinge_og_integration -->|ressortansvar| lov_forbudsliste_donationer
     lov_forbudsliste_donationer -->|hjemmel_for| sty_udlaendingestyrelsen
     sty_siri -->|udsteder| kilde_maerk_publikationer
-    min_udlaendinge_og_integration -.->|ressortansvar| raad_det_nationale_integrationsraad
+    min_udlaendinge_og_integration -->|ressortansvar| raad_det_nationale_integrationsraad
     lov_integrationsloven -->|hjemmel_for| raad_det_nationale_integrationsraad
     naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
     min_udlaendinge_og_integration -->|ressortansvar| lov_repatrieringsloven
