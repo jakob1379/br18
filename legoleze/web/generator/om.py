@@ -101,8 +101,9 @@ def forsiden(data: Data, pr: str) -> str:
             (f"- **Ikke alle dokumenter vises med tekst.** Teksten er hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
              "i Regler og Vejledning."),
             "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
-            (f"- **Historiske dokumenter er ikke med.** Vi har udeladt {dokumenter(len(data.dokumenter) - len(data.gaeldende))}, "
-             "som Retsinformation har markeret som historiske. Fører registeret stadig en retskilde som aktiv, har den en side under Kilder uden dokumentets tekst."),
+            (f"- **Dokumenter, der ikke længere gælder, er ikke med.** Vi har udeladt {dokumenter(len(data.dokumenter) - len(data.gaeldende))}, "
+             "som Retsinformation har markeret som historiske. Dokumenter, der har samme markering, men først ophæves senere, er med, når vi har kunnet læse dagen. "
+             "Fører registeret stadig en retskilde som aktiv, har den en side under Kilder uden dokumentets tekst."),
             (f"- **Der er kendte huller.** Se [{antal(len(data.register['huller']), 'hul', 'huller')} og "
              f"{antal(len(data.register['uafklarede_konflikter']), 'uafklaret konflikt', 'uafklarede konflikter')}](om/huller.md)."),
         ]),

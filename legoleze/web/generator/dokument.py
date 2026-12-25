@@ -14,9 +14,9 @@ from data import Data, udstedt
 from etiketter import etiket
 
 IKRAFTTRAEDEN = re.compile(
-    r"(?m)^(?!>)(?:.*?[.>] )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Cirkulæreskrivelsen|Vejledningen|Skrivelsen|Dette cirkulære"
+    r"(?m)^(?!>)(?:.*?(?:[.>]|\[\^n\d+\]) )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Cirkulæreskrivelsen|Vejledningen|Skrivelsen|Dette cirkulære"
     r"|Denne (?:lov|bekendtgørelse|vejledning|cirkulæreskrivelse|skrivelse|BL)) (?:(?:afløser|erstatter) [^,§\n]*? og )?(?:træder i kraft|(?:er gældende|gælder|finder anvendelse|har virkning) fra(?: og med)?) (?:den )?"
-    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (?:i )?(\d{{4}})\b.*?\.)(?=(?:</\w+>)*(?:\s+[A-ZÆØÅ<]|$))"
+    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (?:i )?(\d{{4}})\b.*?\.)(?=(?:</\w+>|\[\^n\d+\])*(?:\s+[A-ZÆØÅ<]|$))"
 )
 AENDRINGSTYPER = {
     "ændringslov": ("ændringslov", "ændringslove"),

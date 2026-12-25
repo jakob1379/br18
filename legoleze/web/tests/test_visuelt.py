@@ -92,6 +92,29 @@ class VisueltTest(unittest.TestCase):
             with self.subTest(id):
                 self.assertIn(f"Ifølge teksten: »{efter.removeprefix('Pærer er frugt. ')}«", tekst(artikel(ud, f"dok/{id}")))
 
+    def test_status_viser_ikrafttraeden_med_en_fodnote_foer_eller_efter_saetningen(self) -> None:
+        note = "</Char><Nota><Explicatus>1)</Explicatus><Exitus><Linea><Char>En note.</Char></Linea></Exitus></Nota><Char>"
+        ny = "Loven træder i kraft den 1. januar 2027."
+        ordlyde = {
+            "lta-2022-341": ("Loven træder i kraft den 1. juli 2022.", ny + note),
+            "lta-2025-1641": ("Loven træder i kraft den 1. januar 2026.", f"{ny}{note} Pærer er frugt."),
+            "lta-2014-1249": ("Bekendtgørelsen træder i kraft den 1. december 2014.", f"Pærer er frugt.{note} {ny}"),
+        }
+
+        def ret(data) -> None:
+            for id, (foer, efter) in ordlyde.items():
+                fil = data / f"intermediate/corpus/xml/lta/{id.removeprefix('lta-')}.xml.gz"
+                xml = gzip.decompress(fil.read_bytes()).decode()
+                self.assertIn(foer, xml)
+                fil.write_bytes(gzip.compress(xml.replace(foer, efter).encode()))
+
+        resultat, ud = byg_aendret(ret)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        for id in ordlyde:
+            with self.subTest(id):
+                self.assertIn(f"Ifølge teksten: »{ny}«", tekst(artikel(ud, f"dok/{id}")))
+
     def test_intet_hentes_fra_andre_vaerter(self) -> None:
         for sti in sider():
             hentes = re.findall(r'<(?:script|img|iframe|source|video|audio|embed)\b[^>]*?\s(?:src|srcset)="([^"]*)"', side(bygget(), sti))
