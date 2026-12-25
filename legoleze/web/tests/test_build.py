@@ -108,7 +108,7 @@ class BygTest(unittest.TestCase):
                 continue
             with self.subTest(maal):
                 html = artikel(bygget(), f"dok/{maal}")
-                advarsel = re.search(r'(?s)<(div|details) class="(?:admonition )?warning">.*?</\1>', html)[0]
+                advarsel = re.search(r'(?s)<(div|details) class="(?:admonition )?warning">(?=\s*<[^>]*>Ændret af).*?</\1>', html)[0]
                 for d in aendret_af:
                     ikraft = d["type"].startswith("ikrafttrædelse")
                     self.assertIn(f'href="../{d["id"]}/"', html)
@@ -122,6 +122,30 @@ class BygTest(unittest.TestCase):
                     else f"{bekendtgoerelser} senere ændringsbekendtgørelse{'' if bekendtgoerelser == 1 else 'r'}"
                 )
                 self.assertRegex(tekst(advarsel), rf"Ændret af {forventet}\b")
+
+    def test_et_dokument_med_en_kommende_ophaevelse_siger_hvornaar_og_ved_hvad(self) -> None:
+        ophaevet, aendring, ophaever = "lta-2015-1794", "lta-2016-1246", "lta-2026-1449"
+        ventet = {
+            ophaevet: ("Ophæves 01-01-2027", "Dokumentet gælder til og med 31-12-2026. Fra 01-01-2027 er det ophævet ved", {ophaever}),
+            aendring: (
+                "Gælder sandsynligvis kun til og med 31-12-2026",
+                "Den regel bliver ophævet 01-01-2027 ved",
+                {ophaevet, ophaever},
+            ),
+        }
+        for id, (titel, saetning, links) in ventet.items():
+            with self.subTest(id):
+                html = artikel(bygget(), f"dok/{id}")
+                boks = re.search(r'(?s)<div class="admonition warning">.*?</div>', html)[0]
+                self.assertIn("Gældende pr. 25-12-2026", tekst(html))
+                self.assertTrue(tekst(boks).startswith(titel), tekst(boks))
+                self.assertIn(saetning, tekst(boks))
+                self.assertIn("Retsinformation viser allerede dokumentet som historisk, selv om det gælder indtil da.", tekst(boks))
+                self.assertEqual(set(re.findall(r'href="\.\./(lta-[\d-]+)/"', boks)), links)
+                self.assertEqual("om/#sandsynlig" in boks, id == aendring)
+        self.assertIn(f'href="../{ophaevet}/"', artikel(bygget(), f"dok/{ophaever}"))
+        self.assertNotIn("Ophæves ", tekst(artikel(bygget(), f"dok/{ophaever}")))
+        self.assertIn("Lige nu er det 2 dokumenter.", tekst(artikel(bygget(), "om")))
 
     def test_ingen_raa_vaerdier_paa_siderne(self) -> None:
         raa = re.compile(r"haiku|opus|praefiks|retsinformation-eksport|\bmin-[a-z]|\\n|\(\s*\*|&quot;|&amp;|None|\{ ", re.IGNORECASE)

@@ -3,6 +3,7 @@ from __future__ import annotations
 import re
 from collections import Counter
 from collections.abc import Iterator
+from datetime import date, timedelta
 
 import lister
 import lovtekst
@@ -13,8 +14,9 @@ from data import Data, udstedt
 from etiketter import etiket
 
 IKRAFTTRAEDEN = re.compile(
-    r"(?m)^(?!>)(?:<span.*?</span> )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Vejledningen) træder i kraft den "
-    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (\d{{4}})\.)"
+    r"(?m)^(?!>)(?:.*?(?:[.>]|\[\^n\d+\]) )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Cirkulæreskrivelsen|Vejledningen|Skrivelsen|Dette cirkulære"
+    r"|Denne (?:lov|bekendtgørelse|vejledning|cirkulæreskrivelse|skrivelse|BL)) (?:(?:afløser|erstatter) [^,§\n]*? og )?(?:træder i kraft|(?:er gældende|gælder|finder anvendelse|har virkning) fra(?: og med)?) (?:den )?"
+    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (?:i )?(\d{{4}})\b.*?\.)(?=(?:</\w+>|\[\^n\d+\])*(?:\s+[A-ZÆØÅ<]|$))"
 )
 AENDRINGSTYPER = {
     "ændringslov": ("ændringslov", "ændringslove"),
@@ -46,6 +48,7 @@ def side(data: Data, dok: dict, fra: str) -> str:
         f"# {md.esc(titel)} {md.SKJUL}",
         f"Kaldes også {md.esc(kaldenavn)}" if kaldenavn else "",
         lister.statuslinje(dok, ikrafttraeden(dok, tekst) + " · [Gå til teksten](#tekst)" if har_tekst else ""),
+        ophaevelse(data, dok, fra),
         advarsel(data, dok, fra),
         oplysninger(data, dok, fra),
         "Oplysninger om senere ændringer er ikke fuldstændige.",
@@ -60,8 +63,30 @@ def ikrafttraeden(dok: dict, tekst: str) -> str:
     """Retsinformation fører også et dokument som gældende, før det er trådt i kraft."""
     for saetning, dag, maaned, aar in IKRAFTTRAEDEN.findall(tekst):
         if f"{aar}-{lister.MAANEDER.index(maaned) + 1:02}-{int(dag):02}" > dok["status"]["pr"]:
-            return f" · **Ifølge teksten: »{saetning}«**"
+            ren = re.sub(r"<[^>]+>|\[\^n\d+\]", "", saetning).replace('"', "&quot;")
+            return f" · **Ifølge teksten: »{ren}«**"
     return ""
+
+
+def ophaevelse(data: Data, dok: dict, fra: str) -> str:
+    """Retsinformation markerer et dokument som historisk, når ophævelsen er udstedt, også når den først virker senere."""
+    if not (ophaeves := dok["status"].get("ophaeves")):
+        return ""
+    dag = md.dato(ophaeves["dag"])
+    sidste = md.dato((date.fromisoformat(ophaeves["dag"]) - timedelta(days=1)).isoformat())
+    ved = lister.raekke(data, ophaeves["vaerdi"], fra)
+    usikker = f" · {md.sikkerhed(ophaeves['sikkerhed'], fra)}" if ophaeves["sikkerhed"] != "verificeret" else ""
+    historisk = "Retsinformation viser allerede dokumentet som historisk, selv om det gælder indtil da."
+    if foelger := ophaeves.get("foelger"):
+        titel = f"Gælder sandsynligvis kun til og med {sidste}"
+        tekst = (
+            f"Dokumentet ændrer {lister.raekke(data, foelger, fra)}. Den regel bliver ophævet {dag} ved {ved}. "
+            f"Vi går ud fra, at ændringen falder væk samme dag{usikker}. {historisk}"
+        )
+    else:
+        titel = f"Ophæves {dag}"
+        tekst = f"Dokumentet gælder til og med {sidste}. Fra {dag} er det ophævet ved {ved}{usikker}. {historisk}"
+    return f'!!! warning "{titel}"\n\n    {tekst}'
 
 
 def advarsel(data: Data, dok: dict, fra: str) -> str:

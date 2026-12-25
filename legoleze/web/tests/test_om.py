@@ -66,6 +66,7 @@ class OmTest(unittest.TestCase):
         self.assertIn(periode, synlig)
         self.assertIn(periode, tekst(artikel(self.ud, "om")))
         self.assertIn("Lovteksten kan ikke søges", synlig)
+        self.assertIn("Dokumenter, der har samme markering, men først ophæves senere, er med", synlig)
         self.assertIn("Registerets noter, begrundelser og oplysninger om myndigheder og kilder kan heller ikke søges", synlig)
         med_side = self.sider("dok")
         med_tekst = [t for t in laes_linjer(FIXTURE / "dk-regulering/katalog/tekst.jsonl") if t["n_tegn"] and t["id"] in med_side]

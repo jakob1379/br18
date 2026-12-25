@@ -35,27 +35,28 @@ meta:
       tekst: katalog/tekst.jsonl (indeks over de dokumenter, hvis XML er hentet fra Retsinformation; XML-filerne ligger i intermediate/corpus/xml/<samling>/)
       oversigt: katalog/README.md (genereret)
     kilde: kilde-danish-law-mcp (https://github.com/Ansvar-Systems/danish-law-mcp, commit da22657b7aa604e0a900d69b2b60a7b0c424b0cb) for dokumenter
-      udstedt til og med 2026-02-12 og for alle tekstudtræk; kilde-retsinformation (søgeeksporten api/documentsearch/csv, hentet 2026-11-12; Lovtidende
-      A for 2013, 2023, 2025 og 2026 hentet igen 2026-11-23, og de poster dateres med den dag) for status, senere dokumenter, hjemmel og ressortfelt
-      og for alle dokumenter uden for Lovtidende A
+      udstedt til og med 2026-02-12 og for deres tekstudtræk; kilde-retsinformation (søgeeksporten api/documentsearch/csv, hentet 2026-12-25) for
+      status, senere dokumenter, hjemmel og ressortfelt og for alle dokumenter uden for Lovtidende A, og (XML hentet dokument for dokument, se
+      tekst) for det, der læses i de hentede tekster
     id: '<samling>-<år>-<nummer>, samme som ELI-stien /eli/<samling>/<år>/<nummer>; samling er lta (Lovtidende A), ltb, ltc, mt (Ministerialtidende),
       retsinfo (administrative forskrifter og afgørelser) eller fob (Folketingets Ombudsmand). Folketingstidende: ft-<Retsinformations id>, samme
       som ELI-stien /eli/ft/<id>'
-    felter: id, navn, type, kilder[ELI-XML-URL], status{vaerdi gældende|historisk, pr, sikkerhed}, identifikatorer{lovtidende, document_id, accession,
-      unique_document_id, sikkerhed}, datoer{udstedt, historisk_markeret, ri_registreret, ri_aendret}, territorium (DK/GL/FO/GL+FO ud fra titlen),
-      dokumentrolle (hoved/ændring/ikrafttræden/ophævelse), udstedt_af{vaerdi, metode, praefiks, sikkerhed}, ministerium{vaerdi, sikkerhed, metode,
-      pr} og retsomraade/domaener (kun gældende), gaeldende_version / nyeste_version_afloeser_mangler / afloeser_mangler, familie_metode (tidslinje,
-      når lovens versioner er samlet efter Retsinformations tidslinje for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse,
-      paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], aendrer_grundlag[{til,
-      metode, sikkerhed, kilder}] (kun for de dokumenter i aendrer, der ikke kommer fra en ændringsforskrifts ÆndrerI eller titel, altså dem,
-      kun det ændrede dokuments SenereAendringer nævner, og dem, en hovedlov ændrer), eu_referencer[], registry_ids[], seed_fil (kun dokumenter
-      fra bulk-høsten), n_paragraffer, n_definitioner og titelfodnote_affattet_ved (katalog-id for den gældende ændringsforskrift, der har affattet,
-      ændret en del af eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter uden for Lovtidende A har id, navn, type (Retsinformations
-      egen dokumenttype med små bogstaver og bindestreger, når den ikke er en af katalogets), kilder[ELI-URL], status, identifikatorer{document_id,
-      accession, sikkerhed}, datoer, territorium, udstedt_af og registry_ids[] samt, for gældende dokumenter, ministerium og retsomraade, når
-      de kan sættes fra ressortfeltet eller arves fra den lovgivning, dokumentet vedrører. Folketingstidende har desuden lovforslag (år og samling
-      plus lovforslagets nummer, fælles for fremsat og vedtaget tekst, betænkninger og ændringsforslag om samme lovforslag) og, på den vedtagne
-      tekst, lov (katalog-id for den lov, den blev til)
+    felter: id, navn, type, kilder[ELI-XML-URL], status{vaerdi gældende|historisk, pr, sikkerhed, ophaeves (kun når Retsinformation har markeret
+      dokumentet som historisk, men ophævelsen først virker efter pr)}, identifikatorer{lovtidende, document_id, accession, unique_document_id,
+      sikkerhed}, datoer{udstedt, historisk_markeret, ri_registreret, ri_aendret}, territorium (DK/GL/FO/GL+FO ud fra titlen), dokumentrolle (hoved/ændring/ikrafttræden/ophævelse),
+      udstedt_af{vaerdi, metode, praefiks, sikkerhed}, ministerium{vaerdi, sikkerhed, metode, pr} og retsomraade/domaener (kun gældende), gaeldende_version
+      / nyeste_version_afloeser_mangler / afloeser_mangler, familie_metode (tidslinje, når lovens versioner er samlet efter Retsinformations tidslinje
+      for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse, paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed,
+      metode} og afloeser_fra (den afløste families nyeste version), aendrer[], aendrer_grundlag[{til, metode, sikkerhed, kilder}] (kun for de
+      dokumenter i aendrer, der ikke kommer fra en ændringsforskrifts ÆndrerI eller titel, altså dem, kun det ændrede dokuments SenereAendringer
+      nævner, og dem, en hovedlov ændrer), eu_referencer[], registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner
+      og titelfodnote_affattet_ved (katalog-id for den gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets
+      titelfodnote; kun på de dokumenter). Dokumenter uden for Lovtidende A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver
+      og bindestreger, når den ikke er en af katalogets), kilder[ELI-URL], status, identifikatorer{document_id, accession, sikkerhed}, datoer,
+      territorium, udstedt_af og registry_ids[] samt, for gældende dokumenter, ministerium og retsomraade, når de kan sættes fra ressortfeltet
+      eller arves fra den lovgivning, dokumentet vedrører. Folketingstidende har desuden lovforslag (år og samling plus lovforslagets nummer,
+      fælles for fremsat og vedtaget tekst, betænkninger og ændringsforslag om samme lovforslag) og, på den vedtagne tekst, lov (katalog-id for
+      den lov, den blev til)
     kanter: 'Samme kanttyper og påstandsstruktur som registry''et: henviser_til (lov/dokument/EU-retsakt nævnt i teksten; mål = citeret version
       ved nr.+dato, ellers versionen der gjaldt ved udstedelsen, med gaeldende_version ved siden af; for afgørelser, udtalelser, domme og kommentarer
       uden for Lovtidende A er det den lovgivning, Retsinformations hjemmelsfelt fører dokumentet under, metode retsinformation-eksport; fra et
@@ -901,6 +902,12 @@ meta:
     8.942 verificeret, fra 1.075 til 1.154 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra
     61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag
     sig.'
+  - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
+    historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
+    (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
+    er hentet. En ændringsforskrift til et sådant dokument følger det, når den er markeret samme dag eller tidligst den dag, den ophævende forskrift
+    blev udstedt (sandsynlig). Kan dagen ikke læses, følger dokumentet markeringen. 365 dokumenter holdes sådan, 343 af dem i Lovtidende A; de
+    bliver historiske af sig selv, når kataloget dannes af en eksport, der er hentet på ophævelsesdagen eller senere.
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -926,7 +933,7 @@ meta:
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.
   - ELI'erne for 16 love/bekendtgørelser stammer fra jakob1379/br18 xref-laws.toml, tjekket mod retsinformation 2026-10-26.
   - 'Katalog-laget har kun tekstudtræk for Lovtidende A og for tekstlagets udsnit (meta.katalog.tekst). Dokumentliste, status og hjemmel_for-kanter
-    er ført ajour fra Retsinformations søgeeksport 2026-11-12, men tekstudtrækkene (paragraffer, henvisninger i teksten, EU-referencer) stammer
+    er ført ajour fra Retsinformations søgeeksport 2026-12-25, men tekstudtrækkene (paragraffer, henvisninger i teksten, EU-referencer) stammer
     fra bulk-høsten, som slutter med udstedelser 2026-02-12 og mangler præambel, underskrift og EU-noter. Dokumenter tilføjet fra eksporten, herunder
     alle cirkulærer, vejledninger, afgørelser og andre dokumenter uden for Lovtidende A, har derfor kun metadata og Retsinformations relationer,
     medmindre deres XML er hentet til tekstlaget. hjemmel_for og henviser_til fra eksporten er Retsinformations kobling på dokumentniveau til
@@ -41668,13 +41675,16 @@ nodes:
   krydsref_moenstre:
   - retsplejelovens §
   note: Instansfølgen er byret → landsret → Højesteret (domstol.dk). Den gældende LBK er nr. 1330 af 15/12/2026, som afløste LBK nr. 1298 af 07/11/2025.
-    Registerets dokumentfortegnelse er ældre end LBK nr. 1330 og viser derfor stadig LBK nr. 1298 som den gældende.
-  katalog_id: lta-2025-1298
+  katalog_id: lta-2026-1330
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
     - identifikatorer.katalog_note
+    - note
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
+    felter:
+    - katalog_id
     - note
 - id: lov-retssikkerhedsloven-social
   navn: Lov om retssikkerhed og administration på det sociale område (retssikkerhedsloven)
@@ -66971,7 +66981,7 @@ nodes:
     vaerdi: 3
     besvaer: 3
     begrundelse: Nyttig som kurateret indgang til de gældende lovbekendtgørelser og vejledninger; selve teksten hentes på Retsinformation.
-  note: 'Bruges til at finde gældende LBK''er: FIL LBK 432 af 16/4/2026, hvidvaskloven LBK 433 af 17/4/2026, lov om betalinger LBK 463 af 24/4/2026,
+  note: 'Bruges til at finde gældende LBK''er: FIL LBK 432 af 16/4/2026, hvidvaskloven LBK 433 af 17/4/2026, lov om betalinger LBK 1410 af 2/10/2026,
     forsikringsvirksomhed LBK 461 af 26/4/2026, kapitalmarkedsloven LBK 464 af 1/5/2026. Finanstilsynet skriver, at vejledninger ikke indfører
     nye regler eller pålægger virksomhederne nye pligter, og at en virksomhed kan vælge en anden praksis, hvis den kan dokumentere, at den holder
     sig inden for loven.'
@@ -67374,7 +67384,7 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2026/463
+    - https://www.retsinformation.dk/eli/lta/2026/1410
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -67461,9 +67471,9 @@ nodes:
     regel: retsinformation-opdatering
   krydsref_moenstre: []
   note: 'Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet
-    i denne lov (ikke ''betalingsloven'', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026: loven er ændret ved lov
-    nr. 764 af 8/9/2026 udstedt af Skatte- og Vækstministeriet, men metadata for LBK nr. 463 af 26/4/2026 siger Erhvervsministeriet.'
-  katalog_id: lta-2026-463
+    i denne lov (ikke ''betalingsloven'', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026: Skatte- og Vækstministeriet
+    står som ministerium på LBK nr. 1410 af 2/10/2026, og lov nr. 764 af 8/9/2026, der ændrer loven, er udstedt af samme ministerium.'
+  katalog_id: lta-2026-1410
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -67472,6 +67482,11 @@ nodes:
     felter:
     - adgang.note
     - identifikatorer.katalog_note
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
+    felter:
+    - katalog_id
+    - hjemmel.kilder
+    - note
 - id: lov-forsikringsvirksomhed
   navn: Lov om forsikringsvirksomhed i tværgående pensionskasser, livsforsikringsselskaber og skadesforsikringsselskaber m.v. (lov om forsikringsvirksomhed)
   type: lov
@@ -78387,14 +78402,14 @@ nodes:
   hjemmel:
     tekst: ikke relevant
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/1294
+    - https://www.retsinformation.dk/eli/lta/2026/1319
     sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: lovbekendtgørelse
       bindende: bindende
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2025/1294
+    - https://www.retsinformation.dk/eli/lta/2026/1319
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/eli/lta/2026/1319
@@ -78473,12 +78488,17 @@ nodes:
     regel: retsinformation-opdatering
   krydsref_moenstre: []
   note: ''
-  katalog_id: lta-2025-1294
+  katalog_id: lta-2026-1319
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
     - identifikatorer.katalog_note
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
+    felter:
+    - katalog_id
+    - hjemmel.kilder
+    - dokumenttyper.kilder
 - id: lov-politiloven
   navn: Lov om politiets virksomhed (politiloven)
   type: lov
@@ -78889,11 +78909,14 @@ nodes:
     regel: retsinformation-opdatering
   krydsref_moenstre: []
   note: ''
-  katalog_id: lta-2018-1705
+  katalog_id: lta-2026-1492
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
     - adgang.note
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
+    felter:
+    - katalog_id
 - id: bek-erstatningsnaevnets-behandling-af-ansoegninger
   navn: Bekendtgørelse om Erstatningsnævnets behandling af ansøgninger om erstatning fra staten til ofre for forbrydelser
   type: bekendtgørelse
@@ -80876,7 +80899,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1420
     - https://www.retsinformation.dk/eli/lta/2025/1184
-    - https://www.retsinformation.dk/eli/lta/2026/463
+    - https://www.retsinformation.dk/eli/lta/2026/1410
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
@@ -161891,7 +161914,7 @@ edges:
   to: ombud-forbrugerombudsmanden
   beskrivelse: '§ 144, stk. 1: tilsyn med kapitel 5, kapitel 6 og udvalgte paragraffer over for forbrugere; stk. 3: påbud.'
   kilder:
-  - https://www.retsinformation.dk/eli/lta/2026/463
+  - https://www.retsinformation.dk/eli/lta/2026/1410
   sikkerhed: verificeret
   domaener:
   - forbruger-konkurrence
@@ -188229,33 +188252,34 @@ huller:
   type: andet
   beskrivelse: 'Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til
     den gældende version (byggeloven hed ''byggelov'' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom
-    til ferie- og fritidsformål m.v. og campering m.v.). Nu er Retsinformations tidslinje hentet for alle love med en gældende version (1.408
-    kald), og 4.435 love og lovbekendtgørelser er samlet efter den; 3.837 historiske versioner peger på en gældende lov mod 3.338 før. I et evalueringssæt
-    faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt.
-    De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke har nogen gældende version, er ikke hentet og er stadig samlet på titlen. En
-    lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren: 918 historiske love og lovbekendtgørelser
-    uden gældende version har mulige afløsere i Retsinformations lister over senere ændringer. 126 peger nu på en afløser, hvis egen ophævelsesbestemmelse
-    nævner dem med nummer og dato (45 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 344 dokumenter i dokumentfortegnelsen
-    følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter ophæves først 1/1/2027 af lov
-    om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026), men dokumentfortegnelsen lader den allerede
-    nu følge LBK nr. 22 af 2026; bekendtgørelsen om personlige værnemidler (BEK nr. 210 af 2018), som Retsinformation fører under den nye lov,
-    og hvis præambel citerer den gamle, tæller nu rigtigt i evalueringens tredje runde (54 rigtige hjemler og 1 forkert mod 53 og 2). En stikprøve
-    på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor
-    afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved
-    gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien
-    fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle
-    171 XML-filer har kun grundoplysninger, så ingen ny afløser er bekræftet, og ingen nye par skulle læses for oprydning; 126 bekræftede, 10
-    oprydning og 46 afvist er uændrede. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV
-    405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen.
-    Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten.
-    Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en
-    gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før
-    2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger
-    og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger
-    udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23
-    bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens
-    egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste
-    fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.'
+    til ferie- og fritidsformål m.v. og campering m.v.). Den dag blev Retsinformations tidslinje hentet for alle love med en gældende version
+    (1.408 kald), og 4.435 love og lovbekendtgørelser blev samlet efter den; 3.837 historiske versioner pegede derefter på en gældende lov mod
+    3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende
+    er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke havde nogen gældende version, blev
+    ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til
+    afløseren. Pr. 25/12/2026 har 916 historiske love og lovbekendtgørelser uden gældende version mulige afløsere i Retsinformations lister over
+    senere ændringer. 124 peger på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (43 af dem med en bestemmelse om,
+    at reglerne efter den gamle lov forbliver i kraft), og 340 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel:
+    lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter ophæves først 1/1/2027 af lov om produkter og markedsovervågning (lov nr.
+    799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026). Til da står den som gældende i dokumentfortegnelsen; først derefter følger den LBK
+    nr. 22 af 2026. En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige
+    (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise
+    ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som
+    afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort
+    færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så den gav ingen nye bekræftede afløsere og ingen nye par at læse for oprydning;
+    tallene var dengang 126 bekræftede, 10 oprydning og 46 afvist. Pr. 25/12/2026 er de bekræftede 124, fordi to af de gamle love, lov nr. 155
+    af 20/02/2013 og LBK nr. 1053 af 21/08/2025 om jordbrugets anvendelse af gødning og om næringsstofreducerende tiltag, gælder til 1/1/2027.
+    De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd
+    (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres
+    kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes
+    2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke
+    løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de
+    hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens
+    tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som
+    evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med
+    samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven:
+    LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations
+    dokument-id for dem.'
   noder:
   - kilde-retsinformation
   kilder:
@@ -188277,6 +188301,9 @@ huller:
     felter:
     - beskrivelse
   - fil: raw/populate/2026-12-25-jga-634.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
     felter:
     - beskrivelse
 - emne: Klage og tilsyn pr. forskrift er læst maskinelt af dokumentets egen tekst og kun for et udsnit af forskrifterne
@@ -192029,36 +192056,15 @@ huller:
     - beskrivelse
 - emne: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse
   type: ikke-fundet
-  beskrivelse: 'Ifølge registerets dokumentfortegnelse (status 12/11/2026 og 23/11/2026; pr. 24/12/2026): en afløser, der er i kraft, er ikke
-    fundet for otte retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter.
-    bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027.
-    bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter
-    (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som
-    gældende version, og det er en anden lov. bek-trykbaerende-udstyr: Retsinformation fører BEK 190/2015 som gældende (pr. 20/12/2026), og en
-    afløser er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser,
-    som ikke er de samme dokumenter.'
+  beskrivelse: 'Ifølge registerets dokumentfortegnelse (status 25/12/2026) står to retsakter som aktive i registeret, men som historiske dér:
+    lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er
+    de samme dokumenter, så registeret peger fortsat på ændringslovene. Et dokument, som Retsinformation allerede viser som historisk, men som
+    først ophæves senere, står i dokumentfortegnelsen som gældende til den dag, når en gældende forskrift, hvis tekst er hentet, ophæver hele
+    dokumentet, og dagen kan læses. Det samme gælder en ændringsforskrift til et sådant dokument. Ellers står dokumentet som historisk.'
   noder:
-  - bek-asbest
-  - bek-bygherrens-pligter
-  - bek-maskiner
-  - bek-raad-el-og-gasteknisk-sikkerhed
-  - bek-trykbaerende-udstyr
-  - lov-visse-produkter
   - lov-340-2025-arbejdsmiljoe-boeder
   - lov-302-2026-arbejdsmiljoe-faengsel
   kilder:
-  - https://www.retsinformation.dk/eli/lta/2025/1328
-  - https://www.retsinformation.dk/eli/lta/2026/1002
-  - https://www.retsinformation.dk/eli/lta/2013/117
-  - https://www.retsinformation.dk/eli/lta/2026/1003
-  - https://www.retsinformation.dk/eli/lta/2021/1094
-  - https://www.retsinformation.dk/eli/lta/2026/961
-  - https://www.retsinformation.dk/eli/lta/2024/1170
-  - https://www.retsinformation.dk/eli/lta/2026/962
-  - https://www.retsinformation.dk/eli/lta/2013/155/pdf
-  - https://www.retsinformation.dk/eli/lta/2026/22
-  - https://www.retsinformation.dk/eli/lta/2026/959
-  - https://www.retsinformation.dk/eli/lta/2015/190
   - https://www.retsinformation.dk/eli/lta/2025/340
   - https://www.retsinformation.dk/eli/lta/2026/302
   - https://www.retsinformation.dk/eli/lta/2025/1108
@@ -192079,6 +192085,11 @@ huller:
   - fil: raw/populate/2026-12-25-ikraft2027-idag-anvendt.json
     felter:
     - beskrivelse
+  - fil: raw/populate/2026-12-25-ajour-lbk-anvendt.json
+    felter:
+    - beskrivelse
+    - noder
+    - kilder
 - emne: Ressort for ældreministerens tilskud efter BEK 163/2026
   type: uklart
   beskrivelse: BEK nr. 163/2026 er udstedt for både social- og boligministerens og ældreministerens beføjelser. Hvilket ministerium der har ældreministerens

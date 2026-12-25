@@ -101,8 +101,9 @@ def forsiden(data: Data, pr: str) -> str:
             (f"- **Ikke alle dokumenter vises med tekst.** Teksten er hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
              "i Regler og Vejledning."),
             "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
-            (f"- **Historiske dokumenter er ikke med.** Retsinformation har markeret {dokumenter(len(data.dokumenter) - len(data.gaeldende))} "
-             "i vores udtræk som historiske. Fører registeret stadig en retskilde som aktiv, har den en side under Kilder uden dokumentets tekst."),
+            (f"- **Dokumenter, der ikke længere gælder, er ikke med.** Vi har udeladt {dokumenter(len(data.dokumenter) - len(data.gaeldende))}, "
+             "som Retsinformation har markeret som historiske. Dokumenter, der har samme markering, men først ophæves senere, er med, når vi har kunnet læse dagen. "
+             "Fører registeret stadig en retskilde som aktiv, har den en side under Kilder uden dokumentets tekst."),
             (f"- **Der er kendte huller.** Se [{antal(len(data.register['huller']), 'hul', 'huller')} og "
              f"{antal(len(data.register['uafklarede_konflikter']), 'uafklaret konflikt', 'uafklarede konflikter')}](om/huller.md)."),
         ]),
@@ -145,13 +146,14 @@ def om_data(data: Data, pr: str) -> str:
     sidedokumenter = [dok for dok in data.gaeldende.values() if data.har_side(dok)]
     uden_ministerium = sum((dok.get("ministerium") or {}).get("vaerdi") not in data.noder for dok in sidedokumenter)
     uden_emne = sum(not dok.get("retsomraade") for dok in sidedokumenter)
+    tidlige = sum("ophaeves" in dok["status"] for dok in data.gaeldende.values())
     dele = [
         md.forside("Om data"),
         "# Om data",
         "Sådan er oversigten lavet, og det skal du vide, før du bruger den.",
         f"## Metode {md.SKJUL}",
         "\n".join([
-            f"- **Dokumenter:** oplysninger fra Retsinformation om {dokumenter(len(data.gaeldende))}, som ikke var markeret historiske, da status blev opgjort {pr}.",
+            f"- **Dokumenter:** oplysninger fra Retsinformation om {dokumenter(len(data.gaeldende))}, som stod som gældende, da status blev opgjort {pr}.",
             (f"- **Register:** {md.tal(len(data.noder))} opslag om myndigheder, kilder og centrale regler og "
              f"{antal(len(data.register['edges']), 'sammenhæng', 'sammenhænge')} mellem dem. Registeret er bygget op med hjælp fra "
              "sprogmodeller. Oplysningerne står med kilde og markering."),
@@ -166,6 +168,9 @@ def om_data(data: Data, pr: str) -> str:
         f"## Kendte begrænsninger {md.SKJUL}",
         "\n".join([
             "- Status og tekst er et øjebliksbillede. Teksten er som udstedt, ikke sammenskrevet med senere ændringer.",
+            ("- Retsinformation markerer et dokument som historisk, når reglen, der ophæver det, er udstedt, også når ophævelsen først virker senere. "
+             "Har vi kunnet læse dagen i den ophævende regel, står dokumentet her som gældende indtil da, og siden siger det. "
+             f"Lige nu er det {dokumenter(tidlige)}. Ellers følger vi Retsinformations markering, så et dokument kan mangle her, selv om det stadig gælder."),
             "- Oplysninger om senere ændringer er ikke fuldstændige.",
             f"- Lovteksten kan ikke søges, og teksten er kun hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter i Regler og Vejledning.",
             (f"- Ministerium mangler på {md.tal(uden_ministerium)} og emne på {md.tal(uden_emne)} af de samme {md.tal(med_side)} dokumenter. "

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import html
 import json
 import os
@@ -68,6 +69,51 @@ class VisueltTest(unittest.TestCase):
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
         self.assertRegex(tekst(artikel(ud, f"dok/{id}")), rf"Gældende pr\. 30-11-2014 [^!]*{saetning}")
         self.assertNotIn("Ifølge teksten", tekst(artikel(bygget(), f"dok/{id}")))
+
+    def test_status_viser_hele_saetningen_om_ikrafttraeden_i_andre_ordlyde(self) -> None:
+        ordlyde = {
+            "lta-2022-341": ("Loven træder i kraft den 1. juli 2022.", "Loven træder i kraft den 1. januar 2027, jf. dog stk. 2."),
+            "lta-2025-1641": ("Loven træder i kraft den 1. januar 2026.", 'Loven træder i kraft 1. januar 2027 og kaldes "æbleloven".'),
+            "lta-2014-1249": ("Bekendtgørelsen træder i kraft den 1. december 2014.", "Denne BL er gældende fra den 1. januar 2027 og gælder kun æbler."),
+            "lta-2015-1369": ("Bekendtgørelsen træder i kraft den 31. december 2015.", "Pærer er frugt. Cirkulæreskrivelsen har virkning fra den 1. januar 2027."),
+        }
+
+        def ret(data) -> None:
+            for id, (foer, efter) in ordlyde.items():
+                fil = data / f"intermediate/corpus/xml/lta/{id.removeprefix('lta-')}.xml.gz"
+                xml = gzip.decompress(fil.read_bytes()).decode()
+                self.assertIn(foer, xml)
+                fil.write_bytes(gzip.compress(xml.replace(foer, efter).encode()))
+
+        resultat, ud = byg_aendret(ret)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        for id, (_, efter) in ordlyde.items():
+            with self.subTest(id):
+                self.assertIn(f"Ifølge teksten: »{efter.removeprefix('Pærer er frugt. ')}«", tekst(artikel(ud, f"dok/{id}")))
+
+    def test_status_viser_ikrafttraeden_med_en_fodnote_foer_eller_efter_saetningen(self) -> None:
+        note = "</Char><Nota><Explicatus>1)</Explicatus><Exitus><Linea><Char>En note.</Char></Linea></Exitus></Nota><Char>"
+        ny = "Loven træder i kraft den 1. januar 2027."
+        ordlyde = {
+            "lta-2022-341": ("Loven træder i kraft den 1. juli 2022.", ny + note),
+            "lta-2025-1641": ("Loven træder i kraft den 1. januar 2026.", f"{ny}{note} Pærer er frugt."),
+            "lta-2014-1249": ("Bekendtgørelsen træder i kraft den 1. december 2014.", f"Pærer er frugt.{note} {ny}"),
+        }
+
+        def ret(data) -> None:
+            for id, (foer, efter) in ordlyde.items():
+                fil = data / f"intermediate/corpus/xml/lta/{id.removeprefix('lta-')}.xml.gz"
+                xml = gzip.decompress(fil.read_bytes()).decode()
+                self.assertIn(foer, xml)
+                fil.write_bytes(gzip.compress(xml.replace(foer, efter).encode()))
+
+        resultat, ud = byg_aendret(ret)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        for id in ordlyde:
+            with self.subTest(id):
+                self.assertIn(f"Ifølge teksten: »{ny}«", tekst(artikel(ud, f"dok/{id}")))
 
     def test_intet_hentes_fra_andre_vaerter(self) -> None:
         for sti in sider():
