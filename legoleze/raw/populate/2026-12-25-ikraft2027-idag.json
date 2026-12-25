@@ -1,0 +1,101 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [
+  {
+   "id": "eu-dec-2012-32",
+   "type": "eu-afgørelse",
+   "navn": "Kommissionens afgørelse 2012/32/EU om forbud mod skæreudstyr af slagletypen til bærbare håndholdte buskryddere",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "arbejdsmiljoe"
+   ],
+   "identifikatorer": {
+    "andet": "Kommissionens afgørelse 2012/32/EU af 19. januar 2012 (EU-Tidende 2012, nr. L 18, side 5)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+      "citat": "Bekendtgørelsen gennemfører endvidere Europa-Kommissionens afgørelse 2012/32/EU af 19. januar 2012 om et krav til medlemsstaterne om at forbyde at skæreudstyr af slagletypen til bærbare håndholdte buskryddere bringes i omsætning"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+      "citat": "EU-Tidende 2012, nr. L 18, side 5"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "2012/32/EU"
+   ],
+   "note": "Den danske maskinbekendtgørelse gennemfører afgørelsen. EUR-Lex-siden er ikke læst, så adressen og CELEX-nummeret mangler."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "bek-maskiner",
+   "type": "implementerer_EU",
+   "to": "eu-dec-2012-32",
+   "beskrivelse": "Titelfodnoten, som affattet ved BEK nr. 494 af 28/05/2026: bekendtgørelsen gennemfører Kommissionens afgørelse 2012/32/EU om forbud mod skæreudstyr af slagletypen til bærbare håndholdte buskryddere.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Bekendtgørelsen gennemfører endvidere Europa-Kommissionens afgørelse 2012/32/EU af 19. januar 2012 om et krav til medlemsstaterne om at forbyde at skæreudstyr af slagletypen til bærbare håndholdte buskryddere bringes i omsætning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "§ 1 I bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner, som ændret ved bekendtgørelse nr. 709 af 9. juni 2023, foretages følgende ændringer: 1. Fodnoten til bekendtgørelsens titel affattes således:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "klageinstans",
+   "to": "sty-trafikstyrelsen",
+   "beskrivelse": "Visse af Trafikstyrelsens afgørelser på jernbaneområdet, bl.a. om helbredsmæssige og faglige kvalifikationer, kan påklages til ministeren inden 4 uger (BEK 169/2026 § 20, stk. 2-5).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "Stk. 2. Afgørelser om, hvorvidt personer på jernbaneområdet besidder de nødvendige helbredsmæssige og faglige kvalifikationer, kan påklages til transportministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "Stk. 5. Klage over Trafikstyrelsens afgørelser efter stk. 2-4 skal være indgivet senest 4 uger efter, at den afgørelse, der klages over, er meddelt den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-trykbaerende-udstyr",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+     "citat": "Erhvervsministeriet Arbejdstilsynet Bekendtgørelse om indretning m.v. af trykbærende udstyr"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-affaldsvarmeprisloft",
+   "beskrivelse": "Energistyrelsen udsteder bekendtgørelsen efter delegation (BEK 1479/2025, indledningen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Oplysninger, der allerede gælder i dag, fundet under gennemgangen af skiftet pr. 1. januar 2027. Hvert citat er slået op på den nævnte side. Ingen dommer har læst punkterne."
+}

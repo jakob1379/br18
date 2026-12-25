@@ -1,0 +1,397 @@
+[
+ {
+  "akt": "LOV nr. 1298 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1298",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-elforsyningsloven",
+   "lov-ve-loven"
+  ],
+  "aendringer": [
+   {
+    "node_eller_kant": "kant lov-ve-loven|hjemmel_for|org-energinet",
+    "hvad_er_forkert_fra_2027": "Beskrivelsen henviser til VE-lovens § 23, stk. 3, om at Energinet foretager forundersøgelser, og til at udgifterne har skullet afholdes af indehaveren af etableringstilladelsen. § 23, stk. 3-5, nyaffattes, så Energinet står i stk. 4 og kun gennemfører forundersøgelser, når ministeren bestemmer det.",
+    "ny_vaerdi_eller_kant": {
+     "beskrivelse": "VE-lovens § 23, stk. 4: klima-, energi- og forsyningsministeren kan bestemme, at Energinet i nærmere angivet omfang gennemfører forundersøgelser som led i forberedelsen af et udbud; ministeren meddeler tilladelse efter § 22, stk. 2. Efter stk. 5 og 6 afholder vinderen af udbuddet omkostningerne, og ministeren kan helt eller delvis afholde dem."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+     "citat": "Stk. 4. Klima-, energi- og forsyningsministeren kan bestemme, at Energinet i nærmere angivet omfang gennemfører forundersøgelser som led i forberedelse af et udbud om adgang til at udnytte energi fra vedvarende energikilder på havet. Resultaterne af forundersøgelserne gøres offentligt tilgængelige."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+      "citat": "Stk. 5. Vinderen af udbuddet afholder omkostninger i forbindelse med forundersøgelser, som gennemføres efter stk. 3 og 4, jf. dog stk. 6. Stk. 6. Klima-, energi- og forsyningsministeren kan helt eller delvis afholde omkostninger ved forundersøgelser, som gennemføres efter stk. 3 og 4."
+     }
+    ]
+   },
+   {
+    "node_eller_kant": "node org-energinet, felt note",
+    "hvad_er_forkert_fra_2027": "»Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager Energinet forundersøgelser.« Fra 2027 er det ikke en opgave, loven lægger på Energinet uden videre.",
+    "ny_vaerdi_eller_kant": "Efter VE-lovens § 23, stk. 4, kan ministeren bestemme, at Energinet gennemfører forundersøgelser forud for et udbud.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+     "citat": "Stk. 4. Klima-, energi- og forsyningsministeren kan bestemme, at Energinet i nærmere angivet omfang gennemfører forundersøgelser som led i forberedelse af et udbud om adgang til at udnytte energi fra vedvarende energikilder på havet."
+    }
+   },
+   {
+    "node_eller_kant": "node lov-ve-loven, felt note",
+    "hvad_er_forkert_fra_2027": "»Energinet foretager forundersøgelser efter § 23.«",
+    "ny_vaerdi_eller_kant": "Ministeren kan efter § 23, stk. 4, bestemme, at Energinet gennemfører forundersøgelser.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+     "citat": "Stk. 4. Klima-, energi- og forsyningsministeren kan bestemme, at Energinet i nærmere angivet omfang gennemfører forundersøgelser som led i forberedelse af et udbud om adgang til at udnytte energi fra vedvarende energikilder på havet."
+    }
+   }
+  ],
+  "ingen_aendring": [
+   "lov-elforsyningsloven"
+  ],
+  "aabne": [
+   "Ændringslovens titelfodnote nævner gennemførelse af dele af direktiv (EU) 2024/1711 uden at sige, om det sker i VE-loven eller elforsyningsloven. Elforsyningsloven har allerede kanten til eu-dir-2024-1711; lov-ve-loven har ingen, og der er ikke tilføjet en.",
+   "§ 3 ændrer lov nr. 258 af 6/3/2025 om styrket beredskab i energisektoren. Der blev ikke fundet en node for loven."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1299 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1299",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-kontinentalsokkelloven",
+   "lov-undergrundsloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-kontinentalsokkelloven",
+   "lov-undergrundsloven"
+  ],
+  "aabne": [
+   "Undergrundslovens § 37 a, stk. 3 (klageret for miljøorganisationer til Energiklagenævnet) udvides til afgørelser efter § 23 k og § 33. Registeret opregner ikke de paragraffer, så intet bliver forkert.",
+   "§ 10 a (regler om afbrænding af kulbrinter) ophæves. Der blev ikke fundet en forskrift i registeret med den hjemmel."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1300 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1300",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "Loven træder i kraft den 1. januar 2027, jf. dog stk. 2."
+   }
+  },
+  "lovnoder": [
+   "lov-gasforsyningsloven"
+  ],
+  "aendringer": [
+   {
+    "node_eller_kant": "node lov-gasforsyningsloven, felterne note og identifikatorer.andet",
+    "hvad_er_forkert_fra_2027": "Noten skriver om et lovforslag med forventet ikrafttræden 5/8/2026, og identifikatorer.andet siger »vedtagelse og lovnummer ikke fundet«. Det er forkert allerede i dag: loven er vedtaget og gælder fra 1/1/2027.",
+    "ny_vaerdi_eller_kant": "Gennemførelsen af direktiv (EU) 2024/1788 er vedtaget som LOV nr. 1300 af 15/12/2026, der træder i kraft 1/1/2027 (§ 45 b, stk. 2, dog når ministeren bestemmer det). Loven omfatter herefter også brint.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "Loven træder i kraft den 1. januar 2027, jf. dog stk. 2."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+      "citat": "Loven finder anvendelse på transmission, distribution og oplagring af gas, herunder brint, i systemet som nævnt i § 6, nr. 49, på håndtering af flydende gas (LNG) i systemet og på gas, herunder brint, fra vedvarende energikilder, der teknisk og sikkert injiceres og transporteres i systemet, jf. dog stk. 5 og 7."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "§ 45 b, stk. 2, træder først i kraft, når ministeren bestemmer det.",
+   "Energiklagenævnets kompetence efter § 51, stk. 1, 1. pkt., og de paragraffer, registerets gasbekendtgørelser har hjemmel i (§§ 3, 10 c, stk. 8, 11 a, stk. 5, 11 c, stk. 2, 41 a, stk. 1, 42 a, stk. 4, 50, stk. 1, 52 og 53 a), ændres ikke efter gennemsøgning af ændringslovens punkter; de nye punkters indhold er ikke holdt op mod hver bekendtgørelse."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1304 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1304",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1304",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-husdyrbrugloven"
+  ],
+  "aendringer": [
+   {
+    "node_eller_kant": "ny kant lov-husdyrbrugloven|implementerer_EU|eu-dir-2024-1785",
+    "hvad_er_forkert_fra_2027": "Lovens titelfodnote får tilføjet direktiv (EU) 2024/1785; registeret har kun kanten til direktiv 2010/75/EU.",
+    "ny_vaerdi_eller_kant": {
+     "from": "lov-husdyrbrugloven",
+     "type": "implementerer_EU",
+     "to": "eu-dir-2024-1785",
+     "beskrivelse": "Lovens titelfodnote nævner fra 1/1/2027 direktiv 2010/75/EU som ændret ved direktiv (EU) 2024/1785. For husdyrbrug omfattet af direktivets bilag Ia gælder de hidtidige regler indtil 8/10 2030, 2031 eller 2032 efter kapacitet (LOV 1304/2026 § 3, stk. 2-4)."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1304",
+     "citat": "1. I fodnoten til lovens titel indsættes efter » dele af Europa-Parlamentets og Rådets direktiv 2010/75/EU af 24. november 2010, EU-Tidende 2010, nr. L 334, side 17,«: » som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald, EU-Tidende, L af 15. juli 2024,«."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1304",
+      "citat": "Loven finder indtil den 8. oktober 2030 ikke anvendelse, for så vidt angår husdyrbrug og virksomheder omfattet af bilag Ia i Europa-Parlamentets og Rådets direktiv om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) med en kapacitet på 600 LSU (Livestock Units) eller derover."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "§ 2 ændrer gødskningsloven (lov nr. 759 af 8/9/2026) tilsvarende, herunder titelfodnoten. Der blev ikke fundet en node for gødskningsloven.",
+   "Hullet om dansk gennemførelse af direktiv 2024/1785 nævner kun BEK 721/2026 for husdyrdelen; LOV 1304/2026 bør nævnes, når det opdateres."
+  ]
+ },
+ {
+  "akt": "BEK nr. 1033 af 23/11/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1033",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1033",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-offshoresikkerhedsloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-offshoresikkerhedsloven"
+  ],
+  "aabne": []
+ },
+ {
+  "akt": "LOV nr. 1284 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1284",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-byggeloven"
+  ],
+  "aendringer": [
+   {
+    "node_eller_kant": "kant lov-byggeloven|hjemmel_for|bek-byggeskadeforsikring",
+    "hvad_er_forkert_fra_2027": "Hjemlen i byggelovens §§ 25 B-25 F står i kapitel 4 A, som ophæves. Kanten siger uden forbehold, at bekendtgørelsen er udstedt i medfør heraf.",
+    "ny_vaerdi_eller_kant": {
+     "beskrivelse": "Udstedt i medfør af byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4, og § 25 F, stk. 4 og 5. Kapitel 4 A er ophævet fra 1/1/2027 (LOV 1284/2026); reglerne gælder fortsat for ansøgninger om byggetilladelse indgivet inden da."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+     "citat": "Kapitel 4 A ophæves"
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+      "citat": "Loven finder ikke anvendelse på ansøgninger om byggetilladelse indgivet inden den 1. januar 2027. For sådanne ansøgninger finder de hidtil gældende regler anvendelse."
+     }
+    ]
+   },
+   {
+    "node_eller_kant": "node bek-byggeskadeforsikring, felt hjemmel.tekst",
+    "hvad_er_forkert_fra_2027": "Nævner §§ 25 B-25 F uden at sige, at de er ophævet (noten har allerede udfasningen).",
+    "ny_vaerdi_eller_kant": "Byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4, og § 25 F, stk. 4 og 5 (ophævet fra 1/1/2027; gælder fortsat for ansøgninger indgivet inden da).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+     "citat": "Kapitel 4 A ophæves"
+    }
+   }
+  ],
+  "ingen_aendring": [],
+  "aabne": [
+   "Social- og Boligstyrelsens oplysning om, at BEK 1292/2007 ophæves 1/1/2027, er ikke efterprøvet her; nummeret på en ophævende bekendtgørelse er ikke søgt.",
+   "bek-byggesagsgebyr har hjemmel i § 25 F, stk. 4; skiftet til BEK 1164/2026 er behandlet i A6.json."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1274 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1274",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-planloven",
+   "lov-privatvejsloven",
+   "lov-teleloven",
+   "lov-vejloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-planloven",
+   "lov-privatvejsloven",
+   "lov-teleloven",
+   "lov-vejloven"
+  ],
+  "aabne": [
+   "Mulig tilføjelse, ikke en fejl: vejlovens nye § 133 b og privatvejslovens nye § 87 b lægger tvister om koordinering af gravearbejder hos by-, land- og transportministeren; efter § 133 b, stk. 3, skal den vej udnyttes før domstolene, med søgsmålsfrist på 6 måneder. Registeret har ingen kant for det.",
+   "Telelovens kapitel 19, 21 og 21 a ophæves. Efter § 51, stk. 3, forbliver regler udstedt efter § 58, stk. 1 og 4, og § 60 a, stk. 5 og 6, i kraft. Der blev ikke fundet en forskrift eller kant i registeret, der hviler på dem.",
+   "Lovens egne nye regler (tvister hos Digitaliseringsstyrelsen, ophævelse af mastelov og gravelov) er ikke vurderet her; masteloven er behandlet i A4.json."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1288 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1288",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-produktloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-produktloven"
+  ],
+  "aabne": [
+   "§ 2 flytter kontrollen efter lov om ædle metaller og konfliktmineraler fra Sikkerhedsstyrelsen til Erhvervsstyrelsen, og § 3 ændrer kontrolmyndighederne i tilgængelighedsloven (Sikkerhedsstyrelsen til Erhvervsstyrelsen, Energistyrelsen til Digitaliseringsstyrelsen). Der blev ikke fundet noder eller kanter for de to love.",
+   "§ 1 nævner kommende forordninger om legetøj og kritiske råstoffer (permanente magneter); registeret har ingen noder for dem."
+  ]
+ },
+ {
+  "akt": "LOV nr. 1273 af 15/12/2026",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/1273",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "Loven træder i kraft den 1. januar 2027. Stk. 2. § 31 træder i kraft den 1. juli 2028."
+   }
+  },
+  "lovnoder": [
+   "lov-forbrugerbeskyttelse-fast-ejendom"
+  ],
+  "aendringer": [
+   {
+    "node_eller_kant": "node naevn-bygningssagkyndige, felt hjemmel.tekst",
+    "hvad_er_forkert_fra_2027": "»nævnet behandler sager om pligtbrud og klager over tilstandsrapporter«: klager over tilstandsrapporter udarbejdet før 1/7/2028 skal efter § 30, stk. 3, behandles af Klagenævnet for Tilstandsrapporter, og § 30 er i kraft fra 1/1/2027 (noten har allerede reglen).",
+    "ny_vaerdi_eller_kant": "Fra 1/1/2027 behandles klager over tilstandsrapporter af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler; lov nr. 1532/2010 ophæves først 1/7/2028.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler."
+    }
+   },
+   {
+    "node_eller_kant": "node naevn-tilstandsrapporter, felt status",
+    "hvad_er_forkert_fra_2027": "Status er »ukendt«; loven, der opretter nævnet, er i kraft fra 1/1/2027.",
+    "ny_vaerdi_eller_kant": "aktiv",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervs- og konkurrencekraftsministeren opretter Klagenævnet for Tilstandsrapporter."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Loven træder i kraft den 1. januar 2027. Stk. 2. § 31 træder i kraft den 1. juli 2028."
+     }
+    ]
+   },
+   {
+    "node_eller_kant": "kant lov-huseftersyn-autorisation|hjemmel_for|naevn-tilstandsrapporter",
+    "hvad_er_forkert_fra_2027": "Beskrivelsen nævner kun klager over rapporter fra autoriserede virksomheder; nævnet får også klagerne over rapporter udarbejdet før 1/7/2028.",
+    "ny_vaerdi_eller_kant": {
+     "beskrivelse": "§ 18: ministeren opretter Klagenævnet for Tilstandsrapporter, som behandler klager over tilstandsrapporter fra autoriserede virksomheder. Efter § 30, stk. 3, behandler nævnet også klager over rapporter udarbejdet før 1/7/2028 efter de hidtil gældende regler."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler."
+    }
+   },
+   {
+    "node_eller_kant": "kant naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen",
+    "hvad_er_forkert_fra_2027": "Ny klagevej: afslag på autorisation efter § 3 kan indbringes for Erhvervsankenævnet. Kanten findes, men nævner ikke loven.",
+    "ny_vaerdi_eller_kant": {
+     "tilfoej_til_beskrivelse": "Lov om autorisation af virksomheder på huseftersynsområdet § 27, stk. 2: afslag på autorisation efter § 3 kan indbringes for nævnet senest 4 uger efter meddelelsen; andre afgørelser kan ikke indbringes for anden administrativ myndighed (stk. 1)."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Afslag på ansøgning om autorisation efter § 3 kan dog indbringes for Erhvervsankenævnet, senest 4 uger efter at afslaget er meddelt den pågældende."
+    }
+   },
+   {
+    "node_eller_kant": "kant dom-domstolene|domstolsproevelse|sty-erhvervsstyrelsen",
+    "hvad_er_forkert_fra_2027": "Ny særlig vej til domstolene ved tilbagekaldelse af autorisation. Kanten findes, men nævner kun produktloven.",
+    "ny_vaerdi_eller_kant": {
+     "tilfoej_til_beskrivelse": "Lov om autorisation af virksomheder på huseftersynsområdet § 27, stk. 3-4: tilbagekaldelse efter § 15, nr. 1 og 2, kan inden 4 uger forlanges indbragt for domstolene; Erhvervsstyrelsen anlægger sagen."
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "En afgørelse om tilbagekaldelse efter § 15, nr. 1 og 2, kan af den virksomhed, som afgørelsen vedrører, forlanges indbragt for domstolene."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Anmodning om indbringelse for domstolene skal fremsættes over for Erhvervsstyrelsen, senest 4 uger efter at afgørelsen er meddelt den pågældende virksomhed."
+     }
+    ]
+   }
+  ],
+  "ingen_aendring": [
+   "lov-forbrugerbeskyttelse-fast-ejendom"
+  ],
+  "aabne": [
+   "§ 30, stk. 3, sender klagerne til det nye nævn, men lov nr. 1532/2010, som det gamle nævn bygger på, ophæves først 1/7/2028. Loven siger ikke, hvad der sker med sager, der verserer 1/1/2027, eller om det gamle nævn herefter kun har sagerne om pligtbrud.",
+   "Efter § 30, stk. 1, finder loven, og dermed også ændringerne i § 33, ikke anvendelse på tilstandsrapporter udarbejdet før 1/7/2028.",
+   "Erhvervsstyrelsens kontrol efter § 11 kunne få en tilsyn-kant til loven; hjemmel_for-kanten nævner den allerede."
+  ]
+ },
+ {
+  "akt": "LOV nr. 249 af 21/03/2012, § 1, nr. 17 og 18 (sat i kraft ved BEK nr. 952/2026)",
+  "eli": "https://www.retsinformation.dk/eli/lta/2012/249",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/952",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   },
+   "flere_citater": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/952",
+     "citat": "§ 1. § 1, nr. 17 og 18 i lov nr. 249 af 21. marts 2012 om ændring af søloven og lov om sikkerhed til søs (Tilpasninger som følge af Athenforordningen, gennemførelse af 2002-Athenkonventionen samt registrering af skibe med frist) sættes i kraft."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/249",
+     "citat": "Erhvervs- og vækstministeren fastsætter tidspunktet for ikrafttræden af § 1, nr. 5, 9, 17 og 18"
+    }
+   ]
+  },
+  "lovnoder": [
+   "lov-soeloven"
+  ],
+  "aendringer": [],
+  "ingen_aendring": [
+   "lov-soeloven"
+  ],
+  "aabne": [
+   "Nr. 17 og 18 er værnetingsregler for civile søgsmål om passagerbefordring (§§ 429 og 429 a-c) og rører ingen myndighed eller klagevej."
+  ]
+ }
+]

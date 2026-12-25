@@ -1,0 +1,541 @@
+[
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves.",
+  "grund": "Citatet står ordret i den nye bekendtgørelse; ophævelsen har virkning 1/1/2027, så BEK nr. 244 af 03/02/2026 gælder i dag. Dens egen ikrafttræden er passeret: 'Bekendtgørelsen træder i kraft den 6. februar 2026.' Retsinformation har markeret den gamle historisk; det afgør intet, ophævelsesklausulen gør."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Ikrafttrædelsesklausulen gælder hele bekendtgørelsen; dokument, nummer og dato stemmer med Retsinformation."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "forkert_i_dag: note",
+  "dom": "holder",
+  "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet.",
+  "grund": "Fejlen er reel: BEK 244/2026 delegerer regeludstedelsen til styrelsen, og ordet 'strategisk' findes ikke i teksten. Citatet dækker dog kun hovedreglen; undtagelserne i § 5, stk. 3, og §§ 9-18, som rettelsesteksten nævner, er rigtige, men ikke citeret."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "forkert_i_dag: udeladt kant min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
+  "dom": "forkert",
+  "citat": "§ 5. Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet.",
+  "grund": "Listen er ufuldstændig. Samme fejl står i dag på delegationskanten: 'Visse tilladelser, regeludstedelse og strategiske beslutninger forbliver hos ministeren.' Det er modsat § 5, stk. 1. Læseren nævner kun kanten som en, der skal have nyt belæg ved skiftet."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves.",
+  "grund": "Navn, adresse, nummer, dato og ophævelse stemmer. De ældre udgaver før 2025/840 er overtaget fra registret og ikke efterprøvet. BEK 840/2025 (ophævet af BEK 244) mangler i dag i registrets liste, hvilket ikke er meldt."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-vandloebsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 78, stk. 1 og 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-ecodesignloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 13, stk. 2, i lov om miljøvenligt design af energirelaterede produkter, jf. lovbekendtgørelse nr. 2166 af 29. november 2021",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-miljoevurderingsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 43 i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-energinetloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 21 i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-undergrundsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 37 i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-co2-kvoteloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 20, stk. 1 og 2, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-ve-loven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 68, stk. 1, nr. 1, og § 70 i lov om fremme",
+  "grund": "Holder. Lille unøjagtighed: 'fortsat § 68, stk. 1, nr. 1' – BEK 244/2026 skrev '§ 68, nr. 1'."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-effektiv-energianvendelse|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 19 og § 20, stk. 4, nr. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-vandforsyningsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 5, stk. 1 og 2, i lov om vandforsyning m.v., jf. lovbekendtgørelse nr. 1149 af 28. oktober 2024",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-vandsektorloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 25 i lov om vandsektorens organisering og økonomiske forhold (vandsektorloven), jf. lovbekendtgørelse nr. 265 af 6. marts 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-energimaerkningsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 29, stk. 4, nr. 2, og § 31, stk. 1, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-betalingsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 9 a i lov om betalingsregler for spildevandsforsyningsselskaber m.v., jf. lovbekendtgørelse nr. 1243 af 27. oktober 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-gasforsyningsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-varmeforsyningsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 24 b, stk. 1, og § 26 a, nr. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-elforsyningsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-miljoebeskyttelsesloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 80 i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 842 af 11. september 2026",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-ecodesignproduktloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 4, stk. 1, i lov nr. 431 af 6. maj 2025 om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: lov-fjernkoelingsloven|hjemmel_for|bek-ens-opgaver",
+  "dom": "holder",
+  "citat": "§ 8 d, stk. 1, i lov om fjernkøling, jf. lovbekendtgørelse nr. 428 af 16. april 2026",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|henviser_til|lov-elforsyningsloven",
+  "dom": "holder",
+  "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|henviser_til|lov-gasforsyningsloven",
+  "dom": "holder",
+  "citat": "§ 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-affaldsvarmeprisloft",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Holder for skiftet. Overset i dag: kanten i registret er belagt med BEK 1131/2026, som ikke er i kraft. Den gældende BEK 1479/2025 henviser til § 5, stk. 1, i BEK nr. 840 af 25. juni 2025 (ikke BEK 244): 'fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser' (eli/lta/2025/1479)."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-energisyn",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|sty-energistyrelsen",
+  "dom": "holder",
+  "citat": "§ 5. Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet.",
+  "grund": "Holder. Kontrolleret i hele teksten: § 5 har kun stk. 1 og 2 (ingen undtagelse for miljøbeskyttelsesloven), § 4, stk. 1, nr. 26, er miljøbeskyttelsesloven. Citatet viser kun § 5, stk. 1; nr. 26 og §§ 9 og 15 står ikke i citatet og bør citeres med."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-gas-certificering-tredjelande",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 5 og 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-gasforordningen-supplerende",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-gas-intern-overvaagning",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "kant: min-klima-energi-og-forsyning|udsteder|bek-ens-opgaver",
+  "dom": "ikke-vist",
+  "citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet.",
+  "grund": "Citatet siger, hvor styrelsen hører hjemme, ikke hvem der har udstedt bekendtgørelsen. Afgørelsen 'beholdes' er formentlig rigtig (Retsinformation fører ministeriet som udstedende), men er ikke belagt af citatet. 'Teksten har ingen underskrift' er upræcist: underskriftsfeltet i brødteksten er tomt, men dokumentets XML-data har underskriverne 'P.M.V. Astrid Rathe' og 'Nanna Alberti' (på ministerens vegne)."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "aabne[0]",
+  "dom": "holder",
+  "citat": "§ 21. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves.",
+  "grund": "§ 21 har ingen overgangsregel; BEK 1092, 1131 og 1263/2026 henviser til BEK 244."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "aabne[1]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registerpåstand, efterprøvet i registret: præcis syv kanter."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "aabne[2]",
+  "dom": "holder",
+  "citat": "§ 20. Afgørelser, som Energistyrelsen træffer i medfør af lovene i § 4, stk. 1, nr. 4-10, 13-17, 23, 24, 26-30 og 32-34 kan ikke indbringes for klima-, energi- og forsyningsministeren.",
+  "grund": "§§ 4, stk. 1, nr. 26, 8 og 20 har samme numre og ordlyd i 244 og 1439."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "aabne[3]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registerpåstand; noten lyder som beskrevet."
+ },
+ {
+  "id": "bek-ens-opgaver",
+  "punkt": "aabne[4]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Ingen lta-2026-1439 i den lokale fortegnelse."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg ophæves.",
+  "grund": "Citatet står ordret i den nye bekendtgørelse; ophævelsen har virkning 1/1/2027, så BEK nr. 1702 af 17/12/2025 gælder i dag. Dens egen ikrafttræden er passeret: 'Bekendtgørelsen træder i kraft den 1. januar 2026.' Retsinformation har markeret den gamle historisk; det afgør intet, ophævelsesklausulen gør."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Ikrafttrædelsesklausulen gælder hele bekendtgørelsen; dokument, nummer og dato stemmer med Retsinformation."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg ophæves.",
+  "grund": "Navn, adresse, nummer, dato og ophævelse stemmer."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "kant: lov-gassikkerhedsloven|hjemmel_for|bek-gasanlaeg",
+  "dom": "holder",
+  "citat": "I medfør af § 5, stk. 1, nr. 1 og 3, og stk. 2 og 3, § 7, stk. 3, § 8, stk. 2, § 26, stk. 1 og 2, § 27, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. lovbekendtgørelse nr. 257 af 9. februar 2026, fastsættes efter bemyndigelse:",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "aabne[0]",
+  "dom": "holder",
+  "citat": "kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer",
+  "grund": "Overgangsreglen siger det."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "aabne[1]",
+  "dom": "holder",
+  "citat": "Gasanlæg, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af gasanlæggene i henhold til § 24 i denne bekendtgørelse.",
+  "grund": "Ordret på siden."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "aabne[2]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registret/fortegnelsen efterprøvet: kun hjemmelskanten, noten som beskrevet, ingen lta-post."
+ },
+ {
+  "id": "bek-gasanlaeg",
+  "punkt": "aabne[3]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registret/fortegnelsen efterprøvet: kun hjemmelskanten, noten som beskrevet, ingen lta-post."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas og vejledning nr. 9005 af 1. juni 2001 naturgasanlæg – Vejledning om konstruktion, fremstilling, vedligeholdelse og drift af naturgasanlæg som tillæg til GPTC-Guide for Gas Transmission and Distribution Piping Systems, 1998 – At-vejledning F. 0.1 – Juli 2001 ophæves.",
+  "grund": "Citatet står ordret i den nye bekendtgørelse; ophævelsen har virkning 1/1/2027, så BEK nr. 1703 af 17/12/2025 gælder i dag. Dens egen ikrafttræden er passeret: 'Bekendtgørelsen træder i kraft den 1. januar 2026.' Retsinformation har markeret den gamle historisk; det afgør intet, ophævelsesklausulen gør."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Ikrafttrædelsesklausulen gælder hele bekendtgørelsen; dokument, nummer og dato stemmer med Retsinformation."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "skifte",
+  "dom": "forkert",
+  "citat": "vejledning nr. 9005 af 1. juni 2001 naturgasanlæg – Vejledning om konstruktion, fremstilling, vedligeholdelse og drift af naturgasanlæg som tillæg til GPTC-Guide for Gas Transmission and Distribution Piping Systems, 1998 – At-vejledning F. 0.1 – Juli 2001 ophæves.",
+  "grund": "'vejledning nr. 9005 af 01/06/2001 og At-vejledning F.0.1' gør ét dokument til to. Der står intet 'og' imellem: 'At-vejledning F. 0.1 – Juli 2001' er afslutningen på titlen på vejledning nr. 9005. Resten (§ 123, § 124, ELI, nummer, dato) holder."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "kant: lov-gassikkerhedsloven|hjemmel_for|bek-roerledninger-gas",
+  "dom": "holder",
+  "citat": "I medfør af § 5, stk. 1, nr. 3, og stk. 2 og 3, § 7, stk. 3, § 8, stk. 2, § 26, stk. 1 og 2, § 27, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. lovbekendtgørelse nr. 257 af 9. februar 2025, fastsættes efter bemyndigelse:",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "aabne[0]",
+  "dom": "holder",
+  "citat": "kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer",
+  "grund": "Overgangsreglen siger det."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "aabne[1]",
+  "dom": "holder",
+  "citat": "Rørledninger, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af rørledningerne i henhold til § 21, stk. 2, i denne bekendtgørelse.",
+  "grund": "Ordret på siden."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "aabne[2]",
+  "dom": "holder",
+  "citat": "jf. lovbekendtgørelse nr. 257 af 9. februar 2025",
+  "grund": "Teksten skriver 2025; sidens henvisning går til LBK 257 af 2026-02-09."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "aabne[3]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registret/fortegnelsen efterprøvet: kun hjemmelskanten, noten som beskrevet, ingen lta-post."
+ },
+ {
+  "id": "bek-roerledninger-gas",
+  "punkt": "aabne[4]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Registret/fortegnelsen efterprøvet: kun hjemmelskanten, noten som beskrevet, ingen lta-post."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt med henblik på forskning, udvikling eller afprøvning af nye produkter og processer ophæves.",
+  "grund": "Citatet står ordret i den nye bekendtgørelse; ophævelsen har virkning 1/1/2027, så BEK nr. 261 af 09/02/2026 gælder i dag. Dens egen ikrafttræden er passeret: 'Bekendtgørelsen træder i kraft den 15. februar 2026.' Retsinformation har markeret den gamle historisk; det afgør intet, ophævelsesklausulen gør."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "grund": "Ikrafttrædelsesklausulen gælder hele bekendtgørelsen; dokument, nummer og dato stemmer med Retsinformation."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt med henblik på forskning, udvikling eller afprøvning af nye produkter og processer ophæves.",
+  "grund": "Navn, adresse, nummer, dato og ophævelse stemmer."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "kant: lov-undergrundsloven|hjemmel_for|bek-co2-forskningslagring",
+  "dom": "holder",
+  "citat": "I medfør af § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6, i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, som ændret ved lov nr. 341 af 3. april 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "kant: sty-energistyrelsen|udsteder|bek-co2-forskningslagring",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "aabne[0]",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt med henblik på forskning, udvikling eller afprøvning af nye produkter og processer ophæves.",
+  "grund": "Samme emne og ophævelse; titlen er den samme."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "aabne[1]",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen gælder på land og havområdet, jf. undergrundslovens § 1 a, nr. 2.",
+  "grund": "BEK 261 § 1, stk. 2, omfattede kun havområdet, så ændringen er reel."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "aabne[2]",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Holder."
+ },
+ {
+  "id": "bek-co2-forskningslagring",
+  "punkt": "aabne[3]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Ingen lta-2026-1263 i fortegnelsen."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "i_dag",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1138 af 18. september 2025 om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder ophæves, jf. dog stk. 3.",
+  "grund": "Citatet står ordret i den nye bekendtgørelse; ophævelsen har virkning 1/1/2027, så BEK nr. 1138 af 18/09/2025 gælder i dag. Dens egen ikrafttræden er passeret: 'Bekendtgørelsen træder i kraft 11. oktober 2025.' Retsinformation har markeret den gamle historisk; det afgør intet, ophævelsesklausulen gør. Ophævelsen har forbeholdet 'jf. dog stk. 3'."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "fra_2027",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen træder i kraft 1. januar 2027.",
+  "grund": "Ikrafttrædelsesklausulen gælder hele bekendtgørelsen; dokument, nummer og dato stemmer med Retsinformation."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "skifte",
+  "dom": "holder",
+  "citat": "Stk. 2. Bekendtgørelse nr. 1138 af 18. september 2025 om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder ophæves, jf. dog stk. 3.",
+  "grund": "Holder, men 'andet' udelader forbeholdet i stk. 3 (de hidtidige bestemmelser kan under betingelser bruges til 31/5/2027)."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "kant: lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn",
+  "dom": "holder",
+  "citat": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "kant: bek-energisyn|implementerer_EU|eu-dir-2023-1791",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2023/1791/EU om energieffektivitet og ændring af forordning 2023/955 (omarbejdning).",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "kant: sty-energistyrelsen|udsteder|bek-energisyn",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "kant: bek-ens-opgaver|hjemmel_for|bek-energisyn",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Citatet står ordret på den nye tekst, og afgørelsen 'beholdes' følger af det."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "aabne[0]",
+  "dom": "holder",
+  "citat": "Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2023/1791/EU af 13. september 2023 om energieffektivitet og ændring af forordning 2023/955 (omarbejdning)",
+  "grund": "Fodnoten står i den gældende BEK 1138/2025; rettelsen kan gøres nu. Den burde stå under forkert_i_dag, ikke kun under aabne."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "aabne[1]",
+  "dom": "forkert",
+  "citat": "Stk. 3. Uanset bestemmelserne i stk. 1-2, er det til og med 31. maj 2027 muligt for certificeringsorganet at anvende de hidtidige bestemmelser, jf. stk. 2, såfremt 1) ansøgningen er modtaget efter den 1. januar 2027, og 2) certificeringsorganet ikke er blevet akkrediteret efter denne bekendtgørelse.",
+  "grund": "Overdrevet: de hidtidige bestemmelser må kun anvendes, hvis ansøgningen er modtaget efter 1/1/2027, OG certificeringsorganet ikke er blevet akkrediteret efter den nye bekendtgørelse. Begge betingelser er udeladt, og det afkortede citat skjuler dem."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "aabne[2]",
+  "dom": "holder",
+  "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser",
+  "grund": "Holder."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "aabne[3]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Efterprøvet i registret: lov-effektiv-energianvendelse har eli/lta/2025/1138/pdf som kilde."
+ },
+ {
+  "id": "bek-energisyn",
+  "punkt": "aabne[4]",
+  "dom": "holder",
+  "citat": "",
+  "grund": "Ingen lta-2026-1092 i fortegnelsen."
+ }
+]

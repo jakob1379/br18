@@ -1,0 +1,51 @@
+{
+ "checked": 625,
+ "findings": [
+  {
+   "severity": "should_fix",
+   "entry": "skift #559-560: sty-star|tilsyn|kommune-alle (beskrivelse og kilder)",
+   "what": "Punktet, revieweren kaldte ikke vist, er gennemført som skift: relationen 'tilsyn' flyttes til lov nr. 1272/2026 og får dens kilde. Efter reglen skal det kun stå som åbent spørgsmål (aabne 13 findes allerede). Fjern #559-560 fra skift, eller flyt teksten ind i det åbne spørgsmål.",
+   "evidence": "A3.review: 'Citatet viser resultatopfølgning, ikke tilsyn ... flyttes er derfor ikke afgjort.' belaeg i #559/#560 er netop det citat: 'opgør de enkelte kommuners og arbejdsløshedskassers resultater og følger op på resultaterne'."
+  },
+  {
+   "severity": "should_fix",
+   "entry": "mangler: hul: Energioplysningsbekendtgørelsen ... skifter 1/1/2027 og hul: EED-gennemførelse",
+   "what": "Ingen post i listen rører de to huller, selv om de beskriver skiftet som fremtidigt. Fra 1/1/2027 er BEK 1168/2025 ophævet og BEK 1337/2026 i kraft; det første hul skal skrives om (og bekendtgørelsen skal ind, når hjemlen er læst), og sætningen 'BEK 1168/2025 afløses 1/1/2027' i EED-hullet skal i datid. nye_noder har heller ikke BEK 1337.",
+   "evidence": "Registerets hul: 'BEK 1168/2025 ... gælder til og med 31/12/2026 ... BEK 1337/2026 træder i kraft 1/1/2027 og ophæver den ... Den skal ind efter 1/1/2027'. D1.review.json: '1337 i kraft 1/1/2027 og ophæver 1168'. 1337 optræder i skifteliste.json kun i reviewer-tekst under i_dag."
+  },
+  {
+   "severity": "should_fix",
+   "entry": "skift #624: lov-beskikkede-bygningssagkyndige status (2028-07-01) og lovens relationer",
+   "what": "Loven sættes til 'ophævet', men ingen af dens relationer får en post: min-erhverv ressortansvar, hjemmel_for naevn-bygningssagkyndige, bek-bygningssagkyndige-naevn, bek-tilstandsrapporter og bek-sikkerhedsstyrelsen-henlaeggelse, implementerer_EU eu-dir-2005-36. For de andre ophævede retsakter udgår relationerne, og aabne 0 siger, at listen foreslår det samme for denne lov. Tilføj posterne (dato 2028-07-01), eller skriv at de bliver stående.",
+   "evidence": "aabne 0: 'Listen foreslår status ophævet og lader relationerne udgå', element inkl. lov-beskikkede-bygningssagkyndige. skift har kun #624 for noden."
+  },
+  {
+   "severity": "nit",
+   "entry": "skift #134, #136, #139-141: relationer fra bek-ens-opgaver",
+   "what": "Beskrivelsen siger, at BEK 244 er afløst af BEK 1439, men hverken belaeg eller relationens nye kilder viser det (#134/#136 kun 1131/1263; #139-141 kun den gamle indledning og ingen kildepost). #138 har 1439 med. Tilføj 1439 som kilde og belaeg."
+  },
+  {
+   "severity": "nit",
+   "entry": "skift #339: lov-effektiv-energianvendelse note",
+   "what": "'(BEK 1193/2025)' og at forbeholdet 'sandsynligvis' udgår, er ikke vist af postens eneste citat (indledningen til BEK 1092), og rettelsen afhænger ikke af 1/1/2027. Tilføj citat fra BEK 1193, eller flyt den del til i_dag.",
+   "evidence": "belaeg har kun eli/lta/2026/1092."
+  },
+  {
+   "severity": "nit",
+   "entry": "skift #348 (og #211, #522): 'rådet er nedlagt'",
+   "what": "#348 skriver nedlæggelsen som kendsgerning, men dens citater (BEK 962 §§ 1-2, LBK 57 § 25) viser den ikke. Kilden er høringssiden, som #524 citerer, og aabne 8 holder spørgsmålet åbent. Tilskriv høringen i teksten, eller tilføj det citat.",
+   "evidence": "#348 belaeg: eli/lta/2026/962 og eli/lta/2026/57."
+  },
+  {
+   "severity": "nit",
+   "entry": "VE-loven § 23 (note/relationer for lov-ve-loven og org-energinet)",
+   "what": "Skiftet nævner det nye stk. 4, men ikke at lov 1298/2026 § 1 nr. 3 også indsætter et nyt stk. 3 om tilladelse til forundersøgelser. Intet i posterne er forkert."
+  },
+  {
+   "severity": "nit",
+   "entry": "generelt: belaeg uden dato",
+   "what": "En stor del af posterne citerer kun bestemmelsen, ikke ikrafttrædelsen; nogle viser heller ikke alle paragraffer, teksten nævner (fx #34, #142, byggesagsgebyr med LOV 1284). Datoerne er kontrolleret i kildedokumenterne og er rigtige, men posterne dokumenterer dem ikke selv. Læg et ikrafttrædelsescitat pr. dokument på."
+  }
+ ],
+ "summary": "Kontrolleret: alle 625 poster under skift mod registeret i .wt-jga623 ('nu' stemmer i alle) og alle 224 unikke citater mod den delte cache (alle står ordret; ingen nye hentninger). Ingen forkert dato fundet; ikrafttrædelsesbestemmelserne er læst i kilderne. Ingen must_fix, 3 should_fix, 5 nit. Reviewernes 'forkert'/'ikke vist' er sammenholdt med skift: kun sty-star-relationen er kommet igen. Mangler-gennemgang: B2, B3, B5 og C1 (intet manglende med registerkonsekvens); de to huller er fundet ved en søgning i registeret på datoformuleringer. Ikke gjort: en menneskelig linje-for-linje-læsning af, at hver af de 625 ændringer følger af sit citat (de væsentlige bestemmelser er stikprøvet pr. dokument, teksterne ikke alle); de øvrige nøgler er ikke gennemgået for manglende punkter; i_dag, aabne, nye_noder og kilder er ikke kontrolleret."
+}
