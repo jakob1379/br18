@@ -1077,6 +1077,41 @@ meta:
     proveniens: 'valgfri liste på noder, kanter og huller med sporet bag teksten, som læseren ikke ser: fil (fil i raw/ fra kørslen), felter (de
       felter, hvis ordlyd filen har den ældre udgave af) og tekst (arbejdsnoten). Læserens tekst har ikke sagsnumre, filstier, værktøjer, kørsler
       eller grafbegreber; scripts/build.py stopper på dem'
+    regler:
+      feltet: 'regel på adgang, licens og opdatering er navnet på en fælles regel for dokumenter af samme type samme sted. Værdien er
+        reglens, og kilderne kan også omfatte dokumentets egen side. Et felt med en anden værdi har ikke regel. scripts/build.py stopper,
+        når et felt med regel afviger fra reglens tekst eller står på en node, reglen ikke gælder, når et felt, reglen gælder, hverken har
+        regel eller egen kilde, og når adgang strider mod reglen. Undtagelserne står i scripts/build.py med grund. Citaterne herunder er læst
+        2026-12-25'
+      retsinformation-adgang: 'lov, bekendtgørelse og cirkulære på retsinformation.dk eller lovtidende.dk: ELI, HTML og PDF. Civilstyrelsens
+        betingelser for åbne data siger, at Retsinformation "indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for
+        offentligheden", og omtaler ELI (https://www.retsinformation.dk/static/api.html). At hvert dokument har HTML og PDF, er ikke vist med
+        et citat, og for nogle ældre dokumenter har Retsinformations XML kun grundoplysninger'
+      ophavsret-9-forskrifter: 'samme dokumenter: ingen ophavsret. "Love, administrative forskrifter, retsafgørelser og lignende offentlige
+        aktstykker er ikke genstand for ophavsret" (ophavsretslovens § 9, stk. 1, https://www.retsinformation.dk/eli/lta/2023/1093)'
+      retsinformation-opdatering: 'samme dokumenter: løbende (dagligt). Civilstyrelsens to tjenester "kan benyttes til dagligt at holde sig ajour
+        med nye og ændrede dokumenter på retsinformation.dk" (https://www.retsinformation.dk/static/api.html). "Når en bekendtgørelse eller
+        kongelig anordning kundgøres i Lovtidende, indlægges den automatisk i Retsinformation" (vejledning nr. 9594 af 09/07/2021, pkt. 8.1.1,
+        https://www.retsinformation.dk/eli/retsinfo/2021/9594). Cirkulærer og love skal "som udgangspunkt indlægges i Retsinformation" (samme
+        vejledning, pkt. 8.2)'
+      retsinformation-adgang-vejledninger: 'vejledning på retsinformation.dk: ELI, HTML og PDF, med samme forbehold om HTML og PDF. "Cirkulærer
+        og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation" (samme
+        vejledning, pkt. 8.2). Reglens egen note siger, at pligten kun gælder bindende forskrifter; det siger pkt. 8.2 ikke'
+      ophavsret-9-vejledninger: 'vejledning på retsinformation.dk: et forbehold, fordi ophavsretslovens § 9 ikke nævner vejledninger.
+        Civilstyrelsens betingelser giver "gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation"
+        (https://www.retsinformation.dk/static/api.html), og det er værdien på de vejledninger, hvor licensen er læst dér'
+      retsinformation-opdatering-vejledninger: 'vejledning på retsinformation.dk: uregelmæssig. "Det vil altid bero på en vurdering i det
+        enkelte tilfælde, om der er behov for at udstede en vejledning" (vejledning nr. 9594 af 09/07/2021, pkt. 5.1). Citatet handler om, hvornår
+        en vejledning udstedes; at den også revideres uregelmæssigt, er en slutning, som citatet ikke siger'
+      eurlex-adgang: 'EU-direktiv, EU-forordning og EU-afgørelse med adresse hos EU''s Publikationskontor, dog ikke domme, som har ECLI og ikke
+        ELI: ELI, HTML og PDF. Teksterne i EU-Tidende kan ses "in PDF, TIFF and/or HTML formats" på EUR-Lex
+        (https://op.europa.eu/en/web/forum/eu-oj); ELI, HTML og PDF står på retsaktens side, fx https://eur-lex.europa.eu/eli/dec/2011/833/oj'
+      eurlex-genbrug-2011-833: 'samme EU-retsakter og domme: genbrug tilladt. "EU legal texts retrieved from EUR-Lex may generally be reused
+        for commercial or non-commercial purposes, subject to the EUR-Lex legal notice"
+        (https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en). Afgørelse
+        2011/833/EU gælder efter sin artikel 2 kun Kommissionens dokumenter'
+      eurlex-opdatering: 'samme EU-retsakter og domme: løbende (dagligt). "EUR-Lex findes på alle EU''s 24 officielle sprog og opdateres
+        dagligt" (https://eur-lex.europa.eu/content/welcome/about.html?locale=da)'
   id_konventioner:
     ministerier: min-<slug>
     styrelser/direktorater: sty-<slug>

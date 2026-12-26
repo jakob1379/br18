@@ -369,7 +369,7 @@ class RegisterTest(unittest.TestCase):
         self.assertTrue(proevet)
 
     def test_ukendt_sprog_stopper_bygningen(self) -> None:
-        id = next(i for i, n in NODER.items() if (sted(n) or "").startswith("kilder/"))
+        id = next(i for i, n in NODER.items() if (sted(n) or "").startswith("kilder/") and "regel" not in n["adgang"])
 
         def ret(register: dict) -> None:
             next(n for n in register["nodes"] if n["id"] == id)["adgang"]["sprog"] = ["da", "xx"]
