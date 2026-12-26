@@ -1,0 +1,71 @@
+[
+  {
+    "hvor": "rettelse org-det-forberedende-digital-sundhed-danmark.dokumenttyper",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse org-energinet.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-trafikstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "org-det-forberedende-digital-sundhed-danmark.url",
+    "dom": "delvist",
+    "grund": "Intet citat siger, at organisationen mangler eget websted; det viste websted tilhører Digital Sundhed Danmark.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-det-forberedende-digital-sundhed-danmark.adgang",
+    "dom": "baerer-ikke",
+    "grund": "Citatet handler kun om organisationens dannelse og siger intet om adgang til dokumenter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-det-forberedende-digital-sundhed-danmark.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Citatet nævner hverken CVR-, EAN- eller andet nummer og siger ikke, at intet findes.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-det-forberedende-digital-sundhed-danmark.opdatering",
+    "dom": "baerer-ikke",
+    "grund": "Citatet handler kun om organisationens dannelse og siger intet om opdateringsfrekvens eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "raad-regionale-beskaeftigelsesraad.adgang",
+    "dom": "delvist",
+    "grund": "STARs side viser lister og dokumenter om rådene, men intet siger, at adgangsformen er ukendt eller ikke findes.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "raad-regionale-beskaeftigelsesraad.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Der er intet belæg; ingen tekst siger, at rådene ikke har et nummer.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "raad-regionale-beskaeftigelsesraad.opdatering",
+    "dom": "delvist",
+    "grund": "Siden viser kun en dato for seneste opdatering; intet om frekvens eller versionshistorik for rådene.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "sty-vejdirektoratet.adgang",
+    "dom": "delvist",
+    "grund": "PDF er vist, men HTML er ikke: bekendtgørelsens ord \"på internettet\" angiver intet format.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "sty-arbejdstilsynet.tidligere_navne[Direktoratet for Arbejdstilsynet]",
+    "dom": "delvist",
+    "grund": "Navnet ses brugt, men intet viser, at det er et tidligere navn for hele Arbejdstilsynet og ikke dets centrale del.",
+    "undersoegt": "ja"
+  }
+]

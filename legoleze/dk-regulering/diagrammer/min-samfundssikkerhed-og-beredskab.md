@@ -154,7 +154,7 @@ flowchart LR
     bek_delegation_cer_samsik -->|henviser_til| lov_cer_loven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_danpilot
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_dansk_dekommissionering
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| raad_cybersikkerhedsraadet
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_danpilot

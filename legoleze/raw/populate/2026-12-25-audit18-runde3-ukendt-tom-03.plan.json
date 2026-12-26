@@ -1,0 +1,504 @@
+[
+ {
+  "id": "a18-2324",
+  "hvor": "org-folkekirkens-kirkemusikskoler.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden viser, hvilke år årsrapporterne dækker; et ord om hyppighed findes ikke, så frekvens er ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1636",
+  "hvor": "raad-politiklageraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Myndighedens side nævner kun medlemmer og linker til forretningsordenen på Retsinformation. Rådets egne retningslinjer eller andre dokumenter ses ikke; referater offentliggøres ikke efter BEK 1011/2025 § 7, stk. 4.",
+  "mangler": "Et offentliggjort dokument fra rådet og dets format.",
+  "grunde": [
+   "Intet belæg vist om rådets dokumenter eller deres format; adgangsværdien er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1637",
+  "hvor": "raad-politiklageraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR, EAN og journalnumre på siderne og i årsrapporten er Politiklagemyndighedens, ikke rådets.",
+  "mangler": "Et nummer for rådet eller et nummersystem for dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist for identifikatorer eller nummersystem for rådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1639",
+  "hvor": "raad-politiklageraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Den årlige beretning udgives af myndigheden, ikke af rådet.",
+  "mangler": "Hvor ofte rådets egne dokumenter offentliggøres eller opdateres.",
+  "belaeg": [
+   {
+    "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+    "citat": "Politiklagemyndigheden udgiver hvert år en årsberetning."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder Politiklagemyndighedens årsberetning, ikke rådets dokumenter; hyppighed og versionshistorik for rådet er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2298",
+  "hvor": "raad-stiftsraadene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun Aalborg Stift nummererer sine møder; Aarhus og Roskilde angiver kun mødedatoen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://www.aalborgstift.dk/om/stiftsraadet/moeder-og-referater",
+    "citat": "04.11: Stiftsrådets 66. ordinære møde 07.09: Stiftsrådets 65. ordinære møde"
+   }
+  ],
+  "grunde": [
+   "Kun Aalborg Stifts mødenumre er vist; intet nummersystem for stiftsrådene som gruppe."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2300",
+  "hvor": "raad-stiftsraadene.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen om stiftsråd siger kun, at beslutninger føres til protokol, ikke at eller hvornår de offentliggøres. Stifterne viser hver for sig egne referater.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9320",
+    "citat": "I overensstemmelse med hidtidig praksis føres stiftsrådets beslutninger til protokol"
+   }
+  ],
+  "grunde": [
+   "Vejledningen nævner protokolførelse, ikke offentliggørelse, hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1671",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Cirkulæret kræver referat af møderne, men siger intet om offentliggørelse; ministeriets side har ingen dokumenter fra rådet.",
+  "mangler": "Et offentliggjort dokument fra rådet og dets format.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9848",
+    "citat": "Referat af møderne godkendes på næstfølgende møde."
+   }
+  ],
+  "grunde": [
+   "Cirkulæret kræver referat, men viser hverken offentliggørelse eller format."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1672",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Cirkulærets journalnummer er Direktoratet for Kriminalforsorgens, ikke rådets.",
+  "mangler": "Et nummer for rådet eller et nummersystem for dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for rådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1674",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Mødehyppigheden står i cirkulæret, men intet siger, at referater eller udtalelser offentliggøres.",
+  "mangler": "Hvor ofte rådets dokumenter offentliggøres eller opdateres.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9848",
+    "citat": "Rådet mødes ordinært 2 gange årligt henholdsvis forår og efterår."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9848",
+    "citat": "Referat af møderne godkendes på næstfølgende møde."
+   }
+  ],
+  "grunde": [
+   "Kun mødehyppighed og godkendelse af referat er vist; ikke offentliggørelse eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1866",
+  "hvor": "sty-bygningsstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fundet er kun en enkelt særopgave: nedrivning af minkfarme (BEK 1226/2025 §§ 27 og 29). BEK 1179/2013 § 5 om formidling af OPP-erfaringer er ophævet fra 1. januar 2026 ved BEK 1434/2025. Ingen regel om styrelsens hovedopgave.",
+  "mangler": "Bestemmelsen, der opretter styrelsen eller giver den opgaven som statens ejendomsvirksomhed og bygherre.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1226",
+    "citat": "§ 29. Bygningsstyrelsen kan træffe afgørelse om, at staten med hensyn til et eller flere aktiver giver afkald på rettigheder efter § 8 a, stk. 2, i lov om aflivning af og midlertidigt forbud mod hold af mink."
+   },
+   {
+    "url": "https://bygst.dk/nedrivning/nedrivningsprocessen/lovgrundlag/",
+    "citat": "Herunder fremgår de bekendtgørelser og love, der definerer Bygningsstyrelsens opgave i forhold til at nedrive og bortskaffe minkerhvervets produktionsanlæg."
+   }
+  ],
+  "grunde": [
+   "Kun en særopgave om mink og en overskrift om lovgrundlag for nedrivning; ingen hjemmel for styrelsen som sådan."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1432",
+  "hvor": "sty-forsvarsministeriets-materiel-og-indkoebsstyrelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens sider og resultatplanen for 2026 nævner ingen retsregel. Kørekortbekendtgørelsens bilag 1 giver den kun en enkelt biopgave.",
+  "mangler": "Bestemmelsen, der opretter styrelsen eller giver den opgaven med materiel og indkøb.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/731",
+    "citat": "Motorkøretøj, der tilhører forsvaret, godkendes af Forsvarets Materiel- og Indkøbsstyrelse (FMI)."
+   }
+  ],
+  "grunde": [
+   "Kun en biopgave med godkendelse af forsvarets køretøjer; ingen bestemmelse, der opretter styrelsen eller giver materiel- og indkøbsopgaven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1518",
+  "hvor": "kilde-faelles-erhvervsfremstoed-retningslinjer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Begge udgaver er gennemgået: intet versions-, journal- eller sagsnummer. CVR-numre i teksten gælder ansøgerne.",
+  "mangler": "Et nummer, versionsnummer eller journalnummer på retningslinjerne.",
+  "grunde": [
+   "Intet belæg vist for noget nummer på retningslinjerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1489",
+  "hvor": "raad-eksternt-fagligt-panel.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken referat eller forretningsorden har nummer; numrene i referatet er dagsordenspunkter.",
+  "mangler": "Et nummer for panelet eller et nummersystem for dets referater.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for panelet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1504",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder kun forretningsordenen; udvalgets vurderinger og referater ses ikke offentliggjort.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1505",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen og udvalgets side viser intet nummer eller journalnummer.",
+  "mangler": "Et nummer for udvalget eller et nummersystem for dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for udvalget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1507",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalget mødes mindst tre gange om året, men intet siger, at referaterne offentliggøres.",
+  "mangler": "Hvor ofte udvalgets dokumenter offentliggøres eller opdateres.",
+  "belaeg": [
+   {
+    "url": "https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf",
+    "citat": "at least three times a year and otherwise as frequently as estimated by the MFA to be required"
+   },
+   {
+    "url": "https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf",
+    "citat": "The minutes of Committee meetings are drawn up by DFC and LÆRING."
+   }
+  ],
+  "grunde": [
+   "Mødehyppighed og udarbejdelse af referater er vist, ikke offentliggørelse, opdateringshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1681",
+  "hvor": "raad-groenlands-retsvaesen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR og EAN på siden er Justitsministeriets; publikationen har kun titel og dato.",
+  "mangler": "Et nummer for rådet eller et nummersystem for dets publikationer.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for rådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1683",
+  "hvor": "raad-groenlands-retsvaesen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser kun udgivelsesdatoen for en enkelt rapport.",
+  "mangler": "Hvor ofte rådets side eller publikationer opdateres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-groenlands-retsvaesen/",
+    "citat": "Publikationer Kriminalitet og lovovertrædere i Grønland (18-12-20)"
+   }
+  ],
+  "grunde": [
+   "Kun én dateret rapport er vist; hverken opdateringshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1686",
+  "hvor": "raad-groenlandske-kriminalpraeventive-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken ministeriets side, Det Kriminalpræventive Råds side eller årsberetningen for 2025 viser et nummer for rådet.",
+  "mangler": "Et nummer for rådet eller et nummersystem for dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for rådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1494",
+  "hvor": "raad-partnerskab-for-global-udvikling.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen har intet journalnummer, og CVR-nummeret på siden er Udenrigsministeriets.",
+  "mangler": "Et nummer for partnerskabet eller et nummersystem for dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist for nummer eller nummersystem for partnerskabet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1496",
+  "hvor": "raad-partnerskab-for-global-udvikling.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Hyppigheden er mødernes; en frist for referaterne står ikke. Den engelske side for referater viser endnu ingen.",
+  "tredje_citat": "Referater af møder i Partnerskab for Global Udvikling offentliggøres.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1455",
+  "hvor": "sty-eksportraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kontaktsiden og siden med EAN-numre viser kun Udenrigsministeriets numre.",
+  "mangler": "Et CVR- eller EAN-nummer, som en side angiver som Eksportrådets eget.",
+  "grunde": [
+   "Intet belæg vist for et CVR-, EAN- eller andet nummer for Eksportrådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1512",
+  "hvor": "kilde-imr-afgoerelsesdatabasen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven giver en informationsopgave, men hverken loven, vedtægterne eller databasens side knytter databasen til den.",
+  "mangler": "Bestemmelse eller tekst, der knytter databasen til en opgave i loven om instituttet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/553",
+    "citat": "6) forestå information om menneskerettigheder"
+   }
+  ],
+  "grunde": [
+   "Loven giver en informationsopgave, men intet knytter afgørelsesdatabasen til den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1513",
+  "hvor": "kilde-imr-afgoerelsesdatabasen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke siderne om instituttet, design, logoer, presse, åbenhed og udgivelser har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug eller ophavsret til databasens indhold.",
+  "grunde": [
+   "Intet belæg vist om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1515",
+  "hvor": "kilde-imr-hoeringssvar.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Loven nævner ikke ordet høringssvar; koblingen til overvågning og rådgivning står på instituttets egen side, som ikke nævner paragraffen.",
+  "grunde": [
+   "Koblingen mellem reglen og kilden mangler: § 2 nævner ikke høringssvar, og instituttets side nævner hverken loven eller paragraffen. Det er instituttets eget opgavegrundlag; at høringssvarene afgives efter nr. 1 og 3, er læserens slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1517",
+  "hvor": "kilde-imr-hoeringssvar.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "15 nyere høringssvar er gennemgået; ingen nævner ophavsret, kildeangivelse eller genbrug. Instituttets øvrige sider har heller ingen vilkår.",
+  "mangler": "Vilkår for genbrug eller ophavsret til høringssvarene.",
+  "grunde": [
+   "Intet belæg vist om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ }
+]

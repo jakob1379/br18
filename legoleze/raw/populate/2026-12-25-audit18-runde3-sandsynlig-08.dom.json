@@ -1,0 +1,105 @@
+[
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|lov-fiskeriloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-aes-love-og-praksis.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-det-etiske-raad|hjemmel_for|raad-det-etiske-raad",
+  "dom": "delvist",
+  "grund": "Citatet viser kun lovens titel og sekretariatsbistand; ingen tekst viser, at loven nedsætter rådet eller giver det opgaver.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788",
+  "dom": "delvist",
+  "grund": "Fodnoten nævner kun direktiv 2009/73/EF; intet viser, at lov om Forsyningstilsynet gennemfører direktiv 2024/1788.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-mfkn-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for, at afgørelserne er uden ophavsret eller anonymiserede.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-praksisportalen.url",
+  "dom": "baerer",
+  "grund": "Minksekretariatets citat angiver praksisportalen.trafikstyrelsen.dk som Trafikstyrelsens praksisportal, hvor kommissionens afgørelser offentliggøres.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-star-arvid.adgang",
+  "dom": "delvist",
+  "grund": "Citatet beskriver kun ARVID; intet viser, at afgørelserne er tilgængelige som HTML, eller at databasen kræver JavaScript.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-star-love-og-regler.adgang",
+  "dom": "baerer",
+  "grund": "Citatet fra star.dk/om-styrelsen/love-og-regler viser, at websiden kun henviser til teksterne på Retsinformation.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-statstidende.identifikatorer",
+  "dom": "delvist",
+  "grund": "Nummerformen vises kun på et privat websted (ownr.dk); ingen officiel side viser den.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-tris.licens",
+  "dom": "baerer",
+  "grund": "Citatet fra Kommissionens legal notice nævner genbrugsafgørelsen af 12. december 2011; forbeholdet om TRIS står i selve påstanden.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2024-1275",
+  "dom": "delvist",
+  "grund": "Fodnoten nævner kun direktiv 2010/31/EU; intet viser, at byggelovens bemyndigelser gennemfører dele af direktiv 2024/1275.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "dom": "delvist",
+  "grund": "§ 7 a er en generel bemyndigelse om EU-forordninger; forordning 1272/2008 og sanktioner til den vises ikke.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-adoptionssamraadet.url",
+  "dom": "delvist",
+  "grund": "Siden er Familieretshusets om adoptantgodkendelse; intet viser, at den er Adoptionssamrådets egen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-ophaevelse-2021",
+  "dom": "delvist",
+  "grund": "Bekendtgørelsen har ingen indledning; ingen tekst nævner beredskabsloven som hjemmel.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-den-danske-klimaskovfond|hjemmel_for|bek-delegation-miljoestyrelsen",
+  "dom": "delvist",
+  "grund": "§ 37 delegerer opgaver efter loven, men ingen indledning eller tekst viser loven som bekendtgørelsens hjemmel.",
+  "undersoegt": "ja"
+ }
+]

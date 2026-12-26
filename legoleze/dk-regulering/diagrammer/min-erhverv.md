@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 343 · kanter: 616
+Noder: 342 · kanter: 609
 
 ```mermaid
 flowchart LR
@@ -153,7 +153,6 @@ flowchart LR
     naevn_boligkommissioner["Boligkommissioner (kommunale)"]:::klage
     dom_boligretten["Boligretten (ved byretterne)"]:::klage
     naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
-    naevn_byggeklageenheden["Byggeklageenheden"]:::klage
     naevn_faglige_udvalg_erhvervsuddannelser["De faglige udvalg for erhvervsuddannelserne"]:::klage
     naevn_bygningssagkyndige["Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::klage
     naevn_disciplinaernaevnet_ejendomsmaeglere["Disciplinærnævnet for Ejendomsmæglere"]:::klage
@@ -529,14 +528,11 @@ flowchart LR
     min_erhverv -->|udsteder| plan_detailhandel_hovedstadsomraadet
     min_erhverv -->|udsteder| plan_fingerplan_2019
     min_erhverv -->|udsteder| vejl_fingerplan_2019
-    naevn_byggeklageenheden -->|udsteder| kilde_naevneneshus_afgoerelser
     naevn_energiklagenaevnet -->|udsteder| kilde_ekn_afgoerelser
-    naevn_energiklagenaevnet -->|udsteder| kilde_naevneneshus_afgoerelser
     naevn_erhvervsankenaevnet -->|udsteder| kilde_ean_afgoerelser
     naevn_miljoe_og_foedevareklagenaevnet -->|udsteder| kilde_mfkn_afgoerelser
     naevn_planklagenaevnet -->|udsteder| kilde_pkn_afgoerelser
     sty_arbejdstilsynet -->|udsteder| bek_elevatorer
-    sty_erhvervsstyrelsen -->|udsteder| bek_trykbaerende_udstyr
     sty_erhvervsstyrelsen -->|udsteder| kilde_autorisationsregister
     sty_erhvervsstyrelsen -->|udsteder| kilde_sik_dk
     sty_erhvervsstyrelsen -->|udsteder| kilde_virk_nye_regler
@@ -549,7 +545,6 @@ flowchart LR
     sty_naevnenes_hus -->|udsteder| kilde_naevneneshus_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_pkn_afgoerelser
     sty_sikkerhedsstyrelsen -->|udsteder| bek_autorisation
-    sty_sikkerhedsstyrelsen -.->|udsteder| bek_elinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasmateriel
     sty_sikkerhedsstyrelsen -->|udsteder| bek_maskiner
@@ -661,7 +656,6 @@ flowchart LR
     ombud_forbrugerombudsmanden -->|udsteder| kilde_forbrugerombudsmanden_retningslinjer
     lov_forbrugerklageloven -->|hjemmel_for| naevn_forbrugerklagenaevnet
     bek_forbrugerklager_naevnenes_hus -->|hjemmel_for| naevn_forbrugerklagenaevnet
-    naevn_forbrugerklagenaevnet -->|udsteder| kilde_fkn_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_fkn_afgoerelser
     lov_forbrugerklageloven -->|hjemmel_for| bek_forbrugerklager_naevnenes_hus
     lov_forbrugerklageloven -->|hjemmel_for| org_godkendte_private_ankenaevn
@@ -719,7 +713,6 @@ flowchart LR
     lov_forbrugerklageloven -->|hjemmel_for| bek_gebyrer_godkendte_private_ankenaevn
     lov_forbrugerklageloven -->|hjemmel_for| bek_godkendelse_private_tvistloesningsorganer
     lov_revisorloven -->|implementerer_EU| eu_dir_2005_36
-    lov_ejendomsformidling -.->|hjemmel_for| bek_bygningssagkyndige_naevn
     lov_selskabsloven -->|implementerer_EU| eu_dir_2015_849
     lov_beskikkede_bygningssagkyndige -->|implementerer_EU| eu_dir_2005_36
     min_erhverv -->|ressortansvar| naevn_teleklagenaevnet
@@ -811,8 +804,6 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| lov_fyrvaerkeriloven
     naevn_ankenaevn_oplaeringsvirksomheder -->|udsteder| kilde_ankenaevn_oplaeringsvirksomheder_aarsberetninger
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    lov_huseftersyn_autorisation -.->|hjemmel_for| bek_bygningssagkyndige_naevn
-    lov_huseftersyn_autorisation -.->|hjemmel_for| bek_tilstandsrapporter
     lov_erhvervsfremmeloven -->|hjemmel_for| bek_udpegning_akkrediteringsorgan
     bek_fagligt_ansvarlige_el_vvs_gas -->|implementerer_EU| eu_dir_2020_2184
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|implementerer_EU| eu_dir_1989_391
@@ -959,6 +950,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|udsteder| bek_atex_produkter
     bek_maskiner -->|implementerer_EU| eu_dec_2012_32
     min_erhverv -->|ressortansvar| bek_trykbaerende_udstyr
+    sty_arbejdstilsynet -->|udsteder| bek_trykbaerende_udstyr
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

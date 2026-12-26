@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 204 · kanter: 320
+Noder: 203 · kanter: 313
 
 ```mermaid
 flowchart LR
@@ -108,7 +108,6 @@ flowchart LR
     naevn_kursusudvalget_advokatuddannelsen["Justitsministeriets Kursusudvalg for advokatuddannelsen"]:::klage
     dom_kredsretterne_i_groenland["Kredsretterne i Grønland"]:::klage
     dom_landsretterne["Landsretterne (Østre og Vestre Landsret)"]:::klage
-    naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     naevn_pressenaevnet["Pressenævnet"]:::klage
     naevn_procesbevillingsnaevnet["Procesbevillingsnævnet"]:::klage
@@ -260,9 +259,6 @@ flowchart LR
     min_justits -->|ressortansvar| sty_civilstyrelsen
     min_justits -->|ressortansvar| sty_domstolsstyrelsen
     min_justits -->|ressortansvar| sty_rigsadvokaten
-    dom_byretterne -.->|udsteder| kilde_domsdatabasen
-    dom_hoejesteret -.->|udsteder| kilde_domsdatabasen
-    dom_landsretterne -.->|udsteder| kilde_domsdatabasen
     min_justits -->|udsteder| cirk_retsinformation_afgoerelser
     min_justits -->|udsteder| vejl_administrative_forskrifter
     min_justits -->|udsteder| vejl_forvaltningsloven
@@ -330,7 +326,6 @@ flowchart LR
     sty_rigsadvokaten -->|udsteder| kilde_rigsadvokatmeddelelsen
     sty_rigsadvokaten -.->|udsteder| kilde_vidensbasen
     sty_politiklagemyndigheden -->|udsteder| kilde_politiklagemyndigheden_udgivelser
-    naevn_ligebehandlingsnaevnet -->|udsteder| kilde_retsinformation
     lov_forvaltningsloven -->|hjemmel_for| bek_energimaerkning
     lov_forvaltningsloven -->|hjemmel_for| bek_lag
     lov_politiloven -->|hjemmel_for| bek_risiko
@@ -425,7 +420,6 @@ flowchart LR
     naevn_procesbevillingsnaevnet -->|klageinstans| sty_civilstyrelsen
     min_justits -->|ressortansvar| raad_dommerudnaevnelsesraadet
     min_justits -->|ressortansvar| naevn_procesbevillingsnaevnet
-    dom_soe_og_handelsretten -->|udsteder| kilde_domsdatabasen
     lov_militaer_retsplejelov -->|henviser_til| lov_retsplejeloven
     min_justits -->|ressortansvar| tilsyn_efterretningstjenesterne
     lov_fe_loven -->|hjemmel_for| tilsyn_efterretningstjenesterne
@@ -508,7 +502,6 @@ flowchart LR
     tilsyn_datatilsynet -->|udsteder| bek_videregivelse_personoplysninger_forskning
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
     min_justits -->|ressortansvar| bek_personoplysninger_politisamarbejde_eu_schengen
-    lov_databeskyttelsesloven -.->|hjemmel_for| bek_personoplysninger_politisamarbejde_eu_schengen
     min_justits -->|ressortansvar| bek_pengeinstitutters_kreditoplysninger
     lov_databeskyttelsesloven -.->|hjemmel_for| bek_pengeinstitutters_kreditoplysninger
     min_justits -->|ressortansvar| vejl_personoplysninger_rocker_bandeindsats
@@ -517,10 +510,9 @@ flowchart LR
     bek_retslaegeraadets_forretningsorden -->|hjemmel_for| raad_retslaegeraadet
     lov_retsplejeloven -.->|hjemmel_for| bek_dommerudnaevnelsesraadets_forretningsorden
     bek_dommerudnaevnelsesraadets_forretningsorden -->|hjemmel_for| raad_dommerudnaevnelsesraadet
-    sty_danmarks_faengsler -.->|klageinstans| sty_politikredsene
+    sty_danmarks_faengsler -->|klageinstans| sty_politikredsene
     sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
     naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
-    lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_retshaandhaevelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
     vejl_administrative_forskrifter -->|henviser_til| cirk_retsinformation_pligtaflevering

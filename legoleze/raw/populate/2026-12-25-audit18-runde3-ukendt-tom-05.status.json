@@ -1,0 +1,372 @@
+[
+ {
+  "id": "a18-2227",
+  "hvor": "kilde-dfi-stoettetildelinger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken oversigten, presserummet, 'Om Filminstituttet', DFI-Bogen eller Filmdatabasens side har vilkår for genbrug. Siden 'Om websitet' findes ikke længere.",
+  "mangler": "Vilkår for genbrug af støttetildelingerne.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/presserum",
+   "https://www.dfi.dk/omdfi",
+   "https://www.dfi.dk/omdfi/filmaftaler-og-okonomi",
+   "https://www.dfi.dk/branche/dfi-bogen",
+   "https://www.dfi.dk/viden-om-film/filmdatabasen",
+   "https://www.dfi.dk/node/42137"
+  ]
+ },
+ {
+  "id": "a18-1253",
+  "hvor": "kilde-dkpto-tidender.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Privatlivspolitikken siger kun, at data gives videre til private databaseudbydere, ikke på hvilke vilkår. 14 tidender fra 1999-2012 er åbnet; ingen har en tekst om eftertryk eller ophavsret.",
+  "mangler": "Vilkår for genbrug af tidenderne.",
+  "soegt": [
+   "https://www.dkpto.dk/lovstof/tidender",
+   "https://tidender.dkpto.dk/",
+   "http://tidender.dkpto.dk/tidende-arkiv/",
+   "http://tidender.dkpto.dk/tidende-arkiv/filer/ptid0810_030308.pdf",
+   "http://tidender.dkpto.dk/tidende-arkiv/filer/bmtid1210_250512.pdf",
+   "https://www.dkpto.dk/om-os/privatlivspolitik",
+   "https://www.dkpto.dk/om-os/privatlivspolitik/cookie-politik",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/privatlivspolitik",
+    "citat": "Brugere af vores elektroniske database(r), der indeholder de sager og rettigheder vi skal holde tilgængeligt for offentligheden, herunder private leverandører af databaser over IP-rettigheder."
+   }
+  ]
+ },
+ {
+  "id": "a18-1990",
+  "hvor": "kilde-dpa-dokumenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelserne om producentansvar pålægger kun DPA at offentliggøre register, gebyrsatser og tildelinger, ikke vejledninger, procedurer og årsrapporter. Vedtægter og samarbejdsaftale er scannede og kan ikke læses.",
+  "mangler": "En regel om, at vejledninger, procedurer eller årsrapporter skal udgives eller ligge i dokumentsamlingen.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/vedtaegter-og-samarbejdsaftaler/",
+   "https://producentansvar.dk/wp-content/uploads/2026/06/dpa-aarsrapport-2025.pdf",
+   "https://producentansvar.dk/wp-content/uploads/2025/05/dpa-aarsrapport2024-wcag.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/851",
+   "https://www.retsinformation.dk/eli/lta/2025/942"
+  ],
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/wp-content/uploads/2026/06/dpa-aarsrapport-2025.pdf",
+    "citat": "Miljøministeriet har delegeret en række opgaver til DPA, herunder generel vejledning om producentansvarets regler"
+   }
+  ]
+ },
+ {
+  "id": "a18-1991",
+  "hvor": "kilde-dpa-dokumenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Otte af samlingens dokumenter er åbnet; de har titel, måned og år, men hverken dokumentnummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/wp-content/uploads/2026/10/registreringskategorier.pdf",
+   "https://producentansvar.dk/wp-content/uploads/2022/04/procedure-for-tildelingsordning-beregningsmetode-og-tildelingskriterier.pdf",
+   "https://producentansvar.dk/wp-content/uploads/2018/08/ansvarsoverdragelse-weee.pdf",
+   "https://producentansvar.dk/wp-content/uploads/2025/05/dpa-aarsrapport2024-wcag.pdf"
+  ]
+ },
+ {
+  "id": "a18-1992",
+  "hvor": "kilde-dpa-dokumenter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken otte dokumenter i samlingen, kontaktsiden, statistiksiden eller politikkerne har vilkår for genbrug eller en ophavsretstekst.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/kontakt/",
+   "https://producentansvar.dk/statistik/",
+   "https://producentansvar.dk/privatlivspolitik/",
+   "https://producentansvar.dk/wp-content/uploads/2025/05/dpa-aarsrapport2024-wcag.pdf"
+  ]
+ },
+ {
+  "id": "a18-1993",
+  "hvor": "kilde-dpa-dokumenter.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Årsrapportens takt står på dokumentsiden, opdateringsmåneden på dokumenternes forside. For de øvrige dokumenter er ingen takt fundet."
+ },
+ {
+  "id": "a18-1400",
+  "hvor": "kilde-fe-produkter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "FE's sider om særlige vilkår, arbejdsform og ofte stillede spørgsmål nævner FE-loven og den årlige risikovurdering, men ingen regel om, at FE skal udgive den.",
+  "mangler": "En regel om, at FE skal udgive vurderingerne eller beretningen.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/om-os/sarlige-vilkar/",
+   "https://www.fe-ddis.dk/da/om-os/sadan-arbejder-fe/",
+   "https://www.fe-ddis.dk/da/kontakt/ofte-stillede-sporgsmal/",
+   "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-fe-intelligenceoutlook-25-.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.fe-ddis.dk/da/om-os/sarlige-vilkar/",
+    "citat": "FE er reguleret af lov om Forsvarets Efterretningstjeneste, der bl.a. fastsætter rammerne for tjenestens tilvejebringelse"
+   }
+  ]
+ },
+ {
+  "id": "a18-1402",
+  "hvor": "kilde-fe-produkter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "De to risikovurderinger, der kan læses som PDF (2025 på engelsk, 2026 på grønlandsk), og siderne om beretning og Indblik har hverken nummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for FE's vurderinger og beretninger.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-fe-intelligenceoutlook-25-.pdf",
+   "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2026/-fe-trusselsbilledet-26_grl-.pdf",
+   "https://www.fe-ddis.dk/da/produkter/beretning/beretningsarkiv/beretning-2023-2024/",
+   "https://www.fe-ddis.dk/da/produkter/indblik/indbliksarkiv/indblik-2026/"
+  ]
+ },
+ {
+  "id": "a18-1403",
+  "hvor": "kilde-fe-produkter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken kontaktsiden, pressefotosiden, de ofte stillede spørgsmål eller publikationen for 2025 har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af FE's publikationer.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/kontakt/",
+   "https://www.fe-ddis.dk/da/kontakt/ofte-stillede-sporgsmal/",
+   "https://www.fe-ddis.dk/da/servicemappe/pressefoto/",
+   "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-fe-intelligenceoutlook-25-.pdf"
+  ]
+ },
+ {
+  "id": "a18-2666",
+  "hvor": "kilde-mst-delegationsbreve.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten nævner tre af bekendtgørelsens mange hjemler og to af brevenes; en samlet regel om offentliggørelse af brevene er ikke fundet."
+ },
+ {
+  "id": "a18-2667",
+  "hvor": "kilde-mst-delegationsbreve.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. 16 breve er åbnet, et er uden læsbar tekst; 12 af de øvrige 15 bærer journalnummer, tre gør ikke."
+ },
+ {
+  "id": "a18-2668",
+  "hvor": "kilde-mst-delegationsbreve.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken brevene, publikationssiden, 'Om Miljøstyrelsen', siden om aktindsigt eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://mst.dk/publikationer",
+   "https://mst.dk/om-miljoestyrelsen",
+   "https://mst.dk/om-miljoestyrelsen/lovstof/behandling-af-aktindsigt",
+   "https://mst.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-1861",
+  "hvor": "kilde-praksisportalen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Erstatnings- og taksationsbekendtgørelsen, nedlukningsbekendtgørelsen og minkloven har ingen regel om offentliggørelse af afgørelserne. Minksekretariatet og Trafikstyrelsen omtaler portalen uden at nævne en regel.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres på Praksisportalen.",
+  "soegt": [
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+   "https://www.minksekretariatet.dk/2-instans/lovgrundlag",
+   "https://www.retsinformation.dk/eli/lta/2024/1514",
+   "https://www.retsinformation.dk/eli/lta/2021/2463",
+   "https://www.retsinformation.dk/eli/lta/2022/10"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Overerstatnings- og taksationskommissionens afgørelser offentliggøres løbende på Trafikstyrelsens praksisportal: praksisportalen.trafikstyrelsen.dk"
+   }
+  ]
+ },
+ {
+  "id": "a18-1863",
+  "hvor": "kilde-praksisportalen.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er tom uden JavaScript. Trafikstyrelsens, Taksationssekretariatets og Minksekretariatets sider siger, at afgørelserne er frit tilgængelige, men ikke i hvilket format.",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://www.taksationssekretariatet.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.taksationssekretariatet.dk/",
+    "citat": "har du fri adgang til dem på ”Praksisportalen”"
+   }
+  ]
+ },
+ {
+  "id": "a18-1864",
+  "hvor": "kilde-praksisportalen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Numrene står på Minksekretariatets side om kommissionens afgørelser, ikke læst på selve portalen, som kræver JavaScript. Kendelser om ekspropriation er ikke dækket."
+ },
+ {
+  "id": "a18-1865",
+  "hvor": "kilde-praksisportalen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken Minksekretariatets side om portalen, Taksationssekretariatets forside eller Trafikstyrelsens nyhed har vilkår for genbrug; portalen selv er tom uden JavaScript.",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://www.taksationssekretariatet.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ]
+ },
+ {
+  "id": "a18-2069",
+  "hvor": "kilde-skovraadet-udtalelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Numrene gælder referaterne; de udtalelser, der kan læses, har ingen. J.nr. 2022-1346 står på to referater, så nummeret er sagens."
+ },
+ {
+  "id": "a18-2070",
+  "hvor": "kilde-skovraadet-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken kontaktsiden, dokumenterne eller sekretariatets styrelse (sgav.dk) har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af udtalelser og referater.",
+  "soegt": [
+   "https://skovraadet.dk/udtalelser-fra-skovraadet",
+   "https://skovraadet.dk/kontakt-os",
+   "https://skovraadet.dk/media/tj3dmjiu/bemaerkninger-til-skovplan-20062022.pdf",
+   "https://www.sgav.dk/om-styrelsen/presse",
+   "https://www.sgav.dk/persondatabeskyttelse"
+  ]
+ },
+ {
+  "id": "a18-2343",
+  "hvor": "kilde-star-arvid.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "STAR's årsstatistik nævner offentliggørelsen som en opgave uden at nævne en regel. Loven om arbejdsløshedsforsikring og de øvrige gennemsøgte gældende forskrifter nævner ikke ARVID.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/808",
+   "https://www.star.dk/om-styrelsen/om-stardk/styrelsens-forskellige-hjemmesider"
+  ],
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+    "citat": "Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID."
+   }
+  ]
+ },
+ {
+  "id": "a18-2345",
+  "hvor": "kilde-star-arvid.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "ARVID kræver JavaScript. Årsstatistikken og STAR's sider om klager nævner ingen sagsnumre.",
+  "mangler": "Et nummersystem for afgørelserne i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen",
+   "https://www.star.dk/om-styrelsen/nyt/abonner"
+  ]
+ },
+ {
+  "id": "a18-2346",
+  "hvor": "kilde-star-arvid.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken informationspligten, privatlivspolitikken, 'Om star.dk' eller oversigten over styrelsens hjemmesider har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://www.star.dk/om-styrelsen/om-stardk",
+   "https://www.star.dk/om-styrelsen/om-stardk/informationspligt",
+   "https://www.star.dk/om-styrelsen/privatlivspolitik",
+   "https://www.star.dk/om-styrelsen/om-stardk/styrelsens-forskellige-hjemmesider"
+  ]
+ },
+ {
+  "id": "a18-2347",
+  "hvor": "kilde-star-arvid.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger, at nye sager omtales i ARVID-Nyt, men ikke hvor ofte eller for hvilken periode; årsstatistikken siger det heller ikke.",
+  "mangler": "Hvor ofte ARVID opdateres, eller hvilken periode databasen dækker.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+   "https://www.star.dk/om-styrelsen/nyt/abonner"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID."
+   }
+  ]
+ },
+ {
+  "id": "a18-2072",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forretningsordenens § 2 giver udvalget en rådgivende opgave, men nævner hverken udtalelser, rapporter eller offentliggørelse. De syv dokumenter på siden nævner heller ikke en regel, de er udarbejdet efter.",
+  "mangler": "En regel om udvalgets udtalelser og rapporter eller deres offentliggørelse.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget",
+   "https://www.retsinformation.dk/eli/lta/2013/556",
+   "https://www.natud.dk/Media/638435063837540398/Dyrevelfaerdsorganerne_i_Danmark_er_velfungerende_ny2.pdf",
+   "https://www.natud.dk/Media/638435066380626762/Forsoegsdyrsfaciliteterne_og_COVID_FINAL_til_hjemmeside.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg"
+   }
+  ]
+ },
+ {
+  "id": "a18-2073",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Alle syv dokumenter på siden er åbnet; ingen har nummer, journalnummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/Media/638435063428093805/Anbefaling_vedr_antistoffer__2_.pdf",
+   "https://www.natud.dk/Media/638435066109912053/Rapport_om_dyrevelfaerdsorganernes_organisering_08-09-2021.pdf",
+   "https://www.natud.dk/Media/638435066314480781/Dyr_med_hoejeste_belastning_2021.pdf"
+  ]
+ },
+ {
+  "id": "a18-2074",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken de syv dokumenter, natud.dk's sider eller Fødevarestyrelsens side om data, design og web har vilkår for genbrug af dokumenterne.",
+  "mangler": "Vilkår for genbrug af udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/cookies",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/logo-og-designguide"
+  ]
+ },
+ {
+  "id": "a18-2075",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om arbejdsopgaver 2024-2027 nævner kun én udtalelse i 2024 og ingen takt; dokumenterne har kun egne datoer.",
+  "mangler": "Hvor ofte udtalelser og rapporter udgives, eller hvilken periode siden dækker.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget/arbejdsopgaver",
+   "https://www.natud.dk/om-udvalget/sekretariatet",
+   "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder"
+  ]
+ }
+]

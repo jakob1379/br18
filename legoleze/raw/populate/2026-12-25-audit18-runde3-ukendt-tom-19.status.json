@@ -1,0 +1,394 @@
+[
+ {
+  "id": "a18-0981",
+  "hvor": "kilde-forbrugerombudsmanden-sager.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun pressefotos har vilkår. Siderne om hjemmesiden, cookies, privatliv, kontakt, publikationer og den engelske side siger intet om sagerne.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://forbrugerombudsmanden.dk/om-os/om-hjemmesiden",
+   "https://forbrugerombudsmanden.dk/om-os/om-hjemmesiden/privatlivspolitik",
+   "https://forbrugerombudsmanden.dk/om-os/om-hjemmesiden/cookies",
+   "https://forbrugerombudsmanden.dk/menu/nyheder-og-presse/pressekontakt",
+   "https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger",
+   "https://forbrugerombudsmanden.dk/consumer-ombudsman"
+  ],
+  "belaeg": [
+   {
+    "url": "https://forbrugerombudsmanden.dk/menu/nyheder-og-presse/pressekontakt",
+    "citat": "Vores pressefotos kan frit benyttes til redaktionelt indhold. Billederne må ikke udnyttes kommercielt."
+   }
+  ]
+ },
+ {
+  "id": "a18-2153",
+  "hvor": "kilde-fordelingssekretariatet-servicenyt.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vedtægten opregner sekretariatets opgaver uden at nævne et nyhedsbrev; forretningsordenen, lovgrundlaget, årsrapporten og friskoleloven gør det heller ikke.",
+  "mangler": "En regel om, at ServiceNyt udgives.",
+  "soegt": [
+   "https://fskr.dk/bestyrelse/vedtaegt",
+   "https://fskr.dk/bestyrelse/forretningsorden",
+   "https://fskr.dk/administration/lovgrundlag",
+   "https://backoffice.fskr.dk/media/p4gj3hch/ekstern_aarsrapport_fskr_2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/700"
+  ],
+  "belaeg": [
+   {
+    "url": "https://fskr.dk/",
+    "citat": "ServiceNyt er Fordelingssekretariatets nyhedsbrev der udkommer 11 gange årligt."
+   }
+  ]
+ },
+ {
+  "id": "a18-0149",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Databasens sider er tomme uden scripts. Tilsynets eget websted (om os, presse, cookies, persondata, informationspligt, årsberetninger) har ingen vilkår. Databasens FAQ skal ses i en browser.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://afg.forsyningstilsynet.dk/",
+   "https://forsyningstilsynet.dk/om-os",
+   "https://forsyningstilsynet.dk/presse",
+   "https://forsyningstilsynet.dk/cookies",
+   "https://forsyningstilsynet.dk/informationspligt",
+   "https://forsyningstilsynet.dk/persondatapolitik"
+  ]
+ },
+ {
+  "id": "a18-0154",
+  "hvor": "kilde-fredningsregister.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Fredningsnævnenes og styrelsens sider siger intet om opdatering. En søgning antyder, at EU's geoportal omtaler løbende tilføjelse til Miljøstyrelsens datasæt; siden kunne ikke hentes, og Danmarks Miljøportal afviste hentningen.",
+  "mangler": "Hvor ofte registeret opdateres, og hvilken periode det dækker.",
+  "soegt": [
+   "https://fredningsnaevn.dk/",
+   "https://fredningsnaevn.dk/fredningssager",
+   "https://fredningsnaevn.dk/annonceringer",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+   "https://inspire-geoportal.ec.europa.eu/srv/api/records/d73884e8-55d5-45d8-8a93-b4569fdc42ed",
+   "https://www.miljoeportal.dk/"
+  ]
+ },
+ {
+  "id": "a18-0160",
+  "hvor": "kilde-huslejenaevn-dk.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Styrelsen, der driver webstedet, har vilkår for sit eget websted sbst.dk. De nævner ikke huslejenaevn.dk, og huslejenaevn.dk er tomt uden scripts.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://huslejenaevn.dk/",
+   "https://www.sbst.dk/om-os/organisation/om-sbstdk",
+   "https://www.sbst.dk/om-os/kontakt",
+   "https://www.sbst.dk/om-os/logo-og-design"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/om-os/organisation/om-sbstdk",
+    "citat": "Tekst, logo og billeder er beskyttet af ophavsret. Teksten kan citeres, hvis der bruges kildeangivelse eventuelt i form af et link."
+   }
+  ]
+ },
+ {
+  "id": "a18-1191",
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden og siderne om styrelsen, presse, persondata og kontakt har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/",
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.civilstyrelsen.dk/om-os/presse",
+   "https://www.civilstyrelsen.dk/om-os/persondatapolitik",
+   "https://www.civilstyrelsen.dk/service-navigation/kontakt"
+  ]
+ },
+ {
+  "id": "a18-0859",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om hjemmesiden på dansk og engelsk, persondata, sekretariatet, kontakt og publikationslisten har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.jernbanenaevnet.dk/om-hjemmesiden",
+   "https://www.jernbanenaevnet.dk/behandling-af-persondata",
+   "https://www.jernbanenaevnet.dk/om-jernbanenaevnet/sekretariatet",
+   "https://www.jernbanenaevnet.dk/kontakt",
+   "https://en.jernbanenaevnet.dk/about-the-website"
+  ]
+ },
+ {
+  "id": "a18-1039",
+  "hvor": "kilde-k-meddelelser-specialundervisning.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets side og Ankestyrelsens sider om presse, kontakt, cookies, persondata og publikationer har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+   "https://www.ast.dk/presse",
+   "https://www.ast.dk/kontakt",
+   "https://www.ast.dk/cookies",
+   "https://www.ast.dk/om-ankestyrelsen/persondatapolitik",
+   "https://www.ast.dk/for-myndigheder/publikationer"
+  ]
+ },
+ {
+  "id": "a18-0960",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets side og Ankestyrelsens sider om presse, kontakt, cookies, persondata og statistik har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.ast.dk/naevn/ligebehandlingsnaevnet",
+   "https://www.ast.dk/presse",
+   "https://www.ast.dk/kontakt",
+   "https://www.ast.dk/cookies",
+   "https://www.ast.dk/om-ankestyrelsen/persondatapolitik",
+   "https://www.ast.dk/tal-og-statistik"
+  ]
+ },
+ {
+  "id": "a18-2653",
+  "hvor": "kilde-mad.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Databasen er et privat, betalt produkt; udgiverens produktside nævner ingen regel, den udgives efter. Der er ikke fundet nye kilder.",
+  "mangler": "En regel, som databasen udgives efter.",
+  "soegt": [
+   "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog/mad-miljoeretlige-afgoerelser-og-domme",
+   "Søgning på andre kilder var ikke mulig"
+  ]
+ },
+ {
+  "id": "a18-1790",
+  "hvor": "kilde-ombudsmanden-tilsynsbesoeg.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om presse, lovgrundlag, tilsyn, kontakt, cookies, den engelske side og beretningen for 2025 har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.ombudsmanden.dk/om-ombudsmanden/presse",
+   "https://www.ombudsmanden.dk/om-ombudsmanden/lovgrundlag",
+   "https://www.ombudsmanden.dk/arbejdsomraader/tilsyn",
+   "https://www.ombudsmanden.dk/om-ombudsmanden/kontakt",
+   "https://www.ombudsmanden.dk/cookies",
+   "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf"
+  ]
+ },
+ {
+  "id": "a18-1789",
+  "hvor": "kilde-rigsrevisionen-beretninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Tre beretninger har kun kontaktoplysninger, ISSN og ISBN eller intet i kolofonen. Årsrapporten for 2024 og siderne om kontakt, privatliv og cookies har heller ingen vilkår.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/639225601758766023/sr1925.pdf",
+   "https://www.rigsrevisionen.dk/Media/639319837311886536/sr0526.pdf",
+   "https://www.rigsrevisionen.dk/Media/7/B/14-03.pdf",
+   "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/638796056510291701/Aarsrapport-2024.pdf",
+   "https://www.rigsrevisionen.dk/kontakt",
+   "https://www.rigsrevisionen.dk/til-folketinget",
+   "http://uk.rigsrevisionen.dk"
+  ]
+ },
+ {
+  "id": "a18-1019",
+  "hvor": "kilde-rn-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er tom uden scripts, og oversigten over portaler har ingen vilkårstekst.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://rn.naevneneshus.dk/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ]
+ },
+ {
+  "id": "a18-0739",
+  "hvor": "kilde-stps-tilsynsrapporter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om styrelsen, kontakt, udgivelser, tilsyn og cookies samt den engelske forside har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://stps.dk/om-os",
+   "https://stps.dk/kontakt-og-aabningstider",
+   "https://stps.dk/udgivelser-fra-styrelsen-for-patientsikkerhed",
+   "https://stps.dk/sundhedsfaglig/tilsyn",
+   "https://stps.dk/cookies",
+   "https://en.stps.dk/"
+  ]
+ },
+ {
+  "id": "a18-2352",
+  "hvor": "kilde-tilsynsindblikket.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Den indlejrede rapport er tom uden scripts. Arbejdstilsynets sider om hjemmesiden, presse, kontakt og tal har kun vilkår for pressefotos.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://publicdata.at.dk/reports/powerbi/Data%20på%20nettet/Tilsynsindblikket?rs:embed=true",
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/",
+   "https://at.dk/arbejdsmiljoe-i-tal/",
+   "https://at.dk/om-os/presse/",
+   "https://at.dk/om-os/presse/pressefotos/",
+   "https://at.dk/om-os/kontakt/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/presse/pressefotos/",
+    "citat": "Alle billeder ligger klar til download i JPG-format, og de kan benyttes frit i redaktionel sammenhæng."
+   }
+  ]
+ },
+ {
+  "id": "a18-0779",
+  "hvor": "kilde-udln-aarsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Syv årsberetninger 2013-2025 og siderne om nævnet og kontakt har ingen tekst om ophavsret eller genbrug. Beretningerne for 2022 og 2023 er billeder uden tekst og er ikke læst.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+   "https://udln.dk/media/kw0lninv/aarsberetning-2024.pdf",
+   "https://udln.dk/media/rfce41ss/aarsberetning2021.pdf",
+   "https://udln.dk/media/qp2pkd4p/aarsberetning2020.pdf",
+   "https://udln.dk/media/1m5nxb4r/udlaendingenaevnets-7-beretning-2019.pdf",
+   "https://udln.dk/media/wv2n2yik/aarsberetning-2015.pdf",
+   "https://udln.dk/media/kzwhp15r/aarsberetning_2013.pdf",
+   "https://udln.dk/om_os/",
+   "https://udln.dk/kontakt/"
+  ]
+ },
+ {
+  "id": "a18-0778",
+  "hvor": "kilde-udln-praksis.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden og siderne om nævnet, kontakt, spørgsmål og svar, notater og personoplysninger har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://udln.dk/da/",
+   "https://udln.dk/om_os/",
+   "https://udln.dk/kontakt/",
+   "https://udln.dk/da/spoergsmaal-og-svar/",
+   "https://udln.dk/da/notater/",
+   "https://udln.dk/klage-til-udlaendingenaevnet/behandling-af-personoplysninger/"
+  ]
+ },
+ {
+  "id": "a18-0192",
+  "hvor": "kilde-virk-nye-regler.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om Virk, Nye regler, privatliv, cookies, kontakt, hjælp og Virk for myndigheder har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://virk.dk/vejledning/virk-om-virk/nye-regler/",
+   "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+   "https://virk.dk/vejledning/virk-om-virk/cookies/",
+   "https://virk.dk/vejledning/virk-om-virk/virk-kontakt/",
+   "https://virk.dk/vejledning/virk-hjaelp/",
+   "https://virk.dk/vejledning/virk-for-myndigheder/"
+  ]
+ },
+ {
+  "id": "a18-0198",
+  "hvor": "kommune-redningsberedskaber.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fælleskommunale beredskaber; der er ikke søgt videre.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/find-dit-brandvasen/"
+  ]
+ },
+ {
+  "id": "a18-0218",
+  "hvor": "min-indenrigs-og-bolig.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets dokumenter fra 2021 viser intet nummer, og im.dk-siden findes ikke mere. valg.im.dk viser kun numre for det nuværende Økonomi- og Indenrigsministeriet. CVR 42107190 er kun set i en søgning.",
+  "mangler": "CVR- eller EAN-nummer for det nedlagte ministerium på en officiel side.",
+  "soegt": [
+   "https://im.dk/arbejdsomraader/almene-boliger-og-parallelsamfundslovgivning-",
+   "https://www.valg.im.dk/",
+   "https://www.resumedatabase.im.dk/",
+   "https://www.resumedatabase.im.dk/Media/637618894241902874/21.5.9.%20Indenrigs-%20og%20Boligministeriets%20afg%C3%B8relse%20af%2016.%20april2021%20fd.pdf",
+   "https://www.valg.im.dk/Media/637653986051741153/FAQ%20om%20kandidatlister%20til%20kommunale%20og%20regionale%20valg.pdf"
+  ]
+ },
+ {
+  "id": "a18-0228",
+  "hvor": "min-skat-og-vaekst.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om ministeriet, aktiv information, presse, cookies, kontakt, tal og metode, it-udvikling og den engelske side har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://svmn.dk/ministeriet/om-ministeriet",
+   "https://svmn.dk/retningslinjer-om-aktiv-information",
+   "https://svmn.dk/aktuelt/presse-nyheder/pressekontakt",
+   "https://svmn.dk/cookies",
+   "https://svmn.dk/kontakt",
+   "https://svmn.dk/tal-og-metode",
+   "https://svmn.dk/english"
+  ]
+ },
+ {
+  "id": "a18-0237",
+  "hvor": "naevn-ankenaevnet-paa-energiomraadet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om nævnet, afgørelser, presse, privatliv, cookies og lovgrundlag samt årsberetningen for 2024 har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://energianke.dk/om-ankenaevnet",
+   "https://energianke.dk/afgoerelser",
+   "https://energianke.dk/menu/presse",
+   "https://energianke.dk/menu/privatlivspolitik",
+   "https://energianke.dk/hvad-siger-loven",
+   "https://energianke.dk/media/acgkrbf1/aarsberetning-2024.pdf"
+  ]
+ },
+ {
+  "id": "a18-0239",
+  "hvor": "naevn-beboerklagenaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af kommunale nævn; der er ikke søgt videre.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn"
+  ]
+ },
+ {
+  "id": "a18-1140",
+  "hvor": "naevn-byfornyelsesnaevnet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnenes portal er tom uden scripts. Siden om nævnene, oversigten over portaler siger intet om opdatering. Bekendtgørelsen om nævnenes forretningsorden (2004) kunne kun læses som metadata, ikke som tekst.",
+  "mangler": "Hvor ofte nævnets sider eller afgørelser opdateres, og hvilken periode de dækker.",
+  "soegt": [
+   "https://byf.naevneneshus.dk/",
+   "https://naevneneshus.dk/naevnsoversigt/byfornyelsesnaevnene/om-naevnet/",
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://www.retsinformation.dk/eli/lta/2004/123"
+  ]
+ },
+ {
+  "id": "a18-0085",
+  "hvor": "eu-echa.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Agenturets eget websted afviser hentning, og søgning på et nummer var ikke mulig. Første læsers sider viste intet nummer; intet nyt er fundet.",
+  "mangler": "Et officielt nummer for agenturet, fx momsnummer.",
+  "soegt": [
+   "https://echa.europa.eu",
+   "Søgning efter agenturets registrerings- eller momsnummer blev afvist"
+  ]
+ },
+ {
+  "id": "a18-0100",
+  "hvor": "fond-danak.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun publiceringssystemets egen varemærketekst i sidefoden. Akkrediteringsbestemmelserne AB 1-3, vejledningen for laboratorier, vedtægterne og den engelske side har ingen vilkår for genbrug.",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www2.danak.dk/akkreditering/AB/AB1.pdf",
+   "https://www2.danak.dk/akkreditering/AB/AB2.pdf",
+   "https://www2.danak.dk/akkreditering/AB/AB3.pdf",
+   "https://www2.danak.dk/akkreditering/Informationsmateriale/trin_for_trin_LAB.pdf",
+   "https://danak.dk/kravdokumenter",
+   "https://danak.dk/mappe-3/vedtaegter",
+   "https://danak.org/about-danak"
+  ]
+ }
+]

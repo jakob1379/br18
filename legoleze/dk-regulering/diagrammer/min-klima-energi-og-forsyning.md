@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 207 · kanter: 459
+Noder: 207 · kanter: 456
 
 ```mermaid
 flowchart LR
@@ -354,7 +354,6 @@ flowchart LR
     lov_gasforsyningsloven -->|implementerer_EU| eu_dir_2024_1788
     lov_inspire_loven -->|implementerer_EU| eu_dir_2007_2
     lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_1991_271
-    lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_2002_49
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2008_98
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2010_75
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2012_18
@@ -401,7 +400,7 @@ flowchart LR
     eu_kommissionen -.->|tilsyn| min_klima_energi_og_forsyning
     naevn_landinspektoernaevnet -->|tilsyn| org_praktiserende_landinspektoerer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_energistyrelsen
-    ombud_folketingets_ombudsmand -.->|tilsyn| tilsyn_forsyningstilsynet
+    ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_forsyningstilsynet
     sty_energistyrelsen -->|tilsyn| org_energimaerkningsfirmaer
     sty_geodatastyrelsen -->|tilsyn| org_praktiserende_landinspektoerer
     tilsyn_forsyningstilsynet -->|tilsyn| eu_reg_2011_1227
@@ -416,7 +415,6 @@ flowchart LR
     min_miljoe -->|udsteder| bek_selektiv_nedrivning
     org_energinet -->|udsteder| kilde_energidataservice
     org_energinet -->|udsteder| tf_energinet_forskrifter
-    sty_energistyrelsen -.->|udsteder| bek_affald
     sty_energistyrelsen -->|udsteder| bek_co2_forskningslagring
     sty_energistyrelsen -->|udsteder| bek_co2_kvoter
     sty_energistyrelsen -->|udsteder| bek_energieffektivisering_offentlige
@@ -431,7 +429,6 @@ flowchart LR
     sty_energistyrelsen -->|udsteder| vejl_ens_energivejledninger
     sty_geodatastyrelsen -->|udsteder| kilde_datafordeleren
     sty_geodatastyrelsen -->|udsteder| vejl_udstykningskontrol
-    sty_klimadatastyrelsen -->|udsteder| kilde_datafordeleren
     tilsyn_forsyningstilsynet -->|udsteder| kilde_forsyningstilsynet_afgoerelser
     tilsyn_forsyningstilsynet -->|udsteder| vejl_forsyningstilsynet_vejledninger
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_campingreglement
@@ -638,7 +635,7 @@ flowchart LR
     bek_restprodukter -->|hjemmel_for| kommune_alle
     bek_affald -->|hjemmel_for| sty_energistyrelsen
     min_klima_energi_og_forsyning -->|ressortansvar| lov_bbr_loven
-    lov_bbr_loven -.->|hjemmel_for| sty_dmi_kort_og_grunddata
+    lov_bbr_loven -->|hjemmel_for| sty_dmi_kort_og_grunddata
     bek_ressortoverfoersel_bbr_2026 -->|henviser_til| lov_bbr_loven
     lov_fjernkoelingsloven -->|hjemmel_for| bek_ens_opgaver
     lov_kontinentalsokkelloven -->|hjemmel_for| bek_fiskeristyrelsens_opgaver_og_befoejelser

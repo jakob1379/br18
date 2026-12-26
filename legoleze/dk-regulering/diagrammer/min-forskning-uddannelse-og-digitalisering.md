@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 66 · kanter: 122
+Noder: 66 · kanter: 123
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,7 @@ flowchart LR
     min_forskning_uddannelse_og_digitalisering -->|delegation| sty_uddannelses_og_forskningsstyrelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_videnskabelig_uredelighed
     lov_videnskabelig_uredelighed -->|hjemmel_for| naevn_videnskabelig_uredelighed
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_videnskabelig_uredelighed
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| naevn_videnskabelig_uredelighed
     min_forskning_uddannelse_og_digitalisering -->|tilsyn| naevn_videnskabelig_uredelighed
     naevn_videnskabelig_uredelighed -->|udsteder| kilde_nvu_afgoerelser
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_akkrediteringsloven
@@ -129,7 +129,7 @@ flowchart LR
     raad_akkrediteringsraadet -->|udsteder| kilde_akkrediteringsraadet_afgoerelser
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_vurdering_af_udenlandske_uddannelseskvalifikationer
     lov_vurdering_af_udenlandske_uddannelseskvalifikationer -->|hjemmel_for| naevn_kvalifikationsnaevnet
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_kvalifikationsnaevnet
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| naevn_kvalifikationsnaevnet
     sty_uddannelses_og_forskningsstyrelsen -->|udsteder| kilde_kvalifikationsnaevnet_beretninger
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_universitetsloven
     lov_universitetsloven -->|hjemmel_for| org_universiteterne
@@ -202,6 +202,7 @@ flowchart LR
     lov_masteloven -->|implementerer_EU| eu_dir_2018_1972
     lov_teleloven -->|implementerer_EU| eu_dir_2018_1972
     lov_radiofrekvenser -->|implementerer_EU| eu_dir_2018_1972
+    sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| raad_akkrediteringsraadet
 ```
 
 [← Overblik](oversigt.md)

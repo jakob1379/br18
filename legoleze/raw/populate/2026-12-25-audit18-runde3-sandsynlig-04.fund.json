@@ -1,0 +1,154 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-04",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-danmarks-faengsler",
+   "type": "klageinstans",
+   "to": "sty-politikredsene",
+   "beskrivelse": "BEK 275/2026 § 15: politiets afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde, kan påklages til Styrelsen for Danmarks Fængsler inden to måneder efter, at afgørelsen er meddelt den dømte.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+     "citat": "§ 15. Følgende afgørelser, der er truffet af politiet, kan påklages til Styrelsen for Danmarks Fængsler: 1) Afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde, jf. § 9, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+     "citat": "Klage til Styrelsen for Danmarks Fængsler skal iværksættes inden to måneder efter, at afgørelsen er meddelt den dømte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1015",
+     "citat": "§ 16. En ansøgning om fritagelse for at udstå forvandlingsstraf for bøde på grund af den pågældendes helbredsforhold indsendes af politidirektøren til Direktoratet for Kriminalforsorgen med en udtalelse, hvis afgørelsen om forvandlingsstraf fastholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 110. Landet inddeles i 12 politikredse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 997. Politidirektøren drager omsorg for straffedommes fuldbyrdelse såvel i henseende til straf som i henseende til dommens øvrige bestemmelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "licens",
+   "tekst": "Principmeddelelserne ligger også på Retsinformation, fx principmeddelelse 39-26 (KEN nr. 10451 af 21/12/2026). Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres og offentliggøres, ændres og sammensættes med andet materiale og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10451",
+     "citat": "Ankestyrelsens principmeddelelse 39-26 om arbejdsskadeloven - arbejdsskade - genoptagelse - anerkendelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10384",
+     "citat": "Ankestyrelsens principmeddelelse 36-26 om arbejdsskade - arbejdets forhold - befordring til og fra kursussted - arbejdsgivers interesse - samkørsel - økonomisk fordel"
+    }
+   ]
+  },
+  {
+   "id": "vejl-indsatsprogrammer",
+   "felt": "licens",
+   "tekst": "Vejledningen ligger på Retsinformation (VEJ nr. 10254 af 18/12/2025). Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres og offentliggøres, ændres og sammensættes med andet materiale og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter 2025 2025-12-18 2025-12-19 2026-06-23 Valid 10254"
+    }
+   ]
+  },
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "hjemmel",
+   "tekst": "Lov om boligforhold § 90 (LOV nr. 342 af 22/03/2022): ministeren kan fra huslejenævnene indhente og videregive oplysninger om de sager, der behandles i nævnene.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "§ 90. Indenrigs- og boligministeren kan fra huslejenævnene indhente og videregive oplysninger om de sager, der bliver behandlet i nævnene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202112L00048",
+     "citat": "Bestemmelsen har til formål at sikre, at der opnås et vist kendskab til huslejenævnenes praksis. Der er på nuværende tidspunkt oprettet databasen www.huslejenævn.dk, som indeholder opgørelser over huslejenævns- samt beboerklagenævnsafgørelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 9. Social- og boligministerens beføjelser i henhold til § 79, stk. 2, og § 90 i lov om boligforhold, udøves af Social- og Boligstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Stk. 3. Social- og Boligstyrelsen varetager administration og drift af systemet huslejenævn.dk."
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "licens",
+   "tekst": "Nævnets offentliggjorte afgørelser ligger på Retsinformation, fx KEN nr. 10460 af 21/12/2026. Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres og offentliggøres, ændres og sammensættes med andet materiale og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10460",
+     "citat": "Arbejdsmiljøklagenævnet fastholdt påbud om straks at sikre, at løft af personer kun foretages med tekniske hjælpemidler, herunder løftetilbehør, der er beregnet til dette formål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/25",
+     "citat": "§ 12. Arbejdsmiljøklagenævnet offentliggør afgørelser, som er af principiel betydning eller af almen interesse."
+    }
+   ]
+  },
+  {
+   "id": "sty-konkurrence-og-forbrugerstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)",
+   "periode": "–2010",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf",
+     "citat": "Forbrugerstyrelsen og Konkurrencestyrelsen fusionerede den 19. august 2010. Den nye styrelse hedder Konkurrence- og Forbrugerstyrelsen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

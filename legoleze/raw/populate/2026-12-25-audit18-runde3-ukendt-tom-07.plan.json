@@ -1,0 +1,434 @@
+[
+ {
+  "id": "a18-1381",
+  "hvor": "sty-auditoeren.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Auditøren kan efter en konkret vurdering offentliggøre afgørelser, men ingen side viser dem. Årsberetningen for 2025 er en PDF, der genfortæller sager; den er korpsets, ikke Auditørkontorets dokument.",
+  "mangler": "Et sted, hvor Auditøren eller Auditørkontoret selv offentliggør afgørelser eller andre dokumenter, og deres format.",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/da/arbejdsomrade-a/den-militare-ankalgemyndighed/",
+    "citat": "Auditøren har dog mulighed for – når straffesagen er endeligt afsluttet – efter principperne om meroffentlighed efter et konkret skøn at offentliggøre hele eller dele af sin afgørelse"
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun, at Auditøren kan offentliggøre afgørelser; intet siger noget om adgangsformen eller at den er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1384",
+  "hvor": "sty-auditoeren.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun datoen for den side, der beskriver kontoret; ingen ord om, hvor ofte siden opdateres, eller om kontorets egne dokumenter. Datoen er sidens egen tekst.",
+  "tredje_citat": "Forsvarsministeriets Auditørkorps' organisering",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1852",
+  "hvor": "sty-kommissarius-jylland.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. To indkaldelser siger, hvornår materialet senest ligger på hjemmesiden. Listen over besigtigelsesprotokoller går fra januar 2022 til december 2026, men ingen tekst nævner den periode; derfor er den udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2067",
+  "hvor": "kilde-vildtforvaltningsraadet-referater.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken referaterne, rådets forretningsorden eller styrelsens side om jagt har ord om genbrug eller ophavsret.",
+  "mangler": "Webstedets egne vilkår for genbrug, ophavsret eller brug af referaterne.",
+  "grunde": [
+   "Intet belæg vist; intet viser noget om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1657",
+  "hvor": "raad-retsplejeraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side og ministeriets oversigt over råd og udvalg har ingen dato, ingen dækket periode og ingen ord om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg vist; intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1362",
+  "hvor": "raad-ruvu.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Numrene hører til udvalgets vurderinger og årsrapporter; udvalget selv har intet nummer på siderne.",
+  "tredje_citat": "Oversigt over 24 indkomne ansøgninger om prækvalifikation – Efterår 2026 (inden indsigelser) A. Nye uddannelser",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2048",
+  "hvor": "raad-skovraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. To eksempler på journalnumre på rådets egne referater. Numrene ser ud til at komme fra den styrelse, der skriver referatet; det siger værdien ikke noget om.",
+  "grunde": [
+   "Siden modsiger, at rådets referater har journalnummer: referaterne fra 23. januar 2026, 14. august og 6. marts 2025 og alle fra 2023-2024 har intet. Værdien gør to referater fra 2026 til en fast praksis."
+  ],
+  "tredje_citat": "Referat fra skovrådsmøde d. 23. januar 2026 Tid og sted: Den 23. januar 2026 fra 10.00 til 14.00, Lerchesgade 35, Odense",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1951",
+  "hvor": "raad-statens-it-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Numrene står bagest i rapporterne. Rådet selv har intet nummer på siderne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2242",
+  "hvor": "raad-stednavneudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om autorisering, anbefalinger, medlemmer og historie samt en folder viser intet nummer. Serien Danmarks Stednavne nævnes uden numre.",
+  "mangler": "Et nummer eller nummersystem for udvalget, dets sager eller dets udgivelser.",
+  "grunde": [
+   "Intet belæg vist; intet om udvalgets numre eller fravær af dem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1661",
+  "hvor": "raad-straffelovraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side og ministeriets oversigt over råd og udvalg har ingen dato, ingen dækket periode og ingen ord om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg vist; intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1665",
+  "hvor": "raad-strafferetsplejeudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets side og ministeriets oversigt over råd og udvalg har ingen dato, ingen dækket periode og ingen ord om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg vist; intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1823",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Redegørelserne for 2017-2021 og 2023 har intet nummer; i journalfeltet står kun bogstaver. Redegørelsen for 2022 kunne ikke læses. Strategien har intet ISBN.",
+  "mangler": "Et nummer eller nummersystem for udvalget, redegørelserne eller strategien.",
+  "grunde": [
+   "Intet belæg vist; intet om numre for udvalget eller dets udgivelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2101",
+  "hvor": "raad-terrorforsikringsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen siger, at afgørelser i klagesager offentliggøres på Finanstilsynets hjemmeside, men siger ikke formatet. Rådets side viser ingen afgørelse og ingen liste.",
+  "mangler": "En offentliggjort afgørelse eller et andet dokument fra rådet, eller en liste over dem, og formatet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+    "citat": "Afgørelser i klagesager, jf. kapitel 8, offentliggøres i anonymiseret form på Finanstilsynets hjemmeside."
+   }
+  ],
+  "grunde": [
+   "Citatet siger, at klageafgørelser offentliggøres på Finanstilsynets hjemmeside, men viser ikke, at adgangsformen er ukendt, eller noget format."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2102",
+  "hvor": "raad-terrorforsikringsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side viser kun Finanstilsynets egne numre, og rådets forretningsorden nævner intet nummer.",
+  "mangler": "Et nummer eller nummersystem for rådet eller dets afgørelser.",
+  "grunde": [
+   "Intet belæg vist; intet om rådets numre eller fravær af dem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1826",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens sider og bekendtgørelsen beskriver udvalgets opgave. Ingen side viser et dokument fra udvalget.",
+  "mangler": "Dokumenter fra udvalget (fx referater, vurderinger) eller en liste over dem, og deres format.",
+  "grunde": [
+   "Intet belæg vist; intet om adgang til udvalgets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1827",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens sider, vejledninger og bekendtgørelsen viser intet nummer for udvalget eller dets dokumenter.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist; intet om numre for udvalget eller dets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1829",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets side viser kun medlemmernes udpegningsperiode, og de øvrige sider siger intet om opdatering af udvalgets oplysninger.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg vist; intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2197",
+  "hvor": "raad-unesco-nationalkommissionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kontaktsiden, nyhedsbrevet og kommissionens statutter viser intet nummer. Strategien for 2025-2028 kunne hentes, men teksten kunne ikke læses.",
+  "mangler": "Et nummer eller nummersystem for kommissionen eller dens udgivelser, fx et ISBN i strategien.",
+  "grunde": [
+   "Intet belæg vist; intet om numre for kommissionen eller dens udgivelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2199",
+  "hvor": "raad-unesco-nationalkommissionen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Årene er valgmulighederne i nyhedsarkivets søgning. Ingen ord om, hvor ofte webstedet opdateres.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1831",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens sider og bekendtgørelsen beskriver udvalgets opgave. Ingen side viser et dokument fra udvalget.",
+  "mangler": "Dokumenter fra udvalget (fx referater, vurderinger) eller en liste over dem, og deres format.",
+  "grunde": [
+   "Intet belæg vist; intet om adgang til udvalgets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1832",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens sider, vejledninger og bekendtgørelsen viser intet nummer for udvalget eller dets dokumenter.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets dokumenter.",
+  "grunde": [
+   "Intet belæg vist; intet om numre for udvalget eller dets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1834",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets side viser kun medlemmernes udpegningsperiode, og de øvrige sider siger intet om opdatering af udvalgets oplysninger.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg vist; intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2044",
+  "hvor": "raad-vildtforvaltningsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. To eksempler på journalnumre på rådets egne referater. Numrene ser ud til at komme fra den styrelse, der skriver referatet; det siger værdien ikke noget om.",
+  "grunde": [
+   "Siden modsiger, at rådets referater har journalnummer: referatet fra mødet den 20. august 2026, mellem de to eksempler, har intet. Værdien siger det om referaterne under ét."
+  ],
+  "tredje_citat": "NOTAT Styrelsen for Grøn Arealomlægning og Vandmiljø Referat for møde i Vildtforvaltningsrådet 20. august 2026 kl. 10-15",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2124",
+  "hvor": "raad-det-nationale-integrationsraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne med referater, kontakt og nyheder samt et notat fra december 2024 viser intet nummer. Rådets pjece kunne ikke læses.",
+  "mangler": "Et CVR-, EAN-, journal- eller dokumentnummer for rådet eller dets udgivelser.",
+  "grunde": [
+   "Intet belæg vist; intet om numre for rådet eller dets udgivelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2179",
+  "hvor": "raad-efteruddannelsesudvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Numrene hører til de beskrivelser, udvalgene udarbejder forslag til, ikke til udvalgene selv. Eksemplerne er fra redegørelserne for 2022-24.",
+  "grunde": [
+   "Noden er en gruppe på 11 udvalg uden fælles websted. FKB-numrene hører til beskrivelser, som ministeren godkender, ikke til udvalgene eller deres forslag. Eksemplerne er fra 2022; at de gælder i dag, er ikke vist."
+  ],
+  "tredje_citat": "Børne- og undervisningsministeren godkender de fælles kompetencebeskrivelser.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2293",
+  "hvor": "raad-epidemikommissionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Dokumenterne er linket fra ministeriets side om kommissionen og ligger på ministeriets filserver. Om indstillingerne har numre, er ikke vist.",
+  "handling": "loeft"
+ }
+]

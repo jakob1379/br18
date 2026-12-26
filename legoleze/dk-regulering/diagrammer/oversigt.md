@@ -429,7 +429,7 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_by_og_landskabsstyrelsen
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
-    min_miljoe -.->|ressortansvar| sty_planstyrelsen
+    min_miljoe -->|ressortansvar| sty_planstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
@@ -494,7 +494,7 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_erhverv -->|ressortansvar| sty_foedevarestyrelsen
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
+    min_natur_og_dyrevelfaerd -->|ressortansvar| raad_det_dyreetiske_raad
     min_natur_og_dyrevelfaerd -->|ressortansvar| tilsyn_dyreforsoegstilsynet
     min_erhverv -->|ressortansvar| sty_soefartsstyrelsen
     min_erhverv -->|ressortansvar| naevn_ankenaevnet_for_soefartsforhold
@@ -562,9 +562,9 @@ flowchart LR
     min_justits -->|ressortansvar| naevn_bibeskaeftigelsesnaevnet
     min_justits -->|ressortansvar| raad_dommerudnaevnelsesraadet
     min_justits -->|ressortansvar| naevn_procesbevillingsnaevnet
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_videnskabelig_uredelighed
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| naevn_videnskabelig_uredelighed
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| raad_akkrediteringsraadet
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_kvalifikationsnaevnet
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| naevn_kvalifikationsnaevnet
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_universiteterne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_erhvervsakademierne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_professionshoejskolerne
@@ -677,7 +677,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_udvalget_for_forsoegsdyr_og_alternativer
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_danpilot
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_dansk_dekommissionering
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| raad_cybersikkerhedsraadet
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     min_skat_og_vaekst -.->|ressortansvar| raad_terrorforsikringsraadet

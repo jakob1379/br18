@@ -1,0 +1,74 @@
+[
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|tilsyn-forsyningstilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/informationspligt",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/145",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse vejl-brs-vejledninger.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-landbrugsstyrelsen.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lbst.dk/Media/638499831703864314/4_Ny_-_Vejledning_om_sanktionssystemet_for_konditionalitet.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,1231 @@
+[
+ {
+  "nr": 1,
+  "set": 1,
+  "hvor": "meta.kanttyper.udsteder",
+  "nu": "instans → retsakt/vejledning/dokumentkilde: udsteder, udgiver eller driver. For en retsakt er det underskriftsstedet, ikke den administrerende myndighed; undtagelsen er Arbejdstilsynet (se nodens note)",
+  "handling": "ret-tekst",
+  "til": "instans → retsakt/vejledning/dokumentkilde: udsteder, udgiver eller driver. For en bekendtgørelse eller et cirkulære er udstederen den myndighed, dokumentet er underskrevet i, vist som myndigheden i dag, hvis den kun har skiftet navn; en administrerende myndighed, et journalnummer, en senere ændringsbekendtgørelse eller myndighedens egen nyhed gør ikke en myndighed til udsteder. For en vejledning er det den afsender, dokumentet selv angiver, og for en dokumentkilde den, der driver eller udgiver den, ikke dem, hvis afgørelser den indeholder. Det er registerets egen regel, ikke en juridisk definition.",
+  "bevar": [],
+  "citater": [],
+  "begrundelse": "Ejerens regel af 25/12/2026. Undtagelsen for Arbejdstilsynet udgår: det underskrevne dokument afgør. Reglen lukker hul 202 og ændrer hul 58 og 49."
+ },
+ {
+  "nr": 2,
+  "set": 1,
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald",
+  "nu": "Energistyrelsen er myndighed efter BEK 810/2026: § 4 klassificering af affald, og styrelsen fører tilsyn med sine egne afgørelser. Bekendtgørelsen er underskrevet i Klima-, Energi- og Forsyningsministeriet, så styrelsen er vist som administrerende myndighed, ikke som udsteder.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant min-klima-energi-og-forsyning|udsteder|bek-affald",
+    "nu": "BEK 810/2026 er udstedt af Klima-, Energi- og Forsyningsministeriet.",
+    "til": "BEK 810/2026 er underskrevet i Klima-, Energi- og Forsyningsministeriet. Energistyrelsen er administrerende myndighed hos Retsinformation (j.nr. 2026-12088) og afgør, om et stof eller en genstand er affald (§ 4)."
+   },
+   {
+    "hvor": "bek-affald.note",
+    "staar_der_allerede": "Omfatter klassificering, affaldsplanlægning, ordninger, regulativer, anmeldelse, sortering af bygge- og anlægsaffald. PCB-screening/kortlægning (bygninger opført/renoveret 1950–1977) og anmeldelse af byggeaffald til kommunen fremgik af tidligere versioner; bestemmelsernes placering i BEK 810/2026 ikke set. Det er ikke efterprøvet, om kapitelnummereringen for kommunal affaldsplanlægning er den samme i BEK 810/2026. Affaldsregulativer og -gebyrer reguleres i 'bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v.' (affaldsaktørbekendtgørelsen, BEK nr. 1743 af 30/12/2024). Afgørelser efter affaldsbekendtgørelsen kan ikke påklages til anden administrativ myndighed (BEK 810/2026 § 72). Når Energistyrelsen træffer afgørelser efter bekendtgørelsen, fører den også tilsyn med, at de overholdes (§ 71, stk. 2)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Samira Nawa Nina Espegård Hassel Klima-, Energi- og Forsyningsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Energistyrelsen, j.nr. 2026-12088 Klima-, Energi- og Forsyningsministeriet Energistyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Energistyrelsen træffer afgørelse, om et stof eller en genstand er affald."
+   }
+  ],
+  "begrundelse": "Styrelsen står kun med journalnummer og som administrerende myndighed. Ministeriets kant findes. Styrelsens tilsyn efter § 71, stk. 2, står allerede i noten til bekendtgørelsen."
+ },
+ {
+  "nr": 3,
+  "set": 1,
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "nu": "BEK 618/2026, som ophævede BEK 602/2026: Arbejdstilsynet er ansvarlig myndighed (administrerende myndighed hos Retsinformation, j.nr. 2025-142269); bekendtgørelsen er underskrevet i ministeriet.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|bek-skiftende-arbejdssteder",
+    "nu": "BEK nr. 618 af 29/06/2026 er underskrevet af ministeren i Beskæftigelses- og Ligestillingsministeriet.",
+    "til": "BEK nr. 618 af 29/06/2026 er underskrevet af ministeren i Beskæftigelses- og Ligestillingsministeriet. Arbejdstilsynet er administrerende myndighed hos Retsinformation (j.nr. 2025-142269). Bekendtgørelsen ophævede BEK 602/2026."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Arbejdstilsynet, j.nr. 2025-142269 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Bekendtgørelse nr. 602 af 29. juni 2026 om skiftende arbejdssteders indretning."
+   }
+  ],
+  "begrundelse": "Underskrevet af ministeren i ministeriet, selv om Arbejdstilsynets egen nyhed siger, at Arbejdstilsynet har udstedt den. Efter reglen er det dokumentet, der afgør det."
+ },
+ {
+  "nr": 4,
+  "set": 1,
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-elinstallationer",
+  "nu": "Historisk: Retsinformation angiver Sikkerhedsstyrelsen som myndighed for elinstallationsbekendtgørelsen (j.nr. 115-01-00003). Bekendtgørelsen er underskrevet i det daværende Erhvervs- og Vækstministerium (Troels Lund Poulsen), så styrelsen er vist som administrerende myndighed, ikke som udsteder. Styrelsens område ligger nu i Erhvervsstyrelsen.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant min-erhverv|udsteder|bek-elinstallationer",
+    "nu": "BEK 1082/2016 er underskrevet i det daværende Erhvervs- og Vækstministerium; Retsinformation fører den i dag under Erhvervsministeriet.",
+    "til": "BEK 1082/2016 er underskrevet i det daværende Erhvervs- og Vækstministerium; Retsinformation fører den i dag under Erhvervsministeriet med Sikkerhedsstyrelsen som administrerende myndighed (j.nr. 115-01-00003). Styrelsens område ligger siden januar 2026 i Erhvervsstyrelsen."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+    "citat": "Troels Lund Poulsen Lone Saaby Erhvervs- og Vækstministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+    "citat": "Sikkerhedsstyrelsen, j.nr. 115-01-00003 Erhvervsministeriet Sikkerhedsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1777",
+    "citat": "Betegnelsen Erhvervs- og Vækstministeriet ændres til Erhvervsministeriet."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del"
+   }
+  ],
+  "begrundelse": "Styrelsen står kun med journalnummer og som administrerende myndighed. Ministeriets kant findes, og ministeriet har kun skiftet navn."
+ },
+ {
+  "nr": 5,
+  "set": 1,
+  "hvor": "kant sty-miljoestyrelsen|udsteder|bek-olietanke",
+  "nu": "Retsinformation angiver Miljøstyrelsen som myndighed for olietankbekendtgørelsen (j.nr. MST-785-00001). Bekendtgørelsen er underskrevet i det daværende Miljø- og Fødevareministerium (Lea Wermelin), så styrelsen er vist som administrerende myndighed, ikke som udsteder.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant min-miljoe|udsteder|bek-olietanke",
+    "staar_der_allerede": "BEK 1257/2019 er underskrevet i det daværende Miljø- og Fødevareministerium; Retsinformation fører den i dag under Miljøministeriet med Miljøstyrelsen som administrerende myndighed."
+   },
+   {
+    "hvor": "bek-olietanke.note",
+    "staar_der_allerede": "Gælder tanke og rørsystemer til oplag/transport af olieprodukter samt pipelines; ikke procestanke og tanke indbygget i maskiner. Etablering skal anmeldes til kommunen, som er tilsynsmyndighed (kommunale vejledninger, fx Mariagerfjord og Randers – sekundære). Ressort: min-miljoe (miljøbeskyttelse); BEK 1257/2019 er underskrevet i det daværende Miljø- og Fødevareministerium, og Miljøstyrelsen er administrerende myndighed (j.nr. MST-785-00001)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "citat": "Lea Wermelin Christian Bruhn Rieper Miljø- og Fødevareministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "citat": "Miljøstyrelsen, j.nr. MST-785-00001 Miljøministeriet Miljøstyrelsen"
+   }
+  ],
+  "begrundelse": "Styrelsen står kun med journalnummer og som administrerende myndighed. Begge dele står allerede i ministeriets kant og i noten."
+ },
+ {
+  "nr": 6,
+  "set": 1,
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-boedeforelaeg-rut",
+  "nu": "Arbejdstilsynet har udstedt BEK nr. 610 af 29/06/2026.",
+  "handling": "flyt-kant",
+  "til": {
+   "type": "udsteder",
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "to": "bek-boedeforelaeg-rut",
+   "beskrivelse": "BEK nr. 610 af 29/06/2026 er underskrevet af ministeren i Beskæftigelses- og Ligestillingsministeriet. Arbejdstilsynet er administrerende myndighed hos Retsinformation (j.nr. 2025-142269) og kan udstede de administrative bødeforelæg (§ 3).",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/610"
+   ],
+   "sikkerhed": "verificeret",
+   "domaener": [
+    "arbejdsmiljoe"
+   ]
+  },
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/610",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/610",
+    "citat": "Arbejdstilsynet, j.nr. 2025-142269 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/610",
+    "citat": "Arbejdstilsynet kan udstede administrative bødeforelæg til udenlandske virksomheder"
+   }
+  ],
+  "begrundelse": "Det underskrevne dokument vinder over Arbejdstilsynets nyhed. Det, kanten sagde om Arbejdstilsynet, står i den nye tekst."
+ },
+ {
+  "nr": 7,
+  "set": 1,
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-trykbaerende-udstyr",
+  "nu": "Erhvervsstyrelsen har udstedt ændringsbekendtgørelse BEK 493 af 28/5 2026 til BEK 190/2015.",
+  "handling": "flyt-kant",
+  "til": {
+   "type": "udsteder",
+   "from": "sty-arbejdstilsynet",
+   "to": "bek-trykbaerende-udstyr",
+   "beskrivelse": "BEK 190/2015 er udstedt af Arbejdstilsynet. BEK nr. 493 af 28/05/2026, udstedt af Erhvervsstyrelsen, har ændret »Arbejdstilsynet« til »Erhvervsstyrelsen« overalt i bekendtgørelsen.",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/190",
+    "https://www.retsinformation.dk/eli/lta/2026/493"
+   ],
+   "sikkerhed": "verificeret",
+   "domaener": [
+    "arbejdsmiljoe"
+   ]
+  },
+  "bevar": [
+   {
+    "hvor": "bek-trykbaerende-udstyr.note",
+    "staar_der_allerede": "Bekendtgørelsen gennemfører direktiv 2014/68/EU og har siden 30/05/2026 hjemmel i lov om produkter og markedsovervågning. Erhvervsstyrelsen er trådt i stedet for Arbejdstilsynet. Anvendelsen af trykbærende udstyr reguleres for sig i bekendtgørelsen om anvendelse af trykbærende udstyr, som hører til Arbejdstilsynets område."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+    "citat": "Nanna Møller Bitten Højmark Døjholt Arbejdstilsynet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "citat": "Katrine Winding Heidi Pedersen Erhvervsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "citat": "Overalt i bekendtgørelsen ændres »Arbejdstilsynet« til: »Erhvervsstyrelsen«."
+   }
+  ],
+  "begrundelse": "Erhvervsstyrelsen har kun underskrevet ændringsbekendtgørelsen. Samme form som kanten til elevatorbekendtgørelsen. At Erhvervsstyrelsen er trådt i stedet, står i teksten og i noten."
+ },
+ {
+  "nr": 8,
+  "set": 1,
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-br18",
+  "nu": "Social- og Boligstyrelsen udarbejder og udsteder ændringsbekendtgørelser til BR18 på BÆBM's område (fx høring 2025-26 om implementering af bygningsdirektivet). Grundteksten BEK 1399/2019 blev udstedt af Transport- og Boligministeriet / Trafik-, Bygge- og Boligstyrelsen.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|bek-br18",
+    "nu": "Udstedte BEK 1399/2019, underskrevet i styrelsen under Transport- og Boligministeriet",
+    "til": "Udstedte BEK 1399/2019, underskrevet i styrelsen under Transport- og Boligministeriet. Styrelsen er siden delt; Social- og Boligstyrelsen udarbejder og udsteder nu ændringsbekendtgørelserne til BR18, senest BEK 1228/2026."
+   },
+   {
+    "hvor": "bek-br18.note",
+    "nu": "BEK 1399/2019 blev udstedt af Transport- og Boligministeriet og Trafik-, Bygge- og Boligstyrelsen (Retsinformation). Den første BR18 (BEK nr. 1615 af 13/12/2017) er markeret historisk på Retsinformation (ikke efterprøvet på selve siden). Ændringen efter bygningsdirektivet (høring, frist 17/3/2026, planlagt 29/5/2026) er ikke fundet udstedt. Ifølge høringsmaterialet erstatter den nye beregningsmetode Be18 som obligatorisk program, og den frivillige lavenergiklasse udfases. Brandkravene står i kap. 5. Kap. 21 om vandinstallationer starter ved § 403. § 404, stk. 2, kræver dimensionering efter DS 439 afsnit 2, og § 405 handler om lækage og tilbagestrømning (DS/EN 1717) samt Legionella. § 387, stk. 2, og § 388 henviser til DS 469. Pr. 28/10/2026: Hjemmel i byggeloven (LBK 1178/2016) bekræftet via Retsinformation-PDF; BEK 851/2025 og 1485/2025 bekræftet som ændringer; ændret i 2026 ved BEK 1228/2026 (i kraft 1/1/2027). BR18 § 6 g (affattet ved BEK 1673/2023) tillader midlertidig overnatning i byggeri uden for anvendelseskategori 5 i højst 70 døgn pr. kalenderår (hævet fra 50 døgn ved BEK 1485/2025). BEK 1228/2026 ophæver §§ 6 f og 6 g og §§ 156-158 fra 1/1/2027. Boligministeren varslede 11/12/2026 et nyt og forenklet bygningsreglement og indkaldte boligordførerne til opstartsmøde samme dag; de politiske drøftelser er kun begyndt. Social- og Boligstyrelsens plan lægger op til trinvis tilpasning af kravene i 2025-2028. BR18's kap. 4 om afløb omfatter §§ 69-81, og kap. 21 om vand omfatter §§ 403-419 (bygningsreglementet.dk).",
+    "til": "BEK 1399/2019 er underskrevet i Trafik-, Bygge- og Boligstyrelsen under Transport- og Boligministeriet (Retsinformation). Social- og Boligstyrelsen udsteder ændringsbekendtgørelserne. Den første BR18 (BEK nr. 1615 af 13/12/2017) er markeret historisk på Retsinformation (ikke efterprøvet på selve siden). Ændringen efter bygningsdirektivet (høring, frist 17/3/2026, planlagt 29/5/2026) er ikke fundet udstedt. Ifølge høringsmaterialet erstatter den nye beregningsmetode Be18 som obligatorisk program, og den frivillige lavenergiklasse udfases. Brandkravene står i kap. 5. Kap. 21 om vandinstallationer starter ved § 403. § 404, stk. 2, kræver dimensionering efter DS 439 afsnit 2, og § 405 handler om lækage og tilbagestrømning (DS/EN 1717) samt Legionella. § 387, stk. 2, og § 388 henviser til DS 469. Pr. 28/10/2026: Hjemmel i byggeloven (LBK 1178/2016) bekræftet via Retsinformation-PDF; BEK 851/2025 og 1485/2025 bekræftet som ændringer; ændret i 2026 ved BEK 1228/2026 (i kraft 1/1/2027). BR18 § 6 g (affattet ved BEK 1673/2023) tillader midlertidig overnatning i byggeri uden for anvendelseskategori 5 i højst 70 døgn pr. kalenderår (hævet fra 50 døgn ved BEK 1485/2025). BEK 1228/2026 ophæver §§ 6 f og 6 g og §§ 156-158 fra 1/1/2027. Boligministeren varslede 11/12/2026 et nyt og forenklet bygningsreglement og indkaldte boligordførerne til opstartsmøde samme dag; de politiske drøftelser er kun begyndt. Social- og Boligstyrelsens plan lægger op til trinvis tilpasning af kravene i 2025-2028. BR18's kap. 4 om afløb omfatter §§ 69-81, og kap. 21 om vand omfatter §§ 403-419 (bygningsreglementet.dk)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "citat": "Lise Aaen Kobberholm Berit Ipsen Social- og Boligstyrelsen"
+   }
+  ],
+  "begrundelse": "Kanten bygger kun på ændringsbekendtgørelser (BEK 1673/2023, 855/2024, 851/2025, 1485/2025 og 1228/2026). Trafik-, Bygge- og Boligstyrelsen har ikke kun skiftet navn; boligopgaverne er skilt ud. BR18 får dermed kun en udsteder, der ikke findes mere under det navn, så teksten skal sige, hvem der udsteder ændringerne i dag."
+ },
+ {
+  "nr": 9,
+  "set": 1,
+  "hvor": "kant min-miljoe|udsteder|bek-miljoeaktiviteter",
+  "nu": "Retsinformation registrerer BEK 844/2017 under Miljø- og Ligestillingsministeriet",
+  "handling": "ret-tekst",
+  "til": "BEK 844/2017 er underskrevet i det daværende Miljø- og Fødevareministerium; Retsinformation fører den i dag under Miljøministeriet med Miljøstyrelsen som administrerende myndighed.",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+    "citat": "Esben Lunde Larsen Claus Torp Miljø- og Fødevareministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1946",
+    "citat": "Betegnelsen for Miljø- og Fødevareministeriet ændres til Miljøministeriet."
+   }
+  ],
+  "begrundelse": "Teksten sagde Miljø- og Ligestillingsministeriet. Kanten er rigtig og kan sættes til verificeret; samme form som olietankbekendtgørelsen."
+ },
+ {
+  "nr": 10,
+  "set": 1,
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "nu": "BEK 894/2016 blev udstedt 21/6/2016 af Kystdirektoratet under Miljø- og Fødevareministeriet efter kystbeskyttelseslovens § 1, stk. 2, og § 18, stk. 3. Kystbeskyttelsesloven og dermed udstederrollen formodes i dag at ligge under Miljøministeriet.",
+  "handling": "ret-tekst",
+  "til": "BEK 894/2016 er underskrevet i det daværende Miljø- og Fødevareministerium efter kystbeskyttelseslovens § 1, stk. 2, og § 18, stk. 3; Retsinformation fører den i dag under Miljøministeriet med Kystdirektoratet som administrerende myndighed.",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Esben Lunde Larsen Hans Erik Cutoi-Toft Miljø- og Fødevareministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Kystdirektoratet, j.nr. 15/01261 Miljøministeriet Kystdirektoratet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1946",
+    "citat": "Betegnelsen for Miljø- og Fødevareministeriet ændres til Miljøministeriet."
+   }
+  ],
+  "begrundelse": "Teksten sagde, at Kystdirektoratet har udstedt den, og formodede resten. Underskriften afgør det; kanten kan sættes til verificeret."
+ },
+ {
+  "nr": 11,
+  "set": 1,
+  "hvor": "kant min-miljoe-og-ligestilling|udsteder|bek-vandindvinding",
+  "nu": "BEK 867 af 20/06/2025 udstedt af Miljø- og Ligestillingsministeriet",
+  "handling": "flyt-kant",
+  "til": {
+   "type": "udsteder",
+   "from": "min-miljoe",
+   "to": "bek-vandindvinding",
+   "beskrivelse": "BEK 867/2025 er underskrevet i det daværende Miljø- og Ligestillingsministerium, som i 2026 skiftede navn til Miljøministeriet.",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/867",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ],
+   "sikkerhed": "verificeret",
+   "domaener": [
+    "kritik:miljoe-natur"
+   ]
+  },
+  "bevar": [
+   {
+    "hvor": "bek-vandindvinding.note",
+    "staar_der_allerede": "Udstedt af Miljø- og Ligestillingsministeriet efter forhandling med KL. Sagsbehandling af indvindingstilladelser (kap. 4, § 20) og grundvandssænkning (§ 26). Afløste BEK 775/2024."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/867",
+    "citat": "Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+   }
+  ],
+  "begrundelse": "Ministeriet har kun skiftet navn, så reglen viser myndigheden i dag. De øvrige bekendtgørelser fra samme ministerium står allerede ved Miljøministeriet."
+ },
+ {
+  "nr": 12,
+  "set": 1,
+  "hvor": "kant min-by-land-og-transport|udsteder|bek-plandata",
+  "nu": "BEK 508/2025 er udstedt af det daværende By-, Land- og Kirkeministerium (underskrevet af Morten Dahlin). Ministeriet blev nedlagt, og dets øvrige forretninger gik til Transportministeriet, som blev omdøbt til By-, Land- og Transportministeriet (BEK 514/2026 §§ 6 og 9). Administrerende myndighed hos Retsinformation: Plan- og Landdistriktsstyrelsen (j.nr. 2024-4059).",
+  "handling": "flyt-kant",
+  "til": {
+   "type": "udsteder",
+   "from": "min-by-land-og-kirke",
+   "to": "bek-plandata",
+   "beskrivelse": "BEK 508/2025 er underskrevet i By-, Land- og Kirkeministeriet (Morten Dahlin). Ministeriet blev nedlagt, og dets øvrige forretninger gik til Transportministeriet, som blev omdøbt til By-, Land- og Transportministeriet (BEK 514/2026 §§ 6 og 9). Administrerende myndighed hos Retsinformation: Plan- og Landdistriktsstyrelsen (j.nr. 2024-4059).",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/508",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ],
+   "sikkerhed": "verificeret",
+   "domaener": [
+    "kommunalt",
+    "plan"
+   ]
+  },
+  "bevar": [
+   {
+    "hvor": "bek-plandata.note",
+    "staar_der_allerede": "Udstedt i By-, Land- og Kirkeministeriets tid; ressort nu min-by-land-og-transport. Giver mulighed for digital kommuneplan (frivilligt). Indholdet omfatter offentliggjorte forslag og endeligt vedtagne øudviklingsplaner (ændring 2024)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Plan- og Landdistriktsstyrelsen, j.nr. 2024-4059 By-, Land- og Transportministeriet Plan- og Landdistriktsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet"
+   }
+  ],
+  "begrundelse": "Ministeriet blev nedlagt og delt; det skiftede ikke kun navn, så undtagelsen for navneskift gælder ikke. Landsplandirektiverne fra 2025 og henlæggelsesbekendtgørelsen for Plan- og Landdistriktsstyrelsen står allerede ved By-, Land- og Kirkeministeriet. Ejeren har ikke nævnt denne kant; den følger af reglen."
+ },
+ {
+  "nr": 13,
+  "set": 1,
+  "hvor": "sty-arbejdstilsynet.dokumenttyper.liste[0].note",
+  "nu": "Udstedes af Arbejdstilsynet efter bemyndigelse. 19 sammenskrevne bekendtgørelser af 29/06/2026 (nr. 594-601, 603-612 og 618) trådte i kraft 1/7/2026 (fx BEK 605, 608 og 609 af 29/06/2026)",
+  "handling": "ret-tekst",
+  "til": "Udstedes som regel af Arbejdstilsynet efter bemyndigelse. 19 sammenskrevne bekendtgørelser af 29/06/2026 (nr. 594-601, 603-612 og 618) trådte i kraft 1/7/2026 (fx BEK 605, 608 og 609 af 29/06/2026). Nr. 610 og 618 er underskrevet af ministeren i Beskæftigelses- og Ligestillingsministeriet, de 17 andre i Arbejdstilsynet",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/610",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet"
+   }
+  ],
+  "begrundelse": "Alle 19 er læst: 17 er underskrevet i Arbejdstilsynet, 2 i ministeriet."
+ },
+ {
+  "nr": 14,
+  "set": 1,
+  "hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+  "nu": "Domme offentliggøres pseudonymiseret (omfang ikke efterprøvet)",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-domsdatabasen.note",
+    "nu": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse.",
+    "til": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse. Domme fra Højesteret, landsretterne og Sø- og Handelsretten er prioriteret; databasen skal også rumme et mindre udvalg af afgørelser fra byretterne. Dommene pseudonymiseres (BEK nr. 2708/2021 § 2, stk. 2)."
+   },
+   {
+    "hvor": "kant sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+    "staar_der_allerede": "Driver Domsdatabasen (domsdatabasen.dk) og er dataansvarlig; åbnet 6/1/2022."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Behandlingsenheden indlægger domme i Domsdatabasen og varetager de med indlæggelsen forbundne opgaver, herunder blandt andet pseudonymisering"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "domme fra Højesteret, landsretterne og Sø- og Handelsretten"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "et mindre udvalg af afgørelser fra byretterne"
+   }
+  ],
+  "begrundelse": "Domstolsstyrelsen driver databasen; retterne har kun afsagt dommene. Notens tilføjelse er den samme for de fire retter og skrives én gang."
+ },
+ {
+  "nr": 15,
+  "set": 1,
+  "hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen",
+  "nu": "Domme offentliggøres pseudonymiseret (omfang ikke efterprøvet)",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-domsdatabasen.note",
+    "nu": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse.",
+    "til": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse. Domme fra Højesteret, landsretterne og Sø- og Handelsretten er prioriteret; databasen skal også rumme et mindre udvalg af afgørelser fra byretterne. Dommene pseudonymiseres (BEK nr. 2708/2021 § 2, stk. 2)."
+   },
+   {
+    "hvor": "kant sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+    "staar_der_allerede": "Driver Domsdatabasen (domsdatabasen.dk) og er dataansvarlig; åbnet 6/1/2022."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Behandlingsenheden indlægger domme i Domsdatabasen og varetager de med indlæggelsen forbundne opgaver, herunder blandt andet pseudonymisering"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "domme fra Højesteret, landsretterne og Sø- og Handelsretten"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "et mindre udvalg af afgørelser fra byretterne"
+   }
+  ],
+  "begrundelse": "Domstolsstyrelsen driver databasen; retterne har kun afsagt dommene. Notens tilføjelse er den samme for de fire retter og skrives én gang."
+ },
+ {
+  "nr": 16,
+  "set": 1,
+  "hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+  "nu": "Domme offentliggøres pseudonymiseret (omfang ikke efterprøvet)",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-domsdatabasen.note",
+    "nu": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse.",
+    "til": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse. Domme fra Højesteret, landsretterne og Sø- og Handelsretten er prioriteret; databasen skal også rumme et mindre udvalg af afgørelser fra byretterne. Dommene pseudonymiseres (BEK nr. 2708/2021 § 2, stk. 2)."
+   },
+   {
+    "hvor": "kant sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+    "staar_der_allerede": "Driver Domsdatabasen (domsdatabasen.dk) og er dataansvarlig; åbnet 6/1/2022."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Behandlingsenheden indlægger domme i Domsdatabasen og varetager de med indlæggelsen forbundne opgaver, herunder blandt andet pseudonymisering"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "domme fra Højesteret, landsretterne og Sø- og Handelsretten"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "et mindre udvalg af afgørelser fra byretterne"
+   }
+  ],
+  "begrundelse": "Domstolsstyrelsen driver databasen; retterne har kun afsagt dommene. Notens tilføjelse er den samme for de fire retter og skrives én gang."
+ },
+ {
+  "nr": 17,
+  "set": 1,
+  "hvor": "kant dom-soe-og-handelsretten|udsteder|kilde-domsdatabasen",
+  "nu": "Domme fra Sø- og Handelsretten offentliggøres i Domsdatabasen, hvor de er prioriteret sammen med domme fra Højesteret og landsretterne.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-domsdatabasen.note",
+    "nu": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse.",
+    "til": "Drives af Domstolsstyrelsen (selvstændig institution under Justitsministeriets ressort). Ældre domme citeres fortsat fra Ugeskrift for Retsvæsen (betalingsmur). Et forslag fra 2025 skal gøre det muligt at lægge grønlandske afgørelser i databasen (inatsisartut.gl). Dækningen af plan- og byggeretlige domme er ikke undersøgt. Domstolsstyrelsen prioriterer, hvilke domme der offentliggøres og i hvilken rækkefølge, og kan beslutte, at domme i visse sagstyper ikke skal offentliggøres (BEK nr. 2708/2021 § 1). Databasen indeholder civile afgørelser og afgørelser i straffesager af særlig offentlig interesse. Domme fra Højesteret, landsretterne og Sø- og Handelsretten er prioriteret; databasen skal også rumme et mindre udvalg af afgørelser fra byretterne. Dommene pseudonymiseres (BEK nr. 2708/2021 § 2, stk. 2)."
+   },
+   {
+    "hvor": "kant sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+    "staar_der_allerede": "Driver Domsdatabasen (domsdatabasen.dk) og er dataansvarlig; åbnet 6/1/2022."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Behandlingsenheden indlægger domme i Domsdatabasen og varetager de med indlæggelsen forbundne opgaver, herunder blandt andet pseudonymisering"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "domme fra Højesteret, landsretterne og Sø- og Handelsretten"
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "citat": "et mindre udvalg af afgørelser fra byretterne"
+   }
+  ],
+  "begrundelse": "Domstolsstyrelsen driver databasen; retterne har kun afsagt dommene. Notens tilføjelse er den samme for de fire retter og skrives én gang."
+ },
+ {
+  "nr": 18,
+  "set": 1,
+  "hvor": "kant dom-tjenestemandsretten|udsteder|kilde-arbejdsretten-afgoerelser",
+  "nu": "Tjenestemandsretternes domme offentliggøres på Arbejdsrettens hjemmeside.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant dom-arbejdsretten|udsteder|kilde-arbejdsretten-afgoerelser",
+    "nu": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk.",
+    "til": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk. På samme side offentliggøres tjenestemandsretternes domme og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn; Afskedigelsesnævnets kendelser er anonymiseret."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+   }
+  ],
+  "begrundelse": "Dommene ligger på Arbejdsrettens hjemmeside. Forbehold: de to retter har fælles sekretariat."
+ },
+ {
+  "nr": 19,
+  "set": 1,
+  "hvor": "kant org-faglige-voldgiftsretter|udsteder|kilde-arbejdsretten-afgoerelser",
+  "nu": "Kendelser fra faglige voldgiftsretter offentliggøres på arbejdsretten.dk.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant dom-arbejdsretten|udsteder|kilde-arbejdsretten-afgoerelser",
+    "nu": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk.",
+    "til": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk. På samme side offentliggøres tjenestemandsretternes domme og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn; Afskedigelsesnævnets kendelser er anonymiseret."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+   }
+  ],
+  "begrundelse": "Voldgiftsretterne har truffet kendelserne; siden er Arbejdsrettens."
+ },
+ {
+  "nr": 20,
+  "set": 1,
+  "hvor": "kant org-afskedigelsesnaevnet|udsteder|kilde-arbejdsretten-afgoerelser",
+  "nu": "Afskedigelsesnævnets kendelser offentliggøres (anonymiseret) på arbejdsretten.dk.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant dom-arbejdsretten|udsteder|kilde-arbejdsretten-afgoerelser",
+    "nu": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk.",
+    "til": "Arbejdsretten offentliggør sine domme på arbejdsretten.dk. På samme side offentliggøres tjenestemandsretternes domme og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn; Afskedigelsesnævnets kendelser er anonymiseret."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+   }
+  ],
+  "begrundelse": "Nævnet har truffet kendelserne; siden er Arbejdsrettens. Nævnet har ingen andre kanter i registeret og står derefter uden forbindelser; noten siger dog, hvor afgørelserne ligger."
+ },
+ {
+  "nr": 21,
+  "set": 1,
+  "hvor": "kant sty-geodatastyrelsen|udsteder|kilde-datafordeleren",
+  "nu": "Registerejer for Matriklen, der udstilles via Datafordeleren (bidragende myndighed; platformen drives af DMI, Kort og Grunddata, til 1/12/2026 Klimadatastyrelsen). Geodatastyrelsen deltager i overgangen til den nye Datafordeler.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-datafordeleren.note",
+    "nu": "Driftes af DMI, Kort og Grunddata (til 1/12/2026 af Klimadatastyrelsen). Overgangen til GraphQL betyder, at integrationer mod REST/WMS skal omlægges før 15/1/2027. BBR's registerejer og ressort er ikke afklaret.",
+    "til": "Driftes af DMI, Kort og Grunddata (til 1/12/2026 af Klimadatastyrelsen). Overgangen til GraphQL betyder, at integrationer mod REST/WMS skal omlægges før 15/1/2027. BBR's registerejer og ressort er ikke afklaret. Geodatastyrelsen er registerejer for Matriklen, der udstilles via Datafordeleren."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+    "citat": "drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)"
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "citat": "Disse registermyndigheder leverer data til Datafordeleren"
+   }
+  ],
+  "begrundelse": "Styrelsen leverer data; den driver ikke Datafordeleren."
+ },
+ {
+  "nr": 22,
+  "set": 1,
+  "hvor": "kant sty-klimadatastyrelsen|udsteder|kilde-datafordeleren",
+  "nu": "Drev Datafordeleren til 1/12/2026; derefter 'DMI, Kort og Grunddata'",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-datafordeleren.note",
+    "staar_der_allerede": "Driftes af DMI, Kort og Grunddata (til 1/12/2026 af Klimadatastyrelsen). Overgangen til GraphQL betyder, at integrationer mod REST/WMS skal omlægges før 15/1/2027. BBR's registerejer og ressort er ikke afklaret."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+    "citat": "drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)"
+   }
+  ],
+  "begrundelse": "Styrelsen drev Datafordeleren til 1/12/2026. Registerets regel for historiske kanter: kilden findes og har sin gældende kant, så den gamle fjernes. Perioden står i noten."
+ },
+ {
+  "nr": 23,
+  "set": 1,
+  "hvor": "kant region-alle|udsteder|kilde-dk-jord",
+  "nu": "Regionerne leverer kortlægningsafgørelserne og jordforureningsattester",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-dk-jord.note",
+    "nu": "Data stammer fra regionerne og udstilles via org-danmarks-miljoeportal (et samarbejde mellem kommuner, regioner og Ministeriet for Natur og Dyrevelfærd). Kortlægninger vises først efter afgørelse. Et komplet DKjord-udtræk blev i 2015 begæret hos Danske Regioner med henvisning til miljøoplysningsloven og PSI-reglerne (udfaldet er ukendt).",
+    "til": "Data stammer fra regionerne og udstilles via org-danmarks-miljoeportal (et samarbejde mellem kommuner, regioner og Ministeriet for Natur og Dyrevelfærd). Kortlægninger vises først efter afgørelse. Et komplet DKjord-udtræk blev i 2015 begæret hos Danske Regioner med henvisning til miljøoplysningsloven og PSI-reglerne (udfaldet er ukendt). Regionerne indberetter de kortlagte arealer og udsteder jordforureningsattester."
+   },
+   {
+    "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-dk-jord",
+    "staar_der_allerede": "DKjord er den fælles offentlige database og det centrale register for jordforureningsoplysninger under Danmarks Miljøportal (2014-bekendtgørelsen); regionerne indberetter."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+   }
+  ],
+  "begrundelse": "Regionerne leverer oplysningerne; Danmarks Miljøportal driver databasen. At regionerne udsteder attesterne, er taget fra den fjernede kant og dens kilder, ikke læst igen."
+ },
+ {
+  "nr": 24,
+  "set": 1,
+  "hvor": "kant region-alle|udsteder|kilde-miljoeportal",
+  "nu": "Regionerne indberetter kortlagte arealer til DKjord",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-miljoeportal.note",
+    "nu": "Geodata til matrikelkobling: § 3-registreringer (vejledende), fredninger, beskyttelseslinjer, Natura 2000 og BNBO. Drives af org-danmarks-miljoeportal (partnerskab mellem staten, KL og Danske Regioner; sandsynlig). DK-Jord vedrører jordforurening, ikke jordtyper.",
+    "til": "Geodata til matrikelkobling: § 3-registreringer (vejledende), fredninger, beskyttelseslinjer, Natura 2000 og BNBO. Drives af org-danmarks-miljoeportal (partnerskab mellem staten, KL og Danske Regioner; sandsynlig). DK-Jord vedrører jordforurening, ikke jordtyper. Regionerne indberetter kortlagte arealer til DKjord."
+   },
+   {
+    "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-miljoeportal",
+    "staar_der_allerede": "Driver miljoeportal.dk og DKjord"
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+   }
+  ],
+  "begrundelse": "Regionerne leverer oplysningerne; Danmarks Miljøportal driver portalen."
+ },
+ {
+  "nr": 25,
+  "set": 1,
+  "hvor": "kant kommune-alle|udsteder|kilde-plandata",
+  "nu": "Indberetter planer; retter fejl inden 10 arbejdsdage (BEK 508/2025 § 5)",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-plandata.note",
+    "staar_der_allerede": "Føres af Plan- og Landdistriktsstyrelsen (BEK 508/2025; INSPIRE-posten angiver PLST og support.plandata@plst.dk). Opgaven har fulgt planområdet: Erhvervsstyrelsen (2015–21/1/2021) → Bolig- og Planstyrelsen (2021–15/12/2022) → PLST. Kommunerne skal indberette planer og rette fejl inden 10 arbejdsdage (BEK 508/2025 § 5, stk. 3). Besvær nedjusteret fra 4 til 3 pga. WFS og download uden login. Kommunalbestyrelsen skal ved indberetning vedlægge én samlet OCR-læsbar pdf-fil (BEK 508/2025, § 3, stk. 1); planerne i § 2, stk. 1, nr. 2 (kommuneplaner og kommuneplantillæg), kan i stedet indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4 (§ 3, stk. 2)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Plan- og Landdistriktsstyrelsen fører Plandata.dk"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Kommunalbestyrelsen skal indberette de i § 2, stk. 1, nr. 1-9, nævnte planer, afgørelser og beslutninger m.v. digitalt i Plandata.dk."
+   }
+  ],
+  "begrundelse": "Kommunerne indberetter; styrelsen fører registeret. Pligten og fristen står allerede i noten."
+ },
+ {
+  "nr": 26,
+  "set": 1,
+  "hvor": "kant kommune-alle|udsteder|kilde-dma",
+  "nu": "Kommuner offentliggør tilsynsrapporter og godkendelser i DMA",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-dma.note",
+    "staar_der_allerede": "Miljøstyrelsen er systemadministrator ifølge forsiden. Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://dma.mst.dk/",
+    "citat": "Data stilles til rådighed, som de er, og Miljøstyrelsen har - som systemadministrator"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+    "citat": "skal ske ved anvendelse af den digitale løsning og i det format, som Miljøstyrelsen stiller til rådighed"
+   }
+  ],
+  "begrundelse": "Kommunerne offentliggør i løsningen; Miljøstyrelsen driver den. Det står allerede i noten."
+ },
+ {
+  "nr": 27,
+  "set": 1,
+  "hvor": "kant naevn-ligebehandlingsnaevnet|udsteder|kilde-retsinformation",
+  "nu": "Afgørelserne udgives som KEN-dokumenter på Retsinformation.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant naevn-ligebehandlingsnaevnet|udsteder|kilde-ligebehandlingsnaevnet-afgoerelser",
+    "nu": "Nævnets afgørelser offentliggøres i anonymiseret form (§ 9, stk. 2).",
+    "til": "Nævnets afgørelser offentliggøres i anonymiseret form (§ 9, stk. 2). Afgørelserne udgives også som KEN-dokumenter på Retsinformation."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "samt for driften af Retsinformation.dk."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9954",
+    "citat": "Ligebehandlingsnævnets afgørelse om køn - genoptagelse - afvisning"
+   }
+  ],
+  "begrundelse": "Civilstyrelsen driver Retsinformation. Nævnets egen kilde findes og får oplysningen."
+ },
+ {
+  "nr": 28,
+  "set": 1,
+  "hvor": "kant naevn-forbrugerklagenaevnet|udsteder|kilde-fkn-afgoerelser",
+  "nu": "Forbrugerklagenævnet træffer afgørelserne (forbrugerklagelovens § 21); Nævnenes Hus offentliggør dem (BEK 65/2019 § 23).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant sty-naevnenes-hus|udsteder|kilde-fkn-afgoerelser",
+    "nu": "Nævnenes Hus driver afgørelsesportalen og offentliggør afgørelserne (BEK 65/2019 § 23).",
+    "til": "Nævnenes Hus driver afgørelsesportalen og offentliggør afgørelserne (BEK 65/2019 § 23). Forbrugerklagenævnet træffer afgørelserne (forbrugerklagelovens § 21)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+    "citat": "Nævnenes Hus offentliggør information og statistik om forskellige forhold inden for forbrugerklageområdet, herunder nævnets afgørelser, jf. § 40 i forbrugerklageloven."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+    "citat": "Forbrugerklagenævnet træffer afgørelse i klager, som indbringes for nævnet."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsen siger udtrykkeligt, at Nævnenes Hus offentliggør afgørelserne."
+ },
+ {
+  "nr": 29,
+  "set": 1,
+  "hvor": "kant naevn-bygningssagkyndige|udsteder|kilde-dkbb-afgoerelser",
+  "nu": "Portalen rummer nævnets afgørelser.",
+  "handling": "ret-tekst",
+  "til": "Nævnet offentliggør sine afgørelser i anonymiseret form på nævnets hjemmeside (BEK 20/2011 § 17, stk. 2). De ligger på nævnets afgørelsesportal.",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "Nævnet offentliggør sine afgørelser i anonymiseret form på nævnets hjemmeside."
+   }
+  ],
+  "begrundelse": "Kanten er rigtig, men teksten sagde kun, at portalen rummer afgørelserne. Grunden er, at nævnet selv skal offentliggøre dem."
+ },
+ {
+  "nr": 30,
+  "set": 1,
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-naevneneshus-afgoerelser",
+  "nu": "Afgørelser efter byggelovens § 23 offentliggøres på Byggeklageenhedens afgørelsesportal (byg.naevneneshus.dk). Udskrifter derfra ses bl.a. i Københavns Kommunes notater.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-naevneneshus-afgoerelser.note",
+    "nu": "",
+    "til": "Samler bl.a. Energiklagenævnets afgørelser (ekn.naevneneshus.dk, fx om energimærkning) og Byggeklageenhedens afgørelser efter byggelovens § 23 (byg.naevneneshus.dk). Begge har også deres egen kilde i registeret."
+   },
+   {
+    "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+    "staar_der_allerede": "Enhedens afgørelser; de findes på Byggeklageenhedens afgørelsesportal og genudgives af kommuner og Lovguiden."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+    "citat": "Nævnenes Hus afgørelsesportaler:"
+   }
+  ],
+  "begrundelse": "Samlekilden drives af Nævnenes Hus. Nævnets egen kilde og kanten til den bliver stående. Ejeren har ikke nævnt denne kant; den følger af reglen."
+ },
+ {
+  "nr": 31,
+  "set": 1,
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-naevneneshus-afgoerelser",
+  "nu": "Afgørelser, fx om energimærkning, offentliggjort som PDF på ekn.naevneneshus.dk",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kilde-naevneneshus-afgoerelser.note",
+    "nu": "",
+    "til": "Samler bl.a. Energiklagenævnets afgørelser (ekn.naevneneshus.dk, fx om energimærkning) og Byggeklageenhedens afgørelser efter byggelovens § 23 (byg.naevneneshus.dk). Begge har også deres egen kilde i registeret."
+   },
+   {
+    "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-ekn-afgoerelser",
+    "staar_der_allerede": "Nævnets afgørelser på ekn.naevneneshus.dk"
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+    "citat": "Nævnenes Hus afgørelsesportaler:"
+   }
+  ],
+  "begrundelse": "Samlekilden drives af Nævnenes Hus. Nævnets egen kilde og kanten til den bliver stående. Ejeren har ikke nævnt denne kant; den følger af reglen."
+ },
+ {
+  "nr": 32,
+  "set": 1,
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "nu": "Enhedens afgørelser; de findes på Byggeklageenhedens afgørelsesportal og genudgives af kommuner og Lovguiden.",
+  "handling": "behold",
+  "til": null,
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+    "citat": "Byggeklageenhedens afgørelsesportal Her finder du afgørelser fra Byggeklageenheden."
+   }
+  ],
+  "begrundelse": "Portalen er enhedens egen, og Nævnenes Hus står også som udsteder."
+ },
+ {
+  "nr": 33,
+  "set": 1,
+  "hvor": "kant raad-epidemikommissionen|udsteder|kilde-epidemikommissionens-indstillinger",
+  "nu": "Kommissionens indstillinger, offentliggjort af vedkommende minister.",
+  "handling": "flyt-kant",
+  "til": {
+   "type": "udsteder",
+   "from": "min-sundhed-og-kirke",
+   "to": "kilde-epidemikommissionens-indstillinger",
+   "beskrivelse": "Vedkommende minister offentliggør Epidemikommissionens indstillinger (epidemilovens § 11); de ligger på skim.dk. Kommissionen afgiver indstillingerne, men offentliggør dem ikke selv.",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2021/285",
+    "https://www.skim.dk/temaer/epidemikommissionen/indstillinger"
+   ],
+   "sikkerhed": "verificeret",
+   "domaener": [
+    "sundhed"
+   ]
+  },
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+    "citat": "Vedkommende minister offentliggør Epidemikommissionens indstillinger om, hvorvidt der bør fastsættes regler"
+   },
+   {
+    "url": "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+    "citat": "Det følger epidemiloven, at vedkommende minister offentliggør Epidemikommissionens indstillinger."
+   }
+  ],
+  "begrundelse": "Kantens egen tekst sagde allerede, at ministeren offentliggør dem. Ejeren har ikke nævnt denne kant; den følger af reglen."
+ },
+ {
+  "nr": 34,
+  "set": 1,
+  "hvor": "huller[202]",
+  "nu": "For en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministerierne er angivet som udstedere af BEK 1257/2019, BEK 1082/2016, BEK 895/2026, BEK 810/2026 og BEK 372/2016. For import-/eksportbekendtgørelsen (BEK 1365/2024, fra 1/1/2027 BEK 1006/2026) er der ikke angivet nogen udsteder. Tre angivelser i registeret strider mod reglen om underskriftsstedet og skal læses med forbehold: Miljøstyrelsen som udsteder af olietankbekendtgørelsen, Sikkerhedsstyrelsen som udsteder af elinstallationsbekendtgørelsen og Energistyrelsen som udsteder af affaldsbekendtgørelsen. Angivelsen af Miljøstyrelsen som udsteder af habitatvejledningen er i orden: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "handling": "ret-vaerdi",
+  "til": "Lukket: fjernes fra listen",
+  "bevar": [
+   {
+    "hvor": "bek-affald-import-eksport.note",
+    "staar_der_allerede": "Udstedt af Miljø- og Ligestillingsministeriet. Anmeldelser efter § 3 sendes til Miljøstyrelsen. Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1365",
+    "citat": "Magnus Heunicke Anne Kamstrup Miljø- og Ligestillingsministeriet"
+   }
+  ],
+  "begrundelse": "De tre angivelser, hullet tager forbehold for, fjernes af denne plan, og reglen kommer til at stå i forklaringen til kanttypen. Hullet må først lukkes, når de ændringer er lagt ind. Hvem der har udstedt BEK 1365/2024, står i noten til bekendtgørelsen. At en udsteder ikke er angivet, er ikke særligt for den: 212 af 348 aktive bekendtgørelser og cirkulærer har ingen udsteder i registeret."
+ },
+ {
+  "nr": 35,
+  "set": 1,
+  "hvor": "huller[58]",
+  "nu": "Affaldsaktører: BEK 1743/2024 er gældende og udstedt af Klima-, Energi- og Forsyningsministeriet. Import og eksport: BEK 1365/2024, udstedt af Miljø- og Ligestillingsministeriet, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024 (pr. 23/12/2026). Ikke afklaret: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær økonomi overflyttes. Det er heller ikke afklaret, om Energistyrelsen eller ministeriet skal stå som udsteder af affaldsbekendtgørelsen (BEK 810/2026); at det er styrelsen, er kun sandsynligt.",
+  "handling": "ret-tekst",
+  "til": "Affaldsaktører: BEK 1743/2024 er gældende og udstedt af Klima-, Energi- og Forsyningsministeriet. Import og eksport: BEK 1365/2024, udstedt af Miljø- og Ligestillingsministeriet, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024 (pr. 23/12/2026). Ikke afklaret: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær økonomi overflyttes.",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Samira Nawa Nina Espegård Hassel Klima-, Energi- og Forsyningsministeriet"
+   }
+  ],
+  "begrundelse": "Reglen afgør spørgsmålet: ministeriet. Resten af hullet er uændret."
+ },
+ {
+  "nr": 36,
+  "set": 1,
+  "hvor": "huller[49]",
+  "nu": "Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (bek-tovbaner) har produktloven som hjemmel i deres nuværende affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen, og Sikkerhedsstyrelsen udstedte tovbanebekendtgørelsen. Ikke afklaret: ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen har udstedt grundbekendtgørelserne (2026-12-23).",
+  "handling": "ret-tekst",
+  "til": "Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (bek-tovbaner) har produktloven som hjemmel i deres nuværende affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen og bekendtgørelsen om trykbærende udstyr, og Sikkerhedsstyrelsen udstedte tovbanebekendtgørelsen. Erhvervsstyrelsen har i 2026 udstedt ændringsbekendtgørelser; det gør den ikke til udsteder af grundbekendtgørelserne.",
+  "bevar": [],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+    "citat": "Nanna Møller Bitten Højmark Døjholt Arbejdstilsynet"
+   }
+  ],
+  "begrundelse": "Det uafklarede var netop udstederen. Hullet nævner derefter ikke noget uafklaret; om det helt kan lukkes, afhænger af maskinerne, som står i emnet og ikke er undersøgt her."
+ },
+ {
+  "nr": 37,
+  "set": 2,
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "nu": "Kommunalbestyrelsens afgørelser efter vejloven og privatvejsloven kan påklages til transportministeren, for så vidt angår retlige spørgsmål; afgørelser om ekspropriation efter privatvejslovens § 29 og § 72, stk. 3, kan påklages fuldt ud. Transportministeren er tidligere navn: ministeriet hedder siden 3/6/2026 By-, Land- og Transportministeriet (jf. min-by-land-og-transport).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant sty-vejdirektoratet|klageinstans|kommune-alle",
+    "nu": "Klage over kommunalbestyrelsens afgørelser efter vejloven § 132 og privatvejsloven § 87, kun retlige spørgsmål, med en frist på 4 uger. Ekspropriation efter § 102 prøves fuldt. Klageadgangen for §§ 80-81 bortfaldt pr. 1/7/2025",
+    "til": "Klage over kommunalbestyrelsens afgørelser efter vejloven § 132 og privatvejsloven § 87, kun retlige spørgsmål, med en frist på 4 uger. Ekspropriation efter vejlovens § 102 og efter privatvejslovens § 29 og § 72, stk. 3, prøves fuldt. Lovene nævner transportministeren, men Vejdirektoratet udøver beføjelsen (BEK 845/2025 §§ 3 og 5); er Vejdirektoratet selv part i sagen, afgør ministeriet klagen. Klageadgangen for §§ 80-81 bortfaldt pr. 1/7/2025"
+   },
+   {
+    "hvor": "kant min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+    "staar_der_allerede": "Klager over afgørelser, hvor Vejdirektoratet selv er part i sagen, afgøres af Transportministeriet (BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser, i kraft 1/7/2025, udstedt bl.a. i medfør af privatvejslovens § 90). Ellers udøver Vejdirektoratet ministerens klagekompetence efter vejloven og privatvejsloven (§ 87). Medmindre andet følger af kapitel 9-12, kan Vejdirektoratets egne afgørelser påklages til transportministeren inden 4 uger (BEK nr. 845/2025 § 27)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Klager i medfør af § 132 i lov om offentlige veje m.v., hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Klager i medfør af § 87 i lov om private fællesveje, hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1050",
+    "citat": "Kommunalbestyrelsens afgørelser om ekspropriation efter § 29 og § 72, stk. 3, kan påklages til transportministeren."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  ],
+  "begrundelse": "Den, der klager i dag, skal til Vejdirektoratet. Ministeriet er kun klageinstans, når Vejdirektoratet selv er part, og det står i kanten mellem dem og i den nye tekst. BEK 845/2025 gælder til 1/1/2027, hvor BEK 1181/2026 afløser den med samme fordeling i § 3."
+ },
+ {
+  "nr": 38,
+  "set": 2,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-politisamarbejde-eu-schengen",
+  "nu": "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel (den kan være nævnt i en udgave, der ikke er koblet til den gældende).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "bek-personoplysninger-politisamarbejde-eu-schengen.note",
+    "staar_der_allerede": "Udstedt efter persondataloven. Retsinformation fører den i dag under databeskyttelsesloven."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1287",
+    "citat": "I medfør af § 72 a i lov nr. 429 af 31. maj 2000 om behandling af personoplysninger, som ændret ved lov nr. 188 af 18. marts 2009"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "Lov nr. 429 af 31. maj 2000 om behandling af personoplysninger ophæves."
+   }
+  ],
+  "begrundelse": "Hjemlen er den ophævede persondatalov, som ikke er i registeret. Hjemlen og Retsinformations placering står allerede ved bekendtgørelsen."
+ },
+ {
+  "nr": 39,
+  "set": 2,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|vejl-personoplysninger-rocker-bandeindsats",
+  "nu": "Retsinformation fører dokumentet under databeskyttelsesloven, som er yngre end dokumentet. Ingen præambel, der nævner en hjemmel, er læst.",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "vejl-personoplysninger-rocker-bandeindsats.note",
+    "staar_der_allerede": "Beskriver persondataloven, som gjaldt i 2017, og retshåndhævelsesloven. Retsinformation fører den i dag under databeskyttelsesloven og retshåndhævelsesloven."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+    "citat": "rocker- og bandekriminalitet 2017 2017-06-29 2017-07-01"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "Loven træder i kraft den 25. maj 2018."
+   }
+  ],
+  "begrundelse": "Vejledningen er ældre end loven, så loven kan ikke være hjemmel. Noten siger allerede, at Retsinformation fører den under databeskyttelsesloven."
+ },
+ {
+  "nr": 40,
+  "set": 2,
+  "hvor": "kant lov-ejendomsformidling|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "nu": "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel (den kan være nævnt i en udgave, der ikke er koblet til den gældende).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant lov-beskikkede-bygningssagkyndige|hjemmel_for|bek-bygningssagkyndige-naevn",
+    "staar_der_allerede": "Bekendtgørelsen er udstedt i medfør af lovens § 14."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "I medfør af § 14 i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v."
+   }
+  ],
+  "begrundelse": "Indledningen nævner ikke loven. Den rigtige hjemmel har sin egen kant."
+ },
+ {
+  "nr": 41,
+  "set": 2,
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-tilstandsrapporter",
+  "nu": "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel (den kan være nævnt i en udgave, der ikke er koblet til den gældende).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant lov-beskikkede-bygningssagkyndige|hjemmel_for|bek-tilstandsrapporter",
+    "staar_der_allerede": "Forskriftens præambel nævner § 1, stk. 2 som hjemmel."
+   },
+   {
+    "hvor": "kant lov-forbrugerbeskyttelse-fast-ejendom|hjemmel_for|bek-tilstandsrapporter",
+    "staar_der_allerede": "Bekendtgørelsen er udstedt i medfør af §§ 2 a, stk. 2, og 4, stk. 2 i loven."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+    "citat": "I medfør af § 2 a, stk. 2, og § 4, stk. 2, i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, og § 1, stk. 2, i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Loven er ikke i kraft og nævnes ikke i indledningen. De to rigtige hjemler har hver sin kant."
+ },
+ {
+  "nr": 42,
+  "set": 2,
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "nu": "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel (den kan være nævnt i en udgave, der ikke er koblet til den gældende).",
+  "handling": "fjern-kant",
+  "til": null,
+  "bevar": [
+   {
+    "hvor": "kant lov-beskikkede-bygningssagkyndige|hjemmel_for|bek-bygningssagkyndige-naevn",
+    "staar_der_allerede": "Bekendtgørelsen er udstedt i medfør af lovens § 14."
+   },
+   {
+    "hvor": "lov-beskikkede-bygningssagkyndige.note",
+    "nu": "Ophæves 1/7/2028 ved § 31 i LOV nr. 1273 af 15/12/2026; resten af den lov træder i kraft 1/1/2027 (§ 29).",
+    "til": "Ophæves 1/7/2028 ved § 31 i LOV nr. 1273 af 15/12/2026; resten af den lov træder i kraft 1/1/2027 (§ 29). Forskrifter udstedt efter loven forbliver derefter i kraft, indtil de ophæves (§ 32)."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "I medfør af § 14 i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves."
+   }
+  ],
+  "begrundelse": "Loven er ikke i kraft og er ikke hjemmel. Forbindelsen mellem de to love er § 32, som skrives i noten til den gamle lov."
+ },
+ {
+  "nr": 43,
+  "set": 1,
+  "hvor": "udsteder-kanter fra nævn og råd, hvis afgørelser eller dokumenter ligger på sekretariatets eller værtens side",
+  "nu": "Kanterne står med nævnet eller rådet som udsteder",
+  "handling": "ejer",
+  "til": "Valgfri tilføjelse til regelteksten: Et nævn eller råd, der selv offentliggør sine afgørelser eller dokumenter på sin egen side eller portal, er udgiver, også når en anden myndighed driver webstedet.",
+  "bevar": [],
+  "citater": [],
+  "begrundelse": "Reglen siger, at den, der driver eller udgiver kilden, er udsteder. For disse siger ingen af de læste citater, om nævnet eller værten er udgiver: Medicintilskudsnævnet, Abortankenævnet, Ophavsretslicensnævnet, Biblioteksafgiftsnævnet, NVU, REU (2 kilder), VEU (2 kilder), Statens It-råd, bevillingsnævnet i Odense, Partinavneregistret og Tvistighedsnævnet. Anbefaling: behold kanterne og tag tilføjelsen med."
+ },
+ {
+  "nr": 44,
+  "set": 1,
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister",
+  "nu": "Styrelsen offentliggør fredningsforslag og fredningsafgørelser på Danmarks Miljøportal.",
+  "handling": "ejer",
+  "til": null,
+  "bevar": [],
+  "citater": [],
+  "begrundelse": "Hvem der driver fredningsnaevn.dk, er ikke dokumenteret, og kantens tekst handler om Danmarks Miljøportal. Den er allerede kun sandsynlig. Anbefaling: lad den stå, til driften er fundet på en officiel side."
+ },
+ {
+  "nr": 45,
+  "set": 2,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
+  "nu": "Retsinformation fører dokumentet under databeskyttelsesloven, som er yngre end dokumentet. Ingen præambel, der nævner en hjemmel, er læst.",
+  "handling": "ejer",
+  "til": "Forslag: fjern-kant",
+  "bevar": [
+   {
+    "hvor": "bek-pengeinstitutters-kreditoplysninger.note",
+    "nu": "Retsinformations XML har kun grundoplysninger og ingen bekendtgørelsestekst, så hjemmelsbestemmelsen er ikke dokumenteret.",
+    "til": "Retsinformations XML har kun grundoplysninger og ingen bekendtgørelsestekst, så hjemmelsbestemmelsen er ikke dokumenteret. Retsinformation fører den i dag under databeskyttelsesloven, som er yngre end bekendtgørelsen."
+   }
+  ],
+  "citater": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "Loven træder i kraft den 25. maj 2018."
+   }
+  ],
+  "begrundelse": "Samme fejl som de to andre kanter fra databeskyttelsesloven: bekendtgørelsen er fra 2000 og kan ikke være udstedt efter en lov fra 2018. Den stod ikke blandt de 14 modsagte påstande, så ejeren har ikke godkendt den endnu."
+ }
+]

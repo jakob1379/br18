@@ -1,0 +1,180 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-06",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "eu-dom-c-588-21-p",
+   "type": "henviser_til",
+   "to": "eu-reg-2012-1025",
+   "beskrivelse": "Dommen gengiver forordning (EU) nr. 1025/2012 (fra præmis 10) og henviser til den som grundlag for proceduren for harmoniserede standarder (præmis 72). De fire standarder i sagen, som CEN har vedtaget i overensstemmelse med forordningen (præmis 18), er en del af EU-retten (præmis 80).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "In Case C‑588/21 P, APPEAL under Article 56 of the Statute of the Court of Justice of the European Union, brought on 23 September 2021"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "Pursuant to recital 5 of Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "The request for access concerned four harmonised standards adopted by CEN, in accordance with Regulation No 1025/2012"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "it should be noted that that procedure was laid down by the EU legislature in Regulation No 1025/2012"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "it must be held, in accordance with the case-law referred to in paragraph 70 of the present judgment, that the requested harmonised standards form part of EU law."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Datafordelerens API er beskrevet under kilde-datafordeleren.",
+   "belaeg": [
+    {
+     "url": "https://dataforsyningen.dk/",
+     "citat": "Dataforsyningen giver dig direkte adgang til frie offentlige geografiske data via kortvisning, webservices, web applikationer, API'er og download."
+    },
+    {
+     "url": "https://dataforsyningen.dk/",
+     "citat": "Bliv fortrolig med kald til KDS API'er."
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/klimadatastyrelsen/Media/639102095339772588/%C3%85rsrapport%202025.pdf",
+     "citat": "Klimadatastyrelsen (KDS) er en statslig myndighed under Klima-, Energi- og Forsyningsministeriet (KEFM)."
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/klimadatastyrelsen/Media/639102095339772588/%C3%85rsrapport%202025.pdf",
+     "citat": "Dataforsyningen er en af KDS’ kritiske platforme til udstilling af data og kort"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Klimadatastyrelsen har helt eller delvist ansvar for følgende love: Lov om stedbestemt information"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Læs mere om de enkelte love, bekendtgørelser og vejledninger her på siden"
+    },
+    {
+     "url": "https://dmikg.dk/",
+     "citat": "DMI og Klimadatastyrelsen er nu DMI, Kort og Grunddata"
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (bl.a. gebyrer på byggeområdet og BR18-ændringer)",
+     "bindende": "bindende",
+     "note": "Historisk; fx BEK nr. 2184 af 26/11/2021 (gebyrer på byggeområdet) og BEK nr. 2312 af 07/12/2021 (ændring af BR18)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "Historisk; fx VEJ nr. 9317/2022 om planlægning for og tilladelse til opstilling af vindmøller"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "Historisk; for 2021 og 2022"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2184",
+     "citat": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Bolig- og Planstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2184",
+     "citat": "Denne bekendtgørelse fastsætter bestemmelser om gebyrer på byggeområdet fastsat af Bolig- og Planstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2312",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2312",
+     "citat": "Lise Aaen Kobberholm Tania Bach Frydensberg Bolig- og Planstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "Vejledningen er udgivet af Bolig- og Planstyrelsen med bidrag fra relevante myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "Vejledningen er ikke juridisk bindende, men udelukkende retningsgivende for forståelsen af den praksis og de juridisk bindende bestemmelser, den omhandler."
+    },
+    {
+     "url": "https://www.plst.dk/om-styrelsen/aarsrapporter-",
+     "citat": "Årsrapport 2022 for daværende Bolig- og Planstyrelsen Årsrapport 2021 for daværende Bolig- og Planstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-stil",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "data og nøgletal om uddannelse",
+     "bindende": "ukendt",
+     "note": "Tilgængelige via ministeriets datavarehus. Styrelsen driver desuden it- og dataløsninger, bl.a. Unilogin, Optagelse.dk og Uddannelsesstatistik.dk."
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+     "citat": "Årsrapporter Årsrapport 2025 STIL (pdf) Årsrapport 2024 STIL (pdf)"
+    },
+    {
+     "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+     "citat": "Mål- og resultatplaner Mål og resultatplan 2027 (pdf) Mål og resultatplan 2026 (pdf)"
+    },
+    {
+     "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+     "citat": "Vi har ligeledes ansvaret for indsamling, kvalitetssikring og formidling af data på uddannelsesområdet. Data og tilhørende nøgletal er tilgængelige via ministeriets datavarehus"
+    },
+    {
+     "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+     "citat": "brugerne af vores it- og dataløsninger, som Unilogin, digitale test- og prøvesystemer, Optagelse.dk, Uddannelsesguiden.dk og Uddannelsesstatistik.dk."
+    }
+   ]
+  },
+  {
+   "id": "eu-dom-c-588-21-p",
+   "felt": "hjemmel",
+   "tekst": "Appel efter artikel 56 i statutten for Den Europæiske Unions Domstol. Domstolen traf selv endelig afgørelse efter statuttens artikel 61, stk. 1 (dommens præmis 88).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "In Case C‑588/21 P, APPEAL under Article 56 of the Statute of the Court of Justice of the European Union, brought on 23 September 2021"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588",
+     "citat": "In accordance with the first paragraph of Article 61 of the Statute of the Court of Justice of the European Union, the Court of Justice is to quash the decision of the General Court if the appeal is well founded. It may itself give final judgment in the matter, where the state of the proceedings so permits. That is the situation in the present case."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

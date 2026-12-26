@@ -1,0 +1,498 @@
+[
+ {
+  "id": "a18-0324",
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen nævner et certifikatnummer på det enkelte certifikat, men hverken numrenes form eller et nummer for organerne.",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummer for certificeringsorganerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning"
+   }
+  ],
+  "grunde": [
+   "Intet siger, at organerne mangler fælles numre; citatets certifikatnummer gælder det enkelte personcertifikat."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0325",
+  "hvor": "org-certificeringsorganer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen har ingen fælles side med vilkår, og bekendtgørelsen siger intet om genbrug.",
+  "mangler": "Noden er en gruppe uden eget websted; fælles vilkår for genbrug",
+  "grunde": [
+   "Intet belæg for feltet licens."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0326",
+  "hvor": "org-certificeringsorganer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Opdateringspligten gælder oplysninger i en database, som Social- og Boligstyrelsen kan oprette, ikke organernes egne udgivelser.",
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte organerne udgiver noget",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder ajourføring af oplysninger i en mulig database, ikke organernes udgivelser eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1163",
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. NIS 2-loven pålægger topdomænenavneadministratorerne at offentliggøre politikker og procedurer. For DNS-tjenesteudbyderne er ingen dokumenttype fundet; noten siger det. Nodens note 'Har ingen adresse eller dokumenttyper' passer ikke længere.",
+  "grunde": [
+   "Noten siger, at § 11, stk. 3, »kun« gælder topdomænenavneadministratorerne. Siden modsiger det: pligten gælder også enheder, der leverer domænenavnsregistreringstjenester (registratorer og deres agenter)."
+  ],
+  "tredje_citat": "10) Enhed, der leverer domænenavnsregistreringstjenester: En registrator eller en agent, der handler på vegne af registratorer",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1164",
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven og bekendtgørelserne omtaler en kategori af virksomheder uden fælles side.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1165",
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven kræver politikkerne offentligt tilgængelige, men nævner ingen form.",
+  "mangler": "Noden er en gruppe uden eget websted; formen, dokumenterne er tilgængelige i",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "citat": "Politikkerne og procedurerne skal gøres offentligt tilgængelige."
+   }
+  ],
+  "grunde": [
+   "Citatet kræver offentlig tilgængelighed, men viser ingen adgangsform og ikke, at formen er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1166",
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Enhederne skal registrere sig hos myndigheden, men loven nævner intet nummer.",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "grunde": [
+   "Intet belæg for feltet identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1168",
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om, hvor ofte politikker og procedurer ajourføres.",
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte udbyderne opdaterer",
+  "grunde": [
+   "Intet belæg for feltet opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1053",
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. BEK 523/2022 § 2 pålægger udbyderne at offentliggøre vilkår og priser. Bindende virkning er ikke belagt. Nodens note om, at der ikke er fundet fælles dokumenttyper, passer ikke længere.",
+  "tredje_citat": "§ 8. Bekendtgørelsen træder i kraft den 1. januar 2023.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1054",
+  "hvor": "org-teleudbydere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelserne omtaler en kategori af virksomheder uden fælles side.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1055",
+  "hvor": "org-teleudbydere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen kræver maskinlæsbar offentliggørelse, men nævner ingen af registrets adgangsformer.",
+  "mangler": "Noden er en gruppe uden eget websted; formen, vilkår og priser offentliggøres i",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap."
+   }
+  ],
+  "grunde": [
+   "Citatet kræver maskinlæsbar offentliggørelse, men viser ingen adgangsform og ikke, at formen er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1056",
+  "hvor": "org-teleudbydere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af bekendtgørelserne nævner numre på udbydere eller deres dokumenter.",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "grunde": [
+   "Intet belæg for feltet identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1058",
+  "hvor": "org-teleudbydere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Holdt som ikke fundet efter reglen for gruppenoder. Bekendtgørelsen har dog en ajourføringspligt for vilkår og priser, som kan bruges, hvis reglen lempes.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "Oplysningerne skal ajourføres regelmæssigt."
+   }
+  ],
+  "grunde": [
+   "Citatet kræver regelmæssig ajourføring uden fast frekvens og siger intet om versionshistorik. Mangler navngiver ingen konkret del."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0487",
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. To journalnumre og to nummererede cirkulærer fra Retsinformations stamoplysninger. Andre af styrelsens dokumenter har ikke noget journalnummer der.",
+  "tredje_citat": "Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/1977",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0560",
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet. Tre nummererede serier med to eksempler hver. Journalnummeret er kun vist med ét eksempel, og teksten siger det.",
+  "grunde": [
+   "Intet uddrag viser, at serien kommuneplanorientering (1979, 1981) er Planstyrelsens; konteksten for 14006 og 14011 stopper før myndigheden."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0572",
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Inspektionens tekniske forskrifter omtales med dato, ikke nummer; stamoplysningerne har 'Ingen' som journalnummer. Journalnumrene på bekendtgørelserne om inspektionen er Justitsministeriets.",
+  "mangler": "Et nummersystem eller journalnummer for inspektionens egne dokumenter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1218",
+    "citat": "visse brandfarlige virksomheder og oplag af 1. februar 1990, udstedt af Statens Brandinspektion (nu Beredskabsstyrelsen)"
+   }
+  ],
+  "grunde": [
+   "Citatet nævner forskrifter med dato; intet siger, at inspektionen ikke havde numre eller journalnumre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1573",
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hver kommune kan oprette sin egen funktion; Københavns side gælder kun København.",
+  "mangler": "Noden er en gruppe uden eget websted; en fælles side for borgerrådgiverne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "grunde": [
+   "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om en webside."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1574",
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun Københavns side er læst, og den gælder én kommune.",
+  "mangler": "Noden er en gruppe uden eget websted; adgangsformen for gruppen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "grunde": [
+   "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om adgangsform."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1575",
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven nævner intet nummer; Københavns beretninger har kun årstal.",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "grunde": [
+   "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1577",
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven kræver ingen beretning. Den årlige beretning er kun vist for København.",
+  "mangler": "Noden er en gruppe uden eget websted; ord om, hvor ofte borgerrådgiverne som gruppe udgiver noget",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+    "citat": "Borgerrådgiveren afgiver årligt en beretning og status til Borgerrepræsentationen med forslag til, hvordan kommunen kan yde en bedre sagsbehandling og service."
+   }
+  ],
+  "grunde": [
+   "Citatet viser en årlig beretning for Københavns borgerrådgiver, ikke for gruppen og intet om versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1744",
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Tre årsberetninger med folketingsår og dato. Ingen regel om, at tilsynet skal afgive beretning hvert år, er fundet, og teksten siger det derfor ikke.",
+  "tredje_citat": "hvorfor disse tilsynsbesøg er beskrevet i denne årsberetning",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1748",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun ét eksempel, og teksten beskriver derfor kun den ene beretning, ikke et system. Beretningen fra 2006 (20051SS00007) har kun stamoplysninger uden udvalgets navn.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1750",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen fast frekvens; teksten gengiver loven og udvalgets egen opgørelse fra 2010. Om der er afgivet beretninger efter 2010, er ikke afklaret. Versionshistorik er ikke fundet og står fortsat som ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2328",
+  "hvor": "kilde-epidemikommissionens-indstillinger.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, at alle indstillinger vises, men kopien viser ingen; listen indlæses med script. Forretningsordenen kræver kun skriftlig indstilling.",
+  "mangler": "Adgangsformatet: selve listen over indstillinger eller en indstilling på skim.dk ses hverken som tekst eller fil",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Her vises alle indstillinger fra Epidemikommissionen. Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først."
+   }
+  ],
+  "grunde": [
+   "Siden omtaler en oversigt over indstillinger, men viser ingen adgangsform og ikke, at den er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2329",
+  "hvor": "kilde-epidemikommissionens-indstillinger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ordner indstillingerne efter dato, og forretningsordenen nævner intet nummer.",
+  "mangler": "Et nummersystem for indstillingerne",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først."
+   }
+  ],
+  "grunde": [
+   "Citatet viser datoordning; intet siger, at indstillingerne ikke har numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2330",
+  "hvor": "kilde-epidemikommissionens-indstillinger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af siderne har ord om ophavsret, genbrug eller kildeangivelse.",
+  "mangler": "Vilkår for genbrug eller ophavsret på skim.dk",
+  "grunde": [
+   "Intet belæg for feltet licens."
+  ],
+  "handling": "uaendret"
+ }
+]

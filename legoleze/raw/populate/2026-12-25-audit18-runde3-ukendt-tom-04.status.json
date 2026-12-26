@@ -1,0 +1,530 @@
+[
+ {
+  "id": "a18-2080",
+  "hvor": "org-danpilot.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser kun de seneste rapporter: halvårsrapport 2026 og årsrapport 2025. Ingen ord om, hvor ofte der udgives, eller hvilken periode rapporterne samlet dækker. Siden »Se alle rapporter« (/da-dk/reports) er ikke åbnet, fordi pressesiden fejlede.",
+  "mangler": "Hvor ofte selskabets side eller rapporter opdateres, eller hvilke år rapportsamlingen dækker.",
+  "soegt": [
+   "https://www.danpilot.dk/da-dk",
+   "https://www.danpilot.dk/da-dk/about",
+   "https://www.danpilot.dk/da-dk/press",
+   "https://www.danpilot.dk/da-dk/news",
+   "https://www.retsinformation.dk/eli/lta/2013/600"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.danpilot.dk/da-dk/about",
+    "citat": "Få indsigt i DanPilots resultater, udvikling og samfundsopgave gennem vores årsrapporter, nøgletal og øvrige publikationer."
+   }
+  ]
+ },
+ {
+  "id": "a18-1486",
+  "hvor": "org-dipd.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun de perioder, som dokumenterne på siden dækker. Ingen ord om, hvor ofte siden opdateres; frekvens er derfor fortsat ukendt."
+ },
+ {
+  "id": "a18-1909",
+  "hvor": "naevn-eksamensudvalget-revisorer.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Udvalget har kun et afsnit på Erhvervsstyrelsens fælles oversigt over sekretariatsbetjening og omtale på styrelsens side om revisoreksamen. Ingen af siderne er udvalgets egen.",
+  "mangler": "Værdien: en side, der er udvalgets egen.",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+   "https://erhvervsstyrelsen.dk/vejledning-eksamen-revisorer",
+   "https://erhvervsstyrelsen.dk/eksamensudvalgets-rapport-om-forslag-til-ny-revisoreksamen",
+   "https://erhvervsstyrelsen.dk/publikationer?startIndex=1&q=Revisorr%C3%A5dets+eksamensudvalgs+evaluering+af+revisoreksamen",
+   "https://www.retsinformation.dk/eli/lta/2026/756"
+  ],
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+    "citat": "Eksamensudvalget er nedsat af Erhvervsstyrelsen og fastsætter retningslinjer for afholdelse og bedømmelse af eksamener m.v. for revisorer"
+   }
+  ]
+ },
+ {
+  "id": "a18-1911",
+  "hvor": "naevn-eksamensudvalget-revisorer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Styrelsens sider og bekendtgørelsen om udvalget viser ingen sagsnumre, journalnumre eller nummerering af udvalgets dokumenter.",
+  "mangler": "Værdien: numre på udvalgets afgørelser eller dokumenter.",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+   "https://erhvervsstyrelsen.dk/vejledning-eksamen-revisorer",
+   "https://erhvervsstyrelsen.dk/eksamensudvalgets-rapport-om-forslag-til-ny-revisoreksamen",
+   "https://erhvervsstyrelsen.dk/publikationer?startIndex=1&q=Revisorr%C3%A5dets+eksamensudvalgs+evaluering+af+revisoreksamen",
+   "https://www.retsinformation.dk/eli/lta/2026/756"
+  ],
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+    "citat": "Eksamensudvalget er nedsat af Erhvervsstyrelsen og fastsætter retningslinjer for afholdelse og bedømmelse af eksamener m.v. for revisorer"
+   }
+  ]
+ },
+ {
+  "id": "a18-2055",
+  "hvor": "naevn-jordfordelingskommissionerne.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kommissionerne er en gruppe. Styrelsen er sekretariat, og dens sider om jordfordeling er styrelsens egne.",
+  "mangler": "Noden er en gruppe uden eget websted: en adresse, der er kommissionernes egen.",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/udstykningskontrol-i-en-jordfordelingskendelse",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/deltag-i-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/multifunktionel-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "https://lbst.dk/Media/638557756109325187/Dias webinar udstykningskontrol 200624.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1270",
+   "https://www.retsinformation.dk/eli/lta/2023/1051"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1270",
+    "citat": "Jordfordelingsmyndigheden er endvidere sekretariat for jordfordelingskommissionen."
+   }
+  ]
+ },
+ {
+  "id": "a18-2056",
+  "hvor": "naevn-jordfordelingskommissionerne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kendelserne tinglyses på ejendommene. Ingen åbnet side viser en offentlig samling af dem eller deres format.",
+  "mangler": "Noden er en gruppe uden eget websted: et sted, hvor kendelserne er offentligt tilgængelige, og formatet.",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/udstykningskontrol-i-en-jordfordelingskendelse",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/deltag-i-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/multifunktionel-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "https://lbst.dk/Media/638557756109325187/Dias webinar udstykningskontrol 200624.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1270",
+   "https://www.retsinformation.dk/eli/lta/2023/1051"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1270",
+    "citat": "Jordfordelingskommissionens kendelse tinglyses som byrde på de deltagende ejendomme."
+   }
+  ]
+ },
+ {
+  "id": "a18-2057",
+  "hvor": "naevn-jordfordelingskommissionerne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken styrelsens sider, jordfordelingsloven eller jordfordelingsbekendtgørelsen nævner numre på kommissionernes kendelser.",
+  "mangler": "Noden er en gruppe uden eget websted: nummerering af kommissionernes kendelser.",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/udstykningskontrol-i-en-jordfordelingskendelse",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/deltag-i-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/multifunktionel-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "https://lbst.dk/Media/638557756109325187/Dias webinar udstykningskontrol 200624.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1270",
+   "https://www.retsinformation.dk/eli/lta/2023/1051"
+  ]
+ },
+ {
+  "id": "a18-2059",
+  "hvor": "naevn-jordfordelingskommissionerne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken styrelsens sider, jordfordelingsloven eller jordfordelingsbekendtgørelsen siger noget om opdatering eller en dækket periode for kommissionernes kendelser.",
+  "mangler": "Noden er en gruppe uden eget websted: hvor ofte kendelser offentliggøres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/udstykningskontrol-i-en-jordfordelingskendelse",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/deltag-i-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/multifunktionel-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "https://lbst.dk/Media/638557756109325187/Dias webinar udstykningskontrol 200624.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1270",
+   "https://www.retsinformation.dk/eli/lta/2023/1051"
+  ]
+ },
+ {
+  "id": "a18-1905",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Klagesagerne er opført efter parter og dato uden sagsnumre. Årsberetningen for 2024 og en afsluttende udtalelse kunne ikke læses, og siden om klageprocessen blev afvist. OECD's sagsdatabase er ikke åbnet.",
+  "mangler": "Værdien: sagsnumre eller anden nummerering af institutionens udtalelser.",
+  "soegt": [
+   "https://ncp-danmark.dk/aarsberetninger",
+   "https://ncp-danmark.dk/klagesager",
+   "https://ncp-danmark.dk/sites/default/files/2026-02/Final-statement-on-Nordic-Aviation-Capital-a_WA.pdf",
+   "https://ncp-danmark.dk/sites/default/files/2025-04/arsberetning-NCP-Danmark-2024_WA.pdf",
+   "https://ncp-danmark.dk/ncp-danmark-afslutter-forundersoegelse-i-en-klage-vedroerende-en-dansk-virksomhed-indsendt-af-en-0",
+   "https://ncp-danmark.dk/sites/default/files/2025-12/Opfoelgende-udtalelse-APMM-dansk_version_WA.pdf",
+   "https://ncp-danmark.dk/ncp-danmark-om-klageprocessen",
+   "https://ncp-danmark.dk/om-NCP-Danmark",
+   "https://www.retsinformation.dk/eli/lta/2012/546"
+  ]
+ },
+ {
+  "id": "a18-1840",
+  "hvor": "naevn-mink-erstatningskommissioner.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Afgørelserne ligger på Praksisportalen, men portalen kræver scripts og kunne ikke læses. De læste sider siger, at afgørelserne er frit tilgængelige, men ikke i hvilket format.",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne på Praksisportalen.",
+  "soegt": [
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.minksekretariatet.dk/2-instans"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Praksisportalen indeholder både afgørelser fra Taksationssekretariatet, Erstatnings- og taksationskommissionen og Overerstatnings- og taksationskommissionen."
+   },
+   {
+    "url": "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+    "citat": "Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige."
+   }
+  ]
+ },
+ {
+  "id": "a18-1841",
+  "hvor": "naevn-mink-erstatningskommissioner.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Minksekretariatets sider omtaler et sagsnummer, men viser hverken opbygning eller eksempler. Praksisportalen kunne ikke læses.",
+  "mangler": "Værdien: opbygningen af kommissionernes sagsnumre med eksempler.",
+  "soegt": [
+   "https://www.minksekretariatet.dk/1-instans/erstatnings-og-taksationskommissioner/erstatnings-og-taksationskommissioner",
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://www.minksekretariatet.dk/1-instans",
+   "https://www.minksekretariatet.dk/om-minksekretariatet/behandling-af-persondata-1instans",
+   "https://www.minksekretariatet.dk/sagsbehandling/faq",
+   "https://www.minksekretariatet.dk/",
+   "https://www.minksekretariatet.dk/2-instans",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter",
+   "https://www.minksekretariatet.dk/1-instans/sagsbehandling",
+   "https://www.minksekretariatet.dk/1-instans/minkvirksomhed",
+   "https://www.minksekretariatet.dk/1-instans/sagsbehandling/status-paa-erstatningssagerne",
+   "https://www.minksekretariatet.dk/1-instans/sagsbehandling/genoptagelse-af-din-sag-afgjort-af-erstatnings-og-taksationskommissionen-",
+   "https://www.minksekretariatet.dk/1-instans/sagsbehandling/saadan-behandler-vi-din-erstatningssag",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/2022",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/2023",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/2024",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/2025",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/2026",
+   "https://www.minksekretariatet.dk/1-instans/minkvirksomhed/modeller-for-erstatningsopgoerelser",
+   "https://www.minksekretariatet.dk/1-instans/foelgeerhverv",
+   "https://praksisportalen.trafikstyrelsen.dk/"
+  ]
+ },
+ {
+  "id": "a18-1448",
+  "hvor": "naevn-vaernepligtsnaevnet.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen om nævnet angiver kun sekretariatets postadresse. En søgning fandt ingen side, der er nævnets egen.",
+  "mangler": "Værdien: en side, der er nævnets egen.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2007/1371",
+   "https://www.retsinformation.dk/eli/lta/2006/225"
+  ]
+ },
+ {
+  "id": "a18-1449",
+  "hvor": "naevn-vaernepligtsnaevnet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen siger, at afgørelserne samles i en protokol, men intet om offentliggørelse eller format.",
+  "mangler": "Et sted, hvor nævnets afgørelser er offentligt tilgængelige, og formatet.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2007/1371",
+   "https://www.retsinformation.dk/eli/lta/2006/225"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+    "citat": "Afgørelserne samles i en protokol."
+   }
+  ]
+ },
+ {
+  "id": "a18-1450",
+  "hvor": "naevn-vaernepligtsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen nævner en protokol over afgørelserne, men ingen numre. Der er ikke fundet en side med nævnets afgørelser.",
+  "mangler": "Værdien: nummerering af nævnets afgørelser.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2007/1371",
+   "https://www.retsinformation.dk/eli/lta/2006/225"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+    "citat": "Afgørelserne samles i en protokol."
+   }
+  ]
+ },
+ {
+  "id": "a18-1452",
+  "hvor": "naevn-vaernepligtsnaevnet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen siger intet om udgivelse, årsberetning eller hyppighed. Der er ikke fundet en side med nævnets afgørelser.",
+  "mangler": "Hvor ofte nævnets afgørelser udgives, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2007/1371",
+   "https://www.retsinformation.dk/eli/lta/2006/225"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+    "citat": "Efter hvert møde underskrives protokollen af de tilstedeværende medlemmer."
+   }
+  ]
+ },
+ {
+  "id": "a18-2109",
+  "hvor": "fond-garantifonden-for-skadesforsikringsselskaber.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden viser en årsrapport for hvert år fra 2008 til 2025. Værdien gælder årsrapporterne; intet står om, hvor ofte resten af siden opdateres."
+ },
+ {
+  "id": "a18-2593",
+  "hvor": "kilde-kfe.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets regler § 43, stk. 2, tillader offentliggørelse, men nævner ikke tidsskriftet; reglerne fra 2010 § 31 siger kun »fagblade«. Nævnets sider nævner tidsskriftet uden at henvise til en regel. Koblingen ville være en slutning.",
+  "mangler": "En regel, der nævner Kendelser om Fast Ejendom, eller en side fra tidsskriftet eller nævnet, der nævner reglen som grundlag.",
+  "soegt": [
+   "https://voldgift.dk/kendelser/",
+   "https://voldgift.dk/",
+   "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+   "https://voldgift.dk/databeskyttelse/",
+   "https://voldgift.dk/voldgift-c-sager/",
+   "https://voldgift.dk/ofte-stillede-spoergsmaal/",
+   "https://voldgift.dk/om-voldgiftsnaevnet/",
+   "https://voldgift.dk/forenklet-voldgift-r-sager/",
+   "https://voldgift.dk/bibliotek/",
+   "https://voldgift.dk/wp-content/uploads/2026/11/Procesregler-samlet_WEB.pdf",
+   "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-voldgift-2018-1.pdf",
+   "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-voldgiftsbehandling-2010.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/11/Procesregler-samlet_WEB.pdf",
+    "citat": "Voldgiftsnævnet kan offentliggøre afsagte kendelser, delkendelser og øvrige afgørelser i anonymiseret form, medmindre en af parterne modsætter sig dette."
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "citat": "Djøf offentliggører kendelser i ”Kendelser om Fast Ejendom” (KfE)."
+   },
+   {
+    "url": "https://voldgift.dk/voldgift-c-sager/",
+    "citat": "vil parterne blive forespurgt, om kendelsen må offentliggøres i anonymiseret form i ”Kendelser om Fast Ejendom” (KfE) og i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+   }
+  ]
+ },
+ {
+  "id": "a18-2586",
+  "hvor": "kilde-tbb.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets regler § 43, stk. 2, tillader offentliggørelse, men nævner ikke tidsskriftet; reglerne fra 2010 § 31 siger kun »fagblade«. Nævnets sider nævner tidsskriftet uden at henvise til en regel. Koblingen ville være en slutning.",
+  "mangler": "En regel, der nævner Tidsskrift for Bolig- og Byggeret, eller en side fra tidsskriftet eller nævnet, der nævner reglen som grundlag.",
+  "soegt": [
+   "https://voldgift.dk/kendelser/",
+   "https://voldgift.dk/",
+   "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+   "https://voldgift.dk/databeskyttelse/",
+   "https://voldgift.dk/voldgift-c-sager/",
+   "https://voldgift.dk/ofte-stillede-spoergsmaal/",
+   "https://voldgift.dk/om-voldgiftsnaevnet/",
+   "https://voldgift.dk/forenklet-voldgift-r-sager/",
+   "https://voldgift.dk/bibliotek/",
+   "https://voldgift.dk/wp-content/uploads/2026/11/Procesregler-samlet_WEB.pdf",
+   "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-voldgift-2018-1.pdf",
+   "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-voldgiftsbehandling-2010.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/11/Procesregler-samlet_WEB.pdf",
+    "citat": "Voldgiftsnævnet kan offentliggøre afsagte kendelser, delkendelser og øvrige afgørelser i anonymiseret form, medmindre en af parterne modsætter sig dette."
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "citat": "Karnov offentliggører kendelser i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+   },
+   {
+    "url": "https://voldgift.dk/voldgift-c-sager/",
+    "citat": "vil parterne blive forespurgt, om kendelsen må offentliggøres i anonymiseret form i ”Kendelser om Fast Ejendom” (KfE) og i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+   }
+  ]
+ },
+ {
+  "id": "a18-2393",
+  "hvor": "kilde-danak-register.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rammeaftalen for 2026 og akkrediteringsbekendtgørelserne nævner ingen pligt til at føre eller offentliggøre registeret. DANAKs vedtægter kunne ikke læses. Den generelle akkrediteringsbestemmelse (AB1) er ikke åbnet og er næste sted at se.",
+  "mangler": "En regel om, at DANAK skal føre eller offentliggøre registeret over akkrediterede virksomheder.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/mappe-3/love-og-regler-1",
+   "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+   "https://danak.dk/mappe-3/vedtaegter",
+   "https://danak.dk/kravdokumenter",
+   "https://danak.dk/accessibility-info",
+   "https://danak.dk/sitemap",
+   "https://www2.danak.dk/akkreditering/informationsmateriale/Vedtaegter_2021.pdf",
+   "https://danak.dk/kravdokumenter/akkrediteringsbestemmelser-1",
+   "https://www.retsinformation.dk/eli/lta/2009/913",
+   "https://www.retsinformation.dk/eli/lta/2009/1230",
+   "https://www.retsinformation.dk/eli/lta/2020/799"
+  ]
+ },
+ {
+  "id": "a18-2395",
+  "hvor": "kilde-danak-register.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Registerets side, sitemappet og siden om tilgængelighed har ingen vilkår for genbrug eller ophavsret.",
+  "mangler": "Værdien: DANAKs egne vilkår for brug af registerets oplysninger.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/accessibility-info",
+   "https://danak.dk/sitemap"
+  ]
+ },
+ {
+  "id": "a18-2658",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vedtægterne og vejledningerne ligger bag login. De åbne sider beskriver foreningen og vejledningerne uden at nævne en regel, som vejledningerne udgives efter.",
+  "mangler": "En regel eller vedtægtsbestemmelse, som foreningens vejledninger udgives efter.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger",
+   "https://danskfjernvarme.dk/om-os",
+   "https://danskfjernvarme.dk/praktisk",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser",
+   "https://danskfjernvarme.dk/om-os/dansk-fjernvarmes-vedtaegter",
+   "https://danskfjernvarme.dk/om-os/dansk-fjernvarme",
+   "https://danskfjernvarme.dk/viden-vaerktoejer",
+   "https://danskfjernvarme.dk/personligt-login",
+   "https://danskfjernvarme.dk/bliv-medlem",
+   "https://danskfjernvarme.dk/om-os/aarsberetning",
+   "https://danskfjernvarme.dk/presse",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/vandbehandling",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/banekrydsninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/udbud-og-koeb-af-praeisolerede-roer",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/beregning-af-fjernvarmeforbrug",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/standardkontoplan",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/bestemmelser-for-installationer",
+   "https://danskfjernvarme.dk/om-os/kontakt-os"
+  ]
+ },
+ {
+  "id": "a18-2661",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningerne er opført efter titel uden numre; indholdet ligger bag login.",
+  "mangler": "Værdien: nummerering af vejledningerne med eksempler.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser",
+   "https://danskfjernvarme.dk/viden-vaerktoejer",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/vandbehandling",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/banekrydsninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/udbud-og-koeb-af-praeisolerede-roer",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/beregning-af-fjernvarmeforbrug",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/standardkontoplan",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/bestemmelser-for-installationer"
+  ]
+ },
+ {
+  "id": "a18-2662",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af de åbnede sider har vilkår for genbrug eller ophavsret. Vejledningerne kræver login.",
+  "mangler": "Værdien: foreningens egne vilkår for brug af vejledningerne.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger",
+   "https://danskfjernvarme.dk/om-os",
+   "https://danskfjernvarme.dk/praktisk",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser",
+   "https://danskfjernvarme.dk/om-os/dansk-fjernvarmes-vedtaegter",
+   "https://danskfjernvarme.dk/om-os/dansk-fjernvarme",
+   "https://danskfjernvarme.dk/viden-vaerktoejer",
+   "https://danskfjernvarme.dk/personligt-login",
+   "https://danskfjernvarme.dk/bliv-medlem",
+   "https://danskfjernvarme.dk/om-os/aarsberetning",
+   "https://danskfjernvarme.dk/presse",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/vandbehandling",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/banekrydsninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/udbud-og-koeb-af-praeisolerede-roer",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/beregning-af-fjernvarmeforbrug",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/standardkontoplan",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/bestemmelser-for-installationer",
+   "https://danskfjernvarme.dk/om-os/kontakt-os"
+  ]
+ },
+ {
+  "id": "a18-2663",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Datoen er sidens egen »Sidst opdateret« og gælder websiden, ikke nødvendigvis selve vejledningen, som kræver login. Samme mærke står på alle seks åbnede vejledningssider. Ingen ord om frekvens."
+ },
+ {
+  "id": "a18-2224",
+  "hvor": "kilde-dfi-stoettetildelinger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Støttevilkårenes pkt. 21.7 giver ret til at offentliggøre oplysninger om filmen, ikke en regel om listen over tildelinger. Filmaftale, styringsgrundlag, vedtægt, årsrapport og bekendtgørelserne har heller ingen regel om listen.",
+  "mangler": "En regel om, at Filminstituttet skal eller kan offentliggøre listen over støttetildelinger.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/branche-og-stoette/filmfremme-stoettetildelinger",
+   "https://www.dfi.dk/branche-og-stoette/stoette/deltagelse-i-internationale-festivaler-stottetildelinger",
+   "https://www.dfi.dk/stoette/stoetteportalen",
+   "https://www.dfi.dk/omdfi",
+   "https://www.dfi.dk/omdfi/privatlivspolitik-og-behandling-af-personoplysninger-paa-filminstituttet",
+   "https://www.dfi.dk/omdfi/filmaftaler-og-okonomi/vedtaegt-det-danske-filminstitut",
+   "https://www.dfi.dk/omdfi/filmaftaler-og-okonomi/aktindsigt",
+   "https://www.dfi.dk/omdfi/filmaftaler-og-okonomi/aarsrapporter-styringsgrundlag",
+   "https://www.dfi.dk/omdfi/filmaftaler-og-okonomi/filmaftale-2024-2027",
+   "https://www.dfi.dk/sites/default/files/docs/2024-02/Vejledning%20til%20ANSØGNINGEN.pdf",
+   "https://www.dfi.dk/sites/default/files/docs/2025-01/FAQ%20til%20St%C3%B8tteportalen%20jan%202025.pdf",
+   "https://www.dfi.dk/stoette",
+   "https://www.dfi.dk/sites/default/files/docs/2025-06/Styringsgrundlag%20for%20Det%20Danske%20Filminstitut%202024-2027%20%281%29.pdf",
+   "https://www.dfi.dk/sites/default/files/docs/2026-03/DFI%20%C3%85rsrapport%202025_underskrevet.pdf",
+   "https://www.dfi.dk/stoette/spillefilm-konsulentordningen",
+   "https://www.dfi.dk/stoette/stoette/spillefilm-markedsordning",
+   "https://www.dfi.dk/branche-og-stoette/spilordningen-stottetildelinger-2019",
+   "https://www.dfi.dk/branche-og-stoette/public-service-puljen-stottetildelinger",
+   "https://www.dfi.dk/branche-og-stoette/stoette/spillefilm-konsulentordningen-stottetildeling-voksne-2019",
+   "https://www.dfi.dk/sites/default/files/docs/2026-01/FINAL%20Filminstituttets%20almindelige%20vilk%C3%A5r%20af%200109-2022_240123%20og%20tilf%C3%B8jelse%20nov.%202024%20og%20rettelse%2013.3.25.%20og%20rettelse%208.1.2026.pdf",
+   "https://www.dfi.dk/sites/default/files/docs/2024-04/FINAL%20Vilk%C3%A5r%20for%20st%C3%B8tte%20til%20spillefilm%20g%C3%A6ldende%20pr.%201.%20maj%202024%20med%20%C3%A6ndringer%20som%20f%C3%B8lge%20af%20Filmaftale%202024-2027.pdf",
+   "https://www.dfi.dk/sites/default/files/docs/2020-02/DFI-VejledningIFilmkonsulentensArbejde_1.docx",
+   "https://www.retsinformation.dk/eli/lta/2020/978",
+   "https://www.retsinformation.dk/eli/lta/2014/754",
+   "https://www.retsinformation.dk/eli/lta/2004/401"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dfi.dk/sites/default/files/docs/2026-01/FINAL%20Filminstituttets%20almindelige%20vilk%C3%A5r%20af%200109-2022_240123%20og%20tilf%C3%B8jelse%20nov.%202024%20og%20rettelse%2013.3.25.%20og%20rettelse%208.1.2026.pdf",
+    "citat": "Filminstituttet har ret til at offentliggøre alle oplysninger om filmen i forbindelse med Filminstituttets informations- og pressearbejde, medmindre andet er skriftligt aftalt med støttemodtager eller følger af lovgivningen."
+   }
+  ]
+ },
+ {
+  "id": "a18-2226",
+  "hvor": "kilde-dfi-stoettetildelinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Fem lister over tildelinger og vejledningerne til støtteportalen viser ingen sags- eller journalnumre.",
+  "mangler": "Værdien: nummerering af tildelingerne med eksempler.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/branche-og-stoette/filmfremme-stoettetildelinger",
+   "https://www.dfi.dk/branche-og-stoette/stoette/deltagelse-i-internationale-festivaler-stottetildelinger",
+   "https://www.dfi.dk/stoette/stoetteportalen",
+   "https://www.dfi.dk/sites/default/files/docs/2024-02/Vejledning%20til%20ANSØGNINGEN.pdf",
+   "https://www.dfi.dk/sites/default/files/docs/2025-01/FAQ%20til%20St%C3%B8tteportalen%20jan%202025.pdf",
+   "https://www.dfi.dk/branche-og-stoette/spilordningen-stottetildelinger-2019",
+   "https://www.dfi.dk/branche-og-stoette/public-service-puljen-stottetildelinger",
+   "https://www.dfi.dk/branche-og-stoette/stoette/spillefilm-konsulentordningen-stottetildeling-voksne-2019"
+  ]
+ }
+]

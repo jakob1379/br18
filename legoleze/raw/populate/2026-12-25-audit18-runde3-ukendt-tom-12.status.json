@@ -1,0 +1,422 @@
+[
+ {
+  "id": "a18-2389",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Titelblade og revisionsliste viser kun versionsnumre på enkelte dokumenter, ikke et nummer, der skelner dokumenterne fra hinanden.",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/wp-content/uploads/2024/05/Dansk-Beredskabs-Grunddatamodel-1.1.pdf",
+   "https://danskeberedskaber.dk/wp-content/uploads/2024/09/Faelles-nationale-tilslutningsbetingelser-for-ABA-endelig-version-december-2021.pdf",
+   "https://danskeberedskaber.dk/wp-content/uploads/2026/11/Beredskabernes-operationsmanual-ifm-statsflyvning-Version-1.1.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/wp-content/uploads/2024/05/Dansk-Beredskabs-Grunddatamodel-1.1.pdf",
+    "citat": "Danske Beredskabers Grunddatamodel Version 1.1 18 April 2018"
+   }
+  ]
+ },
+ {
+  "id": "a18-2390",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kildehenvisningen gælder kun ressourcedatabasen; pressesidens »frit brug« gælder kun genrefotos. De tre åbnede dokumenter, vedtægter, om-side og cookieside har ingen vilkår.",
+  "mangler": "værdien (vilkår for genbrug af arbejdsdokumenterne)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/om-danske-beredskaber/",
+   "https://danskeberedskaber.dk/cookies/",
+   "https://danskeberedskaber.dk/vedtaegter/",
+   "https://danskeberedskaber.dk/kontakt/presse/",
+   "https://danskeberedskaber.dk/wp-content/uploads/2024/05/Dansk-Beredskabs-Grunddatamodel-1.1.pdf",
+   "https://danskeberedskaber.dk/wp-content/uploads/2026/11/Beredskabernes-operationsmanual-ifm-statsflyvning-Version-1.1.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/arbejdsdokumenter/",
+    "citat": "Brug af data fra ressourcedatabasen skal ske med kildehenvisning til Danske Beredskaber."
+   }
+  ]
+ },
+ {
+  "id": "a18-1705",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kommissoriet fra 2019 pålægger rådet at orientere offentligheden, men nævner ikke pressemeddelelser, og det er ikke vist, at det gælder uændret i dag. dataetiskraad.dk svarede 429.",
+  "mangler": "værdien (regel, der nævner pressemeddelelser eller nyhedsrummet)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+   "https://dataetiskraad.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "citat": "varetage informations- og debatskabende aktiviteter om de dataetiske problemstillinger og udfordringer, som samfundet står overfor. Rådet sørger for løbende at holde offentligheden orienteret herom."
+   }
+  ]
+ },
+ {
+  "id": "a18-1706",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Meddelelserne står med titel, dato og klokkeslæt. Tallet i adressen er nyhedstjenestens og er ikke beskrevet på siderne.",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://support.ritzau.dk/",
+   "https://ritzau.com/pressemeddelelser/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "citat": "Dataetisk Råd: Genovervej bred hjemmel til offentlig AI 12.10.2026 07:26:38 CEST | Pressemeddelelse"
+   }
+  ]
+ },
+ {
+  "id": "a18-1707",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ritzaus sider om pressemeddelelser, journalistdatabasen og hjælpesiderne siger intet om, hvordan meddelelserne må genbruges. dataetiskraad.dk svarede 429.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://ritzau.com/pressemeddelelser/",
+   "https://ritzau.com/journalistdatabasen/",
+   "https://ritzau.com/om-ritzau/",
+   "https://support.ritzau.dk/",
+   "https://dataetiskraad.dk/"
+  ]
+ },
+ {
+  "id": "a18-2410",
+  "hvor": "kilde-digst-frekvenstilladelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Styrelsens side om videreanvendelse gælder offentlige data i almindelighed og PSI-loven, ikke styrelsens egne sider. Cookiesiden kunne ikke hentes; forbindelsen blev afbrudt.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/data/videreanvendelse-af-offentlige-data/",
+   "https://digst.dk/om-os/privatlivspolitik/",
+   "https://digst.dk/om-os/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://digst.dk/data/videreanvendelse-af-offentlige-data/",
+    "citat": "Mange af disse data indeholder ikke beskyttede informationer, og bør derfor kunne genbruges bredt af både borgere, den private sektor og andre offentlige aktører"
+   }
+  ]
+ },
+ {
+  "id": "a18-2411",
+  "hvor": "kilde-digst-frekvenstilladelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun enkelte dokumenter er mærket med opdateringsdato; ingen tekst om siden som helhed. Flere sider på digst.dk kunne ikke hentes, da forbindelsen blev afbrudt.",
+  "mangler": "værdien (hvor ofte siden opdateres, eller hvornår den sidst er opdateret)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/tele/frekvenser/",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "citat": "Oversigt over ændringer i informationsmemorandum (opdateret 30. januar 2019)"
+   }
+  ]
+ },
+ {
+  "id": "a18-1808",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Udvalgets årlige redegørelse beskriver offentliggørelsen, men nævner ingen regel for den. Loven om AES § 15, stk. 3, gælder kun redegørelsen. Arbejdsskadesikringslovens § 9, stk. 5, er kun en bemyndigelse om indstillinger.",
+  "mangler": "værdien (regel om, at resuméer af sagerne offentliggøres)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/dokument/aarsredegoerelse-om-udviklingen-paa-erhvervssygdomsomraadet-2025",
+   "https://www.retsinformation.dk/eli/lta/2026/668",
+   "https://www.retsinformation.dk/eli/lta/2026/667",
+   "https://www.retsinformation.dk/eli/lta/2025/1376",
+   "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/dokument/aarsredegoerelse-om-udviklingen-paa-erhvervssygdomsomraadet-2025",
+    "citat": "Erhvervssygdomsudvalgets praksis ved behandling af konkrete sager er fra 2005 beskrevet gennem offentliggørelse af enkelte af de konkrete sager i anonymiseret form på www.aes.dk."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+    "citat": "Beskæftigelsesministeren fastsætter udvalgets forretningsorden, herunder regler om udvalgets indstillinger og offentliggørelse heraf."
+   }
+  ]
+ },
+ {
+  "id": "a18-1809",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Resuméerne er ordnet efter årstal og emne; tallet foran er kun rækkefølgen på siden. Redegørelsen for 2025 bruger heller ikke sagsnumre.",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager/2026",
+   "https://www.aes.dk/dokument/aarsredegoerelse-om-udviklingen-paa-erhvervssygdomsomraadet-2025"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+    "citat": "Du finder resuméerne af de konkrete sager herunder. Sagerne er fordelt i årstal og emner."
+   }
+  ]
+ },
+ {
+  "id": "a18-1810",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken privatlivspolitik, cookieside, siderne om love og praksis eller den årlige redegørelse nævner genbrug eller ophavsret.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/privatlivspolitik",
+   "https://www.aes.dk/cookiepolitik",
+   "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+   "https://www.aes.dk/dokument/aarsredegoerelse-om-udviklingen-paa-erhvervssygdomsomraadet-2025"
+  ]
+ },
+ {
+  "id": "a18-1046",
+  "hvor": "kilde-familieretshuset-lovsamling.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Lovsamlingens undersider beskriver kun indholdet; resultatplanen for 2026 nævner ikke lovsamlingen.",
+  "mangler": "værdien (regel om, at lovsamlingen føres)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/lovsamling/familieretshuset/",
+   "https://familieretshuset.dk/lovsamling/generelt/",
+   "https://familieretshuset.dk/media/cmdnuwvo/familieretshusets-resultatplan-for-2026.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/lovsamling/generelt/",
+    "citat": "På denne side kan du finde en samling af generelle love, bekendtgørelser, cirkulæreskrivelser og konventioner for forskellige emner."
+   }
+  ]
+ },
+ {
+  "id": "a18-1048",
+  "hvor": "kilde-familieretshuset-lovsamling.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen tekst om genbrug eller ophavsret på forsiden, organisationssiden, pressesiden, siden til fagfolk eller lovsamlingens undersider.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/",
+   "https://familieretshuset.dk/om-familieretshuset/organisation/",
+   "https://familieretshuset.dk/om-familieretshuset/pressekontakt/",
+   "https://familieretshuset.dk/til-fagfolk/"
+  ]
+ },
+ {
+  "id": "a18-2412",
+  "hvor": "kilde-frekvensregistret.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for en del af registret: planer om overdragelse. En regel om registret som helhed er ikke fundet. BEK 500/2026 er mærket historisk, men gælder til og med 31. december 2026.",
+  "haand": "Fra 1. januar 2027 står samme regel i § 5, stk. 2, i https://www.retsinformation.dk/eli/lta/2026/1036; ret henvisningen til den tid."
+ },
+ {
+  "id": "a18-2413",
+  "hvor": "kilde-frekvensregistret.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Søgesidens sidefod har kun adresse og tilgængelighedserklæring. Registrets anden adresse og digst.dk's cookieside kunne ikke hentes.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/",
+   "https://digst.dk/data/videreanvendelse-af-offentlige-data/",
+   "https://frekvensregister.dk"
+  ]
+ },
+ {
+  "id": "a18-2414",
+  "hvor": "kilde-frekvensregistret.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Styrelsen skriver kun, at en meddelt plan om overdragelse derefter fremgår af registret; ingen hyppighed eller periode.",
+  "mangler": "værdien (hvor ofte registret opdateres)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/",
+   "https://digst.dk/media/agxo2frz/vejledning_til_soegning_i_frekvensregisteret.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/500"
+  ],
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/",
+    "citat": "Oplysningen om den planlagte overdragelse vil herefter fremgå af frekvensregisteret"
+   }
+  ]
+ },
+ {
+  "id": "a18-2583",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets retningslinjer henviser til offentlighedslovens § 17 om information om virksomheden, men nævner ikke afgørelser.",
+  "mangler": "værdien (regel om, at ministeriets afgørelser offentliggøres)",
+  "soegt": [
+   "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden",
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+    "citat": "en forvaltningsmyndighed på myndighedens hjemmeside skal give borgerne information om sin virksomhed, jf. lovens § 17, stk. 1"
+   }
+  ]
+ },
+ {
+  "id": "a18-2584",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nyhedslisten kan afgrænses til Kirke, men siden siger ikke, at den viser afgørelser. Siderne om folkekirken og publikationer har heller ingen samling. En søgning efter andre sider blev afvist, da søgekvoten var brugt.",
+  "mangler": "værdien (adresse for en samlet side med afgørelserne)",
+  "soegt": [
+   "https://www.skim.dk/",
+   "https://www.skim.dk/nyheder",
+   "https://www.skim.dk/publikationer",
+   "https://www.skim.dk/folkekirken",
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation",
+   "https://www.skim.dk/folkekirken/folkekirkens-ansatte"
+  ]
+ },
+ {
+  "id": "a18-2585",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om hjemmesiden og retningslinjerne for aktiv information nævner ikke genbrug eller ophavsret.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.skim.dk/ministeriet/om-hjemmesiden",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+   "https://www.skim.dk/publikationer"
+  ]
+ },
+ {
+  "id": "a18-1579",
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Beretningerne har intet løbenummer; de skelnes ved årstallet i titlen."
+ },
+ {
+  "id": "a18-1580",
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kommunens retningslinjer for information og de seks åbnede beretninger (2007, 2013, 2016, 2020, 2022 og 2024) nævner ikke genbrug eller ophavsret.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+   "https://www.kk.dk/om-hjemmesiden",
+   "https://www.kk.dk/om-hjemmesiden/retningslinjer-for-information-paa-kkdk",
+   "https://www.kk.dk/sites/default/files/2025-05/Borgerraadgiverens_Beretning_2024.pdf",
+   "https://www.kk.dk/sites/default/files/2021-09/%C3%85B%202007.pdf"
+  ]
+ },
+ {
+  "id": "a18-1539",
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om nævnets opgaver nævner udtalelserne uden regel. Bekendtgørelsen om nævnet har regler om godkendelse og samtykke, ikke om udtalelser. Forretningsordenen og de tretten åbnede udtalelser angiver heller ingen.",
+  "mangler": "værdien (regel om, at nævnet afgiver tilsynsudtalelser)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/opgaver",
+   "https://www.retsinformation.dk/eli/lta/2022/648",
+   "https://www.lnaevn.dk/sites/default/files/inline-files/Forretningsorden.pdf",
+   "https://www.lnaevn.dk/sites/default/files/inline-files/Uhjemlet%20fratr%C3%A6delsesgodtg%C3%B8relse%20-%20KLN179.pdf",
+   "https://www.lnaevn.dk/sites/default/files/inline-files/Uhjemlede%20fratr%C3%A6delsesordninger-KLN109.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.lnaevn.dk/opgaver",
+    "citat": "Desuden afgiver nævnet udtalelser til andre tilsynsmyndigheder."
+   }
+  ]
+ },
+ {
+  "id": "a18-1541",
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af webstedets sider eller de åbnede udtalelser nævner genbrug eller ophavsret.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/",
+   "https://www.lnaevn.dk/opgaver",
+   "https://www.lnaevn.dk/organisation",
+   "https://www.lnaevn.dk/delegation"
+  ]
+ },
+ {
+  "id": "a18-2137",
+  "hvor": "kilde-maerk-publikationer.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "MÆRKs egne sider beskriver formidlingen som en opgave med afsæt i politiske handlingsplaner, ikke i en regel.",
+  "mangler": "værdien (regel om, at MÆRK udgiver materialerne)",
+  "soegt": [
+   "https://nc-maerk.dk/om-os/",
+   "https://nc-maerk.dk/viden/maerk-fakta/",
+   "https://nc-maerk.dk/viden/maerk-viden/",
+   "https://nc-maerk.dk/viden/lovgivning/",
+   "https://nc-maerk.dk/nyheder/2025/indsatsen-mod-aeresrelaterede-konflikter-styrkes-markant-med-regeringens-nye-indsats/",
+   "https://nc-maerk.dk/om-os/nyheder/2026/3-aar-med-maerk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://nc-maerk.dk/om-os/",
+    "citat": "Med afsæt i politiske handlingsplaner realiserer vi nye initiativer og støtter indsatser i civilsamfundet."
+   }
+  ]
+ },
+ {
+  "id": "a18-2138",
+  "hvor": "kilde-maerk-publikationer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Faktaarkene bærer kun måned og år, og hæfterne har ingen numre, ISBN eller ISSN i de seks åbnede filer.",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://nc-maerk.dk/media/gs3bs3lc/maerk-fakta-aeresrelaterede-konflikter-november-2026.pdf",
+   "https://nc-maerk.dk/media/up5aeep0/maerk-fakta-rettighedsvejlederne-november-2026.pdf",
+   "https://nc-maerk.dk/media/4ygdikbe/maerk-viden-religion.pdf",
+   "https://nc-maerk.dk/media/rbzd0hov/maerk-viden-tvangsaegteskaber.pdf",
+   "https://nc-maerk.dk/media/wubmpbgo/maerk-viden-aeresrelateret-vold-web.pdf",
+   "https://nc-maerk.dk/media/e1vhohii/maerk-vurderingsvaerktoej-intro.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://nc-maerk.dk/media/gs3bs3lc/maerk-fakta-aeresrelaterede-konflikter-november-2026.pdf",
+    "citat": "MÆRK FAKTA Æresrelaterede konflikter 11/2026"
+   }
+  ]
+ },
+ {
+  "id": "a18-2139",
+  "hvor": "kilde-maerk-publikationer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken om-siden, udgivelsernes egne sider eller de seks åbnede PDF-filer nævner genbrug eller ophavsret.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/om-os/",
+   "https://nc-maerk.dk/publikationer-og-materialer/2026/maerk-viden-om-religion/",
+   "https://nc-maerk.dk/media/4ygdikbe/maerk-viden-religion.pdf",
+   "https://nc-maerk.dk/media/rbzd0hov/maerk-viden-tvangsaegteskaber.pdf"
+  ]
+ },
+ {
+  "id": "a18-2216",
+  "hvor": "kilde-medieraadets-filmvurderinger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Rådets egen side siger, at vurderingerne kan ses og søges dér. API og filer er ikke nævnt på siderne og er udeladt."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 175 · kanter: 325
+Noder: 177 · kanter: 325
 
 ```mermaid
 flowchart LR
@@ -28,6 +28,7 @@ flowchart LR
     eu_dir_2013_30["Direktiv 2013/30/EU om sikkerhed i forbindelse med offshore olie- og gasaktiviteter (offshoresikkerhedsdirektivet)"]:::eu
     eu_dir_2013_35["Direktiv 2013/35/EU om fysiske agenser (elektromagnetiske felter)"]:::eu
     eu_dir_2014_33["Direktiv 2014/33/EU om elevatorer og sikkerhedskomponenter til elevatorer"]:::eu
+    eu_dir_2014_68["Direktiv 2014/68/EU om trykbærende udstyr (PED)"]:::eu
     eu_dir_2015_1535["Europa-Parlamentets og Rådets direktiv (EU) 2015/1535 af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter og forskrifter for informationssamfundets tjenester (informationsproceduredirektivet, TRIS)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_reg_2008_1272["Forordning (EF) nr. 1272/2008 (CLP)"]:::eu
@@ -141,6 +142,7 @@ flowchart LR
     bek_skurvogne["Bekendtgørelse om indretning af skurvogne og lignende"]:::retsakt
     bek_tekniske_hjaelpemidler_indretning["Bekendtgørelse om indretning af tekniske hjælpemidler"]:::retsakt
     bek_elevatorer["Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"]:::retsakt
+    bek_trykbaerende_udstyr["Bekendtgørelse om indretning m.v. af trykbærende udstyr"]:::retsakt
     bek_eksisterende_elevatorer["Bekendtgørelse om indretningskrav til eksisterende (ikke CE-mærkede) elevatorer (BEK nr. 1448 af 16/06/2021, ændret ved BEK nr. 1872 af 19/12/2023)"]:::retsakt
     bek_klage_over_a_kassernes_afgoerelser["Bekendtgørelse om klage over a-kassernes afgørelser"]:::retsakt
     bek_eksplosionsfarlige_omraader["Bekendtgørelse om klassifikation af eksplosionsfarlige områder (BEK nr. 590 af 26/06/2003)"]:::retsakt
@@ -297,7 +299,6 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_offentliggoerelse_arbejdsmiljoe
     sty_arbejdstilsynet -->|udsteder| bek_personlige_vaernemidler
     sty_arbejdstilsynet -->|udsteder| bek_psykisk_arbejdsmiljoe
-    sty_arbejdstilsynet -.->|udsteder| bek_skiftende_arbejdssteder
     sty_arbejdstilsynet -->|udsteder| bek_systematisk_arbejdsmiljoearbejde
     sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_anvendelse
     sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_indretning
@@ -305,7 +306,7 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_unges_arbejde
     sty_arbejdstilsynet -->|udsteder| bek_vibrationer
     sty_arbejdstilsynet -->|udsteder| kilde_at_dk
-    sty_arbejdstilsynet -.->|udsteder| kilde_regler_at_dk
+    sty_arbejdstilsynet -->|udsteder| kilde_regler_at_dk
     sty_arbejdstilsynet -->|udsteder| vejl_at_bygge_og_anlaeg
     sty_arbejdstilsynet -->|udsteder| vejl_at_bygherrens_pligter
     sty_arbejdstilsynet -->|udsteder| vejl_at_vejledninger
@@ -367,7 +368,6 @@ flowchart LR
     lov_ligebehandlingsnaevnet -->|henviser_til| lov_ligebehandlingsloven
     lov_ligebehandlingsnaevnet -->|henviser_til| lov_forskelsbehandlingsloven
     naevn_ligebehandlingsnaevnet -->|udsteder| kilde_ligebehandlingsnaevnet_afgoerelser
-    naevn_ligebehandlingsnaevnet -->|udsteder| kilde_retsinformation
     bek_arbejdets_udfoerelse -->|implementerer_EU| eu_dir_1989_391
     bek_at_offshore_opgaver -->|implementerer_EU| eu_dir_2013_30
     bek_eksisterende_elevatorer -->|implementerer_EU| eu_dir_2015_1535
@@ -484,7 +484,6 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_skurvogne
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_skurvogne
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_boedeforelaeg_rut
-    sty_arbejdstilsynet -->|udsteder| bek_boedeforelaeg_rut
     sty_arbejdstilsynet -->|udsteder| kilde_tilsynsindblikket
     bek_offentliggoerelse_arbejdsmiljoe -->|hjemmel_for| kilde_tilsynsindblikket
     bek_sikkerhedsskiltning -->|implementerer_EU| eu_dir_1992_58
@@ -505,8 +504,11 @@ flowchart LR
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
     bek_klage_over_a_kassernes_afgoerelser -.->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
     min_beskaeftigelse_og_ligestilling -->|tilsyn| org_seniorpensionsenheden
+    min_beskaeftigelse_og_ligestilling -->|udsteder| bek_boedeforelaeg_rut
+    sty_arbejdstilsynet -->|udsteder| bek_trykbaerende_udstyr
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
+    bek_trykbaerende_udstyr -->|implementerer_EU| eu_dir_2014_68
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     bek_risiko -->|hjemmel_for| sty_politikredsene
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen

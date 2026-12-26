@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 134 · kanter: 297
+Noder: 133 · kanter: 294
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,6 @@ flowchart LR
     kilde_parallelsamfundslister["Liste over parallelsamfund og liste over omdannelsesområder (offentliggøres årligt 1. december efter almenboligloven § 61 a)"]:::kilde
     kilde_lovguiden["Lovguiden (lovguiden.dk)"]:::kilde
     kilde_mrf["Miljøretlig Forskningsportal (MRF), Københavns Universitet"]:::kilde
-    kilde_naevneneshus_afgoerelser["Nævnenes Hus – afgørelser fra øvrige nævn (Energiklagenævnet, Byggeklageenheden, Erhvervsankenævnet m.fl.)"]:::kilde
     bv_roercenter_anvisninger["Rørcenter-anvisninger (fx 017 Legionella, 027 Vandinstallationer)"]:::kilde
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     org_skorstensfejere["Skorstensfejere (lovpligtigt skorstensfejerarbejde)"]:::kilde
@@ -171,7 +170,6 @@ flowchart LR
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_almenboligloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_byfornyelsesloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
-    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
     bv_sbi_anvisninger -->|henviser_til| bek_br18
     kilde_bke_afgoerelser -.->|henviser_til| bek_br18
     kilde_bke_afgoerelser -->|henviser_til| lov_byggeloven
@@ -330,9 +328,7 @@ flowchart LR
     min_indenrigs_og_bolig -->|udsteder| bek_administration_private_udlejningsejendomme
     min_indenrigs_og_bolig -->|udsteder| bek_vedligeholdelsesplaner
     naevn_byggeklageenheden -->|udsteder| kilde_bke_afgoerelser
-    naevn_byggeklageenheden -->|udsteder| kilde_naevneneshus_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_bke_afgoerelser
-    sty_social_og_boligstyrelsen -->|udsteder| bek_br18
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2011
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2024
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering
@@ -371,12 +367,12 @@ flowchart LR
     bek_sbst_opgaver -->|hjemmel_for| bek_friplejeboliger_etablering
     bek_sbst_opgaver -->|hjemmel_for| bek_sideaktiviteter_almene
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
-    sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
     kommune_alle -->|tilsyn| bek_skorstensfejer
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggeskadeforsikring
     lov_byggeloven -->|hjemmel_for| bek_byggeskadeforsikring
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_ab18
-    sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abt18

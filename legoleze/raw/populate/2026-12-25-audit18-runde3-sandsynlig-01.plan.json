@@ -1,0 +1,486 @@
+[
+ {
+  "id": "a18-3171",
+  "hvor": "kant min-erhverv|ressortansvar|lov-hold-af-dyr",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Det nedlagte ministeriums henvisning giver kun fødevareområdet til Erhvervsministeriet og nævner ikke veterinærområdet. Styrelsen siger \"hovedparten\". Loven selv nævnes ikke.",
+  "mangler": "Et officielt sted, der lægger lov om hold af dyr hos Erhvervsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+    "citat": "Hovedparten af fødevare- og veterinærområdet videreføres i Erhvervsministeriet som Fødevarestyrelsen."
+   },
+   {
+    "url": "https://www.fvm.dk/ministeriet/om-foedevareministeriet/ministeriet-for-foedevarer-landbrug-og-fiskeri-er-blevet-nedlagt",
+    "citat": "henvises til følgende ministerier: Erhvervsministeriet : Fødevareområdet Ministeriet for Natur og Dyrevelfærd"
+   }
+  ],
+  "grunde": [
+   "Lov om hold af dyr nævnes ikke; kun hovedparten af veterinærområdet er vist videreført i Erhvervsministeriet, og BEK 967/2026 er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3055",
+  "hvor": "kant min-forsvar|ressortansvar|bek-disciplinarnaevn",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriefeltet viser Forsvarsministeriet, men er kun ét belæg. Ministeriets sider om lovstof og organisation nævner ikke bekendtgørelsen, og ingen ændring af fordelingen mellem ministrene gør det.",
+  "mangler": "Et andet sted end Retsinformations ministeriefelt, der i dag lægger bekendtgørelsen hos Forsvarsministeriet.",
+  "grunde": [
+   "Intet citat vist; intet belæg lægger bekendtgørelsen under Forsvarsministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3051",
+  "hvor": "kant min-forsvar|ressortansvar|lov-militaer-disciplinarlov",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriefeltet er kun ét belæg. Forsvarsministerens lovforslag nr. L 109 fra november 2026 ændrer militær straffelov og militær retsplejelov, ikke disciplinarloven. Ministeriets sider nævner den ikke.",
+  "mangler": "Et andet sted end Retsinformations ministeriefelt, der i dag lægger militær disciplinarlov hos Forsvarsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+    "citat": "henhører de militære disciplinarsager under de militære chefer inden for Forsvarsministeriets område"
+   }
+  ],
+  "grunde": [
+   "Årsberetningen nævner disciplinarsager på Forsvarsministeriets område, men siger ikke, at ministeriet i dag har ressortansvaret for loven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3054",
+  "hvor": "kant min-forsvar|ressortansvar|naevn-disciplinarnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun lovens § 17 nævner forsvarsministeren, og en lovtekst viser ikke dagens ressort. Hverken ministeriets organisationsside eller auditørkorpsets årsberetning placerer nævnet.",
+  "mangler": "En side eller et dokument af i dag, der lægger Disciplinarnævnet under Forsvarsministeriet.",
+  "grunde": [
+   "Intet citat vist; hverken § 17 eller dagens ressort for nævnet er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3170",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-jordkoebsnaevn",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Landbrugsområdet er overført, men nævnene nævnes ikke. Loven siger kun, at et nævn kan oprettes af en kommunalbestyrelse, og ministeriefeltet viser det nedlagte ministerium.",
+  "mangler": "At jordkøbsnævnene findes i dag og hører under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+    "citat": "Et jordkøbsnævn kan oprettes af en kommunalbestyrelse"
+   },
+   {
+    "url": "https://www.fvm.dk/ministeriet/om-foedevareministeriet/ministeriet-for-foedevarer-landbrug-og-fiskeri-er-blevet-nedlagt",
+    "citat": "Ministeriet for Natur og Dyrevelfærd : Dyrevelfærdsområdet (undtagen kontrol) og landbrugsområdet"
+   }
+  ],
+  "grunde": [
+   "Citaterne nævner kun \"ministeren\" og landbrugsområdet; at jordkøbsnævnene hører til det område og findes i dag, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2908",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|raad-det-dyreetiske-raad",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten viste kun, at dyrevelfærd var overført. Nu står rådets grundlag i § 38, overførslen af det gamle ministeriums forretninger og rådets adresse i det nye ministerium.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3110",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|raad-udvalget-for-forsoegsdyr-og-alternativer",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalget er nedsat efter lov om dyreforsøg, og nye regler efter loven udstedes nu under ministeriet. Ingen tekst siger det om udvalget selv; det er fortsat en slutning.",
+  "mangler": "Et udsagn om, at Udvalget for Forsøgsdyr og Alternativer hører under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "citat": "8) Beføjelsen til at nedsætte et rådgivende udvalg for beskyttelse af dyr, der anvendes til videnskabelige formål, jf. § 18, stk. 1, nr. 8 i lov om dyreforsøg."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+    "citat": "j.nr. 2026-227920 Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om gebyrer for tilladelser til dyreforsøg"
+   }
+  ],
+  "grunde": [
+   "Udvalget nævnes ikke ved navn; intet viser, at det rådgivende udvalg er dette, eller at det i dag hører under ministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3111",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|raad-cybersikkerhedsraadet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sekretariatet alene viste ikke rådets eget ressort. Den kongelige resolution fra 2024 nævner rådet ved navn blandt de sager, ministeriet fik overført; ændringen i juni 2026 rører ikke ministeriet.",
+  "tredje_citat": "at udnævne medlem af Folketinget Lisbeth Bech-Nielsen til minister for samfundssikkerhed og beredskab",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3068",
+  "hvor": "kant min-udenrigs|ressortansvar|raad-for-menneskerettigheder",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Tilsynet gælder institutionen, ikke rådet, som er nedsat af bestyrelsen. Et lovforslag fra 2026 om ændring af instituttets lov er desuden fremsat af beskæftigelsesministeren.",
+  "mangler": "At Rådet for Menneskerettigheder selv hører under Udenrigsministeriets ressort.",
+  "belaeg": [
+   {
+    "url": "https://menneskeret.dk/files/media/document/Vedt%C3%A6gter%20for%20Institut%20for%20Menneskerettigheder%20oktober%202023.pdf",
+    "citat": "Institutionen er omfattet af Udenrigsministeriets tilsyn, jf. herom den til enhver tid gældende ministerieinstruks."
+   },
+   {
+    "url": "https://menneskeret.dk/files/media/document/Vedt%C3%A6gter%20for%20Institut%20for%20Menneskerettigheder%20oktober%202023.pdf",
+    "citat": "Bestyrelsen nedsætter Rådet for Menneskerettigheder, som drøfter de overordnede retningslinjer for institutionens virksomhed"
+   }
+  ],
+  "grunde": [
+   "Kun instituttet er vist under Udenrigsministeriets tilsyn (vedtægter 2023); dagens ressort for rådet og finanslovforslagets placering vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2844",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|naevn-byggeklageenheden",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fordelingen flytter byggeloven og områdets institutioner, men nævner ikke enheden, som ligger i Nævnenes Hus under Erhvervsministeriet. Bekendtgørelsen fra 2026 om udpegning til nævn i Nævnenes Hus nævner den heller ikke.",
+  "mangler": "Et udsagn om, at Byggeklageenheden hører under Børne-, Ældre- og Boligministeriets ressort.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "grunde": [
+   "Byggeklageenheden nævnes ikke; kun byggeri og byggeloven flyttes, og enhedens ressort, § 23 og placeringen i Nævnenes Hus vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2984",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-ab18",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fordelingen flytter byggeri og byggeloven, men nævner ikke de almindelige betingelser. Ministeriets sider om lovstof og byggeri nævner ikke AB 18.",
+  "mangler": "Et udsagn om, at AB 18 i dag hører under Børne-, Ældre- og Boligministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "grunde": [
+   "Belægget flytter byggeri og byggeloven, men nævner ikke AB 18; at betingelserne hører til det område eller under Børne-, Ældre- og Boligministeriet, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2986",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abr18",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fordelingen flytter byggeri og byggeloven, men nævner ikke de almindelige betingelser. Ministeriets sider om lovstof og byggeri nævner ikke ABR 18.",
+  "mangler": "Et udsagn om, at ABR 18 i dag hører under Børne-, Ældre- og Boligministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "grunde": [
+   "Belægget flytter byggeri og byggeloven, men nævner ikke ABR 18; at betingelserne hører til det område eller under Børne-, Ældre- og Boligministeriet, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2987",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abt18",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fordelingen flytter byggeri og byggeloven, men nævner ikke de almindelige betingelser. Ministeriets sider om lovstof og byggeri nævner ikke ABT 18.",
+  "mangler": "Et udsagn om, at ABT 18 i dag hører under Børne-, Ældre- og Boligministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "grunde": [
+   "Belægget flytter byggeri og byggeloven, men nævner ikke ABT 18; at betingelserne hører til det område eller under Børne-, Ældre- og Boligministeriet, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3041",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sekretariatet alene viste ikke nævnets ressort. Nu står, at ministeren nedsætter nævnet og fastsætter reglerne for det.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3039",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-videnskabelig-uredelighed",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Plads på en liste og sekretariat viste ikke nævnets ressort. Nu står ministerens beføjelser over for nævnet; listen er taget ud.",
+  "tredje_citat": "Uddannelses- og Forskningsstyrelsen er en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3116",
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|raad-terrorforsikringsraadet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Finanstilsynets side siger begge dele: rådet hører under Erhvervsministeriet, og medlemmerne udpeges af skatte- og vækstministeren. Retsinformation viser Erhvervsministeriet på både loven og bekendtgørelsen.",
+  "mangler": "Et udsagn om, at Terrorforsikringsrådet i dag hører under Skatte- og Vækstministeriets ressort.",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+    "citat": "Medlemmerne, der skal have juridisk eller finansiel indsigt, udpeges af skatte- og vækstministeren for op til 4 år ad gangen og kan genudpeges."
+   },
+   {
+    "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+    "citat": "Terrorforsikringsrådet hører under Erhvervsministeriets ressort, og sekretariatsbetjeningen varetages af Finanstilsynet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+   }
+  ],
+  "grunde": [
+   "Rådet nævnes ikke i fordelingen; siden placerer det stadig under Erhvervsministeriet, så Skatte- og Vækstministeriets ressort er kun en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0129",
+  "hvor": "kilde-ean-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0990",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "\"Ingen nummerering\" er taget ud: siden viser det ikke og bruger selv numre på listens tre afsnit. Første afsnit hedder Nævnenes Hus.",
+  "grunde": [
+   "Kernen »Ingen nummerering« er taget ud uden modsigelse: siden nummererer kun listens tre afsnit, mens de enkelte organer står uden nummer. Den nye værdi gengiver blot afsnitsoverskrifter."
+  ],
+  "tredje_citat": "Ankenævn for biler Ankenævnet er et internetbaseret ankenævn for bilejere",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0243",
+  "hvor": "naevn-byggeklageenheden.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0244",
+  "hvor": "naevn-byggeklageenheden.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriet i posten er uden belæg. Fordelingen fra juni 2026 nævner byggeloven, men ikke enheden, som ligger i Nævnenes Hus.",
+  "mangler": "Et udsagn om, hvilket ministerium Byggeklageenheden hører under.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "grunde": [
+   "Byggeloven flyttes, men enheden nævnes ikke; dens ministerium, type og status vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0247",
+  "hvor": "naevn-energiklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0249",
+  "hvor": "naevn-erhvervsankenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0261",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0269",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Nævnenes Hus' oversigt over hjemmesidens sider har ingen side om ophavsret eller vilkår, og privatlivspolitikken nævner det ikke.",
+  "mangler": "Kildens egne vilkår for genbrug eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "grunde": [
+   "Ingen tekst vist; værdien er en slutning fra ophavsretslovens § 9, og hverken vilkår eller ophavsretsfrihed for disse afgørelser er belagt."
+  ],
+  "handling": "uaendret"
+ }
+]

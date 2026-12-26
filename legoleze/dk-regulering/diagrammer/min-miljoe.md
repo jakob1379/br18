@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 376
+Noder: 183 · kanter: 374
 
 ```mermaid
 flowchart LR
@@ -86,7 +86,6 @@ flowchart LR
     naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     min_natur_og_dyrevelfaerd["Ministeriet for Natur og Dyrevelfærd"]:::ministerium
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
-    min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
     sty_planstyrelsen["Planstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
@@ -288,7 +287,6 @@ flowchart LR
     lov_kemikalieloven -->|implementerer_EU| eu_reg_2006_1907
     lov_kemikalieloven -.->|implementerer_EU| eu_reg_2008_1272
     lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_1991_271
-    lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_2002_49
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2008_98
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2010_75
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2012_18
@@ -314,7 +312,7 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_by_og_landskabsstyrelsen
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
-    min_miljoe -.->|ressortansvar| sty_planstyrelsen
+    min_miljoe -->|ressortansvar| sty_planstyrelsen
     fond_danak -->|tilsyn| org_certificeringsorganer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_miljoestyrelsen
     sty_kystdirektoratet -.->|tilsyn| kommune_alle
@@ -332,21 +330,19 @@ flowchart LR
     min_miljoe -->|udsteder| bek_drikkevand
     min_miljoe -->|udsteder| bek_godkendelse
     min_miljoe -->|udsteder| bek_jordflytning
-    min_miljoe -.->|udsteder| bek_miljoeaktiviteter
-    min_miljoe -.->|udsteder| bek_miljoetilsyn
-    min_miljoe -.->|udsteder| bek_oversvoemmelsesrisiko
+    min_miljoe -->|udsteder| bek_miljoeaktiviteter
+    min_miljoe -->|udsteder| bek_miljoetilsyn
+    min_miljoe -->|udsteder| bek_oversvoemmelsesrisiko
     min_miljoe -->|udsteder| bek_risiko
     min_miljoe -->|udsteder| bek_selektiv_nedrivning
     min_miljoe -->|udsteder| bek_spildevand
     min_miljoe -->|udsteder| bek_stoejkortlaegning
     min_miljoe -->|udsteder| vejl_lokalplanlaegning
-    min_miljoe_og_ligestilling -->|udsteder| bek_vandindvinding
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
     region_alle -->|udsteder| kilde_dk_jord
     region_alle -->|udsteder| plan_jordforurening_indsatsplaner
     region_alle -->|udsteder| plan_raastofplan
     sty_by_og_landskabsstyrelsen -->|udsteder| vejl_planloven_vejledninger
-    sty_miljoestyrelsen -.->|udsteder| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
@@ -537,7 +533,7 @@ flowchart LR
     lov_miljoevurderingsloven -->|henviser_til| lov_kystbeskyttelsesloven
     bek_miljoevurdering -->|henviser_til| lov_kystbeskyttelsesloven
     bek_spildevand -->|henviser_til| bek_miljoevurdering
-    sty_miljoestyrelsen -.->|tilsyn| lov_fiskeriloven
+    sty_miljoestyrelsen -->|tilsyn| lov_fiskeriloven
     min_miljoe -->|delegation| sty_naturstyrelsen
     bek_spildevand -->|implementerer_EU| eu_dir_2006_118
     lov_kontinentalsokkelloven -->|hjemmel_for| bek_fiskeristyrelsens_opgaver_og_befoejelser
@@ -553,6 +549,7 @@ flowchart LR
     vejl_stoej_vindmoeller -->|henviser_til| bek_stoej_vindmoeller
     min_miljoe -->|udsteder| bek_habitat
     sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
+    min_miljoe -->|udsteder| bek_vandindvinding
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

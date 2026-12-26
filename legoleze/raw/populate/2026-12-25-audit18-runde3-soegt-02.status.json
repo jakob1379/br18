@@ -1,0 +1,294 @@
+[
+ {
+  "id": "a18-2808",
+  "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Retsinformation har kun metadata på BEK 590; PDF-adressen og Tekniqs side findes ikke. Beredskabsstyrelsen gengiver anvendelsesområdet, som det påstås, men det er ikke bekendtgørelsens egen tekst.",
+  "mangler": "Selve stedet i BEK nr. 590 af 26/06/2003, der nævner BEK nr. 478 af 10/06/2003",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2003/590",
+   "https://www.retsinformation.dk/api/pdf/9755",
+   "https://www.tekniq.dk/brancheviden/fagomraaderne/produktion/maskiner-og-maskinsikkerhed/atex-eksplosionssikring/atex-direktiverne",
+   "https://brs.dk/link/5088d524ea5b46b8b9c658ee8d2c52fa.aspx",
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://brs.dk/link/5088d524ea5b46b8b9c658ee8d2c52fa.aspx",
+    "citat": "Virksomheder, hvor der er eksplosionsfarlige områder, og som er omfattet af Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære, er efter Indenrigs- og Sundhedsministeriets (nu Forsvarsministeriets) bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder forpligtet til at klassificere"
+   }
+  ]
+ },
+ {
+  "id": "a18-0068",
+  "hvor": "eu-dec-2000-367.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "ELI var kun en ufuldstændig sti og angik en konsolideret udgave. EUR-Lex viser beslutningens egen ELI; den er sat ind."
+ },
+ {
+  "id": "a18-0071",
+  "hvor": "eu-dir-1992-57.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0072",
+  "hvor": "eu-dir-1994-33.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "ELI var EUR-Lex' engelske visningsadresse; EUR-Lex oplyser ELI som data.europa.eu/eli/dir/1994/33/oj. Den konsoliderede udgaves nummer er skrevet som dato, for nummeret 01994L0033-20190726 står ikke på en læst side."
+ },
+ {
+  "id": "a18-0076",
+  "hvor": "eu-dir-2010-31.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Ophævelsen er skrevet, som EUR-Lex oplyser den: gyldigt til og med 29/5/2026, ophævet ved direktiv 2024/1275. Artikelnummeret (art. 36) er taget ud, da den vedtagne tekst ikke kunne læses."
+ },
+ {
+  "id": "a18-0078",
+  "hvor": "eu-dir-2012-27.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0081",
+  "hvor": "eu-dir-2024-3019.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Datoen 1/1/2025 står ikke som dato: den følger af art. 34 (20. dagen efter offentliggørelsen) og offentliggørelsen 12/12/2024."
+ },
+ {
+  "id": "a18-0091",
+  "hvor": "eu-reg-2025-656.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0148",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Journalnummerets form og begge eksempler er vist. Dokumentadressens form ses kun i links på tilsynets nyhed, ikke i synlig tekst, og databasen er tom uden scripts.",
+  "mangler": "Adresseformen afg.forsyningstilsynet.dk/h/<portal-uuid>/<dokument-id> som tekst på en side",
+  "soegt": [
+   "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as",
+   "https://forsyningstilsynet.dk/was",
+   "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf",
+   "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf",
+    "citat": "Udmeldelse af prisloft for overskudsvarme for 2025 J.nr.: 24/02323"
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+    "citat": "Udmelding af prisloft for affaldsvarme 2026 J.nr.: 25/01237"
+   }
+  ]
+ },
+ {
+  "id": "a18-0155",
+  "hvor": "kilde-ft-oda.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "ft.dk nægter værktøjet, og oda.ft.dk siger intet om formater. Klimarådets rapport viser en ft.dk-adresse, der ender på index.htm, men ikke, hvad siden indeholder.",
+  "mangler": "En læsbar side, der viser eller oplyser, at Folketingets dokumenter findes som HTML",
+  "soegt": [
+   "https://oda.ft.dk/",
+   "https://klimaraadet.dk/sites/default/files/node/field_file/Klimaraadets%20statusrapport%202026.pdf",
+   "Gennemsyn af de gemte PDF-dokumenter for adresser på ft.dk"
+  ],
+  "belaeg": [
+   {
+    "url": "https://klimaraadet.dk/sites/default/files/node/field_file/Klimaraadets%20statusrapport%202026.pdf",
+    "citat": "https://www.ft.dk/samling/20241/almdel/kef/spm/177/svar/2129998/3005560/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "a18-0165",
+  "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Mødedato og punktnummer er vist hos Københavns Kommune. Uuid ses kun i selve adresserne på Randers' system og ikke som tekst.",
+  "mangler": "Et system-uuid som identifikator for kommunale dagsordener eller punkter, skrevet som tekst",
+  "soegt": [
+   "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+   "https://dagsordener.randers.dk/vis/pdf/dagsorden/2afa446a-aa33-419a-b03f-0b50fb55af7b",
+   "Gennemsyn af de gemte PDF-dokumenter for dagsordensadresser med uuid"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+    "citat": "Mødedato: 10.06.2024, kl. 15:00"
+   }
+  ]
+ },
+ {
+  "id": "a18-2890",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+  "udfald": "rettet",
+  "begrundelse": "Styrelsens egen side »Definitioner og lister« udgiver begge lister pr. 1/12/2026; teksten nævnte kun listen fra 2025 på styrelsens side. Ministeren er fortsat nævnt som den, der efter loven offentliggør."
+ },
+ {
+  "id": "a18-0187",
+  "hvor": "kilde-statstidende.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Civilstyrelsens egen side om Statstidende nævner søgning, abonnement og indrykning, men intet API; bekendtgørelsen nævner kun et interface til indrykning. Statstidendes sider er tomme uden scripts.",
+  "mangler": "Værdien API: et REST-API til indsendelse og hentning efter godkendelse fra Civilstyrelsen",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/udgivelse-af-statstidende",
+   "https://www.retsinformation.dk/eli/lta/2014/349",
+   "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+   "https://ownr.dk/statstidende"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/udgivelse-af-statstidende",
+    "citat": "På statstidende.dk kan du søge og læse meddelelser, abonnere på søgninger og dagens udgave samt anmode om optagelse af meddelelser."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "citat": "via et interface, som stilles til rådighed af udgiver eller af redaktionen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0190",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken ISSN eller forkortelsen \"Uges Retsv\" ses på nogen læst side. Websøgning blev afvist, fordi det fælles søgebudget var brugt op.",
+  "mangler": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\"",
+  "soegt": [
+   "https://cdn.shopify.com/s/files/1/0509/9529/8464/files/Juristen_-_Manuskriptvejledning.pdf",
+   "https://karnovgroup.dk",
+   "Gennemsyn af alle gemte sider og PDF-dokumenter for 0108-2353 og Uges Retsv"
+  ],
+  "belaeg": []
+ },
+ {
+  "id": "a18-0246",
+  "hvor": "naevn-energiklagenaevnet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "PDF og selve portalen er vist, men portalen er tom uden scripts, og hverken nævnets sider eller tilgængelighedserklæringen siger, at afgørelserne findes som HTML.",
+  "mangler": "Værdien HTML: afgørelser eller en liste over dem som tekst på en side; også søgefunktionen og antallet",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/energiklagenaevnet/om-naevnet/",
+   "https://naevneneshus.dk/naevnsoversigt/energiklagenaevnet/",
+   "https://www.was.digst.dk/naevneneshus-dk",
+   "https://ekn.naevneneshus.dk/media/documents/20-13978_-_Afgørelse.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://ekn.naevneneshus.dk/media/documents/20-13978_-_Afgørelse.pdf",
+    "citat": "Afgørelsen kan findes på Energiklagenævnets afgørelsesportal via linket: https://ekn.naevneneshus.dk/"
+   },
+   {
+    "url": "https://ekn.naevneneshus.dk/media/documents/18-00379.pdf",
+    "citat": "ENERGIKLAGENÆVNETS AFGØRELSE i sag om Skive Kommunes godkendelse af projektforslag for fjernvarmeforsyning"
+   }
+  ]
+ },
+ {
+  "id": "a18-0263",
+  "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Årsberetningerne siger, at alle kendelser offentliggøres på hjemmesiden, men ikke i hvilket format. PDF er vist; portalen er tom uden scripts.",
+  "mangler": "Værdien HTML: kendelser eller en liste over dem som tekst på en side",
+  "soegt": [
+   "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+   "https://naevneneshus.dk/media/tpoplpa4/aarsberetning-2023-endelig.pdf",
+   "https://www.was.digst.dk/naevneneshus-dk",
+   "https://klfu.naevneneshus.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "citat": "Alle kendelser og erstatningskendelser offentliggøres på klagenævnets hjemmeside, www.klfu.dk."
+   },
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+    "citat": "KENDELSE Konkurrencestyrelsen (selv) mod Tårnby Kommune"
+   }
+  ]
+ },
+ {
+  "id": "a18-0351",
+  "hvor": "org-kl.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR-nummer og adresse står hos KL. LEI ses kun hos Bloomberg; Topographs side findes ikke længere, og CVR-siden viser intet LEI.",
+  "mangler": "LEI 549300JPSS751SZPFP41 på KL's egen side, i et officielt register eller på en anden uafhængig side",
+  "soegt": [
+   "https://www.kl.dk/om-kl/kontakt-til-kl",
+   "https://lei.bloomberg.com/leis/view/549300JPSS751SZPFP41",
+   "https://danskcvrapi.dk/en/company/kl-62547413",
+   "https://www.topograph.co/companies/dk/kl-62547413"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/om-kl/kontakt-til-kl",
+    "citat": "Weidekampsgade 10, Postboks 3370, 2300 København S"
+   },
+   {
+    "url": "https://www.kl.dk/om-kl/kontakt-til-kl",
+    "citat": "CVR:-nummer: 62547413 Åbn alle"
+   },
+   {
+    "url": "https://lei.bloomberg.com/leis/view/549300JPSS751SZPFP41",
+    "citat": "Legal Entity Identifier (LEI) KL LEI: 549300JPSS751SZPFP41 Entity Legal Name KL"
+   }
+  ]
+ },
+ {
+  "id": "a18-0378",
+  "hvor": "org-statsforvaltningen.baseline",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Navn og nedlæggelse er vist, men ingen læst side kalder Statsforvaltningen en styrelse; Familieretshusets årsrapport taler om institutionen.",
+  "mangler": "At Statsforvaltningen var en styrelse (typen)",
+  "soegt": [
+   "https://familieretshuset.dk/media/tf2hm40y/2019_familieretshuset_aarsrapport_2019.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9254",
+   "https://www.retsinformation.dk/eli/lta/2019/203",
+   "Gennemsyn af alle gemte sider og PDF-dokumenter for Statsforvaltningen og styrelse"
+  ],
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/media/tf2hm40y/2019_familieretshuset_aarsrapport_2019.pdf",
+    "citat": "Familieretshuset overtog opgaver fra Statsforvaltningen, som samtidig blev nedlagt."
+   }
+  ]
+ },
+ {
+  "id": "a18-0433",
+  "hvor": "reg-forskrifter-bygge-anlaeg.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden er en gruppe uden eget websted. Adressen er Næstved Kommunes eget regulativ og dermed ét eksempel.",
+  "mangler": "En adresse, der hører til de kommunale forskrifter som gruppe og ikke til én kommunes regulativ",
+  "soegt": [
+   "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+   "Ingen anden officiel kilde fundet: websøgning blev afvist, fordi det fælles søgebudget var brugt op"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf",
+    "citat": "Regulativet beskriver de vilkår, som er gældende i forbindelse med udførelsen af midlertidige aktiviteter i Næstved Kommune."
+   }
+  ]
+ },
+ {
+  "id": "a18-0469",
+  "hvor": "sty-ankestyrelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Principmeddelelsens nummer, KEN-nummer og journalnummer er vist. Numrene 338 og 342 står kun i filnavnene; udtalelserne selv bærer et journalnummer.",
+  "mangler": "Tilsynsudtalelsernes løbenummer (nr. 338 Ballerup Kommune og nr. 342 Greve Kommune) som tekst på en side",
+  "soegt": [
+   "https://cdn2.gopublic.dk/ankestyrelsen/media/16344/338_Ballerup_Kommune_-_Udtalelse_-_Kriterier_for_boligsocial_anvisning.pdf",
+   "https://cdn2.gopublic.dk/ankestyrelsen/media/16356/342_Greve_Kommune_-_Udtalelse_-_Kriterier_for_boligsocial_anvisning.pdf",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "Gennemsyn af de gemte PDF-dokumenter for udtalelsesnumre"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "citat": "KEN nr 10072 af 19/12/2023 (Gældende) Ankestyrelsens principmeddelelse"
+   },
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/media/16344/338_Ballerup_Kommune_-_Udtalelse_-_Kriterier_for_boligsocial_anvisning.pdf",
+    "citat": "Tilsynsudtalelse om Ballerup Kommunes kriterier for boligsocial anvisning 15. november 2024 J.nr. 23-77990"
+   }
+  ]
+ }
+]
