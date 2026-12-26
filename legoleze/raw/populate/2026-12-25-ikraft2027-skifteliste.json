@@ -6758,7 +6758,7 @@
    "element": "bek-gasanlaeg",
    "felt": "identifikatorer.andet",
    "nu": "I kraft 1/1/2026 og ophævede BEK nr. 253 af 04/04/2018 (§ 121). Afløses 1/1/2027 af BEK nr. 1251 af 07/12/2026, som ophæver den (§ 131).",
-   "ret_til": "I kraft 1/1/2027 og ophævede BEK nr. 1702 af 17/12/2025 (§ 131). Gasanlæg, der er etableret og drives efter BEK nr. 1702/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 132).",
+   "ret_til": "I kraft 1/1/2027 og ophævede BEK nr. 1702 af 17/12/2025 (§ 131). Gasanlæg, der er etableret og drives efter BEK nr. 1988 af 09/12/2020, BEK nr. 253 af 04/04/2018 eller BEK nr. 1702 af 17/12/2025, kan fortsat drives efter den pågældende bekendtgørelse, indtil der foretages væsentlige ændringer (§ 132).",
    "belaeg": [
     {
      "kilde": "BEK nr. 1251 af 07/12/2026, § 131",
@@ -6779,7 +6779,8 @@
    "fra": "A1",
    "reviewer": [
     "holder: Navn, adresse, nummer, dato og ophævelse stemmer.",
-    "holder: Ordret på siden."
+    "holder: Ordret på siden.",
+    "holder: rettet; teksten nævnte kun den senest ophævede bekendtgørelse, men § 132 gælder også BEK nr. 1988/2020 og 253/2018. Citaterne er læst ordret på siden; rettelsen selv er ikke læst af en anden."
    ],
    "afloeser": {
     "nummer": "BEK nr. 1251 af 07/12/2026",
@@ -7005,7 +7006,7 @@
    "element": "bek-gasanlaeg",
    "felt": "note",
    "nu": "Gældende pr. 23/10/2026 (verificeret).",
-   "ret_til": "I kraft 1/1/2027 (§ 131). Gasanlæg, der er etableret og drives efter BEK nr. 1702 af 17/12/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 132).",
+   "ret_til": "I kraft 1/1/2027 (§ 131). Gasanlæg, der er etableret og drives efter BEK nr. 1988 af 09/12/2020, BEK nr. 253 af 04/04/2018 eller BEK nr. 1702 af 17/12/2025, kan fortsat drives efter den pågældende bekendtgørelse, indtil der foretages væsentlige ændringer (§ 132). Godkendelser og tilladelser efter BEK nr. 1988/2020 bevarer deres gyldighed, og ansøgninger sendt til Sikkerhedsstyrelsen inden 1/1/2026 behandles efter den (§ 133). Er gasanlæg færdigprojekteret eller påbegyndt før 31/12/2026, kan de færdiggøres efter de gamle regler til og med 31/12/2027: efter BEK nr. 253/2018 (§ 135), eller efter BEK nr. 1988/2020, når anlægget hører til infrastruktur til naturgas og biometan og er anmeldt efter de nye regler (§ 134).",
    "belaeg": [
     {
      "kilde": "BEK nr. 1251 af 07/12/2026, § 131",
@@ -7021,12 +7022,38 @@
      "kilde": "BEK nr. 1251 af 07/12/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
      "citat": "Gasanlæg, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af gasanlæggene i henhold til § 24 i denne bekendtgørelse."
+    },
+    {
+     "kilde": "BEK nr. 1251 af 07/12/2026, § 133",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Godkendelser og tilladelser meddelt i medfør af bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø bevarer deres gyldighed."
+    },
+    {
+     "kilde": "BEK nr. 1251 af 07/12/2026, § 133, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Ansøgninger om godkendelser, der er sendt til Sikkerhedsstyrelsen inden den 1. januar 2026, behandles efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø."
+    },
+    {
+     "kilde": "BEK nr. 1251 af 07/12/2026, § 134, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Gasanlæg i forbindelse med infrastruktur til naturgas og biometan, som er færdigprojekteret eller påbegyndt før den 31. december 2026 efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, kan udføres eller færdiggøres efter disse regler til og med den 31. december 2027, jf. dog stk. 3."
+    },
+    {
+     "kilde": "BEK nr. 1251 af 07/12/2026, § 134, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "men anlæggene skal anmeldes i henhold til §§ 5-10 i denne bekendtgørelse."
+    },
+    {
+     "kilde": "BEK nr. 1251 af 07/12/2026, § 135, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Gasanlæg, som er færdigprojekteret eller påbegyndt før den 31. december 2026 efter bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg, kan udføres eller færdiggøres efter disse regler til og med den 31. december 2027."
     }
    ],
    "fra": "A1",
    "reviewer": [
     "holder: Navn, adresse, nummer, dato og ophævelse stemmer.",
-    "holder: Ordret på siden."
+    "holder: Ordret på siden.",
+    "holder: rettet; teksten nævnte kun den senest ophævede bekendtgørelse, men § 132 gælder også BEK nr. 1988/2020 og 253/2018, og §§ 133-135 om godkendelser og påbegyndte anlæg manglede. Citaterne er læst ordret på siden; rettelsen selv er ikke læst af en anden."
    ],
    "afloeser": {
     "nummer": "BEK nr. 1251 af 07/12/2026",
@@ -9152,7 +9179,7 @@
    "element": "bek-roerledninger-gas",
    "felt": "identifikatorer.andet",
    "nu": "I kraft 1/1/2026 og ophævede BEK nr. 1988 af 09/12/2020 (§ 116). Afløses 1/1/2027 af BEK nr. 1252 af 07/12/2026, som ophæver den (§ 123).",
-   "ret_til": "I kraft 1/1/2027 og ophævede BEK nr. 1703 af 17/12/2025 (§ 123). Ophævede samtidig vejledning nr. 9005 af 01/06/2001. Rørledninger, der er etableret og drives efter BEK nr. 1703/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 124).",
+   "ret_til": "I kraft 1/1/2027 og ophævede BEK nr. 1703 af 17/12/2025 (§ 123). Ophævede samtidig vejledning nr. 9005 af 01/06/2001. Rørledninger, der er etableret og drives efter BEK nr. 1988 af 09/12/2020, BEK nr. 253 af 04/04/2018 eller BEK nr. 1703 af 17/12/2025, kan fortsat drives efter den pågældende bekendtgørelse, indtil der foretages væsentlige ændringer (§ 124).",
    "belaeg": [
     {
      "kilde": "BEK nr. 1252 af 07/12/2026, § 123",
@@ -9173,7 +9200,8 @@
    "fra": "A1",
    "reviewer": [
     "forkert: 'vejledning nr. 9005 af 01/06/2001 og At-vejledning F.0.1' gør ét dokument til to. Der står intet 'og' imellem: 'At-vejledning F. 0.1 – Juli 2001' er afslutningen på titlen på vejledning nr. 9005. Resten (§ 123, § 124, ELI, nummer, dato) holder.",
-    "holder: Ordret på siden."
+    "holder: Ordret på siden.",
+    "holder: rettet; teksten nævnte kun den senest ophævede bekendtgørelse, men § 124 gælder også BEK nr. 1988/2020 og 253/2018. Citaterne er læst ordret på siden; rettelsen selv er ikke læst af en anden."
    ],
    "afloeser": {
     "nummer": "BEK nr. 1252 af 07/12/2026",
@@ -9437,7 +9465,7 @@
    "element": "bek-roerledninger-gas",
    "felt": "note",
    "nu": "Status pr. 28/10/2026 er ikke efterprøvet direkte; den seneste udskrift er fra 8/8/2026. BEK nr. 1703 af 17/12/2025 er gældende ifølge Retsinformation (pr. 12/11/2026).",
-   "ret_til": "I kraft 1/1/2027 (§ 123). Rørledninger, der er etableret og drives efter BEK nr. 1703 af 17/12/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 124).",
+   "ret_til": "I kraft 1/1/2027 (§ 123). Rørledninger, der er etableret og drives efter BEK nr. 1988 af 09/12/2020, BEK nr. 253 af 04/04/2018 eller BEK nr. 1703 af 17/12/2025, kan fortsat drives efter den pågældende bekendtgørelse, indtil der foretages væsentlige ændringer (§ 124). Godkendelser og tilladelser efter BEK nr. 1988/2020 bevarer deres gyldighed, og ansøgninger sendt til Sikkerhedsstyrelsen inden 1/1/2026 behandles efter den (§ 125). Er anlægget færdigprojekteret eller påbegyndt før 31/12/2026, kan det færdiggøres efter de gamle regler til og med 31/12/2027: rørledninger til naturgas og biometan efter BEK nr. 1988/2020, når de er anmeldt efter de nye regler (§ 126), og gasrør og gasledninger på gasanlæg efter BEK nr. 253/2018 (§ 127).",
    "belaeg": [
     {
      "kilde": "BEK nr. 1252 af 07/12/2026, § 123",
@@ -9453,12 +9481,38 @@
      "kilde": "BEK nr. 1252 af 07/12/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
      "citat": "Rørledninger, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af rørledningerne i henhold til § 21, stk. 2, i denne bekendtgørelse."
+    },
+    {
+     "kilde": "BEK nr. 1252 af 07/12/2026, § 125",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Godkendelser og tilladelser meddelt i medfør af bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø bevarer deres gyldighed."
+    },
+    {
+     "kilde": "BEK nr. 1252 af 07/12/2026, § 125, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Ansøgninger om godkendelser, der er sendt til Sikkerhedsstyrelsen inden den 1. januar 2026, behandles efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø."
+    },
+    {
+     "kilde": "BEK nr. 1252 af 07/12/2026, § 126, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Rørledninger til naturgas og biometan, som er færdigprojekteret eller påbegyndt før den 31. december 2026 efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, kan udføres eller færdiggøres efter disse regler til og med den 31. december 2027, jf. dog stk. 3."
+    },
+    {
+     "kilde": "BEK nr. 1252 af 07/12/2026, § 126, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "men rørledningerne skal anmeldes i henhold til §§ 5-11 i denne bekendtgørelse."
+    },
+    {
+     "kilde": "BEK nr. 1252 af 07/12/2026, § 127, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Gasrør og gasledninger på gasanlæg, som er færdigprojekteret eller påbegyndt før den 31. december 2026 efter reglerne i bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg, kan udføres eller færdiggøres efter disse regler til og med den 31. december 2027, jf. dog stk. 3."
     }
    ],
    "fra": "A1",
    "reviewer": [
     "forkert: 'vejledning nr. 9005 af 01/06/2001 og At-vejledning F.0.1' gør ét dokument til to. Der står intet 'og' imellem: 'At-vejledning F. 0.1 – Juli 2001' er afslutningen på titlen på vejledning nr. 9005. Resten (§ 123, § 124, ELI, nummer, dato) holder.",
-    "holder: Ordret på siden."
+    "holder: Ordret på siden.",
+    "holder: rettet; teksten nævnte kun den senest ophævede bekendtgørelse, men § 124 gælder også BEK nr. 1988/2020 og 253/2018, og §§ 125-127 om godkendelser og påbegyndte anlæg manglede. Citaterne er læst ordret på siden; rettelsen selv er ikke læst af en anden."
    ],
    "afloeser": {
     "nummer": "BEK nr. 1252 af 07/12/2026",
@@ -20371,13 +20425,29 @@
      "kilde": "BEK nr. 956 af 03/11/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/956",
      "citat": "Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230 af 14. juni 2023 om maskiner"
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 2, nr. 42",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Europa-Parlamentets og Rådets forordning om maskiner."
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 9, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 9, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Kontrolmyndigheden fører desuden kontrol med, at regler fastsat i produktforordninger eller markedsovervågningsforordningen, for så vidt angår denne lovs anvendelsesområde, overholdes."
     }
    ],
    "fra": "D1",
    "reviewer": [
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: Navn, hjemmel, ophævelse og gennemførelse af afgørelsen står på siden.",
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: 956 supplerer samme forordning.",
-    "holder: rettet; ordet »forventet« passer ikke fra den dag, forordningen anvendes. En anden læser har læst kilden og lader rettelsen stå."
+    "holder: rettet; ordet »forventet« passer ikke fra den dag, forordningen anvendes. En anden læser har læst kilden og lader rettelsen stå.",
+    "holder: belæg tilføjet; produktlovens § 2, nr. 42, og § 9, stk. 1 og 3, viser, at Erhvervsstyrelsen er kontrolmyndighed for maskinforordningen. Teksten er uændret."
    ]
   },
   {
@@ -20488,13 +20558,29 @@
      "kilde": "BEK nr. 956 af 03/11/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/956",
      "citat": "Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230 af 14. juni 2023 om maskiner"
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 2, nr. 42",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Europa-Parlamentets og Rådets forordning om maskiner."
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 9, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+    },
+    {
+     "kilde": "LBK nr. 22 af 08/01/2026, § 9, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Kontrolmyndigheden fører desuden kontrol med, at regler fastsat i produktforordninger eller markedsovervågningsforordningen, for så vidt angår denne lovs anvendelsesområde, overholdes."
     }
    ],
    "fra": "D1",
    "reviewer": [
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: Navn, hjemmel, ophævelse og gennemførelse af afgørelsen står på siden.",
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: 956 supplerer samme forordning.",
-    "holder: rettet; forbeholdet om tiden før 20/1/2027 er overhalet på postens egen dato. En anden læser har læst kilden og lader rettelsen stå."
+    "holder: rettet; forbeholdet om tiden før 20/1/2027 er overhalet på postens egen dato. En anden læser har læst kilden og lader rettelsen stå.",
+    "holder: belæg tilføjet; produktlovens § 2, nr. 42, og § 9, stk. 1 og 3, viser, at Erhvervsstyrelsen er kontrolmyndighed for maskinforordningen. Teksten er uændret."
    ],
    "flettet": "flettet med den nuværende tekst"
   },
@@ -26836,7 +26922,7 @@
     "holder: Overgangsreglen siger det."
    ],
    "udfald": "afgjort af ejeren",
-   "afgoerelse": "Ejerens afgørelse: det, der stadig gælder efter en ophævelse, står i noten, og det gør listen allerede. Bekendtgørelserne er nye udgaver om samme emne, så de beholder deres opslag."
+   "afgoerelse": "Ejerens afgørelse: det, der stadig gælder efter en ophævelse, står i noten, og efter en rettelse gør listen det: noterne på de to gasbekendtgørelser nævner nu også BEK nr. 1988/2020 og 253/2018, som § 132 og § 124 lader gælde videre. Bekendtgørelserne er nye udgaver om samme emne, så de beholder deres opslag."
   },
   {
    "emne": "Fortsat brug af den gamle affaldsbekendtgørelse",
@@ -27523,7 +27609,7 @@
     "ikke-vist: Nodens url er digitalsundheddanmark.dk. Intet citat siger, at adressen er forkert; den kan højst flyttes til efterfølgernoden. (Kilde: https://www.retsinformation.dk/eli/lta/2026/1261)"
    ],
    "udfald": "afgjort af kilden",
-   "afgoerelse": "Ja, adressen flyttes til den nye institution 1/1/2027. Styrelsens egen side oplyser, at indholdet nu ligger på Digital Sundhed Danmarks hjemmeside, og at den gamle side lukker samme dag. Den nedlagte styrelse får derfor \"ikke fundet\", som registeret bruger for nedlagte myndigheder uden side. Ejerens afgørelse 5 afgør desuden post 502: en nedlagt myndighed beholder sit sidste ministerium, så relationen beskrives som historisk i stedet for at udgå."
+   "afgoerelse": "Ja, adressen flyttes til den nye institution 1/1/2027. Styrelsens egen side oplyser, at indholdet nu ligger på Digital Sundhed Danmarks hjemmeside, og at den gamle side lukker samme dag. Den nedlagte styrelse får derfor \"ikke fundet\", som registeret bruger for nedlagte myndigheder uden side. Ejerens afgørelse 5 afgør desuden relationen fra ministeriet (post 781): en nedlagt myndighed beholder sit sidste ministerium, så relationen beskrives som historisk i stedet for at udgå."
   },
   {
    "emne": "Anvendelsesdatoen for maskinforordningen",
@@ -27578,7 +27664,7 @@
    ],
    "afgjort": "Forordning (EU) 2023/1230 anvendes fra 20/1/2027. Datoen står allerede på registerets opslag om forordningen; intet mere skal ændres.",
    "udfald": "afgjort af kilden",
-   "afgoerelse": "Forordning (EU) 2023/1230 finder anvendelse fra 20/1/2027 og afløser maskindirektivet samme dag; det står på Europa-Kommissionens side om maskiner. Fra den dag er Erhvervsstyrelsens tilsyn ikke længere \"forventet\": forordningen hører under produktloven (§ 2, nr. 42), og styrelsen er kontrolmyndighed (§ 9, stk. 1 og 3). Post 620 og 624 rettes derfor."
+   "afgoerelse": "Forordning (EU) 2023/1230 finder anvendelse fra 20/1/2027 og afløser maskindirektivet samme dag; det står på Europa-Kommissionens side om maskiner. Fra den dag er Erhvervsstyrelsens tilsyn ikke længere \"forventet\": forordningen hører under produktloven (§ 2, nr. 42), og styrelsen er kontrolmyndighed (§ 9, stk. 1 og 3). Post 602 og 606 rettes derfor."
   },
   {
    "emne": "Maskinbekendtgørelsens afløser",
@@ -27752,7 +27838,7 @@
     "holder: § 9 d, stk. 2; øvrig klageadgang fastsættes af ministeren (§ 3, stk. 2). (Kilde: https://www.retsinformation.dk/eli/lta/2026/1303)"
    ],
    "udfald": "afgjort af kilden",
-   "afgoerelse": "Typen er nævn. Loven kalder det selv \"et uafhængigt nævn\", og dets første opgave er at afgøre sager, der indbringes for det (§ 9 d, stk. 1); klagerne over afgørelser for fitnesscentre er en afgrænset opgave (stk. 2). Klagefunktionen er vist med relationen i post 507."
+   "afgoerelse": "Typen er nævn. Loven kalder det selv \"et uafhængigt nævn\", og dets første opgave er at afgøre sager, der indbringes for det (§ 9 d, stk. 1); klagerne over afgørelser for fitnesscentre er en afgrænset opgave (stk. 2). Klagefunktionen er vist med relationen i post 489."
   },
   {
    "emne": "Verserende sager i Disciplinær- og klagenævnet for beskikkede bygningssagkyndige",
@@ -27837,7 +27923,7 @@
     "holder: Ordret (§ 25, stk. 2). Nr. 8-16 og 18-27 står ikke i § 24, stk. 2-6, så de trådte i kraft 1/7/2025; hullet 'Sundhedsråd fra 1. januar 2027' findes i registeret."
    ],
    "udfald": "afgjort af ejeren",
-   "afgoerelse": "Beslutning 2 og 3: et reelt nyt organ får en node og kommer ind på den dag, reglerne gælder. Sundhedsrådene er nye organer med egen umiddelbar forvaltning, og hullet siger selv, at de skal tilføjes efter årsskiftet. De oprettes som én samlet node ligesom regionerne, kommunerne og folkeoplysningsudvalgene. Navnet på region-alle (4 regionsråd) er allerede rettet i post 541."
+   "afgoerelse": "Beslutning 2 og 3: et reelt nyt organ får en node og kommer ind på den dag, reglerne gælder. Sundhedsrådene er nye organer med egen umiddelbar forvaltning, og hullet siger selv, at de skal tilføjes efter årsskiftet. De oprettes som én samlet node ligesom regionerne, kommunerne og folkeoplysningsudvalgene. Navnet på region-alle (4 regionsråd) er allerede rettet i post 523."
   },
   {
    "emne": "Hjemlen for affaldsaktørbekendtgørelsen",
@@ -29009,7 +29095,7 @@
     "holder: Kapitel 37 er §§ 215-218; § 219 ophæver begge gamle love; §§ 220-221 holder tidligere regler i kraft."
    ],
    "flettet": "listens værdi",
-   "bemaerkning": "BEK nr. 1750/2025 er taget ud af kilderne. Det forudsætter, at post 323 føres ind samme dag.",
+   "bemaerkning": "BEK nr. 1750/2025 er taget ud af kilderne. Det forudsætter, at post 323 (gammelt nummer) føres ind samme dag.",
    "grund": "Den ophævede lovs relation fjernes, og den nye lov får sin egen; begge dele står i nye poster."
   },
   {
