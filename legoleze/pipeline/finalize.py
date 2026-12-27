@@ -6,20 +6,13 @@ from collections import Counter
 from pathlib import Path
 
 import yaml
+from skema import ACCESS, BINDING, CLAIM_FIELDS, EDGE_TYPES, NODE_TYPES, STATUS
 
 SP = Path(__file__).resolve().parent
 WF = Path("/root/.claude/projects/-home-user-ai-job-search-fork/9c9ad245-1536-5d87-980d-1a4837c57ed1/subagents/workflows")
 RANK = {"verificeret": 2, "sandsynlig": 1, "ukendt": 0}
-EDGE_TYPES = {"ressortansvar", "delegation", "hjemmel_for", "udsteder", "klageinstans", "domstolsproevelse", "tilsyn", "implementerer_EU", "henviser_til"}
-NODE_TYPES = {
-    "ministerium", "styrelse", "direktorat", "nævn", "klagenævn", "tilsyn", "råd", "fond", "domstol", "ombudsmand",
-    "kommune", "region", "offentlig-virksomhed", "eu-institution", "privat-organisation", "standardiseringsorgan",
-    "dokumentkilde", "lov", "bekendtgørelse", "cirkulære", "vejledning", "teknisk-forskrift", "plan", "regulativ",
-    "eu-direktiv", "eu-forordning", "eu-afgørelse", "standard", "branchevejledning", "praksissamling",
-}
 TYPE_FIX = {"eu-agentur": "eu-institution", "ændringslov": "lov", "forskningsinstitution": "offentlig-virksomhed", "eu-dom": "praksissamling", "afgørelse": "praksissamling", "dom": "praksissamling", "lovbekendtgørelse": "lov",
             "eu-domstol": "eu-institution", "eu-delegeret-forordning": "eu-forordning", "eu-gennemførelsesforordning": "eu-forordning"}
-ACCESS = {"API", "bulk", "ELI", "RSS", "HTML", "PDF", "betalingsmur", "ukendt", "ikke-relevant"}
 ORDER = ["id", "navn", "type", "ministerium", "status", "domaener", "tidligere_navne", "hjemmel", "dokumenttyper", "url",
          "adgang", "identifikatorer", "licens", "opdatering", "krydsref_moenstre", "ingest", "note", "baseline"]
 
@@ -172,7 +165,7 @@ def main(cfg):
                     nn["baseline"] = old["baseline"]
                 if old.get("ingest") and not nn.get("ingest"):
                     nn["ingest"] = old["ingest"]
-                for f in ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering"):
+                for f in CLAIM_FIELDS:
                     if not isinstance(nn.get(f), dict):
                         nn[f] = old.get(f) or {"kilder": [], "sikkerhed": "ukendt"}
                 nodes[nid] = nn
@@ -368,7 +361,7 @@ def main(cfg):
             log[f"ukendt type {n['type']}"] += 1
         if n.get("ministerium") in (None, "", "ukendt") or (n["ministerium"] != "ingen" and (n["ministerium"] not in nodes or nodes[n["ministerium"]]["type"] != "ministerium")):
             n["ministerium"] = "ingen"
-        if n["status"] not in RANK and n["status"] not in ("aktiv", "nedlagt", "omdøbt", "ophævet", "ukendt"):
+        if n["status"] not in RANK and n["status"] not in STATUS:
             n["status"] = "ukendt"
         u = n["url"].get("vaerdi")
         if not (isinstance(u, str) and u.startswith("http")):
@@ -379,12 +372,12 @@ def main(cfg):
                 p.pop("efterfoelger")
             sweep(p)
         for d in n["dokumenttyper"].get("liste", []):
-            if d.get("bindende") not in ("bindende", "vejledende", "blandet", "ukendt"):
+            if not isinstance(d.get("bindende"), str) or d["bindende"] not in BINDING:
                 d["bindende"] = "ukendt"
         if n.get("ingest"):
             for f in ("vaerdi", "besvaer"):
                 n["ingest"][f] = max(1, min(5, int(n["ingest"][f])))
-        for f in ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering"):
+        for f in CLAIM_FIELDS:
             sweep(n[f])
         if isinstance(n["url"].get("vaerdi"), str) and n["url"]["vaerdi"].startswith("http"):
             n["url"]["vaerdi"] = n["url"]["vaerdi"].strip().replace(" ", "%20")

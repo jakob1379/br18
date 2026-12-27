@@ -3,6 +3,7 @@
 import json, os, glob
 from collections import Counter, defaultdict
 from pathlib import Path
+from skema import CLAIM_FIELDS as CF
 SP = Path(__file__).resolve().parent
 OUT = SP / "dash"; OUT.mkdir(exist_ok=True)
 KD = SP / "dk-regulering" / "katalog"
@@ -114,7 +115,6 @@ for f in glob.glob(str(SP / "corpus" / "jobs" / "ressort" / "batch_*.jsonl")):
     for l in open(f): inp[json.loads(l)["id"]] = f
 done_batches = sum(1 for f in set(inp.values()) if all(i in done_ids for i, ff in inp.items() if ff == f))
 klass = sum(1 for d in gd if d.get("retsomraade"))
-CF = ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering")
 cert = Counter(n[f]["sikkerhed"] for n in reg["nodes"] for f in CF) + Counter(e["sikkerhed"] for e in reg["edges"])
 fremdrift = [
     {"metric": "katalog_dokumenter", "navn": "Dokumenter i Lovtidende A-kataloget", "vaerdi": len(docs), "total": None},

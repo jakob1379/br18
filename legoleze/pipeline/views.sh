@@ -6,7 +6,7 @@ L="$(cd "$(dirname "$0")/.." && pwd)"
 SP="$(mktemp -d)"
 trap 'rm -rf "$SP"' EXIT
 mkdir -p "$SP/data" "$SP/corpus"
-cp "$L"/pipeline/{write_readme.py,viz_prep.py,viz_kat.py,viz_build.py,viz_template.html,viz_script.js} "$SP/"
+cp "$L"/pipeline/{skema.py,write_readme.py,viz_prep.py,viz_kat.py,viz_build.py,viz_template.html,viz_script.js} "$SP/"
 cp "$L"/audit/{provenance_stats.json,ressort_quality.json} "$L"/intermediate/registry/viz_pos.json "$SP/data/"
 ln -s "$L/dk-regulering" "$SP/dk-regulering"
 ln -s "$L/dashboard" "$SP/dash"
