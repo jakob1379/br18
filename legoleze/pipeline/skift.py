@@ -483,7 +483,8 @@ def anvend(dag: str, laeser: bool, i_dag: str) -> int:
     if anvendt:
         if P.REG.read_text(encoding="utf-8") != raa:
             raise R.Afvist("registry.yaml er ændret, siden den blev læst; intet skrevet")
-        P.gem(raa, {**efter, "meta": dict(efter["meta"])})
+        stemplet = {**efter, "meta": {**efter["meta"], "opdateret": f"{i_dag} (daterede ændringer pr. {dag} ført ind med pipeline/skift.py)"}}
+        P.REG.write_text(P.udskriv(raa, stemplet), encoding="utf-8")
         if {**R.hent(P.REG), "meta": None} != {**efter, "meta": None}:
             P.REG.write_text(raa, encoding="utf-8")
             raise R.Afvist("den skrevne fil var ikke det kontrollerede register; den gamle fil er lagt tilbage")
