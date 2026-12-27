@@ -75,13 +75,13 @@ def citater(kun_cache: bool, i_dag: str) -> int:
         if status == "ukendt":
             uden.append(f"  ikke slået op: {url} ({tekst[:80]})")
         else:
-            sider[url] = (status, tekst)
+            sider[url] = (status, f" {P.norm(tekst)} ")
     tal, mangler = Counter(), []
     for nr, post in enumerate(liste["skift"]):
         for b in post["belaeg"]:
             if b["url"] in sider:
                 status, tekst = sider[b["url"]]
-                fundet = status == "ok" and P.quoted(b["citat"], tekst) == 1
+                fundet = status == "ok" and f" {P.norm(b['citat'])} " in tekst
                 b["opslag"] = {"genfundet": fundet, "dag": i_dag, "noegle": noegle(b)}
                 if not fundet:
                     mangler.append(f"  ikke genfundet: post {nr} {post['element']} {post['felt']}: {b['url']}: {b['citat'][:100]}")
@@ -513,21 +513,30 @@ def anvend(dag: str, laeser: bool, i_dag: str) -> int:
     if trin is None:
         print(f"Ingen post i listen gælder pr. {dag}.")
         return 0
-    if anvendt:
-        if P.REG.read_text(encoding="utf-8") != raa:
-            raise R.Afvist("registry.yaml er ændret, siden den blev læst; intet skrevet")
-        stemplet = {**efter, "meta": {**efter["meta"], "opdateret": f"{i_dag} (daterede ændringer pr. {dag} ført ind med pipeline/skift.py)"}}
-        P.REG.write_text(P.udskriv(raa, stemplet), encoding="utf-8")
-        if {**R.hent(P.REG), "meta": None} != {**efter, "meta": None}:
-            P.REG.write_text(raa, encoding="utf-8")
-            raise R.Afvist("den skrevne fil var ikke det kontrollerede register; den gamle fil er lagt tilbage")
     fil = P.SKIFTELISTE.parent / f"{dag}-skift.kontrol.json"
     tidligere = json.loads(fil.read_text(encoding="utf-8")) if fil.exists() else {"anvendt": []}
     holdt = [{"post": i, **{k: skift[i][k] for k in ("dato", "element", "felt")}, "lovaendring": gruppenavn(gruppe[i], skift), "grund": list(g.values())}
              for i, g in trin.afgoerelse.holdt.items()]
     journal = {"dag": dag, "anvendt": tidligere["anvendt"] + [{**j, "citater": "læser" if laeser else "opslag"} for j in anvendt], "holdt_ude": holdt}
-    if journal != tidligere and (anvendt or holdt or fil.exists()):
-        fil.write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    maal, ny_journal = P.REG.resolve(), journal != tidligere and (anvendt or holdt or fil.exists())
+    kladder = [maal.with_name(maal.name + ".tmp"), fil.with_name(fil.name + ".tmp")]
+    try:
+        if anvendt:
+            stemplet = {**efter, "meta": {**efter["meta"], "opdateret": f"{i_dag} (daterede ændringer pr. {dag} ført ind med pipeline/skift.py)"}}
+            kladder[0].write_text(P.udskriv(raa, stemplet), encoding="utf-8")
+            if {**R.hent(kladder[0]), "meta": None} != {**efter, "meta": None}:
+                raise R.Afvist("den skrevne fil var ikke det kontrollerede register; intet skrevet")
+        if ny_journal:
+            kladder[1].write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        if anvendt and maal.read_text(encoding="utf-8") != raa:
+            raise R.Afvist("registry.yaml er ændret, siden den blev læst; intet skrevet")
+        if anvendt:
+            kladder[0].replace(maal)
+        if ny_journal:
+            kladder[1].replace(fil)
+    finally:
+        for k in kladder:
+            k.unlink(missing_ok=True)
     print(f"{len(anvendt)} poster ført ind, {len(holdt)} holdt ude; {'journal: ' + fil.name if fil.exists() else 'ingen journal'}")
     return 0
 
@@ -780,8 +789,8 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
 
     P.CACHE.mkdir()
     b = [{"kilde": "x", "url": u, "citat": c} for u, c in (("https://a.dk/1", "ordret som det står"), ("https://a.dk/1", "noget andet end siden siger"), ("https://a.dk/2", "ordret"),
-                                                          ("https://a.dk/1", "Reglerne i loven her træder i kraft den 1. januar 2031"))]
-    P.gemt("https://a.dk/1")[1].write_text("<p>Her er det ordret som det står på siden. Reglerne i loven her træder i kraft den 1. januar 2027.</p>", encoding="utf-8")
+                                                          ("https://a.dk/1", "Reglerne i loven her træder i kraft den 1. januar 2031"), ("https://a.dk/1", "Loven træder i kraft den 1. januar 2029"))]
+    P.gemt("https://a.dk/1")[1].write_text("<p>Her er det ordret som det står på siden. Reglerne i loven her træder i kraft den 1. januar 2027. Loven træder i kraft den 1. juli 2027. § 2 træder i kraft den 1. januar 2029.</p>", encoding="utf-8")
     skriv_liste({"skift": [{**liste["skift"][0], "belaeg": b}], "aabne": []})
     netvaerk, P.urllib.request.urlopen = P.urllib.request.urlopen, None
     try:
@@ -789,8 +798,8 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     finally:
         P.urllib.request.urlopen = netvaerk
     fundet = json.loads(P.SKIFTELISTE.read_text(encoding="utf-8"))["skift"][0]["belaeg"]
-    assert kode == 1 and [genfundet(x) for x in fundet] == [True, False, None, False] and fundet[0]["opslag"]["dag"] == "2026-12-28", (ud, fundet)
-    assert "1 citater genfundet, 2 ikke genfundet, 1 uden opslag" in ud and "ikke slået op: https://a.dk/2" in ud, ud
+    assert kode == 1 and [genfundet(x) for x in fundet] == [True, False, None, False, False] and fundet[0]["opslag"]["dag"] == "2026-12-28", (ud, fundet)
+    assert "1 citater genfundet, 3 ikke genfundet, 1 uden opslag" in ud and "ikke slået op: https://a.dk/2" in ud, ud
 
 
 def main() -> int:

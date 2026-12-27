@@ -52,7 +52,7 @@ On the day a person runs, in this order:
 
 1. `skift.py citater`, if quotes are not looked up, and commit the list
 2. `skift.py proev`, and check for each act that it was not postponed
-3. `skift.py anvend`. It writes `registry.yaml` and the journal `raw/populate/DAY-skift.kontrol.json`, or nothing at all. A second run changes nothing, and what was held back is applied by a later run once it passes
+3. `skift.py anvend`. It writes `registry.yaml` and the journal `raw/populate/DAY-skift.kontrol.json`. Both are written beside the real files and checked first, then swapped in one after the other; a run that fails before the swap writes nothing. If `git status` afterwards shows a changed registry without the journal, the run was cut off between the two: `git checkout` the registry and run it again. A second run changes nothing, and what was held back is applied by a later run once it passes
 4. `eksport.py katalog`, `bash pipeline/views.sh` and `build.py --check`, as above
 5. the site's generator on the real data, and an ordinary pull request that lists what was held back
 
