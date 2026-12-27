@@ -1054,11 +1054,17 @@ def lovversioner(tl: list[dict]) -> list[str]:
     return [nid(e["href"]) for e in tl if (e.get("documentTypeId") == 30 or e.get("isMainLaw")) and "/eli/" in (e.get("href") or "")]
 
 
-def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict, ophaevelser: list[dict] = ()) -> list[str]:
+def kun_ophaevet_af(ophaevet: dict, ids: dict, xml) -> dict:
+    """{dokument: de forskrifter, der ophæver det (ophaevet: ophaevelser_i_tekst) uden også at ændre det efter deres egen tekst (bekraeftet; xml(id))}. Lov nr. 871 af 21. juni 2022 ophæver
+    lov nr. 691 af 8. juni 2018 i § 32 og ændrer den i § 34: den er ikke med. Feltet aendrer afgør det ikke, for ÆndrerI nævner også det, en ændringsforskrift kun ophæver."""
+    return {x: {o["vaerdi"] for o in ophaevelser if not bekraeftet(x, xml(o["vaerdi"]), ids)} for x, ophaevelser in ophaevet.items()}
+
+
+def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict, ophaevere: set = frozenset()) -> list[str]:
     """Katalog-id'er for de love, der har ændret dokumentet og er underskrevet efter udstedt. Med tidslinje: ændringslovene (documentTypeId 20)
     og de andre hovedlove, der har ændret loven (10 uden isMainLaw); ikrafttrædelsesbekendtgørelser (90) og lovens egne versioner tæller ikke.
-    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler. ophaevelser er dem, teksterne
-    har af dokumentet (ophaevelser_i_tekst), uanset om det holdes i kraft: de ophævende forskrifter står begge steder, men ændrer det ikke."""
+    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler. ophaevere er de forskrifter, der
+    kun ophæver dokumentet (kun_ophaevet_af), uanset om det holdes i kraft: de står begge steder, men ændrer det ikke."""
     if not udstedt:
         return []
     if tl is not None:
@@ -1066,7 +1072,6 @@ def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: d
                 if (e.get("documentTypeId") == 20 or (e.get("documentTypeId") == 10 and not e.get("isMainLaw"))) and "/eli/" in (e.get("href") or "")]
     else:
         kand = [(i, ids[i]["datoer"].get("udstedt", "")) for i in henvist(felt, ids)]
-    ophaevere = {o["vaerdi"] for o in ophaevelser}
     return list(dict.fromkeys(i for i, u in kand if i in ids and i not in ophaevere and u > udstedt))
 
 
@@ -2039,9 +2044,11 @@ def katalog() -> dict:
     stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
     dele, egne, delfejl = {"praeambel": {}, "noter": {}}, set(), set()
     tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
+    ophaevere = kun_ophaevet_af(ophaevet, ids, raa)
+    senere_til = lambda i: senere_aendret(udstedt(i), tidslinje_for.get(i), eks.get(i, {}).get("SenereAendringer"), ids, ophaevere.get(i, frozenset()))
     udstedt_tekst = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
     for b in sorted(udstedt_tekst.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
-        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids, ophaevet.get(b, [])), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
+        laest, fejl = delvis(b, ids, senere_til(b), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
         delfejl |= fejl
         for felt, (a, ved, tekst) in laest.items():
             dele[felt][b], ny[felt][b] = ved, (a or ved[0], tekst)
@@ -2103,7 +2110,7 @@ def katalog() -> dict:
     navne, navneskift, uden_node, venter, undtaget = instansnavne(reg), {}, set(), set(), set()
     for t in hentet:
         hoved = t["id"].startswith("lta-") and ids[t["id"]].get("dokumentrolle") == "hoved"
-        senere = senere_aendret(ids[t["id"]]["datoer"].get("udstedt", ""), tidslinje_for.get(t["id"]), eks.get(t["id"], {}).get("SenereAendringer"), ids, ophaevet.get(t["id"], [])) if hoved else []
+        senere = senere_til(t["id"]) if hoved else []
         basis = {t["id"], *lovversioner(tidslinje_for.get(t["id"], []))}
         ordnet = sorted(senere, key=udstedt) if t.get("klage_tilsyn") or t.get("domstol") else []
         for a in ordnet:
@@ -2189,6 +2196,32 @@ def unavngivne() -> str:
                 eks.setdefault(f, f"{t['id']} {par}: {saetning[:200]}")
     raekker = sorted(saetninger, key=lambda f: (-len(dok[f]), -saetninger[f], f))
     return "navn\tsætninger\tdokumenter\teksempel\n" + "".join(f"{f}\t{saetninger[f]}\t{len(dok[f])}\t{eks[f]}\n" for f in raekker)
+
+
+def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict], noder: list[dict]) -> list[dict]:
+    """Kanterne fra en hel kørsel af katalog i en midlertidig mappe: Lovtidende A i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
+    navne = ("L", "KAT", "EKS", "TL", "OPRYDNING", "FORAELDEDE", "modul")
+    gem, reg, tmp = {n: globals()[n] for n in navne}, P.REG, Path(tempfile.mkdtemp())
+    T = modul("tekst", HERE / "tekst.py")
+    T.XML = tmp / "xml"
+    globals().update(L=tmp, KAT=tmp, EKS=tmp / "eksport", TL=tmp / "tidslinjer.jsonl", OPRYDNING=tmp / "oprydning.tsv", FORAELDEDE=tmp / "foraeldede.tsv", modul=lambda navn, sti: T)
+    P.REG = tmp / "registry.yaml"
+    filer = {"registry.yaml": json.dumps({"nodes": noder, "edges": []}), "oprydning.tsv": "gammel\tny\n", "foraeldede.tsv": "kant\taendret_ved\n", "kanter.jsonl": "", "eu_index.jsonl": "", "retsinformation_lta.jsonl": "",
+             "tekst.jsonl": "".join(map(linje, tekster)), "eksport/hentet": idag, "eksport/lta.jsonl": "".join(map(linje, eksport)), **{f"eksport/{s}.jsonl": "" for s in ANDRE},
+             **{f"dashboard/{n}.json": "[]" for n in ("omraader", "maalt", "fremdrift", "mangler")}}
+    try:
+        for navn, indhold in filer.items():
+            (tmp / navn).parent.mkdir(exist_ok=True)
+            (tmp / navn).write_text(indhold, encoding="utf-8")
+        for i, x in xml.items():
+            T.sti(i).parent.mkdir(parents=True, exist_ok=True)
+            T.sti(i).write_bytes(T.gzip.compress(x.encode()))
+        katalog()
+        return [json.loads(x) for x in (tmp / "kanter.jsonl").open(encoding="utf-8")]
+    finally:
+        globals().update(gem)
+        P.REG = reg
+        shutil.rmtree(tmp)
 
 
 def selftest() -> None:
@@ -2711,7 +2744,7 @@ def selftest() -> None:
     assert senere_aendret("2016-09-25", byg, None, kendt) == ["lta-2018-734", "lta-2019-9"]
     assert senere_aendret("2025-01-01", byg, "LOV nr 3 af 01/03/2024", kendt) == []
     assert senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024,BEK nr 2 af 01/01/2010", kendt) == ["lta-2024-3"] and senere_aendret("2020-01-01", None, None, kendt) == []
-    assert senere_aendret("2016-09-25", byg, None, kendt, [{"vaerdi": "lta-2019-9"}]) == ["lta-2018-734"] and senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024", kendt, [{"vaerdi": "lta-2024-3"}]) == []
+    assert senere_aendret("2016-09-25", byg, None, kendt, {"lta-2019-9"}) == ["lta-2018-734"] and senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024", kendt, {"lta-2024-3"}) == []
     assert senere_aendret("", byg, None, kendt) == [] == senere_aendret("", None, "BEK nr 3 af 01/03/2024", kendt)
     omdoebt = [lov("s", "Bekendtgørelse af lov om sommerhuse", 2013, "historisk", afloeser_mangler=True), lov("u", "Bekendtgørelse af lov om udlejning", 2024, "gældende"),
                lov("g", "Bekendtgørelse af gammel lov", 1990, "historisk", gaeldende_version="u"), lov("h", "Bekendtgørelse af den gamle lov", 1995, "historisk")]
@@ -3218,8 +3251,22 @@ def selftest() -> None:
     assert holdt(minister)[1]["lta-2020-7"] == "ophævelsens dag kan ikke læses: lta-2026-99"
     h, g = holdt(y, idag="2027-01-01")
     assert not h and g["lta-2020-7"] == "ophævelsen er trådt i kraft: 2027-01-01 ved lta-2026-99"
-    ophaevet = ophaevelser_i_tekst(y.items(), hids, nummerindeks(hids), {}, afsnit_, lambda i: "2026-12-17", {})
-    assert senere_aendret("2020-02-01", None, heks["lta-2020-7"]["SenereAendringer"], hids, ophaevet["lta-2020-7"]) == ["lta-2021-3"]
+    raekke = lambda i, type_, titel, dag, markeret="", **k: {"EliUrl": f"https://retsinformation.dk/eli/{i.replace('-', '/')}", "DokumentType": type_, "Titel": titel, "UnderskriftDato": dag, "ACCN": i,
+                                                             **({"Historisk": "True", "HistoriskDato": markeret} if markeret else {"Historisk": "False"}), **k}
+    eksport = [raekke("lta-2020-7", "Bekendtgørelse", "Bekendtgørelse om æbler", "20200201", "20261217", SenereAendringer="BEK nr 3 af 01/02/2021,BEK nr 99 af 16/12/2026"),
+               raekke("lta-2021-3", "Ændringsbekendtgørelse", "Bekendtgørelse om ændring af bekendtgørelse om æbler", "20210201", "20261217", ÆndrerI="BEK nr 7 af 01/02/2020"),
+               raekke("lta-2026-99", "Bekendtgørelse", "Bekendtgørelse om frugt", "20261216"),
+               raekke("lta-2018-691", "Lov", "Lov om pærer", "20180608", "20220621", SenereAendringer="LOV nr 871 af 21/06/2022"),
+               raekke("lta-2022-871", "Lov", "Lov om dadler", "20220621", ÆndrerI="LOV nr 691 af 08/06/2018"),
+               raekke("lta-2025-5", "Bekendtgørelse", "Bekendtgørelse om figner", "20250102", "20261217", SenereAendringer="BEK nr 6 af 16/12/2026"),
+               raekke("lta-2026-6", "Ændringsbekendtgørelse", "Bekendtgørelse om ændring af bekendtgørelse om figner", "20261216", ÆndrerI="BEK nr 5 af 02/01/2025")]
+    xml = {"lta-2026-99": y["lta-2026-99"], "lta-2026-6": forskrift((1, i2027, "Bekendtgørelse nr. 5 af 2. januar 2025 om figner ophæves.")),
+           "lta-2022-871": forskrift((31, "Loven træder i kraft den 1. juli 2022."), (32, "Lov nr. 691 af 8. juni 2018 om pærer ophæves."), (34, "I lov nr. 691 af 8. juni 2018 om pærer foretages følgende ændring:", "1. § 5 ophæves."))}
+    klage = [{"id": i, "klage_tilsyn": [["§ 4", "Afgørelser efter § 3 kan påklages til Frugtnævnet."]]} for i in ("lta-2020-7", "lta-2018-691", "lta-2025-5")]
+    frugtnaevn = {"id": "naevn-frugt", "navn": "Frugtnævnet", "type": "nævn", **{f: {"sikkerhed": "ukendt"} for f in P.B.CLAIM_FIELDS}}
+    for dag in ("2026-12-25", "2027-01-01"):
+        fundet = {e["to"]: e.get("senere_aendret_ved") for e in proevekatalog(dag, eksport, xml, klage + [{"id": i} for i in xml], [frugtnaevn]) if e["type"] == "klageinstans"}
+        assert fundet == {"lta-2020-7": ["lta-2021-3"], "lta-2018-691": ["lta-2022-871"], "lta-2025-5": None}, (dag, fundet)
     assert holdt({})[1]["lta-2020-7"] == "ingen hentet gældende forskrift ophæver dokumentet med nummer og dato: Retsinformation nævner lta-2026-99"
     for tekst_, andre_, egen_, grund in ((y, {"lta-2020-7": hd("lta-2020-7", markeret="2026-12-01")}, "", "markeret som historisk, før"), (y, {"lta-2026-99": hd("lta-2026-99", u="2026-12-16")}, "", "ingen hentet gældende"),
                                          (y, {}, "2027-01-01", "dokumentet træder først selv i kraft senere"), ({"lta-2026-99": forskrift((9, op))}, {}, "", "ophævelsens dag kan ikke læses: lta-2026-99")):
