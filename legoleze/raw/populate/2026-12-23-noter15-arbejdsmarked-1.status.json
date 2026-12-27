@@ -1,0 +1,45 @@
+[
+ {
+  "id": "m014",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-aes-love-og-praksis.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "PDF-links på vejledningslisten og RSS-feed til nyheder bekræftet; adgang og note rettet. 'Uden API' udeladt, da det ikke kan citeres."
+ },
+ {
+  "id": "m323",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Rådet udgik 1/3/2025, og den nye lov 1272/2026 nævner det ikke. Hullet foreslås fjernet."
+ },
+ {
+  "id": "m324",
+  "udfald": "rettet",
+  "paastande": [
+   "kant naevn-ankenaevn-atp|klageinstans|org-atp"
+  ],
+  "forslag": [],
+  "begrundelse": "Barselsudligningsloven § 6 og ferieloven §§ 35, stk. 6, og 39 bekræftet og skrevet i kanten til org-atp. FerieKonto får ingen egen node; ministeren administrerer den."
+ },
+ {
+  "id": "m040",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Årsberetning 2025 bekræfter løbende offentliggørelse."
+ },
+ {
+  "id": "m383",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Fjern nøglen vaerdi på org-afskedigelsesnaevnet.url (sæt 'ikke fundet'): adressen er Arbejdsrettens afgørelsesside, ikke nævnets egen side; ingen egen side fundet."
+ }
+]

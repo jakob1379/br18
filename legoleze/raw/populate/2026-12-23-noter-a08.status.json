@@ -1,0 +1,92 @@
+[
+ {
+  "id": "n315",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 1094/2026 § 2 ophæver BEK 967 fra 1/1/2027. Kanten er allerede verificeret, derfor forslag."
+ },
+ {
+  "id": "n067",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2,
+   3
+  ],
+  "begrundelse": "Alle fem navne bekræftet på tilsynenes egne sider; Øst, ikke Sjælland."
+ },
+ {
+  "id": "n089",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "Begge instanser findes som noder."
+ },
+ {
+  "id": "n052",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5
+  ],
+  "begrundelse": "Fyrværkerilovens §§ 1-2: Erhvervsstyrelsen og kommunalbestyrelsen giver tilladelserne."
+ },
+ {
+  "id": "n053",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "ungdomskriminalitetsnaevnet.dk svarede ikke (timeout, curl og WebFetch); domstol.dk-folder gav 403. Kræver at siden kan åbnes."
+ },
+ {
+  "id": "n327",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-erstatningsnaevnet.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Nævnets egen side er åbnet."
+ },
+ {
+  "id": "n128",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-forretningsorden-abortnaevnet.hjemmel",
+   "bek-forretningsorden-abortnaevnet.url",
+   "bek-forretningsorden-abortnaevnet.identifikatorer",
+   "bek-forretningsorden-abortankenaevnet.hjemmel",
+   "bek-forretningsorden-abortankenaevnet.url",
+   "bek-forretningsorden-abortankenaevnet.identifikatorer",
+   "kant min-sundhed-og-kirke|ressortansvar|bek-forretningsorden-abortnaevnet",
+   "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortnaevnet",
+   "kant bek-forretningsorden-abortnaevnet|hjemmel_for|naevn-abortnaevnet",
+   "kant min-sundhed-og-kirke|ressortansvar|bek-forretningsorden-abortankenaevnet",
+   "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortankenaevnet",
+   "kant bek-forretningsorden-abortankenaevnet|hjemmel_for|naevn-abortankenaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 552 og 553/2025 leveret med kanter."
+ },
+ {
+  "id": "n336",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Siden giver 404, og stpk.dk's oversigt og nævnsside linker ingen erstatningsdomme; hullet siger det allerede. Intet citat kan bære ny url, status eller fjernelse af kanten."
+ },
+ {
+  "id": "n337",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-tvangsbehandlingsnaevnet.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Nævnets egen side er åbnet."
+ }
+]

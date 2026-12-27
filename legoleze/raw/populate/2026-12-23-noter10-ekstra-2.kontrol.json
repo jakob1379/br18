@@ -1,0 +1,58 @@
+[
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.em.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse bek-systemansvar.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden bekendtgørelsens dato, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ },
+ {
+  "hvor": "rettelse bek-systemansvar.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Kilden er flyttet til BEK 895/2026 i hånden efter review; typen er en bekendtgørelse, og værdien er uændret."
+ }
+]

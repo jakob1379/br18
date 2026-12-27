@@ -1,0 +1,556 @@
+{
+ "batch": "34",
+ "plan": [
+  {
+   "id": "a17-0330",
+   "hvor": "bek-plandata.tidligere_navne[Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode på det tidligere navn: \"2018-10-01 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)\"",
+   "begrundelse": "Datoen 2018-09 var forkert: BEK 1191/2018 trådte i kraft 1. oktober 2018; september er underskriftsmåneden.",
+   "tredje_grund": "Perioden regnes fra ikrafttræden i begge ender; 2018-09 er underskrifts- og udstedelsesmåneden (24/9 og 28/9 2018), ikke starten.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 1. oktober 2018."
+  },
+  {
+   "id": "a17-0331",
+   "hvor": "bek-plandata.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0332",
+   "hvor": "bek-plandata.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0335",
+   "hvor": "bek-plandata.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at bekendtgørelsen opdateres sjældent; frekvensordet er erstattet af ikrafttrædelsesdatoen for den gældende udgave.",
+   "tredje_grund": "Ingen side siger, at bekendtgørelsen opdateres sjældent. Siderne viser kun ikrafttrædelsesdatoen.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 19. juni 2025."
+  },
+  {
+   "id": "a17-2696",
+   "hvor": "kant bek-plandata|hjemmel_for|kilde-plandata",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2897",
+   "hvor": "kant lov-planloven|hjemmel_for|bek-plandata",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0392",
+   "hvor": "bek-stoejkortlaegning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0393",
+   "hvor": "bek-stoejkortlaegning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0394",
+   "hvor": "bek-stoejkortlaegning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret på dokumentets ELI-side; adressen med /pdf er samme dokument."
+  },
+  {
+   "id": "a17-2870",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-stoejkortlaegning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2983",
+   "hvor": "kant bek-stoejkortlaegning|implementerer_EU|eu-dir-2002-49",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Direktiv 2020/367 handler om metoder til vurdering af skadelige virkninger, ikke om fælles støjvurderingsmetoder; delegeret direktiv 2021/1226 manglede.",
+   "tredje_grund": "Fodnoten viser, at 2020/367 gælder vurdering af skadelige virkninger, ikke fælles støjvurderingsmetoder, og at 2021/1226 også gennemføres.",
+   "tredje_citat": "Kommissionen direktiv (EU) 2020/367 af 4. marts 2020 om ændring af bilag III til direktiv 2002/49/EF for så vidt angår fastsættelse af metoder til vurdering af skadelige virkninger af ekstern støj, EF-Tidende 2020, L 67, side 132 og Kommissionen delegerede direktiv (EU) 2021/1226"
+  },
+  {
+   "id": "a17-0418",
+   "hvor": "bek-udledning-forurenende-stoffer.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Indledningen nævner ikke § 28 som hjemmel, men en række andre bestemmelser i miljøbeskyttelsesloven.",
+   "tredje_grund": "Indledningen nævner ikke § 28 som hjemmel (§ 28 står kun i anvendelsesområdet og senere paragraffer) og har flere bestemmelser end § 27.",
+   "tredje_citat": "I medfør af § 7, stk. 1, nr. 1 og 3, § 13, stk. 1, § 14, stk. 2, § 27, stk. 3, § 29, § 35, stk. 2, § 40, § 73, stk. 3, § 80, stk. 1 og 2, og § 92 i lov om miljøbeskyttelse"
+  },
+  {
+   "id": "a17-0419",
+   "hvor": "bek-udledning-forurenende-stoffer.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om ikke efterprøvede VEJ-numre var en arbejdsnote. VEJ 9368/2025 er den gældende vejledning med spørgsmål og svar og har afløst udgaven fra 2024.",
+   "tredje_grund": "Arbejdsnoten skal ud, og VEJ 9368/2025 er vist. Bemærk: vejledningen indeholder ikke ordet \"vejledende\"; den værdi hviler kun på dokumenttypen Vejledning.",
+   "tredje_citat": "Vejledning til bekendtgørelse om krav til udledning af visse forurenende stoffer til overfladevand og havområder med ofte stillede spørgsmål og svar"
+  },
+  {
+   "id": "a17-0420",
+   "hvor": "bek-udledning-forurenende-stoffer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret på dokumentets ELI-side; adressen med /pdf er samme dokument."
+  },
+  {
+   "id": "a17-2535",
+   "hvor": "kant bek-udledning-forurenende-stoffer|henviser_til|bek-miljoemaal",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2871",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-udledning-forurenende-stoffer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0596",
+   "hvor": "eu-dir-2002-49.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Henvisningen til IEEP var en kildenote, ikke en del af hjemlen.",
+   "tredje_grund": "\"(IEEP)\" var en kildehenvisning til en tænketank, ikke en del af hjemlen. Traktathjemlen står uændret.",
+   "tredje_citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof, | Article 192 (ex Article 175 TEC)"
+  },
+  {
+   "id": "a17-0597",
+   "hvor": "eu-dir-2002-49.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0598",
+   "hvor": "eu-dir-2002-49.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0600",
+   "hvor": "eu-dir-2002-49.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0601",
+   "hvor": "eu-dir-2002-49.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"25.03.2020 set\" var en arbejdsnote, og den seneste konsoliderede udgave er 29/07/2021.",
+   "tredje_grund": "Seneste konsoliderede udgave er 29/07/2021, ikke 25/03/2020.",
+   "tredje_citat": "In force: This act has been changed. Current consolidated version: 29/07/2021"
+  },
+  {
+   "id": "a17-0660",
+   "hvor": "eu-dir-2008-56.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0661",
+   "hvor": "eu-dir-2008-56.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0662",
+   "hvor": "eu-dir-2008-56.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0664",
+   "hvor": "eu-dir-2008-56.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1136",
+   "hvor": "kilde-fredningsregister.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "\"1.720 fredninger ... i EU-indberetningen (CDDA)\" bør lyde: 1.720 fredninger vurderet med henblik på indberetning til CDDA",
+   "mangler": "At Miljøstyrelsen samlet regner med ca. 5.000 fredninger",
+   "begrundelse": "1.720 og registreringsnumre ses; ca. 5.000 ses ikke, og ft.dk svarede 403. Rapporten tæller de fredninger, der blev vurderet med henblik på CDDA-indberetning.",
+   "dommer_grund": "Tallet ca. 5.000 fredninger ses intet sted. Rapporten viser desuden kun 1.720 fredninger vurderet med henblik på CDDA-indberetning.",
+   "tredje_grund": "Ca. 5.000 fredninger står hverken i rapporten eller i to søgninger i de gemte sider; ft.dk-bilaget er ikke gemt. 1720 er antal vurderede fredninger, ikke antal indberettet til CDDA.",
+   "tredje_citat": "Det samlede antal fredninger opgjort som unikke registreringsnumre blev på i alt på 1720 fredninger. | I dette arbejde er 1720 fredninger blevet vurderet med henblik på"
+  },
+  {
+   "id": "a17-1182",
+   "hvor": "kilde-mst-dk.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Kun vejledningernes vejledende karakter er vist. Ingen side siger, at FAQ-svar eller støjhandlingsplaner er vejledende; de er sat til ukendt.",
+   "tredje_grund": "Ingen af de åbnede sider siger, at FAQ-svar eller støjhandlingsplaner er vejledende. Det vejledende i citaterne gælder støjgrænserne.",
+   "tredje_citat": "Grænseværdierne er vejledende, og myndighederne kan lempe eller skærpe dem i konkrete afgørelser | Find svar på nogle af de mest stillede spørgsmål i vores FAQ."
+  },
+  {
+   "id": "a17-1184",
+   "hvor": "kilde-mst-dk.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3359",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-mst-dk",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1201",
+   "hvor": "kilde-plandata.tidligere_navne[PlansystemDK]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1202",
+   "hvor": "kilde-plandata.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1203",
+   "hvor": "kilde-plandata.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1204",
+   "hvor": "kilde-plandata.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1205",
+   "hvor": "kilde-plandata.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Henvisningen til en PLST-vejledning og de i 2025 varslede ændringer hører ikke til versionshistorikken; kun dagens ordning er beskrevet.",
+   "tredje_grund": "Intet modsiger den gamle tekst: varslet til tredjeparter findes (PDF oprettet 6/5-2025; årstallet står ikke i brødteksten), og vejledningen ligger på plst.dk. \"PLST-vejledning\" må gerne udgå som kildenote; den er udarbejdet af Erhvervsstyrelsen.",
+   "tredje_citat": "Her er en orientering om, hvad vi forventer af ny udvikling på Plandata-systemet i den kommende tid, som kan have relevans for jeres systemer. | Vejledning til, hvordan lokalplaner aflyses i Plandata.dk, herunder delvise aflysninger samt aflysning uden vedtagelse af ny lokalplan."
+  },
+  {
+   "id": "a17-1228",
+   "hvor": "kilde-ugeskrift-for-retsvaesen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1229",
+   "hvor": "kilde-ugeskrift-for-retsvaesen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at indholdet er blandet eller vejledende, og indekseringsårene 1988 og 1868-1987 ses ikke.",
+   "tredje_grund": "Ingen side siger blandet eller vejledende. Indekseringsårene 1988 og 1868-1987 findes ikke i to søgninger i de gemte sider; research.cbs.dk er ikke gemt.",
+   "tredje_citat": "Dybdegående juridiske artikler offentliggjort i UfR siden 1868."
+  },
+  {
+   "id": "a17-1230",
+   "hvor": "kilde-ugeskrift-for-retsvaesen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1231",
+   "hvor": "kilde-ugeskrift-for-retsvaesen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Abonnement vises af udgiverens årsrapport, campusadgang og sidetal af bibliotekssiderne."
+  },
+  {
+   "id": "a17-1232",
+   "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Fjern arbejdsnoten \"Ø/V for landsretterne er faglig viden\" fra teksten",
+   "mangler": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\"",
+   "begrundelse": "Citationsformen ses. ISSN og \"Uges Retsv\" ses ikke (cardiff og research.cbs.dk svarede 403, cbs.dk-siden 404).",
+   "dommer_grund": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\" ses intet sted; kun citationsformen og sidetallenes overensstemmelse med trykt udgave er vist.",
+   "tredje_grund": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\" findes ikke på de åbnede sider eller i to søgninger i de gemte sider; cardiff, research.cbs.dk og cbs.dk/en/node er ikke gemt.",
+   "tredje_citat": "Domme fra Ugeskrift for Retsvæsen skal citeres med UfR eller U, årstal, sidetal og instans, f.eks. ”U2004.1234H”"
+  },
+  {
+   "id": "a17-1397",
+   "hvor": "lov-havstrategiloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1398",
+   "hvor": "lov-havstrategiloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2996",
+   "hvor": "kant lov-havstrategiloven|implementerer_EU|eu-dir-2008-56",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1886",
+   "hvor": "org-karnov-group.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Hjemmel er ikke relevant: citaterne viser, at der er tale om et privat selskab."
+  },
+  {
+   "id": "a17-1887",
+   "hvor": "org-karnov-group.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at udgivelserne er vejledende; bindende karakter er sat til ukendt.",
+   "tredje_grund": "Siderne viser udgivelserne, men ingen kalder dem vejledende; \"ukendt\" er korrekt.",
+   "tredje_citat": "Contains Danish legislation with comments and Ugeskrift for Retsvaesen (UfR) with decisions of Højesteret (the Supreme Court)."
+  },
+  {
+   "id": "a17-1888",
+   "hvor": "org-karnov-group.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1889",
+   "hvor": "org-karnov-group.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1890",
+   "hvor": "org-karnov-group.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Registreringsdatoen 15.08.1986 står kun i et firmaregister (krak.dk), ikke på en officiel side; den er en bioplysning."
+  },
+  {
+   "id": "a17-3290",
+   "hvor": "kant org-karnov-group|udsteder|kilde-ugeskrift-for-retsvaesen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "\"(faglig viden)\" var en arbejdsnote.",
+   "tredje_grund": "\"(faglig viden)\" er en arbejdsnote og skal ud. Relationen selv holder: Karnov Group er udbyder af UfR.",
+   "tredje_citat": "Help us­ing UfR (part of Karnov) | Provider Karnov Group"
+  },
+  {
+   "id": "a17-1956",
+   "hvor": "plan-lokalplan.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Planen binder, når den endeligt vedtagne plan er offentligt bekendtgjort, ikke blot efter vedtagelsen.",
+   "tredje_grund": "Retsvirkningen indtræder ved offentlig bekendtgørelse, ikke ved den endelige vedtagelse.",
+   "tredje_citat": "En lokalplans retsvirkninger indtræder ved den offentlige bekendtgørelse af den endeligt vedtagne plan."
+  },
+  {
+   "id": "a17-1957",
+   "hvor": "plan-lokalplan.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1958",
+   "hvor": "plan-lokalplan.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1959",
+   "hvor": "plan-lokalplan.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet \"Lokalplan 624\" er ikke genfundet; nummer og plan-id vises af de citerede sider."
+  },
+  {
+   "id": "a17-1960",
+   "hvor": "plan-lokalplan.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2630",
+   "hvor": "kant plan-lokalplan|henviser_til|plan-kommuneplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kravet om tillæg følger af § 13 sammen med § 23 c; loven siger det ikke i én sætning."
+  },
+  {
+   "id": "a17-1981",
+   "hvor": "plan-stoejhandlingsplaner.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Adressen var én kommunes plan (Rødovre); noden dækker alle støjhandlingsplaner. Miljøstyrelsens samleside er sat i stedet.",
+   "tredje_grund": "Den gamle adresse er kun Rødovres plan; noden dækker alle støjhandlingsplaner, og dem samler Miljøstyrelsens side.",
+   "tredje_citat": "Udgivet af: Rødovre Kommune - Marts 2025 | Du finder alle støjhandlingsplaner på denne side."
+  },
+  {
+   "id": "a17-1982",
+   "hvor": "plan-stoejhandlingsplaner.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1983",
+   "hvor": "plan-stoejhandlingsplaner.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1984",
+   "hvor": "plan-stoejhandlingsplaner.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2706",
+   "hvor": "kant bek-stoejkortlaegning|hjemmel_for|plan-stoejhandlingsplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3235",
+   "hvor": "kant kommune-alle|udsteder|plan-stoejhandlingsplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Run facts: no claims waiting for Retsinformation. WebSearch: the turn's shared budget (200) was already used up, so my one call was refused and no search was done. Alternatives therefore come only from addresses in the batch, the repo data, fetched pages and the shared quote cache.\n\nFetch failures: ft.dk 403, legalabbrevs.cardiff.ac.uk 403, research.cbs.dk 403 (no retries after the 403). topograph.co 410. cbs.dk karnov-jura and node/203645 pages are gone. The mst.dk FAQ PDFs for March 2024 and April 2025 are 404.\n\nLowered: a17-1136 (the \"ca. 5.000 fredninger\" figure is not shown) and a17-1232 (ISSN 0108-2353 and \"Uges Retsv\" are not shown).\n\nLeast sure, for the reviewer:\n1. a17-0419: \"vejledende\" for VEJ 9368 rests on the document being titled \"Vejledning\". No sentence says it is non-binding.\n2. a17-1890 (holder): the registration date 15.08.1986 is only on krak.dk, a company directory. I treated it as a side detail.\n3. a17-1203 and a17-1398: \"blandet\" rests on a quote showing which part is binding, or has legal effect, and which is guidance or not mentioned.\n4. a17-1231: the paywall rests on the publisher's annual report (subscription model) plus library campus and login limits.\n5. a17-1229 (rettet): the afdeling A/B letters have no quote of their own.\n\nFor the orchestrator, before more batches:\n(a) The brief should say whether a title \"Vejledning\" counts as evidence for \"vejledende\".\n(b) The brief should say how to treat private sources (publisher, journal, company directory) for identifiers. It names only official sites, or two independent others.\n(c) git status in the main worktree fails in the sandbox (\"git-lfs: command not found\" on legoleze/dk-regulering/katalog/kanter.jsonl). I could not confirm through git that only my three files are new. I wrote no other file in the repo.",
+  "judge": "By finder outcome: holder 44 baerer; rettet 14 baerer (no unnecessary corrections); delvist 2 confirmed delvist; undersoegt \"nej\": 0. No claims lowered wrongly. (1) kilde-fredningsregister.identifikatorer: \"ca. 5.000 fredninger\" is shown nowhere, and the report's 1,720 are fredninger assessed for CDDA reporting, not \"i EU-indberetningen\" as the claim says. (2) kilde-ugeskrift-for-retsvaesen.identifikatorer: ISSN 0108-2353 and \"Uges Retsv\" are shown nowhere; the text also carries a work note (\"Ø/V for landsretterne er faglig viden\") that should be removed. Passed as baerer but thinnest: Karnov as UfR publisher rests on \"UfR (part of Karnov)\" and vendor listings; VEJ 9368 as \"vejledende\" rests on its being titled a vejledning; plan-lokalplan.adgang's example blivhoert.kk.dk is not shown.",
+  "third": "The baerer/delvist/baerer_ikke counts cover all 60 claims (the judge's verdicts, which the third reading did not change). The upheld and restored counts cover the 16 claims read again. 'Upheld' includes corrections that stand, not only lowerings.\n\n1. a17-1205 (kilde-plandata.opdatering) is restored: nothing contradicts the removed announcement of third-party changes. The year 2025 comes only from the PDF's creation date (6 May 2025), not from its text. '(PLST-vejledning)' may still be dropped as a source note: the guide on plst.dk says Erhvervsstyrelsen wrote it.\n2. a17-0419: the change stands, but 'vejledende' for VEJ 9368/2025 rests only on the document type. The text never uses the word.\n3. a17-1136: the field still says 1.720 fredninger 'i EU-indberetningen'. The report says they were assessed for that reporting, so someone must fix the text by hand. 'ca. 5.000' has no source.\n4. a17-1232: the working note 'Ø/V for landsretterne er faglig viden' is still in the delvist field and should be removed by hand.\n5. Nothing was fetched. Several pages the finder could not reach are not cached (the ft.dk bilag, research.cbs.dk, cardiff, cbs.dk/en/node), so values that may stand there stay unproven."
+ }
+}

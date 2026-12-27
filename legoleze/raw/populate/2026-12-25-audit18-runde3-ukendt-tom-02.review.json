@@ -1,0 +1,629 @@
+[
+ {
+  "hvor": "rettelse org-dns-topdomaeneudbydere.dokumenttyper",
+  "paastand": "org-dns-topdomaeneudbydere: dokumenttyper = {\"liste\": [{\"type\": \"politikker og procedurer for domænenavnsregistreringsdata\", \"bindende\": \"ukendt\", \"note\": \"Gælder kun topdomænenavneadministratorerne, ikke DNS-tjenesteudbyderne. Politikkerne og procedurerne skal gøres offentligt tilgængelige (NIS 2-loven § 11, stk. 3).\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "citat": "Topdomænenavneadministratorerne og enheder, der leverer domænenavnsregistreringstjenester, skal indføre politikker og procedurer, herunder verifikationsprocedurer, for at sikre, at databaserne indeholder nøjagtige og fuldstændige oplysninger. Politikkerne og procedurerne skal gøres offentligt tilgængelige.",
+    "genfundet": true,
+    "kontekst": " stk. 1 skal indeholde oplysninger om følgende: 1) Domænenavnet. 2) Registreringsdatoen. 3) Den registreredes navn, e-mailadresse og telefonnummer. 4) E-mailadresse og telefonnummer på det kontaktpunkt, der administrerer domænenavnet, hvis kontaktpunktet er forskelligt fra den registrerede. Stk. 3. Topdomænenavneadministratorerne og enheder, der leverer domænenavnsregistreringstjenester, skal indføre politikker og procedurer, herunder verifikationsprocedurer, for at sikre, at databaserne indeholder nøjagtige og fuldstændige oplysninger. Politikkerne og procedurerne skal gøres offentligt tilgængelige. Stk. 4. Topdomænenavneadministratorer og enheder, der leverer domænenavnsregistreringstjenester, skal uden unødigt ophold efter registreringen af et domænenavn gøre domænenavnsregistreringsdata, som ikke er personoplysninger, offentligt tilgængelige. Stk. 5. Topdomænenavneadministratorer og enhede",
+    "paragraf": "§ 11"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "citat": "skal føre en særskilt database, der indeholder nøjagtige og fuldstændige domænenavnsregistreringsdata.",
+    "genfundet": true,
+    "kontekst": "oplysninger, der er afgivet i medfør af stk. 1, skal enheden give den relevante kompetente myndighed underretning herom senest 2 uger efter datoen for ændringen. Database over domænenavnsregistreringsdata § 11. Topdomænenavneadministratorer og enheder, der leverer domænenavnsregistreringstjenester, skal føre en særskilt database, der indeholder nøjagtige og fuldstændige domænenavnsregistreringsdata. Stk. 2. Databasen efter stk. 1 skal indeholde oplysninger om følgende: 1) Domænenavnet. 2) Registreringsdatoen. 3) Den registreredes navn, e-mailadresse og telefonnummer. 4) E-mailadresse og telefonnummer på det kontaktpunkt, der administrerer domænenavnet, hvis kontaktpunktet er forskelligt fra d",
+    "paragraf": "§ 11"
+   }
+  ],
+  "id": "a18-1163",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-dns-topdomaeneudbydere",
+   "felt": "dokumenttyper",
+   "liste": []
+  },
+  "begrundelse": "Værdi fundet. NIS 2-loven pålægger topdomænenavneadministratorerne at offentliggøre politikker og procedurer. For DNS-tjenesteudbyderne er ingen dokumenttype fundet; noten siger det. Nodens note 'Har ingen adresse eller dokumenttyper' passer ikke længere."
+ },
+ {
+  "hvor": "rettelse org-teleudbydere.dokumenttyper",
+  "paastand": "org-teleudbydere: dokumenttyper = {\"liste\": [{\"type\": \"vilkår og priser for de udbudte tjenester\", \"bindende\": \"ukendt\", \"note\": \"Udbydere af elektroniske kommunikationstjenester skal offentliggøre dem efter bekendtgørelse om oplysningskrav m.v. ved udbud af elektroniske kommunikationsnet og -tjenester § 2 (BEK nr. 523 af 28/04/2022).\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "Udbydere af elektroniske kommunikationstjenester og nummeruafhængige interpersonelle kommunikationstjenester skal offentliggøre vilkår og priser for de udbudte tjenester i overensstemmelse med bilag 1.",
+    "genfundet": true,
+    "kontekst": "g nummeruafhængige interpersonelle kommunikationstjenester. Stk. 2. Bekendtgørelsen omfatter ikke maskine-til-maskine-tjenester. Stk. 3. Bekendtgørelsens §§ 4-5, § 6, stk. 1-2, og § 7 gælder for udbydere af internetadgangstjenester med fast installationsadresse. Offentliggørelse af oplysninger § 2. Udbydere af elektroniske kommunikationstjenester og nummeruafhængige interpersonelle kommunikationstjenester skal offentliggøre vilkår og priser for de udbudte tjenester i overensstemmelse med bilag 1. Stk. 2. De oplysninger, der er nævnt i stk. 1, skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap. Oplysningerne skal ajourføres regelmæssigt. § 3. Udbydere af offentlige elektroniske kommunikationsnet og -tjenester og u",
+    "paragraf": "§ 2"
+   }
+  ],
+  "id": "a18-1053",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-teleudbydere",
+   "felt": "dokumenttyper",
+   "liste": []
+  },
+  "begrundelse": "Værdi fundet. BEK 523/2022 § 2 pålægger udbyderne at offentliggøre vilkår og priser. Bindende virkning er ikke belagt. Nodens note om, at der ikke er fundet fælles dokumenttyper, passer ikke længere."
+ },
+ {
+  "hvor": "rettelse sty-civilforsvarsstyrelsen.identifikatorer",
+  "paastand": "sty-civilforsvarsstyrelsen: identifikatorer = {\"journalnr\": \"Journalnumre skrevet med kontor foran, fx 4.kt.j.nr.708-8-1/76 (cirkulære af 07/04/1976) og 5. kt. j.nr. 86-2150-d.3 (håndbog af 11/11/1988).\", \"andet\": \"Cirkulærerne om sygehusberedskabet var nummereret, fx Sygehusberedskabscirkulære nr. 1 (1976) og nr. 2 (1977).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9325",
+    "citat": "Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 1) 1976 1976-04-07",
+    "genfundet": true,
+    "kontekst": "Cirkulære (1 sp) C C19760932509 CM011289 52454 Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 1) 1976 1976-04-07 1997-09-25 2026-02-20 Historic 9325 Retsinformation 2007-05-07 2004-07-14 A20040013729 2004-03-01 Bekendtgørelse af beredskabsloven A20030076629 2003-08-28 Bekendtgørelse af lov om sygehusvæsenet Nej Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/76 Ministeriet for Samfundssikkerhed og Beredskab"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9325",
+    "citat": "Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/76",
+    "genfundet": true,
+    "kontekst": "rsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 1) 1976 1976-04-07 1997-09-25 2026-02-20 Historic 9325 Retsinformation 2007-05-07 2004-07-14 A20040013729 2004-03-01 Bekendtgørelse af beredskabsloven A20030076629 2003-08-28 Bekendtgørelse af lov om sygehusvæsenet Nej Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/76 Ministeriet for Samfundssikkerhed og Beredskab"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1977/9452",
+    "citat": "Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 2) 1977 1977-07-14",
+    "genfundet": true,
+    "kontekst": "Cirkulære (1 sp) C C19770945209 CM011302 52466 Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 2) 1977 1977-07-14 1997-09-25 2026-02-20 Historic 9452 Retsinformation 2007-05-07 2004-07-14 A20040013729 2004-03-01 Bekendtgørelse af beredskabsloven A20030076629 2003-08-28 Bekendtgørelse af lov om sygehusvæsenet Nej Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/1977 Ministeriet for Samfundssikkerhed og Beredskab"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1988/9475",
+    "citat": "Håndbogen om det civile beredskab for kommuner og amtskommuner 1988 1988-11-11",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19880947560 CM011824 52977 Håndbogen om det civile beredskab for kommuner og amtskommuner 1988 1988-11-11 1997-09-25 2026-02-20 Historic 9475 Retsinformation 2007-01-02 2004-07-15 A20040013729 2004-03-01 Bekendtgørelse af beredskabsloven Nej Civilforsvarsstyrelsen 5. kt. j.nr. 86-2150-d.3 Ministeriet for Samfundssikkerhed og Beredskab Civilforsvarsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1988/9475",
+    "citat": "Civilforsvarsstyrelsen 5. kt. j.nr. 86-2150-d.3 Ministeriet for Samfundssikkerhed og Beredskab Civilforsvarsstyrelsen",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19880947560 CM011824 52977 Håndbogen om det civile beredskab for kommuner og amtskommuner 1988 1988-11-11 1997-09-25 2026-02-20 Historic 9475 Retsinformation 2007-01-02 2004-07-15 A20040013729 2004-03-01 Bekendtgørelse af beredskabsloven Nej Civilforsvarsstyrelsen 5. kt. j.nr. 86-2150-d.3 Ministeriet for Samfundssikkerhed og Beredskab Civilforsvarsstyrelsen"
+   }
+  ],
+  "id": "a18-0487",
+  "udfald": "rettet",
+  "foer": {
+   "id": "sty-civilforsvarsstyrelsen",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. To journalnumre og to nummererede cirkulærer fra Retsinformations stamoplysninger. Andre af styrelsens dokumenter har ikke noget journalnummer der."
+ },
+ {
+  "hvor": "rettelse sty-planstyrelsen.identifikatorer",
+  "paastand": "sty-planstyrelsen: identifikatorer = {\"journalnr\": \"Et eksempel er Planstyrelsen j.nr. P 301-1 (cirkulæreskrivelse af 11/10/1984).\", \"andet\": \"Vejledninger blev nummereret inden for serier: Vejledning i kommuneplanlægning (fx nr. 2 og nr. 3 fra 1976), Vejledning i regionplanlægning (fx nr. 1 fra 1974 og nr. 3 fra 1978) og kommuneplanorientering (fx nr. 1 fra 1979 og nr. 3 fra 1981).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9006",
+    "citat": "Vejledning i kommuneplanlægning nr. 2 - lokalplaners indhold Resume 1976",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19760900660 CM008335 49524 Vejledning i kommuneplanlægning nr. 2 - lokalplaners indhold Resume 1976 1976-12-31 1997-09-25 2026-11-10 Historic 9006 Retsinformation 2001-11-29 1989-08-01 A19940074629 1994-08-16 Bekendtgørelse af lov om planlægning Nej Ingen By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9006",
+    "citat": "By-, Land- og Transportministeriet Planstyrelsen",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19760900660 CM008335 49524 Vejledning i kommuneplanlægning nr. 2 - lokalplaners indhold Resume 1976 1976-12-31 1997-09-25 2026-11-10 Historic 9006 Retsinformation 2001-11-29 1989-08-01 A19940074629 1994-08-16 Bekendtgørelse af lov om planlægning Nej Ingen By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9007",
+    "citat": "Lokalplaners tilvejebringelse Vejledning i kommuneplanlægning nr. 3 Resume 1976",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19760900760 CM008340 49529 Lokalplaners tilvejebringelse Vejledning i kommuneplanlægning nr. 3 Resume 1976 1976-12-31 1997-09-25 2026-11-10 Historic 9007 Retsinformation 2001-11-29 1989-08-01 A19940074629 1994-08-16 Bekendtgørelse af lov om planlægning Nej Ingen By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1974/14003",
+    "citat": "Vejledning i regionplanlægning nr. 1 - tilvejebringelse af kommunernes oplæg til regionplanen Resume 1974",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19741400360 CM008339 49528 Vejledning i regionplanlægning nr. 1 - tilvejebringelse af kommunernes oplæg til regionplanen Resume 1974 1974-12-31 1997-09-25 2026-11-10 Historic 14003 Retsinformation 2003-04-23 1992-12-07 A19820073529 1982-12-21 Bekendtgørelse af Lov om lands- og regionplanlægning (Lands- og regionplanloven) Nej Ingen By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1978/26273",
+    "citat": "Vejledning i regionplanlægning nr. 3. udarbejdelse af regionplanforslag Resume 1978",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19782627360 CM008342 49531 Vejledning i regionplanlægning nr. 3. udarbejdelse af regionplanforslag Resume 1978 1978-12-31 1997-09-25 2026-11-10 Valid 26273 Retsinformation 2007-07-17 A20240057229 2024-05-29 Bekendtgørelse af lov om planlægning A20260084229 2026-09-11 Bekendtgørelse af lov om miljøbeskyttelse Nej Ingen By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1979/14006",
+    "citat": "Bevaringsplanlægning (kommuneplanorientering nr. 1) Resume 1979",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19791400660 CM008348 49537 Bevaringsplanlægning (kommuneplanorientering nr. 1) Resume 1979 1979-12-31 1997-09-25 2026-11-10 Historic 14006 Retsinformation 2003-04-23 1992-12-07 A19860008129 1986-02-10 Bekendtgørelse af Lov om bygningsfredning (bygningsfrednngsloven) A19820073529 1982-12-21 Bekendtgørelse af Lov om lands- og regionplanlægning (Lands- og regionplanloven) Nej Ingen By-, Lan"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1981/14011",
+    "citat": "Planlægning af eksisterende byområder (kommuneplanorientering nr. 3) Resume 1981",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19811401160 CM008369 49558 Planlægning af eksisterende byområder (kommuneplanorientering nr. 3) Resume 1981 1981-12-31 1997-09-25 2026-11-10 Historic 14011 Retsinformation 2003-04-23 1992-12-07 A19890006829 1989-01-24 Bekendtgørelse af lov om miljøbeskyttelse A19860008129 1986-02-10 Bekendtgørelse af Lov om bygningsfredning (bygningsfrednngsloven) A19820073529 1982-12-21 Bekendtgørelse af Lov om lands- o"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1984/60294",
+    "citat": "1984 1984-10-11 1997-09-25 2026-11-10 Valid 60294",
+    "genfundet": true,
+    "kontekst": "Cirkulæreskrivelse C C19846029410 CM008011 49202 Om varetagelse af offentlige myndigheders og koncessionerede virksomheders interesser i lands- og regionplanlægningen. 1984 1984-10-11 1997-09-25 2026-11-10 Valid 60294 Retsinformation 2007-07-17 A20240057229 2024-05-29 Bekendtgørelse af lov om planlægning Nej Planstyrelsen j.nr. P 301-1 By-, Land- og Transportministeriet Planstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1984/60294",
+    "citat": "Planstyrelsen j.nr. P 301-1 By-, Land- og Transportministeriet Planstyrelsen",
+    "genfundet": true,
+    "kontekst": "krivelse C C19846029410 CM008011 49202 Om varetagelse af offentlige myndigheders og koncessionerede virksomheders interesser i lands- og regionplanlægningen. 1984 1984-10-11 1997-09-25 2026-11-10 Valid 60294 Retsinformation 2007-07-17 A20240057229 2024-05-29 Bekendtgørelse af lov om planlægning Nej Planstyrelsen j.nr. P 301-1 By-, Land- og Transportministeriet Planstyrelsen"
+   }
+  ],
+  "id": "a18-0560",
+  "udfald": "rettet",
+  "foer": {
+   "id": "sty-planstyrelsen",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Tre nummererede serier med to eksempler hver. Journalnummeret er kun vist med ét eksempel, og teksten siger det."
+ },
+ {
+  "hvor": "rettelse tilsyn-paragraf-71-tilsynet.opdatering",
+  "paastand": "tilsyn-paragraf-71-tilsynet: opdatering = {\"frekvens\": \"Årsberetning om tilsynets virksomhed i et folketingsår: for 2023-24 afgivet 18/09/2024, for 2024-25 afgivet 16/09/2025 og for 2025-26 afgivet 16/09/2026.\", \"versionshistorik\": \"Årsberetningerne for 2023-24, 2024-25 og 2025-26 ligger hver for sig på Retsinformation.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+    "citat": "Beretning afgivet af § 71-tilsynet den 16. september 2026 Beretning om tilsynets virksomhed i folketingsåret 2025-26",
+    "genfundet": true,
+    "kontekst": "BR#LOKDOK51 A 20252SS00001 AX032478 258051 Beretning om tilsynets virksomhed i folketingsåret 2025-26 2025 2026-09-16 2026-10-02 2026-10-02 Valid 1 2 Folketinget Nej Beretning afgivet af § 71-tilsynet den 16. september 2026 Beretning om tilsynets virksomhed i folketingsåret 2025-26 Indholdsfortegnelse: 1. § 71-tilsynets virksomhed generelt 1.1 Det retlige grundlag for § 71-tilsynet 1.2 Opgaver 1.3 Udtalelser 2. Begrænset virksomhed i 2025-26 på grund af valg 3. Behandling af henvendelser 4. Spørgsmål til ministre 4.1 Regelgrundlaget for tvangsindlagtes adgang til frisk luft o"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+    "citat": "indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2024-25, efter at årsberetningen for dette folketingsår var afgivet.",
+    "genfundet": true,
+    "kontekst": "tillet en række spørgsmål til indenrigs- og sundhedsministeren om emnet. Tilsynet har ligeledes haft fokus på forholdene for tvangsanbragte børn og har i den forbindelse stillet en række spørgsmål til social- og boligministeren herom. Gennemgangen omfatter spørgsmål stillet i folketingsåret 2025-26 indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2024-25, efter at årsberetningen for dette folketingsår var afgivet. 4.1 Regelgrundlaget for tvangsindlagtes adgang til frisk luft og socialpædagogisk støtte under deres indlæggelse i psykiatrien Tilsynet spurgte indenrigs- og sundhedsministeren, om ministeren ville redegøre for regelgrundlaget for tvangsindlagtes adgang til frisk luft og socialpædagogisk støtte un"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20241SS00008",
+    "citat": "Beretning afgivet af § 71-tilsynet den 16. september 2025 Beretning om tilsynets virksomhed i folketingsåret 2024-25",
+    "genfundet": true,
+    "kontekst": "BR#LOKDOK51 A 20241SS00008 AX031706 251722 Beretning om tilsynets virksomhed i folketingsåret 2024-25 2024 2025-09-16 2025-10-03 2025-10-03 Valid 8 1 Folketinget Nej Beretning afgivet af § 71-tilsynet den 16. september 2025 Beretning om tilsynets virksomhed i folketingsåret 2024-25 Indholdsfortegnelse: 1. § 71-tilsynets virksomhed generelt 1.1 Det retlige grundlag 1.2 Opgaver 1.3 Udtalelser 2. Indledning 3. Konkrete sager 4. Spørgsmål til ministre 4.1 Regionale forskelle på, hvor mange voksne der udsættes for en eller flere typer af tvangsforanstaltninger 4.2 Sondring mellem "
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20241SS00008",
+    "citat": "indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2023-24, efter årsberetningen for dette folketingsår var afgivet.",
+    "genfundet": true,
+    "kontekst": "tillet en række spørgsmål til indenrigs- og sundhedsministeren om emnet. Tilsynet har ligeledes haft fokus på forholdene for tvangsanbragte børn og har i den forbindelse stillet en række spørgsmål til social- og boligministeren herom. Gennemgangen omfatter spørgsmål stillet i folketingsåret 2024-25 indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2023-24, efter årsberetningen for dette folketingsår var afgivet. 4.1 Regionale forskelle på, hvor mange voksne der udsættes for en eller flere typer af tvangsforanstaltninger Tilsynet spurgte indenrigs- og sundhedsministeren, om ministeren ville redegøre for årsagen til, at der i årene 2023-2024 fortsat var regionale forskelle på, hvor mange voksne der blev uds"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20231SS00008",
+    "citat": "Beretning afgivet af § 71-tilsynet den 18. september 2024 Beretning om tilsynets virksomhed i folketingsåret 2023-24",
+    "genfundet": true,
+    "kontekst": "BR#LOKDOK51 A 20231SS00008 AX030317 245124 Beretning om tilsynets virksomhed i folketingsåret 2023-24 2023 2024-09-18 2024-09-27 2024-09-27 Valid 8 1 Folketinget Nej Beretning afgivet af § 71-tilsynet den 18. september 2024 Beretning om tilsynets virksomhed i folketingsåret 2023-24 Indholdsfortegnelse: 1. § 71-tilsynets virksomhed generelt 1.1 Det retlige grundlag 1.2 Opgaver 1.3 Udtalelser 2. Indledning 3. Konkrete sager 4. Spørgsmål til ministre 4.1 Rettigheder og muligheder for patienter med behandlingsbehov og medicinafhængighed 4.2 Regionale forskelle og årsager til tvan"
+   }
+  ],
+  "id": "a18-1744",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-paragraf-71-tilsynet",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Tre årsberetninger med folketingsår og dato. Ingen regel om, at tilsynet skal afgive beretning hvert år, er fundet, og teksten siger det derfor ikke."
+ },
+ {
+  "hvor": "rettelse tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "paastand": "tilsyn-udvalget-vedroerende-efterretningstjenesterne: identifikatorer = {\"andet\": \"Udvalgets beretning af 26/11/2010 har nummeret 20101SS00002 på Retsinformation (eli/ft/20101SS00002).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+    "citat": "20101SS00002 AX012676 134697 Beretning om udvalgets virksomhed 2010 2010-11-26 2010-12-08 2010-12-08 Valid 2 1 Folketinget Nej Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010",
+    "genfundet": true,
+    "kontekst": "BR#LOKDOK51 A 20101SS00002 AX012676 134697 Beretning om udvalgets virksomhed 2010 2010-11-26 2010-12-08 2010-12-08 Valid 2 1 Folketinget Nej Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010 Beretning om udvalgets virksomhed 1. Udvalgets sammensætning, funktion og kompetencer Udvalget vedrørende Efterretningstjenesterne blev etableret ved lov nr. 378 af 6. juli 1988 med det formål at have indseende med forsvarets og politiets efterretningstjenester. Udvalget består af 5 folketingsmedle"
+   }
+  ],
+  "id": "a18-1748",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Kun ét eksempel, og teksten beskriver derfor kun den ene beretning, ikke et system. Beretningen fra 2006 (20051SS00007) har kun stamoplysninger uden udvalgets navn."
+ },
+ {
+  "hvor": "rettelse tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "paastand": "tilsyn-udvalget-vedroerende-efterretningstjenesterne: opdatering = {\"frekvens\": \"Udvalget kan afgive beretning til Folketinget om sin virksomhed (§ 3, stk. 2). I beretningen af 26/11/2010 oplyste udvalget, at det siden 1988 havde afgivet syv beretninger, den seneste den 13/09/2006.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed, herunder om, hvilke emner der har været under behandling i udvalget. Beretningen kan offentliggøres.",
+    "genfundet": true,
+    "kontekst": "ngstjeneste. Stk. 3. Regeringen underretter udvalget, hvis en henstilling fra Tilsynet med Efterretningstjenesterne ikke følges. § 3. Udvalget kan enten mundtligt eller skriftligt over for regeringen tilkendegive sin opfattelse vedrørende de spørgsmål, som tages under behandling i udvalget. Stk. 2. Udvalget kan afgive beretning til Folketinget om sin virksomhed, herunder om, hvilke emner der har været under behandling i udvalget. Beretningen kan offentliggøres. § 4. Den bevillingsmæssige kontrol med efterretningstjenesterne er ikke omfattet af udvalgets indseende. Udvalget kan dog i forbindelse med indhentning af oplysninger hos regeringen blive gjort bekendt med generelle bevillingsmæssige forhold i relation til efterretningstjenesterne. Regeringen unde",
+    "paragraf": "§ 3"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+    "citat": "Udvalget har siden etableringen i 1988 afgivet i alt syv beretninger. Den seneste beretning om udvalgets virksomhed blev afgivet den 13. september 2006.",
+    "genfundet": true,
+    "kontekst": "ernes virke og effektivitet, således at udvalget får indgående indsigt i tjenesternes prioriteringer. Denne årlige orientering tjener på samme tid som supplement og som en generel overbygning og referenceramme for den løbende orientering af udvalget, som finder sted på de enkelte møder i årets løb. Udvalget har siden etableringen i 1988 afgivet i alt syv beretninger. Den seneste beretning om udvalgets virksomhed blev afgivet den 13. september 2006. Den fokuserede særlig på regeringens terrorbekæmpelse, herunder implementeringen af den såkaldte terrorpakke II – som trådte i kraft den 10. juni 2006 – og efterretningstjenesternes nye beføjelser til bl.a. telefonaflytning og indhentning af oplysninger fra andre offentlige myndigheder. Endvidere "
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+    "citat": "Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010",
+    "genfundet": true,
+    "kontekst": "BR#LOKDOK51 A 20101SS00002 AX012676 134697 Beretning om udvalgets virksomhed 2010 2010-11-26 2010-12-08 2010-12-08 Valid 2 1 Folketinget Nej Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010 Beretning om udvalgets virksomhed 1. Udvalgets sammensætning, funktion og kompetencer Udvalget vedrørende Efterretningstjenesterne blev etableret ved lov nr. 378 af 6. juli 1988 med det formål at have indseende med forsvarets og politiets efterretningstjenester. Udvalget består af 5 folketingsmedle"
+   }
+  ],
+  "id": "a18-1750",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Ingen fast frekvens; teksten gengiver loven og udvalgets egen opgørelse fra 2010. Om der er afgivet beretninger efter 2010, er ikke afklaret. Versionshistorik er ikke fundet og står fortsat som ukendt."
+ },
+ {
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning",
+    "genfundet": true,
+    "kontekst": " ophæves. 2) hvilken dokumentation, herunder beskrivelse af omfang, indhold og form, den certificerede statiker eller brandrådgiver skal kunne fremvise for certificeringsorganet for at suspenderingen kan ophæves. § 10. Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database, hvortil certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning, eventuelle begrænsninger af gyldighedsområde samt dato for en eventuel suspendering og udløbsdato på certifikat. Stk. 2. Ved ændrede forhold, der vedrører en statikers eller brandrådgivers certificering, skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet ti",
+    "paragraf": "§ 10"
+   }
+  ],
+  "id": "a18-0324",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummer for certificeringsorganerne",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Bekendtgørelsen nævner et certifikatnummer på det enkelte certifikat, men hverken numrenes form eller et nummer for organerne."
+ },
+ {
+  "hvor": "org-certificeringsorganer.licens",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"licens\", \"tekst\": \"Ikke undersøgt.\"}",
+  "belaeg": [],
+  "id": "a18-0325",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; fælles vilkår for genbrug",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Gruppen har ingen fælles side med vilkår, og bekendtgørelsen siger intet om genbrug."
+ },
+ {
+  "hvor": "org-certificeringsorganer.opdatering",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen.",
+    "genfundet": true,
+    "kontekst": "drådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning, eventuelle begrænsninger af gyldighedsområde samt dato for en eventuel suspendering og udløbsdato på certifikat. Stk. 2. Ved ændrede forhold, der vedrører en statikers eller brandrådgivers certificering, skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen. Stk. 3. Ved ophør af et certificeringsorgans akkreditering, jf. § 3 er certificeringsorganet forpligtiget til uden ugrundet ophold skriftligt at orientere personer, som har et gældende certifikat udstedt af certificeringsorganet, herom. Stk. 4. Ved ophør af et certificeringsorgans akkreditering, j",
+    "paragraf": "§ 10"
+   }
+  ],
+  "id": "a18-0326",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte organerne udgiver noget",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Opdateringspligten gælder oplysninger i en database, som Social- og Boligstyrelsen kan oprette, ikke organernes egne udgivelser."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1164",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Loven og bekendtgørelserne omtaler en kategori af virksomheder uden fælles side."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "citat": "Politikkerne og procedurerne skal gøres offentligt tilgængelige.",
+    "genfundet": true,
+    "kontekst": "taktpunktet er forskelligt fra den registrerede. Stk. 3. Topdomænenavneadministratorerne og enheder, der leverer domænenavnsregistreringstjenester, skal indføre politikker og procedurer, herunder verifikationsprocedurer, for at sikre, at databaserne indeholder nøjagtige og fuldstændige oplysninger. Politikkerne og procedurerne skal gøres offentligt tilgængelige. Stk. 4. Topdomænenavneadministratorer og enheder, der leverer domænenavnsregistreringstjenester, skal uden unødigt ophold efter registreringen af et domænenavn gøre domænenavnsregistreringsdata, som ikke er personoplysninger, offentligt tilgængelige. Stk. 5. Topdomænenavneadministratorer og enhede",
+    "paragraf": "§ 11"
+   }
+  ],
+  "id": "a18-1165",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; formen, dokumenterne er tilgængelige i",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Loven kræver politikkerne offentligt tilgængelige, men nævner ingen form."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1166",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Enhederne skal registrere sig hos myndigheden, men loven nævner intet nummer."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1168",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte udbyderne opdaterer",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Ingen ord om, hvor ofte politikker og procedurer ajourføres."
+ },
+ {
+  "hvor": "org-teleudbydere.url",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1054",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Bekendtgørelserne omtaler en kategori af virksomheder uden fælles side."
+ },
+ {
+  "hvor": "org-teleudbydere.adgang",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap.",
+    "genfundet": true,
+    "kontekst": "tionsadresse. Offentliggørelse af oplysninger § 2. Udbydere af elektroniske kommunikationstjenester og nummeruafhængige interpersonelle kommunikationstjenester skal offentliggøre vilkår og priser for de udbudte tjenester i overensstemmelse med bilag 1. Stk. 2. De oplysninger, der er nævnt i stk. 1, skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap. Oplysningerne skal ajourføres regelmæssigt. § 3. Udbydere af offentlige elektroniske kommunikationsnet og -tjenester og udbydere af nummeruafhængige interpersonelle kommunikationstjenester må ikke ensidigt begrænse eller hindre slutbrugere i: 1) at tilgå RLAN, som udbydes af tredjepart, efter eget",
+    "paragraf": "§ 2"
+   }
+  ],
+  "id": "a18-1055",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; formen, vilkår og priser offentliggøres i",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Bekendtgørelsen kræver maskinlæsbar offentliggørelse, men nævner ingen af registrets adgangsformer."
+ },
+ {
+  "hvor": "org-teleudbydere.identifikatorer",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1056",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Ingen af bekendtgørelserne nævner numre på udbydere eller deres dokumenter."
+ },
+ {
+  "hvor": "org-teleudbydere.opdatering",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "Oplysningerne skal ajourføres regelmæssigt.",
+    "genfundet": true,
+    "kontekst": "nelle kommunikationstjenester skal offentliggøre vilkår og priser for de udbudte tjenester i overensstemmelse med bilag 1. Stk. 2. De oplysninger, der er nævnt i stk. 1, skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap. Oplysningerne skal ajourføres regelmæssigt. § 3. Udbydere af offentlige elektroniske kommunikationsnet og -tjenester og udbydere af nummeruafhængige interpersonelle kommunikationstjenester må ikke ensidigt begrænse eller hindre slutbrugere i: 1) at tilgå RLAN, som udbydes af tredjepart, efter eget valg, eller 2) at tillade andre slutbrugere",
+    "paragraf": "§ 2"
+   }
+  ],
+  "id": "a18-1058",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Holdt som ikke fundet efter reglen for gruppenoder. Bekendtgørelsen har dog en ajourføringspligt for vilkår og priser, som kan bruges, hvis reglen lempes."
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "paastand": "Statens Brandinspektion: {\"id\": \"sty-statens-brandinspektion\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1218",
+    "citat": "visse brandfarlige virksomheder og oplag af 1. februar 1990, udstedt af Statens Brandinspektion (nu Beredskabsstyrelsen)",
+    "genfundet": true,
+    "kontekst": "lastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag § 1 I Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990, udstedt af Statens Brandinspektion (nu Beredskabsstyrelsen), som ændret ved forskrift af 1. juli 1997, forskrift af 17. juni 1998, forskrift af 11. september 2000, forskrift af 8. november 2002, forskrift af 27. juni 2003, forskrift af 14. august 2006 og forskrift af 1. juni 2007, foretages følgende ændringer: 1. Forord litra C, nr. 5, affattes således: 5)"
+   }
+  ],
+  "id": "a18-0572",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller journalnummer for inspektionens egne dokumenter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+   "https://www.retsinformation.dk/eli/retsinfo/1981/11179",
+   "https://www.retsinformation.dk/eli/retsinfo/1980/11075",
+   "https://www.retsinformation.dk/eli/retsinfo/1986/11305",
+   "https://www.retsinformation.dk/eli/retsinfo/1987/11317",
+   "https://www.retsinformation.dk/eli/retsinfo/1983/60209",
+   "https://www.retsinformation.dk/eli/lta/1970/481",
+   "https://www.retsinformation.dk/eli/lta/1972/571",
+   "https://www.retsinformation.dk/eli/lta/2012/1218"
+  ],
+  "begrundelse": "Inspektionens tekniske forskrifter omtales med dato, ikke nummer; stamoplysningerne har 'Ingen' som journalnummer. Journalnumrene på bekendtgørelserne om inspektionen er Justitsministeriets."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion",
+    "genfundet": true,
+    "kontekst": " i henhold til stk. 2 er henlagt til lokaludvalgenes selvstændige varetagelse, kan indbringes for overordnede myndigheder i samme omfang, som hvis de var truffet af kommunalbestyrelsen. Stk. 6. Reglerne i §§ 47-56, 61 og 63 finder tilsvarende anvendelse på lokaludvalgene og deres medlemmer. § 65 e. Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion, der ikke henhører under de stående udvalgs eller økonomiudvalgets umiddelbare forvaltning af kommunens anliggender. Lederen af borgerrådgiverfunktionen ansættes og afskediges af kommunalbestyrelsen. Stk. 2. Økonomiudvalget skal, for så vidt angår borgerrådgiverfunktionen, varetage de opgaver, som ",
+    "paragraf": "§ 65 e"
+   }
+  ],
+  "id": "a18-1573",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; en fælles side for borgerrådgiverne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Hver kommune kan oprette sin egen funktion; Københavns side gælder kun København."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion",
+    "genfundet": true,
+    "kontekst": " i henhold til stk. 2 er henlagt til lokaludvalgenes selvstændige varetagelse, kan indbringes for overordnede myndigheder i samme omfang, som hvis de var truffet af kommunalbestyrelsen. Stk. 6. Reglerne i §§ 47-56, 61 og 63 finder tilsvarende anvendelse på lokaludvalgene og deres medlemmer. § 65 e. Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion, der ikke henhører under de stående udvalgs eller økonomiudvalgets umiddelbare forvaltning af kommunens anliggender. Lederen af borgerrådgiverfunktionen ansættes og afskediges af kommunalbestyrelsen. Stk. 2. Økonomiudvalget skal, for så vidt angår borgerrådgiverfunktionen, varetage de opgaver, som ",
+    "paragraf": "§ 65 e"
+   }
+  ],
+  "id": "a18-1574",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; adgangsformen for gruppen",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Kun Københavns side er læst, og den gælder én kommune."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion",
+    "genfundet": true,
+    "kontekst": " i henhold til stk. 2 er henlagt til lokaludvalgenes selvstændige varetagelse, kan indbringes for overordnede myndigheder i samme omfang, som hvis de var truffet af kommunalbestyrelsen. Stk. 6. Reglerne i §§ 47-56, 61 og 63 finder tilsvarende anvendelse på lokaludvalgene og deres medlemmer. § 65 e. Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion, der ikke henhører under de stående udvalgs eller økonomiudvalgets umiddelbare forvaltning af kommunens anliggender. Lederen af borgerrådgiverfunktionen ansættes og afskediges af kommunalbestyrelsen. Stk. 2. Økonomiudvalget skal, for så vidt angår borgerrådgiverfunktionen, varetage de opgaver, som ",
+    "paragraf": "§ 65 e"
+   }
+  ],
+  "id": "a18-1575",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Loven nævner intet nummer; Københavns beretninger har kun årstal."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+    "citat": "Borgerrådgiveren afgiver årligt en beretning og status til Borgerrepræsentationen med forslag til, hvordan kommunen kan yde en bedre sagsbehandling og service.",
+    "genfundet": true,
+    "kontekst": "Årsberetninger | Københavns Kommune Gå til hovedindhold Åben menu Primær navigation Menu Søg Luk menu Borger Erhverv Brug byen Politik Om kommunen Søg Hvad leder du efter? Luk Du er her ⋯ Om kommunen Borgerrådgiveren Borgerrådgiverens udgivelser Årsberetninger Årsberetninger Borgerrådgiveren afgiver årligt en beretning og status til Borgerrepræsentationen med forslag til, hvordan kommunen kan yde en bedre sagsbehandling og service. Beretningen indeholder eksempler på generelle problemstillinger fra de klager, der er indkommet i løbet af året. Beretningen afgives til Borgerrepræsentationen for at gøre politikerne opmærksomme på, hvor i kommunen der er plads til forbedringer. Borgerrådgiverens beretninger Borgerrådgiverens Ber"
+   }
+  ],
+  "id": "a18-1577",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; ord om, hvor ofte borgerrådgiverne som gruppe udgiver noget",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Loven kræver ingen beretning. Den årlige beretning er kun vist for København."
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.adgang",
+  "paastand": "Indstillinger fra Epidemikommissionen (skim.dk): {\"id\": \"kilde-epidemikommissionens-indstillinger\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Her vises alle indstillinger fra Epidemikommissionen. Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først.",
+    "genfundet": true,
+    "kontekst": "ossamfund Adgang til Trossamfundsregistret Publikationer - Kirke 1996 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2015 2016 2017 2018 2019 2021 2022 2023 2024 2025 2026 Du er her: Forside Indstillinger Indstillinger 2021 2022 Indstillinger fra Epidemikommissionen Her vises alle indstillinger fra Epidemikommissionen. Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først. Søge Søg her Ryd Vælg år 2026 (0) 2025 (0) 2024 (0) 2023 (0) 2022 (0) 2021 (0) 2020 (0) 2019 (0) 2018 (0) 2017 (0) 2016 (0) Sundheds- og Kirkeministeriet Genveje Ministerområdet og opgavevaretagelse Sundhedministeriet Holbergsgade 6 1057 København K Tlf: 72 26 90 00 EAN: 5798000362055 Kontakt mini"
+   }
+  ],
+  "id": "a18-2328",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformatet: selve listen over indstillinger eller en indstilling på skim.dk ses hverken som tekst eller fil",
+  "soegt": [
+   "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/indstillinger/2021",
+   "https://www.skim.dk/indstillinger/2021/december",
+   "https://www.skim.dk/indstillinger/2022/januar",
+   "https://www.skim.dk/indstillinger/2022/marts",
+   "https://www.skim.dk/temaer/epidemikommissionen",
+   "https://www.retsinformation.dk/eli/lta/2022/1295"
+  ],
+  "begrundelse": "Siden siger, at alle indstillinger vises, men kopien viser ingen; listen indlæses med script. Forretningsordenen kræver kun skriftlig indstilling."
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.identifikatorer",
+  "paastand": "Indstillinger fra Epidemikommissionen (skim.dk): {\"id\": \"kilde-epidemikommissionens-indstillinger\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først.",
+    "genfundet": true,
+    "kontekst": "er - Kirke 1996 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2015 2016 2017 2018 2019 2021 2022 2023 2024 2025 2026 Du er her: Forside Indstillinger Indstillinger 2021 2022 Indstillinger fra Epidemikommissionen Her vises alle indstillinger fra Epidemikommissionen. Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først. Søge Søg her Ryd Vælg år 2026 (0) 2025 (0) 2024 (0) 2023 (0) 2022 (0) 2021 (0) 2020 (0) 2019 (0) 2018 (0) 2017 (0) 2016 (0) Sundheds- og Kirkeministeriet Genveje Ministerområdet og opgavevaretagelse Sundhedministeriet Holbergsgade 6 1057 København K Tlf: 72 26 90 00 EAN: 5798000362055 Kontakt mini"
+   }
+  ],
+  "id": "a18-2329",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for indstillingerne",
+  "soegt": [
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/temaer/epidemikommissionen",
+   "https://www.retsinformation.dk/eli/lta/2022/1295"
+  ],
+  "begrundelse": "Siden ordner indstillingerne efter dato, og forretningsordenen nævner intet nummer."
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.licens",
+  "paastand": "Indstillinger fra Epidemikommissionen (skim.dk): {\"id\": \"kilde-epidemikommissionens-indstillinger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2330",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug eller ophavsret på skim.dk",
+  "soegt": [
+   "https://www.skim.dk/ministeriet/om-hjemmesiden",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+   "https://www.skim.dk/pligtinfo/cookies",
+   "https://www.skim.dk/publikationer"
+  ],
+  "begrundelse": "Ingen af siderne har ord om ophavsret, genbrug eller kildeangivelse."
+ }
+]

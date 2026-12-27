@@ -1,0 +1,104 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "henviser_til",
+   "to": "std-harmoniserede-standarder-cpr",
+   "beskrivelse": "BEK 1831/2025 § 1, nr. 1, omfatter byggevarer under en harmoniseret ydeevnestandard udstedt efter forordning (EU) 2024/3110, artikel 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "er omfattet af en harmoniseret ydeevnestandard, udstedt i henhold til 2024/3110-forordningens artikel 5"
+    }
+   ]
+  },
+  {
+   "from": "bv-bfa-branchevejledninger",
+   "type": "henviser_til",
+   "to": "kilde-at-dk",
+   "beskrivelse": "BFA Bygge & Anlægs branchevejledning om støv henviser til at.dk for love og bekendtgørelser om arbejdsmiljø.",
+   "belaeg": [
+    {
+     "url": "https://bfa-ba.dk/wp-content/uploads/2018/10/Branchevejledning-om-stoev-2-print.pdf",
+     "citat": "www.at.dk - love og bekendgørelser om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "bv-sbi-anvisninger",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "SBi-anvisning 272 forklarer og fortolker bestemmelserne i BR18.",
+   "belaeg": [
+    {
+     "url": "https://www.anvisninger.dk/oversigt?7331efd4_page=7",
+     "citat": "SBi-anvisning 272, Anvisning om Bygningsreglement 2018, forklarer og fortolker bestemmelserne i BR18 som de gælder fra 1. juli 2020"
+    }
+   ]
+  },
+  {
+   "from": "eu-dom-c-588-21-p",
+   "type": "henviser_til",
+   "to": "eu-reg-2012-1025",
+   "beskrivelse": "Kommissionens evaluering af forordning 1025/2012 angiver, at Domstolen i dommen af 5. marts 2024 fremhævede Kommissionens centrale rolle ved harmoniserede standarder efter forordning 1025/2012.",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+     "citat": "There, the Court emphasised the “central role” of the Commission in the European standardisation system and drawing up harmonised standards in the sense of Regulation (EU) 1025/2012."
+    },
+    {
+     "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+     "citat": "Judgment of 5 March 2024, Public.Resource.Org et Right to Know v Commission C-588/21 P."
+    }
+   ]
+  },
+  {
+   "from": "kilde-retsinformation",
+   "type": "henviser_til",
+   "to": "kilde-eurlex",
+   "beskrivelse": "Vejledninger på Retsinformation henviser til EUR-Lex for EU-retsakter, fx vejledningen om tilsætningsstoffer, afsnit 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9186",
+     "citat": "Den konsoliderede udgave af tilsætningsstofforordningen kan findes på portalen for EU-lovgivning, EUR-lex: eur-lex.europa.eu"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "bv-dbi-vejledninger",
+   "beskrivelse": "Bygningsreglementets brandvejledninger henviser til DBI's vejledninger og retningslinjer, fx i vejledningen til kapitel 29 og i bilag 12 til kapitel 5.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+     "citat": "Alment teknisk fælleseje (ATF) består blandt andet af gældende europæiske standarder udarbejdet af CEN, ISO-standarder og danske standarder, SBi-anvisninger, DBI´s vejledninger og retningslinjer"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+     "citat": "DBI retningslinje 232 Automatisk brandalarmanlæg, Projektering, drift, kontrol og vedligeholdelse."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "bv-sbi-anvisninger",
+   "beskrivelse": "Bygningsreglementets vejledninger henviser til SBi-anvisninger, fx om brand (kapitel 29) og fugt.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+     "citat": "Alment teknisk fælleseje (ATF) består blandt andet af gældende europæiske standarder udarbejdet af CEN, ISO-standarder og danske standarder, SBi-anvisninger, DBI´s vejledninger og retningslinjer"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/14/vejledninger/version-2-fugt_og_vaadrum/kap-1_0/",
+     "citat": "Der henvises til SBi-anvisning 278, Fugt - Projektering og udførelse (Brandt, 2022)."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "EUR-Lex, curia, ft.dk og folketingstidende.dk kunne ikke hentes maskinelt. eu-dom-c-588-21-p -> std-harmoniserede-standarder-cpr har ingen kilde: dommen angik legetøjs- og kemikaliestandarder."
+}

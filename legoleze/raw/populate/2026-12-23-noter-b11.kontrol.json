@@ -1,0 +1,93 @@
+[
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant sty-dmi-kort-og-grunddata|tilsyn|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://lex.dk/BBR",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/797",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-miljoevurdering.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-indsamlingsnaevnet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-vurderingsstyrelsen.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

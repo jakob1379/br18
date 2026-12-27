@@ -1,0 +1,493 @@
+[
+ {
+  "id": "a18-0850",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. BEK 169 står som Historic på Retsinformation, men ophæves først 1/1/2027 (BEK 1182 § 30)."
+ },
+ {
+  "id": "a18-0852",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0853",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: arbejdsbemærkningen om, at listens poster først vises i en browser; det siger ingen side."
+ },
+ {
+  "id": "a18-0854",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Rettet: BJ nummereres ikke som BL; eksemplerne BL 6-08 og BL 7-1 er erstattet af viste eksempler. BL 6-08 og BL 7-1 er ikke efterprøvet."
+ },
+ {
+  "id": "a18-0855",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på de åbnede sider. En søgning viste kun vilkår for enkeltdokumentet RID, ikke for kilden.",
+  "mangler": "Trafikstyrelsens egne vilkår for genbrug af love og regler (BL, BJ)",
+  "soegt": [
+   "https://www.trafikstyrelsen.dk/lovlisteside",
+   "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler",
+   "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler/2025/okt/bl-7-23-3-udgave",
+   "WebSearch: trafikstyrelsen.dk vilkår ophavsret genbrug"
+  ]
+ },
+ {
+  "id": "a18-1129",
+  "hvor": "naevn-ophavsretslicensnaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "'blandet' var en slutning: ingen kilde siger, at afgørelserne er bindende; sat til ukendt."
+ },
+ {
+  "id": "a18-1130",
+  "hvor": "naevn-ophavsretslicensnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensfeltet indeholdt datoer på enkeltsager; erstattet af bekendtgørelsens ord om løbende offentliggørelse."
+ },
+ {
+  "id": "a18-1585",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe af instanser"
+  ]
+ },
+ {
+  "id": "a18-1586",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe af instanser"
+  ]
+ },
+ {
+  "id": "a18-1587",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe af instanser"
+  ]
+ },
+ {
+  "id": "a18-1588",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-1589",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe af instanser"
+  ]
+ },
+ {
+  "id": "a18-1152",
+  "hvor": "naevn-tilstandsrapporter.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "Nævnets eget websted",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-ny-lovgivning-om-huseftersyn-er-paa-vej",
+   "WebSearch: \"Klagenævnet for Tilstandsrapporter\" 2027"
+  ]
+ },
+ {
+  "id": "a18-1153",
+  "hvor": "naevn-tilstandsrapporter.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-ny-lovgivning-om-huseftersyn-er-paa-vej",
+   "WebSearch: \"Klagenævnet for Tilstandsrapporter\" 2027"
+  ]
+ },
+ {
+  "id": "a18-1154",
+  "hvor": "naevn-tilstandsrapporter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-ny-lovgivning-om-huseftersyn-er-paa-vej",
+   "WebSearch: \"Klagenævnet for Tilstandsrapporter\" 2027"
+  ]
+ },
+ {
+  "id": "a18-1155",
+  "hvor": "naevn-tilstandsrapporter.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-1156",
+  "hvor": "naevn-tilstandsrapporter.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-ny-lovgivning-om-huseftersyn-er-paa-vej",
+   "WebSearch: \"Klagenævnet for Tilstandsrapporter\" 2027"
+  ]
+ },
+ {
+  "id": "a18-2262",
+  "hvor": "org-anti-doping-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2263",
+  "hvor": "org-anti-doping-danmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2264",
+  "hvor": "org-anti-doping-danmark.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-2265",
+  "hvor": "org-anti-doping-danmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for frekvens; versionshistorik ikke oplyst."
+ },
+ {
+  "id": "a18-1242",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://english.sundhedsdatastyrelsen.dk/about-us/digital-health-denmark"
+  ]
+ },
+ {
+  "id": "a18-1243",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "Et websted, der viser sig som Det Forberedende Digital Sundhed Danmarks",
+  "soegt": [
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://english.sundhedsdatastyrelsen.dk/about-us/digital-health-denmark"
+  ]
+ },
+ {
+  "id": "a18-1244",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://english.sundhedsdatastyrelsen.dk/about-us/digital-health-denmark"
+  ]
+ },
+ {
+  "id": "a18-1245",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://english.sundhedsdatastyrelsen.dk/about-us/digital-health-denmark"
+  ]
+ },
+ {
+  "id": "a18-1246",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-1247",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://english.sundhedsdatastyrelsen.dk/about-us/digital-health-denmark"
+  ]
+ },
+ {
+  "id": "a18-0345",
+  "hvor": "org-energinet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0346",
+  "hvor": "org-energinet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "energinet.dk udelukker værktøjet (robots); HTML- og PDF-delen kan kun vises dér. BEK 895 § 62 viser kun, at forskrifter kundgøres på energinet.dk, ikke formatet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Energinets forskrifter efter §§ 8 og 9 kundgøres ikke i Lovtidende men på www.energinet.dk."
+   }
+  ]
+ },
+ {
+  "id": "a18-0347",
+  "hvor": "org-energinet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: vedtægter af 24/11/2023 (dok. 13/90360-227); de står kun på energinet.dk, som ikke må hentes. CVR vist i Miljøstyrelsens register (DMA)."
+ },
+ {
+  "id": "a18-0348",
+  "hvor": "org-energinet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen frekvens oplyst. BEK 895 § 62, stk. 3, bærer en versionshistorik (tidligere ændringer af forskrifterne tilgås på energinet.dk), men ikke 'løbende'.",
+  "mangler": "Frekvensen 'løbende' for Energinets dokumenter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/895",
+   "https://energidataservice.dk/about",
+   "https://energidataservice.dk/terms-and-conditions"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter."
+   }
+  ],
+  "haand": "Overvej opdatering.versionshistorik efter BEK 895 § 62, stk. 3; frekvens er fortsat ubelagt."
+ },
+ {
+  "id": "a18-0427",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "Rådets eget websted efter lukningen af sik.dk",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "WebSearch: \"Rådet for El- og Gasteknisk Sikkerhed\" Erhvervsstyrelsen 2026"
+  ]
+ },
+ {
+  "id": "a18-0428",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "WebSearch: \"Rådet for El- og Gasteknisk Sikkerhed\" Erhvervsstyrelsen 2026"
+  ]
+ },
+ {
+  "id": "a18-0429",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "WebSearch: \"Rådet for El- og Gasteknisk Sikkerhed\" Erhvervsstyrelsen 2026"
+  ]
+ },
+ {
+  "id": "a18-1817",
+  "hvor": "raad-regionale-beskaeftigelsesraad.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad"
+  ]
+ },
+ {
+  "id": "a18-1818",
+  "hvor": "raad-regionale-beskaeftigelsesraad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad"
+  ]
+ },
+ {
+  "id": "a18-1819",
+  "hvor": "raad-regionale-beskaeftigelsesraad.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-1820",
+  "hvor": "raad-regionale-beskaeftigelsesraad.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad"
+  ]
+ },
+ {
+  "id": "a18-0440",
+  "hvor": "region-alle.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe af instanser"
+  ]
+ },
+ {
+  "id": "a18-0803",
+  "hvor": "sty-star.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0804",
+  "hvor": "sty-star.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "'bindende' for afgørelser var en slutning; ingen kilde siger det. Sat til ukendt."
+ },
+ {
+  "id": "a18-0805",
+  "hvor": "sty-star.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-0703",
+  "hvor": "sty-sundhedsdatastyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Listen er ikke udtømmende (fx standardkatalog og bekendtgørelser ikke undersøgt). Siden opdateres ikke længere og lukker 1/1/2027."
+ },
+ {
+  "id": "a18-0704",
+  "hvor": "sty-sundhedsdatastyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0705",
+  "hvor": "sty-sundhedsdatastyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-0835",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafikstyrelsen (første navn, også kaldet Trafikstyrelsen for jernbaner og færger)]",
+  "udfald": "rettet",
+  "begrundelse": "Startåret var forkert: styrelsen blev oprettet i 2003 (BEK 603 af 26/06/2003), ikke 2004. Navnet hedder officielt 'Jernbane og Færger'.",
+  "ny_hvor": [
+   "sty-trafikstyrelsen.tidligere_navne[Trafikstyrelsen (første navn: Trafikstyrelsen for Jernbane og Færger)]"
+  ],
+  "haand": "hæv mærket; fjern det gamle navn Trafikstyrelsen (første navn, også kaldet Trafikstyrelsen for jernbaner og færger)"
+ },
+ {
+  "id": "a18-0836",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Skiftet til Trafik- og Byggestyrelsen i juli 2015 er vist; slutningen 'ca. dec. 2016' siger ingen åbnet kilde.",
+  "mangler": "Tidspunktet for skiftet fra Trafik- og Byggestyrelsen til Trafik-, Bygge- og Boligstyrelsen",
+  "soegt": [
+   "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+   "https://www.retsinformation.dk/eli/lta/2015/861",
+   "https://www.trm.dk/nyheder/2015/trafikstyrelsen-skifter-navn",
+   "https://www.retsinformation.dk/eli/lta/2016/1595"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+    "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+   }
+  ]
+ },
+ {
+  "id": "a18-0837",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ophøret i 2021 er vist; startdatoen dec. 2016 er ikke. BEK 1595 af 15/12/2016 viser kun, at navnet da var i brug.",
+  "mangler": "Startdatoen dec. 2016 for navnet Trafik-, Bygge- og Boligstyrelsen",
+  "soegt": [
+   "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+   "https://www.retsinformation.dk/eli/lta/2016/1595",
+   "WebSearch: Rigsrevisionen/Trafikstyrelsen om navneskiftet 2016"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen, som en styrelse under By,- land- og transportministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+    "citat": "Trafik-, Bygge- og Boligstyrelsen Transport-, Bygnings- og Boligmin."
+   }
+  ]
+ },
+ {
+  "id": "a18-0840",
+  "hvor": "sty-trafikstyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans"
+ },
+ {
+  "id": "a18-0586",
+  "hvor": "sty-vejdirektoratet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "PDF er vist, men de åbnede HTML-sider giver kun titel og brødkrumme som læsbar tekst.",
+  "mangler": "HTML: dokumenttekst eller dokumentliste som læsbar tekst på Vejdirektoratets sider",
+  "soegt": [
+   "https://www.vejdirektoratet.dk/love-og-regler/vejregler",
+   "https://www.vejdirektoratet.dk/trafikant/funktioner-paa-trafikinfodk",
+   "https://digitalvej.vejdirektoratet.dk/sektion/ts-tegningsnummerering",
+   "https://api.vejdirektoratet.dk/news"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024"
+   }
+  ]
+ },
+ {
+  "id": "a18-0587",
+  "hvor": "sty-vejdirektoratet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0588",
+  "hvor": "sty-vejdirektoratet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien bygger på en slutning fra ophavsretslovens § 9; ingen vilkårsside fundet. Årsrapport 2023 er kun mærket 'Copyright Vejdirektoratet'.",
+  "mangler": "Direktoratets egne vilkår for genbrug",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+   "https://www.vejdirektoratet.dk/trafikant/funktioner-paa-trafikinfodk",
+   "WebSearch: vejdirektoratet.dk vilkår ophavsret genbrug"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "ISBN (NET) 978-87-7595-096-6 Copyright Vejdirektoratet"
+   }
+  ]
+ }
+]

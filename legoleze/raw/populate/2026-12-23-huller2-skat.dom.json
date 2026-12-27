@@ -1,0 +1,149 @@
+[
+ {
+  "hvor": "lov-toldloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-toldloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-toldloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-toldloven.identifikatorer",
+  "dom": "delvist",
+  "grund": "ELI-nummeret står i url, men udgivelsesdatoen 04/01/2022 fremgår ikke af belægget."
+ },
+ {
+  "hvor": "lov-inddrivelsesloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-inddrivelsesloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-inddrivelsesloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-inddrivelsesloven.identifikatorer",
+  "dom": "delvist",
+  "grund": "ELI-nummer 940 passer, men udgivelsesdatoen 22/09/2026 fremgår ikke; belægget nævner 1063/2024."
+ },
+ {
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Udgavebetegnelsen med år og nummer hviler på ét enkelt eksempel, \"Spil 2026-2\".",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.opdatering",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Versionssiden viser hverken afsnitsnummer J.A.1.1 eller, at den hører til Spillemyndighedens vejledning.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-toldloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-inddrivelsesloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-inddrivelsesloven|hjemmel_for|sty-gaeldsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-toldloven|hjemmel_for|sty-skatteforvaltningen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-gaeldsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-toldstyrelsen",
+  "dom": "delvist",
+  "grund": "Landsskatteretten er kun residual klageinstans; toldloven-klager går til Skatteankestyrelsen, som belægget også viser."
+ },
+ {
+  "hvor": "kant sty-skatteankestyrelsen|klageinstans|sty-toldstyrelsen",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Intet citat viser, at netop Toldstyrelsens afgørelser efter toldloven påklages til Skatteankestyrelsen; mange toldafgørelser er undtaget.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-spillemyndigheden|udsteder|kilde-spillemyndigheden-juridisk-vejledning",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-juridisk-vejledning|henviser_til|kilde-spillemyndigheden-juridisk-vejledning",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-spillemyndigheden-juridisk-vejledning|henviser_til|lov-spilleloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citatsiden viser hverken J.A.1.1 eller, at den er en del af Spillemyndighedens juridiske vejledning.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse tilsyn-it-tilsynet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-afgoerelsesdatabasen.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

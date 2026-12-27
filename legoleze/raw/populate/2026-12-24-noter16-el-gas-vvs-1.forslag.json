@@ -1,0 +1,82 @@
+[
+ {
+  "note": "p051",
+  "element": "ressortomlaegninger|2015-06-28|affald og vand",
+  "aendring": "topfelt",
+  "felt": "beskrivelse",
+  "fra": "Kgl. resolution, juni 2015 (dato ikke efterprøvet)",
+  "til": "Kgl. resolution af 28. juni 2015, jf. BEK nr. 1229 af 03/11/2015 § 3, nr. 1",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+    "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 28. juni 2015 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+    "citat": "§ 3. Det hidtidige Klima-, Energi- og Bygningsministerium omdannes til et Energi-, Forsynings- og Klimaministerium, således at der til dette ministerium overføres følgende sagsområder: 1) fra Miljøministeriet: ressortansvaret for sager vedrørende affalds- og vandforsyning"
+   }
+  ],
+  "begrundelse": "Feltet er listeposten ressortomlaegninger.retsakt. Sæt også sikkerhed til verificeret og føj eli/lta/2015/1229 til kilder."
+ },
+ {
+  "note": "p132",
+  "element": "eu-reg-2016-426",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(status pr. 2026 uafklaret, se bek-gasmateriel)",
+  "til": "(gældende; senest ændret ved BEK nr. 485 af 28/05/2026, se bek-gasmateriel)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "2026-05-29 Valid 239 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer:"
+   }
+  ],
+  "begrundelse": "BEK 239/2018 er gældende på Retsinformation og ændret senest ved BEK 485/2026."
+ },
+ {
+  "note": "p169",
+  "element": "naevn-erhvervsankenaevnet|klageinstans|lta-2011-456",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Afgørelser truffet af Finanstilsynet eller Erhvervs- og Selskabsstyrelsen i henhold til loven eller regler udstedt i medfør af loven kan af den, som afgørelsen retter sig mod, indbringes for Erhvervsankenævnet, senest 4 uger efter at afgørelsen er meddelt den pågældende.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/935",
+    "citat": "Herved bekendtgøres lov nr. 456 af 18. maj 2011 om investeringsforeninger m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/333",
+    "citat": "Herved bekendtgøres lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 935 af 17. september 2012"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli. 2014."
+   }
+  ],
+  "begrundelse": "Katalogkant: tilføj rækken i raw/populate/2026-12-17-foraeldede-kanter.tsv (lta-2013-597). § 220 faldt med hele loven; kæden 456-935-333 er nu citeret."
+ },
+ {
+  "note": "p250",
+  "element": "min-miljoe|delegation|sty-miljoestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "brevets status efter 3/6/2026 er ukendt.",
+  "til": "brevet gælder, indtil det afløses af bestemmelser i delegationsbekendtgørelsen for Miljøstyrelsen, og mst.dk viser det fortsat.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+    "citat": "Ovenstående delegation er gældende, indtil den afløses af bestemmelser fastsat i bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"
+   },
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "citat": "Se delegationsbrevet om opgave og beføjelser efter lov om planlægning vedr. indsigelsespligt over for kommuneplanlægningen"
+   }
+  ],
+  "begrundelse": "Brevet har sin egen udløbsregel; delegationsbekendtgørelsen er fortsat BEK 1514/2021, og mst.dk linker til brevet."
+ }
+]

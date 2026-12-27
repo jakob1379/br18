@@ -1,0 +1,149 @@
+[
+ {
+  "kant": "bek-ekn-gebyr|henviser_til|lov-undergrundsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+    "citat": "over afgørelser vedrørende CO 2 -lagring på land truffet efter lov om anvendelse af Danmarks undergrund"
+   }
+  ],
+  "begrundelse": "BEK 568/2026 § 1 nævner undergrundsloven."
+ },
+ {
+  "kant": "bek-ekn-gebyr|henviser_til|naevn-energiklagenaevnet",
+  "udfald": "forkert",
+  "rigtig": "bek-ekn-gebyr|hjemmel_for|naevn-energiklagenaevnet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+    "citat": "§ 2. Det fastsatte gebyr opkræves af Energiklagenævnet."
+   }
+  ],
+  "begrundelse": "henviser_til går kun mellem dokumenter; nævnet er en instans, som bekendtgørelsen tillægger en opgave."
+ },
+ {
+  "kant": "lov-offshoresikkerhedsloven|henviser_til|lov-undergrundsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/794",
+    "citat": "hvis aktiviteterne er omfattet af lov om anvendelse af Danmarks undergrund, og disse medfører sikkerheds- eller sundhedsmæssige risici eller risici for større miljøhændelser"
+   }
+  ],
+  "begrundelse": "LBK 794/2026 § 2, stk. 2, henviser til undergrundsloven."
+ },
+ {
+  "kant": "bek-energinet-oekonomi|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+    "citat": "§ 11. Energinet indsender hvert år senest den 1. juni til Forsyningstilsynet årsrapporter og øvrige regnskaber for det foregående regnskabsår"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+    "citat": "til brug for Forsyningstilsynets tilsyn med Energinets økonomiske regulering efter § 71 i lov om elforsyning, § 37 d i lov om gasforsyning, kapitel 5 i lov om Energinet og denne bekendtgørelse"
+   }
+  ],
+  "begrundelse": "BEK 1559/2024 § 11 forudsætter Forsyningstilsynets tilsyn."
+ },
+ {
+  "kant": "lov-kontinentalsokkelloven|hjemmel_for|sty-energistyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "2) Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet (Kontinentalsokkelloven)."
+   }
+  ],
+  "begrundelse": "Delegationen står i BEK 1439/2026 § 4."
+ },
+ {
+  "kant": "lov-ecodesignloven|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "I loven er der medtaget visse bestemmelser fra Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse"
+   }
+  ],
+  "begrundelse": "Fodnoten i LBK 2166/2021."
+ },
+ {
+  "kant": "lov-elforsyningsloven|implementerer_EU|eu-reg-2019-943",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "citat": "I loven er der medtaget en bestemmelse fra Europa-Parlamentets og Rådets forordning 2019/943/EU af 5. juni 2019 om det indre marked for elektricitet"
+   }
+  ],
+  "begrundelse": "Fodnoten i LBK 544/2026."
+ },
+ {
+  "kant": "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2019-944",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32019L0944",
+    "citat": "National transposition measures communicated by the Member States concerning: Europa-Parlamentets og Rådets direktiv (EU) 2019/944"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32019L0944",
+    "citat": "Lov nr. 690 af 6. juni 2018 om Forsyningstilsynet."
+   }
+  ],
+  "begrundelse": "EUR-Lex' liste over danske gennemførelsesforanstaltninger nævner LOV 690/2018."
+ },
+ {
+  "kant": "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Gaspakken (LOV 1300/2026) ændrer kun gasforsyningsloven; LOV 690 nævner kun 2009/73. Kræver dansk notifikation på EUR-Lex eller lovforslagets bemærkninger."
+ },
+ {
+  "kant": "sty-energistyrelsen|udsteder|bek-co2-forskningslagring",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om geologisk lagring af CO 2 på under 100 kt"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+    "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+   }
+  ],
+  "begrundelse": "BEK 261/2026 (gælder til 31/12/2026) er udstedt af Energistyrelsen; afløses af BEK 1263/2026."
+ },
+ {
+  "kant": "sty-energistyrelsen|udsteder|bek-co2-kvoter",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om CO 2 -kvoter m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+    "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+   }
+  ],
+  "begrundelse": "BEK 1453/2025 er udstedt af Energistyrelsen efter delegation."
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "hvor": "kant naevn-erhvervsankenaevnet|klageinstans|sty-finanstilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/461",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-forbrugerklageloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-finansiel-virksomhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-forsikringsvirksomhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-hvidvaskloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-indskyder-og-investorgarantiordning",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-kapitalmarkedsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-restrukturering-og-afvikling",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|org-finansiel-stabilitet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://svmn.dk/ministeriet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|raad-det-systemiske-risikoraad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://risikoraad.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn1.gopublic.dk/risikoraad/Media/639172835852868564/DSRR53%20-%20pressemeddelelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

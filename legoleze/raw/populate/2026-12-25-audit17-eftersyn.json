@@ -1,0 +1,72 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-habitat",
+   "beskrivelse": "Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) hører under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt. BEK nr. 1058 af 22/08/2025 ændrede miljøministeren til ministeren for grøn trepart i bl.a. §§ 9 og 11, og Ministeriet for Grøn Trepart hedder siden 3. juni 2026 Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Magnus Heunicke Charlotte Brøndum Miljøministeriet Miljømin., j.nr.2022-4079 Ministeriet for Natur og Dyrevelfærd Miljøministeriet Bekendtgørelse om udpegning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1058",
+     "citat": "I § 9, stk. 5 , ændres »miljøministeren« til: »ministeren for grøn trepart«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1058",
+     "citat": "I § 11, stk. 3 , ændres »miljøministeren« til: »ministeren for grøn trepart«."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-naevnenes-hus",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forsiden naevneneshus.dk har en nævnsoversigt (/naevnsoversigt/<nævn>). De nævnsspecifikke afgørelsesportaler ligger bl.a. på subdomænerne pkn., mfkn., ekn., ean., klfu. og byg. (Byggeklageenheden). Årsrapporter og mål- og resultatplaner findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+     "citat": "Nævnenes Hus afgørelsesportaler: Forbrugerklagenævnet Planklagenævnet Miljø og Fødevareklagenævnet Disciplinær- og klagenævnet for beskikkede bygningssagkyndige Disciplinærnævnet for Ejendomsmæglere Klagenævnet for Udbud Teleklagenævnet Revisornævnet Ankenævnet for Patenter og Varemærker Tvistighedsnævnet Erhvervsankenævnet Byfornyelsesnævnene Energiklagenævnet Byggeklageenheden"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf",
+     "citat": "Årsrapport 2025 Udgivet april 2026"
+    },
+    {
+     "url": "https://naevneneshus.dk/",
+     "citat": "Information om organisationen, mål- og resultatplan m.m."
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Klagenævnet for Udbud https://klfu.naevneneshus.dk Revisornævnet https://rn.naevneneshus.dk Miljø- og Fødevareklagenævnet https://mfkn.naevneneshus.dk Planklagenævnet https://pkn.naevneneshus.dk"
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Liste over Afgørelsesportaler Energiklagenævnet https://ekn.naevneneshus.dk"
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Erhvervsankenævnet https://ean.naevneneshus.dk"
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Byggeklageenheden https://byg.naevneneshus.dk"
+    }
+   ]
+  }
+ ],
+ "noter": "Eftersyn af audit17 efter tre læseres gennemgang. Kanten erstatter det, den fjernede udstederkant alene sagde om ressortet (a17-3268). Rettelsen har uændret tekst og giver a17-2212 et citat, der står synligt på siden; det tidligere citat stod kun i linkenes adresser. Retsinformations ministeriefelt må bruges, fordi ministeriet fik sit navn ved regeringsdannelsen 3/6/2026. Ingen kontrollant har dømt de to påstande; citaterne er kun genfundet maskinelt og læst ved eftersynet."
+}

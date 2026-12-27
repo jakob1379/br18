@@ -1,0 +1,68 @@
+{
+ "omraade": "soefart",
+ "noder": [
+  {
+   "id": "sty-skibsregistrator",
+   "navn": "Skibsregistrator (Det Digitale Skibsregister, Dansk Skibsregister og Dansk Internationalt Skibsregister)",
+   "type": "styrelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": ["soefart"],
+   "hjemmel": {"tekst": "DIS-lovens § 5: Dansk Internationalt Skibsregister forestås af skibsregistrator. BEK 35/2023 § 1, stk. 3: skibsregistrator forestår førelsen af Det Digitale Skibsregister, og Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering.",
+    "belaeg": [
+     {"url": "https://www.retsinformation.dk/eli/lta/2020/390", "citat": "§ 5. Registret forestås af skibsregistrator."},
+     {"url": "https://www.retsinformation.dk/eli/lta/2023/35", "citat": "Skibsregistrator forestår førelsen af Det Digitale Skibsregister. Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."}
+    ]},
+   "note": "Instansen er en funktion (skibsregistrator) med Søfartsstyrelsen som sekretariat, ikke en selvstændig styrelse. Egen hjemmeside og dokumenttyper er ikke belagt; skibsbladet (shipregister.dma.dk) gav ingen om-side."
+  },
+  {
+   "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "navn": "Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": ["soefart"],
+   "tidligere_navne": [
+    {"navn": "Søfartens Arbejdsmiljøråd", "periode": "sammenlagt med Handelsflådens Velfærdsråd ved lov nr. 139 af 28/02/2018",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2018/139", "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"}]},
+    {"navn": "Handelsflådens Velfærdsråd", "periode": "sammenlagt med Søfartens Arbejdsmiljøråd ved lov nr. 139 af 28/02/2018",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2018/139", "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"}]}
+   ],
+   "hjemmel": {"tekst": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd § 1: der oprettes en privat selvejende institution, Handelsflådens Arbejdsmiljø- og Velfærdsråd.",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "§ 1. Der oprettes en privat selvejende institution, Handelsflådens Arbejdsmiljø- og Velfærdsråd."}]},
+   "note": "Rådets egen hjemmeside og dokumenttyper er ikke undersøgt. Erhvervsministeren kan fastsætte nærmere regler om rådets opbygning (lovens § 1, stk. 5)."
+  },
+  {
+   "id": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "navn": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": ["soefart"],
+   "hjemmel": {"tekst": "ikke relevant", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"}]},
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2020/389", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2020/389", "lovtidende": "LBK nr. 389 af 01/04/2020",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"}]}
+  }
+ ],
+ "kanter": [
+  {"from": "lov-dis-loven", "type": "hjemmel_for", "to": "sty-skibsregistrator", "beskrivelse": "DIS-lovens § 5: registret forestås af skibsregistrator.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/390", "citat": "§ 5. Registret forestås af skibsregistrator."}]},
+  {"from": "min-erhverv", "type": "ressortansvar", "to": "sty-skibsregistrator", "beskrivelse": "Skibsregistrator har Søfartsstyrelsen som sekretariat; BEK 35/2023 er udstedt af Erhvervsministeriet (Retsinformations ministeriefelt).",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/35", "citat": "Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."}]},
+  {"from": "min-erhverv", "type": "ressortansvar", "to": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad", "beskrivelse": "Loven hører under Erhvervsministeriet.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "Erhvervsministeren kan fastsætte nærmere regler om Handelsflådens Arbejdsmiljø- og Velfærdsråds opbygning, opgaver og funktioner"}]},
+  {"from": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad", "type": "hjemmel_for", "to": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad", "beskrivelse": "§ 1 opretter rådet som privat selvejende institution.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/389", "citat": "§ 1. Der oprettes en privat selvejende institution, Handelsflådens Arbejdsmiljø- og Velfærdsråd."}]}
+ ],
+ "rettelser": [
+  {"id": "raad-skibstilsynsraadet", "felt": "url", "vaerdi": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "belaeg": [{"url": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg", "citat": "Skibstilsynsrådets opgave er at rådgive Erhvervsministeriet og Søfartsstyrelsen i spørgsmål inden for lov om sikkerhed til søs."}]},
+  {"id": "kilde-dmaib-rapporter", "felt": "licens", "tekst": "Rapporterne må gengives i alle formater og medier, hvis de gengives korrekt og ikke i en misvisende sammenhæng; rapportens titel og ophav skal angives.",
+   "belaeg": [{"url": "https://dmaib.dk/media/7918/sagafjord-grundstoedning-5-september-2020.pdf", "citat": "Denne rapport må gengives i alle formater og medier, såfremt den anvendes i korrekt gengivelse og ikke i en misvisende sammenhæng. Rapportens titel og ophav skal angives."}]},
+  {"id": "kilde-dmaib-rapporter", "felt": "identifikatorer", "andet": "Ældre rapporter bærer et sagsnummer på forsiden, fx 2013006644 for SISSE (2013). Nyere rapporters nummerering er ikke belagt.",
+   "belaeg": [{"url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf", "citat": "Søulykkesrapporten er udsendt den 13. september 2013 Sagsnummer: 2013006644"}]}
+ ],
+ "huller": [],
+ "noter": "lov-lodsloven: ressortkanten er allerede verificeret. Se status for gap 1, 5 og 7."
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "emne": "Ombudsmandens udtalelsesdatabase",
+  "node": "kilde-fob-database",
+  "tekst": "Ombudsmandens websted har et sitemap (https://www.ombudsmanden.dk/sitemap.xml), som robots.txt henviser til, og som lister udtalelsernes adresser med tidspunkt. Ombudsmanden oplyser, at sagerne også kan findes på Offentlighedsportalen og Retsinformation, og at der på Offentlighedsportalen ligger et stort antal udtalelser uden FOB-nummer.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/robots.txt",
+    "citat": "Sitemap: https://www.ombudsmanden.dk/sitemap.xml"
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/sitemap.xml",
+    "citat": "https://www.ombudsmanden.dk/find-viden/udtalelser/2018/2018-29 2024-08-19T13:46:07+02:00"
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen",
+    "citat": "I ombudsmandens beretninger, her på hjemmesiden under Udtalelser og på eksterne hjemmesider, som f.eks. Offentlighedsportalen eller Retsinformation"
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen",
+    "citat": "På Offentlighedsportalen findes et stort antal ombudsmandsudtalelser uden FOB-nummer"
+   }
+  ]
+ },
+ {
+  "emne": "Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit",
+  "node": "naevn-teleklagenaevnet",
+  "tekst": "Radioudstyrslovens § 45 (LBK nr. 958 af 22/06/2022): afgørelser truffet af Styrelsen for Dataforsyning og Infrastruktur efter loven kan påklages til Teleklagenævnet. Beføjelsen i lovens § 30 til at fastsætte regler om radiogrænseflader udøves i dag af Digitaliseringsstyrelsen, som har udstedt BEK nr. 1037 af 23/11/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastruktur fastsætter regler om radiogrænseflader"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "Forsknings-, Uddannelses- og Digitaliseringsministeriet Digitaliseringsstyrelsen Bekendtgørelse om radiogrænseflader"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold"
+   }
+  ]
+ },
+ {
+  "emne": "Instanserne fra JGA-544 har kun hjemmel",
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "tekst": "Styrelsen for Patientklager oplyser i sine årsrapporter, at der ikke var sager på nævnets område i 2022, og at der heller ikke var sager i 2025.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/jdieydys/årsrapport-2022-for-styrelsen-for-patientklager.pdf",
+    "citat": "vedrørende Ankenævn for Besøgsrestriktioner, da der ikke har været nogen sager i 2022 på dette område"
+   },
+   {
+    "url": "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+    "citat": "Derudover ville sager vedrørende Ankenævn for besøgsrestriktioner også indgå hvis der havde været sager i denne forbindelse"
+   }
+  ]
+ },
+ {
+  "emne": "Instanserne fra JGA-544 har kun hjemmel",
+  "node": "naevn-miljoemaerkenaevnet",
+  "tekst": "I klagesager er det ministeriet (i bekendtgørelsens tekst Miljø- og Fødevareministeriet), der er sekretariat for nævnet (BEK nr. 1277 af 2021 § 18, stk. 2). Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed (§ 19).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "citat": "sender umiddelbart efter klagefristens udløb klagen til Miljø- og Fødevareministeriet, der i klagesager er sekretariat for Miljømærkenævnet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "citat": "Afgørelser truffet af Miljømærkenævnet kan ikke indbringes for anden administrativ myndighed"
+   }
+  ]
+ }
+]

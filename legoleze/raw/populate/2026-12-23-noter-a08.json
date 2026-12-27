@@ -1,0 +1,157 @@
+{
+ "omraade": "sundhed",
+ "noder": [
+  {
+   "id": "bek-forretningsorden-abortnaevnet",
+   "navn": "Bekendtgørelse om forretningsorden for Abortnævnet (BEK nr. 552 af 26/05/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "hjemmel": {
+    "tekst": "Sundhedslovens § 97, stk. 4.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+      "citat": "I medfør af § 97, stk. 4, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+      "citat": "Bekendtgørelse om forretningsorden for Abortnævnet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "lovtidende": "BEK nr. 552 af 26/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+      "citat": "Bekendtgørelse om forretningsorden for Abortnævnet"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-forretningsorden-abortankenaevnet",
+   "navn": "Bekendtgørelse om forretningsorden for Abortankenævnet (BEK nr. 553 af 26/05/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "hjemmel": {
+    "tekst": "Sundhedslovens § 98, stk. 4.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+      "citat": "I medfør af § 98, stk. 4, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+      "citat": "Bekendtgørelse om forretningsorden for Abortankenævnet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "lovtidende": "BEK nr. 553 af 26/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+      "citat": "Bekendtgørelse om forretningsorden for Abortankenævnet"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-abortnaevnet",
+   "beskrivelse": "Bekendtgørelsen hører under Sundheds- og Kirkeministeriet (Retsinformations ministeriefelt).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+     "citat": "Bekendtgørelse om forretningsorden for Abortnævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-sundhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-forretningsorden-abortnaevnet",
+   "beskrivelse": "Udstedt i medfør af sundhedslovens § 97, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+     "citat": "I medfør af § 97, stk. 4, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-abortankenaevnet",
+   "beskrivelse": "Bekendtgørelsen hører under Sundheds- og Kirkeministeriet (Retsinformations ministeriefelt).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+     "citat": "Bekendtgørelse om forretningsorden for Abortankenævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-sundhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-forretningsorden-abortankenaevnet",
+   "beskrivelse": "Udstedt i medfør af sundhedslovens § 98, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+     "citat": "I medfør af § 98, stk. 4, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-erstatningsnaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.erstatningsnaevnet.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.erstatningsnaevnet.dk/",
+     "citat": "Erstatningsnævnet og nævnets sekretariat behandler ansøgninger om erstatning til personer, der har fået en fysisk eller psykisk personskade som følge af en straffelovsovertrædelse."
+    }
+   ]
+  },
+  {
+   "id": "naevn-tvangsbehandlingsnaevnet",
+   "felt": "url",
+   "vaerdi": "https://stpk.dk/om-os/naevn/tvangsbehandlingsnaevnet/",
+   "belaeg": [
+    {
+     "url": "https://stpk.dk/om-os/naevn/tvangsbehandlingsnaevnet/",
+     "citat": "Du kan klage til Tvangsbehandlingsnævnet, hvis du eller din pårørende har været udsat for tvang i forbindelse med sundhedsfaglig behandling uden for psykiatrien."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "tilsyn-socialtilsynene: url er stadig 'ikke fundet'; hvert af de fem tilsyn har eget websted (se forslag). Hullet om socialtilsynenes egne sider kan opdateres.\nOrkestrator 2026-12-23: kanterne bek-forretningsorden-abortnaevnet|hjemmel_for|naevn-abortnaevnet og bek-forretningsorden-abortankenaevnet|hjemmel_for|naevn-abortankenaevnet er taget ud: kontrollanten bedømte relationen som forkert (en forretningsorden er ikke nævnets hjemmel)."
+}

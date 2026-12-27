@@ -1,0 +1,72 @@
+[
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt. Sagsnummer fundet på nævnets afgørelse på Retsinformation."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "§ 9 citeret; kortet til oprettelsesbestemmelsen."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende sat til ukendt uden citat; tilladelse og kritikudtalelser tilføjet; KEN-rækken lagt ind under afgørelser."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem for samfundet vist på dets sider eller i vedtægten (BEK 1631/2024). Rådets sagsnumre står på raad-advokatraadet."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt. Belagt fra vedtægten og Advokatsamfundets sider."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt. Sagsnummer fra rådets høringssvar (2016-eksempel)."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 (botværn); ingen egen side kunne åbnes. WebSearch-kvoten opbrugt."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem i § 43 a-d eller BEK 589/1999-metadata; domstol.dk (redegørelser) svarede 403."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Henviste til historisk LBK 1298/2025; gældende er LBK 1330/2026. Kortet til § 43 a."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet sagsnummerformat på Civilstyrelsens sider om rådet eller i BEK 1068/2001; årsberetningernes PDF kunne ikke læses."
+ }
+]

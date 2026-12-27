@@ -1,0 +1,103 @@
+[
+ {
+  "emne": "Driftsmæssige forskrifter: opdeling, titler og numre",
+  "daekket_af": [],
+  "udfald": "lukket",
+  "paastande": [
+   "bek-brand-telte-campingomraader.tidligere_navne[Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 553 af 21/06/2001)]",
+   "bek-brand-telte-campingomraader.hjemmel",
+   "bek-brand-telte-campingomraader.dokumenttyper",
+   "bek-brand-telte-campingomraader.url",
+   "bek-brand-telte-campingomraader.identifikatorer",
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brand-telte-campingomraader",
+   "kant lov-beredskabsloven|hjemmel_for|bek-brand-telte-campingomraader",
+   "kant sty-beredskabsstyrelsen|udsteder|bek-brand-telte-campingomraader",
+   "kant kommune-alle|tilsyn|bek-campingreglement",
+   "kant bek-br18|henviser_til|vejl-br18-brandvejledninger"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2014/1382",
+   "https://www.retsinformation.dk/eli/lta/2016/568",
+   "https://www.retsinformation.dk/eli/lta/2019/319",
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2023/1673",
+   "https://www.retsinformation.dk/eli/lta/2025/1485",
+   "https://www.retsinformation.dk/eli/lta/2026/1228"
+  ],
+  "begrundelse": "Katalogsøgning og populate.py lov/tekst: campingpladser (campingreglementet kap. 5), øvrige campingområder (BEK 1382/2014, ophævet 2016) og midlertidig overnatning (BR18 § 6 g). Note til BR18 og campingreglementet foreslået.",
+  "ny_beskrivelse": "BEK 212/2008 og BEK 174/2008 er ophævet 1/1/2022 ved BEK 2340/2021. For campingpladser gælder campingreglementets kapitel 5 (bek-campingreglement), for midlertidig overnatning BR18 § 6 g (til 1/1/2027, hvor BEK 1228/2026 ophæver den), og for campingområder uden for reglementet gjaldt BEK 1382/2014, som er ophævet (bek-brand-telte-campingomraader). Åbent: ressorten for og det tidligere navn på den ophævede bekendtgørelse samt BR18's henvisning til brandvejledningerne er kun sandsynlige (2026-12-23)."
+ },
+ {
+  "emne": "Politiets rolle i brand og beredskab",
+  "daekket_af": [],
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-politikredsene|tilsyn|bek-risiko",
+   "kant sty-arbejdstilsynet|tilsyn|bek-risiko",
+   "kant sty-beredskabsstyrelsen|tilsyn|bek-risiko",
+   "kant sty-erhvervsstyrelsen|tilsyn|bek-risiko",
+   "kant bek-risiko|hjemmel_for|sty-politikredsene",
+   "kant lov-beredskabsloven|hjemmel_for|sty-politikredsene"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://www.retsinformation.dk/eli/lta/2026/23",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "populate.py tekst på risikobekendtgørelsen § 4, nr. 19, §§ 11 og 15: hele myndighedsfordelingen leveret. Fyrværkerimyndigheder er kommunalbestyrelsen og Sikkerhedsstyrelsen (nu Erhvervsstyrelsen), ikke politiet. Justitsministeriet står i noteforslag.",
+  "ny_beskrivelse": "Risikobekendtgørelsens fordeling af risikomyndigheder (§ 4, nr. 19) er nu lagt som tilsynskanter til bek-risiko fra politikredsene, Arbejdstilsynet, Beredskabsstyrelsen og Erhvervsstyrelsen; Justitsministeriets rolle står i noten på bek-risiko. Politiet er ikke fyrværkerimyndighed: fyrværkeriloven (LBK 23/2026) nævner det ikke, og BEK 1798/2021 § 56 gælder kun anmeldelse af tyveri. Åbent er kun, at kanterne fra Arbejdstilsynet og Erhvervsstyrelsen er sandsynlige (2026-12-23)."
+ },
+ {
+  "emne": "Register over certificerede brandrådgivere og certificeringsorganer",
+  "daekket_af": [],
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-certificerede-brandraadgivere-statikere.dokumenttyper",
+   "kilde-certificerede-brandraadgivere-statikere.url",
+   "kilde-certificerede-brandraadgivere-statikere.adgang",
+   "kilde-certificerede-brandraadgivere-statikere.identifikatorer",
+   "kilde-certificerede-brandraadgivere-statikere.opdatering",
+   "kilde-danak-register.dokumenttyper",
+   "kilde-danak-register.url",
+   "kilde-danak-register.adgang",
+   "kant sty-social-og-boligstyrelsen|udsteder|kilde-certificerede-brandraadgivere-statikere",
+   "kant kilde-certificerede-brandraadgivere-statikere|henviser_til|bek-certificering",
+   "kant fond-danak|udsteder|kilde-danak-register"
+  ],
+  "kilder": [
+   "https://certificering.sbst.dk/",
+   "https://certificering.sbst.dk/kontakt/",
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "ny_type": "uklart",
+  "ny_beskrivelse": "Fundet 2026-12-23: databasen efter BEK 1693/2023 § 10 findes og er offentlig (certificering.sbst.dk). DANAK har et søgbart register med området 'Certificering af personer'. Åbent: hvilke certificeringsorganer ud over Rambøll der i dag er akkrediteret til brandrådgivere og statikere. DANAKs søgeformular viderestiller til registry.danak.dk, som kun viser resultater med JavaScript og ikke kunne læses her. Afgøres ved at åbne søgningen i en almindelig browser med området 'Certificering af personer'. DANAKs side over ophørte akkrediteringer er gennemsøgt uden træf på brandrådgivere eller statikere.",
+  "begrundelse": "BR18-sidernes link til databasen fulgt; DANAKs søgeside, side om personcertificering og side om ophørte akkrediteringer åbnet; fem websøgninger. Resultatlisten kræver JavaScript."
+ },
+ {
+  "emne": "Danske Beredskaber ikke oprettet",
+  "daekket_af": [],
+  "udfald": "lukket",
+  "paastande": [
+   "org-danske-beredskaber.tidligere_navne[Foreningen af Kommunale Beredskabschefer]",
+   "org-danske-beredskaber.hjemmel",
+   "org-danske-beredskaber.dokumenttyper",
+   "org-danske-beredskaber.url",
+   "org-danske-beredskaber.adgang",
+   "kilde-danske-beredskaber-arbejdsdokumenter.dokumenttyper",
+   "kilde-danske-beredskaber-arbejdsdokumenter.url",
+   "kilde-danske-beredskaber-arbejdsdokumenter.adgang",
+   "kilde-danske-beredskaber-arbejdsdokumenter.opdatering",
+   "kant org-danske-beredskaber|udsteder|kilde-danske-beredskaber-arbejdsdokumenter"
+  ],
+  "kilder": [
+   "https://danskeberedskaber.dk/om-danske-beredskaber/",
+   "https://danskeberedskaber.dk/vedtaegter/",
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/mindre-boevl-maa-ikke-blive-til-mindre-sikkerhed/"
+  ],
+  "begrundelse": "Foreningens egne sider åbnet: rolle (vedtægter), fælles arbejdsdokumenter og høringssvar af 29/10/2026 efterprøvet. ft.dk svarede 403. Oprettet som privat-organisation med dokumentkilde."
+ }
+]

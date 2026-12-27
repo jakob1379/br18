@@ -1,0 +1,117 @@
+[
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig",
+  "efter_review": "Teksten er lagt ind i hånden; sikkerheden er uændret."
+ },
+ {
+  "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig",
+  "efter_review": "Teksten er lagt ind i hånden; sikkerheden er uændret."
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig",
+  "efter_review": "Teksten er lagt ind i hånden sammen med ophævelsen 1/1/2027; sikkerheden er uændret."
+ },
+ {
+  "hvor": "rettelse min-oekonomi-og-indenrigs.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Økonomisk Redegørelse er taget ud i hånden, fordi udgivelsen er flyttet; sikkerheden er uændret."
+ },
+ {
+  "hvor": "rettelse min-skat-og-vaekst.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden, fordi udgivelsen er flyttet til ministeriet; sikkerheden er uændret."
+ }
+]

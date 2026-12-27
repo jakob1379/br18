@@ -1,0 +1,107 @@
+[
+ {
+  "node": "kilde-ugeskrift-for-retsvaesen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede forbeholdet mod tekst- og datamining. Schultz-sagen (ekstern kilde) er udeladt."
+ },
+ {
+  "node": "kilde-ugeskrift-for-retsvaesen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ugentligt' var faglig viden uden belæg; sat til ukendt. Historik tilbage til 1867 tilføjet."
+ },
+ {
+  "node": "org-karnov-group",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Licensvilkårene forbyder videregivelse og forbeholder tekst- og datamining."
+ },
+ {
+  "node": "org-karnov-group",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsiden, UfR-produktsiderne og licensvilkårene angiver ingen udgivelsesfrekvens for organisationen."
+ },
+ {
+  "node": "min-klima-energi-og-forsyning",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier, nu belagt med nyhedsside, PDF-vejledning og henvisning til Retsinformation."
+ },
+ {
+  "node": "min-klima-energi-og-forsyning",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Løbende er nu belagt med pressemeddelelsesabonnement og dateret nyhed."
+ },
+ {
+  "node": "raad-konkurrenceraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kfst.dk (forside, styrelsen-paa-nettet, husregler, privatlivspolitik, sitemap, websøgning) har ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kfst.dk (forside, styrelsen-paa-nettet, husregler, privatlivspolitik, sitemap, websøgning) har ingen vilkår for genbrug."
+ },
+ {
+  "node": "tilsyn-vandsektortilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: Vandsektortilsynet deler kfst.dk, som ingen vilkår har for genbrug. Nuværende § 9-slutning er uden sidebelæg."
+ },
+ {
+  "node": "naevn-ankenaevn-koebenhavn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede de årlige Excel-ark med alle lejestørrelsesafgørelser (bulk). Ubelagt omtale af huslejenaevn.dk og Lovguiden udeladt."
+ },
+ {
+  "node": "naevn-ankenaevn-koebenhavn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-hjemmesiden, retningslinjer for information, nævnssiderne og websøgning gav ingen generelle genbrugsvilkår for kk.dk."
+ },
+ {
+  "node": "naevn-ankenaevn-koebenhavn",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ankenævnet udgiver årlig afgørelsesstatistik; ubelagt 'løbende' og sekretariatsrapport erstattet."
+ },
+ {
+  "node": "org-kl",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; KL.dk har ophavsretsvilkår."
+ },
+ {
+  "node": "org-kl",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Løbende er belagt; historik (2020 og frem) var ukendt."
+ },
+ {
+  "node": "raad-klimaraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: privatlivs-/cookiesider, om-siden, publikationslisten, to rapport-PDF'er og websøgning gav ingen genbrugsvilkår."
+ }
+]

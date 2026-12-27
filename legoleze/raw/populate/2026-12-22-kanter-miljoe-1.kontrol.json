@@ -1,0 +1,151 @@
+[
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-groen-arealomlaegning-og-vandmiljoe",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant bek-affald|henviser_til|bek-selektiv-nedrivning",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant bek-brugerbetaling-miljoe|henviser_til|bek-godkendelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|sty-miljoestyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1588",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1588",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1200",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/787",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/787",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|min-miljoe",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affaldstilsyn",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1221",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

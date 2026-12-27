@@ -1,0 +1,611 @@
+[
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.url",
+  "paastand": "fond-garantifonden-for-skadesforsikringsselskaber: url = {\"vaerdi\": \"https://www.skadesgarantifonden.dk/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/",
+    "citat": "Garantifonden for skadesforsikringsselskaber beskytter forsikringstagere og skadelidte, hvis et forsikringsselskab går konkurs.",
+    "genfundet": true,
+    "kontekst": "Nyheder Nyheder Nyheder Nyheder Er dit selskab konkurs? Er dit selskab konkurs? Er dit selskab konkurs? Er dit selskab konkurs? Medlemskab Medlemskab Medlemskab Medlemskab Om os Om os Om os Om os Kontakt Kontakt Kontakt Kontakt Medlem Sprog / Language en Garantifonden for skadesforsikringsselskaber Garantifonden for skadesforsikringsselskaber beskytter forsikringstagere og skadelidte, hvis et forsikringsselskab går konkurs. Fonden administrerer også ordninger på arbejdsulykkesforsikringsområdet. Seneste nyheder 25. september 2026 Meddelelse om bidrag til Garantifonden for 2027 Forsikringsselskaberne skal pr. 1. januar 2027 ikke indbetale bidrag på forbrugerforsikringer. 22. august 2025 Meddelelse om bidrag til Garant"
+   },
+   {
+    "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+    "citat": "Dette website udbydes af: Skadesgarantifonden",
+    "genfundet": true,
+    "kontekst": "b konkurs? Er dit selskab konkurs? Medlemskab Medlemskab Medlemskab Medlemskab Om os Om os Om os Om os Kontakt Kontakt Kontakt Kontakt Medlem Sprog / Language en Hjem Privatlivspolitik Privatlivspolitik Privatlivspolitikken gælder for Garantifonden for Skadesforsikringsselskaber. Kontaktoplysninger Dette website udbydes af: Skadesgarantifonden Philip Heymans Allé 1 2900 Hellerup CVR-nr. 33 60 40 84 Telefon: +45 41 91 91 91 E-mail: info@skadesgarantifonden.dk Har du spørgsmål til Garantifonden for Skadesforsikringsselskaber privatlivspolitik, er du velkommen til at kontakte os på ovennævnte adresse eller via e-mail på info@skadesgarantifo"
+   }
+  ],
+  "id": "a18-2105",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.adgang",
+  "paastand": "fond-garantifonden-for-skadesforsikringsselskaber: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Nyheder og oplysninger står som tekst på fondens sider; vedtægterne kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/nyheder",
+    "citat": "Meddelelse om bidrag til Garantifonden for 2027 Forsikringsselskaberne skal pr. 1. januar 2027 ikke indbetale bidrag på forbrugerforsikringer.",
+    "genfundet": true,
+    "kontekst": " selskab konkurs? Er dit selskab konkurs? Er dit selskab konkurs? Medlemskab Medlemskab Medlemskab Medlemskab Om os Om os Om os Om os Kontakt Kontakt Kontakt Kontakt Medlem Sprog / Language en Hjem Alle nyheder Nyheder Se alle pressemeddelelser og nyheder fra Skadesgarantifonden. 25. september 2026 Meddelelse om bidrag til Garantifonden for 2027 Forsikringsselskaberne skal pr. 1. januar 2027 ikke indbetale bidrag på forbrugerforsikringer. 22. august 2025 Meddelelse om bidrag til Garantifonden for 2026 Bidragssatserne til Garantifonden for 2026 er nu offentliggjort. Se de gældende bidrag for de forskellige forsikringstyper. 12. marts 2025 Det tyske forsikringsselskab ELEMENT Insurance AG er den 1. marts 2025 blevet erklæret konkurs "
+   },
+   {
+    "url": "https://www.skadesgarantifonden.dk/sb/f/294488300188410/x/bb6a86b6c8/vedtaegter-for-garantifonden-for-skadesforsikringsselskaber-pr-8-oktober-2024.pdf",
+    "citat": "Vedtægter for Garantifonden for skadesforsikringsselskaber pr. 8. oktober 2024",
+    "genfundet": true,
+    "kontekst": "Vedtægter for Garantifonden for skadesforsikringsselskaber pr. 8. oktober 2024 08.10.2024 Garantifonden for skadesforsikringsselskaber Indholdsfortegnelse Philip Heymans Allé 1 Vedtægter for Garantifonden for skadesforsikringsselskaber .............. 2 Tlf.: § 1 Navn og hjemsted .................................................................................................."
+   }
+  ],
+  "id": "a18-2106",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. PDF'en med vedtægter er åbnet."
+ },
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.identifikatorer",
+  "paastand": "fond-garantifonden-for-skadesforsikringsselskaber: identifikatorer = {\"andet\": \"CVR-nr. 33 60 40 84\"}",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+    "citat": "Dette website udbydes af: Skadesgarantifonden Philip Heymans Allé 1 2900 Hellerup CVR-nr. 33 60 40 84",
+    "genfundet": true,
+    "kontekst": "b konkurs? Er dit selskab konkurs? Medlemskab Medlemskab Medlemskab Medlemskab Om os Om os Om os Om os Kontakt Kontakt Kontakt Kontakt Medlem Sprog / Language en Hjem Privatlivspolitik Privatlivspolitik Privatlivspolitikken gælder for Garantifonden for Skadesforsikringsselskaber. Kontaktoplysninger Dette website udbydes af: Skadesgarantifonden Philip Heymans Allé 1 2900 Hellerup CVR-nr. 33 60 40 84 Telefon: +45 41 91 91 91 E-mail: info@skadesgarantifonden.dk Har du spørgsmål til Garantifonden for Skadesforsikringsselskaber privatlivspolitik, er du velkommen til at kontakte os på ovennævnte adresse eller via e-mail på info@skadesgarantifonden.dk Persondatapolitik – Sådan behandler vi dine pers"
+   }
+  ],
+  "id": "a18-2107",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-kfe.url",
+  "paastand": "kilde-kfe: url = {\"vaerdi\": \"https://djoefforlag.dk/products/kfe\"}",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "citat": "Kendelser om fast ejendom – Djøf Forlag",
+    "genfundet": true,
+    "kontekst": "Kendelser om fast ejendom – Djøf Forlag Din indkøbskurv Din indkøbskurv er tom Tilbage til butikken Semesterstart 2027 - se listen her Bøger Alle bøger Nye udgivelser Kommende udgivelser Fagområder Jura Kommunikation Metode Organisation og ledelse Statskundskab Sociologi Økonomi Abonnementer AI-assistent Dansk Sociologi Lovgivning EU-ret"
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "citat": "Kendelser om fast ejendom henvender sig til dig, der arbejder med fast ejendom og miljøret. Tidsskriftet indeholder kommenterede principielle og relevante afgørelser, kendelser og domme",
+    "genfundet": true,
+    "kontekst": "re Tilbagemelding på pensumeksemplar Forside / Alle bøger / Kendelser om fast ejendom Udgivelsesdato: Kendelser om fast ejendom ONLINE Varianten er udsolgt eller utilgængelig PRINT + ONLINE Varianten er udsolgt eller utilgængelig Abonnementstype Årsabonnement Varianten er udsolgt eller utilgængelig Kendelser om fast ejendom henvender sig til dig, der arbejder med fast ejendom og miljøret. Tidsskriftet indeholder kommenterede principielle og relevante afgørelser, kendelser og domme afsagt ved voldgiftsretten, Miljø- og Miljøklagenævnet, Planklagenævnet, EU-Domstolen, Den Europæiske Menneskerettighedsdomstol og de danske retter, primært de to landsretter og Højesteret. Hvert hæfte har sit eget tema opdelt efter, hvilken myndighed der afsiger kendelserne, afgørelserne og dommen"
+   }
+  ],
+  "id": "a18-2595",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kfe",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-kfe.licens",
+  "paastand": "kilde-kfe: licens = {\"tekst\": \"Djøf Forlags servicevilkår: Indhold fra abonnementer på Jurabibliotek, fra e-bøger og fra trykte bøger og tidsskrifter må ikke bruges til tekst- og datamining eller til træning af AI-modeller, og enhver maskinel tilgang til indholdet er forbudt.\"}",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "citat": "Kunder må ikke benytte indhold, som gøres tilgængeligt via et abonnement på Jurabibliotek eller E-bøger, eller som leveres som Printprodukter, til tekst- eller datamining eller på anden måde til træning af generative sprogmodeller",
+    "genfundet": true,
+    "kontekst": "soner. AI-svar bør derfor altid dobbeltcheckes i de kilder, svarene baserer sig på. Vores AI baseres på egne kilder, hvilket begrænser risikoen for hallucinationer og ubevidst bias, men Kunden og Brugerne skal dog være opmærksom på, at teknologien stadig er i sin vorden. 7. Forbud mod maskinel brug Kunder må ikke benytte indhold, som gøres tilgængeligt via et abonnement på Jurabibliotek eller E-bøger, eller som leveres som Printprodukter, til tekst- eller datamining eller på anden måde til træning af generative sprogmodeller eller træning af andre AI-modeller, embeddings eller andre teknologier til brug for kunstig intelligens (AI). Enhver maskinel tilgang til Jurabiblioteks, E-bøgers eller Printprodukters indhold er forbudt. 8. Særlig information om E-bøger Ved køb af E-bøger skal du være opmærksom på følgende informa"
+   },
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "citat": "Enhver maskinel tilgang til Jurabiblioteks, E-bøgers eller Printprodukters indhold er forbudt.",
+    "genfundet": true,
+    "kontekst": " tilgængeligt via et abonnement på Jurabibliotek eller E-bøger, eller som leveres som Printprodukter, til tekst- eller datamining eller på anden måde til træning af generative sprogmodeller eller træning af andre AI-modeller, embeddings eller andre teknologier til brug for kunstig intelligens (AI). Enhver maskinel tilgang til Jurabiblioteks, E-bøgers eller Printprodukters indhold er forbudt. 8. Særlig information om E-bøger Ved køb af E-bøger skal du være opmærksom på følgende information . 9. E-handelslovens oplysningsforpligtelser Djøf Forlag bestræber sig på at overholde de oplysningspligter, som e-handelsloven pålægger tjenesteydere. For lette kommunikationen mellem Kunden og Djøf"
+   },
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "citat": "Ved ”Printprodukter” forstås bøger eller tidsskrifter, der leveres fysisk i print.",
+    "genfundet": true,
+    "kontekst": "eller Jurabibliotek.ai, hvor Kunden kan købe licens til forskellige digitale abonnementer. Ved ”Kunden” forstås den kunde, med hvem Aftalen er indgået, og til hvem et Printprodukt eller en E-bog sælges eller et digitalt abonnement leveres. Gratis prøvebrugere på Jurabibliotek anses også for Kunder. Ved ”Printprodukter” forstås bøger eller tidsskrifter, der leveres fysisk i print. 2. Aftalen Parternes samlede aftale består af parternes eventuelle skriftlige aftale (en nedskrevet aftale, e-mail eller anden skriftlig dokumentation), Djøf Forlags til enhver tid gældende Generelle Vilkår, Djøf Forlags til enhver tid gældende Privatlivspolitik og Cookiepolitik samt eventuelle op"
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "citat": "Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus",
+    "genfundet": true,
+    "kontekst": "et. Hvert hæfte har sit eget tema opdelt efter, hvilken myndighed der afsiger kendelserne, afgørelserne og dommene. Udvælgelsen af kendelserne og kommentarerne er udført af nogle af Danmarks førende eksperter inden for fagområderne, hvilket sikrer en høj kvalitet og giver dig tryghed i dit arbejde. Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter. Dvs. er dommen afsagt i 2021, er den udkommet og kommenteret i 2022. Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst. Som abonnent kan du læse tidsskriftet her. Få besked n"
+   }
+  ],
+  "id": "a18-2598",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kfe",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Vilkårene er forlagets generelle; de nævner trykte tidsskrifter, ikke KfE ved navn."
+ },
+ {
+  "hvor": "rettelse kilde-kfe.opdatering",
+  "paastand": "kilde-kfe: opdatering = {\"frekvens\": \"8 gange årligt\", \"versionshistorik\": \"Afgørelser udkommer året efter, at de er afsagt. Kendelser fra 1975-1989 findes som referater, fra 1990 og frem i fuld tekst.\"}",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "citat": "Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter.",
+    "genfundet": true,
+    "kontekst": "et. Hvert hæfte har sit eget tema opdelt efter, hvilken myndighed der afsiger kendelserne, afgørelserne og dommene. Udvælgelsen af kendelserne og kommentarerne er udført af nogle af Danmarks førende eksperter inden for fagområderne, hvilket sikrer en høj kvalitet og giver dig tryghed i dit arbejde. Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter. Dvs. er dommen afsagt i 2021, er den udkommet og kommenteret i 2022. Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst. Som abonnent kan du læse tidsskriftet her. Få besked når der er en ny udgave af tidsskriftet . Få et overblik over tidligere årgange af tid"
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "citat": "Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst.",
+    "genfundet": true,
+    "kontekst": " for fagområderne, hvilket sikrer en høj kvalitet og giver dig tryghed i dit arbejde. Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter. Dvs. er dommen afsagt i 2021, er den udkommet og kommenteret i 2022. Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst. Som abonnent kan du læse tidsskriftet her. Få besked når der er en ny udgave af tidsskriftet . Få et overblik over tidligere årgange af tidsskriftet her. Se hele redaktionen her . online Pris 4.740 kr / År Køb nu Loading... Er I flere som ønsker adgang, så har vi et godt tilbud. Få et uforpligtend"
+   }
+  ],
+  "id": "a18-2599",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kfe",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-tbb.url",
+  "paastand": "kilde-tbb: url = {\"vaerdi\": \"https://www.karnovgroup.dk/loesninger/tbb\"}",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "citat": "TBB - Tidsskrift for Bolig- og Byggeret TBB Online – Få det fulde overblik over bolig- og byggeret",
+    "genfundet": true,
+    "kontekst": "t os Specifikke events Karnovs Skatte- og Specialepris Karnov Summer School 2027 Øvrigt Nyheder Nordic Commercial Law review Brancherapport: Inside the Legal Mind 2026 Job og karriere Vi søger altid medarbejdere, der kan gøre os og vores kunder skarpere. Se ledige stillinger Bøger Login Bøger Login TBB - Tidsskrift for Bolig- og Byggeret TBB Online – Få det fulde overblik over bolig- og byggeret Med TBB får du adgang til relevante bolig- og byggeretlige domme fra Højesteret, landsretterne og boligretterne i København, Odense, Aalborg og Aarhus – samt principielle kendelser fra Voldgiftsretten. Databasen dækker over domme og afgørelser helt tilbage fra 1998, så du har et historisk overblik "
+   }
+  ],
+  "id": "a18-2588",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-tbb",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-tbb.licens",
+  "paastand": "kilde-tbb: licens = {\"tekst\": \"Karnovs licensvilkår for onlineprodukter: Karnov og de rettighedshavere, Karnov har sine rettigheder fra, har ophavsretten til produkterne. Produkterne må ikke gives videre til tredjepart, og alle rettigheder til indholdet, også til tekst- og datamining, er forbeholdt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/licensvilkaar/link",
+    "citat": "Læs en PDF af vores licensvilkår for Karnov Group Denmark A/S onlineprodukter.",
+    "genfundet": true,
+    "kontekst": "ovs Skatte- og Specialepris Karnov Summer School 2027 Øvrigt Nyheder Nordic Commercial Law review Brancherapport: Inside the Legal Mind 2026 Job og karriere Vi søger altid medarbejdere, der kan gøre os og vores kunder skarpere. Se ledige stillinger Bøger Login Bøger Login Licensvilkår/License terms Læs en PDF af vores licensvilkår for Karnov Group Denmark A/S onlineprodukter. Read a PDF of our license terms for Karnov Group Denmark A/S online products Jura Licensvilkår for onlineprodukter jura/ License terms for online products law Senest opdateret september, 2026 Updated September, 2026 Læs dansk version Read english version Kommuner Licensvilkår for onlineprodukter t"
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "citat": "Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart.",
+    "genfundet": true,
+    "kontekst": "kter, jf. de bilag, der er vedhæftet Licensvilkårene. Oplysninger og data, der udgør hele eller dele af det eller de Licenserede Produkter, som Licenstager, har adgang til, må ikke anvendes i eller til nogen virksomhed, der konkurrerer med Licensgivers forretningsområder på ethvert givet tidspunkt. Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart. Licenstager kan dog videregive samlinger af materiale eller lignende til tredjepart, som Licenstager, har samlet ved hjælp af det eller de Licenserede Produkter, hvis videregivelse af sådant materiale er nødvendig for Licenstagers rådgivning til klienter, herunder i forbindelse med tvister og proc"
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "citat": "Licensgiveren eller enhver tredjepart, hvorfra Licensgiveren udleder sine rettigheder, har ophavsret og alle andre rettigheder til det eller de Licenserede Produkter",
+    "genfundet": true,
+    "kontekst": "ret til eventuel afhjælpning. Fjernelse af væsentlige funktioner udgør en ændring af Licensvilkårene, jf. afsnit 13. LICENSVILKÅR FOR LICENSEREDE PRODUKTER SEPTEMBER 2026 KARNOV GROUP DENMARK A/S Side 5 af 44 5. Rettigheder og krav Side 6 af 44 5.1 Rettigheder til det eller de Licenserede Produkter Licensgiveren eller enhver tredjepart, hvorfra Licensgiveren udleder sine rettigheder, har ophavsret og alle andre rettigheder til det eller de Licenserede Produkter, herunder, men ikke begrænset til, html-kode, tekst, billeder eller andre elementer, som Licenstageren kan få adgang til via det eller de Licenserede Produkter. Ophavsretten omfatter også alt fysisk materiale, herunder brugermanualer og undervisningsmateriale, som Licensgiver stiller til rådighed f"
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "citat": "Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål",
+    "genfundet": true,
+    "kontekst": "ikke begrænset til, html-kode, tekst, billeder eller andre elementer, som Licenstageren kan få adgang til via det eller de Licenserede Produkter. Ophavsretten omfatter også alt fysisk materiale, herunder brugermanualer og undervisningsmateriale, som Licensgiver stiller til rådighed for Licenstager. Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål, jf. artikel 4 i det europæiske direktiv om det digitale indre marked (DSM) samt nationale implementeringer af direktivet. Licenstageren og dennes Brugere skal respektere Licensgiverens rettigheder, og Licenstageren er ansvarlig, uden beløbsbegrænsning, for enhver krænkelse af disse rettigheder, he"
+   },
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "citat": "TBB Online – Få det fulde overblik over bolig- og byggeret",
+    "genfundet": true,
+    "kontekst": "g Specialepris Karnov Summer School 2027 Øvrigt Nyheder Nordic Commercial Law review Brancherapport: Inside the Legal Mind 2026 Job og karriere Vi søger altid medarbejdere, der kan gøre os og vores kunder skarpere. Se ledige stillinger Bøger Login Bøger Login TBB - Tidsskrift for Bolig- og Byggeret TBB Online – Få det fulde overblik over bolig- og byggeret Med TBB får du adgang til relevante bolig- og byggeretlige domme fra Højesteret, landsretterne og boligretterne i København, Odense, Aalborg og Aarhus – samt principielle kendelser fra Voldgiftsretten. Databasen dækker over domme og afgørelser helt tilbage fra 1998, så du har et historisk overblik "
+   }
+  ],
+  "id": "a18-2591",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-tbb",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Vilkårene gælder Karnovs onlineprodukter generelt; TBB Online er et af dem. Den trykte udgave er ikke omfattet."
+ },
+ {
+  "hvor": "rettelse kilde-tbb.opdatering",
+  "paastand": "kilde-tbb: opdatering = {\"frekvens\": \"seks gange om året\", \"versionshistorik\": \"Onlinedatabasen dækker domme og afgørelser tilbage fra 1998.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "citat": "TBB opdateres seks gange om året i takt med den trykte udgave, så du altid har adgang til de nyeste domme",
+    "genfundet": true,
+    "kontekst": "ioner ét sted, uanset om du søger afgørelser om almene boliger, lovforslag eller det nyeste om f.eks. renteswapaftaler. Hver afgørelse er forsynet med overskrift og resumé, der hurtigt belyser sagens væsentligste aspekter og præmisser – så du let kan danne dig et overblik. Opdateret og brugervenlig TBB opdateres seks gange om året i takt med den trykte udgave, så du altid har adgang til de nyeste domme og principielle afgørelser. Derudover kan du abonnere på nyhedsbrevet ’Nyt fra Bolig- og byggeret’, hvor TBB’s redaktører giver dig overblik over udvalgte og relevante afgørelser og tendenser på området. Værdi for dig Med TBB får du hurtigt, struktureret og overskuelig adgang til de afgørelser og d"
+   },
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "citat": "Databasen dækker over domme og afgørelser helt tilbage fra 1998",
+    "genfundet": true,
+    "kontekst": "BB - Tidsskrift for Bolig- og Byggeret TBB Online – Få det fulde overblik over bolig- og byggeret Med TBB får du adgang til relevante bolig- og byggeretlige domme fra Højesteret, landsretterne og boligretterne i København, Odense, Aalborg og Aarhus – samt principielle kendelser fra Voldgiftsretten. Databasen dækker over domme og afgørelser helt tilbage fra 1998, så du har et historisk overblik og kan følge udviklingen på området. Én samlet kilde til din bolig- og byggeretlige viden TBB samler alle relevante informationer ét sted, uanset om du søger afgørelser om almene boliger, lovforslag eller det nyeste om f.eks. renteswapaftaler. Hver afgørelse er fors"
+   }
+  ],
+  "id": "a18-2592",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-tbb",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.url",
+  "paastand": "Den Særlige Klageret: {\"id\": \"dom-den-saerlige-klageret\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1083",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun klagerettens sider og kendelser på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.adgang",
+  "paastand": "Den Særlige Klageret: {\"id\": \"dom-den-saerlige-klageret\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1084",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun klagerettens sider og kendelser på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.identifikatorer",
+  "paastand": "Den Særlige Klageret: {\"id\": \"dom-den-saerlige-klageret\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1085",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun klagerettens sider og kendelser på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.opdatering",
+  "paastand": "Den Særlige Klageret: {\"id\": \"dom-den-saerlige-klageret\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1087",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun klagerettens sider og kendelser på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-kredsretterne-i-groenland.url",
+  "paastand": "Kredsretterne i Grønland: {\"id\": \"dom-kredsretterne-i-groenland\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1276",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun kredsretternes sider på domstol.dk, som afviser hentning. Søgesvaret nævnte også domstol.gl uden et link; ikke åbnet, da det må antages at vise samme sider."
+ },
+ {
+  "hvor": "dom-kredsretterne-i-groenland.adgang",
+  "paastand": "Kredsretterne i Grønland: {\"id\": \"dom-kredsretterne-i-groenland\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1277",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun kredsretternes sider på domstol.dk, som afviser hentning. Søgesvaret nævnte også domstol.gl uden et link; ikke åbnet, da det må antages at vise samme sider."
+ },
+ {
+  "hvor": "dom-kredsretterne-i-groenland.identifikatorer",
+  "paastand": "Kredsretterne i Grønland: {\"id\": \"dom-kredsretterne-i-groenland\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1278",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun kredsretternes sider på domstol.dk, som afviser hentning. Søgesvaret nævnte også domstol.gl uden et link; ikke åbnet, da det må antages at vise samme sider."
+ },
+ {
+  "hvor": "dom-kredsretterne-i-groenland.opdatering",
+  "paastand": "Kredsretterne i Grønland: {\"id\": \"dom-kredsretterne-i-groenland\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1280",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning fandt kun kredsretternes sider på domstol.dk, som afviser hentning. Søgesvaret nævnte også domstol.gl uden et link; ikke åbnet, da det må antages at vise samme sider."
+ },
+ {
+  "hvor": "dom-retten-paa-faeroeerne.url",
+  "paastand": "Retten på Færøerne: {\"id\": \"dom-retten-paa-faeroeerne\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1286",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning pegede på www.sorinskrivarin.fo, som ikke kunne hentes (ét forsøg). Øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-retten-paa-faeroeerne.adgang",
+  "paastand": "Retten på Færøerne: {\"id\": \"dom-retten-paa-faeroeerne\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1287",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning pegede på www.sorinskrivarin.fo, som ikke kunne hentes (ét forsøg). Øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-retten-paa-faeroeerne.identifikatorer",
+  "paastand": "Retten på Færøerne: {\"id\": \"dom-retten-paa-faeroeerne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1288",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning pegede på www.sorinskrivarin.fo, som ikke kunne hentes (ét forsøg). Øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-retten-paa-faeroeerne.opdatering",
+  "paastand": "Retten på Færøerne: {\"id\": \"dom-retten-paa-faeroeerne\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1290",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Søgning pegede på www.sorinskrivarin.fo, som ikke kunne hentes (ét forsøg). Øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-tinglysningsretten.url",
+  "paastand": "Tinglysningsretten: {\"id\": \"dom-tinglysningsretten\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1078",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "tinglysning.dk viser kun en tom indlæsningsside uden afsender eller indhold. Rettens øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-tinglysningsretten.adgang",
+  "paastand": "Tinglysningsretten: {\"id\": \"dom-tinglysningsretten\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1079",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "tinglysning.dk viser kun en tom indlæsningsside uden afsender eller indhold. Rettens øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-tinglysningsretten.identifikatorer",
+  "paastand": "Tinglysningsretten: {\"id\": \"dom-tinglysningsretten\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1080",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "tinglysning.dk viser kun en tom indlæsningsside uden afsender eller indhold. Rettens øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "dom-tinglysningsretten.opdatering",
+  "paastand": "Tinglysningsretten: {\"id\": \"dom-tinglysningsretten\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1082",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "tinglysning.dk viser kun en tom indlæsningsside uden afsender eller indhold. Rettens øvrige sider ligger på domstol.dk, som afviser hentning."
+ },
+ {
+  "hvor": "fond-garantifonden-for-skadesforsikringsselskaber.opdatering",
+  "paastand": "Garantifonden for skadesforsikringsselskaber: {\"id\": \"fond-garantifonden-for-skadesforsikringsselskaber\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2109",
+  "udfald": "ikke-fundet",
+  "mangler": "Hyppighed eller dækket periode for fondens offentliggørelser.",
+  "soegt": [
+   "https://www.skadesgarantifonden.dk/",
+   "https://www.skadesgarantifonden.dk/om-os",
+   "https://www.skadesgarantifonden.dk/nyheder"
+  ],
+  "begrundelse": "Siderne viser daterede nyheder og dokumenter, men siger intet om, hvor tit der opdateres, eller hvilken periode der dækkes."
+ },
+ {
+  "hvor": "kilde-kfe.hjemmel",
+  "paastand": "Kendelser om Fast Ejendom (KfE, Djøf): {\"id\": \"kilde-kfe\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2593",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, hvorefter afgørelserne offentliggøres i Kendelser om Fast Ejendom.",
+  "soegt": [
+   "https://djoefforlag.dk/products/kfe",
+   "https://djoefforlag.dk/pages/kendelser-om-fast-ejendom",
+   "https://djoefforlag.dk/policies/terms-of-service"
+  ],
+  "begrundelse": "Privat tidsskrift; hverken produktside, redaktionsside eller vilkår nævner en regel."
+ },
+ {
+  "hvor": "kilde-tbb.hjemmel",
+  "paastand": "Tidsskrift for Bolig- og Byggeret (T:BB, Karnov): {\"id\": \"kilde-tbb\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2586",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, hvorefter afgørelserne offentliggøres i T:BB.",
+  "soegt": [
+   "https://www.karnovgroup.dk/loesninger/tbb",
+   "https://shop.karnovgroup.dk/products/tidsskrift-for-bolig-og-byggeret_abonnement",
+   "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf"
+  ],
+  "begrundelse": "Privat tidsskrift; hverken produktside, butiksside eller licensvilkår nævner en regel."
+ },
+ {
+  "hvor": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet.url",
+  "paastand": "Ankenævnet for disciplinarsager i redningsberedskabet: {\"id\": \"naevn-ankenaevnet-disciplinaersager-redningsberedskabet\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-2096",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet.adgang",
+  "paastand": "Ankenævnet for disciplinarsager i redningsberedskabet: {\"id\": \"naevn-ankenaevnet-disciplinaersager-redningsberedskabet\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-2097",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet.identifikatorer",
+  "paastand": "Ankenævnet for disciplinarsager i redningsberedskabet: {\"id\": \"naevn-ankenaevnet-disciplinaersager-redningsberedskabet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2098",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet.opdatering",
+  "paastand": "Ankenævnet for disciplinarsager i redningsberedskabet: {\"id\": \"naevn-ankenaevnet-disciplinaersager-redningsberedskabet\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2100",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-bevillingsnaevn.url",
+  "paastand": "Bevillingsnævn (kommunale): {\"id\": \"naevn-bevillingsnaevn\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1560",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale nævn uden fælles adresse; søgning fandt kun enkeltkommuners og politiets sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-bevillingsnaevn.adgang",
+  "paastand": "Bevillingsnævn (kommunale): {\"id\": \"naevn-bevillingsnaevn\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1561",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale nævn uden fælles adresse; søgning fandt kun enkeltkommuners og politiets sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-bevillingsnaevn.identifikatorer",
+  "paastand": "Bevillingsnævn (kommunale): {\"id\": \"naevn-bevillingsnaevn\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1562",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale nævn uden fælles adresse; søgning fandt kun enkeltkommuners og politiets sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-bevillingsnaevn.opdatering",
+  "paastand": "Bevillingsnævn (kommunale): {\"id\": \"naevn-bevillingsnaevn\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1564",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale nævn uden fælles adresse; søgning fandt kun enkeltkommuners og politiets sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-boerne-og-ungeudvalg.url",
+  "paastand": "Børne- og ungeudvalget (kommunalt): {\"id\": \"naevn-boerne-og-ungeudvalg\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0787",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale udvalg uden fælles adresse; søgning fandt kun enkeltkommuners sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-boerne-og-ungeudvalg.adgang",
+  "paastand": "Børne- og ungeudvalget (kommunalt): {\"id\": \"naevn-boerne-og-ungeudvalg\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0788",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale udvalg uden fælles adresse; søgning fandt kun enkeltkommuners sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-boerne-og-ungeudvalg.identifikatorer",
+  "paastand": "Børne- og ungeudvalget (kommunalt): {\"id\": \"naevn-boerne-og-ungeudvalg\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0789",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale udvalg uden fælles adresse; søgning fandt kun enkeltkommuners sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-boerne-og-ungeudvalg.opdatering",
+  "paastand": "Børne- og ungeudvalget (kommunalt): {\"id\": \"naevn-boerne-og-ungeudvalg\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0791",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kommunale udvalg uden fælles adresse; søgning fandt kun enkeltkommuners sider, ingen fælles side."
+ },
+ {
+  "hvor": "naevn-boligkommissioner.url",
+  "paastand": "Boligkommissioner (kommunale): {\"id\": \"naevn-boligkommissioner\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1610",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen fælles side; søgning fandt kun enkeltkommunal omtale. Københavns Kommune har ifølge søgningen en boligkommission med beretning for 2022-2025 (ikke åbnet)."
+ },
+ {
+  "hvor": "naevn-boligkommissioner.adgang",
+  "paastand": "Boligkommissioner (kommunale): {\"id\": \"naevn-boligkommissioner\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1611",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen fælles side; søgning fandt kun enkeltkommunal omtale. Københavns Kommune har ifølge søgningen en boligkommission med beretning for 2022-2025 (ikke åbnet)."
+ },
+ {
+  "hvor": "naevn-boligkommissioner.identifikatorer",
+  "paastand": "Boligkommissioner (kommunale): {\"id\": \"naevn-boligkommissioner\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1612",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen fælles side; søgning fandt kun enkeltkommunal omtale. Københavns Kommune har ifølge søgningen en boligkommission med beretning for 2022-2025 (ikke åbnet)."
+ },
+ {
+  "hvor": "naevn-boligkommissioner.opdatering",
+  "paastand": "Boligkommissioner (kommunale): {\"id\": \"naevn-boligkommissioner\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1614",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen fælles side; søgning fandt kun enkeltkommunal omtale. Københavns Kommune har ifølge søgningen en boligkommission med beretning for 2022-2025 (ikke åbnet)."
+ },
+ {
+  "hvor": "naevn-disciplinaernaevnet-redningsberedskabet.url",
+  "paastand": "Disciplinarnævnet i redningsberedskabet: {\"id\": \"naevn-disciplinaernaevnet-redningsberedskabet\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-2091",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-disciplinaernaevnet-redningsberedskabet.adgang",
+  "paastand": "Disciplinarnævnet i redningsberedskabet: {\"id\": \"naevn-disciplinaernaevnet-redningsberedskabet\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-2092",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-disciplinaernaevnet-redningsberedskabet.identifikatorer",
+  "paastand": "Disciplinarnævnet i redningsberedskabet: {\"id\": \"naevn-disciplinaernaevnet-redningsberedskabet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2093",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "naevn-disciplinaernaevnet-redningsberedskabet.opdatering",
+  "paastand": "Disciplinarnævnet i redningsberedskabet: {\"id\": \"naevn-disciplinaernaevnet-redningsberedskabet\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2095",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden har ingen adresse, og søgning fandt ingen side for nævnet, kun lovtekster og lovforslag."
+ },
+ {
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.url",
+  "paastand": "Styrelsen for Forsyningssikkerhed: {\"id\": \"sty-styrelsen-for-forsyningssikkerhed\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0576",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt styrelse. Adressen sfos.dk viderestiller nu til Styrelsen for Samfundssikkerheds forside (samsik.dk), og søgning fandt intet eget websted."
+ },
+ {
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.adgang",
+  "paastand": "Styrelsen for Forsyningssikkerhed: {\"id\": \"sty-styrelsen-for-forsyningssikkerhed\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0577",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt styrelse. Adressen sfos.dk viderestiller nu til Styrelsen for Samfundssikkerheds forside (samsik.dk), og søgning fandt intet eget websted."
+ },
+ {
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.licens",
+  "paastand": "Styrelsen for Forsyningssikkerhed: {\"id\": \"sty-styrelsen-for-forsyningssikkerhed\", \"felt\": \"licens\", \"tekst\": \"Ikke undersøgt.\"}",
+  "belaeg": [],
+  "id": "a18-0578",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt styrelse. Adressen sfos.dk viderestiller nu til Styrelsen for Samfundssikkerheds forside (samsik.dk), og søgning fandt intet eget websted."
+ }
+]

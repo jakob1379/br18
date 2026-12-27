@@ -1,0 +1,66 @@
+[
+ {
+  "id": "a17-2695",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Stk. 4. Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet.",
+  "grund": "Sætningen står i § 9, ikke i § 6. § 6 har intet stk. 4, så den gamle henvisning (§ 6, stk. 4) er forkert."
+ },
+ {
+  "id": "a17-1150",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "2024 2024-08-29 2024-08-30 2024-08-30 Valid 1005 Lovtidende A 2024-08-30",
+  "grund": "Retsinformations metadata viser offentliggørelse 30/08/2024, ikke 31/08/2024. 'set som ...' er en arbejdsbemærkning."
+ },
+ {
+  "id": "a17-1227",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Notifikationsnr. 2010/737/DK",
+  "grund": "Løbenummeret har her tre cifre, så det gamle mønster ÅÅÅÅ/NNNN/DK holder ikke. Koblingen til side-id er kun vist med eksemplet 2025/0520/DK og 27262."
+ },
+ {
+  "id": "a17-3223",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Regulativet træder i kraft den 1. december 2023.",
+  "grund": "Siden viser intet internt id 'reg-lbf-renoveringsstoette'. Den nye tekst siger det samme i ord; sidens data lister regulativet (november 2023) blandt regulativerne, ikke de historiske."
+ },
+ {
+  "id": "a17-2123",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Principmeddelelsen er en sammenskrivning af følgende tidligere principmeddelelse, som herefter ikke længere gælder (historisk).",
+  "grund": "Ingen af de cachede sider siger, at principmeddelelser opdateres løbende, eller at 16-21 er historisk. Citatet viser kun, at meddelelser bliver historiske."
+ },
+ {
+  "id": "a17-3143",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet.",
+  "grund": "Den gamle tekst hvilede på lex.dk, som ikke er belæg, og manglede integrationen i september 2026. BEK 966 af 30/10/2026 viser Miljøstyrelsen under Miljøministeriet. Siden siger 'del af styrelsens fælles identitet', lidt snævrere end 'del af styrelsen'."
+ },
+ {
+  "id": "a17-2990",
+  "finder": "holder",
+  "dommer": "delvist",
+  "tredje": "genoprettet",
+  "citat": "Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2003/87/EF af 13. oktober 2003 om et system for handel med kvoter for drivhusgasemissioner i Unionen",
+  "grund": "Lovens fodnote siger udtrykkeligt, at loven gennemfører direktivet; dommeren så kun § 1."
+ },
+ {
+  "id": "a17-2268",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kopien af /pdf-adressen er XML uden ordet PDF, og ingen cachet side linker til en PDF af BEK 1070/2020. PDF-adgang er ikke vist; kun ELI."
+ }
+]

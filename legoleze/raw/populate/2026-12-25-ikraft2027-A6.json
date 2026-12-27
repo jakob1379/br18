@@ -1,0 +1,549 @@
+[
+ {
+  "node": "bek-affaldsvarmeprisloft",
+  "i_dag": {
+   "dokument": "BEK nr. 1479 af 02/12/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1479",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1131 af 01/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1131",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 1131 af 01/12/2026",
+    "boer_staa": "BEK nr. 1479 af 02/12/2025",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.eli",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2025/1479",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.andet",
+    "staar": "Officiel titel: Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg; ikrafttræden 1/1/2027; ophæver BEK nr. 1479 af 02/12/2025",
+    "boer_staa": "Officiel titel: Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg; i kraft 1/1/2026; ophæves 1/1/2027 af BEK nr. 1131 af 01/12/2026",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "§ 14. Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 1066 af 27. september 2024 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende_tidligere",
+    "staar": "BEK nr 1479 af 02/12/2025",
+    "boer_staa": "BEK nr. 1066 af 27/09/2024",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1066 af 27. september 2024 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1131 af 01/12/2026",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "lovtidende": "BEK nr. 1131 af 01/12/2026",
+    "lovtidende_tidligere": "BEK nr. 1479 af 02/12/2025",
+    "andet": "I kraft 1/1/2027; ophæver BEK nr. 1479 af 02/12/2025"
+   },
+   "katalog_id": "lta-2026-1131"
+  },
+  "kanter": [
+   {
+    "kant": "bek-affaldsvarmeprisloft|hjemmel_for|tilsyn-forsyningstilsynet",
+    "afgoerelse": "beholdes",
+    "grund": "Forsyningstilsynet fastsætter fortsat prisloftet (§ 7) og udmelder det (§ 9). Beskrivelsen skal skrives om fra 1/1/2027: indekseringen af 2025-prisloftet (§ 8 i BEK 1479) og forhøjelsen for 2026 findes ikke i BEK 1131. Ny tekst: »Forsyningstilsynet fastsætter hvert år et prisloft i hele kroner pr. GJ (§ 7), forskelligt for anlæg med og uden elproduktion, og udmelder det senest 1. november for det følgende år (§ 9). For 2027 forhøjes prisloftet med 3 kr. pr. GJ (§ 11).«",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "Forsyningstilsynet fastsætter årligt et prisloft i hele antal kroner pr. GJ."
+    }
+   },
+   {
+    "kant": "lov-varmeforsyningsloven|hjemmel_for|bek-affaldsvarmeprisloft",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelse, § 20, stk. 4; lovbekendtgørelsen er nu nr. 465 af 7. maj 2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "I medfør af § 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026,"
+    }
+   },
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|bek-affaldsvarmeprisloft",
+    "afgoerelse": "beholdes",
+    "grund": "Samme ministerium.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om et prisloft og maksimalpris"
+    }
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-affaldsvarmeprisloft",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner § 5, stk. 1, i BEK 244/2026. Den ophæves selv 1/1/2027 af BEK 1439/2026, hvor § 5 har samme regel om regelfastsættelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "I medfør af § 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser:"
+    }
+   },
+   {
+    "kant": "sty-energistyrelsen|udsteder|bek-affaldsvarmeprisloft",
+    "afgoerelse": "ny",
+    "grund": "Kanten mangler. Energistyrelsen udsteder bekendtgørelsen efter delegation; det gælder både BEK 1479 i dag og BEK 1131 fra 2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "I medfør af § 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser:"
+    }
+   }
+  ],
+  "aabne": [
+   "url.vaerdi peger på en side hos en sekundær udgiver, som ikke er åbnet. Officiel adresse i dag: https://www.retsinformation.dk/eli/lta/2025/1479; fra 2027: https://www.retsinformation.dk/eli/lta/2026/1131.",
+   "Noten begynder med, at identifikatorerne er BEK 1131. Når felterne rettes, skal den første sætning erstattes af: »BEK nr. 1479 af 02/12/2025 gælder til og med 31/12/2026. Den afløses 1/1/2027 af BEK nr. 1131 af 01/12/2026 (§ 13).«",
+   "Et prisloft fastsat efter § 7 i BEK 1479 gælder videre, til et nyt er udmeldt efter BEK 1131; et prisloft fastsat efter § 8 i BEK 1479 opretholdes ikke (BEK 1131 § 13, stk. 3).",
+   "BEK 1479 blev udstedt efter BEK 840/2025 om Energistyrelsens opgaver, som siden er afløst; kanten fra opgavebekendtgørelsen har i dag kun BEK 1131 som kilde.",
+   "BEK 1131 står ikke i registerets dokumentfortegnelse endnu, så katalog_id lta-2026-1131 virker først efter et nyt udtræk."
+  ]
+ },
+ {
+  "node": "bek-byggesagsgebyr",
+  "i_dag": {
+   "dokument": "BEK nr. 1455 af 01/12/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1455",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+    "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1164 af 01/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1164",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+    "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "url.vaerdi",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1164",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2025/1455",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.eli",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1164",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2025/1455",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 1164 af 01/12/2026",
+    "boer_staa": "BEK nr. 1455 af 01/12/2025",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende_tidligere",
+    "staar": "BEK nr. 1455 af 01/12/2025",
+    "boer_staa": "BEK nr. 1519 af 09/12/2024",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1519 af 9. december 2024 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.katalog_note",
+    "staar": "Tidligere registreret version BEK nr. 1455 af 01/12/2025 er historisk (2026-12-04); gældende version er læst hos Retsinformation (2026-12-20).",
+    "boer_staa": "BEK nr. 1455 af 01/12/2025 gælder til og med 31/12/2026. Den afløses 1/1/2027 af BEK nr. 1164 af 01/12/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   },
+   {
+    "felt": "note",
+    "staar": "Kun kommunale sekundærkilder; søgningen stoppede, før den gældende bekendtgørelse kunne findes. (og senere: Kontrolleret 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse.)",
+    "boer_staa": "BEK nr. 1455 af 01/12/2025 gælder til og med 31/12/2026 og afløses 1/1/2027 af BEK nr. 1164 af 01/12/2026. Styrelsens afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed (§ 5).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "§ 5. Afgørelser truffet af Social- og Boligstyrelsen efter denne bekendtgørelse kan ikke indbringes for social- og boligministeren eller anden administrativ myndighed,"
+    }
+   },
+   {
+    "felt": "kant lov-byggeloven|hjemmel_for|bek-byggesagsgebyr: beskrivelse",
+    "staar": "Byggelovens § 28, stk. 1 (gebyr; maksimum for fast gebyr fastsættes i bekendtgørelse)",
+    "boer_staa": "Byggelovens § 25 F, stk. 4, og § 28, stk. 2 og 7 (gebyrer til styrelsen og loftet over kommunens faste byggesagsgebyr)",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "I medfør af § 25 F, stk. 4, og § 28, stk. 2 og 7, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016,"
+    }
+   },
+   {
+    "felt": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggesagsgebyr: beskrivelse og kilder",
+    "staar": "Gebyrbekendtgørelsen efter byggeloven (slutning). Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20. (kilde: BEK 1164/2026)",
+    "boer_staa": "Gebyrbekendtgørelsen efter byggeloven hører under Børne-, Ældre- og Boligministeriet. Den gældende bekendtgørelse er til og med 31/12/2026 BEK nr. 1455 af 01/12/2025.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen (byggesagsgebyr)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1164",
+    "lovtidende": "BEK nr. 1164 af 01/12/2026",
+    "lovtidende_tidligere": "BEK nr. 1455 af 01/12/2025"
+   },
+   "katalog_id": "lta-2026-1164"
+  },
+  "kanter": [
+   {
+    "kant": "lov-byggeloven|hjemmel_for|bek-byggesagsgebyr",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner samme bestemmelser. Men § 25 F ligger i byggelovens kapitel 4 A, som ophæves 1/1/2027 af LOV 1284/2026; for ansøgninger om byggetilladelse indgivet før den dag gælder de hidtidige regler. Beskrivelse fra 2027: »Byggelovens § 28, stk. 2 og 7, og § 25 F, stk. 4, som fra 1/1/2027 kun gælder for ansøgninger om byggetilladelse indgivet før den dag.«",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+     "citat": "§ 2 Stk. 1. Loven træder i kraft den 1. januar 2027. Stk. 2. Loven finder ikke anvendelse på ansøgninger om byggetilladelse indgivet inden den 1. januar 2027. For sådanne ansøgninger finder de hidtil gældende regler anvendelse."
+    }
+   },
+   {
+    "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-byggesagsgebyr",
+    "afgoerelse": "beholdes",
+    "grund": "Samme ministerium.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "Børne-, Ældre- og Boligministeriet Social- og Boligstyrelsen Bekendtgørelse om gebyrer på byggeområdet"
+    }
+   },
+   {
+    "kant": "sty-social-og-boligstyrelsen|udsteder|bek-byggesagsgebyr",
+    "afgoerelse": "beholdes",
+    "grund": "Styrelsen udsteder efter samme bemyndigelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet:"
+    }
+   },
+   {
+    "kant": "bek-sbst-opgaver|hjemmel_for|bek-byggesagsgebyr",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner fortsat § 12 i BEK 519/2023.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet:"
+    }
+   }
+  ],
+  "aabne": [
+   "Klageadgangen er fortsat afskåret (§ 5 i både BEK 1455 og BEK 1164); ingen klagekant skal oprettes.",
+   "BEK 1164 § 2 opkræver stadig gebyr for oplysninger efter byggelovens § 25 F, stk. 3. Om gebyret falder bort for nye byggetilladelser, siger bekendtgørelsen ikke.",
+   "I BEK 1164 § 4, stk. 2, nævnes kun opretholdelse og tilbagekaldelse af godkendelser af byggevarer i kontakt med drikkevand, ikke nye ansøgninger og fornyelser.",
+   "BEK 1164 står ikke i registerets dokumentfortegnelse endnu (katalog_id lta-2026-1164)."
+  ]
+ },
+ {
+  "node": "bek-jordflytning",
+  "i_dag": {
+   "dokument": "BEK nr. 1452 af 07/12/2015",
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/1452",
+   "i_kraft_til": "2026-12-31 (finder fortsat anvendelse for jordflytninger anmeldt før 1/1/2027)",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "§ 19. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1040 af 24/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1040",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "§ 19. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "url.vaerdi",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2015/1452",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "§ 19. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.eli",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2015/1452",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "§ 19. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 1040 af 24/11/2026",
+    "boer_staa": "BEK nr. 1452 af 07/12/2015",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "§ 19. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende_tidligere",
+    "staar": "BEK nr. 1452 af 07/12/2015",
+    "boer_staa": "BEK nr. 1479 af 12/12/2007",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1479 af 12. december 2007 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om anmeldelse og dokumentation i forbindelse med flytning af jord (jordflytningsbekendtgørelsen)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "lovtidende": "BEK nr. 1040 af 24/11/2026",
+    "lovtidende_tidligere": "BEK nr. 1452 af 07/12/2015"
+   },
+   "katalog_id": "lta-2026-1040"
+  },
+  "kanter": [
+   {
+    "kant": "lov-jordforureningsloven|hjemmel_for|bek-jordflytning",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelser (§ 50, stk. 3 og 4, og § 88, stk. 3).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes:"
+    }
+   },
+   {
+    "kant": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-jordflytning",
+    "afgoerelse": "udgaar",
+    "grund": "BEK 1040 nævner kun lov om forurenet jord. BEK 1452 med hjemlen i miljøbeskyttelseslovens § 45, stk. 2, gælder dog fortsat for jordflytninger anmeldt før 1/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes:"
+    }
+   },
+   {
+    "kant": "min-miljoe|udsteder|bek-jordflytning",
+    "afgoerelse": "beholdes",
+    "grund": "Udstedt i Miljøministeriet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om anmeldelse og dokumentation"
+    }
+   }
+  ],
+  "aabne": [
+   "Kanten fra miljøbeskyttelsesloven: ejeren afgør, om den fjernes 1/1/2027 eller bliver stående, så længe BEK 1452 bruges på gamle anmeldelser.",
+   "BEK 1452 § 18 om, at afgørelser ikke kan påklages, er ikke gentaget i BEK 1040. Klage er fortsat afskåret direkte efter jordforureningslovens § 50, stk. 7: »afgørelser efter regler udstedt i medfør af stk. 3 eller 4, kan ikke påklages til anden administrativ myndighed.« (https://www.retsinformation.dk/eli/lta/2026/964). Ingen klagekant ændres.",
+   "BEK 1040 står ikke i registerets dokumentfortegnelse endnu (katalog_id lta-2026-1040)."
+  ]
+ },
+ {
+  "node": "bek-raad-el-og-gasteknisk-sikkerhed",
+  "i_dag": {
+   "dokument": "BEK nr. 1170 af 14/11/2024",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed (2024)",
+   "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/1170",
+    "lovtidende": "BEK nr. 1170 af 14/11/2024",
+    "andet": "Ophævet 1/1/2027 ved BEK nr. 962 af 04/11/2026"
+   },
+   "katalog_id": "lta-2024-1170"
+  },
+  "kanter": [
+   {
+    "kant": "bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen ophæves uden afløser.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   },
+   {
+    "kant": "lov-elsikkerhedsloven|hjemmel_for|bek-raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen ophæves uden afløser.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   }
+  ],
+  "aabne": [
+   "Ejeren afgør, om noden slettes eller bliver stående som ophævet med kanterne bevaret som historiske."
+  ]
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "i_dag": {
+   "dokument": "BEK nr. 1170 af 14/11/2024",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Rådet for El- og Gasteknisk Sikkerhed",
+   "url": "ikke fundet",
+   "identifikatorer": {
+    "andet": "Elsikkerhedslovens § 25. BEK nr. 1170 af 14/11/2024 om rådet er ophævet 1/1/2027 ved BEK nr. 962 af 04/11/2026"
+   },
+   "katalog_id": "ikke fundet"
+  },
+  "kanter": [
+   {
+    "kant": "bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen, der nedsætter rådet, ophæves.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   },
+   {
+    "kant": "lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Loven giver fortsat kun en mulighed for at etablere rådet; uden bekendtgørelsen er der ikke noget nedsat råd efter den. Bliver noden stående som nedlagt, bevares kanten som historisk.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet. Stk. 2. Erhvervsministeren kan fastsætte nærmere regler om rådet, herunder om sammensætning og opgaver."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Rådet ophører med bekendtgørelsen; ministerens mulighed for at etablere et nyt råd består.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   }
+  ],
+  "aabne": [
+   "BEK 962 ophæver kun bekendtgørelsen og siger ikke selv, at rådet nedlægges. Registerets note oplyser, at høringen over udkastet siger det; høringssiden er ikke åbnet her.",
+   "Ejeren afgør, om rådet får status nedlagt fra 1/1/2027 eller slettes."
+  ]
+ },
+ {
+  "node": "bek-co2-forskningslagring",
+  "i_dag": {
+   "dokument": "BEK nr. 261 af 09/02/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/261",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "§ 9. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt med henblik på forskning, udvikling eller afprøvning af nye produkter og processer ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1263 af 04/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1263",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "§ 9. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 1263 af 04/12/2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "lovtidende": "BEK nr. 1263 af 04/12/2026",
+    "lovtidende_tidligere": "BEK nr. 261 af 09/02/2026",
+    "andet": "I kraft 1/1/2027; ophæver BEK nr. 261 af 09/02/2026. Gælder på land og havområdet"
+   },
+   "katalog_id": "lta-2026-1263"
+  },
+  "kanter": [
+   {
+    "kant": "lov-undergrundsloven|hjemmel_for|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelser. Kilderne skal skiftes til BEK 1263.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "I medfør af § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6, i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, som ændret ved lov nr. 341 af 3. april 2025,"
+    }
+   },
+   {
+    "kant": "sty-energistyrelsen|udsteder|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Energistyrelsen udsteder fortsat efter delegation.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser:"
+    }
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner nu § 4, stk. 1, nr. 1, i stedet for § 5, stk. 1. Beskrivelsen skal være: »Forskriftens indledning nævner § 4, stk. 1, nr. 1, som hjemmel.« BEK 244/2026 ophæves 1/1/2027 af BEK 1439/2026, hvor § 4, stk. 1, nr. 1, også er undergrundsloven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser:"
+    }
+   }
+  ],
+  "aabne": [
+   "Registerets hul om historiske retsakter nævner denne blandt dem, der ophæves 1/1/2027, uden at nævne en afløser. Den afløses af BEK 1263 med samme titel.",
+   "Anvendelsesområdet ændres fra dansk territorialfarvand, kontinentalsokkelområde og eksklusiv økonomisk zone til land og havområdet (§ 1, stk. 2); noden bør nævne det.",
+   "identifikatorer.katalog_note er en arbejdsnote om en anden kilde; den er ikke forkert om gældende ret, men bør fjernes ved skiftet.",
+   "Noden har ingen ressortansvarskant; det er ikke en følge af skiftet.",
+   "BEK 1263 står ikke i registerets dokumentfortegnelse endnu (katalog_id lta-2026-1263)."
+  ]
+ }
+]

@@ -1,0 +1,209 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-civilstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Relevante fondsafgørelser offentliggøres løbende på retsinformation.dk; nyheder på civilstyrelsen.dk, fx publiceret 02-12-2026 og 21-12-2026.",
+   "versionshistorik": "Nyhedsarkivet har årgangene 2019–2026; øvrigt ukendt.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/nyheder/2026/dec/afgoerelse-om-afsaettelse-af-bestyrelsesmedlem-i-en-ikke-erhvervsdrivende-fond",
+     "citat": "Civilstyrelsen offentliggør løbende relevante afgørelser, som kan have generel betydning for fondsområdet, på www.retsinformation.dk"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/nyheder/2026/dec/afgoerelse-om-afsaettelse-af-bestyrelsesmedlem-i-en-ikke-erhvervsdrivende-fond",
+     "citat": "Afgørelse om afsættelse af bestyrelsesmedlem i en ikke-erhvervsdrivende fond Publiceret 21-12-2026"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/nyheder/2026/dec/indsamlingsnaevnet-aendrer-praksis-vedroerende-oeremaerkede-indsamlinger",
+     "citat": "Indsamlingsnævnet ændrer praksis vedrørende øremærkede indsamlinger Publiceret 02-12-2026"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/nyheder",
+     "citat": "Nyheder 2026 2025 2024 2023 2022 2021 2020 2019"
+    }
+   ]
+  },
+  {
+   "id": "fond-danak",
+   "felt": "opdatering",
+   "frekvens": "Nye og ændrede kravdokumenter annonceres som nyheder, fx AB 18 (2026:11) og AMF 07 (2026:12, 21/12 2026).",
+   "versionshistorik": "Nyhedslisten på danak.dk har poster fra 2024 til 2026; øvrigt ukendt.",
+   "belaeg": [
+    {
+     "url": "https://danak.dk/news",
+     "citat": "2026:12 Ny akkrediteringsmeddelelse AMF 07 til ordningsejere og myndigheder om ændring af ordninger 21/12 2026"
+    },
+    {
+     "url": "https://danak.dk/news",
+     "citat": "2026:11 Ny udgave af akkrediteringsbestemmelse AB 18 om akkreditering til notificering"
+    },
+    {
+     "url": "https://danak.dk/news",
+     "citat": "Nyheder fra DANAK 2024:07 Ny akkrediteringsmeddelelse om henvisning til akkreditering i bekendtgørelser"
+    }
+   ]
+  },
+  {
+   "id": "kilde-danskelove",
+   "felt": "opdatering",
+   "frekvens": "Ukendt; vilkårene siger, at indholdet tilstræbes ajour uden garanti, og tager forbehold for manglende opdateringer af love.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/vilk%C3%A5r",
+     "citat": "Danske Love tilstræber, at indholdet er ajour, men kan ikke garantere, at indholdet er komplet, korrekt eller udtryk for gældende ret."
+    },
+    {
+     "url": "https://danskelove.dk/vilk%C3%A5r",
+     "citat": "fejlreferencer, interne links, stavefejl, manglende opdateringer af love mv."
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-retursystem",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Høringssvar resumeres på en HTML-side og ligger som PDF; standardbetingelser for salg og levering linkes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://danskretursystem.dk/om-os/hoeringssvar/",
+     "citat": "Her finder du vores seneste høringssvar."
+    },
+    {
+     "url": "https://danskretursystem.dk/app/uploads/2026/11/Dansk-Retursystems-hoeringssvar-til-lov-om-aendring-af-miljoebeskyttelsesloven_maksimal-stoerrelse-af-gebyrer-mv.-marts-2026.pdf",
+     "citat": "Dansk Retursystems høringssvar til miljøbeskyttelsesloven jr.nr. 2026-679"
+    },
+    {
+     "url": "https://danskretursystem.dk/for-virksomhed/betingelser-priser-mm/",
+     "citat": "Læs vores standardbetingelser for salg og levering af pantsække m.v. (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-retursystem",
+   "felt": "opdatering",
+   "frekvens": "Høringssvar offentliggøres lejlighedsvis; seneste poster 11. november 2026 og 29. juni 2026.",
+   "versionshistorik": "Høringssvarsiden har poster tilbage til 31. januar 2024; øvrigt ukendt.",
+   "belaeg": [
+    {
+     "url": "https://danskretursystem.dk/om-os/hoeringssvar/",
+     "citat": "11. november 2026 Supplerende høring om emballagebekendtgørelsen"
+    },
+    {
+     "url": "https://danskretursystem.dk/om-os/hoeringssvar/",
+     "citat": "29. juni 2026 Svanemærkning af Venues og konferencesteder"
+    },
+    {
+     "url": "https://danskretursystem.dk/om-os/hoeringssvar/",
+     "citat": "31. januar 2024 Bekendtgørelse om indberetning og registrering af emballage"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "licens",
+   "tekst": "Sidefoden har kun ophavsretsmærket \"© 2026 | DANVA Dansk Vand- og Spildevandsforening\".",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/",
+     "citat": "© 2026 | DANVA Dansk Vand- og Spildevandsforening"
+    }
+   ]
+  },
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "opdatering",
+   "frekvens": "Opdaterede registerdata indlæses med en frekvens afstemt efter anvendernes behov, batchvis eller i nær realtid.",
+   "versionshistorik": "Grunddataregistrenes historikmodel har bitemporalitet: data kan fremsøges på virkningstid og registreringstid.",
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/moderne-infrastruktur/",
+     "citat": "de opdaterede data indlæses herefter på Datafordeleren med en frekvens, der er afstemt i forhold til anvendernes behov for aktualitet. Data indlæses enten batch via SFTP eller i nær realtid via SOAP."
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/grunddata/datamodel/bitemporalitet/",
+     "citat": "Anvendelsen af dobbelthistorik giver mulighed for at fremsøge data baseret på både virkningstid og registreringstid."
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/grunddata/datamodel/bitemporalitet/",
+     "citat": "Grunddataregistrenes historikmodel indeholder bitemporalitet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-datatilsynet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; kun udvalgte afgørelser offentliggøres",
+   "versionshistorik": "Årsoversigter 2018–2026 samt arkiv over historiske afgørelser efter persondataloven, også fra 2008 og ældre.",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser",
+     "citat": "Derfor offentliggør Datatilsynet løbende udvalgte afgørelser"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser",
+     "citat": "2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "Herunder finder du et udvalg af historiske afgørelser. De er alle truffet efter persondataloven, som ikke længere er gældende i Danmark."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "2010 (16) 2009 (33) 2008 og ældre (147)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-datatilsynet-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningerne er listet på oversigtssiden; nogle er HTML-sider, andre PDF-filer (fx om cloud, marts 2022). Listen rummer bl.a. vejledning fra december 2017.",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/regler-og-vejledning",
+     "citat": "Vejledning fra A-Å: Liste over alle Datatilsynets vejledninger."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/auto-complete-af-e-mailadresser",
+     "citat": "I mange e-mailprogrammer er det en standardindstilling, at funktionen \"auto-complete\" er slået til."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/Media/637824109172292652/Vejledning%20om%20cloud.pdf",
+     "citat": "Vejledning om cloud Marts 2022 Indhold 1. Indledning"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/regler-og-vejledning",
+     "citat": "Vejledning om databeskyttelsesrådgivere (december 2017)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-datatilsynet-vejledninger",
+   "felt": "licens",
+   "tekst": "Kolofonen i vejledningerne om cloud (2022) og cookies (2025): \"Eftertryk med kildeangivelse er tilladt\".",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/Media/637824109172292652/Vejledning%20om%20cloud.pdf",
+     "citat": "Vejledning om cloud © 2022 Datatilsynet Eftertryk med kildeangivelse er tilladt"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/Media/638829899950476628/F%C3%A6llesvejledning%20med%20DIGST%20-%20Cookie%20og%20lignende%20teknologier.pdf",
+     "citat": "© 2025 Datatilsynet og Digitaliseringsstyrelsen Eftertryk med kildeangivelse er tilladt"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Licens for Datatilsynets vejledninger er belagt i kolofonen i to PDF'er, ikke i et vilkår for hele samlingen."
+}

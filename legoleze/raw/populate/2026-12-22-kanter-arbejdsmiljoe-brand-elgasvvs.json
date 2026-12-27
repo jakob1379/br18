@@ -1,0 +1,108 @@
+{
+ "omraade": "arbejdsmiljoe-brand-elgasvvs",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-hvileperiode",
+   "beskrivelse": "Indledningen til BEK nr. 1017 af 19/11/2026 om hvileperiode og fridøgn: udstedt i medfør af bl.a. §§ 50, 51 og 53-56 i lov om arbejdsmiljø.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1017",
+     "citat": "I medfør af § 4, § 50, stk. 3, § 51, stk. 3, § 53, § 54, § 55, § 56 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    }
+   ]
+  },
+  {
+   "from": "bek-hvileperiode",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2003-88",
+   "beskrivelse": "BEK nr. 1017/2026 gennemfører bestemmelser i direktiv 93/104/EF; henvisninger til det ophævede direktiv gælder efter art. 27 i direktiv 2003/88/EF som henvisninger til dette.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1017",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører visse bestemmelser i Rådets direktiv nr. 93/104/EF af 23. november 1993 om visse aspekter i forbindelse med tilrettelæggelse af arbejdstiden"
+    },
+    {
+     "url": "https://media.poulschmith.dk/media/z1gppwz1/raadets-direktiv-af-4-november-2003.pdf",
+     "citat": "Henvisninger til det ophævede direktiv gælder som henvisninger til nærværende direktiv og læses efter sammenligningstabellen i bilag II."
+    }
+   ]
+  },
+  {
+   "from": "bek-vibrationer",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2002-44",
+   "beskrivelse": "BEK nr. 682 af 30/06/2005 om vibrationer (ændret ved BEK 1882/2023) gennemfører direktiv 2002/44/EF.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-vibrationer-i-forbindelse-med-arbejdet-sammenskrivning/",
+     "citat": "Arbejdstilsynets bekendtgørelse nr. 682 af 30. juni 2005 om beskyttelse mod udsættelse for vibrationer i forbindelse med arbejdet"
+    },
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-vibrationer-i-forbindelse-med-arbejdet-sammenskrivning/",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 2002/44/EF af 25. juni 2002 om minimumsforskrifter for sikkerhed og sundhed"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-biologiske-agenser",
+   "beskrivelse": "Den gældende BEK nr. 1270 af 20/11/2024 om biologiske agenser og arbejdsmiljø er udstedt af Arbejdstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1270",
+     "citat": "Arbejdstilsynet, j.nr. 2024-56672 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse om biologiske agenser og arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-eksisterende-elevatorer",
+   "beskrivelse": "BEK nr. 1448 af 16/06/2021 om eksisterende elevatorer er Arbejdstilsynets bekendtgørelse.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-indretningskrav-til-eksisterende-elevatorer-mv-der-ikke-er-ce-maerket-sammenskrivning/",
+     "citat": "Arbejdstilsynets bekendtgørelse nr. 1448 af 16. juni 2021 om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket"
+    },
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-indretningskrav-til-eksisterende-elevatorer-mv-der-ikke-er-ce-maerket-sammenskrivning/",
+     "citat": "Arbejdstilsynet, den 16. juni 2021 Sine Frederiksen / Gro Iversen"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-elektromagnetiske-felter",
+   "beskrivelse": "BEK nr. 472 af 25/05/2016 om elektromagnetiske felter er Arbejdstilsynets bekendtgørelse.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-eksponering-for-elektromagnetiske-felter-i-forbindelse-med-arbejdet-sammenskrivning/",
+     "citat": "Arbejdstilsynets bekendtgørelse nr. 472 af 25. maj 2016 om eksponering for elektromagnetiske felter i forbindelse med arbejdet"
+    },
+    {
+     "url": "https://at.dk/regler/bekendtgoerelse-om-eksponering-for-elektromagnetiske-felter-i-forbindelse-med-arbejdet-sammenskrivning/",
+     "citat": "Arbejdstilsynet, den 25. maj 2016 Peter Vesterheden / Katrine Wied Christensen"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-unges-arbejde",
+   "beskrivelse": "Den gældende BEK nr. 1713 af 18/12/2025 om unges arbejde er udstedt af Arbejdstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+     "citat": "Arbejdstilsynet, j.nr. 2024-57608 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse om unges arbejde"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "bek-biologiske-agenser: gældende er BEK 1270/2024, ikke 1652/2020. bek-hvileperiode: gældende er BEK 1017/2026 (i kraft 27/11/2026). bek-eksisterende-elevatorer: BEK 1448/2021 er hovedbekendtgørelsen og har afløst 459/2016. bek-elevatorer: ny hjemmel ved BEK 491/2026 er lov om produkter og markedsovervågning (LBK 22/2026). Fjernet af orkestratoren før fletning: sty-erhvervsstyrelsen|udsteder|bek-elevatorer (kontrollanten: delvist; BEK 491/2026 skifter myndighedsnavnet i BEK 1540/2015, men viser ikke Erhvervsstyrelsen som udsteder). Arbejdstilsynets udsteder-kant bliver derfor stående med oplysningen om navneskiftet i beskrivelsen."
+}

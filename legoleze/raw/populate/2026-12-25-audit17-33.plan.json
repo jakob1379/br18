@@ -1,0 +1,612 @@
+{
+ "batch": "33",
+ "plan": [
+  {
+   "id": "a17-0137",
+   "hvor": "bek-drift-elanlaeg.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lovens titel var 'ved', ikke 'for'; paragrafferne og delegationen fra indledningen manglede, og teksten havde en arbejdsnote om en udskrift.",
+   "tredje_grund": "Den gamle tekst giver lov nr. 525/2015 forkert titel ('for elektriske anlæg og elektriske installationer') og indeholder en arbejdsnote om en udskrift. Indledningen nævner flere paragraffer.",
+   "tredje_citat": "§ 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven)"
+  },
+  {
+   "id": "a17-0138",
+   "hvor": "bek-drift-elanlaeg.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0139",
+   "hvor": "bek-drift-elanlaeg.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2520",
+   "hvor": "kant bek-drift-elanlaeg|henviser_til|std-ds-en-50110",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2805",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-drift-elanlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0161",
+   "hvor": "bek-elanlaeg.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Seneste konsolidering er LBK nr. 57 af 19/01/2026, ikke LBK nr. 26 af 10/01/2019.",
+   "tredje_grund": "Den gamle tekst standser ved LBK 26/2019, som er historisk. Loven er konsolideret som LBK nr. 57 af 19/01/2026; paragraflisten er uændret og rigtig.",
+   "tredje_citat": "jf. lovbekendtgørelse nr. 26 af 10. januar 2019, med de ændringer, der følger af § 42 i lov nr. 799 af 9. juni 2020"
+  },
+  {
+   "id": "a17-0163",
+   "hvor": "bek-elanlaeg.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2806",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-elanlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0171",
+   "hvor": "bek-elinstallationer.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Seneste konsolidering er LBK nr. 57 af 19/01/2026, ikke LBK nr. 26 af 10/01/2019.",
+   "tredje_grund": "Den gamle tekst nævner kun LBK 26/2019 som seneste konsolidering; det er nu LBK nr. 57 af 19/01/2026.",
+   "tredje_citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019"
+  },
+  {
+   "id": "a17-0172",
+   "hvor": "bek-elinstallationer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0173",
+   "hvor": "bek-elinstallationer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2807",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-elinstallationer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0282",
+   "hvor": "bek-maskiner.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0283",
+   "hvor": "bek-maskiner.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2976",
+   "hvor": "kant bek-maskiner|implementerer_EU|eu-dir-2006-42",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3089",
+   "hvor": "kant min-erhverv|ressortansvar|bek-maskiner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3375",
+   "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "dommer_grund": "Overskriften nævner kun Erhvervsministeriet; Sikkerhedsstyrelsen ses kun i metadata og journalnummer, ikke som den, bekendtgørelsen er udstedt eller underskrevet af.",
+   "tredje_grund": "Sikkerhedsstyrelsen står ikke kun i journalnummeret: XML har <PlaceOfSignature>Sikkerhedsstyrelsen</PlaceOfSignature> efter underskriverne, dvs. underskriftsstedet. Bemærk til integratoren: BEK 961/2026 ophæver BEK 1094 først 20/1-2027, selv om den er mærket Historic.",
+   "tredje_citat": "Lone Saaby Yvonne Larsen Sikkerhedsstyrelsen Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000020 Erhvervsministeriet Bekendtgørelse om maskiner"
+  },
+  {
+   "id": "a17-0350",
+   "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0351",
+   "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2808",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-raad-el-og-gasteknisk-sikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1344",
+   "hvor": "lov-elsikkerhedsloven.tidligere_navne[Lov om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (LOV 525/2015)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode",
+   "begrundelse": "Perioden indeholdt arbejdsnoter; titlen blev ændret ved § 42, nr. 1, i lov nr. 799/2020, i kraft 1. juli 2020.",
+   "tredje_grund": "Den gamle periode siger, at tidspunktet for titelændringen ikke er set, og kalder ændringen 'sandsynlig'. § 42, nr. 1, viser den, og § 38 sætter den i kraft 1. juli 2020.",
+   "tredje_citat": "1. Lovens titel affattes således: Lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven)"
+  },
+  {
+   "id": "a17-1345",
+   "hvor": "lov-elsikkerhedsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1346",
+   "hvor": "lov-elsikkerhedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1349",
+   "hvor": "lov-elsikkerhedsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger 'ved lovændring'; frekvensen er rettet til de datoer, lovbekendtgørelserne viser.",
+   "tredje_grund": "Siden viser datoer for lovbekendtgørelser, men intet sted 'ved lovændring' eller en anden frekvens.",
+   "tredje_citat": "Herved bekendtgøres lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven), jf. lovbekendtgørelse nr. 26 af 10. januar 2019"
+  },
+  {
+   "id": "a17-2810",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 15 handler om adgang til ejendomme, ikke påbud; kontrol står i § 13 og påbud og forbud i §§ 16-18.",
+   "tredje_grund": "§ 15 giver adgang til ejendomme, ikke påbud. Kontrollen står i § 13, påbud og forbud i §§ 16-18.",
+   "tredje_citat": "§ 15. Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil, har til enhver tid mod behørig legitimation og uden retskendelse adgang til offentlige og private ejendomme"
+  },
+  {
+   "id": "a17-3090",
+   "hvor": "kant min-erhverv|ressortansvar|lov-elsikkerhedsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen var en arbejdsnote om en udskrift, og lovbekendtgørelsen fra januar 2026 er ældre end regeringsdannelsen; bekendtgørelse 962 af 4/11/2026 viser dagens ministerium.",
+   "tredje_grund": "Relationen er rigtig, men den gamle beskrivelse er en arbejdsnote og kalder LBK 57 af 19/01/2026 en kilde fra efter 3/6-2026. BEK 962 af 4/11-2026 bærer dagens ministerium.",
+   "tredje_citat": "Erhvervsstyrelsen, j.nr. 00-02-000043 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ophævelse af bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed"
+  },
+  {
+   "id": "a17-2009",
+   "hvor": "raad-el-og-gasteknisk-sikkerhed.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2010",
+   "hvor": "raad-el-og-gasteknisk-sikkerhed.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Ingen kilde siger, at forretningsordenen er bindende; § 6 siger kun, at rådet fastsætter den, og ministeren godkender den. Tilføjelsen 'ved nye el- og gasforskrifter' er ikke set.",
+   "dommer_grund": "Den nye værdi beholder 'bl.a. ved nye el- og gasforskrifter', som intet belæg viser, og som begrundelsen selv siger ikke er set.",
+   "tredje_grund": "Intet siger, at forretningsordenen er bindende, så 'ukendt' står. Dommerens 'delvist' for den nye værdi holder ikke: 'bl.a. ved nye el- og gasforskrifter' er et sideeksempel (ikke set); typen og 'vejledende' bæres af § 5. BEK 962/2026 ophæver BEK 1170 pr. 1/1-2027.",
+   "tredje_citat": "§ 6. Rådet fastsætter selv sin forretningsorden, som godkendes af erhvervsministeren."
+  },
+  {
+   "id": "a17-2011",
+   "hvor": "raad-el-og-gasteknisk-sikkerhed.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "ELI-feltet havde en note om, hvor adressen var set.",
+   "tredje_grund": "Kun arbejdsnoten '(set som .../pdf)' er fjernet fra ELI-feltet; numre og øvrige oplysninger er uændrede.",
+   "tredje_citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed 2024 2024-11-14"
+  },
+  {
+   "id": "a17-2698",
+   "hvor": "kant bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2809",
+   "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3094",
+   "hvor": "kant min-erhverv|ressortansvar|raad-el-og-gasteknisk-sikkerhed",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2033",
+   "hvor": "reg-forskrifter-bygge-anlaeg.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2034",
+   "hvor": "reg-forskrifter-bygge-anlaeg.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2035",
+   "hvor": "reg-forskrifter-bygge-anlaeg.url",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "Adressen er Næstveds regulativ, altså ét eksempel på dokumenttypen.",
+   "dommer_grund": "Adressen er kun Næstveds eget regulativ; intet viser, at den er siden for posten om kommunernes forskrifter som helhed.",
+   "tredje_grund": "Noden er de kommunale forskrifter som klasse; siden er kun Næstveds eget regulativ og kan ikke være postens side. Et eksempel; 'sandsynlig' er passende.",
+   "tredje_citat": "Regulativet gælder ved alle midlertidige offentlige og private bygge- og anlægsprojekter og nedrivningsarbejder i Næstved Kommune"
+  },
+  {
+   "id": "a17-2036",
+   "hvor": "reg-forskrifter-bygge-anlaeg.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2694",
+   "hvor": "kant bek-miljoeaktiviteter|hjemmel_for|reg-forskrifter-bygge-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3240",
+   "hvor": "kant kommune-alle|udsteder|reg-forskrifter-bygge-anlaeg",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2062",
+   "hvor": "std-ds-418.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten byggede på en uofficiel kilde; kravet står i § 256, nr. 1, på bygningsreglementet.dk.",
+   "tredje_grund": "Indholdet var rigtigt (§ 256, bindende); ændringen fjerner kun henvisningen 'iflg. lovguiden' til en kilde, der ikke må bruges.",
+   "tredje_citat": "1) Ved beregning af transmissionsarealer, transmissionstab og varmetabsramme skal DS 418 Beregning af bygningers varmetab benyttes."
+  },
+  {
+   "id": "a17-2063",
+   "hvor": "std-ds-418.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen.",
+   "dommer_grund": "Intet belæg; webshopsiden kunne ikke læses.",
+   "tredje_grund": "Webshopsiden (https://webshop.ds.dk/standard/M379300/ds-418-2026) er ikke tom og er standardens egen. ds.dk linker til adressen fra nyheden 2026/04 (linktekst 'opdateret version'). Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"id\":\"M379300\",\"title\":\"Beregning af bygningers varmetab\",\"active\":true,\"name\":\"DS 418:2026\""
+  },
+  {
+   "id": "a17-2064",
+   "hvor": "std-ds-418.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Priserne 1.100 kr. og 1.155 kr. er ikke set; webshoppen kan ikke læses."
+  },
+  {
+   "id": "a17-2065",
+   "hvor": "std-ds-418.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "forslag": "sandsynlig",
+   "mangler": "Varenumrene M379300 og M251829, udgivelsesdatoen 14/4/2026, sidetallet 131 og status gældende/tilbagetrukket",
+   "begrundelse": "Varenumre, udgivelsesdato, sidetal og status står kun i webshoppen, som ikke kan læses.",
+   "dommer_grund": "Varenumrene, udgivelsesdatoen, sidetallet og status gældende/tilbagetrukket vises ikke.",
+   "tredje_grund": "Alle manglende dele står i webshopsidernes data: M379300, TC DS/S-181, gældende, 131 sider, 14/4-2026. https://webshop.ds.dk/standard/M251829/ds-418-2011: DS 418:2011 med 'statusCode':'WITHDRAWN'. Ret.1:2026 står på byggeripakken. Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"statusCode\":\"CURRENT\",\"name\":\"Udgivet\",\"webBuy\":true},\"imagePatternImages\":[],\"numberOfPages\":131,\"publishedDate\":\"2026-04-14T00:00:00.000Z\""
+  },
+  {
+   "id": "a17-2071",
+   "hvor": "std-ds-439.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2072",
+   "hvor": "std-ds-439.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen.",
+   "dommer_grund": "Intet belæg; webshopsiden kunne ikke læses.",
+   "tredje_grund": "Webshopsiden (https://webshop.ds.dk/standard/M377847/ds-439-2024) viser standarden selv. https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand linker til samme adresse (linktekst 'DS 439, Vandinstallationer'). Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"id\":\"M377847\",\"title\":\"Vandinstallationer\",\"active\":true,\"name\":\"DS 439:2024\""
+  },
+  {
+   "id": "a17-2073",
+   "hvor": "std-ds-439.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2074",
+   "hvor": "std-ds-439.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "forslag": "sandsynlig",
+   "mangler": "Varenumrene M377847 og M231064, udgivelsesdatoen 12/12/2024, status og at DS 439:2009 er tilbagetrukket og erstattet",
+   "begrundelse": "Varenumre, udgivelsesdato, status og tilbagetrækningen af 2009-udgaven står kun i webshoppen, som ikke kan læses.",
+   "dommer_grund": "Varenumrene, udgivelsesdatoen og at DS 439:2009 er tilbagetrukket og erstattet vises ikke.",
+   "tredje_grund": "M231064 (DS 439:2009) er 'WITHDRAWN' og erstattet af M377847. https://webshop.ds.dk/standard/M377847/ds-439-2024: 'CURRENT', publishedDate 2024-12-12, BR18. Ret.1:2025 står på vvs-pakken. Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"replacedBy\":[{\"__typename\":\"MotherChild\",\"childProductNumber\":\"M377847\",\"childProduct\":{\"__typename\":\"Product\",\"id\":\"M377847\",\"name\":\"DS 439:2024\""
+  },
+  {
+   "id": "a17-2075",
+   "hvor": "std-ds-439.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2076",
+   "hvor": "std-ds-439.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Versionshistorikken stoppede ved 2009-udgaven; gældende udgave er DS 439:2024 med rettelsesblad.",
+   "tredje_grund": "'2009-udgave delvist forældet' er ikke dagens stand: DS 439:2009 er ophævet og erstattet af DS 439:2024 (webshopsidens data; vvs-pakken viser DS 439:2024). Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"statusCode\":\"WITHDRAWN\",\"name\":\"Ophævet\""
+  },
+  {
+   "id": "a17-2077",
+   "hvor": "std-ds-469.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Kravet står i § 387, stk. 2 (og § 388), ikke i § 385.",
+   "tredje_grund": "Kravet står i § 387, stk. 2 (og § 388). § 385 nævner ikke DS 469.",
+   "tredje_citat": "Stk. 2. Varme- og køleanlæg skal projekteres og udføres som anvist i DS 469 Varmeog køleanlæg i bygninger."
+  },
+  {
+   "id": "a17-2078",
+   "hvor": "std-ds-469.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen.",
+   "dommer_grund": "Intet belæg; webshopsiden kunne ikke læses.",
+   "tredje_grund": "Webshopsiden (https://webshop.ds.dk/standard/M253996/ds-469-2013) viser standarden selv. Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "\"id\":\"M253996\",\"title\":\"Varme- og køleanlæg i bygninger\",\"active\":true,\"name\":\"DS 469:2013\""
+  },
+  {
+   "id": "a17-2079",
+   "hvor": "std-ds-469.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2080",
+   "hvor": "std-ds-469.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "forslag": "sandsynlig",
+   "mangler": "Varenummeret M253996, at udgaven erstatter DS 469:1991, og at DS 469/Till. 2:2007 er tilbagetrukket",
+   "begrundelse": "Varenummer, forholdet til 1991-udgaven og tillæg 2 står kun i webshoppen, som ikke kan læses.",
+   "dommer_grund": "Varenummeret, erstatningen af DS 469:1991 og tilbagetrækningen af Till. 2:2007 vises ikke.",
+   "tredje_grund": "M253996 er DS 469:2013 (TC DS/S-316) og en revision af DS 469:1991. https://webshop.ds.dk/standard/M220162/ds-469-till-2-2007: Till. 2:2007 'WITHDRAWN', replacedBy M253996. Bemærk: der findes også DS 469:2013/Till.1:2026 (M401429), som posten ikke nævner. Citatet står i sidens __NEXT_DATA__-script, som citattjekket fjerner (derfor 'tom side'); det skal mærkes i hånden.",
+   "tredje_citat": "Form\\u0026aring;let med revisionen af DS 469:1991 er at opdatere indholdet"
+  },
+  {
+   "id": "a17-2081",
+   "hvor": "std-ds-469.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2083",
+   "hvor": "std-ds-en-50110.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2084",
+   "hvor": "std-ds-en-50110.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2085",
+   "hvor": "std-ds-en-50110.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2093",
+   "hvor": "std-ds-standarder-br18.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten havde en arbejdsnote om, hvad der ikke var bekræftet; eneretten gælder ifølge DS fremstilling af eksemplarer. Tallet 400 står kun hos DI.",
+   "tredje_grund": "Den gamle note har en arbejdsnote ('ikke bekræftet') og siger eneret til salg; siden siger eneret til at besidde og fremstille eksemplarer.",
+   "tredje_citat": "provides Danish Standards the exclusive rights to hold and produce copies of standards and working documents in Denmark."
+  },
+  {
+   "id": "a17-2094",
+   "hvor": "std-ds-standarder-br18.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Tvingende samfundsmæssige hensyn' er DI's politik, ikke en regel; Lovtidende er udgangspunktet; TEKNIQ-sagen og koblingen til EU-dommen har kun en nyhed eller ingen kilde.",
+   "tredje_grund": "'Tvingende samfundsmæssige hensyn' er DI's politik, ikke gældende ret. Eneret til salg, 'typisk ikke i Lovtidende' og TEKNIQ-sagen vises ikke af noget gyldigt belæg.",
+   "tredje_citat": "DI's politik for adgang til standarder: DI arbejder for at fremme transparens og tilgængelighed af standarder, der henvises til i lovgivningen."
+  },
+  {
+   "id": "a17-2372",
+   "hvor": "vejl-henvisning-standarder.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2373",
+   "hvor": "vejl-henvisning-standarder.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2374",
+   "hvor": "vejl-henvisning-standarder.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2375",
+   "hvor": "vejl-henvisning-standarder.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde en arbejdsnote om, hvad der ikke var fundet.",
+   "tredje_grund": "Kun arbejdsnoten om manglende journalnummer, ELI og VEJ-nummer er fjernet; siden viser ingen af dem.",
+   "tredje_citat": "Versionshistorik Senest opdateret 17. august 2023 Abonnér på versionsændringer Version 1 17. august 2023"
+  },
+  {
+   "id": "a17-2376",
+   "hvor": "vejl-henvisning-standarder.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger 'ad hoc', og teksten havde en arbejdsnote om søgningen.",
+   "tredje_grund": "Siden siger hverken 'ad hoc' eller andet om frekvens, og den gamle tekst har en arbejdsnote om søgningen.",
+   "tredje_citat": "Vejledning om Henvisning til visse internationale standarder i lovgivning Seneste opdatering 17. august 2023"
+  },
+  {
+   "id": "a17-3351",
+   "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-henvisning-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches run:\n1. The shared WebSearch budget (200 per turn) is used up. My one search call was refused, so no searching was done; every source comes from the batch, the registry, the repo's raw data or fetched pages.\n2. All webshop.ds.dk pages fetch as empty shells. The url claims for DS 418, 439 and 469 are kunne-ikke-kontrolleres and their identifikatorer are delvist. Other batches with DS standards will hit the same; consider one rule for them.\n3. Erhvervsstyrelsen's page says sik.dk closed on 2026-12-18. The cached copy behind a sik.dk council address in my batch is an unrelated erhvervsstyrelsen.dk page, so cached sik.dk addresses elsewhere may not show what their URL says.\n4. Retsinformation marks BEK 1170/2024 and BEK 1094/2021 Historic, but both are still in force (repealed 2027-01-01 by BEK 962/2026 and 2027-01-20 by BEK 961/2026). I checked them as law in force; this is noted in noter.\n\nManual changes (haand in the status file): edge texts for a17-2810 and a17-3090, and the period of the former name in a17-1344.\n\nLeast sure:\n- a17-2093 and a17-2094: the free reading room rests partly on Dansk Industri (with DS's read-only portal), and the figure of 400 standards is from DI only.\n- a17-2094: I removed the sentence about TEKNIQ (only a news source) and the link to the EU judgment. 'Tvingende samfundsmæssige hensyn' turned out to be DI's policy, not a rule.\n- a17-3375: the issuer rests on the signature fields in Retsinformation's metadata; the XML has no signature block.\n- a17-2064: the two prices were not seen (kept as a side detail, outcome holder).\n- a17-2010: 'bindende' for the rules of procedure set to 'ukendt'; the add-on about new regulations was not seen.\n- a17-2035: the URL is Næstved's regulation, one example of a document type.\n\nClaims waiting for Retsinformation: none. Quotes not found: 0. Registry not touched, nothing applied or committed.",
+  "judge": "64 verdicts. By finder outcome: holder 42 = 40 baerer + 2 delvist; rettet 16 = 15 baerer + 1 delvist; delvist 3 = 3 delvist; kunne-ikke-kontrolleres 3 = 3 baerer-ikke (these do not lower). undersoegt \"nej\": 0. No finder lowering judged wrong.\n\nLowered against the finder's holder/rettet:\n(1) sty-sikkerhedsstyrelsen|udsteder|bek-maskiner: the heading names only Erhvervsministeriet; Sikkerhedsstyrelsen appears only in metadata and the journal number. This is the most debatable call.\n(2) raad-el-og-gasteknisk-sikkerhed.dokumenttyper: the new value still contains \"bl.a. ved nye el- og gasforskrifter\", which the finder's own reason says was not seen. The rettelse needs fixing.\n(3) reg-forskrifter-bygge-anlaeg.url: the URL is Naestved's own regulation, used for a record that covers all municipalities.\n\nJudged baerer on the core, but with details no evidence shows:\n- std-ds-418.adgang: the prices \"1.100 kr.\" and \"1.155 kr. (2026)\" appear nowhere. Remove them or source them.\n- raad-el-og-gasteknisk-sikkerhed.hjemmel: \"blev første gang nedsat ... 1/1/2016\" - \"first time\" is not shown.\n\nExpiry risk, visible in the evidence:\n- BEK 962/2026 repeals the council order BEK 1170/2024 from 1 January 2027, one week from now. The council claims are true today, but none of them mentions the repeal.\n- BEK 961/2026 repeals the machinery order BEK 1094/2021 from 20 January 2027.\n\nNot checked: no web pages, registry or status file were opened; the verdicts rest only on the review file.",
+  "third": "How to read the counts: baerer/delvist/baerer_ikke is the final tally for all 64 claims (judge: 55/6/3). upheld/restored covers the 24 re-read claims; 16 of the 17 upheld are the finder's corrections, the 17th is the judge's delvist on reg-forskrifter-bygge-anlaeg.url. On raad-el-og-gasteknisk-sikkerhed.dokumenttyper (a17-2010) the correction stands, but I did not uphold the judge's delvist on the new value.\n\n1. Tool defect: webshop.ds.dk pages are NOT empty. The product data sits in the __NEXT_DATA__ script, which the text extraction strips, so the finder and judge saw 'tom side'. Stripping tags also hides the ds.dk links to those pages. This restores six DS claims (url and identifiers for DS 418, 439 and 469). Their quotes are raw HTML or JSON, so the quote check cannot confirm them; mark them by hand. Other batches with webshop.ds.dk claims are probably affected too.\n2. Retsinformation marks BEK 1094/2021 (machinery) and BEK 1170/2024 (the council) Historic, but they apply until 20/1-2027 and 1/1-2027 (BEK 961 and 962/2026). The 'Historisk:' prefix on the udsteder edge for bek-maskiner is misleading today.\n3. DS 469:2013/Till.1:2026 exists in the cache and the DS 469 identifiers do not mention it.\n\nNothing was fetched and only the dom2 file was written. I did not re-read the claims the judge and finder both passed."
+ }
+}

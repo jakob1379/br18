@@ -1,0 +1,132 @@
+[
+ {
+  "emne": "Dansk gennemførelse af ETS2 (direktiv 2023/959)",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-reg-2026-667.hjemmel",
+   "eu-reg-2026-667.dokumenttyper",
+   "eu-reg-2026-667.url",
+   "eu-reg-2026-667.identifikatorer",
+   "kant eu-reg-2026-667|henviser_til|eu-dir-2003-87"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "http://publications.europa.eu/resource/cellar/ea8d6d86-226e-11f1-8c3a-01aa75ed71a1.0003.03/DOC_1"
+  ],
+  "begrundelse": "Forordning (EU) 2026/667 artikel 2 udsætter ETS2 til 2028; leveret som node og kant. EUR-Lex var ikke læsbar, så teksten er læst i Publikationskontorets Cellar-API."
+ },
+ {
+  "emne": "Energistyrelsens delegationsbekendtgørelse",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-ens-opgaver|hjemmel_for|sty-energistyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/244",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet"
+  ],
+  "begrundelse": "BEK 244/2026 § 4, stk. 1, nr. 26, omfatter miljøbeskyttelsesloven, som affaldsreglerne hviler på; regelfastsættelse er undtaget til 1/1/2027. Begge bekendtgørelser, ressortbekendtgørelsen og ens.dk er læst. Ændringen fra 2027 står i forslag."
+ },
+ {
+  "emne": "Klagevej for Energinets virksomhed og hjemmelsled for forskrifterne",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-nettilslutning-elproduktion.hjemmel",
+   "bek-nettilslutning-elproduktion.dokumenttyper",
+   "bek-nettilslutning-elproduktion.url",
+   "bek-nettilslutning-elproduktion.identifikatorer",
+   "kant min-klima-energi-og-forsyning|ressortansvar|bek-nettilslutning-elproduktion",
+   "kant lov-ve-loven|hjemmel_for|bek-nettilslutning-elproduktion",
+   "kant lov-elforsyningsloven|hjemmel_for|bek-nettilslutning-elproduktion",
+   "kant tilsyn-forsyningstilsynet|klageinstans|org-energiforsyningsvirksomheder",
+   "kant bek-systemansvar|henviser_til|eu-reg-2019-943"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK nr. 894 af 09/10/2026 er læst i sin helhed og nævner ikke Energinets forskrifter. De har hjemmel i BEK nr. 895 af 09/10/2026 § 8.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/894",
+   "https://www.retsinformation.dk/eli/lta/2026/895"
+  ],
+  "begrundelse": "BEK 894/2026 og 895/2026 er læst i sin helhed. Nettilslutningsbekendtgørelsen er node med hjemmel og klagevej; den nævner ikke Energinets forskrifter, som hviler på BEK 895 § 8."
+ },
+ {
+  "emne": "Manglende EU-retsakter i energidomænets hjemmelskæder",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-reg-2024-1747.hjemmel",
+   "eu-reg-2024-1747.dokumenttyper",
+   "eu-reg-2024-1747.url",
+   "eu-reg-2024-1747.identifikatorer",
+   "eu-reg-2024-1789.hjemmel",
+   "eu-reg-2024-1789.dokumenttyper",
+   "eu-reg-2024-1789.url",
+   "eu-reg-2024-1789.identifikatorer",
+   "eu-reg-2016-631.hjemmel",
+   "eu-reg-2016-631.dokumenttyper",
+   "eu-reg-2016-631.url",
+   "eu-reg-2016-631.identifikatorer",
+   "eu-reg-2016-1388.hjemmel",
+   "eu-reg-2016-1388.dokumenttyper",
+   "eu-reg-2016-1388.url",
+   "eu-reg-2016-1388.identifikatorer",
+   "eu-reg-2016-1447.hjemmel",
+   "eu-reg-2016-1447.dokumenttyper",
+   "eu-reg-2016-1447.url",
+   "eu-reg-2016-1447.identifikatorer",
+   "kant eu-reg-2024-1747|henviser_til|eu-reg-2019-943",
+   "kant eu-reg-2024-1789|henviser_til|eu-dir-2024-1788",
+   "kant tf-energinet-forskrifter|henviser_til|eu-reg-2016-631",
+   "kant tf-energinet-forskrifter|henviser_til|eu-reg-2016-1388",
+   "kant tf-energinet-forskrifter|henviser_til|eu-reg-2016-1447"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "http://publications.europa.eu/resource/cellar/a59b43d2-3354-11ef-b441-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/20530115-4242-11ef-865a-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/1267e3d1-0c3f-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/514fd1e3-650b-11e6-9b08-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/2153618d-7598-11e6-b076-01aa75ed71a1.0003.03/DOC_1",
+   "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/nov/hoering-over-energinets-generiske-signalliste-for-realtidsinformationsudveksling-mellem-produktionsanlaeg-og-de-relevante-systemoperatoerer-jf-rfg",
+   "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/okt/hoering-over-energinets-anmeldelse-af-aendring-af-nationale-krav-for-reaktiv-effektudveksling-dcc",
+   "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2019/jul/udkast-til-afgoerelse-af-energinets-anmeldelse-af-generelle-tilslutningskrav-for-nye-hoejspaendingsjaevnstroemssystemer-og-jaevnstroemsforbundne-elproducerende-anlaeg-efter-forordning-20161447-hvdc"
+  ],
+  "begrundelse": "De to forordninger og netreglerne RfG, DCC og HVDC er noder. Forordninger gælder umiddelbart; Energinets nationale krav er koblet på via Forsyningstilsynets høringer. Teksterne er læst i Cellar-API."
+ },
+ {
+  "emne": "Manglende instanser i energidomænet: Taksationsmyndigheden, Evida og akkreditering af energimærkningsfirmaer",
+  "udfald": "lukket",
+  "paastande": [
+   "org-evida.hjemmel",
+   "org-evida.dokumenttyper",
+   "org-evida.url",
+   "org-certificerende-organer-energimaerkning.hjemmel",
+   "org-certificerende-organer-energimaerkning.dokumenttyper",
+   "kant min-finans|ressortansvar|org-evida",
+   "kant lov-gasforsyningsloven|hjemmel_for|org-evida",
+   "kant tilsyn-forsyningstilsynet|tilsyn|org-evida",
+   "kant sty-energistyrelsen|tilsyn|org-evida",
+   "kant sty-erhvervsstyrelsen|klageinstans|org-evida",
+   "kant bek-energimaerkning|hjemmel_for|org-certificerende-organer-energimaerkning",
+   "kant fond-danak|tilsyn|org-certificerende-organer-energimaerkning",
+   "kant org-certificerende-organer-energimaerkning|tilsyn|org-energimaerkningsfirmaer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1286",
+   "https://www.evida.dk/om-evida/okonomisk-regulering/",
+   "https://www.evida.dk/om-evida/",
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://www.retsinformation.dk/eli/lta/2023/549",
+   "https://www.evida.dk/om-evida/organisation/",
+   "https://www.evida.dk/om-evida/opgaver/",
+   "https://www.evida.dk/media/pt3j020s/evida-holding-a_s-vedtægter-2026-04-29.pdf",
+   "https://danak.dk/om-akkreditering"
+  ],
+  "begrundelse": "evida.dk er nu læsbar: ejerskab og tilsyn er belagt, også i vedtægterne. Akkrediteringen er leveret som kæde fra DANAK over certificerende organer til energimærkningsfirmaerne.",
+  "ny_beskrivelse": "Taksationsmyndigheden, Evida (org-evida, med ejer, ressort, tilsyn og klagevej) og de certificerende organer for energimærkning (org-certificerende-organer-energimaerkning, mellem DANAK og energimærkningsfirmaerne) er noder. Åbent er kun, at dokumenttyperne på de certificerende organer er sandsynlige (2026-12-23)."
+ }
+]

@@ -1,0 +1,288 @@
+[
+ {
+  "hvor": "lov-ecodesignproduktloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249121",
+   "DocumentTitle": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "431",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-ecodesignproduktloven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249121",
+   "DocumentTitle": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "431",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-ecodesignproduktloven.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249121",
+   "DocumentTitle": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "431",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-ecodesignproduktloven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249121",
+   "DocumentTitle": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "431",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/431",
+   "lovtidende": "LOV nr. 431 af 06/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energieffektivisering-offentlige",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-energieffektivisering-offentlige",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-gasforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-civilstyrelsen|udsteder|kilde-hoeringsportalen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-ecodesignproduktloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-ecodesignproduktloven|implementerer_EU|eu-reg-2024-1781",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-energieffektivisering-offentlige.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-energisyn.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-ekn-forretningsorden.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/824",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-gasforsyningsloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-gasforsyningsloven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-hoeringsportalen.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

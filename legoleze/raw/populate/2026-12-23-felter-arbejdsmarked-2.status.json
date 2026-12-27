@@ -1,0 +1,93 @@
+[
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ikke fundet; nævnet har egen side atp-anke.dk."
+ },
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; J. nr.-formen fremgår af afgørelserne."
+ },
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Årsberetning tilføjet. Ingen kilde siger, om afgørelser binder."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; journalnummer og KEN-nummer."
+ },
+ {
+  "node": "naevn-tvistighedsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer fra offentliggjort kendelse."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet på aes.dk (love-og-praksis, selvbetjening, sagsforløb), Retsinformation-katalog eller websøgning; formularer har et AES-sagsnummer uden beskrevet format."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu citeret; henvisningerne til § 2, stk. 2 og arbejdsskadelovens § 44 (klageadgang, ikke AES' kompetence) udeladt."
+ },
+ {
+  "node": "org-atp",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem for ATP's egne afgørelser fundet (atp.dk forside og sitemap, borger.dk, katalog); J. nr. hos atp-anke.dk er ankenævnets."
+ },
+ {
+  "node": "org-atp",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu citeret; eksemplerne LG og AES udeladt."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen egen side fundet. Kun ATP's side atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension (kalder den 'Seniorpension') og borger.dk-selvbetjening."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet på atp.dk, borger.dk (inkl. kontaktside) eller ved websøgning; afgørelser offentliggøres tilsyneladende ikke."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en kategori af private foreninger uden fælles hjemmeside; intet viser en. STAR's statistik nævner dem kun enkeltvis."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; D-koder i STAR's statistik."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "emne": "Meddelelser fra Søfartsstyrelsen L",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-meddelelser-fra-soefartsstyrelsen.identifikatorer",
+   "bek-fritidsfartoejer-sejladssikkerhed.hjemmel",
+   "bek-fritidsfartoejer-sejladssikkerhed.url",
+   "bek-fritidsfartoejer-sejladssikkerhed.identifikatorer",
+   "bek-fritidsfartoejer-personlige-fartoejer.hjemmel",
+   "bek-fritidsfartoejer-personlige-fartoejer.url",
+   "bek-fritidsfartoejer-personlige-fartoejer.identifikatorer",
+   "kant lov-sikkerhed-til-soes|hjemmel_for|bek-fritidsfartoejer-sejladssikkerhed",
+   "kant lov-sikkerhed-til-soes|hjemmel_for|bek-fritidsfartoejer-personlige-fartoejer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1687",
+   "https://www.retsinformation.dk/eli/lta/2015/1689",
+   "https://www.retsinformation.dk/eli/lta/2024/765",
+   "https://www.retsinformation.dk/eli/lta/2025/1548",
+   "https://www.retsinformation.dk/eli/lta/2012/969"
+  ],
+  "begrundelse": "Ophævelsesbestemmelserne læst med tekst: L blev ophævet af BEK 1689/2015 (kap. II) og 1687/2016 (resten af de opregnede kapitler). Deres gældende afløsere, BEK 1548/2025 og 765/2024, er nye noder."
+ },
+ {
+  "emne": "Skibsregistret og Dansk Internationalt Skibsregister som instans",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-skibsregistrator.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+   "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/regler-skibsregistret",
+   "https://www.retsinformation.dk/eli/lta/2023/35"
+  ],
+  "begrundelse": "Skibsregistrets om-side ligger på Søfartsstyrelsens site, fundet via sitets menu. Dokumenttyper er allerede verificeret på noden.",
+  "ny_beskrivelse": "Skibsregistrets om-side er fundet på Søfartsstyrelsens site og er url på sty-skibsregistrator; hjemmel og dokumenttyper er verificeret. Åbent er kun, at url'en er sandsynlig, fordi siden handler om registret og ikke om registratoren som instans (2026-12-23)."
+ },
+ {
+  "emne": "Søfartens Arbejdsmiljøråd",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad|hjemmel_for|org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad"
+  ],
+  "kilder": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg"
+  ],
+  "begrundelse": "Noden har nu rådets eget websted https://shw.dk/ som verificeret url, med vilkår og adgang. Intet mangler af det, hullet spørger om."
+ },
+ {
+  "emne": "Ankenævnet for Søfartsforholds afgørelser som dokumentkilde",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afgørelserne offentliggøres ikke. Søfartsstyrelsens side Kendelser fra Ankenævnet siger (2026-12-23), at anonymiserede kendelser tidligere blev sendt ud, at den praksis er ophørt, og at en søfartslæge, der ikke er part, må søge aktindsigt; siden linker til en statistik over klager, som svarer 404. Nævnenes Hus' afgørelsesportaler omfatter ikke nævnet, vejledningssidens afsnit Offentliggørelse af afgørelser indeholder kun et link til privatlivspolitikken, og forretningsordenen (BEK 1121/2013) har ingen regel om offentliggørelse. Kun en ny portal eller aktindsigt kan afklare hullet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet",
+   "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-soefartsforhold/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/vejledning/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/om-naevnet/",
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://www.retsinformation.dk/eli/lta/2013/1121"
+  ],
+  "begrundelse": "Læst nævnets sider, forretningsordenen og Søfartsstyrelsens side om kendelser; søgt i kataloget. Kilden findes ikke. Notatforslag skrevet. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Licens og rapportnummerering for dmaib.dk og Søfartsstyrelsens regelside",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-dmaib-rapporter.identifikatorer",
+   "rettelse kilde-dmaib-rapporter.licens"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Søfartsstyrelsens vilkår er allerede verificeret på kilde-soefartsstyrelsen-regler. dmaib.dk: sagsnummer er set på SISSE (2013) og SVENDBORG MÆRSK (2014), men ikke i de undersøgte rapporter fra 2015-2025 (bl.a. KAMBUR, LOMUR, CODY, FREJA, AGGERSØE, NARLUNEQ og MURCIA MÆRSK), som kun angiver titel, ulykkesdato og udgivelsesdato (2026-12-23). Åbent: vilkår for dmaib.dk som site. Hverken forsiden, kontakt-, cookie- eller kommissionssiden eller sitemappet har en vilkårs- eller ophavsretsside; vilkårene står kun i de enkelte rapporter. Kun et svar fra Den Maritime Havarikommission kan afklare resten.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://dmaib.dk/",
+   "https://dmaib.dk/kommissionens-arbejde",
+   "https://dmaib.dk/kontakt",
+   "https://dmaib.dk/cookies",
+   "https://dmaib.dk/soegeresultater",
+   "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf"
+  ],
+  "begrundelse": "Åbnet otte nyere og ti ældre rapporter og sitets sider via sitemap. Rapportvilkår og identifikation leveret; sitet har ingen vilkårsside."
+ },
+ {
+  "emne": "Ressort for lodsloven og lodstilsyn",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+   "kant lov-lodsloven|hjemmel_for|sty-beredskabsstyrelsen",
+   "rettelse sty-soefartsstyrelsen.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://mssb.dk/ministeriet/",
+   "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+   "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/",
+   "https://www.brs.dk/da/nyheder/2025/lodsning-fra-land/",
+   "https://www.retsinformation.dk/eli/lta/2025/634",
+   "https://www.retsinformation.dk/eli/lta/2023/346"
+  ],
+  "begrundelse": "BEK 1005/2024 overførte lodsområdet; fordelingsbekendtgørelserne fra 2025 og 2026 nævner ikke lods. Søfartsstyrelsens og Beredskabsstyrelsens sider viser, at området nu ligger i Beredskabsstyrelsen.",
+  "ny_beskrivelse": "Lodsområdet er overgået til Beredskabsstyrelsen (Søfartsstyrelsens og Beredskabsstyrelsens sider), og ressorten er Ministeriet for Samfundssikkerhed og Beredskab (kant verificeret). Lodslovens § 24 nævner stadig Søfartsstyrelsen som tilsynsmyndighed. Åbent: den bestemmelse, der flytter lovens beføjelser til Beredskabsstyrelsen, er ikke fundet, så kanten fra lodsloven til styrelsen er kun sandsynlig; fordelingsbekendtgørelserne fra 2025 og 2026 nævner ikke lods (2026-12-23)."
+ }
+]

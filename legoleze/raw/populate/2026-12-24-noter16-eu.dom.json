@@ -1,0 +1,31 @@
+[
+ {
+  "hvor": "rettelse kilde-eurlex-nim.adgang",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citat og kontekst viser kun tallet 9.907, ikke at posterne er NIM-poster. HTML-adgangen beskrives af et rådsnotat fra 2015.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-spildevand.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet 'Miljøministeriet' står på en bekendtgørelse fra 2025-12-02, før 3. juni 2026. Dagens ministerium er ikke vist.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-vandplanlaegningsloven.identifikatorer",
+  "dom": "delvist",
+  "grund": "ELI eli/lta/2013/1606 fremgår ikke af belægget; lovnummer, dato og ændringslove gør."
+ },
+ {
+  "hvor": "rettelse eu-dir-2009-147.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse eu-dir-2000-60.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

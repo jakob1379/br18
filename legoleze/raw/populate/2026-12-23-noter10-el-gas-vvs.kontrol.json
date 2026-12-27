@@ -1,0 +1,92 @@
+[
+ {
+  "hvor": "rettelse naevn-erhvervsankenaevnet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1400",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1400",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1135",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1430",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden datoerne for lov nr. 1400/2022 og BEK nr. 1430/2022, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ },
+ {
+  "hvor": "rettelse std-ds-en-1717.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/21/krav/407_409/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/21/krav/407_409/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review med bindende 'ukendt', fordi teksten tillader tilsvarende løsninger. § 407 står på den citerede side."
+ },
+ {
+  "hvor": "rettelse vejl-sik-vejledninger.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-procesinstallationer-gasmotorer-og-gasturbiner-gasinstallationsklasse-7",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

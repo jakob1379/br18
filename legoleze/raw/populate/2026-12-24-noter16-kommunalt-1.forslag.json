@@ -1,0 +1,112 @@
+[
+ {
+  "note": "p007",
+  "element": "org-kl",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ifølge én sekundærkilde administrerer KL Byg og Miljø, og efter faglig viden ejer KL KOMBIT (org-kombit); det er ikke efterprøvet.",
+  "til": "Ifølge én sekundærkilde administrerer KL Byg og Miljø; det er ikke efterprøvet. KOMBIT A/S (org-kombit) er 100 % ejet af KL.",
+  "belaeg": [
+   {
+    "url": "https://kombit.dk/om-os",
+    "citat": "KOMBIT A/S er et ikke-finansielt aktieselskab, som er 100% ejet af KL."
+   }
+  ],
+  "begrundelse": "KOMBIT oplyser selv ejerskabet."
+ },
+ {
+  "note": "p217",
+  "element": "bek-affaldsaktoer",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Nummeret 1743/2024 er kun set hos Lovguiden (sekundær). | Retsinformation-opslag 2026-11-12 via katalogposten: BEK nr. 1743 af 30/12/2024 er gældende (lta/2024/1743). Ældre forbehold i noden om manglende ELI eller ubekræftet version er dermed overhalet.",
+  "til": "BEK nr. 1743 af 30/12/2024 er gældende på Retsinformation (lta/2024/1743, opslag 24/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "citat": "2024-12-30 2024-12-30 2026-10-01 Valid 1743 Affaldsaktørbekendtgørelsen"
+   }
+  ],
+  "begrundelse": "Forbeholdet om Lovguiden er forældet; Retsinformation viser dokumentet som gældende."
+ },
+ {
+  "note": "p227",
+  "element": "lov-naturbeskyttelsesloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "kommunernes myndighedsrolle er faglig slutning.",
+  "til": "kommunalbestyrelsen påser overholdelsen af loven (§ 73, stk. 1), kan gøre undtagelse efter § 65, og dens afgørelser kan påklages til Miljø- og Fødevareklagenævnet (§ 78, stk. 1). Miljøministeren påser §§ 8 og 9 om klitfredning og § 15 om strandbeskyttelseslinjen (§ 73, stk. 2).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Kommunalbestyrelsen påser overholdelsen af denne lov og af de regler, der er udstedt efter loven, samt af fredningsbestemmelser."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Kommunalbestyrelsen kan gøre undtagelse fra bestemmelserne i § 16, stk. 1, § 17, stk. 1, og § 19."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Kommunalbestyrelsens afgørelser efter loven eller de regler, der udstedes efter loven, kan påklages til Miljø- og Fødevareklagenævnet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Miljøministeren påser overholdelsen af reglerne i § 8 og § 9 om klitfredning, § 15 om strandbeskyttelseslinjen"
+   }
+  ],
+  "begrundelse": "Lovteksten bærer kommunernes rolle; ingen faglig slutning nødvendig."
+ },
+ {
+  "note": "p227",
+  "element": "lov-naturbeskyttelsesloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(§§ 15 og 65 b; § 8 for klitfredning er faglig viden)",
+  "til": "(§§ 8, 15 og 65 b)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Miljøministeren kan i særlige tilfælde gøre undtagelse fra bestemmelserne i § 8, stk. 1, § 11, stk. 3, og § 15, stk. 1."
+   }
+  ],
+  "begrundelse": "§ 65 b omfatter klitfredningen i § 8, stk. 1."
+ },
+ {
+  "note": "p289",
+  "element": "lov-naturbeskyttelsesloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om miljøministeren formelt er kompetent minister for disse bestemmelser, er ikke fastslået.",
+  "til": "Loven nævner miljøministeren i § 65 b, og bemærkningerne til L 22 (fremsat 7/10/2026) skelner mellem ministeren for natur og dyrevelfærds afgørelser efter § 65, stk. 4, og miljøministerens afgørelser efter §§ 65 b og 69.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Miljøministeren kan i særlige tilfælde gøre undtagelse fra bestemmelserne i § 8, stk. 1, § 11, stk. 3, og § 15, stk. 1."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00022",
+    "citat": "ministeren for natur og dyrevelfærds afgørelser efter § 65, stk. 4, og miljøministerens afgørelser efter §§ 65 b og 69"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00022",
+    "citat": "Valid 22 1 2026-10-07"
+   }
+  ],
+  "begrundelse": "Lovforslaget er fremsat efter regeringsskiftet 3/6/2026 og adskiller de to ministre."
+ },
+ {
+  "note": "p234",
+  "element": "lov-oversvoemmelsesloven",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Hjemmel for risikostyringsplaner for vandløb og søer (6-årig cyklus); ELI ikke fundet.",
+  "til": "Hjemmel for risikostyringsplaner for vandløb og søer (6-årig cyklus).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+    "citat": "Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+   }
+  ],
+  "begrundelse": "ELI-adressen eli/lta/2024/72 findes. Feltet ingest har ingen rettelsesvej."
+ }
+]

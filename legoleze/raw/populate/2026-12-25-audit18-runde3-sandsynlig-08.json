@@ -1,0 +1,136 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-08",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "kilde-regler-at-dk",
+   "beskrivelse": "Arbejdstilsynet står bag domssamlingen på regler.at.dk: Siden bærer Arbejdstilsynets navn og kontaktoplysninger, og samme samling omtales på Arbejdstilsynets hjemmeside at.dk.",
+   "belaeg": [
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Domme - Arbejdstilsynet × Sådan søger du Hvis du ikke vælger noget, søger du automatisk i alt indhold på at.dk."
+    },
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    },
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Kontakt Arbejdstilsynet Landskronagade 33 2100 København Ø at@at.dk"
+    },
+    {
+     "url": "https://at.dk/domme/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    },
+    {
+     "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+     "citat": "Indholdet på at.dk er produceret af Arbejdstilsynet"
+    }
+   ]
+  },
+  {
+   "from": "lov-bbr-loven",
+   "type": "hjemmel_for",
+   "to": "sty-dmi-kort-og-grunddata",
+   "beskrivelse": "DMI, Kort og Grunddata (tidligere Klimadatastyrelsen) er BBR-myndighed, efter at ressortansvaret for BBR-loven gik til Klima-, Energi- og Forsyningsministeriet 1/11/2026.",
+   "belaeg": [
+    {
+     "url": "https://bbr.dk/bbr-rollefordeling",
+     "citat": "Klima-, energi- og forsyningsministeren er ifølge BBR-loven den øverste ansvarlige for BBR. Klima-, energi- og forsyningsministerens opgaver på BBR-området er henlagt til DMI, Kort og Grunddata, som således er dataansvarlig myndighed for oplysningerne i BBR."
+    },
+    {
+     "url": "https://bbr.dk/om-bbr",
+     "citat": "DMI, Kort og Grunddata fører tilsyn med, at kommunerne foretager BBR-registreringer i overensstemmelse med regelgrundlaget for BBR. Tilsynsforpligtelsen følger af BBR-lovens § 3, stk. 3."
+    },
+    {
+     "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+     "citat": "DMI, Kort og Grunddata (tidligere Klimadatastyrelsen): Fungerer som BBR-myndighed efter at ressortansvaret for BBR-loven overgik fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1. november 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/958",
+     "citat": "Ressortansvaret for lov om bygnings- og boligregistrering (BBR-loven) overføres fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1. november 2026."
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "tilsyn",
+   "to": "lov-fiskeriloven",
+   "beskrivelse": "Miljøstyrelsen udfører fiskerikontrol af erhvervsfiskeriet og det rekreative fiskeri. Fiskeriområdet er flyttet til styrelsen, som har en kontorchef i Fiskerikontrol. Fiskerilovens § 117, stk. 1, lægger kontrollen med loven hos ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Kontrollen med overholdelsen af loven, regler fastsat i medfør af loven samt de i § 10 nævnte EU-retsakter påhviler ministeren for fødevarer, landbrug og fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/422",
+     "citat": "Beføjelser, der efter følgende love og tekstanmærkninger er tillagt ministeren for fødevarer, landbrug og fiskeri, udøves af direktøren for Fiskeristyrelsen, medmindre andet er fastsat i stk. 2, § 6 eller i bekendtgørelse om Fødevarestyrelsens opgaver og beføjelser: 1) Fiskeriloven."
+    },
+    {
+     "url": "https://mst.dk/",
+     "citat": "Fiskeri-området er blevet ressortflyttet til Miljøstyrelsen."
+    },
+    {
+     "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+     "citat": "Miljøstyrelsen har med ressortomlægningen i juni 2026 fået ansvaret for fiskeriområdet."
+    },
+    {
+     "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+     "citat": "På fiskeriområdet får Miljøstyrelsen blandt andet ansvaret for fiskerikontrol, kvoteadministration og tilskud."
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol",
+     "citat": "Miljøstyrelsens to fiskerikontrolskibe Nordsøen og Havternen udfører primært kontrol til søs i Nordsøen, Skagerrak, Kattegat, Østersøen, samt en lille del i internationalt farvand. Der laves kontrol af både erhvervsfiskeriet og det rekreative fiskeri."
+    },
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/direktion-og-kontorchefer",
+     "citat": "Carl Christian Larsen Lange Kontorchef i Fiskerikontrol"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "fond-arbejdsmarkedets-fond-for-udstationerede",
+   "felt": "url",
+   "vaerdi": "https://virk.dk/vejledning/afu/",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/afu/",
+     "citat": "Arbejdsmarkedets Fond for Udstationerede (AFU) er en solidarisk finansieret ordning, der sikrer, at udstationerede lønmodtagere får løn ved arbejde i Danmark."
+    },
+    {
+     "url": "https://virk.dk/vejledning/afu/",
+     "citat": "Kontakt Arbejdsmarkedets Fond for Udstationerede (AFU) Kongens Vænge 8 3400 Hillerød Telefon : 70 11 40 20"
+    }
+   ]
+  },
+  {
+   "id": "kilde-aes-love-og-praksis",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningslisten står som HTML-side og linker dokumenter mærket (pdf). RSS-feedet på aes.dk dækker nyheder, ikke denne samling.",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Her på siden finder du Arbejdsmarkedets Erhvervssikrings (AES') vejledninger og praksisbeskrivelser - opdelt efter emner."
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Praksisbeskrivelse om anerkendelse af arbejdsulykker (pdf) Praksisbeskrivelse om anerkendelse af psykiske arbejdsulykker (pdf)"
+    },
+    {
+     "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+     "citat": "På aes.dk tilbyder vi brugen af RSS-feed til at følge med i nyheder og seneste nyt."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

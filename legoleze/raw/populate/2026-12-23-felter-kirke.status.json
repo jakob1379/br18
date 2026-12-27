@@ -1,0 +1,79 @@
+[
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: listen på https://tsreg.blkm.dk viser navn, adresse og anerkendelsesår, intet registernummer; BEK 1592/2025 fastsætter ingen nummerering, kun CVR-nr. til login."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. Nu trossamfundsloven § 7, stk. 4, og § 11."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kategori af lokale organer uden fælles side; søgt på folkekirken.dk og blkm.dk, hvor blkm.dk/…/kirkegaarde kun omtaler emnet."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet nummersystem vist i BEK 1813/2025, LBK 1156/2016 eller på blkm.dk's kirkegårdsside."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. BEK 1813/2025 §§ 20 og 25 viser tilladelser; bindende ikke angivet."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken folkekirken.dk's menighedsrådsside eller menighedsrådsloven viser et eget nummersystem for menighedsråd eller deres afgørelser."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: blkm.dk's anerkendelsesside og BEK 1046/2018 viser ingen nummerering af udvalgets indstillinger."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: folkekirken.dk's stiftsside viser intet fælles nummersystem; websøgning fandt ingen nummereret afgørelsesdatabase."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet holder; nu citeret med lovtitler, § 45 og § 23 med frist."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: folkekirken.dk's provstiside viser intet nummersystem for udvalgets afgørelser; websøgning fandt ingen database."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: blkm.dk's organisationsside viser intet nummersystem; websøgning fandt ingen nummereret afgørelsesdatabase."
+ }
+]

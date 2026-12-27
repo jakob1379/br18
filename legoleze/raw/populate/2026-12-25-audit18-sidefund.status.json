@@ -1,0 +1,55 @@
+[
+ {
+  "emne": "Hvem afgør klager over Akkrediteringsrådet: departementet eller Uddannelses- og Forskningsstyrelsen",
+  "udfald": "delvist",
+  "ny_beskrivelse": "BEK nr. 341 af 25/02/2026 § 10 delegerer ministerens beføjelser efter akkrediteringsloven til styrelsen, og klagekompetencen efter lovens § 28 er ikke set blandt undtagelserne i stk. 2. Akkrediteringsrådets klagevejledning fra 2026 sender klagen til ministeriet. For uddannelsesinstitutioner under Kulturministeriet sender BEK nr. 1043 af 19/08/2025 § 11 klagen til styrelsen, mens klagevejledningen også dér nævner ministeriet. Ministeriet som klageinstans følger klagevejledningen og er derfor sandsynligt.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1043"
+  ],
+  "begrundelse": "BEK nr. 1043/2025 § 11 afgør spørgsmålet for Kulturministeriets institutioner; resten er stadig uafklaret."
+ },
+ {
+  "emne": "Jordkøbsnævnene",
+  "udfald": "delvist",
+  "ny_beskrivelse": "Nævnene er med i registeret (naevn-jordkoebsnaevn) med kommunalt tilsyn. Ressorten (Ministeriet for Natur og Dyrevelfærd efter BEK 514/2026) er kun sandsynlig. Ikke afklaret er også klageinstansen i dag. BEK 1220/2007 § 25 siger stadig Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, siger ministeren, og § 27 a (fra 1/2/2017) siger Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat i loven eller regler. For nævnet taler, at BEK 513/2015 (historisk) lod Fødevareministeriets Klagecenter behandle klager over afgørelser efter jordfordelingslovens § 27, stk. 1. BEK 1273/2017 (Landbrugsstyrelsens opgaver) nævner ikke jordkøbsnævn i klagereglerne (§§ 16-19). BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg. Sønderborg Kommunes side om råd, nævn og udvalg viser et jordkøbsnævn med medlemmer udpeget af byrådet; det er ikke afklaret, om nævnet i Tønder er i funktion. Kun en ændret BEK 1220, en klagevejledning eller et svar fra Styrelsen for Grøn Arealomlægning og Vandmiljø kan afgøre det.",
+  "kilder": [
+   "https://sonderborgkommune.dk/raad-naevn-udvalg"
+  ],
+  "begrundelse": "Sønderborg Kommunes side viser et jordkøbsnævn, så sætningen om begge kommuner var forkert."
+ },
+ {
+  "emne": "Boligkommissioner i praksis",
+  "udfald": "delvist",
+  "ny_beskrivelse": "Sønderborg Kommunes side om råd, nævn og udvalg viser en boligkommission med 9 medlemmer valgt af byrådet. Der er ikke fundet nogen samlet oversigt over, hvilke andre kommuner der har nedsat en boligkommission.",
+  "kilder": [
+   "https://sonderborgkommune.dk/raad-naevn-udvalg"
+  ],
+  "begrundelse": "Sønderborg Kommunes side viser en boligkommission."
+ },
+ {
+  "emne": "Tidender og PVSonline: vilkår, nummersystem og websted",
+  "udfald": "delvist",
+  "ny_beskrivelse": "Vilkår og nummerering for PVSonline er angivet. Arkivet med de ældre tidender ligger på tidender.dkpto.dk, og nyere publiceringer ligger på tidender2.dkpto.dk. Der er ikke fundet vilkår for genbrug af Tidender eller en beskrivelse af nummersystemet i Tidender.",
+  "kilder": [
+   "https://tidender.dkpto.dk/"
+  ],
+  "begrundelse": "Adressen på arkivet er fundet."
+ },
+ {
+  "emne": "Ankenævnet for Feriehusudlejning: hjemmeside, vedtægter og afgørelser",
+  "udfald": "delvist",
+  "ny_beskrivelse": "Nævnets websted er www.feriehusklage.dk, som også har udvalgte afgørelser og årsberetninger. Nævnenes Hus' liste angiver i stedet www.ankenaevnferiehus.dk, som ikke svarede 23/12/2026. Vedtægterne og et nummersystem er ikke efterprøvet.",
+  "kilder": [
+   "https://www.feriehusklage.dk/"
+  ],
+  "begrundelse": "Nævnets eget websted er fundet."
+ },
+ {
+  "emne": "Identifikatorer for de autoriserede stednavne",
+  "udfald": "delvist",
+  "ny_beskrivelse": "Udvalgets Excel-fil med versionen fra 30.05.2023 har kolonnerne Autoriseret form, Lokalitetstype, Beliggenhed sogn, Sognekode, Beliggenhed kommune, Kommunekode, Beliggenhed region og Regionskode. Der er ingen kolonne med en fast identifikator for det enkelte stednavn.",
+  "kilder": [],
+  "begrundelse": "Udvalgets Excel-fil er læst: otte kolonner og ingen identifikator for det enkelte navn.",
+  "ny_type": "ikke-fundet"
+ }
+]

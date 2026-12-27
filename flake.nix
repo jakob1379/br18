@@ -29,6 +29,8 @@
             http-server
             lychee
             agent-browser
+            git-lfs
+            nodejs
           ];
 
           shellHook = ''

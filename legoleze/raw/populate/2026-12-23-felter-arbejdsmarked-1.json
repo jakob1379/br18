@@ -1,0 +1,225 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-aes-love-og-praksis",
+   "felt": "identifikatorer",
+   "andet": "Vejledninger og praksisbeskrivelser er opdelt efter emner og listes med titel; nogle har udgavenummer, fx 'Vejledning om erhvervssygdomme anmeldt fra 1. januar 2005, 21. udgave'.",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "vejledninger og praksisbeskrivelser - opdelt efter emner"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Vejledning om erhvervssygdomme anmeldt fra 1. januar 2005, 21. udgave"
+    }
+   ]
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://arbejdsretten.dk/afgoerelser",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser",
+     "citat": "Arbejdsretten / 14-12-2026 Arbejdsrettens dom af 14. december 2026 i sag 2025 - 1655"
+    }
+   ]
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Arbejdsretten: sagsnummer med årstal og løbenummer, fx 2025-1259 eller 2025 - 645. Faglige voldgiftsretter: fx FV2026-338 og FV2025-1608. Afskedigelsesnævnet: fx sag nr. 20201111.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Arbejdsrettens dom af 10. december 2026 i sagerne 2025-1259, 2025-1306 og 2025-1449"
+    },
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Arbejdsrettens dom af 14. december 2026 i sag 2025 - 645"
+    },
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Kendelse af 16. november 2026 i FV2026-338"
+    },
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Kendelse af 23. oktober 2026 i FV2025-1608"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/17742/afskesdigelsesnaevnets-kendelse-af-16-april-2021-i-sag-20201111-anonymiseret.pdf",
+     "citat": "KENDELSE i Afskedigelsesnævnets sag nr.: 20201111."
+    }
+   ]
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Arbejdsretsloven § 28, stk. 7: faglige voldgiftsretters kendelser kan efter anonymisering offentliggøres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Bekendtgørelse af lov om Arbejdsretten og faglige voldgiftsretter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Kendelser kan efter anonymisering i henhold til gældende regler offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ligebehandlingsnaevnet-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Ligebehandlingsnævnsloven § 9, stk. 2: nævnets afgørelser protokolleres og offentliggøres i anonymiseret form.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Nævnets afgørelser protokolleres og offentliggøres i anonymiseret form."
+    }
+   ]
+  },
+  {
+   "id": "kilde-star-love-og-regler",
+   "felt": "identifikatorer",
+   "andet": "Henviser til Retsinformation, hvor forkortelserne LOV (lov), LBK (lovbekendtgørelse), BEK (bekendtgørelse) og VEJ (vejledning) bruges.",
+   "belaeg": [
+    {
+     "url": "https://star.dk/om-styrelsen/love-og-regler",
+     "citat": "På retsinformation.dk bruges forkortelserne: LOV: Lov LBK: Lovbekendtgørelse BEK: Bekendtgørelse VEJ: Vejledning."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "url",
+   "vaerdi": "https://tvist.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+     "citat": "Afsagt af Tvistighedsnævnet den 5. august 2025 i sag 36.2024"
+    },
+    {
+     "url": "https://naevneneshus.dk/start-din-klage/tvistighedsnaevnet/",
+     "citat": "Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer, fx sag 36.2024.",
+   "belaeg": [
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+     "citat": "Afsagt af Tvistighedsnævnet den 5. august 2025 i sag 36.2024"
+    }
+   ]
+  },
+  {
+   "id": "dom-arbejdsretten",
+   "felt": "url",
+   "vaerdi": "https://arbejdsretten.dk/",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Arbejdsretten / 14-12-2026 Arbejdsrettens dom af 14. december 2026 i sag 2025 - 1655"
+    }
+   ]
+  },
+  {
+   "id": "dom-arbejdsretten",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer med årstal og løbenummer, fx sag 2025 - 1655 eller 2025-1259.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Arbejdsrettens dom af 14. december 2026 i sag 2025 - 1655"
+    },
+    {
+     "url": "https://arbejdsretten.dk/",
+     "citat": "Arbejdsrettens dom af 10. december 2026 i sagerne 2025-1259, 2025-1306 og 2025-1449"
+    }
+   ]
+  },
+  {
+   "id": "dom-arbejdsretten",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "bindende",
+     "note": "Afsiges i offentligt retsmøde med grunde (arbejdsretslovens § 19); endelig og kan fuldbyrdes efter retsplejelovens regler (§ 34)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Dommen, der afsiges i et offentligt retsmøde ved oplæsning af domsslutningen, skal ledsages af grunde"
+    },
+    {
+     "url": "https://arbejdsretten.dk/arbejdsretten/sagsbehandling",
+     "citat": "Arbejdsrettens afgørelser, afgørelser truffet ved mæglings-, organisations- og fællesmøder samt afgørelser truffet af faglige voldgiftsretter er endelige."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "url",
+   "vaerdi": "https://virk.dk/vejledning/lg",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/lg",
+     "citat": "Kontakt Lønmodtagernes Garantifond (LG) Kongens Vænge 8 3400 Hillerød"
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg",
+     "citat": "LG er en solidarisk forsikringsfond"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om udbetaling fra fonden",
+     "bindende": "bindende",
+     "note": "Intet ankenævn; sag kan anlægges mod LG ved retten i Hillerød. Fonden kan henvise lønmodtageren til domstolene (§ 6)."
+    },
+    {
+     "type": "afgørelse om finansieringsbidrag",
+     "bindende": "bindende",
+     "note": "ATP forestår opkrævningen (§ 9, stk. 3); kan indbringes for Ankenævnet for ATP inden 4 uger (§ 9, stk. 10)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Konkurs-og-ophoer/LG-hvis-din-arbejdsgiver-er-konkurs",
+     "citat": "Hvis du fortsat er uenig i vores afgørelse, kan du anlægge sag mod LG ved retten i Hillerød. LG har ikke noget ankenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "kan fonden henvise lønmodtageren til at søge kravet fastslået ved domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "som forestår opkrævning og inddrivelse af finansieringsbidrag fra arbejdsgiverne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Afgørelser om finansieringsbidragspligt og finansieringsbidrag, herunder beregning og opkrævning, kan inden for en frist af 4 uger"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "lg.dk viderestiller til atp.dk. aes.dk oplyser, at ESUA fra 1. januar 2027 behandler arbejdsskader for statsligt udsendte."
+}

@@ -1,0 +1,594 @@
+{
+ "omraade": "bolig",
+ "noder": [
+  {
+   "id": "vejl-almen-udlejning",
+   "navn": "Vejledning om udlejning af almene boliger (VEJ nr. 9518 af 11/07/2024)",
+   "type": "vejledning",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "domaener": [
+    "bolig"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+      "citat": "Vejledning om udlejning af almene boliger Indholdsfortegnelse 1. Forord"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+      "citat": "Vejledning om udlejning af almene boliger Indholdsfortegnelse 1. Forord"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "lovtidende": "VEJ nr. 9518 af 11/07/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+      "citat": "Vejledning om udlejning af almene boliger Indholdsfortegnelse 1. Forord"
+     }
+    ]
+   },
+   "note": "Retsinformation fører vejledningen under Social- og Boligministeriet (ressortnavn før 3/6/2026) og som gældende pr. 22/12/2026; den knytter sig til BEK 977/2024 om udlejning af almene boliger. SBST's PDF fra 2/7/2024 er et tidligere udkast eller en tidligere udgave."
+  },
+  {
+   "id": "lov-forbrugerbeskyttelse-fast-ejendom",
+   "navn": "Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": [
+    "bolig"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1123",
+      "citat": "Bekendtgørelse af lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2015/1123",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1123",
+      "citat": "Bekendtgørelse af lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2015/1123",
+    "lovtidende": "LBK nr. 1123 af 22/09/2015",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1123",
+      "citat": "Bekendtgørelse af lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v."
+     }
+    ]
+   },
+   "note": "Retsinformation fører loven under Justitsministeriet. LOV 1273/2026 § 33 ændrer loven (bygningssagkyndige afløses af autoriserede virksomheder)."
+  },
+  {
+   "id": "lov-huseftersyn-autorisation",
+   "navn": "Lov om autorisation af virksomheder på huseftersynsområdet (LOV nr. 1273 af 15/12/2026)",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "bolig"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Lov om autorisation af virksomheder på huseftersynsområdet VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Lov om autorisation af virksomheder på huseftersynsområdet VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "lovtidende": "LOV nr. 1273 af 15/12/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Lov om autorisation af virksomheder på huseftersynsområdet VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt"
+     }
+    ]
+   },
+   "note": "Loven træder i kraft 1/1/2027 (§ 29, stk. 1); den afløser lov om beskikkede bygningssagkyndige (§ 31, i kraft 1/7/2028) og gælder for tilstandsrapporter udarbejdet fra 1/7/2028 (§ 30, stk. 1)."
+  },
+  {
+   "id": "naevn-tilstandsrapporter",
+   "navn": "Klagenævnet for Tilstandsrapporter",
+   "type": "klagenævn",
+   "ministerium": "min-erhverv",
+   "status": "ukendt",
+   "domaener": [
+    "bolig"
+   ],
+   "hjemmel": {
+    "tekst": "§ 18 i LOV nr. 1273 af 15/12/2026: ministeren opretter nævnet, som behandler klager over tilstandsrapporter udarbejdet af autoriserede virksomheder; Nævnenes Hus er sekretariat. Loven træder i kraft 1/1/2027.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Erhvervs- og konkurrencekraftsministeren opretter Klagenævnet for Tilstandsrapporter."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Klagenævnet for Tilstandsrapporter behandler klager over tilstandsrapporter, der er udarbejdet af en virksomhed, der har opnået autorisation efter § 2."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Nævnenes Hus er sekretariat for nævnet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Loven træder i kraft den 1. januar 2027."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+      "citat": "Klagenævnet for Tilstandsrapporter behandler klager over tilstandsrapporter, der er udarbejdet af en virksomhed, der har opnået autorisation efter § 2."
+     }
+    ]
+   },
+   "note": "Oprettet ved lov 15/12/2026; nævnet har endnu ikke egen side. Klager over tilstandsrapporter udarbejdet før 1/7/2028 behandles efter § 30, stk. 3 (ikke gengivet her); indtil da behandler naevn-bygningssagkyndige dem."
+  },
+  {
+   "id": "bek-tilstandsrapporter",
+   "navn": "Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "bolig"
+   ],
+   "hjemmel": {
+    "tekst": "§ 2 a, stk. 2, og § 4, stk. 2, i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (LBK 1123/2015) og § 1, stk. 2, i lov nr. 1532 af 21/12/2010 om beskikkede bygningssagkyndige m.v.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+      "citat": "I medfør af § 2 a, stk. 2, og § 4, stk. 2, i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, og § 1, stk. 2, i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/1587",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+      "citat": "Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/1587",
+    "lovtidende": "BEK nr. 1587 af 10/11/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+      "citat": "Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen"
+     }
+    ]
+   },
+   "note": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet (kataloget havde BÆBM); ændret ved BEK 772/2024 og BEK 196/2025."
+  },
+  {
+   "id": "bek-elinstallationsrapporter",
+   "navn": "Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen (BEK nr. 626 af 02/06/2017)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "bolig",
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "§ 4 a, stk. 2 og 3, og § 4 b i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (LBK 1123/2015)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/626",
+      "citat": "I medfør af § 4 a, stk. 2 og 3, og § 4 b i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/626",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/626",
+      "citat": "Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/626",
+    "lovtidende": "BEK nr. 626 af 02/06/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/626",
+      "citat": "Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen"
+     }
+    ]
+   },
+   "note": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet; ændret senest ved BEK 197/2025."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-almen-udlejning",
+   "beskrivelse": "Vejledningen er journaliseret hos Social- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Social- og Boligstyrelsen, j.nr. 2023-4034"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-forbrugerbeskyttelse-fast-ejendom",
+   "beskrivelse": "Retsinformation fører loven under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1123",
+     "citat": "Bekendtgørelse af lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-huseftersyn-autorisation",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Lov om autorisation af virksomheder på huseftersynsområdet"
+    }
+   ]
+  },
+  {
+   "from": "lov-huseftersyn-autorisation",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "§ 2: Erhvervsstyrelsen meddeler autorisation til virksomheder, der udarbejder tilstandsrapporter; § 11: styrelsen fører kontrol.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervsstyrelsen meddeler autorisation til virksomheder, der udarbejder tilstandsrapporter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør af denne lov overholdes."
+    }
+   ]
+  },
+  {
+   "from": "lov-huseftersyn-autorisation",
+   "type": "hjemmel_for",
+   "to": "naevn-tilstandsrapporter",
+   "beskrivelse": "§ 18: ministeren opretter Klagenævnet for Tilstandsrapporter, som behandler klager over tilstandsrapporter fra autoriserede virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervs- og konkurrencekraftsministeren opretter Klagenævnet for Tilstandsrapporter."
+    }
+   ]
+  },
+  {
+   "from": "lov-huseftersyn-autorisation",
+   "type": "henviser_til",
+   "to": "lov-beskikkede-bygningssagkyndige",
+   "beskrivelse": "§ 31: lov om beskikkede bygningssagkyndige m.v. (LOV 1532/2010) ophæves; § 31 træder i kraft 1/7/2028 (§ 29, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Stk. 2. § 31 træder i kraft den 1. juli 2028."
+    }
+   ]
+  },
+  {
+   "from": "lov-huseftersyn-autorisation",
+   "type": "henviser_til",
+   "to": "lov-forbrugerbeskyttelse-fast-ejendom",
+   "beskrivelse": "§ 1: loven gælder for tilstandsrapporter, der udarbejdes efter lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v.; § 33 ændrer den loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Loven finder anvendelse på tilstandsrapporter, der udarbejdes efter lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "I lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-tilstandsrapporter",
+   "beskrivelse": "Nævnet oprettes af erhvervsministeren efter lov, som Retsinformation fører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervs- og konkurrencekraftsministeren opretter Klagenævnet for Tilstandsrapporter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Lov om autorisation af virksomheder på huseftersynsområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-tilstandsrapporter",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+     "citat": "Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerbeskyttelse-fast-ejendom",
+   "type": "hjemmel_for",
+   "to": "bek-tilstandsrapporter",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af §§ 2 a, stk. 2, og 4, stk. 2 i loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+     "citat": "I medfør af § 2 a, stk. 2, og § 4, stk. 2, i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, og § 1, stk. 2, i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-tilstandsrapporter",
+   "type": "hjemmel_for",
+   "to": "sty-sikkerhedsstyrelsen",
+   "beskrivelse": "§ 2: huseftersynsordningen forvaltes af Sikkerhedsstyrelsen, som fra januar 2026 er en del af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+     "citat": "Huseftersynsordningen forvaltes af Sikkerhedsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-elinstallationsrapporter",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/626",
+     "citat": "Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerbeskyttelse-fast-ejendom",
+   "type": "hjemmel_for",
+   "to": "bek-elinstallationsrapporter",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af §§ 4 a, stk. 2 og 3, og 4 b i loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/626",
+     "citat": "I medfør af § 4 a, stk. 2 og 3, og § 4 b i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "delegation",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "BEK nr. 519 af 16/05/2023 om SBST's opgaver og beføjelser er fortsat bemyndigelsesgrundlag: BEK nr. 734 af 01/09/2026 fra Børne-, Ældre- og Boligministeriet og SBST er fastsat efter bemyndigelse i bekendtgørelsens § 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/734",
+     "citat": "Børne-, Ældre- og Boligministeriet Social- og Boligstyrelsen Bekendtgørelse om bidrag til forbedringsarbejder ved fortætning med nye almene boliger I medfør af § 98 g, stk. 4, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 207 af 25. januar 2026, fastsættes efter bemyndigelse i henhold til § 2 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "vejl-boligstoette-satser",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+     "citat": "Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område 1. I bilag 1 til denne vejledning oplyses størrelsen af satserne pr. 1. januar 2026 efter følgende love"
+    }
+   ]
+  },
+  {
+   "id": "vejl-boligstoette-satser",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+   "lovtidende": "VEJ nr. 9336 af 24/03/2026 (Gældende)",
+   "andet": "Afløser VEJ nr. 9032 af 05/01/2026. api/pdf/255457 er PDF-manifestationen af dette dokument.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+     "citat": "Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område 1. I bilag 1 til denne vejledning oplyses størrelsen af satserne pr. 1. januar 2026 efter følgende love"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+     "citat": "Vejledningen afløser vejledning nr. 9032 om regulering af 5. januar 2026 af satser på Beskæftigelsesministeriets område."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "AT-vejledning om bygge- og anlægsarbejde Gældende fra den 15. december 2025 Opdateret 1. oktober 2026"
+    }
+   ]
+  },
+  {
+   "id": "lov-lejeloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/341",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+     "citat": "Lov om leje VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+    }
+   ]
+  },
+  {
+   "id": "lov-ejerlejlighedsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/908",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/908",
+     "citat": "Lov om ejerlejligheder VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+    }
+   ]
+  },
+  {
+   "id": "lov-andelsboligloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/1281",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1281",
+     "citat": "Bekendtgørelse af lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "id": "lov-boligstoetteloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/995",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+     "citat": "Bekendtgørelse af lov om individuel boligstøtte"
+    }
+   ]
+  },
+  {
+   "id": "lov-byfornyelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/794",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Bekendtgørelse af lov om byfornyelse og udvikling af byer"
+    }
+   ]
+  },
+  {
+   "id": "bek-roerledninger-gas",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1252",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Bekendtgørelse om sikkerhed for rørledninger til gas"
+    }
+   ]
+  },
+  {
+   "id": "bek-spildevand",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1098",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Klagenævnet for Tilstandsrapporter: egen side og praksis",
+   "type": "ikke-fundet",
+   "beskrivelse": "Nævnet oprettes ved LOV 1273/2026 (i kraft 1/1/2027); der er ikke fundet en egen side eller afgørelsespraksis pr. 22/12/2026. Nævnets url, vilkår for klage og afgørelsesform er ikke belagt.",
+   "noder": [
+    "naevn-tilstandsrapporter"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1273"
+   ],
+   "domaener": [
+    "bolig"
+   ]
+  }
+ ],
+ "noter": "BEK 519/2023: Retsinformation viser stadig Social- og Boligministeriet som ministeriefelt og Valid; BEK 734/2026 henviser til § 2 som bemyndigelse. Node vejl-boligstoette-satser har stadig navnet 'VEJ nr. 10077 af 10/11/2025' (historisk siden 8/1/2026); navn kan ikke rettes via rettelser. Kataloget har min-boern-aeldre-og-bolig for BEK 1587/2020, men Retsinformation viser Erhvervsministeriet. naevn-bygningssagkyndige og lov-beskikkede-bygningssagkyndige afløses af LOV 1273/2026 (§ 31 i kraft 1/7/2028; lov 1532/2010 er markeret historisk 15/12/2026). Udlejningsbekendtgørelsen BEK 977/2024 (ændret ved BEK 848/2025) og driftsbekendtgørelsen BEK 1642/2023 (ændret ved BEK 934/2025) er Valid pr. 22/12/2026 ifølge Retsinformation; VEJ 9959/2026 er satsvejledning for 2027 i lejelovgivningen m.v. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant bek-almen-udlejning|hjemmel_for|vejl-almen-udlejning (delvist: vejledningen hører til bekendtgørelsen, men den er ikke dens hjemmel); kant min-social|ressortansvar|sty-social-og-boligstyrelsen (delvist: sbst.dk og BEK 734/2026 peger på hvert sit ministerium)."
+}

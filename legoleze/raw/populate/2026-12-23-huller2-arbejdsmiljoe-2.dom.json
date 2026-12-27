@@ -1,0 +1,277 @@
+[
+ {
+  "hvor": "eu-dir-2026-2450.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2026-2450.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-reg-2016-424.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-reg-2016-424.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-29.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1992-58.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaneanlaeg.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaneanlaeg.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-tovbaneanlaeg.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaneanlaeg.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen bekendtgørelse belagt; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant eu-dir-2026-2450|henviser_til|eu-dir-2004-37",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-tovbaner|implementerer_EU|eu-reg-2016-424",
+  "dom": "baerer-ikke",
+  "grund": "Belægget siger supplerer forordningen, ikke gennemfører (implementerer_EU)."
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-tovbaner",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-simple-trykbeholdere|implementerer_EU|eu-dir-2014-29",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-simple-trykbeholdere",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-sikkerhedsskiltning|implementerer_EU|eu-dir-1992-58",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant eu-dir-1992-58|henviser_til|eu-dir-1989-391",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-sikkerhedsskiltning",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-sikkerhedsskiltning",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 1994, ældre end 3. juni 2026; det viser ikke dagens ressort.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-stoej-arbejdet|implementerer_EU|eu-dir-2003-10",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-stoej-arbejdet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-kemiske-agenser|henviser_til|eu-reg-2008-1272",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-arbejdsskadesikring|hjemmel_for|bek-anmeldelse-ulykker-arbejdsskade",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-anmeldelse-ulykker-arbejdsskade",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-offentliggoerelse-iso-45001",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-offentliggoerelse-iso-45001",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra juni 2025, ældre end 3. juni 2026; det viser ikke dagens ressort.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citaterne viser § 77 a og en samlet regelliste i en kendelse, ikke at BEK 259/2007 er udstedt i medfør af § 77 a.",
+  "dom1": "baerer"
+ }
+]

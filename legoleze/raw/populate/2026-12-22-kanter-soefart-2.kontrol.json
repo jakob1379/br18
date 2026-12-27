@@ -1,0 +1,169 @@
+[
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-sikkerhed-til-soes",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/907",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-sikkerhedsundersoegelse-soeulykker",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/799",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-soefarendes-ansaettelsesforhold",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/ansaettelsesforhold-mlc/ansaettelsesforhold/regler-om-ansaettelsesforhold",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-soeloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/908",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-ankenaevnet-for-soefartsforhold",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|raad-skibstilsynsraadet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|sty-skibsregistrator",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-soefartsstyrelsen-henlaeggelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/261",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

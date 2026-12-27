@@ -1,0 +1,258 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bv-tekniq-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "Hjemmesidens indhold opdateres løbende; vejledningssiderne viser opdateringsdato, fx 29. maj 2026 (EMC) og 14. okt. 2026 (autorisationsloven).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/om-hjemmesiden/",
+     "citat": "Indholdet på hjemmesiden bliver løbende opdateret af de ansvarlige afdelinger."
+    },
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+     "citat": "ECM – elektronisk sameksistens Opdateret: 29. maj 2026"
+    },
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+     "citat": "Overtrædelse af autorisationsloven Opdateret: 14. okt. 2026"
+    }
+   ]
+  },
+  {
+   "id": "org-tekniq",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Vejledninger ligger som websider på tekniq.dk. Visse ydelser, fx anonym anmeldelse af overtrædelser af autorisationsloven via TEKNIQ, er for medlemmer.",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+     "citat": "Elektriske apparater kan påvirke hinanden. EMC handler om elektriske apparater og deres omgivelser."
+    },
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+     "citat": "Som medlem af TEKNIQ kan du anonymt anmelde en overtrædelse til TEKNIQ."
+    }
+   ]
+  },
+  {
+   "id": "org-tekniq",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/om-hjemmesiden/",
+     "citat": "Indholdet på hjemmesiden bliver løbende opdateret af de ansvarlige afdelinger."
+    }
+   ]
+  },
+  {
+   "id": "org-teknologisk-institut",
+   "felt": "opdatering",
+   "frekvens": "De gældende certificeringsordninger (DK) er dateret september 2026.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.teknologisk.dk/vilkaar",
+     "citat": "September 2026 - Gældende Certificeringsordninger (DK) - September 2026"
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleankenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Oversigt over offentliggjorte afgørelser på teleanke.dk/afgorelser/; den enkelte afgørelse kan læses som webside.",
+   "belaeg": [
+    {
+     "url": "https://teleanke.dk/afgorelser/",
+     "citat": "Her finder du en oversigt over samtlige offentliggjorte afgørelser fra Teleankenævnet."
+    },
+    {
+     "url": "https://teleanke.dk/afgorelse/mobilabonnement-medfoelgende-abonnement-abonnementsrabat-oplysningspligt-26-32/",
+     "citat": "AFGØRELSE FRA TELEANKENÆVNET KLAGENS INDHOLD OG FORLØB"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Søgeportal med oplysninger om plejefamilier og sociale tilbud; søgningen efter voksentilbud vises som websider (side 1 af 208).",
+   "belaeg": [
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/soegVoksneTilbud/index",
+     "citat": "Viser side 1 af 208 Forrige 1 2 3 4 5 6 Næste"
+    },
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/om-tilbudsportalen",
+     "citat": "Tilbudsportalen formidler oplysninger om plejefamilier, tilbud til børn og unge som er udsatte"
+    }
+   ]
+  },
+  {
+   "id": "naevn-tipsungdomsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afgørelser ligger på tipsungdomsnaevnet.dk som websider, opdelt på årene 2012-2026.",
+   "belaeg": [
+    {
+     "url": "https://www.tipsungdomsnaevnet.dk/afgoerelser/2025/klage-236-chin-christian-education-denmark-klage-over-afslag-paa-initiativstoette-journalnr-is-1-2025-0019/",
+     "citat": "Tipsungdomsnævnet har besluttet at stadfæste Dansk Ungdoms Fællesråds afgørelse af 30. september 2025."
+    },
+    {
+     "url": "https://www.tipsungdomsnaevnet.dk/",
+     "citat": "Afgørelser 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012"
+    }
+   ]
+  },
+  {
+   "id": "naevn-tipsungdomsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "Klage 245 på 2026-listen er udsendt 7. september 2026.",
+   "versionshistorik": "Afgørelser opdelt på årene 2012-2026.",
+   "belaeg": [
+    {
+     "url": "https://www.tipsungdomsnaevnet.dk/afgoerelser/2026/klage-245-dyrenes-alliance-klage-over-afslag-paa-ansoegning-om-driftstilskud-2026/",
+     "citat": "Til klager 7. september 2026 Klage 245 - Dyrenes Alliance"
+    },
+    {
+     "url": "https://www.tipsungdomsnaevnet.dk/",
+     "citat": "Afgørelser 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider om toldlovgivning og nyheder ligger som websider på toldst.dk; årsrapporter som PDF. Nogle nyhedslister udfyldes af script.",
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/toldlovgivning",
+     "citat": "EU er en toldunion, og derfor er størstedelen af toldlovgivningens bestemmelser fastsat i EU."
+    },
+    {
+     "url": "https://toldst.dk/media/sardap23/arsrapport-2024-toldstyrelsen.pdf",
+     "citat": "Årsrapport 2024 Toldstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Seneste sete nyheder er dateret 23-12-2026 og 21-12-2026.",
+   "versionshistorik": "Årsrapportsiden har Toldstyrelsens årsrapporter tilbage til 2021.",
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/nyheder/pressemeddelelser/ekstra-udgift-til-rejsende-med-50-aesker-legetoej-i-bilen",
+     "citat": "23-12-2026 I torsdags stoppede Toldstyrelsen i Hirtshals en bil til kontrol."
+    },
+    {
+     "url": "https://toldst.dk/nyheder/nyt-om-told/ny-handelsaftale-mellem-eu-og-indonesien-fra-1-januar",
+     "citat": "Ny handelsaftale mellem EU og Indonesien fra 1. januar 21-12-2026"
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+     "citat": "Toldstyrelsens årsrapport 2023 Toldstyrelsens årsrapport 2022 Toldstyrelsens Årsrapport 2021"
+    }
+   ]
+  },
+  {
+   "id": "kilde-trafikstyrelsen-bl-bj",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Lovliste med bl.a. BL-serier og BJ; en BL har egen webside med PDF til download. Listens poster udfyldes af script.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler/2025/okt/bl-7-23-3-udgave",
+     "citat": "BL 7-23, 3. udgave af 22/10/2025 Bestemmelser om automatisk rekordering af kommunikation og data"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/638968936321146230/BL%207-23%20%203.%20udg%20af%2022.%20oktober%202025.pdf",
+     "citat": "Udgave 3, 22. oktober 2025"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler",
+     "citat": "BL 7-serien BL 3-serien Bestemmelser for jernbane (BJ)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-trafikstyrelsen-bl-bj",
+   "felt": "opdatering",
+   "frekvens": "Nyere udgaver er fx BL 11-40, 4. udgave, og BL 11-41, 3. udgave, begge af 21/10/2026.",
+   "versionshistorik": "Nye udgaver afløser ældre, fx ophæver BL 7-23, udgave 3 af 22. oktober 2025, 2. udgave af 18. september 2013.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler/2026/okt/bl-11-40-4-udgave",
+     "citat": "BL 11-40, 4. UDGAVE AF 21/10/2026"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler/2026/okt/bl-11-41-3-udgave",
+     "citat": "BL 11-41, 3. UDGAVE AF 21/10/2026"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/638968936321146230/BL%207-23%20%203.%20udg%20af%2022.%20oktober%202025.pdf",
+     "citat": "Udgave 3, 22. oktober 2025"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/638968936321146230/BL%207-23%20%203.%20udg%20af%2022.%20oktober%202025.pdf",
+     "citat": "2. udgave af 18. september 2013 ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafikstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forskrifter har egne websider på trafikstyrelsen.dk med PDF til download, fx BL 7-23.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler/2025/okt/bl-7-23-3-udgave",
+     "citat": "BL 7-23, 3. udgave af 22/10/2025 Bestemmelser om automatisk rekordering af kommunikation og data"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/638968936321146230/BL%207-23%20%203.%20udg%20af%2022.%20oktober%202025.pdf",
+     "citat": "Udgave 3, 22. oktober 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-trafikstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsarkivet viser 60 nyheder for 2026 og 55 for 2025.",
+   "versionshistorik": "Nyhedsarkivet går tilbage til 2019.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/nyheder",
+     "citat": "2026 (60) 2025 (55) 2024 (52) 2023 (50) 2022 (65) 2021 (54) 2020 (74) 2019 (50)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "tilbudsportalen.dk/robots.txt udelukker /tilbudsregister/ og plejefamiliesøgningen. Teknologisk Instituts almindelige vilkår for kundeopgaver begrænser gengivelse af rapporter (ikke hjemmesidevilkår)."
+}

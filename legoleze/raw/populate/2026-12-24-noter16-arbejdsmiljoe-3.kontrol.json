@@ -1,0 +1,118 @@
+[
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-sik-dk",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-at-dk",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/354",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/354",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/808",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/98",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-arbejdsmiljoeloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

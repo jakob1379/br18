@@ -1,0 +1,104 @@
+[
+ {
+  "hvor": "lov-integrationsloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-integrationsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-integrationsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-beretninger.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-beretninger.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-beretninger.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-beretninger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun ISBN for én udgivelse. Løbende nummerering og '34. beretning 2025' står kun i url'en, og praksis hviler på ét eksempel.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-fln-beretninger.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-aarsrapporter.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-aarsrapporter.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-aarsrapporter.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-aarsrapporter.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-fln-aarsrapporter.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på lovbekendtgørelse 2026/453, men konteksten viser ingen dato fra 3. juni 2026 eller senere. Intet andet belæg viser det nuværende ressort.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant naevn-flygtningenaevnet|udsteder|kilde-fln-beretninger",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant naevn-flygtningenaevnet|udsteder|kilde-fln-aarsrapporter",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant dom-byretterne|domstolsproevelse|lov-udlaendingeloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

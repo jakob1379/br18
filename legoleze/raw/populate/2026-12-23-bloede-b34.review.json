@@ -1,0 +1,488 @@
+[
+ {
+  "hvor": "rettelse vejl-almen-udlejning.adgang",
+  "paastand": "vejl-almen-udlejning: adgang = {\"vaerdier\": [\"ELI\", \"HTML\", \"PDF\"], \"note\": \"Vejledningen ligger på Retsinformation under en ELI-adresse med tekst og som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed",
+    "genfundet": true,
+    "kontekst": "r for anvendelsen af data fra Retsinformation. Adgang Høste-webservicen stilles til rådighed via et REST API, der er tilgængeligt på https://api.retsinformation.dk . Her findes forretningsbeskrivelse, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "citat": "Vejledningen erstatter: • Vejledning om udlejning af almene boliger m.v. med tillæg af juli 1998. • Vejledning om fleksible udlejningsregler.",
+    "genfundet": true,
+    "kontekst": "ledningen bistå almene boligorganisationer og selvejende almene ældre- og ungdomsboliginstitutioner i at administrere udlejning af almene boliger. Vejledningen kan også anvendes af boligsøgende, der ønsker indsigt i lovgivningen om udlejning af almene boliger. 2. Vejledningen erstatter og supplerer Vejledningen erstatter: • Vejledning om udlejning af almene boliger m.v. med tillæg af juli 1998. • Vejledning om fleksible udlejningsregler. Vejledningen supplerer: • Vejledning om kombineret udlejning i alment byggeri. • Vejledning om startboliger for unge. • Vejledning om kollektive bofællesskaber i almene familieboliger. • Vejledning om inklusionsboliger. • Vejledning om botilbud m.v. til voksne. • Vejledning om afhjælpning af udlej"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/244355",
+    "citat": "VEJ nr 9518 af 11/07/2024 (Gældende) Vejledning om udlejning af almene boliger",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9518 af 11/07/2024 (Gældende) Vejledning om udlejning af almene boliger Ministerium: Social og Boligministeriet Journalnummer: Social, Bolig og Ældremin., Social og Boligstyrelsen, j.nr. 20234034 Vejledning om udlejning af almene boliger Indholdsfortegnelse 1. 2. 3. 4. 5. Forord Vejledningen erstatter og supplerer Indledning Anvendelsesområdet Udlejning af familiebolig"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-almen-udlejning.licens",
+  "paastand": "vejl-almen-udlejning: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-almen-udlejning.opdatering",
+  "paastand": "vejl-almen-udlejning: opdatering = {\"frekvens\": \"udgave af 11/07/2024\", \"versionshistorik\": \"VEJ nr. 9518 af 11/07/2024 (gældende) erstatter vejledningen om udlejning af almene boliger m.v. med tillæg af juli 1998 og vejledningen om fleksible udlejningsregler.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/244355",
+    "citat": "VEJ nr 9518 af 11/07/2024 (Gældende) Vejledning om udlejning af almene boliger",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9518 af 11/07/2024 (Gældende) Vejledning om udlejning af almene boliger Ministerium: Social og Boligministeriet Journalnummer: Social, Bolig og Ældremin., Social og Boligstyrelsen, j.nr. 20234034 Vejledning om udlejning af almene boliger Indholdsfortegnelse 1. 2. 3. 4. 5. Forord Vejledningen erstatter og supplerer Indledning Anvendelsesområdet Udlejning af familiebolig"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "citat": "Vejledningen erstatter: • Vejledning om udlejning af almene boliger m.v. med tillæg af juli 1998. • Vejledning om fleksible udlejningsregler.",
+    "genfundet": true,
+    "kontekst": "ledningen bistå almene boligorganisationer og selvejende almene ældre- og ungdomsboliginstitutioner i at administrere udlejning af almene boliger. Vejledningen kan også anvendes af boligsøgende, der ønsker indsigt i lovgivningen om udlejning af almene boliger. 2. Vejledningen erstatter og supplerer Vejledningen erstatter: • Vejledning om udlejning af almene boliger m.v. med tillæg af juli 1998. • Vejledning om fleksible udlejningsregler. Vejledningen supplerer: • Vejledning om kombineret udlejning i alment byggeri. • Vejledning om startboliger for unge. • Vejledning om kollektive bofællesskaber i almene familieboliger. • Vejledning om inklusionsboliger. • Vejledning om botilbud m.v. til voksne. • Vejledning om afhjælpning af udlej"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-at-bygge-og-anlaeg.licens",
+  "paastand": "vejl-at-bygge-og-anlaeg: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-at-bygge-og-anlaeg.opdatering",
+  "paastand": "vejl-at-bygge-og-anlaeg: opdatering = {\"frekvens\": \"opdateret 1/10/2026\", \"versionshistorik\": \"Gældende fra 15/12/2025. VEJ nr. 10135 af 01/10/2026 er gældende; VEJ nr. 10211 af 09/12/2025 er historisk.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/257845",
+    "citat": "VEJ nr 10135 af 01/10/2026 (Gældende)",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 10135 af 01/10/2026 (Gældende) ATvejledning om bygge og anlægsarbejde Ministerium: Beskæftigelses og Ligestillingsministeriet Journalnummer: Beskæftigelses og Ligestillingsmin., Arbejdstilsynet, j.nr. 202693889 AT-vejledning om bygge- og anlægsarbejde Gældende fra den 15. december 2025 Opdateret 1. oktober 2026 Om vejledningen "
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/257845",
+    "citat": "Gældende fra den 15. december 2025 Opdateret 1. oktober 2026",
+    "genfundet": true,
+    "kontekst": "kriftsdato: onsdag den 23. december 2026 VEJ nr 10135 af 01/10/2026 (Gældende) ATvejledning om bygge og anlægsarbejde Ministerium: Beskæftigelses og Ligestillingsministeriet Journalnummer: Beskæftigelses og Ligestillingsmin., Arbejdstilsynet, j.nr. 202693889 AT-vejledning om bygge- og anlægsarbejde Gældende fra den 15. december 2025 Opdateret 1. oktober 2026 Om vejledningen Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygge- og anlægsarbejde. Bygge- og anlægsarbejde handler om udførelsen af arbejde i forbindelse med opførelse og ændring af bygninger og konstruktioner, herunder montagearbejder, opførelse og ændring af"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10211",
+    "citat": "AT-vejledning om bygge- og anlægsarbejde 2025 2025-12-09 2025-12-10 2026-10-02 Historic 10211",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20251021160 BE010386 254291 AT-vejledning om bygge- og anlægsarbejde 2025 2025-12-09 2025-12-10 2026-10-02 Historic 10211 Retsinformation 2025-12-10 2026-10-01 A20260044229 2026-04-24 Bekendtgørelse af lov om arbejdsmiljø Arbejdsmiljø Bygge- og anlægsarbejde Nej Arbejdstilsynet Beskæftigelsesmin.,\\n Arbejdstilsynet, j.nr. 2025-125105 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet AT-vejledning om bygge- o"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-at-bygherrens-pligter.licens",
+  "paastand": "vejl-at-bygherrens-pligter: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-boernesagkyndige-undersoegelser.adgang",
+  "paastand": "vejl-boernesagkyndige-undersoegelser: adgang = {\"vaerdier\": [\"ELI\", \"HTML\", \"PDF\"], \"note\": \"Vejledningen ligger på Retsinformation under en ELI-adresse med tekst og som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed",
+    "genfundet": true,
+    "kontekst": "r for anvendelsen af data fra Retsinformation. Adgang Høste-webservicen stilles til rådighed via et REST API, der er tilgængeligt på https://api.retsinformation.dk . Her findes forretningsbeskrivelse, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "citat": "Vejledningen erstatter vejledning nr. 9256 af 20. marts 2019 om børnesagkyndige undersøgelser.",
+    "genfundet": true,
+    "kontekst": "ner, som er involverede heri. Den indeholder også en generel beskrivelse af børnesagkyndige undersøgelsers indhold og omfang. Sidst i vejledningen er en række mere formelle krav og procedurer gennemgået. Endelig indeholder vejledningen et afsnit om indhentelse af sagkyndige erklæringer om forældre. Vejledningen erstatter vejledning nr. 9256 af 20. marts 2019 om børnesagkyndige undersøgelser. Vejledningens punkt 8 om klagevejledning er opdateret som følge af §§ 1-6 og 8 i lov nr. 716 af 20. juni 2025 om ændring af lov om autorisation af sundhedspersoner og om sundhedsfaglig virksomhed og forskellige andre love og om ophævelse af lov om psykologer m.v. (Sundhedsfaglig autorisation af ps"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/256658",
+    "citat": "VEJ nr 9572 af 10/06/2026 (Gældende) Vejledning om børnesagkyndige undersøgelser",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9572 af 10/06/2026 (Gældende) Vejledning om børnesagkyndige undersøgelser Ministerium: Socialministeriet Journalnummer: Socialmin., j.nr. 2026510 Vejledning om børnesagkyndige undersøgelser Indholdsfortegnelse 1. Indledning 2. Lovgrundlaget 3. Kvalifikationer 4. Beslutningen om at iværksætte en børnesagkyndig undesøgelse 4.1. Iværksættelse af en børnesagkyndig undersøgel"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-boernesagkyndige-undersoegelser.licens",
+  "paastand": "vejl-boernesagkyndige-undersoegelser: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-boernesagkyndige-undersoegelser.opdatering",
+  "paastand": "vejl-boernesagkyndige-undersoegelser: opdatering = {\"frekvens\": \"udgave af 10/06/2026\", \"versionshistorik\": \"VEJ nr. 9572 af 10/06/2026 (gældende) erstatter vejledning nr. 9256 af 20/03/2019.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/256658",
+    "citat": "VEJ nr 9572 af 10/06/2026 (Gældende) Vejledning om børnesagkyndige undersøgelser",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9572 af 10/06/2026 (Gældende) Vejledning om børnesagkyndige undersøgelser Ministerium: Socialministeriet Journalnummer: Socialmin., j.nr. 2026510 Vejledning om børnesagkyndige undersøgelser Indholdsfortegnelse 1. Indledning 2. Lovgrundlaget 3. Kvalifikationer 4. Beslutningen om at iværksætte en børnesagkyndig undesøgelse 4.1. Iværksættelse af en børnesagkyndig undersøgel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "citat": "Vejledningen erstatter vejledning nr. 9256 af 20. marts 2019 om børnesagkyndige undersøgelser.",
+    "genfundet": true,
+    "kontekst": "ner, som er involverede heri. Den indeholder også en generel beskrivelse af børnesagkyndige undersøgelsers indhold og omfang. Sidst i vejledningen er en række mere formelle krav og procedurer gennemgået. Endelig indeholder vejledningen et afsnit om indhentelse af sagkyndige erklæringer om forældre. Vejledningen erstatter vejledning nr. 9256 af 20. marts 2019 om børnesagkyndige undersøgelser. Vejledningens punkt 8 om klagevejledning er opdateret som følge af §§ 1-6 og 8 i lov nr. 716 af 20. juni 2025 om ændring af lov om autorisation af sundhedspersoner og om sundhedsfaglig virksomhed og forskellige andre love og om ophævelse af lov om psykologer m.v. (Sundhedsfaglig autorisation af ps"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-boligstoette-satser.licens",
+  "paastand": "vejl-boligstoette-satser: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-boligstoette-satser.opdatering",
+  "paastand": "vejl-boligstoette-satser: opdatering = {\"frekvens\": \"udgaver for 2026 af 10/11/2025, 05/01/2026 og 24/03/2026\", \"versionshistorik\": \"Satserne gælder 2026. VEJ nr. 9336 af 24/03/2026 (gældende) afløser nr. 9032 af 05/01/2026; nr. 10077 af 10/11/2025 er historisk.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/255457",
+    "citat": "VEJ nr 9336 af 24/03/2026 (Gældende)",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: tirsdag den 22. december 2026 VEJ nr 9336 af 24/03/2026 (Gældende) Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område Ministerium: Beskæftigelses og Ligestillingsministeriet Journalnummer: Beskæftigelsesmin., j. nr. 2025 Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område Vejledning om"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+    "citat": "Satserne i vejledningen gælder for perioden 1. januar - 31. december 2026, medmindre andet er anført ved den enkelte tabel. Vejledningen afløser vejledning nr. 9032 om regulering af 5. januar 2026",
+    "genfundet": true,
+    "kontekst": "ovbekendtgørelse nr. nr. 184 af 6. marts 2020 med senere ændringer. Ved satserne i bilagets tabeller henvises til lovhjemlen og en eventuel bekendtgørelseshjemmel. Når der ved en lovhenvisning ikke angives lovens nummer og dato, er der tale om den af de 6 nævnte love, som pågældende tabel angår. 2. Satserne i vejledningen gælder for perioden 1. januar - 31. december 2026, medmindre andet er anført ved den enkelte tabel. Vejledningen afløser vejledning nr. 9032 om regulering af 5. januar 2026 af satser på Beskæftigelsesministeriets område. Bilag 1 Indholdsfortegnelse Lov om individuel boligstøtte TABEL 1: Individuel boligstøtte – boligydelse TABEL 2: Individuel boligstøtte – boligsikring TABEL 3: Individuel boligstøtte – diverse satser Lov om aktiv socialpolitik TABEL 4: Aktiv socialpol"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10077",
+    "citat": "Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område 2025 2025-11-10 2025-11-11 2026-06-23 Historic 10077",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20251007760 BE010296 251740 Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område 2025 2025-11-10 2025-11-11 2026-06-23 Historic 10077 Retsinformation 2025-11-11 2026-01-08 A20190006329 2019-01-21 Bekendtgørelse af lov om børnetilskud og forskudsvis udbetaling af børnebidrag A20200018429 2020-03-06 Bekendtgørelse af lov om en skattefri seniorpræmie A20240103329 2024-09-02 Bekendtgørelse af lov om højeste, mellemste, forhøjet almin"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygge-anlaegsaffald-2019.adgang",
+  "paastand": "vejl-bygge-anlaegsaffald-2019: adgang = {\"vaerdier\": [\"ELI\", \"HTML\", \"PDF\"], \"note\": \"Vejledningen ligger på Retsinformation under en ELI-adresse med tekst og som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed",
+    "genfundet": true,
+    "kontekst": "r for anvendelsen af data fra Retsinformation. Adgang Høste-webservicen stilles til rådighed via et REST API, der er tilgængeligt på https://api.retsinformation.dk . Her findes forretningsbeskrivelse, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "citat": "1. Indledning om reglerne og opbygning af vejledningen 1.1 Lovgivning om PCB 1.2 Sondringen mellem privatperson eller professionel erhvervsdrivende",
+    "genfundet": true,
+    "kontekst": "bygge- og anlægsaffald 2019 2019-02-25 2019-02-26 2026-11-24 Valid 9139 Retsinformation 2019-02-26 Nej Sonja Canger Miljøstyrelsen Miljø- og Fødevaremin.,\\n Miljøstyrelsen, j.nr. MST-754-00067 Klima-, Energi- og Forsyningsministeriet Miljøstyrelsen Vejledning om håndtering af bygge- og anlægsaffald 1. Indledning om reglerne og opbygning af vejledningen 1.1 Lovgivning om PCB 1.2 Sondringen mellem privatperson eller professionel erhvervsdrivende og kommunernes anvisningsret 2. Klassificering af affald og gennemgang af bygningen (herunder screening og kortlægning) 2.1 Klassificering af affald 2.2 Gennemgang af bygningen (herunder screening og kortlægning) 2.3 Særlige regler om screening og kortlægning af bygninger, der er opført eller renov"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/207372",
+    "citat": "VEJ nr 9139 af 25/02/2019 (Gældende) Vejledning om håndtering af",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9139 af 25/02/2019 (Gældende) Vejledning om håndtering af bygge og anlægsaffald Ministerium: Klima, Energi og Forsyningsministeriet Journalnummer: Miljø og Fødevaremin., Miljøstyrelsen, j.nr. MST75400067 Vejledning om håndtering af bygge- og anlægsaffald 1. Indledning om reglerne og opbygning af vejledningen 1.1 Lovgivning om PCB 1.2 Sondringen mellem pri"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygge-anlaegsaffald-2019.licens",
+  "paastand": "vejl-bygge-anlaegsaffald-2019: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygge-anlaegsaffald-2019.opdatering",
+  "paastand": "vejl-bygge-anlaegsaffald-2019: opdatering = {\"frekvens\": \"udgave af 25/02/2019\", \"versionshistorik\": \"VEJ nr. 9139 af 25/02/2019, gældende på Retsinformation.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/207372",
+    "citat": "VEJ nr 9139 af 25/02/2019 (Gældende) Vejledning om håndtering af",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9139 af 25/02/2019 (Gældende) Vejledning om håndtering af bygge og anlægsaffald Ministerium: Klima, Energi og Forsyningsministeriet Journalnummer: Miljø og Fødevaremin., Miljøstyrelsen, j.nr. MST75400067 Vejledning om håndtering af bygge- og anlægsaffald 1. Indledning om reglerne og opbygning af vejledningen 1.1 Lovgivning om PCB 1.2 Sondringen mellem pri"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-fingerplan-2019.licens",
+  "paastand": "vejl-fingerplan-2019: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-fingerplan-2019.opdatering",
+  "paastand": "vejl-fingerplan-2019: opdatering = {\"frekvens\": \"udgave af 27/03/2019\", \"versionshistorik\": \"VEJ nr. 9281 af 27/03/2019 om Fingerplan 2019, gældende på Retsinformation.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/208361",
+    "citat": "VEJ nr 9281 af 27/03/2019 (Gældende) Vejledning til bekendtgørelse om hovedstadsområdets planlægning (Fingerplan 2019",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9281 af 27/03/2019 (Gældende) Vejledning til bekendtgørelse om hovedstadsområdets planlægning (Fingerplan 2019 – landplandirektiv for hovedstadsområdets planlægning) Ministerium: By, Land og Transportministeriet Journalnummer: Erhvervsmin., Erhvervsstyrelsen, j.nr. 20193741 Vejledning til bekendtgørelse om hovedstadsområdets planlægning (Fingerplan 2019 – landplandirektiv for hovedstadsområdets planlægning)"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-forvaltningsloven.licens",
+  "paastand": "vejl-forvaltningsloven: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-forvaltningsloven.opdatering",
+  "paastand": "vejl-forvaltningsloven: opdatering = {\"frekvens\": \"udgave af 04/12/1986\", \"versionshistorik\": \"VEJ nr. 11740 af 04/12/1986, gældende på Retsinformation. Den suppleres, men ophæves ikke, af vejledningen om beregning af klagefrister.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1986/11740",
+    "citat": "Vejledning om forvaltningsloven 1986 1986-12-04 1997-09-25 2026-01-08 Valid 11740",
+    "genfundet": true,
+    "kontekst": "Vejledning C C19861174060 CM019794 60828 Vejledning om forvaltningsloven 1986 1986-12-04 1997-09-25 2026-01-08 Valid 11740 Retsinformation 2007-03-16 A20140043329 2014-04-22 Bekendtgørelse af forvaltningsloven Nej L.A. 1985-542-14 Justitsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9292",
+    "citat": "Denne vejledning om beregning af klagefrister supplerer vejledningen om forvaltningsloven. Det betyder med andre ord, at denne vejledning ikke ophæver vejledningen om forvaltningsloven.",
+    "genfundet": true,
+    "kontekst": "sten De almindelige forvaltningsretlige retningslinjer for beregning af klagefrister er ikke reguleret ved lov. Vejledning nr. 11740 om forvaltningsloven af 4. december 1986 (herefter vejledningen om forvaltningsloven) indeholder en række retningslinjer i relation til beregning af klagefrister m.v. Denne vejledning om beregning af klagefrister supplerer vejledningen om forvaltningsloven. Det betyder med andre ord, at denne vejledning ikke ophæver vejledningen om forvaltningsloven. Den ændrer dog på udgangspunktet for, hvornår en afgørelse afsendt med et fysisk brev kan anses for at være kommet frem efter vejledningen om forvaltningslovens punkt 211, og derved hvornår klagefristen begynder at løbe fra samt beregning af, hvilken dag klagefristen udløber. Endvidere ændres på r"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-habitatvejledning.licens",
+  "paastand": "vejl-habitatvejledning: licens = {\"tekst\": \"Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter brugeren, og brugen af services må ikke belaste datagrænsefladen uhensigtsmæssigt.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels",
+    "genfundet": true,
+    "kontekst": "﻿ API Betingelser for anvendelse af Civilstyrelsens åbne data Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels. Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk. Services er primært tiltænkt professionelle brugere, men er åbne for enhver. Før du benytter dig af Civilstyrelsens services, skal du være opmærksom på de vilkår, der gælder for anvendel"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt",
+    "genfundet": true,
+    "kontekst": "e, teknisk dokumentation, information om hvordan API’et kaldes, retursvar samt visning af modellerne. ELI channels udstilles under den fælleseuropæiske standard European Legislation Identifier (ELI) og stilles til rådighed som et ELI sitemap og ELI Atom Feed. Læs mere om ELI channels her . Brugsret Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinfo"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren",
+    "genfundet": true,
+    "kontekst": " ikke-kommercielt Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2. Vilkår Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren, brugerens produkter eller tjenester. Brugeren er selv ansvarlig for opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpas"
+   },
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde",
+    "genfundet": true,
+    "kontekst": "opsætning og brug af Civilstyrelsens services. Civilstyrelsen yder således ikke support til den tekniske brug eller opsætning til eksterne it-systemer. Eventuelle omkostninger forbundet med etablering til services, herunder tilpasninger i brugerens egne it-systemer, sker for brugerens egen regning. Brugen af services må ikke belaste Civilstyrelsens datagrænseflade på en uhensigtsmæssig eller uforholdsmæssig måde. Civilstyrelsen forbeholder sig retten til at foretage ændringer i måden, hvorpå der udtrækkes dokumenter i Retsinformation, herunder de tekniske forudsætninger for benyttelse af udtræk via Civilstyrelsens services."
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-habitatvejledning.opdatering",
+  "paastand": "vejl-habitatvejledning: opdatering = {\"frekvens\": \"udgaver fra 2007, 2011 og 2020\", \"versionshistorik\": \"VEJ nr. 9925 af 11/11/2020 (gældende) er en opdatering af vejledningerne fra 2007 og 2011.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/218512",
+    "citat": "VEJ nr 9925 af 11/11/2020 (Gældende)",
+    "genfundet": true,
+    "kontekst": "Udskriftsdato: onsdag den 23. december 2026 VEJ nr 9925 af 11/11/2020 (Gældende) Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter. Ministerium: Ministeriet for Natur og Dyrevelfærd Journalnummer: Miljøministeriet., Miljøstyrelsen, j.nr. MST20"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/218512",
+    "citat": "Denne vejledning er en opdatering i forhold til to tidligere vejledninger fra henholdsvis 2007 og 2011. Miljøstyrelsen, december 2020",
+    "genfundet": true,
+    "kontekst": "glebeskyttelsesdirektivernes indhold og rækkevidde. EU-Domstolen har eksempelvis forholdt sig til niveauet for det faglige grundlag for afgørelser, forsigtighedsprincippet, bagatelgrænser, fravigelse af beskyttelsen m.m. EU-Domstolens praksis indgår som en vigtig del af grundlaget for vejledningen. Denne vejledning er en opdatering i forhold til to tidligere vejledninger fra henholdsvis 2007 og 2011. Miljøstyrelsen, december 2020 VEJ nr 9925 af 11/11/2020 1 Indholdsfortegnelse Forord 1. Indledning 1.1 Formål, indhold og anvendelsesområde 1.2 Vigtigste ændringer i vejledningen 1.3 Målgruppe 2. Generelt om direktiverne og den danske gennemførelse 2.1 EU᾽s naturdirektiver og Natura 2000-netværket 2.2 Natura 2000-netværket i Da"
+   }
+  ]
+ }
+]

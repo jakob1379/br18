@@ -1,0 +1,89 @@
+[
+ {
+  "note": "n588",
+  "element": "naevn-socialfaglige-naevn-magtanvendelse",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Klageadgang over nævnets afgørelser er ikke afklaret, se huller.",
+  "til": "Afgørelser efter § 131 b kan indbringes for Ankestyrelsen inden 4 uger (servicelovens § 134, stk. 1); endeligheden er ikke belagt, se huller.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "citat": "afgørelser truffet af Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap efter § 131 b kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+   }
+  ],
+  "begrundelse": "Klageadgangen følger af § 134, stk. 1; kun endeligheden står åben."
+ },
+ {
+  "note": "n589",
+  "element": "org-dukh",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Rådgivningsordning efter servicelovens § 15; organisationsform og tilskudsgiver er ikke belagt her.",
+  "til": "Rådgivningsordning efter servicelovens § 15 og barnets lov § 163; staten afholder udgifterne til konsulentfunktionen (servicelovens § 180, barnets lov § 201). Organisationsformen er ikke belagt her.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "citat": "Staten afholder udgifterne til den uvildige konsulentfunktion efter § 15."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "citat": "Staten afholder udgifterne til den uvildige konsulentfunktion efter § 163."
+   }
+  ],
+  "begrundelse": "Tilskudsgiver fremgår af loven."
+ },
+ {
+  "note": "n589",
+  "element": "Rådet for Socialt Udsatte og Den Uvildige Konsulentordning på Handicapområdet (DUKH)",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "ministerium/tilskudsgiver og organisationsform er ikke belagt (dukh.dk nævner dem ikke).",
+  "til": "staten afholder udgifterne til konsulentfunktionen (servicelovens § 180, barnets lov § 201); ministerium og organisationsform er ikke belagt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "citat": "Staten afholder udgifterne til den uvildige konsulentfunktion efter § 15."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "citat": "Staten afholder udgifterne til den uvildige konsulentfunktion efter § 163."
+   }
+  ],
+  "begrundelse": "Tilskudsgiver er ikke længere et hul."
+ },
+ {
+  "note": "n067",
+  "element": "tilsyn-socialtilsynene",
+  "aendring": "topfelt",
+  "felt": "krydsref_moenstre",
+  "fra": [
+   "Socialtilsyn Hovedstaden",
+   "Socialtilsyn Sjælland",
+   "Socialtilsyn Syd",
+   "Socialtilsyn Midt",
+   "Socialtilsyn Nord",
+   "socialtilsynets afgørelse af [dato]"
+  ],
+  "til": [
+   "Socialtilsyn Hovedstaden",
+   "Socialtilsyn Sjælland",
+   "Socialtilsyn Øst",
+   "Socialtilsyn Syd",
+   "Socialtilsyn Midt",
+   "Socialtilsyn Nord",
+   "socialtilsynets afgørelse af [dato]"
+  ],
+  "belaeg": [
+   {
+    "url": "https://socialtilsynost.dk/om-socialtilsyn-oest",
+    "citat": "Vi godkender og fører tilsyn med plejefamilier og sociale tilbud i Region Sjælland med undtagelse af Holbæk Kommune, hvor Socialtilsyn Øst har til huse."
+   },
+   {
+    "url": "https://www.socialtilsyn.dk/find-dit-socialtilsyn/",
+    "citat": "Kontakt socialtilsynene: Socialtilsyn Nord Socialtilsyn Midt Socialtilsyn Hovedstaden Socialtilsyn Syd Socialtilsyn Øst"
+   }
+  ],
+  "begrundelse": "Tilsynet i Region Sjælland hedder Socialtilsyn Øst. 'Socialtilsyn Sjælland' beholdes, så tekst med den form stadig matches."
+ }
+]

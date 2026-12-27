@@ -1,0 +1,225 @@
+[
+ {
+  "hvor": "eu-reg-2008-765.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-reg-2008-765.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-reg-2008-765.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-bygherrevejledning-2019.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-bygherrevejledning-2019.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-produktloven|henviser_til|eu-reg-2008-765",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-udpegning-akkrediteringsorgan|implementerer_EU|eu-reg-2008-765",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|fond-danak",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|klageinstans|fond-danak",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danak.org/DANAK/om-akkreditering/behandling-af-klager-1/klager-over-danaks-afgorelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-klagenaevnet-for-udbud|klageinstans|fond-danak",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danak.org/DANAK/om-akkreditering/behandling-af-klager-1/klager-over-danaks-afgorelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|fond-danak",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant vejl-bygherrevejledning-2019|henviser_til|vejl-ab18",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant vejl-bygherrevejledning-2019|henviser_til|vejl-abr18",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant vejl-bygherrevejledning-2019|henviser_til|vejl-abt18",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

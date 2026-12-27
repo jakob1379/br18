@@ -1,0 +1,51 @@
+[
+ {
+  "emne": "Lokalplaner, ældre Lovtidende og vejledninger primært som PDF",
+  "node": "kilde-plandata",
+  "tekst": "Kommunalbestyrelsen skal ved indberetning vedlægge én samlet OCR-læsbar pdf-fil (BEK 508/2025, § 3, stk. 1); planerne i § 2, stk. 1, nr. 2 (kommuneplaner og kommuneplantillæg), kan i stedet indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4 (§ 3, stk. 2).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "og vedlægge én samlet OCR-læsbar pdf-fil, jf. dog stk. 2"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "De i § 2, stk. 1, nr. 2, nævnte planer kan uanset stk. 1, 2. pkt., indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "2) Offentliggjorte forslag til og de endeligt vedtagne kommuneplaner, jf. lovens §§ 24 og 30, og kommuneplantillæg"
+   }
+  ]
+ },
+ {
+  "emne": "Ophævelsesstatus for forordning 305/2011 og direktiv 91/271/EØF",
+  "node": "eu-reg-2011-305",
+  "tekst": "Art. 94 i forordning (EU) 2024/3110 ophæver 305/2011 fra 8/1/2026, bortset fra art. 2, 4-9, 11-18, 27, 28, 36-40, 47-49, 52, 53, 55 og 60-64 samt bilag III og V, som ophæves fra 8/1/2040.",
+  "belaeg": [
+   {
+    "url": "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf",
+    "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28, Articles 36 to 40, Articles 47 to 49, Articles 52 and 53, Article 55, Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040"
+   },
+   {
+    "url": "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf",
+    "citat": "Article 94 Repeal Regulation (EU) No 305/2011 is repealed"
+   }
+  ]
+ },
+ {
+  "emne": "Folketingets Åbne Data: endpoint og licens",
+  "node": "kilde-ft-oda",
+  "tekst": "Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
+  "belaeg": [
+   {
+    "url": "https://oda.ft.dk/",
+    "citat": "Der er nogle vilkår for brug af Folketingets åbne data. Disse gælder for enhver brug af Folketingets åbne data"
+   },
+   {
+    "url": "https://oda.ft.dk/",
+    "citat": "Jeg accepterer vilkårene for brug af Folketingets åbne data"
+   }
+  ]
+ }
+]

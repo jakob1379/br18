@@ -1,0 +1,77 @@
+[
+ {
+  "hvor": "eu-dir-1991-676.url",
+  "sikkerhed": "sandsynlig",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-1991-676.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-676",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-husdyrbrugloven|implementerer_EU|eu-dir-1991-676",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|implementerer_EU|eu-dir-1991-676",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,899 @@
+[
+ {
+  "hvor": "rettelse kilde-autoriserede-stednavne.hjemmel",
+  "paastand": "kilde-autoriserede-stednavne: hjemmel = {\"tekst\": \"En bekendtgørelse fra 1978, som Stednavneudvalget omtaler som den seneste: fortegnelsen over autoriserede stednavne omfatter navne på lokaliteter, for hvilke der er et praktisk behov for en retskrivningsform.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stednavneudvalget.ku.dk/autorisering/",
+    "citat": "De navne, som indgår i fortegnelsen over autoriserede stednavne, repræsenterer kun en mindre del af de danske stednavne. Nemlig dem der - som det hedder i den seneste bekendtgørelse fra 1978 - er \"navne på lokaliteter, for hvilke der er et praktisk (kartografisk, postalt, lokalt m.v.) behov for en retskrivningsform",
+    "genfundet": true,
+    "kontekst": "ter Museer og attraktioner Biblioteker Arrangementer Alumni Kontakt Stednavneudvalget Stednavneudvalget Om Stednavneudvalget Medlemmer Autoriserede stednavne i Danmark Autorisering af stednavne Stednavneudvalget anbefaler Kontakt Stednavneudvalget Autorisering af stednavne Autorisering af stednavne De navne, som indgår i fortegnelsen over autoriserede stednavne, repræsenterer kun en mindre del af de danske stednavne. Nemlig dem der - som det hedder i den seneste bekendtgørelse fra 1978 - er \"navne på lokaliteter, for hvilke der er et praktisk (kartografisk, postalt, lokalt m.v.) behov for en retskrivningsform\". Dette betyder først og fremmest, at navne på alle almindelige gårde og huse helt og holdent ligger under den enkelte ejers kompetence. For gårdes vedkommende skal man op i herregårdsafdelingen, før navnet anses for at have praktisk betydning og dermed behov for en autoriseret form. Uden for Stedn"
+   }
+  ],
+  "id": "a18-2245",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-autoriserede-stednavne",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet på udvalgets egen side, som ikke giver bekendtgørelsens nummer; linket til Retsinformation kunne ikke læses."
+ },
+ {
+  "hvor": "rettelse kilde-certificerede-brandraadgivere-statikere.hjemmel",
+  "paastand": "kilde-certificerede-brandraadgivere-statikere: hjemmel = {\"tekst\": \"Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet § 10, stk. 1 (BEK nr. 1693 af 12/12/2023): Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database, som certificeringsorganerne indberetter certificerede brandrådgivere og statikere til.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "§ 10. Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database, hvortil certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning, eventuelle begrænsninger af gyldighedsområde samt dato for en eventuel suspendering og udløbsdato på certifikat.",
+    "genfundet": true,
+    "kontekst": "lde oplysning om: 1) hvilke betingelser, der skal opfyldes, for at suspenderingen kan ophæves. 2) hvilken dokumentation, herunder beskrivelse af omfang, indhold og form, den certificerede statiker eller brandrådgiver skal kunne fremvise for certificeringsorganet for at suspenderingen kan ophæves. § 10. Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database, hvortil certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning, eventuelle begrænsninger af gyldighedsområde samt dato for en eventuel suspendering og udløbsdato på certifikat. Stk. 2. Ved ændrede forhold, der vedrører en statikers eller brandrådgivers certificering, skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen. Stk. 3. Ved ophør af et certificeringsorgans akkreditering, jf. § 3 er certificeringsorganet forplig",
+    "paragraf": "§ 10"
+   },
+   {
+    "url": "https://certificering.sbst.dk/",
+    "citat": "Database indeholder informationer om certificerede brandrådgivere og statikere i henhold til bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet.",
+    "genfundet": true,
+    "kontekst": " certifikater. Hvis du er berørt, kan du kontakte SBST IT-support på support@sbst.dk I databasen kan du søge blandt alle certificerede brandrådgivere og statikere. Du kan anvende et eller flere af søgeparametrene, der fremgår nedenfor. Du har altid mulighed for at justere din søgning efterfølgende. Database indeholder informationer om certificerede brandrådgivere og statikere i henhold til bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet. Bemærk at der i en konstruktions- eller brandklasse også kan anvendes certificerede fra højere klasser fx kan man i klasse 3/4 anvende en person, der er certificeret til tredjepartskontrol. Der er i alt indberettet 495 certificerede brandrådgivere og 251 certificerede statikere der fordeler sig så"
+   }
+  ],
+  "id": "a18-2391",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-certificerede-brandraadgivere-statikere",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. BEK nr. 1255 af 02/12/2026 ændrer bekendtgørelsen fra 1. januar 2027."
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-pvsonline.identifikatorer",
+  "paastand": "kilde-dkpto-pvsonline: identifikatorer = {\"andet\": \"Sagerne i PVSonline har et ansøgningsnummer, som vises i søgeresultatet og kan søges, fx numrene 199900100 - 199900199.\"}",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/helpfiles/en/generel.htm",
+    "citat": "e.g. 1999001* entered in the application no. field searches all applications beginning 1999001: 199900100 - 199900199",
+    "genfundet": true,
+    "kontekst": "eft of the relevant search field. All search fields are 'case insensitive', i.e. using small or capital letters does not affect the search result. Truncation : * is used for truncations. There must be at least 2 digits or letters preceding or following *. Both left and right truncation can be used (e.g. 1999001* entered in the application no. field searches all applications beginning 1999001: 199900100 - 199900199). Truncation can only be used in combination with the ’=’ operator. Masking : ? is used for masking (replaces a letter or digit – e.g. Pe?ersen searches for Petersen and Pedersen). AND : word1 and word2 – a search result where both words/numbers occur in the same document. OR : word1 or word2 – a s"
+   },
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/helpfiles/en/generel.htm",
+    "citat": "The results show 3 columns: application no., applicant/holder, and title.",
+    "genfundet": true,
+    "kontekst": "ways to limit the bulk of retrievals, e.g. by input of time intervals or new search terms. Search results can be sorted by clicking on the column heading (red arrow shows ascending or descending order) In search results of more than one page, pages can be accessed at the bottom of the screen image. The results show 3 columns: application no., applicant/holder, and title. Registered users, via ‘Set up’ in the menu, also have the option of selecting which results are to be shown (the ‘application no.’ column is obligatory – 2 other columns are optional). Default sorting is also an option available to registered users. The number of references to a page can be select"
+   }
+  ],
+  "id": "a18-1249",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dkpto-pvsonline",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet i styrelsens søgevejledning."
+ },
+ {
+  "hvor": "rettelse kilde-dors-rapporter.hjemmel",
+  "paastand": "kilde-dors-rapporter: hjemmel = {\"tekst\": \"Lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd § 3, stk. 3 (LBK nr. 1768 af 31/08/2021, ændret ved lov nr. 1790 af 29/12/2025): efter hver drøftelse i et af rådene afgiver formandskabet en redegørelse til regeringen og offentliggør den.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "citat": "I lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd, jf. lovbekendtgørelse nr. 1768 af 31. august 2021, foretages følgende ændringer",
+    "genfundet": true,
+    "kontekst": ". april 2024. (Implementering af dele af direktiv om krav til medlemsstaternes budgetmæssige rammer vedrørende uafhængige finanspolitiske institutioner) VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt: Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov: § 1 I lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd, jf. lovbekendtgørelse nr. 1768 af 31. august 2021, foretages følgende ændringer: 1. Som fodnote til lovens titel indsættes: 1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv (EU) 2024/1265 af 29. april 2024 om ændring af direktiv 2011/85/EU om krav til medlemsstaternes budgetmæssige rammer, EU-Tidende, L af 30. april 2024. 2. I § 2, stk. 1, 1. og 3. pkt"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "citat": "§ 3, stk. 3, affattes således: Stk. 3. Efter hver drøftelse i et af rådene afgiver formandskabet en redegørelse til regeringen og offentliggør redegørelsen.",
+    "genfundet": true,
+    "kontekst": "nske Universiteter«. 6. I § 2, stk. 4, 5. pkt., ændres »miljøministeren« til: »miljø- og ligestillingsministeren«, »fødevarer, landbrug og fiskeri« ændres til: »grøn trepart«, »Dansk Energi« ændres til: »Green Power Denmark«, og »Dansk Affaldsforening« ændres til: »Brancheforeningen Cirkulær«. 7. § 3, stk. 3, affattes således: Stk. 3. Efter hver drøftelse i et af rådene afgiver formandskabet en redegørelse til regeringen og offentliggør redegørelsen. Formandskabet kan lade redegørelsen ledsage af et referat af synspunkter fremført af medlemmer under rådenes drøftelser. I forbindelse med offentliggørelsen af redegørelsen står formandskabet til rådighed for drøftelser i Folketingets udvalg. 8. I § 3 indsættes efter stk. 5 som nyt stykke: Stk. 6."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+    "citat": "Loven træder i kraft den 31. december 2025.",
+    "genfundet": true,
+    "kontekst": "iggøre en begrundelse herfor. 10. I § 3 b ændres »stk. 7« til: »stk. 8«. 11. Efter § 3 b indsættes: § 3 c. Formandskabets varetagelse af opgaverne efter § 3, stk. 5 og 6, er regelmæssigt underlagt en uafhængig, ekstern evaluering. Økonomiministeren har ansvaret for, at evalueringen gennemføres. § 2 Loven træder i kraft den 31. december 2025. Under Vor Kongelige Hånd og Segl",
+    "paragraf": "§ 3 c"
+   },
+   {
+    "url": "https://dors.dk/vismandsrapporter/offentliggoerelsesprocedure",
+    "citat": "Offentliggørelsen af formandskabets rapporter følger en fast procedure, som beskrives her.",
+    "genfundet": true,
+    "kontekst": "ctivity board Previous conferences Privacy Policy Brødkrumme Forside Vismandsrapporter Offentliggørelsesprocedure Udskriv denne side Kopier link til denne side Del via e-mail Del på X Del på LinkedIn Vismandsrapporter Find en rapport Kommende rapporter Om offentliggørelse Offentliggørelsesprocedure Offentliggørelsen af formandskabets rapporter følger en fast procedure, som beskrives her. Cirka en uge før rapporterne offentliggøres Rapporterne - i form af et første diskussionsoplæg - sendes ud til rådsmedlemmerne i Det Økonomiske Råd/Det Miljøøkonomiske Råd. Hverken rådsmedlemmer eller vismændene kommenterer rapportens indhold inden mødet i det relevante råd. I ugen op til mødet læ"
+   },
+   {
+    "url": "https://dors.dk/vismandsrapporter/offentliggoerelsesprocedure",
+    "citat": "Diskussionsoplægget behandles på et møde i Det Økonomiske hhv. Det Miljøøkonomiske Råd.",
+    "genfundet": true,
+    "kontekst": "et Miljøøkonomiske Råd. Hverken rådsmedlemmer eller vismændene kommenterer rapportens indhold inden mødet i det relevante råd. I ugen op til mødet læser rådsmedlemmerne og deres sekretariater rapporten. Diskussionsoplægget sendes klausuleret til regeringen og pressen. På dagen for offentliggørelsen Diskussionsoplægget behandles på et møde i Det Økonomiske hhv. Det Miljøøkonomiske Råd. På mødet kommenterer rådsmedlemmerne formandskabets anlayser og konklusioner og formandskabet responderer. Når rådsmødet er slut offentliggøres hele diskussionsoplægget sammen med kommentarer fra rådsmedlemmerne på hjemmesiden. Formandskabet præsenterer rapporten på et pressemøde, der afholdes umi"
+   }
+  ],
+  "id": "a18-1546",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dors-rapporter",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Loven bruger ordet redegørelse; rådets side kalder dem formandskabets rapporter."
+ },
+ {
+  "hvor": "rettelse kilde-erhvervsfremmebestyrelsen-moedemateriale.hjemmel",
+  "paastand": "kilde-erhvervsfremmebestyrelsen-moedemateriale: hjemmel = {\"tekst\": \"Forretningsorden for Danmarks Erhvervsfremmebestyrelse § 7, stk. 8, fastsat i medfør af § 10, stk. 4, i lov om erhvervsfremme (LBK nr. 230 af 29/02/2024): dagsordenen lægges på bestyrelsens hjemmeside, og mødemateriale og referat gøres offentligt tilgængelige, når referatet er godkendt.\"}",
+  "belaeg": [
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf",
+    "citat": "I medfør af § 10, stk. 4 i lovbekendtgørelse nr. 230 af 29. februar 2024 af lov om erhvervsfremme med senere ændringer fastlægger Danmarks Erhvervsfremmebestyrelse selv sin forretningsorden, som godkendes af erhvervsministeren.",
+    "genfundet": true,
+    "kontekst": "Forretningsorden for Danmarks Erhvervsfremmebestyrelse I medfør af § 10, stk. 4 i lovbekendtgørelse nr. 230 af 29. februar 2024 af lov om erhvervsfremme med senere ændringer fastlægger Danmarks Erhvervsfremmebestyrelse selv sin forretningsorden, som godkendes af erhvervsministeren. Bestyrelsens sammensætning § 1. Danmarks Erhvervsfremmebestyrelse består af 16 medlemmer, herunder en formand. Udpegningsreglerne er udstedt af erhvervsministeren i bekendtgørelse om udpegning af medlemmer og fastsættelse af indstillingsberettigede parter. Heraf fremgår bl.a., at medlemmerne til b"
+   },
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf",
+    "citat": "Dagsorden lægges på bestyrelsens hjemmeside senest 10 dage forud for bestyrelsesmøderne, mens mødemateriale og referat gøres tilgængelige for offentligheden, når referatet er godkendt.",
+    "genfundet": true,
+    "kontekst": " Stk. 7. Bestyrelsesmedlemmerne modtager senest syv dage efter bestyrelsesmødet udkast til referat. Medlemmerne har herefter seks dage til skriftligt at kommentere og godkende referatet. Hvis sekretariatet ikke modtager kommentarer til referatet, anses det for at være godkendt af medlemmet. Stk. 8. Dagsorden lægges på bestyrelsens hjemmeside senest 10 dage forud for bestyrelsesmøderne, mens mødemateriale og referat gøres tilgængelige for offentligheden, når referatet er godkendt. Bestyrelsen beslutter efter indstilling fra sekretariatet, om materiale og referat tilknyttet enkelte dagsordenspunkter evt. skal undtages fra offentliggørelse. Stk. 9. Sekretariatet kan kommunikere om bestyrelsens beslutninger, behandling af ansøgninger, investeringsoplæg mv., før referatet er go"
+   }
+  ],
+  "id": "a18-1914",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-erhvervsfremmebestyrelsen-moedemateriale",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet i forretningsordenen på bestyrelsens eget websted."
+ },
+ {
+  "hvor": "rettelse kilde-forsvarsakademiet-studieordninger.hjemmel",
+  "paastand": "kilde-forsvarsakademiet-studieordninger: hjemmel = {\"tekst\": \"Bekendtgørelse om Forsvarets masteruddannelse i militære studier § 23, stk. 4 (BEK nr. 1231 af 21/11/2014): gældende studieordning skal være offentligt tilgængelig på Forsvarsakademiets hjemmeside. Reglen gælder masteruddannelsen.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "citat": "Stk. 4. Gældende studieordning skal være offentligt tilgængelige på Forsvarsakademiets hjemmeside.",
+    "genfundet": true,
+    "kontekst": "nemfører Forsvarsakademiet en drøftelse med aftagerpaneler og indhenter udtalelse fra censorformandskabet. Stk. 2. Studieordningen og væsentlige ændringer heraf træder i kraft ved et studieårs begyndelse. Stk. 3. Studieordningen og væsentlige ændringer skal indeholde de fornødne overgangsordninger. Stk. 4. Gældende studieordning skal være offentligt tilgængelige på Forsvarsakademiets hjemmeside. Kapitel 7 Andre bestemmelser § 24. Uddannelseschefen for Forsvarsakademiet kan, i det enkelte tilfælde eller ved almindelige regler fastsat af Forsvarsakademiet, godkende, at beståede uddannelseselementer fra en anden godkendt dansk masteruddannelse eller tilsvarende udenlandsk uddannelse træder i",
+    "paragraf": "§ 23"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "citat": "Forsvarsakademiet udbyder Forsvarets masteruddannelse i militære studier",
+    "genfundet": true,
+    "kontekst": "es på et niveau, der svarer til en civil masteruddannelse. § 4. Forsvarets masteruddannelse i militære studier er baseret på ny forskning, der er relevant for det militære virkefelt. Fagområdet består af militære operationer, militær ledelse og militær strategi. Kapitel 2 Tilrettelæggelse m.v. § 5. Forsvarsakademiet udbyder Forsvarets masteruddannelse i militære studier efter denne bekendtgørelse. Stk. 2. Forsvarets masteruddannelse skal på samme måde som masteruddannelser udbudt under Uddannelses- og Forskningsministeriets ressort eksternt kvalitetssikres gennem Danmarks Akkrediteringsinstitution. Forsvarets masteruddannelse er dog undtaget fra reglerne om prækva",
+    "paragraf": "§ 5"
+   }
+  ],
+  "id": "a18-1413",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-forsvarsakademiet-studieordninger",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet for masteruddannelsen. Reglerne for akademiets øvrige studieordninger er ikke undersøgt."
+ },
+ {
+  "hvor": "rettelse kilde-kommissarius-jylland-protokoller.hjemmel",
+  "paastand": "kilde-kommissarius-jylland-protokoller: hjemmel = {\"tekst\": \"Ekspropriationsprocesloven § 27, stk. 1 (LBK nr. 386 af 13/04/2023): ved ekspropriationskommissioner skal der føres forhandlingsprotokol; besigtigelsesprotokollerne er udskrifter af den.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+    "citat": "§ 27. Ved ekspropriationskommissioner og taksationskommissioner skal der føres forhandlingsprotokol.",
+    "genfundet": true,
+    "kontekst": ". 4. Sag om erstatningen skal indbringes for domstolene inden 6 måneder efter, at taksationskommissionens kendelse er afsendt, jf. § 19, stk. 5. Stk. 2. Spørgsmål, der kan prøves af en taksationskommission, kan ikke indbringes for domstolene, forinden taksationskommissionens afgørelse foreligger. § 27. Ved ekspropriationskommissioner og taksationskommissioner skal der føres forhandlingsprotokol. Stk. 2. Transportministeren kan i enkelte tilfælde fravige de i denne lov fastsatte regler om bekendtgørelse af møder, offentliggørelse af planer m.v., såfremt hensynet til statens sikkerhed kræver det. Stk. 3. Transportministeren kan fastsætte nærmere regler om ekspropriationsmyndighedernes forre",
+    "paragraf": "§ 27"
+   },
+   {
+    "url": "https://kommissarius.dk/wp-content/uploads/2026/10/H-97-Besigtigelsesforretningen-den-16.09.2026-1.-haefte.pdf",
+    "citat": "UDSKRIFT AF FORHANDLINGSPROTOKOLLEN FOR STATSEKSPROPRIATIONSKOMMISSIONEN FOR JYLLAND CYKELSTI SKAVE - MEJRUP (Besigtigelsesforretningen den 16. september 2026)",
+    "genfundet": true,
+    "kontekst": "UDSKRIFT AF FORHANDLINGSPROTOKOLLEN FOR STATSEKSPROPRIATIONSKOMMISSIONEN FOR JYLLAND CYKELSTI SKAVE - MEJRUP (Besigtigelsesforretningen den 16. september 2026) 1. hæfte Besigtigelsesforretningen blev afviklet som planlagt med hensyn til mødetid og -sted. Til stede var Kommissarius ved Statens Ekspropriationer i Jylland, Mette Plejdrup Nielsen, de af Transportministeriet udpegede medlemmer af kommissionen, Ole Riber Kjær, Henne og Albert Vinther Krogh, Th"
+   }
+  ],
+  "id": "a18-1857",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kommissarius-jylland-protokoller",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-komoe-protokoller.hjemmel",
+  "paastand": "kilde-komoe-protokoller: hjemmel = {\"tekst\": \"Ekspropriationsprocesloven § 27, stk. 1 (LBK nr. 386 af 13/04/2023): ved ekspropriationskommissioner skal der føres forhandlingsprotokol; besigtigelsesprotokollerne er udskrifter af den og gøres offentligt tilgængelige på kommissariatets hjemmeside.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+    "citat": "§ 27. Ved ekspropriationskommissioner og taksationskommissioner skal der føres forhandlingsprotokol.",
+    "genfundet": true,
+    "kontekst": ". 4. Sag om erstatningen skal indbringes for domstolene inden 6 måneder efter, at taksationskommissionens kendelse er afsendt, jf. § 19, stk. 5. Stk. 2. Spørgsmål, der kan prøves af en taksationskommission, kan ikke indbringes for domstolene, forinden taksationskommissionens afgørelse foreligger. § 27. Ved ekspropriationskommissioner og taksationskommissioner skal der føres forhandlingsprotokol. Stk. 2. Transportministeren kan i enkelte tilfælde fravige de i denne lov fastsatte regler om bekendtgørelse af møder, offentliggørelse af planer m.v., såfremt hensynet til statens sikkerhed kræver det. Stk. 3. Transportministeren kan fastsætte nærmere regler om ekspropriationsmyndighedernes forre",
+    "paragraf": "§ 27"
+   },
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "citat": "Udskrift af forhandlingsprotokollen for ekspropriationskommissionen vedrørende etablering af højspændingsstation på Bornholm 1. hæfte Besigtigelsesforretningen den 20. oktober 2026",
+    "genfundet": true,
+    "kontekst": "Udskrift af forhandlingsprotokollen for ekspropriationskommissionen vedrørende etablering af højspændingsstation på Bornholm 1. hæfte Besigtigelsesforretningen den 20. oktober 2026 Bornholms Regionskommune Tirsdag den 20. oktober 2026 kl. 10.00 samledes kommissionen på Hotel GSH, Strandvejen 79, 3700 Rønne, for at afholde besigtigelse i anledning af etablering af højspændingsstation på Bornholm. Til stede var kommissarius ved Statens Ekspropriationer på Øerne, Charlotte Münte"
+   },
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "citat": "Endvidere vil protokollen blive offentligt tilgængelig via kommissariatets hjemmeside: www.komoe.dk.",
+    "genfundet": true,
+    "kontekst": "rfølgende, efter indhentet bemyndigelse fra By, Landog Transportministeriet, ske ekspropriation. Kommissionens beslutninger vil fremgå af forhandlingsprotokollen fra besigtigelsesforretningen. Protokollen vil blive fremsendt til de lodsejere, som er direkte indvarslet til besigtigelsesforretningen. Endvidere vil protokollen blive offentligt tilgængelig via kommissariatets hjemmeside: www.komoe.dk. Energinets repræsentanter redegjorde for projektet og fremlagde følgende oplysninger: Forudsætninger Energinet Eltransmission A/S (herefter ”Energinet”) har til opgave at eje, drive og vedligeholde eltransmissionsnettet. Med Klimaaftale for energi og industri mv. af 22. juni 2020 blev det politisk"
+   }
+  ],
+  "id": "a18-1859",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-komoe-protokoller",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-komoe-protokoller.identifikatorer",
+  "paastand": "kilde-komoe-protokoller: identifikatorer = {\"andet\": \"Udskrifterne af forhandlingsprotokollen betegnes med et hæftenummer, fx 1. hæfte og 45. hæfte.\"}",
+  "belaeg": [
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "citat": "Udskrift af forhandlingsprotokollen for ekspropriationskommissionen vedrørende etablering af højspændingsstation på Bornholm 1. hæfte Besigtigelsesforretningen den 20. oktober 2026",
+    "genfundet": true,
+    "kontekst": "Udskrift af forhandlingsprotokollen for ekspropriationskommissionen vedrørende etablering af højspændingsstation på Bornholm 1. hæfte Besigtigelsesforretningen den 20. oktober 2026 Bornholms Regionskommune Tirsdag den 20. oktober 2026 kl. 10.00 samledes kommissionen på Hotel GSH, Strandvejen 79, 3700 Rønne, for at afholde besigtigelse i anledning af etablering af højspændingsstation på Bornholm. Til stede var kommissarius ved Statens Ekspropriationer på Øerne, Charlotte Münte"
+   },
+   {
+    "url": "https://komoe.dk/besigtigelsesprotokoller/2026-besigtigelsesprotokoller/",
+    "citat": "Protokoltilførsel 45. hæfte vedr. Besigtigelsesforretningen den 1., 2., 9. og 10. december 2025, Deletape 2",
+    "genfundet": true,
+    "kontekst": "ropriationsforretning 4. juni 2026 Download 50 kV jordkabelanlæg Borup-Trollesgård (BOR-TRO) den 27. marts 2026 Besigtigelses- og ekspropriationsforretning 27. marts 2026 Download Udvidelse af 400/132 kV højspændingsstation Hovegård den 30. april 2026 Besigtigelsesforretning 30. april 2026 Download Protokoltilførsel 45. hæfte vedr. Besigtigelsesforretningen den 1., 2., 9. og 10. december 2025, Deletape 2, Tornved – Bjergsted Skov den 18. juni 2026 Besigtigelsesforretning 18. juni 2026 Download Etablering af 150 kV kabelanlæg Fraugde-Fraugde Vest (HK15092) den 13. april 2026 Besigtigelsesforretning 13. april 2026 Download Etablering af 132 kV kabelanlæg Kamstrup – Spanager den 8.+9. april 2026 Besig"
+   }
+  ],
+  "id": "a18-1860",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-komoe-protokoller",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Intet fast dokument- eller journalnummer er set."
+ },
+ {
+  "hvor": "rettelse kilde-kulturarvskortet.hjemmel",
+  "paastand": "kilde-kulturarvskortet: hjemmel = {\"tekst\": \"Museumsloven § 39 (LBK nr. 1017 af 07/07/2025): kulturministeren fører de centrale registre over bl.a. arkæologiske lokaliteter og fundsteder og stiller dem til rådighed for offentligheden. Kulturarvskortet er et samlet register, som bl.a. omfatter de arkæologiske fundsteder.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+    "citat": "§ 39. Kulturministeren fører de centrale registre over kulturhistorie og kunst og over arkæologiske lokaliteter og fundsteder. Kulturministeren stiller registrene til rådighed for offentligheden og relevante myndigheder.",
+    "genfundet": true,
+    "kontekst": "rettet styrelse til at udøve de beføjelser, der i denne lov er tillagt kulturministeren. Stk. 2. Kulturministeren kan fastsætte regler om adgangen til at påklage afgørelser, der er truffet i henhold til bemyndigelse efter stk. 1, herunder at afgørelserne ikke skal kunne indbringes for ministeren. § 39. Kulturministeren fører de centrale registre over kulturhistorie og kunst og over arkæologiske lokaliteter og fundsteder. Kulturministeren stiller registrene til rådighed for offentligheden og relevante myndigheder. Kapitel 13 Straffebestemmelser m.v. § 40. Med bøde straffes den, der 1) overtræder § 27, stk. 2, § 28, stk. 1 og stk. 5, 1. pkt., § 28 a, stk. 3-5, § 29, stk. 1, § 30, stk. 2, 2. pkt., § 31, stk. 2, 2. pkt., og § 33 eller 2) tilsidesætter en beslutning efter § 27, stk. 3, og § 29, stk. 2, om, at e",
+    "paragraf": "§ 39"
+   },
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "citat": "Kulturarvskortet er et samlet register for de ca. 7500 fredede bygninger samt de arkæologiske fundsteder og ca. 35.000 beskyttede fortidsminder i Danmark.",
+    "genfundet": true,
+    "kontekst": " Slots- og Kulturstyrelsen og de arkæologisk ansvarlige museer får med Kulturarvskortet en mere tidssvarende løsning med bedre data, og kortet gør det lettere at stille data til rådighed for andre digitale løsninger eller formidlingstilbud. Gå på opdagelse i Kulturarvskortet her Om Kulturarvskortet Kulturarvskortet er et samlet register for de ca. 7500 fredede bygninger samt de arkæologiske fundsteder og ca. 35.000 beskyttede fortidsminder i Danmark. Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden og registrerer oplysninger om fredede bygninger. Slots- og Kulturstyrelsen registrerer herudover de arkæologiske fundsteder og beskyttede fortidsminder i samarbejde med museerne med arkæologisk ansvar. Kulturarvskor"
+   }
+  ],
+  "id": "a18-2631",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kulturarvskortet",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet for de arkæologiske fundsteder. Hjemlen for registreringen af fredede bygninger er ikke fundet og er ikke med."
+ },
+ {
+  "hvor": "rettelse kilde-kvalifikationsnaevnet-beretninger.hjemmel",
+  "paastand": "kilde-kvalifikationsnaevnet-beretninger: hjemmel = {\"tekst\": \"Lov om vurdering af udenlandske uddannelseskvalifikationer m.v. § 11 (LBK nr. 579 af 01/06/2014): uddannelses- og forskningsministeren afgiver én gang årligt en beretning til Folketinget, som bl.a. redegør for Kvalifikationsnævnets virksomhed.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "citat": "§ 11. Uddannelses- og forskningsministeren afgiver én gang årligt en beretning til Folketinget om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer m.v. Beretningen indeholder bl.a. en redegørelse for aktiviteter efter § 2 a og Kvalifikationsnævnets virksomhed.",
+    "genfundet": true,
+    "kontekst": " formidler viden om og vejleder om vurdering og anerkendelse af udenlandske kvalifikationer og kompetencer, herunder kvalifikationer og kompetencer, der er opnået på anden måde end ved formel uddannelse, og 3) medvirker til særlige initiativer til målrettet kvalifikations- og kompetenceafklaring. § 11. Uddannelses- og forskningsministeren afgiver én gang årligt en beretning til Folketinget om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer m.v. Beretningen indeholder bl.a. en redegørelse for aktiviteter efter § 2 a og Kvalifikationsnævnets virksomhed. Kapitel 6 Ikrafttræden m.v. § 12. Loven træder i kraft den 1. juli 2001. § 13. (Ophævet) § 14. Loven gælder ikke for Færøerne og Grønland. Lov nr. 415 af 6. juni 2002 om ændring af lov om vurdering af udenlandske uddannelseskvalifikationer (Overførelse af kompetencer vedrørende afgørelser om anerk",
+    "paragraf": "§ 11"
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/",
+    "citat": "Uddannelses- og forskningsministeren afgiver hvert år en beretning til Folketinget om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer m.v.",
+    "genfundet": true,
+    "kontekst": "English Uddannelse Udenlandske uddannelser og dokumentation over grænser Mere om vurdering og anerkendelse Beretninger og statistik Mere om vurdering og anerkendelse Beretninger og statistik om anerkendelse af kvalifikationer fra udlandet Se tal og tendenser for udviklingen på anerkendelsesområdet. Uddannelses- og forskningsministeren afgiver hvert år en beretning til Folketinget om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer m.v. Her kan du læse om, hvordan myndighederne arbejder med at sikre hurtig og fair anerkendelse. Beretningen dækker Uddannelses- og Forskningsstyrelsens vurderinger, internationalt samarbejde, Kvalifikationsnævnets behandling af klager over uddannelsesinstitutioners meritafgørelser og myndigheders afg"
+   }
+  ],
+  "id": "a18-1320",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-kvalifikationsnaevnet-beretninger",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "kilde-aes-love-og-praksis.hjemmel",
+  "paastand": "AES: Love og praksis: {\"id\": \"kilde-aes-love-og-praksis\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0832",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at AES skal offentliggøre lovstof, vejledninger og praksis",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "https://aes.dk/love-og-praksis/lovstof-om-arbejdsskader",
+   "WebSearch: arbejdsskadesikringsloven, offentliggørelse af vejledninger og praksis"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel. Søgningen viste kun en regel om offentliggørelse af sanktioner og domme, som ikke angår kilden."
+ },
+ {
+  "hvor": "kilde-aes-love-og-praksis.licens",
+  "paastand": "AES: Love og praksis: {\"id\": \"kilde-aes-love-og-praksis\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0834",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "https://aes.dk/love-og-praksis/lovstof-om-arbejdsskader",
+   "https://aes.dk/om-arbejdsmarkedets-erhvervssikring",
+   "https://aes.dk/cookiepolitik",
+   "https://aes.dk/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.hjemmel",
+  "paastand": "Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus): {\"id\": \"kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "citat": "Ankenævnet vedrørende Oplæringsvirksomheder er nedsat af erhvervsministeren, jf. § 47, stk. 2, i lov om erhvervsuddannelser.",
+    "genfundet": true,
+    "kontekst": "Vækstministeriet, Nævnenes Hus, Toldboden 2, 8800 Viborg, tlf. nr. 72405600 49 Henvendelse kan ske til nævnssekretær Simona Kiirsten Simonsen, tlf. nr. 72405716 Al skriftlig henvendelse bedes sendt til: E-mail: ankenaevn@naevneneshus.dk 1. Præsentation af Ankenævnet vedrørende oplæringsvirksomheder Ankenævnet vedrørende Oplæringsvirksomheder er nedsat af erhvervsministeren, jf. § 47, stk. 2, i lov om erhvervsuddannelser. Ved bekendtgørelse nr. 754 af 16. juni 2016 om ændring i forretningernes fordeling mellem ministrene er ressortansvaret for Ankenævnet vedrørende oplæringsvirksomheder, herunder ansvaret for nævnets nedsættelse og virksomhed, jf. § 47, stk. 24, i lov om erhvervsuddannelser, overført fra ministeren"
+   }
+  ],
+  "id": "a18-1214",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Ankenævnet vedrørende Oplæringsvirksomheder afgiver eller offentliggør en årsberetning",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+   "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2007/1517"
+  ],
+  "begrundelse": "Kun nævnets nedsættelse er vist; nævnets bekendtgørelse omtaler ingen beretning."
+ },
+ {
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.licens",
+  "paastand": "Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus): {\"id\": \"kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1215",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+   "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.hjemmel",
+  "paastand": "Auditørkorpsets årsberetninger: {\"id\": \"kilde-auditoerkorpset-aarsberetninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1387",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Auditørkorpset skal udgive en årsberetning",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/ledelse/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+   "https://www.fauk.dk/da/lovstof/militar-straffelov-mm/",
+   "https://www.retsinformation.dk/eli/lta/2005/531"
+  ],
+  "begrundelse": "Beretningen nævner ingen hjemmel for udgivelsen. Den militære retsplejelov kunne kun læses som metadata."
+ },
+ {
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.licens",
+  "paastand": "Auditørkorpsets årsberetninger: {\"id\": \"kilde-auditoerkorpset-aarsberetninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1388",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/ledelse/",
+   "https://www.fauk.dk/da/om-os/andre-publikationer/",
+   "https://www.fauk.dk/da/servicemappe/cookiepolitik/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-autoriserede-stednavne.identifikatorer",
+  "paastand": "Autoriserede stednavne i Danmark (Stednavneudvalgets liste): {\"id\": \"kilde-autoriserede-stednavne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2246",
+  "udfald": "ikke-fundet",
+  "mangler": "En identifikator for de enkelte autoriserede stednavne",
+  "soegt": [
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/AUTORISEREDE_STEDNAVNE_pr._300523.xlsx",
+   "https://www.stednavneudvalget.ku.dk/autorisering/"
+  ],
+  "begrundelse": "Excel-listen har navn, lokalitetstype og koder for sogn, kommune og region, men ingen kolonne med et nummer for selve navnet; filen kan ikke citeres."
+ },
+ {
+  "hvor": "kilde-cde-forbudsliste.identifikatorer",
+  "paastand": "Forbudslisten mod modtagelse af donationer: {\"id\": \"kilde-cde-forbudsliste\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2134",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for forbudslisten eller dens poster",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/udgivelser/"
+  ],
+  "begrundelse": "Listen har kun løbende rækkenumre i tabellen og datoer for optagelse."
+ },
+ {
+  "hvor": "kilde-cde-forbudsliste.licens",
+  "paastand": "Forbudslisten mod modtagelse af donationer: {\"id\": \"kilde-cde-forbudsliste\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2135",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/om-cde/",
+   "https://cde.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-cde-landerapporter.hjemmel",
+  "paastand": "CDE's udgivelser (landerapporter): {\"id\": \"kilde-cde-landerapporter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2131",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at landerapporterne udarbejdes eller offentliggøres",
+  "soegt": [
+   "https://cde.dk/udgivelser/",
+   "https://cde.dk/landedokumentation/landerapporter/",
+   "https://cde.dk/media/0cjd5ygb/ukraine-sikkerhedsopdateringer.pdf",
+   "https://cde.dk/om-cde/"
+  ],
+  "begrundelse": "Hverken siderne eller den åbnede rapport nævner en hjemmel."
+ },
+ {
+  "hvor": "kilde-cde-landerapporter.identifikatorer",
+  "paastand": "CDE's udgivelser (landerapporter): {\"id\": \"kilde-cde-landerapporter\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2132",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for landerapporterne",
+  "soegt": [
+   "https://cde.dk/udgivelser/",
+   "https://cde.dk/udgivelser/2026/september/sikkerhedssituationen-for-civile-i-ukraines-regioner/",
+   "https://cde.dk/media/0cjd5ygb/ukraine-sikkerhedsopdateringer.pdf"
+  ],
+  "begrundelse": "Rapporterne vises med titel og dato; der er ikke set et rapportnummer, ISBN eller ISSN."
+ },
+ {
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.licens",
+  "paastand": "Find certificerede brandrådgivere og statikere (Social- og Boligstyrelsens certificeringsdatabase): {\"id\": \"kilde-certificerede-brandraadgivere-statikere\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2392",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://certificering.sbst.dk/",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-cpr-orienteringsbreve.hjemmel",
+  "paastand": "Orienteringsbreve til kommunerne om folkeregistrering (cpr.dk): {\"id\": \"kilde-cpr-orienteringsbreve\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1334",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at CPR-kontoret udsender eller offentliggør orienteringsbreve til kommunerne",
+  "soegt": [
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/lovgivning/lovstof",
+   "https://www.cpr.dk/om-cpr-kontoret"
+  ],
+  "begrundelse": "Siderne knytter ingen lov eller bekendtgørelse til orienteringsbrevene."
+ },
+ {
+  "hvor": "kilde-cpr-orienteringsbreve.licens",
+  "paastand": "Orienteringsbreve til kommunerne om folkeregistrering (cpr.dk): {\"id\": \"kilde-cpr-orienteringsbreve\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1335",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/om-cpr-kontoret",
+   "https://www.cpr.dk/om-cookies",
+   "https://www.cpr.dk/lovgivning/lovstof"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-danva-publikationer.hjemmel",
+  "paastand": "DANVA Publikationer (vejledninger, analyser og rapporter): {\"id\": \"kilde-danva-publikationer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2655",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel eller vedtægt, hvorefter DANVAs publikationer udgives",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/om-danva/privatlivspolitik/"
+  ],
+  "begrundelse": "DANVA er en forening; siderne nævner ingen hjemmel for publikationerne."
+ },
+ {
+  "hvor": "kilde-danva-publikationer.opdatering",
+  "paastand": "DANVA Publikationer (vejledninger, analyser og rapporter): {\"id\": \"kilde-danva-publikationer\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2657",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvornår publikationssiden opdateres, eller hvilken periode den dækker",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/om-danva/privatlivspolitik/"
+  ],
+  "begrundelse": "Siden har hverken frekvensord eller oplysning om periode."
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.hjemmel",
+  "paastand": "PVSonline: {\"id\": \"kilde-dkpto-pvsonline\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design.",
+    "genfundet": true,
+    "kontekst": "PVSonline - Patent- og Varemærkestyrelsen REGISTRE – PATENT & BRUGSMODEL | VAREMÆRKE | DESIGN Engelsk version | Aktuel information | Om pvsonline Data opdateret 2026-07-10 00:05:00 Brug for hjælp til søgning? Søg i registrene: Patent & Brugsmodel Varemærke Design Søgning i rettighedsregistrene Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design. Patentsagerne omfatter patentansøgninger, udstedte patenter, lægemiddel- og plantebeskyttelsescertifikater samt europæiske patenter gældende i Danmark. Varemærkesagerne omfatter danske varemærkeansøgninger, registrerede varemærker samt internationale varemærker (efter Madridprotokollen) gældende i"
+   }
+  ],
+  "id": "a18-1248",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at sagsoplysningerne skal offentliggøres i PVSonline",
+  "soegt": [
+   "https://onlineweb.dkpto.dk/pvsonline/",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.retsinformation.dk/eli/lta/2021/2111"
+  ],
+  "begrundelse": "Styrelsens sider viser, at den giver adgangen, men nævner ingen hjemmel. Patentbekendtgørelsen fra 2021 nævner ikke PVSonline."
+ },
+ {
+  "hvor": "kilde-dors-rapporter.licens",
+  "paastand": "De Økonomiske Råds vismandsrapporter: {\"id\": \"kilde-dors-rapporter\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1548",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://dors.dk/vismandsrapporter",
+   "https://dors.dk/sekretariatet/hjemmesiden",
+   "https://dors.dk/files/media/_E26_Rapport.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.licens",
+  "paastand": "Danmarks Erhvervsfremmebestyrelses mødemateriale (dagsordener, referater og bilag): {\"id\": \"kilde-erhvervsfremmebestyrelsen-moedemateriale\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1915",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+   "https://erhvervsfremmebestyrelsen.dk/om-os",
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsens-forretningsorden",
+   "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.hjemmel",
+  "paastand": "Erstatningsnævnets konkrete afgørelser (resuméer): {\"id\": \"kilde-erstatningsnaevnet-konkrete-afgoerelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/773",
+    "citat": "Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside.",
+    "genfundet": true,
+    "kontekst": ". 4, nr. 1 og 2, og i de tilfælde, der er nævnt i stk. 4, nr. 3 og 4, hvis erstatningen ikke overstiger 125.000 kr. § 6. Nævnets afgørelser er skriftlige og underskrives af et medlem af formandskabet eller af sekretariatet efter bemyndigelse, jf. § 5, stk. 5. Kapitel 4 Afsluttende bestemmelser § 7. Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside. § 8. Bekendtgørelsen træder i kraft den 1. maj 2021. Stk. 2. Bekendtgørelse nr. 824 af 26. juni 2013 om forretningsorden for Erstatningsnævnet ophæves.",
+    "paragraf": "§ 7"
+   }
+  ],
+  "id": "a18-1203",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Erstatningsnævnet offentliggør resuméer af konkrete afgørelser",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773",
+   "https://www.retsinformation.dk/eli/lta/2025/360"
+  ],
+  "begrundelse": "Forretningsordenen kræver kun en årsberetning på Civilstyrelsens hjemmeside, ikke resuméer."
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.licens",
+  "paastand": "Erstatningsnævnets konkrete afgørelser (resuméer): {\"id\": \"kilde-erstatningsnaevnet-konkrete-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1204",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-finanstilsynet-lovsamling.hjemmel",
+  "paastand": "Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger): {\"id\": \"kilde-finanstilsynet-lovsamling\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0749",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Finanstilsynet fører eller offentliggør en lovsamling",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "WebSearch: Finanstilsynet lovsamling, hjemmel for offentliggørelse"
+  ],
+  "begrundelse": "Lovsamlingssiden nævner ingen hjemmel, og søgningen gav ingen regel om samlingen."
+ },
+ {
+  "hvor": "kilde-finanstilsynet-lovsamling.licens",
+  "paastand": "Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger): {\"id\": \"kilde-finanstilsynet-lovsamling\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0750",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "https://www.finanstilsynet.dk/vores-organisation/cookies",
+   "https://www.finanstilsynet.dk/vores-organisation/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "paastand": "Fødevarestyrelsens lovstof og vejledninger: {\"id\": \"kilde-foedevarestyrelsen-lovstof\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1181",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Fødevarestyrelsen offentliggør lovstof og vejledninger på sit websted",
+  "soegt": [
+   "https://www.foedevarestyrelsen.dk/lovstof",
+   "https://www.foedevarestyrelsen.dk/lovstof/vejledninger"
+  ],
+  "begrundelse": "Siderne linker til lovgivning og vejledninger, men nævner ingen regel om at offentliggøre dem."
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.licens",
+  "paastand": "Fødevarestyrelsens lovstof og vejledninger: {\"id\": \"kilde-foedevarestyrelsen-lovstof\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1182",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.foedevarestyrelsen.dk/lovstof",
+   "https://www.foedevarestyrelsen.dk/om-os",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/cookies"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-forsvarsakademiet-studieordninger.licens",
+  "paastand": "Forsvarsakademiets studie- og uddannelsesordninger: {\"id\": \"kilde-forsvarsakademiet-studieordninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1414",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fak.dk/da/uddannelse/studieadministration/ressourcer/studieordninger/",
+   "https://www.fak.dk/da/servicemappe/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-generalauditoermeddelelser.hjemmel",
+  "paastand": "Generalauditørmeddelelser: {\"id\": \"kilde-generalauditoermeddelelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1385",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om generalauditørmeddelelser",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/organisation/",
+   "https://www.fauk.dk/da/lovstof/militar-straffelov-mm/",
+   "https://www.fauk.dk/da/lovstof/bekendtgorelser-mv/",
+   "https://www.retsinformation.dk/eli/lta/2005/531"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel for meddelelserne. Den militære retsplejelov kunne kun læses som metadata."
+ },
+ {
+  "hvor": "kilde-generalauditoermeddelelser.licens",
+  "paastand": "Generalauditørmeddelelser: {\"id\": \"kilde-generalauditoermeddelelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1386",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/organisation/",
+   "https://www.fauk.dk/da/om-os/andre-publikationer/",
+   "https://www.fauk.dk/da/servicemappe/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-groenlandsk-lovregister.hjemmel",
+  "paastand": "Grønlandsk Lovregister: {\"id\": \"kilde-groenlandsk-lovregister\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+    "citat": "Grønlandsk Lovregister 2026 Opdateret pr. 1. juli 2026 Rigsombudsmanden i Grønland",
+    "genfundet": true,
+    "kontekst": "Grønlandsk Lovregister 2026 Opdateret pr. 1. juli 2026 Rigsombudsmanden i Grønland ISSN 1904-4860 Forord 1. Loves gyldighed for Grønland. Ved grundlovsændringen i 1953 blev Grønland en del af det danske rige. Den 1. maj 1979 indførtes hjemmestyre i Grønland (lov nr. 577 af 29. november 1978 om Grønlands hjemmestyre), og den 21. juni 2009 afløstes hjemmestyreordningen af en selvst"
+   }
+  ],
+  "id": "a18-1726",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Rigsombudsmanden fører eller udgiver Grønlandsk Lovregister",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/groenlandsk-lovregister/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf"
+  ],
+  "begrundelse": "Registret viser udgiveren, men hverken siden eller de søgte steder i forordet nævner en hjemmel for registret."
+ },
+ {
+  "hvor": "kilde-groenlandsk-lovregister.licens",
+  "paastand": "Grønlandsk Lovregister: {\"id\": \"kilde-groenlandsk-lovregister\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1727",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/groenlandsk-lovregister/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+   "https://rigsombudsmanden.gl/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-juridisk-vejledning.hjemmel",
+  "paastand": "Den juridiske vejledning (info.skat.dk): {\"id\": \"kilde-juridisk-vejledning\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?chk=219882&oid=80434",
+    "citat": "Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus.",
+    "genfundet": true,
+    "kontekst": "')\" onclick=\"TreeView_SelectNode(ctl07_tree4u1_Data, this,'ctl07_tree4u1t77');\" id=\"ctl07_tree4u1t77\"> et øjeblik, data hentes fra serveren Spil J.A. Spil Lovforkortelser Lovforkortelser mv. (Væsentlige ændringer) ... Den juridiske vejledning - et bidrag til retssikkerheden Den juridiske vejledning Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus. Se nærmere nedenfor i afsnittene \"Udtryk for gældende ret\" og \"Bindende virkning\". Skatteforvaltningen fra 1. juli 2018 Det fremgår af bekendtgørelse nr. 804 af 20. juni 2018 om varetagelsen af told- og skatteforvaltningens opgaver, at de opgaver, der ved skatteforvaltningslovens § 1 er tillagt to"
+   }
+  ],
+  "id": "a18-0677",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Skatteforvaltningen skal udgive Den juridiske vejledning",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=124",
+   "https://info.skat.dk/data.aspx?chk=219882&oid=80434"
+  ],
+  "begrundelse": "Vejledningens indledning angiver cirkulærestatus, men ingen hjemmel for udgivelsen."
+ },
+ {
+  "hvor": "kilde-juridisk-vejledning.licens",
+  "paastand": "Den juridiske vejledning (info.skat.dk): {\"id\": \"kilde-juridisk-vejledning\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0678",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=124",
+   "https://info.skat.dk/data.aspx?chk=219882&oid=80434"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-kommissarius-jylland-protokoller.opdatering",
+  "paastand": "Besigtigelsesprotokoller fra Kommissarius i Jylland (kommissarius.dk): {\"id\": \"kilde-kommissarius-jylland-protokoller\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1858",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvornår protokollerne lægges ud, eller hvilken periode arkivet dækker",
+  "soegt": [
+   "https://kommissarius.dk/besigtigelsesprotokoller/",
+   "https://kommissarius.dk/kommissariatet/",
+   "https://kommissarius.dk/vejledning/",
+   "https://kommissarius.dk/wp-content/uploads/2026/10/H-97-Besigtigelsesforretningen-den-16.09.2026-1.-haefte.pdf"
+  ],
+  "begrundelse": "Listen har kun datoer for de enkelte protokoller."
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.identifikatorer",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder): {\"id\": \"kilde-kulturarvskortet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/faq-fund-og-fortidsminder/",
+    "citat": "Hvis lokaliteten er beskyttet (har fredningsnummer) eller er oprettet før d. 1. maj 2006, skal du anmode om opdateringen via vores henvendelsesblanket.",
+    "genfundet": true,
+    "kontekst": "inder”. Hvorfor er baggrundskort i Fund og Fortidsminder ikke synligt? Det er Styrelsen for Dataforsyning og Infrastruktur, som leverer kort til Fund og Fortidsminder. Du kan se, om der er problemer på deres driftside ved at klikke her. Hvordan tilretter jeg lokaliteter, begivenheder og andre data? Hvis lokaliteten er beskyttet (har fredningsnummer) eller er oprettet før d. 1. maj 2006, skal du anmode om opdateringen via vores henvendelsesblanket. Hvis lokaliteten er oprettet efter 1. maj 2006, kan du i udgangspunktet selv opdatere den. Det kan du læse nærmere om i vores vejledning til Fund og Fortidsminder. Hvis lokaliten er oprettet efter 2006, og du alligevel ikke kan rette data, kan du anmode om opdateringen via vores henvendelsesblanke"
+   }
+  ],
+  "id": "a18-2634",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for posterne i Kulturarvskortet",
+  "soegt": [
+   "https://kulturarv.slks.dk/",
+   "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+   "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/faq-fund-og-fortidsminder/",
+   "https://slks.dk/omraader/kulturarv/kulturarvsdatabaserne/fund-og-fortidsminder/vejledning-til-fund-og-fortidsminder/"
+  ],
+  "begrundelse": "Fredningsnummer nævnes kun for det afløste Fund og Fortidsminder. Intet er fundet om numre i Kulturarvskortet; kortets forside kunne ikke læses."
+ },
+ {
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.licens",
+  "paastand": "Årlig beretning om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer (med Kvalifikationsnævnets klagesager): {\"id\": \"kilde-kvalifikationsnaevnet-beretninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1321",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/",
+   "https://ufsn.dk/om-os/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/",
+   "https://ufsn.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-medst-cirkulaerer.hjemmel",
+  "paastand": "Regler, aftaler og cirkulærer på statens område (cirkulaere.medst.dk): {\"id\": \"kilde-medst-cirkulaerer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1932",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at styrelsen offentliggør cirkulærer og aftaler i denne samling",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+   "WebSearch: cirkulære om udsendelse og offentliggørelse af cirkulærer, cirkulaere.medst.dk"
+  ],
+  "begrundelse": "Siden beskriver indholdet uden hjemmel, og søgningen gav ingen regel om samlingen."
+ },
+ {
+  "hvor": "kilde-medst-cirkulaerer.licens",
+  "paastand": "Regler, aftaler og cirkulærer på statens område (cirkulaere.medst.dk): {\"id\": \"kilde-medst-cirkulaerer\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1933",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/kontakt/om-cookies/",
+   "https://medst.dk/privatlivspolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "hvor": "kilde-medst-domme-og-kendelser.hjemmel",
+  "paastand": "Domme og kendelser om ansættelsesforhold i staten (medst.dk): {\"id\": \"kilde-medst-domme-og-kendelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1934",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at styrelsen offentliggør domme og kendelser",
+  "soegt": [
+   "https://medst.dk/domme-og-kendelser/",
+   "https://medst.dk/privatlivspolitik/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel for samlingen."
+ },
+ {
+  "hvor": "kilde-medst-domme-og-kendelser.licens",
+  "paastand": "Domme og kendelser om ansættelsesforhold i staten (medst.dk): {\"id\": \"kilde-medst-domme-og-kendelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1936",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://medst.dk/domme-og-kendelser/",
+   "https://medst.dk/privatlivspolitik/",
+   "https://medst.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ }
+]

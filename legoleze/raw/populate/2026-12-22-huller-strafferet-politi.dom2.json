@@ -1,0 +1,170 @@
+[
+ {
+  "hvor": "lov-vaabenloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-vaabenloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-vagtvirksomhed.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-vagtvirksomhed.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-vaaben-og-ammunition.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-vaaben-og-ammunition.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-vagtvirksomhed.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-vagtvirksomhed.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun, at referater offentliggøres på hjemmesiden; hverken formatet HTML eller ét referat pr. side fremgår, og fravær af API kan ikke citeres.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Begge belæg viser samme sagsnummer, 336-3648-26; intet andet eksempel og ingen tekst viser, at hvert referat følger formen 336-NNNN-ÅÅ.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-vaabenloven|hjemmel_for|bek-vaaben-og-ammunition",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-vagtvirksomhed|hjemmel_for|bek-vagtvirksomhed",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-vaaben-og-ammunition|hjemmel_for|sty-politikredsene",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-vagtvirksomhed|hjemmel_for|sty-politikredsene",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "dom": "delvist",
+  "grund": "§ 2 a og domstolene er vist, men teksten siger kun \"denne lov\"; intet i filen viser, at lta/2026/23 er fyrværkeriloven.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant naevn-erstatningsnaevnet|udsteder|kilde-erstatningsnaevnet-konkrete-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-politiklagemyndigheden|udsteder|kilde-politiklagemyndigheden-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse tilsyn-bevismiddeltilsynet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse tilsyn-bevismiddeltilsynet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ }
+]

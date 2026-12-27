@@ -1,0 +1,112 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-by-land-og-transport",
+   "type": "delegation",
+   "to": "sty-plan-og-landdistriktsstyrelsen",
+   "beskrivelse": "Henlæggelsesbekendtgørelsens § 1: Plan- og Landdistriktsstyrelsen administrerer bl.a. planloven og kolonihaveloven. By-, Land- og Kirkeministeriets forretninger er overført til Transportministeriet, nu By-, Land- og Transportministeriet (BEK nr. 514 af 2026 §§ 6 og 9).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Plan- og Landdistriktsstyrelsen varetager administrationen af lov om planlægning, lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., lov om kolonihaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "bek-affald",
+   "type": "hjemmel_for",
+   "to": "plan-affaldsplan",
+   "beskrivelse": "Affaldsbekendtgørelsens § 13: kommunalbestyrelsen udarbejder og vedtager en 12-årig kommunal affaldshåndteringsplan, der revideres mindst hvert 6. år.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Kommunalbestyrelsen udarbejder og vedtager en 12-årig kommunal plan for håndtering af affald. Planen skal revideres mindst hvert 6. år."
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoetilsyn",
+   "type": "hjemmel_for",
+   "to": "kilde-dma",
+   "beskrivelse": "Miljøtilsynsbekendtgørelsens § 12: tilsynsrapporternes oplysninger offentliggøres i den digitale løsning, som Miljøstyrelsen stiller til rådighed; løsningen er DMA.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+     "citat": "Offentliggørelse, jf. stk. 1-3 og stk. 5, skal ske ved anvendelse af den digitale løsning og i det format, som Miljøstyrelsen stiller til rådighed."
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøtilsynsplanen har været i høring på DMA, Miljøstyrelsens Digital Miljø Administration, fra fredag den 3. september 2021 til fredag den 1. oktober 2021, altså 4 uger som Miljøtilsynsbekendtgørelsen foreskriver."
+    },
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "Find miljømyndighedernes offentliggørelse af tilsynsrapporter, tilsynsplaner, afgørelser mv."
+    }
+   ]
+  },
+  {
+   "from": "lov-kystbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "plan-risikostyringsplaner",
+   "beskrivelse": "Indirekte hjemmel for planerne for oversvømmelse fra havet: BEK nr. 894 af 2016, udstedt i medfør af kystbeskyttelsesloven, pålægger i § 6 kommunalbestyrelsen at udarbejde risikostyringsplaner. Lovens § 1, stk. 2, bemyndiger fortsat til at gennemføre EU-regler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. lovbekendtgørelse nr. 15 af 8. januar 2016 fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med bekendtgørelsens bilag 2 for områder udpeget efter § 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Miljøministeren fastsætter regler eller træffer bestemmelser med henblik på at gennemføre eller anvende internationale konventioner og EU-regler om forhold, der er omfattet af denne lov"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Ministeriet for Natur og Dyrevelfærd (Styrelsen for Grøn Arealomlægning og Vandmiljø) har efter miljøvurderingslovens § 44, stk. 4, ændret lovens bilag 2 ved bekendtgørelse fra december 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "I medfør af § 44, stk. 4, i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Ministeriet for Natur og Dyrevelfærd (Styrelsen for Grøn Arealomlægning og Vandmiljø) har i august 2026 udstedt tilskudsbekendtgørelse i medfør af vandløbslovens §§ 37 og 78.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om nationalt tilskud til kommunale projekter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019, fastsættes efter bemyndigelse"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Forældede nodeoplysninger: bek-affald.hjemmel/plan-affaldsplan.hjemmel: gældende MBL er LBK 842 af 11/09/2026, affaldsbekendtgørelsen er BEK 810/2026, og planer indsendes efter § 13, stk. 5-6, til Energistyrelsen (ikke Miljøstyrelsen). BEK 894/2016 § 11 henviser til Natur- og Miljøklagenævnet (historisk klageorgan i teksten). plan-risikostyringsplaner: vandløbsdelen hviler på oversvømmelsesloven. BEK 130/2017 blev ophævet ved BEK 20 af 11/01/2024 (forretningsorden for Planklagenævnet) § 10, stk. 2. BEK 1341 af 15/12/2026 omtaler 'bemyndigelse fra miljøministeren' efter miljøvurderingslovens § 43, stk. 1 (lovtekstens betegnelse)."
+}

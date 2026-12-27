@@ -1,0 +1,177 @@
+{
+ "omraade": "baseline",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret; det gælder ikke selvstændige bidrag i aktstykkerne (§ 9, stk. 2). Egne genbrugsvilkår på oim.dk er ikke fundet (søgt 23/12/2026); om § 9 dækker sitets materiale, er ikke afgjort.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-samfundssikkerhed",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Publikationer vises på samsik.dk, og bl.a. årsrapporten og mål- og resultatplanen ligger som PDF. Sitet har et RSS-feed på https://samsik.dk/feed/. API er ikke set.",
+   "belaeg": [
+    {
+     "url": "https://samsik.dk/publikationer/",
+     "citat": "SAMSIK har udarbejdet konkrete anbefalinger, som skal hjælpe med at påbegynde overgangen til kvantesikker kryptografi."
+    },
+    {
+     "url": "https://samsik.dk/om-os/",
+     "citat": "Mål- og resultatplan for Styrelsen for Samfundssikkerhed 2025 (pdf) Årsrapport 2025 (pdf)"
+    },
+    {
+     "url": "https://samsik.dk/feed/",
+     "citat": "Styrelsen for Samfundssikkerhed https://samsik.dk"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-vandsektortilsynet",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret; det gælder ikke selvstændige bidrag i aktstykkerne (§ 9, stk. 2). Egne genbrugsvilkår på kfst.dk er ikke fundet (søgt 23/12/2026); om § 9 dækker sitets materiale, er ikke afgjort.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "raad-konkurrenceraadet",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret; det gælder ikke selvstændige bidrag i aktstykkerne (§ 9, stk. 2). Egne genbrugsvilkår på kfst.dk er ikke fundet (søgt 23/12/2026); om § 9 dækker sitets materiale, er ikke afgjort.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "sty-konkurrence-og-forbrugerstyrelsen",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret; det gælder ikke selvstændige bidrag i aktstykkerne (§ 9, stk. 2). Egne genbrugsvilkår på kfst.dk er ikke fundet (søgt 23/12/2026); om § 9 dækker sitets materiale, er ikke afgjort.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "min-undervisning",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder vises som tekst på uvm.dk, og bl.a. breve ligger som PDF under /media/. uvm.dk har en oversigt over RSS-feeds (https://uvm.dk/aktuelt/rss-feeds/). Der er et engelsksproget site på eng.uvm.dk. API er ikke set.",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/aktuelt/nyheder/",
+     "citat": "Se alle nyheder og pressemeddelelser."
+    },
+    {
+     "url": "https://uvm.dk/media/s24ayh1z/260622-skoleafslutningsbrev-2026-til-frie-grundskoler.pdf",
+     "citat": "Da jeg for blot tre uger siden takkede ja til at blive Danmarks undervisningsminister"
+    },
+    {
+     "url": "https://uvm.dk/aktuelt/rss-feeds/",
+     "citat": "Oversigt over RSS-feeds på hjemmesiden. Få nyheder fra uvm.dk direkte i din nyhedslæser eller læg dem på din egen hjemmeside."
+    },
+    {
+     "url": "https://eng.uvm.dk/",
+     "citat": "Frontpage | Ministry of Education"
+    }
+   ]
+  },
+  {
+   "id": "sty-konkurrence-og-forbrugerstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Konkurrenceloven (LBK nr. 1150 af 03/11/2024) § 15, stk. 1: Konkurrence- og Forbrugerstyrelsen træffer afgørelser efter loven og regler udstedt i medfør heraf, bortset fra regler udstedt i medfør af § 11 c. § 15, stk. 3 og 4: Konkurrencerådet har det overordnede ansvar for styrelsens administration, træffer afgørelser i sager af principiel eller særlig stor betydning og kan delegere den afgørelseskompetence til styrelsen. § 14, stk. 1: erhvervsministeren udpeger direktøren efter høring af rådet. § 19: en række afgørelser kan påklages til Konkurrenceankenævnet. Efter betalingslovens § 145 a har Konkurrencerådet det overordnede ansvar for styrelsens administration af den lov. Vandsektortilsynet er en del af styrelsen. Styrelsen har pr. 1. oktober 2025 overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen; teleloven (LBK nr. 681 af 16/06/2025) nævner fortsat Erhvervsstyrelsen, og retsgrundlaget for overtagelsen er ikke fundet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "Konkurrence- og Forbrugerstyrelsen træffer afgørelser efter denne lov og regler udstedt i medfør heraf bortset fra regler udstedt i medfør af § 11 c."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "Konkurrencerådet har det overordnede ansvar for styrelsens administration af loven og regler udstedt i medfør heraf. Herudover træffer rådet afgørelser i sager af principiel eller særlig stor betydning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "Konkurrencerådet kan delegere sin kompetence til at træffe afgørelser efter stk. 3, 2. pkt., til Konkurrence- og Forbrugerstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "Erhvervsministeren udpeger Konkurrencerådet og direktøren for Konkurrence- og Forbrugerstyrelsen. Direktøren udpeges efter høring af rådet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "§ 16 og § 16 a, stk. 3 og 4, kan påklages til Konkurrenceankenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/463",
+     "citat": "Konkurrencerådet har det overordnede ansvar for Konkurrence- og Forbrugerstyrelsens administration efter denne lov og regler udstedt i medfør heraf."
+    },
+    {
+     "url": "https://kfst.dk/vandtilsyn",
+     "citat": "Vandsektortilsynet er en del af Konkurrence- og Forbrugerstyrelsen."
+    },
+    {
+     "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+     "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Erhvervsstyrelsen fører tilsyn med overholdelse af reglerne i dette kapitel og kapitel 11-14 a, 16, 16 a og 18"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Retsgrundlaget for KFST's overtagelse af telekonkurrencen",
+   "type": "uklart",
+   "beskrivelse": "kfst.dk oplyser, at styrelsen overtog telekonkurrencen 1/10/2025, men teleloven (LBK 681/2025) nævner fortsat Erhvervsstyrelsen, og der er ikke fundet en bekendtgørelse om henlæggelse eller delegation.",
+   "noder": [
+    "sty-konkurrence-og-forbrugerstyrelsen"
+   ],
+   "kilder": [
+    "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+    "https://www.retsinformation.dk/eli/lta/2025/681"
+   ]
+  }
+ ],
+ "noter": "Runde 15, baseline."
+}

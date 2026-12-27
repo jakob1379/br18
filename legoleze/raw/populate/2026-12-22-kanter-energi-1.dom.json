@@ -1,0 +1,49 @@
+[
+ {
+  "hvor": "kant bek-ens-opgaver|henviser_til|lov-elforsyningsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-ens-opgaver|henviser_til|lov-gasforsyningsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-haandbog-energikonsulenter|henviser_til|std-ds-418",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "delvist",
+  "grund": "Loven giver kontrol til ministeren eller dennes bemyndigede; Erhvervsstyrelsen nævnes kun som kontrolmyndighed, uden hjemmelskobling."
+ },
+ {
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|org-energimaerkningsfirmaer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-energiklagenaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Belægget viser kun, at ministeriet har udstedt en gebyrbekendtgørelse efter loven, ikke at nævnet hører under ressortet.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Kun bekendtgørelsestekst, der nævner ministeren; hverken ministeriefelt, ressortfordeling eller ministeriets egen side fremgår.",
+  "dom1": "baerer"
+ }
+]

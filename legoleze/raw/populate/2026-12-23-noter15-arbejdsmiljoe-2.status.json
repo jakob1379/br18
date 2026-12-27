@@ -1,0 +1,61 @@
+[
+ {
+  "id": "m309",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-justits|ressortansvar|lov-ungdomskriminalitetsloven",
+   "kant lov-ungdomskriminalitetsloven|hjemmel_for|naevn-ungdomskriminalitetsnaevnet",
+   "kant min-justits|ressortansvar|naevn-ungdomskriminalitetsnaevnet",
+   "kant sty-ankestyrelsen|klageinstans|naevn-ungdomskriminalitetsnaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "Kanterne leveret på LBK 1492/2026; §§ 1, 3 og 55 efterprøvet. Nævnets ministerium er kun belagt indirekte via lovens ressort."
+ },
+ {
+  "id": "m246",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-sik-dk.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Listen flyttet til erhvervsstyrelsen.dk; binding ukendt (ikke angivet). Regeloversigter og webinarer udeladt, da de ikke er genfundet. identifikatorer er udtrykkeligt historisk og uændret."
+ },
+ {
+  "id": "m083",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-erhvervsstyrelsen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Registre har CSV, webservice og JSON-eksport. ingest-teksten om manglende API til vejledningerne er stadig rigtig."
+ },
+ {
+  "id": "m062",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-domsdatabasen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Sitet tilbyder RSS-feed."
+ },
+ {
+  "id": "m184",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-at-bygge-og-anlaeg.hjemmel",
+   "rettelse vejl-at-bygge-og-anlaeg.dokumenttyper",
+   "rettelse vejl-at-bygge-og-anlaeg.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilderne flyttet til VEJ 10135/2026."
+ },
+ {
+  "id": "m010",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ft-oda.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Opdatering kildet til datavejviser.dk. Fjern nøglen note på kilde-ft-oda.adgang: ODA-endpointet kan hentes (https://oda.ft.dk/). www.ft.dk svarer 403, så licens er uændret."
+ }
+]

@@ -1,0 +1,111 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [],
+ "rettelser": [
+  {
+   "id": "naevn-teleankenaevnet",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "For sager, der er kommet ind og afgjort efter 1/1/2025, offentliggøres samtlige afgørelser; tidligere kun sager af principiel eller retningsgivende karakter.",
+   "belaeg": [
+    {
+     "url": "https://teleanke.dk/afgorelser/",
+     "citat": "med virkning for sager, der er kommet ind og er afgjort efter 1. januar 2025"
+    },
+    {
+     "url": "https://teleanke.dk/afgorelser/",
+     "citat": "besluttet at offentliggøre samtlige afgørelser truffet af nævnet. Dette er en ændring af nævnets hidtidige praksis, hvorefter alene sager af principiel eller retningsgivende karakter er blevet offentliggjort."
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Teleloven (LBK nr. 681/2025) § 20: tilsyn på teleområdet. Frekvensloven (LBK nr. 119/2026) § 41: tilsyn. MitID-loven (LBK nr. 333/2025) § 3: stiller MitID-løsningen til rådighed. Fører tilsyn med cookiebekendtgørelsen (BEK nr. 1148/2011). Lov om Digital Post (LBK nr. 686/2021) § 2 a: dataansvarlig for Digital Post.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med overholdelse af reglerne i §§ 3-6, § 10, stk. 1 og 2, og §§ 11 og 14-19 og regler og vilkår udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med overholdelse af loven og af regler og vilkår, der er fastsat i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/333",
+     "citat": "Digitaliseringsstyrelsen stiller MitID-løsningen til rådighed for offentlige myndigheder, offentligretlige organer og juridiske enheder."
+    },
+    {
+     "url": "https://digst.dk/tilsyn/sporingsteknologiomraadet/cookievejledningen/",
+     "citat": "Da Digitaliseringsstyrelsen fører tilsyn med cookiebekendtgørelsen"
+    },
+    {
+     "url": "https://digst.dk/tilsyn/sporingsteknologiomraadet/cookievejledningen/",
+     "citat": "reglerne i bekendtgørelse nr. 1148 af 9. december 2011 om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugerens terminaludstyr"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/686",
+     "citat": "Digitaliseringsstyrelsen er dataansvarlig for Digital Post, jf. § 2."
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "API"
+   ],
+   "note": "Portalen tele.naevneneshus.dk har et API, der svarer med JSON, fx /api/publication/{id} og /api/sitesettings.",
+   "belaeg": [
+    {
+     "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+     "citat": "\"id\":\"6cd75820-2fe6-46f7-bf84-ca7a824c547f\",\"highlights\":null,\"type\":\"ruling\""
+    },
+    {
+     "url": "https://tele.naevneneshus.dk/api/sitesettings",
+     "citat": "\"external_link_text\":\"Teleklagenævnet\",\"external_link\":\"https://naevneneshus.dk/start-din-klage/teleklagenaevnet/\""
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-teleklagenaevnet",
+   "type": "klageinstans",
+   "to": "sty-konkurrence-og-forbrugerstyrelsen",
+   "beskrivelse": "Teleklagenævnet behandler klager over Konkurrence- og Forbrugerstyrelsens afgørelser på teleområdet (teleloven § 76, der nævner Erhvervsstyrelsen; ansvaret for telekonkurrence er overtaget pr. 1/10/2025).",
+   "belaeg": [
+    {
+     "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+     "citat": "Det følger af telelovens § 76, at afgørelser truffet af Erhvervsstyrelsen (nu Konkurrence- og Forbrugerstyrelsen som følge af resortomlægning) kan påklages til Teleklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf samt sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+    },
+    {
+     "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+     "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-teleklagenaevnet",
+   "beskrivelse": "Ressortansvaret for Teleklagenævnet blev pr. 1/1/2017 overført til Erhvervsministeriet; nævnets side siger, at medlemmerne udpeges af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Ved kongelig resolution af 8. juni 2016 blev ressortansvaret for Teleklagenævnet, herunder afsnit VII i lov om elektroniske kommunikationsnet og -tjenester, pr. 1. januar 2017 overført fra Klima-, Energi- og Forsyningsministeriet til Erhvervsministeriet."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/om-naevnet/",
+     "citat": "Medlemmerne af Teleklagenævnet udpeges af Erhvervsministeren."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LOV nr. 1274 af 15/12/2026 (i kraft 1/1/2027) indeholder egne klageregler til Teleklagenævnet over Digitaliseringsstyrelsens afgørelser; ikke medtaget, da den ikke er i kraft."
+}

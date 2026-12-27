@@ -1,0 +1,274 @@
+[
+ {
+  "hvor": "rettelse bv-build-anvisning-213.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/sbi/213",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-build-anvisning-213.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/sbi/213",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-build-anvisning-213.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/251_256/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/sbi/213",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-emo.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.emoweb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-emo.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-emo.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-emo.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-energidataservice.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://energidataservice.dk/guides/api-guides",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://energidataservice.dk/guides/api-guides",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/analyser-og-tal/analyser-og-markedsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/om-os/beretninger-og-regnskaber/aarsrapporter-og-beretninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2024-1711.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2024-1711.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2024-1711.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-paa-energiomraadet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://energianke.dk/media/46664/1920-0101-0434_anonym.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://energianke.dk/afgoerelser/energianke-afgoerelser/elforsyning/2024/20240911-udbetaling-af-udbytte-naevnet-havde-ikke-kompetence",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-afi-loven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-afi-loven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

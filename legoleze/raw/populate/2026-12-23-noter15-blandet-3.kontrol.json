@@ -1,0 +1,99 @@
+[
+ {
+  "hvor": "rettelse kilde-danskelove.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review; begge kontrollanter fandt kravet belagt."
+ },
+ {
+  "hvor": "rettelse kilde-parallelsamfundslister.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-indsatsprogrammer.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254/pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-advokatnaevnet-afgoerelser.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/media/gqcjbh4m/advokatnaevnets-arsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review med kontrollantens afgrænsning: retningslinjerne gælder offentliggørelse med advokatens navn."
+ }
+]

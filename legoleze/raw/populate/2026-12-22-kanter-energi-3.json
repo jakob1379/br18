@@ -1,0 +1,120 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Ombudsmandslovens § 7: ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning; Forsyningstilsynets direktør udpeges af ministeren (lov om Forsyningstilsynet § 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+     "citat": "Forsyningstilsynet ledes af en direktør, som udpeges af energi-, forsynings- og klimaministeren"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-energieffektivisering-offentlige",
+   "beskrivelse": "Energistyrelsen har udstedt bekendtgørelsen efter delegation (bek. nr. 840 af 25/6/2025, § 5, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om energieffektivisering i det offentlige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-energimaerkning",
+   "beskrivelse": "Energistyrelsen har udstedt bekendtgørelsen efter delegation (bek. nr. 1366 af 28/9/2022, § 4, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om energimærkning af bygninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 1366 af 28. september 2022 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-energisyn",
+   "beskrivelse": "Energistyrelsen har udstedt bekendtgørelsen efter delegation (bek. nr. 244 af 3/2/2026, § 5, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-haandbog-energikonsulenter",
+   "beskrivelse": "Energistyrelsen har udstedt HB2023-bekendtgørelsen efter delegation (bek. nr. 1366 af 28/9/2022, § 4, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om Håndbog for Energikonsulenter (HB2023)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 1366 af 28. september 2022 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-projektbekendtgoerelsen",
+   "beskrivelse": "Energistyrelsen har udstedt projektbekendtgørelsen efter delegation (bek. nr. 840 af 25/6/2025, § 5, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "fastsættes efter forhandling med de kommunale organisationer og efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "plan-national-bygningsrenoveringsplan",
+   "beskrivelse": "Energistyrelsen sendte udkastet til planen i offentlig høring og fik udført analyser til brug for planen.",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+     "citat": "Energistyrelsen sender hermed vedlagte udkast til Danmarks Nationale Bygningsrenoveringsplan (Bygningsrenoveringsplanen) i offentlig høring."
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering",
+     "citat": "Til brug for den Nationale bygningsrenoveringsplan, der udarbejdes i 2026, har Energistyrelsen fået udført følgende analyse"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sty-energistyrelsen.hjemmel henviser til BEK 244/2026, som er historisk; gældende er BEK 1439 af 08/12/2026. bek-energimaerkning.hjemmel: §§ står nu i indledningen til BEK 549/2023 (ELI 2023/549)."
+}

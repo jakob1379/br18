@@ -1,0 +1,72 @@
+[
+ {
+  "kant": "bek-ressortoverfoersel-bolig-2026|henviser_til|bek-br18",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514/2026 § 11 nævner bygningsreglementet ordret."
+ },
+ {
+  "kant": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byggeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514/2026 § 11 nævner byggeloven ordret."
+ },
+ {
+  "kant": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-lejeloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514/2026 § 11 overfører området 'privat udlejning' uden at nævne lejeloven. Kræver en tekst i bekendtgørelsen eller resolutionen, der nævner loven; ingen fundet."
+ },
+ {
+  "kant": "lov-erhvervslejeloven|henviser_til|lov-lejeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 31, stk. 1, henviser til § 146 i lov om leje."
+ },
+ {
+  "kant": "lov-andelsboligloven|hjemmel_for|bek-andelsbolig-oplysningspligt",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Indledningen til gældende BEK 336/2025 nævner andelsboligloven."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|klageinstans|sty-social-og-boligstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 519/2023 § 15 sammenholdt med BEK 514/2026 § 11; BEK 734/2026 § 16 viser ministerens rolle i dag."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-individuel-maaling",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Udstedt efter byggeloven, som nu hører under ministeriet."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-vedligeholdelsesplaner",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Privat udlejning er overført til ministeriet."
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|lov-erhvervslejeloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "LBK 1446/2022 og BEK 514 læst, em.dk 'Love og regler' og websøgninger: ingen kilde efter 3/6/2026 nævner loven under ministeriet. Kræver ministeriets lovoversigt eller ministersvar fra 2026."
+ },
+ {
+  "kant": "min-statsministeriet|udsteder|bek-ressortoverfoersel-bolig-2026",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Bekendtgørelsens hoved angiver Statsministeriet."
+ }
+]

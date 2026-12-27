@@ -1,0 +1,72 @@
+[
+ {
+  "id": "m125",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-teleklagenaevn-afgoerelser.adgang",
+   "rettelse kilde-teleklagenaevn-afgoerelser.identifikatorer"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "API fjernet; HTML belagt med årsberetningen 2025. Journalnummerformen fra JSON-ruten er erstattet. Note og hul rettes via forslag."
+ },
+ {
+  "id": "m041",
+  "udfald": "rettet",
+  "paastande": [
+   "kilde-adoptionsnaevnets-afgoerelser.url",
+   "kilde-adoptionsnaevnets-afgoerelser.hjemmel",
+   "kant naevn-adoptionsnaevnet|udsteder|kilde-adoptionsnaevnets-afgoerelser"
+  ],
+  "forslag": [],
+  "begrundelse": "Ingen kildenode fandtes; ny node for afgørelsesdatabasen på ast.dk med udsteder-kant."
+ },
+ {
+  "id": "m331",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "BEK 779/2026 og BEK 1520 har begge hjemmel i loven. BEK 1439/2026 er ikke brugt: den træder først i kraft 1/1/2027."
+ },
+ {
+  "id": "m181",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-ophavsretslicensnaevnet.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "PDF belagt med åbnet kendelse (sag 130) på kum.dk."
+ },
+ {
+  "id": "m012",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "info.skat.dk (data.aspx?oid=2927) siger: »Afgørelsesdatabasen For Landskatteretten og Skatterådet (afgoerelsesdatabasen.dk)«. Skatteankestyrelsens side omtaler kun egen rets afgørelser."
+ },
+ {
+  "id": "m258",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-by-land-og-transport|delegation|org-sund-og-baelt-holding"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 427/2023 § 1 læst; delegationskanten dækker nu både BEK 45 og 427."
+ },
+ {
+  "id": "m271",
+  "udfald": "rettet",
+  "paastande": [
+   "lov-su-loven.url",
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-su-loven",
+   "kant lov-su-loven|hjemmel_for|naevn-ankenaevnet-for-su",
+   "kant lov-su-loven|hjemmel_for|sty-uddannelses-og-forskningsstyrelsen"
+  ],
+  "forslag": [],
+  "begrundelse": "Node lov-su-loven oprettet med ressortkant og to hjemmelskanter."
+ }
+]

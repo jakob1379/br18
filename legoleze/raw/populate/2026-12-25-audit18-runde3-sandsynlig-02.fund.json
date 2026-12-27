@@ -1,0 +1,141 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-02",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "type": "udsteder",
+   "to": "kilde-fredningsregister",
+   "beskrivelse": "Styrelsen offentliggør fredningsforslag og fredningsafgørelser på Danmarks Miljøportal.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/om-os/persondatabeskyttelse/fredningssager-og-fredningserstatningssager",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø offentliggør fredningsforslag og fredningsafgørelser på Danmarks Miljøportal"
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+     "citat": "På Danmarks Miljøportal kan du under Arealinformation finde de samme oplysninger om fredninger, som du kan finde via fredningsnævnenes hjemmeside."
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+     "citat": "På fredningsnævnenes hjemmeside kan du finde oplysninger om fredningernes indhold og se fredningsnævnenes afgørelser om dispensation fra en fredning. Se Kort over fredninger , hvor du kan søge fredninger og fredningsforslag."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "felt": "licens",
+   "tekst": "Publikationer fra styrelsen har mærket »Copyright ©«, fx Vandområdeplanerne 2021-2027 efter genbesøget og arbejdsprogrammet for vandområdeplanerne for 2027-2033 (begge december 2025). Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Vandområdeplanerne 2021-2027 efter genbesøget December 2025 Styrelsen for Grøn Arealomlægning og Vandmiljø ISBN: 97887-85311-83-2 Publikationen kan downloades på www.sgavmst.dk Copyright ©"
+    },
+    {
+     "url": "https://sgavmst.dk/media/xucb2dgh/arbejdsprogram-for-vp4.pdf",
+     "citat": "December 2025 Styrelsen for Grøn Arealomlægning og Vandmiljø Arbejdsprogram for vandområdeplanerne for 2027-2033 (VP4) ISBN: 97887-85311-91-7 Publikationen kan downloades på www.sgav.dk Copyright ©"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "licens",
+   "tekst": "Vilkår for de data om kysterosion og oversvømmelse, som Kystdirektoratet har udarbejdet til Kystplanlægger: »Data må anvendes og udstilles med henvisning til Kystdirektoratet og Kystplanlægger.dk«. Det er brugerens ansvar at vurdere, om data er tilstrækkelige til den ønskede anvendelse, og direktoratet fraskriver sig ansvar for forkert eller uhensigtsmæssig anvendelse. Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://kystplanlaegger.dk/webgis-og-data/hent-data",
+     "citat": "Data må anvendes og udstilles med henvisning til Kystdirektoratet og Kystplanlægger.dk Anvendelse af data og usikkerheder Data er udarbejdet af Kystdirektoratet på nationalt niveau."
+    },
+    {
+     "url": "https://kystplanlaegger.dk/webgis-og-data/hent-data",
+     "citat": "Det er brugerens ansvar at vurdere, om data er tilstrækkelige til den ønskede anvendelse. Kystdirektoratet fraskriver sig ethvert ansvar for forkert eller uhensigtsmæssig anvendelse af data og følger heraf."
+    },
+    {
+     "url": "https://kystplanlaegger.dk/webgis-og-data/hent-data",
+     "citat": "Formålet er at give et overordnet overblik over risikoen for kysterosion og oversvømmelse fra hav i dag og i fremtiden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "sty-naevnenes-hus",
+   "felt": "licens",
+   "tekst": "Årsrapporten for 2025 (udgivet april 2026): »Teksten kan citeres frit.« Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/51mbn2ch/aarsrapport-for-2025.pdf",
+     "citat": "Nævnenes Hus Toldboden 2 8800 Viborg Årsrapport 2025 Udgivet april 2026 Telefon: 72 40 56 00 E-mail: nh@naevneneshus.dk Hjemmeside: Naevneneshus.dk CVR-nr.: 37 79 55 26 EAN-nummer 5798000026070 Årsrapporten er tilgængelig på hjemmesiden. Teksten kan citeres frit."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "licens",
+   "tekst": "Vilkår på forsiden af DMA: »Data stilles til rådighed, som de er, og Miljøstyrelsen har - som systemadministrator - intet ansvar for hverken indhold, oprindelse, fejl og mangler eller nogen form for skade, der måtte følge af brug af data.« Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "Data stilles til rådighed, som de er, og Miljøstyrelsen har - som systemadministrator - intet ansvar for hverken indhold, oprindelse, fejl og mangler eller nogen form for skade, der måtte følge af brug af data."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "min-undervisning",
+   "felt": "licens",
+   "tekst": "Skriftlige prøvesæt (forberedende voksenundervisning) er ifølge ministeriet underlagt ophavsret: Når prøveperioden er afsluttet, kan de anvendes til undervisningsbrug på uddannelser m.v. omfattet af den lovgivning, som Styrelsen for Undervisning og Kvalitet administrerer, men deling online eller fysisk krænker ministeriets ophavsret, medmindre styrelsen har givet en konkret tilladelse. Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/uddannelse-til-voksne/forberedende-voksenundervisning-fvu/proever-og-eksamen/generel-information-om-proeveafvikling-paa-fvu/skriftlige-opgavesaet-og-vejledende-loesningsforslag/",
+     "citat": "Prøvesættet kan, efter at prøveperioden er afsluttet, anvendes til undervisningsbrug på uddannelser m.v. omfattet af den lovgivning, som Styrelsen for Undervisning og Kvalitet administrerer."
+    },
+    {
+     "url": "https://uvm.dk/uddannelse-til-voksne/forberedende-voksenundervisning-fvu/proever-og-eksamen/generel-information-om-proeveafvikling-paa-fvu/skriftlige-opgavesaet-og-vejledende-loesningsforslag/",
+     "citat": "prøvesæt er underlagt ophavsret, jf. ophavsretslovens § 1. Det betyder, at enhver deling online, fx via en hjemmeside, YouTube, TikTok og lignende, og/eller fysisk er en krænkelse af ministeriets ophavsret og eventuelt tredjeparts ophavsret, medmindre der foreligger en konkret tilladelse fra Styrelsen for Undervisning og Kvalitet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

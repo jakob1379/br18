@@ -1,0 +1,79 @@
+[
+ {
+  "node": "bek-campingreglement",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Citeret fra indledningen; beredskabslovens stykker præciseret."
+ },
+ {
+  "node": "bek-vd-opgaver",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Retsinformation: historisk. Afløses af BEK nr. 1181 af 02/12/2026, i kraft 1/1/2027; BEK 845 gælder indtil da."
+ },
+ {
+  "node": "lov-masteloven",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "LBK 420/2021 står som historisk; lov nr. 1274 af 15/12/2026 ophæver loven pr. 1/1/2027."
+ },
+ {
+  "node": "lov-privatvejsloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; nu Retsinformations side for LBK 1050/2024."
+ },
+ {
+  "node": "lov-privatvejsloven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Citeret fra LBK'ens indledning."
+ },
+ {
+  "node": "lov-privatvejsloven",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Lov: hjemmel er ikke relevant. Tidligere tekst beskrev indhold, ikke hjemmel."
+ },
+ {
+  "node": "naevn-ekspropriationskommissionerne",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Det Jyske Kommissariats side (formand og sekretariat); dækker kun Jylland. Linket fra bltm.dk."
+ },
+ {
+  "node": "kilde-slks-fredningsafgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SLKS har en samlet liste over nyere beslutninger."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; ISBN og udgivelsesår fra kolofonen."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: SLKS' SAVE-PDF nævner hverken planloven, bygningsfredningsloven eller nogen paragraf som hjemmel for metoden."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Vejledningens PDF siger intet om, hvorvidt den binder; søgt på bindende, vejledende og formål. Ingen udgave i det lokale katalog."
+ }
+]

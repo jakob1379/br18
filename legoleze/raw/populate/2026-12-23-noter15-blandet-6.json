@@ -1,0 +1,293 @@
+{
+ "omraade": "blandet",
+ "noder": [
+  {
+   "id": "kilde-adoptionsnaevnets-afgoerelser",
+   "navn": "Adoptionsnævnets afgørelser (ast.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "familie-person"
+   ],
+   "hjemmel": {
+    "tekst": "BEK nr. 1754 af 30/12/2024 (forretningsorden for Adoptionsnævnet): nævnet offentliggør afgørelser af almen interesse i anonymiseret form.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+      "citat": "Nævnet offentliggør afgørelser af almen interesse i anonymiseret form."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+      "citat": "Bekendtgørelse om forretningsordenen for Adoptionsnævnet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+      "citat": "Nævnet offentliggør afgørelser af almen interesse i anonymiseret form."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+    "belaeg": [
+     {
+      "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+      "citat": "Du er her: Forside Nævn Adoptionsnævnet Adoptionsnævnets afgørelser"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Søgeside med emneord, fase og årsvalg og en side pr. afgørelse.",
+    "belaeg": [
+     {
+      "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser/2025/2025-1",
+      "citat": "Adoptionsnævnets afgørelser 2025 2025-1 Sags nr.: 2025-1"
+     },
+     {
+      "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+      "citat": "Vælg år 2025 (1) 2024 (1) 2023 (1) 2022 (4) 2021 (1) 2020 (2) 2019 (3) 2018 (3) 2017 (3) 2016 (6) 2015 og ældre (418)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Afgørelsessiden viser et sagsnummer af år og løbenummer, her 2025-1 (ét eksempel).",
+    "belaeg": [
+     {
+      "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser/2025/2025-1",
+      "citat": "Adoptionsnævnets afgørelser 2025 2025-1 Sags nr.: 2025-1"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "afgørelser pr. år i årsvalget: 1 i 2025, 1 i 2024, 1 i 2023, 4 i 2022",
+    "versionshistorik": "årsvalg 2016-2025 enkeltvis samt »2015 og ældre« (418)",
+    "belaeg": [
+     {
+      "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+      "citat": "Vælg år 2025 (1) 2024 (1) 2023 (1) 2022 (4) 2021 (1) 2020 (2) 2019 (3) 2018 (3) 2017 (3) 2016 (6) 2015 og ældre (418)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-su-loven",
+   "navn": "Lov om statens uddannelsesstøtte (SU-loven), LBK nr 395 af 13/04/2023 med senere ændringer",
+   "type": "lov",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "domaener": [
+    "undervisning"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+      "citat": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+      "citat": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+      "citat": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "lovtidende": "LBK nr. 395 af 13/04/2023",
+    "andet": "Ændret bl.a. ved lov nr. 761 af 08/09/2026.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+      "citat": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+      "citat": "lovbekendtgørelse nr. 395 af 13. april 2023, som ændret senest ved § 3 i lov nr. 1648 af 16. december 2025, foretages følgende ændringer"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-adoptionsnaevnet",
+   "type": "udsteder",
+   "to": "kilde-adoptionsnaevnets-afgoerelser",
+   "beskrivelse": "Nævnet offentliggør afgørelser af almen interesse i anonymiseret form (BEK nr. 1754 af 30/12/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "Nævnet offentliggør afgørelser af almen interesse i anonymiseret form."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "Bekendtgørelse om forretningsordenen for Adoptionsnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "lov-su-loven",
+   "beskrivelse": "SU-loven hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet (Retsinformations ministeriefelt på ændringslov nr. 761 af 08/09/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Lov om ændring af SU-loven og forskellige andre love"
+    }
+   ]
+  },
+  {
+   "from": "lov-su-loven",
+   "type": "hjemmel_for",
+   "to": "naevn-ankenaevnet-for-su",
+   "beskrivelse": "SU-lovens § 46, stk. 1 (affattet ved lov nr. 761 af 08/09/2026, i kraft 1/10/2026): afgørelser fra styrelsen eller Udbetaling Danmark om bl.a. tildeling og beregning af uddannelsesstøtte kan indbringes for ankenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Afgørelser, som er truffet af styrelsen eller Udbetaling Danmark om grundlaget for tildeling og beregning af uddannelsesstøtte til en uddannelsessøgende"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "kan af adressaten for afgørelsen indbringes for Ankenævnet for Statens Uddannelsesstøtteordninger efter reglerne i lov om Ankenævnet for Statens Uddannelsesstøtteordninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Loven træder i kraft den 1. oktober 2026, jf. dog stk. 2 og 3."
+    }
+   ]
+  },
+  {
+   "from": "lov-su-loven",
+   "type": "hjemmel_for",
+   "to": "sty-uddannelses-og-forskningsstyrelsen",
+   "beskrivelse": "SU-lovens § 1, stk. 4: uddannelsesstøtte indtil kandidatgrad og udlandsstipendium administreres af Uddannelses- og Forskningsstyrelsen og, efter lov nr. 761 af 08/09/2026, Udbetaling Danmark.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+     "citat": "udlandsstipendium til studieophold i udlandet som led i en dansk videregående uddannelse eller til en uddannelse på kandidatniveau i udlandet administreres af Uddannelses- og Forskningsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "I § 1, stk. 4, indsættes efter »Uddannelses- og Forskningsstyrelsen«: »og Udbetaling Danmark«."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "delegation",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "BEK nr. 45 af 17/01/2023 § 1: selskabet (eller et datterselskab) udøver Vejdirektoratets beføjelser efter vejlovens kapitel 2 a i forbindelse med bl.a. udvidelse af Øresundsmotorvejen og en østlig ringvej. BEK nr. 427 af 21/04/2023 § 1: selskabet (eller et datterselskab) udøver Banedanmarks beføjelser efter jernbanelovens kapitel 6 a i forbindelse med et overhalingsspor mellem Kalvebod og Ny Ellebjerg, et vendespor vest for Københavns Lufthavn Station og udvidelse af stationen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+     "citat": "bemyndiges til at udøve de beføjelser, som Vejdirektoratet er tillagt efter kapitel 2 a i lov om offentlige vej m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+     "citat": "2) Udvidelse af Øresundsmotorvejen. 3) En Østlig Ringvej."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/427",
+     "citat": "bemyndiges til at udøve de beføjelser, som Banedanmark er tillagt efter kapitel 6 a i jernbaneloven eller regler fastsat i medfør af samme kapitel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/427",
+     "citat": "1) Anlæg af overhalingsspor til godstog mellem Kalvebod og Ny Ellebjerg. 2) Anlæg af vendespor vest for Københavns Lufthavn Station. 3) Udvidelse af Københavns Lufthavn Station."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Årsberetningen for 2025 henviser til tele.naevneneshus.dk for afgørelserne i fuld længde. Portalen er en JavaScript-side; et dokumenteret API er ikke set.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Årsberetningen for 2025 betegner afgørelserne med dato og sagens parter; et nummersystem er ikke set i den.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnet traf den 13. februar 2025 afgørelse om at ophæve afgørelsen af den 30. oktober 2023"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ophavsretslicensnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Listen over kendelser fra 1965 står på slks.dk og kum.dk; kendelser kan hentes som PDF fra kum.dk.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser",
+     "citat": "Nedenfor ses nævnets kendelser siden 1965."
+    },
+    {
+     "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Ophavsretslicensnaevnet/Ophavsretslicensnaevnets_kendelser/Kendelse_Ophavsretslicensnaevnet_sag_130__Roskilde_DampRadio_mod_Koda_.pdf",
+     "citat": "I sag nr. 130 Roskilde DampRadio Vestergade 17C, 1 4000 Roskilde mod Koda"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Adoptionsnævnets afgørelsesdatabase: genbrugsvilkår",
+   "type": "uklart",
+   "beskrivelse": "Ingen vilkårs- eller ophavsretstekst for databasen på ast.dk er læst.",
+   "noder": [
+    "kilde-adoptionsnaevnets-afgoerelser"
+   ],
+   "kilder": [
+    "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser"
+   ]
+  }
+ ],
+ "noter": ""
+}

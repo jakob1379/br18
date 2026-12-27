@@ -1,0 +1,412 @@
+[
+ {
+  "id": "a17-0443",
+  "hvor": "bek-vd-opgaver.tidligere_navne[BEK nr. 1541 af 09/12/2024 om Vejdirektoratets opgaver og beføjelser (tidligere version; ændret ved BEK nr. 288 af 19/03/2025)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0444",
+  "hvor": "bek-vd-opgaver.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0445",
+  "hvor": "bek-vd-opgaver.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1253",
+  "hvor": "lov-afi-loven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1254",
+  "hvor": "lov-afi-loven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2722",
+  "hvor": "kant lov-afi-loven|hjemmel_for|sty-faerdselsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Bemyndigelsen står i § 15, stk. 1, ikke § 2, stk. 3. BEK 787 § 9 delegerer kun de nævnte stykker af §§ 12, 12 a, 15 og 18. Arbejdsbemærkningen om fstyr.dk er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2986",
+  "hvor": "kant lov-afi-loven|implementerer_EU|eu-dir-2014-94",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen 'faglig viden' er fjernet. Loven fra 2017 er ophævet; den nuværende lov fra 2022 gennemførte også dele af direktivet. Kanten er historisk: direktivet er ophævet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2987",
+  "hvor": "kant lov-afi-loven|implementerer_EU|eu-reg-2023-1804",
+  "udfald": "holder",
+  "begrundelse": "Henvisningen til lovforslag L 105 er ikke efterset (ft.dk svarede 403 senere i kørslen). Loven fra 2017 er forgængeren til den nuværende lov fra 2022."
+ },
+ {
+  "id": "a17-3078",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-afi-loven",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen '(sandsynlig)' er fjernet. Ministeriet bekræftet af BEK 1136 af 02/12/2026.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1515",
+  "hvor": "lov-privatvejsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2910",
+  "hvor": "kant lov-privatvejsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3081",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-privatvejsloven",
+  "udfald": "rettet",
+  "begrundelse": "Lov nr. 753/2025 er ikke den seneste ændring: lov nr. 1787/2025 § 3 (i kraft 1/1/2026) kom efter. Lov nr. 1274/2026 § 54 træder først i kraft 1/1/2027.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1572",
+  "hvor": "lov-vejloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1573",
+  "hvor": "lov-vejloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1574",
+  "hvor": "lov-vejloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2954",
+  "hvor": "kant lov-vejloven|hjemmel_for|naevn-taksationsmyndighederne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3082",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-vejloven",
+  "udfald": "rettet",
+  "begrundelse": "Signe Munk er ikke længere minister (afløst 27/10/2026); navnet er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1593",
+  "hvor": "min-boern-aeldre-og-bolig.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1594",
+  "hvor": "min-boern-aeldre-og-bolig.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1596",
+  "hvor": "min-boern-aeldre-og-bolig.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1597",
+  "hvor": "min-boern-aeldre-og-bolig.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen om, at vilkår for øvrigt webindhold ikke er fundet, er fjernet."
+ },
+ {
+  "id": "a17-1598",
+  "hvor": "min-boern-aeldre-og-bolig.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv., samt sager vedrørende Christiania."
+   },
+   {
+    "url": "https://baebm.dk/arbejdsomraader/byggeri-og-boliglovgivning",
+    "citat": "Børne-, Ældre- og Boligministeriet Stormgade 2-6 1470 København K CVR-nr.: 45067033"
+   }
+  ]
+ },
+ {
+  "id": "a17-3060",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3073",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-byggeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1604",
+  "hvor": "min-by-land-og-transport.tidligere_navne[Transportministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1605",
+  "hvor": "min-by-land-og-transport.tidligere_navne[Transport- og Boligministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1607",
+  "hvor": "min-by-land-og-transport.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 514 bruger ikke kun 'Transportministeriet': § 9 ændrer selv betegnelsen til By-, Land- og Transportministeriet."
+ },
+ {
+  "id": "a17-1608",
+  "hvor": "min-by-land-og-transport.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Indsigelsens bindende virkning fremgår af planlovens § 28: forslaget kan ikke vedtages endeligt."
+ },
+ {
+  "id": "a17-1609",
+  "hvor": "min-by-land-og-transport.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1610",
+  "hvor": "min-by-land-og-transport.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Partibetegnelsen (SF) er ikke citeret."
+ },
+ {
+  "id": "a17-1611",
+  "hvor": "min-by-land-og-transport.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen om, at vilkår for webindhold på bltm.dk ikke er fundet, er fjernet."
+ },
+ {
+  "id": "a17-1612",
+  "hvor": "min-by-land-og-transport.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+   },
+   {
+    "url": "https://www.bltm.dk/ministeriet",
+    "citat": "By-, Land- og Transportministeriet er en stor og synlig organisation, der dækker et bredt felt af opgaver."
+   }
+  ]
+ },
+ {
+  "id": "a17-1833",
+  "hvor": "naevn-taksationsmyndighederne.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1834",
+  "hvor": "naevn-taksationsmyndighederne.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at kendelserne er bindende; 'endelige' siger det ikke. Set: vejloven, BEK 1413, planloven og em.dk's redegørelse."
+ },
+ {
+  "id": "a17-1835",
+  "hvor": "naevn-taksationsmyndighederne.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3042",
+  "hvor": "kant naevn-taksationsmyndighederne|klageinstans|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Overtagelsesspørgsmål står i § 50, stk. 1, ikke stk. 2. 'Ikke rekurs' modsiges af BEK 1413 § 3, hvor kommissionerne afgør klager.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3083",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|naevn-taksationsmyndighederne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1946",
+  "hvor": "plan-kyst-sommerhusomraader-2025.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1947",
+  "hvor": "plan-kyst-sommerhusomraader-2025.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1948",
+  "hvor": "plan-kyst-sommerhusomraader-2025.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1950",
+  "hvor": "plan-kyst-sommerhusomraader-2025.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Udgivelsesdatoen er 30/09/2025, ikke 1/10/2025. Høringsperioden er ikke efterset: ft.dk svarede 403."
+ },
+ {
+  "id": "a17-2907",
+  "hvor": "kant lov-planloven|hjemmel_for|plan-kyst-sommerhusomraader-2025",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3243",
+  "hvor": "kant min-by-land-og-kirke|udsteder|plan-kyst-sommerhusomraader-2025",
+  "udfald": "rettet",
+  "begrundelse": "Ikke alle forretninger gik til By-, Land- og Transportministeriet: folkekirken og trossamfund gik til Sundheds- og Kirkeministeriet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2167",
+  "hvor": "sty-faerdselsstyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkninger om ikke fundet oprettelsesgrundlag, krak.dk og manglende 2026-erstatning er fjernet. Et oprettelsesgrundlag for styrelsen er fortsat ikke fundet."
+ },
+ {
+  "id": "a17-2168",
+  "hvor": "sty-faerdselsstyrelsen.adgang",
+  "udfald": "holder",
+  "begrundelse": "HTML og PDF set. Sidedetaljerne om virk.dk, admin.fstyr.dk og bekendtgørelser på Retsinformation/Lovtidende er ikke citeret."
+ },
+ {
+  "id": "a17-2169",
+  "hvor": "sty-faerdselsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen om registreringsdato ifølge krak.dk er fjernet."
+ },
+ {
+  "id": "a17-2502",
+  "hvor": "kant min-by-land-og-transport|delegation|sty-faerdselsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "'§§ 14-18' dækkede mere end BEK 787 § 9 delegerer. Arbejdsbemærkningen om manglende erstatning er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3084",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-faerdselsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3201",
+  "hvor": "kant sty-faerdselsstyrelsen|tilsyn|eu-reg-2023-1804",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3202",
+  "hvor": "kant sty-faerdselsstyrelsen|tilsyn|org-ladepunktsoperatoerer",
+  "udfald": "holder",
+  "begrundelse": "ISO-kravet fra 1/1/2027 står i AFIR's bilag II. Sidedetaljen 'præcisering fra juli 2026' er ikke set på en officiel side."
+ },
+ {
+  "id": "a17-2259",
+  "hvor": "sty-vejdirektoratet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2260",
+  "hvor": "sty-vejdirektoratet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger bindende eller vejledende for afgørelserne eller vejledningerne. Instruktionen siger selv 'SKAL følges', så 'vejledende' holder ikke for instruktioner."
+ },
+ {
+  "id": "a17-2261",
+  "hvor": "sty-vejdirektoratet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2262",
+  "hvor": "sty-vejdirektoratet.adgang",
+  "udfald": "delvist",
+  "mangler": "HTML: siderne på vejdirektoratet.dk indlæser indholdet med script, så ingen dokumenttekst eller dokumentliste kan citeres",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.vejdirektoratet.dk/sektion/om-os",
+   "https://www.vejdirektoratet.dk/viden-og-data/infrastruktur/veje",
+   "https://api.vejdirektoratet.dk/om-os",
+   "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf"
+  ],
+  "begrundelse": "PDF er åbnet. De to HTML-sider giver kun titel og brødkrumme som tekst.",
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024 ISBN (NET) 978-87-7595-096-6 Copyright Vejdirektoratet"
+   }
+  ]
+ },
+ {
+  "id": "a17-2503",
+  "hvor": "kant min-by-land-og-transport|delegation|sty-vejdirektoratet",
+  "udfald": "rettet",
+  "begrundelse": "Hjemlen omfatter også færdselsloven og jernbaneloven.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3023",
+  "hvor": "kant min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3046",
+  "hvor": "kant sty-vejdirektoratet|klageinstans|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3086",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-vejdirektoratet",
+  "udfald": "rettet",
+  "begrundelse": "Listen over øvrige institutioner manglede Havarikommissionen, de to kommissarier og Visitdenmark. Henvisningen til 'Om os' er fjernet; den side har ingen læsbar tekst.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2431",
+  "hvor": "vejl-satsvejledning-leje-almen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2432",
+  "hvor": "vejl-satsvejledning-leje-almen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vejledningen siger ikke selv, at den er vejledende."
+ },
+ {
+  "id": "a17-2433",
+  "hvor": "vejl-satsvejledning-leje-almen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2435",
+  "hvor": "vejl-satsvejledning-leje-almen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "2027-udgaven (VEJ 9959 af 08/09/2026) findes; udgaver går længere tilbage end 2009. Arbejdsbemærkningen om søgningen er fjernet."
+ },
+ {
+  "id": "a17-2676",
+  "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-almenboligloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2677",
+  "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-almenlejeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2678",
+  "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-boligforholdsloven",
+  "udfald": "rettet",
+  "begrundelse": "De 586 kr. er fastsat i bekendtgørelse om beboerrepræsentation, ikke i boligforholdsloven.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2679",
+  "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-lejeloven",
+  "udfald": "holder"
+ }
+]

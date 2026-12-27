@@ -1,0 +1,1082 @@
+{
+ "omraade": "audit17-36",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-bsf-eftersyn",
+   "type": "henviser_til",
+   "to": "lov-almenboligloven",
+   "beskrivelse": "Henviser til §§ 151-151 a og § 160",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "§ 1. Bekendtgørelsen gælder for: 1) Byggerier efter § 151, stk. 1, nr. 1-8, jf. § 151 b i lov om almene boliger m.v. 2) Renoveringer efter § 151 a, stk. 1, nr. 1-3, jf. § 151 b i lov om almene boliger m.v. 3)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "I medfør af § 160 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1203 af 3. august 2020, som ændret ved lov nr. 2079 af 21. december 2020, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-bsf-eftersyn",
+   "beskrivelse": "Hjemmel i almenboliglovens § 160",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "Bekendtgørelse om eftersyn af byggerier og renoveringer under Byggeskadefonden I medfør af § 160 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1203 af 3. august 2020, som ændret ved lov nr. 2079 af 21. december 2020, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 160. Social- og boligministeren kan fastsætte nærmere regler for de forhold, der er nævnt i § 150, stk. 1, § 151, stk. 2, § 151 a, stk. 2, § 151 c, § 151 d, § 151 e, § 153, stk. 2-5, § 153 a, § 154, stk. 1,"
+    }
+   ]
+  },
+  {
+   "from": "bek-drikkevand",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2020-2184",
+   "beskrivelse": "BEK 1272/2025 gennemfører dele af drikkevandsdirektivet (EU) 2020/2184. Bilag 1 om kvalitetskrav henviser til direktivets bilag I, del A og B, og stiller i visse tilfælde strengere krav.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020 om kvaliteten af drikkevand (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF af 23. oktober 2000 om fastlæggelse af en ramme"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Hvor intet andet er anført, er der i tabellen tale om højst tilladelige værdier baseret på bilag I, del A, i Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020 om kvaliteten af drikkevand."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Hvor intet andet er anført, er der i tabellen tale om højst tilladelige værdier baseret på bilag I, del B, i Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020 om kvaliteten af drikkevand."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "2) Parameterværdien fremgår i Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020, men der er tale om strengere krav end, hvad der er angivet i direktivet."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-drikkevand",
+   "beskrivelse": "BEK 1272/2025 er udstedt af Miljø- og Ligestillingsministeriet, nu Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., j.nr. 2021-814 Miljøministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg 2025 2025-10-31 2025-11-05 2026-11-24 Valid 1272"
+    }
+   ]
+  },
+  {
+   "from": "bek-energimaerkning",
+   "type": "henviser_til",
+   "to": "kilde-emo",
+   "beskrivelse": "Energimærker indberettes til Energistyrelsens system",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Stk. 2. Det certificerede energimærkningsfirma skal i elektronisk form indberette de oplysninger, der indgår i en energimærkning til Energistyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Tilsyn med kvaliteten: Den proces, hvor en virksomhed eller sagkyndig institution bemyndiget af Energistyrelsen varetager opgaver vedrørende tilsyn med kvaliteten af energimærkningsordningen, jf. § 37, stk. 3."
+    },
+    {
+     "url": "https://www.emoweb.dk/",
+     "citat": "EMOData-servicen henvender sig til dig, der arbejder indenfor erhverv og forsknings- og uddannelsesinstitutter og som har behov for indblik i energimærkningsdata. EMOData-servicen giver adgang til energimærkningsdata via API’er."
+    },
+    {
+     "url": "https://www.emoweb.dk/",
+     "citat": "Har du spørgsmål eller oplever du problemer, er du altid velkommen til at kontakte Energistyrelsens support på emo-bbr@ens.dk"
+    }
+   ]
+  },
+  {
+   "from": "lov-energimaerkningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-energimaerkning",
+   "beskrivelse": "Energimærkningsbekendtgørelsen (BEK 549/2023) er udstedt efter loven: § 2, stk. 4, § 3, stk. 7, § 4, stk. 1-4, § 5, stk. 3, m.fl. (hele listen står under bekendtgørelsens hjemmel).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "I medfør af § 2, stk. 4, § 3, stk. 7, § 4, stk. 1-4, § 5, stk. 3, § 7, stk. 3, § 10, stk. 2, § 12, stk. 1, § 14, § 15, § 24, stk. 1, nr. 1, § 24, stk. 2, § 24, stk. 3, nr. 4, § 24 a, § 25, stk. 1, § 28, stk. 3, § 28 a, stk. 1 og 2, § 29, stk. 4, nr. 1 og 2, § 31, stk. 2, § 32, stk. 3, og § 35, stk. 2, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021"
+    }
+   ]
+  },
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-fredningsnaevn-forretningsorden",
+   "beskrivelse": "Forretningsorden for fredningsnævn hjemlet i naturbeskyttelsesloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "I medfør af § 35, stk. 10, og § 87, stk. 9 og 10, i lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1578 af 8. december 2015, fastsættes efter bemyndigelse i henhold til § 2, stk. 1, i bekendtgørelse nr. 350 af 26. marts 2016 om henlæggelse af opgaver og beføjelser til Naturstyrelsen:"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-godkendelse",
+   "beskrivelse": "MBL kapitel 5 (listevirksomheder)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "I medfør af § 3, stk. 3, § 7 b, § 35, § 35 c, § 37, stk. 2, § 39, stk. 3 og 4, § 40, § 41 a, stk. 3 og 4, § 41 b, stk. 1 og 3, § 73, stk. 3, § 74, stk. 2, § 78 a, stk. 2, § 79, § 79 b, stk. 1, § 79 c, § 79 d, § 80, stk. 1 og 2, § 89 b, § 90, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "§ 1. Bekendtgørelsen fastsætter regler om godkendelsesordningen i miljøbeskyttelseslovens kapitel 5 for listevirksomhed, herunder om revurdering af listevirksomheder."
+    }
+   ]
+  },
+  {
+   "from": "bek-godkendelse",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2010-75",
+   "beskrivelse": "Godkendelse/revurdering af IE-virksomheder",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2010/75/EU af 24. november 2010 om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening), EU-Tidende 2010, nr. L 334, side 17."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "§ 1. Bekendtgørelsen fastsætter regler om godkendelsesordningen i miljøbeskyttelseslovens kapitel 5 for listevirksomhed, herunder om revurdering af listevirksomheder."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-godkendelse",
+   "beskrivelse": "Udstedt 2024 af Miljø- og Ligestillingsministeriet (nu Miljøministeriet)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Magnus Heunicke Christian Bruhn Rieper Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin.,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Bekendtgørelse om godkendelse af listevirksomhed 2024 2024-09-02 2024-09-11 2026-11-24 Valid 1027"
+    }
+   ]
+  },
+  {
+   "from": "bek-energimaerkning",
+   "type": "henviser_til",
+   "to": "bek-haandbog-energikonsulenter",
+   "beskrivelse": "Energimærkning udføres efter den gældende Håndbog for Energikonsulenter, og tvister afgøres efter den håndbog, der gjaldt ved indberetningen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "§ 11. Energimærkning af bygninger udarbejdes i overensstemmelse med bekendtgørelse om Håndbog for Energikonsulenter, der også fastsætter regler om indberetning af energimærkninger og dokumentation af energimærkningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Faglige og kvalitetsmæssige forhold vedrørende energimærkninger og andre ydelser udført af uvildige eksperter eller af certificerede energimærkningsfirmaer, samt sager om kvalitetssikring, skal behandles efter de retningslinjer (Håndbog for Energikonsulenter), som var gældende på tidspunktet for energimærkningens indberetning."
+    }
+   ]
+  },
+  {
+   "from": "bek-haandbog-energikonsulenter",
+   "type": "henviser_til",
+   "to": "bv-build-anvisning-213",
+   "beskrivelse": "Bekendtgørelsens § 2 henviser til SBi-anvisning 213 (Bygningers energibehov), og håndbogen skal ses i sammenhæng med den: anvisningen anvendes, hvor håndbogen ikke beskriver forholdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "§ 2. Bekendtgørelsens bilag indeholder henvisninger til tekniske specifikationer vedrørende krav til udfærdigelse af energimærkningsrapporter, som ikke indføres i Lovtidende. Det drejer sig om DS 418, DS 439, DS 452, DS 469, DS 447, DS/EN 12464-1 og SBi-anvisning 213."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "HB2023 rummer ændringer, tilføjelser og forenklinger til Statens Byggeforskningsinstituts anvisning nr. 213 (SBi-anvisning 213) og skal derfor ses i sammenhæng med denne. Det betyder, at SBi-anvisning 213 anvendes, hvis denne håndbog ikke beskriver forholdet."
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "SBi-anvisning 213 beskriver en metode til beregning af bygningers energibehov, som energibestemmelserne i Bygningsreglement 2018 henviser til."
+    }
+   ]
+  },
+  {
+   "from": "lov-energimaerkningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-haandbog-energikonsulenter",
+   "beskrivelse": "HB2023 (BEK 548 af 15/05/2023) er udstedt i medfør af § 4, stk. 1, § 5, stk. 3, og § 28 a i lov om fremme af energibesparelser i bygninger, jf. LBK nr. 1923 af 08/10/2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "I medfør af § 4, stk. 1, § 5, stk. 3, og § 28 a, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Bekendtgørelse om Håndbog for Energikonsulenter (HB2023) 2023 2023-05-15 2023-05-24 2025-11-01 Valid 548"
+    }
+   ]
+  },
+  {
+   "from": "lov-kolonihaveloven",
+   "type": "hjemmel_for",
+   "to": "bek-plst-henlaeggelse",
+   "beskrivelse": "BEK 470/2023 er udstedt i medfør af bl.a. lov om kolonihaver",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "§ 13 a i lov om kolonihaver, jf. lovbekendtgørelse nr. 790 af 21. juni 2007"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "I medfør af § 52, stk. 3 og 4, i lov om planlægning, jf. lovbekendtgørelse nr. 1157 af 1. juli 2020,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen 2023 2023-05-08 2023-05-09 2026-12-08 Valid 470"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "bek-plst-henlaeggelse",
+   "beskrivelse": "BEK 470/2023 er udstedt i medfør af bl.a. planlovens § 52, stk. 3 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "I medfør af § 52, stk. 3 og 4, i lov om planlægning, jf. lovbekendtgørelse nr. 1157 af 1. juli 2020,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen 2023 2023-05-08 2023-05-09 2026-12-08 Valid 470"
+    }
+   ]
+  },
+  {
+   "from": "lov-sommerhusloven",
+   "type": "hjemmel_for",
+   "to": "bek-plst-henlaeggelse",
+   "beskrivelse": "BEK 470/2023 er udstedt i medfør af bl.a. lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "§ 10 d i lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., jf. lovbekendtgørelse nr. 949 af 3. juli 2013"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "I medfør af § 52, stk. 3 og 4, i lov om planlægning, jf. lovbekendtgørelse nr. 1157 af 1. juli 2020,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen 2023 2023-05-08 2023-05-09 2026-12-08 Valid 470"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-kirke",
+   "type": "udsteder",
+   "to": "bek-plst-henlaeggelse",
+   "beskrivelse": "BEK 470 af 08/05/2023 er udstedt under Kirkeministeriet/By-, Land- og Kirkeministeriet i medfør af planlovens § 52, stk. 3 og 4 [HISTORISK – ministeriet nedlagt 3/6/2026].",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Louise Schack Elholm Sigmund Lubanski Kirkeministeriet Kirkemin.,\\nPlan- og Landdistriktsstyrelsen, j.nr. 2023-215."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "I medfør af § 52, stk. 3 og 4, i lov om planlægning, jf. lovbekendtgørelse nr. 1157 af 1. juli 2020,"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier."
+    }
+   ]
+  },
+  {
+   "from": "eu-dom-c-588-21-p",
+   "type": "henviser_til",
+   "to": "eu-reg-2001-1049",
+   "beskrivelse": "Aktindsigt (art. 4, stk. 2) og overordnet offentlig interesse",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "(Appeal – Access to documents of the institutions of the European Union – Regulation (EC) No 1049/2001 – Article 4(2) – Exceptions – Refusal to grant access to a document whose disclosure would undermine the protection of commercial interests of a natural or legal person, including intellectual property – Overriding public interest in disclosure"
+    }
+   ]
+  },
+  {
+   "from": "eu-domstolen",
+   "type": "udsteder",
+   "to": "eu-dom-c-588-21-p",
+   "beskrivelse": "Dom afsagt af Store Afdeling 5/3/2024",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024 – Public.Resource.Org Inc., Right to Know CLG v European Commission and Others (Case C-588/21 P)"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "Judgment of the Court in Case C-588/21 P | Public.Resource.Org and Right to Know v Commission and Others"
+    }
+   ]
+  },
+  {
+   "from": "eu-domstolen",
+   "type": "udsteder",
+   "to": "kilde-curia",
+   "beskrivelse": "EU-Domstolen driver InfoCuria, sin database og søgemaskine for retspraksis.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-bsf-eftersyn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "1-års eftersyn (afsluttet senest 8 mdr. efter aflevering) og 5-års eftersyn (senest 53 mdr.) i Afdeling A og B; i Afdeling C kan fonden nøjes med ét eftersyn, der afsluttes senest 53 mdr. efter afleveringen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "Bekendtgørelse om eftersyn af byggerier og renoveringer under Byggeskadefonden 2020 2020-12-21 2020-12-23 2026-01-31 Valid 2137"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "§ 3. Byggeskadefondens Afdeling A og B skal forestå eftersyn af byggeriet eller renoveringen og afholder udgiften derved. Der foretages to eftersyn: 1) Et 1-års eftersyn, der påbegyndes tidligst 4 måneder og afsluttes senest 8 måneder efter afleveringen. 2) Et 5-års eftersyn, der påbegyndes tidligst 50 måneder og afsluttes senest 53 måneder efter afleveringen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "§ 4. Byggeskadefondens Afdeling C skal forestå eftersyn af arbejderne efter § 1, nr. 3, og afholde udgiften derved. Fonden kan opdele eftersynet i to eftersyn. Hvis to eftersyn afholdes, afsluttes første eftersyn senest 8 måneder efter afleveringen (1-års eftersyn) og andet eftersyn (5-års eftersyn) senest 53 måneder efter afleveringen. Hvis kun ét eftersyn afholdes, afsluttes dette senest 53 måneder efter afleveringen."
+    }
+   ]
+  },
+  {
+   "id": "bek-bsf-eftersyn",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/2137/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "Bekendtgørelse om eftersyn af byggerier og renoveringer under Byggeskadefonden 2020 2020-12-21 2020-12-23 2026-01-31 Valid 2137"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg (BEK nr. 221 af 25/02/2025, ophævet 1/12/2025)",
+   "periode": "–2025-11-30",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "§ 48. Bekendtgørelsen træder i kraft den 1. december 2025. Stk. 2. Bekendtgørelse nr. 221 af 25. februar 2025 om vandkvalitet og tilsyn med vandforsyningsanlæg ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "hjemmel",
+   "tekst": "Vandforsyningsloven, jf. LBK nr. 1149 af 28/10/2024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "I medfør af § 5, § 8, § 8 a, § 9 a, § 52 c, stk. 2 og 4, § 56, § 56 e, § 57, stk. 2, § 58, stk. 3 og 4, § 59, stk. 1 og 3, § 59 b, stk. 2 og 3, § 60, stk. 2, § 62 a, § 69 a, § 71 a og § 84, stk. 2, i lov om vandforsyning m.v., jf. lovbekendtgørelse nr. 1149 af 28. oktober 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg 2025 2025-10-31 2025-11-05 2026-11-24 Valid 1272"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "opdatering",
+   "frekvens": "Nye bekendtgørelser af 25/02/2025 (BEK 221) og 31/10/2025 (BEK 1272)",
+   "versionshistorik": "BEK 221/2025 → BEK 1272/2025 (i kraft 1/12/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg 2025 2025-10-31 2025-11-05 2026-11-24 Valid 1272"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "§ 48. Bekendtgørelsen træder i kraft den 1. december 2025. Stk. 2. Bekendtgørelse nr. 221 af 25. februar 2025 om vandkvalitet og tilsyn med vandforsyningsanlæg ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-energimaerkning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Bekendtgørelse om energimærkning af bygninger 2023 2023-05-15 2023-05-24 2025-11-01 Valid 549"
+    }
+   ]
+  },
+  {
+   "id": "bek-energimaerkning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/549/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Bekendtgørelse om energimærkning af bygninger 2023 2023-05-15 2023-05-24 2025-11-01 Valid 549"
+    }
+   ]
+  },
+  {
+   "id": "bek-fredningsnaevn-forretningsorden",
+   "felt": "hjemmel",
+   "tekst": "Naturbeskyttelsesloven § 35, stk. 10, og § 87, stk. 9 og 10, jf. LBK nr. 1578 af 8/12/2015 (dengang gældende lovbekendtgørelse). Udstedt af Naturstyrelsen efter delegation i BEK nr. 350 af 26/3/2016.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "I medfør af § 35, stk. 10, og § 87, stk. 9 og 10, i lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1578 af 8. december 2015, fastsættes efter bemyndigelse i henhold til § 2, stk. 1, i bekendtgørelse nr. 350 af 26. marts 2016 om henlæggelse af opgaver og beføjelser til Naturstyrelsen:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "Hanne Kristensen Anne-Marie Vægter Rasmussen Naturstyrelsen Miljø- og Fødevaremin.,\\nNaturstyrelsen, j.nr. 010-00222"
+    }
+   ]
+  },
+  {
+   "id": "bek-fredningsnaevn-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "Bekendtgørelse om forretningsorden for fredningsnævn 2016 2016-06-27 2016-06-29 2026-06-23 Valid 842"
+    }
+   ]
+  },
+  {
+   "id": "bek-fredningsnaevn-forretningsorden",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/842/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "Bekendtgørelse om forretningsorden for fredningsnævn 2016 2016-06-27 2016-06-29 2026-06-23 Valid 842"
+    }
+   ]
+  },
+  {
+   "id": "bek-fredningsnaevn-forretningsorden",
+   "felt": "identifikatorer",
+   "eli": "eli/lta/2016/842",
+   "lovtidende": "BEK nr. 842 af 27/06/2016",
+   "andet": "Ikrafttræden 1/7/2016; ophævede BEK nr. 1487 af 4/12/2015 om forretningsorden for fredningsnævn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "Bekendtgørelse om forretningsorden for fredningsnævn 2016 2016-06-27 2016-06-29 2026-06-23 Valid 842"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+     "citat": "§ 14. Bekendtgørelsen træder i kraft den 1. juli 2016. Stk. 2. Bekendtgørelse nr. 1487 af 4. december 2015 om forretningsorden for fredningsnævn ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-godkendelse",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelsesloven § 3, stk. 3, § 7 b, § 35, § 35 c, § 37, stk. 2, § 39, stk. 3 og 4, § 40, § 41 a, stk. 3 og 4, § 41 b, stk. 1 og 3, § 73, stk. 3, § 74, stk. 2, § 78 a, stk. 2, § 79, § 79 b, stk. 1, § 79 c, § 79 d, § 80, stk. 1 og 2, § 89 b, § 90, § 92 og § 110, stk. 3 (LBK nr. 928 af 28/06/2024 ved udstedelsen), og lov om forurenet jord § 38 k, stk. 4 og 5, § 38 l, stk. 5, og § 38 m, stk. 3 (LBK nr. 282 af 27/03/2017). Reglerne gælder godkendelsesordningen for listevirksomhed i miljøbeskyttelseslovens kapitel 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "I medfør af § 3, stk. 3, § 7 b, § 35, § 35 c, § 37, stk. 2, § 39, stk. 3 og 4, § 40, § 41 a, stk. 3 og 4, § 41 b, stk. 1 og 3, § 73, stk. 3, § 74, stk. 2, § 78 a, stk. 2, § 79, § 79 b, stk. 1, § 79 c, § 79 d, § 80, stk. 1 og 2, § 89 b, § 90, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "og § 38 k, stk. 4 og 5, § 38 l, stk. 5, og § 38 m, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 282 af 27. marts 2017, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "§ 1. Bekendtgørelsen fastsætter regler om godkendelsesordningen i miljøbeskyttelseslovens kapitel 5 for listevirksomhed, herunder om revurdering af listevirksomheder."
+    }
+   ]
+  },
+  {
+   "id": "bek-godkendelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Bekendtgørelse om godkendelse af listevirksomhed 2024 2024-09-02 2024-09-11 2026-11-24 Valid 1027"
+    }
+   ]
+  },
+  {
+   "id": "bek-godkendelse",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/243410",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/243410",
+     "citat": "BEK nr 1027 af 02/09/2024 (Gældende) Bekendtgørelse om godkendelse af listevirksomhed Ministerium: Miljøministeriet"
+    }
+   ]
+  },
+  {
+   "id": "bek-haandbog-energikonsulenter",
+   "felt": "hjemmel",
+   "tekst": "§ 4, stk. 1, § 5, stk. 3, og § 28 a i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 08/10/2021 (BEK nr. 548 af 15/05/2023).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "I medfør af § 4, stk. 1, § 5, stk. 3, og § 28 a, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Bekendtgørelse om Håndbog for Energikonsulenter (HB2023) 2023 2023-05-15 2023-05-24 2025-11-01 Valid 548"
+    }
+   ]
+  },
+  {
+   "id": "bek-haandbog-energikonsulenter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse med håndbog som bilag",
+     "bindende": "bindende",
+     "note": "metode og krav til energimærkning; i håndbogen er venstre spalte bindende regler, mens højre spalte og de tekniske bilag og tabeller er vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "§ 1. Hermed offentliggøres Håndbog for Energikonsulenter (HB2023), som angivet i bilag 1-4 til denne bekendtgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Håndbogen er opdelt i to spalter. Spalten til venstre indeholder juridisk bindende regler, der skal overholdes ved udarbejdelse af energimærkninger, og spalten til højre indeholder vejledende kommentarer til de bindende regler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Tekniske bilag og tabeller, der alle er af vejledende karakter, fremgår af denne håndbogs bilag 4, kapitel 4.7."
+    }
+   ]
+  },
+  {
+   "id": "bek-haandbog-energikonsulenter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/548/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Bekendtgørelse om Håndbog for Energikonsulenter (HB2023) 2023 2023-05-15 2023-05-24 2025-11-01 Valid 548"
+    }
+   ]
+  },
+  {
+   "id": "bek-plst-henlaeggelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (delegation)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen 2023 2023-05-08 2023-05-09 2026-12-08 Valid 470"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "§ 1. Plan- og Landdistriktsstyrelsen varetager administrationen af lov om planlægning, lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., lov om kolonihaver,"
+    }
+   ]
+  },
+  {
+   "id": "bek-plst-henlaeggelse",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/470/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen 2023 2023-05-08 2023-05-09 2026-12-08 Valid 470"
+    }
+   ]
+  },
+  {
+   "id": "eu-dom-c-588-21-p",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom (Store Afdeling, appel)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024 – Public.Resource.Org Inc., Right to Know CLG v European Commission and Others (Case C-588/21 P)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "Operative part of the judgment The Court: 1. Sets aside the judgment of the General Court of the European Union of 14 July 2021, Public.Resource.Org and Right to Know v Commission (T-185/19, EU:T:2021:445);"
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/qua2_6718/en/rules-of-procedure-of-the-court-of-justice",
+     "citat": "1. A judgment shall be binding from the date of its delivery. 2. An order shall be binding from the date of its service."
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "hjemmel",
+   "tekst": "TEU art. 19 (Domstolen, Retten og specialretter: sammensætning og kompetence, herunder præjudicielle afgørelser efter art. 19, stk. 3, litra b). De nærmere regler står i TEUF (bl.a. art. 267) og i Domstolens statut.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_19/oj/eng",
+     "citat": "Article 19 1. The Court of Justice of the European Union shall include the Court of Justice, the General Court and specialised courts."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_19/oj/eng",
+     "citat": "3. The Court of Justice of the European Union shall, in accordance with the Treaties: (a) rule on actions brought by a Member State, an institution or a natural or legal person; (b) give preliminary rulings, at the request of courts or tribunals of the Member States, on the interpretation of Union law or the validity of acts adopted by the institutions;"
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/qua2_6718/en/rules-of-procedure-of-the-court-of-justice",
+     "citat": "request for a preliminary ruling submitted under Article 267 TFEU"
+    },
+    {
+     "url": "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/",
+     "citat": "The Court’s procedure is governed by the Statute of the Court and its Rules of Procedure"
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "bindende"
+    },
+    {
+     "type": "kendelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "forslag til afgørelse (generaladvokat)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "users can find everything from judgments, Opinions and orders to procedural documents, case summaries, and press releases."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/qua2_6718/en/rules-of-procedure-of-the-court-of-justice",
+     "citat": "Article 91 Binding nature of judgments and orders 1. A judgment shall be binding from the date of its delivery. 2. An order shall be binding from the date of its service."
+    },
+    {
+     "url": "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/",
+     "citat": "The Judges are free to decide the case how they wish – they do not have to follow the Opinion of the Advocate General."
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "url",
+   "vaerdi": "https://curia.europa.eu/jcms/jcms/Jo2_6999/en/",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/jcms/jcms/Jo2_6999/en/",
+     "citat": "The Court of Justice of the European Union is the judicial institution of the European Union. It is an institution that comprises two courts – the Court of Justice and the General Court."
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "InfoCuria giver adgang til domme, forslag til afgørelser, kendelser, processkrifter, sagsresuméer og pressemeddelelser. Selve søgeværktøjet findes på alle 24 officielle EU-sprog og har bl.a. boolske operatorer og filtrering. Pressemeddelelser ligger også som PDF på curia.europa.eu.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "users can find everything from judgments, Opinions and orders to procedural documents, case summaries, and press releases."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "Features such as automatic suggestions, approximate search, Boolean operators, filtering, refinement of results and text highlighting make it quicker and easier to locate the right information."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "InfoCuria is now available in all 24 official EU languages, enabling users to search and browse in their language of choice."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "PRESS RELEASE No 41/24 Luxembourg, 5 March 2024 Judgment of the Court in Case C-588/21 P"
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer C-NNN/ÅÅ (Domstolen) og ECLI:EU:C:ÅÅÅÅ:NNN; i EUR-Lex har retspraksis CELEX-sektor 6 (fx 62025TN0169 for en verserende sag); i InfoCuria kan der søges på sagsnummer eller sagsnavn",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+     "citat": "C‑171/11 , EU:C:2012:453"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+     "citat": "C‑613/14 , EU:C:2016:821"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+     "citat": "62021CC0588 OPINION OF ADVOCATE GENERAL MEDINA delivered on 22 June 2023 ( 1 ) Case C‑588/21 P"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TN0169",
+     "citat": "Document 62025TN0169"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TN0169",
+     "citat": "Case T-169/25: Action brought on 7 March 2025 – Cosmetics Europe v Parliament and Council"
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "licens",
+   "tekst": "Afgørelser i retspraksisdatabasen og redaktionelt indhold på curia.europa.eu må gengives med kildeangivelse ('Court of Justice of the European Union'). Meningen må ikke forvanskes, og ændringer skal angives. Tredjepartsværker (fx varemærker og kunst) kræver rettighedshaverens tilladelse. Kun tekster offentliggjort i Samling af Afgørelser eller EUT er officielle kilder.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5167/en/copyright",
+     "citat": "The original content on this website is copyright of the European Union. Editorial content and the case-law can be reproduced provided the source is acknowledged. Some content, in particular images, may be copyrighted by third parties."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5167/en/copyright",
+     "citat": "You may reproduce the editorial content available on this website. If you do so, you must acknowledge the source – “Court of Justice of the European Union”. You must not distort the original meaning or message of the content. You must also indicate any changes that you have made."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5167/en/copyright",
+     "citat": "Please note that these documents do sometimes contain works protected by copyright – for example images of trademarks or works of art. To use content protected by copyright not held by the European Union you would need to seek permission directly from the rights holders."
+    },
+    {
+     "url": "https://curia.europa.eu/common/juris/en/avertissement.html",
+     "citat": "The final version of those texts is published in the Reports of Cases before the Court of Justice and the General Court, the European Court Reports - Staff Cases (ECR-SC) or the Official Journal of the European Union , which are the only authentic versions and take precedence in the event that there is a difference with the electronic version."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "tidligere_navne",
+   "navn": "Byggeskadefonden vedrørende Bygningsfornyelse",
+   "periode": "–2021-01-01",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Stk. 2. Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "(Sammenlægning af Byggeskadefonden og Byggeskadefonden vedrørende Bygningsfornyelse og ophør af fremtidig skadesdækning ved bygningsfornyelse m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 151 e. Ud over de byggerier, der er nævnt i §§ 151 og 151 a, omfatter fonden ombygninger, renoveringer m.v., der har modtaget kommunalt tilsagn om støtte i henhold til lov om byfornyelse og udvikling af byer inden den 1. januar 2021 eller er omfattet af kapitel 10 i lov om byfornyelse, jf. lovbekendtgørelse nr. 260 af 7. april 2003. Denne del af fonden benævnes Afdeling C. Stk. 2. Afdeling C er økonomisk uafhængig af fondens Afdeling A og Afdeling B."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "hjemmel",
+   "tekst": "Almenboligloven kapitel 11 (LBK nr. 207 af 25/01/2026). Byggeskadefonden er en selvejende institution, der yder støtte til udbedring af skader, som skyldes forhold ved opførelsen eller renoveringen (§ 150). § 154 pålægger fonden at gennemføre og betale to eftersyn inden 5 år efter afleveringen. Eftersynsbekendtgørelsen BEK 2137/2020 har hjemmel i § 160. Fra 1/1/2021 omfatter fonden også bygningsfornyelse (Afdeling C, LOV nr. 2079 af 21/12/2020).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Kapitel 11 Byggeskadefonden § 150. Byggeskadefonden er en selvejende institution, der har til formål at yde støtte til udbedring af skader, som har deres årsag i forhold ved opførelsen eller renovering af byggeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 154. Fonden skal forestå og afholde udgiften ved gennemførelsen af to eftersyn af de byggerier, der er nævnt i § 151, stk. 1, nr. 1-8, og af de renoveringer, der er nævnt i § 151 a, stk. 1, nr. 1-3, jf. § 151 b, med henblik på at vurdere bygningernes tilstand og registrere eventuelle skader inden 5 år fra afleveringen af det enkelte byggeri"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "I medfør af § 160 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1203 af 3. august 2020, som ændret ved lov nr. 2079 af 21. december 2020, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Stk. 2. Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "eftersynsrapport",
+     "bindende": "ukendt",
+     "note": "1- og 5-års eftersyn efter BEK 2137/2020 om eftersyn"
+    },
+    {
+     "type": "afgørelse om skadedækning",
+     "bindende": "ukendt",
+     "note": "Efter BEK 2140 af 21/12/2020 om skadedækning fra Byggeskadefonden (hjemmel almenboligloven § 160) afgør fonden dækning og om bygningsejer eller fond står for projektering og udførelse af udbedringen. Afdeling C har egne regler om anmeldelse og behandling. Tvister om fondens afgørelser kan afgøres af Voldgiftsretten for bygge- og anlægsvirksomhed, hvis afgørelser er endelige og bindende."
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "Hovedårsrapport og særskilte årsrapporter for Afdeling A, B og C efter BEK 2138/2020 om fondens organisation og årsrapporter"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "§ 8. Den bygningssagkyndige udarbejder rapporter om eftersynene, som afgives til fonden inden for de frister, der angives i § 3, stk. 1, og § 4, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2140",
+     "citat": "§ 11. Fonden afgør på baggrund af anmeldelsen, om den anmeldte byggeskade dækkes helt eller delvist af fonden. Bygningsejeren underrettes om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2140",
+     "citat": "Fonden afgør, om bygningsejeren eller fonden skal stå for projektering og udførelse af udbedringen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2140",
+     "citat": "§ 25. Tvister mellem fonden og bygningsejeren om afgørelser, fonden træffer i henhold til denne bekendtgørelse, kan afgøres af Voldgiftsretten for bygge- og anlægsvirksomhed, hvis afgørelser er endelige og bindende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2138",
+     "citat": "Stk. 2. Fondens årsrapport består af en hovedårsrapport (en konsolideret årsrapport) og særskilte årsrapporter for Afdeling A, Afdeling B og Afdeling C."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "url",
+   "vaerdi": "https://bsf.dk/",
+   "belaeg": [
+    {
+     "url": "https://bsf.dk/",
+     "citat": "Forside - Byggeskadefonden"
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsberetningerne har sider på bsf.dk (fx 2020, 2024 og 2025); ældre beretninger ligger som PDF (fx beretning 2000). Vejledningerne om 1- og 5-års eftersyn har sider på bsf.dk.",
+   "belaeg": [
+    {
+     "url": "https://bsf.dk/om-fonden/arsberetninger/alle-arsberetninger/arsberetning-2020",
+     "citat": "Byggeskadefondens årsberetning 2020 - Byggeskadefonden"
+    },
+    {
+     "url": "https://bsf.dk/om-fonden/arsberetninger/alle-arsberetninger/arsberetning-2024",
+     "citat": "Årsberetning 2024 - Byggeskadefonden"
+    },
+    {
+     "url": "https://bsf.dk/om-fonden/arsberetninger/alle-arsberetninger/arsberetning-2025/om-byggeskadefonden",
+     "citat": "Om Byggeskadefonden - Byggeskadefonden"
+    },
+    {
+     "url": "https://bsf.dk/media/3mqnmugi/beretning_2000.pdf",
+     "citat": "Byggeskadefonden Beretning 2000"
+    },
+    {
+     "url": "https://bsf.dk/om-fonden/vejledninger/bygningsejer-vejledning-om-1-ars-eftersyn/",
+     "citat": "Bygningsejer: Vejledning om 1-års eftersyn - Byggeskadefonden"
+    },
+    {
+     "url": "https://bsf.dk/om-fonden/vejledninger/bygningsejer-vejledning-om-5-ars-eftersyn",
+     "citat": "Bygningsejer: 5-års eftersyn - Byggeskadefonden"
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden",
+   "felt": "identifikatorer",
+   "andet": "BSF; domæne bsf.dk",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/formaal",
+     "citat": "hvor Landsbyggefonden har til huse sammen med BL - Danmarks Almene Boliger (BL) og Byggeskadefonden (BSF)."
+    },
+    {
+     "url": "https://bsf.dk/",
+     "citat": "Forside - Byggeskadefonden"
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "hjemmel",
+   "tekst": "Drives af EU-Domstolen.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis."
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "url",
+   "vaerdi": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis."
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "licens",
+   "tekst": "© Den Europæiske Union. Oplysninger og tekster på curia.europa.eu, herunder retspraksis, må gengives med kildeangivelse ('Court of Justice of the European Union'). Indholdet må ikke forvanskes, og ændringer skal angives. Visse elementer, især billeder, kan være ophavsretligt beskyttet af tredjemand.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5167/en/copyright",
+     "citat": "The original content on this website is copyright of the European Union. Editorial content and the case-law can be reproduced provided the source is acknowledged. Some content, in particular images, may be copyrighted by third parties."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5167/en/copyright",
+     "citat": "You may reproduce the editorial content available on this website. If you do so, you must acknowledge the source – “Court of Justice of the European Union”. You must not distort the original meaning or message of the content. You must also indicate any changes that you have made."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "hjemmel",
+   "tekst": "Drives af Energistyrelsen",
+   "belaeg": [
+    {
+     "url": "https://ens.dk",
+     "citat": "Energistyrelsen tager ansvar for en sikker og grøn energiforsyning, der er til at betale, og som vi alle kan være fælles om."
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Kontakt Energistyrelsen Tlf.: 33 92 67 00 Mail: Ens@ens.dk Mandag - torsdag: 08:30 - 15:30 Fredag: 08:30 - 14:30 Adresse Energistyrelsen Carsten Niebuhrs Gade 43 1577 København V"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "url",
+   "vaerdi": "https://ens.dk",
+   "belaeg": [
+    {
+     "url": "https://ens.dk",
+     "citat": "Energistyrelsen tager ansvar for en sikker og grøn energiforsyning, der er til at betale, og som vi alle kan være fælles om."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Indholdet ligger som sider på ens.dk, og rapporter kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Lovgivning om energimærkning Relevant lovgivning og retningslinjer for energimærkningsområdet."
+    },
+    {
+     "url": "https://ens.dk/media/435/download",
+     "citat": "Kvalitetstal for energimærkninger Kvalitetskontrol for energimærkninger fra 2013 -2014 April 2015 Energistyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "lov-kolonihaveloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/790",
+     "citat": "Bekendtgørelse af lov om kolonihaver 2007 2007-06-21 2007-07-05 2026-12-08 Valid 790"
+    }
+   ]
+  },
+  {
+   "id": "lov-kolonihaveloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/790",
+     "citat": "Lovbekendtgørelse A A20070079029 AL001665 13142 Bekendtgørelse af lov om kolonihaver 2007 2007-06-21 2007-07-05 2026-12-08 Valid 790"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Bekendtgørelsen om godkendelse af listevirksomhed (BEK nr. 1027 af 02/09/2024) har også hjemmel i lov om forurenet jord §§ 38 k, 38 l og 38 m. De 24 sprog er nu knyttet til søgeværktøjet InfoCuria og ikke til dokumenterne."
+}

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "a17-0137",
+  "hvor": "bek-drift-elanlaeg.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Lovens titel var 'ved', ikke 'for'; paragrafferne og delegationen fra indledningen manglede, og teksten havde en arbejdsnote om en udskrift."
+ },
+ {
+  "id": "a17-0138",
+  "hvor": "bek-drift-elanlaeg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0139",
+  "hvor": "bek-drift-elanlaeg.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2520",
+  "hvor": "kant bek-drift-elanlaeg|henviser_til|std-ds-en-50110",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2805",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-drift-elanlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0161",
+  "hvor": "bek-elanlaeg.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Seneste konsolidering er LBK nr. 57 af 19/01/2026, ikke LBK nr. 26 af 10/01/2019."
+ },
+ {
+  "id": "a17-0163",
+  "hvor": "bek-elanlaeg.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2806",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-elanlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0171",
+  "hvor": "bek-elinstallationer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Seneste konsolidering er LBK nr. 57 af 19/01/2026, ikke LBK nr. 26 af 10/01/2019."
+ },
+ {
+  "id": "a17-0172",
+  "hvor": "bek-elinstallationer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0173",
+  "hvor": "bek-elinstallationer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2807",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-elinstallationer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0282",
+  "hvor": "bek-maskiner.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0283",
+  "hvor": "bek-maskiner.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2976",
+  "hvor": "kant bek-maskiner|implementerer_EU|eu-dir-2006-42",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3089",
+  "hvor": "kant min-erhverv|ressortansvar|bek-maskiner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3375",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0350",
+  "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0351",
+  "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2808",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|bek-raad-el-og-gasteknisk-sikkerhed",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1344",
+  "hvor": "lov-elsikkerhedsloven.tidligere_navne[Lov om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (LOV 525/2015)]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden indeholdt arbejdsnoter; titlen blev ændret ved § 42, nr. 1, i lov nr. 799/2020, i kraft 1. juli 2020.",
+  "haand": "periode"
+ },
+ {
+  "id": "a17-1345",
+  "hvor": "lov-elsikkerhedsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1346",
+  "hvor": "lov-elsikkerhedsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1349",
+  "hvor": "lov-elsikkerhedsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger 'ved lovændring'; frekvensen er rettet til de datoer, lovbekendtgørelserne viser."
+ },
+ {
+  "id": "a17-2810",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "§ 15 handler om adgang til ejendomme, ikke påbud; kontrol står i § 13 og påbud og forbud i §§ 16-18.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3090",
+  "hvor": "kant min-erhverv|ressortansvar|lov-elsikkerhedsloven",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen var en arbejdsnote om en udskrift, og lovbekendtgørelsen fra januar 2026 er ældre end regeringsdannelsen; bekendtgørelse 962 af 4/11/2026 viser dagens ministerium.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2009",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2010",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at forretningsordenen er bindende; § 6 siger kun, at rådet fastsætter den, og ministeren godkender den. Tilføjelsen 'ved nye el- og gasforskrifter' er ikke set."
+ },
+ {
+  "id": "a17-2011",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "ELI-feltet havde en note om, hvor adressen var set."
+ },
+ {
+  "id": "a17-2698",
+  "hvor": "kant bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2809",
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3094",
+  "hvor": "kant min-erhverv|ressortansvar|raad-el-og-gasteknisk-sikkerhed",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2033",
+  "hvor": "reg-forskrifter-bygge-anlaeg.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2034",
+  "hvor": "reg-forskrifter-bygge-anlaeg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2035",
+  "hvor": "reg-forskrifter-bygge-anlaeg.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen er Næstveds regulativ, altså ét eksempel på dokumenttypen."
+ },
+ {
+  "id": "a17-2036",
+  "hvor": "reg-forskrifter-bygge-anlaeg.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2694",
+  "hvor": "kant bek-miljoeaktiviteter|hjemmel_for|reg-forskrifter-bygge-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3240",
+  "hvor": "kant kommune-alle|udsteder|reg-forskrifter-bygge-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2062",
+  "hvor": "std-ds-418.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten byggede på en uofficiel kilde; kravet står i § 256, nr. 1, på bygningsreglementet.dk."
+ },
+ {
+  "id": "a17-2063",
+  "hvor": "std-ds-418.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen."
+ },
+ {
+  "id": "a17-2064",
+  "hvor": "std-ds-418.adgang",
+  "udfald": "holder",
+  "begrundelse": "Priserne 1.100 kr. og 1.155 kr. er ikke set; webshoppen kan ikke læses."
+ },
+ {
+  "id": "a17-2065",
+  "hvor": "std-ds-418.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Varenumre, udgivelsesdato, sidetal og status står kun i webshoppen, som ikke kan læses.",
+  "mangler": "Varenumrene M379300 og M251829, udgivelsesdatoen 14/4/2026, sidetallet 131 og status gældende/tilbagetrukket",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://webshop.ds.dk/standard/M379300/ds-418-2026",
+   "https://webshop.ds.dk/standard/M251829/ds-418-2011",
+   "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+   "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+   "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+    "citat": "DS 418:2026/Ret.1:2026 – Beregning af bygningers varmetab – RETTELSER 1 DS 418:2026 – Beregning af bygningers varmetab"
+   },
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+    "citat": "Revideret i 2026 (tidligere udgave fra 2011)"
+   },
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+    "citat": "Forvaltes af Dansk Standards udvalg S-181, Termisk isolering"
+   }
+  ]
+ },
+ {
+  "id": "a17-2071",
+  "hvor": "std-ds-439.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2072",
+  "hvor": "std-ds-439.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen."
+ },
+ {
+  "id": "a17-2073",
+  "hvor": "std-ds-439.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2074",
+  "hvor": "std-ds-439.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Varenumre, udgivelsesdato, status og tilbagetrækningen af 2009-udgaven står kun i webshoppen, som ikke kan læses.",
+  "mangler": "Varenumrene M377847 og M231064, udgivelsesdatoen 12/12/2024, status og at DS 439:2009 er tilbagetrukket og erstattet",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://webshop.ds.dk/standard/M377847/ds-439-2024",
+   "https://webshop.ds.dk/standard/M231064/ds-439-2009",
+   "https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+   "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS 439:2024 – Vandinstallationer DS/ISO 817:2024"
+   },
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS 439:2024/Ret.1:2025 – Vandinstallationer – RETTELSER 1"
+   },
+   {
+    "url": "https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand",
+    "citat": "Standarder for vandinstallationer, der indgår i BR18: DS 439, Vandinstallationer"
+   }
+  ]
+ },
+ {
+  "id": "a17-2075",
+  "hvor": "std-ds-439.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2076",
+  "hvor": "std-ds-439.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Versionshistorikken stoppede ved 2009-udgaven; gældende udgave er DS 439:2024 med rettelsesblad."
+ },
+ {
+  "id": "a17-2077",
+  "hvor": "std-ds-469.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Kravet står i § 387, stk. 2 (og § 388), ikke i § 385."
+ },
+ {
+  "id": "a17-2078",
+  "hvor": "std-ds-469.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Webshopsiden kan ikke læses (tom side), og ingen anden side på ds.dk viser adressen."
+ },
+ {
+  "id": "a17-2079",
+  "hvor": "std-ds-469.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2080",
+  "hvor": "std-ds-469.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Varenummer, forholdet til 1991-udgaven og tillæg 2 står kun i webshoppen, som ikke kan læses.",
+  "mangler": "Varenummeret M253996, at udgaven erstatter DS 469:1991, og at DS 469/Till. 2:2007 er tilbagetrukket",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://webshop.ds.dk/standard/M253996/ds-469-2013",
+   "https://webshop.ds.dk/standard/M220162/ds-469-till-2-2007",
+   "https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+   "https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+    "citat": "DS 469:2013 – Varme- og køleanlæg i bygninger"
+   },
+   {
+    "url": "https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger",
+    "citat": "Udvalg Varme- og kølesystemer i bygninger (S-316) Udvalget fokuserer på et konsistent norm- og standardsæt for alle typer varmesystemer i bygninger med DS 469:2013 som den styrende norm"
+   }
+  ]
+ },
+ {
+  "id": "a17-2081",
+  "hvor": "std-ds-469.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2083",
+  "hvor": "std-ds-en-50110.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2084",
+  "hvor": "std-ds-en-50110.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2085",
+  "hvor": "std-ds-en-50110.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2093",
+  "hvor": "std-ds-standarder-br18.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten havde en arbejdsnote om, hvad der ikke var bekræftet; eneretten gælder ifølge DS fremstilling af eksemplarer. Tallet 400 står kun hos DI."
+ },
+ {
+  "id": "a17-2094",
+  "hvor": "std-ds-standarder-br18.licens",
+  "udfald": "rettet",
+  "begrundelse": "'Tvingende samfundsmæssige hensyn' er DI's politik, ikke en regel; Lovtidende er udgangspunktet; TEKNIQ-sagen og koblingen til EU-dommen har kun en nyhed eller ingen kilde."
+ },
+ {
+  "id": "a17-2372",
+  "hvor": "vejl-henvisning-standarder.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2373",
+  "hvor": "vejl-henvisning-standarder.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2374",
+  "hvor": "vejl-henvisning-standarder.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2375",
+  "hvor": "vejl-henvisning-standarder.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en arbejdsnote om, hvad der ikke var fundet."
+ },
+ {
+  "id": "a17-2376",
+  "hvor": "vejl-henvisning-standarder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger 'ad hoc', og teksten havde en arbejdsnote om søgningen."
+ },
+ {
+  "id": "a17-3351",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-henvisning-standarder",
+  "udfald": "holder"
+ }
+]

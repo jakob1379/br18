@@ -1,0 +1,129 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-autorisationsloven",
+   "beskrivelse": "Autorisationsloven gælder el-, vvs- og kloakinstallationsområdet. Autorisationerne udstedes af Erhvervsstyrelsen, som er en styrelse under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Bekendtgørelse af lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav."
+    },
+    {
+     "url": "https://virk.dk/myndigheder/stat/SIK/selvbetjening/Virksomhedsansoegning/",
+     "citat": "Den fagligt ansvarlige skal være godkendt af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-gassikkerhedsloven",
+   "beskrivelse": "Gassikkerhedsloven hører under Erhvervsministeriet: bekendtgørelsen om sikkerhed for gasanlæg, udstedt i december 2026 i medfør af loven, står under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Erhvervsstyrelsen, j.nr. EMN-00-02-000019 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om sikkerhed for gasanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. lovbekendtgørelse nr. 257 af 9. februar 2026"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Energiområdet: El-anlæg og installationer, huseftersyn, gasanlæg og -installationer, autorisationer og godkendelser"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-produktloven",
+   "beskrivelse": "Produktloven hører under Erhvervsministeriet: ændringsloven af 15. december 2026 til lov om produkter og markedsovervågning står under Erhvervsministeriet (erhvervs- og konkurrencekraftsministeren).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+     "citat": "Erhvervs- og konkurrencekraftsmin"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+     "citat": "EMN-00-01-000034 Erhvervsministeriet Lov om ændring af lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-erhvervsankenaevnet",
+   "beskrivelse": "Ombudsmandslovens § 7, stk. 1: virksomheden omfatter hele den offentlige forvaltning. Erhvervsankenævnet er klageinstans for administrative afgørelser, og ombudsmanden har behandlet klage over nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Erhvervsankenævnet er klageinstans for administrative afgørelser i det omfang, det fastsættes ved lov eller i henhold til lov."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/1992/1992-149-315",
+     "citat": "A klagede til ombudsmanden over, at Industriministeriets Erhvervsankenævn (EAN) havde afkrævet ham et gebyr"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "bek-olietanke",
+   "beskrivelse": "Retsinformation angiver Miljøstyrelsen som myndighed for olietankbekendtgørelsen (j.nr. MST-785-00001).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+     "citat": "Miljøstyrelsen, j.nr. MST-785-00001 Miljøministeriet Miljøstyrelsen Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines"
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-elinstallationer",
+   "beskrivelse": "Retsinformation angiver Sikkerhedsstyrelsen som myndighed for elinstallationsbekendtgørelsen (j.nr. 115-01-00003).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Sikkerhedsstyrelsen, j.nr. 115-01-00003 Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer"
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-gasinstallationer",
+   "beskrivelse": "Retsinformation angiver Sikkerhedsstyrelsen som myndighed for gasinstallationsbekendtgørelsen (j.nr. 215-12-00001).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/247",
+     "citat": "Sikkerhedsstyrelsen, j.nr. 215-12-00001 Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om sikkerhed for gasinstallationer"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "sik.dk lukkede 18/12/2026 (erhvervsstyrelsen.dk/energi-produkter-og-sundhed): url på sty-sikkerhedsstyrelsen og kilder på sik.dk er forældede."
+}

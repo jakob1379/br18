@@ -1,0 +1,114 @@
+[
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; BUILD/Molios side for anvisningen."
+ },
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Udgavegæt, Be15 og Be26 udeladt."
+ },
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med BR18 § 251."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; EMOData-portalen."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med bekendtgørelsens tekst."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Nu registerhjemlen § 25; tidligere § 4 og forældet høringsudkast."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med Energistyrelsens side."
+ },
+ {
+  "node": "kilde-energidataservice",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "API-guiden; Elspotprices-oplysningen udeladt."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt; lov om Forsyningstilsynet udeladt."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende var ubelagt for afgørelse og tilkendegivelse; sat til ukendt. Vejledning tilføjet."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; EUR-Lex."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ikke undersøgt før; TEUF art. 194, stk. 2."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "naevn-ankenaevnet-paa-energiomraadet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Nyere afgørelser har nummer NN/NNNNN, ikke kun datoslug."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "ELI-adressen i stedet for PDF."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Eli og Lovtidende belagt; fritekst udeladt."
+ }
+]

@@ -1,0 +1,541 @@
+{
+ "batch": "48",
+ "plan": [
+  {
+   "id": "a17-0005",
+   "hvor": "bek-affald.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0006",
+   "hvor": "bek-affald.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0114",
+   "hvor": "bek-campingreglement.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0115",
+   "hvor": "bek-campingreglement.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen ender på /pdf; kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-0122",
+   "hvor": "bek-co2-forskningslagring.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "BEK 261 er mærket historisk, men ophæves først 1. januar 2027 (BEK 1263/2026) og gælder i dag."
+  },
+  {
+   "id": "a17-0123",
+   "hvor": "bek-co2-forskningslagring.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Den anførte kilde BEK 974/2022 er ophævet; kontrolleret mod BEK 261, der gælder til 31. december 2026."
+  },
+  {
+   "id": "a17-0168",
+   "hvor": "bek-elevatorer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2966",
+   "hvor": "kant bek-elevatorer|implementerer_EU|eu-dir-2014-33",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0305",
+   "hvor": "bek-miljoevurdering.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0306",
+   "hvor": "bek-miljoevurdering.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen ender på /pdf; kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-0319",
+   "hvor": "bek-personlige-vaernemidler.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0320",
+   "hvor": "bek-personlige-vaernemidler.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0417",
+   "hvor": "bek-trykbaerende-udstyr.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2984",
+   "hvor": "kant bek-trykbaerende-udstyr|implementerer_EU|eu-dir-2014-68",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bilag 1 er affattet på ny ved BEK 493/2026; BEK 480/2016 er ikke længere seneste affattelse.",
+   "tredje_grund": "BEK 493/2026 nr. 7 affatter bilag 1 på ny (\"Bilag 1 affattes som bilag 1 til denne bekendtgørelse\"), i kraft 30/5 2026. \"Nyt bilag ved BEK 480/2016\" er derfor ikke seneste affattelse.",
+   "tredje_citat": "Bilag 1 affattes som bilag 1 til denne bekendtgørelse. § 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+  },
+  {
+   "id": "a17-0459",
+   "hvor": "bv-build-anvisning-213.tidligere_navne[SBi-anvisning 213]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Høringsudkastet er ikke åbnet, og folketingssvaret (BOU spm. 88) kunne ikke hentes (ft.dk svarer 403); navnets fortsatte brug er vist uden dem."
+  },
+  {
+   "id": "a17-0460",
+   "hvor": "bv-build-anvisning-213.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Citatet står i reglementets energikapitel; vejledningen om energiforbrug skriver 'Anvisning og beregningsprogram'."
+  },
+  {
+   "id": "a17-0481",
+   "hvor": "cirk-retsinformation-afgoerelser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2541",
+   "hvor": "kant cirk-retsinformation-afgoerelser|henviser_til|kilde-retsinformation",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0482",
+   "hvor": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ordet 'bindende' står ikke; det bindende vises ved status som cirkulære og ved skal- og bør-regler."
+  },
+  {
+   "id": "a17-2542",
+   "hvor": "kant cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-arbejdsmiljoeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0876",
+   "hvor": "eu-echa.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ordet 'bindende' står ikke om agenturets afgørelser; vist ved pligten til at efterkomme dem. Vejledningens karakter vist ved, at den skal bistå."
+  },
+  {
+   "id": "a17-0877",
+   "hvor": "eu-echa.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "echa.europa.eu svarer 403, og citatet skal stå på agenturets eget domæne.",
+   "dommer_grund": "Intet belæg for adressen: echa.europa.eu svarer 403, så agenturets egen side kunne ikke vises.",
+   "tredje_grund": "EU's officielle institutionsoversigt (european-union.europa.eu, registreret kilde) angiver agenturets websted på echa.europa.eu. Citatet står på europa.eu, ikke på selve underdomænet, som svarer 403.",
+   "tredje_citat": "Name European Chemicals Agency Website https://echa.europa.eu/en/home"
+  },
+  {
+   "id": "a17-1036",
+   "hvor": "kilde-ast-amkn.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at nyhedsbreve, årsberetninger eller afgørelser er vejledende eller bindende; sat til ukendt. Arbejdsnoten om 2004 og 2019 er fjernet.",
+   "tredje_grund": "Hverken årsberetningen, nyhedsbrevsiden eller nævnssiden kalder nyhedsbreve, årsberetninger eller afgørelser vejledende eller bindende. Kun at afgørelser ikke kan indbringes for anden myndighed, og det siger ikke bindende. \"Set for 2004 og 2019\" er en arbejdsnote.",
+   "tredje_citat": "Sekretariatet for nævnet har udsendt seks nyhedsbreve i 2025 med offentliggørelse af 23 af nævnets afgørelser fra 2025 i anonymiseret form."
+  },
+  {
+   "id": "a17-1037",
+   "hvor": "kilde-ast-amkn.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1040",
+   "hvor": "kilde-ast-principmeddelelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger 'løbende'; erstattet af de tal, databasens årsfilter viser.",
+   "tredje_grund": "Hverken principmeddelelsessiden, KEN 10072/2023 eller andre cachede sider siger, at principmeddelelser udsendes løbende. Siden siger kun \"udsender og offentliggør\" og viser antal pr. år.",
+   "tredje_citat": "2026 (42) 2025 (20) 2024 (32) 2023 (40)"
+  },
+  {
+   "id": "a17-2576",
+   "hvor": "kant kilde-ast-principmeddelelser|henviser_til|lov-boligstoetteloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1277",
+   "hvor": "lov-bbr-loven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Den anførte BEK 925/2021 handler om finansiering; kontrolleret mod LBK 797/2019."
+  },
+  {
+   "id": "a17-2760",
+   "hvor": "kant lov-bbr-loven|hjemmel_for|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten henviste til Lovguiden som kilde; henvisningen er fjernet. Indholdet står i LBK 797/2019.",
+   "tredje_grund": "Kun henvisningen til Lovguiden er fjernet, og den må ikke stå som kilde. § 3 og § 1, stk. 3, i LBK 797/2019 bærer resten.",
+   "tredje_citat": "Det påhviler kommunalbestyrelsen at sikre den fornødne entydighed og kvalitet i registreringen af bygnings- og boligforhold samt tekniske anlæg m.v., herunder at føre kontrol med ejeres indberetninger"
+  },
+  {
+   "id": "a17-1332",
+   "hvor": "lov-ejerlejlighedsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1333",
+   "hvor": "lov-ejerlejlighedsloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten indeholdt arbejdsbemærkningen 'Ingen LBK er set'; den er fjernet.",
+   "tredje_grund": "\"Ingen LBK er set\" er en arbejdsnote, ikke et faktum om loven. Resten af noten er uændret; udskriften viser loven som gældende med senere ændringer LOV 341/2022 og LOV 1641/2025.",
+   "tredje_citat": "LOV nr 908 af 18/06/2020 (Gældende)"
+  },
+  {
+   "id": "a17-1366",
+   "hvor": "lov-erhvervslejeloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningerne om advokatkilde og ubekræftet ændring er fjernet (Retsinformation viser ingen ændringer af LBK 1446). 'Overvejende deklaratorisk' erstattet af § 4.",
+   "tredje_grund": "LBK 1446 siger ikke \"overvejende deklaratorisk\"; boligejer.dk siger kun \"på en række centrale områder\". Advokatkilde-bemærkningen om tekstform er en arbejdsnote uden officielt belæg.",
+   "tredje_citat": "Lovens fravigelige bestemmelser finder anvendelse, medmindre andet er aftalt"
+  },
+  {
+   "id": "a17-1367",
+   "hvor": "lov-erhvervslejeloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Loven gælder i dag som lovbekendtgørelse (LBK 1446/2022).",
+   "tredje_grund": "Den gældende udgave er en lovbekendtgørelse (LBK 1446/2022, Valid), ikke den oprindelige lov 934/1999.",
+   "tredje_citat": "Bekendtgørelse af lov om leje af erhvervslokaler m.v. (erhvervslejelov) 2022 2022-11-09 2022-11-23 2022-11-24 Valid 1446"
+  },
+  {
+   "id": "a17-2492",
+   "hvor": "lov-forbrugerklageloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2489",
+   "hvor": "lov-forsikringsvirksomhed.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1396",
+   "hvor": "lov-havmiljoeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2494",
+   "hvor": "lov-hjemrejseloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2487",
+   "hvor": "lov-hvidvaskloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2491",
+   "hvor": "lov-indskyder-og-investorgarantiordning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2461",
+   "hvor": "lov-it-tilsynsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1405",
+   "hvor": "lov-jagtloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2486",
+   "hvor": "lov-kapitalmarkedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2473",
+   "hvor": "lov-klage-og-erstatningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2474",
+   "hvor": "lov-laegemiddelloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2475",
+   "hvor": "lov-psykiatriloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2459",
+   "hvor": "lov-skatteforvaltningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3398",
+   "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-skatteforvaltningsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Ministeren hedder i dag skatte- og vækstministeren.",
+   "tredje_grund": "Ministertitlen er i dag skatte- og vækstminister, og svmn.dk skriver \"tidligere Skatteministeriet\". LOV 1310/2026 om ændring af skatteforvaltningsloven ligger i Skatte- og Vækstministeriet.",
+   "tredje_citat": "Skatte- og vækstministeren Jakob Engel-Schmidt har været skatte- og vækstminister siden d. 3. juni 2026."
+  },
+  {
+   "id": "a17-2460",
+   "hvor": "lov-spilleloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2471",
+   "hvor": "lov-sundhedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3399",
+   "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-sundhedsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Tilføjelsen om gammelt ministernavn passer ikke: LBK 896/2026 bruger 'sundhedsministeren'; det gamle navn står kun i to gengivne ikrafttrædelsesbestemmelser.",
+   "tredje_grund": "LBK 896/2026 bruger \"sundhedsministeren\" gennemgående. \"Indenrigs- og sundhedsministeren\" står kun to gange, begge i gengivne ikrafttrædelsesbestemmelser, så parentesen om gammelt ministernavn holder ikke.",
+   "tredje_citat": "da tidspunktet for ikrafttræden af disse ændringer fastsættes af sundhedsministeren"
+  },
+  {
+   "id": "a17-2493",
+   "hvor": "lov-udlaendingeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3400",
+   "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-udlaendingeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1787",
+   "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Endelig' siger ikke bindende, og intet andet er fundet; sat til ukendt. Citatet om endelighed står i lovforslaget til LOV 1715/2016.",
+   "tredje_grund": "\"Endelige i det administrative system\" siger ikke bindende, og ingen læst eller cachet side kalder klagecentrets afgørelser bindende.",
+   "tredje_citat": "Klagecenter for Fødevare, Landbrug og Fiskeris afgørelser af klagesager er tilsvarende endelige afgørelser i det administrative system."
+  },
+  {
+   "id": "a17-1925",
+   "hvor": "org-udbetaling-danmark.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'Hjemsted Hillerød Kommune' er ikke set i LBK 975/2026 eller på de åbnede ATP- og borger.dk-sider; adresse, lov og forkortelse er vist."
+  },
+  {
+   "id": "a17-1926",
+   "hvor": "org-voldgiftsnaevnet-byggeri.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Sætningen om en sekundærkilde og LBK 1184/2018 er fjernet (LOV 553/2005 gælder; 1184/2018 er en dagpengebekendtgørelse). Ikrafttræden 1/7/2005 og UNCITRAL er ikke set.",
+   "tredje_grund": "Sætningen om sekundærkilde og LBK 1184/2018 er en arbejdsnote uden belæg. Forbehold: den nye tekst beholder \"i kraft 1/7/2005\" og \"UNCITRAL-modelloven\", som ingen læst side viser.",
+   "tredje_citat": "Voldgift ved Voldgiftsnævnet er omfattet af voldgiftsloven."
+  },
+  {
+   "id": "a17-1927",
+   "hvor": "org-voldgiftsnaevnet-byggeri.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2629",
+   "hvor": "kant plan-klimatilpasning|henviser_til|plan-kommuneplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2037",
+   "hvor": "reg-lbf-regulativer.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2082",
+   "hvor": "std-ds-en-1717.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2326",
+   "hvor": "vejl-at-bygge-og-anlaeg.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2353",
+   "hvor": "vejl-ens-energivejledninger.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Rettet: a17-1036, 1040, 1333, 1366, 1367, 1787, 1926, 2760, 2984, 3398, 3399. Kunne ikke: a17-0877 (echa.europa.eu 403, and the quote must be on the agency's own domain).\n\nFor the orchestrator:\n1. Weakest \"holder\" calls, worth a second reader: a17-0482 (rigsadvokat) and a17-0876 (ECHA). No page says \"bindende\" literally. The first rests on its status as a cirkulære plus skal/bør rules, the second on the duty to comply with decisions. A strict reading of the brief's own-quote rule would turn both into \"ukendt\".\n2. Batch sources: a17-0123 cites the repealed BEK 974/2022, and a17-1277 cites BEK 925/2021, which is about financing. Both were checked against the text in force instead.\n3. Date trap: BEK 261/2026 (a17-0122 and 0123) is marked Historic on Retsinformation but is in force until 31/12/2026. BEK 1263/2026 replaces it on 1/1/2027, so the node needs retiring then.\n4. 403 from ft.dk, echa.europa.eu and chesar.echa.europa.eu, admin.ombudsmanden.dk and eu.dk. I stopped at each site. EUR-Lex returned empty bodies for REACH, so the REACH quotes come from the PDF on health.ec.europa.eu.\n5. The shared WebSearch budget was already used up: my one attempt was refused, so no searches ran. Batches that depend on search will suffer unless the budget is raised.\n6. The paragraf tag from populate.py review is wrong on amending acts (it gave \"§ 11 c\", \"§ 6 c\" and \"§ 42 d\" for text in the amending act's own provisions). No claim in this batch depends on those tags.\n\nNot checked (side details named in the status file): UNCITRAL and the 1/7/2005 commencement date (a17-1926), \"Hjemsted Hillerød Kommune\" (a17-1925), and the consultation draft and BOU spm. 88 (a17-0459).",
+  "judge": "Per finder outcome: holder 48/48 baerer; rettet 11/11 baerer (no unnecessary corrections); kunne-ikke-kontrolleres 1 baerer-ikke (eu-echa.url, 403, undersoegt ja; does not lower the claim). undersoegt nej: 0. Finder proposed no delvist/baerer-ikke, so nothing was lowered or restored.\n\nPassed as baerer because the core is shown, but these side details appear in registry text with no evidence and should be cut or sourced:\n1. org-voldgiftsnaevnet-byggeri.hjemmel: 'i kraft 1/7/2005' and 'UNCITRAL-modelloven' are not shown; the finder says so itself in begrundelse, yet kept them in the new value. Worst case here.\n2. bv-build-anvisning-213.tidligere_navne: the draft consultation of 29.5.2026, FT BOU spm. 88 and the paragraph number § 251 are not shown. The period also says this 'former name' is still the official one, so the field itself looks misfiled.\n3. org-udbetaling-danmark.identifikatorer: 'hjemsted Hillerød Kommune' is not shown (only the Boligstøtte postal address in 3400 Hillerød).\n4. cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.dokumenttyper: the evidence says 'status af cirkulære'; the word 'cirkulæreskrivelse' is not shown (only the code CIR1H).\n5. cirk-retsinformation-afgoerelser -> kilde-retsinformation: 'retsafgørelser' is not shown; the page speaks of 'afgørelser'.\n\nNot checked: anything outside the findings and review files, per the brief. The status file was not opened.",
+  "third": "Counts: 60/0/0 is the batch tally after my reading (judge had 59 baerer, 1 baerer-ikke). Only the 12 lowered or changed claims were re-read; 11 upheld, 1 restored.\n\n1. a17-1926 (voldgiftsnaevnet hjemmel): removing the work-note sentence is right, but the new text still states \"i kraft 1/7/2005\" and \"bygger på UNCITRAL-modelloven\". I found neither on the cached pages, and the finder says it did not see them. The judge passed it as baerer. Cut both or source them before it is marked verified.\n\n2. a17-0877 (eu-echa.url) restored on a judgement call. The EU institutions directory on european-union.europa.eu gives https://echa.europa.eu/en/home as ECHA's website. The finder brief wants the quote on the address's own domain, and echa.europa.eu answered 403 to the finder. If \"domain\" means the exact host, revert to kunne-ikke-kontrolleres. It is not in the findings file, so the integrator must take it in by hand.\n\n3. a17-1366: the cached boligejer.dk page calls the Act's flexible rules \"deklaratoriske\" on several central points, not \"overvejende\". The change stands.\n\nNo page was fetched; only dom2.json was written. PDFs other than the ones named were not included in the cache-wide searches."
+ }
+}

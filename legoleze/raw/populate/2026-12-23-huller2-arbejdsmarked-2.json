@@ -1,0 +1,136 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "naevn-ligebehandlingsnaevnet",
+   "beskrivelse": "Lov om Ligebehandlingsnævnet § 12, stk. 1: når nævnet har truffet afgørelse, orienterer sekretariatet parterne om muligheden for at indbringe sagen for domstolene. Stk. 2: efterleves nævnets afgørelser og forlig indgået for nævnet ikke, skal nævnet på vegne af klageren eller Institut for Menneskerettigheder indbringe sagen for domstolene, hvis klageren eller instituttet anmoder om det.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Når nævnet har truffet afgørelse i en sag, orienterer sekretariatet parterne om afgørelsen og om muligheden for at indbringe sagen for domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Hvis nævnets afgørelser og forlig, som er indgået for nævnet, ikke efterleves, skal nævnet på vegne af klageren eller Institut for Menneskerettigheder – Danmarks Nationale Menneskerettighedsinstitution indbringe sagen for domstolene, hvis klageren eller instituttet anmoder herom."
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "naevn-ligebehandlingsnaevnet",
+   "beskrivelse": "Beskæftigelses- og Ligestillingsministeriet har nævnet på sin egen hjemmeside under arbejdsområdet forskelsbehandling. Beskæftigelsesministeren har udpeget medlemmerne og fastsætter nævnets forretningsorden (lov om Ligebehandlingsnævnet § 3, stk. 6).",
+   "belaeg": [
+    {
+     "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+     "citat": "Beskæftigelsesministeriet Arbejdsområder Arbejdsvilkår Forskelsbehandling Ligebehandlingsnævnet"
+    },
+    {
+     "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+     "citat": "Ligebehandlingsnævnet består af en formand, to næstformænd, der er udpeget af Domstolsstyrelsen, og ni juridiske medlemmer, som er udpeget af beskæftigelsesministeren."
+    },
+    {
+     "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Holmens Kanal 20 1060 København K"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Beskæftigelsesministeren fastsætter nævnets forretningsorden efter forhandling med"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Beskæftigelsesministeriet ændres til Beskæftigelses- og Ligestillingsministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; Arbejdsrettens domme offentliggøres umiddelbart efter afsigelsen",
+   "versionshistorik": "Alle egentlige domme fra Arbejdsretten og tjenestemandsretterne siden 2002 (Arbejdsrettens årsberetning for 2007). Årsberetningen for 2008 har for første gang en oversigt over årets afgørelser fra faglige voldgiftsretter og siger, at de findes i fuld tekst på hjemmesiden.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Arbejdsrettens domme offentliggøres umiddelbart efter afsigelsen på www.arbejdsretten.dk."
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+     "citat": "har Arbejdsretten og tjenestemandsretterne siden 2002 offentliggjort alle egentlige domme på www.arbejdsretten.dk"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/14844/aarsberetning-2008.pdf",
+     "citat": "for første gang en oversigt over årets afgørelser fra faglige voldgiftsretter"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/14844/aarsberetning-2008.pdf",
+     "citat": "samt de afsagte domme og nævnte voldgiftsafgørelser i fuld tekst findes på hjemmesiden www.arbejdsretten.dk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "licens",
+   "tekst": "Arbejdsrettens årsberetning for 2007: i betænkning nr. 1489/2007 anbefalede udvalget om Arbejdsretten og faglige voldgiftsretter, at afgørelser fra faglige voldgiftsretter gøres tilgængelige på hjemmesiden 'med fri adgang til overførsel med henblik på anvendelse i en anderledes oparbejdet, søgevenlig og linkforbundet kontekst', og på den baggrund anmoder Arbejdsretten opmændene om at sende kendelser ind til offentliggørelse.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+     "citat": "I betænkning nr. 1489/2007 anbefalede udvalget om Arbejdsretten og faglige voldgiftsretter, at afgørelser fra den sidstnævnte type retter, hvis forhandlinger nu også som udgangspunkt er offentlige, gøres tilgængelige på hjemmesiden med fri adgang til overførsel med henblik på anvendelse i en anderledes oparbejdet, søgevenlig og linkforbundet kontekst."
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+     "citat": "På den baggrund anmoder Arbejdsretten de opmænd, rettens formand udpeger, om at fremsende kendelser og tilkendegivelser, der har dannet grundlag for forlig, til sekretariatet med henblik på offentliggørelse."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ligebehandlingsnaevnet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Loven om nævnet trådte i kraft 1/1/2009. Retsinformation har bl.a. KEN nr. 10069, en afgørelse fra nævnet dateret 25/02/2009, og alle nævnets afgørelser fra 2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+     "citat": "Nævnets afgørelser offentliggøres løbende i anonymiseret og resumeret form."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Loven træder i kraft den 1. januar 2009. Stk. 2. Formanden for nævnet udpeges første gang"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2014/10069",
+     "citat": "Ligebehandlingsnævnets afgørelse om køn - afskedigelse under graviditet - medhold 2014 2009-02-25 2014-11-27 2025-01-07 Valid 10069 Retsinformation"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+     "citat": "Alle nævnets afgørelser fra 2025 kan findes på retsinformation.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "opdatering",
+   "versionshistorik": "Et udvalg af kendelser fra 2017 og frem findes på Tvistighedsnævnets hjemmeside og i nævnets årsberetninger. Et udvalg af kendelser fra før 2017 findes på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/",
+     "citat": "Udvalg af kendelser fra 2017 og frem kan findes på Tvistighedsnævnets hjemmeside samt i årsberetningerne for Tvistighedsnævnet."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/",
+     "citat": "Udvalg af kendelser fra før 2017 kan findes på Retsinformation."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "naevn-ligebehandlingsnaevnet: ministerium bør skifte fra min-social til min-beskaeftigelse-og-ligestilling, når den nye ressortkant er verificeret; kanten min-social|ressortansvar|naevn-ligebehandlingsnaevnet bygger alene på Retsinformations ministeriefelt for KEN nr. 9954 og på, at sekretariatet ligger i Ankestyrelsen. Lovens og forretningsordenens (BEK 883/2023) ministeriefelt er Beskæftigelses- og Ligestillingsministeriet. org-afskedigelsesnaevnet.note siger stadig, at forretningsordenen ikke er åbnet, men hjemmelsfeltet citerer den. kilde-ligebehandlingsnaevnet-afgoerelser.note: årsfilteret på ast.dk går nu tilbage til 1926 og siger intet om, hvor gamle afgørelserne er. naevn-tvistighedsnaevnet.note siger, at § 65 ikke er læst, men kanten dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet citerer § 65, stk. 4."
+}

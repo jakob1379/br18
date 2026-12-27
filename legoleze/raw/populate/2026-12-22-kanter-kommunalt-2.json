@@ -1,0 +1,73 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "reg-vandloebsregulativer",
+   "beskrivelse": "Vandløbsloven (LBK 1217/2019): kommunalbestyrelsen er vandløbsmyndighed (§ 7), og vandløbsmyndigheden udarbejder regulativ for offentlige vandløb (§ 12).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Kommunalbestyrelsen er vandløbsmyndighed for de vandløb m.v., der er omfattet af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "For offentligt vandløb udarbejder vandløbsmyndigheden et regulativ"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "udsteder",
+   "to": "bek-affaldsaktoer",
+   "beskrivelse": "BEK 1743/2024 er udstedt af Klima-, Energi- og Forsyningsministeriet (underskrevet af Lars Aagaard).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Nej Lars Aagaard Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-spildevand",
+   "beskrivelse": "BEK 1446/2025 er udstedt af det daværende Miljø- og Ligestillingsministerium (underskrevet af Magnus Heunicke).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Nej Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., j.nr. 2025-4144"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "udsteder",
+   "to": "bek-plandata",
+   "beskrivelse": "BEK 508/2025 er udstedt af det daværende By-, Land- og Kirkeministerium (underskrevet af Morten Dahlin).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Nej Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-slots-og-kulturstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-fbb",
+   "beskrivelse": "FBB er Slots- og Kulturstyrelsens register over fredede og bevaringsværdige bygninger.",
+   "belaeg": [
+    {
+     "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+     "citat": "FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "De tre forkerte udsteder-kanter: bekendtgørelserne er underskrevet af ministeren; styrelsen fremgår kun som j.nr./ansvarlig enhed. FBB's offentlige side (kulturarv.dk/fbb) siger, at den ikke længere vedligeholdes; lukning ikke bekræftet af SLKS."
+}

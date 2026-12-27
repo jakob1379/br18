@@ -1,0 +1,16 @@
+[
+ {"hvor": "bek-bbr-finansiering-kombit.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-bbr-finansiering-kombit.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-bbr-finansiering-kombit.url", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-bbr-finansiering-kombit.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-skat-og-vaekst|ressortansvar|bek-bbr-finansiering-kombit", "dom": "delvist", "grund": "Ministeriefeltet viser Skatteministeriet; Skatte- og Vækstministeriet står kun ved 2017-j.nr. Aktuel ressort vises ikke."},
+ {"hvor": "kant lov-bbr-loven|hjemmel_for|bek-bbr-finansiering-kombit", "dom": "baerer", "grund": ""},
+ {"hvor": "kant bek-bbr-finansiering-kombit|hjemmel_for|org-kombit", "dom": "delvist", "grund": "§ 1 bemyndiger Kombit, men § 2 siger, at bemyndigelsen udløb 30. juni 2021. Vurderingsstyrelsen nævnes ikke."},
+ {"hvor": "kant naevn-planklagenaevnet|klageinstans|sty-plan-og-landdistriktsstyrelsen", "dom": "delvist", "grund": "§ 10 e viser klage over ministerens afgørelser, ikke PLST's. PLST-delegationen står i et andet belæg og kræver sammenkædning."},
+ {"hvor": "kant lov-planloven|implementerer_EU|eu-dir-1992-43", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-planloven|implementerer_EU|eu-dir-2009-147", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-naturstyrelsen|udsteder|vejl-planloven-vejledninger", "dom": "delvist", "grund": "Belægget siger, at vejledningerne kan ses på Naturstyrelsens hjemmeside, ikke at den udsteder dem. Miljøministeriet er ikke nævnt."},
+ {"hvor": "rettelse lov-bbr-loven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse lov-kolonihaveloven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse bek-plst-henlaeggelse.identifikatorer", "dom": "delvist", "grund": "ELI og § 1 matcher, men datoen 08/05/2023 for BEK nr. 470 står ikke i belægget."}
+]

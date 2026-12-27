@@ -1,0 +1,248 @@
+[
+ {
+  "hvor": "vejl-almen-udlejning.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "vejl-almen-udlejning.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-forbrugerbeskyttelse-fast-ejendom.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-forbrugerbeskyttelse-fast-ejendom.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-forbrugerbeskyttelse-fast-ejendom.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-huseftersyn-autorisation.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-huseftersyn-autorisation.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-huseftersyn-autorisation.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "naevn-tilstandsrapporter.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "bek-tilstandsrapporter.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-tilstandsrapporter.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-tilstandsrapporter.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-elinstallationsrapporter.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-elinstallationsrapporter.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-elinstallationsrapporter.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "dom": "delvist",
+  "grund": "Styrelsen nævnes kun ved journalnummeret; konteksten anfører også ministeriet, og ingen underskrift eller tekst viser, at styrelsen har udstedt vejledningen.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 22/9-2015; intet i filen viser, at loven hører under Justitsministeriet efter 3/6-2026.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-huseftersyn-autorisation",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|naevn-tilstandsrapporter",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-huseftersyn-autorisation|henviser_til|lov-beskikkede-bygningssagkyndige",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-huseftersyn-autorisation|henviser_til|lov-forbrugerbeskyttelse-fast-ejendom",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-tilstandsrapporter",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-tilstandsrapporter",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2020-11-10, altså før 2026-06-03.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-forbrugerbeskyttelse-fast-ejendom|hjemmel_for|bek-tilstandsrapporter",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-tilstandsrapporter|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2017-06-02, altså før 2026-06-03.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-forbrugerbeskyttelse-fast-ejendom|hjemmel_for|bek-elinstallationsrapporter",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|delegation|sty-social-og-boligstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse vejl-boligstoette-satser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse vejl-boligstoette-satser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Afløsningen af nr. 9032 af 5. januar 2026 er vist, men nummeret 255457 og PDF-manifestationen står hverken i citat eller kontekst.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse vejl-at-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Belægget viser siden for én AT-vejledning (bygge- og anlægsarbejde, nr. 10135); intet viser, at den er egen side for AT-vejledningerne som samling.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse lov-lejeloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-ejerlejlighedsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-andelsboligloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-boligstoetteloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-byfornyelsesloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-roerledninger-gas.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-spildevand.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-affaldsaktoer.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-habitat.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

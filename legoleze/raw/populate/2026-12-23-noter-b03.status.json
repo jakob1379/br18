@@ -1,0 +1,63 @@
+[
+ {
+  "id": "n070",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1,
+   2
+  ],
+  "begrundelse": "BEK 1832/2025 § 10, stk. 2, ophæver BEK 1465. Posten på cpr2024 fjernes, og begge noter rettes."
+ },
+ {
+  "id": "n074",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "BEK 11/2026 ændrer BEK 1831; kantens beskrivelse citerede ændringen af BEK 1832."
+ },
+ {
+  "id": "n092",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5,
+   6
+  ],
+  "begrundelse": "Vejledningen siger, at Erhvervsstyrelsen er nationalt kontaktpunkt."
+ },
+ {
+  "id": "n191",
+  "udfald": "rettet",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|bek-byggevarer-cpr2011"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Tilsyn-kant til cpr2011 leveret (BEK 10/2026); cpr2024-kantens beskrivelse rettes til BEK 11/2026."
+ },
+ {
+  "id": "n192",
+  "udfald": "ikke-fejl",
+  "paastande": [
+   "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+   "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020"
+  ],
+  "forslag": [],
+  "begrundelse": "Ud over definitioner giver §§ 6-7 beføjelser svarende til forordningens art. 14, stk. 4, litra k, så implementerer_EU holder. Kanterne er genbelagt."
+ },
+ {
+  "id": "n198",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "BEK 11/2026 ændrer overalt i BEK 1831 myndigheden til Erhvervsstyrelsen; kantbeskrivelse og node-note rettes."
+ }
+]

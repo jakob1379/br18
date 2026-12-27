@@ -1,0 +1,106 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "rettelser": [
+  {
+   "id": "bek-miljoevurdering",
+   "felt": "hjemmel",
+   "tekst": "Miljøvurderingsloven (LBK nr. 4 af 03/01/2023) § 7, stk. 1 og 2, § 15, stk. 4, § 17, stk. 6, § 26, § 29, § 40, stk. 4, § 41, § 43, stk. 1 og 3, og § 44, stk. 3; fastsat efter forhandling med miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "I medfør af § 7, stk. 1 og 2, § 15, stk. 4, § 17, stk. 6, § 26, § 29, § 40, stk. 4, § 41, § 43, stk. 1 og 3, og § 44, stk. 3, i lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM), jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter forhandling med miljøministeren:"
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Indsamlingsloven (LBK nr. 867 af 2026) § 9: indsamlingsnævnet oprettes til at varetage opgaver efter loven og består af 1 formand og yderligere 5 medlemmer, som udpeges af justitsministeren. § 3: en indsamling kan først iværksættes, når nævnet har givet tilladelse, jf. dog § 4, stk. 1. § 10: nævnet fører tilsyn med, at indsamlinger foretages i overensstemmelse med loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Til varetagelse af opgaver efter denne lov oprettes der et indsamlingsnævn bestående af 1 formand og yderligere 5 medlemmer, som udpeges af justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "En indsamling kan først iværksættes, når Indsamlingsnævnet har givet tilladelse til indsamlingen, jf. dog § 4, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnet fører tilsyn med, at indsamlinger foretages i overensstemmelse med denne lov"
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Vurderingsstyrelsen er en del af Skatteforvaltningen (BEK nr. 804 af 20/06/2018, § 1). Ansvaret for Bygnings- og Boligregistret (BBR) er pr. 1/11/2026 overdraget fra Vurderingsstyrelsen til Klimadatastyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Skatteforvaltningen, der er en myndighed, består af Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+     "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Loven (LBK nr. 4 af 03/01/2023) hører under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt. BEK nr. 1171 af 02/12/2026 om ændring af lovens bilag 2 hører under samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Bekendtgørelse af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "Bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
+    }
+   ]
+  },
+  {
+   "from": "sty-dmi-kort-og-grunddata",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "DMI, Kort og Grunddata er BBR-myndighed og fører tilsyn med kommunernes BBR-registrering. BBR-lovens § 3, stk. 3 (LBK 797/2019) lægger efter sin ordlyd tilsynet hos skatteministeren; ressortansvaret for loven overgik 1/11/2026 til Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://lex.dk/BBR",
+     "citat": "DMI, Kort og Grunddata er BBR-myndighed og fører tilsyn med, at kommuner foretager BBR-registreringer i overensstemmelse med regelgrundlaget for BBR."
+    },
+    {
+     "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+     "citat": "Fungerer som BBR-myndighed efter at ressortansvaret for BBR-loven overgik fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1. november 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/797",
+     "citat": "Skatteministeren fører tilsyn med kommunernes føring af Bygnings- og Boligregistret"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "BBR-lovens ressort efter 1/11/2026",
+   "type": "uklart",
+   "beskrivelse": "Boligejer.dk oplyser, at ressortansvaret for BBR-loven overgik til Klima-, Energi- og Forsyningsministeriet 1/11/2026. Registret og Retsinformations ministeriefelt for LBK 797/2019 angiver stadig Skatte- og Vækstministeriet. Den kongelige resolution eller ressortbekendtgørelse er ikke fundet.",
+   "noder": [
+    "lov-bbr-loven",
+    "bek-bbr-ajourfoering",
+    "bek-bbr-finansiering-kombit"
+   ],
+   "kilder": [
+    "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+    "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073"
+   ]
+  }
+ ],
+ "noter": "sty-dmi-kort-og-grunddata og dens ressortkant leveres også af noter-b04; behold b04's node og kant, og behold tilsynskanten herfra. Ikke rettet (uden for noterne): ministerium på lov-bbr-loven og BBR-bekendtgørelserne; dokumenttyper på sty-vurderingsstyrelsen nævner stadig BBR; kanten bek-oversvoemmelsesrisiko|hjemmel_for|plan-risikostyringsplaner skriver '§ 6, stk. 4' for indsendelse til Kystdirektoratet, men sætningen står i § 9, stk. 4.\nOrkestrator 2026-12-23: noden sty-dmi-kort-og-grunddata og kanten min-klima-energi-og-forsyning|ressortansvar|sty-dmi-kort-og-grunddata er taget ud, fordi noter-b04 leverer dem med flere citater. Tilsynskanten til kommune-alle bliver; b04 skal flettes først."
+}

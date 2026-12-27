@@ -1,0 +1,133 @@
+[
+ {
+  "emne": "Administration af VE-støtte: Energinet eller Energistyrelsen",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "naevn-energiklagenaevnet|klageinstans|org-energinet"
+  ],
+  "kilder": [
+   "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf"
+  ],
+  "begrundelse": "Kanten findes som verificeret; registry viser formandsbemyndigelsen af 19/12/2025 for Energinet eller Energistyrelsen. Ikke genåbnet."
+ },
+ {
+  "emne": "Bestridt kant: KEFM ressortansvar for miljøbeskyttelsesloven",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "min-miljoe|ressortansvar|lov-miljoebeskyttelsesloven",
+   "min-klima-energi-og-forsyning|ressortansvar|lov-miljoebeskyttelsesloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://www.retsinformation.dk/eli/lta/2026/810"
+  ],
+  "begrundelse": "Miljøministeriet er primær ressort (LBK 842/2026, verificeret kant); KEFM-kanten er afgrænset til delt ressort. Kørt lov på begge."
+ },
+ {
+  "emne": "Dansk gennemførelse af EPBD-recast (EU) 2024/1275",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1253"
+  ],
+  "begrundelse": "Katalog til 11/11/2026 og to websøgninger viser ingen udstedt lov, bekendtgørelse eller L-nummer om EPBD; implementerer_EU kan ikke belægges."
+ },
+ {
+  "emne": "EED-gennemførelse: energieffektiviserings-, energisyns- og fjernkølingsregler",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energieffektivisering-offentlige",
+   "kant lov-energimaerkningsloven|hjemmel_for|bek-energieffektivisering-offentlige",
+   "rettelse bek-energieffektivisering-offentlige.hjemmel",
+   "rettelse bek-energisyn.hjemmel",
+   "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Hjemmelsparagrafferne for BEK 1193/2025 og energisynsbekendtgørelsen BEK 1092/2026 (som ikke længere er 'ikke fundet') er fastlagt 22/12/2026. Åbent: om LSF 148 blev vedtaget og lovens titelændring, om lov om fjernkøling og øvrige EED-bekendtgørelser (fx individuel måling) skal oprettes som noder.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1193",
+   "https://www.retsinformation.dk/eli/lta/2026/1092"
+  ],
+  "begrundelse": "Læst præamblerne via populate tekst; hjemmelsparagraffer leveret. LSF 148 og fjernkøling ikke undersøgt."
+ },
+ {
+  "emne": "Energiklagenævnet efter LOV 468/2025: klagebestemmelser og forretningsorden",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-gasforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+   "rettelse bek-ekn-forretningsorden.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/824",
+   "https://www.retsinformation.dk/eli/lta/2025/468",
+   "https://www.retsinformation.dk/eli/lta/2026/465",
+   "https://www.retsinformation.dk/eli/lta/2025/1286"
+  ],
+  "begrundelse": "Klagebestemmelserne står stadig i sektorlovene (varme § 26, gas § 51, el § 89, VE § 66); BEK 824/2025 er gældende forretningsorden med hjemmel i LOV 468/2025."
+ },
+ {
+  "emne": "Gasforsyningslovens titel (konflikt med baseline)",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse lov-gasforsyningsloven.url",
+   "rettelse lov-gasforsyningsloven.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1286"
+  ],
+  "begrundelse": "LBK 1286/2025 af 3/11/2025 'Bekendtgørelse af lov om gasforsyning' er gældende; titlen er bekræftet."
+ },
+ {
+  "emne": "Gældende konsolideringer af energilovene",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse lov-gasforsyningsloven.url",
+   "rettelse lov-gasforsyningsloven.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1286",
+   "https://www.retsinformation.dk/eli/lta/2023/271"
+  ],
+  "begrundelse": "Kataloget og lov viser nyeste LBK for gas (1286/2025); øvrige love har allerede nyeste LBK i registry. Forsyningstilsynsloven har ingen LBK."
+ },
+ {
+  "emne": "Høringsportalens operatør og ministerium",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-civilstyrelsen|udsteder|kilde-hoeringsportalen",
+   "rettelse kilde-hoeringsportalen.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Høringsportalen drives af Civilstyrelsen (Justitsministeriet), ikke Digitaliseringsstyrelsen (hoeringsportalen.dk/About, 22/12/2026). Åbent: nodens ministerium står som min-forskning-uddannelse-og-digitalisering og kan ikke rettes med en rettelse.",
+  "kilder": [
+   "https://hoeringsportalen.dk/About",
+   "https://hoeringsportalen.dk/"
+  ],
+  "begrundelse": "Operatør fastlagt på portalens egen Om-side; ministeriefeltet kræver en node-rettelse uden for formerne."
+ },
+ {
+  "emne": "Markedsovervågning af ecodesign og energimærkning af produkter",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+   "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+   "kant lov-ecodesignproduktloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+   "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+   "kant lov-ecodesignproduktloven|implementerer_EU|eu-reg-2024-1781"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for ecodesign og energimærkning (erhvervsstyrelsen.dk, 22/12/2026), men ecodesignproduktloven (LOV 431/2025) § 6 nævner stadig Sikkerhedsstyrelsen; ændring af loven er ikke set. Delegation af opgaver efter ESPR 2024/1781 er ikke belagt.",
+  "kilder": [
+   "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+   "https://erhvervsstyrelsen.dk/markedsovervaagning",
+   "https://www.retsinformation.dk/eli/lta/2025/431"
+  ],
+  "begrundelse": "Fundet ny lov 431/2025 og Erhvervsstyrelsens egne sider; tilsynskanter lagt ind; lovtekst og myndighed stemmer ikke formelt."
+ }
+]

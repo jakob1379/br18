@@ -1,0 +1,43 @@
+[
+ {
+  "hvor": "kant sty-ankestyrelsen|klageinstans|sty-sundhedsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|sty-sundhedsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-udbetaling-danmark|klageinstans|fond-landsbyggefonden",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citatet siger ikke, at klagen gælder Landsbyggefondens afgørelser; fonden kan kun efter aftale overtage administrationen.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-erhvervslejeloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ingen kilde viser loven under Erhvervsministeriet i dag; vejledningsside, bekendtgørelse fra 2016 og ministeriefelt fra 2022 rækker ikke.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse fond-landsbyggefonden.adgang",
+  "dom": "delvist",
+  "grund": "HTML har intet belæg i citaterne; PDF og API har belæg i Datavarehus-siden og API-dokumentet."
+ },
+ {
+  "hvor": "rettelse kilde-domsdatabasen.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-domsdatabasen.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

@@ -1,0 +1,462 @@
+[
+ {
+  "id": "a18-0057",
+  "hvor": "bv-tekniq-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningssiderne viser ingen nummerering eller anden identifikation af TEKNIQ's branchevejledninger.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "https://tekniq.dk/brancheviden/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven"
+  ]
+ },
+ {
+  "id": "a18-0058",
+  "hvor": "bv-tekniq-vejledninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken vejledningssiden eller siden om hjemmesiden indeholder vilkår om genbrug eller ophavsret.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/om-hjemmesiden/"
+  ]
+ },
+ {
+  "id": "a18-0715",
+  "hvor": "naevn-tvangsbehandlingsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR- og EAN-nummeret i sidefoden hører til Styrelsen for Patientklager, ikke til nævnet.",
+  "mangler": "værdien (nævnets eget CVR-, EAN- eller sagsnummersystem)",
+  "soegt": [
+   "https://stpk.dk/om-os/naevn/tvangsbehandlingsnaevnet/",
+   "https://stpk.dk/om-os/naevn/"
+  ]
+ },
+ {
+  "id": "a18-2563",
+  "hvor": "org-ankenaevn-for-biler.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne siger intet om, hvor ofte afgørelser offentliggøres, eller hvilken periode de dækker.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.bilklage.dk/",
+   "https://www.bilklage.dk/Udvalgteafgoerelser",
+   "https://www.bilklage.dk/OmAnkenævnforbiler",
+   "https://www.bilklage.dk/FAQ"
+  ]
+ },
+ {
+  "id": "a18-2571",
+  "hvor": "org-ankenaevnet-for-hotel-restaurant-og-turisme.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder kun listen over manglende efterlevelse, ikke afgørelsessamlingen."
+ },
+ {
+  "id": "a18-0816",
+  "hvor": "org-arbejdsmarkedets-erhvervssikring.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0821",
+  "hvor": "org-atp.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0312",
+  "hvor": "org-autoriserede-arbejdsmiljoeraadgivere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af private rådgivere; CVR- og EAN-nummeret på siden er Arbejdstilsynets.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://at.dk/kend-din-rolle/arbejdsmiljoeorganisationen/loes-et-arbejdsmiljoeproblem/find-en-arbejdsmiljoeraadgiver/"
+  ]
+ },
+ {
+  "id": "a18-1145",
+  "hvor": "org-dansk-retursystem.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0333",
+  "hvor": "org-danske-regioner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på regioner.dk gav heller ingen.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.regioner.dk/",
+   "https://www.regioner.dk/om-os/om-danske-regioner/persondatapolitik/indsamling-af-dine-oplysninger-ved-besoeg-paa-regionerdk/"
+  ]
+ },
+ {
+  "id": "a18-1200",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2577",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun den dækkede periode; ingen hyppighed er angivet på siderne."
+ },
+ {
+  "id": "a18-2417",
+  "hvor": "org-kls-kontrolinstanser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af private kontrolinstanser. Erhvervsstyrelsens oversigt er dateret, men er ikke gruppens eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser"
+  ],
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+    "citat": "Opdateret 15. december 2026"
+   }
+  ]
+ },
+ {
+  "id": "a18-0354",
+  "hvor": "org-kombit.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på kombit.dk gav kun samarbejdsvilkår for kommuner.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://kombit.dk/",
+   "https://kombit.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2580",
+  "hvor": "org-pakkerejse-ankenaevnet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Arkivet har udvalgte afgørelser uden oplysning om hyppighed eller dækket periode.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://pakkerejseankenaevnet.dk/",
+   "https://pakkerejseankenaevnet.dk/kendelser/",
+   "https://pakkerejseankenaevnet.dk/om-os/"
+  ]
+ },
+ {
+  "id": "a18-0713",
+  "hvor": "org-patienterstatningen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0362",
+  "hvor": "org-praktiserende-landinspektoerer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af beskikkede personer; numrene på siden er Geodatastyrelsens.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoerer-med-beskikkelse"
+  ]
+ },
+ {
+  "id": "a18-0812",
+  "hvor": "org-seniorpensionsenheden.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR-nummeret på siden er ATP's; intet nummer angives for Seniorpensionsenheden.",
+  "mangler": "værdien (enhedens eget nummer)",
+  "soegt": [
+   "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+   "https://www.atp.dk/kontakt"
+  ]
+ },
+ {
+  "id": "a18-0381",
+  "hvor": "org-tekniq.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på tekniq.dk gav heller ingen.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://www.tekniq.dk/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/om-hjemmesiden/"
+  ]
+ },
+ {
+  "id": "a18-0382",
+  "hvor": "org-teknologisk-institut.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun vilkår for logoer er fundet; Almindelige vilkår-siden har intet om ophavsret i sin tekst.",
+  "mangler": "vilkår for genbrug af instituttets tekster og anvisninger",
+  "soegt": [
+   "https://www.teknologisk.dk/",
+   "https://www.teknologisk.dk/vilkaar",
+   "https://www.teknologisk.dk/presse/logoer-og-brandguide/5385,4"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.teknologisk.dk/presse/logoer-og-brandguide/5385,4",
+    "citat": "Teknologisk Instituts logoer er ophavsretligt beskyttet."
+   }
+  ]
+ },
+ {
+  "id": "a18-0404",
+  "hvor": "plan-national-bygningsrenoveringsplan.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i ens.dk's vilkår. Dokumentet på nodens adresse er udkastet af 26. februar 2026, ikke en endelig plan."
+ },
+ {
+  "id": "a18-0798",
+  "hvor": "raad-boerneraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0894",
+  "hvor": "raad-dataraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kontaktsiden angiver kun Datatilsynets CVR- og EAN-nummer; intet nummer angives for Datarådet.",
+  "mangler": "værdien (Datarådets eget nummer)",
+  "soegt": [
+   "https://www.datatilsynet.dk/om-datatilsynet/dataraadet",
+   "https://www.datatilsynet.dk/kontakt"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.datatilsynet.dk/kontakt",
+    "citat": "EAN 5798000066014 CVR 11883729"
+   }
+  ]
+ },
+ {
+  "id": "a18-0801",
+  "hvor": "raad-det-centrale-handicapraad.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0430",
+  "hvor": "raad-klimaraadet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på klimaraadet.dk gav heller ingen.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://klimaraadet.dk/en",
+   "https://klimaraadet.dk/en/privacy-and-cookie-notice"
+  ]
+ },
+ {
+  "id": "a18-0723",
+  "hvor": "raad-laegemiddelnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR- og EAN-nummeret på siden er Lægemiddelstyrelsens.",
+  "mangler": "værdien (nævnets eget nummer)",
+  "soegt": [
+   "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/",
+   "https://laegemiddelstyrelsen.dk/"
+  ]
+ },
+ {
+  "id": "a18-1091",
+  "hvor": "raad-retslaegeraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden viser, at rådet bruger Civilstyrelsens CVR-nummer til digital post."
+ },
+ {
+  "id": "a18-0436",
+  "hvor": "reg-lbf-regulativer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+   "https://lbf.dk/",
+   "https://lbf.dk/footer/privatlivsvilkaar"
+  ]
+ },
+ {
+  "id": "a18-2382",
+  "hvor": "reg-lbf-renoveringsstoette.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken regulativet eller webstedet angiver vilkår om genbrug eller ophavsret.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+   "https://lbf.dk/",
+   "https://lbf.dk/footer/privatlivsvilkaar"
+  ]
+ },
+ {
+  "id": "a18-0503",
+  "hvor": "sty-erhvervsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0506",
+  "hvor": "sty-faerdselsstyrelsen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun en copyrightlinje i sidefoden; ingen vilkår om genbrug. En søgning på fstyr.dk gav heller ingen.",
+  "mangler": "vilkår for genbrug",
+  "soegt": [
+   "https://www.fstyr.dk/",
+   "https://www.fstyr.dk/om-styrelsen/privatlivspolitik"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/",
+    "citat": "© Færdselsstyrelsen 2026"
+   }
+  ]
+ },
+ {
+  "id": "a18-1043",
+  "hvor": "sty-familieretshuset.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0949",
+  "hvor": "sty-forligsinstitutionen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Institutionens sider angiver intet CVR- eller EAN-nummer; en søgning på forligsinstitutionen.dk og bm.dk gav intet eget nummer.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://forligsinstitutionen.dk/",
+   "https://forligsinstitutionen.dk/kontakt",
+   "https://forligsinstitutionen.dk/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-0772",
+  "hvor": "sty-hjemrejsestyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0701",
+  "hvor": "sty-laegemiddelstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0543",
+  "hvor": "sty-landbrugsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Styrelsen er nedlagt; lbst.dk viser i dag samme nummer for Styrelsen for Grøn Arealomlægning og Vandmiljø."
+ },
+ {
+  "id": "a18-0916",
+  "hvor": "sty-politikredsene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af politikredse; der søges ikke et fælles nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.politi.dk/"
+  ]
+ },
+ {
+  "id": "a18-0769",
+  "hvor": "sty-siri.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1031",
+  "hvor": "sty-stil.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1027",
+  "hvor": "sty-stuk.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0694",
+  "hvor": "sty-styrelsen-for-patientsikkerhed.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0580",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på samsik.dk gav heller ingen for webstedet.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://samsik.dk/",
+   "https://samsik.dk/cookiepolitik/",
+   "https://samsik.dk/persondatapolitik/"
+  ]
+ },
+ {
+  "id": "a18-1233",
+  "hvor": "sty-uddannelses-og-forskningsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Øvrige EAN-numre til særlige formål er udeladt."
+ },
+ {
+  "id": "a18-0767",
+  "hvor": "sty-udlaendingestyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0653",
+  "hvor": "sty-udviklings-og-forenklingsstyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF er vist med styrelsens egen årsrapport for 2024."
+ },
+ {
+  "id": "a18-1137",
+  "hvor": "tilsyn-bevismiddeltilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0792",
+  "hvor": "tilsyn-socialtilsynene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fem socialtilsyn; der søges ikke et fælles nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.socialtilsyn.dk/"
+  ]
+ },
+ {
+  "id": "a18-0611",
+  "hvor": "vejl-ens-energivejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningerne viser titel og dato, men intet fælles nummersystem; kun et enkelt journalnummer er set, på et notat.",
+  "mangler": "værdien (et nummersystem for vejledningerne)",
+  "soegt": [
+   "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+   "https://ens.dk/media/2257/download",
+   "https://ens.dk/media/553/download",
+   "https://ens.dk/media/585/download",
+   "https://ens.dk/analyser-og-statistik/viden-og-vaerktoejer"
+  ]
+ },
+ {
+  "id": "a18-1162",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på erhvervsstyrelsen.dk gav ingen generelle vilkår.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+   "https://erhvervsstyrelsen.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-0632",
+  "hvor": "vejl-sik-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Oversigten og vejledningssiden viser ingen nummerering af vejledninger eller fortolkninger.",
+  "mangler": "værdien",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledninger",
+   "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg"
+  ]
+ }
+]

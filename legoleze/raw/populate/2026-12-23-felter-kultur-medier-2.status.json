@@ -1,0 +1,51 @@
+[
+ {
+  "node": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnumre står på Kulturministeriets nævnsside."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnumre står på SLKS' nævnsside."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende var for bredt: nogle afgørelser binder ikke radio/tv-foretagender. Årsberetning tilføjet."
+ },
+ {
+  "node": "naevn-pressenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer står på kendelsessiden."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; journalnummer står i udtalelse fra 2026."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udtalelser stod som vejledende uden belæg; nu ukendt. Afgørelser bredere end kulturbidrag."
+ },
+ {
+  "node": "raad-dansk-sprognaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; nummereret skriftserie med ISSN. Gælder udgivelser, ikke sager."
+ }
+]

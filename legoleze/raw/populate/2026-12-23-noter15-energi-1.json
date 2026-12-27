@@ -1,0 +1,71 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-ens-opgaver",
+   "felt": "hjemmel",
+   "tekst": "§ 3, stk. 3, i lov om energipolitiske foranstaltninger, § 37 i undergrundsloven, § 68, nr. 1, og § 70 i VE-loven, § 90, nr. 1, og § 92 i elforsyningsloven, § 24, stk. 2, § 52, nr. 2, og § 54 i gasforsyningsloven m.fl., samt den ulovbestemte adgang til at delegere til en underordnet myndighed (BEK nr. 244 af 3. februar 2026, i kraft 6/2/2026; ophæves 1/1/2027 ved BEK nr. 1439 af 08/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "I medfør af § 3, stk. 3, i lov om energipolitiske foranstaltninger, jf. lovbekendtgørelse nr. 263 af 27. april 1989, § 37 i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, § 68, nr. 1, og § 70 i lov om fremme af vedvarende energi"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, som ændret ved lov nr. 468 af 14. maj 2025, § 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "og i medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 6. februar 2026. Stk. 2. Bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-ens-opgaver",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Bekendtgørelse om Energistyrelsens opgaver og beføjelser I medfør af § 3, stk. 3, i lov om energipolitiske foranstaltninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 6. februar 2026. Stk. 2. Bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-ens-opgaver",
+   "felt": "identifikatorer",
+   "lovtidende": "BEK nr. 244 af 3. februar 2026 (i kraft 6/2/2026; ophæves 1/1/2027 ved BEK nr. 1439 af 08/12/2026)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 6. februar 2026. Stk. 2. Bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 21. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Note m287: integrator bør fjerne identifikatorer.lovtidende_tidligere og katalog_note på bek-ens-opgaver og rette meta-noten (runde 10), der nævner noden. Note m105: licens kunne ikke leveres, fordi teksten kun vises af script; se status."
+}

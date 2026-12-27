@@ -1,0 +1,85 @@
+[
+ {
+  "note": "n216",
+  "element": "kilde-sik-dk",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "aktiv",
+  "til": "nedlagt",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "Et website har ingen ophævelsesbestemmelse; udgiverens egen side oplyser lukningen. www.sik.dk omdirigerer nu til erhvervsstyrelsen.dk."
+ },
+ {
+  "note": "n404",
+  "element": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Dækker en kategori af private rådgivere. Bekendtgørelsen skelner (2013-kilde) mellem generel autoriseret arbejdsmiljørådgiver og autoriseret emnearbejdsmiljørådgiver. Ordningens indhold i 2026 er ikke bekræftet.",
+  "til": "Dækker en kategori af private rådgivningsvirksomheder. Efter BEK nr. 1867 af 19/12/2023 kan en virksomhed autoriseres som arbejdsmiljørådgiver inden for et, flere eller alle 5 områder: det ergonomiske, biologiske, kemiske, fysiske og psykosociale. Afgørelsestypen kompetencepåbud bortfaldt 1/2/2024, men et påbud om undersøgelse af det psykiske arbejdsmiljø skal fortsat opfyldes med en rådgivningsvirksomhed, der er autoriseret til det psykosociale område (BEK nr. 1842 af 19/12/2023, § 4).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "citat": "Rådgivningsvirksomheden kan ansøge om autorisation inden for et, flere eller alle følgende 5 områder: 1) Det ergonomiske område. 2) Det biologiske område. 3) Det kemiske område. 4) Det fysiske område. 5) Det psykosociale område."
+   },
+   {
+    "url": "https://at.dk/nyheder/2024/01/krav-om-anvendelse-af-autoriseret-arbejdsmiljoeraadgivning-ved-paabud-om-undersoegelse-af-det-psykiske-arbejdsmiljoe/",
+    "citat": "Fra 1. februar 2024 bortfalder afgørelsestypen kompetencepåbud."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "citat": "Arbejdsgiver skal opfylde et påbud om undersøgelse af det psykiske arbejdsmiljø ved at anvende en rådgivningsvirksomhed, der er autoriseret til det psykosociale område."
+   }
+  ],
+  "begrundelse": "2013-kilden er afløst af gældende BEK 1867/2023 og 1842/2023."
+ },
+ {
+  "note": "n357",
+  "element": "bek-faste-arbejdssteder",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "snitfladen til bygningsreglementet er faglig viden og ikke efterprøvet.",
+  "til": "efter § 60 udgør bygningsreglementet på indretningstidspunktet (efter væsentlig ombygning: på ombygningstidspunktet) mindstekravene til arbejdsstedets bygningsmæssige udformning og indretning.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+    "citat": "Bygningsreglementet gældende på det tidspunkt, hvor et arbejdssted er indrettet, udgør de mindstekrav, der efter bekendtgørelsen stilles til arbejdsstedets bygningsmæssige udformning og indretning."
+   }
+  ],
+  "begrundelse": "Snitfladen står i § 60."
+ },
+ {
+  "note": "n406",
+  "element": "sty-civilstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressort under Justitsministeriet: oprettet under ministeriet i 2004, og Civilstyrelsens mål- og resultatplan 2024 ligger på justitsministeriet.dk; lex.dk (om Statstidende) skriver 'Civilstyrelsen under Justitsministeriet'. Ingen kilde efter 3/6/2026 er set, så ressort holdes som sandsynlig (baseline).",
+  "til": "Ressort under Justitsministeriet: Civilstyrelsens om os-side siger (læst 23/12/2026), at styrelsen er en del af Justitsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Styrelsens egen side viser dagens ressort."
+ },
+ {
+  "note": "n406",
+  "element": "min-justits|ressortansvar|sty-civilstyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Ingen kilde efter 3/6/2026 set (baseline sandsynlig).",
+  "til": "civilstyrelsen.dk/om-os siger (læst 23/12/2026), at Civilstyrelsen er en del af Justitsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Sætningen er ikke længere rigtig."
+ }
+]

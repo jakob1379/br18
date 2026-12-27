@@ -1,0 +1,86 @@
+[
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-ophaevelse-maskiner.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-ophaevelse-maskiner.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-autorisation-raadgivningsvirksomheder",
+  "dom": "delvist",
+  "grund": "Dokumentet er dateret 19/12/2023, altså før 3/6/2026, så ministeriefeltet viser ikke ministeriet i dag; påstandens egen kontekst afbrydes desuden ved \"Beskæf\".",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-autorisation-raadgivningsvirksomheder",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-autorisation-raadgivningsvirksomheder|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-ophaevelse-maskiner",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-ophaevelse-maskiner|henviser_til|bek-maskiner",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+  "dom": "delvist",
+  "grund": "Hverken titel eller § 1 i BEK 493/2026 vises; 2014/68/EU står kun sidst i en liste af direktiver, så den ændrede bekendtgørelse er ikke identificeret.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse bek-trykbaerende-udstyr.hjemmel",
+  "dom": "delvist",
+  "grund": "Indledningen fra 2015 er vist, men intet viser, at BEK 493/2026 ændrer netop BEK 190/2015; den nye indledning kan høre til en anden bekendtgørelse.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse org-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ }
+]

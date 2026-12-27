@@ -1,0 +1,85 @@
+[
+ {
+  "note": "p004",
+  "element": "lov-ejendomsformidling|hjemmel_for|bek-byggeskadeforsikring",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Retsinformation fører den første som lovgivning, den anden vedrører.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven, jf. lovbekendtgørelse nr. 452 af 24. juni 1998"
+   }
+  ],
+  "begrundelse": "Indledningen nævner kun byggeloven som hjemmelslov; LBK 510/2021 nævner hverken byggeskadeforsikring eller byggeloven. Retsinformations henvisning er ikke hjemmel."
+ },
+ {
+  "note": "p203",
+  "element": "lov-dyrlaegeloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Metadata har slutdato 15/4/2026, så en nyere LBK kan findes.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/64",
+    "citat": "2024-01-23 2026-04-15 Valid 64"
+   }
+  ],
+  "begrundelse": "Retsinformation fører LBK 64/2024 som Valid uden senere ændringer; datoen er ingen slutdato."
+ },
+ {
+  "note": "p266",
+  "element": "dom-den-saerlige-klageret",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "En klageinstans-kant til domstolene er udeladt: § 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem.",
+  "til": "Sager om advarsler efter § 48 behandles af rettens præsident, for præsidenterne for byretterne, landsretterne, Sø- og Handelsretten og Tinglysningsretten dog af præsidenten for den nærmeste overordnede ret (§ 48, stk. 2). En advarsel kan påklages til klageretten (§ 48 a, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Stk. 2. Sager efter stk. 1 behandles af rettens præsident. For så vidt angår præsidenterne for byretterne, landsretterne, Sø- og Handelsretten og Tinglysningsretten, behandles sager efter stk. 1 dog af præsidenten for den nærmeste overordnede ret."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "En advarsel meddelt efter § 48, stk. 1, kan påklages til Den Særlige Klageret af den dommer, som advarslen er rettet mod."
+   }
+  ],
+  "begrundelse": "§ 48, stk. 2, viser hvem der meddeler advarsler; klageinstans-kanten findes nu."
+ },
+ {
+  "note": "p314",
+  "element": "sty-havarikommissionen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressort belagt via lex.dk (sekundær).",
+  "til": "Ressort belagt via bltm.dk's oversigt over institutioner under By-, Land- og Transportministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/institutioner",
+    "citat": "Oversigt over institutioner under By-, Land-og Transportministeriet."
+   },
+   {
+    "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/institutioner",
+    "citat": "Havarikommissionen for Civil Luftfart og Jernbane Jættevej 50A"
+   }
+  ],
+  "begrundelse": "Ministeriets egen oversigt nævner Havarikommissionen; kanten citerer den allerede."
+ },
+ {
+  "note": "p309",
+  "element": "sty-stuk",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Styrelsens egen side bruger stadig navnet Børne- og Undervisningsministeriet (STUKs organisationsside); Undervisningsministeriet er ministeriet efter 3. juni 2026.",
+  "til": "Styrelsens organisationsside angiver, at styrelsen er en styrelse under Undervisningsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://stukuvm.dk/om-styrelsen/organisation/",
+    "citat": "Styrelsen for Undervisning og Kvalitet er en styrelse under Undervisningsministeriet."
+   }
+  ],
+  "begrundelse": "Organisationssiden og sidefoden bruger nu det nye ministerienavn."
+ }
+]

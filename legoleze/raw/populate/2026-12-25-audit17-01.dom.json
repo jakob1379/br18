@@ -1,0 +1,314 @@
+[
+ {
+  "hvor": "kant kommune-alle|delegation|kommune-redningsberedskaber",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|org-almene-boligorganisationer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|kilde-dma",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|kilde-kommunale-dagsordener",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|kilde-plandata",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-affaldsplan",
+  "dom": "baerer",
+  "grund": "Genoprettet ved tredje læsning: Miljøbeskyttelsesloven (LBK 842/2026, allerede i samlingens kopier) siger, at kommunalbestyrelsen udarbejder affaldsplanen; Sønderborg omtaler »kommunens Affaldsplan 2025-2036«. Citatet bør føjes til belægget.",
+  "dom1": "delvist"
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-klimatilpasning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-kommuneplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-lokalplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-risikobaseret-dimensionering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-risikostyringsplaner",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-spildevandsplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-vandforsyningsplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-varmeplanlaegning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|reg-affaldsregulativer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|reg-byggesagsgebyr",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-redningsberedskaber",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kilde-kommunale-dagsordener",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-redningsberedskaber",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|lov-kommunestyrelsesloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|henviser_til|lov-vejloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|kilde-plandata",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|plan-klimatilpasning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|plan-kommuneplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|plan-lokalplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-planloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-indsatsplan-grundvand",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-vandforsyningsplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|implementerer_EU|eu-dir-2020-2184",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-vandforsyningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant plan-indsatsplan-grundvand|henviser_til|plan-vandforsyningsplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-kommunale-dagsordener.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-kommunale-dagsordener.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-kommunale-dagsordener.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-alle.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-alle.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Vandløbsregulativ (angivet som bindende) og støjhandlingsplan vises intet sted i belægget."
+ },
+ {
+  "hvor": "rettelse kommune-alle.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-alle.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-alle.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-kommunestyrelsesloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-kommunestyrelsesloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-kommunestyrelsesloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-kommunestyrelsesloven.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-planloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-planloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-planloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-vandforsyningsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-vandforsyningsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-indsatsplan-grundvand.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-indsatsplan-grundvand.identifikatorer",
+  "dom": "delvist",
+  "grund": "Fraværet af en national identifikator er kernen, men intet citat siger det; kun kommunale plannavne er vist."
+ },
+ {
+  "hvor": "rettelse plan-kommuneplan.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-kommuneplan.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-kommuneplan.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-kommuneplan.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+  "dom": "delvist",
+  "grund": "System-uuid som identifikator vises ikke; kun mødedato og punktnummer er belagt.",
+  "undersoegt": "ja"
+ }
+]

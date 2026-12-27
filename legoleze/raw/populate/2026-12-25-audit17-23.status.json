@@ -1,0 +1,456 @@
+[
+ {
+  "id": "a17-0242",
+  "hvor": "bek-jordflytning.tidligere_navne[BEK nr. 1479 af 2007 (tidligere version)]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden begyndte med underskriftsdatoen 12/12/2007; bekendtgørelsen trådte først i kraft 1/1/2008.",
+  "haand": "Ret perioden i det tidligere navn til start 1/1/2008."
+ },
+ {
+  "id": "a17-0243",
+  "hvor": "bek-jordflytning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0246",
+  "hvor": "bek-jordflytning.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Versionshistorikken indeholdt arbejdsbemærkninger om en udskrift og en høring; udkastet er nu udstedt. Frekvensen er uændret."
+ },
+ {
+  "id": "a17-3264",
+  "hvor": "kant min-miljoe|udsteder|bek-jordflytning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1074",
+  "hvor": "kilde-dk-jord.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "miljoeportal.dk svarer 403, og der er ingen gemt kopi; adressen kan kun belægges på samme domæne."
+ },
+ {
+  "id": "a17-1075",
+  "hvor": "kilde-dk-jord.adgang",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+    "citat": "Danmarks Miljøportal Din indgang til data om miljøet i Danmark"
+   },
+   {
+    "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+    "citat": "Disse lokaliteter kan først findes på Danmarks Miljøportal når der er truffet afgørelse om"
+   },
+   {
+    "url": "https://gisservice.vejen.dk/arcgis/rest/services/Zpub/zpub_sql7_basis_jordforurening/MapServer/layers",
+    "citat": "DK-Jord indeholder oplysninger om hvilke arealer"
+   }
+  ],
+  "mangler": "HTML-opslag hos DKjord selv, og at DKjord kan integreres via webservices.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://miljoeportal.dk/en/danmarks-miljoeportal-s-systems/dkjord",
+   "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+   "https://gisservice.vejen.dk/arcgis/rest/services/Zpub/zpub_sql7_basis_jordforurening/MapServer/layers",
+   "https://kort.vd.dk/server/rest/services/Grunddata/Jordforurening/MapServer/layers"
+  ],
+  "begrundelse": "PDF-attesten er åbnet. Kildesiden svarer 403; ingen anden læst officiel side viser DKjords egne HTML-opslag eller webservices.",
+  "haand": "Fjern \"Konkrete WMS/WFS-endpoints er ikke fundet.\" fra noten på kilde-dk-jord.adgang."
+ },
+ {
+  "id": "a17-3285",
+  "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-dk-jord",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1128",
+  "hvor": "kilde-folketingstidende.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen læst side siger, at nogen af typerne er vejledende; værdien er sat til ukendt, og noten \"central fortolkningskilde\" er fjernet. folketingstidende.dk og ft.dk svarer 403."
+ },
+ {
+  "id": "a17-1129",
+  "hvor": "kilde-folketingstidende.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "folketingstidende.dk svarer 403, og der er ingen gemt kopi; adressen kan kun belægges på samme domæne."
+ },
+ {
+  "id": "a17-1130",
+  "hvor": "kilde-folketingstidende.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "folketingstidende.dk og ft.dk svarer 403, så PDF og HTML kan ikke læses; ELI-delen ligger på retsinformation.dk, hvor adgangsværdier følger en regel."
+ },
+ {
+  "id": "a17-1131",
+  "hvor": "kilde-folketingstidende.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+    "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20241XX00473",
+    "citat": "Skriftlig fremsættelse (18. december 2024) - L 116"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+    "citat": "202522L00018 DT000004 256670 Forslag til Lov om ændring"
+   }
+  ],
+  "mangler": "URL-mønstrene på ft.dk og folketingstidende.dk og rådet om ikke at bruge web-adresser som henvisning.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.folketingstidende.dk/da/guide-til-dokumenter/om-at-henvise-til-folketingstidende",
+   "https://www.folketingstidende.dk/samling/20251/lovforslag/L24/index.htm",
+   "https://www.retsinformation.dk/eli/ft/20252XX00039",
+   "https://www.retsinformation.dk/eli/ft/202522L00018"
+  ],
+  "begrundelse": "ELI-mønstret med XX og samling + L-nummer ses; siderne hos Folketingstidende svarer 403.",
+  "haand": "Feltet eli nævner kun XX-familien (skriftlige fremsættelser). Lovforslag har <samling><ciffer>L<nr>, fx eli/ft/202522L00018."
+ },
+ {
+  "id": "a17-1132",
+  "hvor": "kilde-folketingstidende.opdatering",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+    "citat": "Fremsat den 25. juni 2026 af børne-, ældre- og boligministeren"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202523L00018",
+    "citat": "Vedtaget af Folketinget ved 3. behandling den 27. august 2026"
+   }
+  ],
+  "mangler": "Frekvensen \"løbende\" og stadiet efter 2. behandling.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.folketingstidende.dk/samling/20201/lovforslag/L6/20201_L6_efter_2behandling.pdf",
+   "https://www.retsinformation.dk/eli/ft/202522L00018",
+   "https://www.retsinformation.dk/eli/ft/202523L00018",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9299"
+  ],
+  "begrundelse": "Kun udgaverne som fremsat og som vedtaget ses på Retsinformation; den citerede side svarer 403."
+ },
+ {
+  "id": "a17-1206",
+  "hvor": "kilde-retsinformation.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1207",
+  "hvor": "kilde-retsinformation.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten på cirkulære var en arbejdsbemærkning (\"Ikke set i kilderne\"); den er erstattet af det, Justitsministeriets vejledning siger."
+ },
+ {
+  "id": "a17-1208",
+  "hvor": "kilde-retsinformation.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1209",
+  "hvor": "kilde-retsinformation.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: adgangsværdier (ELI, HTML, PDF) på retsinformation.dk; kopien er XML og viser ikke HTML. API er set i vilkårene og swagger-filen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels."
+   },
+   {
+    "url": "https://api.retsinformation.dk/swagger/v1/swagger.json",
+    "citat": "Servicen kan benyttes i tidsrummet fra kl. 03:00 til 23:45. Servicen kan desuden kun kaldes en gang pr. 10 sekunder."
+   }
+  ],
+  "haand": "Fjern arbejdsbemærkningerne \"(oplysning fra 2022)\" og \"(læst 2026-11-12)\" fra noten. Vejledningen v1.3 kunne ikke læses (tom side), og SOAP-lukningen i 2022 er ikke set på en tilladt side."
+ },
+ {
+  "id": "a17-1210",
+  "hvor": "kilde-retsinformation.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1211",
+  "hvor": "kilde-retsinformation.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2604",
+  "hvor": "kant kilde-retsinformation|henviser_til|kilde-folketingstidende",
+  "udfald": "rettet",
+  "begrundelse": "Der er ikke kun to familier: beretninger (SS) og betænkninger (BB) har også eli/ft-adresser. HTML- og PDF-varianterne kan ikke ses i XML-kopien.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-1406",
+  "hvor": "lov-jordforureningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1407",
+  "hvor": "lov-jordforureningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2834",
+  "hvor": "kant lov-jordforureningsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2835",
+  "hvor": "kant lov-jordforureningsloven|hjemmel_for|plan-jordforurening-indsatsplaner",
+  "udfald": "rettet",
+  "begrundelse": "Prioriteringen og den økonomiske oversigt står i § 19, ikke i § 18, stk. 1.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-2836",
+  "hvor": "kant lov-jordforureningsloven|hjemmel_for|region-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3136",
+  "hvor": "kant min-miljoe|ressortansvar|lov-jordforureningsloven",
+  "udfald": "rettet",
+  "begrundelse": "Resten af teksten beskrev et lovforslag, som ikke er vedtaget lov; det er fjernet. Ressorten ses af ministeriefeltet på LBK 964 af 19/10/2026.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-1521",
+  "hvor": "lov-raastofloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1522",
+  "hvor": "lov-raastofloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2915",
+  "hvor": "kant lov-raastofloven|hjemmel_for|plan-raastofplan",
+  "udfald": "rettet",
+  "begrundelse": "Loven siger gennemgang hvert fjerde år (§ 6 a, stk. 7), ikke revurdering efter § 5 a; arbejdsbemærkningen om LOV 742/2025 er fjernet (den lov ændrer ikke råstofloven).",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-2916",
+  "hvor": "kant lov-raastofloven|hjemmel_for|region-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1599",
+  "hvor": "min-by-land-og-kirke.tidligere_navne[Kirkeministeriet]",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+    "citat": "samt lov om planlægning (planloven), samt sager vedrørende landdistrikter, herunder LAG-ordningen (lokale aktionsgrupper), regional- og landdistriktspolitisk redegørelse samt det koordinerende ansvar for landdistriktspolitikken, overføres til Kirkeministeriet."
+   },
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13561618/by--land-og-kirkeministeriet",
+    "citat": "Morten Dahlin (V) har siden den 23. november 2023 været minister for byer og landdistrikter, kirkeminister og minister for nordisk samarbejde."
+   }
+  ],
+  "mangler": "Startåret 2014, det tidligere navn Ministeriet for Ligestilling og Kirke og datoen 1/12/2023.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://ft.dk/samling/20142/almdel/UFO/bilag/1/1536380.pdf",
+   "https://eu.dk/samling/20222/lovforslag/L65/bilag/26/2686423.pdf",
+   "https://via.ritzau.dk/nyhedsrum/13561618/by--land-og-kirkeministeriet",
+   "https://www.retsinformation.dk/eli/lta/2023/15",
+   "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt"
+  ],
+  "begrundelse": "Overtagelsen af plan og landdistrikter 2022 og navnet By-, Land- og Kirke fra 2023 ses; kilderne om 2014 svarer 403.",
+  "haand": "Fjern \"Den præcise resolutionsdato for navneskiftet er ikke set.\" fra perioden."
+ },
+ {
+  "id": "a17-1600",
+  "hvor": "min-by-land-og-kirke.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1601",
+  "hvor": "min-by-land-og-kirke.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1602",
+  "hvor": "min-by-land-og-kirke.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1603",
+  "hvor": "min-by-land-og-kirke.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet."
+   },
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier. Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+   }
+  ]
+ },
+ {
+  "id": "a17-1951",
+  "hvor": "plan-kyst-udviklingsomraader-2025.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1952",
+  "hvor": "plan-kyst-udviklingsomraader-2025.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1953",
+  "hvor": "plan-kyst-udviklingsomraader-2025.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1954",
+  "hvor": "plan-kyst-udviklingsomraader-2025.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Høringsperioden 15/5–10/7/2025 er ikke set (bilaget ligger på ft.dk, som svarer 403); sidedetalje."
+ },
+ {
+  "id": "a17-2908",
+  "hvor": "kant lov-planloven|hjemmel_for|plan-kyst-udviklingsomraader-2025",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3244",
+  "hvor": "kant min-by-land-og-kirke|udsteder|plan-kyst-udviklingsomraader-2025",
+  "udfald": "rettet",
+  "begrundelse": "Ikke alle forretninger gik til By-, Land- og Transportministeriet: folkekirken og trossamfundene gik til det nuværende Sundheds- og Kirkeministerium.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-1966",
+  "hvor": "plan-raastofplan.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Klageretten er ikke \"enhver med retlig interesse\", men kredsen i § 15; gennemgangen hvert fjerde år står i § 6 a, stk. 7; \"Klageportalen\" står ikke i loven."
+ },
+ {
+  "id": "a17-1967",
+  "hvor": "plan-raastofplan.adgang",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet fra Region Syddanmarks dagsordensystem kunne ikke hentes (HTTP 302); sidedetalje."
+ },
+ {
+  "id": "a17-2043",
+  "hvor": "region-alle.adgang",
+  "udfald": "holder",
+  "begrundelse": "HTML-dagsordener på edagsorden.regionh.dk er ikke set; sidedetalje."
+ },
+ {
+  "id": "a17-2044",
+  "hvor": "region-alle.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Region Hovedstadens indberetning 2022 (regionh.dk viser bot-kontrol) og indsatsplan 2026, endelig marts 2026, er ikke set; eksempler."
+ },
+ {
+  "id": "a17-3173",
+  "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|region-alle",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen \"udledt af ressorten\" er fjernet, og grundlaget i regionsloven §§ 30-31 er sat ind.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-3294",
+  "hvor": "kant region-alle|udsteder|kilde-dk-jord",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3295",
+  "hvor": "kant region-alle|udsteder|kilde-kommunale-dagsordener",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3296",
+  "hvor": "kant region-alle|udsteder|kilde-miljoeportal",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3297",
+  "hvor": "kant region-alle|udsteder|plan-jordforurening-indsatsplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3298",
+  "hvor": "kant region-alle|udsteder|plan-raastofplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2150",
+  "hvor": "sty-civilstyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen \"Ingen API set\" er fjernet, og \"årsberetninger\" hedder årsrapporter. admin.civilstyrelsen.dk svarer 403, så den oplysning er ikke efterprøvet."
+ },
+ {
+  "id": "a17-2151",
+  "hvor": "sty-civilstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "CVR-nummeret står på styrelsens side; bemærkningen \"ikke set\" er fjernet. admin.civilstyrelsen.dk er ikke efterprøvet (403)."
+ },
+ {
+  "id": "a17-3106",
+  "hvor": "kant min-justits|ressortansvar|sty-civilstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen \"(læst 23/12/2026)\" er fjernet. Oprettelsesdatoen er en sidedetalje, der ikke er set på en officiel side.",
+  "haand": "Ret kantens beskrivelse."
+ },
+ {
+  "id": "a17-3342",
+  "hvor": "kant sty-civilstyrelsen|udsteder|kilde-retsinformation",
+  "udfald": "holder",
+  "begrundelse": "\"Koordinerer\" og udgivelsen af API-vejledningen (tom side) er ikke set; sidedetaljer."
+ },
+ {
+  "id": "a17-2357",
+  "hvor": "vejl-fob-myndighedsguiden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2358",
+  "hvor": "vejl-fob-myndighedsguiden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2359",
+  "hvor": "vejl-fob-myndighedsguiden.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2360",
+  "hvor": "vejl-fob-myndighedsguiden.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "At guiden intet VEJ-nummer har i Retsinformation, er et fravær og kan ikke citeres; sidedetalje."
+ },
+ {
+  "id": "a17-2361",
+  "hvor": "vejl-fob-myndighedsguiden.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen \"Ingen arkiverede versioner fundet\" er fjernet. Datoen 30/10/2017 og tallet 14 er ikke set på de åbnede sider."
+ },
+ {
+  "id": "a17-2658",
+  "hvor": "kant vejl-fob-myndighedsguiden|henviser_til|lov-forvaltningsloven",
+  "udfald": "holder",
+  "begrundelse": "Vejledningspligt er ikke set som emne på de åbnede overblik; eksempel, sidedetalje."
+ },
+ {
+  "id": "a17-2659",
+  "hvor": "kant vejl-fob-myndighedsguiden|henviser_til|lov-offentlighedsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3282",
+  "hvor": "kant ombud-folketingets-ombudsmand|udsteder|vejl-fob-myndighedsguiden",
+  "udfald": "holder",
+  "begrundelse": "Datoen 30/10/2017 er ikke set; kun efteråret 2017. Sidedetalje."
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-afskedigelsesnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kendelser offentliggøres anonymiseret som PDF på arbejdsretten.dk.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/xcwh0rct/afn-20250376.pdf",
+     "citat": "Kendelse I Afskedigelsesnævnets sag nr.: 20250376 3F Transportgruppen for [person 1]"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "url",
+   "vaerdi": "https://virk.dk/vejledning/lg",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/lg",
+     "citat": "LG er en solidarisk forsikringsfond, som alle private virksomheder betaler til."
+    }
+   ]
+  },
+  {
+   "id": "kilde-lovtidende",
+   "felt": "url",
+   "vaerdi": "https://www.lovtidende.dk",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1395",
+     "citat": "stiller publikationerne til rådighed for offentligheden på netstederne lovtidende.dk og ministerialtidende.dk"
+    },
+    {
+     "url": "https://www.lovtidende.dk",
+     "citat": "Lovtidende You need to enable JavaScript to run this app."
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "url",
+   "vaerdi": "https://www.ast.dk/om-ankestyrelsen",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/om-ankestyrelsen",
+     "citat": "Ankestyrelsen afgør klager, fører tilsyn, koordinerer praksis og laver undersøgelser om udviklingen på social- og beskæftigelsesområdet"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "kilde-lovtidende: url.kilde_note ('... er fjernet') overlever en rettelse og har ingen forslagsvej; slet den i hånden. naevn-ankenaevn-atp: ingen egen side fundet; borger.dk og virk.dk omtaler kun klageadressen."
+}

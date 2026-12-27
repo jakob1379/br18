@@ -1,0 +1,192 @@
+{
+ "omraade": "transport",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "bl.a. om opkrævning og ansættelse af vejafgift (lov om vejafgift); klage til transportministeren indgives til selskabet"
+    },
+    {
+     "type": "årsrapport, delårsrapport, analyser og anden udgivelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Afgørelse om opkrævning og ansættelse af afgift efter denne lov eller regler, der er fastsat med hjemmel i loven, kan påklages til transportministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Klage til transportministeren indgives skriftligt til Sund & Bælt Holding A/S."
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+     "citat": "Udgivelser type Vælg udgivelsestype Delårsrapport Bæredygtighed Trafik & anlæg Årsrapport Analyser/screeninger Folder/brochure"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-bus-tog-og-metro",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har sagsnumre af formen ÅÅ-NNNN, fx 26-0069.",
+   "belaeg": [
+    {
+     "url": "https://abtm.dk/afgorelse/26-0069",
+     "citat": "Afgørelse 26-0069 Klagerens 14-årige datter rejste den 23. januar 2026 med Odense Letbane"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-bus-tog-og-metro",
+   "felt": "hjemmel",
+   "tekst": "Privat ankenævn, godkendt af erhvervsministeren og oprettet 1. februar 2009 i henhold til dagældende lov nr. 456 af 10. juni 2003 om forbrugerklager (vedtægternes § 1).",
+   "belaeg": [
+    {
+     "url": "https://abtm.dk/om-os",
+     "citat": "Ankenævnet for Bus, Tog og Metro er et uafhængigt, privat ankenævn, godkendt af erhvervsministeren, og er oprettet den 1. februar 2009 i henhold til dagældende lov nr. 456 af 10.juni 2003 om forbrugerklager."
+    },
+    {
+     "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+     "citat": "Ankenævnet er oprettet i henhold til lov nr. 456 af 10. juni 2003 om forbrugerklager med senere ændringer."
+    }
+   ]
+  },
+  {
+   "id": "sty-banedanmark",
+   "felt": "identifikatorer",
+   "andet": "Banenormer betegnes efter regelniveau (BN1, BN2, BN3) og nummer, fx BN1-105.",
+   "belaeg": [
+    {
+     "url": "https://www.bane.dk/Leverandoer/Adgang/Det-elektriske-anlaeg",
+     "citat": "Banedanmarks egne Banenormer for området som er, BN1-105 & BN1-106 og BN1-214."
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+     "citat": "Nyere tekniske regler inddeles i 3 regelniveauer: BN1 - Tekniske sikkerhedskrav fastsat af Banedanmark"
+    }
+   ]
+  },
+  {
+   "id": "sty-banedanmark",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "afgørelser efter BEK 855/2023 §§ 6-18 kan påklages til transportministeren (§ 19, med undtagelser)"
+    },
+    {
+     "type": "banenorm (BN1-BN3)",
+     "bindende": "blandet",
+     "note": "BN1-krav skal overholdes; BN3 er vejledninger"
+    },
+    {
+     "type": "teknisk meddelelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "netredegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "trafikale regler (SR, ORS, ORF)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+     "citat": "Afgørelser truffet af Banedanmark i forbindelse med varetagelse af de opgaver, der er nævnt i §§ 6-18, kan påklages til transportministeren"
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+     "citat": "BN1 krav skal overholdes."
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+     "citat": "BN3 - Vejledninger til overholdelse af krav på BN1 og BN2 niveau."
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+     "citat": "Alle banenormer og tekniske meddelelser er tilgængelige på hjemmesiden."
+    },
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+     "citat": "Netredegørelsen kan betragtes som Banedanmarks produktkatalog og præsenterer betingelserne for adgangen til den infrastruktur, som Banedanmark forvalter."
+    },
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Sikkerhed/Trafikale-regler",
+     "citat": "ORF Regler for kørsel og arbejde på de dele af fjernbanen, der er udstyret med ETCS"
+    }
+   ]
+  },
+  {
+   "id": "sty-havarikommissionen",
+   "felt": "identifikatorer",
+   "andet": "Undersøgelser søges på sagsnummer ('Sagsnr.'), fx 2026-242.",
+   "belaeg": [
+    {
+     "url": "https://havarikommissionen.dk/undersoegelsesresultater/soeg-i-jernbane",
+     "citat": "Ulykke - Accident Hændelse - Incident Andet - Other Sagsnr. 2026-242 2026-404 2025-401"
+    }
+   ]
+  },
+  {
+   "id": "sty-havarikommissionen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "undersøgelsesrapport og sikkerhedsanbefaling",
+     "bindende": "vejledende",
+     "note": "placerer ikke skyld eller ansvar"
+    },
+    {
+     "type": "redegørelse og statement",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "udarbejder Havarikommissionen en rapport om undersøgelsens resultater med eventuelle anbefalinger om sikkerhedsmæssige forhold m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionens undersøgelser vedrører ikke spørgsmålet om placering af skyld eller erstatningsansvar."
+    },
+    {
+     "url": "https://havarikommissionen.dk/jernbane/undersoegelsesresultater",
+     "citat": "hvor du kan søge efter rapporter, redegørelser og statements tilbage til 2015"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionen offentliggør hvert år en beretning om sin virksomhed på jernbaneområdet."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafikstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Bestemmelser for Civil Luftfart nummereres 'BL serie-nummer' med udgave, fx BL 1-23, udgave 2 af 5. maj 2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9427",
+     "citat": "BL 1-23 Bestemmelser om nationalitets- og registreringsmærker m.m. for luftfartøjer Udgave 2, 5. maj 2025"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 169/2026 står Historic på Retsinformation fra 7/12 2026, men ophæves først 1/1 2027 (BEK 1182/2026 § 30) og er behandlet som gældende. WebSearch-kvoten var opbrugt. Fjernet ved fletningen (trin 2): sty-trafikstyrelsen.hjemmel; dommen er delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic. Fjernet ved fletningen (trin 2): sty-trafikstyrelsen.dokumenttyper; dommen er delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic."
+}

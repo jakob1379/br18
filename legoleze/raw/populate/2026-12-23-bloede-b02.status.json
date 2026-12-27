@@ -1,0 +1,142 @@
+[
+ {
+  "node": "org-ankenaevnet-for-forsikring",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kendelser hentes som PDF, ikke HTML-sider; listen kræver JavaScript."
+ },
+ {
+  "node": "org-ankenaevnet-for-forsikring",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på forside, søgeside, FAQ, vejledninger, privatlivspolitik, vedtægter eller websøgning."
+ },
+ {
+  "node": "org-ankenaevnet-for-forsikring",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra søgesiden og årsberetning 2025."
+ },
+ {
+  "node": "sty-rigsadvokaten",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår i privatlivspolitik, cookiepolitik, Vidensbase-siden, FAQ-PDF eller websøgning."
+ },
+ {
+  "node": "sty-rigsadvokaten",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ucitérbare Retsinformation- og folketingsoplysninger erstattet af Vidensbasens tidslinje."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-os, kontakt, Vidensbase-siden, sitemap og websøgning viser ingen samling af statsadvokaternes afgørelser."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på om-os, privatlivspolitik, cookiepolitik eller websøgning."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen offentliggjorte statsadvokatafgørelser eller hyppighed på om-os, sitemap, Vidensbase-siden eller websøgning."
+ },
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på Vidensbase-siden, FAQ-PDF, brugervejledning, privatlivspolitik eller websøgning; selve Vidensbasen er script."
+ },
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu belagt med citater."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på Vidensbase-siden, FAQ-PDF, brugervejledning, privatlivspolitik eller websøgning."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; 'løbende' er kun oplyst for Rigsadvokatmeddelelsen."
+ },
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Vilkår fundet: gengivelse og tekst- og datamining er forbudt (Molios salgsbetingelser)."
+ },
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Be15/Be26-rækken var ikke belagt; nu udgaver og rettelsesblade fra anvisningens side."
+ },
+ {
+  "node": "bv-sbi-anvisninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'uregelmæssigt' med sekundære kilder; siden siger kataloget opdateres hele tiden."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på forside, afgørelsesside, privatlivspolitik, årsberetning 2025 eller websøgning."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; domme offentliggøres umiddelbart efter afsigelsen."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier, nu citeret; facet- og fileksempel fjernet."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på forside, afgørelsesside, privatlivspolitik, årsberetning 2025 eller websøgning."
+ }
+]

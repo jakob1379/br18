@@ -1,0 +1,254 @@
+[
+ {
+  "id": "a18-1114",
+  "hvor": "tilsyn-stiftsoevrighederne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/stiftsoevrigheden",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-2140",
+  "hvor": "vejl-klager-over-mobning.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets webside har intet nummer, og der er ikke fundet en udgave med VEJ-nummer eller en PDF.",
+  "mangler": "Nummer eller anden identifikator for vejledningen",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "websøgning: Vejledning om håndtering af klager over mobning som VEJ eller PDF (to søgninger på retsinformation.dk, uvm.dk, stukuvm.dk og emu.dk, ingen udgave fundet)"
+  ]
+ },
+ {
+  "id": "a18-2142",
+  "hvor": "vejl-klager-over-mobning.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser hverken dato eller oplysning om opdatering.",
+  "mangler": "Opdateringsfrekvens eller dato for vejledningen",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "websøgning: Vejledning om håndtering af klager over mobning som VEJ eller PDF (to søgninger på retsinformation.dk, uvm.dk, stukuvm.dk og emu.dk, ingen udgave fundet)"
+  ]
+ },
+ {
+  "id": "a18-2007",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. To referater viser journalnumre; det er sekretariatets numre, ikke et selvstændigt nummersystem for udvalget."
+ },
+ {
+  "id": "a18-2009",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Fra forretningsordenen; der er ikke fundet et fast interval, og versionshistorik er ikke oplyst."
+ },
+ {
+  "id": "a18-0877",
+  "hvor": "raad-skibstilsynsraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden har kun et link til forretningsordenen, der er udstedt som bekendtgørelse; ingen referater, udtalelser eller andre dokumenter fra rådet.",
+  "mangler": "Dokumenter fra rådet eller en liste over dem",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "websøgning: Skibstilsynsrådet referat årsberetning udtalelse (to søgninger, ingen dokumenter fra rådet fundet)"
+  ]
+ },
+ {
+  "id": "a18-0878",
+  "hvor": "raad-skibstilsynsraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forretningsordenens bekendtgørelsesnummer og journalnummer hører til ministeriets forskrift, ikke til rådet.",
+  "mangler": "Et nummer eller nummersystem for rådet eller dets dokumenter",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "websøgning: Skibstilsynsrådet referat årsberetning udtalelse (to søgninger, ingen dokumenter fra rådet fundet)"
+  ]
+ },
+ {
+  "id": "a18-0880",
+  "hvor": "raad-skibstilsynsraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken siden eller den læste kopi af bekendtgørelsen, som kun har metadata, siger noget om opdatering.",
+  "mangler": "Ord om, hvor ofte rådets sider eller dokumenter opdateres, eller hvilken periode de dækker",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "websøgning: Skibstilsynsrådet referat årsberetning udtalelse (to søgninger, ingen dokumenter fra rådet fundet)"
+  ]
+ },
+ {
+  "id": "a18-1606",
+  "hvor": "raad-skolebestyrelser.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1607",
+  "hvor": "raad-skolebestyrelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1609",
+  "hvor": "raad-skolebestyrelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1331",
+  "hvor": "org-professionshoejskolerne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1333",
+  "hvor": "org-professionshoejskolerne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-2645",
+  "hvor": "org-regionale-tv2-virksomheder.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1322",
+  "hvor": "org-universiteterne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1323",
+  "hvor": "org-universiteterne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1325",
+  "hvor": "org-universiteterne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1601",
+  "hvor": "raad-aeldreraad.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1602",
+  "hvor": "raad-aeldreraad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1604",
+  "hvor": "raad-aeldreraad.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-2087",
+  "hvor": "raad-cybersikkerhedsraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsvarsministeriets bilag nævner et høringssvar fra de private medlemmer, ikke dokumenter udgivet af rådet.",
+  "mangler": "Rådets egne dokumenter eller en liste over dem (tekst eller PDF)",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://www.fmn.dk/globalassets/fmn/dokumenter/nyheder/2023/-bilagspakke-.pdf",
+   "websøgning: Cybersikkerhedsrådets anbefalinger pdf (fire søgninger, ingen udgivelse fra rådet fundet)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.fmn.dk/globalassets/fmn/dokumenter/nyheder/2023/-bilagspakke-.pdf",
+    "citat": "BILAG 7 Høringssvar fra de private medlemmer af Cybersikkerhedsrådet"
+   }
+  ]
+ },
+ {
+  "id": "a18-1326",
+  "hvor": "org-erhvervsakademierne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1327",
+  "hvor": "org-erhvervsakademierne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ }
+]

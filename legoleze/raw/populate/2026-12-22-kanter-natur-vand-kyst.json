@@ -1,0 +1,80 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-kystbeskyttelsesloven",
+   "type": "henviser_til",
+   "to": "lov-naturbeskyttelsesloven",
+   "beskrivelse": "Kystbeskyttelseslovens § 3 a: en tilladelse efter § 3 erstatter efter reglerne i bl.a. naturbeskyttelsesloven tilladelser efter disse love.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "En tilladelse efter § 3 erstatter i overensstemmelse med reglerne herom i naturbeskyttelsesloven, lov om skove og lov om jagt og vildtforvaltning"
+    }
+   ]
+  },
+  {
+   "from": "plan-natura2000-planer",
+   "type": "henviser_til",
+   "to": "eu-dir-1992-43",
+   "beskrivelse": "Natura 2000-planen henviser til habitatdirektivets forpligtelse til at sikre eller genoprette gunstig bevaringsstatus for direktivets naturtyper og arter.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+     "citat": "Danmark er ifølge habitatdirektivet forpligtet til at iværksætte de nødvendige foranstaltninger for at sikre eller genoprette en gunstig bevaringsstatus for de naturtyper og arter, som direktivet omfatter."
+    }
+   ]
+  },
+  {
+   "from": "plan-natura2000-planer",
+   "type": "henviser_til",
+   "to": "eu-dir-2009-147",
+   "beskrivelse": "Natura 2000-planen henviser til forpligtelsen efter fuglebeskyttelsesdirektivet til at sikre den nationale bestand af fugle omfattet af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+     "citat": "Samtidig er Danmark forpligtet til, via gennemførelsen af fuglebeskyttelsesdirektivet, at træffe egnede foranstaltninger med henblik på at bidrage til at sikre den nationale bestand af fugle omfattet af direktivet."
+    }
+   ]
+  },
+  {
+   "from": "plan-vandomraadeplaner",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2000-60",
+   "beskrivelse": "Vandområdeplanerne er et centralt element i gennemførelsen af EU's vandrammedirektiv.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner",
+     "citat": "Vandområdeplanerne er et centralt element i gennemførelsen af EU’s vandrammedirektiv."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-oversvoemmelsesrisiko",
+   "beskrivelse": "BEK 894/2016 er udstedt i det daværende Miljø- og Fødevareministerium (Kystdirektoratets j.nr.); Retsinformation fører den i dag under Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Esben Lunde Larsen Hans Erik Cutoi-Toft Miljø- og Fødevareministeriet Miljø- og Fødevaremin.,\nKystdirektoratet, j.nr. 15/01261 Miljøministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "type": "udsteder",
+   "to": "plan-natura2000-planer",
+   "beskrivelse": "Styrelsen for Grøn Arealomlægning og Vandmiljø offentliggør Natura 2000-planerne for 2022-2027 og angiver selv at have udarbejdet planer med strategiske miljøvurderinger.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027",
+     "citat": "Ud over Natura 2000-planer har styrelsen udarbejdet en Strategisk Miljøvurdering (SMV) for hver Natura 2000-plan"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanten min-natur-og-dyrevelfaerd|ressortansvar|lov-naturbeskyttelsesloven siger, at strandbeskyttelse og klitfredning administreres under min-miljoe; BEK 1005/2024 overfører 'strandbeskyttelseslinje' til Grøn Trepart. Noden plan-vandomraadeplaner har en url (PDF), som ikke kunne hentes. Natura 2000-planer fra juni 2023 angiver Miljøstyrelsen som udgiver."
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "hvor": "rettelse sty-foedevarestyrelsen.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1188",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1189",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/32",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden datoen for BEK 1188 og 1189, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ },
+ {
+  "hvor": "rettelse raad-kirkegaardsbestyrelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1156",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Forbeholdet om § 20 a er skrevet ind i teksten efter review; paragraffens indhold står på citatet."
+ },
+ {
+  "hvor": "rettelse plan-vandomraadeplaner.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse plan-vandomraadeplaner.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-skattestyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468019&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sktst.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://skatteankestyrelsen.dk/om-os/vores-opgaver",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/for-fagpersoner",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/998",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

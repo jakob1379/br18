@@ -1,0 +1,86 @@
+[
+ {
+  "id": "p304",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 958/2026 og 806/2026 bekræftet; to nye poster til ressortomlaegninger foreslået."
+ },
+ {
+  "id": "p442",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Finanstilsynets egen side nævner Skatte- og Vækstministeriet."
+ },
+ {
+  "id": "p158",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "LBK 338/2026 har ingen klagebestemmelse; forbeholdet i noten er forældet."
+ },
+ {
+  "id": "p129",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-affaldsvarmeprisloft.url",
+   "rettelse bek-affaldsvarmeprisloft.identifikatorer",
+   "rettelse bek-byggesagsgebyr.url",
+   "rettelse bek-byggesagsgebyr.identifikatorer",
+   "rettelse bek-jordflytning.url",
+   "rettelse bek-jordflytning.identifikatorer",
+   "rettelse bek-trafikstyrelsen-opgaver.url",
+   "rettelse bek-trafikstyrelsen-opgaver.identifikatorer"
+  ],
+  "forslag": [
+   4,
+   5
+  ],
+  "begrundelse": "Fjern nøglerne katalog_note og lovtidende_tidligere på de fire noders identifikatorer (forældede); Trafikstyrelsens: senere_aendringer mangler BEK nr 906 af 20/10/2026 (2026/906). Ret ajour, ellers flyttes noderne igen."
+ },
+ {
+  "id": "p435",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: registret har også andre omdøbte organer som egne noder; fjernelse af en node har ingen leveringsvej. Dubletten står også som tidligere navn på sty-klimadatastyrelsen."
+ },
+ {
+  "id": "p282",
+  "udfald": "rettet",
+  "paastande": [
+   "kant tilsyn-datatilsynet|udsteder|bek-videregivelse-personoplysninger-forskning",
+   "rettelse tilsyn-datatilsynet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1509/2019 er udstedt efter § 10, stk. 4, der giver tilsynsmyndigheden kompetencen; underskriftsfeltet er tomt i XML."
+ },
+ {
+  "id": "p300",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   6
+  ],
+  "begrundelse": "Notens sætning om egen hjemmeside omskrevet, så den henviser til Søfartsstyrelsens side."
+ },
+ {
+  "id": "p406",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-udlaendingestyrelsen.adgang",
+   "rettelse sty-udlaendingestyrelsen.opdatering",
+   "rettelse sty-udlaendingestyrelsen.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "us.dk bekræfter flytningen til cde.dk 16/12/2026; adgang, opdatering og licens rettet."
+ }
+]

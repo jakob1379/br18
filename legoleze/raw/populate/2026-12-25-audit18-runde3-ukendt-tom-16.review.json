@@ -1,0 +1,548 @@
+[
+ {
+  "hvor": "rettelse kilde-certificerede-brandraadgivere-statikere.licens",
+  "paastand": "kilde-certificerede-brandraadgivere-statikere: licens = {\"tekst\": \"Sidefoden har ophavsretsmærket \\\"© 2024 - Find Certificerede Brandrådgivere og Statikere\\\".\"}",
+  "belaeg": [
+   {
+    "url": "https://certificering.sbst.dk/",
+    "citat": "© 2024 - Find Certificerede Brandrådgivere og Statikere",
+    "genfundet": true,
+    "kontekst": "niveau Alle certificeringsniveauer 2 3/4 Tredjepartskontrol Begrænset gyldighedsområde Antal pr. side 10 25 50 100 Se alle Nulstil Søg Navn Certifikatnummer Fagdisciplin Begrænset gyldighedsområde Certificeringsniveau Udløbsdato Suspenderings dato Virksomhed Postnummer Email Telefonnummer Actions © 2024 - Find Certificerede Brandrådgivere og Statikere"
+   }
+  ],
+  "id": "a18-2392",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-certificerede-brandraadgivere-statikere",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Kun ophavsretsmærket i sidefoden; siden har ingen vilkår for genbrug, og det siger værdien ikke noget om."
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-pvsonline.hjemmel",
+  "paastand": "kilde-dkpto-pvsonline: hjemmel = {\"tekst\": \"Varemærkelovens § 11, stk. 4 (LBK nr. 88 af 29/01/2019): varemærkeregisteret er offentligt tilgængeligt via Patent- og Varemærkestyrelsens hjemmeside. Styrelsen fører desuden register over patenter efter § 44 i bekendtgørelsen om patenter (BEK nr. 2111 af 24/11/2021) og over design efter § 17 i bekendtgørelsen om ansøgning og registrering af design (BEK nr. 1099 af 20/11/2008). PVSonline giver adgang til at søge i registrene.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/88",
+    "citat": "Varemærkeregisteret er offentligt tilgængeligt via Patent- og Varemærkestyrelsens hjemmeside.",
+    "genfundet": true,
+    "kontekst": "t udarbejde en nærmere be- grundelse til den søgningsrapport, der udarbejdes efter § 17. Stk. 3. Ansøgeren kan ved ansøgningens indgivelse anmode om, at Patent- og Varemærkestyrelsen ikke udarbejder en søgningsrapport efter § 17. Stk. 4. Ansøgninger og registreringer indføres i varemærkeregisteret. Varemærkeregisteret er offentligt tilgængeligt via Patent- og Varemærkestyrelsens hjemmeside. Stk. 5. En ansøgning om registrering af et varemærke skal som minimum indeholde 1) en anmodning om registrering, 2) oplysninger, der gør det muligt at fastslå ansøgerens identitet, 3) en fortegnelse over de varer eller tjenesteydelser, for hvilke der ansøges om registrering, og 4) en gengivelse af",
+    "paragraf": "§ 11"
+   },
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser",
+    "citat": "Formålet med PVSonline registrene er at give adgang til søgning i Patent- og Varemærkestyrelsens registre over patenter, brugsmodeller, varemærker og design.",
+    "genfundet": true,
+    "kontekst": "af hemmelige adresser, er du velkommen til at kontakte os. Se nærmere om vores datapolitik (herunder brug af cookies) samt fortrolighed Særlige betingelser Erhvervsservicesager (søgninger og analyser) Se salgs- og leveringsbetingelser gældende for Styrelsens serviceydelser. Sagsregistrene PVSonline Formålet med PVSonline registrene er at give adgang til søgning i Patent- og Varemærkestyrelsens registre over patenter, brugsmodeller, varemærker og design. Læs mere om sagsregistrene. Håndtering af modeller m.v. der ikke kan indskannes Rettighedssager: Udgangspunktet for alle rettighedstyper er, at når der indleveres en ansøgning, skal det, der ønskes beskyttet (patent, varemærke, design eller brugsmodel), beskrives i tekst og med evt. tegninger/bill"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "citat": "Patent- og Varemærkestyrelsen fører et register over de patenter, der er ansøgt og meddelt her i landet",
+    "genfundet": true,
+    "kontekst": "biologisk materiale: Oplysning herom. 13) Fremdragne publikationer. § 43. Bekendtgørelse om patentmeddelelsen, som udfærdiges efter patentlovens § 20, indeholder de oplysninger, som efter § 42 angives i patentskriftet, dog med undtagelse af fremdragne publikationer. Kapitel 12 Patentregistret § 44. Patent- og Varemærkestyrelsen fører et register over de patenter, der er ansøgt og meddelt her i landet, samt over europæiske patentansøgninger i henhold til patentlovens § 83 og europæiske patenter med gyldighed her i landet. § 45. I patentregistret angives for ansøgte patenter samt patenter meddelt her i landet følgende oplysninger: 1) Ansøgningens nummer og patentets registreringsnummer, hvis pate",
+    "paragraf": "§ 44"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2008/1099",
+    "citat": "Patent- og Varemærkestyrelsen fører et register over design, der er ansøgt og registreret her i landet.",
+    "genfundet": true,
+    "kontekst": " registreringsnummer og datoen for fornyelses- eller registreringsperiodens udløb. Stk. 3. Patent- og Varemærkestyrelsen offentliggør tillige andre forhold af betydning for designretten, herunder oplysning om licens, pant, konkurs m.v., jf. designlovens § 51, stk. 1. Kapitel 4 Designregistret § 17. Patent- og Varemærkestyrelsen fører et register over design, der er ansøgt og registreret her i landet. § 18. Designregistret skal indeholde 1) ansøgerens navn eller firma samt postadresse, 2) registreringsindehaverens navn eller firma samt postadresse, 3) afbildninger, som viser designet, 4) produktangivelse, 5) den klasse eller de klasser, som omfatter produktet efter Locarno-arrangementet om inte",
+    "paragraf": "§ 17"
+   }
+  ],
+  "id": "a18-1248",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dkpto-pvsonline",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Varemærkeloven nævner styrelsens hjemmeside; reglerne om patent og design siger, at styrelsen fører registret. Brugsmodeller er udeladt: teksten til bekendtgørelsen om dem kunne ikke læses. Ændringslovene fra 2024 og 2025 rører ikke § 11, stk. 4."
+ },
+ {
+  "hvor": "rettelse kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "paastand": "kilde-foedevarestyrelsen-lovstof: hjemmel = {\"tekst\": \"Bekendtgørelse om Fødevarestyrelsens opgaver og beføjelser (BEK nr. 1721 af 30/11/2020) § 4, stk. 1, og § 5, stk. 2: styrelsen fastsætter administrative retsforskrifter og udarbejder vejledninger på sine områder og udøver vejlednings- og informationsvirksomhed over for myndigheder, organisationer og private.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "citat": "Fødevarestyrelsen forbereder lovforslag, forbereder og fastsætter administrative retsforskrifter, udarbejder vejledninger, planer og programmer samt træffer afgørelser i konkrete sager",
+    "genfundet": true,
+    "kontekst": "rhold, herunder dyrevelfærd, foder og enkelte områder indenfor fiskeri. Styrelsen foretager undersøgelser og yder information og rådgivning på de nævnte områder. Styrelsen skal endvidere følge sundhedstilstanden blandt husdyrene og den vilde fauna i Danmark og i fornødent omfang i andre lande. § 4. Fødevarestyrelsen forbereder lovforslag, forbereder og fastsætter administrative retsforskrifter, udarbejder vejledninger, planer og programmer samt træffer afgørelser i konkrete sager i henhold til nationale regler og Den Europæiske Unions retsakter på de områder, som er tillagt direktøren for Fødevarestyrelsen. Stk. 2. Styrelsen forbereder sager, der skal forelægges ministeren for fødevarer, landbrug og fiskeri. Stk. 3. Styrelsen forbereder sager, der afgøres af Miljø- og Fødev",
+    "paragraf": "§ 4"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "citat": "Styrelsen udøver vejlednings- og informationsvirksomhed over for andre offentlige myndigheder, organisationer og private.",
+    "genfundet": true,
+    "kontekst": "edirektivet med hensyn til tekniske standarder og forskrifter. Stk. 5. Styrelsen deltager i behandlingen af EU-sager og internationale sager. § 5. Fødevarestyrelsen yder faglig rådgivning og anden bistand til ministeren for fødevarer, landbrug og fiskeri og andre offentlige myndigheder m.v. Stk. 2. Styrelsen udøver vejlednings- og informationsvirksomhed over for andre offentlige myndigheder, organisationer og private. § 6. Fødevarestyrelsen udøver formandskabet og sekretariatsfunktionen for: 1) Det danske Codex Alimentarius Udvalg. 2) Ministeriet for Fødevarer, Landbrug og Fiskeris rådgivende Udvalg vedrørende Sygdomme hos Akvakulturdyr. Stk. 2. Styrelsen udøver sekretariatsfunktionen for Det Veterinære Sundhed",
+    "paragraf": "§ 5"
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+    "citat": "Fødevarestyrelsen har udarbejdet nedenstående vejledninger til bekendtgørelser og regler.",
+    "genfundet": true,
+    "kontekst": " til dyr Veterinært beredskab Dyresundhedsloven Læs mere Animalske biprodukter Generelt om animalske biprodukter Godkendelse, registrering og drift Gødning og jordforbedring Samhandel, indførsel og eksport Læs mere Gå til Dyr Du er her: Forside Lovstof Vejledninger Lovstof Vejledninger Vejledninger Fødevarestyrelsen har udarbejdet nedenstående vejledninger til bekendtgørelser og regler. Søg Søg Ryd Fødevarestyrelsen Fødevarestyrelsen er en styrelse under Erhvervsministeriet. Styrelsen arbejder med hele fødevarekæden fra jord til bord med fokus på dyresundhed og sikker, sund mad. Vi står bag De officielle Kostråd og smileykontroller, som du kender fra cafeer, restauranter og super"
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof",
+    "citat": "På denne side linkes til lovgivningen indenfor styrelsens forskellige myndighedsområder.",
+    "genfundet": true,
+    "kontekst": "yttelse Lægemidler til dyr Veterinært beredskab Dyresundhedsloven Læs mere Animalske biprodukter Generelt om animalske biprodukter Godkendelse, registrering og drift Gødning og jordforbedring Samhandel, indførsel og eksport Læs mere Gå til Dyr Du er her: Forside Lovstof Lovstof Vejledninger Lovstof På denne side linkes til lovgivningen indenfor styrelsens forskellige myndighedsområder. Lovgivningen på de enkelte sider opdateres løbende, men brugere skal sikre sig, at de altid læser i gældende lovgivning. For forordninger anbefales det, at man læser i den seneste konsoliderede udgave. Da de seneste ændringer til en forordning ikke nødvendigvis er skrevet ind i den konsoliderede u"
+   }
+  ],
+  "id": "a18-1181",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-foedevarestyrelsen-lovstof",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Bekendtgørelsen giver styrelsen opgaven at fastsætte regler og udarbejde vejledninger; den nævner ikke webstedet. Styrelsen hører i dag under Erhvervsministeriet, men bekendtgørelsen er fortsat gældende."
+ },
+ {
+  "hvor": "org-a-kasser.opdatering",
+  "paastand": "Anerkendte arbejdsløshedskasser (a-kasser): {\"id\": \"org-a-kasser\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0809",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser"
+  ],
+  "begrundelse": "Gruppe af a-kasser. Der søges ikke efter et fælles websted."
+ },
+ {
+  "hvor": "org-ankenaevnet-for-tekniske-installationer.identifikatorer",
+  "paastand": "Ankenævnet for Tekniske Installationer: {\"id\": \"org-ankenaevnet-for-tekniske-installationer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2572",
+  "udfald": "ikke-fundet",
+  "mangler": "Nummersystem for afgørelserne eller nævnets registernummer",
+  "soegt": [
+   "https://el-vvs-anke.dk/",
+   "https://el-vvs-anke.dk/om-ankenaevnet/",
+   "https://el-vvs-anke.dk/om-ankenaevnet/vedtaegter/",
+   "https://el-vvs-anke.dk/om-ankenaevnet/aarsberetning/",
+   "https://el-vvs-anke.dk/udvalgte-afgoerelser/ikke-fulgte-afgoerelser/",
+   "https://el-vvs-anke.dk/udvalgte-afgoerelser/2021-udvalgte-afgoerelser/"
+  ],
+  "begrundelse": "De læste sider viser hverken sagsnumre eller CVR-nummer for nævnet. Webstedet afbrød forbindelsen ved siderne med udvalgte afgørelser 2018-2021 og el-eftersyn, så de er ikke læst; derefter er der ikke hentet mere derfra."
+ },
+ {
+  "hvor": "kilde-aes-love-og-praksis.licens",
+  "paastand": "AES: Love og praksis: {\"id\": \"kilde-aes-love-og-praksis\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0834",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "https://aes.dk/kontakt-aes",
+   "https://aes.dk/presse-og-nyheder",
+   "https://aes.dk/velkommen-til-aes-i-tal",
+   "https://aes.dk/om-arbejdsmarkedets-erhvervssikring",
+   "https://aes.dk/english"
+  ],
+  "begrundelse": "Heller ikke kontakt-, nyheds-, statistik- og engelsksiden har ord om ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.hjemmel",
+  "paastand": "Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus): {\"id\": \"kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1517",
+    "citat": "Der tages referat af nævnets møder med en kort gengivelse af forhandlingerne og deres udfald.",
+    "genfundet": true,
+    "kontekst": " det pågældende uddannelsesområde til som særligt sagkyndige at udtale sig i sagen. Stk. 4. Nævnet træffer sine afgørelser ved stemmeflertal. Stk. 5. Det skal tilstræbes, at nævnets afgørelse i en sag træffes senest 4 uger efter, at de til klagens behandling fornødne oplysninger foreligger. Stk. 6. Der tages referat af nævnets møder med en kort gengivelse af forhandlingerne og deres udfald. § 5. Nævnets afgørelser meddeles klageren i anbefalet brev. Kapitel 4 Udgifter i forbindelse med nævnets virke § 6. Udgifter i forbindelse med nævnets virksomhed vedrørende lokaler, kontorhold m.v. samt eventuelle rejseudgifter til nævnets medlemmer og sekretærer afholdes af statskassen. Kapitel 5",
+    "paragraf": "§ 4"
+   }
+  ],
+  "id": "a18-1214",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Ankenævnet vedrørende Oplæringsvirksomheder afgiver eller offentliggør en årsberetning",
+  "soegt": [
+   "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/om-naevnet/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/relevant-lovgivning/",
+   "https://www.retsinformation.dk/eli/lta/2007/1517",
+   "https://www.retsinformation.dk/eli/lta/2026/381",
+   "https://www.retsinformation.dk/eli/lta/2023/1318",
+   "https://www.retsinformation.dk/eli/lta/2026/166"
+  ],
+  "begrundelse": "Loven § 47 og bekendtgørelsen om nævnet kræver ingen årsberetning. Heller ikke bekendtgørelsen om Tvistighedsnævnet, som beretningen er fælles med. Nærmest er pligten til at tage referat af møderne."
+ },
+ {
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.licens",
+  "paastand": "Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus): {\"id\": \"kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1215",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+   "https://naevneneshus.dk/kontakt/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/cookies/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/media/ld3bfdlv/aarsberetning-2024-tvist.pdf"
+  ],
+  "begrundelse": "Nævnenes Hus har ingen ord om ophavsret eller genbrug på de åbnede sider, heller ikke om kontakt, informationer, afgørelsesportaler, cookies og privatliv."
+ },
+ {
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.hjemmel",
+  "paastand": "Auditørkorpsets årsberetninger: {\"id\": \"kilde-auditoerkorpset-aarsberetninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/da/om-os/",
+    "citat": "Auditørkorpset udgiver hvert år en beretning om det forrige års begivenheder",
+    "genfundet": true,
+    "kontekst": "a 2004 og frem, generalauditørmeddelelser af almen interesse samt publikationer om den militære anklagemyndighed. Årsberetninger Årsberetninger for perioden 2005-2025 Generalauditørmeddelelser Her finder du generalauditørmeddelelser. Andre publikationer Forsvarsministeriets Auditørkorps' udgivelser Auditørkorpset udgiver hvert år en beretning om det forrige års begivenheder med et indblik i de væsentligste sager, som den militære anklagemyndighed har beskæftiget sig med i årets løb. Beretningen sigter i øvrigt imod at give en bred information om opgaveløsningen og nogle af de problemstilliner, der har været i fokus i løbet af året. Kontakt Generalauditoriatet Kastelle"
+   }
+  ],
+  "id": "a18-1387",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Auditørkorpset skal udgive en årsberetning",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/",
+   "https://www.fauk.dk/da/om-os/organisation/",
+   "https://www.fauk.dk/da/lovstof/bekendtgorelser-mv/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2022-1-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2006-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2005-.pdf",
+   "https://www.retsinformation.dk/eli/lta/2005/531"
+  ],
+  "begrundelse": "Auditørkorpsets egne sider siger, at beretningen udgives hvert år, men nævner ingen regel. Den militære retsplejelov har kun metadata i kopien."
+ },
+ {
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.licens",
+  "paastand": "Auditørkorpsets årsberetninger: {\"id\": \"kilde-auditoerkorpset-aarsberetninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1388",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/da/",
+   "https://www.fauk.dk/da/kontakt/",
+   "https://www.fauk.dk/da/links/",
+   "https://www.fauk.dk/da/arbejdsomrade-a/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2005-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2015-.pdf"
+  ],
+  "begrundelse": "Ingen ord om ophavsret eller genbrug på forsiden, kontakt, links og om os eller i tre ældre beretninger."
+ },
+ {
+  "hvor": "kilde-autoriserede-stednavne.identifikatorer",
+  "paastand": "Autoriserede stednavne i Danmark (Stednavneudvalgets liste): {\"id\": \"kilde-autoriserede-stednavne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2246",
+  "udfald": "ikke-fundet",
+  "mangler": "En identifikator for de enkelte autoriserede stednavne",
+  "soegt": [
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+   "https://www.stednavneudvalget.ku.dk/autorisering/",
+   "https://www.stednavneudvalget.ku.dk/om_snu/",
+   "https://www.stednavneudvalget.ku.dk/snu_anbefaler/"
+  ],
+  "begrundelse": "Siderne om udvalget, autorisering og anbefalinger beskriver ingen nummerering af navnene. En tidligere læsning af Excel-listen fandt heller ingen kolonne med et nummer for navnet."
+ },
+ {
+  "hvor": "kilde-cde-forbudsliste.identifikatorer",
+  "paastand": "Forbudslisten mod modtagelse af donationer: {\"id\": \"kilde-cde-forbudsliste\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2134",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for forbudslisten eller dens poster",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/",
+   "https://cde.dk/kontakt-os/"
+  ],
+  "begrundelse": "Listen viser rækkenumre og datoer, ikke et fast nummer. Der er ikke fundet en ny side at slå op på."
+ },
+ {
+  "hvor": "kilde-cde-forbudsliste.licens",
+  "paastand": "Forbudslisten mod modtagelse af donationer: {\"id\": \"kilde-cde-forbudsliste\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://cde.dk/media/fjnp5hor/iran-return-update-2026.pdf",
+    "citat": "The Danish Immigration Service’s publications can be quoted with clear source reference.",
+    "genfundet": true,
+    "kontekst": " indicative of a particular legal position. © 2026 The Danish Immigration Service The Danish Immigration Service Farimagsvej 51A 4700 Næstved Denmark Phone: +45 35 36 66 00 us.dk November 2026 All rights reserved to the Danish Immigration Service. The publication can be downloaded for free at us.dk The Danish Immigration Service’s publications can be quoted with clear source reference. IRAN – UPDATE ON TREATMENT UPON RETURN Executive summary The deteriorating political and security situation in Iran in 2026 has increased uncertainty regarding the Iranian authorities’ treatment of Iranian nationals returning from abroad. However, available information does not indicate that all I"
+   }
+  ],
+  "id": "a18-2135",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug eller ophavsret, der gælder forbudslisten eller hele cde.dk",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/",
+   "https://cde.dk/kontakt-os/",
+   "https://us.dk/",
+   "https://us.dk/om-os/",
+   "https://cde.dk/media/fjnp5hor/iran-return-update-2026.pdf"
+  ],
+  "begrundelse": "Udlændingestyrelsens landerapporter på cde.dk har en regel om citat med kildeangivelse, men den gælder styrelsens publikationer. Intet knytter den til forbudslisten."
+ },
+ {
+  "hvor": "kilde-cde-landerapporter.hjemmel",
+  "paastand": "CDE's udgivelser (landerapporter): {\"id\": \"kilde-cde-landerapporter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://cde.dk/landedokumentation/",
+    "citat": "Vores research og formidling følger de faglige metodiske standarder, som er fastlagt af European Union Agency for Asylum (EUAA).",
+    "genfundet": true,
+    "kontekst": "er ikke selv afgørelser i udlændingesager. Vi leverer derudover landeoplysninger til Rigsadvokaten, Anklagemyndigheden, politiet og Familieretshusene. Samarbejde om landedokumentation Vi samarbejder Læs mere om vores nationale og internationale samarbejder her. Vi følger EUAA’s metodiske standarder Vores research og formidling følger de faglige metodiske standarder, som er fastlagt af European Union Agency for Asylum (EUAA). Standarderne skal sikre, at vores publikationer bygger på neutral, faktabaseret og kildebaseret information, der giver et nuanceret billede af forholdene i oprindelseslandene. Læs de metodiske standarder på EUAA's hjemmeside Vores standarder indebærer følgende: Rapporterne indeholder hverken konk"
+   }
+  ],
+  "id": "a18-2131",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at landerapporterne udarbejdes eller offentliggøres",
+  "soegt": [
+   "https://cde.dk/landedokumentation/",
+   "https://cde.dk/landedokumentation/landerapporter/",
+   "https://cde.dk/om-cde/",
+   "https://cde.dk/om-cde/organisation/",
+   "https://cde.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+   "https://cde.dk/media/fjnp5hor/iran-return-update-2026.pdf"
+  ],
+  "begrundelse": "Siderne og rapporterne henviser til EUAA's metodiske standarder. Det er en metode, ikke en regel om, at rapporterne skal udarbejdes eller offentliggøres."
+ },
+ {
+  "hvor": "kilde-cde-landerapporter.identifikatorer",
+  "paastand": "CDE's udgivelser (landerapporter): {\"id\": \"kilde-cde-landerapporter\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2132",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for landerapporterne",
+  "soegt": [
+   "https://cde.dk/udgivelser/",
+   "https://cde.dk/udgivelser/2026/november/iran-update-on-treatment-upon-return/",
+   "https://cde.dk/udgivelser/2026/juni/syria-an-update/",
+   "https://cde.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+   "https://cde.dk/media/fjnp5hor/iran-return-update-2026.pdf",
+   "https://cde.dk/media/qqplm1ib/syria-report-17062026.pdf"
+  ],
+  "begrundelse": "To rapporter fra 2026 har titel, måned og udgiver i kolofonen, men intet rapportnummer, ISBN eller ISSN. En tredje PDF kunne ikke læses som tekst."
+ },
+ {
+  "hvor": "kilde-cpr-orienteringsbreve.hjemmel",
+  "paastand": "Orienteringsbreve til kommunerne om folkeregistrering (cpr.dk): {\"id\": \"kilde-cpr-orienteringsbreve\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9806",
+    "citat": "Endelig udsender Indenrigs- og Sundhedsministeriet løbende orienteringsbreve til kommunerne, hvor der orienteres om ny lovgivning på CPR-området",
+    "genfundet": true,
+    "kontekst": "ndtgørelsen) nr. 466 af 21. april 2022, som med virkning fra den 1. januar 2023 afløste bekendtgørelse nr. 1167 af 13. september 2018. Herudover udsteder Indenrigs- og Sundhedsministeriet såkaldte bindende ”meddelelser” vedrørende registreringen i CPR, som kan findes på www.cpr.dk under lovgivning. Endelig udsender Indenrigs- og Sundhedsministeriet løbende orienteringsbreve til kommunerne, hvor der orienteres om ny lovgivning på CPR-området, om problemstillinger vedrørende registrering i CPR, som ministeriet bliver bekendt med ved kontakt med kommuner og andre myndigheder, og om ministeriets praksis vedrørende bopælsregistrering i CPR, som den fastlægges gennem ministeriets klagesagsbehandling. Orienteringsbrevene kan ligeledes findes"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9806",
+    "citat": "Orienteringsbrevene kan ligeledes findes på www.cpr.dk under lovgivning.",
+    "genfundet": true,
+    "kontekst": "ienteres om ny lovgivning på CPR-området, om problemstillinger vedrørende registrering i CPR, som ministeriet bliver bekendt med ved kontakt med kommuner og andre myndigheder, og om ministeriets praksis vedrørende bopælsregistrering i CPR, som den fastlægges gennem ministeriets klagesagsbehandling. Orienteringsbrevene kan ligeledes findes på www.cpr.dk under lovgivning. Vejledningen er opbygget, så kapitlerne emnemæssigt følger CPR-lovens systematik, men der er ikke i vejledningen knyttet kommentarer til alle bestemmelser i CPR-loven. Der er også enkelte henvisninger til folkeregistreringsbekendtgørelsen og den internordiske overenskomst om folkeregistrering (Aft"
+   }
+  ],
+  "id": "a18-1334",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at CPR-kontoret udsender eller offentliggør orienteringsbreve til kommunerne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9806",
+   "https://www.retsinformation.dk/eli/lta/2023/1010",
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/lovgivning/meddelelser-fra-cpr-kontoret",
+   "https://cdn9.cpr.dk/cpr/Media/639034757002502366/resultatplan-2026.pdf",
+   "https://cdn9.cpr.dk/cpr/Media/639100309333784755/aarsrapport-cpr-administrationen-2025.pdf"
+  ],
+  "begrundelse": "Vejledningen om folkeregistrering siger, at ministeriet løbende udsender brevene, og at de findes på cpr.dk. Det beskriver praksis; vejledningen nævner ingen bestemmelse som grundlag, og en vejledning er ikke selv en regel. CPR-loven nævner ikke brevene."
+ },
+ {
+  "hvor": "kilde-cpr-orienteringsbreve.licens",
+  "paastand": "Orienteringsbreve til kommunerne om folkeregistrering (cpr.dk): {\"id\": \"kilde-cpr-orienteringsbreve\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1335",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/kontakt-cpr-kontoret",
+   "https://www.cpr.dk/kunder/gratis-download",
+   "https://www.cpr.dk/spoergsmaal-og-svar/diverse",
+   "https://www.cpr.dk/lovgivning/meddelelser-fra-cpr-kontoret"
+  ],
+  "begrundelse": "Ingen ord om ophavsret eller genbrug på kontakt-, download- og spørgsmålssiderne eller i årsrapport og resultatplan."
+ },
+ {
+  "hvor": "kilde-danva-publikationer.hjemmel",
+  "paastand": "DANVA Publikationer (vejledninger, analyser og rapporter): {\"id\": \"kilde-danva-publikationer\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/media/2599/danva_vedtaegter_2016.pdf",
+    "citat": "fremme af vidensformidling, udvikling (fx teknologiudvikling og demonstrationsprojekter) og samarbejde i den danske vandsektor",
+    "genfundet": true,
+    "kontekst": "k og i forhold til nationale og internationale myndigheder samt andre aktører med betydning for vandsektoren.  Ved at generere og forestå services, der direkte eller indirekte understøtter medlemmernes hovedaktiviteter og dertil hørende aktiviteter som f. eks. klimaaktiviteter.  Ved initiering og fremme af vidensformidling, udvikling (fx teknologiudvikling og demonstrationsprojekter) og samarbejde i den danske vandsektor. Foreningen kan varetage sit formål gennem uddelinger. TEGNING OG HÆFTELSE §6 Foreningen tegnes af formanden, næstformanden og direktøren, to og to i forening eller i henhold til prokura udstedt af bestyrelsen. §7 Kun foreningen hæfter for foreningens forpligtelser. Ingen af bestyrelsens eller fore"
+   }
+  ],
+  "id": "a18-2655",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse i vedtægter eller lov, der nævner DANVAs publikationer eller vejledninger",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/om-danva/forening/vedtaegter-og-tilhoerende-dokumenter/",
+   "https://www.danva.dk/media/2599/danva_vedtaegter_2016.pdf",
+   "https://www.danva.dk/media/2600/danvas_medlemsydelser_nyt_sidedokument_gaeldende_fra_31plusdecember_2015.pdf"
+  ],
+  "begrundelse": "Vedtægternes § 5 nævner vidensformidling i almindelighed, ikke vejledninger, analyser, rapporter eller udgivelser. Det kræver en slutning at gøre den til grundlag for publikationerne."
+ },
+ {
+  "hvor": "kilde-danva-publikationer.opdatering",
+  "paastand": "DANVA Publikationer (vejledninger, analyser og rapporter): {\"id\": \"kilde-danva-publikationer\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/publikationer/magasinet-danskvand/",
+    "citat": "Der udgives 6 udgaver om året med forskellige aktuelle temaer i fokus.",
+    "genfundet": true,
+    "kontekst": " vi lokale, nationale og internationale nyheder fra vandsektoren. Du kan her finde alle praktiske informationer, hvis din virksomhed har relevante input om vandsektoren,… DANSKVAND Online 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 Her findes alle DANSKVAND magasiner. Der udgives 6 udgaver om året med forskellige aktuelle temaer i fokus. Dansk Vand- og Spildevandsforening Vandhuset Godthåbsvej 83 8660 Skanderborg København Vester Farimagsgade 1, 5. sal. 1606 København V Tlf.: 70 21 00 55 danva@danva.dk CVR: 29031215 Transparency Register: REG 0105047100027-26 DANVA er den samlende kraft i vandsektoren. Gennem stærke alliancer og k"
+   }
+  ],
+  "id": "a18-2657",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvornår vejledninger, analyser og rapporter opdateres, eller hvilken periode de dækker",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/publikationer/vejledninger-og-rapporter/",
+   "https://www.danva.dk/publikationer/analyser/",
+   "https://www.danva.dk/publikationer/fu-rapporter/",
+   "https://www.danva.dk/publikationer/vand-i-tal-bibliotek/",
+   "https://www.danva.dk/publikationer/magasinet-danskvand/"
+  ],
+  "begrundelse": "Undersiderne viser kun datoer for de enkelte vejledninger. Kun magasinet DANSKVAND har en angivet takt, og kilden her er vejledninger, analyser og rapporter."
+ },
+ {
+  "hvor": "kilde-dors-rapporter.licens",
+  "paastand": "De Økonomiske Råds vismandsrapporter: {\"id\": \"kilde-dors-rapporter\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1548",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://dors.dk/vismandsrapporter",
+   "https://dors.dk/vismandsrapporter/offentliggoerelsesprocedure",
+   "https://dors.dk/presse",
+   "https://dors.dk/presse/spaerretid",
+   "https://dors.dk/sekretariatet/hjemmesiden",
+   "https://dors.dk/files/media/_E26_Rapport.pdf"
+  ],
+  "begrundelse": "Ingen ord om ophavsret, gengivelse eller citat på siderne om offentliggørelse, presse, spærretid og hjemmesiden. Rapportens kolofon har kun pris, oplag, ISBN og ISSN."
+ },
+ {
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.licens",
+  "paastand": "Danmarks Erhvervsfremmebestyrelses mødemateriale (dagsordener, referater og bilag): {\"id\": \"kilde-erhvervsfremmebestyrelsen-moedemateriale\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1915",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+   "https://erhvervsfremmebestyrelsen.dk/presse",
+   "https://erhvervsfremmebestyrelsen.dk/viden-og-data",
+   "https://erhvervsfremmebestyrelsen.dk/privatlivspolitik",
+   "https://erhvervsfremmebestyrelsen.dk/cookies"
+  ],
+  "begrundelse": "Heller ikke presse-, data-, cookie- og privatlivssiden har ord om ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.hjemmel",
+  "paastand": "Erstatningsnævnets konkrete afgørelser (resuméer): {\"id\": \"kilde-erstatningsnaevnet-konkrete-afgoerelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/773",
+    "citat": "Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside.",
+    "genfundet": true,
+    "kontekst": ". 4, nr. 1 og 2, og i de tilfælde, der er nævnt i stk. 4, nr. 3 og 4, hvis erstatningen ikke overstiger 125.000 kr. § 6. Nævnets afgørelser er skriftlige og underskrives af et medlem af formandskabet eller af sekretariatet efter bemyndigelse, jf. § 5, stk. 5. Kapitel 4 Afsluttende bestemmelser § 7. Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside. § 8. Bekendtgørelsen træder i kraft den 1. maj 2021. Stk. 2. Bekendtgørelse nr. 824 af 26. juni 2013 om forretningsorden for Erstatningsnævnet ophæves.",
+    "paragraf": "§ 7"
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+    "citat": "Erstatningsnævnet vil fra 2026 løbende offentliggøre resuméer af konkrete afgørelser, der belyser nævnets praksis på offererstatningsområdet og vurderes at have generel interesse.",
+    "genfundet": true,
+    "kontekst": "Konkrete afgørelser Konkrete afgørelser Erstatningsnævnet vil fra 2026 løbende offentliggøre resuméer af konkrete afgørelser, der belyser nævnets praksis på offererstatningsområdet og vurderes at have generel interesse. Indhold Konkrete afgørelser 2026 Offererstatningslovens § 13 – (2 års-fristen) Offererstatningslovens § 11 a, stk. 3, retskrav – forhøjelse Offererstatningslovens § 1 (direkte og indirekte skadelidte) og EAL § 26, stk. 1 og 4 (tort og krænkelsesgodtgørelse) Erstatningsansvarslovens § 26 – Tortgodt"
+   }
+  ],
+  "id": "a18-1203",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Erstatningsnævnet offentliggør resuméer af konkrete afgørelser",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773",
+   "https://www.retsinformation.dk/eli/lta/2024/278",
+   "https://www.retsinformation.dk/eli/lta/2025/360"
+  ],
+  "begrundelse": "Forretningsordenens § 7 kræver en årlig beretning på Civilstyrelsens hjemmeside. Den nævner ikke resuméer af enkelte afgørelser, og de to ændringer af den gør det heller ikke. Resuméerne begrundes på siden med almen interesse, ikke med en regel."
+ },
+ {
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.licens",
+  "paastand": "Erstatningsnævnets konkrete afgørelser (resuméer): {\"id\": \"kilde-erstatningsnaevnet-konkrete-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1204",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773"
+  ],
+  "begrundelse": "Registeret viser, at webstedets øvrige sider er gennemgået uden fund den 23. december 2026. Ingen ny side med vilkår er fundet."
+ },
+ {
+  "hvor": "kilde-finanstilsynet-lovsamling.licens",
+  "paastand": "Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger): {\"id\": \"kilde-finanstilsynet-lovsamling\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0750",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden",
+   "https://www.finanstilsynet.dk/vores-organisation/praktisk-information/brug-af-vores-logo",
+   "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+   "https://www.finanstilsynet.dk/vores-organisation"
+  ],
+  "begrundelse": "Siden om information på hjemmesiden og siden om styrelsens logo er læst. Ingen af dem har vilkår for genbrug af lovsamlingen."
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.licens",
+  "paastand": "Fødevarestyrelsens lovstof og vejledninger: {\"id\": \"kilde-foedevarestyrelsen-lovstof\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1182",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.foedevarestyrelsen.dk/lovstof",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/logo-og-designguide",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/webtilgaengelighed",
+   "https://www.foedevarestyrelsen.dk/portaler"
+  ],
+  "begrundelse": "Siderne om data, design og web, logo og designguide, webtilgængelighed og portaler har ingen ord om ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-forsvarsakademiet-studieordninger.licens",
+  "paastand": "Forsvarsakademiets studie- og uddannelsesordninger: {\"id\": \"kilde-forsvarsakademiet-studieordninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1414",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fak.dk/da/uddannelse/studieadministration/ressourcer/studieordninger/",
+   "https://www.fak.dk/globalassets/fak/dokumenter/studieordninger/mms/-master-i-militare-studier-2024-studieordning-.pdf",
+   "https://www.fak.dk/globalassets/fak/dokumenter/2026/-militar-diplomuddannelse-2027-studieordning-.pdf",
+   "https://www.fak.dk/globalassets/fak/dokumenter/studieordninger/mau/-militar-akademiuddannelse-2024-studieordning-.pdf",
+   "https://www.fak.dk/da/",
+   "https://www.fak.dk/da/kontakt/",
+   "https://www.fak.dk/da/biblioteket/",
+   "https://www.fak.dk/da/servicemappe/privatlivspolitik/"
+  ],
+  "begrundelse": "Tre studieordninger er læst uden kolofon med ophavsret eller vilkår. Heller ikke forsiden, kontakt, biblioteket eller privatlivspolitikken har det."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "m149",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "http://www.procesbevillingsnaevnet.dk videresender (302) til https://domstol.dk/procesbevillingsnaevnet, som svarede 403; ikke omgået. Kræver, at siden kan åbnes."
+ },
+ {
+  "id": "m281",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-konkurrenceloven|hjemmel_for|naevn-konkurrenceankenaevnet"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "LBK 1150/2024 §§ 19 og 21 bærer nævnets hjemmel; kant tilføjet, note foreslået rettet."
+ },
+ {
+  "id": "m369",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse cirk-retsinformation-afgoerelser.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Ingen hjemmelsbestemmelse fundet; Retsinformation viser kun metadata. Hjemmel markeret ikke fundet, indholdet belagt med Civilstyrelsen. De gamle lovguiden.dk-kilder på hjemmel bør fjernes."
+ },
+ {
+  "id": "m152",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-fob-myndighedsguiden.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Kun HTML; ingen PDF-link på de to åbnede sider. Fjern nøglen regel på vejl-fob-myndighedsguiden.adgang: reglen om Retsinformation-vejledninger gælder ikke guiden."
+ }
+]

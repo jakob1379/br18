@@ -1,0 +1,310 @@
+[
+ {
+  "hvor": "kant kilde-fob-database|henviser_til|lov-forvaltningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-fob-database|henviser_til|lov-miljoeoplysningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-fob-database|henviser_til|lov-offentlighedsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-miljoevurderingsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-pkn-afgoerelser|henviser_til|lov-planloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-planklagenaevnet|udsteder|kilde-pkn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|henviser_til|lov-planloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|naevn-planklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|sty-energistyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2001-42",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2011-92",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|implementerer_EU|eu-dir-2014-52",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ombudsmandsloven|hjemmel_for|kilde-fob-database",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ombudsmandsloven|hjemmel_for|ombud-folketingets-ombudsmand",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-byggeklageenheden",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-konkurrenceankenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-miljoe-og-foedevareklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-planklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|org-udbetaling-danmark",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|region-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-miljoestyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-naevnenes-hus",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|udsteder|kilde-fob-database",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fob-database.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fob-database.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fob-database.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fob-database.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fob-database.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.tidligere_navne[Natur- og Miljøklagenævnets afgørelser (plansager)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pkn-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-miljoevurderingsloven.tidligere_navne[Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-miljoevurderingsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-miljoevurderingsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-ombudsmandsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-ombudsmandsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-ombudsmandsloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-natur-og-dyrevelfaerd.tidligere_navne[Ministeriet for Grøn Trepart]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-natur-og-dyrevelfaerd.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-natur-og-dyrevelfaerd.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-natur-og-dyrevelfaerd.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-planklagenaevnet.tidligere_navne[Natur- og Miljøklagenævnet (planlovssager)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-planklagenaevnet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-planklagenaevnet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-planklagenaevnet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-folketingets-ombudsmand.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+  "dom": "delvist",
+  "grund": "§ 8 siger, at nævnet selv offentliggør afgørelserne; § 2 viser kun Nævnenes Hus som sekretariat. Intet viser, at sekretariatet offentliggør eller udgiver dem.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "min-natur-og-dyrevelfaerd.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "naevn-planklagenaevnet.adgang",
+  "dom": "delvist",
+  "grund": "HTML-visning af afgørelser, søgefunktionen og adresserne /afgoerelse/ og /nyhed/ vises intet sted; kun portalens omtale og PDF-adresser ses.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-planklagenaevnet.identifikatorer",
+  "dom": "delvist",
+  "grund": "NMK-formatet, HTML-adresser med UUID og orientering nr. 53 af 22/6/2026 vises intet sted; kun ÅÅ/NNNNN og PDF-adresser ses.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "ombud-folketingets-ombudsmand.baseline",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

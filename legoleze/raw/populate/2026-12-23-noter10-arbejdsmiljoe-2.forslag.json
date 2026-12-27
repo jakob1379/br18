@@ -1,0 +1,55 @@
+[
+ {
+  "note": "n356",
+  "element": "bek-personlige-vaernemidler",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Gennemfører formentlig direktiv 89/656/EØF (ikke i registry'et; faglig viden).",
+  "til": "Gennemfører dele af direktiv 89/656/EØF, direktiv 2010/32/EU og direktiv (EU) 2019/1832.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 89/656/EØF"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Rådets direktiv 2010/32/EU af 10. maj 2010 om iværksættelse af rammeaftalen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "citat": "Kommissionens direktiv (EU) 2019/1832 af 24. oktober 2019 om ændring af bilag I, II og III"
+   }
+  ],
+  "begrundelse": "Bekendtgørelsens fodnote nævner direktiverne; 89/656 findes i registry'et."
+ },
+ {
+  "note": "n176",
+  "element": "Ombudsmandens kompetence over for husleje- og beboerklagenævn",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Der er ikke fundet en kilde, der siger, om husleje- og beboerklagenævnene er omfattet af undtagelsen.",
+  "til": "Ombudsmandens vejledning nævner huslejenævn blandt de nævn, han ikke kan behandle klager over. Der er ikke fundet en kilde, der siger, om beboerklagenævnene er omfattet af undtagelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+    "citat": "det gælder f.eks. hegnssyn, huslejenævn og Forbrugerklagenævnet"
+   }
+  ],
+  "begrundelse": "Spørgsmålet er afklaret for huslejenævnene."
+ },
+ {
+  "note": "n408",
+  "element": "org-bfa-bygge-og-anlaeg",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Partssammensat organ i arbejdsmiljøsystemet. Typen råd er det nærmeste match. Navnet og den nuværende struktur er ikke efterprøvet.",
+  "til": "Partssammensat organ i arbejdsmiljøsystemet.",
+  "belaeg": [
+   {
+    "url": "https://bfa-ba.dk/om-bfa-bygge-og-anlaeg/",
+    "citat": "Branchefællesskabet for arbejdsmiljø i Bygge & Anlæg er sammensat af 8 arbejdsgiverforeninger, 9 fagforbund/organisationer og 2 lederorganisationer."
+   }
+  ],
+  "begrundelse": "Navn og struktur står på egen side; typen er privat-organisation, ikke råd."
+ }
+]

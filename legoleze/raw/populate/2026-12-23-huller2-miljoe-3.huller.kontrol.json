@@ -1,0 +1,46 @@
+[
+ {
+  "emne": "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald",
+  "udfald": "lukket",
+  "resultat": "omskrevet",
+  "grund": "ikke verificeret: kant sty-energistyrelsen|udsteder|bek-affaldsaktoer, kant sty-energistyrelsen|udsteder|bek-affald-import-eksport, kant sty-energistyrelsen|udsteder|bek-affald",
+  "efter_review": "omskrevet: BEK 1006/2026 gælder først fra 1/1/2027; i dag gælder BEK 1365/2024, udstedt af Miljøstyrelsen. Snitfladen hviler på en sandsynlig påstand."
+ },
+ {
+  "emne": "Branchevejledninger og faglige publikationer ikke kortlagt",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": ""
+ },
+ {
+  "emne": "Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: Katalogdatoen var forældet."
+ },
+ {
+  "emne": "Drikkevandsbekendtgørelsen og BEK 625/2026",
+  "udfald": "foraeldet",
+  "resultat": "fjernet",
+  "grund": ""
+ },
+ {
+  "emne": "EUR-Lex-URL'er, EU-ELI og CELEX ikke verificeret",
+  "udfald": "lukket",
+  "resultat": "fjernet",
+  "grund": ""
+ },
+ {
+  "emne": "PCB-regler",
+  "udfald": "lukket",
+  "resultat": "omskrevet",
+  "grund": "ikke verificeret: kant vejl-bygge-anlaegsaffald-2019|henviser_til|bek-affald"
+ },
+ {
+  "emne": "Støjvejledninger og miljøaktivitetsbekendtgørelsens status",
+  "udfald": "lukket",
+  "resultat": "omskrevet",
+  "grund": "ikke verificeret: kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-beregning-virksomheder, kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-virksomheder-1984"
+ }
+]

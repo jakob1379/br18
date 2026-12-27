@@ -1,0 +1,507 @@
+[
+ {
+  "id": "a18-2747",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Spillemyndighedens side om vejledningen, siden for opgaveskrivere, pressepolitikken og privatlivspolitikken har ingen vilkår. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Intet belæg for vilkår om genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2348",
+  "hvor": "kilde-star-cka-aarsstatistik.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i STARs egne retningslinjer. De nævner arten statistik, ikke CKA's årsstatistik ved navn; ingen særregel om CKA's statistik er fundet.",
+  "tredje_citat": "STARs indhold på hjemmesiden star.dk samt på andre websites, som helt eller delvis ejes og administreres af STAR, vil indeholde:",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2350",
+  "hvor": "kilde-star-cka-aarsstatistik.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken årsstatistikken eller siderne om star.dk har tekst om ophavsret, gengivelse eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Intet belæg for vilkår om genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0829",
+  "hvor": "kilde-star-love-og-regler.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i STARs egne retningslinjer for informationspligten, som siden Om star.dk linker til.",
+  "tredje_citat": "Disse informationer skal til enhver tid være aktuelle og opdaterede.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0831",
+  "hvor": "kilde-star-love-og-regler.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om star.dk, informationspligt, styrelsens hjemmesider og privatliv har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Intet belæg for vilkår om genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1040",
+  "hvor": "kilde-stuk-tilsynsberetninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet i ministeriets retningslinjer, som STUKs side Om hjemmesiden linker til. De nævner redegørelser og rapporter, ikke tilsynsplaner og tilsynsberetninger ved navn; ingen særregel om dem er fundet.",
+  "grunde": [
+   "Ingen ord knytter reglen til tilsynsplaner eller tilsynsberetninger. Retningslinjerne nævner kun redegørelser og rapporter som del af »Aktuelle nyheder fra ministeriet«, og det udelader værdien. At planer og beretninger er omfattet, er læserens egen slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1041",
+  "hvor": "kilde-stuk-tilsynsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden Om hjemmesiden og ministeriets retningslinjer for aktiv information har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Intet belæg for vilkår om genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1061",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er en tom side uden scripts. Ingen af de åbnede sider hos Nævnenes Hus har vilkår. naevneneshus.dk svarede ikke på et senere opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Portalen selv står ikke i soegt, og ingen vilkårsside for den er vist som åbnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1183",
+  "hvor": "kilde-trossamfundsregistret.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsens liste over registrets oplysninger har intet nummer, og listen viser heller ikke noget. CVR-nr. nævnes kun til brug for login.",
+  "mangler": "Et nummersystem for registrets opslag",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1592",
+    "citat": "§ 10. Trossamfundsregistret indeholder følgende oplysninger om trossamfund: 1) Navn og hjemsted for trossamfundet. 2) Antal myndige medlemmer af trossamfundet. 3) Trossamfundets vedtægter."
+   }
+  ],
+  "grunde": [
+   "Listen over registrets oplysninger viser intet nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1184",
+  "hvor": "kilde-trossamfundsregistret.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Registret, begge ministeriers sider om det, ministeriets side om hjemmesiden og bekendtgørelsen om registret har ingen vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Intet belæg for vilkår om genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0965",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er en tom side uden scripts. Ingen af de åbnede sider hos Nævnenes Hus har vilkår. naevneneshus.dk svarede ikke på et senere opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "grunde": [
+   "Portalen selv står ikke i soegt, og ingen vilkårsside for den er vist som åbnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0934",
+  "hvor": "kilde-vidensbasen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet i en gældende del af Rigsadvokatmeddelelsen. Den dækker domme og afgørelser i basen; en regel om, at Rigsadvokatmeddelelsen selv ligger der, er ikke fundet.",
+  "grunde": [
+   "Afsnittet Narkotika og datoen vises intetsteds; konteksten handler om konfiskation af køretøj og rettighedsfrakendelse."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0935",
+  "hvor": "kilde-vidensbasen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Anklagemyndighedens side om Vidensbasen med ofte stillede spørgsmål siger, at basen kan benyttes af alle, men intet om genbrug af indholdet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+    "citat": "Anklagemyndighedens Vidensbase kan benyttes af alle, uanset om man er logget på som bruger, og en stor del af Vidensbasens indhold er tilgængeligt for alle."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om hvem der kan benytte basen, ikke om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1177",
+  "hvor": "naevn-adoptionssamraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Familieretshusets sider beskriver samrådets rolle, men viser ingen dokumenter fra det. Adoptionsloven kræver ikke offentliggørelse af samrådets afgørelser.",
+  "mangler": "Samrådets egne afgørelser eller andre dokumenter på et websted",
+  "grunde": [
+   "Intet belæg for adgangsværdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1179",
+  "hvor": "naevn-adoptionssamraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om samrådet har ingen opdateringsdato, og Familieretshusets årsrapport og Ankestyrelsens adoptionssider siger intet om det.",
+  "mangler": "Oplysning om opdatering af samrådets side eller dokumenter",
+  "grunde": [
+   "Intet belæg om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0874",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets sider og forretningsorden viser ingen offentliggjorte kendelser. Søfartsstyrelsen oplyser, at udsendelsen af anonymiserede kendelser er ophørt.",
+  "mangler": "Offentliggjorte afgørelser eller andre dokumenter fra nævnet",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet",
+    "citat": "Tidligere blev anonymiserede kendelser sendt ud, men denne praksis er desværre ophørt."
+   }
+  ],
+  "grunde": [
+   "Viser kun, at udsendelse af anonymiserede kendelser er ophørt; adgangsværdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0876",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets sider har ingen opdateringsdato, og forretningsordenen har ingen regel om beretning eller offentliggørelse.",
+  "mangler": "Oplysning om opdatering af nævnets side eller dokumenter",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet",
+    "citat": "Tidligere blev anonymiserede kendelser sendt ud, men denne praksis er desværre ophørt."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om udsendelse af kendelser, ikke om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0673",
+  "hvor": "naevn-motorankenaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen kræver offentliggørelse af afgørelser af almen interesse, men hverken sted, format eller adgang er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0675",
+  "hvor": "naevn-motorankenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ],
+  "grunde": [
+   "Sætningen om løbende opdatering gælder hele hjemmesiden; intet om nævnets side eller afgørelser eller om værdien ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1237",
+  "hvor": "naevn-museumsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets side, de tre ansøgningssider og mødekalenderen viser ingen numre på afgørelser. CVR-nummeret på siden er Slots- og Kulturstyrelsens.",
+  "mangler": "Et nummersystem for nævnets afgørelser",
+  "grunde": [
+   "Intet belæg for et nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1238",
+  "hvor": "naevn-museumsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet: opdateringsdatoen står nederst på nævnets side. Ingen fast frekvens og intet om nævnets afgørelser.",
+  "grunde": [
+   "Ingen frekvens vist; kun ét datostempel efter et vejledningslink, så det er uklart, om det gælder siden."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0665",
+  "hvor": "naevn-skatteankenaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen kræver offentliggørelse af afgørelser af almen interesse, men hverken sted, format eller adgang er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0667",
+  "hvor": "naevn-skatteankenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ],
+  "grunde": [
+   "Sætningen om løbende opdatering gælder hele hjemmesiden; intet om nævnets side eller afgørelser eller om værdien ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0669",
+  "hvor": "naevn-vurderingsankenaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen kræver offentliggørelse af afgørelser af almen interesse, men hverken sted, format eller adgang er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0671",
+  "hvor": "naevn-vurderingsankenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ],
+  "grunde": [
+   "Sætningen om løbende opdatering gælder hele hjemmesiden; intet om nævnets side eller afgørelser eller om værdien ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0807",
+  "hvor": "org-a-kasser.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker alle a-kasser; oversigten er STARs side, ikke a-kassernes egen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; kun STARs oversigt er åbnet, og der er ikke søgt."
+  ],
+  "handling": "uaendret"
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "emne": "Landsbyggefonden og SBST-vejledninger kun som PDF",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse fond-landsbyggefonden.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbent: licens- og genbrugsvilkår for lbf.dk. Der er ingen vilkår på forsiden, i sidefoden, i privatlivsvilkårene, på Regler og satser eller i de åbnede PDF'er (23/12/2026); kun en skriftlig tilkendegivelse fra Landsbyggefonden kan afgøre det. Regulativer findes fortsat kun som PDF. Det Almene Datavarehus giver CSV og API, men API'et kræver nøgle, og brugeren kan kun hente egne filer. SBST's tilsynsvejledning (kilde på vejl-almen-vejledninger) svarer 404 på sbst.dk. Ressorten er afklaret: BEK 514/2026 § 11 og kanterne fra min-boern-aeldre-og-bolig er verificeret.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://lbf.dk/",
+   "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+   "https://lbf.dk/selvbetjeninger/det-almene-datavarehus",
+   "https://lbf.dk/media/0bonnqbv/lbf-egnedataud-api.pdf",
+   "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Kilder genåbnet, lbf.dk gennemgået for vilkår, data og API, sbst.dk fulgt via navigationen, BEK 514/2026 læst. Websøgning gav ingen licens."
+ },
+ {
+  "emne": "Domsdatabasen: API-adgang, vilkår og dækning",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-domsdatabasen.adgang",
+   "rettelse kilde-domsdatabasen.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fundet 23/12/2026: API-reglen er BEK 2708/2021 § 5 (ikke § 4), og bekendtgørelsen er uændret. Vejledning, ansøgningsskema (sendes i e-Boks), tekniske krav og dækning er offentlige: databasen har offentliggjort afgørelser siden januar 2022 (ca. 8.415 den 8. juli 2026), domme fra de overordnede retter prioriteres, og fra byretterne kommer kun et mindre udvalg. Vilkår: API-adgangen må ikke gøres tilgængelig for andre og må kun bruges til det godkendte formål (runde 11). Åbent: om et RAG-korpus opfylder formålskravet; det afgør Domstolsstyrelsen konkret efter ansøgning. Oplysninger om opsætning og anvendelse af API'et gives først, når ansøgningen er imødekommet. Antallet af boligretsdomme og plandomme er ikke offentliggjort i tekst; det kan kun ses i databasens søgning, der kræver JavaScript. Enkelte boligretsdomme ligger som PDF på domstol.dk.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/api-adgang-til-domsdatabasen/",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+   "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+   "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/generelt-om-domsdatabasen/",
+   "https://www.retsinformation.dk/eli/lta/2021/2708"
+  ],
+  "begrundelse": "BEK 2708/2021 læst med lov og tekst; Domsdatabasens spørgsmål og svar, nyheder, API-vejledning og ansøgningsskema åbnet. Resten kræver ansøgning."
+ },
+ {
+  "emne": "Boligrettens hjemmelsparagraf og småsagsgrænsen",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "dom-boligretten",
+   "lov-lejeloven|hjemmel_for|dom-boligretten"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "Hjemlen (lejelovens § 202) står som kant, og grænsen på 50.000 kr. (retsplejelovens § 400, stk. 1, nr. 1) står i noten på dom-boligretten."
+ },
+ {
+  "emne": "Gældende konsolideringer af øvrige boliglove",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|lov-erhvervslejeloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://boligejer.dk/regler-erhvervsleje",
+   "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+   "https://www.retsinformation.dk/eli/lta/2016/1084",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "BEK 514/2026 § 11 flytter kun privat udlejning fra Social- og Boligministeriet og omtaler ikke erhvervsleje. Erhvervsstyrelsen vejleder fortsat om loven i august 2026."
+ },
+ {
+  "emne": "Klageadgang for boligstøtte – konflikt med baseline",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-ankestyrelsen|klageinstans|org-udbetaling-danmark",
+   "lov-udbetaling-danmark|hjemmel_for|org-udbetaling-danmark",
+   "lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen",
+   "lov-boligstoetteloven",
+   "lov-udbetaling-danmark"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/995"
+  ],
+  "begrundelse": "Boligstøtteloven § 73 a giver klage til Ankestyrelsen; § 42, stk. 2, undtager kun udbetaling til udlejer eller kommune. Kanter og noder findes. Undtagelsen er foreslået som note."
+ },
+ {
+  "emne": "Klageveje på almen- og boligområdet",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-ankestyrelsen|klageinstans|sty-sundhedsstyrelsen",
+   "kant dom-domstolene|domstolsproevelse|sty-sundhedsstyrelsen",
+   "kant org-udbetaling-danmark|klageinstans|fond-landsbyggefonden"
+  ],
+  "daekket_af": [
+   "naevn-byfornyelsesnaevnet|klageinstans|kommune-alle",
+   "dom-boligretten|domstolsproevelse|naevn-byfornyelsesnaevnet"
+  ],
+  "ny_beskrivelse": "Afklaret 23/12/2026: friplejecertificering (Ankestyrelsen, domstolene), byfornyelse (byfornyelsesnævnet; ingen administrativ klage efter §§ 20, 35 og 38 f), kommunalt tilsyn (driftsbekendtgørelsen BEK 1642/2023 § 131: ingen administrativ klage) og Landsbyggefondens støtte og negative støtte ved rentesikringslån (Udbetaling Danmark). Åbent: klage over Landsbyggefondens øvrige afgørelser og over Byggeskadefondens afgørelser. Ingen klageregel er set i almenboligloven, i BEK 2137, 2138 og 2140/2020, i BEK 1301/2009 eller i de ca. 13 læste regulativer og vejledninger fra Landsbyggefonden; BEK 2137/2020 § 5, stk. 7, nævner kun voldgift. bsf.dk viser ingen tekst uden JavaScript. Afgøres kun ved svar fra fondene eller ministeriet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1254",
+   "https://www.retsinformation.dk/eli/lta/2025/580",
+   "https://www.retsinformation.dk/eli/lta/2021/794",
+   "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://www.retsinformation.dk/eli/lta/2020/2137",
+   "https://www.retsinformation.dk/eli/lta/2020/2138",
+   "https://www.retsinformation.dk/eli/lta/2020/2140",
+   "https://www.retsinformation.dk/eli/lta/2009/1301",
+   "https://lbf.dk/media/xsvhycoy/regulativ-om-indbetaling-til-landsdispositionsfonden-og-nybyggerifonden-samt-afvikling-af-grundkapitallaan.pdf"
+  ],
+  "begrundelse": "Lovtekster søgt med klage og indbringes, Landsbyggefondens regulativer læst, sbst.dk og bsf.dk forsøgt, websøgning med flere ordlyde."
+ },
+ {
+  "emne": "L 18 (2025-26, 2. samling) – ændring af almenboligloven og almenlejeloven",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-almenboligloven",
+   "lov-almenlejeloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/724"
+  ],
+  "begrundelse": "Almenboliglovens identifikatorer angiver nu L 18 som vedtaget 27/8/2026 og LOV nr. 724, i kraft 4/9/2026. Ændringen står på begge lovnoder."
+ }
+]

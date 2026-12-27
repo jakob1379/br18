@@ -1,0 +1,99 @@
+[
+ {
+  "hvor": "rettelse kilde-eurlex-nim.adgang",
+  "paastand": "kilde-eurlex-nim: adgang = {\"note\": \"HTML: EUR-Lex giver adgang via avanceret søgning i samlingen 'National law' og fanen 'Linked documents' på det gennemførte direktivs side. Maskinel adgang via Cellars SPARQL-endpoint (https://publications.europa.eu/webapi/rdf/sparql) er efterprøvet: en forespørgsel på danske NIM-poster gav 9.907 poster.\"}",
+  "belaeg": [
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+    "citat": "a) the advanced search form (under the \"National law\" collection); b) the implemented directive (through the tab \"Linked documents\").",
+    "genfundet": true,
+    "kontekst": "es via the notification system handled by the Secretariat-General of the European Commission. The information will only be made available for future notifications. IV. Developments on EUR-Lex 11. Currently, EUR-Lex already provides an effective and reliable access to information on the NIM via: 12. a) the advanced search form (under the \"National law\" collection); b) the implemented directive (through the tab \"Linked documents\"). A version of the table which was tested by the Member States but which contains only the metadata already displayed on EUR-Lex will be put in production soon. 9192/15 CG/abs DG D 2A LIMITE 4 EN"
+   },
+   {
+    "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+    "citat": "The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql",
+    "genfundet": true,
+    "kontekst": "e displayed Define conditions Customize results Execute query Through the Advanced SPARQL Query Editor available in portal The EU Law and Publications Portal (http://op.europa.eu) allows end users to access collections through the the Flint SPARQL editor . Using directly the Cellar SPARQL interface The SPARQL interface of Cellar is accessible on https://publications.europa.eu/webapi/rdf/sparql . The SPARQL interface allows to query Cellar metadata with SPARQL language thanks to the Common Metadata Model (CDM) . Extracting publications and metadata from Cellar The complete metadata associated with a work can be extracted in XML or RDF format using the Cellar dissemination RESTFul interfac"
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark_i_alt%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%7D&format=text%2Fcsv",
+    "citat": "\"poster_fra_Danmark_i_alt\" 9907",
+    "genfundet": true,
+    "kontekst": "\"poster_fra_Danmark_i_alt\" 9907"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-spildevand.identifikatorer",
+  "paastand": "bek-spildevand: identifikatorer = {\"andet\": \"Titel: Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4. Underskrevet i Miljø- og Ligestillingsministeriet (j.nr. 2025-4144); Retsinformations ministerium er nu Miljøministeriet. Ophævede BEK nr. 866 af 20/06/2025 med samme titel. Miljøstyrelsen påtænker at dele bekendtgørelsen op i fire; den reviderede forventes i kraft 31/7/2027. Vejledning til en tidligere udgave: retsinfo/2020/9568.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "Miljø- og Ligestillingsmin., j.nr. 2025-4144 Miljøministeriet Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4",
+    "genfundet": true,
+    "kontekst": "de A 2025-12-02 31991L0271 32000L0060 32006L0118 32010L0075 32018L2001 32013L0064 32014L0101 A20180083129 2018-06-25 Bekendtgørelse af lov om frikommunenetværk A20260084229 2026-09-11 Bekendtgørelse af lov om miljøbeskyttelse Nej Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., j.nr. 2025-4144 Miljøministeriet Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/271/EØF af 21. maj 1991 om rensning af byspildevand, EF-Tidende 1991, nr. L 135, side 40, Rådets direktiv 2013/64/EU af 17. december 2013 om ændring af Rådets direktiv 91/271/EØF og 1999/74/EF og Europa-Parlament"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "Bekendtgørelse nr. 866 af 20. juni 2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves.",
+    "genfundet": true,
+    "kontekst": "ordel for den pågældende selv eller andre, herunder ved besparelser. Stk. 4. Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel. Kapitel 19 Ikrafttrædelse og overgangsregler m.v. § 71. Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 866 af 20. juni 2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves. Bilag 1 Egenkontrol Godkendt kapacitet (PE) Mindste antal egenkontrolprøver pr. år, der skal analyseres som akkrediteret teknisk prøvning af akkrediteret laboratorium Parametre Prøvetagningsmetode Total- kvælstof Total-fosfor BI 5 (mod) COD 2) SS NH 3 + NH 4 -N 31-99 Afløb 2 X X X 1) X 1) X 1) X 1",
+    "paragraf": "§ 71"
+   },
+   {
+    "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+    "citat": "Miljøstyrelsen påtænker i den forbindelse at dele den nuværende spildevandsbekendtgørelse op i fire separate bekendtgørelser.",
+    "genfundet": true,
+    "kontekst": "d Vurderingskriterier, indikatorer og databehov Geografisk afgrænsning Høring af berørte myndigheder 10 10 10 10 11 11 0 1. Indledning Miljøstyrelsen har på baggrund af vedtagelsen af det reviderede byspildevandsdirektiv 2 i 2024 igangsat udarbejdelsen af en revision til spildevandsbekendtgørelsen. Miljøstyrelsen påtænker i den forbindelse at dele den nuværende spildevandsbekendtgørelse op i fire separate bekendtgørelser. Dette afgrænsningsnotat vil dog behandle alle væsentlige ændringer fra den nuværende spildevandsbekendtgørelse og det reviderede byspildevandsdirektiv. Bekendtgørelsen udstedes i medfør af miljøbeskyttelsesloven3. Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)4 finder"
+   },
+   {
+    "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+    "citat": "med forventet ikrafttræden den 31. juli 2027.",
+    "genfundet": true,
+    "kontekst": "rete projekter (VVM), jf. lovbekendtgørelse nr. 4 af 3. januar 2023. 2 2. Revisionen af spildevandsbekendtgørelsen Miljøstyrelsen har igangsat en revision af Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen), med forventet ikrafttræden den 31. juli 2027. Revisionen af spildevandsbekendtgørelsen skal forventeligt munde ud i en opsplitning af den nuværende spildevandsbekendtgørelse til fire separate bekendtgørelser (herefter bekendtgørelserne). Selve opsplitningen af bekendtgørelserne vil dog ikke have betydning for det materielle og juridiske indho"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "citat": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20200956860 CK002592 216063 Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 2020 2018-06-30 2020-08-25 2026-11-24 Valid 9568 Spildevandsvejledningen Retsinformation 2026-08-28 B20190131705 2019-12-04 Bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 B20200229205 2020-12-30 Bekendtgørelse om spildevandstilladelser m.v. efter miljøbes"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-vandplanlaegningsloven.identifikatorer",
+  "paastand": "lov-vandplanlaegningsloven: identifikatorer = {\"andet\": \"Bekendtgør LOV nr. 1606 af 26/12/2013 om vandplanlægning (eli/lta/2013/1606) som ændret ved § 91 i LOV 1715/2016 og § 1 i LOV 1730/2016.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+    "citat": "Herved bekendtgøres lov nr. 1606 af 26. december 2013 om vandplanlægning, som ændret ved § 91 i lov nr. 1715 af 27. december 2016 og § 1 i lov nr. 1730 af 27. december 2016.",
+    "genfundet": true,
+    "kontekst": "s og Rådets direktiv 2008/105/EF af 16. december 2008 om miljøkvalitetskrav inden for vandpolitikken (direktiv om miljøkvalitetskrav), EU-Tidende 2008, nr. L 348, side 84, som ændret senest ved Europa-Parlamentets og Rådets direktiv 2013/39/EU af 12. august 2013, EU-Tidende 2013, nr. L 226, side 1. Herved bekendtgøres lov nr. 1606 af 26. december 2013 om vandplanlægning, som ændret ved § 91 i lov nr. 1715 af 27. december 2016 og § 1 i lov nr. 1730 af 27. december 2016. Kapitel 1 Formål og definitioner § 1. Loven har til formål at fastlægge rammer for beskyttelse og forvaltning af overfladevand og grundvand, som 1) forebygger yderligere forringelse og beskytter og forbedrer vandøkosystemernes tilstand og, hvad angår deres vandbehov, også tilstanden for terrestris"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2009-147.identifikatorer",
+  "paastand": "eu-dir-2009-147: identifikatorer = {\"celex\": \"32009L0147\"}",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+    "citat": "\"32009L0147\",\"http://data.europa.eu/eli/dir/2009/147/oj\"",
+    "genfundet": true,
+    "kontekst": "\"celex\",\"eli\" \"32009L0147\",\"http://data.europa.eu/eli/dir/2009/147/oj\""
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2000-60.identifikatorer",
+  "paastand": "eu-dir-2000-60: identifikatorer = {\"celex\": \"32000L0060\"}",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+    "citat": "\"32000L0060\",\"http://data.europa.eu/eli/dir/2000/60/oj\"",
+    "genfundet": true,
+    "kontekst": "\"celex\",\"eli\" \"32000L0060\",\"http://data.europa.eu/eli/dir/2000/60/oj\""
+   }
+  ]
+ }
+]

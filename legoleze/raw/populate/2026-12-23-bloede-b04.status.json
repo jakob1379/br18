@@ -1,0 +1,128 @@
+[
+ {
+  "node": "naevn-arbejdsmiljoeklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-arbejdsmiljoeklagenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme billede; nu citeret fra nyhedsbrevslisten og nævnets side."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; meddelelserne er PDF."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; siden siger løbende."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; søgeside, nyhedsbreve og PDF-årsberetning."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Årslisten i filteret går til 1926 og er ikke brugt som dækning."
+ },
+ {
+  "node": "sty-ankestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning). Nuværende § 9-tekst bygger på ophavsretsloven, ikke ast.dk."
+ },
+ {
+  "node": "kilde-at-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "kilde-at-dk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ucitérbare lovguiden-oplysninger (relancering 1/9/2025, 1/7/2026) er udeladt."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findesiden har listen indlejret til script; synlig tekst viser ingen poster. 'ikke-relevant' ser forkert ud, men kan ikke citeres."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: find-en-arbejdsmiljoeraadgiver-siden viser hverken frekvens eller dato."
+ },
+ {
+  "node": "sty-arbejdstilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "vejl-at-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning). Retsinformation-vejledningen 2025/10207 nævner heller ikke ophavsret."
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på regler.at.dk-forsiden eller at.dk (om-hjemmesiden, sitemap, websøgning)."
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Regelsider viderestiller (301) til Retsinformation; kun domsdækning kan citeres, frekvens ukendt."
+ }
+]

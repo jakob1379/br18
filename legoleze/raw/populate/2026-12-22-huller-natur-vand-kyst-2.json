@@ -1,0 +1,15 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [],
+ "kanter": [
+  {"from": "min-klima-energi-og-forsyning", "type": "ressortansvar", "to": "bek-vandsektortilsynet",
+   "beskrivelse": "BEK nr. 792 af 21/06/2024 om Vandsektortilsynets virksomhed er udstedt under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/792", "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om Vandsektortilsynets virksomhed"}]}
+ ],
+ "rettelser": [
+  {"id": "vejl-naturbeskyttelse-vejledninger", "felt": "url", "vaerdi": "https://www.retsinformation.dk/api/pdf/212358",
+   "belaeg": [{"url": "https://www.retsinformation.dk/api/pdf/212358", "citat": "VEJ nr 10226 af 19/12/2019 (Gældende)"}]}
+ ],
+ "huller": [],
+ "noter": "mst.dk/erhverv/rig-natur/naturbeskyttelse/3-beskyttede-naturtyper giver 404 pr. 2026-12-22. Retsinformation fører VEJ 10226/2019 og VEJ 9159/2023 under Ministeriet for Natur og Dyrevelfærd. Mangler: BEK nr. 786 af 18/06/2025 om tilvejebringelse af og klage over den nationale naturgenopretningsplan (MNDV) er ikke node. Registry: bek-vandsektortilsynet manglede ressortansvar-kant; tilsyn-vandsektortilsynet står under min-erhverv mens bekendtgørelsen står under KEFM (uafklaret)."
+}

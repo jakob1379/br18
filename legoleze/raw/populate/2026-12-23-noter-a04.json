@@ -1,0 +1,283 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Tilsynskompetence over teleudbydere (teleloven § 20), herunder efter § 20, stk. 2, med §§ 7-9 og regler udstedt i medfør heraf; tilsyn med overtrædelse af cookiereglerne (cookiebekendtgørelsen, udstedt i medfør af bl.a. § 9 i den tidligere lov nr. 169 af 3/3/2011; telelovens § 9 giver i dag hjemlen til regler om terminaludstyr), tilsyn efter frekvensloven (§ 41), MitID-løsningen (MitID-loven § 3) og dataansvar for Digital Post. Ingen oprettelseslov set.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med overholdelse af reglerne i §§ 7-9 og regler udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "regler med krav til fysiske og juridiske personers lagring af oplysninger på slutbrugeres terminaludstyr og adgang til oplysninger, som er lagret på slutbrugeres terminaludstyr."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+     "citat": "I medfør af § 9 og § 81, stk. 2, i lov nr. 169 af 3. marts 2011 om elektroniske kommunikationsnet og -tjenester fastsættes"
+    },
+    {
+     "url": "https://www.borger.dk/internet-og-sikkerhed/klag-over-overtraedelse-af-cookiereglerne",
+     "citat": "Du kan henvende dig til Digitaliseringsstyrelsens tilsyn, hvis du oplever, at cookiereglerne bliver overtrådt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med overholdelse af loven og af regler og vilkår, der er fastsat i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/333",
+     "citat": "Digitaliseringsstyrelsen stiller MitID-løsningen til rådighed for offentlige myndigheder, offentligretlige organer og juridiske enheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/686",
+     "citat": "Digitaliseringsstyrelsen er dataansvarlig for Digital Post, jf. § 2."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "sik.dk lukkede 18/12/2026; indholdet er samlet under 'Vejledninger' på erhvervsstyrelsen.dk, men nogle vejledninger er endnu ikke offentliggjort.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Indhold fra sik.dk er nu samlet på siden 'Vejledninger'"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende"
+    }
+   ]
+  },
+  {
+   "id": "vejl-sik-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/vejledninger",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Indhold fra sik.dk er nu samlet på siden 'Vejledninger'"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledninger",
+     "citat": "Få overblik over Erhvervsstyrelsens vejledninger."
+    }
+   ]
+  },
+  {
+   "id": "vejl-sik-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "sik.dk lukkede 18/12/2026; vejledningerne er samlet på erhvervsstyrelsen.dk/vejledninger. Nogle vejledninger fra sik.dk er endnu ikke offentliggjort der.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Indhold fra sik.dk er nu samlet på siden 'Vejledninger'"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende"
+    }
+   ]
+  },
+  {
+   "id": "kilde-autorisationsregister",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/registre/autorisationsregister",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister",
+     "citat": "Download registry as CSV-file"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre",
+     "citat": "Se, om en virksomhed har autorisation inden for el, vvs, kloak, gas eller nedrivning af asbest."
+    }
+   ]
+  },
+  {
+   "id": "kilde-autorisationsregister",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API",
+    "bulk"
+   ],
+   "note": "Søgning på erhvervsstyrelsen.dk, CSV-fil og JSON-webservice (https://erhvervsstyrelsen.dk/registries/export/autorisationsregister).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Hvert register har en søgning, en CSV-fil og en webservice."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info",
+     "citat": "Du kan eksportere registreringsdata i JSON-format via URL: https://erhvervsstyrelsen.dk/registries/export/autorisationsregister"
+    }
+   ]
+  },
+  {
+   "id": "kilde-sik-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "ikke-relevant"
+   ],
+   "note": "sik.dk lukkede 18/12/2026. Indholdet er flyttet til erhvervsstyrelsen.dk (vejledninger og registre).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Indhold fra sik.dk er nu samlet på siden 'Vejledninger'"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Autorisationsregistret og de andre registre fra sik.dk ligger under 'Registre og oversigter'."
+    }
+   ]
+  },
+  {
+   "id": "bek-gasmateriel",
+   "felt": "identifikatorer",
+   "lovtidende": "BEK nr. 239 af 23/03/2018 (ændret ved BEK nr. 236 af 13/03/2019 og BEK nr. 485 af 28/05/2026)",
+   "andet": "BEK 485/2026, i kraft 30/5/2026, ændrer overalt 'Sikkerhedsstyrelsen' til 'Erhvervsstyrelsen'.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Bekendtgørelse om sikkerhed for gasmateriel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "2026-05-28 2026-05-28 2026-05-29 Valid 485 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Søgeportal (JavaScript) med en PDF pr. kendelse under /media/documents/. Portalen har en udokumenteret JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings), som siden selv kalder.",
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "var hi={apiUrl:\"/api\"}"
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "return this.http.post(hi.apiUrl+\"/search\",o)"
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "getRuling(t){return this.http.get(hi.apiUrl+\"/publication/\"+encodeURIComponent(t))}"
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "this.http.get(hi.apiUrl+\"/sitesettings\")"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Portal med anonymiserede PDF-kendelser. Portalen har en udokumenteret JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings), som siden selv kalder.",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "var hi={apiUrl:\"/api\"}"
+    },
+    {
+     "url": "https://rn.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "return this.http.post(hi.apiUrl+\"/search\",o)"
+    },
+    {
+     "url": "https://rn.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "getRuling(t){return this.http.get(hi.apiUrl+\"/publication/\"+encodeURIComponent(t))}"
+    },
+    {
+     "url": "https://rn.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "this.http.get(hi.apiUrl+\"/sitesettings\")"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Portal med anonymiserede PDF-kendelser. Portalen har en udokumenteret JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings), som siden selv kalder.",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "var hi={apiUrl:\"/api\"}"
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "return this.http.post(hi.apiUrl+\"/search\",o)"
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "getRuling(t){return this.http.get(hi.apiUrl+\"/publication/\"+encodeURIComponent(t))}"
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/main-5ZHZFQ3L.js",
+     "citat": "this.http.get(hi.apiUrl+\"/sitesettings\")"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Rådet for El- og Gasteknisk Sikkerheds url er død (omdirigerer til erhvervsstyrelsen.dk/energi-produkter-og-sundhed); ingen ny rådsside fundet, hul findes allerede. Øvrige sik.dk-kilder på noder og kanter er døde og bør gennemgås samlet. Portalernes main-*.js-filnavn er versioneret og vil skifte."
+}

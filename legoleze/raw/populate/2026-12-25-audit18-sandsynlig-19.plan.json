@@ -1,0 +1,768 @@
+[
+ {
+  "id": "a18-1230",
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1126",
+  "hvor": "bek-pressenaevn-forretningsorden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: den hentede kopi af bekendtgørelsen (1998/86) indeholder ingen paragraftekst, så hjemlen kan ikke kontrolleres.",
+  "grunde": [
+   "Intet belæg. Hjemlen er medieansvarslovens § 52, stk. 1 (LBK 914/2014), som kunne læses; kun den tomme bekendtgørelseskopi er anført som hindring."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0956",
+  "hvor": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdien \"bindende\" hviler på § 34 om fuldbyrdelse som domme; ingen læst side bruger selve ordet bindende.",
+  "grunde": [
+   "Tjenestemandsretternes domme er sat til bindende, men § 34 nævner kun Arbejdsrettens domme. Protokollat er ikke vist som type på arbejdsretten.dk. Ingen side siger bindende; det sluttes af, at afgørelserne kan fuldbyrdes."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1192",
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden viser afgørelser med de to datoer, men det er ikke vist, at de er de seneste. Ordet \"seneste\" er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1059",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"Endelig administrativ afgørelse\" siger ikke, at afgørelsen er bindende. Bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3102",
+  "hvor": "kant lov-revisorloven|hjemmel_for|naevn-eksamensudvalget-revisorer",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1260",
+  "hvor": "naevn-bibeskaeftigelsesnaevnet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Den anførte adresse er ministeriets side om nævnet, ikke nævnets egen. Siden henviser til en side på domstol.dk, som ikke kan hentes.",
+  "mangler": "En hentet side, der viser nævnets egen hjemmeside.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+    "citat": "Nævnets sekretariatsopgaver varetages af Højesteret. https://www.domstol.dk/bibeskaeftigelsesnaevnet"
+   }
+  ],
+  "grunde": [
+   "Siden er Justitsministeriets omtale af nævnet, ikke nævnets egen side; den henviser til domstol.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1131",
+  "hvor": "naevn-biblioteksafgiftsnaevnet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0719",
+  "hvor": "naevn-det-psykiatriske-ankenaevn.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Den anførte adresse er oversigten over nævnets afgørelser. Nævnets egen side ligger under om-os/naevn.",
+  "tredje_citat": "I Det Psykiatriske Ankenævn tager vi stilling til, om psykiatrilovens betingelserne for at udøve tvang var til stede",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1908",
+  "hvor": "naevn-eksamensudvalget-revisorer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 10. september 2026.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0245",
+  "hvor": "naevn-ekspropriationskommissionerne.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "kommissarius.dk er kommissariatet for Jylland, som er sekretariat for én kommission, ikke en fælles side for ekspropriationskommissionerne.",
+  "mangler": "En fælles side for ekspropriationskommissionerne.",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/kommissariatet/",
+    "citat": "Kommissarius er formand for statsekspropriationskommissionen. Kommissariatet fungerer som sekretariat for kommissionen"
+   }
+  ],
+  "grunde": [
+   "Siden tilhører Det Jyske Kommissariat, sekretariat for én kommission; ikke vist som fælles side for ekspropriations- og taksationskommissionerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0251",
+  "hvor": "naevn-fredningsnaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af de læste sider angiver vilkår for genbrug eller ophavsret.",
+  "mangler": "Kilde for, at indholdet er ophavsretsfrit efter ophavsretslovens § 9.",
+  "grunde": [
+   "Intet belæg for, at indholdet er ophavsretsfrit efter ophavsretslovens § 9."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1094",
+  "hvor": "naevn-indsamlingsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden viser afgørelser med de to datoer, men det er ikke vist, at de er de seneste. Ordet \"seneste\" er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0264",
+  "hvor": "naevn-klagenaevnet-for-udbud.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen licens eller vilkår for genbrug er fundet; antagelsen om ophavsretslovens § 9 har stadig ingen kilde.",
+  "mangler": "Kilde for licens eller for, at afgørelserne er uden ophavsret.",
+  "grunde": [
+   "Intet belæg; hverken fraværet af licens eller vilkår er vist med en tekst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1033",
+  "hvor": "naevn-klagenaevnet-specialundervisning.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet belæg for, at K-meddelelser delvis binder; de beskrives som vejledning om praksis. Bindende er sat til ukendt.",
+  "tredje_citat": "Når I har gjort dette, skal I træffe en ny afgørelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1902",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2015",
+  "hvor": "naevn-mudp-bestyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Den anførte adresse er ministeriets side om puljen. Bestyrelsen har sin egen side på mudp.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3075",
+  "hvor": "kant naevn-national-videnskabsetisk-komite|klageinstans|naevn-regionale-videnskabsetiske-komiteer",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1125",
+  "hvor": "naevn-pressenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Loven siger, at nævnet træffer afgørelse og kan pålægge offentliggørelse, men ikke at kendelsen er bindende. Bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0293",
+  "hvor": "naevn-procesbevillingsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien bygger på sider hos domstol.dk og ft.dk, som afviser hentning.",
+  "grunde": [
+   "Intet belæg; kilderne på domstol.dk og ft.dk afviser hentning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1128",
+  "hvor": "naevn-radio-og-tv-naevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "At afgørelsen ikke kan indbringes for anden administrativ myndighed, siger ikke, at den er bindende. Bindende er sat til ukendt for første type.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0708",
+  "hvor": "naevn-sundhedsvaesenets-disciplinaernaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"Ældste sete afgørelse\" var egen søgning og kan ikke vises på en side. Teksten siger nu kun, hvad siderne viser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1050",
+  "hvor": "naevn-teleklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kun 2025-beretningen er set som PDF; formatet for 2019-2024 er ikke vist.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0929",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen viderestiller til domstol.dk, som afviser hentning.",
+  "grunde": [
+   "Intet belæg; adressen viderestiller til domstol.dk, som afviser hentning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1169",
+  "hvor": "naevn-ve-taksationsmyndigheden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om, at den nuværende form ikke er set, handler om søgningen og kan ikke vises på en side. Den er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0806",
+  "hvor": "org-a-kasser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Den anførte side er STAR's oversigt over a-kasser, ikke a-kassernes egen side.",
+  "mangler": "En fælles side, der er a-kassernes egen.",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser",
+    "citat": "Oversigten indeholder kontaktinformation til de statsanerkendte arbejdsløshedskasser og brancheorganisationen Danske A-kasser"
+   }
+  ],
+  "grunde": [
+   "Siden er STAR's oversigt over a-kasser, ikke a-kassernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0945",
+  "hvor": "org-afskedigelsesnaevnet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0305",
+  "hvor": "org-almene-boligorganisationer.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kravene til vedtægternes indhold viser ikke, at vedtægter er bindende som dokumenttype efter registrets regel. Bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2569",
+  "hvor": "org-ankenaevnet-for-hotel-restaurant-og-turisme.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1224",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Den anførte adresse er ministeriets side om AUB. AUB har egne sider på virk.dk.",
+  "tredje_citat": "Tilmeld dig nyhedsbreve fra AUB Personoplysninger AUB's site in English",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0815",
+  "hvor": "org-arbejdsmarkedets-erhvervssikring.tidligere_navne[Arbejdsskadestyrelsen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "org-arbejdsmarkedets-erhvervssikring",
+    "felt": "tidligere_navne",
+    "navn": "Arbejdsskadestyrelsen",
+    "periode": "indtil 1/7/2016",
+    "belaeg": [
+     {
+      "url": "https://aes.dk/om-arbejdsmarkedets-erhvervssikring",
+      "citat": "Arbejdsmarkedets Erhvervssikring (AES) blev etableret 1. juli 2016 og er en sammenlægning af den tidligere Arbejdsskadestyrelsen og dele af det tidligere Arbejdsmarkedets Erhvervssygdomssikring."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0310",
+  "hvor": "org-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0317",
+  "hvor": "org-bl.tidligere_navne[Boligselskabernes Landsforening (B.L.)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket",
+  "begrundelse": "Stiftelsesåret 1919 er ikke vist her. Perioden siger nu, hvornår det gamle navn dokumenteret var i brug; året for navneskiftet er stadig ukendt.",
+  "grunde": [
+   "Intet citat siger, at foreningen skiftede navn, eller hvornår. Siden viser kun de to navne i brug på forskellige tidspunkter. Periodens start, stiftelsen i 1919, er taget ud, uden at siden modsiger den."
+  ],
+  "tredje_citat": "Kært barn går under mange navne siger man jo, og det gælder også BL, Boligselskabernes Landsforening, BO GODT, Lidt mere af det hele … og Danmarks almene boliger.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0321",
+  "hvor": "org-build-aau.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af de læste sider har ophavsretsmærke eller vilkår.",
+  "mangler": "Kilde for, at indholdet er ophavsretligt beskyttet.",
+  "grunde": [
+   "Intet belæg for, at indholdet er ophavsretligt beskyttet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2937",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-byggeriets-ankenaevn",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Vedtægtsændringerne skal godkendes af erhvervsministeren.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2470",
+  "hvor": "org-certificerende-organer-energimaerkning.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1885",
+  "hvor": "org-danmarks-eksport-og-investeringsfond.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0328",
+  "hvor": "org-danmarks-miljoeportal.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er et fællesoffentligt partnerskab; ingen læst side viser dagens ministerium eller typen offentlig virksomhed.",
+  "mangler": "Hvilket ministerium portalen hører under i dag (min-natur-og-dyrevelfaerd), og at den er en offentlig virksomhed.",
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+    "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab mellem Miljøministeriet, KL og Danske Re­gioner."
+   }
+  ],
+  "grunde": [
+   "Dagens ministerium og typen offentlig virksomhed er ikke vist; miljoeportal.dk blev ikke læst, og ingen ministerieside er søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1972",
+  "hvor": "org-dansk-producentansvar.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Søg vejledning på hjemmesiden",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0332",
+  "hvor": "org-danske-regioner.tidligere_navne[Amtsrådsforeningen (i Danmark)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Nyt navn i 2006 og startåret 1913 er ikke vist. Vedtægterne, vedtaget 23/3/2006, trådte i kraft 1/1/2007, hvor Danske Regioner overtog.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "org-danske-regioner",
+    "felt": "tidligere_navne",
+    "navn": "Amtsrådsforeningen (i Danmark)",
+    "periode": "indtil 2007 (Danske Regioners vedtægter blev vedtaget på Amtsrådsforeningens generalforsamling 23/3/2006 og trådte i kraft 1/1/2007)",
+    "belaeg": [
+     {
+      "url": "https://www.regioner.dk/media/3140/vedtaegter.pdf",
+      "citat": "Nærværende vedtægter, der er vedtaget på Amtsrådsforeningens generalforsamling den 23. marts 2006, og godkendt af forberedelsesudvalgene for regionerne samme dag, træder i kraft den 1. januar 2007. De afløser de hidtil gældende vedtægter for Amtsrådsforeningen af 22. marts 2002."
+     },
+     {
+      "url": "https://www.regioner.dk/media/3140/vedtaegter.pdf",
+      "citat": "Fra 1. januar 2007 overtager Danske Regioner tillige alle Amtsrådsforeningens aktiver og passiver"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0334",
+  "hvor": "org-danva.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten er omformuleret uden \"kun\", som er en påstand om fravær, en side ikke kan vise.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0943",
+  "hvor": "org-faglige-voldgiftsretter.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdien \"bindende\" hviler på § 34 om fuldbyrdelse som domme; ingen læst side bruger selve ordet bindende.",
+  "grunde": [
+   "Ingen side siger, at kendelsen er bindende. Siderne siger kun, at afgørelserne er endelige og kan fuldbyrdes efter reglerne om domme; bindende er læserens egen slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0741",
+  "hvor": "org-finansiel-stabilitet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "§ 46 siger kun bindende om nedskrivning, konvertering og bail-in. For øvrige afviklingsforanstaltninger, fx virksomhedssalg og broinstitut, står kun, at overdragelse kan ske uden samtykke; bindende for hele typen er en slutning."
+  ],
+  "tredje_citat": "2) Afviklingsforanstaltning: Finansiel Stabilitets anvendelse af afviklingsværktøjer samt øvrige foranstaltninger og beføjelser, jf. kapitel 4-8.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2307",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2148",
+  "hvor": "org-fordelingssekretariatet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1408",
+  "hvor": "org-forsvarsakademiet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Kilderne viser klagereglen og akademiets placering, men ingen bestemmelse, der opretter akademiet eller giver det opgaven.",
+  "mangler": "En bestemmelse, der opretter Forsvarsakademiet eller fastlægger dets opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/582",
+    "citat": "§ 8 c. Afgørelser truffet af forsvarets uddannelsesinstitutioner kan ikke påklages til institutionernes overordnede myndigheder, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.fak.dk/da/om-os/",
+    "citat": "Forsvarsakademiet er en selvstændig og uafhængig uddannelsesinstitution under Forsvarskommandoen."
+   }
+  ],
+  "grunde": [
+   "Begge led står: forsvarslovens § 8 c-citatet (klager over uddannelsesinstitutionernes afgørelser) og fak.dk: 'uddannelsesinstitution under Forsvarskommandoen'."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1977",
+  "hvor": "org-geus.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0350",
+  "hvor": "org-kl.tidligere_navne[Kommunernes Landsforening (registreret navn i CVR: 'Kommunernes Landsforening S/Lp')]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "hæv mærket",
+  "begrundelse": "Henvisningen til lex.dk er fjernet, da lex.dk ikke bruges som kilde.",
+  "grunde": [
+   "Kun uofficielle sider (danskcvrapi.dk, Bloomberg LEI); ingen officiel kilde eller KL's egen side viser det tidligere navn eller navneændringen i 2002."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2575",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kun ét journalnummer er set, så en generel regel for alle sager er ikke vist.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2415",
+  "hvor": "org-kls-kontrolinstanser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ }
+]

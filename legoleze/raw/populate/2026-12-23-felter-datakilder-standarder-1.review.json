@@ -1,0 +1,186 @@
+[
+ {
+  "hvor": "rettelse kilde-datafordeleren.identifikatorer",
+  "paastand": "kilde-datafordeleren: identifikatorer = {\"andet\": \"BFE-nummer (officiel nøgle for faste ejendomme, bl.a. i matriklen, tingbogen og BBR); objekter i fx DAR_Adresse og BBR_Bygning har feltet id_lokalId.\"}",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+    "citat": "Et BFE-nummer er den officielle nøgle, som entydigt identificerer alle faste ejendomme.",
+    "genfundet": true,
+    "kontekst": "trering Matriklen BFE-nummer Ejerfortegnelsen og Ejendomsbeliggenhedsregistret Landinspektørerhvervet Registrering af samlet fast ejendom Registrering af ejerlejligheder Registrering af bygning på fremmed grund Sagsbehandlingstider Søkort og Marine Data BFE-nummer: Ejendommens identifikationsnummer Et BFE-nummer er den officielle nøgle, som entydigt identificerer alle faste ejendomme. BFE står for ’Bestemt fast ejendom’. BFE-nummeret gør det muligt at genfinde og sammenkæde oplysninger om den samme ejendom på tværs af centrale registre – fx matriklen, tingbogen, Bygnings- og Boligregistret (BBR) og Ejendomsbeliggenhedsregistret (EBR). De tre ejendomstyper, som er tildelt BFE-nu"
+   },
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+    "citat": "BFE-nummeret gør det muligt at genfinde og sammenkæde oplysninger om den samme ejendom på tværs af centrale registre",
+    "genfundet": true,
+    "kontekst": "fast ejendom Registrering af ejerlejligheder Registrering af bygning på fremmed grund Sagsbehandlingstider Søkort og Marine Data BFE-nummer: Ejendommens identifikationsnummer Et BFE-nummer er den officielle nøgle, som entydigt identificerer alle faste ejendomme. BFE står for ’Bestemt fast ejendom’. BFE-nummeret gør det muligt at genfinde og sammenkæde oplysninger om den samme ejendom på tværs af centrale registre – fx matriklen, tingbogen, Bygnings- og Boligregistret (BBR) og Ejendomsbeliggenhedsregistret (EBR). De tre ejendomstyper, som er tildelt BFE-nummer. Hvad identificerer et BFE-nummer? BFE-nummeret knytter sig til en fast ejendom i matriklen. Der findes tre typer: Samlet fast ejendom (SFE) En samlet"
+   },
+   {
+    "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+    "citat": "Hent de første 100 datapunkter fra entiteten DAR_Adresse fra version 1 af DAR",
+    "genfundet": true,
+    "kontekst": "DHMHoejdekurver • MAT • EBR • FIKSPUNKT • DS • GEODKV • CVR • CVR/custom • EJF • SVR • VUR • HISTKORT Angiver hvilken version af datamodellen det pågældende register skal være. Ja Ja Returværdier Denne tjeneste returnerer et json-response ved HTTP 200 – OK. 2.11.1.2.3 Eksempler på brug af tjenesten Hent de første 100 datapunkter fra entiteten DAR_Adresse fra version 1 af DAR ved at sende nedenstående query ved brug af API-nøgle til endepunktet: • https://graphql.datafordeler.dk/DAR/v1?apiKey=placeholderNoegle query { DAR_Adresse(first: 100) { pageInfo { endCursor hasNextPage } nodes { adressebetegnelse bygning id_lokalId registreringFra registreringTil status virkningF"
+   },
+   {
+    "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+    "citat": "specifikt kun for 3 kolonner (angivet i ”nodes”): id_lokalId, kommunekode og virkningsaktoer",
+    "genfundet": true,
+    "kontekst": "sPage } nodes { id_lokalId kommunekode virkningsaktoer } } } Figur 1: Eksempel på en GraphQL-query GraphQL-queries fungerer således: - - Entitet (beskrevet i afsnit 2.2): Hver query skal specificere hvilken entitet den omhandler. Eksemplet ovenfor viser en query for entiteten BBR_Bygning fra BBR og specifikt kun for 3 kolonner (angivet i ”nodes”): id_lokalId, kommunekode og virkningsaktoer. Endepunkt (beskrevet i afsnit 2.3): En query sendes til et GraphQL-endepunkt som et GET- eller POSTrequest. Standardfiltre (beskrevet i afsnit 2.4): En query kan indeholde standardfiltre der filtrerer data. Query’en ovenfor indeholder to standardfiltre: et lighedsfilter (eq: \"0550\") på kommunekode"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-datafordeleren.hjemmel",
+  "paastand": "kilde-datafordeleren: hjemmel = {\"tekst\": \"Udsprunget af en fællesoffentlig digitaliseringsstrategi og implementeret via Grunddataprogrammet. Registermyndighederne har ansvaret for data og vilkår for adgang, og adgangen skal ske efter gældende lovgivning, fx adresseloven og lov om stedbestemt information.\"}",
+  "belaeg": [
+   {
+    "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+    "citat": "Datafordeleren er udsprunget af en fællesoffentlig digitaliseringsstrategi, implementeret via Grunddataprogrammet",
+    "genfundet": true,
+    "kontekst": "age til vækst og effektivisering i samfundet ved at forenkle, standardisere og kvalitetssikre såvel data som distributionen. Vi arbejder for fri og gratis adgang til data, nedbrydning af tekniske og økonomiske barrierer, og vi afløser en række offentlige distributionsløsninger med et samlet system. Datafordeleren er udsprunget af en fællesoffentlig digitaliseringsstrategi, implementeret via Grunddataprogrammet og drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG). På Datafordeleren har vi samlet de grundlæggende registreringer om danskere og Danmark. Det er grunddata om personer, virksomheder, adresser, fast ejendom, geografiske data og kort. En effektiv offentlig sektor og udnyt"
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "citat": "Registermyndighederne har ansvaret for data og vilkår for adgang, når de leverer data til Datafordeleren.",
+    "genfundet": true,
+    "kontekst": " • • • • • CPR-kontoret Erhversstyrelsen Geodatastyrelsen SKAT Styrelsen for Dataforsyning og Effektivisering. Adgang til data Ansvar for data De fleste data på Datafordeleren er frie data. Det vil sige, at alle kan etablere adgang til at anvende data ved at følge vejledningerne på Datafordeler.dk. Registermyndighederne har ansvaret for data og vilkår for adgang, når de leverer data til Datafordeleren. Det vil sige, at registermyndighederne har ansvar for, at korrekte og opdaterede data bliver leveret til Datafordeleren. For eksempel skal data være i en kvalitet, som sikrer, at anvenderne kan benytte data som myndighed eller privat virksomhed. Anvenderne skal anmode registermyndigheden om lov ti"
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "citat": "For eksempel persondatalovgivningen, lov om stedbestemt information, adresseloven og øvrig særlovgivning.",
+    "genfundet": true,
+    "kontekst": "Datafordeler.dk. Registermyndighederne beslutter, hvilke vilkår andre myndigheder, virksomheder og institutioner har for adgang til de data, som registermyndigheden leverer til Datafordeleren. Det er registermyndighedens ansvar, at anvendernes adgang til data sker i henhold til gældende lovgivning. For eksempel persondatalovgivningen, lov om stedbestemt information, adresseloven og øvrig særlovgivning. Det er de enkelte registermyndigheder, som har ansvar for at svare på henvendelser til Datafordeleren, hvis anvenderne har spørgsmål til forvaltning eller lovgivning i forbindelse med data. fastlægger ansvaret for data i Datafordeleren, samt vilkår for distribution af data. Ansvar for Datafordeler"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.identifikatorer",
+  "paastand": "kilde-ens-dk: identifikatorer = {\"andet\": \"Håndbog for Energikonsulenter betegnes med årstal; den gældende, HB2023, er udstedt som bekendtgørelse (BEK nr. 548 af 15/05/2023).\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Håndbog for Energikonsulenter (HB2023) Find den digitale Håndbog for Energikonsulenter på HBemo.dk",
+    "genfundet": true,
+    "kontekst": "går af 'Håndbog for energikonsulenter' og omfatter følgende: Udformning og indhold af energimærkningen Det certificerede energimærkningsfirmas udarbejdelse og indberetning af energimærkning Dokumentation af energimærkningen Eventuelle krav til udstyr, der anvendes i forbindelse med energimærkningen Håndbog for Energikonsulenter (HB2023) Find den digitale Håndbog for Energikonsulenter på HBemo.dk HBemo.dk skal gøre det lettere at finde relevant indhold i Håndbogen. Samtidig er der suppleret med vejledninger, værktøjer, en FAQ og link til populære sider, der oftest anvendes af energikonsulenter. På HBemo.dk samles alle nyheder om energimærkning af bygninger. Her kan du også tilmelde dig nyhe"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+    "citat": "Bekendtgørelse om Håndbog for Energikonsulenter (HB2023)",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20230054805 DB000674 235807 Bekendtgørelse om Håndbog for Energikonsulenter (HB2023) 2023 2023-05-15 2023-05-24 2025-11-01 Valid 548 Lovtidende A 2023-05-24 32010L0031 A20250125329 2025-10-22 Bekendtgørelse af lov om fremme af energibesparelser i bygninger Energimærkning Nej Stine Leth Rasmussen Charlotte Kirk Larsen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrel"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-folketingstidende.hjemmel",
+  "paastand": "kilde-folketingstidende: hjemmel = {\"tekst\": \"Forretningsorden for Folketinget (nr. 9299 af 04/03/2026): betænkninger og referat af Folketingets forhandlinger offentliggøres på en af Folketingets hjemmesider.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "citat": "Forretningsorden for Folketinget 2026 2026-03-04 2026-03-05 2026-03-05 Valid 9299",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20260929905 AX032309 255847 Forretningsorden for Folketinget 2026 2026-03-04 2026-03-05 2026-03-05 Valid 9299 Retsinformation 2026-03-05 A19530016930 1953-06-05 Danmarks Riges Grundlov (Grundloven) (* 1) FFO Nej xx Folketinget xx Folketinget Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af 23. november 1954, 29. april 1959, 29. maj 1964, 16. december 1965, 31. marts 1966"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "citat": "Der udarbejdes referat af Folketingets forhandlinger, som offentliggøres på en af Folketingets hjemmesider",
+    "genfundet": true,
+    "kontekst": "handling afgøres, om sagen skal forhandles i et offentligt eller lukket møde (grl. § 49). Adgangen til de offentlige møder ordnes af formanden. § 38. Hvis tilhørerne ikke forholder sig rolige og tavse, kan formanden lade dem, der forstyrrer roen, og i fornødent fald samtlige tilhørere fjerne. § 39. Der udarbejdes referat af Folketingets forhandlinger, som offentliggøres på en af Folketingets hjemmesider Stk. 2. Formanden kan bestemme, at udsendelse i elektronisk form eller omdeling i papirform til medlemmerne af et dokument relateret til arbejdet i Folketingssalen kan træde i stedet for offentliggørelse på en af Folketingets hjemmesider med den virkning, at forretningsordenens frist for offentligg",
+    "paragraf": "§ 39"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "citat": "tillægsbetænkning (eventuelt tilføjelse til betænkning eller tilføjelse til tillægsbetænkning), der offentliggøres på en af Folketingets hjemmesider",
+    "genfundet": true,
+    "kontekst": "ge udvalgsarbejdet fremmet mest muligt. Skriftlig eller mundtlig underretning om arbejdets forløb afgives, når Folketingets formand anmoder herom. Stk. 2. Over en sag, som skal til efterfølgende behandling i Tinget, afgives en betænkning eller – hvis udvalget forud har afgivet betænkning om sagen – tillægsbetænkning (eventuelt tilføjelse til betænkning eller tilføjelse til tillægsbetænkning), der offentliggøres på en af Folketingets hjemmesider. Først 2 dage efter at offentliggørelsen har fundet sted, må sagen behandles i Tinget, jf. dog § 18, stk. 2. Tidspunktet for afgivelse af betænkning over et forslag fastsættes i tilfælde af uenighed i udvalget af dettes flertal. Over forslag fremsat af et eller flere medlemmer af Folketinget bør ud",
+    "paragraf": "§ 8 a"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mfkn-afgoerelser.hjemmel",
+  "paastand": "kilde-mfkn-afgoerelser: hjemmel = {\"tekst\": \"Forretningsordenen for Miljø- og Fødevareklagenævnet (BEK nr. 131 af 30/01/2017) § 15, udstedt i medfør af lov nr. 1715 af 27/12/2016: nævnet offentliggør løbende sine afgørelser.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "citat": "Nævnet offentliggør løbende nævnets afgørelser og redegør herunder særskilt for nævnets principielle afgørelser.",
+    "genfundet": true,
+    "kontekst": "er en stedfortræder kan til enhver tid berigtige åbenlyse skrivefejl, som vedrører ord, navne eller tal, blotte regnefejl samt sådanne fejl og forglemmelser, som alene vedrører afgørelsens form. Den berigtigede afgørelse træder i stedet for den oprindelige. Offentliggørelse af nævnets praksis § 15. Nævnet offentliggør løbende nævnets afgørelser og redegør herunder særskilt for nævnets principielle afgørelser. Ikrafttræden § 16. Bekendtgørelsen træder i kraft den 1. februar 2017. Stk. 2. Bekendtgørelse nr. 1726 af 16. december 2015 om forretningsorden for Natur- og Miljøklagenævnet ophæves.",
+    "paragraf": "§ 15"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "citat": "I medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet",
+    "genfundet": true,
+    "kontekst": "1 Valid 131 Lovtidende A 2017-02-01 A20160171530 2016-12-27 Lov om Miljø- og Fødevareklagenævnet Nej Brian Mikkelsen Christian Lützen Erhvervsministeriet Erhvervsmin.,\\nNævnenes Hus, j.nr. 17/00242 Erhvervsministeriet Nævnenes Hus Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet I medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet og efter høring af miljø- og fødevareministeren fastsættes: Anvendelsesområde § 1. Bekendtgørelsen gælder for Miljø- og Fødevareklagenævnets behandling af sager efter de love, hvorefter Miljø- og Fødevareklagenævnet er klagemyndighed. Nævnets interne orienteringsprocedure § 2. Medlemmerne af de enk"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "citat": "Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20170013105 CQ000064 186390 Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet 2017 2017-01-30 2017-02-01 2017-02-01 Valid 131 Lovtidende A 2017-02-01 A20160171530 2016-12-27 Lov om Miljø- og Fødevareklagenævnet Nej Brian Mikkelsen Christian Lützen Erhvervsministeriet Erhvervsmin.,\\nNævnenes Hus, j.nr. 17/00242 Erhvervsministeriet Nævnenes Hus Bekendtgørelse om forretningsord"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.hjemmel",
+  "paastand": "kilde-miljoeportal: hjemmel = {\"tekst\": \"For DKjord: bekendtgørelse nr. 658 af 18/06/2014 om indberetning og registrering af jordforureningsdata, udstedt i medfør af bl.a. § 14, stk. 4, i lov om forurenet jord. DKjord er den fælles offentlige database på jordforureningsområdet under Danmarks Miljøportal.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20140065805 AL002995 163504 Bekendtgørelse om indberetning og registrering af jordforureningsdata 2014 2014-06-18 2014-06-21 2026-11-24 Valid 658 Lovtidende A 2014-06-21 A20260096429 2026-10-19 Bekendtgørelse af lov om forurenet jord Nej Kirsten Brosbøl Michel Schilling Miljøministeriet Miljømin.,\\nMiljøstyrelsen, j.nr. MST-789-00084 Miljøministeriet Miljøstyrelsen Bekendtgørelse om indberetnin"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord",
+    "genfundet": true,
+    "kontekst": "lid 658 Lovtidende A 2014-06-21 A20260096429 2026-10-19 Bekendtgørelse af lov om forurenet jord Nej Kirsten Brosbøl Michel Schilling Miljøministeriet Miljømin.,\\nMiljøstyrelsen, j.nr. MST-789-00084 Miljøministeriet Miljøstyrelsen Bekendtgørelse om indberetning og registrering af jordforureningsdata I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord, jf. lovbekendtgørelse nr. 1427 af 4. december 2009, som ændret ved lov nr. 1555 af 21. december 2010, lov nr. 446 af 23. maj 2012 og lov nr. 490 af 21. maj 2013, fastsættes: Kapitel 1 Anvendelsesområde og definitioner § 1. Bekendtgørelsen fastsætter regler om kommunalbestyrelsens registreringer og"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger under Danmarks",
+    "genfundet": true,
+    "kontekst": "lem kommuner, regioner og Miljøministeriet der har til formål at samle miljødata ét sted, skabe digitale løsninger til forvaltning af Danmarks miljø og formidle miljødata til myndigheder og offentlighed. 3) Digital indberetning: En digital indberetning af data i et på forhånd givet, fast format. 4) DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger under Danmarks Miljøportal. 5) Kortlagt areal: Areal, som regionsrådet har kortlagt på vidensniveau 1 eller vidensniveau 2 i henhold til lovens § 4 eller § 5. Kapitel 2 Regionsrådets indberetning af oplysninger om forurenede arealer til brug for offentligheden § 3. Regionsrådet skal indberette oplysninger om kort",
+    "paragraf": "§ 2"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.identifikatorer",
+  "paastand": "kilde-mst-dk: identifikatorer = {\"andet\": \"Miljøstyrelsens vejledninger har nummer, udgivelsesmåned/-år og ISBN, fx 'Vejledning, nr. 79 September, 2025', ISBN 978-87-7564-043-0.\"}",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+    "citat": "Vejledning om tilskud til vandforsyningers beskyttelse mod PFAS i drikkevand Vejledning, nr. 79 September, 2025",
+    "genfundet": true,
+    "kontekst": "Vejledning om tilskud til vandforsyningers beskyttelse mod PFAS i drikkevand Vejledning, nr. 79 September, 2025 [Måned og År] Miljøstyrelsens tilskudspuljer Vejledning om tilskud til vandforsyningers beskyttelsesforanstaltninger mod PFAS i drikkevand August 2025. Version 1 - høringsversion. Denne vejledning er udarbejdet i 2025 af Miljø- og Ligestillingsministeriet ved Miljøstyrelsen. Redaktion: Emilie Erlan"
+   },
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+    "citat": "www.mst.dk ISBN: 978-87-7564-043-0",
+    "genfundet": true,
+    "kontekst": "on: Emilie Erlands Gommesen Fuhr, Miljøstyrelsen Nanna Thekla Grønbæk-Skovborg, Miljøstyrelsen Peter Gravild Korning, Miljøstyrelsen Christian Løkkebø, Miljøstyrelsen Forsidefoto: Colourbox © Miljø- og ligestillingsministeriet Miljøstyrelsen Lerchesgade 35 5000 Odense C Tlf.: 72 54 40 00 mst@mst.dk www.mst.dk ISBN: 978-87-7564-043-0 2 Miljøstyrelsen / Tilskud / Vejledning om tilskud til beskyttelse mod PFAS i drikkevand Indhold Definitioner 5 1. Om ordningen 7 1.1 Lovgrundlag og formål med ordningen 7 1.1.1 Klageadgang 8 1.2 Finansiering 8 1.3 Projekters tidshorisont og frister 8 1.4 Ansøgningsproces og projektforløb 9 1.5 Off"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.identifikatorer",
+  "paastand": "kilde-plandata: identifikatorer = {\"andet\": \"Planid: unikt id, som Plandata.dk tildeler automatisk, første gang en plankladde gemmes; det kan ikke ændres og følger planen. Desuden angives et plannummer.\"}",
+  "belaeg": [
+   {
+    "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+    "citat": "Første gang kladden gemmes, tildeles den automatisk et unikt planid, Figur 4, C. Planid’et kan ikke ændres, og det vil følge planen i hele dens livsforløb.",
+    "genfundet": true,
+    "kontekst": " Figur 4, B. 7 A C D E F B FIGUR 4. INDBERETNINGSFLOWET I PLANDATA .DK . OBLIGATORISKE FELTER ER MARKERET MED EN RØD STJERNE *. KLADDEN KAN GEMMES UDEN AT ALLE OBLIGATORISKE FELTER ER UDFYLDT. 2.2. Trin 1: Stamdata Ved oprettelse af en ny lokalplan registreres generelle oplysninger kaldet stamdata. Første gang kladden gemmes, tildeles den automatisk et unikt planid, Figur 4, C. Planid’et kan ikke ændres, og det vil følge planen i hele dens livsforløb. Planid’et kan løbende bruges til at identificere den konkrete lokalplan i Plandata.dk. Der skal angives et ”Plannummer”, et ”Plannavn” og eventuelt et ”Plandistrikt” for lokalplanen, Figur 4, C. 8 2.2.1. Plandokument Der skal uploades et plandokument i PDF-format. Dette kan enten gøres ved klikke "
+   },
+   {
+    "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+    "citat": "Der skal angives et ”Plannummer”, et ”Plannavn” og eventuelt et ”Plandistrikt” for lokalplanen",
+    "genfundet": true,
+    "kontekst": "lplan registreres generelle oplysninger kaldet stamdata. Første gang kladden gemmes, tildeles den automatisk et unikt planid, Figur 4, C. Planid’et kan ikke ændres, og det vil følge planen i hele dens livsforløb. Planid’et kan løbende bruges til at identificere den konkrete lokalplan i Plandata.dk. Der skal angives et ”Plannummer”, et ”Plannavn” og eventuelt et ”Plandistrikt” for lokalplanen, Figur 4, C. 8 2.2.1. Plandokument Der skal uploades et plandokument i PDF-format. Dette kan enten gøres ved klikke på ”Upload plandokument”, hvorefter plandokumentet vælges gennem stifinderen, Figur 4, D. Det er også muligt at trække PDF-filen hen til feltet ”Træk fil hertil”. Så længe planen har "
+   }
+  ]
+ }
+]

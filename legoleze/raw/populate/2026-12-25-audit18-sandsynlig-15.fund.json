@@ -1,0 +1,947 @@
+{
+ "omraade": "audit18-sandsynlig-15",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-beregning-virksomheder",
+   "beskrivelse": "Oversigten har vejledningen om beregning af støj fra virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Støjvejledningen, støj fra virksomheder Vejledning: Måling af støj fra virksomheder Vejledning: Beregning af støj fra virksomheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+     "citat": "Vejledning om beregning af ekstern støj fra virksomheder 1993 1993-10-31"
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-virksomheder-1984",
+   "beskrivelse": "Oversigten har støjvejledningen om støj fra virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Støjvejledningen, støj fra virksomheder Vejledning: Måling af støj fra virksomheder Vejledning: Beregning af støj fra virksomheder"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+     "citat": "De vejledende grænseværdier for støj fra virksomheder m.v. er omtalt i Miljøstyrelsens vejledning nr. 5 / 1984 \" Ekstern støj fra virksomheder \""
+    }
+   ]
+  },
+  {
+   "from": "sty-rigsombudsmanden-i-groenland",
+   "type": "udsteder",
+   "to": "kilde-retsforskrifter-paa-groenlandsk",
+   "beskrivelse": "Rigsombudsmanden i Grønland lægger de grønlandske versioner ud på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Retsforskrifterne bliver løbende lagt ud på hjemmesiden i takt med oversættelserne."
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Rigsombudsmanden i Grønland Indaleeqqap"
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/rigsombuddet/rigsombudsmanden-i-groenland/",
+     "citat": "Rigsombudsmanden i Grønland er en institution under Statsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "tilsyn",
+   "to": "org-astra",
+   "beskrivelse": "Lov om et nationalt naturfagscenter § 10: undervisningsministeren fører tilsyn med centeret og kan udstede påbud til bestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1320",
+     "citat": "§ 10. Undervisningsministeren fører tilsyn med centeret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1320",
+     "citat": "kan ministeren udstede påbud til bestyrelsen om at ændre den pågældende virksomhed."
+    },
+    {
+     "url": "https://astra.dk/om-astra/astras-historie-og-baggrund/",
+     "citat": "Astra har eksisteret siden 2018, hvor vi blev oprettet ved lov som et nationalt naturfagscenter."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "klageinstans",
+   "to": "sty-rigsombudsmanden-i-groenland",
+   "beskrivelse": "Bekendtgørelsen om faderskab og medmoderskab § 19: klage over Rigsombudsmandens sagsbehandling indgives til Rigsombudsmanden, forberedes af Familieretshuset og afgøres af social- og boligministeren, hvis ministerium den 3. juni 2026 skiftede navn til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/318",
+     "citat": "§ 19. Klage over Rigsombudsmandens sagsbehandling indgives til Rigsombudsmanden, der videresender klagen og sagens akter til Familieretshuset, der forbereder behandlingen af klagen og derefter fremsender den til social- og boligministeren til afgørelse."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Social- og Boligministeriet ændres til Socialministeriet,"
+    },
+    {
+     "url": "https://www.sm.dk/ministeriet",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bv-bfa-branchevejledninger",
+   "felt": "hjemmel",
+   "tekst": "Lov om arbejdsmiljø (LBK nr. 442 af 24/04/2026) § 14, stk. 1, og § 14 a, stk. 1: godkendte branchefællesskaber for arbejdsmiljø bistår branchens virksomheder med information og vejledning. BEK nr. 209 § 9: branchevejledninger med normerende fortolkning af arbejdsmiljølovgivningen forelægges Arbejdstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 14. Beskæftigelsesministeren godkender, et antal branchefællesskaber for arbejdsmiljø, der skal bistå en eller flere branchers virksomheder med information og branchevejledning om arbejdsmiljø."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "§ 14 a. Det enkelte branchefællesskab for arbejdsmiljø skal inden for branchefællesskabets område bistå branchens virksomheder med information og vejledning om arbejdsmiljø."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/209",
+     "citat": "§ 9. Branchevejledninger, der indebærer en normerende fortolkning af arbejdsmiljøloven med tilhørende bekendtgørelser, skal forelægges Arbejdstilsynet af branchefællesskaberne."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fbb",
+   "felt": "hjemmel",
+   "tekst": "Bygningsfredningsloven (LBK nr. 219 af 06/03/2018): registreringen af de fredede bygninger var Slots- og Kulturstyrelsens ansvar og skete efter loven, og kommunerne kan efter loven udpege bygninger som bevaringsværdige i kommuneplan eller lokalplan. Registret er nu afløst af Kulturarvskortet.",
+   "belaeg": [
+    {
+     "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+     "citat": "Registreringen af de fredede bygninger er Slots- og Kulturstyrelsens ansvar, og den finder sted i henhold til lov om bygningsfredning og bevaring af bygninger og bymiljøer."
+    },
+    {
+     "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+     "citat": "Kommunerne kan efter bygningsfredningsloven udpege bygninger som bevaringsværdige i forbindelse med deres kommuneplan eller i en lokalplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/219",
+     "citat": "Bekendtgørelse af lov om bygningsfredning og bevaring af bygninger og bymiljøer 2018 2018-03-06"
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+     "citat": "Kulturarvskortet har erstattet de tidligere databaser Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB)."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fbb",
+   "felt": "identifikatorer",
+   "andet": "SAVE-bevaringsværdi på en skala fra 1-9; karaktererne 1-3 regnes for høj værdi, 4-6 for middel og 7-9 for lav.",
+   "belaeg": [
+    {
+     "url": "https://www.kulturarv.dk/fbb/bevaringsvaerdier.htm",
+     "citat": "I mange kommuner har man - i større eller mindre omfang - registreret bygningers bevaringsværdi efter den såkaldte SAVE-metode."
+    },
+    {
+     "url": "https://www.kulturarv.dk/fbb/bevaringsvaerdier.htm",
+     "citat": "Hvert af disse forhold vurderes på en skala fra 1-9 og sammenfattes til en samlet bevaringsværdi for bygningen."
+    },
+    {
+     "url": "https://www.kulturarv.dk/fbb/bevaringsvaerdier.htm",
+     "citat": "Karaktererne 1-3 regnes for en høj værdi, 4-6 for middel værdi og 7-9 for lav værdi."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fredningsregister",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kortet på fredningsnaevn.dk viser fredninger og nye fredningsforslag; boksen for den valgte fredning åbner fredningskendelsen. De samme oplysninger findes under Arealinformation på Danmarks Miljøportal. Afgørelserne for en fredning kan ligge samlet i én PDF, fx reg. nr. 07778.00 (Lille Lyngby Mose).",
+   "belaeg": [
+    {
+     "url": "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+     "citat": "Find fredninger og områder, hvor der behandles nye fredningsforslag, ved at zoome ind på kortet."
+    },
+    {
+     "url": "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+     "citat": "Klik på et af de skraverede fredningsområder på kortet for at få information om den pågældende fredning."
+    },
+    {
+     "url": "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+     "citat": "ved at klikke på \">Vis kendelser\" eller \">Link\" i boksen, kan du åbne fredningskendelsen for den valgte fredning."
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+     "citat": "På Danmarks Miljøportal kan du under Arealinformation finde de samme oplysninger om fredninger, som du kan finde via fredningsnævnenes hjemmeside."
+    },
+    {
+     "url": "https://fredningsnaevn.dk/media/bwxmcwy4/afgoerelse-af-tollerup-og-melby-kilerne.pdf",
+     "citat": "Afgørelse om fredning af Tollerup og Melby Kilerne"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/media/wisl0onl/kendelse_0777800_1.pdf",
+     "citat": "07778.00 Afgørelser - Reg. nr.: 07778.00 Fredningen vedrører: Lille Lyngby Mose Domme Taksationskommissionen 18-06-1990"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/media/wisl0onl/kendelse_0777800_1.pdf",
+     "citat": "Overfredningsnævnet 27-11-1989 Fredningsnævnet 01-02-1989 Kendelser Deklarationer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-jurabibliotek",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "HTML"
+   ],
+   "note": "Fuld tekst kræver adgang, som købes hos Djøf Forlag (Lovgivning 8.190 kr. om året, samlet Jurabibliotek 12.475 kr. om året for én licens), med 14 dages gratis prøve. Der er sider pr. forskrift med paragrafoversigt og pr. paragraf med lovens hoved.",
+   "belaeg": [
+    {
+     "url": "https://jurabibliotek.dk/forarbejder/aendringslov-2025-06-20-722",
+     "citat": "Vil du læse dette dokument? Køb adgang til lovgivning på Jurabibliotek."
+    },
+    {
+     "url": "https://djoefforlag.dk/products/lovgivning",
+     "citat": "online Pris 8.190 kr / År"
+    },
+    {
+     "url": "https://djoefforlag.dk/products/jurabibliotek",
+     "citat": "1 navngiven licens Pris 12.475 kr / År"
+    },
+    {
+     "url": "https://jurabibliotek.dk",
+     "citat": "Prøv Jurabibliotek Lovgivning gratis i 14 dage"
+    },
+    {
+     "url": "https://jurabibliotek.ai/strafberegningsbekendtgoerelsen",
+     "citat": "Kapitel 1. Indledende bestemmelser (§§ 1–4) § 1. Bekendtgørelsen omfatter beregningen af"
+    },
+    {
+     "url": "https://jurabibliotek.ai/hvidvaskloven/paragraf/6a",
+     "citat": "Lov nr. 651 af 8. juni 2017 , jf. lovbekendtgørelse nr. 433 af 17. april 2026, som ændret ved lov nr. 764 af 8. september 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-jurabibliotek",
+   "felt": "opdatering",
+   "frekvens": "opdateres dagligt ifølge Djøf Forlag",
+   "versionshistorik": "konsolideret med ændringslove; lovens hoved nævner lovbekendtgørelsen og senere ændringslov (\"som ændret ved\")",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/products/lovgivning",
+     "citat": "Få adgang til danske love, som er konsoliderede med ændringslove og dagligt opdaterede."
+    },
+    {
+     "url": "https://jurabibliotek.dk",
+     "citat": "Over 2.000 konsoliderede love og bekendtgørelser opdateret dagligt"
+    },
+    {
+     "url": "https://jurabibliotek.ai/hvidvaskloven/paragraf/6a",
+     "citat": "Lov nr. 651 af 8. juni 2017 , jf. lovbekendtgørelse nr. 433 af 17. april 2026, som ændret ved lov nr. 764 af 8. september 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "opdatering",
+   "frekvens": "enkeltdokument dateret 29. august 2024",
+   "versionshistorik": "kgl. res. af 3. juni 2026 ændrer betegnelsen Ministeriet for Grøn Trepart til Ministeriet for Natur og Dyrevelfærd",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+     "citat": "Amalienborg, den 29. august 2024 at afskedige i nåde minister for udviklingssamarbejde"
+    },
+    {
+     "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+     "citat": "at bestemme at der oprettes et Ministerium for Grøn Trepart, så ledes at der til dette ministerium overføres føl gende sagsområder"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd,"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2026-06-03",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kongelig resolution",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kulturarvskortet",
+   "felt": "url",
+   "vaerdi": "https://kulturarv.slks.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+     "citat": "Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/"
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+     "citat": "Slots- og Kulturstyrelsen fører tre nationale registre over kulturarven i landskabet og på landets museer."
+    }
+   ]
+  },
+  {
+   "id": "kilde-kulturarvskortet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Alle kan søge i registrene. Kortdata om fredede bygninger og om fund og fortidsminder kan hentes via WMS og WFS.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+     "citat": "Der er offentlig adgang til at søge i alle registrene."
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/fredede-bygninger/inden-du-koeber-en-fredet-bygning/find-fredningsbeskrivelse/",
+     "citat": "På kulturarvskortet kan du finde listen over alle de fredede bygninger i Danmark."
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+     "citat": "Databasen \"Fredede Bygninger\" udstiller en række webservices. Det er muligt at hente kortdata via WMS og WFS."
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+     "citat": "Databasen \"Fund og fortidsminder\" udstiller ligeledes en række webservices. Det er muligt at hente kortdata via WMS og WFS."
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Referater af udvalgte sager står som websider under Afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Politiklagemyndigheden offentliggør løbende referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Seneste afgørelser Uhensigtsmæssigt at politiansat sagde: ”Ja, fuck dig” til en borger 21. december 2026 336-3648-26"
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Hvert referat på oversigten bærer et sagsnummer, fx 336-3648-26, 337-79-26 og 313-1529-25; datoen ved referatet angiver offentliggørelsesdatoen.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "til en borger 21. december 2026 336-3648-26"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "krænkende visitation 21. december 2026 337-79-26"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "under den egyptiske præsidents besøg 21. december 2026 313-1529-25"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Datoen, der fremgår ved referatet, angiver den dato, referatet er offentliggjort på Politiklagemyndighedens hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsforskrifter-paa-groenlandsk",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Filer pr. forskrift på en side for hvert år, som PDF og i enkelte tilfælde som Word-fil.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Her kan man finde den grønlandske version af retsforskrifter fra 2008 og fremefter, der har gyldighed for Grønland."
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Klik på det relevante årstal i menuen til højre."
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/2025/",
+     "citat": "Lov nr. 200 af 25. februar 2025 om ændring af retsplejelov for Grønland, kriminallov for Grønland, lov for Grønland om pant og lov om ægteskabets retsvirkninger som sat i kraft for Grønland.pdf"
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/2025/",
+     "citat": "Bekendtgørelse nr. 1574 af 8. december 2025 om kørekort for Grønland.docx"
+    }
+   ]
+  },
+  {
+   "id": "kilde-soefartsstyrelsen-regler",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Liste over de seneste regler på Søfartsstyrelsens område; siden linker også til Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Nedenfor kan du finde de seneste regler på Søfartsstyrelsens område."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Bekendtgørelse nr 972 af 28/10/2026 Bekendtgørelse om forsikring eller anden garanti til dækning af ejerens ansvar ved vragfjernelse m.v. Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Relaterede links Retsinformation Retsinformation (Søfartsstyrelsen)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-soefartsstyrelsen-regler",
+   "felt": "opdatering",
+   "frekvens": "de nyeste regler på listen er dateret 28/10/2026",
+   "versionshistorik": "nyeste regler står øverst, med valg af år",
+   "belaeg": [
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Nedenfor kan du finde de seneste regler på Søfartsstyrelsens område."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 Bekendtgørelse nr 972 af 28/10/2026"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Bekendtgørelse nr 908 af 20/10/2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortankenaevnet-resumeer",
+   "felt": "opdatering",
+   "frekvens": "resuméer offentliggjort bl.a. 8/9/2026 og 3/11/2026",
+   "versionshistorik": "resuméer bl.a. af sag 20AN01, offentliggjort 23/10/2023",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+     "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an12/",
+     "citat": "Sagsnummer: 26AN12 Offentliggørelsesdato: tirsdag den 8. september 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/20an01/",
+     "citat": "Sagsnummer: 20AN01 Offentliggørelsesdato: mandag den 23. oktober 2023"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortnaevnet-resumeer",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 552 af 26/05/2025 § 20, stk. 2: afgørelser af principiel betydning, der er egnede som vejledning om Abortnævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+     "citat": "Stk. 2. Afgørelser, der er af principiel betydning og egnede som vejledning om Abortnævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortnaevnet-resumeer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt",
+     "note": "udvalgte resuméer"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+     "citat": "Udvalgte resuméer af afgørelser fra Abortnævnet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "url",
+   "vaerdi": "https://tvist.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Tvistighedsnævnet https://tvist.naevneneshus.dk"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    },
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+     "citat": "KENDELSE Afsagt af Tvistighedsnævnet den 5. august 2025 i sag 36.2024"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kendelser findes som PDF på tvist.naevneneshus.dk. Nævnets side hos Nævnenes Hus henviser til tidligere afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+     "citat": "KENDELSE Afsagt af Tvistighedsnævnet den 5. august 2025 i sag 36.2024"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "licens",
+   "tekst": "Udbydes som produkt af Karnov. Karnovs licensvilkår for de produkter, licenstager betaler licensafgift for: produkterne eller dele heraf må ikke videregives til tredjepart, og Karnov forbeholder sig alle rettigheder til indholdet, herunder til tekst- og datamining.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/tjenester/ugeskrift-for-retsvaesen-ufr",
+     "citat": "Med Karnov kan du få adgang til UfR - Ugeskrift for Retsvæsen, der indeholder de væsentligste domme fra Højesteret, Sø- og Handelsretten samt landsretterne."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "\"Licenserede Produkter\" Licensgiverens produkter, som Licenstager betaler en Licensafgift for, og som er underlagt disse Licensvilkår"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål"
+    }
+   ]
+  },
+  {
+   "id": "min-miljoe-og-ligestilling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelser/vejledninger udstedt 2024-2026",
+     "bindende": "blandet"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/867",
+     "citat": "Bekendtgørelse om vandindvinding og vandforsyning 2025 2025-06-20"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/867",
+     "citat": "Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., 2025-3457"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "Vejledning om støj fra virksomheder i transformationsområder - Tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder 2025 2025-10-03"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "Miljø- og Ligestillingsmin.,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "1) at fastsætte vejledende grænseværdier for støj fra produktionsvirksomheder"
+    }
+   ]
+  },
+  {
+   "id": "min-miljoe-og-ligestilling",
+   "felt": "opdatering",
+   "frekvens": "departementets årsrapport for 2025 er udgivet marts 2026; 3/6/2026 skiftede betegnelsen til Miljøministeriet",
+   "versionshistorik": "retsakter udstedt under navnet står på Retsinformation med betegnelsen Miljø- og Ligestillingsministeriet",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/media/silnggwy/departementets-aarsrapport-for-2025.pdf",
+     "citat": "Årsrapport 2025 Miljø- og Ligestillingsministeriets departement Marts 2026"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet,"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "Amalienborg, den 3. juni 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/867",
+     "citat": "Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., 2025-3457"
+    }
+   ]
+  },
+  {
+   "id": "naevn-eksportfremmebevillingsudvalget",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om tilskud på og over 500.000 kr. til fælles erhvervsfremstød",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "klageafgørelse over Trade Councils afgørelser om fælles erhvervsfremstød",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://um.dk/media/cgpcus2r/retningslinjer-og-betingelser-april-2026.pdf",
+     "citat": "for ordningen for fælles erhvervsfremstød træffer afgørelser i forhold til ansøgninger om tilskud på og over DKK 500.000"
+    },
+    {
+     "url": "https://um.dk/media/cgpcus2r/retningslinjer-og-betingelser-april-2026.pdf",
+     "citat": "Klage over afgørelser truffet af TC i forbindelse med ordningen for fælles erhvervsfremstød kan indbringes for Bevillingsudvalget (c/o TC)."
+    }
+   ]
+  },
+  {
+   "id": "naevn-museumsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Museumsloven (LBK nr. 1017 af 07/07/2025): § 19, stk. 1 (kulturministeren nedsætter et uafhængigt museumsnævn), § 13, stk. 1 og 3 (statsanerkendelse og tilbagekaldelse); § 19, stk. 9: afgørelserne kan ikke påklages til anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "§ 19. Kulturministeren nedsætter et uafhængigt museumsnævn bestående af 7 medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "§ 13. Museumsnævnet kan statsanerkende et museum med et ansvarsområde, som bidrager til et sammenhængende og mangfoldigt museumsvæsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Stk. 3. Museumsnævnet kan tilbagekalde en statsanerkendelse, såfremt museet ikke opfylder de vilkår, som er nævnt i § 14."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Stk. 9. Museumsnævnets afgørelser kan ikke påklages til anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "id": "naevn-museumsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Nævnets side på slks.dk beskriver opgaverne som tekst og linker til vejledninger til ansøgning.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+     "citat": "Museumsnævnets opgaver Nedenfor er en kort beskrivelse af museumsnævnets opgaver, som omfatter tildeling og tilbagekaldelse af statsanerkendelse"
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+     "citat": "Vejledning til ansøgning om statsanerkendelse Museernes indplacering i grundtilskudskategorier"
+    }
+   ]
+  },
+  {
+   "id": "org-astra",
+   "felt": "hjemmel",
+   "tekst": "Lov om et nationalt naturfagscenter §§ 1-2 (LOV nr. 1320 af 27/11/2018): centeret er en selvejende institution inden for den offentlige forvaltning, som udvikler, indsamler og formidler viden om undervisning i naturfag og naturvidenskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1320",
+     "citat": "§ 1. Et nationalt naturfagscenter er en selvejende institution inden for den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1320",
+     "citat": "§ 2. Centeret udvikler, indsamler og formidler viden inden for undervisning i naturfag og naturvidenskab."
+    }
+   ]
+  },
+  {
+   "id": "org-atp",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og pressemeddelelser står som HTML på atp.dk; regnskaber og rapporter listes under Resultater og rapporter og hentes som PDF fra adresser under atp.dk/dokument/.",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/nyheder-og-indblik/nyheder",
+     "citat": "Her kan du læse nyheder og pressemeddelelser fra ATP Koncernen."
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-atp-koncernen",
+     "citat": "Vi offentliggør regnskab for 1. kvartal, 1. halvår, 3. kvartal og årsregnskab."
+    },
+    {
+     "url": "https://www.atp.dk/dokument/kvartalsmeddelelse-1-3-kvartal-2026",
+     "citat": "Kvartalsmeddelelse for 1.-3. kvartal 2026 28. oktober 2026"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/atp-halvaarsrapport-h1-2026",
+     "citat": "ATP Koncernen halvårsrapport 2026"
+    }
+   ]
+  },
+  {
+   "id": "org-bfa-bygge-og-anlaeg",
+   "felt": "tidligere_navne",
+   "navn": "BAR Bygge & Anlæg (Branchearbejdsmiljørådet for bygge og anlæg)",
+   "periode": "til 2017: lov nr. 1717 af 27/12/2016, i kraft 1/1/2017, lod branchefællesskaber for arbejdsmiljø tage over efter branchearbejdsmiljørådene, som derefter afsluttede tilskudsåret 2016",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1084",
+     "citat": "Lov nr. 1717 af 27. december 2016 indeholder i § 5 følgende bestemmelser: § 5 Stk. 1. Loven træder i kraft den 1. januar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1084",
+     "citat": "Branchearbejdsmiljørådene afgiver i den forbindelse forslag til fordeling af samtlige aktiver og passiver med udestående forpligtelser ved udgangen af tilskudsåret 2016, herunder forslag til hvilke branchefælleskaber for arbejdsmiljø, der skal videreføre"
+    },
+    {
+     "url": "https://bl.dk/media/pp0dugug/bar-bygge-anlaegs-oplaeg-paa-erfa-netvaerk-2014.pdf",
+     "citat": "BAR Bygge & Anlæg  Medvirker til kortlægning af branchens særlige arbejdsmiljøproblemer"
+    },
+    {
+     "url": "https://bfa-ba.dk/om-bfa-bygge-og-anlaeg/",
+     "citat": "Branchefællesskabet for arbejdsmiljø i Bygge & Anlæg medvirker til kortlægning af branchens særlige arbejdsmiljøproblemer og udgiver branchevejledninger"
+    }
+   ]
+  },
+  {
+   "id": "org-bfa-bygge-og-anlaeg",
+   "felt": "tidligere_navne",
+   "navn": "BAR Bygge & Anlæg (Branchearbejdsmiljørådet for Bygge & Anlæg)",
+   "periode": "til 2017: lov nr. 1717 af 27/12/2016, i kraft 1/1/2017, lod branchefællesskaber for arbejdsmiljø tage over efter branchearbejdsmiljørådene, som derefter afsluttede tilskudsåret 2016",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1084",
+     "citat": "Lov nr. 1717 af 27. december 2016 indeholder i § 5 følgende bestemmelser: § 5 Stk. 1. Loven træder i kraft den 1. januar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1084",
+     "citat": "Branchearbejdsmiljørådene afgiver i den forbindelse forslag til fordeling af samtlige aktiver og passiver med udestående forpligtelser ved udgangen af tilskudsåret 2016, herunder forslag til hvilke branchefælleskaber for arbejdsmiljø, der skal videreføre"
+    },
+    {
+     "url": "https://bl.dk/media/pp0dugug/bar-bygge-anlaegs-oplaeg-paa-erfa-netvaerk-2014.pdf",
+     "citat": "BAR Bygge & Anlæg  Medvirker til kortlægning af branchens særlige arbejdsmiljøproblemer"
+    },
+    {
+     "url": "https://bfa-ba.dk/om-bfa-bygge-og-anlaeg/",
+     "citat": "Branchefællesskabet for arbejdsmiljø i Bygge & Anlæg medvirker til kortlægning af branchens særlige arbejdsmiljøproblemer og udgiver branchevejledninger"
+    }
+   ]
+  },
+  {
+   "id": "org-kombit",
+   "felt": "tidligere_navne",
+   "navn": "Kommune Holding",
+   "periode": "2003–2009; selskabet skiftede navn til KOMBIT",
+   "belaeg": [
+    {
+     "url": "https://kombit.dk/om-os",
+     "citat": "Kommune Holding blev dannet i 2003, da KL's bestyrelse besluttede at etablere en holdingkonstruktion"
+    },
+    {
+     "url": "https://kombit.dk/om-os",
+     "citat": "Derfor valgte KL's bestyrelse med opbakning fra kommunerne at styrke Kommune Holding, der samtidig skiftede navn til KOMBIT."
+    },
+    {
+     "url": "https://kombit.dk/om-os",
+     "citat": "KOMBIT blev etableret den 20. maj 2009 og overtog i den forbindelse aktiviteter og medarbejdere fra det daværende Kommune Holding."
+    }
+   ]
+  },
+  {
+   "id": "org-statsanerkendte-museer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udtalelse efter museumslovens § 25",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "budget for arkæologisk forundersøgelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Stk. 2. Når museet har modtaget en anmodning, skal det fremkomme med en udtalelse med stillingtagen til, hvorvidt det arbejde, som anmodningen vedrører, indebærer en risiko for ødelæggelse af væsentlige fortidsminder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Det kulturhistoriske museum, der har det arkæologiske ansvar, udarbejder budget for forundersøgelsen"
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/museernes-sagsbehandlervejledning/fordeling-af-opgaver-og-tilsyn-med-de-arkaeologiske-museer/",
+     "citat": "Slots- og Kulturstyrelsen samordner og fordeler ansvaret for varetagelsen af den arkæologiske virksomhed efter museumslovens kapitel 8 mellem de statsanerkendte kulturhistoriske museer"
+    }
+   ]
+  },
+  {
+   "id": "org-statsforvaltningen",
+   "felt": "identifikatorer",
+   "andet": "Oprettelseslov: lov nr. 542 af 24/06/2005 om regional statsforvaltning. Lov nr. 647 af 12/06/2013 samlede de fem statsforvaltninger i én statsforvaltning. Nedlagt 1/4/2019, da Familieretshuset åbnede.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2005/542",
+     "citat": "Lov om regional statsforvaltning 2005 2005-06-24"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/647",
+     "citat": "§ 1. Statsforvaltningen varetager den regionale statslige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/647",
+     "citat": "Sager ved de fem statsforvaltninger, der ved lovens ikrafttræden ikke er færdigbehandlet, færdigbehandles af statsforvaltningen."
+    },
+    {
+     "url": "https://familieretshuset.dk/media/tf2hm40y/2019_familieretshuset_aarsrapport_2019.pdf",
+     "citat": "Familieretshuset åbnede 1. april 2019 som led i udmøntningen af den politiske aftale om ét samlet familieretligt system."
+    },
+    {
+     "url": "https://familieretshuset.dk/media/tf2hm40y/2019_familieretshuset_aarsrapport_2019.pdf",
+     "citat": "Familieretshuset overtog opgaver fra Statsforvaltningen, som samtidig blev nedlagt."
+    }
+   ]
+  },
+  {
+   "id": "org-udbetaling-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "ATP's side om Udbetaling Danmark er HTML; årsrapporter fra 2015-2025 ligger som PDF på atp.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/udbetaling-danmark",
+     "citat": "Udbetaling Danmark er en offentlig myndighed, der hører under ATP Koncernen"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2025 Udbetaling Danmarks årsrapport for 2024"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2016 Udbetaling Danmarks årsrapport for 2015"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/udbetaling-danmark-aarsrapport-2025",
+     "citat": "Udbetaling Danmark - Årsrapport 2025"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/udbetaling-danmarks-aarsrapport-2024",
+     "citat": "Udbetaling Danmark - Årsrapport 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-eksportraadet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om tilskud til eksportfremmende foranstaltninger",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "retningslinjer og betingelser for tilskud",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/361",
+     "citat": "9. § 5, stk. 1, affattes således: Danmarks Eksportråd træffer afgørelse i sager om tilskud fra Udenrigsministeriets eksportfremmebevilling til medfinansiering af eksportfremmende foranstaltninger til danske virksomheder og enkeltpersoner m.v."
+    },
+    {
+     "url": "https://um.dk/media/cgpcus2r/retningslinjer-og-betingelser-april-2026.pdf",
+     "citat": "Retningslinjer og betingelser for tilskud til gennemførelse af fælles erhvervsfremstød i udlandet og delegationsbesøg til Danmark 2026"
+    },
+    {
+     "url": "https://um.dk/media/cgpcus2r/retningslinjer-og-betingelser-april-2026.pdf",
+     "citat": "Programmet for fælles erhvervsfremstød administreres af Trade Council (TC) som en del af Udenrigsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Referater af udvalgte sager ligger som websider under Afgørelser; årsberetninger ligger som PDF under Udgivelser.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Politiklagemyndigheden offentliggør løbende referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Årsberetninger Politiklagemyndigheden udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Find den seneste og tidligere årsberetninger her på siden."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+     "citat": "Referater Årsberetning 2024 Årsberetning 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-soefartsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Regler vises som liste på siden 'Regler og bekendtgørelser'; nogle dokumenter på sitet vises som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Nedenfor kan du finde de seneste regler på Søfartsstyrelsens område."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os/privatlivs-og-databeskyttelse/soefartsstyrelsens-hjemmeside-og-logo",
+     "citat": "Nogle dokumenter og oplysninger på dette website vises i Adobes PDF-format."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/Media/639095958480746895/S%C3%B8fartsstyrelsens%20%C3%A5rsrapport%20for%202025.pdf",
+     "citat": "Søfartsstyrelsens årsrapport 2025 Søfartsstyrelsen, Batterivej 2, 4220 Korsør"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

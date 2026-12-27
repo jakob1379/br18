@@ -1,0 +1,256 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-statstidende",
+   "felt": "licens",
+   "tekst": "BEK 349/2014: ved videregivelse af masseudtræk skal udgiver ved erklæring fra modtageren sikre, at anvendelsen følger gældende lovgivning; udgiver kan opkræve betaling for masseudtræk. robots.txt på statstidende.dk har Disallow: / med undtagelser for bl.a. forsiden og /faq/.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Ved videregivelse af masseudtræk skal udgiver ved en erklæring fra modtageren sikre sig, at modtagerens anvendelse af oplysningerne er i overensstemmelse med gældende lovgivning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Udgiver kan opkræve betaling for masseudtræk af oplysninger fra Statstidende."
+    },
+    {
+     "url": "https://www.statstidende.dk/robots.txt",
+     "citat": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /faq/"
+    }
+   ]
+  },
+  {
+   "id": "sty-stil",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Nyheder og pressemeddelelser ligger som HTML på stil.dk/aktuelt/. Datavarehusets offentliggjorte data kan hentes via API med en nøgle fra api.uddannelsesstatistik.dk.",
+   "belaeg": [
+    {
+     "url": "https://stil.dk/uddannelsesdata/uddannelsesstatistik/",
+     "citat": "System til system adgang via API På api.uddannelsesstatistik.dk kan du bestille en nøgle til datavarehusets API."
+    },
+    {
+     "url": "https://stil.dk/aktuelt/",
+     "citat": "Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026 Styrelsen for It og Læring gennemfører en kontrolleret nedlukning af it-systemer i juleferien."
+    }
+   ]
+  },
+  {
+   "id": "sty-stil",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder 18/12/2026 og 30/11/2026",
+   "versionshistorik": "nyhedsarkivet kan vælges for årene 2015-2026",
+   "belaeg": [
+    {
+     "url": "https://stil.dk/aktuelt/",
+     "citat": "Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026"
+    },
+    {
+     "url": "https://stil.dk/aktuelt/",
+     "citat": "Udmøntning af det statslige arbejdsprogram 2027 i Styrelsen for It og Læring Publiceret 30.11.2026"
+    },
+    {
+     "url": "https://stil.dk/aktuelt/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "opdatering",
+   "frekvens": "enkeltdokument dateret 29. august 2024",
+   "versionshistorik": "kgl. res. af 3. juni 2026 ændrer betegnelsen Ministeriet for Grøn Trepart til Ministeriet for Natur og Dyrevelfærd",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+     "citat": "Amalienborg, den 29. august 2024"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2026-06-03",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Resolutionen (Statsministeriets forestilling) ligger som PDF på stm.dk.",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "Statsministeriets forestilling om udnævnelse af et nyt ministerium"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2026-06-03",
+   "felt": "opdatering",
+   "frekvens": "enkeltdokument dateret 3. juni 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "Statsministeriet, den 3. juni 2026"
+    }
+   ]
+  },
+  {
+   "id": "min-statsministeriet",
+   "felt": "opdatering",
+   "frekvens": "hvert år et antal publikationer",
+   "versionshistorik": "publikationer siden 1998",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/statsministeriet/publikationer/",
+     "citat": "Statsministeriet udgiver hvert år et antal publikationer, der vedrører regeringsarbejdet og de ressortopgaver, som ministeriet varetager."
+    },
+    {
+     "url": "https://stm.dk/statsministeriet/publikationer/",
+     "citat": "På denne side kan du finde de publikationer, som Statsministeriet har udgivet siden 1998."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortankenaevnet-resumeer",
+   "felt": "opdatering",
+   "frekvens": "seneste resuméer offentliggjort 3/11/2026 og 8/9/2026",
+   "versionshistorik": "resuméer tilbage til sag 20AN01, offentliggjort 23/10/2023",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+     "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an12/",
+     "citat": "Sagsnummer: 26AN12 Offentliggørelsesdato: tirsdag den 8. september 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/20an01/",
+     "citat": "Sagsnummer: 20AN01 Offentliggørelsesdato: mandag den 23. oktober 2023"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "En HTML-side pr. afgørelse. Søgesiden udfyldes med script; den rå side viser ingen resultater.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+     "citat": "Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+     "citat": "Vi fandt desværre ingen resultater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; seneste set offentliggjort 21/12/2026",
+   "versionshistorik": "ældste set: 99F007, offentliggjort 20/12/1999. Afgørelser, der skal offentliggøres med sundhedspersonens navn, er offentliggjort i to år.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+     "citat": "Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/99f007/",
+     "citat": "Sagsnummer: 99F007 Offentliggørelsesdato: mandag den 20. december 1999"
+    },
+    {
+     "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+     "citat": "Offentliggørelsen sker på Styrelsen for Patientklagers hjemmeside www.stpk.dk og på www.sundhed.dk. Afgørelserne er offentliggjort i to år."
+    },
+    {
+     "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+     "citat": "Disciplinærnævnet og sekretariatet har løbende fokus på at offentliggøre afgørelser i anonymiseret form"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "En HTML-side pr. afgørelse. Søgesiden udfyldes med script; den rå side viser ingen resultater.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+     "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Vi fandt desværre ingen resultater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "opdatering",
+   "frekvens": "seneste set offentliggjort 21/12/2026 og 17/12/2026",
+   "versionshistorik": "ældste set: 12PU001, offentliggjort 15/01/2014",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+     "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp121/",
+     "citat": "Sagsnummer: 26SFP121 Offentliggørelsesdato: torsdag den 17. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/12pu001/",
+     "citat": "Sagsnummer: 12PU001 Offentliggørelsesdato: onsdag den 15. januar 2014"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-publikationer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporter ligger som PDF (liste på stpk.dk/viden/publikationer/); praksissammenfatninger har HTML-sider under stpk.dk/viden/praksissammenfatninger/.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/viden/praksissammenfatninger/journalforing/",
+     "citat": "En gennemgang af styrelsens praksis ved behandling af klager over journalføring."
+    },
+    {
+     "url": "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+     "citat": "ÅRSRAPPORT 2025 Styrelsen for Patientklager"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-publikationer",
+   "felt": "opdatering",
+   "frekvens": "en årsrapport for hvert af årene 2018-2025",
+   "versionshistorik": "årsrapporter 2018-2025",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Årsrapport 2019 Årsrapport 2018"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Statstidende: alle sider på statstidende.dk er JavaScript-skaller uden tekst i råversionen. stil.dk: ministeriets it-systemer er ifølge nyhed 18.12.2026 lukket for eksterne fra 23/12/2026 kl. 15 til 4/1/2027."
+}

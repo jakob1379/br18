@@ -1,0 +1,119 @@
+{
+ "omraade": "baseline",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "naevn-kvalifikationsnaevnet",
+   "beskrivelse": "Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+     "citat": "Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    },
+    {
+     "url": "https://ufsn.dk/om-os",
+     "citat": "Uddannelses- og Forskningsstyrelsen er en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-integrationsloven",
+   "beskrivelse": "Loven hører under Udlændinge- og Integrationsministeriet: BEK nr. 1144 af 02/12/2026, udstedt efter § 12, stk. 8, har dette ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+     "citat": "I medfør af § 12, stk. 8, i integrationsloven, jf. lovbekendtgørelse nr. 453 af 16. april 2026, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+     "citat": "Udlændinge- og Integrationsmin., j.nr. 2026-15314"
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "lov-masteloven",
+   "beskrivelse": "Masteloven blev ved kgl. res. af 29. august 2024 overført til Digitaliseringsministeriet (BEK 1005/2024), hvis opgaver BEK 514/2026 §§ 4-5 har lagt i det nuværende Forsknings-, Uddannelses- og Digitaliseringsministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "lov om etablering og fælles udnyttelse af master til radiokommunikationsformål og udnyttelse af infrastruktur til opsætning af trådløse adgangspunkter med lille rækkevidde m.v. (masteloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Det hidtidige Ministerium for Digitalisering og Ligestilling omdannes til et Digitaliseringsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Digitaliseringsministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Uddannelses- og Forskningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Uddannelses- og Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+     "citat": "Bekendtgørelse om momsrefusionsordning for kommuner og regioner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+     "citat": "Økonomi- og Indenrigsmin., j.nr. 2025-10585"
+    }
+   ]
+  },
+  {
+   "id": "min-skat-og-vaekst",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "Økonomisk Redegørelse (publikation)",
+     "bindende": "ukendt",
+     "note": "Udgivelsen er flyttet fra Økonomiministeriet til ministeriet, jf. BEK nr. 514 af 08/06/2026 § 14."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+     "citat": "Bekendtgørelse om undtagelse fra regulering for Den Europæiske Investeringsbanks virke i Grønland"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+     "citat": "Skatte- og Vækstmin., j.nr. 2026-4018"
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+     "citat": "Skatte- og Vækstministeriet Aktuelt Publikationer Rapporter Økonomisk Redegørelse December 2026 15-12-2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Økonomiministeriet: ressortansvaret for sager vedrørende udarbejdelse af konjunkturovervågning og -vurdering og sager vedrørende udgivelse af Økonomisk Redegørelse"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p352: ism.dk svarer 400 (AkamaiGHost, 'Invalid URL') på alle stier; fjern kilden https://www.ism.dk/indenrigs-ressortomlagt ved hånd (4 kanter, 3 noder og meta-posterne). min-skat-og-vaekst.dokumenttyper: den gamle BBR-note er udeladt, fordi BBR-loven flyttede til KEFM 1/11/2026 (BEK 958/2026). BLM udsteder også forskrifter efter integrationsloven (BEK 1451/2026 § 51 f, BEK 1348/2026 § 47, stk. 1); ressortkanten er ikke delt."
+}

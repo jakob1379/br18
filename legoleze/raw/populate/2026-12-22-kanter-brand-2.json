@@ -1,0 +1,132 @@
+{
+ "omraade": "brand",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fyrvaerkeri-krav",
+   "beskrivelse": "BEK 1799/2021 om krav til fyrværkeri hører under Erhvervsministeriet; fyrværkeri ligger i Erhvervsstyrelsens markedsovervågning, og produktloven administreres under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "Bekendtgørelse om krav til fyrværkeri og andre pyrotekniske artikler"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ikrafttræden af § 40 i lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-risikobaseret-dimensionering",
+   "beskrivelse": "BEK 1211/2025 om risikobaseret dimensionering hører under Ministeriet for Samfundssikkerhed og Beredskab, hvis styrelse fører tilsyn med de kommunale redningsberedskaber.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om risikobaseret dimensionering og plan for det kommunale redningsberedskab"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Samarbejde og tilsyn med de kommunale redningsberedskaber. Uddannelse af samfundets beredskabsaktører."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "tf-brandfarlige-vaesker",
+   "beskrivelse": "BEK 1639/2016 om brandfarlige og brændbare væsker hører under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1433",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Beredskabsstyrelsen Bekendtgørelse om ændring af bekendtgørelse om brandfarlige og brændbare væsker"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Brandsikkerhed, herunder forebyggelse af brand ved brandfarlige virksomheder og oplag samt brandsyn."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "Ombudsmandslovens § 7: Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning, herunder Beredskabsstyrelsen, der er en styrelse under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+     "citat": "Beredskabsstyrelsen er en styrelse under Ministeriet for Samfundssikkerhed og Beredskab."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "to": "bek-kontrol-risiko-stoerre-uheld",
+   "beskrivelse": "Arbejdstilsynet påser efter arbejdsmiljølovens § 72, at loven og forskrifter givet med hjemmel i den overholdes, og kan efter BEK 600/2026 § 7 forbyde drift ved risiko for større uheld.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Arbejdstilsynet kan forbyde drift eller idriftsætning af virksomheder, anlæg eller lagre eller dele heraf"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "påse, at loven og de forskrifter, der gives med hjemmel i loven, overholdes"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "udsteder",
+   "to": "bek-risikobaseret-dimensionering",
+   "beskrivelse": "Ministeriet for Samfundssikkerhed og Beredskab har udstedt BEK 1211 af 13/10/2025 om risikobaseret dimensionering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab, j.nr. 2025-2467 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om risikobaseret dimensionering og plan for det kommunale redningsberedskab"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-bygningsreglementet-dk",
+   "beskrivelse": "Social- og Boligstyrelsen er ansvarlig myndighed for webstedet bygningsreglementet.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.was.digst.dk/bygningsreglementet-dk",
+     "citat": "Social- og Boligstyrelsen forpligter sig til at gøre webstedet bygningsreglementet.dk tilgængeligt"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-br18-brandvejledninger",
+   "beskrivelse": "Social- og Boligstyrelsen udarbejder vejledninger om brandsikkerhed og har opdateret bilag til Bygningsreglementets vejledning til kapitel 5 – Brand.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/byggeri/sikre-og-sunde-bygninger/brandsikkerhed",
+     "citat": "Social- og Boligstyrelsen arbejder løbende på at vedligeholde krav og udarbejde vejledninger så der fastholdes et forsvarligt brandsikkerhedsniveau i byggeriet."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2022/opdaterede-prae-accepterede-loesninger-for-fritliggende-og-sammenbyggede-enfamiliehuse",
+     "citat": "Social- og Boligstyrelsen har 3. januar 2022 opdateret Bilag 1a – Præ-accepterede løsninger for fritliggende og sammenbyggede enfamiliehuse til Bygningsreglementets vejledning til kapitel 5 – Brand."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "TF-visse-kanten: ret/fjern ressortansvar (ophævet). bek-kontrol-risiko-stoerre-uheld peger på BEK 600/2026, men kantens kilde var miljøbekendtgørelsen BEK 372/2016 (LBK-hjemler, Miljøministeriet). kilde-bygningsreglementet-dk og vejl-br18-brandvejledninger står med ministerium BÆBM, styrelsen SBST med min-social. brs.dk's side har stadig overskriften 'En myndighed under Forsvarsministeriet'. sik.dk lukkede 18/12/2026; kilder dér omdirigerer til erhvervsstyrelsen.dk."
+}

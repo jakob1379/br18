@@ -1,0 +1,73 @@
+[
+ {
+  "id": "p102",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-planlov-habitat.url"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "url rettet til ELI-adressen uden /pdf; noten rettet i forslag til Erhvervs- og Vækstministeriet. eli var allerede rettet."
+ },
+ {
+  "id": "p120",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
+  "paastande": [],
+  "forslag": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "begrundelse": "11 fjern-kant-forslag efter runde 7-reglen; gældende kanter findes, hvor målet består. Hullet lukkes. naevn-naturklagenaevnet står derefter uden kanter."
+ },
+ {
+  "id": "p239",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
+  "paastande": [
+   "rettelse naevn-taksationsmyndighederne.adgang"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Adgang og ingest nævner Praksisportalen; kilden lover kun eksempler på kendelser, så adgang.vaerdier forbliver ukendt. Datoen 1/1/2028 var allerede rettet."
+ },
+ {
+  "id": "p244",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Oversigtssiden viser nyere fredningsafgørelser under kommuneoverskrifter. Kun ingest.begrundelse rettes."
+ },
+ {
+  "id": "p337",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-planloven-vejledninger.url"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "PLST's side for publikationer og vejledninger om planlov er ny url; de tre øvrige navne passer nu, og hulteksten rettes."
+ },
+ {
+  "id": "p394",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: ordlyden er redaktionel, ikke et kildespørgsmål, og kræver ændring af RULE_TEXT i populate.py plus 30 noder. Forslag: 'Status: sandsynligvis fri efter § 9, stk. 1, men ikke afklaret.'"
+ }
+]

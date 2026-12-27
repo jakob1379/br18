@@ -1,0 +1,18 @@
+[
+ {"hvor": "bek-ve-tilladelsesproces.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-ve-tilladelsesproces.dokumenttyper", "dom": "delvist", "grund": "BEK-markering viser typen bekendtgørelse; 'bindende' fremgår ikke af belægget."},
+ {"hvor": "bek-ve-tilladelsesproces.url", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-ve-tilladelsesproces.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "kilde-eu-traktatbrudsregister.url", "dom": "delvist", "grund": "Belægget nævner registret, men ikke URL'en; den står hverken i citat eller kontekst."},
+ {"hvor": "kilde-eu-traktatbrudsregister.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-gasforsyningsloven|implementerer_EU|eu-dir-2024-1788", "dom": "baerer", "grund": ""},
+ {"hvor": "kant bek-planlov-habitat|implementerer_EU|eu-dir-2009-147", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-ve-loven|hjemmel_for|bek-ve-tilladelsesproces", "dom": "baerer", "grund": ""},
+ {"hvor": "kant bek-ve-tilladelsesproces|implementerer_EU|eu-dir-2023-2413", "dom": "baerer", "grund": ""},
+ {"hvor": "kant eu-kommissionen|udsteder|kilde-eu-traktatbrudsregister", "dom": "delvist", "grund": "Belægget viser, at Kommissionen henviser til registret, ikke at den udsteder det."},
+ {"hvor": "rettelse lov-gasforsyningsloven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse bek-habitat.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse bek-habitat.hjemmel", "dom": "baerer", "grund": ""}
+]

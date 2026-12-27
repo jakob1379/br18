@@ -1,0 +1,1104 @@
+[
+ {
+  "hvor": "rettelse org-pandektes.url",
+  "paastand": "org-pandektes: url = {\"vaerdi\": \"https://pandektes.com/\"}",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/terms-of-service",
+    "citat": "Pandektes ApS Langebrogade 3F, 3 1411 København K VAT DK 43620002",
+    "genfundet": true,
+    "kontekst": "in sync with CONTENT_WIDTH_PX and the Title Block's padding in Framer. --> Platform Solutions Customers Security Resources Select Language English English Book a demo Log in Terms of Service for businesses Last updated September 26, 2025 Product-specific terms are available here: PandektesByg Terms Pandektes ApS Langebrogade 3F, 3 1411 København K VAT DK 43620002 1. Agreement These Terms of Service set forth terms and conditions for licensing to Pandektes ApS products. The complete terms shall consist of the Parties’ written agreement and these Terms of Service. An Agreement is deemed to be binding only when both parties have signed the Agreement or otherwi"
+   },
+   {
+    "url": "https://pandektes.com/",
+    "citat": "Join 500+ organizations using Pandektes.",
+    "genfundet": true,
+    "kontekst": "e ');transform:rotate(-60deg)\"> behind. ① Search, verify, and rely on the law. Request a Demo The source ');transform:rotate(-60deg)\"> behind. ① Search, verify, and rely on the law. Request a Demo The source ');transform:rotate(-60deg)\"> behind. ① Search, verify, and rely on the law. Request a Demo Join 500+ organizations using Pandektes. Moving through legal work faster. Read customer stories Read customer stories Read customer story Read customer story Read customer story Read customer story Nykredit 88% of legal professionals are active users Nykredit 88% of legal professionals are active users The single source of truth for leg"
+   }
+  ],
+  "id": "a18-2607",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-pandektes",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-pandektes.adgang",
+  "paastand": "org-pandektes: adgang = {\"vaerdier\": [\"API\", \"betalingsmur\"], \"note\": \"Brug af platformen kræver aftale og licensbetaling; studerende kan bruge produkterne gratis. Virksomheden tilbyder også adgang via et API.\"}",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/terms-of-service",
+    "citat": "Upon entering into the Agreement and paying the Licensing Fee, the Licensee acquires a non-transferable and non-exclusive right to use the Product in accordance with the Agreement.",
+    "genfundet": true,
+    "kontekst": ". ‘Licensing Fee’ refers to the ongoing payment that the Licensee pays to the Licensor for access to the Product. ‘Licensing Period’ refers to the period during which the Licensee, according to the Agreement, has purchased access to the Product. 3. Use of the Product 3.1 Scope of Usage Rights 3.1.1 Upon entering into the Agreement and paying the Licensing Fee, the Licensee acquires a non-transferable and non-exclusive right to use the Product in accordance with the Agreement. 3.1.2 The Licensor reserves the right to monitor the Licensee’s use of the Product in accordance with the Agreement, including conducting license audits. 3.1.3 The Licensee and their Users may use the Product within the Licensee’s organization in accordance with the intended purpose of the Product"
+   },
+   {
+    "url": "https://pandektes.com/terms-of-service",
+    "citat": "Agreements with Students regarding the free use of Pandektes ApS products is exclusively governed by these Terms of Service.",
+    "genfundet": true,
+    "kontekst": "these Terms of Service. An Agreement is deemed to be binding only when both parties have signed the Agreement or otherwise confirmed the Agreement in writing. In the event of conflicting information and/or interpretation doubts in the complete terms, the Parties’ written agreement takes precedence. Agreements with Students regarding the free use of Pandektes ApS products is exclusively governed by these Terms of Service. The Licensee’s specification of special terms is not considered a deviation from these terms unless expressly agreed in writing between the Parties. 2. Definitions ‘Agreement’ refers to the agreement between the Licensor and the Licensee as outlined in the written agreement and these Terms of Serv"
+   },
+   {
+    "url": "https://pandektes.com/",
+    "citat": "You can bring Pandektes’ legal data and research capabilities directly into your own products and workflows through our API.",
+    "genfundet": true,
+    "kontekst": "law changes over time, from evolving case law to legislative and regulatory updates. It takes those developments into account when answering and makes them visible, so you can see how the legal position has changed. New legal data is added daily, keeping your research up to date. Build on Pandektes You can bring Pandektes’ legal data and research capabilities directly into your own products and workflows through our API. Build custom legal tools, power internal platforms or add trusted legal research to the products your users already rely on. # every document, with provenance # every document, with provenance GET /v1/documents?state=in-force&since=2020 GET /v1/documents?state=in-force&since=2020 200 OK 200 OK { {"
+   }
+  ],
+  "id": "a18-2608",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-pandektes",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. HTML og PDF udeladt: ikke vist, indholdet ligger bag login."
+ },
+ {
+  "hvor": "rettelse org-pandektes.opdatering",
+  "paastand": "org-pandektes: opdatering = {\"frekvens\": \"Nye juridiske data tilføjes dagligt (virksomhedens egen oplysning).\", \"versionshistorik\": \"Hver bestemmelse føres i versioner med datoer.\"}",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/",
+    "citat": "New legal data is added daily, keeping your research up to date.",
+    "genfundet": true,
+    "kontekst": " traceable and verifiable. Every source, with its history Pandektes understands how law changes over time, from evolving case law to legislative and regulatory updates. It takes those developments into account when answering and makes them visible, so you can see how the legal position has changed. New legal data is added daily, keeping your research up to date. Every source, with its history Pandektes understands how law changes over time, from evolving case law to legislative and regulatory updates. It takes those developments into account when answering and makes them visible, so you can see how the legal position has changed. New legal data is added d"
+   },
+   {
+    "url": "https://pandektes.com/product/legal-database",
+    "citat": "Every version of each provision, with its dates.",
+    "genfundet": true,
+    "kontekst": "er ruling clarified it Whether the law it applies has been amended since Level 2 database Structurally connected. This is Pandektes. Every provision is versioned over time. Every ruling is linked to the law it applies and the decisions that followed. What that gives you The right version of the law Every version of each provision, with its dates. The ruling that changed the outcome Appeals and later rulings, linked to the case. Down to the provision Each provision has its own history and links. Search: termination of fixed-term contract District Court · 2023 Termination of a fixed-term employment contract …the fixed-term contract could not"
+   }
+  ],
+  "id": "a18-2611",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-pandektes",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Kilden er virksomhedens egen produktside."
+ },
+ {
+  "hvor": "rettelse org-raadet-for-sikker-trafik.adgang",
+  "paastand": "org-raadet-for-sikker-trafik: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Faktaark, analyser og undersøgelser er listet på hjemmesiden og kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/",
+    "citat": "Herunder kan du se et udvalg af vores faktaark, analyser og undersøgelser. Cykelhjelm Cykelhjelmsrapport 2025 Cykelhjelmsrapport 2024",
+    "genfundet": true,
+    "kontekst": "lyser og undersøgelser Alle Cykelhjelm Faktaark Sikkerhedssele Andre analyser Rådet for Sikker Trafik følger løbende med i udviklingen i trafiksikkerheden i Danmark. Det gør vi bl.a. gennem analyser af ulykkesstatistikken, spørgeskemaundersøgelser og observationsstudier af adfærden ude i trafikken. Herunder kan du se et udvalg af vores faktaark, analyser og undersøgelser. Cykelhjelm Cykelhjelmsrapport 2025 Cykelhjelmsrapport 2024 Cykelhjelmsrapport 2023 Cykelhjelmsrapport 2022 Cykelhjelmsrapport 2021 Cykelhjelmsrapport 2020 Cykelhjelmsrapport 2019 Cykelhjelmsrapport 2018 Cykelhjelmsrapport 2017 Cykelhjelmsrapport 2016 Faktaark 17 24 AArige Bilister Faktaark 25 65 AArige Bilister Faktaark 66+AArige Bilister Faktaark Sikkerhe"
+   },
+   {
+    "url": "https://sikkertrafik.dk/media/efilmv0s/selerapport-2024.pdf",
+    "citat": "Rådet for Sikker Trafik Januar 2026 Selerapport Brug af sikkerhedssele 2024",
+    "genfundet": true,
+    "kontekst": "Rådet for Sikker Trafik Januar 2026 Selerapport Brug af sikkerhedssele 2024 Selerapport: Brug af sikkerhedssele 2024 Udarbejdet af Rådet for Sikker Trafik Lersø Parkallé 111 2100 København Ø www.sikkertrafik.dk Databehandling & analyse Mads Højmark Pedersen, studentermedhjælper i Rådet for Sikker Trafik Bjørn Olsson, specialkonsulent i Rådet for Sikker Trafik Selerapport: "
+   }
+  ],
+  "id": "a18-2785",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-raadet-for-sikker-trafik",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-raadet-for-sikker-trafik.identifikatorer",
+  "paastand": "org-raadet-for-sikker-trafik: identifikatorer = {\"andet\": \"CVR-nr. 24198030; EAN-nr. 5790002194238\"}",
+  "belaeg": [
+   {
+    "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+    "citat": "Rådet for Sikker Trafik Lersø Parkallé 111 2100 København Ø info@sikkertrafik.dk Tlf. 39 16 39 39 CVR 24198030 EAN 5790002194238",
+    "genfundet": true,
+    "kontekst": "torie Persondatapolitik Nyhedsbreve Analyser og undersøgelser Samarbejde Kommune Politi Virksomheder Partnerskaber Kampagner Hjelm har alle dage været en god idé – 1676 Kør bil, når du kører bil Sænk farten Hvilken motorcykelhjelm så du først Flere kampagner... Kampagnekalender Personlige historier Rådet for Sikker Trafik Lersø Parkallé 111 2100 København Ø info@sikkertrafik.dk Tlf. 39 16 39 39 CVR 24198030 EAN 5790002194238 Følg Sikker Trafik -->"
+   }
+  ],
+  "id": "a18-2786",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-raadet-for-sikker-trafik",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-regionale-tv2-virksomheder.adgang",
+  "paastand": "org-regionale-tv2-virksomheder: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Public service-redegørelserne for de enkelte regionale TV 2-virksomheder er listet på Slots- og Kulturstyrelsens hjemmeside og kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/",
+    "citat": "Public service-redegørelser TV 2/BORNHOLM 2025 2024 2023 2022 2021 TV 2 FYN 2025 2024 2023 2022 2021",
+    "genfundet": true,
+    "kontekst": "Regionerne 2026-2027 BILAG 2 - Bodsaftale 2019-2023 Tilladelse til TV 2 DANMARK A/S til at udøve public service-programvirksomhed BILAG 1 - Sendetider m.v. for de regionale TV 2-virksomheders programmer BILAG 2 - Bodsaftale Tillægsaftale vedr. public service-tilladelse for 2019-2023 TV 2-regionerne Public service-redegørelser TV 2/BORNHOLM 2025 2024 2023 2022 2021 TV 2 FYN 2025 2024 2023 2022 2021 TV 2 Kosmopol 2025 2024 2023 2022 2021 TV MIDTVEST 2025 2024 2023 2022 2021 TV2 NORD 2025 2024 2023 2022 2021 TV SYD 2025 2024 2023 2022 2021 TV2 ØST 2025 2024 2023 2022 2021 TV2 ØSTJYLLAND 2025 2024 2023 2022 2021 Radio- og tv-nævnets udtalelser 2025 Radio- og tv-nævnets udtalelse vedr. TV 2-regio"
+   },
+   {
+    "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/PS-redegoerelser/2025/TV2_Fyn_-_Public_service-redegoerelse_2025.pdf",
+    "citat": "I 2025 har TV 2 Fyn haft digital omstilling som sit overordnede strategiske fokus.",
+    "genfundet": true,
+    "kontekst": "rvice-redegørelse Generel information Vejledning: Nærværende punkt kan udfyldes, hvis det vurderes relevant at redegøre for forhold, der ikke er redegørelsespligtige jf. De regionale TV 2-virksomheders public-service kontrakter. Dette være sig informationer om dækningsområde, seer- og brugertal mm. I 2025 har TV 2 Fyn haft digital omstilling som sit overordnede strategiske fokus. Udviklingen på flow-tv betyder, at vi årligt forventer et seerfald på omkring fem procent. Stadigt flere danskere fravælger de traditionelle tv-pakker, og en tilsvarende del flytter ikke deres forbrug over på TV 2 Play. Konsekvensen er, at færre fynboer år for år har adgang til TV 2’s hovedkanal –"
+   }
+  ],
+  "id": "a18-2644",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-regionale-tv2-virksomheder",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne; virksomhedernes egne sider er ikke gennemgået."
+ },
+ {
+  "hvor": "rettelse org-regionale-tv2-virksomheder.opdatering",
+  "paastand": "org-regionale-tv2-virksomheder: opdatering = {\"frekvens\": \"Public service-redegørelse hvert år.\", \"versionshistorik\": \"Slots- og Kulturstyrelsens side har redegørelser for 2021-2025.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/",
+    "citat": "De medier, der udøver public service i Danmark, skal hvert år indsende en redegørelse for det forgangne års public service-virksomhed til Radio- og tv-nævnet. Danmarks Radio og de regionale TV 2-virksomheder har public service-kontrakter",
+    "genfundet": true,
+    "kontekst": "ing Afgørelser og udtalelser Høringer Lovgivning og politiske aftaler Tv-modtagelse, frit valg, must carry Tilgængelighed Klag over reklamer mm. Værditest Kulturbidraget Politisk reklame Den europæiske forordning om mediefrihed Radio- og tv-nævnets udtalelser og afgørelser vedrørende public service De medier, der udøver public service i Danmark, skal hvert år indsende en redegørelse for det forgangne års public service-virksomhed til Radio- og tv-nævnet. Danmarks Radio og de regionale TV 2-virksomheder har public service-kontrakter, der vedtages politisk. Redegørelserne skal for disse medievirksomheder indeholde en gennemgang af, hvorledes de har overholdt kravene i kontrakten. TV 2 Danmark A/S har en public service-tilladelse tildelt af kulturministeren, og redegørelsen skal indeholde en gennemgang af, hvorledes kravene heri"
+   },
+   {
+    "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/",
+    "citat": "Public service-redegørelser TV 2/BORNHOLM 2025 2024 2023 2022 2021 TV 2 FYN 2025 2024 2023 2022 2021",
+    "genfundet": true,
+    "kontekst": "Regionerne 2026-2027 BILAG 2 - Bodsaftale 2019-2023 Tilladelse til TV 2 DANMARK A/S til at udøve public service-programvirksomhed BILAG 1 - Sendetider m.v. for de regionale TV 2-virksomheders programmer BILAG 2 - Bodsaftale Tillægsaftale vedr. public service-tilladelse for 2019-2023 TV 2-regionerne Public service-redegørelser TV 2/BORNHOLM 2025 2024 2023 2022 2021 TV 2 FYN 2025 2024 2023 2022 2021 TV 2 Kosmopol 2025 2024 2023 2022 2021 TV MIDTVEST 2025 2024 2023 2022 2021 TV2 NORD 2025 2024 2023 2022 2021 TV SYD 2025 2024 2023 2022 2021 TV2 ØST 2025 2024 2023 2022 2021 TV2 ØSTJYLLAND 2025 2024 2023 2022 2021 Radio- og tv-nævnets udtalelser 2025 Radio- og tv-nævnets udtalelse vedr. TV 2-regio"
+   }
+  ],
+  "id": "a18-2647",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-regionale-tv2-virksomheder",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne."
+ },
+ {
+  "hvor": "rettelse org-rigsarkivet.adgang",
+  "paastand": "org-rigsarkivet: adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Vejledninger til samlingerne kan læses på hjemmesiden.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.rigsarkivet.dk/vejledning/rigsarkivets-vejledninger-a-z/",
+    "citat": "Rigsarkivets vejledninger A-Z Se her en samlet oversigt over alle vejledninger. Vejledninger A-K Adoptionssager – Kom godt i gang!",
+    "genfundet": true,
+    "kontekst": " frivillige Rigsarkivet Udforsk kilder Om os Job i Rigsarkivet Søg på hjemmesiden Tilbage Søg i samlingerne Vejledninger Forskning Ansøg & bestil Aflevér & anmeld data Tilbage Home Vejledninger i samlinger Rigsarkivets vejledninger A-Z Vejledninger A-K Vejledninger L-Å Rigsarkivets vejledninger A-Z Rigsarkivets vejledninger A-Z Se her en samlet oversigt over alle vejledninger. Vejledninger A-K Adoptionssager – Kom godt i gang! Arkivalieronline, Hjælp til Borgerlige vielser – Kom godt i gang! Bygningsbeskrivelser – Kom godt i gang! Bygningstegninger – Kom godt i gang! Danske fængsler og lejre 1940-1945 – Kom godt i gang! Danske i Sverige 1940-1945 – Kom godt i gang! Danske Kancelli – Kom godt i gang! Daisy, Arkivdatabase"
+   }
+  ],
+  "id": "a18-2200",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-rigsarkivet",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. PDF, API og bulk udeladt: ikke vist på de åbnede sider."
+ },
+ {
+  "hvor": "rettelse org-rigsarkivet.identifikatorer",
+  "paastand": "org-rigsarkivet: identifikatorer = {\"andet\": \"CVR-nr. 60208212; EAN-nr. 5798000794382\"}",
+  "belaeg": [
+   {
+    "url": "https://www.rigsarkivet.dk/om-os/",
+    "citat": "Rigsarkivet Kalvebod Brygge 34 1560 København V CVR-nr. 60208212 EAN-nr. 5798000794382",
+    "genfundet": true,
+    "kontekst": "eder Arrangementer Nyhedsbreve Job i Rigsarkivet Driftsinformation Kontakt Tlf. 33 92 33 10 Åbningstider på læsesale Kontakt os Skriv til Rigsarkivet Presse Facebook LinkedIn Mangelliste: tyverisag 2012 Cookiepolitik Privatlivspolitik Whistleblowerordning Tilgængelighedserklæring Oplæsning af tekst Rigsarkivet Kalvebod Brygge 34 1560 København V CVR-nr. 60208212 EAN-nr. 5798000794382 --> -->"
+   }
+  ],
+  "id": "a18-2201",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-rigsarkivet",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-statsanerkendte-museer.identifikatorer",
+  "paastand": "org-statsanerkendte-museer: identifikatorer = {\"andet\": \"En arkæologisk beretning skal angive alle aktuelle administrative numre, fx journalnumre og sted- og lokalitetsnumre.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/beretning",
+    "citat": "Den indsendte beretning skal tydeligt angive alle aktuelle administrative numre, eksempelvis journalnumre og sted- og lokalitetsnumre",
+    "genfundet": true,
+    "kontekst": "des i beretningen for den eller de egentlige arkæologiske undersøgelser, der gennemføres på baggrund af forundersøgelsen, hvis disse udføres i umiddelbar forlængelse af forundersøgelsen. I tilfælde, hvor flere undersøgelser samles i én beretning, skal dette tydeligt angives på beretningens forside. Den indsendte beretning skal tydeligt angive alle aktuelle administrative numre, eksempelvis journalnumre og sted- og lokalitetsnumre, og indeholde den komplette beretningstekst samt anlægsbeskrivelser, fundliste, fotoliste, tegningsliste, liste over naturvidenskabelige prøver og oversigtsplaner. Styrelsens retningslinjer for udformning af arkæologiske beretninger indeholder et eksempel på, hvad beretningen skal indeholde, og hvo"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/beretning",
+    "citat": "Museet skal efter enhver forundersøgelse og arkæologisk undersøgelse aflevere dokumentation for undersøgelsens omfang og resultater.",
+    "genfundet": true,
+    "kontekst": "l museet altid redegøre for resultaterne i en beretning. Ved arkæologiske undersøgelser kan museet ligeledes udarbejde en kulturhistorisk rapport Arkæologisk undersøgelse i det åbne land på Østfyn. Selv om undersøgelsen er færdig i felten, er det arkæologiske arbejde ikke slut. Foto: Østfyns Museer Museet skal efter enhver forundersøgelse og arkæologisk undersøgelse aflevere dokumentation for undersøgelsens omfang og resultater. Det sker i form af en beretning, der rummer alle undersøgelsens data og resultater. Ved en arkæologisk undersøgelse kan der ligeledes udarbejdes en kulturhistorisk rapport, der i et almindeligt tilgængeligt sprog formidler de væsentligste resultater fra undersøgelsen og undersøgelsens betydning fo"
+   }
+  ],
+  "id": "a18-0372",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-statsanerkendte-museer",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Nummerering af museernes arkæologiske beretninger, ikke CVR-numre."
+ },
+ {
+  "hvor": "rettelse org-statsanerkendte-museer.licens",
+  "paastand": "org-statsanerkendte-museer: licens = {\"tekst\": \"Dokumentation fra Slots- og Kulturstyrelsen og de arkæologiske museer på Kulturarvskortet (Fredede Bygninger og Fund og Fortidsminder), herunder fotos, er udgivet under Creative Commons-licensen Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "citat": "Informationen på webstedet produceres af Slots- og Kulturstyrelsen og arkæologiske museer. Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes.",
+    "genfundet": true,
+    "kontekst": "ata Følgende gælder for de tre nationale registre over kulturarven: Fredede Bygninger Fund og Fortidsminder Museernes Samlinger Kulturarvskortet, der både giver adgang til Fredede Bygninger og Fund og Fortidsmnder, er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse. Informationen på webstedet produceres af Slots- og Kulturstyrelsen og arkæologiske museer. Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes. Hvis du er i tvivl om, hvorvidt du må anvende tjenesten til et bestemt formål, så kontakt Slots- og Kulturstyrelsen. Museernes samlinger : Museerne er ansvarlige for billeder og data, der vises i Museernes Samlinger. For at sikre at du har ret til at anvende billeder og data fra Museernes Samlinge"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "citat": "Kulturarvskortet, der både giver adgang til Fredede Bygninger og Fund og Fortidsmnder, er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse.",
+    "genfundet": true,
+    "kontekst": " data Fund og Fortidsminder på kulturarvskortet Vejledning til Fund og Fortidsminder Register over fredede bygninger Ofte stillede spørgsmål Til udviklere Rettigheder til data Følgende gælder for de tre nationale registre over kulturarven: Fredede Bygninger Fund og Fortidsminder Museernes Samlinger Kulturarvskortet, der både giver adgang til Fredede Bygninger og Fund og Fortidsmnder, er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse. Informationen på webstedet produceres af Slots- og Kulturstyrelsen og arkæologiske museer. Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes. Hvis du er i tvivl om, hvorvidt d"
+   }
+  ],
+  "id": "a18-0373",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-statsanerkendte-museer",
+   "felt": "licens",
+   "tekst": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Vilkårene gælder styrelsens kort og register, hvor museernes dokumentation ligger; museernes egne sider kan have andre."
+ },
+ {
+  "hvor": "rettelse org-statsanerkendte-museer.opdatering",
+  "paastand": "org-statsanerkendte-museer: opdatering = {\"frekvens\": \"En beretning efter hver forundersøgelse og arkæologisk undersøgelse; data i Fund og Fortidsminder opdateres senest, når beretningen uploades.\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/beretning",
+    "citat": "Museet skal efter enhver forundersøgelse og arkæologisk undersøgelse aflevere dokumentation for undersøgelsens omfang og resultater. Det sker i form af en beretning",
+    "genfundet": true,
+    "kontekst": "l museet altid redegøre for resultaterne i en beretning. Ved arkæologiske undersøgelser kan museet ligeledes udarbejde en kulturhistorisk rapport Arkæologisk undersøgelse i det åbne land på Østfyn. Selv om undersøgelsen er færdig i felten, er det arkæologiske arbejde ikke slut. Foto: Østfyns Museer Museet skal efter enhver forundersøgelse og arkæologisk undersøgelse aflevere dokumentation for undersøgelsens omfang og resultater. Det sker i form af en beretning, der rummer alle undersøgelsens data og resultater. Ved en arkæologisk undersøgelse kan der ligeledes udarbejdes en kulturhistorisk rapport, der i et almindeligt tilgængeligt sprog formidler de væsentligste resultater fra undersøgelsen og undersøgelsens betydning for områdets kulturhistorie. Udgift"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/beretning",
+    "citat": "Museerne har pligt til at opdaterer alle minimumsdata om undersøgelsen i databasen Fund og Fortidsminder senest samtidig med at beretningen uploades.",
+    "genfundet": true,
+    "kontekst": "ste, tegningsliste, liste over naturvidenskabelige prøver og oversigtsplaner. Styrelsens retningslinjer for udformning af arkæologiske beretninger indeholder et eksempel på, hvad beretningen skal indeholde, og hvordan den disponeres. Hent retningslinjer for udformning af arkæologisk beretning (pdf) Museerne har pligt til at opdaterer alle minimumsdata om undersøgelsen i databasen Fund og Fortidsminder senest samtidig med at beretningen uploades. Kulturhistorisk rapport Efter afslutningen af en arkæologisk undersøgelse kan der foruden beretningen udarbejdes en særskilt, kortfattet rapport til bygherre, kaldt kulturhistorisk rapport. Den kulturhistoriske rapport er bygherres endelige dokumentation, hvor undersøgelsens hovedresultater fremlæ"
+   }
+  ],
+  "id": "a18-0374",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-statsanerkendte-museer",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Versionshistorik ikke vist."
+ },
+ {
+  "hvor": "rettelse org-team-danmark.adgang",
+  "paastand": "org-team-danmark: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Udgivelserne er listet på hjemmesiden; bl.a. årsberetningen kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.teamdanmark.dk/presse/udgivelser",
+    "citat": "Evaluering af netværk i Team Danmarks forskningsprogram Evaluering af Team Danmarks seks forskningsnetværk, som blev etableret i 2020",
+    "genfundet": true,
+    "kontekst": "IF & Team Danmark Kommerciel Udgivelser Filtrer efter: Se alle 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 Mentorprogram 2027 Team Danmarks mentorprogram for atleter henvender sig både erfarne atleter til rollen som mentor og unge atleter på vej frem til rollen som mentee. Evaluering af netværk i Team Danmarks forskningsprogram Evaluering af Team Danmarks seks forskningsnetværk, som blev etableret i 2020 på baggrund af en bevilling fra Novo Nordisk Fonden, foretaget af Idrættens Analyseinstitut (Idan). High-performance miljøer Øvelseshæfte og workshop materiale High-performance miljøer I et krydsfelt mellem medaljer, mental sundhed og compassion Årsrapport 2025 Årsberetning 2025 Kost og elitesport "
+   },
+   {
+    "url": "https://www.teamdanmark.dk/media/sknmgfoj/aarsberetning-2025-final.pdf",
+    "citat": "ÅRSBERETNING 2025 VI STÅR BAG DE DANSKE ATLETER",
+    "genfundet": true,
+    "kontekst": "ÅRSBERETNING 2025 VI STÅR BAG DE DANSKE ATLETER 66 923 Salling Fondenes Talentprogram kategoriserede verdensklasse-, elite- og bruttogruppeatleter. I 2025 lancerede Team Danmark et talentprogram for 66 udvalgte talenter i transitionsfasen. 2 66 30 uddannelsespartnere på ungdomsuddannelserne og 6 på de videregående uddannelser. atleter fra 15 for"
+   }
+  ],
+  "id": "a18-2271",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-team-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-team-danmark.identifikatorer",
+  "paastand": "org-team-danmark: identifikatorer = {\"andet\": \"CVR-nr. 79 16 27 28\"}",
+  "belaeg": [
+   {
+    "url": "https://www.teamdanmark.dk/media/515fjnu0/privatlivspolitik-modtagere-af-nyhedsmail-oktober-2026.pdf",
+    "citat": "Team Danmark CVR-nummer 79 16 27 28 Idrættens Hus Brøndby Stadion 20 2605 Brøndby",
+    "genfundet": true,
+    "kontekst": "taktinformation Team Danmark er dataansvarlig for behandlingen af de personoplysninger, som vi har modtaget fra dig, og som vi opnår i forbindelse med din aktivitet i Team Danmark, og vi sikrer, at dine personoplysninger behandles i overensstemmelse med lovgivningen. Team Danmark kan kontaktes her: Team Danmark CVR-nummer 79 16 27 28 Idrættens Hus Brøndby Stadion 20 2605 Brøndby e-mail: persondata@teamdanmark.dk Telefonnummer: 43 26 25 00 Vores databeskyttelsesrådgiver, DPO Danmark kan kontaktes her: dpo-teamdanmark@dpo-danmark.dk Formålet med behandlingen af dine personoplysninger, herunder retsgrundlaget Det overordnede formål med behandlingen af dine personoplysninger e"
+   }
+  ],
+  "id": "a18-2272",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-team-danmark",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-team-danmark.opdatering",
+  "paastand": "org-team-danmark: opdatering = {\"frekvens\": \"ukendt\", \"versionshistorik\": \"Udgivelsesoversigten kan filtreres på årene 2013-2026.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.teamdanmark.dk/presse/udgivelser",
+    "citat": "Udgivelser Filtrer efter: Se alle 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013",
+    "genfundet": true,
+    "kontekst": " Vedtægter Støttekoncept Morgendagens stjerner Forbund og atleter × Forskning Forskning Ansøgning om forskningsstøtte Forskningsfaciliteter Samarbejdspartnere Forskningsprojekter × Kompetenceudvikling Kompetenceudvikling Årets træner × Kommerciel Kommerciel Partnere Om DIF & Team Danmark Kommerciel Udgivelser Filtrer efter: Se alle 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 Mentorprogram 2027 Team Danmarks mentorprogram for atleter henvender sig både erfarne atleter til rollen som mentor og unge atleter på vej frem til rollen som mentee. Evaluering af netværk i Team Danmarks forskningsprogram Evaluering af Team Danmarks seks forskningsnetværk, som blev etableret i 202"
+   }
+  ],
+  "id": "a18-2274",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-team-danmark",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst."
+ },
+ {
+  "hvor": "rettelse org-tv2-danmark.adgang",
+  "paastand": "org-tv2-danmark: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Rapporter og selskabsmeddelelser er listet på koncernens hjemmeside; bl.a. halvårsrapporten kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://tv2danmark.dk/organisation/rapporter-og-selskabsmeddelelser/",
+    "citat": "28. oktober 2026 Kvartalsrapport 3. kvartal 2026 Åbn dokument → Pressemeddelelse → 26. august 2026 Halvårsrapport 2026 Åbn dokument →",
+    "genfundet": true,
+    "kontekst": "lay → TV2.dk → Kundeservice → Presse → Tv2 - Forsiden Rapporter og selskabsmeddelelser Filter efter år: Vælg år: Alle år 2026 2025 2024 2023 2022 2021 2020 Filtrer efter tags: Alle Ansvarlighedsrapporter Halvårsrapporter Kvartalsrapporter Public service-redegørelser Selskabsmeddelelser Årsrapporter 28. oktober 2026 Kvartalsrapport 3. kvartal 2026 Åbn dokument → Pressemeddelelse → 26. august 2026 Halvårsrapport 2026 Åbn dokument → Pressemeddelelse → 29. april 2026 Kvartalsrapport 1. kvartal 2026 Åbn dokument → Pressemeddelelse → 23. april 2026 Public service-redegørelse 2025 Åbn dokument → 14. april 2026 Indkaldelse til ordinær generalforsamling TV 2 Danmark A/S 29. april 2026 Åbn dokument → 14. april 2026 Bilag 2 - Beskri"
+   },
+   {
+    "url": "https://tv2danmark.dk/media/dlkfyhj4/tv_2_halvaarsrapport_260826_-_.pdf",
+    "citat": "TV 2 Danmark A/S Odense, den 26. august 2026 HALVÅRSRAPPORT FOR 1. HALVÅR 2026",
+    "genfundet": true,
+    "kontekst": "TV 2 Danmark A/S Odense, den 26. august 2026 HALVÅRSRAPPORT FOR 1. HALVÅR 2026 Resumé TV 2 har i 1. halvår 2026 et resultat før finansielle poster (EBIT) på 210 mio. kr. Det er 42 mio. kr. lavere end 1. halvår 2025 som følge af planlagt forøgelse af indholdsomkostninger. Omsætningsvæksten er 5,1 % og drives af den digitale omsætning. TV 2s tv- og streamingsening i 1. halvår 2"
+   }
+  ],
+  "id": "a18-2640",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-tv2-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-tv2-danmark.identifikatorer",
+  "paastand": "org-tv2-danmark: identifikatorer = {\"andet\": \"CVR-nr. 10 41 34 94\"}",
+  "belaeg": [
+   {
+    "url": "https://tv2danmark.dk/",
+    "citat": "TV 2 Danmark A/S Rugårdsvej 25 5000 Odense C Telefon: +45 65 91 91 91 CVR: 10 41 34 94",
+    "genfundet": true,
+    "kontekst": "g og samle alle danskere - en for en. Som en af landets største mediearbejdspladser arbejder vi hver dag for at skabe de bedste rammer for deres stærke fagligheder og personligheder, der sikrer, at TV 2 lykkes med at begejstre, oplyse og forbinde danskerne. Læs mere om karrieremulighederne i TV 2 → TV 2 Danmark A/S Rugårdsvej 25 5000 Odense C Telefon: +45 65 91 91 91 CVR: 10 41 34 94 Services → Mit TV 2 → Presse → Producent → Reklame → Tilgængelighed Koncern → Ledige stillinger → Nyheder fra koncernen → Rapporter og selskabsmeddelelser → Whistleblowerordning Kontakt → Kundeservice → Tip os på 1234 → Klager, ris og ros Følg os → LinkedIn → Instagram → Facebook Privatlivspolitik "
+   }
+  ],
+  "id": "a18-2641",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-tv2-danmark",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-tv2-danmark.opdatering",
+  "paastand": "org-tv2-danmark: opdatering = {\"frekvens\": \"ukendt\", \"versionshistorik\": \"Oversigten over rapporter og selskabsmeddelelser kan filtreres på årene 2020-2026.\"}",
+  "belaeg": [
+   {
+    "url": "https://tv2danmark.dk/organisation/rapporter-og-selskabsmeddelelser/",
+    "citat": "Rapporter og selskabsmeddelelser Filter efter år: Vælg år: Alle år 2026 2025 2024 2023 2022 2021 2020",
+    "genfundet": true,
+    "kontekst": "Rapporter og selskabsmeddelelser Hop til indhold TV 2 Play → TV2.dk → Kundeservice → Presse → Tv2 - Forsiden Ansvar Mission Organisation Karriere Kontakt Søg Menu Ansvar Mission Organisation Karriere TV 2 Play → TV2.dk → Kundeservice → Presse → Tv2 - Forsiden Rapporter og selskabsmeddelelser Filter efter år: Vælg år: Alle år 2026 2025 2024 2023 2022 2021 2020 Filtrer efter tags: Alle Ansvarlighedsrapporter Halvårsrapporter Kvartalsrapporter Public service-redegørelser Selskabsmeddelelser Årsrapporter 28. oktober 2026 Kvartalsrapport 3. kvartal 2026 Åbn dokument → Pressemeddelelse → 26. august 2026 Halvårsrapport 2026 Åbn dokument → Pressemeddelelse → 29"
+   }
+  ],
+  "id": "a18-2642",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-tv2-danmark",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst."
+ },
+ {
+  "hvor": "rettelse org-vive.adgang",
+  "paastand": "org-vive: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Udgivelserne er listet på hjemmesiden og kan bl.a. hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.vive.dk/da/udgivelser/",
+    "citat": "Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE.",
+    "genfundet": true,
+    "kontekst": "v Podcast Arrangementer Presse Eksperter Om VIVE Kort om VIVE Ydelser og produkter Ledelse og organisation Bestyrelse Strategi, vision og værdier Kontakt VIVE Medarbejdere Job og karriere Privatlivspolitik VIVEs whistleblowerordning Kontakt VIVE Presse Arrangementer English Dansk English Udgivelser Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE. Du kan fritekstsøge og afgrænse mængden af udgivelser på listen ved at vælge udgivelsestype, vidensområde og forfatter. Indtaster du f.eks. sætningen “hjemløshed i Danmark”, vil du kun få søgeresultater, hvori den eksakte sætning fremgår. Indtaster du f.eks. sætningen “skole undervisning lærer”, v"
+   },
+   {
+    "url": "https://www.vive.dk/media/pure/yz212lbv/32252222",
+    "citat": "Seniorernes jobvalg – Betydningen af løn og arbejdsvilkår i den sene del af arbejdslivet © VIVE Seriepublikation 2026/04/303095",
+    "genfundet": true,
+    "kontekst": "Seniorernes jobvalg Betydningen af løn og arbejdsvilkår i den sene del af arbejdslivet Alexander O.K. Marin, Torben Skov Dyg Johansen, Nabanita Datta Gupta og Bent Jesper Christensen Seniorernes jobvalg – Betydningen af løn og arbejdsvilkår i den sene del af arbejdslivet © VIVE Seriepublikation 2026/04/303095 ISSN: 2795-0328 Seriepublikationen Seniorer på arbejdsmarkedet formidler viden på dansk baseret på engelsksprogede working papers og artikler udarbejdet i regi af Videnscenter for Fastholdelse af Seniorer på Arbejdsmarkedet. VIVE Det Nationale Forsknings- og Analysecenter for Velfærd Herluf Trolles"
+   }
+  ],
+  "id": "a18-1549",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-vive",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse org-vive.identifikatorer",
+  "paastand": "org-vive: identifikatorer = {\"andet\": \"CVR-nr. 23 15 51 17; EAN-nr. 5798000354845\"}",
+  "belaeg": [
+   {
+    "url": "https://www.vive.dk/da/om-vive/",
+    "citat": "Mail: vive@vive.dk EAN: 5798000354845 CVR: 23 15 51 17",
+    "genfundet": true,
+    "kontekst": "bidrager til at udvikle velfærdssamfundet og til at styrke kvalitetsudvikling, effektivisering og styring i den offentlige sektor både i kommuner, regioner og nationalt. =768:hidden \"> Tilmeld dig vores nyhedsbrev Få vores nyeste viden serveret i din indbakke - hver uge! Nyhedsbrev Tlf: 44 45 55 00 Mail: vive@vive.dk EAN: 5798000354845 CVR: 23 15 51 17 Nyheder og debat Presse Kontakt Ledige stillinger Tilgængelighedserklæring Tilmeld dig vores nyhedsbrev Få vores nyeste viden serveret i din indbakke - hver uge! Nyhedsbrev"
+   }
+  ],
+  "id": "a18-1550",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-vive",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-akkrediteringsraadet.adgang",
+  "paastand": "raad-akkrediteringsraadet: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Oversigt over afgørelser om institutionsakkreditering på hjemmesiden; afgørelsesbreve og rapporter kan hentes fra afgørelsesbasen; årsberetninger som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://akkrediteringsraadet.dk/database/status-institutionsakkrediteringer/",
+    "citat": "Status over institutionsakkrediteringer I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse",
+    "genfundet": true,
+    "kontekst": "rediteringsrådet STAR – De studerendes akkrediteringsråd Europæiske standarder og internationalt samarbejde Europæiske standarder og international anerkendelse af Akkrediteringsområdet Internationalt samarbejde Afgørelser Søg i afgørelsesbasen Status over institutionsakkrediteringer Main Navigation Status over institutionsakkrediteringer I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse samt datoen for akkrediteringsperiodens udløb. Oversigten er opdelt efter institutionstype og opdateres, når Akkrediteringsrådet træffer nye afgørelser Afgørelser om institutionsakkreditering af videregående uddannelsesinstitutioner under Forsknings-, Uddannelses- og Digitaliseringsministeriet Erhv"
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/database/",
+    "citat": "Ud for hver enkelt institution eller uddannelse, der vises i søgeresultatet, vil du kunne downloade Akkrediteringsrådets afgørelsesbrev og den tilhørende akkrediteringsrapport.",
+    "genfundet": true,
+    "kontekst": "Kriterierne er dog ændret i tidens løb. For institutionsakkrediteringer er der ikke sket en oversættelse fra første rundes 5 kriterier til anden rundes 3 kriterier, så du kan ikke se på tværs af kriterierne i de to runder. For uddannelsesakkrediteringer er ældre kriteriesæt oversat til de gældende. Ud for hver enkelt institution eller uddannelse, der vises i søgeresultatet, vil du kunne downloade Akkrediteringsrådets afgørelsesbrev og den tilhørende akkrediteringsrapport. Hvis du ikke laver en specifik søgning, vil fanen vise Akkrediteringsrådets seneste afgørelser. Institutionsakkrediteringer Denne fane viser Akkrediteringsrådets afgørelser af alle gennemførte institutionsakkrediteringer. Du kan også søge på institutionsakkrediteringer under fanen Søgefiltre. Søg "
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/wp-content/filer/Aarsberetning_2025_endelig.pdf",
+    "citat": "Akkrediteringsrådet Årsberetning 2025 Akkrediteringsrådets Årsberetning 2025 © Akkrediteringsrådet 2026",
+    "genfundet": true,
+    "kontekst": "Akkrediteringsrådet Årsberetning 2025 Akkrediteringsrådets Årsberetning 2025 © Akkrediteringsrådet 2026 Citat tilladt ved kildeangivelse www.akkrediteringsraadet.dk Indhold Forord 2 Rådets afgørelser i 2025 4 Rådets afgørelser i 2026 5 Akkrediteringsrådets medlemmer i 2025 7 1 Forord 2025 i Akkrediteringsrådet Af Birthe Friis Mortensen Forperson Akkrediteringsrådet 2025 har været præget af både konti"
+   }
+  ],
+  "id": "a18-1309",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-akkrediteringsraadet.identifikatorer",
+  "paastand": "raad-akkrediteringsraadet: identifikatorer = {\"andet\": \"Rådets hjemmeside angiver EAN-nr. 5798000433212 og CVR-nr. 34042012; det er Uddannelses- og Forskningsstyrelsens numre.\"}",
+  "belaeg": [
+   {
+    "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+    "citat": "council@ufm.dk 72 31 78 00 EAN: 5798000433212 CVR: 34042012",
+    "genfundet": true,
+    "kontekst": "ringsrådets årsberetning 2016 (pdf) Akkrediteringsrådets årsberetning 2015 (pdf) Akkrediteringsrådets årsberetning 2014 (pdf) Akkrediteringsrådets årsberetning 2013 (pdf) Akkrediteringsrådets årsberetning 2012 (pdf) Akkrediteringsrådet årsberetning 2010/2011 (pdf) Tidemandsvej 1 4300 Holbæk Danmark council@ufm.dk 72 31 78 00 EAN: 5798000433212 CVR: 34042012 Cookies Behandling af persondata i Akkrediteringsrådet Tilgængelighedserklæring Whistleblowerordning Intranet © 2026 Akkrediteringsrådet New Window Back to Top Close (Esc) Share Toggle Full-screen Zoom In/Out Previous Next X Tilmeld dig vores nyhedsbrev Få nyt om alle Akkrediteringsrådets afgørelse"
+   },
+   {
+    "url": "https://ufsn.dk/om-os/om-styrelsen/kontakt/",
+    "citat": "Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsen skal sendes til: EAN-nummer: 5798000433212 (Styrelsens almindelige drift)",
+    "genfundet": true,
+    "kontekst": "ldsgade 53 2100 København Ø Tlf.: +45 7231 7800 E-mail: ufs@ufsn.dk (se nedenfor om Digital Post og sikker e-mail) Der er åbent for telefonisk henvendelse mandag til fredag mellem kl. 9 og kl. 15. Receptionen er åben fra mandag til torsdag mellem 8.30 og 16.00. Fredag fra 8.30 til 15.00. EAN og CVR Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsen skal sendes til: EAN-nummer: 5798000433212 (Styrelsens almindelige drift) EAN-nummer: 5798000433175 (Arbejdsskadesager) EAN-nummer: 5798000433137 (Handicaptillæg) EAN-nummer: 5798000416697 (Til anmodning om udbetaling af projekt/- og tilskudsbevillinger) CVR-nummer: 34042012 Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsens It skal sendes til: EAN-nummer: "
+   },
+   {
+    "url": "https://ufsn.dk/om-os/om-styrelsen/kontakt/",
+    "citat": "CVR-nummer: 34042012 Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsens It",
+    "genfundet": true,
+    "kontekst": "raer til Uddannelses- og Forskningsstyrelsen skal sendes til: EAN-nummer: 5798000433212 (Styrelsens almindelige drift) EAN-nummer: 5798000433175 (Arbejdsskadesager) EAN-nummer: 5798000433137 (Handicaptillæg) EAN-nummer: 5798000416697 (Til anmodning om udbetaling af projekt/- og tilskudsbevillinger) CVR-nummer: 34042012 Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsens It skal sendes til: EAN-nummer: 5798000433199 (UFS-It) CVR-nummer: 34042012 Spørgsmål til EAN-numre og oplysning af bankkontonumre fås ved henvendelse til kontoret Økonomistyring. Pressekontakt Se kontaktoplysninger til pressemedarbejdere Henvendelser til styrelsen Du kan kontakte os per e-mail, Digit"
+   }
+  ],
+  "id": "a18-1310",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Numrene er styrelsens, ikke rådets egne; det står i værdien."
+ },
+ {
+  "hvor": "rettelse raad-akkrediteringsraadet.opdatering",
+  "paastand": "raad-akkrediteringsraadet: opdatering = {\"frekvens\": \"Oversigten over institutionsakkrediteringer opdateres, når rådet træffer nye afgørelser; årsberetningen udgives hvert år.\", \"versionshistorik\": \"Årsberetninger fra 2010/2011 til 2025 kan hentes på rådets hjemmeside.\"}",
+  "belaeg": [
+   {
+    "url": "https://akkrediteringsraadet.dk/database/status-institutionsakkrediteringer/",
+    "citat": "Oversigten er opdelt efter institutionstype og opdateres, når Akkrediteringsrådet træffer nye afgørelser",
+    "genfundet": true,
+    "kontekst": " samarbejde Afgørelser Søg i afgørelsesbasen Status over institutionsakkrediteringer Main Navigation Status over institutionsakkrediteringer I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse samt datoen for akkrediteringsperiodens udløb. Oversigten er opdelt efter institutionstype og opdateres, når Akkrediteringsrådet træffer nye afgørelser Afgørelser om institutionsakkreditering af videregående uddannelsesinstitutioner under Forsknings-, Uddannelses- og Digitaliseringsministeriet Erhvervsakademier Institution Dato for Akkrediteringsrådets afgørelse Akkrediteringsrådets afgørelse Ny afgørelse om akkreditering træffes inden Copenhagen "
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+    "citat": "Rådet udgiver hvert år en beretning om rådets aktiviteter i det forgangne år.",
+    "genfundet": true,
+    "kontekst": "ammen med akkrediteringsrapporterne under menupunktet ” Afgørelser ”. Læs om de europæiske standarder og rådets internationale anerkendelse her. Rådets forretningsorden Rådet har fastsat en forretningsorden, som regulerer rådets arbejde. Læs Akkrediteringsrådets forretningsorden Rådets årsberetning Rådet udgiver hvert år en beretning om rådets aktiviteter i det forgangne år. Akkrediteringsrådets årsberetninger kan downloades her: Akkrediteringsrådets årsberetning 2025 (pdf) Akkrediteringsrådets årsberetning 2024 (pdf) Akkrediteringsrådets årsberetning 2023 (pdf) Akkrediteringsrådets årsberetning 2022 (pdf) Akkrediteringsrådets årsberetning 2021 (pdf) Akkrediteringsråd"
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+    "citat": "Akkrediteringsrådets årsberetning 2012 (pdf) Akkrediteringsrådet årsberetning 2010/2011 (pdf)",
+    "genfundet": true,
+    "kontekst": "ådets årsberetning 2019 (pdf) Akkrediteringsrådets årsberetning 2018 (pdf) Akkrediteringsrådets årsberetning 2017 (pdf) Akkrediteringsrådets årsberetning 2016 (pdf) Akkrediteringsrådets årsberetning 2015 (pdf) Akkrediteringsrådets årsberetning 2014 (pdf) Akkrediteringsrådets årsberetning 2013 (pdf) Akkrediteringsrådets årsberetning 2012 (pdf) Akkrediteringsrådet årsberetning 2010/2011 (pdf) Tidemandsvej 1 4300 Holbæk Danmark council@ufm.dk 72 31 78 00 EAN: 5798000433212 CVR: 34042012 Cookies Behandling af persondata i Akkrediteringsrådet Tilgængelighedserklæring Whistleblowerordning Intranet © 2026 Akkrediteringsrådet New Window Back to Top Close (Esc) Share Toggle Full-screen Zoom I"
+   },
+   {
+    "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+    "citat": "Akkrediteringsrådets årsberetninger kan downloades her: Akkrediteringsrådets årsberetning 2025 (pdf)",
+    "genfundet": true,
+    "kontekst": "e europæiske standarder og rådets internationale anerkendelse her. Rådets forretningsorden Rådet har fastsat en forretningsorden, som regulerer rådets arbejde. Læs Akkrediteringsrådets forretningsorden Rådets årsberetning Rådet udgiver hvert år en beretning om rådets aktiviteter i det forgangne år. Akkrediteringsrådets årsberetninger kan downloades her: Akkrediteringsrådets årsberetning 2025 (pdf) Akkrediteringsrådets årsberetning 2024 (pdf) Akkrediteringsrådets årsberetning 2023 (pdf) Akkrediteringsrådets årsberetning 2022 (pdf) Akkrediteringsrådets årsberetning 2021 (pdf) Akkrediteringsrådets årsberetning 2020 (pdf) Akkrediteringsrådets årsberetning 2019 (pdf) Akkrediteringsrådets årsbere"
+   }
+  ],
+  "id": "a18-1312",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-aldersvenligt-danmark.adgang",
+  "paastand": "raad-aldersvenligt-danmark: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Videnspapirer er listet på rådets side og kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "Som led i rådets arbejde er der udarbejdet en række videnspapirer, der samler centrale nøgletal og viden på udvalgte områder.",
+    "genfundet": true,
+    "kontekst": " rådsmedlem og formand for DGI, Charlotte Bach Thomassen, om frivillighed og medborgerskab, herunder hvordan ældre engagerer sig i foreningslivet, og hvordan foreninger kan tilpasse sig for at tiltrække medlemmer fra flere forskellige målgrupper. Du finder den anden Morning Talk her . Videnspapirer Som led i rådets arbejde er der udarbejdet en række videnspapirer, der samler centrale nøgletal og viden på udvalgte områder. Papirerne danner et fælles grundlag for rådets drøftelser. Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling Digital inklusion Ensomhed og forebyggelse Forskelle mellem kvinder og mænd Mobilitet OBS: Aldersvenligt.dk opdateres ikke under folketingsval"
+   },
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling",
+    "genfundet": true,
+    "kontekst": " for at tiltrække medlemmer fra flere forskellige målgrupper. Du finder den anden Morning Talk her . Videnspapirer Som led i rådets arbejde er der udarbejdet en række videnspapirer, der samler centrale nøgletal og viden på udvalgte områder. Papirerne danner et fælles grundlag for rådets drøftelser. Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling Digital inklusion Ensomhed og forebyggelse Forskelle mellem kvinder og mænd Mobilitet OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget. Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033 EAN-nr.: 5798000"
+   },
+   {
+    "url": "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf",
+    "citat": "Enhed Rådet for et aldersvenligt Danmark Dato 22-11-2025 Alderisme",
+    "genfundet": true,
+    "kontekst": "Enhed Rådet for et aldersvenligt Danmark Dato 22-11-2025 Alderisme Begrebet ’alderisme’ ’Alderisme’ dækker over diskrimination og udelukkelse af ældre baseret på alder samt negativ sprogbrug om ældre. Ældre omtales ofte som en homogen gruppe, hvilket kan bidrage til stereotype forestillinger om svaghed og sygdom. Aldersdiskrimination kan have personlige konsekvens"
+   }
+  ],
+  "id": "a18-1631",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-aldersvenligt-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-arbejdsmiljoeraadet.url",
+  "paastand": "raad-arbejdsmiljoeraadet: url = {\"vaerdi\": \"https://www.amr.dk/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.amr.dk/",
+    "citat": "Historisk hjemmeside Arbejdsmiljørådet er nedlagt Regeringen har nedlagt Arbejdsmiljørådet.",
+    "genfundet": true,
+    "kontekst": "Arbejdsmiljørådet Spring over hovedmenu Søg efter indhold på siden Start søgning Luk Om Arbejdsmiljørådet Rådets indsatser Inspiration til arbejdsmiljøindsatsen Nyheder Søg Historisk hjemmeside Arbejdsmiljørådet er nedlagt Regeringen har nedlagt Arbejdsmiljørådet. Fremover vil partssamarbejdet omkring arbejdsmiljø finde sted i Arbejdsmarkedsrådet, som er etableret i marts 2025. Hjemmesiden opdateres ikke og er derfor historisk. Nyhed / 29-11-2024 Ny kampagne 'Din grænse' fokus på LGBT+ personer Vil du have inspiration til, hvordan din arbejdsplads bliver me"
+   },
+   {
+    "url": "https://www.amr.dk/om-arbejdsmiljoeraadet",
+    "citat": "Arbejdsmiljørådet Landskronagade 33 2100 København Ø Telefon: 72 20 85 17 E-mail: post@amr.dk",
+    "genfundet": true,
+    "kontekst": "ørådet Arbejdsmiljørådet afholder fire ordinære møder om året. Læs mere om møderne og se mødereferaterne Årsberetninger Arbejdsmiljørådet udarbejder hvert år en årsberetning. Årsberetninger Kontakt Nyheder Videoer Privatlivspolitik Om cookies Genaktivér cookie indstillinger Tilgængelighedserklæring Arbejdsmiljørådet Landskronagade 33 2100 København Ø Telefon: 72 20 85 17 E-mail: post@amr.dk print side"
+   }
+  ],
+  "id": "a18-0422",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-arbejdsmiljoeraadet",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet. Rådet er nedlagt; siden står som historisk hjemmeside."
+ },
+ {
+  "hvor": "rettelse raad-arbejdsmiljoeraadet.adgang",
+  "paastand": "raad-arbejdsmiljoeraadet: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Den historiske hjemmeside har sider om rådets arbejde og henviser til mødereferater og årsberetninger; bl.a. årsberetningen 2020 er en PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.amr.dk/om-arbejdsmiljoeraadet",
+    "citat": "Arbejdsmiljørådet afholder fire ordinære møder om året. Læs mere om møderne og se mødereferaterne Årsberetninger Arbejdsmiljørådet udarbejder hvert år en årsberetning.",
+    "genfundet": true,
+    "kontekst": "anden Rådets udvalg Arbejdsmiljørådet har nedsat en række forskellige udvalg, som består af både permanente og ad hoc-udvalg. Læs mere om udvalgene Pejlemærker Arbejdsmiljørådet har lavet pejlemærker, der sætter rammerne for rådets virke i de kommende år. Læs pejlemærkerne Møder i Arbejdsmiljørådet Arbejdsmiljørådet afholder fire ordinære møder om året. Læs mere om møderne og se mødereferaterne Årsberetninger Arbejdsmiljørådet udarbejder hvert år en årsberetning. Årsberetninger Kontakt Nyheder Videoer Privatlivspolitik Om cookies Genaktivér cookie indstillinger Tilgængelighedserklæring Arbejdsmiljørådet Landskronagade 33 2100 København Ø Telefon: 72 20 85 17 E-mail: post@amr.dk print side"
+   },
+   {
+    "url": "https://amr.dk/media/18594/aarsberetning-2020.pdf",
+    "citat": "Arbejdsmiljørådets årsberetning 2020 Udgivet af Arbejdsmiljørådet 2021",
+    "genfundet": true,
+    "kontekst": "te udvikling af rammerne for et sikkert og sundt arbejdsmiljø i Danmark. Arbejdsmiljørådet rådgiver beskæftigelsesministeren om aktuelle arbejdsmiljøpolitiske spørgsmål, om mulige forbedringer og om de udfordringer på arbejdsmiljøområdet, som de danske arbejdspladser oplever. Læs mere på www.amr.dk Arbejdsmiljørådets årsberetning 2020 Udgivet af Arbejdsmiljørådet 2021 www.amr.dk 3 ARBEJDSMILJØRÅDETS ÅRSBERETNING 2020 Forord fra formanden Denne årsberetning bliver udgivet i en særlig tid, hvor coronavirus er en verdensomspændende pandemi. Covid-19 fyldte meget på Arbejdsmiljørådets dagsorden i 2020, og ligesom det politiske system har vi været meget optagede af, "
+   }
+  ],
+  "id": "a18-0423",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-arbejdsmiljoeraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. Beskriver den historiske hjemmeside efter nedlæggelsen."
+ },
+ {
+  "hvor": "rettelse raad-danmarks-erhvervsfremmebestyrelse.adgang",
+  "paastand": "raad-danmarks-erhvervsfremmebestyrelse: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Dagsordener, referater og bilag fra møderne er listet pr. år på hjemmesiden og kan bl.a. hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+    "citat": "Her finder du materiale fra møderne i Danmarks Erhvervsfremmebestyrelse.",
+    "genfundet": true,
+    "kontekst": "Bestyrelsesmøder | Danmarks Erhvervsfremmebestyrelse Spring videre til indhold Annonceringer Strategi Virksomhedspanelet Viden og data Nyheder og cases Bestyrelsesmøder Om os Forside Bestyrelsesmøder Bestyrelsesmøder Her finder du materiale fra møderne i Danmarks Erhvervsfremmebestyrelse. I materialet kan du læse, hvilke emner bestyrelsen har drøftet og se, hvilke beslutninger bestyrelsen har truffet. Du finder også datoer for kommende bestyrelsesmøder. Bestyrelsesmøder i 2026 Dagsordener, referater og bilag fra bestyrelsens møder i 2026 Bestyrelsesmøder i 2025 Dagsordener, referat"
+   },
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+    "citat": "Referat fra skriftlig procedure den 30. november-8. december 2026 (pdf) Bilag 1.1 - Cover - Lokale og tværgående turismeprojekter 2026 (pdf)",
+    "genfundet": true,
+    "kontekst": "entligheden. Der kan dog være materialer, som ikke offentliggøres. Det kan fx være materialer, der indeholder fortrolige eller personfølsomme oplysninger, eller hvis bestyrelsen behandler notater i udkastform. Åben alle Luk alle Skriftlig procedure 30. november-8. december 2026 Materialer til mødet Referat fra skriftlig procedure den 30. november-8. december 2026 (pdf) Bilag 1.1 - Cover - Lokale og tværgående turismeprojekter 2026 (pdf) Bilag 1.2 - Oversigtsnotat - Lokale og tværgående turismeprojekter 2026 (pdf) Skjul Vis alle (1) Bestyrelsesmødet 5. november 2026 Materialer til mødet Dagsorden for bestyrelsesmøde den 5. november 2026 Referat fra bestyrelsesmøde den 5. november 2026 Bilag 1.1 - Cover - Velkomst ved formanden (pd"
+   },
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-02/Bilag-11.1---Cover---Ny-forretningsorden-a.pdf",
+    "citat": "Punkt 11 Cover – Ny forretningsorden Formål Bestyrelsen skal godkende en justeret forretningsorden",
+    "genfundet": true,
+    "kontekst": "Punkt 11 Cover – Ny forretningsorden Formål Bestyrelsen skal godkende en justeret forretningsorden bl.a. som følge af ændringer i lov om erhvervsfremme. Det indstilles, at bestyrelsen: • Beslutter ændringer til nuværende forretningsorden. • Giver mandat til, at sekretariatet kan foretage redaktionelle tilpasninger pba. input fra bestyrelsen. Bestyrelsen kan drøfte: • Udkastet til en revideret fo"
+   }
+  ],
+  "id": "a18-1898",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-danmarks-erhvervsfremmebestyrelse.opdatering",
+  "paastand": "raad-danmarks-erhvervsfremmebestyrelse: opdatering = {\"frekvens\": \"Mødematerialet offentliggøres løbende.\", \"versionshistorik\": \"Mødemateriale fra december 2018 og frem.\"}",
+  "belaeg": [
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+    "citat": "Her finder du dagsordener, referater og bilag fra bestyrelsens møder i 2026. Materialet offentliggøres løbende.",
+    "genfundet": true,
+    "kontekst": "Bestyrelsesmøder i 2026 | Danmarks Erhvervsfremmebestyrelse Spring videre til indhold Annonceringer Strategi Virksomhedspanelet Viden og data Nyheder og cases Bestyrelsesmøder Om os Forside Bestyrelsesmøder Bestyrelsesmøder i 2026 Bestyrelsesmøder i 2026 Her finder du dagsordener, referater og bilag fra bestyrelsens møder i 2026. Materialet offentliggøres løbende. Materialer fra bestyrelsesmøderne er som udgangspunkt tilgængelige for offentligheden. Der kan dog være materialer, som ikke offentliggøres. Det kan fx være materialer, der indeholder fortrolige eller personfølsomme oplysninger, eller hvis bestyrelsen behandler notater i udkastform. Åben alle Luk "
+   },
+   {
+    "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+    "citat": "Dagsordener, referater og bilag fra bestyrelsens møder i 2019 Bestyrelsesmøde i 2018 Dagsorden, referat og bilag fra bestyrelsens møde i december 2018",
+    "genfundet": true,
+    "kontekst": "sens møder i 2023 Bestyrelsesmøder i 2022 Dagsordener, referater og bilag fra bestyrelsens møder i 2022 Bestyrelsesmøder i 2021 Dagsordener, referater og bilag fra bestyrelsens møder i 2021 Bestyrelsesmøder i 2020 Dagsordener, referater og bilag fra bestyrelsens møder i 2020 Bestyrelsesmøder i 2019 Dagsordener, referater og bilag fra bestyrelsens møder i 2019 Bestyrelsesmøde i 2018 Dagsorden, referat og bilag fra bestyrelsens møde i december 2018 Møder i 2026 Torsdag den 5. februar Torsdag den 5. november Nyt mødemateriale Abonnér Abonnér på vores nyheder og få en mail, når vi offentliggør nyt materiale fra Danmarks Erhvervsfremmebestyrelses møder. Vejlsøvej 29 8600 Silkeborg Tlf.: 3529 1700 Mail: [email protected] Abonnér på nyheder Englis"
+   }
+  ],
+  "id": "a18-1901",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse raad-dansk-tegnsprogsraad.adgang",
+  "paastand": "raad-dansk-tegnsprogsraad: adgang = {\"vaerdier\": [\"PDF\"], \"note\": \"Forretningsordenen kan hentes som PDF fra rådets side.\"}",
+  "belaeg": [
+   {
+    "url": "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+    "citat": "Forretningsorden Forretningsordenen for Dansk Tegnsprogsråd findes her",
+    "genfundet": true,
+    "kontekst": " for 4 år ad gangen. Dansk Sprognævn indstiller 2 medlemmer til rådet. 1 medlem indstilles af Danske Døves Landsforbund. 1 medlem indstilles af Uddannelses- og Forskningsministeriet. 1 medlem indstilles af Social- og Ældreministeriet. Kulturministeren udpeger formanden for rådet blandt medlemmerne. Forretningsorden Forretningsordenen for Dansk Tegnsprogsråd findes her . Dansk Sprognævn Adelgade 119 B 5400 Bogense Sproglige spørgsmål: 33 74 74 74 Andre henvendelser: 33 74 74 00 · [email protected] Se også Afdeling for Dansk Tegnsprog Vi findes også på sociale medier Ordbøger Retskrivningsordbogen Nye ord i dansk ROhist — Retskrivningsordbøger gennem historien Det"
+   },
+   {
+    "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+    "citat": "Forretningsorden for Dansk Tegnsprogsråd § 1 Formålet med Dansk Tegnsprogsråd",
+    "genfundet": true,
+    "kontekst": "Forretningsorden for Dansk Tegnsprogsråd § 1 Formålet med Dansk Tegnsprogsråd Formålet med Dansk Tegnsprogsråd er beskrevet i bekendtgørelse om lov om Dansk Sprognævn (kapitel 2 a, § 8 a, stk. 2): § 8 a. Dansk Tegnsprogsråd har til opgave at udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog og at give råd og oplysninger om d"
+   }
+  ],
+  "id": "a18-2255",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-dansk-tegnsprogsraad",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. HTML udeladt: ingen liste over rådets dokumenter som tekst på siden."
+ },
+ {
+  "hvor": "rettelse raad-dansk-tegnsprogsraad.opdatering",
+  "paastand": "raad-dansk-tegnsprogsraad: opdatering = {\"frekvens\": \"Mødereferater offentliggøres efter godkendelse på det følgende møde; rådet mødes 2-4 gange om året.\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+    "citat": "Den formelle godkendelse af referatet sker på det efterfølgende rådsmøde. Herefter offentliggøres referatet på dsn.dk/tegnsprog.",
+    "genfundet": true,
+    "kontekst": "tilling. § 4 Referat af møder i Dansk Tegnsprogsråd • Afdeling for Dansk Tegnsprog skriver referat af møderne. • Mødereferat udsendes senest 14 dage efter mødets afholdelse. • Hvis rådsmedlemmerne har kommentarer til det udsendte referat, skal de indgives senest 14 dage efter referatets udsendelse. Den formelle godkendelse af referatet sker på det efterfølgende rådsmøde. Herefter offentliggøres referatet på dsn.dk/tegnsprog. • Af referatet skal fremgå: o Hvem der har deltaget i mødet o Dagsordenen med beslutninger for hvert enkelt punkt samt væsentlige synspunkter og oplysninger der er relevante for at forstå rådets beslutninger. § 5 Afstemninger i Dansk Tegnsprogsråd • Rådets afgørelser træffes ved almindelig stemmef"
+   },
+   {
+    "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+    "citat": "Møder i Dansk Tegnsprogsråd • Rådet mødes 2-4 gange om året.",
+    "genfundet": true,
+    "kontekst": "steriet for Børn, Ligestilling, Integration og Sociale Forhold. Kulturministeren udpeger formanden for rådet blandt medlemmerne. I god tid forud for beskikkelsesperiodens udløb (ca. ¾ år inden) tilrettelægger Tegnsprogsrådet den proces der fører til udpegning af det efterfølgende tegnsprogsråd. § 3 Møder i Dansk Tegnsprogsråd • Rådet mødes 2-4 gange om året. • Rådet fastlægger så vidt muligt mødedatoerne for et år ad gangen. • Dagsorden og indkaldelse aftales mellem formand og Afdeling for Dansk Tegnsprog og udsendes 7 dage før mødet. Dagsorden sendes til formanden til godkendelse før udsendelse. • Ved de ordinære møder er følgende faste dagsordenspun"
+   }
+  ],
+  "id": "a18-2258",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-dansk-tegnsprogsraad",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Bygger på forretningsordenen af 24. oktober 2022, som rådets side stadig henviser til; offentliggjorte referater er ikke set."
+ },
+ {
+  "hvor": "org-professionshoejskolerne.adgang",
+  "paastand": "Professionshøjskolerne: {\"id\": \"org-professionshoejskolerne\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1330",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Styrelsens side viser ingen adgang til dokumenter. Professionshøjskolernes fælles videndatabase (www.ucviden.dk) afviste hentning, så adgangsformerne kunne ikke aflæses."
+ },
+ {
+  "hvor": "org-professionshoejskolerne.identifikatorer",
+  "paastand": "Professionshøjskolerne: {\"id\": \"org-professionshoejskolerne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1331",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for professionshøjskolerne som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "WebSearch: professionshøjskolerne samlet publikationer database fælles identifikator"
+  ],
+  "begrundelse": "Gruppen har intet eget nummer på styrelsens side; videndatabasen afviste hentning."
+ },
+ {
+  "hvor": "org-professionshoejskolerne.opdatering",
+  "paastand": "Professionshøjskolerne: {\"id\": \"org-professionshoejskolerne\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1333",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte professionshøjskolernes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "WebSearch: professionshøjskolerne samlet publikationer database fælles identifikator"
+  ],
+  "begrundelse": "Ingen oplysning på styrelsens side; videndatabasen afviste hentning."
+ },
+ {
+  "hvor": "org-raadet-for-sikker-trafik.opdatering",
+  "paastand": "Rådet for Sikker Trafik: {\"id\": \"org-raadet-for-sikker-trafik\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/",
+    "citat": "Rådet for Sikker Trafik følger løbende med i udviklingen i trafiksikkerheden i Danmark.",
+    "genfundet": true,
+    "kontekst": "Rådet for Sikker Trafik - Analyser og undersøgelser | SikkerTrafik.dk Råd og viden Undervisning Logo Søg Analyser og undersøgelser Alle Cykelhjelm Faktaark Sikkerhedssele Andre analyser Rådet for Sikker Trafik følger løbende med i udviklingen i trafiksikkerheden i Danmark. Det gør vi bl.a. gennem analyser af ulykkesstatistikken, spørgeskemaundersøgelser og observationsstudier af adfærden ude i trafikken. Herunder kan du se et udvalg af vores faktaark, analyser og undersøgelser. Cykelhjelm Cykelhjelmsrapport 2025 Cykelhjelmsrapport 2024 Cykelhjelmsrapport 2023 Cykelh"
+   }
+  ],
+  "id": "a18-2788",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte analyser og faktaark opdateres, eller hvilken periode oversigten dækker.",
+  "soegt": [
+   "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+   "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/"
+  ],
+  "begrundelse": "Kun årstal på de enkelte rapporter; 'følger løbende med' handler om trafiksikkerheden, ikke om kilden."
+ },
+ {
+  "hvor": "org-regionale-tv2-virksomheder.identifikatorer",
+  "paastand": "De regionale TV 2-virksomheder: {\"id\": \"org-regionale-tv2-virksomheder\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2645",
+  "udfald": "ikke-fundet",
+  "mangler": "CVR-, EAN- eller andet nummer for de regionale TV 2-virksomheder som gruppe.",
+  "soegt": [
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/",
+   "WebSearch: regionale TV 2-virksomheder CVR årsrapport public service-redegørelser"
+  ],
+  "begrundelse": "Gruppen af otte virksomheder har intet fælles nummer på styrelsens side."
+ },
+ {
+  "hvor": "org-rigsarkivet.opdatering",
+  "paastand": "Rigsarkivet: {\"id\": \"org-rigsarkivet\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2203",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte Rigsarkivets samlinger eller vejledninger opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.rigsarkivet.dk/om-os/",
+   "https://www.rigsarkivet.dk/vejledninger-i-samlinger/",
+   "https://www.rigsarkivet.dk/vejledning/rigsarkivets-vejledninger-a-z/",
+   "https://www.rigsarkivet.dk/om-os/strategi/"
+  ],
+  "begrundelse": "Ingen opdateringsoplysning på siderne. Siden om Arkivalieronline kunne ikke hentes, og siden blev derefter ikke brugt mere."
+ },
+ {
+  "hvor": "org-universiteterne.adgang",
+  "paastand": "Universiteterne (de otte danske universiteter): {\"id\": \"org-universiteterne\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1322",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformer til de otte universiteters dokumenter som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ],
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne."
+ },
+ {
+  "hvor": "org-universiteterne.identifikatorer",
+  "paastand": "Universiteterne (de otte danske universiteter): {\"id\": \"org-universiteterne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1323",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for universiteterne som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ],
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne."
+ },
+ {
+  "hvor": "org-universiteterne.opdatering",
+  "paastand": "Universiteterne (de otte danske universiteter): {\"id\": \"org-universiteterne\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1325",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte universiteternes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ],
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne."
+ },
+ {
+  "hvor": "org-vive.opdatering",
+  "paastand": "VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd: {\"id\": \"org-vive\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1552",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte udgivelsesoversigten opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.vive.dk/da/om-vive/",
+   "https://www.vive.dk/da/udgivelser/"
+  ],
+  "begrundelse": "Kun datoer på enkelte udgivelser; 'hver uge' gælder nyhedsbrevet."
+ },
+ {
+  "hvor": "raad-aeldreraad.adgang",
+  "paastand": "Ældreråd (kommunale): {\"id\": \"raad-aeldreraad\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1601",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformer til de kommunale ældreråds dokumenter som gruppe.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ],
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette."
+ },
+ {
+  "hvor": "raad-aeldreraad.identifikatorer",
+  "paastand": "Ældreråd (kommunale): {\"id\": \"raad-aeldreraad\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1602",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller CVR-nummer for ældrerådene.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ],
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette."
+ },
+ {
+  "hvor": "raad-aeldreraad.opdatering",
+  "paastand": "Ældreråd (kommunale): {\"id\": \"raad-aeldreraad\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1604",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte ældrerådenes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ],
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette."
+ },
+ {
+  "hvor": "raad-aldersvenligt-danmark.identifikatorer",
+  "paastand": "Rådet for et aldersvenligt Danmark: {\"id\": \"raad-aldersvenligt-danmark\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033",
+    "genfundet": true,
+    "kontekst": "irerne danner et fælles grundlag for rådets drøftelser. Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling Digital inklusion Ensomhed og forebyggelse Forskelle mellem kvinder og mænd Mobilitet OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget. Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033 EAN-nr.: 5798000362352 Følg arbejdet med Aldersvenligt Danmark på LinkedIn Tilgængelighedserklæring"
+   }
+  ],
+  "id": "a18-1632",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets papirer.",
+  "soegt": [
+   "https://aldersvenligt.dk/raadet/",
+   "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf"
+  ],
+  "begrundelse": "Sidens CVR- og EAN-numre er Ældreministeriets, ikke rådets."
+ },
+ {
+  "hvor": "raad-aldersvenligt-danmark.opdatering",
+  "paastand": "Rådet for et aldersvenligt Danmark: {\"id\": \"raad-aldersvenligt-danmark\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget.",
+    "genfundet": true,
+    "kontekst": "er samler centrale nøgletal og viden på udvalgte områder. Papirerne danner et fælles grundlag for rådets drøftelser. Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling Digital inklusion Ensomhed og forebyggelse Forskelle mellem kvinder og mænd Mobilitet OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget. Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033 EAN-nr.: 5798000362352 Følg arbejdet med Aldersvenligt Danmark på LinkedIn Tilgængelighedserklæring"
+   }
+  ],
+  "id": "a18-1634",
+  "udfald": "ikke-fundet",
+  "mangler": "En hyppighed eller en dækket periode for rådets side og papirer.",
+  "soegt": [
+   "https://aldersvenligt.dk/raadet/",
+   "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf"
+  ],
+  "begrundelse": "Siden siger kun, at den ikke opdateres under folketingsvalget; det er en forbigående pause, ikke en opdateringspraksis."
+ },
+ {
+  "hvor": "raad-arbejdsmiljoeraadet.licens",
+  "paastand": "Arbejdsmiljørådet: {\"id\": \"raad-arbejdsmiljoeraadet\", \"felt\": \"licens\", \"tekst\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0424",
+  "udfald": "ikke-fundet",
+  "mangler": "Sidens egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.amr.dk/om-arbejdsmiljoeraadet",
+   "https://amr.dk/privatlivspolitik",
+   "https://amr.dk/media/18594/aarsberetning-2020.pdf"
+  ],
+  "begrundelse": "Hverken om-siden, privatlivspolitikken eller årsberetningen 2020 siger noget om genbrug."
+ },
+ {
+  "hvor": "raad-cybersikkerhedsraadet.adgang",
+  "paastand": "Cybersikkerhedsrådet: {\"id\": \"raad-cybersikkerhedsraadet\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-2087",
+  "udfald": "ikke-fundet",
+  "mangler": "Rådets egne dokumenter eller en liste over dem (tekst eller PDF).",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/",
+   "WebSearch: Cybersikkerhedsrådet anbefalinger publikation pdf samsik.dk"
+  ],
+  "begrundelse": "Rådets side beskriver opgaver og medlemmer, men lister ingen dokumenter fra rådet."
+ },
+ {
+  "hvor": "raad-cybersikkerhedsraadet.identifikatorer",
+  "paastand": "Cybersikkerhedsrådet: {\"id\": \"raad-cybersikkerhedsraadet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+    "citat": "Styrelsen for Samfundssikkerhed Datavej 20 3460 Birkerød Tlf. +45 4516 1666 samsik@samsik.dk CVR: 41575727",
+    "genfundet": true,
+    "kontekst": "mel, Chef for sikkerhedsrisiko, Nordea Sarah Aalborg, Chief Information Security Officer, Tivoli Shayma Yassen, Manager, Cyber Risk & Resilience Team, Deloitte Rådet kan efter behov nedsætte følge- eller arbejdsgrupper. Rådet sekretariatsbetjenes af medarbejdere fra Styrelsen for Samfundssikkerhed. Styrelsen for Samfundssikkerhed Datavej 20 3460 Birkerød Tlf. +45 4516 1666 samsik@samsik.dk CVR: 41575727 EAN-nr. 5798 0000 65970 Genveje Følg os på Facebook Følg os på LinkedIn Ministeriet for Samfundssikkerhed og Beredskab Beredskabsplanlægning Tilskudspulje til cybersikkerhed Sikkerdigital.dk Det formelle Cookies Persondatapolitik Whistleblowerordning Tilgængelighed English Secret Link"
+   }
+  ],
+  "id": "a18-2088",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets dokumenter.",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/"
+  ],
+  "begrundelse": "Sidernes CVR- og EAN-numre er Styrelsen for Samfundssikkerheds."
+ },
+ {
+  "hvor": "raad-cybersikkerhedsraadet.opdatering",
+  "paastand": "Cybersikkerhedsrådet: {\"id\": \"raad-cybersikkerhedsraadet\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2090",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte rådet offentliggør eller opdaterer, eller hvilken periode materialet dækker.",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/"
+  ],
+  "begrundelse": "Kun funktionsperioder og medlemmer; intet om opdatering af en kilde."
+ },
+ {
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.identifikatorer",
+  "paastand": "Danmarks Erhvervsfremmebestyrelse: {\"id\": \"raad-danmarks-erhvervsfremmebestyrelse\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1899",
+  "udfald": "ikke-fundet",
+  "mangler": "CVR-, EAN- eller andet nummer for bestyrelsen eller en nummerering af dens materiale.",
+  "soegt": [
+   "https://erhvervsfremmebestyrelsen.dk/mission",
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+   "https://erhvervsfremmebestyrelsen.dk/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen numre på siderne."
+ },
+ {
+  "hvor": "raad-dansk-tegnsprogsraad.identifikatorer",
+  "paastand": "Dansk Tegnsprogsråd: {\"id\": \"raad-dansk-tegnsprogsraad\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2256",
+  "udfald": "ikke-fundet",
+  "mangler": "CVR-, EAN- eller andet nummer for rådet eller en nummerering af dets dokumenter.",
+  "soegt": [
+   "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+   "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf"
+  ],
+  "begrundelse": "Hverken rådets side eller forretningsordenen har numre."
+ }
+]

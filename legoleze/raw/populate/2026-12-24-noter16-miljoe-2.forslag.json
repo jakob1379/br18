@@ -1,0 +1,70 @@
+[
+ {
+  "note": "p181",
+  "element": "lov-kemikalieloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Verifikation okt. 2026: LBK 6/2023 er historisk, og det gældende LBK-nummer er ikke fundet (hul).",
+  "til": "LBK nr. 1200 af 25/09/2025 er den gældende lovbekendtgørelse; den bekendtgør lov om kemikalier, jf. LBK nr. 6 af 04/01/2023, med ændringerne fra lov nr. 1469 af 10/12/2024.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1200",
+    "citat": "Herved bekendtgøres lov om kemikalier, jf. lovbekendtgørelse nr. 6 af 4. januar 2023, med de ændringer, der følger af lov nr. 1469 af 10. december 2024."
+   }
+  ],
+  "begrundelse": "Retsinformation (populate.py lov) viser LBK 1200/2025 som Valid og gældende."
+ },
+ {
+  "note": "p218",
+  "element": "bek-selektiv-nedrivning",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "snitfladen til Miljøstyrelsens Cirkulær Økonomi er uafklaret, så alternativet er min-miljoe.",
+  "til": "snitfladen til Miljøstyrelsen er afklaret: Center for cirkulær økonomi overflyttes til Energistyrelsen, som har overtaget miljøreguleringen af affaldsområdet (ens.dk).",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+    "citat": "Ressortomlægningen betyder, at Miljøstyrelsens Center for cirkulær økonomi overflyttes til Energistyrelsen."
+   },
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+    "citat": "Som følge af ressortomlægningen har Energistyrelsen også overtaget ansvaret for miljøreguleringen af affaldsområdet."
+   }
+  ],
+  "begrundelse": "Kun sætningens sidste led erstattes; 'Ministeriumfeltet KEFM er en SLUTNING ... (baseline verificeret);' går forud. Retsinformations ministeriefelt for BEK 496/2024 viser nu KEFM."
+ },
+ {
+  "note": "p229",
+  "element": "sty-naturstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Konkrete myndighedsroller efter naturbeskyttelsesloven ikke efterprøvet; SGAV træffer afgørelser efter naturbeskyttelsesloven (baseline).",
+  "til": "Naturstyrelsens opgaver og beføjelser efter naturbeskyttelsesloven fremgår af BEK nr. 269 af 06/03/2020 § 12; SGAV træffer også afgørelser efter loven (baseline).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "§ 12. Følgende opgaver og beføjelser i henhold til lov om naturbeskyttelse udøves af Naturstyrelsen:"
+   }
+  ],
+  "begrundelse": "BEK 269/2020 er gældende ifølge Retsinformation."
+ },
+ {
+  "note": "p274",
+  "element": "bek-affaldstilsyn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(oplysninger fra ens.dk og mst.dk i søgeresultat).",
+  "til": "(oplysninger fra ens.dk og mst.dk i søgeresultat). Efter affaldsbekendtgørelsen BEK nr. 810 af 22/09/2026 § 4, der trådte i kraft 8/11/2026, træffer Energistyrelsen i dag afgørelse om, hvorvidt et stof eller en genstand er affald, og om klassificeringen af affaldet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 4. Energistyrelsen træffer afgørelse, om et stof eller en genstand er affald. Stk. 2. Energistyrelsen træffer endvidere afgørelse, om affald er følgende:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 74. Bekendtgørelsen træder i kraft den 8. november 2026."
+   }
+  ],
+  "begrundelse": "Noten beskriver kun 2025-overtagelsen til Miljøstyrelsen; tilføjer den gældende kompetence."
+ }
+]

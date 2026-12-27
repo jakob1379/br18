@@ -1,0 +1,129 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "fond-loenmodtagernes-garantifond",
+   "beskrivelse": "Ministerområdet: bekendtgørelse nr. 1187 af 3/12/2026 om bidrag til fonden er udstedt under Beskæftigelses- og Ligestillingsministeriet; LG-loven lader beskæftigelsesministeren fastsætte regler om tilbagebetaling af garantimidler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1187",
+     "citat": "Lønmodtagernes Garantifond, j.nr. 2026-5067 Beskæftigelses- og Ligestillingsministeriet Bekendtgørelse om størrelsen pr. 1. januar 2027 af bidrag til Lønmodtagernes Garantifond"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Beskæftigelsesministeren fastsætter regler om fremgangsmåden og vilkårene for tilbagebetaling af garantimidler"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "org-arbejdsmarkedets-erhvervssikring",
+   "beskrivelse": "Beskæftigelsesministeren fører tilsyn med AES' bestyrelse (AES-lovens § 15, stk. 1, LBK nr. 668 af 8/7/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Beskæftigelsesministeren fører tilsyn med, at bestyrelsen for Arbejdsmarkedets Erhvervssikring udfører sit hverv i overensstemmelse med lovgivningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse af lov om den selvejende institution Arbejdsmarkedets Erhvervssikring"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "org-seniorpensionsenheden",
+   "beskrivelse": "Beskæftigelsesministeren fører tilsyn med Seniorpensionsenhedens bestyrelse (lov om Seniorpensionsenheden § 9, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/869",
+     "citat": "Beskæftigelsesministeren fører tilsyn med, at bestyrelsen for Seniorpensionsenheden udfører sit hverv i overensstemmelse med lovgivningen."
+    },
+    {
+     "url": "https://star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsyn-med-seniorpensionsenheden",
+     "citat": "Beskæftigelsesministeren fører tilsyn med Seniorpensionsenhedens bestyrelse og sender et årligt tilsynsbrev."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-tvistighedsnaevnet",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen om Tvistighedsnævnet (BEK nr. 1318 af 22/11/2023) under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "Erhvervsministeriet Nævnenes Hus Bekendtgørelse om Tvistighedsnævnet I medfør af § 64, stk. 6, i lov om erhvervsuddannelser"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-tvistighedsnaevnet",
+   "beskrivelse": "Nævnet nedsættes af erhvervsministeren (erhvervsuddannelseslovens § 64), og Nævnenes Hus, en styrelse under Erhvervsministeriet, stiller sekretariatsbistand til rådighed (BEK 1318/2023 § 6).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+     "citat": "Tvistighedsnævnet nedsættes af erhvervsministeren og består af 1 formand, der skal være landsdommer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "Nævnenes Hus stiller sekretariatsbistand til rådighed for nævnet."
+    },
+    {
+     "url": "https://em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus"
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "lov-erhvervsuddannelser",
+   "beskrivelse": "Loven står på Undervisningsministeriets egen oversigt over love på ministeriets område, og ministeriet har 15/12/2026 udstedt ikrafttrædelsesbekendtgørelse til en ændring af loven.",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/love-og-regler",
+     "citat": "Erhvervsuddannelser Lov om erhvervsuddannelser (retsinformation.dk) Lov om erhvervsfaglig studentereksamen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1317",
+     "citat": "Undervisningsministeriet Bekendtgørelse om ikrafttræden af § 1, nr. 4-6, i lov nr. 1312 af 15. december 2026 om ændring af lov om erhvervsuddannelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-star",
+   "type": "tilsyn",
+   "to": "org-a-kasser",
+   "beskrivelse": "Arbejdsløshedsforsikringslovens § 88, stk. 1: direktøren for Styrelsen for Arbejdsmarked og Rekruttering fører tilsyn med de anerkendte arbejdsløshedskasser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "Direktøren for Styrelsen for Arbejdsmarked og Rekruttering fører tilsyn med de anerkendte arbejdsløshedskasser."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Tilsynsrådets skæbne efter 1. januar 2027",
+   "type": "uklart",
+   "beskrivelse": "LOV nr. 1272 af 15/12/2026 § 219, stk. 3, ophæver LOB (LBK 254/2024), der opretter Tilsynsrådet (§ 26 a), pr. 1/1/2027. Ingen bestemmelse, der viderefører rådet, er fundet; star.dk's side om rådet svarer ikke længere.",
+   "noder": [
+    "raad-tilsynsraadet"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "https://www.retsinformation.dk/eli/lta/2024/254"
+   ]
+  }
+ ],
+ "noter": "Fra 1/1/2027 ophæves lov om en aktiv beskæftigelsesindsats (LBK 280/2024) og LOB (LBK 254/2024), jf. LOV 1272/2026 § 219; Retsinformation markerer allerede LBK 254 som historisk (15/12/2026), selv om den gælder til 31/12/2026. Noder og kanter for de to love, raad-tilsynsraadet, raad-beskaeftigelsesraadet og de regionale råd bør efterses ved årsskiftet."
+}

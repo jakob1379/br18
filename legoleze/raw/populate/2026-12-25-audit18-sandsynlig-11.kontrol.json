@@ -1,0 +1,1001 @@
+[
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant org-djoef|udsteder|kilde-kfe",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant org-karnov-group|udsteder|kilde-tbb",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant org-pandektes|udsteder|kilde-pandektesbyg",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant std-en-13501|henviser_til|eu-reg-2016-364",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-elevatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-anvendelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/428",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1876",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1876",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-tilsynsindblikket",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/611",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside/2026/klage-fra-railservice-over-banedanmark-afgoerelse-om-tildeling-af-kapacitet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside/2026/klage-fra-railservice-over-banedanmark-afgoerelse-om-tildeling-af-kapacitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside/2026/klage-fra-railservice-over-banedanmark-afgoerelse-om-tildeling-af-kapacitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ligebehandlingsnaevnet-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9954",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2014/10069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-pandektesbyg.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-pandektesbyg.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevn-oplaeringsvirksomheder.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevn-oplaeringsvirksomheder.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2014/9804",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-faglige-udvalg-erhvervsuddannelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-jernbanenaevnet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-jernbanenaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-jernbanenaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside/2026/klage-fra-railservice-over-banedanmark-afgoerelse-om-tildeling-af-kapacitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside/2026/klage-fra-railservice-over-banedanmark-afgoerelse-om-tildeling-af-kapacitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ligebehandlingsnaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9954",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ligebehandlingsnaevnet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-miljoeklagenaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/879",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/879",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-naturklagenaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://albertslund.dk/media/iwrfxbl4/naturklagenaevnet_2007c_afgoerelse-vedroerende-fredning-af-moelleparken-taastrup-enghave-og-kongsholmparken.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/pwgjxrva/nyt-om-naturbeskyttelsesloven-nr-119-125-dok3959716.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/tszlw51m/nyt-om-naturbeskyttelsesloven-nr-254-261-dok3900317.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-naturklagenaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://albertslund.dk/media/iwrfxbl4/naturklagenaevnet_2007c_afgoerelse-vedroerende-fredning-af-moelleparken-taastrup-enghave-og-kongsholmparken.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/pwgjxrva/nyt-om-naturbeskyttelsesloven-nr-119-125-dok3959716.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-tvistighedsnaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-djoef.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-pandektes.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-pandektes.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/da/terms-of-service",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-grundlaeggende-erhvervsrettede-uddannelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-en-13501.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-en-13501.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dinmedia.de/de/norm/din-en-13501-2/367755282",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dinmedia.de/de/norm/din-en-13501-2/367755282",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dinmedia.de/de/norm/din-en-13501-2/367755282",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dinmedia.de/de/norm/din-en-13501-1/292529605",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dinmedia.de/de/norm/din-en-13501-1/292529605",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-banedanmark.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1785",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1785",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1785",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-banedanmark.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Jernbanevirksomhed/Sikkerhed/Trafikale-regler",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-banedanmark.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-havarikommissionen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://havarikommissionen.dk/jernbane/undersoegelsesresultater",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,194 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-tvistighedsnaevnet-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Portalen tvist.naevneneshus.dk udfylder siderne med script; kendelser findes som PDF under /media/documents/. Nævnets side hos Nævnenes Hus henviser til tidligere afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+     "citat": "Tvistighedsnævnet KENDELSE Afsagt af Tvistighedsnævnet den 5. august 2025 i sag 36.2024"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Publikationer findes på nationalbanken.dk, hvor man kan søge i tidligere udgivelser i vidensarkivet; analyser vises på siden og som PDF. Finansiel statistik offentliggøres i Nationalbankens Statistikbank.",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler",
+     "citat": "du kan søge blandt alle tidligere udgivelser i vores vidensarkiv"
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/fornyet-global-usikkerhed-og-neutral-pengepolitik",
+     "citat": "Krigen i Mellemøsten har medført markedsudsving og øget markedsbaserede inflationsforventninger."
+    },
+    {
+     "url": "https://www.nationalbanken.dk/media/1mjl3dfc/fornyet-global-usikkerhed-og-neutral-pengepolitik.pdf",
+     "citat": "Fornyet global usikkerhed og neutral pengepolitik Kontakt Teis Hald Jensen"
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/data-og-statistik",
+     "citat": "Færdig statistik offentliggøres i Nationalbankens Statistikbank med en fast frekvens"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "licens",
+   "tekst": "Banken har ophavsretten til indholdet, medmindre andet er angivet. Materiale må kopieres vederlagsfrit, elektronisk og på papir, når Danmarks Nationalbank anføres som kilde; indholdet må ikke ændres eller forvanskes. Særlige regler gælder for gengivelse af pengesedler.",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/juridiske-oplysninger/ophavsret",
+     "citat": "ophavsretten til indholdet i henhold til ophavsretsloven, medmindre andet udtrykkeligt er angivet i konkrete tilfælde"
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/juridiske-oplysninger/ophavsret",
+     "citat": "Det er tilladt vederlagsfrit at kopiere materiale fra hjemmesiden - såvel elektronisk som i papirform - forudsat at Danmarks Nationalbank udtrykkeligt anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Bemærk dog de særlige regler om gengivelse af pengesedler"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "tidligere udgivelser i vidensarkivet, bl.a. kvartalsoversigt fra 15. februar 1986",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler",
+     "citat": "Nationalbanken udgiver løbende analyser, rapporter, statistiknyheder og flere andre publikationer."
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler",
+     "citat": "søge blandt alle tidligere udgivelser i vores vidensarkiv"
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/arkiv-publikationer/1986/kvartalsoversigt-1986-1-kvartal-februar",
+     "citat": "15. februar 1986 Kvartalsoversigt, 1986 1. kvartal (Februar)"
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "licens",
+   "tekst": "Geodata: gratis, ubegrænset brugsret, også kommerciel, med krav om kildeangivelse (\"Indeholder data fra Naturstyrelsen\" m.v.). Vilkårene gælder de offentlige geografiske data, ikke øvrigt webindhold.",
+   "belaeg": [
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen/brugervilkaar-for-geodata",
+     "citat": "har de immaterielle rettigheder til de offentlige geografiske data (herefter data), og giver på nedenstående vilkår brugsret til data."
+    },
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen/brugervilkaar-for-geodata",
+     "citat": "en verdensomspændende, gratis, ikke-eksklusiv, og i øvrigt ubegrænset brugsret til data"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen/brugervilkaar-for-geodata",
+     "citat": "bruges kommercielt og ikke-kommercielt"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen/brugervilkaar-for-geodata",
+     "citat": "formuleringen \"Indeholder data fra Naturstyrelsen\""
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder dateret 21. december 2026 og 18. december 2026",
+   "versionshistorik": "nyhedslisten kan filtreres på årene 2019-2026",
+   "belaeg": [
+    {
+     "url": "https://naturstyrelsen.dk/nyheder/2026/december/stort-kvaelstof-projekt-ved-skjern-blev-praesenteret-for-150-lokale-borgere-og-lodsejere",
+     "citat": "21. december 2026 Kvælstof-vådområdeprojektet Pumpestation Nord"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/nyheder/2026/december/naturstyrelsen-koeber-50-hektar-jord-til-mere-sammenhaengende-natur-paa-nyord",
+     "citat": "18. december 2026 Nyord er kendt for sine store strandenge"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/nyheder",
+     "citat": "Årstal Alle 2026 2025 2024 2023 2022 2021 2020 2019"
+    }
+   ]
+  },
+  {
+   "id": "kilde-nyidanmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Vejledning om udlændingereglerne som tekst på siderne; relevante retskilder og praksisnotater er linket under Lovstof.",
+   "belaeg": [
+    {
+     "url": "https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen",
+     "citat": "oplysningerne om udlændingereglerne på nyidanmark.dk er en forenklet og redigeret gengivelse af lovgivning, regler og praksis."
+    },
+    {
+     "url": "https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen",
+     "citat": "kan du læse de relevante retskilder, som du finder link til under Lovstof"
+    }
+   ]
+  },
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "opdatering",
+   "frekvens": "nyheder dateret bl.a. 08-12-2026 og 24-11-2026",
+   "versionshistorik": "nyheder tilbage til mindst 28-08-2009; indenrigspublikationer arkiveret fra 1995",
+   "belaeg": [
+    {
+     "url": "https://www.oim.dk/nyheder/2026/dec/kommunernes-skatter-for-2027",
+     "citat": "08-12-2026 Kommunerne har vedtaget deres budgetter og skattesatser for 2027"
+    },
+    {
+     "url": "https://www.oim.dk/nyheder/2026/nov/ny-fordeling-af-sundhedskroner-til-landets-regioner-er-paa-plads",
+     "citat": "24-11-2026 Aftalepartierne bag sundhedsreformen"
+    },
+    {
+     "url": "https://www.oim.dk/nyheder/2009/aug/23-mia-kr-i-saertilskud-og-laan-til-kommunerne",
+     "citat": "28-08-2009 Indenrigs Pressemeddelelse"
+    },
+    {
+     "url": "https://www.oim.dk/publikationer/indenrigs-publikationer/1995",
+     "citat": "Indenrigs-publikationer 1995 1996 1997 1998 1999 2000"
+    }
+   ]
+  },
+  {
+   "id": "kilde-patienterstatningen-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "arkivet har afgørelser dateret bl.a. 08-09-2026",
+   "versionshistorik": "afgørelser tilbage til mindst 1998; ældre afgørelser er ikke nødvendigvis udtryk for gældende praksis",
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+     "citat": "08-09-2026 Lovens dækningsområde KEL §19"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/1998/sep/galdelaekage-efter-galdestensoperation",
+     "citat": "22-09-1998 Behandlingsskade"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Arkivet kan derfor indeholde ældre afgørelser, som ikke længere er udtryk for gældende praksis."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

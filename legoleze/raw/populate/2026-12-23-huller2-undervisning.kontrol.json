@@ -1,0 +1,156 @@
+[
+ {
+  "hvor": "bek-kvalifikationsnaevnet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-kvalifikationsnaevnet.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-kvalifikationsnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "25329",
+   "DocumentTitle": "Bekendtgørelse om Kvalifikationsnævnet",
+   "Year": "2007",
+   "DiesSigni": "2007-05-10",
+   "Status": "Valid",
+   "Number": "447",
+   "Ministry": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-kvalifikationsnaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "25329",
+   "DocumentTitle": "Bekendtgørelse om Kvalifikationsnævnet",
+   "Year": "2007",
+   "DiesSigni": "2007-05-10",
+   "Status": "Valid",
+   "Number": "447",
+   "Ministry": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2007/447",
+   "lovtidende": "BEK nr. 447 af 10/05/2007"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|bek-kvalifikationsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-vurdering-af-udenlandske-uddannelseskvalifikationer|hjemmel_for|bek-kvalifikationsnaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "sat til sandsynlig: begge domme: citaterne viser bemyndigelsen, ikke at bekendtgørelsen er udstedt efter den"
+ },
+ {
+  "hvor": "rettelse sty-stuk.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

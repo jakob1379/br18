@@ -1,0 +1,54 @@
+[
+ {
+  "id": "p125",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Retsinformation angiver Erhvervsministeriet for LOV 1658/2016, BEK 20/2024 og BEK 824/2025, og registry har min-erhverv. Ønsket gælder katalogets klassifikation, som ingen af de tre filer kan ændre. BEK 656/2023 står under Social- og Boligministeriet."
+ },
+ {
+  "id": "p276",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|lov-mfkn-loven",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven"
+  ],
+  "forslag": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "begrundelse": "Forældede LBK- og ressortforbehold foreslås ryddet. Råstoflovens ressortforbehold bevares: ingen ressortkilde efter 3/6/2026 fundet."
+ },
+ {
+  "id": "p415",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-grundloven|hjemmel_for|ombud-folketingets-ombudsmand"
+  ],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "§ 55 er belagt ordret med ombudsmandens egen artikel. Retsinformations XML for LOV 169/1953 indeholder kun metadata."
+ },
+ {
+  "id": "p428",
+  "udfald": "staar",
+  "udfald_ved_levering": "rettet",
+  "paastande": [
+   "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+   "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+   "kant dom-hoejesteret|udsteder|kilde-domsdatabasen"
+  ],
+  "forslag": [],
+  "begrundelse": "Domsdatabasens egen side nævner alle tre retsinstanser."
+ },
+ {
+  "id": "p430",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "http://www.hoejesteret.dk/ viderestiller til https://domstol.dk/hoejesteret, som svarede 403; ikke omgået. Afklares ved at åbne siden i en browser."
+ }
+]

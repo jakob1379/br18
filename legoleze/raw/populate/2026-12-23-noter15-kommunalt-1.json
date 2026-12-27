@@ -1,0 +1,98 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-indsatsplan-grundvand",
+   "beskrivelse": "Kommunerne udarbejder indsatsplaner for kortlagte områder; fx vedtog Gladsaxes kommunalbestyrelse 22/2/2023 Indsatsplan for grundvandsbeskyttelse 2023-2026.",
+   "belaeg": [
+    {
+     "url": "https://gladsaxe.dk/politik/planer-politikker-og-visioner/miljoe-og-klima/indsatsplan-for-grundvandsbeskyttelse",
+     "citat": "Gladsaxe Kommunes kommunalbestyrelse vedtog d. 22. februar 2023 Indsatsplan for grundvandsbeskyttelse 2023-2026"
+    },
+    {
+     "url": "https://gladsaxe.dk/p/BMF-Filer/Hoeringsportal/Indsatsplan-for-grundvandsbeskyttelse_-2023-2026_-07032023-a.pdf",
+     "citat": "Senest et år derefter skal kommunerne udarbejde udkast til en indsatsplan for det kortlagte område, og senest to år efter skal den endelige plan være vedtaget."
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "plan-jordforurening-indsatsplaner",
+   "beskrivelse": "Regionale indsatsplaner (fx Region Nordjyllands Indsatsplan for jordforurening 2026 efter jordforureningslovens § 18).",
+   "belaeg": [
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+     "citat": "Denne indsatsplan viser, hvor Region Nordjylland i 2026 vil udføre udvidede undersøgelser og afværge, i henhold til jordforureningslovens § 18."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-dma",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Forsiden linker en WFS-tjeneste (laget DMA:Miljoeaktoerer) og nævner en listeservice. Enkeltdokumenter følger mønstret dma.mst.dk/vis-sag/download/<uuid>. API eller bulk-download til selve dokumenterne er ikke fundet.",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "DMA giver adgang til en række oplysninger om visse virksomheder og husdyrbrug"
+    },
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "WFS-service Listeservice Se data der udstilles i MST's listeservice bl.a. dokumentation af valideringsregler"
+    },
+    {
+     "url": "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+     "citat": "This is the reference implementation of WFS 1.0.0 and WFS 1.1.0, supports all WFS operations including Transaction."
+    },
+    {
+     "url": "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+     "citat": "wfs:Query wfs:StoredQuery DMA:Miljoeaktoerer Miljoeaktoerer features"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøtilsynsplan 2021-2025 August 2021 Klik her for at angive tekst. Indholdsfortegnelse"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "opdatering",
+   "frekvens": "Revideres i det omfang udviklingen gør det nødvendigt, dog mindst én gang i hver kommunal valgperiode (BEK nr. 1211 af 13/10/2025 § 3, stk. 6). Redningsberedskabet skal have dialog med Beredskabsstyrelsen, før forslaget til plan sendes til styrelsen til udtalelse (§ 3, stk. 2).",
+   "versionshistorik": "BEK nr. 1211/2025 trådte i kraft 15/10/2025 og afskaffede kravet om, at førsteudrykningen skal afgå inden for fem minutter. BRS-vejledningen fra oktober 2025 afløser Vejledning om revision af planen for det kommunale redningsberedskab (Beredskabsstyrelsen, 2010).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Planen skal revideres i det omfang, udviklingen gør det nødvendigt, dog mindst én gang i hver kommunal valgperiode."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "skal det kommunale redningsberedskab gennemføre en dialog med Beredskabsstyrelsen forud for, at forslaget til plan sendes til Beredskabsstyrelsen til udtalelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Bekendtgørelsen træder i kraft den 15. oktober 2025."
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder/2025/ny-dimensioneringsbekendtgorelse/",
+     "citat": "afskaffes kravet om, at det kommunale redningsberedskabs førsteudrykning skal afgå inden for fem minutter fra modtagelse af en alarm."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/faktaark/-vejledning-om-risikobaseret-dimensionering-og-plan-for-det-kommunale-redningsberedskab---oktober-2025-.pdf",
+     "citat": "Denne vejledning træder i kraft samtidig hermed og afløser Vejledning om revision af planen for det kommunale redningsberedskab (Beredskabsstyrelsen, 2010)."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Døde kilder skal skiftes i hånden (se status for m214 og m317): kanter/kilder hæves ikke af apply, når sikkerheden er uændret."
+}

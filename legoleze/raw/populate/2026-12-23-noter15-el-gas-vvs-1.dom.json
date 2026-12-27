@@ -1,0 +1,29 @@
+[
+ {
+  "hvor": "rettelse raad-el-og-gasteknisk-sikkerhed.adgang",
+  "dom": "delvist",
+  "grund": "Belægget om sik.dk's lukning nævner ikke rådet, ikke at dets sider lå der, og ikke værdien ikke-relevant."
+ },
+ {
+  "hvor": "rettelse bv-tekniq-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citatet viser kun TEKNIQ's emneside om EMC, ikke at den er vejledningernes egen samlede side.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bv-tekniq-vejledninger.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-ean-afgoerelser.url",
+  "dom": "delvist",
+  "grund": "Belægget er naevneneshus.dk's oversigt over Erhvervsankenævnet; URL'en ean.naevneneshus.dk står ikke i det citerede."
+ },
+ {
+  "hvor": "rettelse kilde-ean-afgoerelser.adgang",
+  "dom": "delvist",
+  "grund": "PDF-kendelser bekræftes, men adgangen via /afgoerelse/-sider, som noten nævner først, dækkes ikke af værdien PDF alene."
+ }
+]

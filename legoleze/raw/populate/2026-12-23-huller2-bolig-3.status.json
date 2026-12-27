@@ -1,0 +1,113 @@
+[
+ {
+  "emne": "Kanoniske værks-ELI'er ikke set – kun PDF-manifestationer",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-lejeloven",
+   "lov-boligforholdsloven",
+   "bek-administration-private-udlejningsejendomme",
+   "lov-christianialoven",
+   "lov-friplejeboligloven",
+   "lov-byfornyelsesloven",
+   "lov-lejeloven-1979",
+   "bek-almen-udlejning",
+   "lov-elsikkerhedsloven",
+   "lov-gassikkerhedsloven",
+   "lov-autorisationsloven",
+   "lov-produktloven",
+   "lov-elforsyningsloven",
+   "bek-elinstallationer",
+   "bek-byggevarer-cpr2024",
+   "bek-gasanlaeg",
+   "bek-roerledninger-gas",
+   "lov-andelsboligloven",
+   "lov-ejerlejlighedsloven",
+   "lov-boligstoetteloven",
+   "bek-spildevand",
+   "bek-affaldsaktoer",
+   "bek-affaldstilsyn",
+   "bek-brugerbetaling-miljoe",
+   "bek-habitat"
+  ],
+  "kilder": [],
+  "begrundelse": "Alle 25 noder har i dag værks-ELI i identifikatorer.eli (kontrolleret i registry.yaml 23/12/2026). At nogle url-felter stadig ender på /pdf, er et valg af adresseform."
+ },
+ {
+  "emne": "Christiania-ordningen efter ophævelsen af Christianialoven",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-christiania-aftaler.dokumenttyper",
+   "kilde-christiania-aftaler.url",
+   "fond-fristaden-christiania.hjemmel",
+   "kant sty-social-og-boligstyrelsen|udsteder|kilde-christiania-aftaler",
+   "kant kilde-christiania-aftaler|hjemmel_for|fond-fristaden-christiania",
+   "kant kilde-christiania-aftaler|henviser_til|lov-christianialoven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+   "https://www.sbst.dk/bolig/christiania/statens-opgaver",
+   "https://www.sbst.dk/Media/638206967879785501/37_22-juni-aftaletekst%20(1).pdf",
+   "https://www.sbst.dk/Media/638206973635359369/Till%C3%A6gsaftale%20300822.pdf",
+   "https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Aftalerne og fonden er nu noder. SBST's egne sider, aftaletekster og Civilstyrelsens anmeldelse er læst; tekst på BEK 514/2026 § 11 viser Christiania hos Børne-, Ældre- og Boligministeriet. Tre websøgninger.",
+  "ny_beskrivelse": "Christianialoven er ophævet ved LOV nr. 643 af 12/06/2013. Aftalerne og fonden er nu noder (kilde-christiania-aftaler og fond-fristaden-christiania), og Social- og Boligstyrelsens rolle som grundejer, udlejer og administrator af aftalen står i styrelsens note. Åbent er kun, at styrelsen som udsteder af aftalesamlingen er sandsynlig (2026-12-23)."
+ },
+ {
+  "emne": "Klagenævnet for Tilstandsrapporter: egen side og praksis",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse naevn-tilstandsrapporter.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Nævnet oprettes ved LOV nr. 1273 af 15/12/2026, i kraft 1/1/2027. Loven giver vilkårene: klage fra køber eller sælger (§ 19), gebyr, erstatning og meddelelse om afgørelsen (§ 20), ingen anden administrativ klageinstans (§ 22); klager over rapporter fra før 1/7/2028 følger de hidtil gældende regler (§ 30, stk. 3). Stadig ikke fundet 23/12/2026: nævnets egen side (Nævnenes Hus' nævnsoversigt har kun Disciplinær- og klagenævnet for beskikkede bygningssagkyndige), regler efter § 24 om gebyrets størrelse og sagsbehandling, og afgørelser. En side på naevneneshus.dk og en bekendtgørelse efter § 24 vil afgøre det; slå op igen efter 1/1/2027.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1273",
+   "https://naevneneshus.dk/start-din-klage/",
+   "https://naevneneshus.dk/naevnsoversigt/disciplinaer-og-klagenaevnet-for-beskikkede-bygningssagkyndige/"
+  ],
+  "begrundelse": "Kørte lov og tekst på LOV 1273/2026, læste Nævnenes Hus' nævnsoversigt og det nuværende nævns side, søgte på nettet én gang. Nævnet findes først fra 1/1/2027."
+ },
+ {
+  "emne": "Ombudsmandens kompetence over for husleje- og beboerklagenævn",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Ombudsmandslovens § 7, stk. 3, undtager klager over nævn, der i betryggende former afgør tvister mellem private. Ombudsmandens side 'Før du sender din klage' nævner hegnssyn, huslejenævn og Forbrugerklagenævnet som eksempler ('det gælder f.eks.'), ikke beboerklagenævn. Almenlejelovens § 96 nedsætter beboerklagenævn 'til afgørelse af tvister efter denne lov', svarende til boligforholdslovens § 78 om huslejenævn, så undtagelsen ligger nær, men det er en slutning. Ombudsmandens beretning for 2025 og FOB 2009 4-4 (valg til begge slags nævn) tager ikke stilling. Kun en udtalelse eller et afvisningsbrev fra Ombudsmanden om et beboerklagenævn vil afgøre det; ingen er fundet offentliggjort (23/12/2026).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2013/349",
+   "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+   "https://www.retsinformation.dk/eli/lta/2019/928",
+   "https://www.retsinformation.dk/eli/lta/2022/342",
+   "https://www.retsinformation.dk/eli/fob/2009/0404",
+   "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf"
+  ],
+  "begrundelse": "Kørte tekst på begge love, ombudsmandsloven, FOB 2009 4-4 og beretning 2025; søgte i kataloget og tre gange på nettet. Folketingstidende svarer 403; forarbejderne på Retsinformation gav ingen træf. Afhænger af upubliceret praksis."
+ },
+ {
+  "emne": "Landsbyggefondens gældende renoveringsregulativ",
+  "udfald": "lukket",
+  "paastande": [
+   "reg-lbf-renoveringsstoette.hjemmel",
+   "reg-lbf-renoveringsstoette.url",
+   "reg-lbf-renoveringsstoette.identifikatorer",
+   "kant fond-landsbyggefonden|udsteder|reg-lbf-renoveringsstoette",
+   "kant lov-almenboligloven|hjemmel_for|reg-lbf-renoveringsstoette",
+   "rettelse reg-lbf-regulativer.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+   "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+   "https://lbf.dk/media/drpblcym/vejledning-regulativ-om-stoette-fra-landsbyggefondentil-opretning-mv.pdf",
+   "https://lbf.dk/media/bp2mpknw/historisk-regulativ-om-stoette-fra-landsbyggefondentil-opretning-mv.pdf"
+  ],
+  "begrundelse": "Det gældende regulativ (i kraft 1/12/2023) står på samme side under 'Se flere' i oversigten over regulativer. Regulativ, historisk regulativ og vejledning er læst.",
+  "ny_beskrivelse": "Det gældende regulativ om støtte til opretning m.v. (i kraft 1. december 2023) er fundet i Landsbyggefondens oversigt over regulativer og er nu node (reg-lbf-renoveringsstoette) med udsteder og hjemmel. Åbent er kun, om regulativernes bindende virkning kan belægges (2026-12-23)."
+ }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "emne": "Bekendtgørelse om Vandsektortilsynets virksomhed",
+    "udfald": "lukket",
+    "paastande": [
+      "kant min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet"
+    ],
+    "daekket_af": [],
+    "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2024/792"
+    ],
+    "begrundelse": "Nummer, dato og ELI stod allerede i noden; Retsinformation viser KEFM som ministerium, ressortkanten manglede og er leveret. lov og tekst kørt."
+  },
+  {
+    "emne": "Fredningsnævnene: antal, sekretariat og afgørelser",
+    "udfald": "delvist",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "Antal fundet 2026-12-22: borger.dk (Naturfredning) skriver \"Der er i alt 13 fredningsnævn\" (2 i Nordjylland og Midtjylland, 3 i Syddanmark, Sjælland og Hovedstaden). Sekretariat for fredningsnævnene og central maskinlæsbar kilde til fredningskendelser er stadig ikke fundet; borger.dk nævner kun Miljøstyrelsen som sekretariat for Taksationskommissionen. Arbejdsmiljøklagenævnets publiceringssted ikke undersøgt videre; noden har årsberetning og nyhedsbreve.",
+    "kilder": [
+      "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning",
+      "https://www.retsinformation.dk/eli/lta/2024/927"
+    ],
+    "begrundelse": "Antal og lovregler set, men intet passer node, kant eller rettelse; sekretariat og register ikke fundet efter lov, tekst og to søgninger."
+  },
+  {
+    "emne": "Konkurrenceankenævnet og Klagenævnet for Udbud uden kilde",
+    "udfald": "foraeldet",
+    "paastande": [],
+    "daekket_af": [
+      "naevn-konkurrenceankenaevnet",
+      "naevn-klagenaevnet-for-udbud",
+      "lov-klagenaevn-for-udbud-loven",
+      "naevn-konkurrenceankenaevnet|klageinstans|tilsyn-vandsektortilsynet",
+      "lov-klagenaevn-for-udbud-loven|hjemmel_for|naevn-klagenaevnet-for-udbud",
+      "dom-domstolene|domstolsproevelse|naevn-klagenaevnet-for-udbud",
+      "min-erhverv|ressortansvar|naevn-klagenaevnet-for-udbud",
+      "min-erhverv|ressortansvar|naevn-konkurrenceankenaevnet"
+    ],
+    "kilder": [],
+    "begrundelse": "Begge nævn og kanterne findes allerede i registry, kanten Konkurrenceankenævnet til Vandsektortilsynet er verificeret (vandsektorloven § 26)."
+  },
+  {
+    "emne": "National genopretningsplan (forordning 2024/1991)",
+    "udfald": "staar",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "Ministeriet for Natur og Dyrevelfærd sendte 1/12/2026 et udkast til Danmarks første naturgenopretningsplan i offentlig høring og til Kommissionen (pressemeddelelse via ritzau.dk). Planen er altså indsendt efter fristen 1/9/2026. Bekendtgørelse nr. 786 af 18/06/2025 om tilvejebringelse af og klage over planen findes på Retsinformation (MNDV) og er ikke node. Passer ikke node, kant eller rettelse.",
+    "ny_type": "andet",
+    "kilder": [
+      "https://via.ritzau.dk/pressemeddelelse/15309238/danmarks-forste-naturgenopretningsplan-sendes-i-horing?lang=da",
+      "https://www.retsinformation.dk/eli/lta/2025/786"
+    ],
+    "begrundelse": "Status fundet i pressemeddelelse, men fakta er ikke en node, kant eller rettelse."
+  },
+  {
+    "emne": "Natura 2000-planer og bekendtgørelse om vandområdeplaner",
+    "udfald": "foraeldet",
+    "paastande": [],
+    "daekket_af": [
+      "plan-natura2000-planer",
+      "bek-indsatsprogrammer",
+      "bek-miljoemaal",
+      "plan-vandomraadeplaner",
+      "lov-miljoemaalsloven|hjemmel_for|plan-natura2000-planer",
+      "lov-vandplanlaegningsloven|hjemmel_for|bek-indsatsprogrammer",
+      "lov-vandplanlaegningsloven|hjemmel_for|bek-miljoemaal",
+      "lov-vandplanlaegningsloven|hjemmel_for|plan-vandomraadeplaner",
+      "plan-vandomraadeplaner|implementerer_EU|eu-dir-2000-60"
+    ],
+    "kilder": [],
+    "begrundelse": "Noderne og kæderne findes allerede i registry."
+  },
+  {
+    "emne": "Retspraksiskilde for EU-Domstolen",
+    "udfald": "foraeldet",
+    "paastande": [],
+    "daekket_af": [
+      "kilde-curia",
+      "eu-domstolen|udsteder|kilde-curia"
+    ],
+    "kilder": [],
+    "begrundelse": "Dokumentkilden kilde-curia (InfoCuria) og kanten fra eu-domstolen findes allerede."
+  },
+  {
+    "emne": "Taksationskommissionen (naturfredning): rolle, sekretariat og kendelser",
+    "udfald": "delvist",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "Rolle og oprettelse er dækket (§§ 45-46, LBK 927/2024; kanterne findes). Fundet 2026-12-22: borger.dk skriver \"Miljøstyrelsen er sekretariat for kommissionen\" og at alle medlemmer udpeges af ministeren; sekretariatsrelationen passer ikke en kanttype og hører i note. LBK 927/2024 siger stadig miljøministeren; ressortkanten til Ministeriet for Natur og Dyrevelfærd findes. Egen URL og publiceringskanal for kendelser ikke fundet.",
+    "kilder": [
+      "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning",
+      "https://www.retsinformation.dk/eli/lta/2024/927"
+    ],
+    "begrundelse": "Sekretariat fundet, men passer ikke de tre former; URL og kendelseskanal ikke fundet efter tekst og to søgninger."
+  },
+  {
+    "emne": "Vejledningers placering efter ressortflytninger",
+    "udfald": "delvist",
+    "paastande": [
+      "rettelse vejl-naturbeskyttelse-vejledninger.url"
+    ],
+    "daekket_af": [],
+    "ny_beskrivelse": "mst.dk-siden for 3-beskyttede naturtyper giver 404 pr. 2026-12-22. VEJ 10226/2019 (§ 3) og VEJ 9159/2023 (byggelinjer) er gældende på Retsinformation under Ministeriet for Natur og Dyrevelfærd. Fredningsvejledning og vand- og kystvejledninger er ikke fundet eller oprettet som noder.",
+    "kilder": [
+      "https://www.retsinformation.dk/api/pdf/212358",
+      "https://www.retsinformation.dk/api/pdf/234664"
+    ],
+    "begrundelse": "Retsinformation viser vejledningerne og ministerium; url rettet. Vand-, kyst- og fredningsvejledninger ikke undersøgt til bunds."
+  },
+  {
+    "emne": "Fiskerikontrollen har ingen node",
+    "udfald": "staar",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "LBK 691/2023 § 40, stk. 2, nævner kun Fiskerikontrollen. Søgning 2026-12-22 viser, at Landbrugs- og Fiskeristyrelsen pr. 1/1/2026 er fusioneret ind i Styrelsen for Fødevarer, Landbrug og Fiskeri; ingen officiel side fundet, der placerer Fiskerikontrollen i dag (organisationsdiagrammet er et billede uden tekst).",
+    "ny_type": "ikke-fundet",
+    "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2023/691"
+    ],
+    "begrundelse": "Ingen tekstbar officiel kilde til Fiskerikontrollens nuværende placering; to søgninger."
+  }
+]

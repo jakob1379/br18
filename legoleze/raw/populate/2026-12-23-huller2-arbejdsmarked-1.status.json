@@ -1,0 +1,152 @@
+[
+ {
+  "emne": "Hjemmesider for a-kasserne og Seniorpensionsenheden",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse org-a-kasser.url"
+  ],
+  "daekket_af": [
+   "org-seniorpensionsenheden"
+  ],
+  "kilder": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser"
+  ],
+  "begrundelse": "STAR har en fælles oversigt over de statsanerkendte a-kasser med numre og hjemmesider. Seniorpensionsenhedens url står allerede i registry'et. Fulgte star.dk's egen menu."
+ },
+ {
+  "emne": "BEK 34/2026, BEK 486/2021, VEJ 10078/2018",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-a-kassers-vejledningspligt.hjemmel",
+   "bek-a-kassers-vejledningspligt.dokumenttyper",
+   "bek-a-kassers-vejledningspligt.url",
+   "bek-a-kassers-vejledningspligt.identifikatorer",
+   "bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg.hjemmel",
+   "bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg.dokumenttyper",
+   "bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg.url",
+   "bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg.identifikatorer",
+   "bek-klage-over-a-kassernes-afgoerelser.hjemmel",
+   "bek-klage-over-a-kassernes-afgoerelser.dokumenttyper",
+   "bek-klage-over-a-kassernes-afgoerelser.url",
+   "bek-klage-over-a-kassernes-afgoerelser.identifikatorer",
+   "vejl-klage-over-a-kassernes-afgoerelser.hjemmel",
+   "vejl-klage-over-a-kassernes-afgoerelser.dokumenttyper",
+   "vejl-klage-over-a-kassernes-afgoerelser.url",
+   "vejl-klage-over-a-kassernes-afgoerelser.identifikatorer",
+   "kant lov-arbejdsloeshedsforsikring|hjemmel_for|bek-a-kassers-vejledningspligt",
+   "kant lov-sygedagpenge|hjemmel_for|bek-a-kassers-vejledningspligt",
+   "kant sty-star|udsteder|bek-a-kassers-vejledningspligt",
+   "kant lov-retssikkerhedsloven-social|hjemmel_for|bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg",
+   "kant sty-star|udsteder|bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg",
+   "kant bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg|hjemmel_for|sty-ankestyrelsen",
+   "kant lov-arbejdsloeshedsforsikring|hjemmel_for|bek-klage-over-a-kassernes-afgoerelser",
+   "kant sty-star|udsteder|bek-klage-over-a-kassernes-afgoerelser",
+   "kant bek-klage-over-a-kassernes-afgoerelser|hjemmel_for|sty-star",
+   "kant bek-klage-over-a-kassernes-afgoerelser|hjemmel_for|vejl-klage-over-a-kassernes-afgoerelser",
+   "kant sty-star|udsteder|vejl-klage-over-a-kassernes-afgoerelser",
+   "kant vejl-klage-over-a-kassernes-afgoerelser|henviser_til|lov-arbejdsloeshedsforsikring"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/34",
+   "https://www.retsinformation.dk/eli/lta/2026/1372",
+   "https://www.retsinformation.dk/eli/lta/2021/486",
+   "https://www.retsinformation.dk/eli/lta/2016/471",
+   "https://www.retsinformation.dk/eli/retsinfo/2018/10078"
+  ],
+  "begrundelse": "Alle tre åbnet på Retsinformation, dertil BEK 471/2016, som vejledningen beskriver. BEK 34/2026 er mærket historisk, men gælder til 1/1/2027, hvor BEK 1372/2026 træder i kraft.",
+  "ny_beskrivelse": "Alle retsakterne er nu noder: bek-a-kassers-vejledningspligt (BEK 34/2026, som er mærket historisk, men gælder til 1/1/2027, hvor BEK 1372/2026 træder i kraft), bek-forretningsorden-ankestyrelsens-beskaeftigelsesudvalg (BEK 486/2021), vejl-klage-over-a-kassernes-afgoerelser (VEJ 10078/2018) og bek-klage-over-a-kassernes-afgoerelser (BEK 471/2016), som vejledningen beskriver. Åbent: en kant mellem BEK 471/2016 og vejledningen; citatet viste ikke, at bekendtgørelsen er hjemmel for vejledningen (2026-12-23)."
+ },
+ {
+  "emne": "Hjemmesider: Lønmodtagernes Garantifond, Ankenævnet for ATP, Tilsynsrådet, Seniorpensionsenheden, a-kasserne",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse org-a-kasser.url"
+  ],
+  "daekket_af": [
+   "fond-loenmodtagernes-garantifond",
+   "naevn-ankenaevn-atp",
+   "org-seniorpensionsenheden",
+   "raad-tilsynsraadet"
+  ],
+  "kilder": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser"
+  ],
+  "begrundelse": "A-kasserne har en fælles side hos STAR. Tilsynsrådet er nedlagt pr. 1/3/2025 ifølge registry'et; søgning på star.dk gav ingen side. De øvrige har url.",
+  "ny_beskrivelse": "Ankenævnet for ATP har egen side (atp-anke.dk), Lønmodtagernes Garantifond en side på virk.dk (virk.dk/vejledning/lg) og Seniorpensionsenheden en side hos ATP. Tilsynsrådet er nedlagt fra 1/3/2025 og har ingen egen side; dets sekretariat var STAR. A-kasserne har en fælles oversigt hos STAR, som er url på org-a-kasser. Åbent: oversigten er STAR's side og ikke a-kassernes egen, så url'en er kun sandsynlig (2026-12-23)."
+ },
+ {
+  "emne": "EU-forordning (EF) nr. 883/2004 og nr. 987/2009",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-reg-2004-883.hjemmel",
+   "eu-reg-2004-883.dokumenttyper",
+   "eu-reg-2004-883.url",
+   "eu-reg-2004-883.identifikatorer",
+   "eu-reg-2009-987.hjemmel",
+   "eu-reg-2009-987.dokumenttyper",
+   "eu-reg-2009-987.url",
+   "eu-reg-2009-987.identifikatorer",
+   "kant lov-udbetaling-danmark|henviser_til|eu-reg-2004-883",
+   "kant lov-sygedagpenge|henviser_til|eu-reg-2009-987",
+   "kant lov-sygedagpenge|henviser_til|eu-reg-2004-883",
+   "kant lov-social-pension|henviser_til|eu-reg-2004-883",
+   "kant eu-reg-2009-987|henviser_til|eu-reg-2004-883"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "http://publications.europa.eu/resource/cellar/21eb3af6-32c2-4bb4-be0f-99f6c51e9278.0001.01/DOC_1",
+   "http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0003.02/DOC_1",
+   "https://www.retsinformation.dk/eli/lta/2026/975",
+   "https://www.retsinformation.dk/eli/lta/2025/1221",
+   "https://www.retsinformation.dk/eli/lta/2026/970"
+  ],
+  "begrundelse": "EUR-Lex svarer stadig tomt, men Publikationskontorets Cellar leverer begge forordninger på dansk. Noder og henvisninger fra de tre love er leveret.",
+  "ny_beskrivelse": "Begge forordninger er nu noder (eu-reg-2004-883 og eu-reg-2009-987) med tekst fra Publikationskontorets Cellar. Udbetaling Danmark-loven og lov om social pension henviser til 883/2004, og sygedagpengeloven til 987/2009. Åbent: forordningernes identifikatorer er kun sandsynlige, og en henvisning fra sygedagpengeloven til 883/2004 selv er ikke set; den står kun i titlen på 987/2009 (2026-12-23)."
+ },
+ {
+  "emne": "Dokumentkilder: CKA's afgørelser/årsstatistik, Ankestyrelsens Beskæftigelsesudvalgs afgørelser, AES' praksis",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-star-arvid.dokumenttyper",
+   "kilde-star-arvid.url",
+   "kilde-star-arvid.adgang",
+   "kilde-star-cka-aarsstatistik.dokumenttyper",
+   "kilde-star-cka-aarsstatistik.url",
+   "kilde-star-cka-aarsstatistik.adgang",
+   "kilde-star-cka-aarsstatistik.identifikatorer",
+   "kilde-star-cka-aarsstatistik.opdatering",
+   "kant sty-star|udsteder|kilde-star-arvid",
+   "kant sty-star|udsteder|kilde-star-cka-aarsstatistik"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbent: vilkår for genbrug (licens) for star.dk og aes.dk, dvs. kilde-star-love-og-regler, kilde-star-arvid, kilde-star-cka-aarsstatistik og kilde-aes-love-og-praksis, samt ARVID's nummersystem og opdateringstakt. 23/12/2026 har hverken star.dk (Om star.dk med undersider, privatlivspolitik) eller aes.dk (sidefod, Om AES, privatlivspolitik, cookiepolitik, lovstof) en tekst om ophavsret eller genbrug; kun STAR og AES kan afgøre det ved at oplyse vilkår. ARVID (arvid.star.dk) kræver JavaScript og kunne ikke læses. Afklaret: CKA's afgørelser ligger i ARVID; CKA's årsstatistik er kortlagt; Ankestyrelsens Beskæftigelsesudvalgs principielle afgørelser ligger blandt principmeddelelserne på ast.dk (kilde-ast-principmeddelelser).",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+   "https://star.dk/media/mmmkzspy/aarsstatistik-fra-center-for-klager-akasser-2025-1.pdf",
+   "https://star.dk/om-styrelsen/om-stardk",
+   "https://star.dk/om-styrelsen/privatlivspolitik",
+   "https://aes.dk/privatlivspolitik",
+   "https://aes.dk/cookiepolitik",
+   "https://www.ast.dk/for-myndigheder/principmeddelelser",
+   "https://www.ast.dk/for-myndigheder/principmeddelelser/2021/a96ffd04-606c-411d-8b9a-3dd984ead71e"
+  ],
+  "begrundelse": "ARVID og årsstatistikken er fundet via star.dk's menu. Vilkårssider på star.dk og aes.dk er læst uden fund. Resten afhænger af svar fra STAR og AES."
+ },
+ {
+  "emne": "Tilsyn med Udbetaling Danmark",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-beskaeftigelse-og-ligestilling|tilsyn|org-udbetaling-danmark"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/975",
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsyn-med-udbetaling-danmark",
+   "https://www.retsinformation.dk/eli/lta/2024/254"
+  ],
+  "begrundelse": "§ 19 og star.dk siger begge, at ministeren fører tilsynet. LOB § 26 a handlede om Tilsynsrådets rådgivning og er udgået ifølge registry'et; en tilsynskant fra sty-star skal ikke oprettes."
+ }
+]

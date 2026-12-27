@@ -1,0 +1,73 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-energidataservice",
+   "felt": "licens",
+   "tekst": "Ifølge portalens vilkårsside er data, der offentliggøres på Energi Data Service, omfattet af CC BY 4.0: brugere må frit kopiere, ændre og distribuere data, også kommercielt, mod passende kreditering og angivelse af ændringer (fx 'Source: Energinet (www.energidataservice.dk)'). CC BY 4.0 gælder ikke for datasættene Day-Ahead Prices, Elspot Prices, Imbalance Price, Gas Daily Balancing Price og Gas Monthly Neutral Price DKK/kWh.",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Data published on Energi Data Service is subject to the conditions of Creative Commons CC-BY 4.0. Users may copy, change and distribute data freely, even for commercial purposes."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Users must give appropriate credit and indicate if data has been changed."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "When distributing or publishing the data, the following may be stated: Source: Energinet (www.energidataservice.dk)."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "The Creative Commons CC BY 4.0 license does not apply to the datasets listed below. Day-Ahead Prices Elspot Prices Imbalance Price Gas Daily Balancing Price Gas Monthly Neutral Price DKK/kWh"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-paa-energiomraadet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "blandet",
+     "note": "Civilretlige klager fra forbrugere mod energivirksomheder. Får forbrugeren helt eller delvis medhold, forkyndes afgørelsen for virksomheden, og den kan tvangsfuldbyrdes, hvis virksomheden ikke inden 30 kalenderdage har meddelt, at den ikke vil være bundet, eller har søgt sagen genoptaget. Sagen kan indbringes for domstolene. Nævnet offentliggør en liste over energiselskaber, der ikke følger afgørelserne."
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://energianke.dk/om-ankenaevnet",
+     "citat": "Nævnet behandler civilretlige klager fra forbrugere mod energivirksomheder, som er etableret i Danmark"
+    },
+    {
+     "url": "https://energianke.dk/media/3tsdunqi/vedtaegter-af-9-oktober-2026.pdf",
+     "citat": "Hvis forbrugeren har fået helt eller delvis medhold, skal afgørelsen forkyndes for energivirksomheden."
+    },
+    {
+     "url": "https://energianke.dk/media/3tsdunqi/vedtaegter-af-9-oktober-2026.pdf",
+     "citat": "en afgørelse kan tvangsfuldbyrdes, hvis energivirksomheden ikke inden for 30 kalenderdage fra forkyndelsen har meddelt, at energivirksomheden ikke ønsker at være bundet, eller har søgt sagen genoptaget."
+    },
+    {
+     "url": "https://energianke.dk/vil-du-klage/sagens-forloeb",
+     "citat": "Hvis forbrugeren eller energivirksomheden ikke ønsker at følge nævnets afgørelse, kan sagen indbringes for domstolene."
+    },
+    {
+     "url": "https://energianke.dk/om-ankenaevnet/energiselskaber-der-ikke-foelger-naevnets-afgoerelser",
+     "citat": "Her vises en liste over de energiselskaber, der ikke følger nævnets afgørelser."
+    },
+    {
+     "url": "https://energianke.dk/om-ankenaevnet/aarsberetninger-budget-og-regnskab",
+     "citat": "Her kan du læse nævnet årsberetning for 2025."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m097: hjemmel-teksten er ikke ændret. Vedtægterne af 9/10/2026 (§ 42: godkendt af erhvervsministeren) viser den godkendende myndighed, som nodens note siger ikke er set."
+}

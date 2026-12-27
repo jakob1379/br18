@@ -1,0 +1,283 @@
+[
+ {
+  "id": "a18-1899",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Mødenumrene står i de enkelte års mødelister. Et CVR- eller EAN-nummer for bestyrelsen er ikke fundet."
+ },
+ {
+  "id": "a18-2256",
+  "hvor": "raad-dansk-tegnsprogsraad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådet har intet nummer på Kulturministeriets side om rådet; Sprognævnets websted afviste værktøjet i denne runde.",
+  "mangler": "Rådets eget CVR- eller EAN-nummer eller en nummerering af dets dokumenter",
+  "soegt": [
+   "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+   "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/tegnsprogsraadet",
+   "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/raad"
+  ]
+ },
+ {
+  "id": "a18-0991",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken listen, siden Om os eller Nævnenes Hus' to rapporter om ankenævnene har vilkår for genbrug eller ophavsret.",
+  "mangler": "Vilkår for genbrug af listen",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://naevneneshus.dk/om-os/",
+   "https://naevneneshus.dk/media/fyfbbrrs/rapport-vedr-de-private-ankenaevn-2022.pdf",
+   "https://naevneneshus.dk/media/lgohyayi/rapport-til-eu-kommissionen-om-atb-instansernes-udvikling-og-virkemaade.pdf"
+  ]
+ },
+ {
+  "id": "a18-0992",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: listen ændres ved godkendelser. Hverken siden eller bekendtgørelsen nævner en fast hyppighed eller tidligere udgaver; det er udeladt."
+ },
+ {
+  "id": "a18-2311",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for undersøgelsen Folket og folkekirken og for årsrapporterne. Centrets øvrige publikationer har ingen angivet hyppighed."
+ },
+ {
+  "id": "a18-1412",
+  "hvor": "org-forsvarsakademiet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for akademiets tal om studerende. Publikationernes hyppighed er ikke angivet og er udeladt."
+ },
+ {
+  "id": "a18-0973",
+  "hvor": "org-godkendte-private-ankenaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden er en gruppe af selvstændige nævn. Rapporten om nævnene fra 2022 og bekendtgørelsen nævner ingen fælles nummerering.",
+  "mangler": "Noden er en gruppe uden eget websted; en fælles nummerering af de private ankenævns dokumenter ses ikke",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://naevneneshus.dk/media/fyfbbrrs/rapport-vedr-de-private-ankenaevn-2022.pdf",
+   "https://www.retsinformation.dk/eli/lta/2015/1151"
+  ]
+ },
+ {
+  "id": "a18-2254",
+  "hvor": "org-nationalmuseet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for forskningsberetningerne. Samlinger og øvrige udgivelser har ingen angivet hyppighed."
+ },
+ {
+  "id": "a18-1645",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets og sekretariatets sider samt retningslinjerne for advokateksamen har intet nummer for udvalget.",
+  "mangler": "Udvalgets eget CVR- eller EAN-nummer eller en nummerering af dets dokumenter",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+   "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/",
+   "https://www.advokatsamfundet.dk/media/q4fmifot/generelle-retningslinjer-for-advokateksamen-juni-2010.pdf"
+  ]
+ },
+ {
+  "id": "a18-1647",
+  "hvor": "naevn-kursusudvalget-advokatuddannelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: sidens datoer, uden hyppighed. En hyppighed for retningslinjerne er ikke angivet."
+ },
+ {
+  "id": "a18-1317",
+  "hvor": "naevn-kvalifikationsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets kontaktside henviser til styrelsens numre. Beretningen for 2025 omtaler nævnets sager uden sagsnumre; dens ISSN er styrelsens publikation.",
+  "mangler": "Nævnets eget CVR- eller EAN-nummer eller en nummerering af dets afgørelser",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/kontakt/",
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/for-uddannelsesinstitutioner/",
+   "https://ufsn.dk/media/ctzlzqz2/beretning-for-2025-om-vurdering-og-anerkendelse-af-udenlandske-uddannelseskvalifikationer-mv.pdf"
+  ]
+ },
+ {
+  "id": "a18-2208",
+  "hvor": "naevn-medienaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets årsrapporter for 2020 og 2025 og siden om medlemmer nævner ingen sagsnumre eller eget CVR-nummer.",
+  "mangler": "Nævnets eget CVR- eller EAN-nummer eller en nummerering af dets afgørelser",
+  "soegt": [
+   "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet",
+   "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/medlemmer",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Medienaevnets_aarsrapporter/Medienaevnets_aarsrapport_2025.pdf",
+   "https://slks.dk/fileadmin/user_upload/dokumenter/medier/aviser_og_blade/Medienaevnet/Medienaevnets_aarsrapport_2020.pdf",
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/"
+  ]
+ },
+ {
+  "id": "a18-2017",
+  "hvor": "naevn-mudp-bestyrelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bestyrelsens beretninger for 2017, 2020, 2021 og 2023 og handlingsplanen for 2026 har hverken ISBN, ISSN eller journalnummer; CVR-nummeret på siden er Miljøstyrelsens.",
+  "mangler": "Bestyrelsens eget CVR- eller EAN-nummer eller en nummerering af dens dokumenter",
+  "soegt": [
+   "https://mudp.dk/om-mudp/bestyrelsens-beretninger",
+   "https://mudp.dk/om-mudp/handlingsplaner-og-aarshjul",
+   "https://mudp.dk/media/3ltowgs0/mudp-aarsberetning-2023_enkelt_140324.pdf",
+   "https://mudp.dk/media/qcfh1kzs/mudp-aarsberetning-2021.pdf",
+   "https://mudp.dk/media/lvcfszf5/mudp-aarsberetning-2020.pdf",
+   "https://mudp.dk/media/cvzaiwnz/mudp-aarsberetning-2017.pdf",
+   "https://mudp.dk/media/hp4okz3s/mudp_handlingsplan_2026.pdf"
+  ]
+ },
+ {
+  "id": "a18-1582",
+  "hvor": "naevn-regionernes-loennings-og-takstnaevn.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i nævnets egen forhandlingsprotokol 2026. Et CVR- eller EAN-nummer for nævnet er ikke fundet."
+ },
+ {
+  "id": "a18-0794",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forretningsordenen pålægger nævnet at offentliggøre udtalelser og en årlig beretning, men ingen af dem ses på nævnets sider eller blandt Familieretshusets årsrapporter.",
+  "mangler": "Det sted og det format, hvor nævnets udtalelser og årsberetning kan læses",
+  "soegt": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/kontakt-naevnet/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/klageadgang/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/genoptag-en-sag/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/ansoeg-naevnet-om-magtanvendelse/",
+   "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+   "https://www.retsinformation.dk/eli/lta/2024/1413"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+    "citat": "At afgive og offentliggøre principielle udtalelser om anvendelse af tryghedsskabende velfærdsteknologi."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+    "citat": "Nævnet offentliggør en gang årligt en beretning om sin virksomhed i det forløbne år."
+   }
+  ]
+ },
+ {
+  "id": "a18-0795",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR- og EAN-nummer på nævnets sider er Familieretshusets; forretningsordenen nævner ingen nummerering af sagerne.",
+  "mangler": "Nævnets eget CVR- eller EAN-nummer eller en nummerering af dets afgørelser",
+  "soegt": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/kontakt-naevnet/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/klageadgang/",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/genoptag-en-sag/",
+   "https://www.retsinformation.dk/eli/lta/2024/1413"
+  ]
+ },
+ {
+  "id": "a18-0797",
+  "hvor": "naevn-socialfaglige-naevn-magtanvendelse.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i nævnets egen forretningsorden. Selve beretningen er ikke fundet på nævnets sider."
+ },
+ {
+  "id": "a18-2276",
+  "hvor": "naevn-sydslesvigudvalget.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for ét dokument. Fem åbnede referater fra 2024-2026 bærer intet nummer, så der er ikke belæg for en fast nummerering; udvalget har intet eget CVR-nummer på siderne."
+ },
+ {
+  "id": "a18-1521",
+  "hvor": "naevn-valgnaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i nævnets afgørelse af 30. marts 2020 og brev af 17. februar 2022. Et eget CVR-nummer er ikke fundet."
+ },
+ {
+  "id": "a18-2566",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet på nævnets side om persondata. En nummerering af afgørelserne er ikke fundet."
+ },
+ {
+  "id": "a18-2194",
+  "hvor": "org-astra.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for årsprogram og årsrapport. Undervisningsmaterialer og vidensressourcer har ingen angivet hyppighed."
+ },
+ {
+  "id": "a18-2269",
+  "hvor": "org-det-kgl-bibliotek.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for forskningsberetningen. En hyppighed for samlinger og data er ikke angivet."
+ },
+ {
+  "id": "a18-2233",
+  "hvor": "kilde-kulturvaerdiudvalgets-aarsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Årsberetningerne for 2003, 2009, 2012, 2023 og 2025 og de to statusrapporter har ingen tekst om ophavsret, eftertryk eller genbrug.",
+  "mangler": "Udvalgets egne vilkår for genbrug af årsberetninger og statistik",
+  "soegt": [
+   "https://kulturvaerdier.kb.dk/aarsberetninger/",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/arsberetning-2025.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/kvu-arsberetning-2023.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/KVU-aarsberetning2012.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/aarsberetning2009.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/aarsberetning2003.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/20_aars_statusredegoerelse.pdf",
+   "https://kulturvaerdier.kb.dk/wp-content/uploads/10_aars_status.pdf"
+  ]
+ },
+ {
+  "id": "a18-1398",
+  "hvor": "kilde-tet-redegoerelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kolofonen i redegørelserne for 2022, 2023 og 2024 har udgiver og måned, men intet nummer, ISBN eller ISSN. Ældre filer kunne ikke hentes.",
+  "mangler": "Et nummersystem for redegørelserne",
+  "soegt": [
+   "https://tet.dk/redegoerelser/tidligere-redegoerelser/tidligere-redegorelser-for-pet-og-ppnr/",
+   "https://tet.dk/wp-content/uploads/2025/04/PET_2024.pdf",
+   "https://tet.dk/wp-content/uploads/2025/03/PET_2023.pdf",
+   "https://tet.dk/wp-content/uploads/2025/03/PET2022_web.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://tet.dk/wp-content/uploads/2025/04/PET_2024.pdf",
+    "citat": "Udgivet af Tilsynet med Efterretningstjenesterne, januar 2025"
+   }
+  ]
+ },
+ {
+  "id": "a18-1399",
+  "hvor": "kilde-tet-redegoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kolofonen siger, at publikationen kan hentes på TET's hjemmeside, men intet om genbrug eller ophavsret.",
+  "mangler": "TET's vilkår for genbrug af redegørelserne",
+  "soegt": [
+   "https://tet.dk/redegoerelser/",
+   "https://tet.dk/wp-content/uploads/2025/04/PET_2024.pdf",
+   "https://tet.dk/wp-content/uploads/2025/03/PET_2023.pdf",
+   "https://tet.dk/wp-content/uploads/2025/03/PET2022_web.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://tet.dk/wp-content/uploads/2025/04/PET_2024.pdf",
+    "citat": "Publikationen kan downloades fra TETs hjemmeside på www.tet.dk"
+   }
+  ]
+ },
+ {
+  "id": "a18-1532",
+  "hvor": "kilde-valg-generelle-skrivelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden og de åbnede breve nævner ingen regel om, at skrivelserne skal udsendes eller offentliggøres; brevene gengiver kun valglovenes regler.",
+  "mangler": "En regel om, at ministeriets generelle skrivelser udsendes eller offentliggøres",
+  "soegt": [
+   "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+   "https://www.valg.im.dk/Media/638409092682595171/Brev af 15. januar 2024 til kommuner og regioner om ændringer i valglovgivningen pr. 1. januar 2024.pdf",
+   "https://www.valg.im.dk/media/18759/brev-og-notat-af-17-juni-2020-til-kommuner-om-hjaelp-til-stemmeafgivning-hjaelpemidler-og-tilgaengelighed.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+    "citat": "Her finder du skrivelser og udtalelser fra Økonomi- og Indenrigsministeriet, der omhandler forskellige spørgsmål om valg og folkeafstemninger generelt."
+   }
+  ]
+ }
+]

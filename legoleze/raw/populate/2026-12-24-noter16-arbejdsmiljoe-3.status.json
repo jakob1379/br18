@@ -1,0 +1,57 @@
+[
+ {
+  "id": "p065",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark"
+  ],
+  "forslag": [],
+  "begrundelse": "LBK 975/2026 bærer kanten. Integrator: tilføj /eli/lta/2026/975 og fjern de to lovguiden-kilder om lov-om-organisering (26a, afsnit-iii) fra kantens kilder."
+ },
+ {
+  "id": "p082",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 354/2021 hedder 'Bekendtgørelse om kompetencepåbud'. Kaldenavnet 'rådgivningspåbudsbekendtgørelsen' er udeladt som ubelagt."
+ },
+ {
+  "id": "p134",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-arbejdsmiljoeloven.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Integrator: fjern github.com-adressen fra url.kilder, adgang.kilder og identifikatorer.kilder på lov-arbejdsmiljoeloven (rettelsen bevarer gamle kilder ved uændret værdi)."
+ },
+ {
+  "id": "p288",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "em.dk's koncernside opregner Nævnenes Hus blandt ministeriets styrelser."
+ },
+ {
+  "id": "p343",
+  "udfald": "rettet",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|udsteder|kilde-sik-dk"
+  ],
+  "forslag": [],
+  "begrundelse": "sik.dk omdirigerer til erhvervsstyrelsen.dk. Integrator: fjern https://www.sik.dk/ fra kantens kilder; de to erhvervsstyrelsen.dk-sider bærer påstanden."
+ },
+ {
+  "id": "p369",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+   "kant sty-arbejdstilsynet|udsteder|kilde-at-dk"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel PDF giver 404. Integrator: erstat https://at.dk/media/rw2mdn0h/maal-og-resultatplan-2026.pdf med https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf i kilde-at-dk (dokumenttyper, adgang), sty-arbejdstilsynet.baseline og de to kanter."
+ }
+]

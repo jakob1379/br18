@@ -1,0 +1,82 @@
+[
+ {
+  "emne": "Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-politiklagemyndigheden-afgoerelser.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Offentliggørelsen af enkeltsager er afklaret: myndigheden meddelte 9. december 2026, at den fra den dag løbende offentliggør referater af udvalgte sager på /afgoerelser/. Åbent: vilkår for genbrug. Der er kun copyright-linjen i sidefoden (»Copyright © 2022 Politiklagemyndigheden. All Rights Reserved«), som står i licens på begge kilder. Set 2026-12-23 uden vilkårstekst: om-hjemmesiden (dansk og engelsk), personoplysninger, cookiepolitik, kontakt, om-siden, ofte stillede spørgsmål, whistleblowersiden, nyheden om referaterne og sitemappets sideliste. Hullet lukkes kun af et skriftligt svar fra myndigheden eller en ny vilkårsside.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/",
+   "https://politiklagemyndigheden.dk/afgoerelser/",
+   "https://politiklagemyndigheden.dk/om-hjemmesiden/",
+   "https://politiklagemyndigheden.dk/en/about-the-website/",
+   "https://politiklagemyndigheden.dk/personoplysninger/",
+   "https://politiklagemyndigheden.dk/cookiepolitik/",
+   "https://politiklagemyndigheden.dk/kontakt/",
+   "https://politiklagemyndigheden.dk/om-politiklagemyndigheden/",
+   "https://politiklagemyndigheden.dk/om-politiklagemyndigheden/ofte-stillede-spoergsmaal-om-politiklagemyndigheden/",
+   "https://politiklagemyndigheden.dk/page-sitemap.xml"
+  ],
+  "begrundelse": "Læst: de gamle kilder, sidefodens links, nyheden og sitemap. Ingen vilkårsside findes. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Nummersystem for domme i Vidensbasen",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-vidensbasen.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+   "https://vidensbasen.anklagemyndigheden.dk/Content/help/VejledningVidensbasen.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9741",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9902",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9906"
+  ],
+  "begrundelse": "AM-nummeret er dato plus retsbogstav: Vidensbasens egne spørgsmål og svar viser datoen, og Rigsadvokatmeddelelsens afsnit på Retsinformation viser Ø, V, H og B sammen med rettens navn."
+ },
+ {
+  "emne": "Straffuldbyrdelsesloven § 45, stk. 3: klage til Patientombuddet over tvangsbehandling i Anstalten ved Herstedvester",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Forarbejdet er læst 2026-12-23: lov nr. 113 af 03/02/2012 § 1, nr. 8, ændrede »patientklagenævnet« til »Patientombuddet« i straffuldbyrdelseslovens § 45, stk. 3, og bemærkningerne (L 9, 2011-12, til nr. 7) kalder det en konsekvens af, at Patientklagenævnet pr. 1. januar 2011 skiftede navn til Patientombuddet. Lovgiver så altså ændringen som et navneskifte, og navnet fører i dag til Styrelsen for Patientklager (lov nr. 656 af 2016 og lov nr. 730 af 2018). § 45, stk. 3, henviser samtidig til psykiatrilovens regler, hvor § 35 lægger klager over tvangsbehandling hos Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager (LBK nr. 1045 af 2024). Åbent: om det er styrelsen selv eller nævnet, der afgør klagerne fra Herstedvester; ingen læst kilde siger det, og der er derfor ikke leveret en klagekant. BEK nr. 852 af 16/10/2002 (tvangsbehandlingsbekendtgørelsen, gældende, ikke i registry) regulerer ordningen, men Retsinformations XML har kun metadata, og /pdf svarer 404. Nævnets årsberetning for 2025, stpk.dk's side om nævnet og Danmarks Fængslers side om Herstedvester omtaler ikke klagevejen. Hullet lukkes af bekendtgørelsens tekst (læst i browser på eli/lta/2002/852), et svar fra Styrelsen for Patientklager eller en ændring af § 45.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.retsinformation.dk/eli/lta/2012/113",
+   "https://www.retsinformation.dk/eli/ft/201112L00009",
+   "https://www.retsinformation.dk/eli/lta/2010/1162",
+   "https://www.retsinformation.dk/eli/lta/2010/706",
+   "https://www.retsinformation.dk/eli/lta/2024/1045",
+   "https://www.retsinformation.dk/eli/lta/2002/852",
+   "https://www.stpk.dk/media/fpcdeauo/ppkn-aarsberetning-2025.pdf",
+   "https://www.stpk.dk/sundhedspersoner/det-psykiatriske-patientklagenaevn/",
+   "https://xn--danmarksfngsler-5lb.dk/steder/herstedvester-faengsel/"
+  ],
+  "begrundelse": "Læst: loven, ændringsloven, bemærkningerne, 2010-reformen, psykiatriloven, FOB 2006-0928 (de andre Herstedvester-inspektioner har ingen tekst i XML) og instansernes sider. Svaret er en noteoplysning, ikke en kant. Websøgning var ikke mulig."
+ },
+ {
+  "emne": "Vilkår for genbrug af Erstatningsnævnets offentliggjorte afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Civilstyrelsens websted har ingen tekst om ophavsret eller genbrug. Set 2026-12-23: siden med konkrete afgørelser, årsberetningssiden, årsberetningen for 2025, om-siden, presse, cookies, persondatapolitik, nyhederne om resuméerne, sidefodens links og sitemappet, som ikke har en vilkårsside; erstatningsnaevnet.dk viderestiller til civilstyrelsen.dk. Hullet lukkes kun af et skriftligt svar fra Civilstyrelsen eller en ny vilkårsside.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger",
+   "https://www.civilstyrelsen.dk/aarsberetninger/2026/jun/erstatningsnaevnet-aarsberetning-2025",
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.civilstyrelsen.dk/om-os/presse",
+   "https://www.civilstyrelsen.dk/cookies",
+   "https://www.civilstyrelsen.dk/om-os/persondatapolitik",
+   "https://www.civilstyrelsen.dk/nyheder/2026/mar/konkrete-afgoerelser",
+   "https://www.civilstyrelsen.dk/sitemap.xml"
+  ],
+  "begrundelse": "Læst: den gamle kilde, sidefodens links, årsberetningen og sitemap. Vilkårene er ikke offentliggjort. Websøgning var ikke mulig (kvoten brugt)."
+ }
+]

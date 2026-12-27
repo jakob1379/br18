@@ -1,0 +1,170 @@
+[
+ {
+  "id": "a17-1023",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Enheden havde siden 1973, under navnet Statens Tekniske Prøvenævn, godkendt laboratorier til prøvning og kalibrering",
+  "grund": "Ingen læst side viser 'siden 1991'; lex.dk tæller ikke som belæg. BEK 1693/2023 § 3 siger EA's eller IAF's aftale, ikke kun EA-MLA. Forbehold ved den nye tekst: danak.dk siger 'udpeget af Erhvervestyrelsen under Erhvervsministeriet'; at DANAK selv hører under ministeriet er en udlægning. (https://danak.dk/mappe-3)"
+ },
+ {
+  "id": "a17-1024",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "BEK 1230/2009, BEK 1744/2025 og DANAK's side om akkreditering viser afgørelser og notifikation, men siger ingen steder, at de er bindende."
+ },
+ {
+  "id": "a17-1026",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoten 'API og bulkdownload er ikke set' er fjernet. Ingen side siger det; indholdet er ellers uændret."
+ },
+ {
+  "id": "a17-3169",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Stk. 2. DANAK varetager tilsynet med de akkrediterede virksomheder.",
+  "grund": "'Ikke egentligt tilsyn' modsiges af citatet. BEK 1693/2023 § 3 siger EA's eller IAF's aftale. Ingen læst side viser akkrediteringerne i december 2018 og juli 2019. (https://www.retsinformation.dk/eli/lta/2009/1230)"
+ },
+ {
+  "id": "a17-1085",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "har flere organisationer anmodet om aktindsigt i harmoniserede standarder hos EU-Kommissionen",
+  "grund": "Anmodningerne går til Kommissionen, ikke til CEN/CENELEC. 'Sekundærkilde' og 'formentlig frit synlige' er arbejdsnoter. Forbehold: DI's tal 'mere end 400' gælder læserummet, ikke udtrykkeligt harmoniserede standarder, som den nye note kan læses. (https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder)"
+ },
+ {
+  "id": "a17-2060",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "The document can be opened on one device per user license",
+  "grund": "Siden viser én enhed pr. brugerlicens, ikke to. Antal previewsider ses kun som '7-8' (ds.dk/da/ydelser/standard-distribute), ikke 7. (https://www.ds.dk/en/help-support/digital-rights-and-fileopen)"
+ },
+ {
+  "id": "a17-3307",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoten '(faglig viden)' er fjernet; ingen side siger det. Udgiverforholdet er uændret."
+ },
+ {
+  "id": "a17-2067",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "genoprettet",
+  "citat": "\"id\":\"M336306\",\"title\":\"Afløbsinstallationer\",\"active\":true,\"name\":\"DS 432:2020\"",
+  "grund": "DS' egen webshopside på netop adressen er varen DS 432:2020. Citatet står i sidens indlejrede data i den cachede kopi, ikke i synlig tekst, så citatkontrollen finder det ikke (genfundet=false). (https://webshop.ds.dk/standard/M336306/ds-432-2020)"
+ },
+ {
+  "id": "a17-2069",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "Dette tillæg 2 til DS 432:2020 giver ændringer til 7.3.5, andet og tredje afsnit",
+  "grund": "Mangler stadig: tilbagetrækning af 2000- og 1994-udgaverne, 'sokkelrender' og at Till.1 er et rettelsesblad (siden kalder den 'tillæg 1'). Varenumrene, pkt. 7.3.5 og ophævelsen af DS 432:2009 (M231067) står derimod i webshopsidernes indlejrede data; finder og dommer så dem ikke. (https://webshop.ds.dk/standard/M387100/ds-432-2020-till-2-2024)"
+ },
+ {
+  "id": "a17-2088",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoten '(faglig viden)' er fjernet; ds.dk/en/standards/copyright bærer resten."
+ },
+ {
+  "id": "a17-2089",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "ISO 17024:2026 har samme hovedpunkter som i ISO/IEC 17024:2012 og har den samme indholdsmæssige struktur.",
+  "grund": "CASCO-opbygningen og Annex B ses ikke, og arbejdsnoten om DS-udgaven hører ikke til. Forbehold: genorma viser 'PREVIOUSLY WITHDRAWN EN ISO/IEC 17024:2012'; den nye tekst har udeladt EN-udgavens tilbagetrækning, som kunne være bevaret. (https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf)"
+ },
+ {
+  "id": "a17-2092",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "DS/HD 60364-8-82:2025+A11:2025",
+  "grund": "DS' liste viser del 8-82, ikke 8-2:2018; 8-2 er ikke fundet på nogen cachet side. De øvrige tre eksempler står ordret på siden. (https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen)"
+ },
+ {
+  "id": "a17-2100",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Eurocode 9 - Aluminiumkonstruktioner (EN 1999)",
+  "grund": "Siden lister annekser for Eurocode 0-9, ikke kun 0-7, og 1995-1-1 i udgaven DK NA:2024. ds.dk's engelske liste viser dog stadig DK NA:2019. (https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll)"
+ },
+ {
+  "id": "a17-2102",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoten '(vilkår for genbrug ikke set)' er fjernet; indholdet er uændret."
+ },
+ {
+  "id": "a17-2339",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Ingen af batchens sider siger, at brandvejledningerne eller spørgsmål og svar er vejledende. w3ofgjyo/qa.pdf handler om afløb, ikke brand."
+ },
+ {
+  "id": "a17-2341",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoterne 'er set' og 'ikke set noget API eller RSS' er fjernet."
+ },
+ {
+  "id": "a17-2342",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Erstattet af bilag 1a og 1b",
+  "grund": "Bilag 1 er erstattet af 1a og 1b, bilag 7, 11, 13, 15 og 16 manglede, og versionerne hedder 1.4 og 1.1, ikke 14 og 11. Ændringsmarkeringer ses ikke. (https://bygningsreglementet.dk/media/kwdm5yqn/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv.pdf)"
+ },
+ {
+  "id": "a17-2344",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun arbejdsnoten om den ikke efterprøvede skorstensfejervejledning er fjernet."
+ },
+ {
+  "id": "a17-2345",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Ingen af batchens sider siger, at de nævnte vejledninger eller spørgsmål og svar er vejledende."
+ },
+ {
+  "id": "a17-2346",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Samlet oversigt",
+  "grund": "Den gamle adresse er vandvejledningen alene; noden er samlingen af vejledninger. (https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/)"
+ },
+ {
+  "id": "a17-2349",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Indholdet holder (vv1ciip3 og l21hcqw1 viser samme vejledning); kun arbejdsformuleringen 'er set' er omskrevet, og den rettelse bør blive."
+ }
+]

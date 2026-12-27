@@ -1,0 +1,114 @@
+[
+  {
+    "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dec-2000-367.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-1992-57.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-1994-33.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-2010-31.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-2012-27.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-2024-3019.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-reg-2025-656.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+    "dom": "baerer",
+    "grund": "brs.dk-citatet siger, at virksomheder omfattet af Arbejdstilsynets bekendtgørelse efter BEK 590 skal klassificere; bekendtgørelsens egen tekst er ikke vist.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
+    "dom": "delvist",
+    "grund": "Dokumentadressens form afg.forsyningstilsynet.dk/h/<portal-uuid>/<dokument-id> er ikke vist.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-ft-oda.adgang",
+    "dom": "delvist",
+    "grund": "Hverken værdien HTML eller PDF er vist for ft.dk; kun én ft.dk-adresse, der ender på index.htm.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+    "dom": "delvist",
+    "grund": "System-uuid som identifikator er ikke vist; kun mødedato og punktnummer.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-statstidende.adgang",
+    "dom": "delvist",
+    "grund": "Værdierne API og PDF er ikke vist, og heller ikke noten om REST-API, sletning og udgivelsesdage.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg: hverken citationsformen, ISSN eller forkortelserne er vist.",
+    "undersoegt": "nej"
+  },
+  {
+    "hvor": "naevn-energiklagenaevnet.adgang",
+    "dom": "delvist",
+    "grund": "Værdien HTML er ikke vist; heller ikke søgefunktionen eller antallet af afgørelser.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+    "dom": "delvist",
+    "grund": "Værdien HTML er ikke vist; kendelsernes format på hjemmesiden fremgår kun for PDF.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-kl.identifikatorer",
+    "dom": "baerer",
+    "grund": "CVR og adresse står i kl.dk-citaterne; LEI står i Bloomberg-citatet 'LEI: 549300JPSS751SZPFP41 Entity Legal Name KL'.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-statsforvaltningen.baseline",
+    "dom": "delvist",
+    "grund": "Typen styrelse og ministeriet for Statsforvaltningen er ikke vist; kun navn og nedlæggelse.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "reg-forskrifter-bygge-anlaeg.url",
+    "dom": "delvist",
+    "grund": "Adressen er Næstved Kommunes eget regulativ; intet viser, at den gælder for gruppen af kommunale forskrifter.",
+    "undersoegt": "nej"
+  },
+  {
+    "hvor": "sty-ankestyrelsen.identifikatorer",
+    "dom": "delvist",
+    "grund": "Løbenumre i udtalelsesdatabasen er ikke vist; 338 står kun i et filnavn, 342 slet ikke i belægget, domænet heller ikke.",
+    "undersoegt": "ja"
+  }
+]

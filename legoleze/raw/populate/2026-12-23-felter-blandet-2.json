@@ -1,0 +1,189 @@
+{
+ "omraade": "baseline",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-naturgenopretningsplan",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-ve-tilladelsesproces",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "Bekendtgørelsen træder i kraft den 21. maj 2025."
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "identifikatorer",
+   "celex": "CELEX-nummer: sektor, år, dokumenttype og dokumentnummer, fx 32000L0060.",
+   "andet": "Publikationer hentes på URI'er med Cellar-identifikator, fx http://publications.europa.eu/resource/cellar/b84f49cd-750f-11e3-8e20-01aa75ed71a1, eller med CELEX-nummer, fx http://publications.europa.eu/resource/celex/32014R0001.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+     "citat": "The most common case is to have the following 4 parts: Sector – Year – Document type – Document number. For example, the CELEX number of the EU Water Framework Directive is 32000L0060."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "Request the English pdf version of a publication, where the Cellar identifier is b84f49cd-750f-11e3-8e20-01aa75ed71a1."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "where the production system name is celex and the production system id is 32014R0001"
+    }
+   ]
+  },
+  {
+   "id": "kilde-familieretshuset-lovsamling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "cirkulæreskrivelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "konvention",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/lovsamling/",
+     "citat": "På denne side kan du finde en samling af alle love, bekendtgørelser, cirkulæreskrivelser og konventioner for Familieretshusets forskellige fagområder."
+    }
+   ]
+  },
+  {
+   "id": "naevn-adoptionsnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte afgørelser betegnes i årsberetningen med år og nummer, fx 2024-1.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/Media/638950734116568693/adoptionsnaevnets-aarsberetning-2024-original.pdf",
+     "citat": "4.2.1 Fase 1 (2024-1)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-adoptionsnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i klagesager",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledende udtalelser og henstillinger til adoptionssamrådene",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "Nævnet træffer i klagesager afgørelse ved mundtlig behandling på plenummøder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "Nævnet kan endvidere afgive vejledende udtalelser og henstillinger til adoptionssamrådene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "5) At udgive en årsberetning."
+    }
+   ]
+  },
+  {
+   "id": "sty-familieretshuset",
+   "felt": "hjemmel",
+   "tekst": "Lov om Familieretshuset (LBK nr. 766 af 07/08/2019) § 1: Familieretshuset har til opgave at yde støtte til børn, der er berørt af familieretlige problemstillinger; i sager efter loven indbringer det, når parterne ikke finder en løsning, sagen for familieretten eller træffer afgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "Bekendtgørelse af lov om Familieretshuset 2019 2019-08-07 2019-08-09 2026-11-03 Valid 766"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "§ 1. Familieretshuset har til opgave at yde støtte til børn, der er berørt af familieretlige problemstillinger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "Finder parterne ikke en løsning, skal Familieretshuset enten indbringe sagen for byretten, der benævnes familieretten, eller træffe en afgørelse."
+    }
+   ]
+  },
+  {
+   "id": "sty-familieretshuset",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "indbringes efter anmodning for familieretten; kan ikke påklages til højere administrativ myndighed"
+    },
+    {
+     "type": "registrering, notering af aftale og bevilling",
+     "bindende": "bindende",
+     "note": "kan ikke indbringes for familieretten efter lov om Familieretshuset"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "Når en bevilling, registrering, aftale eller afgørelse har virkning efter §§ 34-37, kan den fuldbyrdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "Afgørelse truffet af Familieretshuset indbringes efter anmodning fra en part for familieretten, jf. dog §§ 40 og 41."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/766",
+     "citat": "Familieretshusets registrering eller notering af en aftale eller udstedelse af en bevilling kan ikke indbringes for familieretten efter reglerne i denne lov."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "eu.dk og ft.dk svarer 403; kunne ikke åbnes."
+}

@@ -1,0 +1,332 @@
+{
+ "omraade": "retspleje",
+ "noder": [
+  {
+   "id": "bek-retslaegeraadets-forretningsorden",
+   "navn": "Bekendtgørelse om forretningsorden for Retslægerådet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": [
+    "retspleje"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 4 i lov nr. 60 af 25/03/1961 om Retslægerådet.",
+    "belaeg": [
+     {
+      "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+      "citat": "I medfør af § 4 i lov nr. 60 af 25. marts 1961 om Retslægerådet fastsættes"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2001/1068",
+      "citat": "Bekendtgørelse om forretningsorden for Retslægerådet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2001/1068",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2001/1068",
+      "citat": "Bekendtgørelse om forretningsorden for Retslægerådet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2001/1068",
+    "lovtidende": "BEK nr. 1068 af 17/12/2001",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2001/1068",
+      "citat": "Bekendtgørelse om forretningsorden for Retslægerådet"
+     }
+    ]
+   },
+   "note": "Retsinformation har kun metadata. Teksten til og med BEK 442/2024 er gengivet i Retslægerådets årsberetning for 2025, afsnit 7.1; BEK 267/2026 har siden ændret §§ 4 og 5 om inhabilitet (i kraft 01/03/2026)."
+  },
+  {
+   "id": "bek-dommerudnaevnelsesraadets-forretningsorden",
+   "navn": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": [
+    "retspleje"
+   ],
+   "hjemmel": {
+    "tekst": "Retsplejelovens § 43 c, stk. 1: Dommerudnævnelsesrådet fastsætter selv sin forretningsorden.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "§ 43 c. Dommerudnævnelsesrådet fastsætter selv sin forretningsorden."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1999/589",
+      "citat": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1999/589",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1999/589",
+      "citat": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1999/589",
+    "lovtidende": "BEK nr. 589 af 21/06/1999",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1999/589",
+      "citat": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet"
+     }
+    ]
+   },
+   "note": "Retsinformation har kun metadata for BEK 589/1999. BEK 191/2023 har fuld tekst og affatter bl.a. § 4, § 13 og § 14, stk. 1, på ny; de øvrige bestemmelser fra 1999 er ikke læst."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-retslaegeraadet",
+   "type": "hjemmel_for",
+   "to": "bek-retslaegeraadets-forretningsorden",
+   "beskrivelse": "Forretningsordenen er udstedt i medfør af lovens § 4.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "I medfør af § 4 i lov nr. 60 af 25. marts 1961 om Retslægerådet fastsættes"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 4. Justitsministeren fastsætter regler om rådets virksomhed."
+    }
+   ]
+  },
+  {
+   "from": "bek-retslaegeraadets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-retslaegeraadet",
+   "beskrivelse": "Forretningsordenens § 3, stk. 1: en sag behandles i almindelighed af 3 medlemmer eller sagkyndige. § 6: sagerne behandles i almindelighed skriftligt. § 8, stk. 1: rådets erklæringer skal være ledsaget af en begrundelse. § 11: rådet afgiver en årlig beretning til justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 1. Retslægerådet består af indtil 12 læger. Stk. 2. Rådet arbejder i 2 afdelinger."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 3. En sag behandles i almindelighed af 3 medlemmer eller sagkyndige."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 6. Sagerne behandles i almindelighed skriftligt."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 8. Rådets erklæringer skal være ledsaget af en begrundelse."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "§ 11. Rådet afgiver en årlig beretning om sin virksomhed til justitsministeren. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "bek-dommerudnaevnelsesraadets-forretningsorden",
+   "beskrivelse": "§ 43 c: Dommerudnævnelsesrådet fastsætter selv sin forretningsorden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 43 c. Dommerudnævnelsesrådet fastsætter selv sin forretningsorden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1999/589",
+     "citat": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet"
+    }
+   ]
+  },
+  {
+   "from": "bek-dommerudnaevnelsesraadets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-dommerudnaevnelsesraadet",
+   "beskrivelse": "Forretningsordenens § 4, som affattet ved BEK 191/2023: rådet afgiver indstilling til justitsministeren om besættelse af dommerstillinger. § 14, stk. 1: rådet er beslutningsdygtigt, når mindst 4 medlemmer, herunder formanden, er til stede.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/191",
+     "citat": "I bekendtgørelse nr. 589 af 21. juni 1999 om forretningsorden for Dommerudnævnelsesrådet foretages følgende ændringer: 1. § 4 affattes således: § 4. Rådet afgiver indstilling til justitsministeren om besættelse af stillinger som"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/191",
+     "citat": "5. § 14, stk. 1, affattes således: Rådets beslutninger i ansøgningssager træffes i møder, jf. dog stk. 2, 3 og 4. Rådets formand kan beslutte, at mødet afholdes via telekommunikation med eller uden billede, eller at et eller flere medlemmer deltager via telekommunikation med eller uden billede. Rådet er beslutningsdygtigt, når behørig indkaldelse har fundet sted, jf. § 18, og mindst 4 medlemmer, herunder formanden, er til stede"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "årlig årsberetning",
+   "versionshistorik": "Årsberetninger 1999–2025. Offentliggørelse med navn på nævnets hjemmeside slettes efter 12 måneder, jf. § 17 i nævnets forretningsorden (i kraft 1. marts 2025).",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "§ 14. Frakendelser i henhold til retsplejelovens § 147 c, stk. 3-6 og stk. 8-9, offentliggøres med angivelse af advokatens"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "§ 17. Offentliggørelse på nævnets hjemmeside i henhold til § 14 og § 15 stk. 1, slettes efter 12 måneder fra tidspunktet for offentliggørelsen."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "Vedtaget af nævnet med ikrafttræden den 1. marts 2025."
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens § 147 c, stk. 11: Advokatnævnet kan offentliggøre afgørelsen. § 145 a: Nævnets årlige beretning offentliggøres. Nævnets forretningsorden § 14: frakendelser offentliggøres med advokatens navn; § 15: andre sanktioner kan offentliggøres; § 18: nævnet fastlægger retningslinjer for offentliggørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Nævnet kan offentliggøre afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 145 a. Advokatnævnet afgiver en årlig beretning om sin virksomhed til justitsministeren. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "§ 14. Frakendelser i henhold til retsplejelovens § 147 c, stk. 3-6 og stk. 8-9, offentliggøres med angivelse af advokatens"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "§ 15. I øvrigt kan nævnet offentliggøre en afgørelse i disciplinærsager"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+     "citat": "§ 18. Nævnet fastlægger retningslinjer for offentliggørelse, og disse fremgår af nævnets hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Nævnet offentliggør bøder på 20.000 kr. og derover med advokatens navn på sin hjemmeside. Det sker efter nævnets retningslinjer fra august 2019, som nævnet stadig fører blandt grundlaget for sit arbejde. Nævnet udgiver hvert år en årsberetning.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+     "citat": "Offentliggørelse sker her på hjemmesiden under afsnittet"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/gqcjbh4m/advokatnaevnets-arsberetning-2025.pdf",
+     "citat": "Nævnet offentliggør på sin hjemmeside bøder på 20.000 kr. og derover med angivelse af advokatens navn. Det sker efter nævnets fastsatte retningslinjer for offentliggørelse, der kan findes på hjemmesiden."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/advokatnaevnets-regler-og-vedtaegter/",
+     "citat": "Her finder du den lovgivning samt de vedtægter og vejledninger, som er grundlaget for Advokatnævnets arbejde."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/advokatnaevnets-regler-og-vedtaegter/",
+     "citat": "Retningslinjer for offentliggørelse af Advokatnævnets afgørelser med advokatens navn August 2019"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning"
+    }
+   ]
+  },
+  {
+   "id": "raad-dommerudnaevnelsesraadet",
+   "felt": "url",
+   "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dommerudnaevnelsesraadet/",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dommerudnaevnelsesraadet/",
+     "citat": "Dommerudnævnelsesrådet afgiver indstilling til justitsministeren om besættelse af stillinger som højesteretsdommer"
+    }
+   ]
+  },
+  {
+   "id": "dom-soe-og-handelsretten",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Domme fra Sø- og Handelsretten er blandt dem, Domsdatabasen prioriterer, og kendelser fra retten vil også kunne indgå. Databasens dokumenter er som udgangspunkt i HTML, visse historiske i PDF.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter, det vil sige domme fra Højesteret, landsretterne og Sø- og Handelsretten."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Kendelser fra Sø- og Handelsretten vil også kunne indgå."
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "Dokumenter vil som udgangspunkt være i HTML-format, men visse historiske dokumenter vil blive sendt i PDF-format."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+     "citat": "lagt ind i Domsdatabasen som en pseudonymiseret PDF"
+    }
+   ]
+  },
+  {
+   "id": "dom-soe-og-handelsretten",
+   "felt": "opdatering",
+   "frekvens": "løbende (domme i Domsdatabasen)",
+   "versionshistorik": "Domsdatabasen åbnede 6. januar 2022 med et mindre udvalg af afgørelser og bygges op løbende.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter, det vil sige domme fra Højesteret, landsretterne og Sø- og Handelsretten."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Ved Domsdatabasens offentliggørelse 6. januar 2022 bestod databasen af et"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Dommerudnævnelsesrådets egen side ligger ifølge et link på Justitsministeriets side på https://www.domstol.dk/dommerudnaevnelsesraadet/, og EU's e-justice-portal linker til https://domstol.dk/tinglysningsretten/tingboegerne. Domstol.dk svarer 403, så ingen af dem er åbnet eller leveret som url. Der er ikke leveret ressortansvar-kanter til de to nye bekendtgørelser, fordi ministeriefeltet står på ældre dokumenter. WebSearch-kvoten var brugt op, før batchen begyndte. dom-den-saerlige-klageret: noten siger, at det ikke er belagt, hvem der meddeler advarsler; det står i retsplejelovens § 48, stk. 2 (rettens præsident)."
+}

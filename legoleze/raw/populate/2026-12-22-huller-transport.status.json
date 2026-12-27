@@ -1,0 +1,18 @@
+[
+ {"emne": "Præcis dato for Trafik-, Bygge- og Boligstyrelsens skifte til Trafikstyrelsen (ca. 2021)", "udfald": "delvist",
+  "paastande": ["rettelse sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]"], "daekket_af": [],
+  "ny_beskrivelse": "Officielt belagt, at BEK 2243/2020 (i kraft 1/1/2021) bruger navnet Trafik-, Bygge- og Boligstyrelsen, og at BEK 2432/2021 (i kraft 1/1/2022, ophæver 2243/2020) bruger Trafikstyrelsen. Den præcise ikrafttrædelsesdato for navneskiftet er ikke fundet på en officiel side (søgt på Retsinformation 2026-12-22).",
+  "kilder": ["https://www.retsinformation.dk/eli/lta/2021/2432", "https://www.retsinformation.dk/eli/lta/2020/2243"], "begrundelse": "Navneskiftet ligger mellem 1/1/2021 og 1/1/2022 ifølge to bekendtgørelser; eksakt dato mangler."},
+ {"emne": "Licens/genbrugsvilkår for BL/BJ, Jernbanenævnets og Ankenævnets afgørelser; nummersystem og opdatering for Jernbanenævnets og Ankenævnets afgørelser", "udfald": "staar",
+  "paastande": [], "daekket_af": [],
+  "ny_beskrivelse": "Jernbanenævnets publikationsliste og abtm.dk/afgoerelser er åbnet 2026-12-22; ingen vilkårs-, ophavsrets- eller nummereringstekst fundet på siderne (kun lister).",
+  "ny_type": "uklart", "kilder": ["https://www.jernbanenaevnet.dk/lister/publikationlisteside", "https://www.abtm.dk/afgorelser"], "begrundelse": "Siderne er rene lister uden vilkår eller nummersystem."},
+ {"emne": "Havarikommissionens hjemmel i luftfartsloven og dokumentkilde (Sagsnr. ÅÅÅÅ-NNN på havarikommissionen.dk/undersoegelsesresultater)", "udfald": "delvist",
+  "paastande": ["rettelse sty-havarikommissionen.hjemmel", "kant lov-luftfartsloven|hjemmel_for|sty-havarikommissionen", "kilde-havarikommissionen-undersoegelsesresultater.url", "kilde-havarikommissionen-undersoegelsesresultater.dokumenttyper", "kilde-havarikommissionen-undersoegelsesresultater.adgang", "kilde-havarikommissionen-undersoegelsesresultater.opdatering", "kant sty-havarikommissionen|udsteder|kilde-havarikommissionen-undersoegelsesresultater"], "daekket_af": [],
+  "ny_beskrivelse": "Hjemmel (luftfartsloven §§ 134, 134 a, 136) og dokumentkilde leveret. Stadig åbent: nummersystemet Sagsnr. ÅÅÅÅ-NNN og genbrugsvilkår står ikke på oversigtssiden (søgt 2026-12-22).",
+  "ny_type": "uklart", "kilder": ["https://www.retsinformation.dk/eli/lta/2025/570", "https://havarikommissionen.dk/undersoegelsesresultater"], "begrundelse": "Hjemmel og kilde belagt; nummersystem og licens ikke fundet."},
+ {"emne": "Klagevej i alkolås-bekendtgørelsen (BEK 1523/2022), køreprøvebekendtgørelsen (BEK 617/2026 er markeret historisk) og chaufførkvalifikationsbekendtgørelsen (BEK 412/2025)", "udfald": "delvist",
+  "paastande": ["kant sty-trafikstyrelsen|klageinstans|sty-faerdselsstyrelsen"], "daekket_af": [],
+  "ny_beskrivelse": "Alkolås (BEK 1523/2022 § 9) og gældende køreprøvebekendtgørelse (BEK 731/2026 § 71) belagt: klage til Trafikstyrelsen. BEK 412/2025 § 59: uddannelsescenters afgørelser kan indbringes for Færdselsstyrelsen, og Færdselsstyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed; ingen node for uddannelsescentre, så ikke leveret som kant.",
+  "kilder": ["https://www.retsinformation.dk/eli/lta/2022/1523", "https://www.retsinformation.dk/eli/lta/2026/731", "https://www.retsinformation.dk/eli/lta/2025/412"], "begrundelse": "To af tre klagevejer leveret som kant; BEK 412/2025 mangler instansnode."}
+]

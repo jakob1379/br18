@@ -1,0 +1,330 @@
+[
+ {
+  "id": "a17-0026",
+  "hvor": "bek-amkn-forretningsorden.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0027",
+  "hvor": "bek-amkn-forretningsorden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0028",
+  "hvor": "bek-amkn-forretningsorden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2734",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-amkn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3241",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|bek-amkn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0225",
+  "hvor": "bek-gst-opgaver.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en arbejdsnote om, at udstykningsloven ikke var set. Indledningen nævner den ikke; opgaverne efter loven henlægges i §§ 4 og 5."
+ },
+ {
+  "id": "a17-0226",
+  "hvor": "bek-gst-opgaver.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0227",
+  "hvor": "bek-gst-opgaver.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1296",
+  "hvor": "lov-boligstoetteloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1297",
+  "hvor": "lov-boligstoetteloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2777",
+  "hvor": "kant lov-boligstoetteloven|hjemmel_for|org-udbetaling-danmark",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3048",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-boligstoetteloven",
+  "udfald": "holder",
+  "begrundelse": "Ubelagt sidedetalje: at registreringen er set i oktober 2026."
+ },
+ {
+  "id": "a17-1438",
+  "hvor": "lov-landinspektoerloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1439",
+  "hvor": "lov-landinspektoerloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2852",
+  "hvor": "kant lov-landinspektoerloven|hjemmel_for|naevn-landinspektoernaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1455",
+  "hvor": "lov-masteloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1456",
+  "hvor": "lov-masteloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2615",
+  "hvor": "kant lov-masteloven|henviser_til|lov-planloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2856",
+  "hvor": "kant lov-masteloven|hjemmel_for|naevn-planklagenaevnet",
+  "udfald": "rettet",
+  "haand": "beskrivelse",
+  "begrundelse": "Klagereglen for bygningsmyndighedens afgørelser står i § 23 i den gældende tekst, ikke i en ældre affattelse."
+ },
+ {
+  "id": "a17-1523",
+  "hvor": "lov-radioudstyrsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1525",
+  "hvor": "lov-radioudstyrsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3013",
+  "hvor": "kant lov-radioudstyrsloven|implementerer_EU|eu-dir-2014-30",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3014",
+  "hvor": "kant lov-radioudstyrsloven|implementerer_EU|eu-dir-2014-53",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1532",
+  "hvor": "lov-retssikkerhedsloven-tvangsindgreb.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Ubelagte sidedetaljer: at indgrebene sker uden forudgående retskendelse, og eksemplerne med tilsynsmyndigheder."
+ },
+ {
+  "id": "a17-1533",
+  "hvor": "lov-retssikkerhedsloven-tvangsindgreb.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1534",
+  "hvor": "lov-retssikkerhedsloven-tvangsindgreb.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3105",
+  "hvor": "kant min-justits|ressortansvar|lov-retssikkerhedsloven-tvangsindgreb",
+  "udfald": "holder",
+  "begrundelse": "Ubelagt sidedetalje: den årlige redegørelse."
+ },
+ {
+  "id": "a17-1538",
+  "hvor": "lov-sommerhusloven.tidligere_navne[Lov om sommerhuse og campering m.v.]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1539",
+  "hvor": "lov-sommerhusloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1540",
+  "hvor": "lov-sommerhusloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1541",
+  "hvor": "lov-sommerhusloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1575",
+  "hvor": "lov-videreanvendelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1576",
+  "hvor": "lov-videreanvendelsesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3019",
+  "hvor": "kant lov-videreanvendelsesloven|implementerer_EU|eu-dir-2019-1024",
+  "udfald": "rettet",
+  "haand": "beskrivelse",
+  "begrundelse": "Bemærkningen om, at ikke alle undtagelser er medtaget, er forældet: lov nr. 748 af 2023 indsatte flere."
+ },
+ {
+  "id": "a17-3099",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-videreanvendelsesloven",
+  "udfald": "rettet",
+  "haand": "beskrivelse",
+  "begrundelse": "Teksten havde en arbejdsnote. Ressortet er angivet med overførslen ved kongelig resolution."
+ },
+ {
+  "id": "a17-1797",
+  "hvor": "naevn-landinspektoernaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1798",
+  "hvor": "naevn-landinspektoernaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen omtaler ikke indførsel i en kendelsesbog, og det fremgår ikke, at en afvisning binder."
+ },
+ {
+  "id": "a17-1799",
+  "hvor": "naevn-landinspektoernaevnet.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3177",
+  "hvor": "kant naevn-landinspektoernaevnet|tilsyn|org-praktiserende-landinspektoerer",
+  "udfald": "rettet",
+  "haand": "beskrivelse",
+  "begrundelse": "Lovens § 4, stk. 2, angår udøvere fra andre EU/EØS-lande, ikke ministerens tilladelse. Tilladelsen gives efter § 4, stk. 7 eller 9."
+ },
+ {
+  "id": "a17-1847",
+  "hvor": "org-bl.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1848",
+  "hvor": "org-bl.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vidensblade og publikationen om flere lærlinge blev ikke fundet på siderne. Bindende virkning fremgår ikke for de fleste typer."
+ },
+ {
+  "id": "a17-1849",
+  "hvor": "org-bl.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1850",
+  "hvor": "org-bl.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Almene Mål 2024-2026 er afløst af Almene Mål 2026-2028."
+ },
+ {
+  "id": "a17-2642",
+  "hvor": "kant vejl-boligstoette-satser|henviser_til|lov-boligstoetteloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3242",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|vejl-boligstoette-satser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2366",
+  "hvor": "vejl-forvaltningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2367",
+  "hvor": "vejl-forvaltningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2661",
+  "hvor": "kant vejl-forvaltningsloven|henviser_til|lov-forvaltningsloven",
+  "udfald": "holder",
+  "begrundelse": "Ubelagte sidedetaljer: eksemplerne vejledningspligt, partshøring og begrundelse; vejledningens egen tekst kan ikke læses."
+ },
+ {
+  "id": "a17-3256",
+  "hvor": "kant min-justits|udsteder|vejl-forvaltningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2418",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Der blev ikke fundet en FAQ."
+ },
+ {
+  "id": "a17-2419",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdien havde en forkortet dato, en arbejdsnote og forkert afløsningsrækkefølge."
+ },
+ {
+  "id": "a17-2673",
+  "hvor": "kant vejl-naturbeskyttelse-vejledninger|henviser_til|lov-naturbeskyttelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3394",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-naturbeskyttelse-vejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2436",
+  "hvor": "vejl-save.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2437",
+  "hvor": "vejl-save.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2438",
+  "hvor": "vejl-save.adgang",
+  "udfald": "holder",
+  "begrundelse": "Ubelagt sidedetalje: at PDF-filen er gratis."
+ },
+ {
+  "id": "a17-2439",
+  "hvor": "vejl-save.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Der er ikke kun to udgaver: vejledningen udkom i 1992, 1993, 1997 og 2011."
+ },
+ {
+  "id": "a17-2442",
+  "hvor": "vejl-udstykningskontrol.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2443",
+  "hvor": "vejl-udstykningskontrol.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Påstanden havde ingen identifikator. Sat til vejledningens version og tilknyttede bekendtgørelse."
+ },
+ {
+  "id": "a17-2682",
+  "hvor": "kant vejl-udstykningskontrol|henviser_til|lov-udstykningsloven",
+  "udfald": "rettet",
+  "haand": "beskrivelse",
+  "begrundelse": "Kontrollen føres af Geodatastyrelsen, ikke af kommunerne."
+ },
+ {
+  "id": "a17-3355",
+  "hvor": "kant sty-geodatastyrelsen|udsteder|vejl-udstykningskontrol",
+  "udfald": "holder"
+ }
+]

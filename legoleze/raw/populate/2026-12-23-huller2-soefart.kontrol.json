@@ -1,0 +1,416 @@
+[
+ {
+  "hvor": "bek-fritidsfartoejer-sejladssikkerhed.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-sejladssikkerhed.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-sejladssikkerhed.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "242869",
+   "DocumentTitle": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde",
+   "Year": "2024",
+   "DiesSigni": "2024-06-20",
+   "Status": "Valid",
+   "Number": "765",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-sejladssikkerhed.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "242869",
+   "DocumentTitle": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde",
+   "Year": "2024",
+   "DiesSigni": "2024-06-20",
+   "Status": "Valid",
+   "Number": "765",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/765",
+   "lovtidende": "BEK nr. 765 af 20/06/2024"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-personlige-fartoejer.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-personlige-fartoejer.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-personlige-fartoejer.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "252264",
+   "DocumentTitle": "Bekendtgørelse om fritidsfartøjer og personlige fartøjer",
+   "Year": "2025",
+   "DiesSigni": "2025-12-03",
+   "Status": "Valid",
+   "Number": "1548",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-fritidsfartoejer-personlige-fartoejer.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "252264",
+   "DocumentTitle": "Bekendtgørelse om fritidsfartøjer og personlige fartøjer",
+   "Year": "2025",
+   "DiesSigni": "2025-12-03",
+   "Status": "Valid",
+   "Number": "1548",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1548",
+   "lovtidende": "BEK nr. 1548 af 03/12/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-fritidsfartoejer-sejladssikkerhed",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-fritidsfartoejer-sejladssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-fritidsfartoejer-sejladssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-fritidsfartoejer-personlige-fartoejer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-fritidsfartoejer-personlige-fartoejer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-fritidsfartoejer-personlige-fartoejer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mssb.dk/ministeriet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-lodsloven|hjemmel_for|sty-beredskabsstyrelsen",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/nyheder/2025/lodsning-fra-land/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-meddelelser-fra-soefartsstyrelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1689",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1687",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-skibsregistrator.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dmaib-rapporter.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dmaib-rapporter.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-soefartsstyrelsen.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

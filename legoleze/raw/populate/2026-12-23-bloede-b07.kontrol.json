@@ -1,0 +1,143 @@
+[
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-beredskabsstyrelsen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bsf.dk/media/15slvvr0/bsf_beretning_2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://bsf.dk/media/3mqnmugi/beretning_2000.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bsf.dk/sitemap.xml",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-byggeriets-ankenaevn.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.byggerietsankenaevn.dk/til-forbrugere/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/til-forbrugere/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/globalassets/kampagnesites/byggeriets-ankenavn/ikke-fulgte-afgorelser/2026-12/2026-12-0397_entreprenor-johansen-og-son-aps.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/globalassets/kampagnesites/byggeriets-ankenavn/filer/vedtagter/12.-april-2025---11.-april-2028.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-byggeriets-ankenaevn.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.byggerietsankenaevn.dk/til-forbrugere/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/til-forbrugere/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/til-forbrugere/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.byggerietsankenaevn.dk/om-byggeriets-ankenavn/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

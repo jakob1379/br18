@@ -1,0 +1,848 @@
+{
+ "omraade": "audit17-39",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-gasmateriel",
+   "beskrivelse": "BEK nr. 239 af 23/03/2018 om sikkerhed for gasmateriel, udstedt af Sikkerhedsstyrelsen. Ændret ved BEK 236/2019 og BEK 485/2026; efter den seneste ændring står der Erhvervsstyrelsen i bekendtgørelsen, hvor der før stod Sikkerhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Lone Saaby Anders Holt Sikkerhedsstyrelsen Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. 215-13-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2014-52",
+   "type": "henviser_til",
+   "to": "eu-dir-2011-92",
+   "beskrivelse": "Ændrer VVM-direktivet",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/2014-05-15/eng",
+     "citat": "Amended by: Official Journal No page date ►M1 DIRECTIVE 2014/52/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 April 2014"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2014/52/EU af 16. april 2014 om ændring af direktiv 2011/92/EU"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2023-2668",
+   "type": "henviser_til",
+   "to": "eu-dir-2009-148",
+   "beskrivelse": "Ændrer asbestdirektivet 2009/148/EF (EUR-Lex; EU-OSHA).",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Directive (EU) 2023/2668 of the European Parliament and of the Council of 22 November 2023 amending Directive 2009/148/EC on the protection of workers from the risks related to exposure to asbestos at work"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2023-959",
+   "type": "henviser_til",
+   "to": "eu-dir-2003-87",
+   "beskrivelse": "2023/959 er et ændringsdirektiv til ETS-direktivet 2003/87/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF om et system for handel med kvoter for drivhusgasemissioner i Unionen og afgørelse (EU) 2015/1814 om oprettelse og drift af en markedsstabilitetsreserve"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2006-1907",
+   "type": "hjemmel_for",
+   "to": "eu-echa",
+   "beskrivelse": "REACH art. 75, stk. 1 opretter ECHA (afsnit X), og art. 100 giver agenturet status som juridisk person",
+   "belaeg": [
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "A European Chemicals Agency is established for the purposes of managing and in some cases carrying out the technical, scientific and administrative aspects of this Regulation and to ensure consistency at Community level in relation to these aspects."
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "Article 100 Legal personality of the Agency 1. The Agency shall be a body of the Community and shall have legal personality."
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-54-2026-INIT/en/pdf",
+     "citat": "European Chemicals Agency (ECHA) established by Regulation (EC) No 1907/2006"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2019-1020",
+   "type": "henviser_til",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "Markedsovervågningsforordningen ændrer bl.a. forordning (EU) nr. 305/2011.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Loven supplerer Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og EU nr. 305/2011 (markedsovervågningsforordningen)."
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2019-1024",
+   "type": "hjemmel_for",
+   "to": "eu-reg-2023-138",
+   "beskrivelse": "Gennemførelsesforordning 2023/138 er vedtaget efter art. 14, stk. 1, i direktiv 2019/1024 (præamblen).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Having regard to Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information ( 1 ) , and in particular Article 14(1) thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2024-1106",
+   "type": "henviser_til",
+   "to": "eu-reg-2011-1227",
+   "beskrivelse": "REMIT II ændrer forordning 1227/2011 og ACER-forordningen 2019/942.",
+   "belaeg": [
+    {
+     "url": "https://acer.europa.eu/ii11",
+     "citat": "REMIT has been amended by Regulation (EU) 2024/1106 of the European Parliament and of the Council of 11 April 2024 amending Regulations (EU) No 1227/2011 and (EU) 2019/942"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-gasmateriel",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Bekendtgørelse om sikkerhed for gasmateriel 2018 2018-03-23 2018-03-24 2026-05-29 Valid 239 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-gasmateriel",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2018/239/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Bekendtgørelse om sikkerhed for gasmateriel 2018 2018-03-23 2018-03-24 2026-05-29 Valid 239 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2011-92",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: TEUF art. 192, stk. 1 (præamblen).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2011-92",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Directive 2011/92/EU of the European Parliament and of the Council of 13 December 2011 on the assessment of the effects of certain public and private projects on the environment (codification)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2011-92",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0092",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Document 32011L0092 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Directive 2011/92/EU of the European Parliament and of the Council of 13 December 2011 on the assessment of the effects of certain public and private projects on the environment (codification)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2011-92",
+   "felt": "identifikatorer",
+   "celex": "32011L0092",
+   "andet": "EUT L 26 af 28.1.2012, s. 1-21 (kodificeret VVM-direktiv); konsolideret udgave 15.05.2014 efter direktiv 2014/52/EU; NIM-side (nationale gennemførelsesforanstaltninger): https://eur-lex.europa.eu/legal-content/en/NIM/?uri=CELEX:32011L0092",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Document 32011L0092 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "OJ L 26, 28.1.2012, pp. 1–21"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "(codification) Text with EEA relevance OJ L 26"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/2014-05-15/eng",
+     "citat": "Amended by: Official Journal No page date ►M1 DIRECTIVE 2014/52/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 April 2014 L 124 1 25.4.2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "Current consolidated version: 15/05/2014"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2011-92",
+   "felt": "opdatering",
+   "frekvens": "ændret ved 2014/52/EU",
+   "versionshistorik": "Konsolideret udgave 15.05.2014 (CELEX 02011L0092-20140515) indarbejder 2014/52/EU",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/2014-05-15/eng",
+     "citat": "Amended by: Official Journal No page date ►M1 DIRECTIVE 2014/52/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 April 2014 L 124 1 25.4.2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+     "citat": "In force: This act has been changed. Current consolidated version: 15/05/2014"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-34",
+   "felt": "tidligere_navne",
+   "navn": "Direktiv 94/9/EF (afløst)",
+   "periode": "–2016-04-19",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 94/9/EC, as amended by the Regulations listed in Annex XI, Part A, is repealed with effect from 20 April 2016"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-34",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 – jf. præamblen",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-34",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (recast)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-34",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2014/34/oj/eng",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Document 32014L0034 Help Print"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (recast)"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-34",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2014/34/oj",
+   "celex": "32014L0034",
+   "andet": "Direktiv af 26/2/2014; EUT L 96 af 29.3.2014, s. 309-356; afløste 94/9/EF; ændret ved direktiv (EU) 2024/2749 (EUR-Lex-oplysning)",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Current consolidated version: 30/05/2026 ELI: http://data.europa.eu/eli/dir/2014/34/oj"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "OJ L 96, 29.3.2014, pp. 309–356"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Document 32014L0034 Help Print"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (recast)"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/34/oj",
+     "citat": "Directive 94/9/EC, as amended by the Regulations listed in Annex XI, Part A, is repealed with effect from 20 April 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "EU-tidende 2014, nr. L 96, side 309, som ændret ved Europa-Parlamentets og Rådets direktiv 2024/2749 EU"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-52",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: TEUF art. 192, stk. 1 (EU-retsakt; ingen dansk hjemmel)",
+   "belaeg": [
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2014/52/introduction/data.htm",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+    },
+    {
+     "url": "https://aglaw.psu.edu/wp-content/uploads/2020/05/CELEX_32014L0052_EN_TXT.pdf",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 192(1) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-52",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/2014-05-15/eng",
+     "citat": "DIRECTIVE 2014/52/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 April 2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-52",
+   "felt": "identifikatorer",
+   "celex": "32014L0052",
+   "andet": "Vedtaget 16/4/2014. EUT L 124 af 25/4/2014, s. 1-18. I kraft 15/5/2014, gennemførelsesfrist 16/5/2017. Art. 3 har overgangsregler for procedurer påbegyndt før 16/5/2017.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "32001L0042 32011L0092 32014L0052"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2011/92/2014-05-15/eng",
+     "citat": "DIRECTIVE 2014/52/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 16 April 2014 L 124 1 25.4.2014"
+    },
+    {
+     "url": "https://aglaw.psu.edu/wp-content/uploads/2020/05/CELEX_32014L0052_EN_TXT.pdf",
+     "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."
+    },
+    {
+     "url": "https://aglaw.psu.edu/wp-content/uploads/2020/05/CELEX_32014L0052_EN_TXT.pdf",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 16 May 2017."
+    },
+    {
+     "url": "https://www.legislation.gov.uk/eudr/2014/52/article/3/data.htm",
+     "citat": "Projects in respect of which the determination referred to in Article 4(2) of Directive 2011/92/EU was initiated before 16 May 2017 shall be subject to the obligations referred to in Article 4 of Directive 2011/92/EU prior to its amendment by this Directive."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-53",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 114 (traktathjemmel i præamblen; vedtaget efter den almindelige lovgivningsprocedure, art. 294)",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Acting in accordance with the ordinary legislative procedure"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-53",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-53",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0053",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Document 32014L0053 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-53",
+   "felt": "identifikatorer",
+   "celex": "32014L0053",
+   "andet": "Direktiv af 16/4/2014, ophæver 1999/5/EF; gennemførelsesfrist 12/6/2016, anvendt fra 13/6/2016. Senest konsoliderede udgave på EUR-Lex: 30/05/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "32014L0030 32014L0053 32008L0063"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Directive 1999/5/EC is repealed with effect from 13 June 2016."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Member States shall adopt and publish, by 12 June 2016, the laws, regulations and administrative provisions necessary to comply with this Directive. They shall forthwith communicate the text of those measures to the Commission. They shall apply those measures from 13 June 2016."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "In force: This act has been changed. Current consolidated version: 30/05/2026"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-53",
+   "felt": "opdatering",
+   "frekvens": "senest konsolideret 30/05/2026",
+   "versionshistorik": "Konsoliderede udgaver på EUR-Lex: 11/06/2014, 11/09/2018, 27/12/2022, 01/10/2023, 28/12/2024 og 30/05/2026",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2014/53/oj",
+     "citat": "Access current version (30/05/2026) 30/05/2026 All consolidated versions Hide consolidated versions 30/05/2026 28/12/2024 01/10/2023 27/12/2022 11/09/2018 11/06/2014"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2668",
+   "felt": "hjemmel",
+   "tekst": "TEUF art. 153, stk. 2, litra b), sammenholdt med art. 153, stk. 1, litra a) – jf. præamblen; almindelig lovgivningsprocedure (TEUF art. 294)",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 153(2), point (b), in conjunction with Article 153(1), point (a), thereof"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Acting in accordance with the ordinary legislative procedure"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2668",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv (ændringsdirektiv)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Directive (EU) 2023/2668 of the European Parliament and of the Council of 22 November 2023 amending Directive 2009/148/EC on the protection of workers from the risks related to exposure to asbestos at work"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2668",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2023/2668/oj",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "OJ L, 2023/2668, 30.11.2023, ELI: http://data.europa.eu/eli/dir/2023/2668/oj"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Directive (EU) 2023/2668 of the European Parliament and of the Council of 22 November 2023 amending Directive 2009/148/EC on the protection of workers from the risks related to exposure to asbestos at work"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2668",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2023/2668/oj",
+   "celex": "32023L2668",
+   "andet": "EUT L, 2023/2668 af 30/11/2023; i kraft 20/12/2023; gennemførelsesfrist 21/12/2025 og 21/12/2029 for enkelte bestemmelser.",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Document 32023L2668 Help Print"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "OJ L, 2023/2668, 30.11.2023, ELI: http://data.europa.eu/eli/dir/2023/2668/oj"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union ."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 21 December 2025."
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2023/2668/oj",
+     "citat": "necessary to comply with Article 1, point (6)(c) and (d) (as regards Article 7(7), second subparagraph, of Directive 2009/148/EC) and point (7) (as regards Article 8(2) and (3) of Directive 2009/148/EC) by 21 December 2029."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-959",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF om et system for handel med kvoter for drivhusgasemissioner i Unionen og afgørelse (EU) 2015/1814 om oprettelse og drift af en markedsstabilitetsreserve"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/may-infringement-package-key-decisions-energy-2025-05-07_en",
+     "citat": "for not transposing or only partly transposing into national law the Directive 2023/959 on the EU Emission Trading System (EU ETS), which had a transposition deadline of 31 December 2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2001-1049",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "Europa-Parlamentets og Rådets forordning (EF) nr. 1049/2001 af 30. maj 2001 om aktindsigt i Europa-Parlamentets, Rådets og Kommissionens dokumenter ( EFT L 145 af 31.5.2001, s. 43 )"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A regulation shall have general application. It shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2006-1907",
+   "felt": "hjemmel",
+   "tekst": "Traktatgrundlag: EF-traktatens art. 95 (indre marked), vedtaget efter proceduren i art. 251 (fælles beslutningstagning). Ingen dansk hjemmel, da forordningen gælder umiddelbart.",
+   "belaeg": [
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 95 thereof"
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2006-1907",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "REGULATION (EC) No 1907/2006 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL ►B of 18 December 2006"
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2006-1907",
+   "felt": "identifikatorer",
+   "celex": "32006R1907",
+   "andet": "Vedtaget 18/12/2006; EUT L 396 af 30/12/2006 s. 1; berigtiget i EUT L 136 af 29/5/2007 s. 3",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/985",
+     "citat": "forordning (EF) nr. 1907/2006 om registrering, vurdering og godkendelse af samt begrænsninger for kemikalier (REACH) 2019 2019-09-20 2019-09-27 2026-11-24 Valid 985 Lovtidende A 2019-09-27 32006R1907"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-54-2026-INIT/en/pdf",
+     "citat": "(OJ L 396, 30.12.2006, p. 1, ELI: http://data.europa.eu/eli/reg/2006/1907/oj)"
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH)"
+    },
+    {
+     "url": "https://health.ec.europa.eu/system/files/2016-11/reach_1907_2006_regulation_en_0.pdf",
+     "citat": "Corrigendum, OJ L 136, 29.5.2007, p. 3 (1907/2006)"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-426",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof og om ophævelse af direktiv 2009/142/EF"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A regulation shall have general application. It shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-426",
+   "felt": "opdatering",
+   "frekvens": "ændret ved (EU) 2024/2748",
+   "versionshistorik": "EUR-Lex; ændret ved 2024/2748",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "», som ændret ved Europa-Parlamentets og Rådets forordning (EU) 2024/2748 af 9. oktober 2024 om ændring af forordning (EU) nr. 305/2011, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1020",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Loven supplerer Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og EU nr. 305/2011 (markedsovervågningsforordningen)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A regulation shall have general application. It shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2019-1020",
+   "felt": "identifikatorer",
+   "celex": "32019R1020",
+   "andet": "EUT L 169 af 25/6/2019; ændrer bl.a. direktiv 2004/42/EF og forordning 765/2008 og 305/2011; anvendt fra 16/7/2021 (visse artikler fra 1/1/2021).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "32014L0053 32008L0063 32019R1020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-30-2026-REV-1/en/pdf",
+     "citat": "(OJ L 169, 25.6.2019, p. 1, ELI: http://data.europa.eu/eli/reg/2019/1020/oj)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Loven supplerer Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og EU nr. 305/2011 (markedsovervågningsforordningen)."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-138",
+   "felt": "hjemmel",
+   "tekst": "Art. 14, stk. 1, i direktiv (EU) 2019/1024",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Having regard to Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public sector information ( 1 ) , and in particular Article 14(1) thereof"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-138",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "gennemførelsesforordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "This Regulation shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-138",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "In force ELI: http://data.europa.eu/eli/reg_impl/2023/138/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2023-138",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/reg_impl/2023/138/oj",
+   "celex": "32023R0138",
+   "andet": "Vedtaget 21/12/2022; EUT L 19 af 20.1.2023; i kraft",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Document 32023R0138 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "OJ L 19, 20.1.2023, pp. 43–75"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "In force ELI: http://data.europa.eu/eli/reg_impl/2023/138/oj"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+     "citat": "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-1106",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-13402-2026-INIT/da/pdf",
+     "citat": "Europa-Parlamentets og Rådets forordning (EU) 2024/1106 af 11. april 2024 om ændring af forordning (EU) nr. 1227/2011 og (EU) 2019/942 for så vidt angår forbedring af Unionens beskyttelse mod markedsmanipulation på engrosenergimarkedet"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_288/oj/eng",
+     "citat": "A regulation shall have general application. It shall be binding in its entirety and directly applicable in all Member States."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Sikkerhedsstyrelsen står som nedlagt, og bek-gasmateriel nævner efter BEK 485/2026 Erhvervsstyrelsen. EUR-Lex-sider, der gav tom side, bør kontrolleres igen for de påstande, der står som ikke kontrolleret. Berigtigelsen 32014L0052R(01) er udeladt, fordi ingen læst side viser den. REACH-berigtigelsen er angivet med EU-Tidendes nummer, som siden viser, i stedet for betegnelsen R(01). Anvendelsesdatoen 29/5/2026 for ændringen af gasapparatforordningen er udeladt, fordi den ikke er vist."
+}

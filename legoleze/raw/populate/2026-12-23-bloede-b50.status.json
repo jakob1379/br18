@@ -1,0 +1,121 @@
+[
+ {
+  "node": "plan-raastofplan",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var juridisk slutning efter ophavsretsloven; nu regionernes egne vilkår (Sjælland, Syddanmark)."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side for planerne; kommunale sider uden samlede vilkår. Nuværende tekst er juridisk slutning."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Typisk 10-12 år', Samsø, Herlev og Norddjurs' forgænger var ikke citeret og er fjernet."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: domstol.dk svarede 403 med botkontrol."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: domstol.dk (rådets side og vilkår) svarede 403 med botkontrol."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; retsplejelovens § 43 d siger årlig redegørelse."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side for kirkegårdsbestyrelser; websøgning gav kun FOB-sag, stiftsvejledning og lovtekster."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side og dermed ingen vilkår (websøgning)."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side eller dokumentliste (websøgning)."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side; regulativerne ligger hos kommunerne. Nuværende tekst er en slutning uden kilde."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Skanderborg-eksemplet og 'ingen national cyklus' kunne ikke citeres og er fjernet."
+ },
+ {
+  "node": "region-alle",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var juridisk slutning; nu vilkår fra to regioner. regionh.dk har botmur; rm.dk og rn.dk ikke afklaret."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "2013-udgaven og prA1:2026 kunne ikke citeres (ANSI 403, webshop udfyldes med script)."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udgavehistorik fra DIN/genorma var ikke fra egen samling; frekvens nu fra Dansk Standard."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; attester og udskrifter koster 150 kr."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: soefartsstyrelsen.dk (sitemap, forside, cookies, attestside) og shipregister.dma.dk viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Versionshistorik var ukendt; frekvens står ikke på siderne."
+ }
+]

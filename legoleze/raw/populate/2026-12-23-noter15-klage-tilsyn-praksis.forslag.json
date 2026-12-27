@@ -1,0 +1,47 @@
+[
+ {
+  "note": "m343",
+  "element": "Arveloven og skifteretternes bobehandling",
+  "aendring": "hul",
+  "felt": "kilder",
+  "fra": "https://www.retsinformation.dk/eli/lta/2025/1298",
+  "til": "https://www.retsinformation.dk/eli/lta/2026/1330",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Bortfalder brugspanteforholdet som følge af en konkurs eller offentlig dødsbobehandling, aflægges regnskabet til skifteretten."
+   }
+  ],
+  "begrundelse": "LBK 1298/2025 er afløst af 1330/2026, som fortsat lægger bobehandling i skifteretten. Hullets tekst er uændret."
+ },
+ {
+  "note": "m280",
+  "element": "lov-retsplejeloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": " At ressorten ligger hos Justitsministeriet, er faglig viden.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Justitsministeriet Justitsmin., j.nr. 2026-06587"
+   }
+  ],
+  "begrundelse": "Ressorten fremgår af Retsinformation; sætningen er forældet."
+ },
+ {
+  "note": "m280",
+  "element": "min-justits|ressortansvar|lov-retsplejeloven",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "faglig viden. Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.",
+  "til": "Retsplejeloven hører under Justitsministeriet; bygger på Retsinformations ministerfelt for LBK nr. 1330 af 15/12/2026, kontrolleret 2026-12-23.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Justitsministeriet Justitsmin., j.nr. 2026-06587"
+   }
+  ],
+  "begrundelse": "Fjerner 'faglig viden' fra en kant, der er belagt."
+ }
+]

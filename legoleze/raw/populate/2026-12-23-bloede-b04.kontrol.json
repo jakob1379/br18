@@ -1,0 +1,148 @@
+[
+ {
+  "hvor": "rettelse naevn-arbejdsmiljoeklagenaevnet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud."
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/638700202492803796/Meddelelse%20nr.%2048%20om%20specialundervisning%20i%20ungdomsskolen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/638700202518642868/Meddelelse%20nr.%201%20om%20indplacering%20p%C3%A5%20klassetrin%20og%20et%2012.%20skole%C3%A5r.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ligebehandlingsnaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ligebehandlingsnaevnet.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/nyhedsbreve",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-at-dk.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/nyheder/2026/12/produktregisteret-bliver-nedlagt/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/nyheder/2026/12/nyt-om-anmeldelse-af-byggepladser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud."
+ },
+ {
+  "hvor": "rettelse kilde-regler-at-dk.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

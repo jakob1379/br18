@@ -1,0 +1,63 @@
+[
+ {
+  "kant": "min-boern-aeldre-og-bolig|tilsyn|fond-landsbyggefonden",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Almenboligloven §§ 77-78 giver godkendelse, oplysningspligt og ændringskrav; ordet tilsyn bruges ikke. Beføjelserne er delegeret til SBST (BEK 519/2023)."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|tilsyn|org-almene-boligorganisationer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 168 giver ministeren tilsynsbeføjelser; BEK 514/2026 flytter almene boliger til BÆBM. Udøvelsen er delegeret til SBST."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|naevn-beboerklagenaevn",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 7, stk. 3, undtager klager over nævn, der afgør tvister mellem private; ingen kilde nævner disse nævn. Kræver ombudsmandens egen udtalelse om undtagelsen. Ombudsmandsudtalelse fra 1984 om huslejenævn er ældre."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 7, stk. 3, undtager klager over nævn, der afgør tvister mellem private; ingen kilde nævner disse nævn. Kræver ombudsmandens egen udtalelse om undtagelsen. Ombudsmandsudtalelse fra 1984 om huslejenævn er ældre."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|sty-ankestyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 7, stk. 1, og beretningen 2025 om klager over Ankestyrelsen."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|sty-social-og-boligstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 7, stk. 1, og styrelsens egen side. Ingen ombudsmandssag om styrelsen fundet."
+ },
+ {
+  "kant": "sty-social-og-boligstyrelsen|tilsyn|org-almene-boligorganisationer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 519/2023 § 2 delegerer beføjelserne efter § 168 til styrelsen."
+ },
+ {
+  "kant": "fond-grundejernes-investeringsfond|udsteder|kilde-huslejenaevn-dk",
+  "udfald": "forkert",
+  "rigtig": "sty-social-og-boligstyrelsen|udsteder|kilde-huslejenaevn-dk",
+  "belaeg": [
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+    "citat": "Webstedet huslejenaevn.dk er udviklet og drevet af Social- og Boligstyrelsen."
+   }
+  ],
+  "begrundelse": "I dag driver SBST webstedet; GI nævnes ikke. GI's medvirken er kun historisk (2011-12)."
+ }
+]

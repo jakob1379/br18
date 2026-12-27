@@ -1,0 +1,530 @@
+[
+ {
+  "id": "a18-2376",
+  "hvor": "fond-fristaden-christiania.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "Ingen dokumenttyper, fonden udsteder, er nævnt på en officiel side.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/?p=754"
+  ],
+  "begrundelse": "Fondens side har formål og sekretariat, men ingen liste over dokumenter."
+ },
+ {
+  "id": "a18-2377",
+  "hvor": "fond-fristaden-christiania.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden ligger på Christianias fælles websted christiania.org under menupunktet Fonden; et særskilt websted for fonden er ikke åbnet."
+ },
+ {
+  "id": "a18-2378",
+  "hvor": "fond-fristaden-christiania.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til fondens dokumenter.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/"
+  ],
+  "begrundelse": "Fondens side viser ingen dokumenter eller dokumentliste."
+ },
+ {
+  "id": "a18-2379",
+  "hvor": "fond-fristaden-christiania.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Fondens CVR-nummer på en side, der kan hentes.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf",
+   "https://www.civilstyrelsen.dk/Media/E/C/Fonden_Fristaden_Christiania_IN_01733_tilladelse.pdf"
+  ],
+  "begrundelse": "CVR 34 20 30 83 sås kun i søgeuddrag af årsrapporter på ft.dk, som afviser værktøjet."
+ },
+ {
+  "id": "a18-2381",
+  "hvor": "fond-fristaden-christiania.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte fonden udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/"
+  ],
+  "begrundelse": "Ingen ord om opdatering eller dækket periode."
+ },
+ {
+  "id": "a18-0727",
+  "hvor": "kilde-stpk-erstatningsdomme.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at dommene skal offentliggøres eller føres hos Styrelsen for Patientklager.",
+  "soegt": [
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/afgorelser-og-domme/"
+  ],
+  "begrundelse": "Årsberetningen siger, at domme offentliggøres, men nævner ingen regel.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager."
+   }
+  ]
+ },
+ {
+  "id": "a18-0728",
+  "hvor": "kilde-stpk-erstatningsdomme.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bindende virkning er ikke angivet."
+ },
+ {
+  "id": "a18-0729",
+  "hvor": "kilde-stpk-erstatningsdomme.url",
+  "udfald": "ikke-fundet",
+  "mangler": "Adressen på en samlet side med dommene.",
+  "soegt": [
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/afgorelser-og-domme/"
+  ],
+  "begrundelse": "Årsberetningen siger, at dommene ligger på styrelsens hjemmeside, uden adresse; oversigten over afgørelser og domme har ingen indgang til dem.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+   }
+  ]
+ },
+ {
+  "id": "a18-0731",
+  "hvor": "kilde-stpk-erstatningsdomme.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Samlingen har intet eget nummer, der er set; det er rettens sagsnummer."
+ },
+ {
+  "id": "a18-0732",
+  "hvor": "kilde-stpk-erstatningsdomme.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stpk.dk's egne vilkår for genbrug af dommene.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/",
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf"
+  ],
+  "begrundelse": "Sidens bundlinje har kun tilgængelighed, privatliv og cookies; årsberetningen har ingen vilkår."
+ },
+ {
+  "id": "a18-0322",
+  "hvor": "org-certificeringsorganer.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for gruppen af certificeringsorganer.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "id": "a18-0323",
+  "hvor": "org-certificeringsorganer.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til organernes dokumenter.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "id": "a18-0324",
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer for gruppen.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "id": "a18-0325",
+  "hvor": "org-certificeringsorganer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Fælles vilkår for genbrug.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "id": "a18-0326",
+  "hvor": "org-certificeringsorganer.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "id": "a18-1163",
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "Dokumenttyper, udbyderne som gruppe udsteder.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "id": "a18-1164",
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for udbyderne.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "id": "a18-1165",
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "id": "a18-1166",
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "id": "a18-1168",
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "id": "a18-1053",
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "Dokumenttyper, teleudbyderne som gruppe udsteder.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "id": "a18-1054",
+  "hvor": "org-teleudbydere.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for teleudbyderne.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "id": "a18-1055",
+  "hvor": "org-teleudbydere.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "id": "a18-1056",
+  "hvor": "org-teleudbydere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "id": "a18-1058",
+  "hvor": "org-teleudbydere.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "id": "a18-0485",
+  "hvor": "sty-civilforsvarsstyrelsen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet."
+ },
+ {
+  "id": "a18-0486",
+  "hvor": "sty-civilforsvarsstyrelsen.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "id": "a18-0487",
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "soegt": [
+   "https://www.brs.dk/da/om-os/historie/",
+   "Søgning: Statens Brandinspektion Civilforsvarsstyrelsen arkiv, forgængere"
+  ],
+  "begrundelse": "Beredskabsstyrelsens historie nævner sammenlægningen, men ingen numre.",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen."
+   }
+  ]
+ },
+ {
+  "id": "a18-0488",
+  "hvor": "sty-civilforsvarsstyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår."
+ },
+ {
+  "id": "a18-0558",
+  "hvor": "sty-planstyrelsen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i begyndelsen af 1990'erne; en søgning viste ingen officiel side for styrelsen."
+ },
+ {
+  "id": "a18-0559",
+  "hvor": "sty-planstyrelsen.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "id": "a18-0560",
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "soegt": [
+   "Søgning: Planstyrelsen Miljøministeriet nedlagt, styrelsens arkiv, publikationer og historie"
+  ],
+  "begrundelse": "Søgningen viste ingen officiel side om styrelsens numre."
+ },
+ {
+  "id": "a18-0561",
+  "hvor": "sty-planstyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt; der er intet eget websted med vilkår."
+ },
+ {
+  "id": "a18-0570",
+  "hvor": "sty-statens-brandinspektion.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet."
+ },
+ {
+  "id": "a18-0571",
+  "hvor": "sty-statens-brandinspektion.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "id": "a18-0572",
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for inspektionen.",
+  "soegt": [
+   "https://www.brs.dk/da/om-os/historie/",
+   "https://www.retsinformation.dk/eli/lta/1987/929"
+  ],
+  "begrundelse": "Historiesiden og bekendtgørelsens stamoplysninger giver intet nummersystem for inspektionen.",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen."
+   }
+  ]
+ },
+ {
+  "id": "a18-0573",
+  "hvor": "sty-statens-brandinspektion.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår."
+ },
+ {
+  "id": "a18-1573",
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for de kommunale borgerrådgivere.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "id": "a18-1574",
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen for borgerrådgiverne som gruppe.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "id": "a18-1575",
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "id": "a18-1577",
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte borgerrådgiverne som gruppe udgiver noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "id": "a18-1740",
+  "hvor": "tilsyn-paragraf-71-tilsynet.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; årsberetningen henviser til Folketingets hjemmeside, og en søgning viste kun ft.dk."
+ },
+ {
+  "id": "a18-1741",
+  "hvor": "tilsyn-paragraf-71-tilsynet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; de endelige tilsynsrapporter ligger dér."
+ },
+ {
+  "id": "a18-1742",
+  "hvor": "tilsyn-paragraf-71-tilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i årsberetningen: nummerering af bilag og spørgsmål."
+ },
+ {
+  "id": "a18-1744",
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte tilsynet udgiver eller opdaterer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/ft/20252SS00001",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9299"
+  ],
+  "begrundelse": "Årsberetningen gælder ét folketingsår, men siger ikke, hvor ofte der udgives."
+ },
+ {
+  "id": "a18-1735",
+  "hvor": "tilsyn-statsrevisorerne.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; statsrevisorerne.dk og Rigsrevisionens link fører til ft.dk."
+ },
+ {
+  "id": "a18-1736",
+  "hvor": "tilsyn-statsrevisorerne.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet; dokumenterne vises af Rigsrevisionen. Statsrevisorernes egen side på ft.dk er ikke læst."
+ },
+ {
+  "id": "a18-1737",
+  "hvor": "tilsyn-statsrevisorerne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: nummereringen af de beretninger, bemærkningerne knytter sig til. CVR-nummer er ikke set."
+ },
+ {
+  "id": "a18-1739",
+  "hvor": "tilsyn-statsrevisorerne.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Statsrevisorernes egen side på ft.dk er ikke læst."
+ },
+ {
+  "id": "a18-1746",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; en søgning viste ingen anden side for udvalget."
+ },
+ {
+  "id": "a18-1747",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; udvalgets egne dokumentlister ligger dér."
+ },
+ {
+  "id": "a18-1748",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for udvalgets beretninger med to eksempler.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2014/937",
+   "https://www.retsinformation.dk/eli/ft/20101SS00002",
+   "Søgning: Udvalget vedrørende Efterretningstjenesterne, egen side og årlig beretning (kun ft.dk og Retsinformation)"
+  ],
+  "begrundelse": "Den ene læste beretning viser intet eget nummer i teksten."
+ },
+ {
+  "id": "a18-1750",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte udvalget udgiver eller opdaterer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2014/937",
+   "https://www.retsinformation.dk/eli/ft/20101SS00002"
+  ],
+  "begrundelse": "Loven siger, at udvalget kan afgive beretning, uden frekvens.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed"
+   }
+  ]
+ }
+]

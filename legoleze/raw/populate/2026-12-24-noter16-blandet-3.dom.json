@@ -1,0 +1,79 @@
+[
+ {
+  "hvor": "kant tilsyn-datatilsynet|udsteder|bek-videregivelse-personoplysninger-forskning",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Underskriften vises ikke; hjemmel, tilsynsrolle og journalnummer fastslår ikke, i hvis navn bekendtgørelsen er udstedt.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-affaldsvarmeprisloft.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser bekendtgørelsen som \"Historic\", selvom § 13 først ophæver den 1. januar 2027.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-affaldsvarmeprisloft.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser \"Historic\", og datoen 01/12/2026 for BEK 1131 fremgår ikke.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-byggesagsgebyr.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser bekendtgørelsen som \"Historic\", selvom ophævelsen først virker 1. januar 2027.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-byggesagsgebyr.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Numrene vises, men konteksten viser bekendtgørelsen som \"Historic\".",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-jordflytning.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser bekendtgørelsen som \"Historic\", selvom ophævelsen først virker 1. januar 2027.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-jordflytning.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Numrene vises, men konteksten viser bekendtgørelsen som \"Historic\".",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-trafikstyrelsen-opgaver.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser bekendtgørelsen som \"Historic\", selvom ophævelsen først virker 1. januar 2027.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-trafikstyrelsen-opgaver.identifikatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Numrene vises, men konteksten viser bekendtgørelsen som \"Historic\".",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse tilsyn-datatilsynet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne og tilladelsen (§ 26) belagt; bindende/vejledende-status for afgørelse, vejledning og bekendtgørelse fremgår ikke."
+ },
+ {
+  "hvor": "rettelse sty-udlaendingestyrelsen.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-udlaendingestyrelsen.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-udlaendingestyrelsen.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

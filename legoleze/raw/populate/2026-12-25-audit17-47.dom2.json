@@ -1,0 +1,130 @@
+[
+ {
+  "id": "a17-0278",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "VEJLEDNING OM LAG-TILSKUD TIL AKTIONSGRUPPERNES EGNE PROJEKTER PROGRAMPERIODEN 2023-2027 Version april 2026",
+  "grund": "Titlen siger programperioden 2023-2027, ikke 2024-2027 (2024-2027 står kun i filnavnet i adressen). Hverken vejledningen eller BEK 948/2025 kalder vejledningen vejledende eller bindende."
+ },
+ {
+  "id": "a17-0406",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Maskiner, beholdere, apparater, værktøjer, redskaber, installationer og andet udstyr, der anvendes ved arbejde",
+  "grund": "Noten nævner trykbærende udstyr. Ordet 'tryk' forekommer slet ikke i BEK 428/2022 eller ændringen BEK 1876/2023; det nærmeste er 'beholdere' i definitionen i § 4."
+ },
+ {
+  "id": "a17-1133",
+  "finder": "holder",
+  "dommer": "delvist",
+  "tredje": "genoprettet",
+  "citat": "Forsyningstilsynets afgørelsesdatabase 1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase",
+  "grund": "Adressen står i sidens HTML: forsyningstilsynet.dk's eget link 'Besøg afgørelsesdatabasen' har href=\"https://afg.forsyningstilsynet.dk/\". Selve databasen er en tom JavaScript-skal, men linket viser, at adressen er tilsynets egen database."
+ },
+ {
+  "id": "a17-1134",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Forsyningstilsynets afgørelsesdatabase 1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase",
+  "grund": "Søgning på tværs af el, gas, varme, affald, brint og CO2 og PDF-endpointet /api/Portals(<id>)/Documents/Variant(Pdf)/Content/... står på ingen af de åbnede sider, og bemærkningen om API/RSS er en arbejdsnote. Kun HTML-adresseformen /h/<uuid>/<id> kan ses (href i nyheden om Energidrift A/S)."
+ },
+ {
+  "id": "a17-1135",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "Udmeldelse af prisloft for overskudsvarme for 2025 J.nr.: 24/02323",
+  "grund": "Eksempelnumrene 24/00937 og 26/02333 står på ingen af de åbnede sider. Alt andet bæres: formen ÅÅ/NNNNN (24/02323, 25/01237, 26/00132), og finderens 'mangler' om dokumentadressen er forkert: nyheden om Energidrift A/S har tre href af formen https://afg.forsyningstilsynet.dk/h/<uuid>/<id>. Feltet kan blive verificeret, hvis de to eksempelnumre udskiftes med viste numre."
+ },
+ {
+  "id": "a17-1749",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Det koster et gebyr på 160 kr. at klage til nævnet.",
+  "grund": "Siderne viser 160 kr. uden 'inkl. moms' og uden årstallet 2025, og 'API og RSS er ikke set' er en arbejdsnote. Opdelingen efter forsyningsart og år kan derimod ses i afgørelsens adresse (/elforsyning/2024/), og årsberetning 2022 og 2025 er PDF-links."
+ },
+ {
+  "id": "a17-1860",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "for at undgå at indholdet opfattes som ”vejledende” af bygningsejere og VVS-installatører.",
+  "grund": "'vejledende' modsiges for installationsbestemmelserne og er ikke vist for leveringsbestemmelserne, som 'som udgangspunkt er en del af aftalegrundlaget'. 1988 står ingen steder. Finderen tager dog fejl om sammenlægningen: leveringsbestemmelsessidens meta-beskrivelse siger, at 'Vejledning til Leveringsbestemmelser for fjernvarme' er en sammenskrivning og opdatering af de tidligere Almindelige og Tekniske Bestemmelser; den oplysning bør ikke tabes."
+ },
+ {
+  "id": "a17-1861",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Hvis du er ansat i et varmeselskab, der er medlem hos Dansk Fjernvarme, har du endvidere adgang til de låste medlemssider.",
+  "grund": "Noten siger, at medlemsadgang ikke er verificeret; det er en arbejdsnote, og siden viser låste medlemssider."
+ },
+ {
+  "id": "a17-1862",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "”Vejledning til Leveringsbestemmelser for fjernvarme” er en sammenskrivning og opdatering af Dansk Fjernvarmes tidligere Almindelige Bestemmelser for fjernvarmelevering og Tekniske Bestemmelser for fjernvarmelevering.",
+  "grund": "Årstallet 1988 står ingen steder, og intet siger 'ad hoc'. Men sætningen om, at De Almindelige og Tekniske bestemmelser er samlet i vejledningen, ER vist (citatet står i sidens meta-beskrivelse, ikke i brødteksten, så citatkontrollen finder det ikke) og bør blive i versionshistorikken."
+ },
+ {
+  "id": "a17-1992",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Kommunalbestyrelsen skal indberette oplysninger om godkendte projektforslag truffet i medfør af denne bekendtgørelse inden 4 uger efter godkendelsen af projektforslaget.",
+  "grund": "Skanderborg-eksemplet står ikke på nogen åbnet side eller i cachen, og 'kilden er fra før BEK 1091/2025' er en arbejdsnote; pligten står i BEK 1091/2025 § 25."
+ },
+ {
+  "id": "a17-1993",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Projektgodkendelse Faxe Syd – bortfald af forsyningsområde",
+  "grund": "Titlerne fra Skanderborg ('... Inge Lehmanns Vej') og Allerød ('Varmeplan 2018 - udkast til høring') står ikke på nogen åbnet side eller i cachen; kun Faxe-titlen er vist, så 'typiske titler' har ikke to eksempler."
+ },
+ {
+  "id": "a17-2096",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "EN 13501-2:2023/FprA1 50.97 End of interruption of work - split/merged Oct 16, 2026",
+  "grund": "FprA1 er ikke længere under udarbejdelse (samme side: 'NOW ABANDON'). Desuden viser ds.dk's read-only-portal 'DS/EN 13501-1:2018', så 'en DS-udgave af del 1 er ikke belagt' er forkert."
+ },
+ {
+  "id": "a17-2190",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "Herved bekendtgøres lov nr. 749 af 7. december 1988 om Kort- og Matrikelstyrelsen med de ændringer",
+  "grund": "Oprettelsen 1/1/1989 ved sammenlægning af Matrikeldirektoratet, Søkortarkivet og Geodætisk Institut står ikke på nogen åbnet side. Årsrapport 2015 skriver kun 'Kort- og Matrikelstyrelsen (i 2015 \"Geodatastyrelsen\")' og daterer intet navneskifte til 2012. Lov, navneskifte og 1/1/2013 er vist."
+ },
+ {
+  "id": "a17-2191",
+  "finder": "delvist",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "§ 6 Loven træder i kraft den 1. januar 2013.",
+  "grund": "Lovforslagsnummeret L 71 og folketingsåret 2012-13 står ikke i lovteksten, dens metadata eller nogen anden cachet side; i et identifikatorfelt skal hvert nummer være vist. Lov nr. 1392 af 23/12/2012 og virkning 1/1/2013 er vist. Grænsetilfælde: dommeren regnede L 71 for en parentes."
+ },
+ {
+  "id": "a17-2406",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Med hensyn til vejledningsbegrebet er udgangspunktet, at sådanne retsakter alene er vejledende, men der udarbejdes vejledninger, som har en bindende karakter",
+  "grund": "Sætningen handler om vejledninger generelt under lovens plan/program-begreb, ikke om dette dokument, og nævner selv undtagelser. Dokumentet kalder sig 'en juridisk vejledning', ikke vejledende."
+ },
+ {
+  "id": "a17-2992",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2009/125/EF",
+  "grund": "Relationen er sand, men den gamle beskrivelse bærer arbejdsnoten 'faglig viden; ikke set' og siger ikke, at loven kun gennemfører dele af direktivet. Ændringen er kun tekstlig."
+ }
+]

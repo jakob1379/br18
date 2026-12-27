@@ -1,0 +1,267 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-beboerklagenaevn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Nævnene er decentrale og kommunale. Huslejenævn.dk offentliggør et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn (Frederiksberg Kommunes beskrivelse). Det nye Huslejenævn.dk er planlagt med et huslejeregister og et afgørelsesregister for både huslejenævns- og beboerklagenævnssager, og borgerne kan søge blandt tidligere afgørelser i to databaser.",
+   "belaeg": [
+    {
+     "url": "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+     "citat": "På hjemmesiden www.huslejenævn.dk offentliggøres et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+     "citat": "Det nye Huslejenævn.dk vil, når det er færdigimplementeret, bestå af flere dele, herunder ét huslejeregister, ét afgørelsesregister, ét indbringelsesmodul og ét sagsbehandlingsmodul, og det vil omfatte både huslejenævns- og beboerklage-nævnssager."
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2025-09/2025-09-17%20Svar%20fra%20social-%20og%20boligministeren%20vedr.%20huslejen%C3%A6vn.dk_.pdf",
+     "citat": "Derudover giver den digitale løsning borgeren mulighed for at søge blandt tidligere afgørelser i to overskuelige databaser."
+    }
+   ]
+  },
+  {
+   "id": "naevn-beboerklagenaevn",
+   "felt": "opdatering",
+   "versionshistorik": "Hvor langt tilbage de offentliggjorte beboerklagenævnsafgørelser går, er ikke belagt. Det nye Huslejenævn.dk's registre er planlagt at omfatte både huslejenævns- og beboerklagenævnssager (ministeriets brev af 4/9/2024).",
+   "belaeg": [
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+     "citat": "Det nye Huslejenævn.dk vil, når det er færdigimplementeret, bestå af flere dele, herunder ét huslejeregister, ét afgørelsesregister, ét indbringelsesmodul og ét sagsbehandlingsmodul, og det vil omfatte både huslejenævns- og beboerklage-nævnssager."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+     "citat": "På hjemmesiden www.huslejenævn.dk offentliggøres et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn"
+    }
+   ]
+  },
+  {
+   "id": "naevn-huslejenaevn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Adgangen er decentral. Huslejenævn.dk offentliggør ifølge Frederiksberg Kommune et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn. Ministeriet implementerede i november 2024 en database for huslejenævnsafgørelser, og borgerne kan søge blandt tidligere afgørelser i to databaser (ministerens brev af 16/9/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+     "citat": "På hjemmesiden www.huslejenævn.dk offentliggøres et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn"
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2025-09/2025-09-17%20Svar%20fra%20social-%20og%20boligministeren%20vedr.%20huslejen%C3%A6vn.dk_.pdf",
+     "citat": "Derudover giver den digitale løsning borgeren mulighed for at søge blandt tidligere afgørelser i to overskuelige databaser."
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/agenda/94c3359d-e575-4d8b-8919-c23cdc4a795c/9f3ba4cb-caeb-4c23-8278-4655339ea7d2-bilag-2_0.pdf",
+     "citat": "Allerede i november 2024 implementerede ministeriet første stadie af systemet, som er en database for huslejenævnsafgørelser og kort med oversigt over lejens størrelse"
+    }
+   ]
+  },
+  {
+   "id": "naevn-huslejenaevn",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Ministeriet implementerede i november 2024 en database for huslejenævnsafgørelser som første stadie af et nyt Huslejenævn.dk. Hvor langt tilbage afgørelserne går, er ikke belagt.",
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/sites/default/files/agenda/94c3359d-e575-4d8b-8919-c23cdc4a795c/9f3ba4cb-caeb-4c23-8278-4655339ea7d2-bilag-2_0.pdf",
+     "citat": "Allerede i november 2024 implementerede ministeriet første stadie af systemet, som er en database for huslejenævnsafgørelser og kort med oversigt over lejens størrelse"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+     "citat": "Det nye Huslejenævn.dk vil, når det er færdigimplementeret, bestå af flere dele, herunder ét huslejeregister, ét afgørelsesregister, ét indbringelsesmodul og ét sagsbehandlingsmodul, og det vil omfatte både huslejenævns- og beboerklage-nævnssager."
+    }
+   ]
+  },
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (anonymiseret afgørelse fra husleje- eller beboerklagenævn i Afgørelsesregistret)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse om huslejeniveau (huslejenævn, i Huslejeregistret)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+     "citat": "Huslejeregisteret vil udstille alle afgørelser om huslejefastsættelse fra landets nævn, herunder med angivelse af både lejemålets adresse og størrelse"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+     "citat": "Afgørelsesregisteret vil udstille alle afgørelser fra landets nævn, dog anonymiseret og uden lejemålets adresse."
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2025-09/2025-09-17%20Svar%20fra%20social-%20og%20boligministeren%20vedr.%20huslejen%C3%A6vn.dk_.pdf",
+     "citat": "Derudover giver den digitale løsning borgeren mulighed for at søge blandt tidligere afgørelser i to overskuelige databaser."
+    }
+   ]
+  },
+  {
+   "id": "fond-landsbyggefonden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "regulativ",
+     "bindende": "ukendt",
+     "note": "fx Regulativ for renoveringsstøtteordningen, vedtaget af fondens bestyrelse 25. maj 2021"
+    },
+    {
+     "type": "afgørelse/tilsagn",
+     "bindende": "ukendt",
+     "note": "fondens tilsagn om støtte"
+    },
+    {
+     "type": "datasæt/statistik",
+     "bindende": "ukendt",
+     "note": "fx statistik om kommunal anvisning 2026"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/media/drpblcym/vejledning-regulativ-om-stoette-fra-landsbyggefondentil-opretning-mv.pdf",
+     "citat": "Landsbyggefondens bestyrelse har på dette grundlag den 25. maj 2021 vedtaget et nyt Regulativ for renoveringsstøtteordningen"
+    },
+    {
+     "url": "https://lbf.dk/media/drpblcym/vejledning-regulativ-om-stoette-fra-landsbyggefondentil-opretning-mv.pdf",
+     "citat": "Det er således fonden, som giver tilsagn om støtte og ikke beliggenhedskommunen."
+    },
+    {
+     "url": "https://lbf.dk/media/i1mg3xqi/anvendelse-af-almene-boliger-til-kommunal-anvisning-2026.pdf",
+     "citat": "Landsbyggefondens statistik over almene boliger til kom-"
+    }
+   ]
+  },
+  {
+   "id": "fond-landsbyggefonden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "'Regler og satser' og 'Årsberetninger' er HTML-sider på lbf.dk. Årsberetningerne ligger som PDF (fx 2024). Projektoversigten på www1.lbf.dk/projekter kunne ikke hentes 23/12-2026. API og bulk er ikke set.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Her kan du finde regulativer, vejledninger og gældende satser."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Her finder du en oversigt over Landsbyggefondens årsberetninger"
+    },
+    {
+     "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+     "citat": "LANDSBYGGEFONDENS ÅRSBERETNING 2024"
+    }
+   ]
+  },
+  {
+   "id": "naevn-byfornyelsesnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Mindst én afgørelse ligger som PDF på byf.naevneneshus.dk. Portalens sider indlæses med script, så oversigten er ikke set som tekst.",
+   "belaeg": [
+    {
+     "url": "https://byf.naevneneshus.dk/media/documents/19-01662_-_Afg%C3%B8relse.pdf",
+     "citat": "Afgørelse i klagesag om Københavns Kommunes afgørelse af 13. december 2018 om etablering af et fælles gårdanlæg i Bartholinsgadekarreen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "udlejning af almene boliger (juli 2024)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "tilsyn med den almene boligsektor (udgivet 26. juni 2023)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "styring af den almene boligsektor (VEJ 9224/2018, udstedt af en forgænger)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "VEJ 9026/2025 om almene ældreboliger"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Vejledning om styring af den almene boligsektor 2018 2018-04-10 2018-04-11 2026-01-31 Valid 9224"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023 Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Vejledning om udlejning af almene boliger 2024 2024-07-11 2024-07-12 2026-01-31 Valid 9518"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9026",
+     "citat": "Vejledning om afhjælpning af udlejningsvanskeligheder i almene ældreboliger 2025 2025-01-24 2025-01-25 2026-01-31 Valid 9026"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+     "citat": "Det skal understreges, at eksemplerne ovenfor er vejledende og er ikke udtømmende."
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-vejledninger",
+   "felt": "identifikatorer",
+   "andet": "VEJ nr. 9518 af 11/07/2024 (udlejning af almene boliger). VEJ nr. 9224 af 10/04/2018 (styring af den almene boligsektor). VEJ nr. 9225 af 10/04/2018 (egenkontrol i almene boligorganisationer). VEJ nr. 9706 af 11/09/2023 (kommunal garanti efter almenboliglovens § 98). VEJ nr. 9026 af 24/01/2025 (afhjælpning af udlejningsvanskeligheder i almene ældreboliger). VEJ nr. 9593 af 27/06/2025 (sideaktiviteter i almene boligorganisationer m.v.). Tilsynsvejledningen er udgivet 26. juni 2023; dens VEJ-nummer er ikke fundet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Vejledning om udlejning af almene boliger 2024 2024-07-11 2024-07-12 2026-01-31 Valid 9518"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9224",
+     "citat": "Vejledning om styring af den almene boligsektor 2018 2018-04-10 2018-04-11 2026-01-31 Valid 9224"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9026",
+     "citat": "Vejledning om afhjælpning af udlejningsvanskeligheder i almene ældreboliger 2025 2025-01-24 2025-01-25 2026-01-31 Valid 9026"
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+     "citat": "Vejledning om tilsyn med den almene boligsektor juni 2023 Publikationen er udgivet af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9225",
+     "citat": "Vejledning om egenkontrol i almene boligorganisationer 2018 2018-04-10 2018-04-11 2026-01-31 Valid 9225"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9706",
+     "citat": "Vejledning om kommunal garanti efter almenboliglovens § 98 for lån til ekstraordinær renovering af almene boliger 2023 2023-09-11 2023-09-13 2026-01-31 Valid 9706"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9593",
+     "citat": "Vejledning om sideaktiviteter i almene boligorganisationer m.v. 2025 2025-06-27 2025-07-01 2026-01-31 Valid 9593"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Noter15 bolig-2. Fletningen: org-udbetaling-danmark.dokumenttyper er taget ud; årsrapporten er flettet ind i samme rettelse i bolig-1."
+}

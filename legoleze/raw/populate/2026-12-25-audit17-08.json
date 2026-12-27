@@ -1,0 +1,1349 @@
+{
+ "omraade": "audit17-08",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "fond-danak",
+   "type": "tilsyn",
+   "to": "org-certificeringsorganer",
+   "beskrivelse": "Akkreditering og tilsyn: certificeringsorganer, der certificerer statikere og brandrådgivere, skal akkrediteres efter DS/EN ISO/IEC 17024 af DANAK eller et tilsvarende akkrediteringsorgan, der har underskrevet EA's eller IAF's multilaterale aftale om gensidig anerkendelse (BEK nr. 1693 af 12/12/2023, § 3). DANAK fører tilsyn med de virksomheder, det akkrediterer (BEK nr. 1230 af 11/12/2009, § 2, stk. 2). Rambøll er et af de akkrediterede organer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024 Overensstemmelsesvurdering – Generelle krav til organer, der udfører certificering af personer af DANAK (Den Danske Akkrediteringsfond) eller et tilsvarende akkrediteringsorgan, som er medunderskriver af EA´s (European co-operation for Accreditation) eller IAF’s (International Accreditation Forum) multilaterale aftale om gensidig anerkendelse med hensyn til personcertificering."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+     "citat": "§ 2. DANAK har til opgave at akkreditere virksomheder efter relevante standarder. Stk. 2. DANAK varetager tilsynet med de akkrediterede virksomheder."
+    },
+    {
+     "url": "https://www.ramboll.com/da-dk/certificeringer-og-autorisationer",
+     "citat": "Rambøll er akkrediteret af DANAK - Den Danske Akkrediteringsfond til at varetage personcertificering af både statikere og brandrådgivere."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "kilde-ds-webshop",
+   "beskrivelse": "Sælger standarder og håndbøger via webshoppen (over 27.000 i databasen) og Standard Distribute. Driver læsesalen med read-only-adgang til over 400 standarder.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder",
+     "citat": "Ønsker man at kopiere eller integrere en eller flere standarder i sine egne systemer, kan de købes via webshop eller vores licenssystem Standard Distribute."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-432",
+   "beskrivelse": "DS-norm",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/media/yugdfzxp/faq-ds-432_2020.pdf",
+     "citat": "FAQ vedr. DS 432: 2020 Afløbsinstallationer Udarbejdet af standardiseringsudvalget DS/S-315 - Afløbsteknik"
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-439",
+   "beskrivelse": "DS-norm",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/vandforsyning",
+     "citat": "DS 439:2009 Norm for vandinstallationer"
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-469",
+   "beskrivelse": "DS-norm",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/media/jgunsz1r/faq_ds-469-2022-09-08.pdf?la=da",
+     "citat": "FAQ vedr. DS 469:2013 Varme- og køleanlæg i bygninger Udarbejdet af standardiseringsudvalget DS/S-316 Varme- og kølesystemer"
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-en-iso-iec-17024",
+   "beskrivelse": "DS-udgave af ISO/IEC 17024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024 Overensstemmelsesvurdering – Generelle krav til organer, der udfører certificering af personer af DANAK (Den Danske Akkrediteringsfond) eller et tilsvarende akkrediteringsorgan, som er medunderskriver af EA´s (European co-operation for Accreditation) eller IAF’s (International Accreditation Forum) multilaterale aftale om gensidig anerkendelse med hensyn til personcertificering."
+    },
+    {
+     "url": "https://ds.dk/en/about-danish-standards/who-we-are",
+     "citat": "When a European or international standard has been implemented in Denmark, this is reflected in the title, e.g. DS/EN or DS/ISO."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-hd-60364",
+   "beskrivelse": "Dansk udgave af CENELEC HD",
+   "belaeg": [
+    {
+     "url": "https://webstore.ansi.org/preview-pages/DS/preview_M379302CURES.pdf",
+     "citat": "Første del af denne publikations betegnelse er: DS/HD, hvilket betyder, at det er en europæisk harmoniseringsdokument, der har status som dansk standard."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-ds-standarder-br18",
+   "beskrivelse": "Udgiver danske standarder",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "Online adgang til de nationale standarder fra bygningsreglementet (BR18)"
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Dansk Standard udvikler, udgiver og sælger standarder, rådgiver og holder kurser om standarder samt faciliterer standardiseringsudvalg."
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-en-13501",
+   "beskrivelse": "Udgiver DS/EN 13501.",
+   "belaeg": [
+    {
+     "url": "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/brandkrav/",
+     "citat": "standarden DS/EN 13501-1 – Brandklassifikation af byggevarer og bygningsdele – Del 1"
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "Danish Standards has chosen to implement most European and international standards from CEN, CENELEC, IEC, ETSI, among others"
+    }
+   ]
+  },
+  {
+   "from": "std-dansk-standard",
+   "type": "udsteder",
+   "to": "std-eurocodes",
+   "beskrivelse": "Dansk Standard udgiver DS/EN-teksterne til Eurocodes. De danske nationale annekser udarbejdes og høres af Social- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/byggeri/eurocodes-og-nationale-annekser",
+     "citat": "Eurocodes udgives i Danmark af Dansk Standard mens de nationale annekser til eurocodes udgives af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "I dag sender Social- og Boligstyrelsen de første fire nye nationale annekser til Eurocodes i teknisk høring."
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "std-eurocodes",
+   "beskrivelse": "Udarbejder (via ekspertarbejdsgrupper på styrelsens vegne, for broer og veje sammen med Vejdirektoratet og Banedanmark), hører og offentliggør de danske nationale annekser til Eurocodes (liste på bygningsreglementet.dk). Udkast til de første nye DK NA til 2. generation (bl.a. DS/EN 1990, beton, stål og last fra kraner og maskiner) blev sendt i teknisk høring med frist 1.9.2026. Selve DS/EN-teksterne udgives af Dansk Standard.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/byggeri/eurocodes-og-nationale-annekser",
+     "citat": "Eurocodes udgives i Danmark af Dansk Standard mens de nationale annekser til eurocodes udgives af Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.sbst.dk/byggeri/eurocodes-og-nationale-annekser/arbejdet-med-udviklingen-af-nye-nationale-annekser-til-eurocodes",
+     "citat": "Arbejdet gennemføres af Social- og Boligstyrelsens oprettede arbejdsgrupper."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "I dag sender Social- og Boligstyrelsen de første fire nye nationale annekser til Eurocodes i teknisk høring."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Høringen omfatter nationale annekser (NA) vedrørende sikkerhed, beton, kraner og stål"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Frist for bemærkninger: mandag den 1. september 2026."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-brandvejledninger",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "Brandvejledningerne uddyber BR18 kap. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "Bygningsreglementet 2018 (BR18) er en bekendtgørelse, der er udstedt med hjemmel i byggeloven, og dens kapitel 5 indeholder de gældende krav til bygningers brandsikkerhed."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "Vejledninger og Q&A pr. BR18-kapitel",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Kap. 1 Administrative bestemmelser (§ 1 - § 47) Spørgsmål og svar Vejledning om byggesagsbehandling efter BR18"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Kap. 4 Afløb (§ 69 - § 81) Spørgsmål og svar om afløb Bygningsreglementets vejledning om afløb"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "bek-certificering",
+   "beskrivelse": "Vejledning om certificering af statikere og brandrådgivere",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "Denne vejledning knytter sig til bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "bek. nr. 1693 af 12. december 2023"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "bek-skorstensfejer",
+   "beskrivelse": "Vejledning om skorstensfejerordningen (rev. jan. 2024)",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/vejledning/vejledning-om-skorstensfejerordningen/?Layout=ShowAll",
+     "citat": "Skorstensfejerordningen er reguleret i skorstensfejerbekendtgørelsen, (bekendtgørelse nr. 541 af 22/05/2017"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/vejledning/vejledning-om-skorstensfejerordningen/?Layout=ShowAll",
+     "citat": "Vejledningen om administration af skorstensfejerordningen er senest revideret januar 2024."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "reg-byggesagsgebyr",
+   "beskrivelse": "BR-vejledningen om gebyr: byggesagsgebyr kan kun opkræves, hvor der træffes afgørelse efter byggeloven eller BR18. Hjemlen er byggeloven § 28 og BR18 § 39.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "citat": "Der kan alene opkræves byggesagsgebyr i de sager, hvor der træffes en afgørelse med hjemmel i byggeloven eller i bygningsreglementet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "citat": "De nærmere regler er udmøntet i bygningsreglementets (BR18)2 § 39."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "citat": "I dette afsnit gennemgås de regler i byggelovgivningen, der ligger til grund for gebyropkrævningen af byggesagsbehandlingen. Byggelovens1 § 28, stk. 1, bestemmer følgende:"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "std-ds-432",
+   "beskrivelse": "Afløb dimensioneres efter DS 432 eller tilsvarende",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/b11lsdwq/generel_vejledning.pdf",
+     "citat": "Afløbsinstallationer skal dimensioneres i henhold til DS 432, Norm for afløbsinstallationer eller på en måde, så der opnås en tilfredsstillende bortledning."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "std-ds-standarder-br18",
+   "beskrivelse": "Henvisninger til DS-standarder",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf",
+     "citat": "For vandinstallationer findes en dansk standard, DS 439, Norm for vandinstallationer, som er fra 2009."
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "std-eurocodes",
+   "beskrivelse": "Den generelle vejledning: projektering og udførelse af konstruktioner skal ske i overensstemmelse med Eurocode 0 – DS/EN 1990 med nationalt anneks DS/EN 1990 DK NA.",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/py1h0j03/generel_vejledning.pdf",
+     "citat": "Projektering og udførelse af konstruktioner skal ske i overensstemmelse med Eurocode 0 - DS/EN 1990 Projekteringsgrundlag for bærende konstruktioner med nationalt anneks DS/EN 1990 DK NA."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "fond-danak",
+   "felt": "hjemmel",
+   "tekst": "Udpeget som Danmarks nationale akkrediteringsorgan efter forordning (EF) nr. 765/2008 ved 'bekendtgørelse om udpegning af det nationale akkrediteringsorgan' (BEK nr. 1230 af 11/12/2009). Enheden har siden 1973 godkendt laboratorier, først under navnet Statens Tekniske Prøvenævn; DANAK blev i 2002 stiftet som en uafhængig erhvervsdrivende fond, Den Danske Akkrediteringsfond. DANAK er ifølge sin egen side udpeget af Erhvervsstyrelsen under Erhvervsministeriet. På byggeområdet: BEK 1744/2025 lægger vurdering, notifikation og overvågning af notificerede organer for byggevarer til DANAK (§ 2, stk. 2), og certificeringsbekendtgørelsen (§ 3) kræver, at certificeringsorganer akkrediteres efter DS/EN ISO/IEC 17024 af DANAK eller et tilsvarende akkrediteringsorgan, der har underskrevet EA's eller IAF's multilaterale aftale om gensidig anerkendelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+     "citat": "§ 1. DANAK udpeges som Danmarks nationale akkrediteringsorgan efter Europa-Parlamentets og Rådets forordning nr. 765/2008 af 9. juli 2008 om kravene til akkreditering og markedsovervågning"
+    },
+    {
+     "url": "https://danak.dk/mappe-3",
+     "citat": "DANAK blev stiftet som en erhvervsdrivende fond i 2002 og gik i drift ved starten af 2003. Enheden havde siden 1973, under navnet Statens Tekniske Prøvenævn, godkendt laboratorier til prøvning og kalibrering"
+    },
+    {
+     "url": "https://danak.dk/",
+     "citat": "DANAK er det nationale akkrediteringsorgan i Danmark, udpeget af Erhvervestyrelsen under Erhvervsministeriet."
+    },
+    {
+     "url": "https://danak.dk/",
+     "citat": "DANAK, en forkortelse for Den Danske Akkrediteringsfond, er etableret som en uafhængig non-profit erhvervsdrivende fond."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Stk. 2. Opgaverne i 305/2011-forordningen artikel 39, artikel 40, stk. 1, og artikel 48, og opgaverne i 2024/3110-forordningen artikel 42, artikel 43, stk. 1, artikel 51 og artikel 53, stk. 1, om vurdering, notifikation og overvågning af notificerede organer, varetages af DANAK."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024 Overensstemmelsesvurdering – Generelle krav til organer, der udfører certificering af personer af DANAK (Den Danske Akkrediteringsfond) eller et tilsvarende akkrediteringsorgan, som er medunderskriver af EA´s (European co-operation for Accreditation) eller IAF’s (International Accreditation Forum) multilaterale aftale om gensidig anerkendelse med hensyn til personcertificering."
+    }
+   ]
+  },
+  {
+   "id": "fond-danak",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "akkreditering",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "notifikation og overvågning af notificerede organer for byggevarer (delegeret fra SBST)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+     "citat": "Når afgørelsen om akkreditering er truffet, sendes afgørelsen samt et akkrediteringsdokument til virksomheden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Stk. 4. DANAK notificerer på baggrund af akkreditering. DANAK tilbagekalder notifikationen i tilfælde, hvor forudsætningerne ikke længere er til stede."
+    }
+   ]
+  },
+  {
+   "id": "fond-danak",
+   "felt": "url",
+   "vaerdi": "https://danak.dk/",
+   "belaeg": [
+    {
+     "url": "https://danak.dk/",
+     "citat": "DANAK er det nationale akkrediteringsorgan i Danmark, udpeget af Erhvervestyrelsen under Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "id": "fond-danak",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "DANAK's websted (danak.dk/danak.org) har en offentlig søgning i DANAK's database over akkrediterede virksomheder og et adgangskodebeskyttet kundelogin. Hovedakkrediteringsområderne beskrives som HTML på danak.org (engelsk) og akkrediteringsområderne på danak.dk. Akkrediteringsdokumenter offentliggøres som PDF, ofte hos de akkrediterede virksomheder (fx Eurofins 2025, DTU Aqua). Akkrediteringsmeddelelser (AML) ligger som PDF på www2.danak.dk.",
+   "belaeg": [
+    {
+     "url": "https://danak.dk/",
+     "citat": "Søg i DANAKs database efter en akkrediteret virksomhed."
+    },
+    {
+     "url": "https://danak.dk/",
+     "citat": "Området kræver password."
+    },
+    {
+     "url": "https://danak.dk/akkrediteringsomrader",
+     "citat": "DANAK akkrediterer virksomheder på følgende hovedområder: Prøvning og kalibrering ."
+    },
+    {
+     "url": "https://cdnmedia.eurofins.com/european-east/media/541p1qdw/534_akkrediteringsdokument_2025.pdf",
+     "citat": "AKKREDITERING til udbud af præstationsprøvning Reg. nr. 534 Virksomhed Eurofins Miljø A/S"
+    },
+    {
+     "url": "https://www2.danak.dk/akkreditering/AML/AML23.pdf",
+     "citat": "AKKREDITERINGSMEDDELELSE for laboratorier Beskrivelse af DANAK akkreditering samt angivelse af sporbarhed"
+    },
+    {
+     "url": "https://danak.org/danaks-main-fields-of-accreditation",
+     "citat": "DANAK accredits companies in these following main fields: Testing and calibration"
+    },
+    {
+     "url": "https://www.aqua.dtu.dk/-/media/institutter/aqua/raadgivning/diagnostik/515-akkrediteringsdokument-da.pdf",
+     "citat": "AKKREDITERING til udbud af præstationsprøvning Reg. nr. 515 Virksomhed Danmarks Tekniske Universitet DTU Aqua"
+    }
+   ]
+  },
+  {
+   "id": "fond-danak",
+   "felt": "identifikatorer",
+   "andet": "DANAK – Den Danske Akkrediteringsfond, Dyregårdsvej 7, 2740 Skovlunde",
+   "belaeg": [
+    {
+     "url": "https://danak.dk/mappe-3/kontaktinformation-1",
+     "citat": "DEN DANSKE AKKREDITERINGSFOND DANAK Dyregårdsvej 7 2740 Skovlunde"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard (DS, DS/EN, DS/EN ISO, DS/HD)",
+     "bindende": "blandet",
+     "note": "frivillige, men kan blive bindende, når en forskrift henviser til dem (Erhvervsstyrelsen)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/standardisering",
+     "citat": "Standarder er som udgangspunkt frivillige at benytte, men i visse tilfælde kan en standard gøres obligatorisk, hvis det fx politisk vedtages at indskrive en standard i lovgivningen."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Alle DS-publikationer indledes med betegnelsen DS, som ofte efterfølges af en eller flere betegnelser samt et nummer, fx DS 432, DS/EN 12846-1, DS/EN IEC 60598-1 osv."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "HD Harmoniseringsdokument."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "url",
+   "vaerdi": "https://ds.dk/en/standards/buy-standards",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "HTML"
+   ],
+   "note": "Standarder købes via ds.dk. DS har et læserum, hvor over 400 standarder kan læses i read-only (ifølge DI, januar 2026). CEN og CENELEC har efter EU-Domstolens dom i sag C-588/21 P gjort en række harmoniserede standarder tilgængelige i læserummet. Læseadgang kræver registrering.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "Portal for read-only access to national adoptions of specific harmonized European standards for European public access."
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder",
+     "citat": "Kommissionen har vurderet anmodningerne, og CEN-CENELEC har på den baggrund gjort 68 harmoniserede standarder, som kan have offentlighedens interesse, tilgængelige i læserummet."
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2024/09/laeserum-inkluderer-nu-flere-harmoniserede-standarder",
+     "citat": "Alle kan få læseadgang, når de har registeret sig."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "identifikatorer",
+   "andet": "DS-betegnelse: 'DS' + evt. præfiks + nr. + årstal, fx DS 383, DS/EN 13967:2012+A1:2017 (samlet udgave med tillæg) og DS/EN ISO 7010:2020/A1:2020 (tillæg). Eurocodes' nationale annekser betegnes fx DS/EN 1999-1-1 DK NA:2019.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Alle DS-publikationer indledes med betegnelsen DS, som ofte efterfølges af en eller flere betegnelser samt et nummer, fx DS 432, DS/EN 12846-1, DS/EN IEC 60598-1 osv."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "DS/EN 13094:2020+A1:2022 DS/EN IEC 60947-5-2:2020/A11:2022"
+    },
+    {
+     "url": "https://webstore.ansi.org/preview-pages/DS/preview_M342108CURES.pdf",
+     "citat": "Dansk standard DS/EN ISO 7010:2020/A1:2020"
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard (DS, DS/EN, DS/ISO, DS/IEC, DS/EN ISO, DS/HD)",
+     "bindende": "blandet",
+     "note": "Som udgangspunkt frivillige. Bliver bindende, når lov, bekendtgørelse eller regel henviser til dem som krav. Henviste standarder indføres ikke i Lovtidende"
+    },
+    {
+     "type": "håndbog",
+     "bindende": "vejledende",
+     "note": "DS' database omfatter over 27.000 standarder og håndbøger"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/standardisering",
+     "citat": "Standarder er som udgangspunkt frivillige at benytte, men i visse tilfælde kan en standard gøres obligatorisk, hvis det fx politisk vedtages at indskrive en standard i lovgivningen."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "DS - DS-publikation udgivet som dansk standard. Enten nationalt udarbejdet standard eller implementering af global eller regional standard eller andre nationale standarder fra: ISO, IEC, CEN, CENELEC, ETSI, INSTA, BS."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Kan være en samling af standarder, en indgående vejledning til et emne eller en kombination af disse."
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "De standarder, som denne bekendtgørelse henviser til, indføres ikke i Lovtidende, men kan købes ved Dansk Standard eller gennemses ved Sikkerhedsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "url",
+   "vaerdi": "https://ds.dk/en/about-danish-standards/who-we-are",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/about-danish-standards/who-we-are",
+     "citat": "Danish Standards is the national standardisation organisation in Denmark."
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "PDF"
+   ],
+   "note": "Køb i DS' webshop på dansk eller engelsk. PDF'en er låst med FileOpen-DRM: 2 udskrifter og 1 enhed pr. brugerlicens, og licensen kan flyttes og overdrages. De første sider af de fleste publikationer kan læses gratis som preview (7-8 sider ifølge DS om Standard Distribute), og DS har et læserum med over 400 standarder i read-only.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+     "citat": "The document can be printed a maximum of 2 times"
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+     "citat": "The document can be opened on one device per user license"
+    },
+    {
+     "url": "https://ds.dk/en/help-support/digital-rights-and-fileopen/unlock-document-license-faq-and-help",
+     "citat": "when you transfer a standard to another user, you also transfer all rights to the standard."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/handelsbetingelser",
+     "citat": "Det er desuden muligt at læse de første sider af de fleste DS-publikationer i et ”preview” i PDF- eller HTML-format for yderligere information om indholdet."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/standard-distribute",
+     "citat": "gratis se de første 7-8 sider af de fleste standarder."
+    },
+    {
+     "url": "https://www.danskindustri.dk/brancher/di-teknik-og-installation/nyhedsarkiv/2026/adgang-til-gratis-standarder-pa-ds-hjemmeside/",
+     "citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "The standard is available in either English or Danish."
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "identifikatorer",
+   "andet": "Betegnelse efter oprindelse: DS (national), DS/EN (CEN/CENELEC), DS/ISO, DS/IEC, DS/EN ISO, evt. med /TS, efterfulgt af nummer og årstal (fx DS/ISO/TS 32002:2022). Overensstemmelsen med kildestandarden angives (fx IDT).",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "Alle DS-publikationer indledes med betegnelsen DS, som ofte efterfølges af en eller flere betegnelser samt et nummer, fx DS 432, DS/EN 12846-1, DS/EN IEC 60598-1 osv."
+    },
+    {
+     "url": "https://www.ds.dk/publikationstyper",
+     "citat": "DS/CEN/TS 17553:2022 DS/ISO/TS 21357:2022"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/IEC 60364-7-713:2013"
+    },
+    {
+     "url": "https://webstore.ansi.org/preview-pages/DS/preview_M342108CURES.pdf",
+     "citat": "Første del af denne publikations betegnelse er: DS/EN ISO"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-432",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "vejledende",
+     "note": "BR18 §§ 69-81 (kap. 4, Afløbsinstallationer) kan opfyldes ved at følge DS 432. Ifølge vejledningen skal afløbsinstallationer dimensioneres efter DS 432 eller på en måde, der sikrer en tilfredsstillende bortledning."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/gn0nnvir/krav.pdf",
+     "citat": "Stk. 2. Afløbsinstallationer skal dimensioneres som anvist i DS 432 Afløbsinstallationer, afsnit 6 eller på en måde, som på tilsvarende vis sikrer en tilfredsstillende bortledning, jf. stk.1."
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/zzuj234r/generel_vejledning.pdf",
+     "citat": "Afløbsinstallationer skal dimensioneres i henhold til DS 432, Norm for afløbsinstallationer eller på en måde, så der opnås en tilfredsstillende bortledning."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-432",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Købes i DS' webshop eller via abonnementspakker (Byggeripakken, Kloak- og afløbspakken). En FAQ til DS 432:2020 fra DS/S-315 er frit tilgængelig som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/kundeservice/handelsbetingelser",
+     "citat": "Ved køb af alle standarder i elektronisk form, som er tilgængelig i webshoppen, opnås alene rettigheden til brug af en enkeltbrugerlicens."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+     "citat": "DS 432:2020 – Afløbsinstallationer"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/kloak-og-afloebspakken",
+     "citat": "Pakken omfatter blandt andet DS 432, Afløbsinstallationer"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-432",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "According to the current Danish law, copyright belongs to the one that produces the standard or the person entrusted with copyright."
+    },
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "A standard in the Copyright Act, terminology, is a literary work."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-iso-iec-17024",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "The purchase of a standard is only to a single copy."
+    },
+    {
+     "url": "https://www.evs.ee/en/iso-iec-17024-2012",
+     "citat": "Buy / View PDF 89.37 € incl tax"
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/handelsbetingelser",
+     "citat": "Ved køb af alle standarder i elektronisk form, som er tilgængelig i webshoppen, opnås alene rettigheden til brug af en enkeltbrugerlicens."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-iso-iec-17024",
+   "felt": "identifikatorer",
+   "andet": "DS/EN ISO/IEC 17024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024 Overensstemmelsesvurdering – Generelle krav til organer, der udfører certificering af personer af DANAK (Den Danske Akkrediteringsfond) eller et tilsvarende akkrediteringsorgan, som er medunderskriver af EA´s (European co-operation for Accreditation) eller IAF’s (International Accreditation Forum) multilaterale aftale om gensidig anerkendelse med hensyn til personcertificering."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-iso-iec-17024",
+   "felt": "licens",
+   "tekst": "ophavsretligt beskyttet",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "According to the current Danish law, copyright belongs to the one that produces the standard or the person entrusted with copyright."
+    },
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "A standard in the Copyright Act, terminology, is a literary work."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-iso-iec-17024",
+   "felt": "opdatering",
+   "frekvens": "ISO's systematiske revisionscyklus (2012-udgaven blev bekræftet ved review i 2018)",
+   "versionshistorik": "ISO/IEC 17024:2012 (2. udgave) er afløst af ISO/IEC 17024:2026, udgivet i marts 2026. Nyt er bl.a. krav ved brug af kunstig intelligens, et nyt punkt om risici og muligheder (punktet om forebyggende handlinger er udgået) og udbyggede krav til eksaminationstilsyn. Akkreditering efter 2012-udgaven skal ifølge DANAK ophøre senest 31.3.2029. EN ISO/IEC 17024:2026 har status 'standard published' fra 22.4.2026 (publiceret 18.5.2026), og EN ISO/IEC 17024:2012 er trukket tilbage. ISO/IEC 17024:2012 er trukket tilbage 31.3.2026. DIN EN ISO/IEC 17024:2026-07 erstatter 2012-udgaven.",
+   "belaeg": [
+    {
+     "url": "https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf",
+     "citat": "En ny udgave af ISO/IEC 17024 er udgivet i marts 2026 og denne meddelelse informerer om processen for indførelse af den."
+    },
+    {
+     "url": "https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf",
+     "citat": "akkreditering til certificering af personer efter ISO/IEC 17024:2012 skal ophøre senest den 31. marts 2029."
+    },
+    {
+     "url": "https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf",
+     "citat": "De væsentligste ændringer af kravene er: - Nyt punkt tilføjet om brug af kunstig intelligens (AI) (4.3.5, 6.5), hvor der kræves en række aktiviteter, hvis der indføres brug af AI. - Nyt punkt om risici og muligheder (10.6) og punktet om forebyggende handlinger er udgået. - Udbyggede krav til eksaminationstilsyn (flere steder)"
+    },
+    {
+     "url": "https://committee.iso.org/standard/52993.html",
+     "citat": "90.93 2018-08-03 International Standard confirmed 90.20 2022-07-15 International Standard under systematic review"
+    },
+    {
+     "url": "https://committee.iso.org/standard/52993.html",
+     "citat": "95 Withdrawal 95.99 2026-03-31"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-iso-iec-17024-2026",
+     "citat": "Publication date: May 18, 2026"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-iso-iec-17024-2026",
+     "citat": "60.60 Standard published Apr 22, 2026"
+    },
+    {
+     "url": "https://www.evs.ee/en/iso-iec-17024-2012",
+     "citat": "Withdrawn from 31.03.2026"
+    },
+    {
+     "url": "https://www.dinmedia.de/en/standard/din-en-iso-iec-17024/401711098",
+     "citat": "This document replaces DIN EN ISO/IEC 17024:2012-11"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-iso-iec-17024-2026",
+     "citat": "PREVIOUSLY WITHDRAWN EN ISO/IEC 17024:2012"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "vejledende",
+     "note": "Formodningsvirkning via elinstallationsbekendtgørelsen BEK nr. 1082 af 12/07/2016 (§ 3): udføres installationen efter den danske udgave af HD 60364, anses sikkerhedskravet i elsikkerhedslovens § 3 for opfyldt; ellers skal det dokumenteres, at sikkerhedskravene er opfyldt. Hvilken udgave der gælder, afhænger af projekterings-/udførelsestidspunktet (overgangsregel)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Udføres en elektrisk installation efter den i Danmark gældende udgave af standardserien for elektriske lavspændingsinstallationer HD 60364, anses sikkerhedskravet i elsikkerhedslovens § 3, jf. denne bekendtgørelses §§ 5-16, for opfyldt."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Henviste standarder indføres ikke i Lovtidende; de kan købes hos Dansk Standard eller gennemses hos Sikkerhedsstyrelsen (BEK 1082/2016). Flere dele findes i dansk SIK-oversættelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "De standarder, som denne bekendtgørelse henviser til, indføres ikke i Lovtidende, men kan købes ved Dansk Standard eller gennemses ved Sikkerhedsstyrelsen."
+    },
+    {
+     "url": "https://webstore.ansi.org/preview-pages/DS/preview_M379302CURES.pdf",
+     "citat": "dette dokument er en oversættelse af HD 60364-5-52:2011 til dansk udført i samarbejde med Sikkerhedsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "identifikatorer",
+   "andet": "DS/HD 60364-<del>-<afsnit>:<år>[+A..][+AC..][+Ret..] med (SIK)-markering for dele oversat sammen med Sikkerhedsstyrelsen, fx DS/HD 60364-5-52:2011+A11+Ret.1+Till.1+Ret.2+A12+Ret.3+A1:2025, DS/HD 60364-5-53:2022+AC+AC:2025, DS/HD 60364-4-43:2023 og DS/HD 60364-8-82:2025+A11:2025.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/HD 60364-5-52:2011"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/HD 60364-5-53:2022"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/HD 60364-4-43:2023"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/HD 60364-8-82:2025+A11:2025"
+    },
+    {
+     "url": "https://webstore.ansi.org/preview-pages/DS/preview_M379302CURES.pdf",
+     "citat": "dette dokument er en oversættelse af HD 60364-5-52:2011 til dansk udført i samarbejde med Sikkerhedsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (standarder). BR18 kapitel 15 stiller krav til konstruktioner (§ 344); ifølge den generelle vejledning skal projektering og udførelse ske i overensstemmelse med Eurocode 0 – DS/EN 1990 med nationalt anneks DS/EN 1990 DK NA, og de materialespecifikke Eurocodes med DK NA.",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/py1h0j03/generel_vejledning.pdf",
+     "citat": "Projektering og udførelse af konstruktioner skal ske i overensstemmelse med Eurocode 0 - DS/EN 1990 Projekteringsgrundlag for bærende konstruktioner med nationalt anneks DS/EN 1990 DK NA."
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/py1h0j03/generel_vejledning.pdf",
+     "citat": "Udover Eurocode 0, er der også en række materialespecifikke eurocodes med dertil hørende nationale annekser, som de bærende konstruktioner skal projekteres og udføres efter, jf. bygningsreglementet 2018, kap. 15, §§ 345-351."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard + nationalt anneks",
+     "bindende": "blandet",
+     "note": "Bliver i praksis bindende gennem BR18 og vejledningens henvisning"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/standardisering",
+     "citat": "Standarder er som udgangspunkt frivillige at benytte, men i visse tilfælde kan en standard gøres obligatorisk, hvis det fx politisk vedtages at indskrive en standard i lovgivningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Stk. 2. Projektering og udførelse af konstruktioner skal ske i overensstemmelse med: 1) DS/EN 1990 Projekteringsgrundlag for bærende konstruktioner med DS/EN 1990 DK NA."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "url",
+   "vaerdi": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/",
+     "citat": "De eurocodes og nedenstående nationale annekser, der skal anvendes til byggeri, fremgår af kapitel 15 §§ 344-351."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "PDF",
+    "HTML"
+   ],
+   "note": "DS/EN-teksterne sælges af Dansk Standard. De danske nationale annekser (DK NA) for Eurocode 0-9 (samt letbeton og øvrige) er listet på bygningsreglementet.dk med versioner pr. periode (den gældende markeret 'Aktuelt') og findes som PDF, fx DS/EN 1995-1-1+AC:2007 DK NA:2024.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll",
+     "citat": "DS/EN 1995-1-1+AC:2007 DK NA:2024 - Del 1-1: Generelt - Almindelige regler samt regler for bygningskonstruktioner"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll",
+     "citat": "Eurocode 9 - Aluminiumkonstruktioner (EN 1999)"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/",
+     "citat": "Se reglementet i en anden periode BR18 (Aktuelt)"
+    },
+    {
+     "url": "https://ds.dk/en/standards/eurocodes/national-annexes",
+     "citat": "DS/EN 1990 DK NA:2021 - Basis of structural design (pdf)"
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "identifikatorer",
+   "andet": "DS/EN 199x-y-z + DK NA (fx DS/EN 1990 DK NA:2024)",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll",
+     "citat": "DS/EN 1990:2007 DK NA:2024 - Projekteringsgrundlag for bærende konstruktioner"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/?Layout=ShowAll",
+     "citat": "DS/EN 1991-1-1:2007 DK NA:2024 - Del 1-1: Generelle laster"
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "licens",
+   "tekst": "DS/EN-teksterne til Eurocodes er ophavsretligt beskyttede og sælges af Dansk Standard. Ophavsretten tilhører den, der udarbejder standarden, og gengivelse eller bearbejdning kræver DS' samtykke. De danske nationale annekser (DK NA) ligger frit tilgængeligt som PDF på ds.dk og bygningsreglementet.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "It requires the consent of Danish Standards to reproduce from a standard."
+    },
+    {
+     "url": "https://www.ds.dk/en/standards/copyright",
+     "citat": "According to the current Danish law, copyright belongs to the one that produces the standard or the person entrusted with copyright."
+    },
+    {
+     "url": "https://ds.dk/en/standards/eurocodes/national-annexes",
+     "citat": "DS/EN 1990 DK NA:2021 - Basis of structural design"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/nationale-annekser/nationale-annekser/nationale-annekser/",
+     "citat": "De eurocodes og nedenstående nationale annekser, der skal anvendes til byggeri, fremgår af kapitel 15 §§ 344-351."
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop or contact us by telephone during our opening hours."
+    }
+   ]
+  },
+  {
+   "id": "std-eurocodes",
+   "felt": "opdatering",
+   "frekvens": "Ved ny Eurocode-generation (CEN/TC 250) og ved revision af de danske nationale annekser",
+   "versionshistorik": "2. generation (mandat M/515, påbegyndt 2016): de endelige tekster stilles til rådighed for de nationale standardiseringsorganer senest 30.3.2026 (DAV), hver del skal være publiceret senest 30.9.2027 (DoP), og modstridende 1. generationsdele trækkes tilbage senest 30.3.2028 (DoW). EN 1990:2023 blev publiceret 17/7/2023 og er ifølge Genorma trukket tilbage 18/3/2026, og ifølge DS var DS/EN 1996-1-1:2022 den første 2. generationsdel i Danmark. Social- og Boligstyrelsen har sendt udkast til nye DK NA (bl.a. DS/EN 1990, beton, stål og last fra kraner og maskiner) i teknisk høring med frist 1.9.2026. Annekserne udarbejdes af ekspertarbejdsgrupper på styrelsens vegne. EN 1990 DK NA:2024 er listet på bygningsreglementet.dk.",
+   "belaeg": [
+    {
+     "url": "https://structurescentre.com/eurocodes-evolution-timeline-for-the-second-generation-and-the-uks-strategy/",
+     "citat": "All second-generation EN Eurocodes will have a DoP of 30 September 2027. All second-generation EN Eurocodes will have a DoW of 30 March 2028."
+    },
+    {
+     "url": "https://www.istructe.org/resources/eurocodes/eurocodes-faqs/",
+     "citat": "The DoP is 30 September 2027."
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-1990-2023",
+     "citat": "Publication date: Jul 17, 2023"
+    },
+    {
+     "url": "https://ds.dk/en/standards/eurocodes/national-annexes",
+     "citat": "The first in line was DS/EN 1996-1-1:2022 for masonry structures."
+    },
+    {
+     "url": "https://www.sbst.dk/byggeri/eurocodes-og-nationale-annekser/arbejdet-med-udviklingen-af-nye-nationale-annekser-til-eurocodes",
+     "citat": "Arbejdet gennemføres af Social- og Boligstyrelsens oprettede arbejdsgrupper."
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Høringen omfatter nationale annekser (NA) vedrørende sikkerhed, beton, kraner og stål"
+    },
+    {
+     "url": "https://www.sbst.dk/nyheder/2026/de-foerste-nye-nationale-annekser-kommer-nu-i-teknisk-hoering",
+     "citat": "Frist for bemærkninger: mandag den 1. september 2026."
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-1990-2023",
+     "citat": "Withdrawal effective Mar 18, 2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "hjemmel",
+   "tekst": "Ingen selvstændig hjemmel (vejledninger). Udgives på bygningsreglementet.dk og uddyber BR18 kap. 5 Brand (fx § 82 om sikkerhed ved brand og brandklasser efter § 490) og certificeringsbekendtgørelsen (BEK nr. 1693 af 12/12/2023) for certificerede brandrådgivere.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "denne generelle brandvejledning udarbejdet: Bygningsreglementets vejledning til kapitel 5 – Brand."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "Jf. BR18 § 82 skal bygninger have en tilfredsstillende sikkerhed for personer i tilfælde af brand"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "BR18 § 490, stk. 1, skal et bygningsafsnit indplaceres i en brandklasse"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "Denne vejledning knytter sig til bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "bek. nr. 1693 af 12. december 2023"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Bygningsreglementets vejledning til kap. 5 Brand: introduktion, kapitler (fx kap. 1 Generelt om sikkerhed ved brand) og bilag med præaccepterede løsninger pr. bygningstype. Følges de præaccepterede løsninger fuldt ud, kan kravene i kap. 5 anses for opfyldt for brandklasse 1 og 2. Løsninger uden for vejledningen er ikke præaccepterede."
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Vejledning om certificering af statikere og brandrådgivere (version 22/01/2024, med rettelsesblad)"
+    },
+    {
+     "type": "FAQ/fortolkningsbidrag",
+     "bindende": "ukendt",
+     "note": "Spørgsmål og svar om brand på bygningsreglementet.dk"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "De præ-accepterede løsninger er traditionelle løsninger til brandsikring, og de anses for at opfylde bygningsreglementets brandkrav, hvis de anvendes som beskrevet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "udgør dimensionerings- og dokumentationsgrundlaget for byggeri i brandklasse 2."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "Tilsvarende kan brandsikringsløsninger, som ikke fremgår af denne vejledning samt bilag, ikke betragtes og anvendes som præ-accepterede løsninger."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/andre_vejledninger/certificeringsordningen-brandraadgivere-og-statikere/",
+     "citat": "Vejledning om certificering af statikere og brandrådgivere (22. januar 2024)"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/andre_vejledninger/certificeringsordningen-brandraadgivere-og-statikere/",
+     "citat": "Rettelsesblad til Vejledning om certificering af statikere og brandrådgivere (11. april 2024)"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Spørgsmål og svar om brand"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "Oversigter over vejledninger til kapitel 5 - Brand"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Der er en HTML-oversigtsside og en PDF-oversigt med udgivelses- og revisionsdatoer. Enkeltvejledningerne ligger som PDF under bygningsreglementet.dk/media/<id>/<navn>.pdf, og samme PDF kan ligge under flere /media/<id>/-stier. Tidligere udgaver er bevaret under bygningsreglementet.dk/historisk/br18_versionN/.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "Oversigter over vejledninger til kapitel 5 - Brand"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/qqchbrdo/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv.pdf",
+     "citat": "Oversigt over Bygningsreglementets vejledninger til kapitel 5 – Brand, inkl. udgivelsesdatoer"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/historisk/br18_version6/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/kap_5/",
+     "citat": "Eksempelsamling Bygningsreglementets vejledning til kapitel 5 - Brand"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/l21hcqw1/certificering_statikere_brandradgivere.pdf",
+     "citat": "Vejledning om certificering af statikere og brandrådgivere 1. Indledning"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "identifikatorer",
+   "andet": "Bygningsreglementets vejledning til kap. 5 Brand består af en introduktion (fx version 02 af 03/02/2021), kapitel 1-8 (kap. 1 'Generelt om sikkerhed ved brand' fx i version 2.1 af 04/03/2021 og version 3.0 af 10/05/2022) og bilag, bl.a. med præaccepterede løsninger: 1a og 1b enfamiliehuse og sekundær bebyggelse (bilag 1 er erstattet af disse), 2 etageboligbyggeri (version 1.4, 29/10/2021), 3 kontorbygninger, 4 forsamlingslokaler og butikker, 5 undervisningslokaler (1. udgivelse 20/12/2018, rev. 11/01/2022), 6 hoteller (version 1.1, 11/01/2022), 7 bygningsafsnit, hvor personer ikke kan bringe sig i sikkerhed ved egen hjælp, 8 jordbrugserhvervets avls- og driftsbygninger, 9 garageanlæg, 10 industri- og lagerbygninger, 11 transportable konstruktioner, 12 brandtekniske installationer, 13 planer i forhold til brand samt 15 og 16 om sekundær og mindre bebyggelse. Version og dato står i filnavn og på forsiden. Samme dokument kan ligge under flere /media/<id>/-stier.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "1 Generelt om sikkerhed ved brand 11.12.2018 29.01.2019 07.07.2020 04.03.2021 10.05.2022"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "1a Bilag 1a – præ-accepterede løsninger for fritliggende og sammenbyggede enfamiliehuse 02.07.2020 03.01.2022 43 1b Præ-accepterede løsninger for sekundær bebyggelse i tilknytning til enfamiliehuse"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "5 Præ-accepterede løsninger - Undervisningslokaler 20.12.2018 11.01.2022 66 - 6 Præ-accepterede løsninger - Hoteller mv. 21.12.2018 11.01.2022 64 - 7 Præ-accepterede løsninger - Bygningsafsnit, hvor personer ikke kan bringe sig selv i sikkerhed ved egen hjælp 21.12.2018 11.01.2022 62 - 8 Præ-accepterede løsninger - Jordbrugserhvervets avls- og driftbygninger"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "9 Præ-accepterede løsninger - Bygningsafsnit med garageanlæg 01.02.2019 34 - 10 Præ-accepterede løsninger - Industri- og lagerbygninger 31.01.2019 68 - 11 Præ-accepterede løsninger - Transportable konstruktioner, telte, festivaler, campingområder"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "12 Præ-accepterede løsninger - Brandtekniske installationer og håndslukningsudstyr 17.12.2019 08.03.2021 95 - 13 Udfærdigelse af planer i forhold til brand"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "15 Præ-accepterede løsninger for sekundær bebyggelse i tilknytning til andet end enfamiliehuse 11.03.2021 6 16 Præ-accepterede løsninger for mindre bebyggelse i anvendelseskategori 1 og 4"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "2 Præ-accepterede løsninger - Etageboligbyggeri 20.12.2018 03.07.2020 17.06.2021 29.10.2021 65 - 3 Præ-accepterede løsninger - Kontorbygninger 06.12.2018 09.06.2021 29.10.2021 75 - 4 Præ-accepterede løsninger - Forsamlingslokaler, butikker mv."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/a32dk0qo/intro-ver-02-2021-02-03-a.pdf",
+     "citat": "Version 02: 03.02.2021"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "Version 3.0 10-05-2022"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/2vkhby4b/kapitel-1-generelt-om-sikkerhed-ved-brand-ver-21-a.pdf",
+     "citat": "Version 2.1: 04-03-2021"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zj1pprxq/bilag-2-etagebyggeri-ver-14-20211029-a.pdf",
+     "citat": "Version 1.4 29-10-2021"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/ylopiebc/bilag-6-hoteller-mv-ver-11-20220111-a.pdf",
+     "citat": "Version 1.1 11-01-2022"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-brandvejledninger",
+   "felt": "opdatering",
+   "frekvens": "Løbende revision af enkelte kapitler og bilag (fx udgaver fra 2018, 2020 og 2021). Nogle bilag er ophævet eller indarbejdet. En særskilt PDF, 'Kommende vejledninger', viser vejledninger under udarbejdelse.",
+   "versionshistorik": "PDF'en 'Oversigt over BR's vejledninger til kapitel 5 Brand inkl. udgivelsesdatoer mv.' angiver første udgivelse og revisioner. Historiske BR18-versioner ligger under /historisk/br18_versionN/.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "1 Generelt om sikkerhed ved brand 11.12.2018 29.01.2019 07.07.2020 04.03.2021 10.05.2022"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "Erstattet af bilag 1a og 1b"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/05/vejledninger/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv/bygningsreglementets-vejledning-til-kap-5-brand/",
+     "citat": "20.12.2019 03.07.2020 3 Ophævet"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/y4ej3cxz/kommende-vejledninger.pdf",
+     "citat": "Øvrige vejledninger under udarbejdelse"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/qqchbrdo/oversigt-over-brs-vejledninger-til-kapitel-5-brand-inkl-udgivelsesdatoer-mv.pdf",
+     "citat": "Oversigt over Bygningsreglementets vejledninger til kapitel 5 – Brand, inkl. udgivelsesdatoer"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "hjemmel",
+   "tekst": "Ingen særskilt hjemmel (vejledninger). Uddyber bl.a. BR18 (fx kap. 4 om afløbsinstallationer med henvisning til DS 432), certificeringsbekendtgørelsen (BEK nr. 1693/2023) og reglerne om byggeskadeforsikring.",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/b11lsdwq/generel_vejledning.pdf",
+     "citat": "Afløbsinstallationer skal dimensioneres i henhold til DS 432, Norm for afløbsinstallationer eller på en måde, så der opnås en tilfredsstillende bortledning."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "Denne vejledning knytter sig til bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "bek. nr. 1693 af 12. december 2023"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/mv2ek0od/vejledning-om-byggeskadeforsikring_.pdf",
+     "citat": "byggelovens kapitel 4 A og i bekendtgørelse nr. 1292 af 24. oktober 2007 om byggeskadeforsikring med senere ændringer."
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning (pr. BR18-kapitel)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "spørgsmål og svar (pr. kapitel)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning om skorstensfejerordningen (rev. jan. 2024)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning om certificering af statikere og brandrådgivere (med rettelsesblad april 2024)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning om byggeskadeforsikring",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Kap. 1 Administrative bestemmelser (§ 1 - § 47) Spørgsmål og svar Vejledning om byggesagsbehandling efter BR18"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/vjgjvwdj/oversigt_br_vejledninger.pdf",
+     "citat": "Kap. 4 Afløb (§ 69 - § 81) Spørgsmål og svar om afløb Bygningsreglementets vejledning om afløb"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/vejledning/vejledning-om-skorstensfejerordningen/?Layout=ShowAll",
+     "citat": "Vejledningen om administration af skorstensfejerordningen er senest revideret januar 2024."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/andre_vejledninger/certificeringsordningen-brandraadgivere-og-statikere/",
+     "citat": "Rettelsesblad til Vejledning om certificering af statikere og brandrådgivere (11. april 2024)"
+    },
+    {
+     "url": "https://bygningsreglementet.dk/media/mv2ek0od/vejledning-om-byggeskadeforsikring_.pdf",
+     "citat": "VEJLEDNING OM BYGGESKADEFORSIKRING - Revideret juli 2019"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/",
+     "citat": "BV Bygningsreglementets vejledninger"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/",
+     "citat": "Samlet oversigt Fold alle ud Kap. 1 Administrative bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/",
+     "citat": "Samlet oversigt Fold alle ud Kap. 1 Administrative bestemmelser"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf",
+     "citat": "Bygningsreglementets vejledning om vand"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "identifikatorer",
+   "andet": "Vejledningstitel og URL under /media/<id>/",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/vv1ciip3/certificering_statikere_brandradgivere.pdf",
+     "citat": "Vejledning om certificering af statikere og brandrådgivere 1. Indledning"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf",
+     "citat": "Bygningsreglementets vejledning om vand"
+    }
+   ]
+  },
+  {
+   "id": "vejl-br18-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "Løbende",
+   "versionshistorik": "Samme vejledning findes under flere /media/-id'er (fx vv1ciip3 og l21hcqw1), så URL'er er ikke stabile på tværs af versioner",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/vv1ciip3/certificering_statikere_brandradgivere.pdf",
+     "citat": "Vejledning om certificering af statikere og brandrådgivere 1. Indledning"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/l21hcqw1/certificering_statikere_brandradgivere.pdf",
+     "citat": "Vejledning om certificering af statikere og brandrådgivere 1. Indledning"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/vejledninger/andre_vejledninger/vejledning/vejledning-om-skorstensfejerordningen/?Layout=ShowAll",
+     "citat": "Vejledningen om administration af skorstensfejerordningen er senest revideret januar 2024."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Teksten om DANAK's hjemmel følger nu DANAK's egen ordlyd om udpegningen. Tallet på over 400 standarder står nu for hele læserummet, og kravet om registrering har fået belæg. Tilbagetrækningen af EN ISO/IEC 17024:2012 er sat tilbage med belæg. Belæg for høringsfristen og for de fire annekser er tilføjet. Teksten om eurocodes nævner nu, at udgaven EN 1990:2023 er trukket tilbage."
+}

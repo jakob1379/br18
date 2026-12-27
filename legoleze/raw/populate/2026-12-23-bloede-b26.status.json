@@ -1,0 +1,135 @@
+[
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på mst.dk (cookies, persondata, webtjeneste for vandstand/bølger, sitemap set); kyst.dk videresender til mst.dk. Webtjenesten har kun ansvarsfraskrivelse."
+ },
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ubelagt 'Løbende' og 'ikke relevant' erstattet af daterede afgørelser."
+ },
+ {
+  "node": "sty-miljoestyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ubelagt § 9-slutning erstattet af udgivelsens egen tekst."
+ },
+ {
+  "node": "sty-miljoestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ubelagt 'Løbende'/'ikke relevant' erstattet af daterede udgivelser og arkivår."
+ },
+ {
+  "node": "vejl-indsatsprogrammer",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Generel note om vejledninger erstattet af de konkrete udgaver."
+ },
+ {
+  "node": "vejl-indsatsprogrammer",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 9-slutning via Lovguiden erstattet af Civilstyrelsens vilkår."
+ },
+ {
+  "node": "vejl-indsatsprogrammer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kæden forkortet til det citerede; 9135 udeladt."
+ },
+ {
+  "node": "vejl-mst-vejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Juridisk vurdering erstattet af udgivelsens egen tekst."
+ },
+ {
+  "node": "vejl-vindmoeller",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 9-slutning via danskelove erstattet af Civilstyrelsens vilkår."
+ },
+ {
+  "node": "vejl-vindmoeller",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forgængeren fra 2015 tilføjet; ubelagte bekendtgørelser udeladt."
+ },
+ {
+  "node": "reg-forskrifter-bygge-anlaeg",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: regulativ-PDF'erne, naestved.dk's 'Vejledning om', cookiepolitik, sitemap og søgning har ingen vilkår; kun kortsiden har ophavsretstekst, om kortdata."
+ },
+ {
+  "node": "reg-forskrifter-bygge-anlaeg",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu kun citerede vedtagelsesdatoer."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "API fjernet: byggede på udokumenteret rute fra scriptfil."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF fjernet: ingen PDF set på portalen; kun gengivelser hos kommuner."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Portalens liste og afgørelser udfyldes med script; sitemap har ingen datoer; nævnssiderne angiver ingen frekvens."
+ },
+ {
+  "node": "kilde-dkbb-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF tilføjet; kilden sitesettings (udokumenteret rute) erstattet."
+ },
+ {
+  "node": "kilde-dkbb-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ }
+]

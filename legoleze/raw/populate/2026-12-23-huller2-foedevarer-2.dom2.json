@@ -1,0 +1,20 @@
+[
+ {"hvor": "naevn-plantenyhedsnaevnet.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "naevn-plantenyhedsnaevnet.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "naevn-plantenyhedsnaevnet.url", "dom": "baerer", "grund": ""},
+ {"hvor": "naevn-jordkoebsnaevn.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "naevn-jordkoebsnaevn.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-hold-af-dyr.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-hold-af-dyr.url", "dom": "baerer", "grund": ""},
+ {"hvor": "eu-reg-2002-178.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "eu-reg-2002-178.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-plantenyhedsnaevnet", "dom": "delvist", "grund": "Nævnet nævnes ikke som overdraget; planteområdet generelt og en bekendtgørelse udstedt af ministeriet viser ikke nævnets ressort."},
+ {"hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|naevn-plantenyhedsnaevnet", "dom": "delvist", "grund": "§ 23 nævner ikke nævnet og har forbehold; § 5 viser kun en bemyndigelse til at lægge afgørelser hos nævnet."},
+ {"hvor": "kant kommune-alle|tilsyn|naevn-jordkoebsnaevn", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-erhverv|ressortansvar|lov-hold-af-dyr", "dom": "delvist", "grund": "Kun \"hovedparten\" af veterinærområdet og en bekendtgørelse efter loven; intet viser, at selve loven hører under Erhvervsministeriet."},
+ {"hvor": "kant lov-hold-af-dyr|hjemmel_for|sty-foedevarestyrelsen", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-foedevareloven|henviser_til|eu-reg-2002-178", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-justits|ressortansvar|raad-det-veterinaere-sundhedsraad", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse sty-foedevarestyrelsen.tidligere_navne[Landbrugs- og Fiskeristyrelsen]", "dom": "delvist", "grund": "Viser sammenlægning til en anden styrelse, ikke at navnet er Fødevarestyrelsens; landbrugs- og fiskeriopgaver videreføres ikke der."},
+ {"hvor": "rettelse sty-foedevarestyrelsen.tidligere_navne[Fiskeristyrelsen]", "dom": "delvist", "grund": "Omdøbningen vedrører en anden styrelse; fiskeriområdet gik til Miljøministeriet, så navnet er ikke vist som Fødevarestyrelsens."}
+]

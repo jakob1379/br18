@@ -1,0 +1,249 @@
+{
+ "omraade": "audit18-ukendt-tom-05",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-imr-afgoerelsesdatabasen",
+   "felt": "opdatering",
+   "versionshistorik": "Databasen omfatter domme, afgørelser og udtalelser i sager, hvor Danmark er part, og kan søges på år fra 1957 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+     "citat": "Find alle domme og afgørelser afsagt ved Den Europæiske Menneskerettighedsdomstol og den tidligere Europæiske Menneskerettighedskommission samt udtalelser fra FN’s traktatkomitéer i sager, hvor Danmark er part."
+    },
+    {
+     "url": "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+     "citat": "År - Alle - 1957 1958 1959 1960 1961 1962 1963 1964 1965 1966 1967 1968 1969 1970 1971 1972 1973 1974 1975 1976 1977 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-imr-hoeringssvar",
+   "felt": "identifikatorer",
+   "andet": "Høringssvarene bærer et dokumentnummer, fx Dok. nr. 26/00354-2 og Dok. nr. 25/02514-2.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/files/media/document/H%C3%B8ringssvar%20over%20udkast%20til%20forslag%20til%20lov%20om%20sk%C3%A6rpelse%20af%20regler%20om%20udvisning_0.pdf",
+     "citat": "Dok. nr. 26/00354-2 10. marts 2026 Høringssvar over lovudkast om skærpelse af regler om udvisning"
+    },
+    {
+     "url": "https://menneskeret.dk/files/media/document/H%C3%B8ringssvar%20over%20udkast%20til%20lovforslag%20om%20%C3%A6ndring%20af%20lov%20om%20Institut%20for%20Menneskerettigheder.pdf",
+     "citat": "Dok. nr. 25/02514-2 1. december 2025 Høringssvar over udkast til lovforslag om ændring af lov om Institut for Menneskerettigheder"
+    }
+   ]
+  },
+  {
+   "id": "org-institut-for-menneskerettigheder",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Høringssvar står på instituttets hjemmeside; afgørelsesdatabasen har PDF-filer og et RSS-feed.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/viden/hoeringssvar",
+     "citat": "Institut for Menneskerettigheder udarbejder høringssvar til offentlige myndigheder."
+    },
+    {
+     "url": "https://menneskeret.dk/viden/hoeringssvar",
+     "citat": "Impact Fund Denmark 18. december 2026 Instituttet anbefaler, at lovens formålsparagraf forpligter Impact Fund Denmark"
+    },
+    {
+     "url": "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+     "citat": "Du kan ikke søge i selve PDF-filerne."
+    },
+    {
+     "url": "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+     "citat": "Ialt 767 afgørelser RSS Feed"
+    }
+   ]
+  },
+  {
+   "id": "org-institut-for-menneskerettigheder",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 34481490; EAN-nr. 5798000009370.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/om-os/love-vedtaegter",
+     "citat": "CVR-no.: DK 34481490 VAT no: DK 39077973 EAN-no.: 5798000009370"
+    }
+   ]
+  },
+  {
+   "id": "org-institut-for-menneskerettigheder",
+   "felt": "opdatering",
+   "frekvens": "Årlig beretning til Folketinget, som instituttet offentliggør.",
+   "versionshistorik": "Høringssvarene kan vælges efter år fra 2011 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/553",
+     "citat": "afgiver årligt en beretning til Folketinget om institutionens virksomhed og udviklingen i menneskerettighedssituationen i Danmark. Beretningen offentliggøres af institutionen."
+    },
+    {
+     "url": "https://menneskeret.dk/viden/hoeringssvar",
+     "citat": "År - Alle - 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    }
+   ]
+  },
+  {
+   "id": "org-visitdenmark",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "destinationsrapport",
+     "bindende": "ukendt",
+     "note": "udarbejdes for den, der bestiller og ejer rapporten"
+    },
+    {
+     "type": "årspublikation",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "analyse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "strategi",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.visitdenmark.dk/corporate/videncenter/destinationsrapporter",
+     "citat": "En destinationsrapport fra VisitDenmark dokumenterer turismens lokale betydning"
+    },
+    {
+     "url": "https://www.visitdenmark.dk/corporate/videncenter/destinationsrapporter",
+     "citat": "Destinationsrapporten ejes af den aktør eller organisation, som bestiller rapporten, og kan frit formidles med kildeanvisning til VisitDenmark."
+    },
+    {
+     "url": "https://www.visitdenmark.dk/corporate",
+     "citat": "I vores årspublikation gør vi status over udviklingen og indsatser, som er gennemført."
+    },
+    {
+     "url": "https://www.visitdenmark.dk/corporate",
+     "citat": "modtag seneste nyt om markedsføring af Danmark som rejsemål og analyser af turisternes rejseadfærd"
+    },
+    {
+     "url": "https://www.visitdenmark.dk/corporate",
+     "citat": "VisitDenmarks strategi \"Turisme vi kan leve af og leve med mod 2030\" fokuserer på tre kerneopgaver"
+    }
+   ]
+  },
+  {
+   "id": "org-visitdenmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Analyser og rapporter omtales på VisitDenmarks hjemmeside og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.visitdenmark.dk/corporate/videncenter/destinationsrapporter",
+     "citat": "Eksempler på destinationsrapporter Turismens øknomiske betydning - Destination Vesterhavet 2023 PDF / 1.83MB"
+    }
+   ]
+  },
+  {
+   "id": "org-visitdenmark",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 33055331.",
+   "belaeg": [
+    {
+     "url": "https://www.visitdenmark.com/dataprotection",
+     "citat": "VisitDenmark Islands Brygge 43 DK-2300 Copenhagen S Central Business Register (CVR) no. 33055331"
+    }
+   ]
+  },
+  {
+   "id": "org-visitdenmark",
+   "felt": "opdatering",
+   "frekvens": "Årlig årspublikation (Resultat & Retning).",
+   "belaeg": [
+    {
+     "url": "https://www.visitdenmark.dk/corporate",
+     "citat": "Resultat & Retning 2025-2026 Dansk turisme har leveret markante resultater gennem en årrække. I vores årspublikation gør vi status over udviklingen og indsatser, som er gennemført."
+    }
+   ]
+  },
+  {
+   "id": "raad-for-menneskerettigheder",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "mødereferat",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "forretningsorden",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Referat af møde i Rådet for Menneskerettigheder den 17. september 2025"
+    },
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Forretningsorden for Rådet for Menneskerettigheder af 13/10 2021"
+    }
+   ]
+  },
+  {
+   "id": "raad-for-menneskerettigheder",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Referaterne er listet på rådets side på instituttets hjemmeside og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Referat fra møde i Rådets for Menneskerettigheder den 10. december 2025 Referat af møde i Rådet for Menneskerettigheder den 17. september 2025"
+    },
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Referat af rådsmøde den 12. marts.pdf Referat for rådsmøde den 11. september 2024"
+    }
+   ]
+  },
+  {
+   "id": "raad-for-menneskerettigheder",
+   "felt": "identifikatorer",
+   "andet": "Rådets referater bærer et dokumentnummer, fx Dok. nr. 24/02186-2 (14. maj 2025) og Dok. nr. 24_02189-8 (10. december 2025).",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/files/media/document/Referat%20fra%20m%C3%B8de%20i%20R%C3%A5dets%20for%20Menneskerettigheder%20den%2010-12-2025.pdf",
+     "citat": "Dok. nr. 24_02189-8 Ref. JOTR REFERAT Møde i Rådet for Menneskerettigheder, 10. december 2025"
+    },
+    {
+     "url": "https://menneskeret.dk/files/media/document/Referat%20af%20m%C3%B8de%20i%20R%C3%A5det%20for%20Menneskerettigheder%20den%2014.%20maj%202025.pdf",
+     "citat": "Dok. nr. 24/02186-2 Ref. FEMI REFERAT Møde i Rådet for Menneskerettigheder 14. maj 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-for-menneskerettigheder",
+   "felt": "opdatering",
+   "versionshistorik": "Referater fra rådsmøder fra 8. maj 2019 til 10. december 2025.",
+   "belaeg": [
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Referat af rådsmøde 8. maj 2019"
+    },
+    {
+     "url": "https://menneskeret.dk/om-os/raadet-menneskerettigheder",
+     "citat": "Referat fra møde i Rådets for Menneskerettigheder den 10. december 2025"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Trafikselskaberne har en fælles forening, Trafikselskaberne i Danmark, med egen hjemmeside (https://www.trafikselskaberne.dk). Den er ikke sat som adresse, fordi den tilhører foreningen og ikke selskaberne."
+}

@@ -1,0 +1,142 @@
+{
+ "omraade": "kultur-medier",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets offentliggjorte afgørelser betegnes med sagsnummer, fx sag nr. 2025-48 (ældre: sag nr. 19/00802).",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch)"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 19/00802 - klage fra Karen Zubari"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ophavsretslicensnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets kendelser betegnes med fortløbende sagsnummer, fx Sag nr. 133.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    },
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Sag nr. 133 → 06.05.2026 Sport Live mod Copydan Verdens TV"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ophavsretslicensnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (kendelse) i sager efter ophavsretsloven",
+     "bindende": "blandet",
+     "note": "Kan ikke indbringes for anden administrativ myndighed; visse afgørelser binder ikke radio- og fjernsynsforetagender."
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/809",
+     "citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Ophavsretslicensnævnets afgørelser efter 1. pkt. har ikke bindende virkning for radio- og fjernsynsforetagender."
+    },
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    },
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Årsberetningen for 2025"
+    }
+   ]
+  },
+  {
+   "id": "naevn-pressenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Kendelser har et sagsnummer, fx Sagsnummer: 2026-02458.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/2026/redox-faar-kritik-for-manglende-forelaeggelse-2/",
+     "citat": "Sagsnummer: 2026-02458"
+    }
+   ]
+  },
+  {
+   "id": "naevn-radio-og-tv-naevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets udtalelser bærer et journalnummer, fx Jour. nr. 26/05025-7.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio-_og_tv-naevnet/Afgoerelser_og_udtalelser/Public_service-udtalelser_2026/Radio-_og_tv-naevnets_udtalelse_vedr._DR_s_public_service-redegoerelse_2025.pdf",
+     "citat": "Jour. nr. 26/05025-7"
+    }
+   ]
+  },
+  {
+   "id": "naevn-radio-og-tv-naevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bl.a. klager over skjult reklame og over Slots- og Kulturstyrelsens kulturbidragsafgørelser)",
+     "bindende": "bindende",
+     "note": "Kan som hovedregel ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "type": "udtalelse om public servicemediernes overholdelse af kontrakter og tilladelser",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser",
+     "citat": "Radio- og tv-nævnet træffer blandt andet afgørelser i klager over skjult reklame, afgiver udtalelser om public servicemediernes overholdelse af deres kontrakter og tilladelser mm."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1028",
+     "citat": "Radio- og tv-nævnets afgørelser kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2 og 3."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio-_og_tv-naevnet/AArsberetninger/Radio-_og_tv-naevnets_aarsberetning_2024.pdf",
+     "citat": "Radio- og tv-nævnet har ligeledes fulgt med i implementeringen af Kulturbidraget, hvor Radio- og tv-nævnet agerer klageinstans over for afgørelser truffet af Slots- og Kulturstyrelsen."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio-_og_tv-naevnet/AArsberetninger/Radio-_og_tv-naevnets_aarsberetning_2024.pdf",
+     "citat": "Nævnets udtalelser består dermed alene af konstateringer af, om radio- og tv-foretagenderne indfrier deres public service-forpligtelser"
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-sprognaevn",
+   "felt": "identifikatorer",
+   "andet": "Skriftserien Dansk Sprognævns skrifter (ISSN 0415-0155) er nummereret, fx nr. 55, Halvfjerds. Nye ord gennem 70 år.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/udgivelser/dansk-sprognaevns-skrifter/",
+     "citat": "Dansk Sprognævns skrifter har ISSN: 0415-0155."
+    },
+    {
+     "url": "https://dsn.dk/udgivelser/dansk-sprognaevns-skrifter/",
+     "citat": "55. Halvfjerds. Nye ord gennem 70 år"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LOV nr. 1302 af 15/12/2026 ændrer ophavsretslovens § 47 (Ophavsretslicensnævnet) pr. 2027-01-01."
+}

@@ -1,0 +1,158 @@
+[
+ {
+  "kant": "min-natur-og-dyrevelfaerd|delegation|sty-groen-arealomlaegning-og-vandmiljoe",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø varetager kommunalbestyrelsens opgaver og beføjelser efter loven for følgende projekter omfattet af loven: 1) Projekter hvor staten, jf. § 2, nr. 3, er bygherre"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "citat": "§ 43, stk. 1 og 3, og § 44, stk. 3, i lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM), jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter forhandling med miljøministeren"
+   }
+  ],
+  "begrundelse": "BEK 1608/2024 § 3 lægger opgaver til SGAV; bekendtgørelsen står under Ministeriet for Natur og Dyrevelfærd."
+ },
+ {
+  "kant": "bek-affald|henviser_til|bek-selektiv-nedrivning",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Affald fra nedrivningsarbejder, omfattet af krav om selektiv nedrivning, jf. bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde."
+   }
+  ],
+  "begrundelse": "Gældende affaldsbekendtgørelse henviser udtrykkeligt."
+ },
+ {
+  "kant": "bek-brugerbetaling-miljoe|henviser_til|bek-godkendelse",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+    "citat": "Virksomheder, anlæg eller indretninger m.v., der er omfattet af bekendtgørelse om godkendelse af listevirksomhed, jf. dog stk. 2."
+   }
+  ],
+  "begrundelse": "§ 2 henviser udtrykkeligt."
+ },
+ {
+  "kant": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-jordflytning",
+  "udfald": "forkert",
+  "rigtig": "lov-jordforureningsloven|hjemmel_for|bek-jordflytning",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes"
+   }
+  ],
+  "begrundelse": "Gældende BEK 1040/2026 har kun hjemmel i jordforureningsloven og ophæver BEK 1452/2015. Rigtig kant findes allerede."
+ },
+ {
+  "kant": "lov-miljoevurderingsloven|hjemmel_for|sty-miljoestyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "citat": "Miljøstyrelsen varetager kommunalbestyrelsens og regionsrådets opgaver og beføjelser for projekter omfattet af loven, hvor godkendelseskompetencen for hele eller hovedparten af det samlede projekt efter § 40 i lov om miljøbeskyttelse er henlagt til Miljøstyrelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+    "citat": "§ 43, stk. 1 og 3, og § 44, stk. 3, i lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM), jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter forhandling med miljøministeren"
+   }
+  ],
+  "begrundelse": "Kompetencen følger af BEK 1608/2024 § 3, stk. 3."
+ },
+ {
+  "kant": "lov-naturbeskyttelsesloven|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø (herefter SGAV) meddeler hermed tilladelse til etablering af Naturnationalpark Almindingen, jf. § 61 a i naturbeskyttelsesloven."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1588",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø påser overholdelsen af reglerne i Rådets forordning og Kommissionens forordninger"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1588",
+    "citat": "§ 89, stk. 3, i lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 927 af 28. juni 2024, som ændret ved lov nr. 1467 af 10. december 2024, fastsættes"
+   }
+  ],
+  "begrundelse": "SGAV's egen kompetence efter loven ses i § 61 a-tilladelse (2025) og BEK 1588/2024."
+ },
+ {
+  "kant": "lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1200",
+    "citat": "Ministeren kan fastsætte regler, der er nødvendige for anvendelsen her i landet af EU-for­ord­ninger vedrørende de af denne lov omfattede stoffer, blandinger og varer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/787",
+    "citat": "indeholder bestemmelser, der supplerer Europa-Parlamentets og Rådets forordning (EF) Nr. 1272/2008 af 16. december 2008 om klassificering, mærkning og emballering af stoffer og blandinger"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/787",
+    "citat": "I medfør af § 7a, § 45, stk. 1, og § 51 b i lov om kemiske stoffer og produkter"
+   }
+  ],
+  "begrundelse": "Loven nævner ikke CLP ved nummer; forbindelsen går via § 7 a og BEK 787/2009 (udstedt efter forgængerloven)."
+ },
+ {
+  "kant": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|min-miljoe",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "Miljøministerens afgørelser efter kapitel 4 a og 4 b, § 39, stk. 2, § 72, § 73, stk. 2, 2. pkt., § 73 a og § 73 b."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "kan påklages til Miljø- og Fødevareklagenævnet, som behandler sagen i en af nævnets afdelinger, jf. § 3, stk. 1, nr. 1-6, i lov om Miljø- og Fødevareklagenævnet: 1) Kommunalbestyrelsens og regionsrådets afgørelser efter loven"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+    "citat": "Miljøministerens afgørelser efter regler fastsat i medfør af § 36 kan påklages til Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "begrundelse": "Gældende jordforurenings- og råstoflov giver klageadgang for ministerens afgørelser."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|bek-affaldstilsyn",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1221",
+    "citat": "Bekendtgørelse om affaldstilsyn"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   }
+  ],
+  "begrundelse": "Ministeriefeltet viser KEFM; affald overført ved BEK 514/2026."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|bek-pcb",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1144",
+    "citat": "Bekendtgørelse om PCB, PCT og erstatningsstoffer herfor"
+   }
+  ],
+  "begrundelse": "Ministeriefeltet er ændret til KEFM (udstedt af Miljøministeriet 2024)."
+ }
+]

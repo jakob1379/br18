@@ -1,0 +1,79 @@
+[
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, kontaktside og publikationer viser intet nummersystem for dokumenter; kun CVR 15694688 på sundogbaelt.dk/kontakt-os/."
+ },
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Afgørelser om vejafgift og udgivelser tilføjet."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer fra afgørelsesside."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; fra om os-side og vedtægter."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; banenormernes betegnelser."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede banenormer, tekniske meddelelser, netredegørelse og trafikale regler."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnumre fra søgesiden."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet redegørelse, statement og årsberetning."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; BL-nummerering."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "BEK 169/2026 gælder til 1/1 2027; BEK 1182/2026 nævnt som afløser. Kortet ned."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer, nu med citater."
+ }
+]

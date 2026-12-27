@@ -1,0 +1,83 @@
+[
+ {
+  "id": "p092",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-spildevandsplan.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1446/2025 § 12: kloakoplande indberettes til Plandata.dk. Indsatsplan var allerede rettet."
+ },
+ {
+  "id": "p186",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Fjern posten 'BEK nr. 1749 af 30/12/2024 om affald' (tom kilder) fra bek-affald.tidligere_navne; behold den udførlige. Dens parentes om BEK 810 er forældet: 'Bekendtgørelse nr. 1749 af 30. december 2024 om affald ophæves' (BEK 810/2026 § 74)."
+ },
+ {
+  "id": "p219",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Retsinformation: BEK 1743/2024 er affaldsaktørbekendtgørelsen og gældende."
+ },
+ {
+  "id": "p233",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-lokalplan.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmel belagt i LBK 572/2024; lovguiden, danskelove og Bolius udgår. Tekst rettet: høringsfrist kan være 2 uger ved mindre lokalplaner (§ 24)."
+ },
+ {
+  "id": "p269",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-naturbeskyttelsesloven|hjemmel_for|kommune-alle",
+   "rettelse lov-naturbeskyttelsesloven.url",
+   "rettelse lov-naturbeskyttelsesloven.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Fjern github-kilden fra lov-naturbeskyttelsesloven url og identifikatorer (uændret værdi bevarer den). Kanten er verificeret og hæves ikke af apply: erstat dens kilder med de citerede."
+ },
+ {
+  "id": "p336",
+  "udfald": "rettet",
+  "paastande": [
+   "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+   "kant bek-projektbekendtgoerelsen|hjemmel_for|plan-varmeplanlaegning",
+   "kant bek-personlige-vaernemidler-indretning|implementerer_EU|eu-reg-2016-425",
+   "kant min-klima-energi-og-forsyning|ressortansvar|lov-landinspektoerloven",
+   "kant tilsyn-forsyningstilsynet|udsteder|kilde-forsyningstilsynet-afgoerelser",
+   "rettelse bek-affaldsaktoer.dokumenttyper",
+   "rettelse kilde-ministerialtidende.dokumenttyper",
+   "rettelse kilde-ministerialtidende.licens",
+   "rettelse lov-domstolsstyrelsesloven.licens",
+   "rettelse lov-lovtidendeloven.licens",
+   "rettelse lov-ombudsmandsloven.licens",
+   "rettelse lov-videreanvendelsesloven.licens",
+   "rettelse lov-andelsboligloven.hjemmel",
+   "rettelse lov-museumsloven.hjemmel",
+   "rettelse lov-museumsloven.dokumenttyper",
+   "rettelse lov-lejeloven-1979.opdatering",
+   "rettelse min-natur-og-dyrevelfaerd.dokumenttyper",
+   "rettelse naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.opdatering",
+   "rettelse vejl-indsatsprogrammer.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Fjern lovguiden-kilder, der bevares ved uændret værdi (hjemmel 'ikke relevant'). Fem verificerede/sandsynlige kanter: apply hæver ikke verificerede; erstat deres kilder med de citerede. Tidligere_navne og baseline ikke behandlet."
+ },
+ {
+  "id": "p381",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ast-tilsynsudtalelser.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "_ube_-PDF'en er død; ast.dk/tilsyn siger 'udtaler sig vejledende'. Posten vejledning/temanotat er udeladt: intet belæg fundet."
+ }
+]

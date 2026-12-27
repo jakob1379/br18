@@ -1,0 +1,106 @@
+{
+ "omraade": "energi",
+ "noder": [
+  {
+   "id": "bek-betaling-ankenaevnet-energi",
+   "navn": "Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": ["energi"],
+   "hjemmel": {
+    "tekst": "§ 90, nr. 1, og § 91 a i lov om elforsyning, § 52, nr. 1, og § 53 a i lov om naturgasforsyning samt § 26 a, nr. 1, og § 27 a i lov om varmeforsyning (som lovene lød i 2021).",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "I medfør af § 90, nr. 1, og § 91 a i lov om elforsyning, jf. lovbekendtgørelse nr. 119 af 6. februar 2020, § 52, nr. 1, og § 53 a i lov om naturgasforsyning, jf. lovbekendtgørelse nr. 126 af 6. februar 2020, og § 26 a, nr. 1, og § 27 a i lov om varmeforsyning"}]
+   },
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2021/278", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "Bekendtgørelse om betaling for Ankenævnet på Energiområdet"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2021/278", "lovtidende": "BEK nr. 278 af 25/02/2021", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "Bekendtgørelse om betaling for Ankenævnet på Energiområdet"}]},
+   "note": "Afløste BEK nr. 1501 af 15/12/2017 (Retsinformation fører den som historisk). Fastsætter, hvor meget el-, gas- og varmevirksomhederne årligt betaler til det private ankenævn."
+  },
+  {
+   "id": "naevn-ve-taksationsmyndigheden",
+   "navn": "Taksationsmyndigheden (VE-lovens værditabs- og salgsoptionsordning)",
+   "type": "nævn",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": ["energi"],
+   "hjemmel": {
+    "tekst": "Lov om fremme af vedvarende energi § 7: taksationsmyndigheden træffer afgørelse om værditabets og salgsoptionens størrelse; stk. 5: den består af 1 formand med juridisk kandidateksamen og 1 sagkyndig i vurdering af ejendomme, som ministeren beskikker. § 12, stk. 1: afgørelsen kan ikke indbringes for en administrativ myndighed.",
+    "belaeg": [
+     {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Taksationsmyndigheden træffer afgørelse om værditabets og salgsoptionens størrelse på baggrund af en individuel vurdering heraf."},
+     {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Taksationsmyndigheden består af 1 formand, der skal have en juridisk kandidateksamen, og 1 sagkyndig i vurdering af værdien af ejendomme."},
+     {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Klima-, energi- og forsyningsministeren beskikker et antal taksationsformænd og sagkyndige."},
+     {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Taksationsmyndighedens afgørelse og klima-, energi- og forsyningsministerens afgørelse efter § 9, stk. 6, kan ikke indbringes for en administrativ myndighed."}
+    ]
+   },
+   "note": "Ikke en fast myndighed med egen adresse: ministeren beskikker formænd og sagkyndige, og ministeren yder sekretariatsbistand (§ 8, stk. 1). Ikke identisk med taksationskommissionerne efter vejloven eller naturbeskyttelsesloven."
+  }
+ ],
+ "kanter": [
+  {"from": "min-klima-energi-og-forsyning", "type": "ressortansvar", "to": "bek-betaling-ankenaevnet-energi", "beskrivelse": "Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "I medfør af § 90, nr. 1, og § 91 a i lov om elforsyning, jf. lovbekendtgørelse nr. 119 af 6. februar 2020"}]},
+  {"from": "lov-elforsyningsloven", "type": "hjemmel_for", "to": "bek-betaling-ankenaevnet-energi", "beskrivelse": "Udstedt i medfør af § 90, nr. 1, og § 91 a i lov om elforsyning.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "I medfør af § 90, nr. 1, og § 91 a i lov om elforsyning, jf. lovbekendtgørelse nr. 119 af 6. februar 2020"}]},
+  {"from": "lov-gasforsyningsloven", "type": "hjemmel_for", "to": "bek-betaling-ankenaevnet-energi", "beskrivelse": "Udstedt i medfør af § 52, nr. 1, og § 53 a i lov om naturgasforsyning (lovens daværende titel).",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "§ 52, nr. 1, og § 53 a i lov om naturgasforsyning, jf. lovbekendtgørelse nr. 126 af 6. februar 2020"}]},
+  {"from": "lov-varmeforsyningsloven", "type": "hjemmel_for", "to": "bek-betaling-ankenaevnet-energi", "beskrivelse": "Udstedt i medfør af § 26 a, nr. 1, og § 27 a i lov om varmeforsyning.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "§ 26 a, nr. 1, og § 27 a i lov om varmeforsyning, jf. lovbekendtgørelse nr. 1215 af 14. august 2020"}]},
+  {"from": "lov-forbrugerklageloven", "type": "hjemmel_for", "to": "naevn-ankenaevnet-paa-energiomraadet", "beskrivelse": "Nævnet er et privat ankenævn, der er opført på Erhvervsministeriets liste over tvistløsningsorganer omfattet af forbrugerklageloven; elforsyningslovens § 91 a omtaler det som godkendt i medfør af kapitel 2 i lov om forbrugerklager.",
+   "belaeg": [
+    {"url": "https://energianke.dk/om-ankenaevnet", "citat": "Ankenævnet på Energiområdet er opført på Erhvervsministeriets liste over de alternative tvistløsningsorganer, der er omfattet af forbrugerklageloven"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/544", "citat": "et privat ankenævn på energiområdet, der er godkendt i medfør af kapitel 2 i lov om forbrugerklager"}
+   ]},
+  {"from": "min-klima-energi-og-forsyning", "type": "ressortansvar", "to": "naevn-ve-taksationsmyndigheden", "beskrivelse": "Ministeren beskikker taksationsformænd og sagkyndige og yder sekretariatsbistand til taksationsmyndigheden (VE-lovens § 7, stk. 5, og § 8, stk. 1).",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Klima-, energi- og forsyningsministeren beskikker et antal taksationsformænd og sagkyndige."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Klima-, energi- og forsyningsministeren yder sekretariatsbistand til taksationsmyndigheden."}
+   ]},
+  {"from": "lov-ve-loven", "type": "hjemmel_for", "to": "naevn-ve-taksationsmyndigheden", "beskrivelse": "VE-lovens § 7 pålægger taksationsmyndigheden at afgøre værditabets og salgsoptionens størrelse.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Taksationsmyndigheden træffer afgørelse om værditabets og salgsoptionens størrelse på baggrund af en individuel vurdering heraf."}]},
+  {"from": "dom-domstolene", "type": "domstolsproevelse", "to": "naevn-ve-taksationsmyndigheden", "beskrivelse": "VE-lovens § 12, stk. 2: taksationsmyndighedens afgørelse kan af ejeren eller opstilleren indbringes for domstolene som et søgsmål mellem disse.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1031", "citat": "Taksationsmyndighedens afgørelse kan af ejeren eller af opstilleren indbringes for domstolene som et søgsmål mellem disse."}]},
+  {"from": "bek-systemansvar", "type": "hjemmel_for", "to": "tf-energinet-forskrifter", "beskrivelse": "BEK nr. 895 af 09/10/2026 § 8, stk. 1, nr. 1: Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter, herunder tekniske forskrifter for tilslutning af elproduktionsanlæg. Klager over Energinets afgørelser efter forskrifterne kan indbringes for Forsyningstilsynet (stk. 4 i den bestemmelse, der omtaler Forsyningstilsynets tilsyn med forskrifterne).",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/895", "citat": "Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet, som er nødvendige for, at Energinet kan varetage sine opgaver. Forskrifterne skal indeholde følgende: 1) Tekniske forskrifter for tilslutning af elproduktionsanlæg til det kollektive elforsyningsnet."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/895", "citat": "Klager over Energinets afgørelser i medfør af forskrifter omfattet af stk. 1 kan indbringes for Forsyningstilsynet."}
+   ]},
+  {"from": "min-klima-energi-og-forsyning", "type": "udsteder", "to": "bek-ens-opgaver", "beskrivelse": "BEK nr. 1439 af 08/12/2026 om Energistyrelsens opgaver og beføjelser udstedes af Klima-, Energi- og Forsyningsministeriet; i kraft 1/1/2027 og ophæver BEK nr. 244 af 3. februar 2026.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."}
+   ]},
+  {"from": "min-klima-energi-og-forsyning", "type": "delegation", "to": "sty-energistyrelsen", "beskrivelse": "BEK nr. 1439 af 08/12/2026 om Energistyrelsens opgaver og beføjelser (bek-ens-opgaver; i kraft 1/1/2027; ophæver BEK 244/2026) lader Energistyrelsen udøve ministerens beføjelser efter bl.a. el-, gas-, varme-, VE-, undergrunds- og CO2-kvoteloven, for så vidt de ikke er delegeret til Forsyningstilsynet.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."}
+   ]}
+ ],
+ "rettelser": [
+  {"id": "naevn-ankenaevnet-paa-energiomraadet", "felt": "hjemmel",
+   "tekst": "Privat ankenævn for forbrugerklager over el, gas og fjernvarme. Elforsyningslovens § 91 a: udgifterne til et privat ankenævn på energiområdet, godkendt i medfør af kapitel 2 i lov om forbrugerklager, betales af virksomheder omfattet af el-, gas- og varmeforsyningsloven, og ankenævnet sekretariatsbetjenes af Konkurrence- og Forbrugerstyrelsen. Betalingen er fastsat i BEK nr. 278 af 25/02/2021: 5.500.000 kr. årligt for el, 400.000 kr. for naturgas og 1.000.000 kr. for varme. Nævnet er opført på Erhvervsministeriets liste over tvistløsningsorganer omfattet af forbrugerklageloven.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/544", "citat": "Udgifterne, som er forbundet med etablering og drift af et privat ankenævn på energiområdet, der er godkendt i medfør af kapitel 2 i lov om forbrugerklager, betales af virksomheder omfattet af lov om elforsyning, lov om gasforsyning og lov om varmeforsyning. Ankenævnet sekretariatsbetjenes af Konkurrence- og Forbrugerstyrelsen."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "Det samlede beløb efter stk. 1 fastsættes til 5.500.000 kr. årligt."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "Det samlede beløb efter stk. 1, fastsættes til 400.000 kr. årligt."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2021/278", "citat": "Det samlede beløb som selskaberne skal betale efter stk. 1, fastsættes til 1.000.000 kr. årligt."},
+    {"url": "https://energianke.dk/om-ankenaevnet", "citat": "Ankenævnet på Energiområdet er opført på Erhvervsministeriets liste over de alternative tvistløsningsorganer, der er omfattet af forbrugerklageloven"}
+   ]},
+  {"id": "bek-co2-kvoter", "felt": "hjemmel",
+   "tekst": "Lov nr. 1767 af 28. december 2023 om CO2-kvoter § 21, stk. 1, nr. 1-4, og stk. 3, og § 26, stk. 4, efter bemyndigelse i § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser (BEK nr. 1453 af 01/12/2025).",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1453", "citat": "I medfør af § 21, stk. 1, nr. 1-4, og stk. 3, og § 26, stk. 4, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"}]},
+  {"id": "bek-co2-kvoter", "felt": "url", "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1453",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1453", "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026, jf. dog stk. 2."}]},
+  {"id": "bek-ens-opgaver", "felt": "hjemmel",
+   "tekst": "§ 3, stk. 3, i lov om energipolitiske foranstaltninger, § 37 i undergrundsloven, § 68, stk. 1, nr. 1, og § 70 i VE-loven, § 90, nr. 1, og § 92 i elforsyningsloven, § 24, stk. 2, § 52, nr. 2, og § 54 i gasforsyningsloven m.fl., samt den ulovbestemte adgang til at delegere til en underordnet myndighed (BEK nr. 1439 af 08/12/2026).",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "I medfør af § 3, stk. 3, i lov om energipolitiske foranstaltninger, jf. lovbekendtgørelse nr. 263 af 27. april 1989, § 37 i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, § 68, stk. 1, nr. 1, og § 70 i lov om fremme af vedvarende energi"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026, § 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "og i medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes"}
+   ]},
+  {"id": "bek-ens-opgaver", "felt": "url", "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/1439", "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."}]}
+ ],
+ "huller": [
+  {"emne": "Evida (gasdistribution) som instans mangler", "type": "ikke-fundet", "beskrivelse": "Evida er ikke i registry'et. evida.dk gav ingen læsbar tekst om ejerskab eller tilsyn pr. 2026-12-22, så tilsynskanten fra Forsyningstilsynet og ministerium er ikke belagt.", "noder": ["tilsyn-forsyningstilsynet", "lov-gasforsyningsloven"], "kilder": ["https://www.evida.dk/"]}
+ ],
+ "noter": "bek-systemansvar har navnet '2025-udgave', men gældende version er BEK 895/2026 (Retsinformation: BEK 1206/2025 er historisk siden 2026-10-15); navnet bør rettes. bek-tilslutning-varme har status ukendt og tidligere_navne henviser til BEK 904/2016; Retsinformation viser, at BEK 1179/2025 § 14, stk. 2, ophæver BEK 705/2022 (samme titel), og kataloget viser BEK 904/2016 som historisk. lov-gasforsyningsloven -> eu-dir-2024-1788 (ukendt): LBK 1286/2025 lister på Retsinformation kun 2009/73 (32009L0073), 2015/1513, 2018/2001 og 2023/1791 som implementerede direktiver, ikke 2024/1788. Edgen lov-co2-kvoteloven -> eu-dir-2023-959 siger 'returneringspligt fra 2027'; BEK 1453/2025 § 40, stk. 2, sætter § 26, stk. 2-4 i kraft 1/1/2028, og EU-udskydelsen er kun set i sekundære kilder. delegations-edgen KEFM -> sty-energistyrelsen har en beskrivelse om BEK 244/2026, som er afløst af BEK 1439/2026 (i kraft 1/1/2027)."
+}

@@ -1,0 +1,156 @@
+[
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; portalens egen side fundet og åbnet."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Manglede citat; sagsnummer tildeles af kommunen. Intet format er fundet."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "§ 16, stk. 3 citeret fra byggeloven; udokumenterede detaljer om bølge 3 og drift udeladt."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Lokalitetsnummer citeret fra attest; formatet NNN-NNNNN, matrikel og ejerlav udeladt."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "BEK 658/2014 er gældende; jordforureningsloven er nu LBK 964/2026, ikke 282/2017."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende-værdierne havde intet belæg; sat til ukendt."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hver kommune og region har egen side (fx dagsordener.randers.dk); søgning viser ingen national portal."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hver kommunalbestyrelse har sin egen plan (BEK 810/2026 § 13); ingen national adresse vist ved søgning."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; kun kommunal navngivning efter planperiode kan belægges."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "\"vejledende\" havde intet belæg; sat til ukendt."
+ },
+ {
+  "node": "plan-indsatsplan-grundvand",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: planerne udarbejdes kommunalt (vandforsyningsloven § 13); to søgninger og vejledning 27/2018 viser ingen national adresse."
+ },
+ {
+  "node": "plan-indsatsplan-grundvand",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med vejledningens egne ord om bindende virkning."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; klimatilpasning.dk's side om kommunal planlægning."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: planlægningen har intet eget nummersystem (indgår i kommune- og lokalplaner, planloven §§ 11 a og 15). Nuværende værdi er udkast og lovforslag."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovforslag og udkast fjernet; kun gældende planlov §§ 11 a og 15."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udkast til bekendtgørelse og vejledning fjernet; gældende 2022-vejledning indsat."
+ },
+ {
+  "node": "plan-kommuneplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med planloven § 12 og kommuneplanvejledningen."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hvert regionsråd udarbejder sin egen plan (råstofloven § 5 a); søgning viser ingen fælles adresse."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til ét citeret eksempel; øvrige navne udeladt."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "\"blandet\" var uden belæg; § 5 a, stk. 4 binder kommunalbestyrelserne."
+ },
+ {
+  "node": "plan-risikobaseret-dimensionering",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Pegede på en vejledning-PDF; nu Beredskabsstyrelsens emneside."
+ },
+ {
+  "node": "plan-risikobaseret-dimensionering",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "\"blandet\" havde intet belæg; sat til ukendt."
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "emne": "Vejledningers placering efter ressortflytninger",
+  "udfald": "lukket",
+  "paastande": [
+   "vejl-fredningsbestemmelser-2004.url",
+   "vejl-groedeskaering.url",
+   "vejl-spildevand.url",
+   "vejl-kystbeskyttelsesmetoder.url",
+   "vejl-kystbeskyttelsessager-manual.url",
+   "vejl-kystbeskyttelse-fravigelse.url",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-fredningsbestemmelser-2004",
+   "kant sty-miljoestyrelsen|udsteder|vejl-groedeskaering",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-groedeskaering",
+   "kant sty-miljoestyrelsen|udsteder|vejl-spildevand",
+   "kant sty-kystdirektoratet|udsteder|vejl-kystbeskyttelsesmetoder",
+   "kant sty-kystdirektoratet|udsteder|vejl-kystbeskyttelsessager-manual",
+   "kant sty-kystdirektoratet|udsteder|vejl-kystbeskyttelse-fravigelse",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-naturbeskyttelse-vejledninger",
+   "rettelse vejl-naturbeskyttelse-vejledninger.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fredningsvejledningen fra 2004, vejledningerne om grødeskæring og spildevand og tre kystvejledninger er nu noder med adresse; § 3-siden ligger på sgavmst.dk. VEJ 10226/2019 (§ 3) og VEJ 9159/2023 (byggelinjer) er gældende. Åbent: udstederen af fredningsvejledningen. Styrelsen for Grøn Arealomlægning og Vandmiljø er kun vært for siderne; PDF'en nævner Miljøministeriet og Skov- og Naturstyrelsen (2026-12-23).",
+  "kilder": [
+   "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+   "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+   "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+   "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/relevante-vejledninger-love-og-bekendtgoerelser",
+   "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering",
+   "https://mst.dk/publikationer/2025/november/vejledning-om-kystbeskyttelsesmetoder",
+   "https://sgavmst.dk/natur-og-jagt/naturbeskyttelse/3-beskyttede-naturtyper/administration-af-3",
+   "https://sgavmst.dk/media/2fff1gt1/vejledning-om-naturbeskyttelseslovens-3-beskyttede-naturtyper.pdf",
+   "https://mst.dk/publikationer/2023/marts/vejledning-om-bygge-og-beskyttelseslinjer-naturbeskyttelseslovens-16-19"
+  ],
+  "begrundelse": "Trin 1-4 udført via sgavmst.dk's og mst.dk's egne links og sitemaps samt Retsinformation. Trin 5 ikke udført: WebSearch var opbrugt. Frednings-, vand- og kystvejledninger er oprettet; § 3-siden er fundet på sgavmst.dk."
+ },
+ {
+  "emne": "Id-konflikter på tværs af domæner",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "naevn-fredningsnaevn",
+   "bek-oversvoemmelsesrisiko",
+   "bek-risiko",
+   "kilde-mfkn-afgoerelser",
+   "bek-oversvoemmelsesrisiko|implementerer_EU|eu-dir-2007-60",
+   "bek-risiko|implementerer_EU|eu-dir-2012-18",
+   "min-erhverv|ressortansvar|naevn-miljoe-og-foedevareklagenaevnet"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [],
+  "begrundelse": "Registry'et læst: det gamle id bruges kun i dette hul; BEK 894/2016 (oversvømmelse) og BEK 372/2016 (risiko for større uheld) er to forskellige bekendtgørelser; kilde-mfkn-afgoerelser er én node med min-erhverv."
+ },
+ {
+  "emne": "Krydskobling kyst/vand → miljøvurderingsloven",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-miljoevurderingsloven|henviser_til|lov-kystbeskyttelsesloven",
+   "kant lov-miljoevurderingsloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+   "kant bek-miljoevurdering|henviser_til|lov-kystbeskyttelsesloven",
+   "kant bek-spildevand|henviser_til|bek-miljoevurdering"
+  ],
+  "daekket_af": [
+   "lov-miljoevurderingsloven|hjemmel_for|kommune-alle",
+   "kilde-mfkn-afgoerelser|henviser_til|lov-kystbeskyttelsesloven"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/4",
+   "https://www.retsinformation.dk/eli/lta/2024/1608",
+   "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+   "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF"
+  ],
+  "begrundelse": "Trin 1-4 udført; trin 5 ikke (WebSearch opbrugt). Vandløbsloven og BEK 834/2016 nævner ikke miljøvurdering, så vandløb kobles via bilag 2 og kommunen. Slagelse-afgørelsen er truffet efter kystbeskyttelsesloven. Planklagenævnet har allerede en kant."
+ },
+ {
+  "emne": "Fiskerikontrollen har ingen node",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-miljoestyrelsen|tilsyn|lov-fiskeriloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fiskerikontrollen er en enhed i Miljøstyrelsen, efter at fiskeriområdet flyttede dertil, og får derfor ingen egen node; opgaven efter LBK 691/2023 § 40, stk. 2, står i styrelsens note. Åbent er kun, at Miljøstyrelsens tilsyn med fiskeriloven er sandsynligt (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/205",
+   "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol",
+   "https://mst.dk/",
+   "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/direktion-og-kontorchefer",
+   "https://www.retsinformation.dk/eli/lta/2023/691"
+  ],
+  "begrundelse": "Trin 1, 2 og 4 udført; trin 5 ikke (WebSearch opbrugt). Fiskerikontrollen er en enhed i Miljøstyrelsen og får derfor en tilsynskant dér, ikke en egen node. Tøndermarskloven står i noteforslaget."
+ }
+]

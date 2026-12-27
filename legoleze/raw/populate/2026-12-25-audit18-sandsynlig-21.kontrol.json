@@ -1,0 +1,572 @@
+[
+ {
+  "hvor": "kant lov-erhvervslejeloven|henviser_til|lov-lejeloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-fondsloven|hjemmel_for|sty-civilstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2020",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-lodsloven|hjemmel_for|sty-beredskabsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/regelgrundlag-lodsomradet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-ve-loven|implementerer_EU|eu-dir-2018-2001",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse eu-edpb.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-danva-publikationer.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-det-veterinaere-sundhedsraads-sagsarkiv.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.detvetsund.dk/sagsarkiv",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.detvetsund.dk/sagsarkiv",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.detvetsund.dk/sagsarkiv/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.detvetsund.dk/sagsarkiv/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-digst-frekvenstilladelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/media/3zyfhy3h/hi3g-denmark-aps-700-900-mhz-tilladelse-h101692.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dors-rapporter.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-retningslinjer.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/aarsrapport-2024/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fln-beretninger.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/33_beretning_2024/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fordelingssekretariatet-servicenyt.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fskr.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fskr.dk/servicenyt",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fskr.dk/servicenyt",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/analyser-og-tal/analyser-og-markedsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/om-os/beretninger-og-regnskaber/aarsrapporter-og-beretninger",
+    "status": "ok",
+    "andel": 0.96
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-hoeringsportalen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mad.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/artikler/mad2026.143",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/14-partshoering-af-naboer-i-byggesager",
+    "status": "ok",
+    "andel": 0.92
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-medieraadets-filmvurderinger.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-medst-domme-og-kendelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://medst.dk/media/jxyllozy/fv2024-1016.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://medst.dk/media/1s2fzwzn/faglig-voldgift-2023-915.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://medst.dk/media/grtfq5bh/faglig-voldgift-djoef-anonymiseret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-nidc-landenotater.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-politiklagemyndigheden-udgivelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-pressenaevnet-kendelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-star-cka-aarsstatistik.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-disciplinaernaevn-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/99f007/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-klageafgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp121/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/12pu001/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-boern-aeldre-og-bolig.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/boligminister-vil-goere-op-med-komplekse-regler-paa-byggeomraadet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/nyheder/nyhedsarkiv",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-miljoe.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/miljoeministeren-fremsaetter-lovforslag-om-sproejteforbud",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/3-nye-naturomraader-i-spil-til-at-blive-naturnationalparker",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-abortnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/om-os/naevn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/om-os/naevn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

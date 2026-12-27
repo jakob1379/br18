@@ -1,0 +1,768 @@
+[
+ {
+  "id": "a18-2831",
+  "hvor": "kant bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen officiel kilde siger, at BR18 gennemfører direktiv (EU) 2024/1275. BEK 1399/2019 nævner kun direktiv 2010/31/EU.",
+  "mangler": "Officiel udtalelse om, at BR18 implementerer direktiv (EU) 2024/1275.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   }
+  ],
+  "grunde": [
+   "Kun direktiv 2010/31/EU nævnes; intet viser, at BR18 gennemfører direktiv (EU) 2024/1275."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3144",
+  "hvor": "kant bek-br18|henviser_til|vejl-br18-brandvejledninger",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3153",
+  "hvor": "kant kommune-alle|tilsyn|bek-br18",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1785",
+  "hvor": "bek-folketingets-forretningsorden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten var en arbejdsbemærkning om Retsinformation. Hjemlen er grundlovens § 48.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1786",
+  "hvor": "bek-folketingets-forretningsorden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3091",
+  "hvor": "kant lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Beskrivelsen var en arbejdsbemærkning. Folketinget har fastsat forretningsordenen i medfør af grundlovens § 48.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1787",
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen læst kilde viser, hvilken bestemmelse beslutningen er truffet efter. LOV 4/1997 har kun metadata; ft.dk og folketingstidende.dk afviser hentning.",
+  "mangler": "Bestemmelse i lov om statsrevisorerne eller præambel, der hjemler folketingsbeslutningen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "§ 19. Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ],
+  "grunde": [
+   "Ingen bestemmelse eller præambel viser loven som hjemmel; kun ikrafttræden sammen med loven og en metadatahenvisning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1788",
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3089",
+  "hvor": "kant lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen læst kilde viser, hvilken bestemmelse beslutningen er truffet efter. LOV 4/1997 har kun metadata; ft.dk og folketingstidende.dk afviser hentning.",
+  "mangler": "Bestemmelse i lov om statsrevisorerne eller præambel, der hjemler folketingsbeslutningen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "§ 19. Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ],
+  "grunde": [
+   "Præambel eller tekst, der angiver lov om statsrevisorerne som hjemmel for folketingsbeslutningen, mangler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2798",
+  "hvor": "bek-tvangsbehandling-herstedvester.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 852/2002 har ingen præambel i Retsinformations XML. Ombudsmanden sidestiller § 45, stk. 2, og bekendtgørelsen med \"jf.\", ikke som hjemmel.",
+  "mangler": "Præambel eller udsagn om, at BEK 852/2002 er udstedt efter straffuldbyrdelseslovens § 45, stk. 2.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning",
+    "citat": "jf. straffuldbyrdelseslovens § 45, stk. 2, og bekendtgørelse nr. 852 af 16. oktober 2002 om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+   }
+  ],
+  "grunde": [
+   "Ordlyden af § 45, stk. 2 (bemyndigelse, forhandling med sundhedsministeren) er ikke vist; \"jf.\" viser ikke hjemlen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2799",
+  "hvor": "bek-tvangsbehandling-herstedvester.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3223",
+  "hvor": "kant lov-straffuldbyrdelsesloven|hjemmel_for|bek-tvangsbehandling-herstedvester",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 852/2002 har ingen præambel i Retsinformations XML. Ombudsmanden sidestiller § 45, stk. 2, og bekendtgørelsen med \"jf.\", ikke som hjemmel.",
+  "mangler": "Præambel eller udsagn om, at BEK 852/2002 er udstedt efter straffuldbyrdelseslovens § 45, stk. 2.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning",
+    "citat": "jf. straffuldbyrdelseslovens § 45, stk. 2, og bekendtgørelse nr. 852 af 16. oktober 2002 om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+   }
+  ],
+  "grunde": [
+   "Ingen præambel eller tekst angiver § 45, stk. 2, som hjemmel for bekendtgørelsen; \"jf.\" sidestiller blot."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0681",
+  "hvor": "kilde-afgoerelsesdatabasen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; \"kan ikke indbringes\" viser det ikke.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0682",
+  "hvor": "kilde-afgoerelsesdatabasen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "afgoerelsesdatabasen.dk vises kun med JavaScript; ingen læsbar side på adressens eget domæne.",
+  "grunde": [
+   "Intet belæg; siden kan kun vises med JavaScript."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0113",
+  "hvor": "kilde-byg-og-miljoe.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0114",
+  "hvor": "kilde-byg-og-miljoe.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0143",
+  "hvor": "kilde-folketingstidende.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "som kan findes på Folketingets hjemmeside, ft.dk",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0145",
+  "hvor": "kilde-folketingstidende.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ft.dk afviser hentning af vilkårene, og intet andet officielt sted gengiver dem. Ophavsretsdelen er registerets egen vurdering.",
+  "grunde": [
+   "Intet belæg; ft.dk afviser hentning af vilkårene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0983",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"Ingen fast nummerering\" har intet belæg og er fjernet; to eksempler viser titel og dato.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0985",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Frekvens og versionshistorik bragt ned til det, udgiverens sider viser.",
+  "grunde": [
+   "Den nye tekst siger generelt, at opdaterede udgivelser også viser opdateringsdato. Det ses kun på én udgivelse (Spamforbuddet), og ingen side beskriver det som praksis."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0980",
+  "hvor": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0982",
+  "hvor": "kilde-forbrugerombudsmanden-sager.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden siger \"jævnligt\"; versionshistorik er ikke beskrevet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0195",
+  "hvor": "kommune-alle.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "\"møder typisk månedligt\" og \"varierer pr. kommune\" har intet belæg og er fjernet.",
+  "grunde": [
+   "\"Varierer pr. kommune\" er skåret væk, uden at siden modsiger det. \"Løbende\" er kun belagt for indberetning til Plandata, ikke for kommunernes øvrige afgørelser og dokumenter, som feltet dækker."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2971",
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant; den rigtige kant (sty-vejdirektoratet klageinstans kommune-alle) findes allerede. Ministeriet afgør kun klager, hvor Vejdirektoratet er part (egen kant).",
+  "begrundelse": "Transportministerens klagebeføjelser efter begge love udøves af Vejdirektoratet (BEK 845/2025, i kraft til 1/1/2027).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  ],
+  "grunde": [
+   "BEK 845/2025 lægger klager efter vejlovens § 132 og privatvejslovens § 87 til Vejdirektoratet; ministeriet afgør kun, hvor Vejdirektoratet er part."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-2819",
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-lejeloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Intet viser, at §§ 176-180 i almenlejelovens § 86, stk. 9, er paragraffer i lov om leje; de øvrige ændringer flytter henvisninger væk derfra."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-3020",
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-boligforholdsloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0205",
+  "hvor": "lov-radioudstyrsloven.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, fastsættes",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3147",
+  "hvor": "kant lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Lars Bønløkke Lê Thomas Ilum Damsgaard Digitaliseringsstyrelsen",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0662",
+  "hvor": "naevn-landsskatteretten.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3207",
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-toldstyrelsen",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0672",
+  "hvor": "naevn-motorankenaevn.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0664",
+  "hvor": "naevn-skatteankenaevn.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0668",
+  "hvor": "naevn-vurderingsankenaevn.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2891",
+  "hvor": "kant naevn-vurderingsankenaevn|klageinstans|sty-vurderingsstyrelsen",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0966",
+  "hvor": "ombud-forbrugerombudsmanden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Reglen om, at afgørelser ikke kan påklages, står nu i § 25, stk. 5 (LOV 1669/2024 indsatte et nyt stk. 3).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0967",
+  "hvor": "ombud-forbrugerombudsmanden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at retningslinjer og vejledninger er vejledende; de er sat til ukendt.",
+  "tredje_citat": "et påbud, som Forbrugerombudsmanden har meddelt i henhold til § 28, stk. 2, § 32, stk. 2, eller § 33, straffes med bøde eller fængsel i op til 4 måneder",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2312",
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Generel rådgivning og vejledning om drift og vedligeholdelse af folkekirkens middelalderkirker",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2313",
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vejledninger fra enheden og intet udsagn om, at sådanne er vejledende, er fundet.",
+  "mangler": "Kilde, der viser, at enheden udsteder vejledninger som dokumenttype, og om de er bindende.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "1) Generel rådgivning og vejledning om drift og vedligeholdelse af folkekirkens middelalderkirker"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "§ 21. Afgørelser truffet af Folkekirkens Enhed for Middelalderkirker efter denne bekendtgørelse kan ikke indbringes for anden administrativ myndighed."
+   }
+  ],
+  "grunde": [
+   "Vejledning nævnes kun som opgave, ikke som dokumenttype, og intet viser, at den er vejledende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1766",
+  "hvor": "raad-finansudvalget.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1772",
+  "hvor": "raad-indfoedsretsudvalget.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1773",
+  "hvor": "raad-indfoedsretsudvalget.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0511",
+  "hvor": "sty-klimadatastyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Bekendtgørelsen træder i kraft 1. juni 2025. Stk. 2. Bekendtgørelse nr. 856 af 20. juni 2023 om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur ophæves.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0512",
+  "hvor": "sty-klimadatastyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Klimadatastyrelsens eget site er lukket efter sammenlægningen; ingen læst side viser styrelsens HTML- og API-adgang.",
+  "mangler": "Side fra styrelsen, der viser, at den udstiller API.",
+  "belaeg": [
+   {
+    "url": "https://dmikg.dk/data/datafordeleren",
+    "citat": "Datafordeleren hedder egentlig Den Fællesoffentlige Datafordeler, og Datafordeleren er distributionsplatform for grunddata."
+   }
+  ],
+  "grunde": [
+   "Intet viser, at styrelsen udstiller API eller HTML; citatet beskriver kun Datafordeleren som distributionsplatform."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0643",
+  "hvor": "sty-skatteforvaltningen.tidligere_navne[Told- og skatteforvaltningen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket",
+  "grunde": [
+   "Ingen tekst siger, at myndigheden tidligere hed sådan. Skatteforvaltningsloven bruger stadig navnet i dag, og bekendtgørelsen fordeler kun opgaverne. Det er lovens betegnelse, ikke et tidligere navn."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0647",
+  "hvor": "sty-toldstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0648",
+  "hvor": "sty-toldstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om nyhedslister og \"nyheder\" var en hentebemærkning uden belæg og er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1115",
+  "hvor": "tilsyn-provstiudvalgene.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Reglen om reserven står i § 7, stk. 4; kapitel 2 a begynder først ved § 17 a. Stiftsøvrigheden fører også tilsynet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1116",
+  "hvor": "tilsyn-provstiudvalgene.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er ministeriets omtale af provstiudvalg, ikke udvalgenes egen; en fælles egen side er ikke fundet.",
+  "mangler": "En side, der er provstiudvalgenes egen.",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+    "citat": "Provstiudvalget har ansvar for at koordinere den lokale folkekirkelige økonomi."
+   }
+  ],
+  "grunde": [
+   "Siden omtaler provstiudvalg, men intet viser, at den er udvalgenes egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0627",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Ingen tekst siger, at vejledningerne er uden selvstændig hjemmel; citaterne viser kun, hvilke paragraffer de handler om."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0628",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er én af flere vejledninger (VEJ 10226/2019 om § 3) og ikke en side for hele gruppen.",
+  "mangler": "Officiel side, der samler vejledningerne efter naturbeskyttelsesloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/212358",
+    "citat": "Denne vejledning retter sig mod administrationen af naturbeskyttelseslovens generelle beskyttelsesordning for naturtyper – den såkaldte § 3-beskyttelse."
+   }
+  ],
+  "grunde": [
+   "Adressen er én vejledning om § 3, ikke en side for hele gruppen af vejledninger."
+  ],
+  "handling": "uaendret"
+ }
+]

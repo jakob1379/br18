@@ -1,0 +1,291 @@
+[
+ {
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|bek-risiko",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-risiko",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-reg-2019-1020",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-sik-dk.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-fyrvaerkeriloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.tidligere_navne[Kriminalforsorgen (Direktoratet for Kriminalforsorgen)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-sikkerhedsstyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "fond-grundejernes-investeringsfond.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-bke-afgoerelser.licens",
+  "dom": "delvist",
+  "grund": "Kun § 9 er vist; begrænsningen ved persondata og Lovguidens resuméers status står ingen steder.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-bke-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Offentliggørelse på portalen er vist, men hverken frekvensordet 'løbende' eller at afgørelserne er statiske.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-bygningsreglementet-dk.licens",
+  "dom": "delvist",
+  "grund": "At BR18 er en bekendtgørelse, og at henviste standarder er ophavsretligt beskyttede, er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-huslejenaevn-dk.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 90 er gengivet, men intet siger, at bestemmelsen er hjemmel for Huslejenævn.dk.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-huslejenaevn-dk.opdatering",
+  "dom": "delvist",
+  "grund": "Kun 2024-aftalen om nyt Huslejenævn.dk er vist; frivillig indberetning 2015, 15 % mangler og nutidig drift er ikke.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-parallelsamfundslister.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-sik-dk.licens",
+  "dom": "delvist",
+  "grund": "At henviste standarder er beskyttede, og at sitet ingen licens har, er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-ankenaevn-koebenhavn.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.licens",
+  "dom": "delvist",
+  "grund": "At der ikke findes vilkår for genbrug på ast.dk, siger ingen vist tekst.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-beboerklagenaevn.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-beboerklagenaevn.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for, at beboerklagenævnsafgørelser offentliggøres løbende.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-beboerklagenaevn.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "naevn-huslejenaevn.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-huslejenaevn.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "naevn-konkurrenceankenaevnet.licens",
+  "dom": "baerer",
+  "grund": "Påstanden gengiver kun ophavsretslovens § 9, stk. 1 og 2; citatet og konteksten siger begge dele.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-taksationskommissionen.licens",
+  "dom": "baerer",
+  "grund": "Påstanden gengiver kun ophavsretslovens § 9, stk. 1 og 2; citatet og konteksten siger begge dele.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "plan-spildevandsplan.url",
+  "dom": "delvist",
+  "grund": "Adressen er Miljøstyrelsens vejledning om spildevandstilladelser, ikke plantypens egen side.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "plan-spildevandsplan.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "plan-stoejhandlingsplaner.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "plan-vandforsyningsplan.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "reg-affaldsregulativer.licens",
+  "dom": "delvist",
+  "grund": "At affaldsregulativer og gebyrblade er generelle, bindende kommunale forskrifter, er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "reg-byggesagsgebyr.licens",
+  "dom": "delvist",
+  "grund": "At gebyrinstrukser og takstblade er generelle kommunale forskrifter, er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant sty-danmarks-faengsler|klageinstans|sty-politikredsene",
+  "dom": "delvist",
+  "grund": "§ 15 siger kun 'politiet'; at det er politikredsene (politidirektørerne), der træffer afgørelsen, er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)]",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for Konkurrencestyrelsens fusion ind i KFST.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)]",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for Forbrugerstyrelsens fusion ind i KFST.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "sty-planstyrelsen.hjemmel",
+  "dom": "delvist",
+  "grund": "Kun titlen på en historisk henlæggelsesbekendtgørelse; oprettelse, nedlæggelse 1992 og Landsplanafdelingens placering er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-planstyrelsen.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Intet viser, at Planstyrelsen er nedlagt; titlen fra 1986 siger intet om opdatering.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-planstyrelsen.baseline",
+  "dom": "delvist",
+  "grund": "Navnet er vist, men hverken status nedlagt eller placeringen under Miljøministeriet.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-energitilsynet.licens",
+  "dom": "delvist",
+  "grund": "At der ingen åben licens er, og at årspublikationerne har almindelig ophavsret, er ikke vist.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "vejl-at-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Siden er en oversigt over nye og ophævede vejledninger, ikke vist som seriens egen side.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "vejl-at-vejledninger.licens",
+  "dom": "baerer",
+  "grund": "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning.",
+  "undersoegt": "ja"
+ }
+]

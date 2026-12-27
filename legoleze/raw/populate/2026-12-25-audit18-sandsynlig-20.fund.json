@@ -1,0 +1,710 @@
+{
+ "omraade": "audit18-sandsynlig-20",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-advokatnaevnets-virksomhed",
+   "type": "hjemmel_for",
+   "to": "naevn-advokatnaevnet",
+   "beskrivelse": "BEK 1630/2024 fastsætter Advokatnævnets virksomhed, herunder afdelinger (§ 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "§ 1. Advokatnævnet har til opgave at behandle klager over, at en advokat har tilsidesat god advokatskik (disciplinærsager), klager, der vedrører det vederlag, som en advokat har forlangt for sit arbejde (salærklager)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "§ 2. Advokatnævnet kan virke samlet eller i afdelinger. Stk. 2. Hver afdeling består af 7 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "Bekendtgørelse om Advokatnævnets virksomhed ved behandling af klager over advokater m.v. I medfør af § 144, stk. 3, § 147 c, stk. 7, og § 147 h, stk. 4, i lov om rettens pleje"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-medicintilskudsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-medicintilskudsnaevnet",
+   "beskrivelse": "Forretningsordenen er fastsat af ministeriet efter sundhedslovens § 155, stk. 3, og regulerer nævnets arbejde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1565",
+     "citat": "I medfør af § 155, stk. 3, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1565",
+     "citat": "§ 1. Denne forretningsorden har til formål at fastlægge rammerne for arbejdet i Medicintilskudsnævnet, der, jf. § 155 i sundhedsloven, rådgiver Lægemiddelstyrelsen i sager om tilskud til lægemidler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1565",
+     "citat": "Kapitel 3 Medicintilskudsnævnets opgaver og kompetence § 5. Medicintilskudsnævnet rådgiver Lægemiddelstyrelsen i sager om tilskud til lægemidler herunder"
+    }
+   ]
+  },
+  {
+   "from": "bek-valgnaevnet-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Forretningsordenen er fastsat af ministeriet efter folketingsvalglovens § 17, stk. 7; efter § 1 nedsætter ministeren nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "I medfør af § 17, stk. 7, i lov om valg til Folketinget, jf. lovbekendtgørelse nr. 294 af 7. marts 2022, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "§ 1. Indenrigs- og boligministeren nedsætter et valgnævn, der træffer afgørelse om 1) optagelse på valglisten til folketingsvalg efter § 16, stk. 2, i lov om valg til Folketinget,"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsloeshedsforsikring",
+   "type": "hjemmel_for",
+   "to": "org-a-kasser",
+   "beskrivelse": "Loven regulerer anerkendelse, drift og tilsyn med de anerkendte arbejdsløshedskasser (§ 88).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "§ 30. Ved en arbejdsløshedskasse forstås i denne lov en forening af personer, der har sluttet sig sammen alene med det formål at sikre sig økonomisk bistand i tilfælde af ledighed og at administrere andre ordninger og beskæftigelsesrettede indsatser, som ifølge lovgivning er henlagt til kasserne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "§ 31. Beskæftigelsesministeren anerkender efter ansøgning arbejdsløshedskasser, der opfylder betingelserne i § 32."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "§ 88. Direktøren for Styrelsen for Arbejdsmarked og Rekruttering fører tilsyn med de anerkendte arbejdsløshedskasser. Tilsynet omfatter kassernes administration, udbetalingstilrettelæggelse, egenkontrol, økonomi, regnskaber og revision"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsskadesikring",
+   "type": "hjemmel_for",
+   "to": "org-arbejdsmarkedets-erhvervssikring",
+   "beskrivelse": "§ 44, stk. 1: AES' afgørelser efter § 40 kan indbringes for Ankestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+     "citat": "§ 40. Arbejdsmarkedets Erhvervssikring træffer, medmindre andet er fastsat, afgørelse om alle spørgsmål efter denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+     "citat": "§ 44. Arbejdsmarkedets Erhvervssikrings afgørelser efter § 40 kan indbringes for Ankestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "lov-bestyrelse-og-brug-af-folkekirkens-kirker",
+   "type": "hjemmel_for",
+   "to": "tilsyn-biskopperne",
+   "beskrivelse": "Loven gør biskoppens afgørelser om kirkerne påklagelige til kirkeministeren (§ 23).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Stk. 4. Uoverensstemmelser om tidspunkterne for brug af en kirke afgøres af biskoppen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "§ 23. Biskoppens afgørelser efter loven kan påklages til kirkeministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Bekendtgørelse af lov om bestyrelse og brug af folkekirkens kirker m.m. 2014 2014-03-29 2014-04-02 2026-11-10 Valid 330"
+    }
+   ]
+  },
+  {
+   "from": "lov-digital-post",
+   "type": "hjemmel_for",
+   "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "Digitaliseringsstyrelsen er dataansvarlig for Digital Post.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/686",
+     "citat": "Digitaliseringsstyrelsen er dataansvarlig for Digital Post, jf. § 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1941",
+     "citat": "2. Efter § 2 indsættes før overskriften før § 3: Dataansvar § 2 a. Digitaliseringsstyrelsen er dataansvarlig for Digital Post, jf. § 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2011",
+     "citat": "§ 1. § 1, nr. 1-3 og 6, i lov nr. 1941 af 15. december 2020 om ændring af lov om Digital Post fra offentlige afsendere (Hjemtagelse til Digitaliseringsstyrelsen af dataansvar, strategisk ejerskab og beslutningskompetence for Digital Post, etablering af visningsklienter og flytning af borgeres og virksomheders post) sættes i kraft."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2011",
+     "citat": "§ 2. Bekendtgørelsen træder i kraft den 25. november 2021."
+    }
+   ]
+  },
+  {
+   "from": "lov-retshaandhaevelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2016-680",
+   "beskrivelse": "Gennemfører direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+     "citat": "Lov om retshåndhævende myndigheders behandling af personoplysninger 1) Loven gennemfører Europa-Parlamentets og Rådets direktiv 2016/680/EU af 27. april 2016 om beskyttelse af fysiske personer"
+    }
+   ]
+  },
+  {
+   "from": "lov-trossamfundsloven",
+   "type": "hjemmel_for",
+   "to": "kilde-trossamfundsregistret",
+   "beskrivelse": "§ 7, stk. 4: anerkendelsen indføres i Trossamfundsregistret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+     "citat": "Bekendtgørelse af lov om trossamfund uden for folkekirken (trossamfundsloven) Herved bekendtgøres lov nr. 1533 af 19. december 2017"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+     "citat": "Stk. 4. Anerkendelsen indføres i Trossamfundsregistret, der henhører under By-, Land- og Kirkeministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-driftsmaessige-forskrifter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/116228",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/116228",
+     "citat": "BEK nr 212 af 27/03/2008 (Historisk) Bekendtgørelse om driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker Ministerium:"
+    }
+   ]
+  },
+  {
+   "id": "bek-forbrugerombudsmandens-virksomhed",
+   "felt": "hjemmel",
+   "tekst": "Markedsføringslovens § 22, stk. 5 (lovbekendtgørelse nr. 1216 af 25/09/2013). Bemyndigelsen står i dag i markedsføringslovens § 25, stk. 6, og bekendtgørelsen er forblevet i kraft efter lovens § 40, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1249",
+     "citat": "I medfør af § 22, stk. 5, i lov om markedsføring, jf. lovbekendtgørelse nr. 1216 af 25. september 2013, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 5. Erhvervsministeren fastsætter nærmere regler om Forbrugerombudsmandens virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1669",
+     "citat": "I lov om markedsføring, jf. lovbekendtgørelse nr. 1420 af 2. december 2024, foretages følgende ændringer: 1. I § 25 indsættes efter stk. 2 som nyt stykke: Stk. 3. Ved tilsyn med handelspraksis efter § 11, stk. 2, kan Forbrugerombudsmanden gøre brug af skjult identitet. Stk. 3-5 bliver herefter stk. 4-6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1669",
+     "citat": "§ 12 Ikrafttrædelse Stk. 1. Loven træder i kraft den 1. januar 2025, jf. dog stk. 2-5. Stk. 2. § 2, nr. 1, 5, 8 og 12, § 3, nr. 5, 6 og 8-10, og §§ 5 og 8-11 træder i kraft den 1. april 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 3. Regler fastsat i medfør af lov om markedsføring, jf. lovbekendtgørelse nr. 1216 af 25. september 2013, forbliver i kraft, indtil de ophæves eller afløses af forskrifter udstedt i medfør af denne lov."
+    }
+   ]
+  },
+  {
+   "id": "bek-friplejeboligleverandoerer-certificering",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+     "citat": "Bekendtgørelse om certificering af friplejeboligleverandører 2025 2025-05-15 2025-05-28 2026-06-23 Valid 580 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-godkendelse",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)",
+   "periode": "2012 – 2024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "bekendtgørelse nr. 1454 af 20. december 2012 om godkendelse af listevirksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/190149",
+     "citat": "BEK nr 725 af 06/06/2017 (Historisk) Bekendtgørelse om godkendelse af listevirksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/223906",
+     "citat": "BEK nr 1394 af 21/06/2021 (Historisk) Bekendtgørelse om godkendelse af listevirksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1083 af 9. august 2023 om godkendelse af listevirksomhed ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+     "citat": "Bekendtgørelse om godkendelse af listevirksomhed 2024 2024-09-02 2024-09-11 2026-11-24 Valid 1027"
+    }
+   ]
+  },
+  {
+   "id": "bek-naturgenopretningsplan",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning 2025 2025-06-18 2025-06-24 2026-06-23 Valid 786 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-nettilslutning-elproduktion",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/894",
+     "citat": "Bekendtgørelse om nettilslutning af elproduktionsanlæg 2026 2026-10-09 2026-10-15 2026-10-16 Valid 894 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-offentliggoerelse-iso-45001",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/688",
+     "citat": "Bekendtgørelse om offentliggørelse af oplysninger om virksomheder med et internationalt arbejdsmiljøcertifikat efter ISO 45001 2025 2025-06-16 2025-06-19 2026-06-23 Valid 688 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-plandata",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024",
+   "periode": "2018 – ca. 2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+     "citat": "Bekendtgørelse om det digitale planregister Plandata.dk 2018 2018-09-24 2018-09-28 2026-11-10 Historic 1191 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+     "citat": "B20240043105 2024-04-24 Bekendtgørelse om ændring af bekendtgørelse om det digitale planregister Plandata.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+     "citat": "§ 1. Erhvervsstyrelsen fører Plandata.dk, som er Erhvervsministeriets offentligt tilgængelige register"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "§ 6. Bekendtgørelsen træder i kraft den 19. juni 2025. Stk. 2. Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-retslaegeraadets-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2001/1068",
+     "citat": "Bekendtgørelse om forretningsorden for Retslægerådet 2001 2001-12-17 2001-12-27 2026-02-12 Valid 1068 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-sikkerhedsskiltning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/518",
+     "citat": "Bekendtgørelse om sikkerhedsskiltning og anden form for signalgivning (* 1) 1994 1994-06-17 1997-09-24 2026-06-23 Valid 518 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-simple-trykbeholdere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1304",
+     "citat": "Bekendtgørelse om indretning m.v. af simple trykbeholdere 2015 2015-11-23 2015-11-27 2026-11-19 Valid 1304 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-stoej-arbejdet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/63",
+     "citat": "Bekendtgørelse om beskyttelse mod udsættelse for støj i forbindelse med arbejdet 2006 2006-02-06 2006-02-13 2026-06-23 Valid 63 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-stoejkortlaegning",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1596 af 13/12/2018, BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)",
+   "periode": "2011 – 2021",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2011 2011-12-21 2011-12-23 2026-11-24 Historic 1309"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1065",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2017 2017-09-12 2017-09-14 2026-11-24 Historic 1065"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1596",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1065 af 12. september 2017 om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1596",
+     "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2018 2018-12-13 2018-12-20 2026-11-24 Historic 1596"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "§ 34. Bekendtgørelsen træder i kraft den 1. december 2021. Stk. 2. Bekendtgørelse nr. 1596 af 13. december 2018 om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-trykbaerende-udstyr",
+   "felt": "hjemmel",
+   "tekst": "Udstedt 2015 i medfør af § 2, stk. 2, § 4, stk. 3, § 6, stk. 3, § 7, stk. 2, § 8, stk. 3, § 9, stk. 3, § 11, § 13, § 17, stk. 4, § 20, § 21, stk. 1, og § 27, stk. 4, i lov nr. 155 af 20/2/2013 om indretning m.v. af visse produkter; indledningen er siden BEK 493/2026 affattet med produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK 22/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+     "citat": "I medfør af § 2, stk. 2, § 4, stk. 3, § 6, stk. 3, § 7, stk. 2, § 8, stk. 3, § 9, stk. 3, § 11, § 13, § 17, stk. 4, § 20, § 21, stk. 1, og § 27, stk. 4, i lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter, og efter bemyndigelse i henhold til lovens § 22, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "§ 1 I bekendtgørelse nr. 190 af 19. februar 2015 om indretning m.v. af trykbærende udstyr, som ændret ved bekendtgørelse nr. 480 af 25. maj 2016, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-ve-tilladelsesproces",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE 2025 2025-05-15 2025-05-16 2026-06-20 Valid 487"
+    }
+   ]
+  },
+  {
+   "id": "dom-kredsretterne-i-groenland",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelov for Grønland § 1: kredsretterne er en del af de almindelige domstole. § 2, stk. 1: Grønland inddeles i 4 retskredse. § 3, stk. 1: hver kredsret består af en eller flere kredsdommere, som efter indstilling af Dommerrådet udnævnes af Domstolsstyrelsen. § 55: kredsretterne er 1. instans for bl.a. kriminalsager, skiftesager og sager om umyndiggørelse og værgemål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "§ 1. De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "§ 2. Grønland inddeles i 4 retskredse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "§ 3. Hver kredsret består af en eller flere kredsdommere, som efter indstilling af Dommerrådet udnævnes af Domstolsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Kredsretterne er 1. instans for kriminalsager, jf. § 54, nr. 2, skiftesager, jf. § 54, nr. 3, sager om umyndiggørelse og værgemål, jf. § 54, nr. 4,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/414",
+     "citat": "4. I § 55 og § 57, stk. 1, indsættes efter »lovgivningen«: », herunder arveloven, lov om skifte af dødsboer og lov om ægtefælleskifte m.v.,«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/414",
+     "citat": "Stk. 2. Justitsministeren fastsætter tidspunktet for ikrafttrædelse af lovens § 2, nr. 4, 6 og 8, og §§ 4-6."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2006-118",
+   "felt": "identifikatorer",
+   "celex": "32006L0118",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/118/oj/eng",
+     "citat": "Document 32006L0118 Help Print"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2006/118/oj/eng",
+     "citat": "Directive 2006/118/EC of the European Parliament and of the Council of 12 December 2006 on the protection of groundwater against pollution and deterioration"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-24",
+   "felt": "identifikatorer",
+   "celex": "32014L0024",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/24/oj",
+     "citat": "Document 32014L0024 Help Print"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/24/oj",
+     "citat": "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement and repealing Directive 2004/18/EC"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-25",
+   "felt": "identifikatorer",
+   "celex": "32014L0025",
+   "belaeg": [
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/25/oj",
+     "citat": "Document 32014L0025 Help Print"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dir/2014/25/oj",
+     "citat": "Directive 2014/25/EU of the European Parliament and of the Council of 26 February 2014 on procurement by entities operating in the water, energy, transport and postal services sectors"
+    }
+   ]
+  },
+  {
+   "id": "fond-nordsoefonden",
+   "felt": "hjemmel",
+   "tekst": "Lov om Nordsøenheden og Nordsøfonden (LBK nr. 126 af 02/02/2023), § 7: offentlig fond, der varetager statens deltagelse i licenser til kulbrinter og CO2-lagring.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+     "citat": "Bekendtgørelse af lov om Nordsøenheden og Nordsøfonden 2023 2023-02-02 2023-02-06 2023-02-07 Valid 126 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+     "citat": "§ 7. Nordsøfonden er en offentlig fond, der varetager den statslige deltagelse i licenser til efterforskning og indvinding af kulbrinter og den statslige deltagelse i licenser vedrørende CO 2 -lagring og dertil relaterede aktiviteter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-cde-forbudsliste",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 414 af 13/03/2021 § 2, stk. 1 (ministeren træffer afgørelse om optagelse på en offentlig forbudsliste) og § 4, stk. 2 (listen kan offentliggøres med nærmere angivne oplysninger).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer 2021 2021-03-13 2021-03-13 2021-03-13 Valid 414 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "§ 2. Udlændinge- og integrationsministeren kan på baggrund af en indstilling fra Udlændingestyrelsen træffe afgørelse om, hvorvidt fysiske og juridiske personer, herunder udenlandske statslige myndigheder og statsligt styrede organisationer og virksomheder, der modarbejder eller underminerer demokrati og grundlæggende friheds- og menneskerettigheder, skal optages på en offentlig forbudsliste."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "Stk. 2. Den offentlige forbudsliste kan offentliggøres med oplysninger om fysiske personers navn, nationalitet, opholdsland, fødselsdato, fødested og adresse og juridiske personers navn, logo, adresse og ledelse."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Dommene offentliggøres på Styrelsen for Patientklagers hjemmeside som kort referat og i fuldt, anonymiseret omfang; enkeltdomme ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    },
+    {
+     "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+     "citat": "mod Ankenævnet for Patienterstatningen Denne afgørelse er truffet af dommer"
+    }
+   ]
+  },
+  {
+   "id": "lov-autorisationsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2019/30",
+   "lovtidende": "LBK nr 30 af 11/01/2019",
+   "andet": "Grundlov LOV nr. 401 af 28/04/2014, ændret ved § 44 i lov nr. 525/2015 og § 34 i lov nr. 61/2018.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Bekendtgørelse af lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet 2019 2019-01-11 2019-01-12 2025-03-22 Valid 30 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Herved bekendtgøres lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, med de ændringer, der følger af § 44 i lov nr. 525 af 29. april 2015 og § 34 i lov nr. 61 af 30. januar 2018."
+    }
+   ]
+  },
+  {
+   "id": "lov-energimaerkningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger"
+    }
+   ]
+  },
+  {
+   "id": "lov-planklagenaevnsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Lov om Planklagenævnet 2016 2016-12-20 2016-12-20 2026-12-03 Valid 1658 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i disciplinærsag (irettesættelse, bøde, betinget eller midlertidig frakendelse)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "sendes til Advokatrådet, jf. BEK 1630/2024 § 24, stk. 4"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt",
+     "note": "skal offentliggøres på nævnets hjemmeside"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "Stk. 3. Nævnets afgørelser i disciplinærsager og i sager om valgbarhed skal indeholde oplysning om adgangen til domstolsprøvelse og fristen herfor."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "en irettesættelse eller pålægge vedkommende, fællesskabet eller selskabet en bøde på indtil 300.000 kr."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "kan Advokatnævnet betinget frakende advokaten retten til at udføre sager"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatnævnets afgørelse om midlertidig frakendelse varer, indtil"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "Nævnets kendelser sendes desuden til Advokatrådet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1630",
+     "citat": "§ 7. Advokatnævnet afgiver en årlig beretning om sin virksomhed til justitsministeren. Nævnet offentliggør beretningen på sin hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-patienterstatningen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "principielle afgørelser (anonymiseret, eventuelt resumeret)",
+     "bindende": "ukendt",
+     "note": "skal offentliggøres efter forretningsordenens § 21, stk. 2"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt",
+     "note": "beretningen for 2025 gennemgår nævnets praksis i udvalgte sager"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen I medfør af § 58 a"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "§ 21. Ankenævnet afgiver en årlig redegørelse om sin virksomhed, som sendes til indenrigs- og sundhedsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Stk. 2. Afgørelser, der er af principiel betydning og egnet som vejledning om nævnets praksis, offentliggøres i anonymiseret og eventuelt resumeret form."
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "ÅRSBERETNING Ankenævnet for Patienterstatningen 2025"
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "5. CASES ................................................................................. 23 5.1. Vores praksis i udvalgte sager"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

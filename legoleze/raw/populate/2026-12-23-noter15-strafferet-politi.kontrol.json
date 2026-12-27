@@ -1,0 +1,78 @@
+[
+ {
+  "hvor": "rettelse sty-politiklagemyndigheden.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-bevismiddeltilsynet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bevismiddeltilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/orienteringssager/konkrete-sager/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-rigsadvokatmeddelelsen.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9478",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9804/pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

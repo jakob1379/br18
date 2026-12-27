@@ -1,0 +1,830 @@
+[
+ {
+  "id": "a18-0006",
+  "hvor": "bek-atex-produkter.tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket (periode: 2016 – 1. juli 2022)",
+  "begrundelse": "Perioden sagde 'ca. 2022'; ophævelsen er 1. juli 2022.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-atex-produkter",
+    "felt": "tidligere_navne",
+    "navn": "ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016",
+    "periode": "2016 – 1. juli 2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2022. Stk. 2. Bekendtgørelse nr. 1305 af 23. november 2015 om indretning m.v. af materiel og sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære og bekendtgørelse nr. 289 af 17. marts 2016 om elektrisk materiel og elektriske sikringssystemer til anvendelse i eksplosionsfarlig atmosfære ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+      "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-3227",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-atex-produkter",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0008",
+  "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: bekendtgørelse 259/2007 har ingen præambel i kopien, og genoptrykket i KEN 9470 udelader den.",
+  "grunde": [
+   "Ingen belæg; bekendtgørelsens præambel findes ikke i kopien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0009",
+  "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2383",
+  "hvor": "bek-brs-tilsyn-henlaeggelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: bekendtgørelse 27/1994 har ingen præambel i kopien.",
+  "grunde": [
+   "Ingen belæg; bekendtgørelsen har ingen præambel i kopien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3141",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-tilsyn-henlaeggelse",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: bekendtgørelse 27/1994 har ingen præambel i kopien.",
+  "grunde": [
+   "Ingen belæg; hjemmelsforholdet kan ikke læses uden præambel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0015",
+  "hvor": "bek-byggevarer-cpr2011.tidligere_navne[BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket (periode som rettet i fundfilen)",
+  "begrundelse": "Henvisningen til et høringsudkast er taget ud, og startdatoen er ikrafttrædelsen 1. juli 2021.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-byggevarer-cpr2011",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)",
+    "periode": "01/07/2021 – 08/01/2026 (BEK nr. 1465 af 28/06/2021 om markedsføring, salg og markedskontrol af byggevarer; ophævet ved BEK nr. 1832 af 22/12/2025)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+      "citat": "Bekendtgørelsen træder i kraft den 8. januar 2026. Stk. 2. Bekendtgørelse nr. 1465 af 28. juni 2021 om markedsføring, salg og markedskontrol af byggevarer ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+      "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring:"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1465",
+      "citat": "Kapitel 5 Ikrafttræden og overgangsbestemmelser § 16. Bekendtgørelsen træder i kraft den 1. juli 2021."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2832",
+  "hvor": "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bemærkningen om et uddrag fra Lovguiden er taget ud; tilsynet er belagt med bekendtgørelsens § 4 og ændringen ved BEK 10/2026.",
+  "grunde": [
+   "Kun definitionshenvisning til 2019/1020 og tilsyn efter 305/2011; intet viser, at bekendtgørelsen gennemfører eller supplerer markedsovervågningsforordningen."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2825",
+  "hvor": "kant bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2833",
+  "hvor": "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Kun definitioner, der henviser til 2019/1020; intet viser, at bekendtgørelsen gennemfører eller supplerer markedsovervågningsforordningen."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0020",
+  "hvor": "bek-eksplosionsfarlige-omraader.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: bekendtgørelse 590/2003 har ingen præambel i kopien.",
+  "grunde": [
+   "Ingen belæg; bekendtgørelsen har ingen præambel i kopien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2827",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: bekendtgørelse 590/2003 har ingen præambel i kopien.",
+  "grunde": [
+   "Ingen belæg; hjemmelsforholdet kan ikke læses uden præambel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2824",
+  "hvor": "kant vejl-udstykningskontrol|henviser_til|bek-udstykningskontrol",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0776",
+  "hvor": "naevn-flygtningenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; kun 'endelige'. Bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0774",
+  "hvor": "naevn-udlaendingenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende. Bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2117",
+  "hvor": "sty-nationalt-id-center.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0768",
+  "hvor": "sty-siri.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0567",
+  "hvor": "sty-social-og-boligstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen Familieretshuset Social- og Boligstyrelsen"
+   },
+   {
+    "url": "https://www.sbst.dk/om-os/organisation",
+    "citat": "Social- og Boligstyrelsen er en del af Socialministeriet."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0706",
+  "hvor": "sty-statens-serum-institut.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "EPI-NYT-oversigten går tilbage til 2000, ikke 2010.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0918",
+  "hvor": "sty-statsadvokaterne.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Statsadvokaturer Statsadvokaten i Viborg Tlf. 72 68 90 00 Mail sav@ankl.dk",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0696",
+  "hvor": "sty-styrelsen-for-patientklager.tidligere_navne[Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket",
+  "grunde": [
+   "Årstallet 2016 for navneskiftet modsiges: Styrelsen for Patientklagers egen side (stpk.dk, praksissammenfatning om journalføring) siger 8. oktober 2015. Lov 656/2016 ændrede kun navnet i lovteksten."
+  ],
+  "tredje_citat": "Det tidligere Patientombuddet blev den 8. oktober 2015 en del af Styrelsen for Patientsikkerhed.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0693",
+  "hvor": "sty-styrelsen-for-patientsikkerhed.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Noten sagde, at tilsynsrapporter har egne sider med PDF; det er ikke belagt og er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0688",
+  "hvor": "sty-sundhedsstyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "www.sst.dk afviser værktøjet ('ukendt'), og citatet for en adresse skal stå på dens eget domæne.",
+  "grunde": [
+   "Ingen belæg; sst.dk afviser værktøjet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0585",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+   },
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen, som en styrelse under By,- land- og transportministeriet."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0766",
+  "hvor": "sty-udlaendingestyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0589",
+  "hvor": "sty-vurderingsstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0592",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: de tekniske forskrifter fra 1990 har ingen tekst i kopien, så den oprindelige hjemmel kan ikke læses.",
+  "grunde": [
+   "Ingen belæg; forskrifterne har ingen tekst i kopien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0597",
+  "hvor": "tf-gasser.tidligere_navne[F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "tf-gasser",
+    "felt": "tidligere_navne",
+    "navn": "F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere",
+    "periode": "1944/1985 – 2010",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1444",
+      "citat": "§ 4. Bekendtgørelsen træder i kraft den 23. december 2010. Stk. 2. Bekendtgørelse nr. 160 af 26. april 1985 om F-gas (Flaskegas) og bekendtgørelse nr. 305 af 30. september 1944 om opbevaring af transportable beholdere med sammentrykkede, fordråbede eller under tryk opløste luftarter ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-1136",
+  "hvor": "tilsyn-bevismiddeltilsynet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1106",
+  "hvor": "tilsyn-biskopperne.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er Sundheds- og Kirkeministeriets side om biskoppen, ikke biskoppernes egen. Forsiden af folkekirken.dk nævner ikke biskopper.",
+  "mangler": "En side, der er biskoppernes egen.",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+    "citat": "Biskoppen er den øverste gejstlige myndighed i stiftet."
+   }
+  ],
+  "grunde": [
+   "Siden omtaler biskoppen, men intet viser, at den er biskoppernes egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1745",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "§ 4 Stk. 1. Loven træder i kraft den 1. oktober 2024, jf. dog stk. 2. Stk. 2. § 1, § 2, nr. 4, 5, 7, 8 og 10, og § 3 træder i kraft den 1. januar 2025.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2985",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dokumentet siger, at AB 18 er udfærdiget af et udvalg; styrelsen står kun med journalnummer i dokumentdata.",
+  "mangler": "Et udsagn om, at Trafik-, Bygge- og Boligstyrelsen har udgivet AB 18.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr. BS0601-00001"
+   }
+  ],
+  "grunde": [
+   "Styrelsen står kun i dokumentdata med journalnummer; ingen underskrift eller tekst viser, at den udsteder AB 18, som et udvalg har udfærdiget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1159",
+  "hvor": "vejl-abr18.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'ukendt' og at vejledningen erstatter og ophæver den tidligere udgave; kilden siger kun, at redaktionelle fejl er rettet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1160",
+  "hvor": "vejl-abt18.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'ukendt' og at vejledningen erstatter og ophæver den tidligere udgave; kilden siger kun, at redaktionelle fejl er rettet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3220",
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|cirk-retsinformation-pligtaflevering",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "VEJ nr 9594 af 09/07/2021 (Gældende) Vejledning om administrative forskrifter",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2979",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsen står kun med journalnummer i dokumentdata; det viser ikke, at den har udstedt vejledningen.",
+  "mangler": "Et udsagn om, at Social- og Boligstyrelsen har udstedt eller udgivet vejledningen om almen udlejning.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "citat": "Social- og Boligstyrelsen, j.nr. 2023-4034"
+   }
+  ],
+  "grunde": [
+   "Styrelsen ses kun med journalnummer; underskriftsfeltet nævner ministeriet, så udstedelse ved styrelsen er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0606",
+  "hvor": "vejl-boligstoette-satser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0610",
+  "hvor": "vejl-ens-energivejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden dækker kun energimærkning, ikke de øvrige emner i samlingen. Ingen anden side kunne søges frem.",
+  "mangler": "En side, der samler Energistyrelsens energivejledninger for alle samlingens emner.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Energistyrelsens retningslinjer for energikonsulenter fremgår af 'Håndbog for energikonsulenter'"
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Relevant lovgivning og retningslinjer for energimærkningsområdet."
+   }
+  ],
+  "grunde": [
+   "Siden dækker kun energimærkning; varmeforsyning, VE og energieffektivitet er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1161",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Lovgrundlag Europa-parlamentets og rådets direktiv (EU) 2015/1535 Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0612",
+  "hvor": "vejl-fob-myndighedsguiden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "At guiden ingen hjemmel har, står ingen steder; siderne beskriver kun indholdet.",
+  "mangler": "Et udsagn om, hvilken bestemmelse guiden bygger på, eller at den ingen har.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+    "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål, som erfaringsmæssigt giver anledning til problemer."
+   }
+  ],
+  "grunde": [
+   "Intet siger, at guiden mangler hjemmel; formålet om at hjælpe sagsbehandlere er heller ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0616",
+  "hvor": "vejl-henvisning-standarder.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug fundet på vejledningens side eller cookiesiden.",
+  "mangler": "Sitets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg vist for licens eller ophavsretlig status."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0617",
+  "hvor": "vejl-individuel-maaling.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Ingen fast frekvens angivet' er taget ud; siderne siger intet om frekvens.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3122",
+  "hvor": "kant min-undervisning|udsteder|vejl-klager-over-mobning",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen ligger på uvm.dk uden angivet afsender, og uvm.dk rummer også styrelsernes indhold.",
+  "mangler": "Et udsagn om, at Undervisningsministeriet har udstedt eller udgivet vejledningen.",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+    "citat": "Uvm.dk er den samlede indgang til Undervisningsministeriet."
+   },
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+    "citat": "Uvm.dk rummer også indhold fra ministeriets styrelser, Styrelsen for It og Læring og Styrelsen for Undervisning og Kvalitet."
+   }
+  ],
+  "grunde": [
+   "Citaterne omtaler kun uvm.dk generelt; vejledningen og dens udsteder nævnes ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0621",
+  "hvor": "vejl-miljoeoplysningsloven.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Ingen fast frekvens angivet' og 'tidligere udgaver: ukendt' er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0623",
+  "hvor": "vejl-miljoevurdering-planer.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Ingen fast frekvens angivet' er taget ud; siderne siger intet om frekvens.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0629",
+  "hvor": "vejl-planloven-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "At vejledningerne ingen hjemmel har eller kræver, står ingen steder; kun henvisningen til planloven ses.",
+  "mangler": "Et udsagn om, at vejledningerne til planloven udstedes uden lovhjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+    "citat": "Vejledningen omhandler planlovens §§ 34-38 og er en revision af"
+   }
+  ],
+  "grunde": [
+   "Én vejledning henviser til planloven; intet siger, at samlingens vejledninger er uden lovhjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2487",
+  "hvor": "vejl-pvs-guidelines-design.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2483",
+  "hvor": "vejl-pvs-guidelines-varemaerker.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0634",
+  "hvor": "vejl-udstykningskontrol.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at vejledningen er vejledende; bindende er sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0636",
+  "hvor": "vejl-vindmoeller.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Enkeltstående' er taget ud; ingen kilde siger det.",
+  "handling": "loeft"
+ }
+]

@@ -1,0 +1,2960 @@
+{
+ "omraade": "kultur",
+ "noder": [
+  {
+   "id": "lov-arkivloven",
+   "navn": "Arkivloven (bekendtgørelse af arkivloven)",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "Herved bekendtgøres arkivloven, jf. bekendtgørelse nr. 1035 af 21. august 2007"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1201",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "Herved bekendtgøres arkivloven, jf. bekendtgørelse nr. 1035 af 21. august 2007"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "Herved bekendtgøres arkivloven, jf. bekendtgørelse nr. 1035 af 21. august 2007"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/1201",
+    "lovtidende": "LBK nr. 1201 af 28/09/2016",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+      "citat": "Arkivloven Lovbekendtgørelse nr. 1201 af 28. september 2016"
+     }
+    ]
+   },
+   "note": "Rammelov for offentlige arkivalier: bevaring, kassation, aflevering, tilgængelighedsfrister og adgang til endnu ikke tilgængelige arkivalier."
+  },
+  {
+   "id": "org-rigsarkivet",
+   "navn": "Rigsarkivet",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Arkivloven (LBK nr. 1201 af 28/09/2016): § 2 (Rigsarkivet er et offentligt arkiv), § 3 (ledes af rigsarkivaren, som kulturministeren udpeger), § 4 (formål: sikre bevaringen af arkivalier), § 10, stk. 4 (tilsyn med reglerne om bevaring og kassation) og § 31 (tilladelse til benyttelse, før tilgængelighedsfristen er udløbet).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+      "citat": "Arkivloven Lovbekendtgørelse nr. 1201 af 28. september 2016"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "§ 2. De offentlige arkiver består af Rigsarkivet samt af kommunale og regionale arkiver."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "§ 3. Rigsarkivet ledes af rigsarkivaren. Rigsarkivaren udpeges af kulturministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "§ 4. Rigsarkivet har til formål 1) at sikre bevaringen af arkivalier, der har historisk værdi"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "§ 10. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om behandling, bevaring og kassation af statslige myndigheders arkivalier. Stk. 2. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om bevaring og kassation af kommunernes og regionernes arkivalier. Stk. 3. Kulturministeren kan bemyndige rigsarkivaren til at foretage den mere detaljerede regelfastsættelse om bevaring og kassation af offentlige arkivalier. Stk. 4. Rigsarkivet fører tilsyn med reglernes overholdelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "§ 31. Rigsarkivaren eller den, der af rigsarkivaren bemyndiges hertil, kan i konkrete tilfælde meddele tilladelse til benyttelse af dokumenter, arkivenheder eller grupper af arkivenheder, som er afleveret til Rigsarkivet, inden udløbet af tilgængelighedsfristerne"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende",
+      "note": "Rigsarkivet udsteder selv bekendtgørelser på arkivområdet"
+     },
+     {
+      "type": "afgørelse om tilgængelighed",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+      "citat": "En række bekendtgørelser mv. på arkivområdet udstedes direkte af Rigsarkivet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+      "citat": "Rigsarkivarens afgørelse om tilgængelighed efter § 31 kan påklages til vedkommende ressortmyndighed."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.rigsarkivet.dk/om-os/",
+    "belaeg": [
+     {
+      "url": "https://www.rigsarkivet.dk/om-os/",
+      "citat": "Læs om Rigsarkivets strategi, organisation og enheder."
+     }
+    ]
+   },
+   "note": "Klagevejen er delt: Rigsarkivarens afgørelse om tilgængelighed efter arkivlovens § 31 påklages til vedkommende ressortmyndighed (§ 43), mens afgørelser om indsigt i egne personoplysninger efter § 39 b påklages til Kulturministeriet (§ 43 a)."
+  },
+  {
+   "id": "kilde-rigsarkivet-bevaringsbestemmelser",
+   "navn": "Rigsarkivets oversigt over bestemmelser om bevaring og kassation af statslige myndigheders arkivalier",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+    "belaeg": [
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Se en oversigt over bestemmelser om bevaring og kassation for bestemte myndighedsområder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende",
+      "note": "linker til Retsinformation"
+     },
+     {
+      "type": "bevarings- og kassationsbestemmelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Bekendtgørelse nr. 183 af 10. marts 2009 om bevaring og kassation af anklagemyndighedens arkivalier (link til Retsinformation)"
+     },
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Bevarings- og kassationsbestemmelse for arkivalier fra fredningsnævn"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Listen er ordnet efter myndighed og linker til bekendtgørelserne på Retsinformation.",
+    "belaeg": [
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Se en oversigt over bestemmelser om bevaring og kassation for bestemte myndighedsområder. Anklagemyndigheder Bekendtgørelse nr. 183 af 10. marts 2009"
+     },
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Bekendtgørelse nr. 1081 af 8. juli 2016 (link til Retsinformation)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Bekendtgørelserne står med nummer og dato, fx »Bekendtgørelse nr. 344 af 8. april 2024« og »Bekendtgørelse nr. 518 af 8. juni 2026«.",
+    "belaeg": [
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Bekendtgørelse nr. 344 af 8. april 2024 om bevaring og kassation af arkivalier hos Kriminalforsorgens institutioner"
+     },
+     {
+      "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+      "citat": "Bekendtgørelse nr. 518 af 8. juni 2026 om ændring af bekendtgørelse om bevaring og kassation af politikredsenes arkivalier"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 1,
+    "begrundelse": "Indgang til Rigsarkivets egne forskrifter; selve teksterne ligger på Retsinformation."
+   }
+  },
+  {
+   "id": "lov-mediestoetteloven",
+   "navn": "Lov om mediestøtte",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Tilskud til trykte nyhedsmedier og til skrevne internetbaserede nyhedsmedier kan ydes som redaktionel produktionsstøtte"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/1604",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Tilskud til trykte nyhedsmedier og til skrevne internetbaserede nyhedsmedier kan ydes som redaktionel produktionsstøtte"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Tilskud til trykte nyhedsmedier og til skrevne internetbaserede nyhedsmedier kan ydes som redaktionel produktionsstøtte"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/1604",
+    "lovtidende": "LOV nr. 1604 af 26/12/2013",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/medier",
+      "citat": "Lov om mediestøtte Lov nr. 1604 af 26. december 2013"
+     }
+    ]
+   },
+   "note": "Ændret senest ved lov nr. 1747 af 29. december 2025, som ophævede kapitel 3 om sanktioner."
+  },
+  {
+   "id": "naevn-medienaevnet",
+   "navn": "Medienævnet",
+   "type": "nævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om mediestøtte (LOV nr. 1604 af 26/12/2013): § 11 (kulturministeren nedsætter nævnet, som behandler ansøgninger om tilskud og fører tilsyn med tilskudsmodtagerne), § 14 (afgørelserne kan ikke indbringes for anden administrativ myndighed) og § 16 (årlig rapport).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/medier",
+      "citat": "Lov om mediestøtte Lov nr. 1604 af 26. december 2013"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "§ 11. Kulturministeren nedsætter et medienævn, som behandler ansøgninger om tilskud i henhold til denne lov."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "§ 11. Kulturministeren nedsætter et medienævn, som behandler ansøgninger om tilskud i henhold til denne lov. Stk. 2. Nævnet fører tilsyn med tilskudsmodtagernes overholdelse af loven, bestemmelser fastsat i henhold til loven og vilkår for tilskud."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "§ 14. Medienævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "§ 16. Medienævnet offentliggør årligt en rapport om sine aktiviteter."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om mediestøtte",
+      "bindende": "ukendt",
+      "note": "kan ikke indbringes for anden administrativ myndighed"
+     },
+     {
+      "type": "årsrapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/medienaevnet",
+      "citat": "Medienævnets opgave er at behandle ansøgninger og træffe afgørelse om tilskud efter Lov om mediestøtte samt Bekendtgørelse om mediestøtte."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Medienævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Medienævnet offentliggør årligt en rapport om sine aktiviteter."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet",
+      "citat": "Medienævnet er nedsat af kulturministeren og består af syv medlemmer."
+     }
+    ]
+   },
+   "note": "Fordeler mediestøtten til trykte og skrevne internetbaserede nyhedsmedier. Loven lader Kulturstyrelsen stille sekretariat til rådighed (§ 15); nævnets side ligger i dag på Slots- og Kulturstyrelsens site."
+  },
+  {
+   "id": "kilde-medienaevnets-aarsrapporter",
+   "navn": "Medienævnets årsrapporter med oversigt over tildelte tilskud (slks.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "Neden for finder du Medienævnets årsrapporter. Årsrapporten omfatter en kvantitativ og kvalitativ beskrivelse af årets aktiviteter"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsrapport med oversigt over tildelte tilskud",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "herunder redegørelse for administrationen af tilskudsordningerne samt en oversigt over tildelte tilskud."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Én PDF pr. år på siden.",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "2025 Medienævnets årsrapport 2025 (pdf) 2024 Medienævnets årsrapport 2024 (pdf)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Rapporterne er navngivet efter år: »Medienævnets årsrapport 2025«, »Medienævnets årsrapport 2024«.",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "Medienævnets årsrapport 2025 (pdf) 2024 Medienævnets årsrapport 2024 (pdf)"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+      "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+     },
+     {
+      "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+      "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "årlig",
+    "versionshistorik": "Siden viser rapporter for 2020–2025.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+      "citat": "Medienævnet offentliggør årligt en rapport om sine aktiviteter."
+     },
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "MEDIENÆVNETS ÅRSRAPPORTER 2025 Medienævnets årsrapport 2025 (pdf)"
+     },
+     {
+      "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+      "citat": "2020 Medienævnets årsrapport 2020 (pdf)"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 3,
+    "begrundelse": "Samlet overblik over nævnets tildelinger; PDF, og sitets vilkår kræver tilladelse til genbrug af hele tekster."
+   }
+  },
+  {
+   "id": "raad-medieraadet-boern-unge",
+   "navn": "Medierådet for Børn og Unge",
+   "type": "råd",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Filmloven (LBK nr. 1354 af 04/09/2020): § 19 (kulturministeren nedsætter rådet), § 20 (film til børn under 11 og 15 år skal være godkendt af rådet) og § 23 (klage til kulturministeren kun over retlige spørgsmål). BEK nr. 978 af 18/06/2020: § 1 (sammensætning) og § 12 (revurdering).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/film",
+      "citat": "Bekendtgørelse af lov om film Lovbekendtgørelse nr. 1354 af 4. september 2020"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 19. Kulturministeren nedsætter Medierådet for Børn og Unge, som skal vejlede forældre m.fl. og udbydere af audiovisuelle medietjenester"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 20. Enhver film, der vises offentligt for eller erhvervsmæssigt sælges, udlejes eller udlånes offentligt i Danmark til børn under 11 og 15 år, skal forinden være godkendt for børn i den pågældende aldersgruppe af Medierådet for Børn og Unge"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 23. Klager over afgørelser, som er truffet af Medierådet for Børn og Unge i henhold til denne lov eller efter regler fastsat i medfør af loven, kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål."
+     },
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/film",
+      "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold Bekendtgørelse nr. 978 af 18. juni 2020"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "§ 1. Medierådet for Børn og Unge består af en formand og indtil 6 øvrige medlemmer, der beskikkes af kulturministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "§ 12. Hvis vurderingsudvalget, jf. § 2, skønner, at særlige grunde taler derfor, kan filmen efter anmodning fra anmelderen senere revurderes."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om aldersvurdering af film",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "retningslinjer for mærkning af programmer med aldersgrænser",
+      "bindende": "vejledende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "Medierådet for Børn og Unge giver anmelderen skriftlig besked om afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "vejledende retningslinjer for mærkning af programmer med aldersgrænser."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://medieraadet.dk/om-medieraadet",
+    "belaeg": [
+     {
+      "url": "https://medieraadet.dk/om-medieraadet",
+      "citat": "Medierådet arbejder med aldersmærkning af film samt på danske tv- og streamingtjenester."
+     }
+    ]
+   },
+   "note": "Rådets egen side beskriver revurdering (anke) hos rådets vurderingsudvalg; den afgørelse er endelig."
+  },
+  {
+   "id": "kilde-medieraadets-filmvurderinger",
+   "navn": "Medierådets filmdatabase (aldersvurderinger af film)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 978 af 18/06/2020 § 5, stk. 1, nr. 2: Medierådet skal sørge for, at afgørelserne om godkendelse af film, der forevises offentligt, gøres tilgængelige for offentligheden.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/film",
+      "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold Bekendtgørelse nr. 978 af 18. juni 2020"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "§ 5. Medierådet for Børn og Unge skal vejlede og oplyse forældre m.fl. og udbydere af fjernsynsvirksomhed og on demand audiovisuelle medietjenester, jf. lov om radio- og fjernsynsvirksomhed m.v., om egnetheden for børn og unge af film, programmer m.v. Medierådet skal herunder: 1) Fastlægge de overordnede kriterier for aldersvurdering af film, programmer mv. jf. filmlovens § 20. 2) Sørge for, at Medierådets afgørelser om godkendelse af film der forevises offentligt, gøres tilgængelige for offentligheden."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.medieraadet.dk/film/find-filmvurdering",
+    "belaeg": [
+     {
+      "url": "https://www.medieraadet.dk/film/find-filmvurdering",
+      "citat": "Søg i Medierådets filmdatabase herunder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om aldersvurdering med begrundelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.medieraadet.dk/film/find-filmvurdering",
+      "citat": "Medierådet for Børn og Unge aldersvurderer, om film kan antages at være skadelige for børn eller unge inden for en given aldersgruppe"
+     },
+     {
+      "url": "https://www.medieraadet.dk/film/find-filmvurdering",
+      "citat": "For hver aldersvurdering følger en begrundelse, så alle har en mulighed for at vurdere, om den enkelte film er noget for dem."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Afgørelsen skal angive filmens vurderingsnummer (BEK nr. 978 af 18/06/2020 § 10).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "Afgørelsen skal angive: 1) Medierådets afgørelse, jf. filmlovens § 20, stk. 2. 2) Filmens vurderingsnummer."
+     },
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/film",
+      "citat": "aldersvurdering af audiovisuelt indhold Bekendtgørelse nr. 978 af 18. juni 2020"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 4,
+    "begrundelse": "Mange korte afgørelser med begrundelse; kun søgeside, ingen dokumenteret API fundet."
+   },
+   "note": "Medierådets filmside oplyser, at databasen har mere end 10.000 titler."
+  },
+  {
+   "id": "org-det-danske-filminstitut",
+   "navn": "Det Danske Filminstitut",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Filmloven (LBK nr. 1354 af 04/09/2020): § 2 (opgaver, herunder økonomisk støtte til danske film), § 3 (bestyrelse, der beskikkes af kulturministeren) og § 22 (klage til kulturministeren kun over retlige spørgsmål).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/film",
+      "citat": "Bekendtgørelse af lov om film Lovbekendtgørelse nr. 1354 af 4. september 2020"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 2. Det Danske Filminstitut har følgende opgaver: 1) At yde økonomisk støtte til udvikling, manuskriptudarbejdelse, produktion, lancering og forevisning af danske film"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 3. Det Danske Filminstitut ledes af en bestyrelse på indtil 7 medlemmer, der beskikkes af kulturministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "§ 22. Klager over afgørelser, som er truffet af Det Danske Filminstitut i henhold til denne lov eller efter regler fastsat i medfør af loven, kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om filmstøtte",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "Klager over afgørelser, som er truffet af Det Danske Filminstitut i henhold til denne lov"
+     },
+     {
+      "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+      "citat": "Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.dfi.dk/omdfi",
+    "belaeg": [
+     {
+      "url": "https://www.dfi.dk/omdfi",
+      "citat": "Det Danske Filminstitut er en kulturinstitution under Kulturministeriet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-dfi-stoettetildelinger",
+   "navn": "Det Danske Filminstituts støttetildelinger",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+    "belaeg": [
+     {
+      "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+      "citat": "Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "liste over støttetildelinger",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+      "citat": "Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "De fleste ordninger er opført »2014-nu«, fx konsulentordningen for spillefilm; spilordningen er opført 2011-2024.",
+    "belaeg": [
+     {
+      "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+      "citat": "SPILLEFILM Konsulentordningen Støttetildelinger 2014-nu"
+     },
+     {
+      "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+      "citat": "Spil Spilordningen Støttetildelinger 2011-2024"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 3,
+    "begrundelse": "Tildelinger pr. ordning på mange undersider; ingen dokumenteret API fundet."
+   }
+  },
+  {
+   "id": "lov-sikring-af-kulturvaerdier",
+   "navn": "Lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "Herved bekendtgøres lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1134",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "Herved bekendtgøres lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "Herved bekendtgøres lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1134",
+    "lovtidende": "LBK nr. 1134 af 12/09/2025",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+      "citat": "supplerende bestemmelser til forordning om indførsel og import af kulturgenstande Lovbekendtgørelse nr. 1134 af 12. september 2025"
+     }
+    ]
+   },
+   "note": "Kulturgenstande omfattet af loven må ikke udføres uden særlig tilladelse (§ 3)."
+  },
+  {
+   "id": "naevn-kulturvaerdiudvalget",
+   "navn": "Kulturværdiudvalget",
+   "type": "nævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om sikring af kulturværdier i Danmark (LBK nr. 1134 af 12/09/2025): § 5 (udvalget meddeler udførselstilladelse) og § 14 (afgørelserne kan ikke indbringes for en anden administrativ myndighed).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+      "citat": "supplerende bestemmelser til forordning om indførsel og import af kulturgenstande Lovbekendtgørelse nr. 1134 af 12. september 2025"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "§ 5. Udførselstilladelse meddeles af kulturværdiudvalget, der består af direktøren for Nationalmuseet, direktøren for Statens Museum for Kunst, direktøren for Det Kongelige Bibliotek, rigsarkivaren"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "§ 14. Kulturværdiudvalgets afgørelser kan ikke indbringes for en anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om udførselstilladelse",
+      "bindende": "ukendt",
+      "note": "kan ikke indbringes for en anden administrativ myndighed"
+     },
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "Udførselstilladelse meddeles af kulturværdiudvalget"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+      "citat": "Kulturværdiudvalgets afgørelser kan ikke indbringes for en anden administrativ myndighed."
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Kulturværdiudvalget udarbejder hvert år en beretning med beskrivelse af årets hændelser."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://kulturvaerdier.kb.dk/",
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/",
+      "citat": "der afgør, om der skal gives tilladelse til udførsel."
+     }
+    ]
+   },
+   "note": "Udvalgets sekretariat er placeret på Det Kongelige Bibliotek ifølge udvalgets egen side."
+  },
+  {
+   "id": "kilde-kulturvaerdiudvalgets-aarsberetninger",
+   "navn": "Kulturværdiudvalgets årsberetninger og statistik",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Kulturværdiudvalget udarbejder hvert år en beretning med beskrivelse af årets hændelser."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "statistik over aktiviteter og erhvervelser",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Alle Udvalgets årsberetninger kan findes ved at klikke ud for det ønskede år."
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Statistik over aktiviteter (xls) Statistik over erhvervelser (xls)"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Årsberetningerne er PDF-filer; statistikken ligger som xls-filer.",
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Årsberetninger Årsberetning 2025 (pdf) Årsberetning 2024 (pdf)"
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Statistik over aktiviteter (xls) Statistik over erhvervelser (xls)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Beretningerne er navngivet efter år, fx »Årsberetning 2025« og »Årsberetning 1987«.",
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Årsberetninger Årsberetning 2025 (pdf) Årsberetning 2024 (pdf)"
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Årsberetning 1988 (pdf) Årsberetning 1987 (pdf)"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "årlig",
+    "versionshistorik": "beretninger fra 1987 til 2025",
+    "belaeg": [
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Kulturværdiudvalget udarbejder hvert år en beretning med beskrivelse af årets hændelser."
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Årsberetninger Årsberetning 2025 (pdf) Årsberetning 2024 (pdf)"
+     },
+     {
+      "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+      "citat": "Årsberetning 1988 (pdf) Årsberetning 1987 (pdf)"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Udvalgets egne årlige beretninger om sagerne; faste PDF-filer uden login."
+   }
+  },
+  {
+   "id": "lov-statens-kunstfonds-virksomhed",
+   "navn": "Lov om Statens Kunstfonds virksomhed",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Statens Kunstfonds formål er at fremme kunsten i Danmark og dansk kunst i udlandet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/458",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Statens Kunstfonds formål er at fremme kunsten i Danmark og dansk kunst i udlandet."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Statens Kunstfonds formål er at fremme kunsten i Danmark og dansk kunst i udlandet."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/458",
+    "lovtidende": "LOV nr. 458 af 08/05/2013",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/love-og-tal/litteratur",
+      "citat": "Lov om Statens Kunstfonds virksomhed Lov nr. 458 af 8. maj 2013"
+     }
+    ]
+   },
+   "note": "Kulturministeriets lovside for billedkunst nævner stadig den tidligere lov om Statens Kunstfond (LBK nr. 78 af 14. januar 2011), som § 12 i denne lov ophævede."
+  },
+  {
+   "id": "fond-statens-kunstfond",
+   "navn": "Statens Kunstfond",
+   "type": "fond",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Statens Kunstfonds virksomhed (LOV nr. 458 af 08/05/2013): § 1 (formål), § 3 (tilskud og garantier; efter stk. 4 kan afgørelserne ikke indbringes for højere administrativ myndighed) og § 8 (ledes af en bestyrelse).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/love-og-tal/litteratur",
+      "citat": "Lov om Statens Kunstfonds virksomhed Lov nr. 458 af 8. maj 2013"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "§ 1. Statens Kunstfonds formål er at fremme kunsten i Danmark og dansk kunst i udlandet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "§ 3. Statens Kunstfond yder tilskud, garantier m.v. til kunstneriske formål"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Stk. 4. Afgørelser om tilskud, garantier m.v. efter stk. 1 kan ikke indbringes for højere administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "§ 8. Statens Kunstfond ledes af en bestyrelse bestående af formændene for de i § 6 nævnte udvalg."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "§ 3. Statens Kunstfond yder tilskud, garantier m.v. til kunstneriske formål, herunder de formål, som er nævnt i kapitel 2 i lov om litteratur, kapitel 1, 2 og 2 b i lov om musik, kapitel 8 i lov om sc"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om tilskud og garantier",
+      "bindende": "ukendt",
+      "note": "kan ikke indbringes for højere administrativ myndighed"
+     },
+     {
+      "type": "årlig beretning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Afgørelser om tilskud, garantier m.v. efter stk. 1 kan ikke indbringes for højere administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+      "citat": "Bestyrelsen aflægger årligt beretning om fondens virksomhed. Beretningen skal offentliggøres."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.kunst.dk/om-os/organisering-og-arbejdsgrundlag",
+    "belaeg": [
+     {
+      "url": "https://www.kunst.dk/om-os/organisering-og-arbejdsgrundlag",
+      "citat": "Statens Kunstfond består af 16 udvalg, en bestyrelse og et repræsentantskab."
+     }
+    ]
+   },
+   "note": "Fonden bliver sekretariatsbetjent af medarbejdere i Slots- og Kulturstyrelsen ifølge fondens egen side."
+  },
+  {
+   "id": "kilde-statens-kunstfonds-tildelinger",
+   "navn": "Statens Kunstfonds tildelinger (kunst.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.kunst.dk/for-ansoegere/tildelinger",
+    "belaeg": [
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Se hvem der har fået tildelt støtte. Statens Kunstfond uddeler arbejdslegater til kunstnere og puljemidler til projekter"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "tildeling af støtte (modtager, projekt, pulje og beløb)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "I listen kan du se, hvem der har fået tildelt støtte."
+     },
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Faxe Kommune Faxe Billedkunstråd 2027 Kommunale billedkunstråd - Dec 2026 Tildelt af Statens Kunstfond, . 50.000 kr."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Listen kan søges i tekst og afgrænses efter område og årstal.",
+    "belaeg": [
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Faxe Kommune Faxe Billedkunstråd 2027 Kommunale billedkunstråd - Dec 2026 Tildelt af Statens Kunstfond, . 50.000 kr."
+     },
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Vælg område: Alle Arkitektur Billedkunst Børn og unge Film Internationalt Kunsthåndværk og design Litteratur Musik Scenekunst Tværgående Søg i tekst: Vælg årstal: Alle 2026 2025"
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Årsvalget går fra 1965 til 2026; de nyeste viste tildelinger er fra december 2026.",
+    "belaeg": [
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Vælg årstal: Alle 2026 2025 2024 2023"
+     },
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "1984 1983 1982 1980 1979 1965"
+     },
+     {
+      "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+      "citat": "Kommunale billedkunstråd - Dec 2026 Tildelt af Statens Kunstfond"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Struktureret HTML-liste med sidetal; tildelinger, ikke begrundede afgørelser."
+   }
+  },
+  {
+   "id": "raad-stednavneudvalget",
+   "navn": "Stednavneudvalget",
+   "type": "råd",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udvalget er et udvalg under Kulturministeriet. Det fastsætter retskrivningsformer, som Kulturministeriet derefter autoriserer.",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/",
+      "citat": "Stednavneudvalget er et udvalg under Kulturministeriet som fastsætter den officielle retskrivning af danske stednavne."
+     },
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/",
+      "citat": "Stednavneudvalget registrerer ikke stednavne, men fastsætter retskrivningsformer (skriftformer), som efterfølgende autoriseres af Kulturministeriet."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "autoriseret retskrivning af stednavne",
+      "bindende": "bindende",
+      "note": "skal anvendes i den offentlige administration"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autorisering/",
+      "citat": "Når et navn har en autoriseret form, er det derfor den, som skal anvendes i den offentlige administration."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.stednavneudvalget.ku.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/",
+      "citat": "Stednavneudvalget er et udvalg under Kulturministeriet som fastsætter den officielle retskrivning af danske stednavne."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-autoriserede-stednavne",
+   "navn": "Autoriserede stednavne i Danmark (Stednavneudvalgets liste)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Der er lidt over 25.000 stednavne i Danmark der har en stavemåde som er autoriseret af Kulturministeriet som gældende retskrivning."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "liste over autoriserede stednavne",
+      "bindende": "bindende",
+      "note": "den autoriserede form skal anvendes i den offentlige administration"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Der er lidt over 25.000 stednavne i Danmark der har en stavemåde som er autoriseret af Kulturministeriet som gældende retskrivning."
+     },
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autorisering/",
+      "citat": "Når et navn har en autoriseret form, er det derfor den, som skal anvendes i den offentlige administration."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "bulk"
+    ],
+    "note": "Hele listen hentes som én Excel-fil.",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Har du brug for at se de autoriserede navne i listeform, kan de downloades på en liste i Excel-format her."
+     },
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Download listen i Excel-format (1 MB)"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "»Data kan frit anvendes mod kreditering (se CC BY 4.0-licensen ).«",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Data kan frit anvendes mod kreditering (se CC BY 4.0-licensen )."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Seneste version er fra 30.05.2023 ifølge siden.",
+    "belaeg": [
+     {
+      "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+      "citat": "Seneste version er p.t. fra 30.05.2023."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 1,
+    "begrundelse": "Én Excel-fil med åben licens."
+   }
+  },
+  {
+   "id": "org-dr",
+   "navn": "DR",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Radio- og fjernsynsloven (LBK nr. 1350 af 04/09/2020): § 12 (public service-virksomhed over for hele befolkningen), § 15 (selvstændig offentlig institution), § 17, stk. 4 (afgørelser om institutionens virksomhed kan ikke indbringes for anden administrativ myndighed) og § 17, stk. 5 (presseetik og genmæle kan indbringes for Pressenævnet).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/medier",
+      "citat": "Bekendtgørelse af lov om radio- og fjernsynsvirksomhed Lovbekendtgørelse nr. 1350 af 4. september 2020"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "§ 12. DR skal udøve public service-virksomhed over for hele befolkningen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "§ 15. DR er en selvstændig offentlig institution."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "Stk. 4. DR’s afgørelser i sager, der vedrører institutionens virksomhed, kan ikke indbringes for anden administrativ myndighed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "Stk. 5. DR’s afgørelser i sager om god presseskik og om genmæle kan dog indbringes for Pressenævnet efter reglerne i medieansvarslovens kapitel 5-7."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "§ 17. Bestyrelsen er DR’s øverste ledelse. Bestyrelsen har det overordnede programansvar og ansvaret for, at de bestemmelser for institutionens virksomhed, der er fastsat i loven og bestemmelser fastsat i medfør af loven, overholdes."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om god presseskik og genmæle",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "redegørelse om opfyldelse af public service-kontrakten",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "DR’s afgørelser i sager om god presseskik og om genmæle kan dog indbringes for Pressenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "DR skal årligt udarbejde en redegørelse om opfyldelse af public service-kontrakten."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.dr.dk/om-dr/fakta-om-dr/drs-bestyrelse",
+    "belaeg": [
+     {
+      "url": "https://www.dr.dk/om-dr/fakta-om-dr/drs-bestyrelse",
+      "citat": "Bestyrelsen er DR's øverste ledelse. Bestyrelsen har det overordnede programansvar"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Vilkår på dr.dk: »Tekst, grafik, billeder, lyd samt andet indhold på dette website er beskyttet efter lov om ophavsret. DR forbeholder sig alle rettigheder til indholdet, herunder retten til at udnytte indholdet med henblik på tekst- og datamining, jf. ophavsretslovens § 11 b og DSM-direktivets artikel 4.«",
+    "belaeg": [
+     {
+      "url": "https://www.dr.dk/om-dr/vilkaar-paa-drdk",
+      "citat": "Tekst, grafik, billeder, lyd samt andet indhold på dette website er beskyttet efter lov om ophavsret. DR forbeholder sig alle rettigheder til indholdet, herunder retten til at udnytte indholdet med henblik på tekst- og datamining, jf. ophavsretslovens § 11 b og DSM-direktivets artikel 4."
+     }
+    ]
+   },
+   "note": "DR forbeholder sig retten til tekst- og datamining, så dr.dk er ikke gennemgået videre."
+  },
+  {
+   "id": "org-nationalmuseet",
+   "navn": "Nationalmuseet",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Museumsloven (LBK nr. 1017 af 07/07/2025): § 5 (Danmarks kulturhistoriske hovedmuseum) og § 30 (danefæ skal afleveres til Nationalmuseet, som fastsætter og udbetaler godtgørelse til finderen).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+      "citat": "Museer Bekendtgørelse af museumsloven Lovbekendtgørelse nr. 1017 af 7. juli 2025"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "§ 5. Nationalmuseet er Danmarks kulturhistoriske hovedmuseum, jf. § 12."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "§ 30. Genstande fra fortiden, herunder mønter, der er fundet i Danmark, og hvortil ingen kan godtgøre sin ret som ejer, er danefæ, såfremt de er forarbejdet af værdifuldt materiale eller har særlig kulturhistorisk værdi. Stk. 2. Danefæ tilhører staten. Den, der finder danefæ, og den, der får danefæ i sin besiddelse, skal straks aflevere det til Nationalmuseet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "§ 30. Genstande fra fortiden, herunder mønter, der er fundet i Danmark, og hvortil ingen kan godtgøre sin ret som ejer, er danefæ, såfremt de er forarbejdet af værdifuldt materiale eller har særlig kulturhistorisk værdi. Stk. 2. Danefæ tilhører staten. Den, der finder danefæ, og den, der får danefæ i sin besiddelse, skal straks aflevere det til Nationalmuseet. Stk. 3. Nationalmuseet udbetaler en godtgørelse til finderen. Godtgørelsen fastsættes af Nationalmuseet under hensyn til det fundnes materialeværdi og sjældenhed"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "fastsættelse af danefægodtgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "Godtgørelsen fastsættes af Nationalmuseet under hensyn til det fundnes materialeværdi og sjældenhed"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://natmus.dk/",
+    "belaeg": [
+     {
+      "url": "https://natmus.dk/",
+      "citat": "Nationalmuseet Vi har fået nyt website. Planlæg dit besøg på www.nationalmuseet.dk"
+     }
+    ]
+   },
+   "note": "Nationalmuseet administrerer danefæreglerne. Museet har et nyt publikumssite på www.nationalmuseet.dk; danefæsiderne ligger på natmus.dk."
+  },
+  {
+   "id": "raad-dansk-tegnsprogsraad",
+   "navn": "Dansk Tegnsprogsråd",
+   "type": "råd",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Dansk Sprognævn (LBK nr. 217 af 13/02/2015): § 8 a (rådets opgave og sammensætning) og § 8 b (sekretariatet placeres hos Dansk Sprognævn).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/sprog",
+      "citat": "Bekendtgørelse af lov om Dansk Sprognævn LBK nr 217 af 13. februar 2015"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+      "citat": "§ 8 a. Dansk Tegnsprogsråd har til opgave at udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog og at give råd og oplysninger om dansk tegnsprog."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+      "citat": "§ 8 a. Dansk Tegnsprogsråd har til opgave at udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog og at give råd og oplysninger om dansk tegnsprog. Stk. 2. Dansk Tegnsprogsråd består af 5 medlemmer, der beskikkes af kulturministeren for 4 år ad gangen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+      "citat": "§ 8 b. Sekretariatet for Dansk Tegnsprogsråd placeres hos Dansk Sprognævn."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "principper og retningslinjer",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+      "citat": "udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+    "belaeg": [
+     {
+      "url": "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+      "citat": "Dansk Tegnsprogsråd har til opgave at udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-biblioteksafgiftsnaevnets-kendelser",
+   "navn": "Biblioteksafgiftsnævnets kendelser (kum.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Kendelser Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "kendelse",
+      "bindende": "ukendt",
+      "note": "nævnet træffer den endelige administrative afgørelse"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnet træffer den endelige administrative afgørelse vedrørende klager over afgørelser truffet af Slots- og Kulturstyrelsen om fordelingen af biblioteksafgift."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Nyere kendelser har sagsnumre af formen ÅÅÅÅ-N, fx sag nr. 2025-48, 2024-3142 og 2023-3266; ældre har formen ÅÅ/NNNNN, fx 18/00576 og 15/00272.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+     },
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 2024-3142"
+     },
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 2023-3266"
+     },
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnets afgørelse i sag 18/00576"
+     },
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr.: 15/00272"
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Siden lister kendelser under årene 2016–2025.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+     },
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+      "citat": "2016 Biblioteksafgiftsnævnets afgørelse i sag nr.: 15/00272"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Få kendelser, men den eneste samlede praksis om biblioteksafgift på ministeriets side."
+   }
+  },
+  {
+   "id": "lov-integritet-i-idraetten",
+   "navn": "Lov om fremme af integritet i idrætten",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "Herved bekendtgøres lov om fremme af dopingfri idræt, jf. lovbekendtgørelse nr. 116 af 31. januar 2015"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2015/1168",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "Herved bekendtgøres lov om fremme af dopingfri idræt, jf. lovbekendtgørelse nr. 116 af 31. januar 2015"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "Herved bekendtgøres lov om fremme af dopingfri idræt, jf. lovbekendtgørelse nr. 116 af 31. januar 2015"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2015/1168",
+    "lovtidende": "LBK nr. 1168 af 07/10/2015",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+      "citat": "Bekendtgørelse af lov om fremme af integritet i idrætten Bekendtgørelse nr. 1168 af 7. oktober 2015"
+     }
+    ]
+   },
+   "note": "Grundlaget for Anti Doping Danmark, for reglerne om dopingkontrol og -sanktioner og for registret over dopingsanktionerede."
+  },
+  {
+   "id": "org-anti-doping-danmark",
+   "navn": "Anti Doping Danmark",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om fremme af integritet i idrætten (LBK nr. 1168 af 07/10/2015): § 2 (selvejende institution, der skal fremme bekæmpelsen af doping), § 3 (dopingkontrol samt anmeldelse og indbringelse af dopingsager), § 4 (bestyrelsen beskikkes af kulturministeren), § 9 a, stk. 2 (krav til fitnesscentres skiltning) og § 9 b (elektronisk register over dopingsanktionerede).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+      "citat": "Bekendtgørelse af lov om fremme af integritet i idrætten Bekendtgørelse nr. 1168 af 7. oktober 2015"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "§ 2. Anti Doping Danmark er en selvejende institution, der har til opgave at fremme bekæmpelsen af doping i idræt."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "§ 3. Anti Doping Danmarks virksomhed omfatter 1) dopingkontrol, 2) anmeldelse og indbringelse af dopingsager"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "§ 4. Anti Doping Danmark ledes af en bestyrelse på 6 medlemmer, der beskikkes af kulturministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "§ 9 a. Motions- og fitnesscentre skal informere om, hvorvidt de har indgået samarbejdsaftale med Anti Doping Danmark, jf. § 9. Informationen skal ske ved skiltning, der opsættes ved det enkelte centers indgangsparti på en sådan måde, at den er synlig for kunderne. Hvis centeret har en hjemmeside, skal samarbejdsaftalen med Anti Doping Danmark ligeledes angives her. Stk. 2. Anti Doping Danmark fastsætter efter kulturministerens godkendelse de nærmere krav til udformning af informationen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+      "citat": "§ 9 b. Anti Doping Danmark fører et elektronisk register, der indeholder oplysninger om personer, der er idømt en dopingsanktion."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "administrativ afgørelse i dopingsag",
+      "bindende": "ukendt",
+      "note": "kan ikke appelleres af udøveren"
+     },
+     {
+      "type": "afgørelse om medicinsk dispensation (TUE)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.antidoping.dk/doping/dopingsag/",
+      "citat": "Administrative afgørelser kan ikke appelleres af udøver."
+     },
+     {
+      "url": "https://www.antidoping.dk/om-anti-doping-danmark/organisation/",
+      "citat": "TUE-udvalget træffer afgørelse om ansøgninger i henhold til WADA-standarden International Standard for Therapeutic Use Exemptions."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.antidoping.dk/om-anti-doping-danmark/",
+    "belaeg": [
+     {
+      "url": "https://www.antidoping.dk/om-anti-doping-danmark/",
+      "citat": "en offentlig selvejende institution under Kulturministeriet, der har til opgave at fremme integriteten i idrætten"
+     }
+    ]
+   },
+   "note": "Tilstår udøveren ikke en overtrædelse, indbringes sagen for Dopingnævnet, hvis kendelser offentliggøres på Danmarks Idrætsforbunds hjemmeside."
+  },
+  {
+   "id": "lov-pligtafleveringsloven",
+   "navn": "Lov om pligtaflevering af offentliggjort materiale (pligtafleveringsloven)",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/1439",
+      "citat": "Lov om pligtaflevering af offentliggjort materiale"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2004/1439",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/1439",
+      "citat": "Lov om pligtaflevering af offentliggjort materiale"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/1439",
+      "citat": "Lov om pligtaflevering af offentliggjort materiale"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2004/1439",
+    "lovtidende": "LOV nr. 1439 af 22/12/2004",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/biblioteker",
+      "citat": "Lov om pligtaflevering af offentliggjort materiale Lov nr 1439 af 22. december 2004"
+     }
+    ]
+   },
+   "note": "Retsinformations XML for loven rummer kun metadata, ikke lovteksten."
+  },
+  {
+   "id": "org-det-kgl-bibliotek",
+   "navn": "Det Kgl. Bibliotek",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Pligtafleveringsloven (LOV nr. 1439 af 22/12/2004): udgivere har pligt til at aflevere udgivet materiale, efter bibliotekets egen vejledning to eksemplarer til Det Kgl. Bibliotek, som har pligt til at bevare det.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/biblioteker",
+      "citat": "Lov om pligtaflevering af offentliggjort materiale Lov nr 1439 af 22. december 2004"
+     },
+     {
+      "url": "https://pro.kb.dk/pligtaflevering/hvad-er-pligtaflevering",
+      "citat": "Den danske pligtafleveringslov danner grundlaget for komplet indsamling og bevaring af den del af kulturarven, der omfatter offentliggjort materiale."
+     },
+     {
+      "url": "https://pro.kb.dk/pligtaflevering/hvad-er-pligtaflevering",
+      "citat": "Det vil sige, at du har pligt til at aflevere to eksemplarer af dit udgivne materiale til Det Kgl. Bibliotek. Biblioteket har til gengæld pligt og ansvar for at bevare materialet for eftertiden."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "reglement for brugere af læsesale og samlinger",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.kb.dk/reglementer",
+      "citat": "Oversigt over reglementer der gælder for dig, der bruger vores læsesale, materialer og samlinger."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.kb.dk/om-os",
+    "belaeg": [
+     {
+      "url": "https://www.kb.dk/om-os",
+      "citat": "Det Kgl. Bibliotek udgør som kulturinstitution, nationalbibliotek og universitetsbibliotek under Kulturministeriet en hjørnesten i det demokratiske samfund"
+     }
+    ]
+   },
+   "note": "Modtager af pligtafleveret materiale. Kulturværdiudvalgets sekretariat er placeret på biblioteket."
+  },
+  {
+   "id": "lov-eliteidraetsloven",
+   "navn": "Lov om eliteidræt (eliteidrætsloven)",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "Herved bekendtgøres lov om eliteidræt, jf. lovbekendtgørelse nr. 1332 af 30. november 2007"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/1155",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "Herved bekendtgøres lov om eliteidræt, jf. lovbekendtgørelse nr. 1332 af 30. november 2007"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "Herved bekendtgøres lov om eliteidræt, jf. lovbekendtgørelse nr. 1332 af 30. november 2007"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/1155",
+    "lovtidende": "LBK nr. 1155 af 25/09/2013",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+      "citat": "Bekendtgørelse af lov om eliteidræt LBK nr. 1155 af 25. September 2013"
+     }
+    ]
+   },
+   "note": "Lov nr. 785 af 2021 har indsat § 1, stk. 2, om Team Danmarks tilsyn og § 1, stk. 3, om behandling af indberetninger om uacceptabel adfærd."
+  },
+  {
+   "id": "org-team-danmark",
+   "navn": "Team Danmark",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om eliteidræt (LBK nr. 1155 af 25/09/2013): § 1 (selvejende institution med det formål at udvikle dansk eliteidræt) og § 5 (afgørelser om støttetildeling kan ikke indbringes for anden administrativ myndighed). § 1, stk. 2, som er indsat ved lov nr. 785, pålægger Team Danmark at føre tilsyn med, at reglerne overholdes, og med arbejdet i de specialforbund, det samarbejder med.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+      "citat": "Bekendtgørelse af lov om eliteidræt LBK nr. 1155 af 25. September 2013"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "§ 1. Team Danmark er en selvejende institution, der har til formål at udvikle dansk eliteidræt på en socialt og samfundsmæssigt forsvarlig måde."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "§ 5. Team Danmarks afgørelser om støttetildeling kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/785",
+      "citat": "3. I § 1 indsættes som stk. 2 og 3: Stk. 2. Team Danmark er forpligtet til at føre tilsyn med, at de regler og retningslinjer, der gælder for Team Danmark, og som Team Danmark fastsætter, bliver overholdt, og at arbejdet i de specialforbund og lignende partnere, som Team Danmark samarbejder med, foregår i overensstemmelse med Team Danmarks etiske og sociale grundlag."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om støttetildeling",
+      "bindende": "ukendt",
+      "note": "kan ikke indbringes for anden administrativ myndighed"
+     },
+     {
+      "type": "strategi og støttekoncept",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+      "citat": "Team Danmarks afgørelser om støttetildeling kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.teamdanmark.dk/om-os",
+      "citat": "Team Danmarks strategi og støttekoncept beskriver samarbejdsformer og kriterier for at indgå et samarbejde mellem forbund under Danmarks Idrætsforbund og Team Danmark."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.teamdanmark.dk/om-os",
+    "belaeg": [
+     {
+      "url": "https://www.teamdanmark.dk/om-os",
+      "citat": "Team Danmark formål er at skabe de bedst mulige vilkår for dansk eliteidræt og for de enkelte atleter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-sydslesvigloven",
+   "navn": "Lov om Sydslesvigudvalget og visse tilskudsordninger for det danske mindretal i Sydslesvig (Sydslesvigloven)",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "Herved bekendtgøres lov om Sydslesvigudvalget og visse tilskudsordninger for det danske mindretal i Sydslesvig"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/725",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "Herved bekendtgøres lov om Sydslesvigudvalget og visse tilskudsordninger for det danske mindretal i Sydslesvig"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "Herved bekendtgøres lov om Sydslesvigudvalget og visse tilskudsordninger for det danske mindretal i Sydslesvig"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/725",
+    "lovtidende": "LBK nr. 725 af 15/06/2016",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/sydslesvigudvalget",
+      "citat": "tilskudsordninger på undervisningsministerens område for det danske mindretal i Sydslesvig Lov nr. 725 af 15. juni 2016"
+     }
+    ]
+   },
+   "note": "Lovteksten nævner stadig ministeren for børn, undervisning og ligestilling, men området hører i dag under Kulturministeriet."
+  },
+  {
+   "id": "naevn-sydslesvigudvalget",
+   "navn": "Sydslesvigudvalget",
+   "type": "nævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Sydslesvigloven (LBK nr. 725 af 15/06/2016): § 3 (7 medlemmer, som Folketinget vælger), § 5 (afgørelse om tilskud; kan efter stk. 3 ikke påklages til anden administrativ myndighed), § 6 (tilsyn med tilskudsmodtagernes anvendelse af tilskud) og § 9 (årlig beretning).",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/lovgivning/sydslesvigudvalget",
+      "citat": "for det danske mindretal i Sydslesvig Lov nr. 725 af 15. juni 2016"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 3. Ministeren for børn, undervisning og ligestilling nedsætter Sydslesvigudvalget, som består af 7 medlemmer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 3. Ministeren for børn, undervisning og ligestilling nedsætter Sydslesvigudvalget, som består af 7 medlemmer. 1) Sydslesvigudvalget består af 5 medlemmer indtil et nyt udvalg er nedsat efter første nyvalg til Folketinget efter den 1. marts 2016. Folketinget vælger udvalgets medlemmer efter forholdstal blandt sine medlemmer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 5. Sydslesvigudvalget træffer efter ansøgning afgørelse om tilskud, jf. kapitel 3, inden for de bevillinger, som er afsat på de årlige finanslove."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 5. Sydslesvigudvalget træffer efter ansøgning afgørelse om tilskud, jf. kapitel 3, inden for de bevillinger, som er afsat på de årlige finanslove. Udvalget indgår efter ansøgning resultataftaler efter § 12. Stk. 2. Inden Sydslesvigudvalget træffer begunstigende afgørelser om ydelse af tilskud og indgår resultataftaler, skal udvalget indhente en udtalelse fra ministeren for børn, undervisning og ligestilling om den påtænkte afgørelse eller resultataftale. Stk. 3. Sydslesvigudvalgets afgørelser kan ikke påklages til anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 6. Sydslesvigudvalget fører tilsyn med tilskudsmodtagernes anvendelse af tilskud."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "§ 9. Sydslesvigudvalget udarbejder en årlig beretning om sin virksomhed"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om tilskud",
+      "bindende": "ukendt",
+      "note": "kan ikke påklages til anden administrativ myndighed"
+     },
+     {
+      "type": "årlig beretning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "resultataftale",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "Sydslesvigudvalgets afgørelser kan ikke påklages til anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+      "citat": "Sydslesvigudvalget offentliggør på sin hjemmeside på internettet den årlige beretning om sin virksomhed og årsregnskabet, jf. § 9, forretningsordenen, jf. § 8, stk. 3, indgåede resultataftaler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/sydslesvigudvalget",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/sydslesvigudvalget",
+      "citat": "Sydslesvigudvalget er et udvalg i Folketinget, der virker som bindeled mellem det danske mindretal i Sydslesvig og Folketinget."
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-europa-naevnet",
+   "navn": "Europa-Nævnet (Nævnet for Fremme af Debat og Oplysning om Europa)",
+   "type": "nævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Folkeoplysningslovens kapitel 13 a, indsat ved lov nr. 1682 af 30. december 2024: § 51 a (kulturministeren nedsætter nævnet, som er uafhængigt, træffer afgørelse om tilskud og fører tilsyn med tilskudsmodtagerne; afgørelserne kan ikke indbringes for anden administrativ myndighed). Bekendtgørelse om Europa-Nævnet: § 1 (sammensætning), § 3 (tilsagn offentliggøres) og § 7 (årlig beretning).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+      "citat": "Afsnit III a Europa-Nævnet Kapitel 13 a § 51 a. Kulturministeren nedsætter Europa-Nævnet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+      "citat": "§ 51 a. Kulturministeren nedsætter Europa-Nævnet. Stk. 2. Europa-Nævnet er uafhængigt og træffer efter ansøgning afgørelse om tilskud til fremme af debat og oplysning i Danmark om EU, herunder udvikling af deltagelsesdemokrati."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+      "citat": "§ 51 a. Kulturministeren nedsætter Europa-Nævnet. Stk. 2. Europa-Nævnet er uafhængigt og træffer efter ansøgning afgørelse om tilskud til fremme af debat og oplysning i Danmark om EU, herunder udvikling af deltagelsesdemokrati. Stk. 3. Europa-Nævnet fører tilsyn med tilskudsmodtagernes overholdelse af loven, bestemmelser udstedt i medfør af loven og vilkår for tilskud."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+      "citat": "§ 51 a. Kulturministeren nedsætter Europa-Nævnet. Stk. 2. Europa-Nævnet er uafhængigt og træffer efter ansøgning afgørelse om tilskud til fremme af debat og oplysning i Danmark om EU, herunder udvikling af deltagelsesdemokrati. Stk. 3. Europa-Nævnet fører tilsyn med tilskudsmodtagernes overholdelse af loven, bestemmelser udstedt i medfør af loven og vilkår for tilskud. Stk. 4. Europa-Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1747",
+      "citat": "§ 2 i lov nr. 1682 af 30. december 2024"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/123",
+      "citat": "§ 1. Europa-Nævnet (nævnet) er en del af den offentlige forvaltning og består af fem medlemmer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/123",
+      "citat": "§ 3. Nævnet offentliggør på nævnets hjemmeside oplysninger om ansøgningsrunder og meddelte tilsagn om tilskud."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/123",
+      "citat": "§ 7. Nævnets regnskabsår er kalenderåret. Nævnets midler regnskabsføres og revideres som led i Slots- og Kulturstyrelsens regnskabsaflæggelse. Nævnet offentliggør årligt en beretning over nævnets virksomhed i regnskabsåret, herunder om fordeling af bevillingen."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om tilskud",
+      "bindende": "ukendt",
+      "note": "kan ikke indbringes for anden administrativ myndighed"
+     },
+     {
+      "type": "årlig beretning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+      "citat": "Europa-Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/123",
+      "citat": "Nævnet offentliggør årligt en beretning over nævnets virksomhed i regnskabsåret, herunder om fordeling af bevillingen."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/folkeoplysning/europa-naevnet/",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/folkeoplysning/europa-naevnet/",
+      "citat": "Europa-Nævnet blev nedsat som følge af afstemningen om Maastricht-traktaten i 1992."
+     },
+     {
+      "url": "https://slks.dk/omraader/folkeoplysning/europa-naevnet/",
+      "citat": "Slots- og Kulturstyrelsen er sekretariat for Europa-Nævnet."
+     }
+    ]
+   },
+   "note": "Slots- og Kulturstyrelsen er sekretariat for nævnet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-arkivloven",
+   "beskrivelse": "Kulturministeriet fører arkivloven på sin oversigt over gældende love på arkivområdet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+     "citat": "Arkiver Gældende love og bekendtgørelser Retsinformation: Se al lovgivning for Kulturministeriets område Arkiver generelt"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+     "citat": "Arkivloven Lovbekendtgørelse nr. 1201 af 28. september 2016"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-rigsarkivet",
+   "beskrivelse": "Rigsarkivet er en institution under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsarkivet.dk/om-os/organisation/",
+     "citat": "Rigsarkivet er en institution under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Liste over statsinstitutioner under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Det Kongelige Teater Rigsarkivet Statens Værksteder for Kunst"
+    }
+   ]
+  },
+  {
+   "from": "lov-arkivloven",
+   "type": "hjemmel_for",
+   "to": "org-rigsarkivet",
+   "beskrivelse": "Arkivlovens § 4 fastsætter Rigsarkivets formål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+     "citat": "§ 4. Rigsarkivet har til formål 1) at sikre bevaringen af arkivalier, der har historisk værdi eller tjener til dokumentation af forhold af væsentlig administrativ eller retlig betydning for borgere og myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "klageinstans",
+   "to": "org-rigsarkivet",
+   "beskrivelse": "Rigsarkivets afgørelser efter arkivlovens § 39 b (indsigt i egne personoplysninger) kan påklages til Kulturministeriet, jf. § 43 a; klagen sendes via Rigsarkivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "§ 43 a. Rigsarkivets afgørelser efter § 39 b kan påklages til Kulturministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "§ 43 a. Rigsarkivets afgørelser efter § 39 b kan påklages til Kulturministeriet. Stk. 2. Klagen indgives skriftligt til Rigsarkivet, der videresender klagen til Kulturministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "§ 39 b. En person kan over for et offentligt arkiv fremsætte begæring om indsigt i egne personoplysninger i arkivalier"
+    }
+   ]
+  },
+  {
+   "from": "org-rigsarkivet",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Rigsarkivet fører tilsyn med, at reglerne om bevaring og kassation af kommunernes arkivalier overholdes (arkivlovens § 10, stk. 2 og 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+     "citat": "§ 10. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om behandling, bevaring og kassation af statslige myndigheders arkivalier. Stk. 2. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om bevaring og kassation af kommunernes og regionernes arkivalier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+     "citat": "§ 10. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om behandling, bevaring og kassation af statslige myndigheders arkivalier. Stk. 2. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om bevaring og kassation af kommunernes og regionernes arkivalier. Stk. 3. Kulturministeren kan bemyndige rigsarkivaren til at foretage den mere detaljerede regelfastsættelse om bevaring og kassation af offentlige arkivalier. Stk. 4. Rigsarkivet fører tilsyn med reglernes overholdelse."
+    }
+   ]
+  },
+  {
+   "from": "org-rigsarkivet",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Rigsarkivet fører tilsyn med, at reglerne om bevaring og kassation af regionernes arkivalier overholdes (arkivlovens § 10, stk. 2 og 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+     "citat": "§ 10. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om behandling, bevaring og kassation af statslige myndigheders arkivalier. Stk. 2. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om bevaring og kassation af kommunernes og regionernes arkivalier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1201",
+     "citat": "§ 10. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om behandling, bevaring og kassation af statslige myndigheders arkivalier. Stk. 2. Kulturministeren fastsætter til varetagelse af arkivmæssige hensyn regler om bevaring og kassation af kommunernes og regionernes arkivalier. Stk. 3. Kulturministeren kan bemyndige rigsarkivaren til at foretage den mere detaljerede regelfastsættelse om bevaring og kassation af offentlige arkivalier. Stk. 4. Rigsarkivet fører tilsyn med reglernes overholdelse."
+    }
+   ]
+  },
+  {
+   "from": "org-rigsarkivet",
+   "type": "udsteder",
+   "to": "kilde-rigsarkivet-bevaringsbestemmelser",
+   "beskrivelse": "Oversigten ligger på Rigsarkivets eget site, og Rigsarkivet udsteder selv en række bekendtgørelser på arkivområdet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/arkiver",
+     "citat": "En række bekendtgørelser mv. på arkivområdet udstedes direkte af Rigsarkivet. Disse bekendtgørelser finder du på Rigsarkivets hjemmeside"
+    },
+    {
+     "url": "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/",
+     "citat": "Bekendtgørelser om bevaring og kassation af statslige myndigheders arkivalier - Rigsarkivet"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-mediestoetteloven",
+   "beskrivelse": "Kulturministeriet fører lov om mediestøtte på sin oversigt over gældende love på medieområdet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/medier",
+     "citat": "Medier Gældende love og bekendtgørelser. Retsinformation: Se al lovgivning for Kulturministeriets område"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/medier",
+     "citat": "Lov om mediestøtte Lov nr. 1604 af 26. december 2013"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-medienaevnet",
+   "beskrivelse": "Medienævnet står på Kulturministeriets liste over nævn og er nedsat af kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/medienaevnet",
+     "citat": "Medienævnet er nedsat af kulturministeren. Medienævnets opgave er at behandle ansøgninger og træffe afgørelse om tilskud efter Lov om mediestøtte"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Europa-Nævnet Nævn Medienævnet Nævn Museumsnævnet Nævn"
+    }
+   ]
+  },
+  {
+   "from": "lov-mediestoetteloven",
+   "type": "hjemmel_for",
+   "to": "naevn-medienaevnet",
+   "beskrivelse": "§ 11: kulturministeren nedsætter et medienævn, som behandler ansøgninger om tilskud efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+     "citat": "§ 11. Kulturministeren nedsætter et medienævn, som behandler ansøgninger om tilskud i henhold til denne lov."
+    }
+   ]
+  },
+  {
+   "from": "naevn-medienaevnet",
+   "type": "udsteder",
+   "to": "kilde-medienaevnets-aarsrapporter",
+   "beskrivelse": "Nævnet offentliggør hvert år en rapport om sine aktiviteter (lov om mediestøtte § 16).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1604",
+     "citat": "§ 16. Medienævnet offentliggør årligt en rapport om sine aktiviteter."
+    },
+    {
+     "url": "https://slks.dk/omraader/medier/naevn-og-udvalg/medienaevnet/aarsrapporter",
+     "citat": "Neden for finder du Medienævnets årsrapporter."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "raad-medieraadet-boern-unge",
+   "beskrivelse": "Medierådet står på Kulturministeriets liste over råd, og kulturministeren nedsætter det.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/medieraadet-for-boern-og-unge",
+     "citat": "Medierådet aldersmærker film og vejleder om spil, samt formidler viden og materialer om børn og unges brug af digitale medier. Se listen over råd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "Kulturministeren nedsætter Medierådet for Børn og Unge"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/film",
+     "citat": "Medierådet for Børn og Unge Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold"
+    }
+   ]
+  },
+  {
+   "from": "lov-filmloven",
+   "type": "hjemmel_for",
+   "to": "raad-medieraadet-boern-unge",
+   "beskrivelse": "Filmlovens § 19: kulturministeren nedsætter Medierådet for Børn og Unge.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "§ 19. Kulturministeren nedsætter Medierådet for Børn og Unge, som skal vejlede forældre m.fl. og udbydere af audiovisuelle medietjenester"
+    }
+   ]
+  },
+  {
+   "from": "bek-medieraadet-boern-unge",
+   "type": "hjemmel_for",
+   "to": "raad-medieraadet-boern-unge",
+   "beskrivelse": "Bekendtgørelsens § 1 fastsætter rådets sammensætning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+     "citat": "§ 1. Medierådet for Børn og Unge består af en formand og indtil 6 øvrige medlemmer, der beskikkes af kulturministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "klageinstans",
+   "to": "raad-medieraadet-boern-unge",
+   "beskrivelse": "Filmlovens § 23, stk. 1: klage over Medierådets afgørelser kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål. Film hører under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "§ 23. Klager over afgørelser, som er truffet af Medierådet for Børn og Unge i henhold til denne lov eller efter regler fastsat i medfør af loven, kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "I dag dækker ministeriets ressortområde: Skabende kunst, musik, teater, film, biblioteker, arkiver, museer"
+    }
+   ]
+  },
+  {
+   "from": "raad-medieraadet-boern-unge",
+   "type": "udsteder",
+   "to": "kilde-medieraadets-filmvurderinger",
+   "beskrivelse": "Databasen viser Medierådets egne filmvurderinger.",
+   "belaeg": [
+    {
+     "url": "https://www.medieraadet.dk/film",
+     "citat": "Her kan du se Medierådets seneste filmvurderinger samt søge i databasens mere end 10.000 titler."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-det-danske-filminstitut",
+   "beskrivelse": "Filminstituttet er en kulturinstitution under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.dfi.dk/omdfi",
+     "citat": "Det Danske Filminstitut er en kulturinstitution under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Akademiraadet Dansk Sprognævn Det Danske Filminstitut Det Kongelige Bibliotek"
+    }
+   ]
+  },
+  {
+   "from": "lov-filmloven",
+   "type": "hjemmel_for",
+   "to": "org-det-danske-filminstitut",
+   "beskrivelse": "Filmlovens § 2 fastsætter instituttets opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "§ 2. Det Danske Filminstitut har følgende opgaver: 1) At yde økonomisk støtte til udvikling, manuskriptudarbejdelse, produktion, lancering og forevisning af danske film"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "klageinstans",
+   "to": "org-det-danske-filminstitut",
+   "beskrivelse": "Filmlovens § 22: klage over Filminstituttets afgørelser kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål. Film hører under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "§ 22. Klager over afgørelser, som er truffet af Det Danske Filminstitut i henhold til denne lov eller efter regler fastsat i medfør af loven, kan kun indbringes for kulturministeren, hvis klagen vedrører retlige spørgsmål."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "I dag dækker ministeriets ressortområde: Skabende kunst, musik, teater, film, biblioteker, arkiver, museer"
+    }
+   ]
+  },
+  {
+   "from": "org-det-danske-filminstitut",
+   "type": "udsteder",
+   "to": "kilde-dfi-stoettetildelinger",
+   "beskrivelse": "Filminstituttet offentliggør sine egne støttetildelinger.",
+   "belaeg": [
+    {
+     "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+     "citat": "Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-sikring-af-kulturvaerdier",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt for kulturarv under »Sikring af kulturværdier«.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+     "citat": "Sikring af kulturværdier Bekendtgørelse af lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande Lovbekendtgørelse nr. 1134 af 12. september 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-kulturvaerdiudvalget",
+   "beskrivelse": "Kulturværdiudvalget står på Kulturministeriets liste over udvalg.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/kulturvaerdiudvalget",
+     "citat": "Kulturværdiudvalget forvalter lov om sikring af kulturværdier i Danmark og træffer i hvert enkelt tilfælde beslutning om, hvorvidt der kan gives en udførselstilladelse"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/kulturvaerdiudvalget",
+     "citat": "Se listen over udvalg Udvalget forvalter også de EU-retlige regler på området."
+    }
+   ]
+  },
+  {
+   "from": "lov-sikring-af-kulturvaerdier",
+   "type": "hjemmel_for",
+   "to": "naevn-kulturvaerdiudvalget",
+   "beskrivelse": "§ 5: udførselstilladelse meddeles af Kulturværdiudvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1134",
+     "citat": "§ 5. Udførselstilladelse meddeles af kulturværdiudvalget, der består af direktøren for Nationalmuseet, direktøren for Statens Museum for Kunst"
+    }
+   ]
+  },
+  {
+   "from": "naevn-kulturvaerdiudvalget",
+   "type": "udsteder",
+   "to": "kilde-kulturvaerdiudvalgets-aarsberetninger",
+   "beskrivelse": "Udvalget udarbejder selv beretningen hvert år.",
+   "belaeg": [
+    {
+     "url": "https://kulturvaerdier.kb.dk/aarsberetninger/",
+     "citat": "Kulturværdiudvalget udarbejder hvert år en beretning med beskrivelse af årets hændelser."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-statens-kunstfonds-virksomhed",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt for litteratur.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/love-og-tal/litteratur",
+     "citat": "Retsinformation: Se al lovgivning for Kulturministeriets område Lov om Statens Kunstfonds virksomhed Lov nr. 458 af 8. maj 2013"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "fond-statens-kunstfond",
+   "beskrivelse": "Fondens bestyrelse står på Kulturministeriets liste over bestyrelser, og Kulturministeriet stiller sekretariatsbistand til rådighed for fonden (§ 9).",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/statens-kunstfond-bestyrelse",
+     "citat": "Statens Kunstfonds bestyrelses opgave er at sikre åbenhed om Kunstfondens virke"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+     "citat": "§ 9. Kulturministeriet stiller sekretariatsbistand til rådighed for Statens Kunstfond."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet Nævn"
+    }
+   ]
+  },
+  {
+   "from": "lov-statens-kunstfonds-virksomhed",
+   "type": "hjemmel_for",
+   "to": "fond-statens-kunstfond",
+   "beskrivelse": "§ 3: Statens Kunstfond yder tilskud, garantier m.v. til kunstneriske formål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/458",
+     "citat": "§ 3. Statens Kunstfond yder tilskud, garantier m.v. til kunstneriske formål"
+    }
+   ]
+  },
+  {
+   "from": "fond-statens-kunstfond",
+   "type": "udsteder",
+   "to": "kilde-statens-kunstfonds-tildelinger",
+   "beskrivelse": "Listen viser de tildelinger, Statens Kunstfond har givet.",
+   "belaeg": [
+    {
+     "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+     "citat": "Statens Kunstfond uddeler arbejdslegater til kunstnere og puljemidler til projekter inden for arkitektur, billedkunst, kunsthåndværk og design, film, litteratur, musik og scenekunst. I listen kan du se, hvem der har fået tildelt støtte."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "raad-stednavneudvalget",
+   "beskrivelse": "Stednavneudvalget er et udvalg under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/stednavneudvalget",
+     "citat": "Stednavneudvalget er et udvalg under Kulturministeriet som fastsætter den officielle retskrivning af danske stednavne."
+    }
+   ]
+  },
+  {
+   "from": "raad-stednavneudvalget",
+   "type": "udsteder",
+   "to": "kilde-autoriserede-stednavne",
+   "beskrivelse": "Listen ligger på udvalgets eget site; udvalget fastsætter formerne, og Kulturministeriet autoriserer dem.",
+   "belaeg": [
+    {
+     "url": "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+     "citat": "Der er lidt over 25.000 stednavne i Danmark der har en stavemåde som er autoriseret af Kulturministeriet som gældende retskrivning."
+    },
+    {
+     "url": "https://www.stednavneudvalget.ku.dk/",
+     "citat": "fastsætter retskrivningsformer (skriftformer), som efterfølgende autoriseres af Kulturministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-dr",
+   "beskrivelse": "DR's bestyrelse står på Kulturministeriets liste over bestyrelser, og medier hører under ministeriets ressort.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/dr-bestyrelse",
+     "citat": "Bestyrelsen er DRs øverste ledelse. Bestyrelsen har det overordnede programansvar"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "Hertil kommer almen kulturelle formål, ophavsret, medier, idræt, Sydslesvigudvalget"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/medier",
+     "citat": "Public service-virksomhed DR Bekendtgørelse om ændring af bekendtgørelse om vedtægt for DR"
+    }
+   ]
+  },
+  {
+   "from": "lov-radio-og-fjernsynsloven",
+   "type": "hjemmel_for",
+   "to": "org-dr",
+   "beskrivelse": "§ 15: DR er en selvstændig offentlig institution.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "§ 15. DR er en selvstændig offentlig institution."
+    }
+   ]
+  },
+  {
+   "from": "naevn-pressenaevnet",
+   "type": "klageinstans",
+   "to": "org-dr",
+   "beskrivelse": "Radio- og fjernsynslovens § 17, stk. 5: DR's afgørelser om god presseskik og genmæle kan indbringes for Pressenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "Stk. 5. DR’s afgørelser i sager om god presseskik og om genmæle kan dog indbringes for Pressenævnet efter reglerne i medieansvarslovens kapitel 5-7."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "§ 17. Bestyrelsen er DR’s øverste ledelse. Bestyrelsen har det overordnede programansvar og ansvaret for, at de bestemmelser for institutionens virksomhed, der er fastsat i loven og bestemmelser fastsat i medfør af loven, overholdes."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-nationalmuseet",
+   "beskrivelse": "Nationalmuseet står på Kulturministeriets liste over statsinstitutioner.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Liste over statsinstitutioner under Kulturministeriet. Kulturministeriet har på nuværende tidspunkt 19 statsinstitutioner"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Statslige museer Den Hirschsprungske Samling Det Grønne Museum Nationalmuseet Ordrupgaard Statens Museum for Kunst"
+    }
+   ]
+  },
+  {
+   "from": "lov-museumsloven",
+   "type": "hjemmel_for",
+   "to": "org-nationalmuseet",
+   "beskrivelse": "§ 5 udpeger Nationalmuseet som kulturhistorisk hovedmuseum, og § 30 gør det til modtager af danefæ.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "§ 5. Nationalmuseet er Danmarks kulturhistoriske hovedmuseum, jf. § 12."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "§ 30. Genstande fra fortiden, herunder mønter, der er fundet i Danmark, og hvortil ingen kan godtgøre sin ret som ejer, er danefæ, såfremt de er forarbejdet af værdifuldt materiale eller har særlig kulturhistorisk værdi. Stk. 2. Danefæ tilhører staten. Den, der finder danefæ, og den, der får danefæ i sin besiddelse, skal straks aflevere det til Nationalmuseet."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "raad-dansk-tegnsprogsraad",
+   "beskrivelse": "Dansk Tegnsprogsråd er et råd under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/tegnsprogsraadet",
+     "citat": "Dansk Tegnsprogsråd er et råd under Kulturministeriet med hjemmel i Dansk Sprognævns lovgrundlag."
+    }
+   ]
+  },
+  {
+   "from": "lov-dansk-sprognaevn",
+   "type": "hjemmel_for",
+   "to": "raad-dansk-tegnsprogsraad",
+   "beskrivelse": "§ 8 a fastsætter rådets opgave.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+     "citat": "§ 8 a. Dansk Tegnsprogsråd har til opgave at udarbejde principper og retningslinjer for arbejdet med at følge og dokumentere det danske tegnsprog"
+    }
+   ]
+  },
+  {
+   "from": "naevn-biblioteksafgiftsnaevnet",
+   "type": "udsteder",
+   "to": "kilde-biblioteksafgiftsnaevnets-kendelser",
+   "beskrivelse": "Siden lister nævnets egne afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "Kendelser Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-museumsloven",
+   "beskrivelse": "Kulturministeriet fører museumsloven på sin lovoversigt for kulturarv.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+     "citat": "Kulturarv Love og bekendtgørelser Retsinformation: Se al lovgivning for Kulturministeriets område"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/kulturarv",
+     "citat": "Museer Bekendtgørelse af museumsloven Lovbekendtgørelse nr. 1017 af 7. juli 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-dansk-sprognaevn",
+   "beskrivelse": "Kulturministeriet fører lov om Dansk Sprognævn på sin lovoversigt for sprog.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/sprog",
+     "citat": "Retsinformation: Se al lovgivning for Kulturministeriets område Bekendtgørelse af lov om Dansk Sprognævn LBK nr 217 af 13. februar 2015"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-radio-og-tv-naevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets liste over nævn, og medier hører under ministeriets ressort.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn Statens Kunstfond - repræsentantskab Nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/radio-og-tv-naevnet",
+     "citat": "Radio- og tv-nævnet er et uafhængigt nævn, som træffer afgørelser mv. på radio- og tv-området. Se listen over nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "Hertil kommer almen kulturelle formål, ophavsret, medier, idræt, Sydslesvigudvalget"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-ophavsretslicensnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets liste over nævn og er nedsat af kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Museumsnævnet Nævn Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnet er nedsat af kulturministeren og træffer endelige administrative afgørelser i sager, der forelægges for nævnet efter regler fastsat i ophavsretsloven."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-biblioteksafgiftsnaevnet",
+   "beskrivelse": "Nævnet står på listen over nævn under Kulturministeriet, som også er nævnets sekretariat.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "Se listen over nævn under Kulturministeriet Sekretariat Kulturministeriet er sekretariat for Biblioteksafgiftsnævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-tipsungdomsnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets liste over nævn.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet Nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/tipsungdomsnaevnet",
+     "citat": "Tipsungdomsnævnet er et uafhængigt nævn og har en række selvstændige beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-museumsnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets liste over nævn; det er uafhængigt, og kulturministeren beskikker medlemmerne.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Medienævnet Nævn Museumsnævnet Nævn Ophavsretslicensnævnet Nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/museumsnaevnet",
+     "citat": "Museumsnævnet består af syv medlemmer, herunder en nævnsleder, som beskikkes af kulturministeren for en fireårig periode."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-integritet-i-idraetten",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt for idræt.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+     "citat": "Retsinformation: Se al lovgivning for Kulturministeriets område Fremme af integritet i dopingfri idræt Bekendtgørelse af lov om fremme af integritet i idrætten Bekendtgørelse nr. 1168 af 7. oktober 2015"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-anti-doping-danmark",
+   "beskrivelse": "Anti Doping Danmark er en offentlig selvejende institution under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.antidoping.dk/om-anti-doping-danmark/",
+     "citat": "en offentlig selvejende institution under Kulturministeriet, der har til opgave at fremme integriteten i idrætten"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-d634e68830",
+     "citat": "Anti Doping Danmark har til opgave at fremme integriteten i idrætten"
+    }
+   ]
+  },
+  {
+   "from": "lov-integritet-i-idraetten",
+   "type": "hjemmel_for",
+   "to": "org-anti-doping-danmark",
+   "beskrivelse": "§ 2 fastsætter, at Anti Doping Danmark er en selvejende institution, og giver den opgaven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1168",
+     "citat": "§ 2. Anti Doping Danmark er en selvejende institution, der har til opgave at fremme bekæmpelsen af doping i idræt."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-pligtafleveringsloven",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt for biblioteker.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/biblioteker",
+     "citat": "Lov om pligtaflevering af offentliggjort materiale Lov nr 1439 af 22. december 2004"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/biblioteker",
+     "citat": "Biblioteker Gældende love og bekendtgørelser. Retsinformation: Se al lovgivning for Kulturministeriets område"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-det-kgl-bibliotek",
+   "beskrivelse": "Det Kgl. Bibliotek er en institution under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.kb.dk/om-os",
+     "citat": "Det Kgl. Bibliotek er en institution under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+     "citat": "Det Danske Filminstitut Det Kongelige Bibliotek Det Kongelige Teater Rigsarkivet"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-eliteidraetsloven",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt for idræt.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+     "citat": "Eliteidræt Bekendtgørelse af lov om eliteidræt LBK nr. 1155 af 25. September 2013"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/idraet",
+     "citat": "Idræt Gældende love og bekendtgørelser. Retsinformation: Se al lovgivning for Kulturministeriets område"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-team-danmark",
+   "beskrivelse": "Team Danmarks bestyrelse står på Kulturministeriets liste over bestyrelser, og Kulturministeriet godkender budget og regnskab efter vedtægterne.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/team-danmark-bestyrelse",
+     "citat": "Bestyrelsen er Team Danmarks øverste myndighed og forestår den daglige ledelse af Team Danmark gennem direktionen. Se listen over bestyrelser"
+    },
+    {
+     "url": "https://www.teamdanmark.dk/om-os/bestyrelse/vedtaegter",
+     "citat": "Kulturministeriet godkender Team Danmarks årlige budget, regnskab og ledelsesberetning."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/bestyrelser",
+     "citat": "Team Danmark - bestyrelse Bestyrelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-eliteidraetsloven",
+   "type": "hjemmel_for",
+   "to": "org-team-danmark",
+   "beskrivelse": "§ 1 fastsætter, at Team Danmark er en selvejende institution, og hvad formålet er.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+     "citat": "§ 1. Team Danmark er en selvejende institution, der har til formål at udvikle dansk eliteidræt på en socialt og samfundsmæssigt forsvarlig måde."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-sydslesvigloven",
+   "beskrivelse": "Kulturministeriet fører loven på sin lovoversigt, og Sydslesvigudvalget hører under ministeriets ressort. Lovteksten nævner ministeren for børn, undervisning og ligestilling, som havde ressortet, da loven blev bekendtgjort.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/sydslesvigudvalget",
+     "citat": "Sydslesvigudvalget Love og bekendtgørelser vedrørende Sydslesvigudvalget Retsinformation: Se al lovgivning for Kulturministeriets område"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "Hertil kommer almen kulturelle formål, ophavsret, medier, idræt, Sydslesvigudvalget samt kulturelle forbindelser med udlandet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+     "citat": "Ministeren for børn, undervisning og ligestilling nedsætter Sydslesvigudvalget, som består af 7 medlemmer."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-sydslesvigudvalget",
+   "beskrivelse": "Sydslesvigudvalget står på Kulturministeriets liste over udvalg og i ministeriets beskrivelse af sit ressortområde.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/sydslesvigudvalget",
+     "citat": "Sydslesvigudvalget træffer efter ansøgning afgørelse om tilskud og lån til aktiviteter til gavn for det danske mindretal i Sydslesvig. Se listen over udvalg"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/oprettelse-og-ressort",
+     "citat": "Hertil kommer almen kulturelle formål, ophavsret, medier, idræt, Sydslesvigudvalget samt kulturelle forbindelser med udlandet"
+    }
+   ]
+  },
+  {
+   "from": "lov-sydslesvigloven",
+   "type": "hjemmel_for",
+   "to": "naevn-sydslesvigudvalget",
+   "beskrivelse": "§ 5: udvalget træffer efter ansøgning afgørelse om tilskud.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/725",
+     "citat": "§ 5. Sydslesvigudvalget træffer efter ansøgning afgørelse om tilskud, jf. kapitel 3, inden for de bevillinger, som er afsat på de årlige finanslove."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-europa-naevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets liste over nævn og nedsættes af kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Europa-Nævnet Nævn Medienævnet Nævn"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/europa-naevnet",
+     "citat": "Nævnet for Fremme af Debat og Oplysning om Europa (Europa-Nævnet) blev nedsat som følge af afstemningen om Maastricht-traktaten i 1992."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+     "citat": "Kulturministeren nedsætter Europa-Nævnet."
+    }
+   ]
+  },
+  {
+   "from": "lov-folkeoplysningsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-europa-naevnet",
+   "beskrivelse": "§ 51 a, indsat i loven ved en ændringslov fra 2024, giver nævnet kompetencen til at træffe afgørelse om tilskud.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1682",
+     "citat": "§ 51 a. Kulturministeren nedsætter Europa-Nævnet. Stk. 2. Europa-Nævnet er uafhængigt og træffer efter ansøgning afgørelse om tilskud til fremme af debat og oplysning i Danmark om EU, herunder udvikling af deltagelsesdemokrati."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Vilkår og opdatering for Rigsarkivets oversigt over bevaringsbestemmelser",
+   "type": "ikke-fundet",
+   "beskrivelse": "Hverken oversigten eller sitets sidefod viser genbrugsvilkår, og siden oplyser ingen opdateringsfrekvens.",
+   "noder": [
+    "kilde-rigsarkivet-bevaringsbestemmelser"
+   ],
+   "kilder": [
+    "https://www.rigsarkivet.dk/aflever-data/statslige-myndigheder/bekendtgoerelser-om-bevaring-og-kassation-af-statslige-myndigheders-arkivalier/"
+   ]
+  },
+  {
+   "emne": "Adgang, vilkår og opdatering for Medierådets filmdatabase",
+   "type": "uklart",
+   "beskrivelse": "Databasen er en søgeside, der indlæses af et script. Sidens egen tekst viser hverken en vurdering, genbrugsvilkår eller en opdateringsfrekvens, og en dokumenteret API er ikke fundet.",
+   "noder": [
+    "kilde-medieraadets-filmvurderinger"
+   ],
+   "kilder": [
+    "https://www.medieraadet.dk/film/find-filmvurdering"
+   ]
+  },
+  {
+   "emne": "Adgang, identifikatorer, vilkår og frekvens for Filminstituttets støttetildelinger",
+   "type": "uklart",
+   "beskrivelse": "To undersider er åbnet (Filmfremme og konsulentordningen for spillefilm). Deres egen tekst viser kun en indledning, ikke selve listen, så formatet kan ikke citeres. Genbrugsvilkår og en opdateringsfrekvens er ikke fundet på de åbnede sider.",
+   "noder": [
+    "kilde-dfi-stoettetildelinger"
+   ],
+   "kilder": [
+    "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+    "https://www.dfi.dk/branche-og-stoette/filmfremme-stoettetildelinger"
+   ]
+  },
+  {
+   "emne": "Vilkår for Kulturværdiudvalgets årsberetninger",
+   "type": "ikke-fundet",
+   "beskrivelse": "Udvalgets site viser ingen genbrugsvilkår på de åbnede sider.",
+   "noder": [
+    "kilde-kulturvaerdiudvalgets-aarsberetninger"
+   ],
+   "kilder": [
+    "https://kulturvaerdier.kb.dk/aarsberetninger/"
+   ]
+  },
+  {
+   "emne": "Vilkår og identifikatorer for Statens Kunstfonds tildelinger",
+   "type": "ikke-fundet",
+   "beskrivelse": "kunst.dk viser ingen genbrugsvilkår på de åbnede sider, og tildelingerne står uden sagsnummer i listen.",
+   "noder": [
+    "kilde-statens-kunstfonds-tildelinger"
+   ],
+   "kilder": [
+    "https://www.kunst.dk/for-ansoegere/tildelinger"
+   ]
+  },
+  {
+   "emne": "Retsgrundlaget for Stednavneudvalget",
+   "type": "ikke-fundet",
+   "beskrivelse": "Udvalgets side henviser til »den seneste bekendtgørelse fra 1978«. Den bekendtgørelse er ikke fundet i kataloget over Retsinformation, så der er ingen hjemmel_for-kant.",
+   "noder": [
+    "raad-stednavneudvalget"
+   ],
+   "kilder": [
+    "https://www.stednavneudvalget.ku.dk/autorisering/"
+   ]
+  },
+  {
+   "emne": "Identifikatorer for de autoriserede stednavne",
+   "type": "uklart",
+   "beskrivelse": "Excel-filen er ikke åbnet, så det er ikke afklaret, om navnene har et fast id.",
+   "noder": [
+    "kilde-autoriserede-stednavne"
+   ],
+   "kilder": [
+    "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/"
+   ]
+  },
+  {
+   "emne": "Afgørelser i dopingsager",
+   "type": "uklart",
+   "beskrivelse": "Anti Doping Danmarks side henviser til Danmarks Idrætsforbunds hjemmeside for Dopingnævnets kendelser. En samlet liste over Anti Doping Danmarks egne administrative afgørelser er ikke fundet på antidoping.dk. Dopingregistret kræver MitID og godkendt adgang.",
+   "noder": [
+    "org-anti-doping-danmark"
+   ],
+   "kilder": [
+    "https://www.antidoping.dk/doping/udelukkelser/"
+   ]
+  },
+  {
+   "emne": "Nye afgørelsesinstanser i dopingsager fra 1. januar 2027",
+   "type": "andet",
+   "beskrivelse": "Antidoping.dk oplyser, at en ændring af lov om fremme af integritet i idrætten træder i kraft den 1. januar 2027 og indfører nye afgørelsesinstanser. Noderne beskriver retstilstanden før den dato og skal ses efter i januar 2027.",
+   "noder": [
+    "org-anti-doping-danmark",
+    "lov-integritet-i-idraetten"
+   ],
+   "kilder": [
+    "https://www.antidoping.dk/om-anti-doping-danmark/love-og-regler/lovgivning/"
+   ]
+  },
+  {
+   "emne": "Paragrafgrundlag for Det Kgl. Bibliotek",
+   "type": "uklart",
+   "beskrivelse": "Retsinformations XML for pligtafleveringsloven (LOV nr. 1439 af 22/12/2004) og pligtafleveringsbekendtgørelsen (BEK nr. 636 af 13/06/2005) rummer kun metadata, så bestemmelsen om modtageren kan ikke citeres. Kanten hjemmel_for fra lov-pligtafleveringsloven er derfor ikke leveret. En lov om selve biblioteket er ikke fundet på Kulturministeriets lovoversigt for biblioteker.",
+   "noder": [
+    "org-det-kgl-bibliotek",
+    "lov-pligtafleveringsloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2004/1439",
+    "https://www.retsinformation.dk/eli/lta/2005/636"
+   ]
+  },
+  {
+   "emne": "Sydslesvigudvalgets beretninger, resultataftaler og tilskudspolitik",
+   "type": "uklart",
+   "beskrivelse": "Loven pålægger udvalget at offentliggøre beretning, årsregnskab og resultataftaler på sin hjemmeside. Kulturministeriets side linker til udvalgets side på ft.dk, som svarede HTTP 403, så samlingen er ikke åbnet og ikke oprettet som dokumentkilde.",
+   "noder": [
+    "naevn-sydslesvigudvalget"
+   ],
+   "kilder": [
+    "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/sydslesvigudvalget",
+    "https://www.retsinformation.dk/eli/lta/2016/725"
+   ]
+  },
+  {
+   "emne": "Europa-Nævnets bevillingsoversigter, rapporter og årsberetninger",
+   "type": "uklart",
+   "beskrivelse": "Nævnets side oplyser, at alle bevillinger og rapporter offentliggøres. Samlingerne er ikke oprettet som dokumentkilde, fordi slks.dk's vilkår forbyder digital kopiering, og flere sider derfra ikke er hentet.",
+   "noder": [
+    "naevn-europa-naevnet"
+   ],
+   "kilder": [
+    "https://slks.dk/omraader/folkeoplysning/europa-naevnet/"
+   ]
+  },
+  {
+   "emne": "Adgang, vilkår og frekvens for Biblioteksafgiftsnævnets kendelser",
+   "type": "uklart",
+   "beskrivelse": "Siden på kum.dk angiver hverken API, feed, vilkår for genbrug eller hvor ofte der kommer nye kendelser. De enkelte kendelser er ikke åbnet, så filformatet er ikke belagt.",
+   "noder": [
+    "kilde-biblioteksafgiftsnaevnets-kendelser"
+   ],
+   "kilder": [
+    "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d"
+   ]
+  }
+ ],
+ "noter": "LISTEN. Kulturministeriets egne lister ligger på https://kum.dk/ministeriet/organisation-og-institutioner med undersiderne /statsinstitutioner og /bestyrelser-raad-naevn-og-udvalg/{bestyrelser,naevn-1,raad,udvalg}. Listerne overlapper, fordi samme institution kan stå både som statsinstitution og med sin bestyrelse. Optalt giver de ca. 78 forskellige organer. Registret havde 8: Slots- og Kulturstyrelsen, Dansk Sprognævn, Det Særlige Bygningssyn, Radio- og tv-nævnet, Ophavsretslicensnævnet, Biblioteksafgiftsnævnet, Tipsungdomsnævnet og Museumsnævnet. Denne fil tilføjer 15.\nIKKE TILFØJET, statsinstitutioner (https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner): Akademiraadet, Det Kongelige Teater, Statens Værksteder for Kunst (Værkstedsrådet), Den Danske Filmskole, Den Danske Scenekunstskole, Det Jyske Musikkonservatorium, Det Kongelige Danske Musikkonservatorium, Kunstakademiets Billedkunstskoler, Rytmisk Musikkonservatorium, Syddansk Musikkonservatorium, Den Hirschsprungske Samling, Det Grønne Museum, Ordrupgaard, Statens Museum for Kunst.\nIKKE TILFØJET, bestyrelser (samme side, /bestyrelser): Aalborg Teater, Aarhus Teater, Betty Nansen Teatret, Copenhagen Phil, Dansehallerne, Dansk Danseteater, Den Jyske Kunstfond, Den Jyske Opera, Kaj Munks Præstegård, Det Københavnske Teatersamarbejde, Folketeatret, Forfatterskolen, Fredericia Musicalteater, Idrættens Analyseinstitut, Institut for Videnskab og Kunst i Rom, Kulturens Analyseinstitut, Lokale og Anlægsfonden, NIMBI, Nørrebro Teater, Odense Teater, Øernes Kunstfond, Østerbro Teater, Randers Teater, Sønderjyllands Symfoniorkester, Sport Event Denmark, TV 2, Vendsyssel Teater.\nIKKE TILFØJET, råd og udvalg (samme side, /raad og /udvalg): Rådet for Zoologiske Anlæg, Rådet for kulturel modstandskraft, Medierådets Vurderingsudvalg, Bladpuljens fordelingsudvalg, Bogpanelet, Det Arkæologiske Udvalg, Fordelingsudvalg for Bibliotekspengene for musik og lyd, Forfatterpriskomitéen, Illustratorpriskomitéen, Kulturministeriets Sikringsudvalg, Nationalbibliografisk Udvalg, Nota - Rådgivende Udvalg, Tilgængelighedsudvalget, Udvalg til udvikling af SARA. De 12 udvalg under Statens Kunstfond og repræsentantskaberne for Statens Kunstfond og Dansk Sprognævn er regnet med under deres institution. Næste kandidater efter vægt: Rådet for Zoologiske Anlæg, TV 2, Lokale og Anlægsfonden og Statens Museum for Kunst.\nTIL REGISTRET: naevn-tipsungdomsnaevnet henviser til udlodningslovens § 5, stk. 5. Lov nr. 1747 af 2025 § 23, nr. 2, ophævede § 5, stk. 4, og gjorde stk. 5-8 til stk. 4-7 fra 1. januar 2026, så reglen nu står i § 5, stk. 4. (https://www.retsinformation.dk/eli/lta/2025/1747: »§ 5, stk. 4, ophæves. Stk. 5-8 bliver herefter stk. 4-7.«)\nSAMME LOV nr. 1747 af 2025 samler reglerne om projekttilskud og ophæver bl.a. filmlovens kapitel 8, mediestøttelovens kapitel 3, § 10 i lov om Statens Kunstfonds virksomhed, folkeoplysningslovens § 51 c og museumslovens kapitel 11. Ingen af disse bestemmelser er brugt som hjemmel i filen. Loven har ikke fået sin egen node.\nKOMMENDE RET, ikke lagt ind: ændringen af lov om fremme af integritet i idrætten og af reglerne om DR's bestyrelse træder i kraft 1. januar 2027. Noderne org-anti-doping-danmark, lov-integritet-i-idraetten og org-dr skal ses efter derefter.\nKILDER, DER IKKE BLEV HENTET: ft.dk svarede HTTP 403 for Sydslesvigudvalgets side; der er ikke forsøgt omveje. dr.dk forbeholder sig tekst- og datamining, og slks.dk forbyder digital kopiering; vilkårene er citeret, og der er ikke hentet flere sider, efter at de var læst.\nSMÅTING: Dopingnævnets kendelser ligger hos Danmarks Idrætsforbund, som er en privat forening og derfor ikke er lagt ind. Antidoping.dk angiver LBK nr. 1168 som dateret 7. november 2015, mens Kulturministeriets lovoversigt siger 7. oktober 2015; den sidste er brugt. Bekendtgørelse nr. 123 om Europa-Nævnet henviser i sin indledning til lov nr. 1683 af 30. december 2024, men ændringen står i lov nr. 1682.\n\nIntegration af runde 12 (23/12/2026): noden lov-folkeoplysningsloven er taget ud: samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt; kanten min-kultur|ressortansvar|lov-folkeoplysningsloven er taget ud: samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)."
+}

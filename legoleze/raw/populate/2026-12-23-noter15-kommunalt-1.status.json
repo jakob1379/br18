@@ -1,0 +1,57 @@
+[
+ {
+  "id": "m122",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-dma.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Forsiden linker WFS; laget er miljøaktører. DescribeFeatureType viser kun stam- og adressefelter, ingen dokumentfelter."
+ },
+ {
+  "id": "m047",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-risikobaseret-dimensionering.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "2025-vejledningen afløser 2010-udgaven; vejl-brs er korrekt. Rettede også § 3, stk. 2 (dialog før udtalelse, ikke før kommunalbestyrelsen). RBD-eksempler udgået; de står i identifikatorer."
+ },
+ {
+  "id": "m114",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "PLST bekræfter ikrafttræden 1/1/2027. Lovnummeret er ikke fundet."
+ },
+ {
+  "id": "m214",
+  "udfald": "rettet",
+  "paastande": [
+   "kant kommune-alle|udsteder|plan-indsatsplan-grundvand"
+  ],
+  "forslag": [],
+  "begrundelse": "Filen er flyttet. Erstat i hånden den døde Gladsaxe-URL med https://gladsaxe.dk/p/BMF-Filer/Hoeringsportal/Indsatsplan-for-grundvandsbeskyttelse_-2023-2026_-07032023-a.pdf i plan-indsatsplan-grundvand.identifikatorer og på udsteder-kanten."
+ },
+ {
+  "id": "m293",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "§ 32, stk. 4 i LBK 842/2026 bekræftet. krydsref_moenstre har ingen værktøjsvej; tilføj i hånden."
+ },
+ {
+  "id": "m317",
+  "udfald": "rettet",
+  "paastande": [
+   "kant region-alle|udsteder|plan-jordforurening-indsatsplaner"
+  ],
+  "forslag": [],
+  "begrundelse": "Erstat i hånden den døde 2022-URL med https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf i region-alle.dokumenttyper og på udsteder-kanten."
+ }
+]

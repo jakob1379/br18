@@ -1,0 +1,102 @@
+[
+ {
+  "id": "n087",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-digitaliseringsstyrelsen.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Cookietilsynet tilføjet; teleloven § 20, stk. 2, § 9, cookiebekendtgørelsen og borger.dk citeret."
+ },
+ {
+  "id": "n009",
+  "udfald": "staar",
+  "paastande": [
+   "rettelse sty-sikkerhedsstyrelsen.url",
+   "rettelse sty-sikkerhedsstyrelsen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Styrelsens url rettet. Rådets gamle url omdirigerer til en side uden omtale af rådet; ingen ny rådsside fundet (site-søgning på erhvervsstyrelsen.dk). Kræver en officiel rådsside."
+ },
+ {
+  "id": "n184",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-sikkerhedsstyrelsen.url",
+   "rettelse sty-sikkerhedsstyrelsen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "sik.dk lukkede 18/12/2026; url og adgang peger nu på erhvervsstyrelsen.dk."
+ },
+ {
+  "id": "n209",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-sik-vejledninger.url",
+   "rettelse vejl-sik-vejledninger.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Ny url er erhvervsstyrelsen.dk/vejledninger, hvor indholdet fra sik.dk er samlet; nogle vejledninger mangler endnu."
+ },
+ {
+  "id": "n210",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-sikkerhedsstyrelsen.url",
+   "rettelse sty-sikkerhedsstyrelsen.adgang"
+  ],
+  "forslag": [
+   3,
+   4,
+   5
+  ],
+  "begrundelse": "url og adgang rettet; notens sætninger om fortsat brug af sik.dk foreslås ændret. Status er allerede 'nedlagt'."
+ },
+ {
+  "id": "n216",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-sikkerhedsstyrelsen.url",
+   "rettelse vejl-sik-vejledninger.url",
+   "rettelse kilde-autorisationsregister.url",
+   "rettelse kilde-autorisationsregister.adgang",
+   "rettelse kilde-sik-dk.adgang"
+  ],
+  "forslag": [
+   6
+  ],
+  "begrundelse": "Url'er rettet; rådets url står (se n009). Øvrige sik.dk-kilder på noder og kanter er ikke gennemgået."
+ },
+ {
+  "id": "n109",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-gasmateriel.identifikatorer"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 239/2018 er Valid; ændringen ved BEK 485/2026 registreret."
+ },
+ {
+  "id": "n227",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Officiel titel i LBK 1036/2024 bekræftet."
+ },
+ {
+  "id": "n038",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-apv-afgoerelser.adgang",
+   "rettelse kilde-rn-kendelser.adgang",
+   "rettelse kilde-dnfe-kendelser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Portalernes JavaScript kalder /api/search, /api/publication/ID og /api/sitesettings; sitesettings svarer med JSON på alle tre."
+ }
+]

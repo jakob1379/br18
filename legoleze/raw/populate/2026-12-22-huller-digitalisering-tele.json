@@ -1,0 +1,63 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [
+  {
+   "id": "org-dns-topdomaeneudbydere",
+   "navn": "DNS-tjenesteudbydere og topdomænenavneadministratorer",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": ["digitalisering-tele"],
+   "hjemmel": {
+    "tekst": "Tilsynsobjekt for Digitaliseringsstyrelsen som kompetent myndighed efter NIS 2-loven, jf. bekendtgørelse nr. 620/2025 § 6, nr. 1.",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/620", "citat": "Digitaliseringsstyrelsen er kompetent myndighed for følgende enheder: 1) DNS-tjenesteudbydere (bortset fra operatører af rodnavneservere), topdomænenavneadministratorer"}]
+   },
+   "note": "Samlebetegnelse for en gruppe af enheder, ikke en enkelt organisation. Har ingen url eller dokumenttyper. Noden findes som tilsynsobjekt for kanten fra Digitaliseringsstyrelsen."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-digitaliseringsstyrelsen", "type": "tilsyn", "to": "org-dns-topdomaeneudbydere",
+   "beskrivelse": "NIS 2: Digitaliseringsstyrelsen er kompetent myndighed for DNS-tjenesteudbydere (bortset fra operatører af rodnavneservere) og topdomænenavneadministratorer (BEK 620/2025 § 6, nr. 1). De kompetente myndigheder fører tilsyn med væsentlige enheders overholdelse af loven (NIS 2-loven § 21).",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2025/620", "citat": "Digitaliseringsstyrelsen er kompetent myndighed for følgende enheder: 1) DNS-tjenesteudbydere (bortset fra operatører af rodnavneservere), topdomænenavneadministratorer"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2025/434", "citat": "De kompetente myndigheder fører på deres respektive områder tilsyn med væsentlige enheders overholdelse af denne lov og regler udstedt i medfør af loven."}
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-samfundssikkerhed", "type": "tilsyn", "to": "org-teleudbydere",
+   "beskrivelse": "Lov nr. 435/2025 § 17: Styrelsen for Samfundssikkerhed fører tilsyn med overholdelse af loven og regler udstedt i medfør af den. Påbud og håndhævelse for væsentlige teleudbydere står i kapitel 7 (§§ 18-21). Styrelsen siger selv, at den er myndighed for sikkerhed og beredskab i telesektoren og fører tilsyn.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2025/435", "citat": "Styrelsen for Samfundssikkerhed fører tilsyn med overholdelse af denne lov og regler, der er udstedt i medfør af loven."},
+    {"url": "https://samsik.dk/tele/", "citat": "Styrelsen for Samfundssikkerhed (SAMSIK) er myndighed for sikkerhed og beredskab i telesektoren. Det betyder, at SAMSIK blandt andet fører tilsyn på området."}
+   ]
+  },
+  {
+   "from": "naevn-teleklagenaevnet", "type": "klageinstans", "to": "sty-energistyrelsen",
+   "beskrivelse": "Teleklagenævnet behandler hovedsageligt klager over afgørelser truffet af Erhvervsstyrelsen og Energistyrelsen om konkurrencemæssige forhold på teleområdet (nævnets side hos Nævnenes Hus).",
+   "belaeg": [{"url": "https://naevneneshus.dk/start-din-klage/teleklagenaevnet/", "citat": "Nævnet behandler hovedsageligt klager over afgørelser truffet af Erhvervsstyrelsen og Energistyrelsen om konkurrencemæssige forhold på teleområdet."}]
+  },
+  {
+   "from": "naevn-teleklagenaevnet", "type": "klageinstans", "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "Frekvensloven (LBK 119/2026) § 47, stk. 1: klager over Digitaliseringsstyrelsens afgørelser efter loven og regler udstedt i medfør af den, herunder over sagsbehandlingen, kan indbringes for Teleklagenævnet, jf. dog § 47, stk. 4, og § 48. Kun frekvensloven er set angive ruten; for radioudstyrsloven er Sikkerhedsstyrelsen kontrolmyndighed.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/119", "citat": "Klager over Digitaliseringsstyrelsens afgørelser i medfør af denne lov og regler udstedt i medfør heraf, herunder klager over Digitaliseringsstyrelsens sagsbehandling, kan indbringes for Teleklagenævnet"}]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-teleankenaevnet", "felt": "hjemmel",
+   "tekst": "Godkendt privat tvistløsningsorgan: erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, herunder Teleankenævnet. Nævnenes Hus fører på erhvervsministerens vegne et overordnet tilsyn med, at de godkendte private ankenævn overholder deres vedtægter.",
+   "belaeg": [
+    {"url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/", "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."},
+    {"url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/", "citat": "Teleankenævnet behandler klager mellem slutbrugere og teleudbydere vedrørende telefonabonnementer og internetabonnementer"},
+    {"url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/", "citat": "Nævnenes Hus fører på erhvervsministerens vegne et overordnet tilsyn med, at de godkendte private ankenævn overholder deres vedtægter."}
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser", "felt": "url", "vaerdi": "https://tele.naevneneshus.dk/",
+   "belaeg": [{"url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf", "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"}]
+  }
+ ],
+ "huller": [],
+ "noter": "Lov 435/2025: tilsyn og håndhævelse står i kapitel 7 (§§ 17-22), ikke kapitel 4 og §§ 20-23 som noden sam-sik hjemmel-tekst angiver. Hjemmel-teksten på sty-styrelsen-for-samfundssikkerhed bør rettes. Teleklagenævnets afgørelser publiceres også af Erhvervsstyrelsen (teleloven § 72)."
+}

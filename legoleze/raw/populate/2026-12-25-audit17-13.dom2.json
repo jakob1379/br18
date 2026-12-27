@@ -1,0 +1,218 @@
+[
+ {
+  "id": "a17-0698",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Siden på .../eli/dir/2010/31/oj er ikke gemt, og ingen gemt side på eur-lex.europa.eu viser adressen. Den gemte konsoliderede udgave har en anden adresse (/eli/dir/2010/31/2018-12-24)."
+ },
+ {
+  "id": "a17-0700",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "(OJ L 153 18.6.2010, p. 13)",
+  "grund": "EUT-datoen står nu på EUR-Lex (/eli/dir/2010/31/2018-12-24), og ikrafttræden 8/7/2010 følger af art. 30 (20. dag efter offentliggørelsen). Men eli-værdien .../oj ses ikke som tekst; ELI er data.europa.eu/eli/dir/2010/31/oj (kun i sidens metadata), samme fejl som a17-0842 retter for 2024/1275. Slutside 35 ses ikke."
+ },
+ {
+  "id": "a17-0823",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Adressen med ?locale=fr er ikke åbnet. Gemte sider på energy.ec.europa.eu linker til /oj og /oj/eng, ikke til den franske variant og ikke fra adressens eget domæne."
+ },
+ {
+  "id": "a17-0827",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Corrigendum to final act 32023L2413R(02) OJ OJ L 10.01.2025",
+  "grund": "Ingen side siger \"ved ændringer\". Siden viser offentliggørelsen 31.10.2023 og berigtigelsen 10.01.2025, som den nye værdi gengiver."
+ },
+ {
+  "id": "a17-0840",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Siden på .../eli/dir/2024/1275/oj er en tom botværnsskal. Gemte sider på energy.ec.europa.eu linker til .../oj/eng på EUR-Lex, men det er et andet domæne."
+ },
+ {
+  "id": "a17-0842",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "OJ L, 2024/1275, 8.5.2024, ELI: http://data.europa.eu/eli/dir/2024/1275/oj",
+  "grund": "ELI er data.europa.eu-adressen, ikke EUR-Lex-sideadressen. \"PE/102/2023/REV/1\" ses på ingen læst side (Rådets tekst har PE-CONS 102/23), og \"CELEX er set direkte\" er en arbejdsbemærkning."
+ },
+ {
+  "id": "a17-0843",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "In July 2026, the Commission sent letters of formal notice to 27 Member States for failing to fully transpose the Directive into national law.",
+  "grund": "Gammel værdi manglede de begrundede udtalelser af 16/12/2026 til 10 lande, herunder Danmark; dagen 15/7 står ikke, kun juli."
+ },
+ {
+  "id": "a17-0888",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "It allows downloading in bulk all legal acts in force per language ( CELEX sector 3 ) . To access the data dump an EU login account is required.",
+  "grund": "EUR-Lex' hjælpeside er en tom skal, så udsagnene derfra (bl.a. advarslen om store RSS-mængder) ses ikke. Den nye note holder sig til det viste."
+ },
+ {
+  "id": "a17-0890",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "(b) the obligation not to distort the original meaning or message of the documents",
+  "grund": "Afgørelse 2011/833 (art. 6) nævner kun forvanskningsforbuddet som et vilkår, der \"may include\"; det er ikke vist som EUR-Lex' vilkår. Samtykke til EUR-Lex-logoet og C(2019) 1655 ses ikke. EUR-Lex' juridiske meddelelse er en tom skal; Kommissionens undtager kun logoer generelt."
+ },
+ {
+  "id": "a17-0891",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "the Official Journal is no longer a collation of acts with a table of contents.",
+  "grund": "\"(ikke efterprøvet)\" om rettelsesblade er en arbejdsbemærkning, og ingen læst side siger, at de offentliggøres separat som regel."
+ },
+ {
+  "id": "a17-3219",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Cellar is the main dissemination repository of the Publication Office.",
+  "grund": "Kun arbejdsbemærkningen \"faglig viden\" er fjernet; kanten står."
+ },
+ {
+  "id": "a17-3221",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "EU's Publikationskontor ​ ​ har ansvaret for EUR-Lex.",
+  "grund": "Kun arbejdsbemærkningen \"faglig viden\" er fjernet; kanten står."
+ },
+ {
+  "id": "a17-3222",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Part of these metadata is transmitted to the Publications Office for dissemination on EUR-Lex but for the time being not the text itself.",
+  "grund": "Kun arbejdsbemærkningen \"faglig viden\" er fjernet; Publikationskontorets rolle er vist."
+ },
+ {
+  "id": "a17-1006",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Siden på .../eli/reg_del/2025/656/oj/eng er ikke gemt, og ingen gemt side viser adressen."
+ },
+ {
+  "id": "a17-1008",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "Modified by 32025R0656 Replacement annex II point 1.2 08/01/2026",
+  "grund": "CELEX og anvendelsesdato ses nu (legal-content/EN/ALL/?uri=CELEX:32023R1804). ELI og berigtigelsen 10/3/2026 står kun i skjulte metadata på den konsoliderede udgave (.../AUTO/?uri=CELEX:02023R1804-20260108), ikke som tekst. Værdien har desuden arbejdsbemærkningerne \"søgeuddrag\" og \"DIN Media; ikke set\", som skal ud."
+ },
+ {
+  "id": "a17-1066",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "stored in a public procurement RDF database, or triple store, called the \"Cellar\".",
+  "grund": "Rettelsen står, fordi \"ikke efterprøvet\" er en arbejdsbemærkning. MEN den fjerner et sandt udsagn: TED's egen udviklerside siger, at udbudsdata ligger i Cellar. TED-udbudsdata bør tilbage i noten."
+ },
+ {
+  "id": "a17-1067",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "The website and its content is available in all of the EU’s 24 official languages and is updated daily. Cellar is the storage base of EUR-Lex",
+  "grund": "\"dagligt\" siges om EUR-Lex' websted, ikke om Cellar; versionshistorikken \"ikke efterprøvet\" er en arbejdsbemærkning."
+ },
+ {
+  "id": "a17-1107",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Adressen med ?ojSeries=L er ikke åbnet; EUR-Lex' menu linker til /oj/direct-access.html uden parameteren."
+ },
+ {
+  "id": "a17-1108",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Det skal være gratis at konsultere den.",
+  "grund": "Bemærkningen \"faglig viden, ikke set\" skal ud. Gratis adgang er vist på EUR-Lex (forordning 216/2013), et bedre belæg end legislation.gov.uk's britiske 2020-kopi. EUR-Lex viser faktisk HTML, hvis det ønskes tilbage."
+ },
+ {
+  "id": "a17-1109",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "where an act has an identifier like oj:C_202300002",
+  "grund": "Rettelsen (tomt felt udfyldt) står, men teksten overgeneraliserer: oj:C_... er C-serien; L-serien har OJ:L_... (fx OJ:L_202401275). Skriv formen for begge serier eller \"i C-serien\"."
+ },
+ {
+  "id": "a17-1110",
+  "finder": "delvist",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "Siden forordning 2024/741 trådte i kraft den 14. marts 2024, har den trykte udgave af EU-Tidende, som offentliggøres i forbindelse med en uforudset og ekstraordinær forstyrrelse af IT-systemerne, haft retsvirkning",
+  "grund": "De tre trykte udgaver (L 347/2013, L 221/2014, L 261I/2019), at kun deres elektroniske modstykker er autentiske, og \"daglige numre\" før 1/10/2023 ses på ingen læst side."
+ },
+ {
+  "id": "a17-1112",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "over 2 000 resuméer af EU-lovgivningen , som forklarer lovteksterne på en klar, letlæselig og præcis måde.",
+  "grund": "Siden beskriver resuméerne uden at sige, at de er vejledende; ingen gemt resuméside har et sådant forbehold. \"ukendt\" er rigtigt."
+ },
+ {
+  "id": "a17-1114",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "Cellar is the storage base of EUR-Lex, from where EUR-Lex retrieves the EU Legal publications and their metadata.",
+  "grund": "SOAP, CSV-lister og RSS-adressen ses på ingen læst side, og noten havde \"ikke efterprøvet/ikke set\". Den nye note er dækket."
+ },
+ {
+  "id": "a17-1117",
+  "finder": "holder",
+  "dommer": "delvist",
+  "tredje": "opretholdt",
+  "citat": "EUR-Lex findes på alle EU's 24 officielle sprog og opdateres dagligt.",
+  "grund": "\"dagligt\" holder, men udgivelsesdagene mandag–fredag/hastetilfælde, fed visning af gældende version og markeringen siden marts 2024 står på ingen gemt side. Tre selvstændige udsagn, ikke en bidetalje."
+ },
+ {
+  "id": "a17-1119",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "The member states bear sole responsibility for all information on this site provided by them on the transposition of EU law into national law",
+  "grund": "Ansvarsforbeholdet på NIM-siden siger hverken \"vejledende\" eller at gengivelsen kun er informativ."
+ },
+ {
+  "id": "a17-1120",
+  "finder": "kunne-ikke-kontrolleres",
+  "dommer": "baerer-ikke",
+  "tredje": "opretholdt",
+  "citat": "",
+  "grund": "Kun ikke efterprøvet, ikke modbevist; der er ingen sænkning af mærket i sig selv. Siden selv er en tom skal. EUR-Lex' egne sider linker menupunktet \"National transposition\" til /collection/n-law/mne.html (i kildekoden, uden ?locale=en); det er støtte, men ikke et citat."
+ },
+ {
+  "id": "a17-1121",
+  "finder": "rettet",
+  "dommer": "baerer",
+  "tredje": "opretholdt",
+  "citat": "After the first 10 characters, a 3-letter country code indicates the Member State that is the author of the national transposition measure.",
+  "grund": "EUR-Lex beskriver landekode og løbenummer, så \"ikke efterprøvet\" er afløst af det viste."
+ }
+]

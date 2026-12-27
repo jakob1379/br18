@@ -1,0 +1,569 @@
+{
+ "batch": "27",
+ "plan": [
+  {
+   "id": "a17-0084",
+   "hvor": "bek-brugerbetaling-miljoe.tidligere_navne[BEK nr. 1519 af 2021 om brugerbetaling (tidligere version)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "1519/2021 gælder fortsat for arbejde udført før 1/1/2026 (§ 12, stk. 2)."
+  },
+  {
+   "id": "a17-0085",
+   "hvor": "bek-brugerbetaling-miljoe.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten sagde, at præamblen ikke var set, og manglede § 79 c, § 88, § 92 og husdyrbrugslovens paragraffer.",
+   "tredje_grund": "Præamblen har også § 79 c, stk. 2, § 88, stk. 1, § 92 og husdyrbruglovens § 54, stk. 3, § 69, stk. 1, § 69 a, § 72, stk. 1, og § 78. Den gamle tekst manglede dem, og 'Den fulde præambel er ikke set' er en arbejdsnote.",
+   "tredje_citat": "I medfør af § 73, stk. 3, § 79 b, stk. 1, nr. 17 og nr. 18, § 79 c, stk. 2, § 88, stk. 1, og § 92 i lov om miljøbeskyttelse"
+  },
+  {
+   "id": "a17-0086",
+   "hvor": "bek-brugerbetaling-miljoe.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0087",
+   "hvor": "bek-brugerbetaling-miljoe.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-0089",
+   "hvor": "bek-brugerbetaling-miljoe.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Københavns referat bærer indholdet. Gladsaxes dagsorden svarede HTTP 302 og er ikke læst."
+  },
+  {
+   "id": "a17-2863",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-brugerbetaling-miljoe",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3261",
+   "hvor": "kant min-miljoe|udsteder|bek-brugerbetaling-miljoe",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0447",
+   "hvor": "bek-vedligeholdelsesplaner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0448",
+   "hvor": "bek-vedligeholdelsesplaner.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0449",
+   "hvor": "bek-vedligeholdelsesplaner.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3254",
+   "hvor": "kant min-indenrigs-og-bolig|udsteder|bek-vedligeholdelsesplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0483",
+   "hvor": "dom-boligretten.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lægdommere medvirker ikke kun efter begæring: retten kan også bestemme det (§ 93). Bemærkningen '(faglig viden)' fjernet.",
+   "tredje_grund": "Siden modsiger den gamle tekst 'kun medvirker efter begæring': retten kan også bestemme det. '(faglig viden)' er en arbejdsnote.",
+   "tredje_citat": "§ 93. Retten tiltrædes af to lægdommere, såfremt en af parterne i retssagen begærer det eller retten bestemmer, at lægdommere skal medvirke."
+  },
+  {
+   "id": "a17-0484",
+   "hvor": "dom-boligretten.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Domstol.dk svarede 403; båret af retsplejelovens § 478 sammen med boligforholdslovens § 91 og § 96."
+  },
+  {
+   "id": "a17-0485",
+   "hvor": "dom-boligretten.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "De tre PDF-adresser på domstol.dk svarede HTTP 403; ingen lokal kopi. Intet andet officielt sted fundet (websøgning var ikke mulig: søgekvoten var brugt).",
+   "dommer_grund": "Intet at bedømme: domstol.dk's PDF-adresser svarede HTTP 403.",
+   "tredje_grund": "Ingen kopi af de tre PDF-adresser på domstol.dk (finderen fik HTTP 403), så der er intet at læse og intet at citere. Dommerens baerer-ikke er manglende belæg, ikke modstrid: påstanden skal ikke sænkes og beholder sit mærke.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0486",
+   "hvor": "dom-boligretten.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidste sætning om persondatahensyn er en vurdering, der ikke er belagt (sidedetalje)."
+  },
+  {
+   "id": "a17-2451",
+   "hvor": "kilde-danskelove.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2452",
+   "hvor": "kilde-danskelove.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten 'Ingen API, sitemap eller bulk set' fjernet.",
+   "tredje_grund": "Siderne viser HTML-registret, men siger intet om API, sitemap eller bulk. 'Ingen API, sitemap eller bulk set' er en søgenote, ikke et faktum; værdien HTML er uændret.",
+   "tredje_citat": "Register – A Danske Love Forside › Register › A A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Æ Ø Å A A-skattelåneloven Adgangsreguleringsloven"
+  },
+  {
+   "id": "a17-2453",
+   "hvor": "kilde-danskelove.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Gentagne systematiske udtræk kræver kun tilladelse på betingelserne i § 71, stk. 2; betingelsen manglede.",
+   "tredje_grund": "§ 71, stk. 2, betinger beskyttelsen mod gentagne systematiske udtræk af uvæsentlige dele. Den gamle tekst krævede tilladelse uden betingelsen.",
+   "tredje_citat": "såfremt de nævnte handlinger kan sidestilles med handlinger, der strider mod en normal udnyttelse af de pågældende arbejder, eller som skader fremstillerens legitime interesser urimeligt."
+  },
+  {
+   "id": "a17-1286",
+   "hvor": "lov-boligforholdsloven.tidligere_navne[Lov om midlertidig regulering af boligforholdene (boligreguleringsloven; lov-boligreguleringsloven)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret det tidligere navn: fjern det gamle navn med det interne id.",
+   "ny_hvor": [
+    "lov-boligforholdsloven.tidligere_navne[Lov om midlertidig regulering af boligforholdene (boligreguleringsloven)]"
+   ],
+   "begrundelse": "Navnet indeholdt registerets interne id (lov-boligreguleringsloven).",
+   "tredje_grund": "Lovens navn holder, men 'lov-boligreguleringsloven' i parentesen er registerets interne id og står ikke på nogen side som del af navnet.",
+   "tredje_citat": "Stk. 3. Lov om midlertidig regulering af boligforholdene, jf. lovbekendtgørelse nr. 929 af 4. september 2019, ophæves."
+  },
+  {
+   "id": "a17-1287",
+   "hvor": "lov-boligforholdsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1288",
+   "hvor": "lov-boligforholdsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1289",
+   "hvor": "lov-boligforholdsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-2773",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|dom-boligretten",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Lægdommere medvirker også, når retten bestemmer det, ikke kun efter begæring (§ 93).",
+   "tredje_grund": "§ 93 har to veje til lægdommere; den gamle kanttekst nævnte kun begæring.",
+   "tredje_citat": "såfremt en af parterne i retssagen begærer det eller retten bestemmer, at lægdommere skal medvirke."
+  },
+  {
+   "id": "a17-2774",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|fond-grundejernes-investeringsfond",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2776",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|naevn-huslejenaevn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3071",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-boligforholdsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1291",
+   "hvor": "lov-boligreguleringsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1292",
+   "hvor": "lov-boligreguleringsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1293",
+   "hvor": "lov-boligreguleringsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-1294",
+   "hvor": "lov-boligreguleringsloven.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Også lov nr. 2077 af 21/12/2020 ændrede loven. Arbejdsnoten om PDF-manifestationen fjernet; ELI er nu værkets.",
+   "tredje_grund": "Lov nr. 2077 af 21/12/2020 (§ 2) ændrede også loven, samme dag og med ikrafttræden 1/1/2021 som lov nr. 2076; den gamle tekst nævnte kun bopælspligtloven. 'Kun PDF-manifestationen er set' er en arbejdsnote, og ELI skal være uden /pdf.",
+   "tredje_citat": "I lov om midlertidig regulering af boligforholdene, jf. lovbekendtgørelse nr. 929 af 4. september 2019, som ændret ved § 2 i lov nr. 134 af 25. februar 2020"
+  },
+  {
+   "id": "a17-1295",
+   "hvor": "lov-boligreguleringsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Afløst ikke kun af lov om boligforhold: ophævelsen står i lejeloven, og reglerne afløses efter begge love (§ 208).",
+   "tredje_grund": "Lejeloven ophæver loven (§ 207, stk. 3) og fører huslejereguleringen videre; 'afløst af lov om boligforhold' alene er ufuldstændigt. Ingen side siger ordet 'afløst'; den nye værdi bygger på §§ 4, 207 og 208.",
+   "tredje_citat": "Ved regulerede kommuner forstås kommuner, hvor de hidtidige regler om huslejeregulering i kapitel II-V i lov om midlertidig regulering af boligforholdene, jf. lovbekendtgørelse nr. 929 af 4. september 2019 med senere ændringer, fandt anvendelse."
+  },
+  {
+   "id": "a17-1440",
+   "hvor": "lov-lejeloven.tidligere_navne[Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; eget opslag i registeret: lov-lejeloven-1979)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret det tidligere navn: fjern det gamle navn med noten om eget opslag.",
+   "ny_hvor": [
+    "lov-lejeloven.tidligere_navne[Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019)]"
+   ],
+   "begrundelse": "Navnet indeholdt en note om eget opslag i registeret med internt id. Året 1979 er ikke belagt (sidedetalje).",
+   "tredje_grund": "Navnet og perioden holder, men 'eget opslag i registeret: lov-lejeloven-1979' er en intern note, ikke del af navnet. Årstallet 1979 er fortsat ikke belagt (sidedetalje).",
+   "tredje_citat": "Stk. 2. Lov om leje, jf. lovbekendtgørelse nr. 927 af 4. september 2019, ophæves."
+  },
+  {
+   "id": "a17-1441",
+   "hvor": "lov-lejeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1442",
+   "hvor": "lov-lejeloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Senest ændret var forældet (1641/2025) og noten rummede søgebemærkninger. LOV 263/2026 § 12 og 1285/2026 træder først i kraft 1/1/2027 og er udeladt.",
+   "dommer_grund": "Udskriften nævner senere LOV 1285 af 15/12/2026; intet viser, at den først gælder senere, så 'senest ændret ved LOV 615' er ikke belagt.",
+   "tredje_grund": "Gælder finderens NYE værdi (den gamle, 1641/2025, skal ikke tilbage). LOV 1285/2026, som dommeren savnede dato for: «Loven træder i kraft den 1. januar 2027.» LOV 615 trådte i kraft 1/7/2026; LOV 263 § 12 først 1/1/2027. Bemærk: 615 § 16, stk. 5, giver § 15 virkning fra 1/1/2027.",
+   "tredje_citat": "I lov nr. 341 af 22. marts 2022 om leje, som ændret senest ved § 15 i lov nr. 615 af 30. juni 2026, foretages følgende ændringer:"
+  },
+  {
+   "id": "a17-2853",
+   "hvor": "kant lov-lejeloven|hjemmel_for|bek-vedligeholdelsesplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2854",
+   "hvor": "kant lov-lejeloven|hjemmel_for|dom-boligretten",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1443",
+   "hvor": "lov-lejeloven-1979.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1444",
+   "hvor": "lov-lejeloven-1979.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1445",
+   "hvor": "lov-lejeloven-1979.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1447",
+   "hvor": "lov-lejeloven-1979.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om en Retsinformation-udskrift fjernet.",
+   "tredje_grund": "Fakta (historisk, ophævet ved LOV 341/2022) holder uændret. Kun 'pr. Retsinformation-udskrift 02/10/2026' er fjernet: en note om søgningen, som ingen side viser. Redaktionel ændring, ingen sænkning.",
+   "tredje_citat": "Bekendtgørelse af lov om leje 2019 2019-09-04 2019-09-11 2023-04-28 Historic 927 Lejeloven"
+  },
+  {
+   "id": "a17-1498",
+   "hvor": "lov-ophavsretsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1499",
+   "hvor": "lov-ophavsretsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1500",
+   "hvor": "lov-ophavsretsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+  },
+  {
+   "id": "a17-1502",
+   "hvor": "lov-ophavsretsloven.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1709",
+   "hvor": "min-skat-og-vaekst.tidligere_navne[Skatteministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1712",
+   "hvor": "min-skat-og-vaekst.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1713",
+   "hvor": "min-skat-og-vaekst.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1734",
+   "hvor": "min-udenrigs.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 514's titel er 'om ændring i forretningernes fordeling'; ordene 'om ændring i' manglede.",
+   "tredje_grund": "Titlen er 'om ændring i forretningernes fordeling'; den gamle tekst udelod 'ændring i', så det lignede en samlet fordelingsbekendtgørelse.",
+   "tredje_citat": "BEK nr 514 af 08/06/2026 (Gældende) Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+  },
+  {
+   "id": "a17-1735",
+   "hvor": "min-udenrigs.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1736",
+   "hvor": "min-udenrigs.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1737",
+   "hvor": "min-udlaendinge-og-integration.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1738",
+   "hvor": "min-udlaendinge-og-integration.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1745",
+   "hvor": "naevn-ankenaevn-koebenhavn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1746",
+   "hvor": "naevn-ankenaevn-koebenhavn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Bindende virkning udledt: § 89, stk. 5, anvender § 86 på ankenævnet, og manglende overholdelse har retsvirkning. Ordet 'bindende' står ikke."
+  },
+  {
+   "id": "a17-1747",
+   "hvor": "naevn-ankenaevn-koebenhavn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2775",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|naevn-ankenaevn-koebenhavn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3025",
+   "hvor": "kant naevn-ankenaevn-koebenhavn|klageinstans|naevn-huslejenaevn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1755",
+   "hvor": "naevn-beboerklagenaevn.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Forbuddet mod strengere retsfølge gælder kun, når der er krævet en advarsel (§ 83); den fulde prøvelse gælder sager om opsigelse eller ophævelse (§ 106, stk. 3).",
+   "tredje_grund": "Loftet gælder kun, når der er krævet en advarsel, ikke enhver påstand. § 106, stk. 3, giver fuld prøvelse kun i «sager om opsigelse eller ophævelse» og ikke, hvis boligretten tidligere har afgjort sagen. Den gamle note var bredere begge steder.",
+   "tredje_citat": "Er der fremsat krav om, at lejeren pålægges en advarsel, kan nævnet ikke pålægge lejeren en strengere retsfølge."
+  },
+  {
+   "id": "a17-1756",
+   "hvor": "naevn-beboerklagenaevn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1784",
+   "hvor": "naevn-huslejenaevn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1785",
+   "hvor": "naevn-huslejenaevn.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Bindende virkning vist ved følgen af ikke at efterleve endelige afgørelser (§ 21, stk. 2) og § 29."
+  },
+  {
+   "id": "a17-1786",
+   "hvor": "naevn-huslejenaevn.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches run:\n1. WebSearch is exhausted for the whole swarm (limit of 200 per turn, shared by all agents). My 3 calls were refused, so 0 searches ran. Later finders cannot search for a second official source, which biases them towards lowered or unchecked claims. Raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION or run those batches later.\n2. domstol.dk and ft.dk answered 403, and dagsordener.gladsaxe.dk answered 302. I did not work around any of them. Only a17-0485 (boligretten access, PDF) is unchecked because of this.\n3. The brief does not say how to treat internal ids and registry notes inside former names (a17-1286, a17-1440). I marked them rettet with ny_hvor and haand, so someone must remove the old names by hand. a17-2773 also needs its edge text changed by hand.\n4. LOV 263/2026 § 12 (lov om leje) takes effect on 2027-01-01, not on the act's main date of 2026-02-15. Finders should read the stk. 2 exceptions in commencement provisions.\n\nLeast sure:\n- a17-1746 (holder): 'bindende' for the Copenhagen appeal board is inferred from boligforholdslovens § 89, stk. 5, together with § 86. No page says the word. Lower it to 'ukendt' if inference is not accepted.\n- a17-1785, a17-1755 and a17-0484: 'bindende' rests on the legal effects of the decisions, not on the word.\n- a17-0486 (holder): the closing sentence about personal data limiting reuse is the registry's own assessment and has no source. I kept it as a side detail.\n- a17-0089 (holder): the Gladsaxe source named in the text was not read. The Copenhagen minutes carry the content.\n- a17-1440: the year 1979 has no quote.\n\nNot checked: the amending acts after 2019 to almenlejeloven, lejeloven and boligforholdsloven were searched by section number only, not read in full.",
+  "judge": "By finder outcome: holder 48 = 48 baerer; rettet 13 = 12 baerer, 1 delvist; kunne-ikke-kontrolleres 1 = baerer-ikke (undersoegt \"ja\", domstol.dk returned 403). Undersoegt \"nej\": 0. The file holds no finder lowerings, so none were upheld or restored.\n\nMost serious: lov-lejeloven dokumenttyper (a17-1442) says the act was last amended by LOV 615/2026. The quoted printout also lists a later LOV 1285 of 15/12/2026. The finder's reason says 1285 takes effect 2027-01-01, but nothing in the evidence shows that.\n\nPassed as side details, but not shown in the evidence:\n- \"1979\" in lov-lejeloven tidligere_navne (a17-1440); the finder admits this.\n- \"senest\" for amending acts 2076 and 2077 (a17-1294).\n- The act title \"almenlejeloven\" behind LBK 928/2019 (a17-0483, a17-1755).\n- \"Gladsaxe\" in the brugerbetaling version history (a17-0089).\n\nAlso a judgement call: I accepted borger.dk as the url for beboerklagenævn and huslejenævn, although it is a common portal and not the bodies' own page.",
+  "third": "Counts: baerer/delvist/baerer_ikke are final verdicts for all 62 review entries (the judge's 60 baerer plus a17-1442 restored). upheld/restored cover the 14 entries in dom2.json.\n\n1. a17-1442 (lov-lejeloven.dokumenttyper): 'genoprettet' means the finder's NEW note (LOV 615/2026) holds and the judge's delvist is rejected. Do not put back the old 1641/2025 value. LOV 1285 takes effect 2027-01-01. LOV 615 is in force from 2026-07-01, but § 16, stk. 5 gives its lejelov amendment (§ 15) effect only from 2027-01-01. The note could say so.\n2. a17-0485 (dom-boligretten.adgang) is counted as 'opretholdt' only because the format has two values. No copy of the domstol.dk PDFs exists, nothing contradicts the claim, and it must not be lowered.\n3. Several of the upheld changes are editorial, not factual errors: a17-2452, a17-1447, a17-1286 and a17-1440 remove search notes or internal ids.\n4. a17-1295: no page says 'afløst'. The new value is read out of §§ 4, 207 and 208 of LOV 341/2022.\n5. a17-1755: the quotes come from the 2019 consolidation (LBK 928). I did not check whether later amending acts changed §§ 83 or 106; the 2026-09-01 one is not cached.\n\nNothing was fetched. All quotes in dom2.json were matched against cached copies. The worktree shows changes to pyproject.toml and uv.lock that I did not make."
+ }
+}

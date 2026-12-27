@@ -1,0 +1,54 @@
+[
+ {
+  "emne": "Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "udfald": "foraeldet",
+  "daekket_af": [
+   "min-miljoe|udsteder|bek-olietanke",
+   "min-erhverv|udsteder|bek-elinstallationer",
+   "min-klima-energi-og-forsyning|udsteder|bek-affald",
+   "min-klima-energi-og-forsyning|udsteder|bek-systemansvar",
+   "min-miljoe|udsteder|bek-risiko",
+   "sty-miljoestyrelsen|udsteder|vejl-habitatvejledning"
+  ],
+  "begrundelse": "Reglen om underskriftsstedet afgør spørgsmålet, og de tre angivelser, der stred mod den, er fjernet; ministerierne står som udstedere."
+ },
+ {
+  "emne": "Produktbekendtgørelser (elevatorer, trykbærende udstyr, tovbaner, maskiner): numre, hjemmel og udsteder",
+  "udfald": "foraeldet",
+  "daekket_af": [
+   "sty-arbejdstilsynet|udsteder|bek-elevatorer",
+   "sty-arbejdstilsynet|udsteder|bek-trykbaerende-udstyr",
+   "sty-sikkerhedsstyrelsen|udsteder|bek-tovbaner",
+   "sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+   "sty-erhvervsstyrelsen|udsteder|bek-atex-produkter",
+   "lov-produktloven|hjemmel_for|bek-elevatorer",
+   "lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+   "lov-produktloven|hjemmel_for|bek-tovbaner",
+   "lov-produktloven|hjemmel_for|bek-maskiner",
+   "lov-produktloven|hjemmel_for|bek-atex-produkter"
+  ],
+  "begrundelse": "Det uafklarede var, om Erhvervsstyrelsen har udstedt grundbekendtgørelserne. Det har den kun, hvor den selv har underskrevet; numre, hjemmel og udsteder står på alle fem bekendtgørelser."
+ },
+ {
+  "emne": "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald",
+  "udfald": "delvist",
+  "daekket_af": [
+   "min-klima-energi-og-forsyning|udsteder|bek-affald"
+  ],
+  "ny_beskrivelse": "Affaldsaktører: BEK 1743/2024 er gældende og udstedt af Klima-, Energi- og Forsyningsministeriet. Import og eksport: BEK 1365/2024, udstedt af Miljø- og Ligestillingsministeriet, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024 (pr. 23/12/2026). Ikke afklaret: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær økonomi overflyttes.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/810"
+  ],
+  "begrundelse": "Ministeriet er udsteder af affaldsbekendtgørelsen; snitfladen mellem de to styrelser er fortsat uafklaret."
+ },
+ {
+  "emne": "Udsteder af ældre miljøbekendtgørelser",
+  "udfald": "foraeldet",
+  "daekket_af": [
+   "min-miljoe|udsteder|bek-miljoeaktiviteter",
+   "min-miljoe|udsteder|bek-miljoetilsyn",
+   "min-miljoe|udsteder|bek-oversvoemmelsesrisiko"
+  ],
+  "begrundelse": "Alle tre er underskrevet i Miljø- og Fødevareministeriet, som i dag er Miljøministeriet; Miljøstyrelsen og Kystdirektoratet er kun administrerende myndighed."
+ }
+]

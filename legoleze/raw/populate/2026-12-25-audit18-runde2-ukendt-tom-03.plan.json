@@ -1,0 +1,391 @@
+[
+ {
+  "id": "a18-1114",
+  "hvor": "tilsyn-stiftsoevrighederne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2140",
+  "hvor": "vejl-klager-over-mobning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets webside har intet nummer, og der er ikke fundet en udgave med VEJ-nummer eller en PDF.",
+  "mangler": "Nummer eller anden identifikator for vejledningen",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2142",
+  "hvor": "vejl-klager-over-mobning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser hverken dato eller oplysning om opdatering.",
+  "mangler": "Opdateringsfrekvens eller dato for vejledningen",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2007",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. To referater viser journalnumre; det er sekretariatets numre, ikke et selvstændigt nummersystem for udvalget.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2009",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Fra forretningsordenen; der er ikke fundet et fast interval, og versionshistorik er ikke oplyst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0877",
+  "hvor": "raad-skibstilsynsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden har kun et link til forretningsordenen, der er udstedt som bekendtgørelse; ingen referater, udtalelser eller andre dokumenter fra rådet.",
+  "mangler": "Dokumenter fra rådet eller en liste over dem",
+  "grunde": [
+   "Intet belæg om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0878",
+  "hvor": "raad-skibstilsynsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenens bekendtgørelsesnummer og journalnummer hører til ministeriets forskrift, ikke til rådet.",
+  "mangler": "Et nummer eller nummersystem for rådet eller dets dokumenter",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0880",
+  "hvor": "raad-skibstilsynsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siden eller den læste kopi af bekendtgørelsen, som kun har metadata, siger noget om opdatering.",
+  "mangler": "Ord om, hvor ofte rådets sider eller dokumenter opdateres, eller hvilken periode de dækker",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1606",
+  "hvor": "raad-skolebestyrelser.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1607",
+  "hvor": "raad-skolebestyrelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1609",
+  "hvor": "raad-skolebestyrelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1331",
+  "hvor": "org-professionshoejskolerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1333",
+  "hvor": "org-professionshoejskolerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2645",
+  "hvor": "org-regionale-tv2-virksomheder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1322",
+  "hvor": "org-universiteterne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1323",
+  "hvor": "org-universiteterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1325",
+  "hvor": "org-universiteterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1601",
+  "hvor": "raad-aeldreraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1602",
+  "hvor": "raad-aeldreraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1604",
+  "hvor": "raad-aeldreraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2087",
+  "hvor": "raad-cybersikkerhedsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsvarsministeriets bilag nævner et høringssvar fra de private medlemmer, ikke dokumenter udgivet af rådet.",
+  "mangler": "Rådets egne dokumenter eller en liste over dem (tekst eller PDF)",
+  "belaeg": [
+   {
+    "url": "https://www.fmn.dk/globalassets/fmn/dokumenter/nyheder/2023/-bilagspakke-.pdf",
+    "citat": "BILAG 7 Høringssvar fra de private medlemmer af Cybersikkerhedsrådet"
+   }
+  ],
+  "grunde": [
+   "Citatet nævner kun et høringssvar fra rådets private medlemmer; intet om adgang til rådets egne dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1326",
+  "hvor": "org-erhvervsakademierne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om adgang."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1327",
+  "hvor": "org-erhvervsakademierne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker en hel gruppe; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, om der findes en identifikator eller ej."
+  ],
+  "handling": "uaendret"
+ }
+]

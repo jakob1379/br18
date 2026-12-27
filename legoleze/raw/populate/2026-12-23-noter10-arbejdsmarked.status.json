@@ -1,0 +1,72 @@
+[
+ {
+  "id": "n372",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-loenmodtagernes-garantifond.dokumenttyper",
+   "rettelse org-atp.dokumenttyper",
+   "kant naevn-ankenaevn-atp|klageinstans|org-atp"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 1665/2023 § 13 (gældende til 31/12/2026): ATP træffer afgørelserne om finansieringsbidrag. Dokumenttypen flyttet til org-atp; klagekanten til LG bør fjernes."
+ },
+ {
+  "id": "n390",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-seniorpensionsenheden.url"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "ATP's side kalder myndigheden Seniorpension under ATP-koncernen; brugt som url og nævnt i noten."
+ },
+ {
+  "id": "n646",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "LOV 1656/2024 nyaffatter kun »Afsnit III«; »Kapitel 3 a Skærpet tilsyn med kommunernes beskæftigelsesindsats« står i afsnit II (LBK 254/2024). Gælder til LOB ophæves 1/1/2027 (LOV 1272/2026 § 219, stk. 3)."
+ },
+ {
+  "id": "n647",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-tilsynsraadet.hjemmel"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Hjemlen leveret med citater fra LBK 254/2024, LOV 1656/2024 og BEK 218/2025; hullet kan lukkes, når den er verificeret."
+ },
+ {
+  "id": "n386",
+  "udfald": "rettet",
+  "paastande": [
+   "kant naevn-ankenaevn-atp|klageinstans|org-atp",
+   "kant naevn-ankenaevn-atp|klageinstans|org-arbejdsgivernes-uddannelsesbidrag",
+   "kant naevn-ankenaevn-atp|klageinstans|fond-loenmodtagernes-feriemidler"
+  ],
+  "forslag": [],
+  "begrundelse": "Kanter leveret, AUB og feriemiddelfonden oprettet. Ferielovens § 39 (FerieKonto) har ingen node og ingen kant."
+ },
+ {
+  "id": "n371",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "lg.dk og www.lg.dk svarer 301 til ATP's side (set 23/12/2026)."
+ },
+ {
+  "id": "n379",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Bekræftet: afgørelsessidens tekst nævner ikke nævnet, og ingen egen side er fundet. Rettelsesvejen kan ikke sænke feltet. Fjern nøglen vaerdi på org-afskedigelsesnaevnet.url (sæt 'ikke fundet'): adressen er ikke nævnets egen side."
+ }
+]

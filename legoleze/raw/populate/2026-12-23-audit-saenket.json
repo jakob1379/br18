@@ -1,0 +1,3256 @@
+[
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "org-a-kasser.dokumenttyper",
+  "element": "org-a-kasser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser a-kassernes afgørelser og klagevejen, men intet sted står, at afgørelserne er bindende; undtagelsen gælder kun love og bekendtgørelser.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse (dagpenge, efterløn, medlemskab, rådighed)",
+    "bindende": "bindende",
+    "note": "Kan påklages til STAR's direktør (CKA) og herefter til Ankestyrelsens Beskæftigelsesudvalg."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse (dagpenge, efterløn, medlemskab, rådighed)",
+    "bindende": "ukendt",
+    "note": "Kan påklages til STAR's direktør (CKA) og herefter til Ankestyrelsens Beskæftigelsesudvalg."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "org-seniorpensionsenheden.dokumenttyper",
+  "element": "org-seniorpensionsenheden.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Afgørelser, § 64 og Ankestyrelsens Beskæftigelsesudvalg fremgår, men intet citat siger, at afgørelserne er bindende; undtagelsen gælder kun love og bekendtgørelser. Den strengere kontrollant savnede også, at § 64 står i retssikkerhedsloven; konteksten nævner ikke lovens navn.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null,
+  "bemaerkning": "Sænket efter de blinde reviews. Typen 'afgørelse om seniorpension' fik desuden bindende ændret fra 'bindende' til 'ukendt'."
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "org-arbejdsmarkedets-erhvervssikring.dokumenttyper",
+  "element": "org-arbejdsmarkedets-erhvervssikring.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne og klageadgangen efter § 44 vises, men intet citat siger, at afgørelserne er bindende, eller at vejledninger og praksisbeskrivelser er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse om arbejdsskade",
+    "bindende": "bindende",
+    "note": "Kan indbringes for Ankestyrelsen (arbejdsskadesikringsloven § 44)."
+   },
+   {
+    "type": "vejledning og praksisbeskrivelse",
+    "bindende": "vejledende",
+    "note": "Offentliggøres på aes.dk/love-og-praksis."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse om arbejdsskade",
+    "bindende": "ukendt",
+    "note": "Kan indbringes for Ankestyrelsen (arbejdsskadesikringsloven § 44)."
+   },
+   {
+    "type": "vejledning og praksisbeskrivelse",
+    "bindende": "ukendt",
+    "note": "Offentliggøres på aes.dk/love-og-praksis."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "org-atp.dokumenttyper",
+  "element": "org-atp.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 28 viser afgørelsestyperne og fristen på 4 uger til ankenævnet, men hverken citat eller kontekst siger, at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse om medlemskab, bidrag og pension",
+    "bindende": "bindende",
+    "note": "Kan indbringes for ankenævn inden 4 uger (ATP-loven § 28)."
+   },
+   {
+    "type": "afgørelse om finansieringsbidragspligt og finansieringsbidrag",
+    "bindende": "ukendt",
+    "note": "Bl.a. bidrag til Lønmodtagernes Garantifond; kan indbringes for Ankenævnet for ATP inden 4 uger (BEK nr. 1665/2023 § 13; LG-loven § 9, stk. 10)."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse om medlemskab, bidrag og pension",
+    "bindende": "ukendt",
+    "note": "Kan indbringes for ankenævn inden 4 uger (ATP-loven § 28)."
+   },
+   {
+    "type": "afgørelse om finansieringsbidragspligt og finansieringsbidrag",
+    "bindende": "ukendt",
+    "note": "Bl.a. bidrag til Lønmodtagernes Garantifond; kan indbringes for Ankenævnet for ATP inden 4 uger (BEK nr. 1665/2023 § 13; LG-loven § 9, stk. 10)."
+   }
+  ],
+  "erstattet_af": null,
+  "bemaerkning": "Runde 10 tilføjede kun en ny type; den indvendte værdi stod uændret."
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kilde-star-love-og-regler.dokumenttyper",
+  "element": "kilde-star-love-og-regler.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Lov og bekendtgørelse er bindende efter deres type, men intet i citat eller kontekst siger, at vejledningerne er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "lov",
+    "bindende": "bindende"
+   },
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "lov",
+    "bindende": "bindende"
+   },
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kilde-star-love-og-regler.adgang",
+  "element": "kilde-star-love-og-regler.adgang",
+  "dom": "delvist",
+  "grund": "Henvisningen til Retsinformation vises, men værdien HTML og notens ELI/API står hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kilde-aes-love-og-praksis.dokumenttyper",
+  "element": "kilde-aes-love-og-praksis.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Vejledninger og praksisbeskrivelser nævnes som typer, men intet i citat eller kontekst siger, at de er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "vejledning",
+    "bindende": "vejledende"
+   },
+   {
+    "type": "praksisbeskrivelse",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "vejledning",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "praksisbeskrivelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kilde-aes-love-og-praksis.adgang",
+  "element": "kilde-aes-love-og-praksis.adgang",
+  "dom": "delvist",
+  "grund": "Værdien HTML og Erhvervssygdomsfortegnelsen står ikke i citat eller kontekst, og fraværet af API kan et citat ikke vise. Kun undersiden Lov om arbejdsskader 2024 fremgår.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-arbejdsloeshedsforsikring",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-arbejdsloeshedsforsikring",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står i konteksten, men dokumentets dato gør ikke; kun nummer 808 og j.nr. 2026-10122 tyder på en dato efter 3. juni 2026.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-aktiv-socialpolitik",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-aktiv-socialpolitik",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står i konteksten, men dokumentets dato gør ikke; kun nummer 793 og j.nr. 2026-9366 tyder på en dato efter 3. juni 2026.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-seniorpensionsenheden",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-seniorpensionsenheden",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov fra 2020; ingen kilde dateret 3. juni 2026 eller senere viser ministeriet.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant lov-arbejdsloeshedsforsikring|hjemmel_for|org-a-kasser",
+  "element": "lov-arbejdsloeshedsforsikring|hjemmel_for|org-a-kasser",
+  "dom": "delvist",
+  "grund": "§ 88 viser kun statens tilsyn med allerede anerkendte kasser; tekst, der opretter eller anerkender dem eller giver dem deres opgave, er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-aktiv-beskaeftigelsesindsats",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-aktiv-beskaeftigelsesindsats",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel og metadata på en lovbekendtgørelse fra 2024; intet ministerium er nævnt.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-organisering-beskaeftigelsesindsatsen",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-organisering-beskaeftigelsesindsatsen",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel og metadata på en lovbekendtgørelse fra 2024; intet ministerium er nævnt.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-sygedagpenge",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-sygedagpenge",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel og metadata på en lovbekendtgørelse fra oktober 2025; intet ministerium er nævnt.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-social-pension",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-social-pension",
+  "dom": "delvist",
+  "grund": "Dokumentet er fra november 2026, men konteksten slutter før ministeriefeltet; intet ministerium er nævnt.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-loenmodtagernes-garantifond",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-loenmodtagernes-garantifond",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 27. november 2024; ingen kilde dateret 3. juni 2026 eller senere viser ministeriet.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-atp",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-atp",
+  "dom": "delvist",
+  "grund": "Dokumentet er fra november 2026, men konteksten slutter før ministeriefeltet; intet ministerium er nævnt.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-atp",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|org-atp",
+  "dom": "delvist",
+  "grund": "Eneste belæg er lovteksten i § 20, stk. 2, der nævner beskæftigelsesministeren; hverken ministeriefelt, dokumentdato eller ministeriets eller ATP's egen side er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ankenaevn-atp",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ankenaevn-atp",
+  "dom": "delvist",
+  "grund": "Eneste belæg er lovteksten i § 28, stk. 3, om beskæftigelsesministerens udnævnelse af medlemmer; ministeriet selv, ministeriefelt og dokumentdato fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsmarked",
+  "hvor": "kant lov-arbejdsskadesikring|hjemmel_for|org-arbejdsmarkedets-erhvervssikring",
+  "element": "lov-arbejdsskadesikring|hjemmel_for|org-arbejdsmarkedets-erhvervssikring",
+  "dom": "delvist",
+  "grund": "§ 44 regulerer klage og forudsætter blot, at AES træffer afgørelser efter § 40; bestemmelsen, der opretter AES eller tillægger den opgaven, er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "org-faglige-voldgiftsretter.dokumenttyper",
+  "element": "org-faglige-voldgiftsretter.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet siger kun, at afgørelserne er \"endelige\", og det er ikke bindende. Hverken \"bindende\" eller fuldbyrdelse efter retsplejeloven er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "org-afskedigelsesnaevnet.dokumenttyper",
+  "element": "org-afskedigelsesnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet viser en motiveret kendelse, der kan underkende opsigelsen, men intet siger, at kendelsen er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "kendelse",
+    "bindende": "bindende",
+    "note": "Motiveret kendelse; kan underkende opsigelsen eller tilkende godtgørelse."
+   }
+  ],
+  "til": [
+   {
+    "type": "kendelse",
+    "bindende": "ukendt",
+    "note": "Motiveret kendelse; kan underkende opsigelsen eller tilkende godtgørelse."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "sty-forligsinstitutionen.dokumenttyper",
+  "element": "sty-forligsinstitutionen.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet er kun et menupunkt om forligsmandens fremgangsmåde. Hverken \"vejledning\" eller \"vejledende\" står i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "naevn-ligebehandlingsnaevnet.dokumenttyper",
+  "element": "naevn-ligebehandlingsnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§§ 2 og 9 viser administrativ endelighed, offentliggørelse og godtgørelse, men ingen tekst siger, at afgørelsen er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "Kan ikke indbringes for anden administrativ myndighed (§ 9, stk. 1); protokolleres og offentliggøres anonymiseret (§ 9, stk. 2). Kan tilkende godtgørelse og underkende afskedigelse (§ 2)."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "Kan ikke indbringes for anden administrativ myndighed (§ 9, stk. 1); protokolleres og offentliggøres anonymiseret (§ 9, stk. 2). Kan tilkende godtgørelse og underkende afskedigelse (§ 2)."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "naevn-tvistighedsnaevnet.dokumenttyper",
+  "element": "naevn-tvistighedsnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 63, stk. 3, afskærer andre myndigheder, og nævnet træffer afgørelse, men hverken \"bindende\" eller \"kendelse\" står i belægget.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+  "element": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Forsiden viser typerne dom, kendelse og protokollat, men intet om, at de er bindende. Afskedigelsesnævnets kendelser nævnes heller ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-arbejdsretten-afgoerelser.opdatering",
+  "element": "kilde-arbejdsretten-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Listen viser afgørelsernes egne datoer, ikke hvornår eller hvor ofte de lægges ud. Frekvensen \"løbende\" er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.dokumenttyper",
+  "element": "kilde-ligebehandlingsnaevnet-afgoerelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 9 viser anonymiseret offentliggørelse, begrundelse og administrativ endelighed, men ikke at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "Anonymiserede afgørelser med begrundelse; kan ikke indbringes for anden administrativ myndighed."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "Anonymiserede afgørelser med begrundelse; kan ikke indbringes for anden administrativ myndighed."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+  "element": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Skemaet ÅÅ-NNNNN og KEN-nummer som praksis hviler på én afgørelse (26-71233, nr. 9954). Intet andet eksempel eller beskrivelse af skemaet er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "element": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Årsfilteret fra 2026 og tilbage er vist, men intet i citat eller kontekst viser frekvensen \"løbende\".",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.dokumenttyper",
+  "element": "kilde-tvistighedsnaevnet-kendelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen kendelse er vist, men hverken citat eller kontekst siger, at kendelsen er bindende; undtagelsen gælder kun love og bekendtgørelser.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "kendelse",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "kendelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-arbejdsret",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-forligsmandsloven",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-forligsmandsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument fra november 2025. Datoen 2026-06-23 i konteksten er uforklaret og er ikke dokumentets dato; ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "naevn-teleklagenaevnet.dokumenttyper",
+  "element": "naevn-teleklagenaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Intet citat siger, at afgørelserne er bindende; § 1 siger kun 'endelig administrativ afgørelse', og § 71 viser kun domstolsadgang og frist.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "Endelig administrativ afgørelse (BEK 383/2011 § 1). Kan indbringes for domstolene inden 8 uger (teleloven § 71 stk. 2)."
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "Endelig administrativ afgørelse (BEK 383/2011 § 1). Kan indbringes for domstolene inden 8 uger (teleloven § 71 stk. 2)."
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-radiofrekvenser",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-radiofrekvenser",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en lovbekendtgørelse dateret 2026-01-21; intet dokument fra 2026-06-03 eller senere og ingen ministerieside viser ressortet.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-mitid",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-mitid",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en lovbekendtgørelse dateret 2025-03-19; intet dokument fra 2026-06-03 eller senere og ingen ministerieside viser ressortet.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-nis2",
+  "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-nis2",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på loven af 2025-05-06; ressortet efter 2026-06-03 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-telesektoren-sikkerhed",
+  "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-telesektoren-sikkerhed",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på loven af 2025-05-06; ressortet efter 2026-06-03 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant lov-digital-post|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "element": "lov-digital-post|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "dom": "delvist",
+  "grund": "Dataansvaret står kun i § 2 a, som ifølge fodnoten i konteksten først træder i kraft, når finansministeren fastsætter det; ikrafttræden er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-digitalisering-tele",
+  "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+  "element": "sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+  "dom": "delvist",
+  "grund": "§ 20 viser tilsyn med overholdelse af opregnede paragraffer; hverken citat eller kontekst siger, at reglerne gælder teleudbydere.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "naevn-ankenaevnet-patenter-varemaerker.hjemmel",
+  "element": "naevn-ankenaevnet-patenter-varemaerker.hjemmel",
+  "dom": "delvist",
+  "grund": "Patentlovens § 7, stk. 2, er vist, men hverken BEK 892/2009 eller hjemlen i § 7, stk. 4, står i citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "naevn-revisornaevnet.hjemmel",
+  "element": "naevn-revisornaevnet.hjemmel",
+  "dom": "delvist",
+  "grund": "Revisorlovens § 43 er vist, men hverken BEK 1264/2025 eller hjemlen i § 47, stk. 1, står i citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "naevn-bygningssagkyndige.hjemmel",
+  "element": "naevn-bygningssagkyndige.hjemmel",
+  "dom": "delvist",
+  "grund": "Bekendtgørelsens § 1 og loven i indledningen er vist, men konteksten begynder efter paragrafhenvisningen; hjemmelsparagraffen § 14 står intet sted i belægget.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-blandet-3",
+  "bemaerkning": "Runde 10 dømte rettelsen delvist (sandsynlig i dens journal), kun fordi nummeret 211/2011 manglede, og lagde den ind i hånden; dens citater viser § 14, som var denne rundes indvending, og nummeret står i Retsinformations metadata for lta/2011/211. Kun den første af runde 10's to kontrollanter dømte teksten baerer."
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-apv-afgoerelser.url",
+  "element": "kilde-apv-afgoerelser.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er nævnets egen side eller afgørelsesportal.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-apv-afgoerelser.identifikatorer",
+  "element": "kilde-apv-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun AN 2023 00025 og VA 2023 00319 fremgår. Nummerformaterne er hævdet som praksis, men intet andet eksempel eller nogen regel om nummerering er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-rn-kendelser.url",
+  "element": "kilde-rn-kendelser.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er Revisornævnets egen side eller kendelsessamling.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-rn-kendelser.identifikatorer",
+  "element": "kilde-rn-kendelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun sag nr. 017/2019 fremgår. Formatet NNN/ÅÅÅÅ er hævdet som praksis, men intet andet eksempel eller nogen regel om nummerering er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-dnfe-kendelser.url",
+  "element": "kilde-dnfe-kendelser.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er Disciplinærnævnets egen side eller kendelsessamling.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kilde-dnfe-kendelser.identifikatorer",
+  "element": "kilde-dnfe-kendelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun sag 489 – 19/03151 fremgår. Formatet er hævdet som praksis, men intet andet eksempel er vist, og teksten kalder ikke 19/03151 et journalnummer.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kant min-erhverv|ressortansvar|lov-beskikkede-bygningssagkyndige",
+  "element": "min-erhverv|ressortansvar|lov-beskikkede-bygningssagkyndige",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov fra 21. december 2010; ingen dato fra 3. juni 2026 eller senere fremgår af konteksten.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-erhvervsret",
+  "hvor": "kant lov-beskikkede-bygningssagkyndige|hjemmel_for|naevn-bygningssagkyndige",
+  "element": "lov-beskikkede-bygningssagkyndige|hjemmel_for|naevn-bygningssagkyndige",
+  "dom": "delvist",
+  "grund": "§ 14 bemyndiger ministeren til at fastsætte regler om et nævn, der forudsættes at findes; lovens bestemmelse om nævnets oprettelse eller opgave er ikke citeret.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-familieret",
+  "hvor": "kant lov-adoptionsloven|hjemmel_for|naevn-adoptionsnaevnet",
+  "element": "lov-adoptionsloven|hjemmel_for|naevn-adoptionsnaevnet",
+  "dom": "delvist",
+  "grund": "§ 25 b viser nævnets oprettelse og at det behandler klagesager, men hverken tilsyn med samrådene eller at klagerne gælder samrådenes afgørelser.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-foedevarer",
+  "hvor": "sty-foedevarestyrelsen.dokumenttyper",
+  "element": "sty-foedevarestyrelsen.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Intet citat siger, at afgørelser er bindende. Klagecitatet nævner Fødevare-, Fiskeri- og Landbrugsstyrelsen; intet belæg viser, at det er Fødevarestyrelsen. Kun kontrolrapporten er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-foedevarer",
+  "hvor": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+  "element": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+  "dom": "delvist",
+  "grund": "Nummer og dato fremgår af konteksten, men hjemlen § 28, stk. 3 og 4 og § 29, stk. 1 står ingen steder i belægget.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-foedevarer",
+  "hvor": "raad-det-dyreetiske-raad.dokumenttyper",
+  "element": "raad-det-dyreetiske-raad.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 2 viser udtalelser og høringssvar, men intet i citat eller kontekst siger, at de er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "udtalelse",
+    "bindende": "vejledende",
+    "note": "udtalelser og høringssvar"
+   }
+  ],
+  "til": [
+   {
+    "type": "udtalelse",
+    "bindende": "ukendt",
+    "note": "udtalelser og høringssvar"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-foedevarer",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-foedevarestyrelsen",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-foedevarestyrelsen",
+  "dom": "delvist",
+  "grund": "Citaterne nævner kun \"den myndighed, der har truffet afgørelsen\"; intet belæg viser, at det er Fødevarestyrelsen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "ombud-forbrugerombudsmanden.hjemmel",
+  "element": "ombud-forbrugerombudsmanden.hjemmel",
+  "dom": "delvist",
+  "grund": "Markedsføringslovens § 30 (forhåndsbesked, ikke bindende) står hverken i citat, kontekst eller paragraf for denne påstand; den vises kun i belægget for dokumenttyper. Resten er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "ombud-forbrugerombudsmanden.dokumenttyper",
+  "element": "ombud-forbrugerombudsmanden.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Intet citat viser, at sagsresuméer er vejledende, eller at retningslinjer er ikke-bindende; udgivelsesdatoen 28/5/2022 for prismarkedsføring vises heller ikke. Kun forhåndsbeskedens status er direkte vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "naevn-forbrugerklagenaevnet.dokumenttyper",
+  "element": "naevn-forbrugerklagenaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 24 viser kun, at Firmatjek-listen offentliggøres; intet citat siger, at den er vejledende. Afgørelsernes status er fuldt vist i §§ 32, 34 og 35.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "blandet",
+    "note": "bindende og kan tvangsfuldbyrdes ved fogedretten, medmindre den erhvervsdrivende inden 30 dage efter forkyndelsen skriftligt frabeder sig at være bundet (§§ 32-34); parterne kan derefter indbringe sagen for domstolene (§ 35)"
+   },
+   {
+    "type": "firmatjek (liste over virksomheder, der ikke efterlever afgørelser)",
+    "bindende": "vejledende",
+    "note": "BEK 65/2019 § 24"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "blandet",
+    "note": "bindende og kan tvangsfuldbyrdes ved fogedretten, medmindre den erhvervsdrivende inden 30 dage efter forkyndelsen skriftligt frabeder sig at være bundet (§§ 32-34); parterne kan derefter indbringe sagen for domstolene (§ 35)"
+   },
+   {
+    "type": "firmatjek (liste over virksomheder, der ikke efterlever afgørelser)",
+    "bindende": "ukendt",
+    "note": "BEK 65/2019 § 24"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "org-godkendte-private-ankenaevn.hjemmel",
+  "element": "org-godkendte-private-ankenaevn.hjemmel",
+  "dom": "delvist",
+  "grund": "BEK 1151/2015 fremgår ikke af citat, kontekst eller paragraf; § 6, stk. 3, viser kun, at ministeren kan fastsætte nærmere regler. Resten er vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "org-ankenaevnet-for-forsikring.dokumenttyper",
+  "element": "org-ankenaevnet-for-forsikring.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Intet i belægget viser, at Ankenævnet for Forsikring er et godkendt privat tvistløsningsorgan; § 32 kan derfor ikke knyttes til nævnet, og blandet er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+  "element": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 22, stk. 5 står i præamblen, og LBK 1420/2024 anes i metadata (A20240142029), men at bestemmelsen nu er § 25, stk. 5, vises intet sted.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+  "element": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+  "dom": "delvist",
+  "grund": "Nummerformatet og slug-reglen angives som fast praksis, men filen viser kun ét sagsnummer, 24/05524, og én sags-URL.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-forbrugerombudsmanden-sager.opdatering",
+  "element": "kilde-forbrugerombudsmanden-sager.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet viser kun 'jævnligt'. Datoerne 21/10/2026 og 1/11/2026 står hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+  "element": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun én udgivelses titel og dato er vist. Hverken fraværet af nummerering eller en fast praksis fremgår.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+  "element": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+  "dom": "delvist",
+  "grund": "'Løbende' er vist, men versionshistorikkens 'udgivelsesdato pr. udgivelse' og 'efter behov' står hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-fkn-afgoerelser.opdatering",
+  "element": "kilde-fkn-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "§ 23 viser pligten til elektronisk offentliggørelse, men intet ord om hyppighed; 'løbende' fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.dokumenttyper",
+  "element": "kilde-godkendte-private-ankenaevn-liste.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Oversigtens type er vist, men intet i citat eller kontekst siger, at den er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "oversigt over godkendte private tvistløsningsorganer og lovbestemte tvistløsningsorganer",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "oversigt over godkendte private tvistløsningsorganer og lovbestemte tvistløsningsorganer",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+  "element": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kernen er 'ingen nummerering', og det fravær kan citatet ikke vise; kun afsnit 2's overskrift er citeret.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant min-justits|ressortansvar|lov-koebeloven",
+  "element": "min-justits|ressortansvar|lov-koebeloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse dateret 24/9/2021. Påstanden siger selv, at ressortet efter 3/6/2026 ikke er bekræftet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant min-erhverv|ressortansvar|bek-forbrugerklager-naevnenes-hus",
+  "element": "min-erhverv|ressortansvar|bek-forbrugerklager-naevnenes-hus",
+  "dom": "delvist",
+  "grund": "Konteksten er afskåret før ministeriefeltet, så intet ministerium er vist; dokumentet er fra 16/1/2019.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant min-erhverv|ressortansvar|bek-gebyrer-godkendte-private-ankenaevn",
+  "element": "min-erhverv|ressortansvar|bek-gebyrer-godkendte-private-ankenaevn",
+  "dom": "delvist",
+  "grund": "Erhvervsministeriet står i feltet, men dokumentet er fra 26/6/2025; ressortet efter 3/6/2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant min-erhverv|ressortansvar|bek-forbrugerombudsmandens-virksomhed",
+  "element": "min-erhverv|ressortansvar|bek-forbrugerombudsmandens-virksomhed",
+  "dom": "delvist",
+  "grund": "Dokumentet er fra 25/11/2014, og feltet er afskåret ved 'Erhvervs-'; ressortet efter 3/6/2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant dom-domstolene|klageinstans|ombud-forbrugerombudsmanden",
+  "element": "dom-domstolene|klageinstans|ombud-forbrugerombudsmanden",
+  "dom": "delvist",
+  "grund": "§ 32, stk. 3, viser domstolsprøvelse af påbud, ikke en klageinstans; relationen svarer til domstolsproevelse. § 25, stk. 4, og fraværet af administrativ klage vises heller ikke.",
+  "handling": "findes-ikke",
+  "fra": null,
+  "til": null,
+  "erstattet_af": null,
+  "bemaerkning": "Registry'et har i dag relationen som domstolsproevelse; den kant er ikke bedømt i denne runde."
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant bek-forbrugerklager-naevnenes-hus|hjemmel_for|naevn-forbrugerklagenaevnet",
+  "element": "bek-forbrugerklager-naevnenes-hus|hjemmel_for|naevn-forbrugerklagenaevnet",
+  "dom": "delvist",
+  "grund": "§ 6 giver Nævnenes Hus sekretariatsopgaven efter forbrugerklagelovens § 24. Hverken citat eller kontekst opretter nævnet eller giver det en opgave; kap. 4 om kompetence vises ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-forbruger",
+  "hvor": "kant bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+  "element": "bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+  "dom": "delvist",
+  "grund": "Indledning og § 1 viser kun gebyrer, fastsat i medfør af nævnets vedtægter. Ingen tekst opretter nævnene, godkender dem eller giver dem deres opgave.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "raad-menighedsraadene.dokumenttyper",
+  "element": "raad-menighedsraadene.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citat og kontekst (§ 16) viser kun, at menighedsrådet træffer afgørelser, der kan indbringes for biskoppen; intet siger, at de er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "tilsyn-biskopperne.dokumenttyper",
+  "element": "tilsyn-biskopperne.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citat og kontekst (§ 23) viser kun afgørelser, klageadgang til kirkeministeren og klagefrist; intet siger, at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "tilsyn-stiftsoevrighederne.dokumenttyper",
+  "element": "tilsyn-stiftsoevrighederne.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citat og kontekst (§ 47) viser kun afgørelser efter § 46 og adgang til kirkeministeren; intet siger, at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "tilsyn-provstiudvalgene.hjemmel",
+  "element": "tilsyn-provstiudvalgene.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 45 og reglen om reserven er vist, men \"kapitel 2 a\" står hverken i citat, kontekst eller paragraf; belægget viser kun § 7.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "tilsyn-provstiudvalgene.dokumenttyper",
+  "element": "tilsyn-provstiudvalgene.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Konteksten (§ 12) siger \"endelig\" og \"kan påklages til biskoppen\"; ingen af delene siger, at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-menighedsraadene",
+  "element": "min-sundhed-og-kirke|ressortansvar|raad-menighedsraadene",
+  "dom": "delvist",
+  "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner menighedsråd eller knytter dem til folkekirken.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-kirkegaardsbestyrelser",
+  "element": "min-sundhed-og-kirke|ressortansvar|raad-kirkegaardsbestyrelser",
+  "dom": "delvist",
+  "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken kirkegårde eller kirkegårdsbestyrelser nævnes; 'herunder kirkegårde' står ikke i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-biskopperne",
+  "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-biskopperne",
+  "dom": "delvist",
+  "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner biskopper eller viser, at de er en del af folkekirkens ressort.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-stiftsoevrighederne",
+  "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-stiftsoevrighederne",
+  "dom": "delvist",
+  "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner stiftsøvrigheder eller viser, at de er en del af folkekirkens ressort.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-provstiudvalgene",
+  "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-provstiudvalgene",
+  "dom": "delvist",
+  "grund": "Ressortbekendtgørelsen viser kun, at sager vedrørende folkekirken hører under ministeriet. Intet citat eller kontekst nævner provstiudvalgene eller viser, at de er en del af folkekirken.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kirke",
+  "hvor": "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|tilsyn-biskopperne",
+  "element": "lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|tilsyn-biskopperne",
+  "dom": "delvist",
+  "grund": "§ 23 regulerer kun klage over biskoppens afgørelser og forudsætter kompetencen. Hverken citat, kontekst eller paragraf viser en bestemmelse, der giver biskoppen en opgave efter loven.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kultur-medier",
+  "hvor": "naevn-pressenaevnet.dokumenttyper",
+  "element": "naevn-pressenaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 49 viser pålæg om offentliggørelse, men god presseskik og genmæle nævnes intetsteds, og intet citat siger, at kendelserne som sådan er bindende.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kultur-medier",
+  "hvor": "kilde-pressenaevnet-kendelser.url",
+  "element": "kilde-pressenaevnet-kendelser.url",
+  "dom": "delvist",
+  "grund": "Årstallene står i sidens menu; sidens titel er \"Det sker der, når klager får medhold\". Det vises ikke, at adressen er kendelsessamlingens egen side.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kultur-medier",
+  "hvor": "naevn-biblioteksafgiftsnaevnet.dokumenttyper",
+  "element": "naevn-biblioteksafgiftsnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 1 viser typen \"endelige administrative afgørelse\", men hverken citat, kontekst eller paragraf siger bindende; endelig er ikke det samme.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "endelig administrativ afgørelse i klager over fordelingen af den almindelige biblioteksafgift",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "endelig administrativ afgørelse i klager over fordelingen af den almindelige biblioteksafgift",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kultur-medier",
+  "hvor": "kilde-retskrivningsordbogen.url",
+  "element": "kilde-retskrivningsordbogen.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun Retskrivningsordbogen som menupunkt på Sprognævnets forside; at forsiden er ordbogens egen side, er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-kultur-medier",
+  "hvor": "kant min-kultur|ressortansvar|lov-kulturbidragsloven",
+  "element": "min-kultur|ressortansvar|lov-kulturbidragsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet Kulturministeriet står på en lov dateret 2024-06-11; intet belæg fra 3. juni 2026 eller senere viser ressortministeriet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-datatilsynet-afgoerelser.identifikatorer",
+  "element": "kilde-datatilsynet-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun én afgørelse med ét journalnummer og én sti er vist. Skemaet ÅÅÅÅ-NNN-NNNN og \"hver afgørelse\" som fast praksis er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-datatilsynet-vejledninger.dokumenttyper",
+  "element": "kilde-datatilsynet-vejledninger.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen vejledning er vist, men intet siger, at dokumenterne er vejledende. EDPB og dansk oversættelse nævnes hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-datatilsynet-vejledninger.identifikatorer",
+  "element": "kilde-datatilsynet-vejledninger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Konteksten viser nummerformen med flere eksempler, men ikke at de er oversatte EDPB-retningslinjer, eller at egne vejledninger kun har titel.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-edpb-oss-register.dokumenttyper",
+  "element": "kilde-edpb-oss-register.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet viser endelige afgørelser fra nationale tilsynsmyndigheder, men intet sted at de er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "endelig afgørelse fra national tilsynsmyndighed (art. 60)",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "endelig afgørelse fra national tilsynsmyndighed (art. 60)",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-edpb-oss-register.identifikatorer",
+  "element": "kilde-edpb-oss-register.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun ét nummer, EDPBI:EE:OSS:D:2026:4265, står i citat og kontekst; skemaet som praksis er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-edpb-retningslinjer.dokumenttyper",
+  "element": "kilde-edpb-retningslinjer.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Hverken typen anbefalinger eller ordet vejledende står i citat eller kontekst; kun én retningslinje i høring.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-edpb-retningslinjer.url",
+  "element": "kilde-edpb-retningslinjer.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser en høring over én retningslinje; sidens titel, EDPB og samlingen af retningslinjer og anbefalinger nævnes ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kilde-edpb-retningslinjer.identifikatorer",
+  "element": "kilde-edpb-retningslinjer.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun ét nummer, Guidelines 04/2026, står i citat og kontekst; skemaet som praksis er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kant min-justits|ressortansvar|tilsyn-datatilsynet",
+  "element": "min-justits|ressortansvar|tilsyn-datatilsynet",
+  "dom": "delvist",
+  "grund": "Eneste belæg er årsrapporten for 2024, skrevet før 2026-06-03; ministeriet efter den dato er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kant min-justits|ressortansvar|lov-tv-overvaagningsloven",
+  "element": "min-justits|ressortansvar|lov-tv-overvaagningsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2023; intet dokument fra 2026-06-03 eller senere viser ministeriet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kant lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+  "element": "lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+  "dom": "delvist",
+  "grund": "Konteksten viser direktivets titel, dato og EU-Tidende-henvisning, men hverken nummeret 2016/680 eller at loven gennemfører direktivet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-persondata",
+  "hvor": "kant eu-edpb|udsteder|kilde-edpb-retningslinjer",
+  "element": "eu-edpb|udsteder|kilde-edpb-retningslinjer",
+  "dom": "delvist",
+  "grund": "Citatet er en retningslinje i høring, altså et udkast, og hverken citat eller kontekst nævner EDPB som udsteder.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "naevn-advokatnaevnet.dokumenttyper",
+  "element": "naevn-advokatnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne afgørelse, kendelse og beretning vises, men intet citat siger, at afgørelser eller kendelser er bindende; irettesættelse, bøde og frakendelse nævnes ikke, kun \"en sanktion\".",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "dom-soe-og-handelsretten.dokumenttyper",
+  "element": "dom-soe-og-handelsretten.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 368 viser typen dom og ankeadgangen, men hverken citat eller kontekst siger, at dommene er bindende.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-retspleje"
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "dom-tinglysningsretten.dokumenttyper",
+  "element": "dom-tinglysningsretten.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 6 viser domme om mortifikation og ejendomsdom og ankeadgangen, men hverken citat eller kontekst siger, at de er bindende.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-retspleje"
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "dom-den-saerlige-klageret.dokumenttyper",
+  "element": "dom-den-saerlige-klageret.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 1 a viser, at retten behandler og påkender sager, men hverken citat eller kontekst siger, at afgørelserne er bindende.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "raad-retslaegeraadet.hjemmel",
+  "element": "raad-retslaegeraadet.hjemmel",
+  "dom": "delvist",
+  "grund": "Loven nr. 60 af 25/03/1961 vises som gældende, men forretningsordenen, nummeret BEK 1068/2001 og ændringen i 2026 står intetsteds i belægget.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "kilde-advokatnaevnet-afgoerelser.dokumenttyper",
+  "element": "kilde-advokatnaevnet-afgoerelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne er vist, men intet citat siger, at afgørelsen er bindende; konteksten viser kun, at den kan indbringes for retten, som kan stadfæste, ophæve eller ændre.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-retspleje"
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "kant min-justits|ressortansvar|lov-retslaegeraadet",
+  "element": "min-justits|ressortansvar|lov-retslaegeraadet",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov fra 1961 med datoer til og med 1997; ingen dato fra 2026-06-03 eller senere er synlig.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "kant min-justits|ressortansvar|bek-advokatnaevnets-virksomhed",
+  "element": "min-justits|ressortansvar|bek-advokatnaevnets-virksomhed",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en bekendtgørelse fra december 2024; seneste dato i konteksten er 2025-11-15, altså før ressortændringen 2026-06-03.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-retspleje",
+  "hvor": "kant bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+  "element": "bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+  "dom": "delvist",
+  "grund": "§§ 2-3 forudsætter nævnet og regulerer afdelinger og sagsfordeling; teksten viser ikke, at bekendtgørelsen opretter nævnet eller giver det opgaven med at behandle klager.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-social",
+  "hvor": "kant min-social|ressortansvar|lov-serviceloven",
+  "element": "min-social|ressortansvar|lov-serviceloven",
+  "dom": "delvist",
+  "grund": "Kun lovtekstens § 14 nævner socialministeren; hverken ministeriefelt, dato fra 3. juni 2026 eller senere eller ministeriets egen side fremgår.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-social",
+  "hvor": "kant min-social|ressortansvar|lov-barnets-lov",
+  "element": "min-social|ressortansvar|lov-barnets-lov",
+  "dom": "delvist",
+  "grund": "Kun lovtekstens § 150 nævner socialministeren, om beskikkelse af sagkyndige; hverken ministeriefelt, dato eller ministeriets egen side fremgår.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-social",
+  "hvor": "kant min-social|ressortansvar|naevn-socialfaglige-naevn-magtanvendelse",
+  "element": "min-social|ressortansvar|naevn-socialfaglige-naevn-magtanvendelse",
+  "dom": "delvist",
+  "grund": "Kun lovtekstens § 130 a nævner socialministeren og forretningsordenen; hverken ministeriefelt, dato eller ministeriets eller nævnets egen side fremgår.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.dokumenttyper",
+  "element": "naevn-ankenaevnet-for-soefartsforhold.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 21 viser kun, at afgørelsen er administrativt endelig og kan indbringes for domstolene; at den er bindende, står ikke i citat, kontekst eller paragraf.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "endelig administrativt; kan indbringes for domstolene inden 4 uger"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "endelig administrativt; kan indbringes for domstolene inden 4 uger"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "sty-den-maritime-havarikommission.dokumenttyper",
+  "element": "sty-den-maritime-havarikommission.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 5 udelukker stillingtagen til strafferetlige og erstatningsretlige aspekter, men intet belæg siger, at rapporterne er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "undersøgelsesrapport",
+    "bindende": "vejledende",
+    "note": "sikkerhedsundersøgelse; tager ikke stilling til skyld eller erstatning"
+   }
+  ],
+  "til": [
+   {
+    "type": "undersøgelsesrapport",
+    "bindende": "ukendt",
+    "note": "sikkerhedsundersøgelse; tager ikke stilling til skyld eller erstatning"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kilde-dmaib-rapporter.dokumenttyper",
+  "element": "kilde-dmaib-rapporter.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Siden viser rapporter om undersøgte ulykker, så typen er dækket, men intet siger, at de er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "undersøgelsesrapport",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "undersøgelsesrapport",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kilde-dmaib-rapporter.adgang",
+  "element": "kilde-dmaib-rapporter.adgang",
+  "dom": "delvist",
+  "grund": "Årsarkiv og nyhedsbrev fremgår, men ingen tekst viser, at rapporterne foreligger som HTML.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kilde-dmaib-rapporter.opdatering",
+  "element": "kilde-dmaib-rapporter.opdatering",
+  "dom": "delvist",
+  "grund": "Årsarkivet fra 2010 fremgår, men frekvensen \"løbende\" står ikke; der er kun tilbud om nyhedsbrev om nye rapporter.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kilde-soefartsstyrelsen-regler.opdatering",
+  "element": "kilde-soefartsstyrelsen-regler.opdatering",
+  "dom": "delvist",
+  "grund": "Siden viser \"de seneste regler\" med nyeste dato øverst, men intet om, hvor ofte den opdateres; \"løbende\" fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.adgang",
+  "element": "kilde-meddelelser-fra-soefartsstyrelsen.adgang",
+  "dom": "delvist",
+  "grund": "ELI fremgår af adressen, men HTML vises ikke, og kun serie A er belagt; at hver serie er en selvstændig bekendtgørelse, vises ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "bek-skibstilsynsraadet-forretningsorden.hjemmel",
+  "element": "bek-skibstilsynsraadet-forretningsorden.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 26, stk. 3, om rådets forretningsorden står i lovbekendtgørelsen fra 2022, men intet belæg nævner BEK 883/1996 eller viser dens indledning, så udstedelse efter bestemmelsen er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-b",
+  "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-b",
+  "dom": "delvist",
+  "grund": "Kun titlen nævner Søfartsstyrelsen. Hverken her eller i hjemmel_for-kantens kontekst til samme dokument vises underskrift; 'fastsættes efter bemyndigelse' siger ikke, hvem der udsteder.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-e",
+  "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-e",
+  "dom": "delvist",
+  "grund": "Titlen siger, hvad bekendtgørelsen handler om. Hverken citat eller kontekst viser, i hvilken myndigheds navn den er underskrevet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-f",
+  "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-f",
+  "dom": "delvist",
+  "grund": "Titlen siger, hvad bekendtgørelsen handler om. Hverken citat eller kontekst viser, i hvilken myndigheds navn den er underskrevet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant min-erhverv|ressortansvar|lov-skibes-besaetning",
+  "element": "min-erhverv|ressortansvar|lov-skibes-besaetning",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse af 26. juni 2025, altså før 3. juni 2026. Intet andet belæg viser ministeriet i dag.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant min-erhverv|ressortansvar|lov-dis-loven",
+  "element": "min-erhverv|ressortansvar|lov-dis-loven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse af 1. april 2020, altså før 3. juni 2026. Intet andet belæg viser ministeriet i dag.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+  "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra marts 2023, og ingen dato i konteksten er efter 3. juni 2026. Ministeriet i dag er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-skibstilsynsraadet-forretningsorden",
+  "element": "lov-sikkerhed-til-soes|hjemmel_for|bek-skibstilsynsraadet-forretningsorden",
+  "dom": "delvist",
+  "grund": "§ 26, stk. 3, viser kun bemyndigelsen. Bekendtgørelse nr. 883 af 1996 og dens indledning med hjemmel fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-soefart",
+  "hvor": "kant dom-domstolene|klageinstans|naevn-ankenaevnet-for-soefartsforhold",
+  "element": "dom-domstolene|klageinstans|naevn-ankenaevnet-for-soefartsforhold",
+  "dom": "delvist",
+  "grund": "Citatet viser domstolsprøvelse med frist på 4 uger. Briefens tabel undtager netop domstoles prøvelse af myndigheders afgørelser fra klageinstans; typen bør være domstolsproevelse.",
+  "handling": "findes-ikke",
+  "fra": null,
+  "til": null,
+  "erstattet_af": null,
+  "bemaerkning": "Registry'et har i dag relationen som domstolsproevelse; den kant er ikke bedømt i denne runde."
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "sty-rigspolitiet.dokumenttyper",
+  "element": "sty-rigspolitiet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 109, stk. 2 viser afgørelsestypen, og at den ikke kan påklages til justitsministeren; intet citat siger, at afgørelsen er bindende.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "sty-politikredsene.hjemmel",
+  "element": "sty-politikredsene.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 110 og § 95 vises, men § 108 og beføjelser udøvet under rigspolitichefen står hverken i citat, kontekst eller paragraf for denne påstand.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "sty-statsadvokaterne.dokumenttyper",
+  "element": "sty-statsadvokaterne.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 101, stk. 2 viser klageafgørelserne, og at de ikke kan påklages videre; intet citat siger, at de er bindende.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "sty-politiklagemyndigheden.dokumenttyper",
+  "element": "sty-politiklagemyndigheden.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne og § 1019 m vises, men hverken \"bindende\" for afgørelsen eller \"vejledende\" for årsberetning og årsrapport siges i citat eller kontekst.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "sty-danmarks-faengsler.dokumenttyper",
+  "element": "sty-danmarks-faengsler.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 111 viser kun afskåret administrativ klage; \"bindende\", disciplinærstraf og domstolsprøvelse efter § 112 står ikke i citat eller kontekst.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-strafferet-politi"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "naevn-erstatningsnaevnet.dokumenttyper",
+  "element": "naevn-erstatningsnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 16 siger \"endelige administrative afgørelse\", ikke bindende; intet citat siger, at resuméerne er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse om offererstatning og godtgørelse",
+    "bindende": "bindende",
+    "note": "endelig administrativt (§ 16)"
+   },
+   {
+    "type": "resuméer af konkrete afgørelser",
+    "bindende": "vejledende",
+    "note": "offentliggøres løbende fra 2026"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse om offererstatning og godtgørelse",
+    "bindende": "ukendt",
+    "note": "endelig administrativt (§ 16)"
+   },
+   {
+    "type": "resuméer af konkrete afgørelser",
+    "bindende": "ukendt",
+    "note": "offentliggøres løbende fra 2026"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "naevn-erstatningsnaevnet.url",
+  "element": "naevn-erstatningsnaevnet.url",
+  "dom": "delvist",
+  "grund": "Konteksten siger \"Velkommen til Civilstyrelsen\"; nævnet er kun et afsnit på forsiden, og intet viser, at siden er nævnets egen.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter-a08"
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kilde-rigsadvokatmeddelelsen.url",
+  "element": "kilde-rigsadvokatmeddelelsen.url",
+  "dom": "delvist",
+  "grund": "Teksten forklarer, hvad Rigsadvokatmeddelelsen er, og siger kun, at afgørelser findes i Vidensbasen; at meddelelsen selv ligger på den angivne adresse, står ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kilde-rigsadvokatmeddelelsen.adgang",
+  "element": "kilde-rigsadvokatmeddelelsen.adgang",
+  "dom": "delvist",
+  "grund": "ELI-adressen og cirkulæret på Retsinformation er vist for ét afsnit, men hverken HTML eller at afsnittene samles i Vidensbasen fremgår af citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kilde-rigsadvokatmeddelelsen.identifikatorer",
+  "element": "kilde-rigsadvokatmeddelelsen.identifikatorer",
+  "dom": "delvist",
+  "grund": "Eksemplet nr. 9478 af 14/04/2026 er vist, men at hvert afsnit er et CIR1H-cirkulære, hviler på det ene eksempel.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kilde-politiklagemyndigheden-udgivelser.dokumenttyper",
+  "element": "kilde-politiklagemyndigheden-udgivelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Begge typer er vist i citat og kontekst, men intet sted står, at årsberetningen eller årsrapporten er vejledende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "årsberetning (statistik og udvalgte sager)",
+    "bindende": "vejledende"
+   },
+   {
+    "type": "årsrapport (regnskab og målopfyldelse)",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "årsberetning (statistik og udvalgte sager)",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "årsrapport (regnskab og målopfyldelse)",
+    "bindende": "ukendt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kilde-politiklagemyndigheden-udgivelser.adgang",
+  "element": "kilde-politiklagemyndigheden-udgivelser.adgang",
+  "dom": "delvist",
+  "grund": "Konteksten viser udgivelsessiden med årgangene 2012-2025, men ikke værdien HTML; udgivelsernes format fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kant min-justits|ressortansvar|lov-offererstatningsloven",
+  "element": "min-justits|ressortansvar|lov-offererstatningsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse dateret 2025-11-26; datoen 2026-07-02 i konteksten er uforklaret og ikke dokumentets dato. Ressort efter 2026-06-03 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-strafferet-politi",
+  "hvor": "kant dom-byretterne|klageinstans|sty-danmarks-faengsler",
+  "element": "dom-byretterne|klageinstans|sty-danmarks-faengsler",
+  "dom": "delvist",
+  "grund": "§ 112 siger kun \"retten\", og konteksten nævner kun \"Direktoratet for Kriminalforsorgen\"; hverken byretten eller Danmarks Fængsler er vist som relationens ender.",
+  "handling": "findes-ikke",
+  "fra": null,
+  "til": null,
+  "erstattet_af": null,
+  "bemaerkning": "Registry'et har i dag relationen som domstolsproevelse; den kant er ikke bedømt i denne runde."
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "sty-banedanmark.hjemmel",
+  "element": "sty-banedanmark.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 16, stk. 1 er vist, men hverken citat eller kontekst fra BEK 855/2023 viser bekendtgørelsens titel, eller at den angår Banedanmarks opgaver og beføjelser.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "naevn-jernbanenaevnet.hjemmel",
+  "element": "naevn-jernbanenaevnet.hjemmel",
+  "dom": "delvist",
+  "grund": "Særskilt myndighed, tilsyn og klage er vist, men intet citat eller kontekst siger, at afgørelserne er bindende, og § 103, stk. 2 er ikke gengivet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "naevn-jernbanenaevnet.dokumenttyper",
+  "element": "naevn-jernbanenaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet viser kun, at afgørelser ikke kan påklages administrativt, ikke at de er bindende. Konteksten afbrydes, før søgsmålsfristen nævnes.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+  "element": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun BL 8-15, udgave 2, er vist. Ét eksempel bærer ikke en fast nummereringspraksis, og BJ-nummerering fremgår slet ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "bek-trafikstyrelsen-opgaver.hjemmel",
+  "element": "bek-trafikstyrelsen-opgaver.hjemmel",
+  "dom": "delvist",
+  "grund": "Vej-, jernbane-, Cityring- og luftfartsloven står i konteksten, men den afbrydes, før færdsels-, trafikselskabs-, post- og havnelovene nævnes.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "bek-faerdselsstyrelsen-opgaver.hjemmel",
+  "element": "bek-faerdselsstyrelsen-opgaver.hjemmel",
+  "dom": "delvist",
+  "grund": "Konteksten viser færdselsloven § 134 a og buskørselsloven, men afbrydes ved \"§ 8, stk\". Bemyndigelser i gods-, taxi- og trafikselskabsloven vises ikke; tre af fem påståede hjemmelslove mangler.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-banedanmark",
+  "element": "min-by-land-og-transport|ressortansvar|sty-banedanmark",
+  "dom": "delvist",
+  "grund": "Bekendtgørelsen fra 2023 siger kun Transportministeriet; By-, Land- og Transportministeriet nævnes hverken i citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-havarikommissionen",
+  "element": "min-by-land-og-transport|ressortansvar|sty-havarikommissionen",
+  "dom": "delvist",
+  "grund": "Lex.dk siger kun Transportministeriet, uden dato; siden er ikke ministeriets eller kommissionens egen, og det nuværende ministerium nævnes ikke.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-22-kanter-transport"
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-jernbaneloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-jernbaneloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2023; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-luftfartsloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-luftfartsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2025; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-faerdselsloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-faerdselsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men lovbekendtgørelse 118 er fra januar 2026; datoen 2026-09-10 i metadata er uforklaret og viser ikke et nyere dokument.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-taxiloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-taxiloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2024; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-godskoerselsloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-godskoerselsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2024; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-buskoerselsloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-buskoerselsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2023; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-trafikselskabsloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-trafikselskabsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet nævner ministeriet, men står på en lovbekendtgørelse fra 2025; intet dokument fra 2026-06-03 eller senere er vist.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-postloven",
+  "element": "min-by-land-og-transport|ressortansvar|lov-postloven",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på LBK 151/2024; intet dokument fra 3. juni 2026 eller senere og ingen ministerieside viser ressortet.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant lov-jernbaneloven|hjemmel_for|sty-havarikommissionen",
+  "element": "lov-jernbaneloven|hjemmel_for|sty-havarikommissionen",
+  "dom": "delvist",
+  "grund": "§ 94 forudsætter kommissionen og regulerer uafhængighed, særlige opgaver og sammensætning; hverken oprettelsen eller dens egentlige opgave står i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen",
+  "element": "min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen",
+  "dom": "delvist",
+  "grund": "§ 13 nævner kun rollen transportministeren; intet andet citat viser, at By-, Land- og Transportministeriet har rollen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-transport",
+  "hvor": "kant sty-trafikstyrelsen|udsteder|kilde-trafikstyrelsen-bl-bj",
+  "element": "sty-trafikstyrelsen|udsteder|kilde-trafikstyrelsen-bl-bj",
+  "dom": "delvist",
+  "grund": "§ 19 viser kun BL og ATS-instrukser kundgjort på Trafikstyrelsens hjemmeside; BJ, som påstanden udtrykkeligt omfatter, nævnes hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-undervisning",
+  "hvor": "sty-stil.hjemmel",
+  "element": "sty-stil.hjemmel",
+  "dom": "delvist",
+  "grund": "Citatet viser kun, at STIL er en del af ministeriet, og opgaverne; at der ikke findes selvstændig lovhjemmel, er et fravær og vises ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-undervisning",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+  "element": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+  "dom": "delvist",
+  "grund": "Belægget viser kun navnet Praktikvirksomheder i en bekendtgørelse, der står som gældende; intet siger, at nævnet er omdøbt til Oplæringsvirksomheder.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-12-undervisning",
+  "hvor": "kilde-k-meddelelser-specialundervisning.dokumenttyper",
+  "element": "kilde-k-meddelelser-specialundervisning.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen K-meddelelse er vist, men hverken citat eller kontekst siger noget om bindende virkning; \"blandet\" er udledt af \"principielle afgørelser\" og \"vejleder\".",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "K-meddelelse",
+    "bindende": "blandet",
+    "note": "principielle afgørelser og vejledning"
+   }
+  ],
+  "til": [
+   {
+    "type": "K-meddelelse",
+    "bindende": "ukendt",
+    "note": "principielle afgørelser og vejledning"
+   }
+  ],
+  "erstattet_af": null,
+  "bemaerkning": "Værdien var 'blandet', ikke bindende eller vejledende; indvendingen er den samme."
+ },
+ {
+  "fil": "2026-11-12-undervisning",
+  "hvor": "kant min-undervisning|ressortansvar|bek-forretningsorden-klagenaevnet-specialundervisning",
+  "element": "min-undervisning|ressortansvar|bek-forretningsorden-klagenaevnet-specialundervisning",
+  "dom": "delvist",
+  "grund": "Bekendtgørelsen er dateret 2014-09-15, så ministeriefeltet viser ikke ressortet efter 3. juni 2026; datoerne fra 2026 i konteksten er ikke dokumentets egen dato.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-16-unavngivne",
+  "hvor": "naevn-abortnaevnet.dokumenttyper",
+  "element": "naevn-abortnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Afgørelsestypen og klageadgangen er vist i § 97, men hverken citat eller kontekst siger, at afgørelserne er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "tilladelse til abort og fosterreduktion; kan indbringes for Abortankenævnet"
+   },
+   {
+    "type": "årsberetning",
+    "bindende": "ukendt",
+    "note": "om nævnets virksomhed; offentliggøres på Styrelsen for Patientklagers hjemmeside (BEK 552/2025 § 20)"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "tilladelse til abort og fosterreduktion; kan indbringes for Abortankenævnet"
+   },
+   {
+    "type": "årsberetning",
+    "bindende": "ukendt",
+    "note": "om nævnets virksomhed; offentliggøres på Styrelsen for Patientklagers hjemmeside (BEK 552/2025 § 20)"
+   }
+  ],
+  "erstattet_af": null,
+  "bemaerkning": "Runde 10 tilføjede kun årsberetningen; den indvendte værdi stod uændret."
+ },
+ {
+  "fil": "2026-11-16-unavngivne",
+  "hvor": "naevn-abortankenaevnet.dokumenttyper",
+  "element": "naevn-abortankenaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 98, stk. 3, viser kun, at afgørelserne er administrativt endelige; intet i citat eller kontekst siger, at de er bindende.",
+  "handling": "bindende-ukendt",
+  "fra": [
+   {
+    "type": "afgørelse",
+    "bindende": "bindende",
+    "note": "endelig administrativt"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "endelig administrativt"
+   }
+  ],
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-21-klagepar",
+  "hvor": "kant min-sundhed-og-kirke|klageinstans|tilsyn-biskopperne",
+  "element": "min-sundhed-og-kirke|klageinstans|tilsyn-biskopperne",
+  "dom": "delvist",
+  "grund": "Klageadgangen til kirkeministeren vises (§ 23 og § 16, stk. 3), men intet citat eller kontekst viser, at Sundheds- og Kirkeministeriet varetager rollen efter 3/6/2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-11-21-klagepar",
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "element": "min-by-land-og-transport|klageinstans|kommune-alle",
+  "dom": "delvist",
+  "grund": "Klageadgangen til transportministeren vises (§ 132 og § 87), men intet citat eller kontekst viser, at By-, Land- og Transportministeriet varetager rollen efter 3/6/2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-17-jga-544",
+  "hvor": "kant min-finans|ressortansvar|lov-rigsrevisorloven",
+  "element": "min-finans|ressortansvar|lov-rigsrevisorloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2012; seneste dato i konteksten er 2023-01-20. Intet viser Finansministeriets ressort efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmarked-2",
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "element": "dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "dom": "delvist",
+  "grund": "Citat og kontekst til § 65 siger kun \"nævnet\"; navnet Tvistighedsnævnet står intet sted, og der er intet andet belæg, som viser, hvilket nævn det er.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmiljoe-1",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-340-2025-arbejdsmiljoe-boeder",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-340-2025-arbejdsmiljoe-boeder",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov dateret 3. april 2025 med status Historic. Datoen 2026-06-23 er uforklaret metadata og viser ikke ressort efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmiljoe-1",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-302-2026-arbejdsmiljoe-faengsel",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-302-2026-arbejdsmiljoe-faengsel",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov dateret 24. februar 2026 med status Historic. Datoen 2026-11-12 er uforklaret metadata og viser ikke ressort efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-autorisation-raadgivningsvirksomheder",
+  "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|bek-autorisation-raadgivningsvirksomheder",
+  "dom": "delvist",
+  "grund": "Dokumentet er dateret 19/12/2023, altså før 3/6/2026, så ministeriefeltet viser ikke ministeriet i dag; påstandens egen kontekst afbrydes desuden ved \"Beskæf\".",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+  "element": "lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+  "dom": "delvist",
+  "grund": "Hverken titel eller § 1 i BEK 493/2026 vises; 2014/68/EU står kun sidst i en liste af direktiver, så den ændrede bekendtgørelse er ikke identificeret.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+  "hvor": "rettelse bek-trykbaerende-udstyr.hjemmel",
+  "element": "bek-trykbaerende-udstyr.hjemmel",
+  "dom": "delvist",
+  "grund": "Indledningen fra 2015 er vist, men intet viser, at BEK 493/2026 ændrer netop BEK 190/2015; den nye indledning kan høre til en anden bekendtgørelse.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-1",
+  "hvor": "rettelse min-udlaendinge-og-integration.hjemmel",
+  "element": "min-udlaendinge-og-integration.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 20 og overførslen vises, og url'en viser 2026/514, men datoen 08/06/2026 og bekendtgørelsens titel står hverken i citat, kontekst eller paragraf.",
+  "handling": "erstattet",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": "2026-12-23-noter10-baseline",
+  "bemaerkning": "Runde 10 dømte rettelsen delvist (sandsynlig i dens journal), kun på grund af datoen, og lagde den ind i hånden uden dato og titel, som var indvendingen. Ingen kontrollant har læst teksten efter den ændring."
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "element": "sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "dom": "delvist",
+  "grund": "Styrelsen nævnes kun ved journalnummeret; konteksten anfører også ministeriet, og ingen underskrift eller tekst viser, at styrelsen har udstedt vejledningen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "kant min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+  "element": "min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 22/9-2015; intet i filen viser, at loven hører under Justitsministeriet efter 3/6-2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "kant min-erhverv|ressortansvar|bek-tilstandsrapporter",
+  "element": "min-erhverv|ressortansvar|bek-tilstandsrapporter",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2020-11-10, altså før 2026-06-03.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "kant min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+  "element": "min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2017-06-02, altså før 2026-06-03.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "rettelse vejl-boligstoette-satser.identifikatorer",
+  "element": "vejl-boligstoette-satser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Afløsningen af nr. 9032 af 5. januar 2026 er vist, men nummeret 255457 og PDF-manifestationen står hverken i citat eller kontekst.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-bolig-2",
+  "hvor": "rettelse vejl-at-vejledninger.url",
+  "element": "vejl-at-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Belægget viser siden for én AT-vejledning (bygge- og anlægsarbejde, nr. 10135); intet viser, at den er egen side for AT-vejledningerne som samling.",
+  "handling": "allerede-lavere",
+  "fra": "sandsynlig",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-brand-1",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+  "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument fra 2003, og seneste metadatadato i konteksten er 2026-02-20; ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-brand-1",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse",
+  "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument fra 2015, og seneste metadatadato i konteksten er 2026-02-20; ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-brand-1",
+  "hvor": "kant min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+  "element": "min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra januar 2026; intet belæg fra 3. juni 2026 eller senere viser, at loven hører under Erhvervsministeriet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-brand-2",
+  "hvor": "kant bek-risiko|hjemmel_for|sty-politikredsene",
+  "element": "bek-risiko|hjemmel_for|sty-politikredsene",
+  "dom": "delvist",
+  "grund": "§ 4, litra d, forudsætter en rolle, politiet har efter våbenloven. Listens indledning er ikke med, så det ses ikke, at bekendtgørelsen selv giver politiet en opgave.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-byggeri-1",
+  "hvor": "kant bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+  "element": "bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun, at navnet Sikkerhedsstyrelsen udskiftes med Erhvervsstyrelsen. Ingen bestemmelse viser, hvilken opgave styrelsen har; tilsynet kan kun gættes ud fra titlens »markedsovervågning«.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-byggeri-2",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "element": "sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "dom": "delvist",
+  "grund": "Styrelsen står kun ved journalnummeret og i metadatafelter uden etiket. Intet siger, at den har udstedt eller udgivet AB 18; teksten nævner et udvalg som forfatter.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-datakilder-standarder-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-informationsprocedure-tekniske-forskrifter",
+  "element": "min-erhverv|ressortansvar|bek-informationsprocedure-tekniske-forskrifter",
+  "dom": "delvist",
+  "grund": "Konteksten viser kun \"Erhvervs- og Vækstmin.\" på et dokument fra juli 2016; ingen dato fra 3. juni 2026 eller senere, og Erhvervsministeriet nævnes ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-delautorisation",
+  "element": "min-erhverv|ressortansvar|bek-delautorisation",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på BEK 542/2014. Intet i konteksten er fra 3/6-2026 eller senere, så ministeriet efter ressortændringen er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-fagligt-ansvarlige-el-vvs-gas",
+  "element": "min-erhverv|ressortansvar|bek-fagligt-ansvarlige-el-vvs-gas",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på BEK 1415/2018. Seneste dato i konteksten er 21/3-2025, så ministeriet efter 3/6-2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-asbestautorisation",
+  "element": "min-erhverv|ressortansvar|bek-asbestautorisation",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på BEK 723/2024. Seneste dato i konteksten er 24/4-2026, altså før 3/6-2026; ministeriet derefter er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-kontrolinstanser-kls",
+  "element": "min-erhverv|ressortansvar|bek-kontrolinstanser-kls",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på BEK 724/2024. Konteksten viser ingen dato fra 3/6-2026 eller senere, så det nuværende ministerium er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant min-erhverv|ressortansvar|bek-gebyr-gas",
+  "element": "min-erhverv|ressortansvar|bek-gebyr-gas",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på BEK 1701 af 17/12-2025. Seneste dato i konteksten er 10/2-2026, så ministeriet efter 3/6-2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel",
+  "element": "lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel",
+  "dom": "delvist",
+  "grund": "Citatet viser loven og paragrafferne, men hverken citat eller kontekst navngiver den ændrede bekendtgørelse. BEK 239/2018 er ikke nævnt; gasapparatsforordningen i § 45 er kun et indicium.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-el-gas-vvs-1",
+  "hvor": "rettelse bek-gasmateriel.hjemmel",
+  "element": "bek-gasmateriel.hjemmel",
+  "dom": "delvist",
+  "grund": "Paragrafferne og den nye indledning er vist, men begge citater er fra ændringsbekendtgørelsen, og ingen af dem eller konteksten siger, at det er gasmateriel-bekendtgørelsen, der ændres.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-1",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+  "element": "sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+  "dom": "delvist",
+  "grund": "Citaterne viser Erhvervsstyrelsens markedsovervågning af energirelaterede produkter, men ecodesignloven nævnes hverken i citat eller kontekst, så relationens ene ende mangler.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-1",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "element": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "dom": "delvist",
+  "grund": "Kontrollen med energimærkning ses, men forordning 2017/1369 nævnes ikke; konteksten henviser kun til EU's forordninger for de enkelte produktgrupper.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-1",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov dateret 2025-05-06. Datoen 2026-12-19 i metadata er uforklaret og viser ikke ministeriet efter 2026-06-03.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-2",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-betaling-ankenaevnet-energi",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|bek-betaling-ankenaevnet-energi",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument af 25. februar 2021; intet belæg viser ministeriet for bekendtgørelsen efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-2",
+  "hvor": "rettelse bek-co2-kvoter.hjemmel",
+  "element": "bek-co2-kvoter.hjemmel",
+  "dom": "delvist",
+  "grund": "Hjemlen vises, men datoen 01/12/2025 for BEK nr. 1453 står hverken i citat, kontekst eller andre belæg i filen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-2",
+  "hvor": "rettelse bek-ens-opgaver.hjemmel",
+  "element": "bek-ens-opgaver.hjemmel",
+  "dom": "delvist",
+  "grund": "Hjemlen vises, men datoen 08/12/2026 for BEK nr. 1439 står ikke i noget belæg, og værdien oplyser ikke ikrafttræden 1. januar 2027.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-energi-2",
+  "hvor": "rettelse bek-ens-opgaver.url",
+  "element": "bek-ens-opgaver.url",
+  "dom": "delvist",
+  "grund": "Værdien peger uden forbehold på en bekendtgørelse, der først træder i kraft 1. januar 2027; indtil da gælder BEK nr. 244 af 3. februar 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-erhvervsret",
+  "hvor": "kilde-dkbb-afgoerelser.identifikatorer",
+  "element": "kilde-dkbb-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun ét sagsnummer (26/01378); hverken et andet eksempel eller en beskrivelse viser, at ÅÅ/NNNNN er nævnets faste nummerformat.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-erhvervsret",
+  "hvor": "kilde-dkbb-afgoerelser.opdatering",
+  "element": "kilde-dkbb-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Mandagsmailen til abonnenter er vist, men frekvensordet \"løbende\" om selve publiceringen står hverken i citat eller kontekst; de viser kun underretningens frekvens.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-erhvervsret",
+  "hvor": "rettelse kilde-apv-afgoerelser.opdatering",
+  "element": "kilde-apv-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-erhvervsret",
+  "hvor": "rettelse kilde-rn-kendelser.opdatering",
+  "element": "kilde-rn-kendelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-erhvervsret",
+  "hvor": "rettelse kilde-dnfe-kendelser.opdatering",
+  "element": "kilde-dnfe-kendelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-eu",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+  "element": "min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en bekendtgørelse fra 2016. Datoen 2026-11-10 i konteksten er uden betegnelse og viser ikke, at dokumentet eller feltet er fra efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-eu",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på bekendtgørelse nr. 487 fra 2025. Ingen dato fra 3. juni 2026 eller senere og ingen ministerieside viser ressortansvaret i dag.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-familie-person",
+  "hvor": "vejl-boernesagkyndige-undersoegelser.hjemmel",
+  "element": "vejl-boernesagkyndige-undersoegelser.hjemmel",
+  "dom": "delvist",
+  "grund": "Belægget viser formål og tilknytning til forældreansvarsloven, ikke at hjemmel er uden relevans. Briefens undtagelse for \"ikke relevant\" gælder kun love, ikke vejledninger.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null,
+  "bemaerkning": "Værktøjet satte 'ikke relevant' til verificeret, fordi dokumentet har metadata hos Retsinformation; metadata siger intet om hjemmel, så feltet regnes ikke som læst maskinelt."
+ },
+ {
+  "fil": "2026-12-22-huller-finansiel",
+  "hvor": "kant min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+  "element": "min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument dateret 07-04-1936; ingen kilde fra 3. juni 2026 eller senere viser, at loven hører under Erhvervsministeriet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-finansiel",
+  "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+  "element": "kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+  "dom": "delvist",
+  "grund": "URL-mønster og sideopbygning angives som fast praksis, men kun én side (danske_bank_290626) er vist; at der ikke findes et fast nummer, er heller ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-forbruger-konkurrence",
+  "hvor": "kant min-justits|ressortansvar|lov-koebeloven",
+  "element": "min-justits|ressortansvar|lov-koebeloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet fra 2026 gælder lov 723, som ændrer købeloven under »Ændringer i anden lovgivning«; købelovens eget felt står på et dokument fra 2021. Ressortet efter 3/6-2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kirke",
+  "hvor": "kant lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+  "element": "lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+  "dom": "delvist",
+  "grund": "§ 7, stk. 4, viser registreringen, men hverken citat, kontekst eller paragraf siger, at lta/2026/338 er trossamfundsloven og ikke en anden retsakt.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kirke",
+  "hvor": "rettelse tilsyn-stiftsoevrighederne.url",
+  "element": "tilsyn-stiftsoevrighederne.url",
+  "dom": "delvist",
+  "grund": "Siden er ministeriets oversigt over folkekirkens organisation; stiftsøvrigheden nævnes i én sætning, og intet viser siden som dens egen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kirke",
+  "hvor": "rettelse tilsyn-provstiudvalgene.url",
+  "element": "tilsyn-provstiudvalgene.url",
+  "dom": "delvist",
+  "grund": "Sidens titel er \"Provsti\" på folkekirken.dk; provstiudvalget omtales, men intet viser siden som udvalgenes egen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kirke",
+  "hvor": "rettelse tilsyn-biskopperne.url",
+  "element": "tilsyn-biskopperne.url",
+  "dom": "delvist",
+  "grund": "Sidens titel er \"Stift\" på folkekirken.dk; biskoppen omtales, men intet viser siden som biskoppernes egen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kirke",
+  "hvor": "rettelse raad-raadgivende-udvalg-trossamfund.url",
+  "element": "raad-raadgivende-udvalg-trossamfund.url",
+  "dom": "delvist",
+  "grund": "Siden er ministeriets vejledning om anerkendelse med ministeriets kontaktoplysninger; udvalget beskrives, men intet viser siden som udvalgets egen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-klage-tilsyn-praksis",
+  "hvor": "kant min-justits|ressortansvar|lov-voldgiftsloven",
+  "element": "min-justits|ressortansvar|lov-voldgiftsloven",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en lov fra 2005; ingen dato fra 3. juni 2026 eller senere viser, at Justitsministeriet har loven i dag.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kommunalt",
+  "hvor": "kant min-miljoe|ressortansvar|bek-oversvoemmelse-dk-tyskland",
+  "element": "min-miljoe|ressortansvar|bek-oversvoemmelse-dk-tyskland",
+  "dom": "delvist",
+  "grund": "Eneste belæg er bekendtgørelsens egen § 1 fra 2010. Hverken ministeriefeltet eller ressortansvar efter 3/6/2026 fremgår af citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kultur-medier",
+  "hvor": "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+  "element": "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citat og kontekst siger kun \"endelige administrative afgørelser\"; at kendelserne er bindende, står ingen steder, og \"endelig\" er efter reglerne ikke nok.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kultur-medier",
+  "hvor": "kant min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+  "element": "min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en bekendtgørelse fra 2020; seneste dato i konteksten er 2020-09-16. Ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kultur-medier",
+  "hvor": "kant min-kultur|ressortansvar|lov-filmloven",
+  "element": "min-kultur|ressortansvar|lov-filmloven",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en lovbekendtgørelse fra 2020; seneste dato i konteksten er 2025-12-30. Ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kultur-medier",
+  "hvor": "kant min-undervisning|ressortansvar|lov-dansk-retskrivning",
+  "element": "min-undervisning|ressortansvar|lov-dansk-retskrivning",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en lov fra 1997; seneste dato i konteksten er 2025-02-01. Ressortet efter 3. juni 2026 er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-kultur-medier",
+  "hvor": "rettelse naevn-biblioteksafgiftsnaevnet.hjemmel",
+  "element": "naevn-biblioteksafgiftsnaevnet.hjemmel",
+  "dom": "delvist",
+  "grund": "§ 7, stk. 1, § 26 og lovens numre er vist, men bekendtgørelsens dato 02/12/2026 står hverken i citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null,
+  "bemaerkning": "Sænket efter de blinde reviews: runde 10 dømte også sin rettelse delvist og lagde den ind i hånden uden datoen 02/12/2026. Dens anden indvending står åben: LBK nr. 1175/2002 har kun belæg i en forretningsorden fra 2008."
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-1",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald",
+  "element": "sty-energistyrelsen|udsteder|bek-affald",
+  "dom": "delvist",
+  "grund": "§ 4 og § 71 viser kun Energistyrelsens afgørelser og tilsyn efter bekendtgørelsen. Intet citat viser, at styrelsen har udstedt eller underskrevet den.",
+  "handling": "allerede-lavere",
+  "fra": "sandsynlig",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-2",
+  "hvor": "kant min-miljoe|ressortansvar|bek-pop-opgaver",
+  "element": "min-miljoe|ressortansvar|bek-pop-opgaver",
+  "dom": "delvist",
+  "grund": "Eneste belæg er § 1 i bekendtgørelse 1567 fra 2022, som nævner Miljøministeriet; intet belæg fra 2026-06-03 eller senere viser, at bekendtgørelsen hører under ministeriet i dag.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-2",
+  "hvor": "kant bek-spildevand|henviser_til|eu-dir-2024-3019",
+  "element": "bek-spildevand|henviser_til|eu-dir-2024-3019",
+  "dom": "delvist",
+  "grund": "Afgrænsningsnotatet viser, at en kommende revision (31. juli 2027) er afledt af direktivet. At spildevandsbekendtgørelsen selv henviser til direktiv 2024/3019, vises ikke.",
+  "handling": "findes-ikke",
+  "fra": null,
+  "til": null,
+  "erstattet_af": null,
+  "bemaerkning": "Kanten blev fjernet efter de blinde reviews af runde 6."
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-2",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en vejledning dateret 25. februar 2019. Datoen 2026-11-24 i konteksten er uden forklaring; ingen ressortbekendtgørelse eller ministerieside viser ressortet efter 3. juni 2026.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-2",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald-import-eksport",
+  "element": "sty-energistyrelsen|udsteder|bek-affald-import-eksport",
+  "dom": "delvist",
+  "grund": "Underskrevet P.M.V., altså på ministerens vegne. Energistyrelsen står kun i sidehoved og journalnummer, og § 3 gør den til kompetent myndighed, ikke til udsteder.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+  "element": "min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+  "dom": "delvist",
+  "grund": "Konteksten slutter før ministeriefeltet, så Miljøministeriet ses ikke; dokumentet er desuden fra 2021.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+  "element": "min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+  "dom": "delvist",
+  "grund": "Konteksten slutter før ministeriefeltet, så Ministeriet for Natur og Dyrevelfærd ses ikke; dokumentet er desuden fra 2020.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+  "element": "min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+  "dom": "delvist",
+  "grund": "§ 1 viser Naturstyrelsens opgaver, men intet citat viser Ministeriet for Natur og Dyrevelfærd som den delegerende; teksten nævner kun miljøministeren.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-miljoe|delegation|sty-kystdirektoratet",
+  "element": "min-miljoe|delegation|sty-kystdirektoratet",
+  "dom": "delvist",
+  "grund": "§ 20 viser miljøministerens delegation i 2020, men ikke at beføjelserne og direktoratet i dag hører til Miljøministeriet; påstanden selv placerer bekendtgørelsen under et andet ministerium.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-miljoe|ressortansvar|vejl-stoej-transformationsomraader",
+  "element": "min-miljoe|ressortansvar|vejl-stoej-transformationsomraader",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet viser Miljøministeriet, men dokumentet er dateret 2025-10-03; datoen 2026-11-24 i konteksten er uden forklaring og ikke dokumentets egen dato.",
+  "handling": "maskinel",
+  "fra": "verificeret",
+  "til": "verificeret",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-miljoe-3",
+  "hvor": "kant min-erhverv|ressortansvar|bek-mfkn-forretningsorden",
+  "element": "min-erhverv|ressortansvar|bek-mfkn-forretningsorden",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet viser Erhvervsministeriet, men dokumentet og alle datoer i konteksten er fra 2017 eller før; ressortet efter 2026-06-03 vises ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-natur-vand-kyst-1",
+  "hvor": "kant lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105",
+  "element": "lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105",
+  "dom": "delvist",
+  "grund": "Citat og kontekst opregner kun \"dele af\" direktiv 2008/105/EF; notens indledning mangler, så det vises ikke, at loven gennemfører direktivet.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-natur-vand-kyst-1",
+  "hvor": "kant min-erhverv|ressortansvar|lov-energiklagenaevnsloven",
+  "element": "min-erhverv|ressortansvar|lov-energiklagenaevnsloven",
+  "dom": "delvist",
+  "grund": "Erhvervsministeriet står i ministeriefeltet på en lov dateret 14/05/2025; intet dokument fra 03/06/2026 eller senere viser ressortet. Datoen 2026-12-03 er uforklaret metadata.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-natur-vand-kyst-1",
+  "hvor": "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+  "element": "min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+  "dom": "delvist",
+  "grund": "Miljøministeriet står i ministeriefeltet på LBK 72 dateret 18/01/2024; intet belæg fra 03/06/2026 eller senere viser ressortet. Datoen 2026-11-24 er uforklaret metadata.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-natur-vand-kyst-2",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet",
+  "dom": "delvist",
+  "grund": "Eneste belæg er ministeriefeltet på en bekendtgørelse fra juni 2024; konteksten viser ingen dato fra 2026-06-03 eller senere, så ressortet i dag er ikke vist.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-natur-vand-kyst-2",
+  "hvor": "rettelse vejl-naturbeskyttelse-vejledninger.url",
+  "element": "vejl-naturbeskyttelse-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Belægget viser kun VEJ nr. 10226 om § 3-naturtyper; intet viser, at denne ene vejledning er dokumentet eller siden for noden, der dækker flere naturbeskyttelsesvejledninger.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-persondata",
+  "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen",
+  "element": "sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser styrelsens tilsyn med \"cookiereglerne\", men nævner hverken cookiebekendtgørelsen, dens titel eller nummer; intet andet belæg knytter \"cookiereglerne\" til bekendtgørelsen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-social",
+  "hvor": "kant lov-serviceloven|hjemmel_for|bek-tilbudsportalen",
+  "element": "lov-serviceloven|hjemmel_for|bek-tilbudsportalen",
+  "dom": "delvist",
+  "grund": "Kantens eneste belæg er lovens bemyndigelse i § 14, stk. 8; bekendtgørelsens indledning er ikke citeret her. Den står dog i filen under bek-tilbudsportalen.hjemmel og kan genbruges.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-soefart",
+  "hvor": "rettelse kilde-dmaib-rapporter.licens",
+  "element": "kilde-dmaib-rapporter.licens",
+  "dom": "delvist",
+  "grund": "Citatet siger \"Denne rapport\" og gælder kun SAGAFJORD-rapporten fra 2020. Intet i belægget viser, at vilkåret gælder DMAIB's rapporter generelt.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-soefart",
+  "hvor": "rettelse kilde-dmaib-rapporter.identifikatorer",
+  "element": "kilde-dmaib-rapporter.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun SISSE-rapporten fra 2013 viser et sagsnummer. Ét eksempel viser ikke, at ældre rapporter generelt bærer det.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-strafferet-politi",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+  "element": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun, at referater offentliggøres på hjemmesiden; hverken formatet HTML eller ét referat pr. side fremgår, og fravær af API kan ikke citeres.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-strafferet-politi",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+  "element": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Begge belæg viser samme sagsnummer, 336-3648-26; intet andet eksempel og ingen tekst viser, at hvert referat følger formen 336-NNNN-ÅÅ.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-strafferet-politi",
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "element": "dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "dom": "delvist",
+  "grund": "§ 2 a og domstolene er vist, men teksten siger kun \"denne lov\"; intet i filen viser, at lta/2026/23 er fyrværkeriloven.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-sundhed",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+  "element": "min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+  "dom": "delvist",
+  "grund": "Eneste belæg er en række navne i sidefoden uden overskrift; intet siger, at Sundhedsdatastyrelsen hører under ministeriet, og ingen lovtekst støtter relationen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-sundhed",
+  "hvor": "rettelse naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+  "element": "naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Årsberetningen er vist, men § 21 siger kun \"Ankenævnet\" og \"nævnet\"; intet viser, at bekendtgørelse 2024/921 gælder Ankenævnet for Patienterstatningen.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-sundhed",
+  "hvor": "rettelse naevn-abortnaevnet.url",
+  "element": "naevn-abortnaevnet.url",
+  "dom": "delvist",
+  "grund": "Siden er en emneside under \"Sundhedspersoner\" om abort og sterilisation med et afsnit om Abortnævnet; at den er nævnets egen side, fremgår ikke.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-transport",
+  "hvor": "kant lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+  "element": "lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+  "dom": "delvist",
+  "grund": "Kun § 134 a (jernbaneopgaven og navnet) vises; at § 134 opretter kommissionen til flyvehavarier, og hvad § 136 fastlægger, står hverken i citat, kontekst eller paragraf.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-udlaendinge",
+  "hvor": "kilde-fln-beretninger.identifikatorer",
+  "element": "kilde-fln-beretninger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun ISBN for én udgivelse. Løbende nummerering og '34. beretning 2025' står kun i url'en, og praksis hviler på ét eksempel.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ },
+ {
+  "fil": "2026-12-22-huller-udlaendinge",
+  "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "element": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på lovbekendtgørelse 2026/453, men konteksten viser ingen dato fra 3. juni 2026 eller senere. Intet andet belæg viser det nuværende ressort.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null
+ }
+]

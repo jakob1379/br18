@@ -1,0 +1,160 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-offererstatningsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-erstatningsnaevnet",
+   "beskrivelse": "§ 11: afgørelse om erstatning træffes af et nævn nedsat af justitsministeren (Erstatningsnævnet). § 16: nævnet har den endelige administrative afgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1400",
+     "citat": "Afgørelse om erstatning træffes af et nævn, der nedsættes af justitsministeren. Stk. 2. Erstatningsnævnet består af 1 formand og 1 eller flere næstformænd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1400",
+     "citat": "Nævnet har den endelige administrative afgørelse af de sager, der indbringes for nævnet."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "sty-politikredsene",
+   "beskrivelse": "§ 110: landet inddeles i 12 politikredse, hver ledet af en politidirektør. § 95: politidirektørerne er offentlige anklagere.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Landet inddeles i 12 politikredse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "De offentlige anklagere er rigsadvokaten, statsadvokaterne, politidirektørerne"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "sty-statsadvokaterne",
+   "beskrivelse": "§ 95: statsadvokaterne er offentlige anklagere. § 101, stk. 2: de fører tilsyn med politidirektørernes behandling af straffesager og behandler klager over dem vedrørende strafforfølgning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "De offentlige anklagere er rigsadvokaten, statsadvokaterne, politidirektørerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Statsadvokaterne fører tilsyn med politidirektørernes behandling af straffesager og behandler klager over afgørelser truffet af politidirektørerne vedrørende strafforfølgning."
+    }
+   ]
+  },
+  {
+   "from": "lov-straffuldbyrdelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-danmarks-faengsler",
+   "beskrivelse": "§ 2, stk. 2: Styrelsen for Danmarks Fængsler varetager den centrale ledelse af straffuldbyrdelsen. § 111, stk. 3: justitsministeren kan fastsætte regler om klage til styrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Styrelsen for Danmarks Fængsler 2) »Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«. Af lovtekniske grunde er navnet således ændret de relevante steder i lovbekendtgørelsen. under Justitsministeriet varetager den centrale ledelse og administration af fuldbyrdelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "eller af andre myndigheder end Danmarks Fængslers myndigheder, jf. stk. 2, kan påklages til Styrelsen for Danmarks Fængsler."
+    }
+   ]
+  },
+  {
+   "from": "sty-rigsadvokaten",
+   "type": "klageinstans",
+   "to": "sty-statsadvokaterne",
+   "beskrivelse": "Retsplejelovens § 99, stk. 3: Rigsadvokaten behandler klager over statsadvokaternes afgørelser som 1. instans; afgørelsen kan ikke påklages til justitsministeren. § 102: klagefrist 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Rigsadvokaten behandler klager over afgørelser truffet af statsadvokaterne som 1. instans. Rigsadvokatens afgørelse i en klagesag kan ikke påklages til justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Fristen for klager efter § 98, stk. 4, § 99, stk. 3, 1. pkt., og § 101, stk. 2, 1. pkt., er 4 uger efter, at klageren har fået meddelelse om afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-statsadvokaterne",
+   "type": "klageinstans",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Retsplejelovens § 101, stk. 2: statsadvokaterne behandler klager over politidirektørernes afgørelser om strafforfølgning; klageafgørelsen kan ikke påklages til rigsadvokaten og justitsministeren. § 102: klagefrist 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Statsadvokaterne fører tilsyn med politidirektørernes behandling af straffesager og behandler klager over afgørelser truffet af politidirektørerne vedrørende strafforfølgning. Statsadvokaternes afgørelser i klagesager kan ikke påklages til rigsadvokaten og justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Fristen for klager efter § 98, stk. 4, § 99, stk. 3, 1. pkt., og § 101, stk. 2, 1. pkt., er 4 uger efter, at klageren har fået meddelelse om afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-vaaben-og-ammunition",
+   "beskrivelse": "Justitsministeriets Politikontor har ansvaret for våbenområdet; bekendtgørelsen er ændret af Justitsministeriet 6. november 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/politi-og-strafferetsafdelingen/",
+     "citat": "Kontoret har bl.a. ansvaret for: Politiloven og ordensbekendtgørelsen Reglerne om politiets registre, herunder kriminalregisteret og DNA-profilregisteret Politiklagesystemet Narkotika Kriminalpræventive indsatser Ungdomskriminalitet og SSP Våben Vagtvirksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/974",
+     "citat": "Justitsmin., j.nr. 2026-06426 Justitsministeriet Bekendtgørelse om ændring af bekendtgørelse om våben og ammunition mv."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-vagtvirksomhed",
+   "beskrivelse": "Justitsministeriets Politikontor har ansvaret for vagtvirksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/politi-og-strafferetsafdelingen/",
+     "citat": "Kontoret har bl.a. ansvaret for: Politiloven og ordensbekendtgørelsen Reglerne om politiets registre, herunder kriminalregisteret og DNA-profilregisteret Politiklagesystemet Narkotika Kriminalpræventive indsatser Ungdomskriminalitet og SSP Våben Vagtvirksomhed"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-politiloven",
+   "beskrivelse": "Justitsministeriets Politikontor har ansvaret for politiloven.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/politi-og-strafferetsafdelingen/",
+     "citat": "Kontoret har bl.a. ansvaret for: Politiloven og ordensbekendtgørelsen Reglerne om politiets registre, herunder kriminalregisteret og DNA-profilregisteret Politiklagesystemet Narkotika Kriminalpræventive indsatser Ungdomskriminalitet og SSP Våben Vagtvirksomhed"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-ungdomskriminalitetsloven",
+   "beskrivelse": "Justitsministeriets Politikontor har ansvaret for området ungdomskriminalitet og SSP.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/politi-og-strafferetsafdelingen/",
+     "citat": "Kontoret har bl.a. ansvaret for: Politiloven og ordensbekendtgørelsen Reglerne om politiets registre, herunder kriminalregisteret og DNA-profilregisteret Politiklagesystemet Narkotika Kriminalpræventive indsatser Ungdomskriminalitet og SSP Våben Vagtvirksomhed"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Alle 10 kanter genleveret med citat. Noden sty-rigsadvokaten citerer historisk LBK 1298 (gældende: LBK 1330 af 15/12/2026). bek-vaaben-og-ammunition har senere ændringer (bl.a. BEK 974/2026), og hjemmelsteksten nævner LBK 1736/2021, mens Retsinformation også henviser til LBK 639/2023."
+}

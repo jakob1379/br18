@@ -1,0 +1,642 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [
+  {
+   "id": "vejl-fredningsbestemmelser-2004",
+   "navn": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (2004)",
+   "type": "vejledning",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning (PDF)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+      "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004 ISBN: 87-7279-594-8"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+    "belaeg": [
+     {
+      "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+      "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004 ISBN: 87-7279-594-8"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "ISBN 87-7279-594-8",
+    "belaeg": [
+     {
+      "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+      "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004 ISBN: 87-7279-594-8"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "PDF hos Styrelsen for Grøn Arealomlægning og Vandmiljø (sgavmst.dk).",
+    "belaeg": [
+     {
+      "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+      "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004 ISBN: 87-7279-594-8"
+     },
+     {
+      "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/relevante-vejledninger-love-og-bekendtgoerelser",
+      "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (2004)"
+     },
+     {
+      "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/relevante-vejledninger-love-og-bekendtgoerelser",
+      "citat": "Relevante vejledninger, love og bekendtgørelser - Styrelsen for Grøn Arealomlægning og Vandmiljø"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Én PDF med tekstlag; dækker kun ændringerne fra 1. oktober 2004."
+   },
+   "note": "Supplerer kapitel 12 i Skov- og Naturstyrelsens vejledning om naturbeskyttelsesloven fra 1993; den vejledning er ikke fundet på nettet."
+  },
+  {
+   "id": "vejl-groedeskaering",
+   "navn": "Vejledning om grødeskæring i danske vandløb (Miljøstyrelsens vejledning nr. 25, december 2017)",
+   "type": "vejledning",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning (PDF)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+      "citat": "Vejledning om grødeskæring i danske vandløb Vejledning nr. 25 December 2017 Udgiver: Miljøstyrelsen Redaktion: Miljøstyrelsen ISBN: 978-87-7175-604-3"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+    "belaeg": [
+     {
+      "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+      "citat": "Vejledning om grødeskæring i danske vandløb Vejledning nr. 25 December 2017 Udgiver: Miljøstyrelsen Redaktion: Miljøstyrelsen ISBN: 978-87-7175-604-3"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Vejledning nr. 25, december 2017; ISBN 978-87-7175-604-3",
+    "belaeg": [
+     {
+      "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+      "citat": "Vejledning om grødeskæring i danske vandløb Vejledning nr. 25 December 2017 Udgiver: Miljøstyrelsen Redaktion: Miljøstyrelsen ISBN: 978-87-7175-604-3"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Grødeskæringsvejledningen"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Én PDF med tekstlag."
+   }
+  },
+  {
+   "id": "vejl-spildevand",
+   "navn": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsvejledningen)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "vejledende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+      "citat": "Vejledningen er alene retningsgivende for fortolkningen af lovgivningen, idet lov og bekendtgørelse naturligvis har forrang ved tvivl om gældende ret."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+      "citat": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+      "citat": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "lovtidende": "VEJ nr. 9568 af 30/06/2018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+      "citat": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Spildevandsvejledningen"
+   ],
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 1,
+    "begrundelse": "Fuld tekst som XML hos Retsinformation."
+   }
+  },
+  {
+   "id": "vejl-kystbeskyttelsesmetoder",
+   "navn": "Vejledning om kystbeskyttelsesmetoder (november 2018, revideret november 2025)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning (PDF)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+      "citat": "Vejledning om kystbeskyttelsesmetoder November 2018 Rev.: November 2025"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+    "belaeg": [
+     {
+      "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+      "citat": "Vejledning om kystbeskyttelsesmetoder November 2018 Rev.: November 2025"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Må citeres mod korrekt kildeangivelse.",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/publikationer/2025/november/vejledning-om-kystbeskyttelsesmetoder",
+      "citat": "Udgivet af Kystdirektoratet 2018. Må citeres mod korrekt kildeangivelse."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Én PDF med tekstlag."
+   }
+  },
+  {
+   "id": "vejl-kystbeskyttelsessager-manual",
+   "navn": "Manual til behandling af kystbeskyttelsessager (april 2018, opdateret juni 2021)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "manual for kommunernes sagsbehandling (PDF)",
+      "bindende": "vejledende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+      "citat": "Denne vejledende manual er udarbejdet for at understøtte kommunerne i sagsbehandlingen af kystbeskyttelsessager."
+     },
+     {
+      "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+      "citat": "Miljøministeriet Kystdirektoratet 3.1 Manual til behandling af kystbeskyttelsessager April 2018 Opdateret juni 2021"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+    "belaeg": [
+     {
+      "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+      "citat": "Miljøministeriet Kystdirektoratet 3.1 Manual til behandling af kystbeskyttelsessager April 2018 Opdateret juni 2021"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 2,
+    "begrundelse": "PDF med tekstlag; beskriver også samspillet med miljøvurderingsloven."
+   }
+  },
+  {
+   "id": "vejl-kystbeskyttelse-fravigelse",
+   "navn": "Vejledning om fravigelsesprocessen ved vurdering af kystbeskyttelsesprojekters påvirkninger af Natura 2000-områder og bilag IV-arter",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+      "citat": "Vejledning om fravigelsesprocessen ved vurdering af kystbeskyttelsesprojekters påvirkninger af Natura 2000-områder og bilag IV-arter"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+      "citat": "Vejledning om fravigelsesprocessen ved vurdering af kystbeskyttelsesprojekters påvirkninger af Natura 2000-områder og bilag IV-arter"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "lovtidende": "VEJ nr. 10023 af 08/12/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+      "citat": "Vejledning om fravigelsesprocessen ved vurdering af kystbeskyttelsesprojekters påvirkninger af Natura 2000-områder og bilag IV-arter"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 1,
+    "begrundelse": "Fuld tekst som XML hos Retsinformation."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "vejl-fredningsbestemmelser-2004",
+   "type": "henviser_til",
+   "to": "lov-naturbeskyttelsesloven",
+   "beskrivelse": "Vejledningen gennemgår de nye fredningsbestemmelser i naturbeskyttelseslovens kapitel 6, der trådte i kraft den 1. oktober 2004.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+     "citat": "I denne vejledning gennemgås fredningsreglerne i kapitel 6 ikke i deres helhed, men kun de nye fredningsbestemmelser, der er trådt i kraft den 1. oktober 2004."
+    },
+    {
+     "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+     "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004 ISBN: 87-7279-594-8"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-groedeskaering",
+   "beskrivelse": "Miljøstyrelsen udgav vejledningen den 7. december 2017.",
+   "belaeg": [
+    {
+     "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+     "citat": "Vejledning om grødeskæring i danske vandløb Vejledning nr. 25 December 2017 Udgiver: Miljøstyrelsen Redaktion: Miljøstyrelsen ISBN: 978-87-7175-604-3"
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering",
+     "citat": "Grødeskæringsvejledningen blev udgivet den 7. december 2017 og kan hentes via linket nedenfor."
+    }
+   ]
+  },
+  {
+   "from": "vejl-groedeskaering",
+   "type": "henviser_til",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Vejledningen henviser til vandløbslovens § 27 om vedligeholdelse af vandløb.",
+   "belaeg": [
+    {
+     "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+     "citat": "Vandløbslovens § 27 fastsætter, at alle vandløb skal vedligeholdes sådan"
+    },
+    {
+     "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+     "citat": "Efter vandløbsloven skal der for offentlige vandløb udarbejdes regulativer, hvori der bl.a. skal fastsættes bestemmelser om vedligeholdelsen af vandløb, herunder grødeskæring."
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-spildevand",
+   "beskrivelse": "Miljøstyrelsen har udstedt vejledningen. Den erstatter styrelsens vejledning fra 1999.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+     "citat": "Miljøministeriet Miljøstyrelsen Vejledning til bekendtgørelse om spildevandstilladelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+     "citat": "Vejledningen erstatter Miljøstyrelsens vejledning fra 1999 til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    }
+   ]
+  },
+  {
+   "from": "vejl-spildevand",
+   "type": "henviser_til",
+   "to": "bek-spildevand",
+   "beskrivelse": "Vejledningen fortolker bekendtgørelsen om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+     "citat": "Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+     "citat": "Vejledningen er alene retningsgivende for fortolkningen af lovgivningen, idet lov og bekendtgørelse naturligvis har forrang ved tvivl om gældende ret."
+    }
+   ]
+  },
+  {
+   "from": "sty-kystdirektoratet",
+   "type": "udsteder",
+   "to": "vejl-kystbeskyttelsesmetoder",
+   "beskrivelse": "Kystdirektoratet har udarbejdet vejledningen.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/publikationer/2025/november/vejledning-om-kystbeskyttelsesmetoder",
+     "citat": "Som led i regeringens initiativer om kystbeskyttelse og klimatilpasning har Kystdirektoratet udarbejdet en vejledning om kystbeskyttelsesmetoder."
+    }
+   ]
+  },
+  {
+   "from": "vejl-kystbeskyttelsesmetoder",
+   "type": "henviser_til",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "Vejledningen behandler valg af kystbeskyttelsesmetode i forhold til hensynene i kystbeskyttelsesloven.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+     "citat": "Valg af kystbeskyttelsesmetode i forhold til hensynene i kystbeskyttelsesloven"
+    }
+   ]
+  },
+  {
+   "from": "sty-kystdirektoratet",
+   "type": "udsteder",
+   "to": "vejl-kystbeskyttelsessager-manual",
+   "beskrivelse": "Kystdirektoratet har udgivet manualen.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Miljøministeriet Kystdirektoratet 3.1 Manual til behandling af kystbeskyttelsessager April 2018 Opdateret juni 2021"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Denne vejledende manual er udarbejdet for at understøtte kommunerne i sagsbehandlingen af kystbeskyttelsessager."
+    }
+   ]
+  },
+  {
+   "from": "vejl-kystbeskyttelsessager-manual",
+   "type": "henviser_til",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Manualen beskriver, at kystbeskyttelsesprojekter er omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra k, at kommunalbestyrelsen træffer afgørelse efter § 21, og at en afgørelse efter kystbeskyttelsesloven som udgangspunkt erstatter tilladelsen efter § 25.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Kystbeskyttelsesprojekter er omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra k"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "I medfør af miljøvurderingsloven jf. § 21 træffer kommunalbestyrelsen afgørelse om, om der skal gennemføres en miljøvurdering."
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "vil en afgørelse efter kystbeskyttelsesloven som udgangspunkt erstatte en tilladelse efter miljøvurderingslovens § 25 (VVM-tilladelse)"
+    }
+   ]
+  },
+  {
+   "from": "vejl-kystbeskyttelsessager-manual",
+   "type": "henviser_til",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "Manualen vejleder kommunerne i sagsbehandlingen af kystbeskyttelsessager og henviser til afgørelser efter kystbeskyttelsesloven.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Denne vejledende manual er udarbejdet for at understøtte kommunerne i sagsbehandlingen af kystbeskyttelsessager."
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "vil en afgørelse efter kystbeskyttelsesloven som udgangspunkt erstatte en tilladelse efter miljøvurderingslovens § 25 (VVM-tilladelse)"
+    }
+   ]
+  },
+  {
+   "from": "sty-kystdirektoratet",
+   "type": "udsteder",
+   "to": "vejl-kystbeskyttelse-fravigelse",
+   "beskrivelse": "Kystdirektoratet har udstedt vejledningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+     "citat": "Miljøministeriet Kystdirektoratet Vejledning om fravigelsesprocessen"
+    }
+   ]
+  },
+  {
+   "from": "vejl-kystbeskyttelse-fravigelse",
+   "type": "henviser_til",
+   "to": "vejl-habitatvejledning",
+   "beskrivelse": "Vejledningen tager udgangspunkt i Habitatvejledningen, hvor det er relevant.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+     "citat": "(Habitatvejledningen), som denne vejledning også vil tage udgangspunkt i, hvor det er relevant"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "henviser_til",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "§ 17, stk. 3: Kommunalbestyrelsen er myndighed for projekter på bilag 1 eller 2, der er omfattet af § 3, stk. 1, i lov om kystbeskyttelse m.v. § 49, stk. 3, omtaler klageadgangen over afgørelser efter § 21 eller § 25 om disse projekter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Dog er kommunalbestyrelsen myndighed for behandling af sager vedrørende projekter omfattet af bilag 1 eller 2, hvor projektet er omfattet af § 3, stk. 1, jf. dog stk. 5, i lov om kystbeskyttelse m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "klageadgangen over afgørelser efter § 21 eller § 25 om projekter omfattet af § 3, stk. 1, i lov om kystbeskyttelse m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "§ 49, stk. 1: Afgørelser efter § 21 (retlige spørgsmål), § 25 og § 46 kan påklages til Miljø- og Fødevareklagenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Afgørelser efter § 21, for så vidt angår retlige spørgsmål, afgørelser efter § 25 og afgørelser efter § 46 kan påklages til Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoevurdering",
+   "type": "henviser_til",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "§ 10: En tilladelse efter §§ 3 eller 16 a i lov om kystbeskyttelse m.v. erstatter helt eller delvist tilladelsen efter miljøvurderingslovens § 25.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Følgende tilladelser eller godkendelser efter anden lovgivning erstatter helt eller delvist tilladelsen efter lovens § 25"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "6) En tilladelse efter §§ 3 eller 16 a i lov om kystbeskyttelse m.v."
+    }
+   ]
+  },
+  {
+   "from": "bek-spildevand",
+   "type": "henviser_til",
+   "to": "bek-miljoevurdering",
+   "beskrivelse": "§ 65, stk. 5, samordner afgørelser om spildevand med afgørelser efter bekendtgørelse nr. 1608 af 9. december 2024 om miljøvurdering af planer og programmer og af konkrete projekter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Såfremt virksomheden, samtidig med indgivelse af ansøgning nævnt i stk. 1, har indgivet en anmeldelse efter § 4, stk. 6, i bekendtgørelse nr. 1608 af 9. december 2024 om miljøvurdering af planer og programmer og af konkrete projekter, skal kommunalbestyrelsen eller Miljøstyrelsen så vidt muligt træffe afgørelse efter § 4, stk. 11, i bekendtgørelse nr. 1608 af 9. december 2024 om miljøvurderinger af planer og programmer og af konkrete projekter samtidig med afgørelserne nævnt i stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "§ 17, stk. 1: Kommunalbestyrelsen er myndighed for projekter på land på bilag 1 eller 2. Bilag 2 nævner bl.a. kanalbygning og regulering af vandløb samt rensningsanlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Kommunalbestyrelsen er myndighed for behandling af sager vedrørende projekter på land, der er omfattet af bilag 1 eller 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Anlæg af vandveje, som ikke er omfattet af bilag 1, kanalbygning og regulering af vandløb."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Rensningsanlæg (projekter, som ikke er omfattet af bilag 1)."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mfkn-afgoerelser",
+   "type": "henviser_til",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "Nævnets afgørelser henviser til kystbeskyttelsesloven: sag 20/06822 er truffet efter lovens § 16 a, stk. 1, jf. § 18, stk. 1, og sag 26/01668 af 13. maj 2026 om kystbeskyttelse i Halsskov (Slagelse Kommune) efter § 1 a, stk. 1, og § 3, stk. 1, jf. § 18, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+     "citat": "12. februar 2021 Sagsnr. 20/06822"
+    },
+    {
+     "url": "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+     "citat": "Miljø- og Fødevareklagenævnet har truffet afgørelse efter kystbeskyttelseslovens 1 § 16 a, stk. 1, jf. § 18, stk. 1"
+    },
+    {
+     "url": "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+     "citat": "Dato: 13. maj 2026 Sagsnr.: 26/01668"
+    },
+    {
+     "url": "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+     "citat": "Miljø- og Fødevareklagenævnet har truffet afgørelse efter kystbeskyttelseslovens § 1 a, stk. 1, og § 3, stk. 1, jf. § 18, stk. 3"
+    },
+    {
+     "url": "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+     "citat": "Miljø- og Fødevareklagenævnet stadfæster Slagelse Kommunes afgørelse af 18. december 2025 om tilladelse til kystbeskyttelse i Halsskov"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "tilsyn",
+   "to": "lov-fiskeriloven",
+   "beskrivelse": "Miljøstyrelsen udfører fiskerikontrol af erhvervsfiskeriet og det rekreative fiskeri. Fiskeriområdet er flyttet til styrelsen, som har en kontorchef i Fiskerikontrol. Fiskerilovens § 117, stk. 1, lægger kontrollen med loven hos ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Kontrollen med overholdelsen af loven, regler fastsat i medfør af loven samt de i § 10 nævnte EU-retsakter påhviler ministeren for fødevarer, landbrug og fiskeri."
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol",
+     "citat": "Miljøstyrelsens to fiskerikontrolskibe Nordsøen og Havternen udfører primært kontrol til søs"
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol",
+     "citat": "Der laves kontrol af både erhvervsfiskeriet og det rekreative fiskeri."
+    },
+    {
+     "url": "https://mst.dk/",
+     "citat": "Fiskeri-området er blevet ressortflyttet til Miljøstyrelsen."
+    },
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/direktion-og-kontorchefer",
+     "citat": "Carl Christian Larsen Lange Kontorchef i Fiskerikontrol"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "vejl-naturbeskyttelse-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "§ 3-vejledningen (vejledning nr. 40) ligger som PDF på sgavmst.dk, og siden om kommunernes administration af § 3 har et link til den. Vejledningen om bygge- og beskyttelseslinjer (§§ 16-19) har en publikationsside på mst.dk.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/2fff1gt1/vejledning-om-naturbeskyttelseslovens-3-beskyttede-naturtyper.pdf",
+     "citat": "Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper Vejledning nr. 40"
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/naturbeskyttelse/3-beskyttede-naturtyper/administration-af-3",
+     "citat": "På denne side er samlet en oversigt over links til brug for kommunernes administration af naturbeskyttelseslovens § 3."
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/naturbeskyttelse/3-beskyttede-naturtyper/administration-af-3",
+     "citat": "Relevante vejledninger om naturbeskyttelseslovens § 3: Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper"
+    },
+    {
+     "url": "https://mst.dk/publikationer/2023/marts/vejledning-om-bygge-og-beskyttelseslinjer-naturbeskyttelseslovens-16-19",
+     "citat": "Bestemmelserne i §§ 16-19 om bygge- og beskyttelseslinjer ved søer og vandløb, skove, fortidsminder og kirker er emnet for denne vejledning."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "CIR nr. 21 af 26/02/1985 om vandløbsloven er gældende hos Retsinformation, men XML'en indeholder kun titlen; den er ikke lavet til node. vejl-naturbeskyttelse-vejledninger.adgang henviser til mst.dk-sider om § 3, der giver 404. lov-miljoevurderingsloven.identifikatorer nævner BEK 1375/2025 som senere ændring; den er Historic hos Retsinformation og afløst af BEK 1171 af 02/12/2026 (ikrafttræden ikke efterprøvet). lov-naturbeskyttelsesloven.url og .dokumenttyper har en github.com-adresse som kilde. Fiskerikontrollen er en enhed i Miljøstyrelsen og har derfor fået en kant i stedet for en node. WebSearch var opbrugt; ingen websøgning er udført.\nOrkestrator 2026-12-23: kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-fredningsbestemmelser-2004 fjernet: Siden viser kun hosting; PDF nævner Miljøministeriet og SNS som udarbejdere, ikke SGAV som udsteder.\nOrkestrator 2026-12-23: kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-groedeskaering fjernet: Siden siger, at Miljøstyrelsen har udgivet vejledningen; SGAV er kun vært for siden.\nOrkestrator 2026-12-23: kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-naturbeskyttelse-vejledninger fjernet: Linkliste på SGAV-siden viser hosting, ikke at SGAV er udsteder af vejledningen."
+}

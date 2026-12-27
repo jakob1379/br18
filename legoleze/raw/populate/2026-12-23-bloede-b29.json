@@ -1,0 +1,192 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-revisornaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningen står som tekst på nævnssiden; årsberetninger 2019-2025 ligger som PDF. Afgørelserne findes på rn.naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/vejledning/",
+     "citat": "Det koster 500 kr. at klage til Revisornævnet."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2019 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "id": "naevn-revisornaevnet",
+   "felt": "opdatering",
+   "frekvens": "Nævnsmøder ca. 10 gange om året; 68 sager afsluttet i 2025.",
+   "versionshistorik": "Årsberetninger 2019-2025.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/vejledning/",
+     "citat": "Sagen bliver afgjort på et af nævnets møder, der afholdes ca. 10 gange om året."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/4n3eyr3r/aarsberetning-2025.pdf",
+     "citat": "I beretningsåret 2025 er i alt 68 sager blev afsluttet."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelserne kan læses på tele.naevneneshus.dk; årsberetninger 2019-2025 ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/aarsberetning/",
+     "citat": "Teleklagenævnets årsberetning 2025"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/aarsberetning/",
+     "citat": "Teleklagenævnets årsberetning 2019"
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "opdatering",
+   "frekvens": "Få afgørelser: tre sager afgjort i 2025.",
+   "versionshistorik": "Årsberetninger 2019-2025.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnet har i beretningsperioden truffet afgørelse i følgende tre sager"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets årsberetning for 2025"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/aarsberetning/",
+     "citat": "Teleklagenævnets årsberetning 2019"
+    }
+   ]
+  },
+  {
+   "id": "naevn-tvistighedsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser kan ses på nævnets hjemmeside (bl.a. som PDF på tvist.naevneneshus.dk); årsberetninger 2019-2025 ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/",
+     "citat": "Tvistighedsnævnet holder nævnsmøder følgende datoer"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+     "citat": "De nedenfor omtalte kendelser kan i deres helhed ses på Tvistighedsnævnets hjemmeside"
+    },
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/Kendelse_cw97B4O.pdf",
+     "citat": "Tvistighedsnævnets begrundelse og resultat"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/aarsberetninger/",
+     "citat": "Årsberetning for 2025 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/aarsberetninger/",
+     "citat": "Årsberetning for 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-tvistighedsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "I 2025 behandlet 18 sager på møder og 11 på skriftligt grundlag; årsberetning pr. år.",
+   "versionshistorik": "Årsberetninger 2019-2025.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+     "citat": "Tvistighedsnævnet har på sine møder i 2025 behandlet i alt 18 sager, mens 11 sager har været behandlet på skriftligt grundlag."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/aarsberetninger/",
+     "citat": "Årsberetning for 2025 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/aarsberetninger/",
+     "citat": "Årsberetning for 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Anonymiserede kendelser ligger som PDF på rn.naevneneshus.dk. Portalens liste udfyldes med script og kan ikke læses i den rå side.",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf",
+     "citat": "Den 21. april 2020 blev der i sag nr. 017/2019"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "Få afgørelser: tre sager afgjort i 2025.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnet har i beretningsperioden truffet afgørelse i følgende tre sager"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets årsberetning for 2025"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "kilde-teleklagenaevn-afgoerelser adgang=API (verificeret) og kilde-rn-kendelser opdatering bygger på udokumenterede JSON-ruter; bør genvurderes.\nFjernet ved fletningen (trin 2): org-godkendte-private-ankenaevn.adgang; dommen er delvist: PDF hviler på Nævnenes Hus' ATB-rapport, ikke på ankenævnenes dokumenter.\nFjernet ved fletningen (trin 2): org-godkendte-private-ankenaevn.opdatering; dommen er delvist: citaterne gælder Nævnenes Hus' ATB-rapport, ikke ankenævnenes afgørelser."
+}

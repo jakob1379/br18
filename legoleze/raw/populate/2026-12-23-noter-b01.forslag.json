@@ -1,0 +1,119 @@
+[
+ {
+  "note": "n139",
+  "element": "bek-graensevaerdier-kemiske-agenser",
+  "aendring": "topfelt",
+  "felt": "tidligere_navne",
+  "fra": "BEK nr. 583 af 25/06/2026 (ophævet efter få dage)",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+    "citat": "Bekendtgørelse nr. 583 af 25. juni 2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet ophæves."
+   }
+  ],
+  "begrundelse": "Dublet: fjern denne post (navn som i fra). Posten med det fulde titelnavn for BEK 583/2026 bliver; flyt efterfoelger til den."
+ },
+ {
+  "note": "n144",
+  "element": "bek-graensevaerdier-kemiske-agenser|henviser_til|bek-kemiske-agenser",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "De to bekendtgørelser hører sammen.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+    "citat": "Stk. 3. Fastsatte grænseværdier skal overholdes, jf. bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet."
+   }
+  ],
+  "begrundelse": "Henvisningen går fra BEK 581 til grænseværdierne; BEK 613 henviser ikke til kemiske agenser-bekendtgørelsen. Ny, vendt kant leveres i fundet."
+ },
+ {
+  "note": "n147",
+  "element": "bek-graensevaerdier-kemiske-agenser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kilden er kun Lovguiden (sekundær).",
+  "til": "BEK nr. 613 af 29/06/2026 ophæves 1/1/2027 af BEK nr. 1129 af 01/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 613 af 29"
+   }
+  ],
+  "begrundelse": "Noten er forældet, når url og hjemmel bygger på Retsinformation."
+ },
+ {
+  "note": "n148",
+  "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-skiftende-arbejdssteder",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026 (paragrafferne ikke set)",
+  "til": "BEK nr. 618 af 29/06/2026 er udstedt i medfør af § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "I henhold til § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+   }
+  ],
+  "begrundelse": "Paragrafferne står i indledningen."
+ },
+ {
+  "note": "n154",
+  "element": "lov-visse-produkter|hjemmel_for|bek-elevatorer",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Elevatorbekendtgørelsen BEK 1540/2015 (2014/33/EU) er udstedt med hjemmel i § 22 i lov nr. 155/2013; videreført efter produktlovens overgangsregel.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+   }
+  ],
+  "begrundelse": "Indledningen er affattet på ny med produktloven som hjemmel. Den oprindelige hjemmel skal stå i nodens note."
+ },
+ {
+  "note": "n154",
+  "element": "bek-elevatorer",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Hjemmel RETTET: bekendtgørelsen er udstedt efter lov om indretning m.v. af visse produkter (lov 155/2013), ikke arbejdsmiljøloven; hjemmel_for-kanten fra lov-arbejdsmiljoeloven er fjernet. Lov 155/2013 har ingen node i registry'et.",
+  "til": "Oprindelig udstedt efter lov nr. 155/2013 om indretning m.v. af visse produkter, ikke arbejdsmiljøloven; indledningen er ved BEK nr. 491 af 28/05/2026 affattet med produktlovens bestemmelser som hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+   }
+  ],
+  "begrundelse": "Hjemlen er skiftet, og lov 155/2013 har nu en node."
+ },
+ {
+  "note": "n154",
+  "element": "Produktbekendtgørelser (elevatorer, trykbærende udstyr, tovbaner, maskiner): numre, hjemmel og udsteder",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "om lov 155/2013 er ophævet ved produktloven (lov 799/2020), og om bekendtgørelserne gælder eller er genudstedt, er ikke set.",
+  "til": "indledningen i dem begge er siden affattet med produktloven (LBK 22/2026) som hjemmel (BEK 491/2026 og 493/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+    "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning"
+   }
+  ],
+  "begrundelse": "Spørgsmålet om ny hjemmel er afklaret."
+ }
+]

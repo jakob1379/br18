@@ -1,0 +1,370 @@
+[
+ {
+  "id": "a18-3083",
+  "hvor": "kant lov-det-etiske-raad|hjemmel_for|raad-det-etiske-raad",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kopien af loven rummer kun grundoplysninger. Ændringslovene ændrer sekretariatsbistand og sprog, men gengiver ikke bestemmelsen om nedsættelse eller opgaver. Rådets eget websted afviser værktøjet.",
+  "mangler": "Lovens bestemmelse om, at Det Etiske Råd nedsættes, eller om rådets opgaver",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+    "citat": "Ministeriet for Sundhed og Forebyggelse stiller den fornødne sekretariatsbistand til rådighed for Det Etiske Råd."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun lovens titel og sekretariatsbistand; ingen tekst viser, at loven nedsætter rådet eller giver det opgaver."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2838",
+  "hvor": "kant lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Lovens fodnote nævner 2009/72/EF og 2009/73/EF, ikke 2024/1788. LOV 1300/2026 gennemfører 2024/1788 i lov om gasforsyning fra 1/1/2027. Ændringslovene til lov om Forsyningstilsynet nævner det heller ikke.",
+  "mangler": "En fodnote eller bestemmelse i lov om Forsyningstilsynet, som nævner direktiv (EU) 2024/1788",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/73/EF af 13. juli 2009 om fælles regler for det indre marked for naturgas og om ophævelse af direktiv 2003/55/EF, EU-Tidende 2009, nr. L 211, side 94."
+   }
+  ],
+  "grunde": [
+   "Fodnoten nævner kun direktiv 2009/73/EF; intet viser, at lov om Forsyningstilsynet gennemfører direktiv 2024/1788."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0172",
+  "hvor": "kilde-mfkn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning ud fra ophavsretsloven. Nævnenes Hus' sider har hverken genbrugsvilkår eller en tekst om ophavsret; portalen selv viser kun en tom side.",
+  "mangler": "Nævnenes Hus' egne vilkår for genbrug af afgørelserne eller en tekst om ophavsret og anonymisering",
+  "grunde": [
+   "Intet belæg for, at afgørelserne er uden ophavsret eller anonymiserede."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1862",
+  "hvor": "kilde-praksisportalen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Trafikstyrelsens og Minksekretariatets sider bekræfter adressen, men citatet skal stå på adressens eget domæne. Portalen viser kun en tom side uden JavaScript.",
+  "mangler": "Et citat på praksisportalen.trafikstyrelsen.dk, som viser, at siden er Praksisportalen",
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Overerstatnings- og taksationskommissionens afgørelser offentliggøres løbende på Trafikstyrelsens praksisportal: praksisportalen.trafikstyrelsen.dk"
+   }
+  ],
+  "grunde": [
+   "Minksekretariatets citat angiver praksisportalen.trafikstyrelsen.dk som Trafikstyrelsens praksisportal, hvor kommissionens afgørelser offentliggøres."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2882",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen \"udledt af domænet\" er taget ud. Sidens titel, kontaktfelt og samme samling på at.dk viser nu Arbejdstilsynet som udgiver.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2344",
+  "hvor": "kilde-star-arvid.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "arvid.star.dk viser kun en besked om JavaScript. Styrelsens sider beskriver ARVID, men viser hverken afgørelserne eller en liste over dem som tekst.",
+  "mangler": "En side, hvor ARVID's afgørelser eller listen over dem står som HTML-tekst",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "ARVID er en samling vejledende udtalelser og konkrete afgørelser i klagesager om arbejdsløshedsforsikringen og efterløn."
+   }
+  ],
+  "grunde": [
+   "Citatet beskriver kun ARVID; intet viser, at afgørelserne er tilgængelige som HTML, eller at databasen kræver JavaScript."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0830",
+  "hvor": "kilde-star-love-og-regler.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden henviser kun til Retsinformation. Den viser hverken dokumenter eller en liste over dem, og ELI/API nævnes ikke.",
+  "mangler": "At dokumenter eller en liste over dem står som HTML på STAR's egen side; at siden nævner ELI eller API",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/love-og-regler",
+    "citat": "På retsinformation.dk ligger love, lovbekendtgørelser, bekendtgørelser og vejledninger for Styrelsen for Arbejdsmarked og Rekrutterings område."
+   }
+  ],
+  "grunde": [
+   "Citatet fra star.dk/om-styrelsen/love-og-regler viser, at websiden kun henviser til teksterne på Retsinformation."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0188",
+  "hvor": "kilde-statstidende.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun ét eksempel på ét privat websted. Statstidende viser kun en tom side uden JavaScript, og websøgning blev afvist, da budgettet var brugt.",
+  "mangler": "Statstidendes egen beskrivelse af meddelelsesnumre eller to eksempler på en officiel side",
+  "belaeg": [
+   {
+    "url": "https://ownr.dk/statstidende",
+    "citat": "Meddelelsesnummer: S20122026-9"
+   }
+  ],
+  "grunde": [
+   "Nummerformen vises kun på et privat websted (ownr.dk); ingen officiel side viser den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0189",
+  "hvor": "kilde-tris.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "TRIS' bundmenu har punktet \"Legal notice\", men meddelelsen taler om indhold, EU ejer på \"this website\", dvs. Kommissionens websted. TRIS nævnes ikke, og notificerede udkast kommer fra medlemsstaterne.",
+  "mangler": "Genbrugsvilkår, som udtrykkeligt gælder TRIS og de notificerede tekster",
+  "belaeg": [
+   {
+    "url": "https://commission.europa.eu/legal-notice_en",
+    "citat": "The Commission's reuse policy is implemented by the Commission Decision of 12 December 2011 on the reuse of Commission documents"
+   },
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/en/home",
+    "citat": "Languages on our websites Cookies Privacy policy Legal notice Accessibility"
+   }
+  ],
+  "grunde": [
+   "Citatet fra Kommissionens legal notice nævner genbrugsafgørelsen af 12. december 2011; forbeholdet om TRIS står i selve påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3205",
+  "hvor": "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Som national BBR-myndighed, er det DMI, Kort og Grunddata, som anviser hvilke drifts- og udviklingsopgaver, KOMBIT A/S skal udføre på BBR-området",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2836",
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2024-1275",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Byggelovens fodnote nævner det tidligere bygningsdirektiv 2010/31/EU, ikke 2024/1275. LOV 1284/2026 handler om byggeskadeforsikring. LOV 1641/2025 gennemfører dele af direktivet, men i leje- og boliglovene. Udkastet til ændring af byggeloven er kun set i høring.",
+  "mangler": "En fodnote eller bestemmelse i byggeloven, som nævner direktiv (EU) 2024/1275",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne, EU-Tidende 2010, nr. L 153, side 13."
+   }
+  ],
+  "grunde": [
+   "Fodnoten nævner kun direktiv 2010/31/EU; intet viser, at byggelovens bemyndigelser gennemfører dele af direktiv 2024/1275."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3193",
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|lov-fiskeriloven",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "I medfør af § 10 c og § 130, stk. 2, i fiskeriloven, jf. lovbekendtgørelse nr. 205 af 1. marts 2023, fastsættes: § 1. Miljøstyrelsen kan træffe afgørelse om, hvorvidt der i forbindelse med udøvelse af erhvervsmæssige fiskeriaktiviteter foreligger en miljøskade",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2840",
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven har kun en generel bemyndigelse om EU-forordninger (§ 7 a) og nævner andre forordninger ved nummer. CLP-forordningen nævnes ikke, heller ikke i Retsinformations felt om EU-retsakter.",
+  "mangler": "En fodnote eller bestemmelse i kemikalieloven, som nævner forordning (EF) nr. 1272/2008",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1200",
+    "citat": "Ministeren kan fastsætte regler, der er nødvendige for anvendelsen her i landet af EU-for­ord­ninger vedrørende de af denne lov omfattede stoffer, blandinger og varer"
+   }
+  ],
+  "grunde": [
+   "§ 7 a er en generel bemyndigelse om EU-forordninger; forordning 1272/2008 og sanktioner til den vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1176",
+  "hvor": "naevn-adoptionssamraadet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er Familieretshusets side om at blive godkendt som adoptant. Samrådet omtales, men siden er ikke samrådets egen, og ingen af Familieretshusets øvrige sider er det.",
+  "mangler": "En side, som er Adoptionssamrådets egen",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/emner/adoption/fremmedadoption-bliv-godkendt-som-adoptant/",
+    "citat": "Ansøger du om en generel godkendelse, er det adoptionssamrådet, der fastsætter indholdet af godkendelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1755",
+    "citat": "Familieretshuset stiller sekretariatsbistand til rådighed for adoptionssamrådene."
+   }
+  ],
+  "grunde": [
+   "Siden er Familieretshusets om adoptantgodkendelse; intet viser, at den er Adoptionssamrådets egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2826",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-ophaevelse-2021",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen har ingen indledning med hjemmel, og Retsinformations oplysninger nævner kun de to ophævede bekendtgørelser, ingen lov.",
+  "mangler": "At BEK 2340/2021 er udstedt efter beredskabsloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Følgende bekendtgørelser ophæves: 1) Bekendtgørelse nr. 174 af 25. februar 2008 om brandværnsforanstaltninger i hoteller mv., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker."
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen har ingen indledning; ingen tekst nævner beredskabsloven som hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3132",
+  "hvor": "kant lov-den-danske-klimaskovfond|hjemmel_for|bek-delegation-miljoestyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Indledningen er læst i sin helhed og nævner ikke lov om Den Danske Klimaskovfond som hjemmel. § 37 delegerer opgaver efter loven, men det gør ikke loven til bekendtgørelsens hjemmel.",
+  "mangler": "At indledningen til BEK 1514/2021 nævner lov om Den Danske Klimaskovfond",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+    "citat": "Følgende opgaver og beføjelser i henhold til lov om Den Danske Klimaskovfond delegeres fra miljøministeren til Miljøstyrelsen: 1) Føre tilsyn med fonden, jf. lovens § 18, stk. 1."
+   }
+  ],
+  "grunde": [
+   "§ 37 delegerer opgaver efter loven, men ingen indledning eller tekst viser loven som bekendtgørelsens hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1791",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Den gamle adresse er kun Virks liste over fondens selvbetjening. Den nye er fondens egen sektion med introduktion, kontakt og selvbetjening.",
+  "tredje_citat": "Information om AFU findes på: virk.dk",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0833",
+  "hvor": "kilde-aes-love-og-praksis.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "RSS er taget ud: AES' egen side viser, at feedet dækker nyheder, ikke vejledninger og praksisbeskrivelser. HTML og PDF er vist.",
+  "tredje_citat": "RSS-feed på nyheder",
+  "handling": "loeft"
+ }
+]

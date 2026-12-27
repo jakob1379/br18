@@ -1,0 +1,8 @@
+[
+ {"kant": "vejl-indsatsprogrammer|henviser_til|bek-miljoemaal", "udfald": "haevet", "rigtig": "", "belaeg": [], "begrundelse": "Vejledningen henviser ordret til miljømålsbekendtgørelsens bilag 1."},
+ {"kant": "lov-jagtloven|implementerer_EU|eu-dir-2009-147", "udfald": "haevet", "rigtig": "", "belaeg": [], "begrundelse": "Note 1 i LBK 639/2023: loven gennemfører dele af direktiv 2009/147/EF."},
+ {"kant": "min-groen-trepart|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe", "udfald": "forkert", "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/514", "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."}], "begrundelse": "Ministeriet for Grøn Trepart findes ikke længere; kanten var kun historisk. Gældende kant findes allerede verificeret i registry."},
+ {"kant": "min-miljoe|ressortansvar|lov-havmiljoeloven", "udfald": "haevet", "rigtig": "", "belaeg": [], "begrundelse": "mim.dk: Miljøministeriet har ansvaret for havmiljøloven."},
+ {"kant": "min-miljoe|ressortansvar|lov-miljoeoplysningsloven", "udfald": "staar", "rigtig": "", "belaeg": [], "begrundelse": "Intet dokument efter 3/6/2026 eller mim/mst-side nævner loven; kun Retsinformations ministeriefelt (Miljøministeriet). Ressortbekendtgørelsens stamfordeling eller en ministerieside ville afgøre det. WebSearch var opbrugt."},
+ {"kant": "min-miljoe|ressortansvar|lov-miljoeskadeloven", "udfald": "haevet", "rigtig": "", "belaeg": [], "begrundelse": "Gældende delegationsbekendtgørelse delegerer miljøministerens beføjelser efter loven til Miljøstyrelsen under Miljøministeriet."}
+]

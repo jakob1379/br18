@@ -1,0 +1,404 @@
+[
+ {
+  "id": "a18-2831",
+  "hvor": "kant bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen officiel kilde siger, at BR18 gennemfører direktiv (EU) 2024/1275. BEK 1399/2019 nævner kun direktiv 2010/31/EU.",
+  "mangler": "Officiel udtalelse om, at BR18 implementerer direktiv (EU) 2024/1275.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2026/1228"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   }
+  ]
+ },
+ {
+  "id": "a18-3144",
+  "hvor": "kant bek-br18|henviser_til|vejl-br18-brandvejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3153",
+  "hvor": "kant kommune-alle|tilsyn|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1785",
+  "hvor": "bek-folketingets-forretningsorden.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten var en arbejdsbemærkning om Retsinformation. Hjemlen er grundlovens § 48."
+ },
+ {
+  "id": "a18-1786",
+  "hvor": "bek-folketingets-forretningsorden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3091",
+  "hvor": "kant lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen var en arbejdsbemærkning. Folketinget har fastsat forretningsordenen i medfør af grundlovens § 48."
+ },
+ {
+  "id": "a18-1787",
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen læst kilde viser, hvilken bestemmelse beslutningen er truffet efter. LOV 4/1997 har kun metadata; ft.dk og folketingstidende.dk afviser hentning.",
+  "mangler": "Bestemmelse i lov om statsrevisorerne eller præambel, der hjemler folketingsbeslutningen.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+   "https://www.retsinformation.dk/eli/lta/1997/4",
+   "https://www.rigsrevisionen.dk/om-os/historie-og-baggrund",
+   "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/A/5/jur06-04.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "§ 19. Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ]
+ },
+ {
+  "id": "a18-1788",
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3089",
+  "hvor": "kant lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen læst kilde viser, hvilken bestemmelse beslutningen er truffet efter. LOV 4/1997 har kun metadata; ft.dk og folketingstidende.dk afviser hentning.",
+  "mangler": "Bestemmelse i lov om statsrevisorerne eller præambel, der hjemler folketingsbeslutningen.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+   "https://www.retsinformation.dk/eli/lta/1997/4",
+   "https://www.rigsrevisionen.dk/om-os/historie-og-baggrund",
+   "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/A/5/jur06-04.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "§ 19. Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ]
+ },
+ {
+  "id": "a18-2798",
+  "hvor": "bek-tvangsbehandling-herstedvester.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "BEK 852/2002 har ingen præambel i Retsinformations XML. Ombudsmanden sidestiller § 45, stk. 2, og bekendtgørelsen med \"jf.\", ikke som hjemmel.",
+  "mangler": "Præambel eller udsagn om, at BEK 852/2002 er udstedt efter straffuldbyrdelseslovens § 45, stk. 2.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2002/852",
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning",
+    "citat": "jf. straffuldbyrdelseslovens § 45, stk. 2, og bekendtgørelse nr. 852 af 16. oktober 2002 om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+   }
+  ]
+ },
+ {
+  "id": "a18-2799",
+  "hvor": "bek-tvangsbehandling-herstedvester.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3223",
+  "hvor": "kant lov-straffuldbyrdelsesloven|hjemmel_for|bek-tvangsbehandling-herstedvester",
+  "udfald": "ikke-fundet",
+  "begrundelse": "BEK 852/2002 har ingen præambel i Retsinformations XML. Ombudsmanden sidestiller § 45, stk. 2, og bekendtgørelsen med \"jf.\", ikke som hjemmel.",
+  "mangler": "Præambel eller udsagn om, at BEK 852/2002 er udstedt efter straffuldbyrdelseslovens § 45, stk. 2.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2002/852",
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2005/anstalten_ved_herstedvester/opfoelgning",
+    "citat": "jf. straffuldbyrdelseslovens § 45, stk. 2, og bekendtgørelse nr. 852 af 16. oktober 2002 om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+   }
+  ]
+ },
+ {
+  "id": "a18-0681",
+  "hvor": "kilde-afgoerelsesdatabasen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; \"kan ikke indbringes\" viser det ikke."
+ },
+ {
+  "id": "a18-0682",
+  "hvor": "kilde-afgoerelsesdatabasen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk vises kun med JavaScript; ingen læsbar side på adressens eget domæne."
+ },
+ {
+  "id": "a18-0113",
+  "hvor": "kilde-byg-og-miljoe.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0114",
+  "hvor": "kilde-byg-og-miljoe.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0143",
+  "hvor": "kilde-folketingstidende.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0145",
+  "hvor": "kilde-folketingstidende.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "ft.dk afviser hentning af vilkårene, og intet andet officielt sted gengiver dem. Ophavsretsdelen er registerets egen vurdering."
+ },
+ {
+  "id": "a18-0983",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "\"Ingen fast nummerering\" har intet belæg og er fjernet; to eksempler viser titel og dato."
+ },
+ {
+  "id": "a18-0985",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvens og versionshistorik bragt ned til det, udgiverens sider viser."
+ },
+ {
+  "id": "a18-0980",
+  "hvor": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0982",
+  "hvor": "kilde-forbrugerombudsmanden-sager.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siden siger \"jævnligt\"; versionshistorik er ikke beskrevet."
+ },
+ {
+  "id": "a18-0195",
+  "hvor": "kommune-alle.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"møder typisk månedligt\" og \"varierer pr. kommune\" har intet belæg og er fjernet."
+ },
+ {
+  "id": "a18-2971",
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "udfald": "modsagt",
+  "begrundelse": "Transportministerens klagebeføjelser efter begge love udøves af Vejdirektoratet (BEK 845/2025, i kraft til 1/1/2027).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  ],
+  "haand": "fjern den gamle kant; den rigtige kant (sty-vejdirektoratet klageinstans kommune-alle) findes allerede. Ministeriet afgør kun klager, hvor Vejdirektoratet er part (egen kant)."
+ },
+ {
+  "id": "a18-2819",
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-lejeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3020",
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-boligforholdsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0205",
+  "hvor": "lov-radioudstyrsloven.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3147",
+  "hvor": "kant lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0662",
+  "hvor": "naevn-landsskatteretten.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3207",
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-toldstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0672",
+  "hvor": "naevn-motorankenaevn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt."
+ },
+ {
+  "id": "a18-0664",
+  "hvor": "naevn-skatteankenaevn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt."
+ },
+ {
+  "id": "a18-0668",
+  "hvor": "naevn-vurderingsankenaevn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt."
+ },
+ {
+  "id": "a18-2891",
+  "hvor": "kant naevn-vurderingsankenaevn|klageinstans|sty-vurderingsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0966",
+  "hvor": "ombud-forbrugerombudsmanden.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Reglen om, at afgørelser ikke kan påklages, står nu i § 25, stk. 5 (LOV 1669/2024 indsatte et nyt stk. 3)."
+ },
+ {
+  "id": "a18-0967",
+  "hvor": "ombud-forbrugerombudsmanden.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at retningslinjer og vejledninger er vejledende; de er sat til ukendt."
+ },
+ {
+  "id": "a18-2312",
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2313",
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vejledninger fra enheden og intet udsagn om, at sådanne er vejledende, er fundet.",
+  "mangler": "Kilde, der viser, at enheden udsteder vejledninger som dokumenttype, og om de er bindende.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/1814"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "1) Generel rådgivning og vejledning om drift og vedligeholdelse af folkekirkens middelalderkirker"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "§ 21. Afgørelser truffet af Folkekirkens Enhed for Middelalderkirker efter denne bekendtgørelse kan ikke indbringes for anden administrativ myndighed."
+   }
+  ]
+ },
+ {
+  "id": "a18-1766",
+  "hvor": "raad-finansudvalget.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1772",
+  "hvor": "raad-indfoedsretsudvalget.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1773",
+  "hvor": "raad-indfoedsretsudvalget.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0511",
+  "hvor": "sty-klimadatastyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0512",
+  "hvor": "sty-klimadatastyrelsen.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Klimadatastyrelsens eget site er lukket efter sammenlægningen; ingen læst side viser styrelsens HTML- og API-adgang.",
+  "mangler": "Side fra styrelsen, der viser, at den udstiller API.",
+  "soegt": [
+   "https://www.klimadatastyrelsen.dk/",
+   "https://dmikg.dk/data/datafordeleren",
+   "https://dmikg.dk/data/dataforsyningen",
+   "https://datafordeler.dk/vejledning/om-datafordeleren/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://dmikg.dk/data/datafordeleren",
+    "citat": "Datafordeleren hedder egentlig Den Fællesoffentlige Datafordeler, og Datafordeleren er distributionsplatform for grunddata."
+   }
+  ]
+ },
+ {
+  "id": "a18-0643",
+  "hvor": "sty-skatteforvaltningen.tidligere_navne[Told- og skatteforvaltningen]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0647",
+  "hvor": "sty-toldstyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0648",
+  "hvor": "sty-toldstyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om nyhedslister og \"nyheder\" var en hentebemærkning uden belæg og er fjernet."
+ },
+ {
+  "id": "a18-1115",
+  "hvor": "tilsyn-provstiudvalgene.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Reglen om reserven står i § 7, stk. 4; kapitel 2 a begynder først ved § 17 a. Stiftsøvrigheden fører også tilsynet."
+ },
+ {
+  "id": "a18-1116",
+  "hvor": "tilsyn-provstiudvalgene.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden er ministeriets omtale af provstiudvalg, ikke udvalgenes egen; en fælles egen side er ikke fundet.",
+  "mangler": "En side, der er provstiudvalgenes egen.",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+   "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+    "citat": "Provstiudvalget har ansvar for at koordinere den lokale folkekirkelige økonomi."
+   }
+  ]
+ },
+ {
+  "id": "a18-0627",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0628",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Adressen er én af flere vejledninger (VEJ 10226/2019 om § 3) og ikke en side for hele gruppen.",
+  "mangler": "Officiel side, der samler vejledningerne efter naturbeskyttelsesloven.",
+  "soegt": [
+   "https://www.retsinformation.dk/api/pdf/212358",
+   "https://www.retsinformation.dk/api/pdf/234664"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/212358",
+    "citat": "Denne vejledning retter sig mod administrationen af naturbeskyttelseslovens generelle beskyttelsesordning for naturtyper – den såkaldte § 3-beskyttelse."
+   }
+  ]
+ }
+]

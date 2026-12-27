@@ -1,0 +1,570 @@
+[
+ {
+  "id": "a18-2664",
+  "hvor": "kilde-mst-bref.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Listen selv nævner direktiverne; artikler i direktivet er ikke undersøgt."
+ },
+ {
+  "id": "a18-2665",
+  "hvor": "kilde-mst-bref.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+   "https://mst.dk/cookies",
+   "Søgning: Miljøstyrelsen mst.dk ophavsret vilkår for genbrug"
+  ],
+  "begrundelse": "Listen og cookiesiden har ingen tekst om ophavsret eller genbrug, og søgningen viste ingen vilkårsside på mst.dk."
+ },
+ {
+  "id": "a18-1307",
+  "hvor": "kilde-nvu-afgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Reglen gælder NVU's afgørelser; de ældre UVVU-afgørelser i samlingen er ikke dækket af den."
+ },
+ {
+  "id": "a18-1308",
+  "hvor": "kilde-nvu-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/naevnet-for-videnskabelig-uredelighed/afgoerelser/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/",
+   "https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/naevnet-for-videnskabelig-uredelighed/"
+  ],
+  "begrundelse": "Ingen af siderne har tekst om ophavsret eller genbrug af afgørelserne."
+ },
+ {
+  "id": "a18-1208",
+  "hvor": "kilde-patienterstatningen-afgoerelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Hjemlen er den, afgørelserne træffes efter; en pligt til at offentliggøre arkivet er ikke set."
+ },
+ {
+  "id": "a18-1209",
+  "hvor": "kilde-patienterstatningen-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+   "https://patienterstatningen.dk/om-os"
+  ],
+  "begrundelse": "Hverken arkivet eller om-siden har vilkår for genbrug."
+ },
+ {
+  "id": "a18-0181",
+  "hvor": "kilde-regler-at-dk.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for dommene med to eksempler",
+  "soegt": [
+   "https://regler.at.dk/",
+   "Søgning: regler.at.dk domme arbejdsmiljøloven sagsnummer"
+  ],
+  "begrundelse": "Forsiden viser ingen domsnumre (listen hentes med script), og søgningen gav ingen side fra samlingen."
+ },
+ {
+  "id": "a18-0182",
+  "hvor": "kilde-regler-at-dk.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://regler.at.dk/",
+   "https://at.dk/om-os/kommunikation/om-hjemmesiden/om-gdpr/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1530",
+  "hvor": "kilde-resumedatabasen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at resuméerne udgives eller afgives, knyttet til databasen",
+  "soegt": [
+   "https://www.resumedatabase.im.dk/",
+   "https://www.resumedatabase.im.dk/cookies"
+  ],
+  "begrundelse": "Siden beskriver indholdet, men nævner ingen lov eller bestemmelse.",
+  "belaeg": [
+   {
+    "url": "https://www.resumedatabase.im.dk/",
+    "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+   }
+  ]
+ },
+ {
+  "id": "a18-1531",
+  "hvor": "kilde-resumedatabasen.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://www.resumedatabase.im.dk/",
+   "https://www.resumedatabase.im.dk/cookies"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2160",
+  "hvor": "kilde-reu-udtalelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Reglen, som indstillingerne afgives efter; en regel om offentliggørelse er ikke set."
+ },
+ {
+  "id": "a18-2161",
+  "hvor": "kilde-reu-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://uvm.dk/uddannelse-til-unge/erhvervsuddannelser/ansvar-og-aktoerer/raad-og-udvalg/reu/udtalelser-og-hoeringssvar-fra-reu/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-0679",
+  "hvor": "kilde-skm-databasen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om offentliggørelse eller udgivelse, knyttet til SKM-databasen eller Skatteforvaltningens afgørelser samlet",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=16010",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "Søgning: SKM-meddelelser offentliggørelse bekendtgørelse"
+  ],
+  "begrundelse": "Ingen af siderne nævner en regel. Citatet viser kun, hvor retningsgivende afgørelser offentliggøres.",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+    "citat": "De retningsgivende afgørelser på skatteområdet offentliggøres på skat.dk."
+   }
+  ]
+ },
+ {
+  "id": "a18-0680",
+  "hvor": "kilde-skm-databasen.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=16010",
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "Søgning: info.skat.dk skat.dk ophavsret genbrug af afgørelser"
+  ],
+  "begrundelse": "Ingen vilkår på de to sider på info.skat.dk; søgningen gav ingen vilkårsside."
+ },
+ {
+  "id": "a18-0686",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for afgørelser og domme",
+  "soegt": [
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+   "https://www.spillemyndigheden.dk/om-os",
+   "Søgning: spillemyndigheden.dk afgørelser sagsnummer"
+  ],
+  "begrundelse": "Oversigten hentes med script og viser ingen numre; søgningen gav ingen afgørelser fra siden."
+ },
+ {
+  "id": "a18-0687",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+   "https://www.spillemyndigheden.dk/om-os"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2745",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at vejledningen om spil udgives",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme"
+  ],
+  "begrundelse": "Vejledningens forside har indholdsfortegnelse, kolofon og versioner, men ingen hjemmel."
+ },
+ {
+  "id": "a18-2747",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+   "Søgning: info.skat.dk skat.dk ophavsret genbrug"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2348",
+  "hvor": "kilde-star-cka-aarsstatistik.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at CKA's årsstatistik udarbejdes eller offentliggøres",
+  "soegt": [
+   "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+   "https://star.dk/media/mmmkzspy/aarsstatistik-fra-center-for-klager-akasser-2025-1.pdf",
+   "Søgning: CKA årsstatistik bekendtgørelse offentliggør"
+  ],
+  "begrundelse": "Statistikken siger, at STAR udgiver den hvert år, men nævner ingen bestemmelse om det.",
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/mmmkzspy/aarsstatistik-fra-center-for-klager-akasser-2025-1.pdf",
+    "citat": "Styrelsen for Arbejdsmarked og Rekruttering (STAR) udgiver hvert år en statistik over de sager, som Center for Klager om Arbejdsløshedsforsikring (CKA) i STAR behandler."
+   }
+  ]
+ },
+ {
+  "id": "a18-2350",
+  "hvor": "kilde-star-cka-aarsstatistik.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+   "https://star.dk/om-styrelsen/om-stardk"
+  ],
+  "begrundelse": "Om star.dk har ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-0829",
+  "hvor": "kilde-star-love-og-regler.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at oversigten over love og regler føres",
+  "soegt": [
+   "https://star.dk/om-styrelsen/love-og-regler",
+   "https://star.dk/om-styrelsen/om-stardk"
+  ],
+  "begrundelse": "Siden henviser til retsinformation.dk, men nævner ingen regel om selve oversigten.",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/love-og-regler",
+    "citat": "Love og regler for Styrelsen for Arbejdsmarked og Rekrutterings område kan du finde på retsinformation.dk:"
+   }
+  ]
+ },
+ {
+  "id": "a18-0831",
+  "hvor": "kilde-star-love-og-regler.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://star.dk/om-styrelsen/love-og-regler",
+   "https://star.dk/om-styrelsen/om-stardk"
+  ],
+  "begrundelse": "Om star.dk har ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1040",
+  "hvor": "kilde-stuk-tilsynsberetninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at tilsynsplaner og tilsynsberetninger udarbejdes og offentliggøres",
+  "soegt": [
+   "https://stukuvm.dk/tilsyn/",
+   "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+   "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+   "Søgning: STUK tilsynsberetning offentliggøres lov"
+  ],
+  "begrundelse": "Siden siger, at beretningen offentliggøres, men nævner ingen lov eller bestemmelse.",
+  "belaeg": [
+   {
+    "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+    "citat": "Den samlede tilsynsberetning præsenteres for Tilsynsforum og offentliggøres også her på siden."
+   }
+  ]
+ },
+ {
+  "id": "a18-1041",
+  "hvor": "kilde-stuk-tilsynsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://stukuvm.dk/tilsyn/",
+   "https://stukuvm.dk/om-styrelsen/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1060",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. To eksempler fra årsberetningen for 2023. Selve portalen er en tom side for værktøjet."
+ },
+ {
+  "id": "a18-1061",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ],
+  "begrundelse": "Portalen er en tom side; Nævnenes Hus' privatlivspolitik og portaloversigt har ingen vilkår for genbrug."
+ },
+ {
+  "id": "a18-1183",
+  "hvor": "kilde-trossamfundsregistret.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for registrets opslag",
+  "soegt": [
+   "https://tsreg.blkm.dk",
+   "Søgning: Trossamfundsregistret registreringsnummer CVR"
+  ],
+  "begrundelse": "Listen viser navn, adresse, anerkendelsesår og dokumenter, men intet nummer."
+ },
+ {
+  "id": "a18-1184",
+  "hvor": "kilde-trossamfundsregistret.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://tsreg.blkm.dk",
+   "Søgning: tsreg.blkm.dk vilkår for genbrug ophavsret"
+  ],
+  "begrundelse": "Listen har ingen vilkår; søgningen gav ingen vilkårsside."
+ },
+ {
+  "id": "a18-0962",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Reglen, kendelserne afsiges efter; den pålægger ikke offentliggørelse på portalen. Portalen er en tom side for værktøjet."
+ },
+ {
+  "id": "a18-0965",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ],
+  "begrundelse": "Portalen er en tom side; Nævnenes Hus' privatlivspolitik og portaloversigt har ingen vilkår for genbrug."
+ },
+ {
+  "id": "a18-0934",
+  "hvor": "kilde-vidensbasen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Regel om, at Vidensbasen føres, eller at dens dokumenter offentliggøres der",
+  "soegt": [
+   "https://vidensbasen.anklagemyndigheden.dk/Content/help/VejledningVidensbasen.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9857",
+   "https://www.retsinformation.dk/eli/retsinfo/2022/10268",
+   "Søgning: Vidensbasen offentliggøres i medfør af lov"
+  ],
+  "begrundelse": "Forsiden er en tom side. Vejledningen og to (historiske) afsnit af Rigsadvokatmeddelelsen nævner basen, men ingen regel om den."
+ },
+ {
+  "id": "a18-0935",
+  "hvor": "kilde-vidensbasen.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://vidensbasen.anklagemyndigheden.dk/Content/help/VejledningVidensbasen.pdf"
+  ],
+  "begrundelse": "Forsiden er en tom side; brugervejledningen har ingen vilkår for genbrug."
+ },
+ {
+  "id": "a18-1177",
+  "hvor": "naevn-adoptionssamraadet.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Samrådets egne dokumenter på et websted",
+  "soegt": [
+   "https://familieretshuset.dk/emner/adoption/fremmedadoption-bliv-godkendt-som-adoptant/",
+   "Søgning: Adoptionssamrådet afgørelser offentliggøres hjemmeside"
+  ],
+  "begrundelse": "Familieretshusets side beskriver samrådets rolle; ingen egne dokumenter eller opdateringsoplysninger."
+ },
+ {
+  "id": "a18-1179",
+  "hvor": "naevn-adoptionssamraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode",
+  "soegt": [
+   "https://familieretshuset.dk/emner/adoption/fremmedadoption-bliv-godkendt-som-adoptant/",
+   "Søgning: Adoptionssamrådet afgørelser offentliggøres hjemmeside"
+  ],
+  "begrundelse": "Familieretshusets side beskriver samrådets rolle; ingen egne dokumenter eller opdateringsoplysninger."
+ },
+ {
+  "id": "a18-0874",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Offentliggjorte dokumenter fra nævnet",
+  "soegt": [
+   "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-soefartsforhold/",
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "Søgning: Ankenævnet for Søfartsforhold kendelser offentliggørelse"
+  ],
+  "begrundelse": "Nævnets side viser ingen afgørelser, og nævnet har ingen afgørelsesportal på oversigten."
+ },
+ {
+  "id": "a18-0876",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode",
+  "soegt": [
+   "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-soefartsforhold/",
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "Søgning: Ankenævnet for Søfartsforhold kendelser offentliggørelse"
+  ],
+  "begrundelse": "Nævnets side viser ingen afgørelser, og nævnet har ingen afgørelsesportal på oversigten."
+ },
+ {
+  "id": "a18-0673",
+  "hvor": "naevn-motorankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Ankenævnets afgørelser eller dokumenter som tekst eller fil på en side",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser"
+  ],
+  "begrundelse": "Nævnssiden viser organisation og medlemmer; teksten om offentliggjorte afgørelser nævner ikke ankenævnene."
+ },
+ {
+  "id": "a18-0675",
+  "hvor": "naevn-motorankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode for nævnets afgørelser",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information"
+  ],
+  "begrundelse": "Kun en generel sætning om, at styrelsens hjemmeside opdateres løbende; den siger intet om nævnet.",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-1237",
+  "hvor": "naevn-museumsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for nævnets afgørelser",
+  "soegt": [
+   "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturinstitutioner/Museer/Museer_Ny__2025_/Moedekalender_for_Museumsnaevnet-opdateret.pdf"
+  ],
+  "begrundelse": "Hverken nævnssiden eller mødekalenderen viser numre."
+ },
+ {
+  "id": "a18-1238",
+  "hvor": "naevn-museumsnaevnet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode for nævnets dokumenter",
+  "soegt": [
+   "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturinstitutioner/Museer/Museer_Ny__2025_/Moedekalender_for_Museumsnaevnet-opdateret.pdf"
+  ],
+  "begrundelse": "Kun mødedatoer for 2025 og 2026; intet om udgivelse eller opdatering af dokumenter."
+ },
+ {
+  "id": "a18-0665",
+  "hvor": "naevn-skatteankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Ankenævnets afgørelser eller dokumenter som tekst eller fil på en side",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser"
+  ],
+  "begrundelse": "Nævnssiden viser organisation og medlemmer; teksten om offentliggjorte afgørelser nævner ikke ankenævnene."
+ },
+ {
+  "id": "a18-0667",
+  "hvor": "naevn-skatteankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode for nævnets afgørelser",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information"
+  ],
+  "begrundelse": "Kun en generel sætning om, at styrelsens hjemmeside opdateres løbende; den siger intet om nævnet.",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-0669",
+  "hvor": "naevn-vurderingsankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Ankenævnets afgørelser eller dokumenter som tekst eller fil på en side",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser"
+  ],
+  "begrundelse": "Nævnssiden viser organisation og medlemmer; teksten om offentliggjorte afgørelser nævner ikke ankenævnene."
+ },
+ {
+  "id": "a18-0671",
+  "hvor": "naevn-vurderingsankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Oplysning om opdatering eller periode for nævnets afgørelser",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information"
+  ],
+  "begrundelse": "Kun en generel sætning om, at styrelsens hjemmeside opdateres løbende; den siger intet om nævnet.",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-0807",
+  "hvor": "org-a-kasser.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser"
+  ],
+  "begrundelse": "Gruppe af a-kasser; der er ikke søgt efter et fælles websted."
+ },
+ {
+  "id": "a18-0809",
+  "hvor": "org-a-kasser.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser"
+  ],
+  "begrundelse": "Gruppe af a-kasser; der er ikke søgt efter et fælles websted."
+ },
+ {
+  "id": "a18-1066",
+  "hvor": "org-advokatsamfundet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Står i sidefoden."
+ },
+ {
+  "id": "a18-1068",
+  "hvor": "org-advokatsamfundet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder høringssvar; for andre dokumenttyper er ingen takt set."
+ },
+ {
+  "id": "a18-2572",
+  "hvor": "org-ankenaevnet-for-tekniske-installationer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nummersystem eller registernummer",
+  "soegt": [
+   "https://el-vvs-anke.dk/",
+   "https://el-vvs-anke.dk/wp-content/uploads/2025/02/Vedtaegter-for-Ankenaevnet-for-Tekniske-Installationer-2025.pdf",
+   "https://el-vvs-anke.dk/wp-content/uploads/2026/04/Aarsberetning-2025.pdf",
+   "https://el-vvs-anke.dk/udvalgte-afgoerelser/udvalgte-afgoerelser-2022/"
+  ],
+  "begrundelse": "Hverken forside, vedtægter eller årsberetning viser sagsnumre eller CVR. Den udvalgte afgørelse er en skannet PDF uden tekst."
+ },
+ {
+  "id": "a18-2574",
+  "hvor": "org-ankenaevnet-for-tekniske-installationer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder årsberetningen; for afgørelserne er ingen takt set."
+ }
+]

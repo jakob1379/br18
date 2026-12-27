@@ -1,0 +1,209 @@
+[
+ {
+  "hvor": "bek-midlertidige-arrangementer.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-midlertidige-arrangementer.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "259743",
+   "DocumentTitle": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner",
+   "Year": "2026",
+   "DiesSigni": "2026-12-02",
+   "Status": "Valid",
+   "Number": "1320",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-midlertidige-arrangementer.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "259743",
+   "DocumentTitle": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner",
+   "Year": "2026",
+   "DiesSigni": "2026-12-02",
+   "Status": "Valid",
+   "Number": "1320",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-midlertidige-arrangementer.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "259743",
+   "DocumentTitle": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner",
+   "Year": "2026",
+   "DiesSigni": "2026-12-02",
+   "Status": "Valid",
+   "Number": "1320",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": {},
+  "belaeg": []
+ },
+ {
+  "hvor": "sty-dmi-kort-og-grunddata.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "sty-dmi-kort-og-grunddata.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dmikg.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-midlertidige-arrangementer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-midlertidige-arrangementer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-midlertidige-arrangementer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-br18|henviser_til|bek-midlertidige-arrangementer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-dmi-kort-og-grunddata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15320526/ny-styrelse-slar-dorene-op-velkommen-til-dmi-kort-og-grunddata?lang=da",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-br18.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

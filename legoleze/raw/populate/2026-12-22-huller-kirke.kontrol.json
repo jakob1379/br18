@@ -1,0 +1,215 @@
+[
+ {
+  "hvor": "kilde-trossamfundsregistret.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1592",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-trossamfundsregistret.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tsreg.blkm.dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-trossamfundsregistret.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tsreg.blkm.dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|udsteder|kilde-trossamfundsregistret",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|raad-menighedsraadene",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|raad-kirkegaardsbestyrelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|tilsyn-stiftsoevrighederne",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2014/0033",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-stiftsoevrighederne.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/424",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-stiftsoevrighederne.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-menighedsraadene.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/menighedsraadet-det-lille-naerdemokrati-med-den-store-indflydelse",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-provstiudvalgene.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-biskopperne.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-raadgivende-udvalg-trossamfund.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

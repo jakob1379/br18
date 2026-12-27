@@ -1,0 +1,65 @@
+[
+ {
+  "kant": "bek-ens-opgaver|henviser_til|lov-elforsyningsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1439/2026 nævner loven i indledningen."
+ },
+ {
+  "kant": "bek-ens-opgaver|henviser_til|lov-gasforsyningsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1439/2026 nævner loven i indledningen."
+ },
+ {
+  "kant": "bek-haandbog-energikonsulenter|henviser_til|std-ds-418",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ordret citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1179/2025 nævner kun 'projektgodkendelsen', ikke projektbekendtgørelsen; BEK 1091/2025 ingen henvisning fundet til 1179. En udtrykkelig henvisning, fx i Energistyrelsens vejledning, ville afgøre den."
+ },
+ {
+  "kant": "lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ordret citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "lov-energimaerkningsloven|hjemmel_for|org-energimaerkningsfirmaer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ordret citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "naevn-energiklagenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Klageadgangen bæres for CO2-register og CBAM. Ecodesign-delen udgået: LOV 431/2025 § 23 afskærer klage til anden administrativ myndighed."
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|naevn-energiklagenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ordret citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ordret citat fra officiel kilde bærer kanten."
+ }
+]

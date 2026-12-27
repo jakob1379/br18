@@ -1,0 +1,107 @@
+[
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet: naevneneshus.dk linker til portalen; portalens egen API navngiver nævnet."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; afgørelser bærer sagsnummer."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 65/2019 § 23."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet; tilføjet at portalen viser principielle afgørelser."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-retningslinjer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; MFL § 29, stk. 1. Ingen særskilt bestemmelse for vejledninger undersøgt."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-sager",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 1249/2014 § 2."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-sager",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'vejledende' og undertyperne havde intet citat; nu sagsresumé med ukendt bindende virkning."
+ },
+ {
+  "node": "kilde-godkendte-private-ankenaevn-liste",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Godkendelsesordningen citeret. Ingen bestemmelse om selve Nævnenes Hus-siden fundet; lovens § 4, stk. 3, gælder ministeriets EU-liste."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer fra en offentliggjort afgørelse."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kortet til §§ 21 og 25; sekretariat, mediationsfrist og 2027-udnævnelser udeladt."
+ },
+ {
+  "node": "ombud-forbrugerombudsmanden",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer."
+ },
+ {
+  "node": "org-ankenaevnet-for-forsikring",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet på nævnets forside; siden skriver F&P og Erhvervsministeriet."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; journalnummer fra offentliggjort kendelse."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet; beløbsgrænsen udeladt (kompetence, ikke hjemmel). 'Stiftet af' er nu 'bag nævnet står'."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode uden eget nummersystem; Nævnenes Hus' oversigt nummererer ikke nævnene (kun tre afsnit), og hvert nævn har egne sagsnumre."
+ }
+]

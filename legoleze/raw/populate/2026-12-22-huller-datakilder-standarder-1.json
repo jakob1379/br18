@@ -1,0 +1,85 @@
+{
+  "omraade": "datakilder-standarder",
+  "noder": [
+    {
+      "id": "lov-erhvervsfremmeloven",
+      "navn": "Lov om erhvervsfremme (erhvervsfremmeloven)",
+      "type": "lov",
+      "ministerium": "min-erhverv",
+      "status": "aktiv",
+      "domaener": ["datakilder-standarder"],
+      "hjemmel": {"tekst": "ikke relevant", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Bekendtgørelse af lov om erhvervsfremme"}]},
+      "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2024/230", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Bekendtgørelse af lov om erhvervsfremme"}]},
+      "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2024/230", "lovtidende": "LBK nr. 230 af 29/02/2024", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Bekendtgørelse af lov om erhvervsfremme"}]},
+      "note": "Kapitel 8 (§§ 16-17) om det nationale standardiseringsorgan blev indsat ved lov nr. 607 af 31/5/2023 (L 106, FT 2022-23), som Retsinformation fører som indarbejdet i LBK 230/2024. Retsinformation viser senere ændringer ved lov nr. 1668 af 30/12/2024 og lov nr. 1761 af 29/12/2025; ingen nyere LBK set pr. 22/12/2026."
+    },
+    {
+      "id": "bek-informationsprocedure-tekniske-forskrifter",
+      "navn": "Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester",
+      "type": "bekendtgørelse",
+      "ministerium": "min-erhverv",
+      "status": "aktiv",
+      "domaener": ["datakilder-standarder"],
+      "hjemmel": {"tekst": "Udstedt i medfør af § 3, stk. 3, i lov om erhvervsfremme og regional udvikling (nu lov om erhvervsfremme).", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "I medfør af § 3, stk. 3, i lov om erhvervsfremme og regional udvikling, jf. lovbekendtgørelse nr. 820 af 28. juni 2016, fastsættes"}]},
+      "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1087", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester"}]},
+      "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2016/1087", "lovtidende": "BEK nr. 1087 af 08/07/2016", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester"}]}
+    },
+    {
+      "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+      "navn": "Vejledning om Notifikationer under EU’s Informationsprocedure for varer og digitale tjenester",
+      "type": "vejledning",
+      "ministerium": "min-erhverv",
+      "status": "aktiv",
+      "domaener": ["datakilder-standarder"],
+      "url": {"vaerdi": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "belaeg": [{"url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "citat": "Vejledning om Notifikationer under EU’s Informationsprocedure for varer og digitale tjenester"}]},
+      "dokumenttyper": {"liste": [{"type": "vejledning om notifikationspligt", "bindende": "ukendt"}], "belaeg": [{"url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "citat": "Vejledning om Notifikationer under EU’s Informationsprocedure for varer og digitale tjenester"}]}
+    }
+  ],
+  "kanter": [
+    {"from": "min-erhverv", "type": "ressortansvar", "to": "lov-erhvervsfremmeloven", "beskrivelse": "Loven hører under Erhvervsministeriet ifølge Retsinformations ministeriefelt.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Bekendtgørelse af lov om erhvervsfremme"}]},
+    {"from": "lov-erhvervsfremmeloven", "type": "hjemmel_for", "to": "std-dansk-standard", "beskrivelse": "Kapitel 8, § 16, stk. 1: erhvervsministeren udpeger det nationale standardiseringsorgan efter forordning 1025/2012; udpegningen af Fonden Dansk Standard er sket i medfør af § 16, stk. 1.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Erhvervsministeren udpeger det eller de organer, der skal udgøre det nationale standardiseringsorgan efter Europa-Parlamentets og Rådets forordning (EU) nr. 1025/2012 af 25. oktober 2012 om europæisk standardisering."},
+                {"url": "https://www.retsinformation.dk/eli/lta/2024/85", "citat": "Erhvervsministeren har i medfør af § 16, stk. 1, i lov om erhvervsfremme udpeget Fonden Dansk Standard som det nationale standardiseringsorgan i Danmark."}]},
+    {"from": "lov-erhvervsfremmeloven", "type": "henviser_til", "to": "eu-reg-2012-1025", "beskrivelse": "§ 16, stk. 1, i kapitel 8 henviser til forordning (EU) nr. 1025/2012 som grundlag for udpegningen af det nationale standardiseringsorgan.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/230", "citat": "Erhvervsministeren udpeger det eller de organer, der skal udgøre det nationale standardiseringsorgan efter Europa-Parlamentets og Rådets forordning (EU) nr. 1025/2012 af 25. oktober 2012 om europæisk standardisering."}]},
+    {"from": "min-erhverv", "type": "ressortansvar", "to": "bek-informationsprocedure-tekniske-forskrifter", "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet ifølge Retsinformations ministeriefelt.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester"}]},
+    {"from": "lov-erhvervsfremmeloven", "type": "hjemmel_for", "to": "bek-informationsprocedure-tekniske-forskrifter", "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 3, stk. 3, i lov om erhvervsfremme og regional udvikling, nu lov om erhvervsfremme.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "I medfør af § 3, stk. 3, i lov om erhvervsfremme og regional udvikling, jf. lovbekendtgørelse nr. 820 af 28. juni 2016, fastsættes"}]},
+    {"from": "bek-informationsprocedure-tekniske-forskrifter", "type": "implementerer_EU", "to": "eu-dir-2015-1535", "beskrivelse": "Bekendtgørelsen gennemfører direktiv 2015/1535.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2016/1087", "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2015/1535/EU af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter"}]},
+    {"from": "sty-erhvervsstyrelsen", "type": "udsteder", "to": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure", "beskrivelse": "Erhvervsstyrelsen udgiver vejledningen og varetager rollen som nationalt kontaktpunkt for notifikationsprocedurerne i informationsproceduredirektivet.",
+     "belaeg": [{"url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "citat": "Erhvervsstyrelsen varetager rollen som nationalt kontaktpunkt ift. notifikationsprocedurerne i Informationsproceduredirektivet, i Servicedirektivet og i TBT-aftalen"},
+                {"url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "citat": "Sådan kan vi hjælpe i Erhvervsstyrelsen"}]},
+    {"from": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure", "type": "henviser_til", "to": "eu-dir-2015-1535", "beskrivelse": "Vejledningen omhandler notifikationsproceduren efter informationsproceduredirektivet (direktiv (EU) 2015/1535).",
+     "belaeg": [{"url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester", "citat": "Notifikationsproceduren ifølge Informationsproceduredirektivet (Direktiv (EU) 2015/1535)"}]}
+  ],
+  "rettelser": [
+    {"id": "kilde-ministerialtidende", "felt": "hjemmel",
+     "tekst": "Lov om ændring af bl.a. lov om udgivelsen af en Lovtidende og en Ministerialtidende (lovens undertitel nævner afskaffelse af Ministerialtidende) fjerner »og en Ministerialtidende« fra lovens titel og § 1 og ophæver §§ 5 og 6. Loven træder i kraft den 1. januar 2013.",
+     "belaeg": [
+       {"url": "https://www.retsinformation.dk/eli/lta/2012/1245", "citat": "afskaffelse af Ministerialtidende, bagatelgrænse for politiets behandling af hittegods m.v."},
+       {"url": "https://www.retsinformation.dk/eli/lta/2012/1245", "citat": "1. I lovens titel udgår »og en Ministerialtidende«. 2. I § 1 udgår »og en Ministerialtidende«. 3. §§ 5 og 6 ophæves."},
+       {"url": "https://www.retsinformation.dk/eli/lta/2012/1245", "citat": "Loven træder i kraft den 1. januar 2013."}]},
+    {"id": "eu-reg-2011-305", "felt": "opdatering",
+     "frekvens": "Ophævet med virkning fra 8/1/2026, undtagen nærmere opregnede artikler og bilag, som ophæves med virkning fra 8/1/2040",
+     "versionshistorik": "Artikel 94 i forordning (EU) 2024/3110: henvisninger til den ophævede forordning læses som henvisninger til 2024/3110 efter korrelationstabellen i bilag XI.",
+     "belaeg": [
+       {"url": "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf", "citat": "Regulation (EU) No 305/2011 is repealed with effect from 8 January 2026, with the exception of Article 2, Articles 4 to 9, Articles 11 to 18, Articles 27 and 28, Articles 36 to 40, Articles 47 to 49, Articles 52 and 53, Article 55, Articles 60 to 64 of that Regulation and Annexes III and V thereto which are repealed with effect from 8 January 2040."},
+       {"url": "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf", "citat": "Article 94 Repeal Regulation (EU) No 305/2011 is repealed"},
+       {"url": "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf", "citat": "References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XI to this Regulation."}]},
+    {"id": "eu-dir-1991-271", "felt": "opdatering",
+     "frekvens": "Ophævet med virkning fra 1/8/2027 ved artikel 32, stk. 1, i direktiv (EU) 2024/3019",
+     "versionshistorik": "Ophævelsen sker uden at berøre medlemsstaternes forpligtelser vedrørende transpositionsfristerne for de direktiver, der er anført i bilag VII, del B, til direktiv 2024/3019.",
+     "belaeg": [
+       {"url": "https://boe.es/doue/2024/3019/L00001-00059.pdf", "citat": "Artículo 32 Derogación y disposiciones transitorias 1. Queda derogada con efecto a partir del 1 de agosto de 2027 la Directiva 91/271/CEE, en su versión modificada por los actos citados en el anexo VII, parte A, de la presente Directiva, sin perjuicio de las obligaciones de los Estados miembros relativas a los plazos de transposición al Derecho interno de las Directivas que se indican en el anexo VII, parte B"},
+       {"url": "https://boe.es/doue/2024/3019/L00001-00059.pdf", "citat": "ELI: http://data.europa.eu/eli/dir/2024/3019/oj"}]},
+    {"id": "kilde-ft-oda", "felt": "licens",
+     "tekst": "Vilkår for brug af Folketingets åbne data: Folketinget skal angives som kilde ved brug af dataene.",
+     "belaeg": [
+       {"url": "https://www.ft.dk/-/media/sites/ft/pdf/dokumenter/aabne-data/vilkaar_for_brug_af_aabne_data.ashx", "citat": "Ved brug af Folketingets åbne data skal Folketinget angives som kilde."}]}
+  ],
+  "huller": [],
+  "noter": "Registry-fejl: eu-reg-2011-305 opdatering.frekvens siger udløb 7/1/2040; art. 94 i 2024/3110 siger 8. januar 2040 (rettelse leveret). eu-dir-1991-271 note: art. 32 i 2024/3019 ophæver direktivet med virkning fra 1/8/2027 (ikke blot delvis anvendelse); noten kan opdateres. eu-dir-2015-1535: Erhvervsstyrelsen er nationalt kontaktpunkt (vejledning), så 'ministerium ingen' er ikke et notifikationsspørgsmål. EUR-Lex er botmuret (HTTP 202 challenge), ft.dk giver 403; citater til 2024/3110 er hentet fra en kopi af EU-Tidende hos EOTA, citat til 2024/3019 fra BOE's gengivelse af EU-Tidende. Folketingets ODA-endpoint (oda.ft.dk, OData 3.0) står i søgeresultat om ft.dk-brugervejledning (oda-browser_brugervejledning.pdf), men kunne ikke åbnes."
+}

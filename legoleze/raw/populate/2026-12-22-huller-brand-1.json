@@ -1,0 +1,191 @@
+{
+ "omraade": "brand",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-atex-produkter",
+   "beskrivelse": "Erhvervsstyrelsen er kontrolmyndighed for alle ATEX-produkter efter bekendtgørelsen om produkter til anvendelse i en potentielt eksplosiv atmosfære.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-atex-produkter",
+     "citat": "Erhvervsstyrelsen er kontrolmyndighed for alle ATEX-produkter"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-eksplosionsfarlige-omraader",
+   "beskrivelse": "BEK nr. 590 af 26/06/2003 står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/590",
+     "citat": "Bekendtgørelse om klassifikation af eksplosionsfarlige områder"
+    }
+   ]
+  },
+  {
+   "from": "bek-brs-henlaeggelse",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "BEK nr. 1913 af 15/12/2015 § 1: Beredskabsstyrelsen fastsætter regler i medfør af beredskabslovens § 33, stk. 1-6, og § 70, stk. 4 og 5. Bekendtgørelsen står som gældende på Retsinformation og er ikke afløst.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+     "citat": "Beredskabsstyrelsen fastsætter regler i medfør af beredskabslovens § 33, stk. 1-6, og § 70, stk. 4 og 5"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-henlaeggelse",
+   "beskrivelse": "BEK nr. 1913 af 15/12/2015 om henlæggelse til Beredskabsstyrelsen står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-fyrvaerkeriloven",
+   "beskrivelse": "Fyrværkeriloven § 3 a, stk. 1: Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "lov-fyrvaerkeriloven",
+   "beskrivelse": "Fyrværkeriloven § 3 a, stk. 2: kommunalbestyrelsen fører kontrol og tilsyn med placering, indretning og brug af steder, hvor der opbevares, anvendes eller fremstilles fyrværkeri.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Kommunalbestyrelsen fører kontrol og tilsyn med placering, indretning og brug af virksomheder og steder, hvor der opbevares, anvendes eller fremstilles fyrværkeri"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-fyrvaerkeriloven",
+   "beskrivelse": "Fyrværkeriloven (LBK nr. 23 af 08/01/2026) hører under Erhvervsministeriet og administreres af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Herved bekendtgøres lov om fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fyrvaerkeri-krav",
+   "beskrivelse": "BEK nr. 1799 af 09/09/2021 om krav til fyrværkeri hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "Bekendtgørelse om krav til fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "tilsyn",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsen § 4, nr. 19, litra b: Miljøstyrelsen er risikomyndighed, når den er godkendelses- og tilsynsmyndighed i sager efter miljøbeskyttelsesloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Miljøstyrelsen, når den er godkendelses- og tilsynsmyndighed i sager efter miljøbeskyttelsesloven (miljømyndighed)"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsen § 4, nr. 19, litra a: kommunalbestyrelsen er risikomyndighed som godkendelses- og tilsynsmyndighed efter miljøbeskyttelsesloven og beredskabsloven og som tilladelses- og tilsynsmyndighed efter fyrværkeriloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Kommunalbestyrelsen, når den er godkendelses- og tilsynsmyndighed i sager efter miljøbeskyttelsesloven (miljømyndighed), godkendelses- og tilsynsmyndighed i sager efter beredskabsloven og tilladelses- og tilsynsmyndighed i sager efter lov om fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "to": "bek-kontrol-risiko-stoerre-uheld",
+   "beskrivelse": "Risikobekendtgørelsen § 4, nr. 19, litra c: Arbejdstilsynet er risikomyndighed som den myndighed, der fører kontrol med arbejdsmiljøet efter arbejdsmiljøloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Arbejdstilsynet som den myndighed, der fører kontrol med arbejdsmiljøet efter lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "bek-skorstensfejer",
+   "beskrivelse": "Skorstensfejerbekendtgørelsen § 1: kommunalbestyrelsen skal sørge for, at lovpligtigt skorstensfejerarbejde tilbydes borgerne; § 20: kommunalbestyrelsen kan udstede påbud til ejeren eller brugeren af en bygning, som ikke overholder bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kommunalbestyrelsen skal sørge for, at lovpligtigt skorstensfejerarbejde tilbydes kommunens borgere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kommunalbestyrelsen kan udstede påbud til ejeren eller brugeren af en bygning, som ikke overholder denne bekendtgørelse"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-eksplosionsfarlige-omraader",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2003/590",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/590",
+     "citat": "Bekendtgørelse om klassifikation af eksplosionsfarlige områder"
+    }
+   ]
+  },
+  {
+   "id": "bek-eksplosiv-atmosfaere",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2003/478",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/478",
+     "citat": "Bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære"
+    }
+   ]
+  },
+  {
+   "id": "bek-fyrvaerkeri-krav",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1799",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "Bekendtgørelse om krav til fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "bek-eksplosionsfarlige-omraader har url api/pdf/128073, men den adresse leverer VEJ nr 10374 af 01/08/2005 (vejledning om eksplosiv atmosfære), ikke BEK 590/2003; rettet til ELI. Retsinformations XML for BEK 590/2003 og BEK 478/2003 har kun metadata, ikke paragraffer, så hjemmelsparagraffen er ikke belagt. sik.dk lukkede 18/12/2026 (Erhvervsstyrelsens side). Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer (delvist: belægget viser en omdøbning i teksten, ikke udstederen)."
+}

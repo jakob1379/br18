@@ -1,0 +1,506 @@
+{
+ "omraade": "blandet",
+ "noder": [
+  {
+   "id": "lov-digital-sundhed-danmark",
+   "navn": "Lov om Digital Sundhed Danmark",
+   "type": "lov",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+      "citat": "Med denne lov oprettes Digital Sundhed Danmark som en selvejende institution."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+      "citat": "Med denne lov oprettes Digital Sundhed Danmark som en selvejende institution."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "lovtidende": "LOV nr. 1758 af 29/12/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+      "citat": "I medfør af § 34, stk. 3, i lov nr. 1758 af 29. december 2025 om Digital Sundhed Danmark fastsættes"
+     }
+    ]
+   },
+   "note": "I kraft 1/1/2026 (§ 36). Lovteksten bruger det tidligere navn Indenrigs- og Sundhedsministeriet om tilsyn (§ 25) og klage (§ 26)."
+  },
+  {
+   "id": "org-det-forberedende-digital-sundhed-danmark",
+   "navn": "Det Forberedende Digital Sundhed Danmark",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om Digital Sundhed Danmark § 34: etableret 1. januar 2026 for at koordinere og effektuere overførslen; funktionsperioden ophører med den endelige etablering (stk. 2).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+      "citat": "Som led i overgangen til Digital Sundhed Danmark etableres der den 1. januar 2026 Det Forberedende Digital Sundhed Danmark"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+      "citat": "Det Forberedende Digital Sundhed Danmarks funktionsperiode ophører med den endelige etablering af Digital Sundhed Danmark."
+     }
+    ]
+   },
+   "note": "Ophører 1/1/2027, når Digital Sundhed Danmark etableres (BEK nr. 1261/2026)."
+  },
+  {
+   "id": "kilde-dkpto-pvsonline",
+   "navn": "PVSonline",
+   "type": "dokumentkilde",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret"
+   ],
+   "url": {
+    "vaerdi": "https://onlineweb.dkpto.dk/pvsonline/",
+    "belaeg": [
+     {
+      "url": "https://onlineweb.dkpto.dk/pvsonline/",
+      "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "sagsoplysninger og dokumenter fra rettighedssager (patent, brugsmodel, varemærke, design)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://onlineweb.dkpto.dk/pvsonline/",
+      "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Søgbar database på nettet.",
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+      "citat": "PVSonline er en facilitet, der gør det muligt at søge i en database, der indeholder patenter, brugsmodeller, varemærker og design."
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "»PVSonline må udelukkende benyttes via Patent- og Varemærkestyrelsens hjemmeside. Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen.«",
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+      "citat": "PVSonline må udelukkende benyttes via Patent- og Varemærkestyrelsens hjemmeside. Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "data og dokumenter opdateres på alle hverdage",
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+      "citat": "Opdatering af data og dokumenter foretages på alle hverdage (mandag-fredag)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-dkpto-tidender",
+   "navn": "Tidender (Patent- og Varemærkestyrelsens digitale arkiv)",
+   "type": "dokumentkilde",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret"
+   ],
+   "url": {
+    "vaerdi": "https://www.dkpto.dk/lovstof/tidender",
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/lovstof/tidender",
+      "citat": "Årsregistrene er en samlet fortegnelse over hvilke patenter, varemærker og designs der er blevet registreret i løbet af året."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "meddelelser om offentliggjorte rettigheder (patent, varemærke, design)",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "særtidende og årsregister",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering",
+      "citat": "Tidender er Patent- og Varemærkestyrelsens digitale arkiv og indeholder meddelelser om offentliggjorte rettigheder inden for patent, varemærke og design."
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof/tidender",
+      "citat": "Årsregistrene er en samlet fortegnelse over hvilke patenter, varemærker og designs der er blevet registreret i løbet af året."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Tidendesiden har særtidender og årsregistre som PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.dkpto.dk/lovstof/tidender",
+      "citat": "Særtidende over § 13 2017.pdf"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "lov-digital-sundhed-danmark",
+   "beskrivelse": "Loven hører under Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+     "citat": "Sundheds- og Kirkeministeriet Bekendtgørelse om etablering af Digital Sundhed Danmark"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "org-det-forberedende-digital-sundhed-danmark",
+   "beskrivelse": "Hører under Sundheds- og Kirkeministeriet som led i overgangen til Digital Sundhed Danmark.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+     "citat": "Sundheds- og Kirkeministeriet Bekendtgørelse om etablering af Digital Sundhed Danmark"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+     "citat": "Som led i overgangen til Digital Sundhed Danmark etableres der den 1. januar 2026 Det Forberedende Digital Sundhed Danmark"
+    }
+   ]
+  },
+  {
+   "from": "lov-digital-sundhed-danmark",
+   "type": "hjemmel_for",
+   "to": "org-det-forberedende-digital-sundhed-danmark",
+   "beskrivelse": "§ 34 etablerer det forberedende organ 1. januar 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+     "citat": "Som led i overgangen til Digital Sundhed Danmark etableres der den 1. januar 2026 Det Forberedende Digital Sundhed Danmark"
+    }
+   ]
+  },
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-dkpto-pvsonline",
+   "beskrivelse": "Styrelsen har rettighederne til PVSonline og giver adgang gennem den.",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+     "citat": "Alle rettigheder til PVSonline tilhører Patent- og Varemærkestyrelsen."
+    },
+    {
+     "url": "https://onlineweb.dkpto.dk/pvsonline/",
+     "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design."
+    }
+   ]
+  },
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-dkpto-tidender",
+   "beskrivelse": "Tidender er styrelsens digitale arkiv.",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering",
+     "citat": "Tidender er Patent- og Varemærkestyrelsens digitale arkiv og indeholder meddelelser om offentliggjorte rettigheder inden for patent, varemærke og design."
+    }
+   ]
+  },
+  {
+   "from": "lov-bestyrelse-og-brug-af-folkekirkens-kirker",
+   "type": "hjemmel_for",
+   "to": "raad-kirkegaardsbestyrelser",
+   "beskrivelse": "§ 1, stk. 4: fælles ejede kirkegårde får vedtægt om bestyrelsen. § 3: udskilt begravelsesvæsen får vedtægt om bestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Ejes en kirkegård af flere kirker i fællesskab, udfærdiges en vedtægt med regler for kirkegårdens bestyrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Kirkeministeren kan tillade, at begravelsesvæsenet udskilles fra kirkens bestyrelse. Regler om begravelsesvæsenets bestyrelse fastsættes i så fald i en vedtægt, der godkendes af kirkeministeren."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "raad-kirkegaardsbestyrelser",
+   "felt": "hjemmel",
+   "tekst": "Lov om bestyrelse og brug af folkekirkens kirker m.m. § 1, stk. 4: ejes en kirkegård af flere kirker i fællesskab, udfærdiges en vedtægt med regler for kirkegårdens bestyrelse, som provstiudvalget godkender. § 3: kirkeministeren kan tillade, at begravelsesvæsenet udskilles fra kirkens bestyrelse, og bestyrelsen reguleres da i en vedtægt, som ministeren godkender. Lov om menighedsråd § 20 a, stk. 1: samarbejdende menighedsråd kan nedsætte et fælles udvalg om kirkegårdsdrift.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Ejes en kirkegård af flere kirker i fællesskab, udfærdiges en vedtægt med regler for kirkegårdens bestyrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Vedtægten godkendes af provstiudvalget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Kirkeministeren kan tillade, at begravelsesvæsenet udskilles fra kirkens bestyrelse. Regler om begravelsesvæsenets bestyrelse fastsættes i så fald i en vedtægt, der godkendes af kirkeministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+     "citat": "To eller flere menighedsråd kan nedsætte et fælles ansættelsesudvalg eller et fælles udvalg om kirkegårdsdrift, når de samarbejder i henhold til §§ 42 a eller 43."
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse/beslutning",
+     "bindende": "bindende"
+    },
+    {
+     "type": "udtalelse/henstilling",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "guidance/Q&A",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/the-agency/our-mission",
+     "citat": "binding individual decisions in specific cases"
+    },
+    {
+     "url": "https://www.acer.europa.eu/the-agency/our-mission",
+     "citat": "non-binding opinions and recommendations to NRAs, transmission system operators (TSOs), and the EU institutions"
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+     "citat": "This document contains the 6.1st edition of the non-binding Guidance on the application of REMIT"
+    },
+    {
+     "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+     "citat": "Q&As provide practical guidance to stakeholders, but do not constitute a binding legal interpretation"
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+     "citat": "ACER regularly publishes non-binding guidance for NRAs"
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+     "citat": "ACER Guidance on the application of Regulation (EU) No 1227/2011 of the European Parliament and of the Council of 25 October 2011 on wholesale energy market integrity and transparency 6.1st Edition 18 December 2024"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2008-105",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32008L0105",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2022-2555",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende",
+     "note": "Rettet til medlemsstaterne, som skal gennemføre det."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "styresignal",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse om bindende svar (registreringsafgift)",
+     "bindende": "bindende",
+     "note": "Bindende for skattemyndighederne over for spørgeren inden for lovens frister (skatteforvaltningslovens § 25)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+     "citat": "Ansvarlig styrelse Motorstyrelsen Sagsnummer 25-1612270 Dokument type Styresignal"
+    },
+    {
+     "url": "https://motorst.dk/bindende-svar",
+     "citat": "Motorstyrelsen sender dig en afgørelse med det bindende svar."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "Et bindende svar er bindende for skattemyndighederne i forhold til spørgeren eller andre som nævnt i § 21, stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport (regnskabsmæssige nøgletal)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "finansielt regnskab (departementets)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "Hjemrejsestyrelsens årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "årsrapporterne hedder i denne periode Finansielt regnskab for xxxx"
+    },
+    {
+     "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+     "citat": "Årsrapport 2024 Hjemrejsestyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "opdatering",
+   "frekvens": "årlig",
+   "versionshistorik": "listen går tilbage til 2002 (Årsrapport for Flygtningenævnet); for perioden fra 28. juni 2015 til juli 2020 hedder rapporterne Finansielt regnskab, og fra 1. august 2020 henviser siden til Hjemrejsestyrelsens publikationer",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal"
+    },
+    {
+     "url": "https://fln.dk/media/0wkonuni/aarsrapport2002.pdf",
+     "citat": "Årsrapport for Flygtningenævnet 2002"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Oplysninger om perioden 28. juni 2015 - juli 2020, kan findes på Udlændinge- og Integrationsministeriets oversigt over publikationer"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "årsrapporterne hedder i denne periode Finansielt regnskab for xxxx"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Oplysninger om perioden 1. august 2020 og frem, kan findes på Hjemrejsestyrelsens oversigt over publikationer"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Tidender og PVSonline: vilkår, nummersystem og websted",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug af Tidender, adressen på selve det digitale arkiv eller en beskrivelse af nummersystemet i PVSonline og Tidender.",
+   "noder": [
+    "kilde-dkpto-tidender",
+    "kilde-dkpto-pvsonline"
+   ],
+   "kilder": [
+    "https://www.dkpto.dk/lovstof/tidender",
+    "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline"
+   ]
+  },
+  {
+   "emne": "Digital Sundhed Danmarks websted",
+   "type": "ikke-fundet",
+   "beskrivelse": "Et officielt websted for Digital Sundhed Danmark eller det forberedende organ er ikke fundet.",
+   "noder": [
+    "org-det-forberedende-digital-sundhed-danmark"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1758"
+   ]
+  }
+ ],
+ "noter": "EUR-Lex svarede med AWS WAF-challenge (202) på /eli/reg/2019/942 og /eli/dir/2022/2555; ikke omgået. Digital Sundhed Danmark har status aktiv, men etableres først 1/1/2027. Fletningen: noden org-digital-sundhed-danmark og dens to kanter (ressortansvar fra min-sundhed-og-kirke, hjemmel_for fra lov-digital-sundhed-danmark) er taget ud, fordi institutionen først etableres 1/1/2027 (BEK nr. 1261/2026); registret viser retten i dag."
+}

@@ -1,0 +1,535 @@
+{
+ "omraade": "audit18-ukendt-tom-15",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-diis",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "DIIS' side om instituttet lister årsrapporterne og har strategien som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.diis.dk/diis/instituttet/diis",
+     "citat": "Årsrapporter DIIS årsrapport 2025 DIIS årsrapport 2024 DIIS årsrapport 2023 DIIS årsrapport 2022"
+    },
+    {
+     "url": "https://www.diis.dk/diis/instituttet/diis",
+     "citat": "Strategi DIIS' strategi 2025-2030 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "org-diis",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 34462674, EAN-nr. 5798000009509",
+   "belaeg": [
+    {
+     "url": "https://www.diis.dk/diis/instituttet/diis",
+     "citat": "Dansk Institut for Internationale Studier Stockholmsgade 45 2100 København Ø Danmark +45 3269 8787 diis@diis.dk CVR-nr. 34462674 EAN-nr. 5798 00000 9509"
+    }
+   ]
+  },
+  {
+   "id": "org-diis",
+   "felt": "opdatering",
+   "frekvens": "Instituttets årsrapport udarbejdes ved hvert regnskabsårs afslutning (vedtægten); regnskabsåret er finansåret.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.diis.dk/sites/diis.dk/files/media/document/DIIS-vedt%C3%A6gt-final-030314.pdf",
+     "citat": "Ved regnskabsårets afslutning udarbejdes instituttets årsrapport, der godkendes af bestyrelsen og underskrives af bestyrelsesformanden og direktøren."
+    },
+    {
+     "url": "https://www.diis.dk/sites/diis.dk/files/media/document/DIIS-vedt%C3%A6gt-final-030314.pdf",
+     "citat": "Regnskabsåret er finansåret."
+    }
+   ]
+  },
+  {
+   "id": "org-djoef",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "betalingsmur"
+   ],
+   "note": "Kendelser om fast ejendom sælges i abonnement hos Djøf Forlag; en guide om ledelse på djoef.dk kan hentes som PDF efter login.",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/pages/tidligere-argange-af-kendelser-om-fast-ejendom",
+     "citat": "Nummer 3, årgang 51, 2025 Med domme og afgørelser Nummer 2, årgang 51, 2025 Med domme og afgørelser Nummer 1, årgang 51, 2025 Med domme og afgørelser"
+    },
+    {
+     "url": "https://www.djoef.dk/",
+     "citat": "kan du hente hele guiden som PDF."
+    },
+    {
+     "url": "https://www.djoef.dk/",
+     "citat": "Login og få guiden Ikke medlem? Få adgang her"
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Som abonnent kan du læse tidsskriftet her."
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "online Pris 4.740 kr / År"
+    }
+   ]
+  },
+  {
+   "id": "org-djoef",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 17517112 (Djøf). Numre af Kendelser om fast ejendom angives med nummer og årgang, fx nummer 3, årgang 51, 2025, og nummer 8, årgang 50, 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.djoef.dk/kontakt-djoef",
+     "citat": "Djøfs adresse Gothersgade 133 1123 København K Se på kort CVR-nummer: 17 51 71 12"
+    },
+    {
+     "url": "https://djoefforlag.dk/pages/tidligere-argange-af-kendelser-om-fast-ejendom",
+     "citat": "Nummer 3, årgang 51, 2025 Med domme og afgørelser"
+    },
+    {
+     "url": "https://djoefforlag.dk/pages/tidligere-argange-af-kendelser-om-fast-ejendom",
+     "citat": "Nummer 8, årgang 50, 2024 Med domme og afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "org-djoef",
+   "felt": "opdatering",
+   "frekvens": "Kendelser om fast ejendom udkommer 8 gange årligt.",
+   "versionshistorik": "Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem i fuld tekst.",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter."
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst."
+    }
+   ]
+  },
+  {
+   "id": "org-dr",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "DR's publikationer listes på dr.dk; årsrapporten er en PDF. Vilkårene for dr.dk omtaler DR's RSS-feeds.",
+   "belaeg": [
+    {
+     "url": "https://www.dr.dk/om-dr/organisationen/publikationer-fra-dr",
+     "citat": "Publikationer fra DR Her finder du de seneste publikationer fra DR."
+    },
+    {
+     "url": "https://www.dr.dk/om-dr/organisationen/publikationer-fra-dr",
+     "citat": "2026 Rapport fra lytternes og seernes redaktør, 1. halvår 2026 Indsamlingsregnskab for 'Giro 413' i 2025 DR's årsrapport 2025"
+    },
+    {
+     "url": "https://asset.dr.dk/drdk/umbraco-files/uw4fniw4/dr_aarsrapport25_screen_rt3_compressed.pdf",
+     "citat": "Årsrapport 2025 FORORD DR ÅRSRAPPORT 2025 DR er en selvstændig offentlig institution."
+    },
+    {
+     "url": "https://www.dr.dk/om-dr/vilkaar-paa-drdk",
+     "citat": "RSS feeds Du må gerne inkludere RSS-feeds på egne private sider. DR kan uden varsel fjerne sine RSS-feeds uanset årsagen hertil."
+    }
+   ]
+  },
+  {
+   "id": "org-dr",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 62786515",
+   "belaeg": [
+    {
+     "url": "https://asset.dr.dk/drdk/umbraco-files/uw4fniw4/dr_aarsrapport25_screen_rt3_compressed.pdf",
+     "citat": "DR Emil Holms kanal 20 0999 København C Telefon: 35 20 30 40 Hjemmeside: dr.dk CVR-nr. 62 78 65 15"
+    }
+   ]
+  },
+  {
+   "id": "org-dr",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Siden med DR's publikationer viser, hvornår den sidst er opdateret.",
+   "belaeg": [
+    {
+     "url": "https://www.dr.dk/om-dr/organisationen/publikationer-fra-dr",
+     "citat": "Her finder du de seneste publikationer fra DR."
+    },
+    {
+     "url": "https://www.dr.dk/om-dr/organisationen/publikationer-fra-dr",
+     "citat": "13. feb kl. 10:43 Opdateret 6. nov kl. 10:50"
+    }
+   ]
+  },
+  {
+   "id": "org-dsb",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Regnskaber og rapporter listes på dsb.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.dsb.dk/om-dsb/organisationen/rapporter-og-regnskab/regnskaber",
+     "citat": "2026 Delårsmeddelelse 1.-3. kvartal 2026 Halvårsrapport 2026 Delårsmeddelelse 1. kvartal 2026 2025 Hovedregnskabsopstilling 2025 Vederlagsrapport 2025 Årsrapport 2025"
+    },
+    {
+     "url": "https://cdn.skyfish.com/dsb/6ad9dda1adbf6.pdf",
+     "citat": "DSB Årsrapport 2025 - Side 1 Årsrapport Plads til alle på rejsen mod det bæredygtige"
+    }
+   ]
+  },
+  {
+   "id": "org-dsb",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 25050053",
+   "belaeg": [
+    {
+     "url": "https://www.dsb.dk/om-dsb/forretningsbetingelser/persondata/privatlivspolitik",
+     "citat": "DSB Telegade 2 2630 Taastrup CVR-nr.: 25050053"
+    }
+   ]
+  },
+  {
+   "id": "org-dsb",
+   "felt": "opdatering",
+   "frekvens": "Servicekvalitetsrapporten offentliggøres hvert andet år.",
+   "versionshistorik": "Regnskabssiden har både tidligere regnskaber og de aktuelle rapporter.",
+   "belaeg": [
+    {
+     "url": "https://www.dsb.dk/om-dsb/organisationen/rapporter-og-regnskab/servicekvalitetsrapporter",
+     "citat": "offentliggør DSB vores servicekvalitetsrapport hvert andet år."
+    },
+    {
+     "url": "https://www.dsb.dk/om-dsb/organisationen/rapporter-og-regnskab/regnskaber",
+     "citat": "Se tidligere regnskaber og læs de aktuelle rapporter om DSB's økonomiske udvikling."
+    }
+   ]
+  },
+  {
+   "id": "org-evida",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporter og vedtægter listes på evida.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/om-evida/arsrapporter/",
+     "citat": "Årsregnskaber for Evida-selskaberne Historiske regnskaber Evida Holding A/S 2025 Evida Service A/S 2025"
+    },
+    {
+     "url": "https://evida.dk/media/50pgl0sf/årsrapport-2025-21-04-2026.pdf",
+     "citat": "SELSKABSOPLYSNINGER Selskab Evida Holding A/S Vognmagervej 14 8800 Viborg"
+    }
+   ]
+  },
+  {
+   "id": "org-evida",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 37926671 (Evida Holding A/S), 37270024 (Evida Gasnet A/S), 40318941 (Evida Service A/S), 43558641 (Evida CO2 A/S)",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/om-evida/kom-i-kontakt-med-evida/",
+     "citat": "Evida Holding A/S CVR 37926671 Evida Gasnet A/S CVR 37270024 Evida Service A/S CVR 40318941 Evida CO2 A/S CVR 43 55 86 41"
+    }
+   ]
+  },
+  {
+   "id": "org-evida",
+   "felt": "opdatering",
+   "frekvens": "Evidas udviklingsplan udarbejdes hvert andet år.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/nyheder/up26/",
+     "citat": "Udviklingsplanen udarbejdes hvert andet år og danner grundlag for Evidas langsigtede arbejde"
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Års- og delårsrapporter listes på fs.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://fs.dk/nyheder/aarsrapporter",
+     "citat": "2026 Delårsrapport pr. 30. juni 2026 for Finansiel Stabilitet - (Åbn som PDF) 2025 Årsrapport 2025 for Finansiel Stabilitet - (Åbn som PDF)"
+    },
+    {
+     "url": "https://fs.dk/media/wiepqeie/aarsrapport-2025.pdf",
+     "citat": "Finansiel Stabilitet · Årsrapport 2025 | Side 2 Forord"
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 30515145",
+   "belaeg": [
+    {
+     "url": "https://fs.dk/kontakt",
+     "citat": "Finansiel Stabilitet Sankt Annæ Plads 13, 2. tv. 1250 København K Telefon 70 27 87 47 CVR 30515145"
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "opdatering",
+   "frekvens": "Års- og delårsrapporter offentliggøres; for 1. og 3. kvartal udsendes en kvartalsmeddelelse i stedet for et kvartalsregnskab.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://fs.dk/nyheder/aarsrapporter",
+     "citat": "Finansiel Stabilitet offentliggør års- og delårsrapporter for moderselskabet og datterselskaberne. Der offentliggøres ikke egentlige kvartalsregnskaber for 1. og 3. kvartal, men der gives en orientering i form af en kvartalsmeddelelse."
+    }
+   ]
+  },
+  {
+   "id": "org-folkekirkens-uddannelses-og-videnscenter",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Publikationslisten står på fkuv.dk, og publikationerne hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.fkuv.dk/om-fuv/publikationer",
+     "citat": "Samlet, alfabetiseret oversigt over publikationer, der alle kan hentes som pdf. Titel Afsluttet Tema Babysalmesangens teologi 2022 Kirke"
+    }
+   ]
+  },
+  {
+   "id": "org-folkekirkens-uddannelses-og-videnscenter",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 25961838, EAN-nr. 5798000842342, SE-nr. 15765178",
+   "belaeg": [
+    {
+     "url": "https://www.fkuv.dk/om-fuv/strategi-aarsrapporter-og-resultataftaler",
+     "citat": "SE-nr.: 15 76 51 78 CVR-nr.: 25 96 18 38 EAN-nr.: 5798000842342"
+    }
+   ]
+  },
+  {
+   "id": "org-fordelingssekretariatet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyhedsbrevet ServiceNyt listes på fskr.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://fskr.dk/servicenyt",
+     "citat": "ServiceNyt Læs alle ServiceNyt her Indhold 2025 Servicenyt April 2025 0,10 MB pdf"
+    }
+   ]
+  },
+  {
+   "id": "org-fordelingssekretariatet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 27343716",
+   "belaeg": [
+    {
+     "url": "https://fskr.dk/administration/kontaktinformation",
+     "citat": "Fordelingssekretariatet for friskoler og private grundskoler Japanvej 36 4200 Slagelse Tlf.: 5856 5100 E-mail: fskr@fskr.dk CVR: 27343716"
+    }
+   ]
+  },
+  {
+   "id": "org-fordelingssekretariatet",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsbrevet ServiceNyt udkommer 11 gange årligt.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://fskr.dk/",
+     "citat": "ServiceNyt er Fordelingssekretariatets nyhedsbrev der udkommer 11 gange årligt."
+    }
+   ]
+  },
+  {
+   "id": "org-forsvarsakademiet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forsvarets Uddannelsesstrategi vises på fak.dk og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.fak.dk/da/forsvarets-uddannelsesstrategi/",
+     "citat": "Download Forsvarets Uddannelsesstrategi som PDF Forsvarets Uddannelsesstrategi Forsvarets Uddannelsesstrategi skal være med til at sikre, at vi løbende uddanner og udvikler os i Forsvaret"
+    }
+   ]
+  },
+  {
+   "id": "org-forsvarsakademiet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 16287180, EAN-nr. 5798000201422",
+   "belaeg": [
+    {
+     "url": "https://www.fak.dk/da/kontakt/",
+     "citat": "EAN: 57 98 000 20 14 22 CVR: 16 28 71 80"
+    },
+    {
+     "url": "https://www.fak.dk/da/kontakt/",
+     "citat": "Forsvarsakademiet er åbent for henvendelser"
+    }
+   ]
+  },
+  {
+   "id": "org-geus",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "GEUS lister bl.a. mål- og resultatplaner på geus.dk; planerne er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://www.geus.dk/om-geus/maal-og-resultater",
+     "citat": "GEUS' Mål og resultatplan 2027 GEUS' Mål og resultatplan 2026 GEUS' Mål og resultatplan 2025"
+    },
+    {
+     "url": "https://www.geus.dk/Media/639334430693887379/geus-mrp27-underskrevet.pdf",
+     "citat": "Mål- og resultatplan 2027 for GEUS 1. Strategisk retning og målsætninger i GEUS i 2027"
+    }
+   ]
+  },
+  {
+   "id": "org-geus",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 55145016, EAN-nr. 5798009814814",
+   "belaeg": [
+    {
+     "url": "https://www.geus.dk/om-geus/kontakt",
+     "citat": "Kontakt GEUS Hovedkontor Øster Voldgade 10 1350 København K E-mail: geus@geus.dk Telefon: 38 14 20 00 Mandag til torsdag kl. 8.30 - 16.00 Fredag kl. 8.30 - 15.30 EAN: 5798009814814 CVR: 55145016"
+    }
+   ]
+  },
+  {
+   "id": "org-geus",
+   "felt": "opdatering",
+   "frekvens": "GEUS indgår årlige mål- og resultatplaner med Klima-, Energi- og Forsyningsministeriet.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.geus.dk/om-geus/maal-og-resultater",
+     "citat": "GEUS indgår årlige Mål og resultatplaner med Klima-, Energi- og Forsyningsministeriet."
+    }
+   ]
+  },
+  {
+   "id": "org-metroselskabet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporter og andre dokumenter listes på metroselskabet.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://metroselskabet.dk/da/om-os/om-metroselskabet/oekonomi-og-selskabsdokumenter/",
+     "citat": "Rapporter og dokumenter Centrale dokumenter for Metroselskabets virksomhed"
+    },
+    {
+     "url": "https://metroselskabet.dk/da/om-os/om-metroselskabet/oekonomi-og-selskabsdokumenter/",
+     "citat": "Årsrapport 2025 Årsrapport 2024 Annual Report 2024 Årsrapport 2023"
+    },
+    {
+     "url": "https://metroselskabet.euwest01.umbraco.io//media/1k0lmhe2/metroselskabets-aarsrapport-2025.pdf",
+     "citat": "Årsrapport 2025 Metroselskabet I/S Metrovej 5 2300 København S"
+    }
+   ]
+  },
+  {
+   "id": "org-metroselskabet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 30823699, EAN-nr. 5790001663940",
+   "belaeg": [
+    {
+     "url": "https://metroselskabet.dk/da/kontakt-og-presse/kontakt/",
+     "citat": "Kontakt Metroselskabet I/S Metrovej 5 2300 København S T: 3311 1700 E: m@m.dk CVR-nr.: 30823699 EAN nr. 5790001663940"
+    }
+   ]
+  },
+  {
+   "id": "org-metroselskabet",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Årsrapporter fra 2017-2025; tidligere årsrapporter fra 2007-2016 ligger under ældre økonomi- og selskabsdokumenter.",
+   "belaeg": [
+    {
+     "url": "https://metroselskabet.dk/da/om-os/om-metroselskabet/oekonomi-og-selskabsdokumenter/",
+     "citat": "Årsrapporter fra 2017 - 2025 Tidligere årsrapporter fra perioden 2007 - 2016 er tilgængelige under 'Ældre økonomi- og selskabsdokumenter'"
+    }
+   ]
+  },
+  {
+   "id": "org-miljoemaerkning-danmark",
+   "felt": "opdatering",
+   "frekvens": "Reviderede kriterier offentliggøres mindst et år, før de gældende udløber (kriterierne for svanemærket nybyggeri).",
+   "versionshistorik": "Siden for nybyggeri viser tidligere kriterieversioner med gyldighed og publiceringsdato.",
+   "belaeg": [
+    {
+     "url": "https://api.svanemaerket.dk/api/docs/CriteriaDocumentFiles/11647",
+     "citat": "Reviderede kriterier vil blive offentliggjort mindst et år inden udløbet af de nuværende kriterier."
+    },
+    {
+     "url": "https://www.svanemaerket.dk/krav/byggeri-nybyggeri-089",
+     "citat": "Tidligere kriterieversioner Kriteriedokument version 3.18 ( Svensk ) Gyldig til 31-12-2027 , Publiceringsdato 24-09-2024"
+    }
+   ]
+  },
+  {
+   "id": "org-nationalmuseet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporterne listes på natmus.dk og hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://natmus.dk/organisation/nationalmuseet-som-organisation/opgaver-maal-og-historie/aarsrapporter/",
+     "citat": "Årsrapporter - Nationalmuseet Årsrapport 2025 (pdf) Årsrapport 2024 (pdf) Årsrapport 2023 (pdf)"
+    },
+    {
+     "url": "https://natmus.dk/fileadmin/user_upload/Editor/NM_aarsrapport_2025.pdf",
+     "citat": "NATIONALMUSEET ÅRSRAPPORT 2025 OVERSIGT OVER TABELLER, NOTER OG BILAG"
+    }
+   ]
+  },
+  {
+   "id": "org-nationalmuseet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 22139118, EAN-nr. 5798000792883",
+   "belaeg": [
+    {
+     "url": "https://natmus.dk/organisation/nationalmuseet-som-organisation/kontakt-og-bankoplysninger/",
+     "citat": "CVR-NR/VAT No.: DK22139118 EAN: 5798000792883"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

@@ -1,0 +1,123 @@
+[
+ {
+  "emne": "Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse std-en-13501.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Standardtekster sælges af Dansk Standard og er ophavsretligt beskyttede; kun metadata (nummer, titel, version, nationalt anneks) registreres. Afklaret: Dansk Standards Read Only Portal giver registrerede brugere læseadgang til bestemte harmoniserede standarder, bl.a. DS/EN 13501-1:2018 og DS/EN 1991-2:2003, men forbeholder rettigheder mod tekst- og datamining, og Dansk Standard kræver som udgangspunkt en licensaftale, før standarder bruges med AI (runde 11). Standarderne i BEK 1082/2016 og BEK 1608/2017 kan gennemses ved Sikkerhedsstyrelsen (§ 4 i begge). De danske nationale annekser ligger frit på ds.dk og bygningsreglementet.dk. BUILD-anvisning 213 kræver Pro-abonnement på anvisninger.dk. Åbent: DS 418, DS 432, DS 439, DS 469, DS/HD 60364, DS/EN 50110 og DS/EN 1717 står ikke på portalens liste (læst 2026-12-23), og hverken BR18 (BEK 1399/2019) eller de syv ændringsbekendtgørelser fra december 2023 til december 2025 har regler efter byggelovens § 6 E om, hvordan indholdet kan indhentes. Teksterne kræver køb; det kan kun ændres af en regel efter § 6 E eller en aftale med Dansk Standard.",
+  "ny_type": "betalingsmur",
+  "kilder": [
+   "https://www.ds.dk/en/our-services/read-only-portal",
+   "https://ds.dk/en/standards/buy-standards",
+   "https://www.retsinformation.dk/eli/lta/2016/1082",
+   "https://www.retsinformation.dk/eli/lta/2017/1608",
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2023/1560",
+   "https://www.retsinformation.dk/eli/lta/2023/1673",
+   "https://www.retsinformation.dk/eli/lta/2024/855",
+   "https://www.retsinformation.dk/eli/lta/2024/1397",
+   "https://www.retsinformation.dk/eli/lta/2025/271",
+   "https://www.retsinformation.dk/eli/lta/2025/285",
+   "https://www.retsinformation.dk/eli/lta/2025/851",
+   "https://www.retsinformation.dk/eli/lta/2025/1485"
+  ],
+  "begrundelse": "Læste DS' portal, el-bekendtgørelserne, byggelovsændringen, BR18 og ændringerne. Søgning på nettet var ikke mulig (kvoten var brugt). ds.dk ikke hentet videre efter TDM-forbeholdet."
+ },
+ {
+  "emne": "Energinets tekniske forskrifter: ingen oversigt over gældende versioner",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse tf-energinet-forskrifter.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Der findes indekssider hos Energinet: Forsyningstilsynet henviser til siden Regler for elmarkedet (energinet.dk/regler/el/elmarked/) for de gældende markedsforskrifter, og en tidligere runde så, at energinet.dk/regler/el/nettilslutning/ lister de tekniske forskrifter for el. Efter BEK nr. 895 af 09/10/2026 § 8, stk. 2, skal gældende og historiske forskrifter være offentligt tilgængelige og anmeldes til Forsyningstilsynet. Åbent: selve listen over gældende versioner er ikke udtrukket. Sidernes tekst ligger i JavaScript, og energinet.dk/robots.txt afviser bl.a. ClaudeBot, anthropic-ai og Claude-Web, så siderne er ikke hentet 2026-12-23. Listen kræver, at et menneske læser siderne, eller at Energinet giver tilladelse. En liste hos Forsyningstilsynet over anmeldte tekniske forskrifter er ikke fundet i sitemappet.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.energinet.dk/robots.txt",
+   "https://www.retsinformation.dk/eli/lta/2026/895",
+   "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+   "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/nov/hoering-over-energinets-metodanmeldelse-vedroerende-uafhaengige-aggregatorer-i-forskrift-d1-h1-i-og-c2"
+  ],
+  "begrundelse": "Læste BEK 895/2026, Energinets robots.txt og Forsyningstilsynets sitemap og høringssider. Energinets sider er ikke hentet på grund af robots.txt. Søgning på nettet var ikke mulig."
+ },
+ {
+  "emne": "Kommunale planer, regulativer og afgørelser: PDF uden fælles indeks",
+  "udfald": "delvist",
+  "paastande": [
+   "kant bek-spildevand|henviser_til|kilde-plandata",
+   "kant bek-tilslutning-varme|henviser_til|kilde-plandata",
+   "rettelse reg-affaldsregulativer.adgang"
+  ],
+  "daekket_af": [
+   "bek-projektbekendtgoerelsen|henviser_til|kilde-plandata"
+  ],
+  "ny_beskrivelse": "Kommunale planer, regulativer og afgørelser ligger som PDF på 98 kommunale websites og i dagsordensbilag uden et fælles indeks. Afklaret 2026-12-23: flere typer indberettes nationalt. Til Plandata.dk: kloakoplande fra spildevandsplaner (BEK 1446/2025 § 12), godkendte varmeprojekter (BEK 1091/2025 § 25) og tilslutningspligt, forblivelsespligt og forbud (BEK 1179/2025 § 11). Til Danmarks Arealinformation: områder fra indsatsplaner med link til planen (BEK 1106/2024 §§ 9-10). Til NSTAR: affaldsregulativer (BEK 1743/2024 § 3, stk. 4), hvor afgørelser ikke kan indbringes for anden administrativ myndighed (§ 62). Affaldsplaner sendes til Energistyrelsen, støjhandlingsplaner til Miljøstyrelsen, risikostyringsplaner til Kystdirektoratet og dimensioneringsplaner til Beredskabsstyrelsen. Åbent: om de fire myndigheder offentliggør en samlet liste over de indsendte planer, og om der findes et nationalt indeks over vandforsyningsplaner, redegørelser for styringsdialog og administrationsgrundlag. Vandløbsregulativer kræver kun offentliggørelse på vandløbsmyndighedens hjemmeside (BEK 919/2016 § 7). Dagsordenssystemerne er fragmenterede, og bilagene indeholder persondata.",
+  "ny_type": "kun-pdf",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "https://www.retsinformation.dk/eli/lta/2025/1091",
+   "https://www.retsinformation.dk/eli/lta/2025/1179",
+   "https://www.retsinformation.dk/eli/lta/2024/1106",
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2021/2092",
+   "https://www.retsinformation.dk/eli/lta/2016/894",
+   "https://www.retsinformation.dk/eli/lta/2025/1211",
+   "https://www.retsinformation.dk/eli/lta/2016/919",
+   "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "https://www.retsinformation.dk/eli/lta/2025/508",
+   "https://nstar.ens.dk/",
+   "https://nstar.ens.dk/PublicMunicipalityStatusPage.aspx",
+   "https://nstar.ens.dk/Search.aspx"
+  ],
+  "begrundelse": "Læste bekendtgørelsen bag hver plantype for indberetning, offentliggørelse og klage samt NSTAR. Præmissen om, at kun planlovsplaner indberettes til Plandata, holder ikke. Myndighedernes egne lister er ikke undersøgt."
+ },
+ {
+  "emne": "Energimærkedata (EMO): ingen offentlig adgang",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-emo.adgang"
+  ],
+  "daekket_af": [
+   "kilde-emo"
+  ],
+  "ny_beskrivelse": "Offentlig adgang er fundet: Tjek Energimærke (tjekenergimaerke.emoweb.dk) giver opslag på adresser og download af rapporter, og EMOData-servicen giver API-adgang med brugerkonto (emoweb.dk). Licens: emoweb.dk skriver kun 'Alle rettigheder forbeholdes', og Energistyrelsens API-retningslinjer (ens.dk/media/7266/download) nævner ingen vilkår for genbrug. Åbent: hvem der kan få en konto, vilkår for genbrug af data, og om der findes bulk-download eller udstilling på Datafordeleren; det kan Energistyrelsen svare på (emo-info@ens.dk).",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+   "https://www.emoweb.dk/",
+   "https://www.emoweb.dk/dokumentation",
+   "https://www.emoweb.dk/brugeroprettelse",
+   "https://tjekenergimaerke.emoweb.dk/",
+   "https://ens.dk/media/7266/download",
+   "https://ens.dk/media/8846/download",
+   "https://www.retsinformation.dk/eli/lta/2023/549",
+   "https://www.retsinformation.dk/eli/lta/2025/1253",
+   "https://ens.dk/om-os/datapolitik"
+  ],
+  "begrundelse": "API, webopslag og PDF/XML er dokumenteret på ens.dk og emoweb.dk. Licensfeltet på kilde-emo er allerede verificeret."
+ },
+ {
+  "emne": "Administration af VE-støtte: Energinet eller Energistyrelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-ve-loven|hjemmel_for|sty-energistyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afklaret: lov nr. 1667 af 26/12/2017 overførte administrationen af VE-støtten fra Energinet til ministeren pr. 1/1/2018 (§ 13, stk. 1), og Energistyrelsen udøver beføjelserne (BEK 244/2026 § 4, nr. 4). Energinet har fortsat betaling for nedregulering (VE-lovens § 35), fastsættelse af markedspris (§ 51, stk. 2) og salg og balancering af elproduktion (§ 52). Åbent: kanten naevn-energiklagenaevnet|klageinstans|org-energinet siger, at Energinet fortsat træffer påklagelige afgørelser efter VE-loven; efter § 13, stk. 4, i lov 1667/2017 gælder klagereglerne kun Energinets afgørelser fra før 1/1/2018.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/1667",
+   "https://www.retsinformation.dk/eli/ft/201712L00066",
+   "https://www.retsinformation.dk/eli/lta/2024/1031",
+   "https://www.retsinformation.dk/eli/lta/2026/244",
+   "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+   "https://ens.dk/tilskud-og-puljer/faq-om-stoette-til-vedvarende-energi",
+   "https://ens.dk/tilskud-og-puljer/afregning-sol-og-vind"
+  ],
+  "begrundelse": "Læste overførselsloven, lovforslaget, VE-loven, delegationsbekendtgørelsen, formandsbemyndigelsen og Energistyrelsens støttesider. De besvarer både tidspunktet og Energinets resterende opgaver."
+ }
+]

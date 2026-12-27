@@ -1,0 +1,68 @@
+[
+ {
+  "hvor": "org-danmarks-nationalbank.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på et dokument dateret 07-04-1936; ingen kilde fra 3. juni 2026 eller senere viser, at loven hører under Erhvervsministeriet.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-danmarks-nationalbank|hjemmel_for|org-danmarks-nationalbank",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-restrukturering-og-afvikling|hjemmel_for|org-finansiel-stabilitet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse org-finansiel-stabilitet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-lovsamling.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-lovsamling.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+  "dom": "delvist",
+  "grund": "URL-mønster og sideopbygning angives som fast praksis, men kun én side (danske_bank_290626) er vist; at der ikke findes et fast nummer, er heller ikke vist.",
+  "dom_dommer": "delvist"
+ }
+]

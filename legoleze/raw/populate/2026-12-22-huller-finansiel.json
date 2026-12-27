@@ -1,0 +1,229 @@
+{
+ "omraade": "finansiel",
+ "noder": [
+  {
+   "id": "org-danmarks-nationalbank",
+   "navn": "Danmarks Nationalbank",
+   "type": "offentlig-virksomhed",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "finansiel"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om Danmarks Nationalbank § 1: Nationalbanken har som landets centralbank til opgave at opretholde et sikkert pengevæsen her i landet samt at lette og regulere pengeomsætning og kreditgivning.",
+    "belaeg": [
+     {
+      "url": "https://www.nationalbanken.dk/da/om-os/hvad-siger-loven",
+      "citat": "har som landets centralbank til opgave i overensstemmelse med denne lov og de i henhold til loven udfærdigede forskrifter at opretholde et sikkert pengevæsen her i landet samt at lette og reg"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.nationalbanken.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.nationalbanken.dk/en/frequently-asked-questions/questions-about-us",
+      "citat": "Yes, Danmarks Nationalbank is a self-governing and independent institution established by law."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Danmarks Nationalbank",
+    "Nationalbankloven"
+   ],
+   "note": "Selvejende, uafhængig centralbank oprettet ved lov af 1936. Ministerium sat til ingen, fordi banken er uafhængig; erhvervsministeren udpeger to af repræsentantskabets 25 medlemmer og har efter lovens § 7 som kgl. bankkommissær tilsyn med, at banken opfylder sine forpligtelser (lovens tekst nævner stadig 'Ministeren for handel, industri og søfart'). Retsinformation fører loven under Erhvervsministeriet pr. 12/11/2026. Der er ikke udstedt lovbekendtgørelse; Nationalbankens egen side viser en uofficiel konsolideret version pr. 1/1/2025."
+  },
+  {
+   "id": "lov-danmarks-nationalbank",
+   "navn": "Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936)",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "finansiel"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1936/116",
+      "citat": "Nej Ø DØS 07-04-1936 Erhvervsministeriet Det Økonomiske Sekretariat"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1936/116",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1936/116",
+      "citat": "Nej Ø DØS 07-04-1936 Erhvervsministeriet Det Økonomiske Sekretariat"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1936/116",
+    "lovtidende": "LOV nr. 116 af 07/04/1936",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1936/116",
+      "citat": "Nej Ø DØS 07-04-1936 Erhvervsministeriet Det Økonomiske Sekretariat"
+     }
+    ]
+   },
+   "note": "Sidst ændret ved LOV nr. 1666 af 30/12/2024 § 15 (åremålsansættelse for direktionen). Ingen lovbekendtgørelse; en uofficiel konsolideret version ligger på nationalbanken.dk. Hertil hører reglement for Danmarks Nationalbank (senest ændret 1942)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-danmarks-nationalbank",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1936/116",
+     "citat": "Nej Ø DØS 07-04-1936 Erhvervsministeriet Det Økonomiske Sekretariat"
+    }
+   ]
+  },
+  {
+   "from": "lov-danmarks-nationalbank",
+   "type": "hjemmel_for",
+   "to": "org-danmarks-nationalbank",
+   "beskrivelse": "§ 1 giver Nationalbanken opgaven som landets centralbank.",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/om-os/hvad-siger-loven",
+     "citat": "har som landets centralbank til opgave i overensstemmelse med denne lov og de i henhold til loven udfærdigede forskrifter at opretholde et sikkert pengevæsen her i landet samt at lette og reg"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-forbrugerklageloven",
+   "beskrivelse": "Retsinformation fører forbrugerklageloven under Erhvervsministeriet pr. 12/11/2026; § 6 giver ministeren godkendelsen af private tvistløsningsorganer (lovteksten nævner Erhvervs- og vækstministeren).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    }
+   ]
+  },
+  {
+   "from": "lov-restrukturering-og-afvikling",
+   "type": "hjemmel_for",
+   "to": "org-finansiel-stabilitet",
+   "beskrivelse": "§ 4: Finansiel Stabilitet iværksætter afviklingsforanstaltninger; § 56: Afviklingsformuen administreres af Finansiel Stabilitet; § 60: ministeren kan omdanne Finansiel Stabilitet A/S til en selvstændig offentlig virksomhed; § 63: den selvstændige offentlige virksomhed viderefører den hidtidige virksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Erhvervs- og vækstministeren kan beslutte at omdanne Finansiel Stabilitet A/S til en selvstændig offentlig virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Den selvstændige offentlige virksomhed Finansiel Stabilitet viderefører den hidtil drevne virksomhed med tilhørende aktiver og passiver i Finansiel Stabilitet A/S"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Finansiel Stabilitet iværksætter afviklingsforanstaltninger over for en virksomhed, hvis Finansiel Stabilitet vurderer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Der etableres en afviklingsfinansieringsordning (Afviklingsformuen), som administreres af Finansiel Stabilitet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Erhvervs- og vækstministeren kan beslutte at omdanne Finansiel Stabilitet A/S til en selvstændig offentlig virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Den selvstændige offentlige virksomhed Finansiel Stabilitet viderefører den hidtil drevne virksomhed med tilhørende aktiver og passiver i Finansiel Stabilitet A/S"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Finansiel Stabilitet iværksætter afviklingsforanstaltninger over for en virksomhed, hvis Finansiel Stabilitet vurderer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Der etableres en afviklingsfinansieringsordning (Afviklingsformuen), som administreres af Finansiel Stabilitet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+     "citat": "Garantiformuen administreres af Finansiel Stabilitet i overensstemmelse med denne lov."
+    }
+   ],
+   "tekst": "Lov om restrukturering og afvikling af visse finansielle virksomheder § 4: Finansiel Stabilitet iværksætter afviklingsforanstaltninger, når betingelserne for afvikling er opfyldt; § 56: Afviklingsformuen administreres af Finansiel Stabilitet; § 60: ministeren kan beslutte at omdanne Finansiel Stabilitet A/S til en selvstændig offentlig virksomhed; § 63: den selvstændige offentlige virksomhed viderefører den hidtil drevne virksomhed fra A/S'et. Lov om en indskyder- og investorgarantiordning § 1: Garantiformuen administreres af Finansiel Stabilitet."
+  },
+  {
+   "id": "kilde-finanstilsynet-lovsamling",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "Her finder du love, bekendtgørelser, regnskabsbestemmelser og vejledninger."
+    }
+   ],
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "linkes som VEJ nr. fra Retsinformation"
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-lovsamling",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "LBK nr 432 af 16/04/2026 - Bekendtgørelse af lov om finansiel virksomhed."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "BEK nr 330 af 07/04/2016 - God skik for finansielle virksomheder"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "VEJ nr 9971 af 23/09/2016"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "Hvert link fører dig videre til retsinformation.dk."
+    }
+   ],
+   "andet": "Ingen eget nummersystem: sidens love, bekendtgørelser og vejledninger står med Retsinformations nummer og dato (LBK nr 432 af 16/04/2026, BEK nr 330 af 07/04/2016, VEJ nr 9971 af 23/09/2016), og hvert link fører til retsinformation.dk."
+  },
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626",
+     "citat": "2026 jun Danske_Bank_290626 Inspektionsredegørelse Redegørelse om inspektion af Danske Bank A/S’ erhvervseksponeringer i Finland 29-06-2026"
+    }
+   ],
+   "andet": "Enkeltreaktioner er HTML-sider under /tilsyn/inspektionsredegoerelser-og-afgoerelser/ÅÅÅÅ/mdr/<slug> (fx .../2026/jun/danske_bank_290626); siden viser titel, type og dato (dd-mm-åååå). Intet fast nummer er set."
+  }
+ ],
+ "huller": [],
+ "noter": "Nationalbankloven § 7 (tilsyn ved ministeren som kgl. bankkommissær) kan ikke være en tilsyn-kant, fordi from skal være instans; står i noden. Finanstilsynets sidste søgeside findes også under /tilsyn/inspektion-og-afgoerelser (nyt mønster i søgemaskiner, enkeltsider dér gav 404 i værktøjet). Retsinformations ministerfelt pr. 12/11/2026 er stadig Erhvervsministeriet for forbrugerklageloven, restruktureringsloven, FIL-relaterede love og Nationalbankloven."
+}

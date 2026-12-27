@@ -1,0 +1,49 @@
+[
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-planklagenaevnsloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Kun bekendtgørelsestekst, der nævner ministeren; hverken ressortbekendtgørelse, dateret ministeriefelt eller ikrafttrædelsesdato fremgår.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-klagenaevnet-for-udbud",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Bekendtgørelsestekst nævner ministeren, og årsrapporten er fra marts 2026; dagens ressort er ikke vist.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-konkurrenceankenaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Bekendtgørelsestekst nævner ministeren, og årsrapporten er fra marts 2026; dagens ressort er ikke vist.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-fredningsnaevn",
+  "dom": "delvist",
+  "grund": "Belæg viser flytning af fredede områder og omdøbning; fredningsnævnet nævnes ikke under ministeriet, og § 35 nævner kun Miljøministeren."
+ },
+ {
+  "hvor": "kant min-statsministeriet|ressortansvar|lov-grundloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Databasen indeholder byretternes domme og drives af Domstolsstyrelsen; byretterne udgiver eller driver den ikke.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Databasen indeholder Højesterets domme og drives af Domstolsstyrelsen; Højesteret udgiver eller driver den ikke.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Databasen indeholder landsretternes domme og drives af Domstolsstyrelsen; landsretterne udgiver eller driver den ikke.",
+  "dom1": "baerer"
+ }
+]

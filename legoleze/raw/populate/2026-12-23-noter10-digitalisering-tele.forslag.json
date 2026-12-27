@@ -1,0 +1,123 @@
+[
+ {
+  "note": "n452",
+  "element": "naevn-teleankenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Privat forbrugerklagenævn, godkendt under Nævnenes Hus (ordning efter forbrugerklageloven), ikke et statsligt nævn.",
+  "til": "Privat forbrugerklagenævn, godkendt under Nævnenes Hus (ordning efter forbrugerklageloven), ikke et statsligt nævn. Forsiden kalder det et godkendt forbrugerklagenævn; det blev oprettet 25/7/2003.",
+  "belaeg": [
+   {
+    "url": "https://teleanke.dk/om-ta/",
+    "citat": "Teleankenævnet blev oprettet den 25. juli 2003."
+   },
+   {
+    "url": "https://teleanke.dk/",
+    "citat": "Teleankenævnet er et uafhængigt godkendt forbrugerklagenævn der behandler klager på teleområdet"
+   }
+  ],
+  "begrundelse": "Stiftelsesdato og egen betegnelse fra nævnets sider."
+ },
+ {
+  "note": "n450",
+  "element": "naevn-teleklagenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Teleklagenævnet behandler klager over Erhvervsstyrelsens afgørelser",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+    "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+   },
+   {
+    "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+    "citat": "Det følger af telelovens § 76, at afgørelser truffet af Erhvervsstyrelsen (nu Konkurrence- og Forbrugerstyrelsen som følge af resortomlægning) kan påklages til Teleklagenævnet."
+   }
+  ],
+  "begrundelse": "Telekonkurrencen er flyttet til KFST; ny kant leveres i fundfilen."
+ },
+ {
+  "note": "n450",
+  "element": "naevn-teleklagenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Nævnets side (naevneneshus.dk) siger, at nævnet behandler klager over Erhvervsstyrelsens og Energistyrelsens afgørelser. Teleloven § 69 nævner kun Erhvervsstyrelsen; Energistyrelsen er ikke belagt, se hul.",
+  "til": "Nævnets side (naevneneshus.dk) nævner stadig Erhvervsstyrelsens og Energistyrelsens afgørelser. Teleloven § 76 nævner Erhvervsstyrelsen, men Konkurrence- og Forbrugerstyrelsen har pr. 1/10/2025 overtaget ansvaret for telekonkurrence. Energistyrelsen er ikke belagt, se hul.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+    "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf samt sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+    "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+   }
+  ],
+  "begrundelse": "§ 76 er klagebestemmelsen; opgaven er flyttet til KFST."
+ },
+ {
+  "note": "n450",
+  "element": "sty-digitaliseringsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Teleloven § 69 og § 70 (klage til Teleklagenævnet) gælder Erhvervsstyrelsens afgørelser; Erhvervsstyrelsen har kapitel 11-14 og 16-18.",
+  "til": "Teleloven § 76 (klage til Teleklagenævnet) nævner Erhvervsstyrelsens afgørelser; ansvaret for telekonkurrence er pr. 1/10/2025 overtaget af Konkurrence- og Forbrugerstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+    "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf samt sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+    "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+   }
+  ],
+  "begrundelse": "Forkert paragraf og forældet myndighed."
+ },
+ {
+  "note": "n450",
+  "element": "Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "teleloven § 69 nævner kun Erhvervsstyrelsen.",
+  "til": "teleloven § 76 nævner kun Erhvervsstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+    "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf samt sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   }
+  ],
+  "begrundelse": "Klagebestemmelsen er § 76."
+ },
+ {
+  "note": "n451",
+  "element": "kilde-teleklagenaevn-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Portalen tele.naevneneshus.dk har kun overskriften 'Afgørelsesportal' i den hentede side. Afgørelsernes adgangsform og licens er ikke læst, se hul.",
+  "til": "Portalen tele.naevneneshus.dk er en JavaScript-side, men dens API svarer med JSON, fx /api/publication/{id}. Licensen er ikke læst, se hul.",
+  "belaeg": [
+   {
+    "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+    "citat": "\"id\":\"6cd75820-2fe6-46f7-bf84-ca7a824c547f\",\"highlights\":null,\"type\":\"ruling\""
+   }
+  ],
+  "begrundelse": "Adgangsformen er nu læst."
+ },
+ {
+  "note": "n451",
+  "element": "Afgørelsesportal: adgangsform, licens og sagsnummer",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Adgangsform og licens er stadig ulæst (søgt 2026-12-22).",
+  "til": "Portalens API svarer med JSON (/api/publication/{id}); licensen er stadig ulæst.",
+  "belaeg": [
+   {
+    "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+    "citat": "\"id\":\"6cd75820-2fe6-46f7-bf84-ca7a824c547f\",\"highlights\":null,\"type\":\"ruling\""
+   }
+  ],
+  "begrundelse": "Kun licensen mangler; hul-typen ingen-api bør ændres."
+ }
+]

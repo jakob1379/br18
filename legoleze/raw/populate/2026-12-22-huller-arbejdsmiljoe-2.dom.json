@@ -1,0 +1,16 @@
+[
+  {"hvor": "bek-autorisation-raadgivningsvirksomheder.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-autorisation-raadgivningsvirksomheder.url", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-autorisation-raadgivningsvirksomheder.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ophaevelse-maskiner.url", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ophaevelse-maskiner.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-autorisation-raadgivningsvirksomheder", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-autorisation-raadgivningsvirksomheder", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-autorisation-raadgivningsvirksomheder|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-erhverv|ressortansvar|bek-ophaevelse-maskiner", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-ophaevelse-maskiner|henviser_til|bek-maskiner", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse bek-trykbaerende-udstyr.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse org-autoriserede-arbejdsmiljoeraadgivere.hjemmel", "dom": "baerer", "grund": ""}
+]

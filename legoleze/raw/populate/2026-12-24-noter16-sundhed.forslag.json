@@ -1,0 +1,32 @@
+[
+ {
+  "note": "p284",
+  "element": "sty-sundhedsdatastyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ingen hjemmel fundet. Ikke led i klage- eller tilsynskæden. Styrelsen angiver selv, at dens hovedopgaver er reguleret i sundhedslovens § 220 a.",
+  "til": "Ikke led i klage- eller tilsynskæden. Hjemlen er sundhedslovens § 220 a.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "§ 220 a. Digital Sundhed Danmark er en styrelse under sundhedsministeren, som udfører opgaver for henholdsvis sundhedsministeren og ældreministeren vedrørende den centrale forvaltning af forhold angående digitalisering og data på sundhedsområdet og på ældreområdet."
+   }
+  ],
+  "begrundelse": "Hjemlen er fundet; § 220 a i gældende LBK 896/2026."
+ },
+ {
+  "note": "p331",
+  "element": "sty-sundhedsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": " Vejledninger udgives på Retsinformation som VEJ (ikke efterprøvet her).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+    "citat": "Sundhedsstyrelsen Vejledning om abort og fosterreduktion"
+   }
+  ],
+  "begrundelse": "Efterprøvet: dokumenttyper er verificeret på VEJ 9738/2025; forbeholdet er forældet."
+ }
+]

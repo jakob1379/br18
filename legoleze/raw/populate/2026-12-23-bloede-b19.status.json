@@ -1,0 +1,121 @@
+[
+ {
+  "node": "kilde-folketingstidende",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "folketingstidende.dk og ft.dk svarer 403 med botkontrol (Cloudflare); vilkårene kunne ikke læses."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-retningslinjer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-sager",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "ombud-forbrugerombudsmanden",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; sagsresuméer i HTML, vejledninger og årsberetninger som PDF."
+ },
+ {
+  "node": "ombud-forbrugerombudsmanden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "ombud-forbrugerombudsmanden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; jævnlige resuméer og årsberetninger fra 1975."
+ },
+ {
+  "node": "sty-forligsinstitutionen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; meddelelser i HTML, indberetninger som PDF."
+ },
+ {
+  "node": "sty-forligsinstitutionen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set forside, Om, Privatlivspolitik, Meddelelser, arkiv og søgning."
+ },
+ {
+  "node": "sty-forligsinstitutionen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; seneste poster og arkivets rækkevidde."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Databasen udfyldes af script; FAQ om deling vises kun i søgeresultat og kunne ikke læses. Ingen vilkårsside på forsyningstilsynet.dk."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kilderne var lovguiden.dk; nu egne sider, og rækkevidden er udfyldt."
+ },
+ {
+  "node": "vejl-forsyningstilsynet-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set forside, Om os, Cookies, Persondatapolitik, Informationspligt, vejledningsliste, ét dokument, sitemap og søgning."
+ },
+ {
+  "node": "naevn-fredningsnaevn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede HTML; kendelser ligger som PDF på nævnenes egen side, ikke kun hos andre."
+ },
+ {
+  "node": "naevn-fredningsnaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside; set forside, Fredningssager, Annonceringer, personoplysningssiden, sitemap og søgning."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Vilkårene forbyder gengivelse og kopiering; hentning stoppet. Set før stop: meddelelser som HTML, årsrapporter som PDF."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant'; siten forbyder gengivelse og kopiering."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Vilkårene forbyder gengivelse og kopiering; hentning stoppet. Set før stop: meddelelsesarkiv 2008–2026."
+ }
+]

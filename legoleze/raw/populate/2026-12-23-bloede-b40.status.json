@@ -1,0 +1,170 @@
+[
+ {
+  "node": "kilde-soefartsstyrelsen-regler",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien holdt, nu med citat; udsagnet om autoritativ kilde er udeladt, da siden ikke siger det."
+ },
+ {
+  "node": "kilde-soefartsstyrelsen-regler",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; siden har vilkår for genbrug."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: rådet har kun en beskrivelse på /om-os/raad-naevn-og-udvalg; ingen egen side, dokumentliste eller udtalelser fundet."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Instansen omtales kun på soefartsstyrelsen.dk, som har vilkår for genbrug."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: /om-os/raad-naevn-og-udvalg viser ingen udtalelser, referater eller datoer for rådet."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: sitet har vilkår for genbrug."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: så på afgørelsessiden, /om-os/politikker, privatlivspolitikken, sitemap og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: så på forsiden, /om-os/politikker, privatlivspolitikken, sitemap og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: ssi.dk har restriktive ophavsretsvilkår."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: så på love-og-regler, forsiden, privatlivspolitikken, tilgængelighedssiden og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; siden er kun en henvisning og viser en opdateringsdato."
+ },
+ {
+  "node": "sty-star",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-star",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: så på forsiden, privatlivspolitikken, tilgængelighedssiden, publikationer og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-star",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ }
+]

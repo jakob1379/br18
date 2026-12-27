@@ -1,0 +1,118 @@
+[
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-naturstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|lov-naturbeskyttelsesloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|tilsyn|lov-naturbeskyttelsesloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-landbrugsstyrelsen.tidligere_navne[Direktoratet for FødevareErhverv]",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lex.dk/NaturErhvervstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

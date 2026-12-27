@@ -1,0 +1,32 @@
+[
+ {
+  "note": "n200",
+  "element": "bek-ressortoverfoersel-bolig-2026",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse nr. 514 af 8. juni 2026 om ressortoverførsel (kgl. resolution): bolig- og byggeområdet overføres fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet",
+  "til": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 514 af 8. juni 2026)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+   }
+  ],
+  "begrundelse": "Nodens navn er ikke dokumentets titel; titlen står i BEK 514/2026."
+ },
+ {
+  "note": "n201",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-lejeloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Overfører privat udlejning (lejelovgivningen).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "begrundelse": "BEK 514/2026 nævner sagsområdet privat udlejning, ikke lejeloven; ordene 'lejelov' og 'lov om leje' findes ikke i teksten."
+ }
+]

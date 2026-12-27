@@ -1,0 +1,114 @@
+[
+ {
+  "node": "bek-matrikel",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF-adresse erstattet af dokumentets ELI-adresse."
+ },
+ {
+  "node": "bek-matrikel",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Paragrafferne manglede; nu citeret fra præamblen, inkl. udstykningsafgiftsloven."
+ },
+ {
+  "node": "bek-udstykningskontrol",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var formodning ud fra udkast; præamblen viser § 29 og § 47 a."
+ },
+ {
+  "node": "min-skat-og-vaekst",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; CVR- og EAN-nummer fra ministeriets kontaktside."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke fundet; nævnets side hos Geodatastyrelsen."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen officiel side fundet: vejdirektoratet.dk og bltm.dk forsider viste intet link; taksationsmyndigheden.dk er VE-loven. Websøgning ikke mulig (budget opbrugt)."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme bekendtgørelse, nu citeret fra Retsinformation med ELI; vejlovsnoten udeladt (står i hjemmel)."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke fundet; Geodatastyrelsens side om landinspektører med beskikkelse."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken BEK 63/2016 søgt på nummer eller Geodatastyrelsens Landinspektørregister (firmanavne og adresser) viser en nummerordning."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Præciseret til landinspektørlovens § 1 og § 4, stk. 1."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udvidet fra matrikulær sag til registreringsanmodning, kort, måleblad og erklæringer efter BEK 602/2025."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke fundet; Slots- og Kulturstyrelsens side om statsanerkendte museer."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: Slots- og Kulturstyrelsens side om statsanerkendte museer viser intet fælles nummersystem; museerne er ikke nummereret dér."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu fra gældende LBK 1017/2025; § 13 om statsanerkendelse tilføjet; § 27 præciseret til stk. 2."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'blandet' var ubelagt; sat til ukendt og delt i udtalelse og budget."
+ },
+ {
+  "node": "raad-det-saerlige-bygningssyn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ændringsbekendtgørelsen er BEK 2280/2021; forbeholdet om gældende hovedbekendtgørelse er afklaret."
+ }
+]

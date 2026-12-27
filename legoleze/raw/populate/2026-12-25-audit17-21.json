@@ -1,0 +1,1418 @@
+{
+ "omraade": "audit17-21",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-afi-loven",
+   "type": "hjemmel_for",
+   "to": "sty-faerdselsstyrelsen",
+   "beskrivelse": "Efter AFI-lovens § 15, stk. 1 kan transportministeren bemyndige myndigheder under ministeriet til at udøve ministerens beføjelser. Efter BEK nr. 787 af 18/06/2025, § 9, udøver Færdselsstyrelsen ministerens beføjelser i lovens § 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3. Styrelsen fører tilsyn med, om operatørerne overholder AFIR-kravene til offentligt tilgængelige ladepunkter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "§ 15. Transportministeren kan bemyndige myndigheder under Transportministeriet til at udøve ministerens beføjelser i medfør af denne lov eller forskrifter udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 9. Transportministerens beføjelser i § 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3, i lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "fører Færdselsstyrelsen tilsyn med, om operatørerne overholder de krav, der er opstillet til offentligt tilgængelige ladepunkter."
+    }
+   ]
+  },
+  {
+   "from": "lov-afi-loven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2014-94",
+   "beskrivelse": "Den første AFI-lov (lov nr. 1537 af 19/12/2017) og den nuværende lov fra 2022 (lov nr. 412 af 04/04/2022) gennemførte dele af direktiv 2014/94/EU. Direktivet er siden ophævet ved AFIR (forordning (EU) 2023/1804).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1537",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv nr. 2014/94/EU af 22. oktober 2014 om etablering af infrastruktur for alternative brændstoffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/412",
+     "citat": "Lov nr. 1537 af 19. december 2017 om infrastruktur for alternative drivmidler ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/412",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2014/94/EU af 22. oktober 2014"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "om etablering af infrastruktur for alternative drivmidler og om ophævelse af direktiv 2014/94/EU"
+    }
+   ]
+  },
+  {
+   "from": "lov-afi-loven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2023-1804",
+   "beskrivelse": "AFIR gælder direkte; AFI-loven supplerer forordningen (§ 1 a i LBK 1043/2024: myndighed, sanktioner m.v.) efter tilpasningen ved LOV 334/2024 (L 105, 2023-24). Lovens oprindelige EU-grundlag fra 2017 var direktiv 2014/94/EU.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "§ 1 a. Loven supplerer Europa-Parlamentets og Rådets forordning (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Ifølge artikel 288 i EUF-traktaten gælder en forordning umiddelbart i hver medlemsstat."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "med de ændringer, der følger af lov nr. 334 af 9. april 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "§ 15. Transportministeren kan bemyndige myndigheder under Transportministeriet til at udøve ministerens beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "§ 18. Med bøde straffes den, der 1) som operatør af offentligt tilgængelige ladepunkter ikke overholder sine forpligtelser i henhold til AFI-forordningens artikel 5"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1537",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv nr. 2014/94/EU"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-afi-loven",
+   "beskrivelse": "Offentligt tilgængelige ladepunkter (AFI-loven/AFIR) hører under By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1136",
+     "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om databestemmelser om offentligt tilgængelig infrastruktur for alternative drivmidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1136",
+     "citat": "§ 16, § 17 og § 18, stk. 3 og 4, i lov om infrastruktur for alternative drivmidler til transport"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-privatvejsloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen er vejmyndighed for private fællesveje og træffer afgørelser efter loven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "citat": "Stk. 2. De offentlige hensyn varetages af kommunalbestyrelsen, der er forvaltningsmyndighed (vejmyndighed) for private fællesveje og private fællesstier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "citat": "Kommunalbestyrelsens øvrige afgørelser efter denne lov kan påklages til transportministeren, for så vidt angår retlige spørgsmål"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-privatvejsloven",
+   "beskrivelse": "Privatvejsloven hører under transportministeren. Transportministeriet blev omdøbt til By-, Land- og Transportministeriet ved kgl. res. 3/6/2026. Loven blev ændret ved lov nr. 753 af 20/06/2025 (færdselsloven, vejloven, privatvejsloven og jernbaneloven) og igen ved lov nr. 1787 af 29/12/2025, der trådte i kraft 1/1/2026. Vejdirektoratet er klageinstans for retlige spørgsmål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "citat": "§ 87. Kommunalbestyrelsens afgørelser om ekspropriation efter § 29 og § 72, stk. 3, kan påklages til transportministeren."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 90 i lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/753",
+     "citat": "§ 3 I lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1787",
+     "citat": "§ 3 I lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, som ændret ved § 3 i lov nr. 753 af 20. juni 2025, foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1787",
+     "citat": "§ 10 Stk. 1. Loven træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 51. Loven træder i kraft den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 5. Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet"
+    }
+   ]
+  },
+  {
+   "from": "lov-vejloven",
+   "type": "hjemmel_for",
+   "to": "naevn-taksationsmyndighederne",
+   "beskrivelse": "Vejlovens § 105 (taksationskommissioner med 3 medlemmer) og § 106 (overtaksationskommissioner med 5 medlemmer), jf. LBK nr. 435 af 24/04/2024. Transportministeren nedsætter kommissionerne og fastsætter deres forretningsområder, og sagsbehandlingen følger §§ 103, 104 og 107/108-122. Uddybet i BEK nr. 1413 af 27/11/2015.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 105. Til afgørelse af erstatningsspørgsmål nedsætter transportministeren taksationskommissioner og fastsætter deres forretningsområder. Stk. 2. En taksationskommission består af 3 medlemmer. Transportministeren udnævner for en 6-årig periode 1 formand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder. Stk. 2. En overtaksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 108. Medlemmer af taksations- og overtaksationskommissioner skal have indsigt i vurdering af ejendomme. § 109. Til bistand for taksations- og overtaksationskommissionerne udpeger den enkelte vejmyndighed en landinspektør."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 118. Kendelsen skal sendes til enhver, som har en retlig interesse i sagen, og som har anmodet om det."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Stk. 2. Om sagernes behandling for taksationsmyndighederne og erstatningens fastsættelse og udbetaling m.v. finder §§ 103, 104 og 108-122 i lov om offentlige veje tilsvarende anvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "Bekendtgørelse om taksationskommissioner og overtaksationskommissioner I medfør af § 105, stk. 1, og § 106, stk. 1, i lov nr. 1520 af 27. december 2014 om offentlige veje m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-vejloven",
+   "beskrivelse": "Vejloven (LBK 435/2024) henlægger kompetencen til transportministeren, fx § 6: 'Transportministeren er vejmyndighed for statsvejene'. Ved kgl. resolution af 3/6/2026 blev Transportministeriet omdøbt til By-, Land- og Transportministeriet. Vejdirektoratet udøver en del af ministerens beføjelser efter BEK 845/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 6. Transportministeren er vejmyndighed for statsvejene."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 1. Vejdirektoratet er et direktorat under By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 3. Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-br18",
+   "beskrivelse": "Bygningsreglementet er udtrykkeligt omfattet af overførslen 3/6/2026 (BEK 514/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv., samt sager vedrørende Christiania."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Børne-, Ældre- og Boligministeriet Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "lov-byggeloven",
+   "beskrivelse": "Byggeloven er overført fra Social- og Boligministeriet ved kgl. res. af 3. og 5. juni 2026 (BEK 514/2026). Bekræftet af, at L 77 (2026-27) om ændring af byggeloven er fremsat af børne-, ældre- og boligministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv., samt sager vedrørende Christiania."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+     "citat": "Fremsat den 21. oktober 2026 af børne-, ældre- og boligministeren (Jacob Mark)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+     "citat": "Forslag til Lov om ændring af byggeloven (Udfasning af byggeskadeforsikringsordningen)"
+    }
+   ]
+  },
+  {
+   "from": "naevn-taksationsmyndighederne",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Efter planlovens § 50, stk. 1 fastsætter taksationsmyndighederne efter vejloven erstatning for kommunal ekspropriation efter § 47, overtagelse efter § 47 A og tilbageførsel efter § 46. De afgør også, om krav efter §§ 47 A, 48 og 49 er berettigede, herunder kommunens overtagelsespligt. Lovligheden af en ekspropriationsbeslutning prøves af Planklagenævnet. Efter BEK nr. 1413 af 27/11/2015, § 3, afgør kommissionerne desuden klager over en række af vejmyndighedens afgørelser efter vejloven. En ny ekspropriationsproceslov (L 17, 2026-27) er vedtaget og træder i kraft 1/1/2028.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 50. Taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og for tilbageførsel efter § 46."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Disse myndigheder afgør endvidere spørgsmål om berettigelsen af krav efter §§ 47 A, 48 og 49."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Overtagelsespligten efter stk. 1 og 2, 1. pkt., påhviler dog kun kommunen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "2) Kommunalbestyrelsens afgørelser efter § 47, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 58. Til Planklagenævnet kan påklages:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "§ 3. Foruden at fastsætte erstatninger i tilfælde af ekspropriation træffer taksationskommissionerne og overtaksationskommissionerne afgørelse i klager over følgende spørgsmål reguleret i lov om offentlige veje:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 7. Kommunalbestyrelsen er vejmyndighed for kommunevejene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00017",
+     "citat": "§ 46. Loven træder i kraft den 1. januar 2028."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00017",
+     "citat": "Fremsat den 7. oktober 2026 af by-, land- og transportministeren (Signe Munk) Forslag til Ekspropriationsprocesloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00017",
+     "citat": "Forslaget er vedtaget."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "naevn-taksationsmyndighederne",
+   "beskrivelse": "Transportministeren nedsætter overtaksationskommissionerne og godkender sekretærbistand; kommissionerne er uafhængige i konkrete sager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder. Stk. 2. En overtaksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 107. Taksationskommissionerne og overtaksationskommissionerne er uafhængige instanser, der ikke er undergivet instruktioner om den enkelte sags behandling og afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 111. Taksations- og overtaksationskommissioner kan med transportministerens godkendelse antage sekretærbistand."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/ekspropriationsmyndighedernes-adresser",
+     "citat": "De statslige taksationskommissioner og de kommunale overtaksationskommissioner sekretariatsbetjenes af Taksationssekretariatet i Viborg"
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/ekspropriationsmyndighedernes-adresser",
+     "citat": "Ekspropriationsmyndighedernes adresser Gå til hovedindhold Arkiv Presse Job og karriere EN Publikationer MINISTERIET BY OG LAND TEMAER NYHEDER Søg By-, Land- og Transportministeriet"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "plan-kyst-sommerhusomraader-2025",
+   "beskrivelse": "Planlovens §§ 3 og 5 b",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "I medfør af § 3, stk. 1 og 2, og § 5 b, stk. 4 og 8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-kirke",
+   "type": "udsteder",
+   "to": "plan-kyst-sommerhusomraader-2025",
+   "beskrivelse": "BEK nr. 1152 af 29/09/2025 blev udstedt af ministeren for byer og landdistrikter (i kraft 2/10/2025). Ministeriet blev nedlagt ved kgl. res. 3/6/2026, og forretningerne uden for folkekirken og trossamfundene gik til By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Bekendtgørelsen er ikke til hinder for, at ministeren for byer- og landdistrikter for de omfattede områder kan anvende beføjelser om landsplanlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "§ 33. Bekendtgørelsen træder i kraft den 2. oktober 2025."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "minister for byer og landdistrikter, kirkeminister og minister for nordisk samarbejde Morten Dahlin"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 6. By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "delegation",
+   "to": "sty-faerdselsstyrelsen",
+   "beskrivelse": "BEK nr. 787 af 18/06/2025 om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (udstedt i medfør af bl.a. færdselslovens § 134 a, stk. 1, 2 og 4, jf. LBK 1312/2024, og andre transportlove) delegerer ministerens beføjelser til Færdselsstyrelsen, bl.a. efter lov om godkendelse og syn af køretøjer og AFI-loven (§ 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3, samt § 2, stk. 6, i lov nr. 334/2024). Bekendtgørelsen er udstedt af transportministeren før omdøbningen 3/6/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "I medfør af § 134 a, stk. 1, 2 og 4, i færdselsloven, jf. lovbekendtgørelse nr. 1312 af 26. november 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 5. Transportministerens beføjelser i § 9, § 25, § 26, § 30, § 33, stk. 2, og § 38, stk. 5, i lov om godkendelse og syn af køretøjer udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 9. Transportministerens beføjelser i § 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3, i lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "Stk. 2. Transportministerens beføjelser i § 2, stk. 6, i lov nr. 334 af 9. april 2024 om ændring af lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "og den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "Thomas Danielsen Sebastian Neustrup Transportministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "sty-faerdselsstyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.bltm.dk/ministeriet",
+     "citat": "Institutioner Banedanmark Bygningsstyrelsen Færdselsstyrelsen Havarikommissionen"
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet",
+     "citat": "Ministeriet består af seks store institutioner samt en række mindre enheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 1. Færdselsstyrelsen er en styrelse under Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-faerdselsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2023-1804",
+   "beskrivelse": "Færdselsstyrelsen fører markedsovervågning og tilsyn med operatørernes overholdelse af AFIR-kravene til offentligt tilgængelige ladepunkter (fstyr.dk).",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "fører Færdselsstyrelsen tilsyn med, om operatørerne overholder de krav, der er opstillet til offentligt tilgængelige ladepunkter."
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "Denne overvågning foretages af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "AFI-forordningen opstiller forskellige krav til offentligt tilgængelige ladepunkter."
+    }
+   ]
+  },
+  {
+   "from": "sty-faerdselsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-ladepunktsoperatoerer",
+   "beskrivelse": "Markedsovervågning og tilsyn med operatørernes overholdelse af AFIR-kravene (forordning (EU) 2023/1804) til offentligt tilgængelige ladepunkter. Fra 1/1/2027 skal nye eller renoverede ladepunkter opfylde ISO 15118-20.",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "fører Færdselsstyrelsen tilsyn med, om operatørerne overholder de krav, der er opstillet til offentligt tilgængelige ladepunkter."
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "Denne overvågning foretages af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02023R1804-20260108",
+     "citat": "2.1.2. Publicly accessible recharging points for alternating current (AC) and direct current (DC) for light- and heavy-duty electric vehicles installed or renovated from 1 January 2027 shall comply, for interoperability purposes, at least with standard EN ISO 15118-20:2022"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "delegation",
+   "to": "sty-vejdirektoratet",
+   "beskrivelse": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser er i kraft 1/7/2025 og afløste BEK nr. 1541 af 9/12/2024, som var ændret ved BEK nr. 288/2025 om planlovsbeføjelser. Den er udstedt i medfør af vejloven (LBK nr. 435 af 24/4/2024), privatvejsloven, færdselsloven, jernbaneloven og vejafgiftsloven samt ulovbestemt adgang til at delegere. Den henlægger ministerens beføjelser, bl.a. efter privatvejsloven, vejafgiftsloven og planloven, til Vejdirektoratet. Klager over afgørelser, hvor Vejdirektoratet selv er part, afgøres af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 435 af 24. april 2024, § 90 i lov om private fællesveje"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 1312 af 26. november 2024, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "og § 13 i lov om vejafgift, jf. lovbekendtgørelse nr. 647 af 28. maj 2025, og den ulovbestemte adgang til at delegere til en underordnet myndighed, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 12. Transportministerens beføjelser i medfør af § 19, stk. 3, § 27, stk. 2, § 29 og § 58, jf. § 59, stk. 1, i lov om planlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2025. Stk. 2. Bekendtgørelse nr. 1541 af 9. december 2024 om Vejdirektoratets opgaver og beføjelser, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Klager i medfør af § 132 i lov om offentlige veje m.v., hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/288",
+     "citat": "I bekendtgørelse nr. 1541 af 9. december 2024 om Vejdirektoratets opgaver og beføjelser foretages følgende ændring:"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "klageinstans",
+   "to": "sty-vejdirektoratet",
+   "beskrivelse": "Klager over afgørelser, hvor Vejdirektoratet selv er part i sagen, afgøres af Transportministeriet (BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser, i kraft 1/7/2025, udstedt bl.a. i medfør af privatvejslovens § 90). Ellers udøver Vejdirektoratet ministerens klagekompetence efter vejloven og privatvejsloven (§ 87).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 3. Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Klager i medfør af § 132 i lov om offentlige veje m.v., hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Klager i medfør af § 87 i lov om private fællesveje, hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 27. Medmindre andet følger af kapitel 9-12 kan Vejdirektoratets afgørelser påklages til transportministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 90 i lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 5. Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet"
+    }
+   ]
+  },
+  {
+   "from": "sty-vejdirektoratet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Klage over kommunalbestyrelsens afgørelser efter vejloven § 132 og privatvejsloven § 87, kun retlige spørgsmål, med en frist på 4 uger. Ekspropriation efter § 102 prøves fuldt. Klageadgangen for §§ 80-81 bortfaldt pr. 1/7/2025",
+   "belaeg": [
+    {
+     "url": "https://api.vejdirektoratet.dk/sites/default/files/2025-12/Orientering_nye_aendringer_vejloven_og_privatvejsloven.pdf",
+     "citat": "Denne afgørelse kan påklages til Vejdirektoratet, Carsten Niebuhrs Gade 43, 5. sal, 1577 København K, for så vidt angår retlige spørgsmål, jf. privatvejslovens § 87, stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 3. Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 5. Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Stk. 2. Vejmyndighedernes afgørelser efter § 102 kan påklages til transportministeren. Stk. 3. Klagefristen er 4 uger fra den dag, afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/753",
+     "citat": "Kommunalbestyrelsens afgørelser efter § 50, stk. 2 og 5, § 80, stk. 1, § 81, stk. 1, § 81 a, stk. 1 og 2, § 82, § 86, stk. 1, og § 87, stk. 1, kan ikke påklages."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/753",
+     "citat": "§ 5 Stk. 1. Loven træder i kraft den 1. juli 2025."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "sty-vejdirektoratet",
+   "beskrivelse": "Vejdirektoratet hører under By-, Land- og Transportministeriet. Ministeriets oversigt over institutioner omfatter desuden Banedanmark, Bygningsstyrelsen, Færdselsstyrelsen, Havarikommissionen, Kommissarius ved Statens Ekspropriationer i Jylland og på Øerne, Plan- og Landdistriktsstyrelsen, Trafikstyrelsen og Visitdenmark.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 1. Vejdirektoratet er et direktorat under By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet",
+     "citat": "Institutioner Banedanmark Bygningsstyrelsen Færdselsstyrelsen Havarikommissionen Kommissarius ved Statens Ekspropriationer i Jylland Kommissarius ved Statens Ekspropriationer på Øerne Plan- og Landdistriktsstyrelsen Trafikstyrelsen Vejdirektoratet Visitdenmark"
+    }
+   ]
+  },
+  {
+   "from": "vejl-satsvejledning-leje-almen",
+   "type": "henviser_til",
+   "to": "lov-almenboligloven",
+   "beskrivelse": "Satser i almenboligloven for 2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "lov om almene boliger m.v. (almenboligloven), lov om leje af almene boliger (almenlejeloven) samt lov om byfornyelse og udvikling af byer (byfornyelsesloven) fastsat en række beløb og beløbsgrænser"
+    }
+   ]
+  },
+  {
+   "from": "vejl-satsvejledning-leje-almen",
+   "type": "henviser_til",
+   "to": "lov-almenlejeloven",
+   "beskrivelse": "Satser i almenlejeloven for 2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "4. Beløb i lov om leje af almene boliger Almenlejelovens beløbssatser fastsættes pr. 1. januar 2026 til følgende beløb:"
+    }
+   ]
+  },
+  {
+   "from": "vejl-satsvejledning-leje-almen",
+   "type": "henviser_til",
+   "to": "lov-boligforholdsloven",
+   "beskrivelse": "VEJ 9886/2025 regulerer beløbene i boligforholdsloven for 2026, fx gebyret ved indbringelse af sager for huslejenævnet (367 kr.). Beløbet til dækning af beboerrepræsentanternes arbejde (586 kr. for 2026) er fastsat i bekendtgørelse om beboerrepræsentation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "2. Beløb i lov om boligforhold Boligforholdslovens beløb og beløbsgrænser fastsættes pr. 1. januar 2026 til følgende beløb:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "3) Gebyr ved indbringelse af sager for huslejenævnet (boligforholdslovens § 82, stk. 1): 367 kr."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "3. Beløb i bekendtgørelse om beboerrepræsentation Beløbssats i bekendtgørelse om beboerrepræsentation fastsættes pr. 1. januar 2026 til følgende beløb: 1) Beløb til dækning af beboerrepræsentanternes arbejde (bekendtgørelsens § 4, stk. 4): 586 kr."
+    }
+   ]
+  },
+  {
+   "from": "vejl-satsvejledning-leje-almen",
+   "type": "henviser_til",
+   "to": "lov-lejeloven",
+   "beskrivelse": "VEJ 9886/2025 fastsætter de regulerede beløb efter lejeloven for 2026. Satserne reguleres efter nettoprisindekset.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "1. Beløb i lov om leje Lejelovens beløb og beløbsgrænser fastsættes pr. 1. januar 2026 til følgende beløb:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Beløb og beløbsgrænser reguleres efter udviklingen i Danmarks Statistiks nettoprisindeks"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-vd-opgaver",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1541 af 09/12/2024 om Vejdirektoratets opgaver og beføjelser (tidligere version; ændret ved BEK nr. 288 af 19/03/2025)",
+   "periode": "december 2024 – 30/06/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Bekendtgørelse nr. 1541 af 9. december 2024 om Vejdirektoratets opgaver og beføjelser, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/288",
+     "citat": "I bekendtgørelse nr. 1541 af 9. december 2024 om Vejdirektoratets opgaver og beføjelser foretages følgende ændring:"
+    }
+   ]
+  },
+  {
+   "id": "bek-vd-opgaver",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Bekendtgørelse om Vejdirektoratets opgaver og beføjelser I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-vd-opgaver",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/845/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Bekendtgørelse om Vejdirektoratets opgaver og beføjelser I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v."
+    }
+   ]
+  },
+  {
+   "id": "lov-afi-loven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Herved bekendtgøres lov nr. 412 af 4. april 2022 om infrastruktur for alternative drivmidler til transport med de ændringer, der følger af lov nr. 334 af 9. april 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-afi-loven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Herved bekendtgøres lov nr. 412 af 4. april 2022 om infrastruktur for alternative drivmidler til transport med de ændringer, der følger af lov nr. 334 af 9. april 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-privatvejsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "citat": "Bekendtgørelse af lov om private fællesveje"
+    }
+   ]
+  },
+  {
+   "id": "lov-vejloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://retsinformation.dk/api/pdf/243033",
+     "citat": "Bekendtgørelse af lov om offentlige veje m.v."
+    }
+   ]
+  },
+  {
+   "id": "lov-vejloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://retsinformation.dk/api/pdf/243033",
+     "citat": "Bekendtgørelse af lov om offentlige veje m.v.1) Herved bekendtgøres lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 421 af 25. april 2023"
+    }
+   ]
+  },
+  {
+   "id": "lov-vejloven",
+   "felt": "url",
+   "vaerdi": "https://retsinformation.dk/api/pdf/243033",
+   "belaeg": [
+    {
+     "url": "https://retsinformation.dk/api/pdf/243033",
+     "citat": "Bekendtgørelse af lov om offentlige veje m.v.1) Herved bekendtgøres lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 421 af 25. april 2023"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "hjemmel",
+   "tekst": "Kgl. res. af 3. og 5. juni 2026, bekendtgjort ved BEK nr. 514 af 08/06/2026 om ændring i forretningernes fordeling: sager om byggeri (herunder byggeloven og bygningsreglementet) og bolig er overført fra Social- og Boligministeriet til det omdøbte Ældreministerium",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv., samt sager vedrørende Christiania."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (BR18 m.fl.)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/byggeri-og-boliglovgivning",
+     "citat": "Byggeri- og Boliglovgivning regulerer også rammevilkårene for byggeriet og byggebranchen i Danmark, herunder gennem byggeloven og bygningsreglementet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Børne-, Ældre- og Boligministeriet Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "identifikatorer",
+   "andet": "Minister: Jacob Mark (SF)",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+     "citat": "Børne-, ældre- og boligminister Jacob Mark"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+     "citat": "Af børne-, ældre- og boligminister (Jacob Mark (SF))"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke ophavsretligt beskyttede (ophavsretslovens § 9, stk. 1). Selvstændige værker i sådanne aktstykker er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "tidligere_navne",
+   "navn": "Transportministeriet",
+   "periode": "2021-01-21 – 2026-06-03",
+   "belaeg": [
+    {
+     "url": "https://www.trm.dk/media/vi0frc0j/oversigt_over_tidligere_ministre_2026_2571-a.pdf",
+     "citat": "I 2021 rykkede boligområdet til Indenrigs- og Boligministeriet, så ministeriet igen blev Transportministeriet."
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "tidligere_navne",
+   "navn": "Transport- og Boligministeriet",
+   "periode": "2019-06-27 – 2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.trm.dk/media/vi0frc0j/oversigt_over_tidligere_ministre_2026_2571-a.pdf",
+     "citat": "Navnet blev ændret til Transport- og Boligministeriet."
+    },
+    {
+     "url": "https://www.trm.dk/media/vi0frc0j/oversigt_over_tidligere_ministre_2026_2571-a.pdf",
+     "citat": "Benny Engelbrecht 27. juni 2019 4. februar 2022"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.trm.dk/media/vi0frc0j/oversigt_over_tidligere_ministre_2026_2571-a.pdf",
+     "citat": "I 2021 rykkede boligområdet til Indenrigs- og Boligministeriet, så ministeriet igen blev Transportministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "hjemmel",
+   "tekst": "Kgl. res. af 3. og 5. juni 2026; BEK nr. 514 af 08/06/2026 om forretningernes fordeling: sagerne i By-, Land- og Kirkeministeriet, bortset fra folkekirken og andre trossamfund, er overført til Transportministeriet (herunder plan og Plan- og Landdistriktsstyrelsen), og ministeriets betegnelse er ændret til By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 6. By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (landsplandirektiver)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "indsigelse mod kommuneplanforslag (planlovens § 29)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "§ 2. Bekendtgørelsens bestemmelser om udlæg og tilbageførsel af sommerhusområder og vilkår herfor har retsvirkning som kommuneplaner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Bekendtgørelse om landsplandirektiv 2025 for udlæg og omplacering af sommerhusområder i kystnærhedszonen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 29. Ministeren for byer og landdistrikter skal fremsætte indsigelse over for et forslag til kommuneplan og ændringer til en kommuneplan, der ikke er i overensstemmelse med nationale interesser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 28. Et planforslag kan ikke vedtages endeligt, hvis en myndighed efter reglerne i §§ 29, 29 a, 29 b eller 29 c har modsat sig dette skriftligt over for kommunalbestyrelsen"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "url",
+   "vaerdi": "https://www.bltm.dk/ministeriet",
+   "belaeg": [
+    {
+     "url": "https://www.bltm.dk/ministeriet",
+     "citat": "By-, Land- og Transportministeriet er en stor og synlig organisation, der dækker et bredt felt af opgaver."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "identifikatorer",
+   "andet": "Minister: Karina Lorentzen Dehnhardt (SF) fra 27/10/2026 (forgænger Signe Munk (SF) 3/6/2026–27/10/2026)",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2026/aendringer-i-regeringen/",
+     "citat": "Statsministeren vil derfor indstille til Hans Majestæt Kongen, at medlem af Folketinget Karina Lorentzen Dehnhardt udnævnes til by-, land- og transportminister."
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2026/aendringer-i-regeringen/",
+     "citat": "Ændringer i regeringen Pressemeddelelse Ændringer i regeringen 27.10.2026"
+    },
+    {
+     "url": "https://www.bltm.dk/nyheder/2026/energipark-skal-omsaette-groen-stroem-til-lokale-arbejdspladser",
+     "citat": "By-, land- og transportminister Karina Lorentzen Dehnhardt har udpeget en ny energipark"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at udnævne medlem af Folketinget Signe Munk til by-, land- og transportminister"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter (fx landsplandirektiver), retsafgørelser og lignende offentlige aktstykker er ikke ophavsretligt beskyttede (ophavsretslovens § 9, stk. 1). Selvstændige værker i dem er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "hjemmel",
+   "tekst": "Lov om offentlige veje m.v. (vejloven), LBK nr. 435 af 24/04/2024 (gældende pr. januar 2026, senere ændret bl.a. ved LOV nr. 1787 af 29/12/2025): § 105 – transportministeren (nu by-, land- og transportministeren) nedsætter taksationskommissioner (3 medlemmer, formand udnævnt for 6 år) og fastsætter deres forretningsområder. § 106 – overtaksationskommissioner (5 medlemmer) efterprøver taksationskommissionernes afgørelser. Sagsbehandlingen følger §§ 103, 104 og 107/108-122, og kommissionerne er uafhængige af instruktioner i konkrete sager. Uddybende regler: BEK nr. 1413 af 27/11/2015 om taksationskommissioner og overtaksationskommissioner. Planlovens § 50 henviser til taksationsmyndighederne efter vejloven (erstatning ved ekspropriation efter § 47, overtagelse efter § 47 A og tilbageførsel efter § 46).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 105. Til afgørelse af erstatningsspørgsmål nedsætter transportministeren taksationskommissioner og fastsætter deres forretningsområder. Stk. 2. En taksationskommission består af 3 medlemmer. Transportministeren udnævner for en 6-årig periode 1 formand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder. Stk. 2. En overtaksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 107. Taksationskommissionerne og overtaksationskommissionerne er uafhængige instanser, der ikke er undergivet instruktioner om den enkelte sags behandling og afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 108. Medlemmer af taksations- og overtaksationskommissioner skal have indsigt i vurdering af ejendomme. § 109. Til bistand for taksations- og overtaksationskommissionerne udpeger den enkelte vejmyndighed en landinspektør."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 118. Kendelsen skal sendes til enhver, som har en retlig interesse i sagen, og som har anmodet om det."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 103. Erstatning for ekspropriationen efter § 96 og de forberedende undersøgelser, der er nævnt i § 99, fastsættes efter de almindelige erstatningsregler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 50. Taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og for tilbageførsel efter § 46."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Stk. 2. Om sagernes behandling for taksationsmyndighederne og erstatningens fastsættelse og udbetaling m.v. finder §§ 103, 104 og 108-122 i lov om offentlige veje tilsvarende anvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "Bekendtgørelse om taksationskommissioner og overtaksationskommissioner I medfør af § 105, stk. 1, og § 106, stk. 1, i lov nr. 1520 af 27. december 2014 om offentlige veje m.v."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet"
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse om erstatning (ekspropriation, overtagelse, tilbageførsel) – taksationskommission som 1. instans",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "kendelse fra overtaksationskommission (2. instans, efterprøver taksationskommissionens afgørelse)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Stk. 3. Kommissionens kendelse skal være begrundet og forholde sig til de anbringender og relevante indsigelser, som parterne er fremkommet med."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 116. Taksationskommissionernes kendelser kan indbringes for overtaksationskommissionerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder. Stk. 2. En overtaksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 50. Taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og for tilbageførsel efter § 46."
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "opdatering",
+   "frekvens": "Formænd udnævnes af ministeren for 6 år. De kommunalt udpegede medlemmer står til rådighed i 4 år svarende til kommunalbestyrelsens valgperiode (fx 2026–2029, Københavns Borgerrepræsentation 5/12/2025).",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 105. Til afgørelse af erstatningsspørgsmål nedsætter transportministeren taksationskommissioner og fastsætter deres forretningsområder. Stk. 2. En taksationskommission består af 3 medlemmer. Transportministeren udnævner for en 6-årig periode 1 formand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Stk. 3. I hver kommune udpeger kommunalbestyrelsen 2 personer, der for kommunalbestyrelsens funktionstid optages på en liste over medlemmer af den taksationskommission"
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-05122025/referat/punkt-41",
+     "citat": "Udpegning af medlemmer til ekspropriations- og taksationskommissioner 2026-2029"
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-05122025/referat/punkt-41",
+     "citat": "Funktionsperiode Kommunal valgperiode (1.1.2026 til 31.12.2029)"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-sommerhusomraader-2025",
+   "felt": "hjemmel",
+   "tekst": "Udstedt i medfør af planlovens § 3, stk. 1 og 2, og § 5 b, stk. 4 og 8, jf. LBK nr. 572 af 29/05/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "I medfør af § 3, stk. 1 og 2, og § 5 b, stk. 4 og 8, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-sommerhusomraader-2025",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (landsplandirektiv, virkning som kommuneplan)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Bekendtgørelse om landsplandirektiv 2025 for udlæg og omplacering af sommerhusområder i kystnærhedszonen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "§ 2. Bekendtgørelsens bestemmelser om udlæg og tilbageførsel af sommerhusområder og vilkår herfor har retsvirkning som kommuneplaner."
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-sommerhusomraader-2025",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1152/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Bekendtgørelse om landsplandirektiv 2025 for udlæg og omplacering af sommerhusområder i kystnærhedszonen"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-sommerhusomraader-2025",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1152/pdf",
+   "lovtidende": "BEK nr. 1152 af 29/09/2025 (Lovtidende A, udgivet 30/09/2025)",
+   "andet": "Titel: 'Bekendtgørelse om landsplandirektiv 2025 for udlæg og omplacering af sommerhusområder i kystnærhedszonen'. Forrige udgave: BEK nr. 2448/2021 (eli/lta/2021/2448).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "2025 2025-09-29 2025-09-30 2026-11-10 Valid 1152 Lovtidende A 2025-09-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1152",
+     "citat": "Bekendtgørelse om landsplandirektiv 2025 for udlæg og omplacering af sommerhusområder i kystnærhedszonen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2448",
+     "citat": "Bekendtgørelse om landsplandirektiv 2021 for udlæg og omplacering af sommerhusområder i kystnærhedszonen"
+    }
+   ]
+  },
+  {
+   "id": "sty-faerdselsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Opgaver og beføjelser fremgår af BEK nr. 787 af 18/06/2025 om Færdselsstyrelsens opgaver og beføjelser samt klageadgang, udstedt i medfør af bl.a. færdselslovens § 134 a, stk. 1, 2 og 4 (LBK nr. 1312 af 26/11/2024) og en række andre transportlove. Styrelsen udøver bl.a. ministerens beføjelser efter lov om godkendelse og syn af køretøjer og efter AFI-loven (samt § 2, stk. 6, i lov nr. 334 af 09/04/2024). Afgørelser kan som hovedregel påklages til transportministeren, med undtagelser i §§ 14-20.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "I medfør af § 134 a, stk. 1, 2 og 4, i færdselsloven, jf. lovbekendtgørelse nr. 1312 af 26. november 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 5. Transportministerens beføjelser i § 9, § 25, § 26, § 30, § 33, stk. 2, og § 38, stk. 5, i lov om godkendelse og syn af køretøjer udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 9. Transportministerens beføjelser i § 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3, i lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "Stk. 2. Transportministerens beføjelser i § 2, stk. 6, i lov nr. 334 af 9. april 2024 om ændring af lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+     "citat": "§ 13. Medmindre andet følger af §§ 14-20 i denne bekendtgørelse, kan Færdselsstyrelsens afgørelser påklages til transportministeren."
+    }
+   ]
+  },
+  {
+   "id": "sty-faerdselsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "fstyr.dk (HTML-emnesider; årsrapporter m.m. som PDF under fstyr.dk/Media og admin.fstyr.dk/Media). Selvbetjening via virk.dk. Bekendtgørelser på Retsinformation og Lovtidende.",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/afir-krav-til-ladepunkter",
+     "citat": "AFI-forordningen opstiller forskellige krav til offentligt tilgængelige ladepunkter. Herunder kan du læse en kort oversigt over kravene:"
+    },
+    {
+     "url": "https://www.fstyr.dk/Media/639101502473720127/%c3%85rsrapport%20FSTYR%202025%20Underskrevet.pdf",
+     "citat": "ÅRSRAPPORT 2025 MARTS 2026 Færdselsstyrelsen Sorsigvej 35 6760 Ribe Tlf. 7221 8899 www.fstyr.dk"
+    }
+   ]
+  },
+  {
+   "id": "sty-faerdselsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 40850031",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/Media/639101502473720127/%c3%85rsrapport%20FSTYR%202025%20Underskrevet.pdf",
+     "citat": "Årsrapporten omfatter de hovedkonti på finansloven, som Færdselsstyrelsen (CVR: 40850031) er ansvarlig for:"
+    }
+   ]
+  },
+  {
+   "id": "sty-vejdirektoratet",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser (ophæves 1/1/2027 ved BEK nr. 1181/2026): §§ 3 og 5 henlægger transportministerens beføjelser efter vejlovens § 132 og privatvejslovens § 87 til Vejdirektoratet, dog ikke klager, hvor direktoratet selv er part. Kommunalbestyrelsens afgørelser efter vejloven kan efter § 132 påklages for så vidt angår retlige spørgsmål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 3. Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Klager i medfør af § 132 i lov om offentlige veje m.v., hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 5. Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Stk. 2. Klager i medfør af § 87 i lov om private fællesveje, hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 132. Kommunalbestyrelsernes afgørelser efter denne lov kan påklages til transportministeren, for så vidt angår retlige spørgsmål"
+    }
+   ]
+  },
+  {
+   "id": "sty-vejdirektoratet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "klageafgørelse (kommunale afgørelser efter vejloven § 132 og privatvejsloven, kun retlige spørgsmål)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse/tilladelse som vejmyndighed for statsvejene (fx adgang til statsvej, arbejder ved vejskel, gravning)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning/instruktion (fx samlet vejledning i vejloven, instruktion om råden over vejareal)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 132. Kommunalbestyrelsernes afgørelser efter denne lov kan påklages til transportministeren, for så vidt angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 3. Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Stk. 2. Administrationen af statsvejene henlægges til Vejdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 73. Der skal søges om vejmyndighedens tilladelse, inden der foretages forandringer, herunder opgravning m.v., på en offentlig vejs areal."
+    },
+    {
+     "url": "https://www.vejdirektoratet.dk/api/drupal/kls-download/7deda18a-2a71-4ecd-9cfa-44b9c1f85e96",
+     "citat": "Instruktion Råden over vejareal Ansvar og pligter i forbindelse med vejarbejde på statsvejnettet Oktober 2023"
+    },
+    {
+     "url": "https://www.vejdirektoratet.dk/api/drupal/kls-download/7deda18a-2a71-4ecd-9cfa-44b9c1f85e96",
+     "citat": "En instruktion beskriver præcist hvordan konkrete opgaver og aktiviteter skal udføres. Instruktioner SKAL følges"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "7) Vejlednings- og informationsvirksomhed over for andre offentlige myndigheder, organisationer, private m.fl."
+    }
+   ]
+  },
+  {
+   "id": "sty-vejdirektoratet",
+   "felt": "url",
+   "vaerdi": "https://www.vejdirektoratet.dk/sektion/om-os",
+   "belaeg": [
+    {
+     "url": "https://www.vejdirektoratet.dk/sektion/om-os",
+     "citat": "Om os | Vejdirektoratet Forside"
+    }
+   ]
+  },
+  {
+   "id": "vejl-satsvejledning-leje-almen",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant; beløbene reguleres årligt efter nettoprisindekset",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Beløbene og beløbsgrænserne reguleres én gang årligt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Beløb og beløbsgrænser reguleres efter udviklingen i Danmarks Statistiks nettoprisindeks"
+    }
+   ]
+  },
+  {
+   "id": "vejl-satsvejledning-leje-almen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-satsvejledning-leje-almen",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/9886/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-satsvejledning-leje-almen",
+   "felt": "opdatering",
+   "frekvens": "årligt",
+   "versionshistorik": "Der udstedes en ny vejledning hvert år, typisk i september året før: 2025-udgaven (VEJ nr. 9695 af 10/09/2024), 2026-udgaven (VEJ nr. 9886 af 04/09/2025) og 2027-udgaven (VEJ nr. 9959 af 08/09/2026), hvis satser gælder fra 1/1/2027. Retsinformation har ældre udgaver, bl.a. udgaven for 2003 (VEJ nr. 86 af 27/08/2002).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Beløbene og beløbsgrænserne reguleres én gang årligt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9695",
+     "citat": "2024 2024-09-10 2024-09-14 2026-01-31 Valid 9695 Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9695",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "2025 2025-09-04 2025-09-06 2026-01-31 Valid 9886 Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+     "citat": "2026 2026-09-08 2026-09-09 2026-09-09 Valid 9959 Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+     "citat": "Lejelovens beløb og beløbsgrænser fastsættes pr. 1. januar 2027 til følgende beløb:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/mt/2002/86",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen for 2003 2002 2002-08-27"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Flere kanter har ny beskrivelse, som skal rettes i hånden. Vejledningen om satser findes også i en udgave for 2027 (VEJ nr. 9959 af 08/09/2026). Kanten fra AFI-loven til direktiv 2014/94/EU er historisk, da direktivet er ophævet. Vejledningen om satser beskrives som udstedt typisk i september året før, fordi en ældre udgave er fra august. Høringsperioden for landsplandirektivet om sommerhusområder er udeladt, fordi den ikke er vist. Henvisningen til en præcisering fra juli 2026 er udeladt af kanten om ladepunkter, fordi den ikke er vist."
+}

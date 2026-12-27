@@ -1,0 +1,204 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-domsdatabasen",
+   "felt": "licens",
+   "tekst": "Det er gratis at hente offentliggjorte afgørelser. API-adgang er forbeholdt personer og myndigheder med et anerkendelsesværdigt formål; den må ikke gøres tilgængelig for andre og må kun bruges til formålet.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/generelt-om-domsdatabasen/",
+     "citat": "Til gengæld er det med Domsdatabasen gratis at hente offentliggjorte afgørelser."
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "API-adgang til Domsdatabasen er forbeholdt juridiske eller fysiske personer eller offentlige myndigheder med et anerkendelsesværdigt formål"
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "API-adgangen til Domsdatabasen må ikke gøres tilgængelig for andre og må kun bruges til det anerkendelsesværdige formål."
+    }
+   ]
+  },
+  {
+   "id": "dom-domstolene",
+   "felt": "licens",
+   "tekst": "Domstolenes Domsdatabase: det er gratis at hente offentliggjorte afgørelser. API-adgang kræver et anerkendelsesværdigt formål; den må ikke gøres tilgængelig for andre og må kun bruges til formålet.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/generelt-om-domsdatabasen/",
+     "citat": "Domsdatabasen er en del af digitaliseringen af Danmarks Domstole"
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/generelt-om-domsdatabasen/",
+     "citat": "Til gengæld er det med Domsdatabasen gratis at hente offentliggjorte afgørelser."
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "API-adgang til Domsdatabasen er forbeholdt juridiske eller fysiske personer eller offentlige myndigheder med et anerkendelsesværdigt formål"
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "API-adgangen til Domsdatabasen må ikke gøres tilgængelig for andre og må kun bruges til det anerkendelsesværdige formål."
+    }
+   ]
+  },
+  {
+   "id": "dom-domstolene",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Domsdatabasen har offentliggjort afgørelser siden januar 2022.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/generelt-om-domsdatabasen/",
+     "citat": "Med Domsdatabasen er det muligt for borgere løbende at følge med i en del af de domme, der afsiges af domstolene i Danmark og Grønland."
+    },
+    {
+     "url": "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+     "citat": "Domsdatabasen har offentliggjort afgørelser siden januar 2022."
+    }
+   ]
+  },
+  {
+   "id": "dom-boligretten",
+   "felt": "opdatering",
+   "frekvens": "Domsdatabasen, hvor boligretssag er en sagstype, opbygges løbende med prioritering af de overordnede retter; fra byretterne kommer kun et mindre udvalg.",
+   "versionshistorik": "Domsdatabasen har offentliggjort afgørelser siden januar 2022.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+     "citat": "Sagstyper angiver enten sagens overordnede tema fx en boligretssag"
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter"
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Det betyder, at Domsdatabasen også vil indeholde et mindre udvalg af afgørelser fra byretterne."
+    },
+    {
+     "url": "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+     "citat": "Domsdatabasen har offentliggjort afgørelser siden januar 2022."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "licens",
+   "tekst": "Dansk Standard har ophavsretten; køb giver ét eksemplar, og elektronisk adgang for flere kræver tilladelse. AI-brug kræver som udgangspunkt licensaftale og kun i internt, lukket miljø, ikke træning af eksterne værktøjer. Ifølge DS giver tekst- og datamining-reglerne ikke tilstrækkeligt grundlag; SD-licens alene dækker ikke AI-baseret eller automatiseret behandling.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website. The purchase of a standard merely entitles the purchaser to the single copy."
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Similarly, permission will have to be applied for if the standard is to be made available in electronic form to more than one user."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Kunder, der ønsker at anvende danske standarder (standarder adopteret af Dansk Standard) i AI-applikationer, skal som udgangspunkt have indgået en licensaftale med Dansk Standard"
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "En SD-licensaftale giver ikke adgang til at anvende standarder til AI-baseret eller automatiseret behandling."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "opdatering",
+   "frekvens": "Ikke angivet. Databasen har over 27.000 standarder og håndbøger; man kan abonnere på besked om nye versioner.",
+   "versionshistorik": "Kataloget oplyser om tilbagetrukne standarder og eventuelle erstatninger; hvor langt tilbage det går, er ukendt.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "you have the choice among more than 27,000 standards and handbooks in our database"
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "you will be notified electronically when a new version of the standard becomes available"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Moreover, it contains information about withdrawn DS publications or standards as well as any replacements."
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "opdatering",
+   "frekvens": "Ikke angivet. Databasen har over 27.000 standarder og håndbøger; man kan abonnere på besked om nye versioner.",
+   "versionshistorik": "Kataloget oplyser om tilbagetrukne standarder og eventuelle erstatninger; hvor langt tilbage det går, er ukendt.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "you have the choice among more than 27,000 standards and handbooks in our database"
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "you will be notified electronically when a new version of the standard becomes available"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Moreover, it contains information about withdrawn DS publications or standards as well as any replacements."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-1717",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Dansk Standards temaside om DS/EN 1717 linker til køb af standarden ('Køb standarden').",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/standarder-fns-verdensmaal/sikring-af-drikkevand",
+     "citat": "Sikring mod forurening af drikkevand i vandinstallationer samt generelle krav til tilbagestrømssikringer"
+    },
+    {
+     "url": "https://www.ds.dk/da/standarder-fns-verdensmaal/sikring-af-drikkevand",
+     "citat": "Krav og vejledning. Køb standarden"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "All standards and publications that can be ordered and purchased from this website have been approved and published by Danish Standards."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "opdatering",
+   "frekvens": "Løbende; Dansk Standards liste over standarderne i pakken opdateres ugentligt.",
+   "versionshistorik": "Delene udgives med tillæg og rettelser, fx DS/HD 60364-5-52:2011+A11+Ret.1+Till.1+Ret.2+A12+Ret.3+A1:2025; ældre udgavers omfang er ukendt.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "Standarderne opdateres løbende, så du altid har adgang til de gældende udgaver"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "Denne liste opdateres ugentligt. Der kan derfor forekomme standarder, som er tilføjet, ændret eller udgået siden sidste opdatering."
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "DS/HD 60364-5-52:2011+A11+Ret.1+Till.1+Ret.2+A12+Ret.3+A1:2025 (SIK)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Dansk Standards AI-vilkår (https://www.ds.dk/da/kundeservice/ai-vilkaar) forbyder AI-brug uden licens og afviser tekst- og datamining-grundlag; standardtekst bør holdes ude af søgekorpusset. Videre hentning fra ds.dk blev stoppet efter læsningen. domstol.dk svarer 403 (botcheck)."
+}

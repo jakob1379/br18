@@ -1,0 +1,651 @@
+{
+ "batch": "25",
+ "plan": [
+  {
+   "id": "a17-0466",
+   "hvor": "bv-roercenter-anvisninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0467",
+   "hvor": "bv-roercenter-anvisninger.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sagde, at RC 027 ligger på bygningsreglementet.dk, og at de øvrige må tilkøbes. Teknologisk Institut giver RC 027 og mange andre gratis; kun nogle fås kun på papir mod betaling.",
+   "tredje_grund": "Ændringen står: mange af de øvrige hentes gratis, ikke kun tilkøbes; RC 027 gratis hos Teknologisk Institut. Lille rest: \"kun i papirudgave\" (005, 006) er instituttets ord, men Molios blad fra 2021 udbyder dem som tilkøb til Teknikdata.",
+   "tredje_citat": "Rørcenter-anvisning 018. Store nedsivningsanlæg. Dimensionering og udførelse, august 2012. Pris 220 kr. Denne anvisning kan også downloades gratis her:"
+  },
+  {
+   "id": "a17-0468",
+   "hvor": "bv-roercenter-anvisninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljen '2012-udgave' for RC 017 er ikke vist; siderne viser 2. udgave, maj 2019. Numrene 005, 006, 021 og 026 står i Molios produktblad."
+  },
+  {
+   "id": "a17-0469",
+   "hvor": "bv-roercenter-anvisninger.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt en arbejdsnote om åben licens og sagde, at kun enkelte, styrelsesfinansierede anvisninger er frie og resten kommercielle. Teknologisk Instituts liste giver mange anvisninger gratis.",
+   "tredje_grund": "Ændringen står: langt flere end \"enkelte\" er frie, og siden siger intet om styrelsesfinansiering af dem. \"Ikke fundet nogen åben licens\" var en arbejdsnote.",
+   "tredje_citat": "Rørcenter-anvisning 023. Regnvandsventilen, marts 2018. Pris 220 kr. Denne anvisning kan også downloades gratis her:"
+  },
+  {
+   "id": "a17-0470",
+   "hvor": "bv-roercenter-anvisninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ingen fast frekvens, revideres efter behov' står ingen steder. 2012-udgaven og 'supplement til RC 017 og RC 027' er heller ikke vist.",
+   "tredje_grund": "Ændringen står: \"ingen fast frekvens, revideres efter behov\" står hverken på listen eller i 017/036; 017 viser \"2. udgave\" uden år for 1. udgave; 036 kalder sig \"tilsvarende\" 017 og 027, ikke supplement.",
+   "tredje_citat": "Der var ønske om at guidelinen tillige udkom som Rørcenter-anvisning, og dermed tilsvarende Rørcenter-anvisning nr. 17 Legionella og nr. 27 Vandinstallationer."
+  },
+  {
+   "id": "a17-0472",
+   "hvor": "bv-sbi-anvisninger.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Adressen var side 7 i en bladret liste; siden angiver selv https://www.anvisninger.dk/oversigt som sin kanoniske adresse.",
+   "tredje_grund": "Ændringen står: den gamle adresse er side 7 i en bladret liste, og sidens egen kildekode angiver /oversigt som kanonisk (citatet er fra HTML-koden).",
+   "tredje_citat": "<link href=\"https://www.anvisninger.dk/oversigt\" rel=\"canonical\"/>"
+  },
+  {
+   "id": "a17-0473",
+   "hvor": "bv-sbi-anvisninger.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0474",
+   "hvor": "bv-sbi-anvisninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljen 'Akademisk Forlag' for SBi 281 er ikke vist; anvisninger.dk nævner BUILD som udgiver."
+  },
+  {
+   "id": "a17-0487",
+   "hvor": "dom-byretterne.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Byretspræsidenten fremgår af retsplejelovens § 10."
+  },
+  {
+   "id": "a17-0488",
+   "hvor": "dom-byretterne.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0489",
+   "hvor": "dom-byretterne.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "domstol.dk svarede 403 på siden; der findes ingen lokal kopi, og ingen anden officiel side viser adressens indhold.",
+   "dommer_grund": "Intet belæg: domstol.dk svarede 403, så sidens indhold er ikke set.",
+   "tredje_grund": "Siden https://www.domstol.dk/alle-retsinstanser/ findes ikke i cachen (403 hos finderen), så intet på domænet kan vise, at den er byretternes. Påstanden er ikke modsagt; den er blot ikke set.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0490",
+   "hvor": "dom-byretterne.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Domsdatabasen har også ældre afgørelser, ikke kun fra 2022, og kun dommernavne ved de overordnede retter bevares. Sidedetaljen om UfR er ikke vist.",
+   "tredje_grund": "Ændringen står: databasen har afgørelser fra før 2022, og dommernavne bevares kun ved de overordnede retter. CBS skriver \"efter lanceringen\", men Domsdatabasens egen nyhed går forud.",
+   "tredje_citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser"
+  },
+  {
+   "id": "a17-0492",
+   "hvor": "dom-byretterne.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten begyndte med en arbejdsnote om, at ingen åben licens var set.",
+   "tredje_grund": "Ændringen står: \"Ingen åben licens set\" er en arbejdsnote; resten af teksten er uændret, og ingen kilde udtaler sig om en åben licens.",
+   "tredje_citat": "Domsdatabasen er tilgængelig for enhver. Opslag i og udskrifter fra Domsdatabasen er afgiftsfri."
+  },
+  {
+   "id": "a17-0493",
+   "hvor": "dom-byretterne.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Dækningen begynder ikke ved lanceringen i 2022; databasen har også ældre afgørelser. 'Statiske afgørelser' er en sidedetalje uden citat.",
+   "tredje_grund": "Ændringen står: dækningen begynder ikke ved lanceringen i 2022. Bekendtgørelsen siger desuden \"snarest muligt\", ikke \"hurtigst muligt\".",
+   "tredje_citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser"
+  },
+  {
+   "id": "a17-3403",
+   "hvor": "kant dom-byretterne|domstolsproevelse|sty-familieretshuset",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 40 undtager siden 1. januar 2026 også erklæringer (lov nr. 1642 af 16/12/2025) og desuden bl.a. aktindsigt.",
+   "tredje_grund": "Ændringen står: § 40 undtager også erklæringer (lovens § 8, nr. 4, i kraft 1. januar 2026), og aktindsigt (§ 40, stk. 2); den gamle opregning var for snæver.",
+   "tredje_citat": "I § 40, stk. 1, 1. pkt., indsættes efter »bevilling«: »eller erklæring«."
+  },
+  {
+   "id": "a17-0497",
+   "hvor": "dom-hoejesteret.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At der ikke kan anlægges sag direkte ved Højesteret, hviler på § 224 (1. instans er byretten)."
+  },
+  {
+   "id": "a17-0498",
+   "hvor": "dom-hoejesteret.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet bevisoptagelse er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0499",
+   "hvor": "dom-hoejesteret.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "hoejesteret.dk svarede 403; der findes ingen lokal kopi.",
+   "dommer_grund": "Intet belæg: hoejesteret.dk svarede 403, så sidens indhold er ikke set.",
+   "tredje_grund": "http://www.hoejesteret.dk/ findes ikke i cachen (403 hos finderen), så sidens tilhørsforhold er ikke set. Påstanden er ikke modsagt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0500",
+   "hvor": "dom-hoejesteret.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Domsdatabasen har også ældre afgørelser, ikke kun fra 2022. Sidedetaljerne om hoejesteret.dk og UfR kunne ikke efterses (403).",
+   "tredje_grund": "Ændringen står: \"fra 2022\" modsiges af Domsdatabasens egen nyhed. Sætningen om hoejesteret.dk er uændret og ikke efterset.",
+   "tredje_citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser"
+  },
+  {
+   "id": "a17-0501",
+   "hvor": "dom-hoejesteret.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten begyndte med en arbejdsnote om, at ingen åben licens var set.",
+   "tredje_grund": "Ændringen står: kun arbejdsnoten \"Ingen åben licens set\" er fjernet; resten er uændret.",
+   "tredje_citat": "Domsdatabasen er tilgængelig for enhver. Opslag i og udskrifter fra Domsdatabasen er afgiftsfri."
+  },
+  {
+   "id": "a17-0502",
+   "hvor": "dom-hoejesteret.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'Statiske afgørelser' er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-3020",
+   "hvor": "kant dom-hoejesteret|klageinstans|dom-landsretterne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0503",
+   "hvor": "dom-landsretterne.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Østre Landsret har ikke sager fra Grønland; Grønland har sin egen landsret.",
+   "tredje_grund": "Ændringen står: Grønland har egen landsret; loven lægger kun Øerne (§ 5) og færøske appelsager (§ 1023) under Østre Landsret. Søgning på \"Grønland\" viser ingen henlæggelse til Østre Landsret.",
+   "tredje_citat": "en erklæring fra vedkommende landsret, herunder Grønlands Landsret,"
+  },
+  {
+   "id": "a17-0504",
+   "hvor": "dom-landsretterne.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet kære i boligretssager er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0505",
+   "hvor": "dom-landsretterne.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "domstol.dk svarede 403; der findes ingen lokal kopi.",
+   "dommer_grund": "Intet belæg: domstol.dk svarede 403, så sidens indhold er ikke set.",
+   "tredje_grund": "https://www.domstol.dk/oestrelandsret/ findes ikke i cachen (403 hos finderen), så sidens indhold er ikke set. Påstanden er ikke modsagt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0506",
+   "hvor": "dom-landsretterne.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Databasen rummer også domme afsagt før lanceringen. Sidedetaljerne om PDF på domstol.dk og UfR kunne ikke efterses (403).",
+   "tredje_grund": "Ændringen står: \"domme afsagt efter lanceringen\" er forkert. PDF på domstol.dk og UfR-sætningen er uændrede og ikke efterset.",
+   "tredje_citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser"
+  },
+  {
+   "id": "a17-0507",
+   "hvor": "dom-landsretterne.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplet BS-11396/2022-OLR fra domstol.dk kunne ikke efterses (403), og 'som set' var en arbejdsnote. Formatet er vist med eksempler fra Skatteforvaltningens appelliste.",
+   "tredje_grund": "Ændringen står: eksemplet BS-11396/2022-OLR og \"set på domstol.dk\" kan ikke efterses (findes ikke i nogen cachet side); formatet er vist med andre eksempler.",
+   "tredje_citat": "Sags-nr: BS-41755/2021-OLR"
+  },
+  {
+   "id": "a17-0509",
+   "hvor": "dom-landsretterne.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'Afgørelserne er statiske' er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-3022",
+   "hvor": "kant dom-landsretterne|klageinstans|dom-byretterne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1080",
+   "hvor": "kilde-domsdatabasen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1081",
+   "hvor": "kilde-domsdatabasen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten 'faglig viden' var en arbejdsnote, og dom-noten beskrev udvalget ved åbningen; nu vises det nuværende udvalg.",
+   "tredje_grund": "Ændringen står: noten \"faglig viden\" er en arbejdsnote, og siden beskriver det nuværende udvalg, ikke kun udvalget ved åbningen.",
+   "tredje_citat": "Domsdatabasen indeholder både civile afgørelser samt afgørelser i straffesager af særlig offentlig interesse."
+  },
+  {
+   "id": "a17-2919",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-byretterne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2920",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-domstolene",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen indeholdt arbejdsnoten 'faglig viden'.",
+   "tredje_grund": "Ændringen står: kun arbejdsnoten \"(faglig viden)\" er fjernet; indholdet af påstanden er uændret.",
+   "tredje_citat": "De almindelige domstole er Højesteret, landsretterne og byretterne samt Sø- og Handelsretten og Tinglysningsretten."
+  },
+  {
+   "id": "a17-2921",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-hoejesteret",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2922",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-landsretterne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2923",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|naevn-procesbevillingsnaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2924",
+   "hvor": "kant lov-retsplejeloven|hjemmel_for|sty-rigsadvokaten",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1657",
+   "hvor": "min-justits.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1658",
+   "hvor": "min-justits.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Lovforslag/lov' stod samlet som bindende, men et lovforslag er ikke gældende ret. Lov og lovforslag er delt i to typer.",
+   "tredje_grund": "Ændringen står: \"lovforslag/lov\" som bindende dækker et forslag, der ikke er lov; ingen kilde kalder lovforslag bindende.",
+   "tredje_citat": "Forslag til Lov om ændring af straffeloven, retsplejeloven og forskellige andre love"
+  },
+  {
+   "id": "a17-1659",
+   "hvor": "min-justits.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1660",
+   "hvor": "min-justits.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sluttede med arbejdsbemærkningen 'Ingen API eller RSS set'.",
+   "tredje_grund": "Ændringen står: kun arbejdsnoten \"Ingen API eller RSS set\" er fjernet; de cachede sider viser ingen RSS.",
+   "tredje_citat": "ORGANISATIONSDIAGRAM OVER JUSTITSMINISTERIETS DEPARTEMENT JUSTITSMINISTEREN DEPARTEMENTSCHEFEN"
+  },
+  {
+   "id": "a17-1661",
+   "hvor": "min-justits.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1662",
+   "hvor": "min-justits.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt arbejdsnoter ('set i', 'ikke undersøgt') og en ikke efterprøvet slutning om øvrigt indhold.",
+   "tredje_grund": "Ændringen står: arbejdsnoterne er fjernet, og sætningen om øvrigt indhold havde ingen kilde; de cachede ministeriesider viser ingen ophavsretsvilkår.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1663",
+   "hvor": "min-justits.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Flere gange om måneden' har intet citat, 'senest set' var en arbejdsnote, og fraværet af versionshistorik kan ikke vises.",
+   "tredje_grund": "Ændringen står: ingen cachet side siger \"løbende\" eller \"flere gange om måneden\", og \"senest set\" var en arbejdsnote.",
+   "tredje_citat": "vil styrke kontrollen af dyrevelfærd markant 8. september 2026"
+  },
+  {
+   "id": "a17-1664",
+   "hvor": "min-justits.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1851",
+   "hvor": "org-build-aau.tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Ret perioden: navnet BUILD gælder fra 1. januar 2020, ikke 'i brug senest 2019'.",
+   "mangler": "Perioden 1947–2006, fusionen med Aalborg Universitet 1/1/2007 og flytningen til Sydhavnen 2012",
+   "begrundelse": "Navnet BUILD kom ved fusionen med Institut for Byggeri og Anlæg 1/1/2020, ikke 'senest 2019'. Året 1947, fusionen med AAU 1/1/2007 og flytningen 2012 er ikke vist på officiel side; websøgning var ikke til rådighed.",
+   "dommer_grund": "Perioden 1947–2006, fusionen med AAU 2007 og flytningen 2012 er ikke vist; BUILD-navnet dateres til 1/1/2020.",
+   "tredje_grund": "Sænkningen står: perioden 1947–2006, fusionen med AAU 1/1/2007 og flytningen 2012 står ikke på nogen cachet officiel side; BUILD-navnet dateres til 1/1/2020, ikke \"senest 2019\".",
+   "tredje_citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG)"
+  },
+  {
+   "id": "a17-1852",
+   "hvor": "org-build-aau.hjemmel",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Grundlæggelsen 1947, sektorforskningsinstitut under Økonomi- og Erhvervsministeriet og fusionen 1/1/2007",
+   "begrundelse": "Siderne viser instituttet ved Aalborg Universitet og navnet BUILD fra 2020, men ikke grundlæggelsen 1947, sektorforskningsstatus under ministeriet eller fusionen 2007. Websøgning var ikke til rådighed.",
+   "dommer_grund": "Grundlæggelsen 1947, sektorforskningsstatus under ministeriet og fusionen med AAU 1/1/2007 er ikke vist.",
+   "tredje_grund": "Sænkningen står: grundlæggelsen 1947, sektorforskningsstatus under ministeriet og fusionen 1/1/2007 mangler; søgt i alle cachede sider, der nævner Statens Byggeforskningsinstitut.",
+   "tredje_citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG)"
+  },
+  {
+   "id": "a17-1853",
+   "hvor": "org-build-aau.dokumenttyper",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "dommer_grund": "Vejledende for forskningsrapport er uden belæg; 'ikke lovgivning, frivilligt at følge' gælder kun SBi-anvisningerne.",
+   "tredje_grund": "Sænkningen står: citatet gælder kun SBi-anvisningerne. Hverken BUILDs sider eller forskningspublikationen siger, at rapporter er vejledende.",
+   "tredje_citat": "De er ikke lovgivning, og det er derfor frivilligt at følge dem."
+  },
+  {
+   "id": "a17-1854",
+   "hvor": "org-build-aau.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3284",
+   "hvor": "kant org-build-aau|udsteder|bv-sbi-anvisninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1900",
+   "hvor": "org-molio.tidligere_navne[Byggecentrum (Byggecentrum Erhvervsdrivende Fond)]",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Sammenlægningen af Byggecentrum og bips kunne ikke findes: orbit.dtu.dk gav 403, de anførte PDF'er 404, og Molios sider og årsrapport 2025 nævner den ikke. Websøgning var ikke til rådighed.",
+   "dommer_grund": "Intet belæg for sammenlægningen med bips i 2016; anførte kilder gav 403 og 404.",
+   "tredje_grund": "Sænkningen står: årsrapporten nævner kun Byggecentrum som udstilling; ingen cachet side viser sammenlægningen med bips eller foråret 2016.",
+   "tredje_citat": "Derudover ejer og driver Molio konferencecenteret HUSET Middelfart og den tilhørende inden- og udendørs byggeudstilling Byggecentrum."
+  },
+  {
+   "id": "a17-1901",
+   "hvor": "org-molio.tidligere_navne[bips (Foreningen bips / Bips Erhvervsdrivende Fond)]",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Sammenlægningen af Byggecentrum og bips kunne ikke findes: orbit.dtu.dk gav 403, de anførte PDF'er 404, og Molios sider og årsrapport 2025 nævner den ikke. Websøgning var ikke til rådighed.",
+   "dommer_grund": "Intet belæg for perioden 2003–2016 eller sammenlægningen; anførte kilder gav 403 og 404.",
+   "tredje_grund": "Sænkningen står: ingen cachet Molio-side nævner bips, perioden 2003–2016 eller sammenlægningen; de anførte kilder er ikke i cachen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1902",
+   "hvor": "org-molio.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1903",
+   "hvor": "org-molio.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "CCS-klassifikation af Prisdata og 'fra BR18' er sidedetaljer uden citat; 'vejledende' hviler på Molios licensvilkår."
+  },
+  {
+   "id": "a17-1904",
+   "hvor": "org-molio.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Login sker nu med Microsoft-login eller e-mail og engangskode, ikke brugernavn/kodeord. Locklizard for tillægsabonnementer er ikke vist.",
+   "tredje_grund": "Ændringen står: login er ikke brugernavn/kodeord. LockLizard vises kun for e-bøger, ikke for tillægsabonnementer; helpdesk-siden er ikke i cachen.",
+   "tredje_citat": "Log ind med dit Microsoft-login eller email og engangskode."
+  },
+  {
+   "id": "a17-1905",
+   "hvor": "org-molio.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Startdato 16.10.1999, binavne og produktionsenhedens P-nr. 1003151925",
+   "begrundelse": "Årsrapporten viser fondens navn, CVR-nummer og adresse, men ikke startdato, binavne eller P-nummer; CVR-kilden gav 404 og companydata 403.",
+   "dommer_grund": "Startdato, binavne og P-nummer 1003151925 er ikke vist; kun navn, CVR og adresse.",
+   "tredje_grund": "Sænkningen står: navn, CVR og adresse er vist; startdato 16.10.1999, binavne og P-nr. 1003151925 findes ikke i årsrapporten eller nogen cachet side.",
+   "tredje_citat": "CVR-nr.: 63 03 50 17"
+  },
+  {
+   "id": "a17-1906",
+   "hvor": "org-molio.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Locklizard-beskyttelse af tillægsabonnementer i Byggedata er ikke vist; vilkårene hedder nu licensvilkår og salgsbetingelser.",
+   "tredje_grund": "Ændringen står: LockLizard er kun vist for e-bøger, ikke for tillægsabonnementer i Byggedata. Ikke modbevist; helpdesk-siden er ikke i cachen.",
+   "tredje_citat": "Har du installeret din e-bog på en tablet eller smartphone, skal du være opmærksom på, at LockLizard-vieweren ikke understøtter print."
+  },
+  {
+   "id": "a17-3292",
+   "hvor": "kant org-molio|udsteder|bv-sbi-anvisninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2226",
+   "hvor": "sty-rigsadvokaten.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at meddelelsen er 'vejledende udadtil', at klageafgørelser er bindende (kun at de ikke kan påklages), eller at vejledninger og Vidensbasen er vejledende.",
+   "tredje_grund": "Ændringen står: hverken \"vejledende udadtil\", bindende klageafgørelser eller vejledende vejledninger/Vidensbase står i § 99, meddelelsen eller anklagemyndighedens sider.",
+   "tredje_citat": "Rigsadvokaten behandler klager over afgørelser truffet af statsadvokaterne som 1. instans."
+  },
+  {
+   "id": "a17-2227",
+   "hvor": "sty-rigsadvokaten.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2228",
+   "hvor": "sty-rigsadvokaten.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten sluttede med arbejdsbemærkningen 'Ingen API set'. ELI-adgangen på Retsinformation følger registrets regel og er ikke selvstændigt efterprøvet.",
+   "tredje_grund": "Ændringen står: arbejdsnoten \"Ingen API set\" er fjernet, og Vidensbasen rummer mere end retningslinjer.",
+   "tredje_citat": "Vi har også masser af dybdegående viden som domsafsigelser, retspraksis, praksisoversigter mm. i vores vidensbase."
+  },
+  {
+   "id": "a17-2229",
+   "hvor": "sty-rigsadvokaten.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "CVR-nummeret står på anklagemyndigheden.dk; teksten sagde 'ikke set'.",
+   "tredje_grund": "Ændringen står: CVR-nummeret findes, så \"CVR-nr. ikke set\" var forkert.",
+   "tredje_citat": "EAN: 5798000081826 CVR: 17 14 36 11"
+  },
+  {
+   "id": "a17-3108",
+   "hvor": "kant min-justits|ressortansvar|sty-rigsadvokaten",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "'Øverste forvaltningschef' står ikke i § 98 (overordnet og tilsyn). Udnævnelsen af ny rigsadvokat 1/6/2026 er ikke vist; ministeriets side nævner kun, hvem der er rigsadvokat.",
+   "tredje_grund": "Ændringen står: § 98 siger ikke \"øverste forvaltningschef\", og ministeriets side navngiver rigsadvokaten uden udnævnelse eller tiltrædelsesdato 1/6/2026.",
+   "tredje_citat": "Justitsministeren er de offentlige anklagere overordnet og fører tilsyn med disse."
+  },
+  {
+   "id": "a17-3371",
+   "hvor": "kant sty-rigsadvokaten|udsteder|cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Quotes not found: 0. Claims waiting for Retsinformation: 0. WebSearch: 2 calls, both refused (budget used up), so 0 searches ran. I did not go around the limit. A follow-up message from the user renews it.\n\nNot settled: a17-0489, 0499, 0505 (domstol.dk and hoejesteret.dk answer 403), a17-1900 and 1901 (no official page found for the Byggecentrum and bips merger). Delvist: a17-1851, 1852, 1905.\n\nLeast sure:\n- a17-2226: I changed \"blandet\" to \"bindende\" (internal only) and set complaint decisions and guidance to \"ukendt\".\n- a17-2920: I kept the Working Environment Act §§ 82-83 detail; it combines the penalty provision with retsplejeloven § 686, so it is an inference.\n- a17-1657: the quoted order only shows the 3 June 2026 resolution moving animal welfare control to Justitsministeriet.\n- a17-0472: URL changed to the page's own canonical address (/oversigt instead of page 7).\n- a17-0492 and 0501: \"persondataregler kan begrænse genbrug\" kept without a quote.\n- a17-1903: \"vejledende\" rests on Molio's licence terms.\n- a17-1851: the page arguably contradicts \"BUILD in use latest 2019\", which would make it rettet. I kept delvist and put the correction in haand.\n\nFix before more batches:\n1. domstol.dk, hoejesteret.dk, ft.dk, orbit.dtu.dk refuse the fetch tool. Claims that rest only on them will end as kunne-ikke-kontrolleres every time. Decide on a rule or a manual pass.\n2. The batch cites dead pages (Molio PDFs and the RC 027 PDF on bygningsreglementet.dk give 404) and lovguiden.dk as sole source for several claims.\n3. The brief has no rule for bindende \"blandet\" (does each half need a quote?), or for ELI in a body's access list (pilot ruling 1 only covers documents).\n4. git status fails in this worktree (git-lfs not found outside nix develop), so I did not confirm the tree with git. I wrote only the three files above and scratch files; populate also stored fetched pages in the shared quote cache.",
+  "judge": "Per finder outcome: holder 30 baerer + 1 delvist; rettet 25 baerer; delvist 3 delvist; kunne-ikke-kontrolleres 5 baerer-ikke (does not lower). undersoegt 'nej': 0. No claim lowered wrongly; no unnecessary correction flagged.\n\nMy own lowering: org-build-aau.dokumenttyper (finder 'holder'). Nothing shows that 'forskningsrapport' is vejledende; the Molio quote covers only SBi-anvisninger.\n\nPassed as baerer because the core holds, but these details are shown nowhere in the evidence. Fix or drop them:\n- bv-roercenter-anvisninger.identifikatorer: '2012-udgave' of 017. The finder itself calls it unshown in the .opdatering correction.\n- 'statiske afgørelser' in opdatering for dom-byretterne, dom-hoejesteret and dom-landsretterne (the finder admits no quote).\n- dom-byretterne.adgang and dom-hoejesteret.adgang keep the UfR paywall (and hoejesteret.dk), and dom-landsretterne.adgang keeps domstol.dk PDFs and UfR, although the finder says they could not be checked.\n- dom-hoejesteret.hjemmel: 'Grundloven' and 'no case can be brought directly' have no quote.\n- dom-byretterne.hjemmel: 'each court led by a president' is shown only for Copenhagen and Glostrup.\n- org-molio.adgang: 'fuldtekstindekseret' and 'gældende eller udgået' for Byggedata are unshown.\n- org-molio.dokumenttyper: 'GWP-data fra BR18' is unshown.\n- bv-sbi-anvisninger.identifikatorer: the title, '1. udgave' and 'Akademisk Forlag' for anvisning 281 are unshown; the page shows BUILD as publisher.",
+  "third": "Counts: baerer/delvist/baerer_ikke cover all 64 claims after the third reading (nothing moved from the judge). lowerings_upheld covers all 34 re-read entries: 25 \"rettet\", 3 \"delvist\" by the finder, org-build-aau.dokumenttyper (judge only) and 5 \"kunne-ikke-kontrolleres\" with judge \"baerer-ikke\".\n\n- The 5 are not real lowerings. The 3 domstol.dk/hoejesteret.dk URLs (403, no cached copy) and the 2 Molio former names (bips merger) are unseen, not disproved. \"opretholdt\" there only means no quote can carry them; do not mark them wrong.\n- a17-1904/1906: LockLizard appears in the cache only for e-books. The Molio helpdesk page the registry relied on for Byggedata add-ons is not cached, so that part is unshown, not disproved.\n- a17-0467: the new note says 005 and 006 come on paper only (Teknologisk's wording), but Molio's 2021 sheet offers them as Teknikdata add-ons. Worth a wording fix.\n- a17-0490/0493/0500/0506: CBS says Domsdatabasen holds judgments from after the 2022 launch; Domsdatabasen's own news says 2020 onwards plus older ones. I followed the official source.\n- a17-0472: the quote is the canonical link in the HTML source, not visible page text.\n- Unchanged sentences kept inside corrected values (domstol.dk PDFs, hoejesteret.dk, UfR behind paywall) remain unchecked."
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "batch": "12",
+ "plan": [
+  {
+   "id": "a17-0100",
+   "hvor": "bek-byggevarer-cpr2024.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0101",
+   "hvor": "bek-byggevarer-cpr2024.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0102",
+   "hvor": "bek-byggevarer-cpr2024.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0104",
+   "hvor": "bek-byggevarer-cpr2024.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "\"Erstatter over 10-15 år\" er et forventet forløb, som kun en høringsnotifikation viser. Ændringen ved BEK 11/2026 manglede.",
+   "tredje_grund": "Versionshistorikken manglede ændringen ved BEK 11/2026. Den gamle sætning om 10-15 år er ikke forkert: TRIS 27262 skriver det ordret, men i en notifikation af et udkast. Den nye tekst bygger på gældende datoer (8/1/2026 og 8/1/2040).",
+   "tredje_citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+  },
+  {
+   "id": "a17-2778",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-byggevarer-cpr2024",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2961",
+   "hvor": "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2024-3110",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3382",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-byggevarer-cpr2024",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 3/6/2026 for ressortomlægningen er ikke slået op."
+  },
+  {
+   "id": "a17-0909",
+   "hvor": "eu-reg-2011-305.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0910",
+   "hvor": "eu-reg-2011-305.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+  },
+  {
+   "id": "a17-0912",
+   "hvor": "eu-reg-2011-305.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Gældende konsoliderede udgave er 20260529, ikke 20241117. Teksten havde desuden en kildebemærkning til EUR-Lex' felter.",
+   "tredje_grund": "Gældende konsoliderede udgave er 29/05/2026 (02011R0305-20260529). Den gamle værdi 20241117 er to udgaver bagud.",
+   "tredje_citat": "Access current version (29/05/2026) 29/05/2026 All consolidated versions Hide consolidated versions 29/05/2026 08/01/2026 17/11/2024"
+  },
+  {
+   "id": "a17-0913",
+   "hvor": "eu-reg-2011-305.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2558",
+   "hvor": "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder-cpr"
+   ],
+   "begrundelse": "Kanten peger på standarderne under produktdirektiverne; 305/2011 handler om standarderne under byggevareforordningen, som har egen node. \"Faglig viden\" er en arbejdsnote.",
+   "tredje_grund": "305/2011's standarder er byggevarestandarderne, som har egen node (std-harmoniserede-standarder-cpr). Den gamle kant peger på produktdirektivernes node og har en arbejdsnote. Fjern den; dommerens \"baerer\" uden belæg bør ikke bevare den.",
+   "tredje_citat": "Harmonised standards shall be established by the European standardisation bodies listed in Annex I to Directive 98/34/EC on the basis of requests"
+  },
+  {
+   "id": "a17-2559",
+   "hvor": "kant eu-reg-2011-305|henviser_til|std-harmoniserede-standarder-cpr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2570",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2011-305",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2713",
+   "hvor": "kant eu-reg-2011-305|hjemmel_for|eu-reg-2016-364",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0914",
+   "hvor": "eu-reg-2012-1025.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0915",
+   "hvor": "eu-reg-2012-1025.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0916",
+   "hvor": "eu-reg-2012-1025.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+  },
+  {
+   "id": "a17-0918",
+   "hvor": "eu-reg-2012-1025.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "identifikatorer.andet: fjern \"(seneste set)\"",
+   "mangler": "CELEX 32012R1025, ELI-adressen og de konsoliderede udgaver 20151007, 20230709 og 20241213.",
+   "begrundelse": "Dato, EUT-sted og anvendelse står på siden. CELEX, ELI-adressen og de konsoliderede udgaver står ikke som tekst. \"(seneste set)\" er en arbejdsnote.",
+   "dommer_grund": "CELEX 32012R1025 og de konsoliderede udgaver 20151007, 20230709 og 20241213 vises intet sted.",
+   "tredje_grund": "Dato, EUT-sted og anvendelse bæres. De konsoliderede udgaver 20151007 og 20241213 står på ingen af de åbnede sider; 20230709 ses kun inde i en webadresse. CELEX 32012R1025 ses kun som linkmål, ELI-adressen kun i linkmål og metadata. \"(seneste set)\" er en arbejdsnote.",
+   "tredje_citat": "It shall apply from 1 January 2013."
+  },
+  {
+   "id": "a17-2715",
+   "hvor": "kant eu-reg-2012-1025|hjemmel_for|std-harmoniserede-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2716",
+   "hvor": "kant eu-reg-2012-1025|hjemmel_for|std-harmoniserede-standarder-cpr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0928",
+   "hvor": "eu-reg-2016-364.tidligere_navne[Kommissionens beslutning 2000/147/EF (reaktion ved brand)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Startåret 2000 er beslutningens dato."
+  },
+  {
+   "id": "a17-0929",
+   "hvor": "eu-reg-2016-364.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0930",
+   "hvor": "eu-reg-2016-364.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0931",
+   "hvor": "eu-reg-2016-364.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0933",
+   "hvor": "eu-reg-2016-364.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnote om CELEX og ELI fjernet; ELI står på siden og er tilføjet.",
+   "tredje_grund": "Den gamle tekst sagde \"ELI er ikke set\"; siden viser ELI-adressen. Resten var en arbejdsnote.",
+   "tredje_citat": "In force ELI: http://data.europa.eu/eli/reg_del/2016/364/oj"
+  },
+  {
+   "id": "a17-0998",
+   "hvor": "eu-reg-2024-3110.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0999",
+   "hvor": "eu-reg-2024-3110.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1000",
+   "hvor": "eu-reg-2024-3110.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen gav botkontrol; citatet står på en anden EUR-Lex-adresse for samme forordning."
+  },
+  {
+   "id": "a17-1002",
+   "hvor": "eu-reg-2024-3110.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "TRIS 27262 er notifikationen af den reviderede 305/2011-bekendtgørelse, ikke af den supplerende bekendtgørelse til 2024/3110. Sætningen er fjernet.",
+   "tredje_grund": "Teksten under 27262 er udkastet til bekendtgørelsen under 305/2011, ikke den supplerende til 2024/3110. Notifikationen nævner kun, at den nye også er notificeret. Sætningen er desuden ingen identifikator.",
+   "tredje_citat": "Bekendtgørelsen omfatter tilgængeliggørelsen af byggevarer på markedet, bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning."
+  },
+  {
+   "id": "a17-1003",
+   "hvor": "eu-reg-2024-3110.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2569",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2006-1907",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2571",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2012-1025",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2572",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|eu-reg-2019-1020",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2573",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder-cpr"
+   ],
+   "begrundelse": "Kanten peger på standarderne under produktdirektiverne; 2024/3110 handler om byggevarestandarderne, som har egen node. \"Faglig viden\" er en arbejdsnote.",
+   "tredje_grund": "2024/3110 handler om byggevarernes specifikationer, som hører til std-harmoniserede-standarder-cpr. Den gamle kant har forkert endepunkt og en arbejdsnote. Fjern den; dommerens \"baerer\" uden belæg bør ikke bevare den.",
+   "tredje_citat": "‘harmonised technical specifications’ means the performance harmonised standards which have been made mandatory for the purposes of the application of this Regulation"
+  },
+  {
+   "id": "a17-2574",
+   "hvor": "kant eu-reg-2024-3110|henviser_til|std-harmoniserede-standarder-cpr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2719",
+   "hvor": "kant eu-reg-2024-3110|hjemmel_for|std-harmoniserede-standarder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant eu-reg-2024-3110|hjemmel_for|std-harmoniserede-standarder-cpr"
+   ],
+   "begrundelse": "Kanten pegede på standarderne under produktdirektiverne, men gælder kun byggevarer. Henvisningen til \"den belgiske myndighed\" er erstattet af forordningens ophævelsesdato.",
+   "tredje_grund": "Kanten sagde selv \"gælder kun standarder for byggevarer\", så endepunktet skal være -cpr. Henvisningen til den belgiske myndighed bygger på en side uden kopi; art. 94 giver slutdatoen 8/1/2040.",
+   "tredje_citat": "The Commission shall, in accordance with Article 10 of Regulation (EU) No 1025/2012, request one or more European standardisation organisations to draft harmonised standards"
+  },
+  {
+   "id": "a17-2045",
+   "hvor": "std-cen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "AISBL-formen står i CEN's vedtægter; arbejdsnoten er fjernet.",
+   "tredje_grund": "CEN's vedtægter viser AISBL-formen, så noten \"ikke efterprøvet\" er forkert.",
+   "tredje_citat": "An international non-profit Association (AISBL) with enterprise number 0415.455.651 is set up, governed by the relevant Laws of Belgium on international non-profit associations."
+  },
+  {
+   "id": "a17-2046",
+   "hvor": "std-cen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om Eurocodes/CEN/TC 250 er erstattet af det, der står i CEN's arbejdsprogram.",
+   "tredje_grund": "Arbejdsprogrammet viser, at CEN/TC 250 udarbejder Eurocodes; arbejdsnoten skal væk.",
+   "tredje_citat": "The 59 Structural Eurocodes parts produced by CEN/TC 250 ‘Structural Eurocodes’ provide rules on principles of design"
+  },
+  {
+   "id": "a17-2047",
+   "hvor": "std-cen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2048",
+   "hvor": "std-cen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2049",
+   "hvor": "std-cen.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Dommen gør ikke standarderne frit tilgængelige generelt; læseadgangen gælder dem, Kommissionen giver aktindsigt i, via læserum.",
+   "tredje_grund": "Læseadgangen gælder bestemte standarder. DS får besked standard for standard fra Kommissionen; ingen officiel side siger, at alle harmoniserede standarder skal være frit tilgængelige.",
+   "tredje_citat": "Portal for read-only access to national adoptions of specific harmonized European standards for European public access."
+  },
+  {
+   "id": "a17-2050",
+   "hvor": "std-cen.opdatering",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "For CEN/TR nævnes ingen revision efter anmodning fra TC eller CEN/BT; der er ingen fast frist. Mærkningen \"historisk\" er ikke set.",
+   "dommer_grund": "Versionshistorikken siger, at erstattede udgaver markeres som historiske; intet belæg viser det, og finderens egen begrundelse siger, at mærkningen ikke er set.",
+   "tredje_grund": "CEN/TR har ingen fast frist, og revision efter anmodning fra TC eller CEN/BT står ikke på siden. Også dommerens sænkning står: \"Erstattede udgaver markeres som historiske\" vises på ingen åbnet side. Fjern sætningen.",
+   "tredje_citat": "No time limit is specified for the lifetime of TRs, but it is recommended that they are regularly reviewed by the responsible Technical Body"
+  },
+  {
+   "id": "a17-3299",
+   "hvor": "kant std-cen|udsteder|std-eurocodes",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "\"Faglig viden\" er en arbejdsnote.",
+   "tredje_grund": "Relationen står; kun arbejdsnoten \"faglig viden\" fjernes. CEN/TC 250 ses i samme dokument: \"The 59 Structural Eurocodes parts produced by CEN/TC 250\".",
+   "tredje_citat": "In the frame of Standardization Request M/515 (Eurocodes), CEN has been requested to revise existing Eurocodes standards"
+  },
+  {
+   "id": "a17-3300",
+   "hvor": "kant std-cen|udsteder|std-harmoniserede-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3301",
+   "hvor": "kant std-cen|udsteder|std-harmoniserede-standarder-cpr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At netop kabelstandarder udarbejdes i fællesskab, står ikke; CEN og CENELEC udvikler byggevarestandarderne sammen."
+  },
+  {
+   "id": "a17-2104",
+   "hvor": "std-harmoniserede-standarder.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2105",
+   "hvor": "std-harmoniserede-standarder.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Nummeret (EU) 2024/1198 ses kun som linkmål på siden for lavspænding, ikke som tekst."
+  },
+  {
+   "id": "a17-2106",
+   "hvor": "std-harmoniserede-standarder.url",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "dommer_grund": "Siden dækker kun ATEX-direktivet (2014/34/EU); intet viser, at den er nodens egen side for harmoniserede standarder under produktdirektiverne.",
+   "tredje_grund": "Siden dækker kun ATEX og er ikke nodens side for produktdirektivernes standarder. Kommissionens samlede side findes i cachen (https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en): \"The purpose of this website is to provide access to the latest lists of references of harmonised standards and other European standards published in the OJEU.\" Brug den.",
+   "tredje_citat": "harmonised standards for equipment and protective systems intended for use in potentially explosive atmospheres drafted in support of Directive 2014/34/EU"
+  },
+  {
+   "id": "a17-2107",
+   "hvor": "std-harmoniserede-standarder.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2108",
+   "hvor": "std-harmoniserede-standarder.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet M/511 er ikke set; nummerformen er vist med M/350 og M/515."
+  },
+  {
+   "id": "a17-2109",
+   "hvor": "std-harmoniserede-standarder.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen \"Kun metadata registreres\" er en intern note. Store Afdeling og ECLI-nummeret er ikke set på siderne.",
+   "tredje_grund": "\"Kun metadata registreres\" er en intern note og ingen licensoplysning; ophavsretten står på siden. Store Afdeling og ECLI, som beholdes, står på mofo.com og ilplab.nl (ikke officielle sider).",
+   "tredje_citat": "CEN and CENELEC Standards documents, their national adoptions and other technical related deliverables and publications are covered and protected by copyright."
+  },
+  {
+   "id": "a17-2110",
+   "hvor": "std-harmoniserede-standarder.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ikke-efterprøvet ophørsdato er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten om ikke-efterprøvet ophørsdato er fjernet; resten er uændret.",
+   "tredje_citat": "Since 1 December 2018 the references of harmonised standards are published in, and withdrawn from the Official Journal of the European Union by means of 'Commission implementing decisions'."
+  },
+  {
+   "id": "a17-2545",
+   "hvor": "kant eu-dir-2014-34|henviser_til|std-harmoniserede-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2111",
+   "hvor": "std-harmoniserede-standarder-cpr.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "2024/3110 er ikke fuldt anvendelig fra 8/1/2026: nogle artikler gælder fra 7/1/2025 og art. 92 først fra 8/1/2027. Nummeret (EU) 2026/284 står ikke som tekst på siden.",
+   "tredje_grund": "\"Fuldt anvendelig fra 8.1.2026\" modsiges: nogle artikler gælder fra 7/1/2025 og art. 92 først fra 8/1/2027.",
+   "tredje_citat": "which shall apply from 7 January 2025, and of Article 92, which shall apply from 8 January 2027."
+  },
+  {
+   "id": "a17-2112",
+   "hvor": "std-harmoniserede-standarder-cpr.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2113",
+   "hvor": "std-harmoniserede-standarder-cpr.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2114",
+   "hvor": "std-harmoniserede-standarder-cpr.adgang",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "\"Over 400\" ses kun hos DI, ikke på en officiel side. \"Kun ca. 10 %\" og folketingsspørgsmålet er ikke fundet.",
+   "dommer_grund": "Folketingsspørgsmålet fra januar 2026 og tallet ca. 10 % frigivne standarder vises intet sted i belægget.",
+   "tredje_grund": "Folketingsspørgsmålet fra januar 2026 og \"ca. 10 %\" står på ingen åbnet side (to søgninger). Adgangsværdierne og læserummet bæres. Fjern sætningen; finderens \"holder\" var forkert.",
+   "tredje_citat": "Dansk Standard tilbyder et læserum, hvor en mere ed 400 standarder kan læses i en \"read only\" udgave."
+  },
+  {
+   "id": "a17-2115",
+   "hvor": "std-harmoniserede-standarder-cpr.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "ELI-adressen for 2019/451 og nummeret (EU) 2026/284 står ikke som tekst på siden."
+  },
+  {
+   "id": "a17-2116",
+   "hvor": "std-harmoniserede-standarder-cpr.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Art. 4, stk. 2, står ikke i pressemeddelelsen; forordning 1049/2001 gør."
+  },
+  {
+   "id": "a17-2117",
+   "hvor": "std-harmoniserede-standarder-cpr.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Nummeret (EU) 2026/284 står ikke som tekst på siden."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "NEEDS A PERSON (haand in the status file):\n- a17-2558, 2573, 2719: edges from 305/2011 and 2024/3110 point to std-harmoniserede-standarder (the product-directive node). They concern construction products, so they belong on -cpr. I set ny_hvor, the old edges must be removed, and 2719 adds a new hjemmel_for edge.\n- a17-3299: the edge description must be changed by hand (it drops \"faglig viden\").\n- a17-0918 (delvist): CELEX 32012R1025, the ELI address and the consolidated versions are not visible text on any page I read. The working note \"(seneste set)\" should still be deleted.\n\nLEAST SURE:\n- a17-2114 is holder on the side-detail rule, but two figures in its note are weak. \"Over 400 standarder\" appears only on Danish Industry's page (not official). \"Kun ca. 10 %\" and the parliamentary question were not found anywhere. Consider deleting both.\n- a17-2109: \"Store Afdeling\" and the ECLI number were not seen on any page.\n- a17-2105, 2115, 2117: the numbers (EU) 2024/1198 and 2026/284 appear only in link targets or search results, not as quotable text.\n- a17-2108, 2116, 3301: one side detail each is not shown (M/511; art. 4(2); cable standards made jointly). See begrundelse.\n- a17-0104: \"over 10-15 år\" was removed under pilot ruling 2, treating the TRIS notification as a consultation page.\n\nTOOLS AND SOURCES:\n- EUR-Lex bot check is intermittent. Several batch addresses came back empty (celex ALL pages, 1025/2012 ELI, 2014/34), and those empty copies stay cached for 7 days. I quoted other EUR-Lex addresses for the same acts and stopped fetching from EUR-Lex.\n- eurocodes.jrc.ec.europa.eu redirects to joint-research-centre.ec.europa.eu, which was unavailable until 3 January.\n- The quote check reads visible text only, so CELEX and act numbers that sit in link targets cannot be evidenced. A rule for EUR-Lex identifiers would fix this.\n- With ny_hvor onto a key that another claim already delivers (2558/2559, 2573/2574), audit.py saml accepts it but labels the shared review entry with only the later id.\n- Outside this batch: the registry also has an edge from eu-kommissionen to the product-directive node marked \"faglig viden\".",
+  "judge": "61 verdicts. By finder outcome: holder 43 baerer / 2 delvist; rettet 14 / 1; delvist 0 / 1 (upheld). undersoegt \"nej\": 0. Delvist: (1) std-harmoniserede-standarder-cpr.adgang states a January 2026 parliamentary question and \"ca. 10 %\" released standards, shown nowhere. (2) std-cen.opdatering keeps \"replaced editions are marked historic\" although the finder's own begrundelse says it was not seen. (3) std-harmoniserede-standarder.url points to the ATEX-only page for a node covering all product directives. (4) eu-reg-2012-1025.identifikatorer: CELEX and consolidated versions not shown (finder's lowering upheld). Judged baerer as side details, but unshown in the evidence and worth cleaning: (EU) 2026/284 (hjemmel, identifikatorer and opdatering of std-harmoniserede-standarder-cpr); \"Store Afdeling\" and ECLI:EU:C:2024:201 in std-harmoniserede-standarder.licens (finder says not seen, yet kept them); (EU) 2022/2480; (EU) 2024/1198. The two edge removals (305/2011 and 2024/3110 to std-harmoniserede-standarder) have no evidence of their own; judged baerer from the other entries on the same regulations. Not checked: status file, registry, any web page (per the brief).",
+  "third": "Counts: baerer/delvist/baerer_ikke cover all 61 claims (only the 18 lowered or changed were re-read). Upheld/restored cover those 18, including 'rettet' changes, not only lowerings. The 4 delvist are a17-0918, a17-2050, a17-2106 and a17-2114.\n\nFix before applying (I changed only dom2.json):\n1. a17-2114: the finder marked it 'holder' while saying the Folketing question and the 'ca. 10 %' figure were not found. Neither is on any page I opened. Delete that sentence.\n2. a17-2050: the new value still says superseded editions are marked historic. No page shows it, and the finder's own reason says so. Delete that sentence.\n3. a17-2106: the URL covers only ATEX. Use the Commission's general page, which is already cached: https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en\n4. a17-2558 and a17-2573: the judge gave 'baerer' to two old edges with no evidence at all. The finder is right to remove them. That verdict must not keep them alive.\n\nJudgement call: in a17-0104 the old '10-15 år' sentence is not false (TRIS 27262 says it, in a draft notification). The change stands because the BEK 11/2026 amendment was missing and the new dates are the legal ones.\n\nNot checked: pages with no cached copy (including the Belgian page behind a17-2719); nothing was fetched."
+ }
+}

@@ -1,0 +1,22 @@
+[
+  {"hvor": "eu-dir-2018-1972.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "eu-dir-2014-89.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "lov-maritim-fysisk-planlaegning.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "lov-maritim-fysisk-planlaegning.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "lov-maritim-fysisk-planlaegning.url", "dom": "baerer", "grund": ""},
+  {"hvor": "lov-maritim-fysisk-planlaegning.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ressortoverfoersel-bbr-2026.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ressortoverfoersel-bbr-2026.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ressortoverfoersel-bbr-2026.url", "dom": "baerer", "grund": ""},
+  {"hvor": "bek-ressortoverfoersel-bbr-2026.identifikatorer", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-planloven|implementerer_EU|eu-dir-2018-1972", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-maritim-fysisk-planlaegning|implementerer_EU|eu-dir-2014-89", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-erhverv|ressortansvar|lov-maritim-fysisk-planlaegning", "dom": "delvist", "grund": "Lovens ministeriefelt er fra før 3. juni 2026; styrelsens side viser ikke, at loven stadig ligger hos Søfartsstyrelsen."},
+  {"hvor": "kant lov-kolonihaveloven|hjemmel_for|naevn-planklagenaevnet", "dom": "baerer", "grund": ""},
+  {"hvor": "kant naevn-planklagenaevnet|klageinstans|sty-plan-og-landdistriktsstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-bbr-loven", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-statsministeriet|udsteder|bek-ressortoverfoersel-bbr-2026", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-ressortoverfoersel-bbr-2026|henviser_til|lov-bbr-loven", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse bek-plst-henlaeggelse.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse bek-bbr-finansiering-kombit.identifikatorer", "dom": "baerer", "grund": ""}
+]

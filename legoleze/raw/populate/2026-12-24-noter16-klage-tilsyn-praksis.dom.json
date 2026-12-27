@@ -1,0 +1,35 @@
+[
+ {
+  "hvor": "kant lov-grundloven|hjemmel_for|ombud-folketingets-ombudsmand",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+  "dom": "baerer-ikke",
+  "grund": "Belægget siger, at Domsdatabasen indeholder byretsafgørelser; kanten siger udsteder, med omvendt retning."
+ },
+ {
+  "hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+  "dom": "baerer-ikke",
+  "grund": "Belægget siger, at landsretsafgørelser indgår i Domsdatabasen efter prioritering; intet om, at landsretten udsteder eller driver den."
+ },
+ {
+  "hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen",
+  "dom": "baerer-ikke",
+  "grund": "Belægget siger, at Højesterets afgørelser indgår i Domsdatabasen efter prioritering; intet om, at Højesteret udsteder eller driver den."
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-mfkn-loven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet gælder BEK 567, ikke loven. At ministeriet udsteder en bekendtgørelse efter loven, viser ikke lovens ressort.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet gælder BEK 713, ikke loven. At ministeriet udsteder en bekendtgørelse efter loven, viser ikke lovens ressort.",
+  "dom1": "baerer"
+ }
+]

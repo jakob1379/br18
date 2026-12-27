@@ -1,0 +1,85 @@
+[
+ {
+  "note": "p104",
+  "element": "eu-dir-2025-2360",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "CELEX 32025L2360 er udledt efter standardformat og ikke set, derfor er identifikatorer samlet sat til sandsynlig.",
+  "til": "CELEX-nummeret er 32025L2360.",
+  "belaeg": [
+   {
+    "url": "https://www.lexaris.de/de/library/tableofcontents/10285170",
+    "citat": "Directive (EU) 2025/2360 of the European Parliament and of the Council of 12 Nove... (32025L2360)"
+   }
+  ],
+  "begrundelse": "CELEX-nummeret er nu set på en side; kilden er sekundær (Lexaris)."
+ },
+ {
+  "note": "p104",
+  "element": "eu-dir-2025-2360",
+  "aendring": "topfelt",
+  "felt": "domaener",
+  "fra": "miljoe",
+  "til": "miljoe, eu",
+  "belaeg": [
+   {
+    "url": "https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-healthy-soils",
+    "citat": "Directive (EU) 2025/2360 of the European Parliament and of the Council of 12 November 2025 on soil monitoring and resilience (Soil Monitoring Law)"
+   }
+  ],
+  "begrundelse": "Noden er et EU-direktiv og mangler domænet eu."
+ },
+ {
+  "note": "p207",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "aendring": "topfelt",
+  "felt": "domaener",
+  "fra": "miljoe, natur-vand-kyst",
+  "til": "miljoe, natur-vand-kyst, foedevarer, landbrug-dyr",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+    "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+    "citat": "Dyrevelfærd herunder Dyreforsøgstilsynet er overdraget til ministeriet for Natur og Dyrevelfærd ved styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+   }
+  ],
+  "begrundelse": "Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd."
+ },
+ {
+  "note": "p275",
+  "element": "bek-selektiv-nedrivning",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministeriumfeltet KEFM er en SLUTNING ud fra overførslen af affald inkl. bygge- og anlægsaffald 3/6/2026 (baseline verificeret); snitfladen til Miljøstyrelsens Cirkulær Økonomi er uafklaret, så alternativet er min-miljoe.",
+  "til": "Ressortansvaret for affald er overført til Klima-, Energi- og Forsyningsministeriet (BEK nr. 514 af 2026 § 16), og Retsinformation fører bekendtgørelsen under dette ministerium.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Miljøstyrelsen Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde"
+   }
+  ],
+  "begrundelse": "Ressortet er afklaret; kanten er allerede verificeret."
+ },
+ {
+  "note": "p225",
+  "element": "vejl-stoej-vindmoeller",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Vejleder om BEK 995/2024 om støj fra vindmøller, som ikke har en node.",
+  "til": "Vejleder om BEK 995/2024 om støj fra vindmøller.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+    "citat": "Bekendtgørelse nr. 995 af 26. august 2024. Ikrafttræden 1. september 2024."
+   }
+  ],
+  "begrundelse": "Noden oprettes i samme fund."
+ }
+]

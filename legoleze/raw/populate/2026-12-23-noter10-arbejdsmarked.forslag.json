@@ -1,0 +1,85 @@
+[
+ {
+  "note": "n372",
+  "element": "naevn-ankenaevn-atp|klageinstans|fond-loenmodtagernes-garantifond",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "LG-lovens § 9, stk. 10: afgørelser om finansieringsbidragspligt og finansieringsbidrag kan inden 4 uger indbringes for Ankenævnet for ATP.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1665",
+    "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension om finansieringsbidragspligt og beregning af finansieringsbidrag, kan inden for en frist af 4 uger"
+   }
+  ],
+  "begrundelse": "Afgørelserne træffes af ATP, ikke LG; dækkes af kanten til org-atp."
+ },
+ {
+  "note": "n372",
+  "element": "naevn-ankenaevn-atp",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Behandler også klager over LG's finansieringsbidrag (LG-loven § 9, stk. 10)",
+  "til": "Behandler også klager over ATP's afgørelser om finansieringsbidrag til LG (LG-loven § 9, stk. 10; BEK nr. 1665/2023 § 13)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1665",
+    "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension om finansieringsbidragspligt og beregning af finansieringsbidrag, kan inden for en frist af 4 uger"
+   }
+  ],
+  "begrundelse": "ATP træffer afgørelsen."
+ },
+ {
+  "note": "n390",
+  "element": "org-seniorpensionsenheden",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Egen hjemmeside ikke fundet, derfor ingen url.",
+  "til": "ATP kalder myndigheden »Seniorpension« og skriver, at den hører under ATP-koncernen, og at dens bestyrelse er sammenfaldende med ATP's; url er ATP's side.",
+  "belaeg": [
+   {
+    "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+    "citat": "Seniorpension er en offentlig myndighed, der hører under ATP-koncernen"
+   },
+   {
+    "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+    "citat": "Bestyrelsen for Seniorpension er sammenfaldende med bestyrelsen for ATP."
+   }
+  ],
+  "begrundelse": "ATP's egen side."
+ },
+ {
+  "note": "n647",
+  "element": "Tilsynsrådets skæbne efter 1. januar 2027",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Ingen bestemmelse, der viderefører rådet, er fundet; star.dk's side om rådet svarer ikke længere.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1656",
+    "citat": "Afsnit III affattes således: Afsnit III Arbejdsmarkedsrådet og de regionale beskæftigelsesråd Kapitel 4 Arbejdsmarkedsrådet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+    "citat": "Bekendtgørelsen træder i kraft den 1. marts 2025."
+   }
+  ],
+  "begrundelse": "Luk hele hullet: rådet udgik 1/3/2025, så 2027 ændrer intet. Forudsætter verificeret hjemmel."
+ },
+ {
+  "note": "n371",
+  "element": "fond-loenmodtagernes-garantifond",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url er LG's side på Virk; lg.dk er ikke åbnet.",
+  "til": "url er LG's side på Virk; lg.dk viderestiller til https://www.atp.dk/kontakt/kundeservice-og-selvbetjening (set 23/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.atp.dk/kontakt/kundeservice-og-selvbetjening",
+    "citat": "Lønmodtagernes Feriemidler Lønmodtagernes Garantifond Arbejdsmarkedets Erhvervssikring (AES)"
+   }
+  ],
+  "begrundelse": "HTTP 301 fra lg.dk og www.lg.dk; citatet viser, at målsiden dækker LG."
+ }
+]

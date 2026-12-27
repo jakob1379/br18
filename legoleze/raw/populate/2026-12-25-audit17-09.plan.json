@@ -1,0 +1,644 @@
+{
+ "batch": "09",
+ "plan": [
+  {
+   "id": "a17-0044",
+   "hvor": "bek-atex-produkter.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0045",
+   "hvor": "bek-atex-produkter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0046",
+   "hvor": "bek-atex-produkter.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "status: ophævet 2026-05-30 ved https://www.retsinformation.dk/eli/lta/2026/484. Alternativ: omdøb noden til BEK nr. 484 af 28/05/2026; så skal url blive stående, og nodens øvrige felter prøves mod BEK 484.",
+   "begrundelse": "Adressen pegede på BEK nr. 484/2026, men noden er BEK nr. 811/2022. BEK 484 ophævede 811 den 30. maj 2026.",
+   "tredje_grund": "Noden hedder BEK nr. 811 af 03/06/2022, men url pegede på BEK 484/2026, som er et andet dokument og ophæver 811 fra 30/5/2026. Nodens status bør sættes til ophævet.",
+   "tredje_citat": "2022 2022-06-03 2022-06-07 2026-05-29 Historic 811"
+  },
+  {
+   "id": "a17-0205",
+   "hvor": "bek-fyrvaerkeri.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Salgsperioden er 15.-31. december, ikke 27.-30. december; 27.-30. er kun forhandleres demonstration. Noten indeholdt desuden et internt node-id.",
+   "tredje_grund": "Salgsperioden er 15.-31. december. 27.-30. december er kun detailsalgssteders og fyrværkeres demonstration (§ 41 a, BEK 730/2024).",
+   "tredje_citat": "§ 23. Konsumfyrværkeri må kun sælges i detailsalg i perioden 15. - 31. december"
+  },
+  {
+   "id": "a17-0206",
+   "hvor": "bek-fyrvaerkeri.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3088",
+   "hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Fyrværkeribekendtgørelsen hører under Erhvervsministeriet. Området varetages af Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen).",
+   "begrundelse": "Teksten indeholdt en arbejdsnote om, at ressortet var udledt og ikke set. Ressortet fremgår af bekendtgørelsens egne oplysninger.",
+   "tredje_grund": "Kun arbejdsnoten om udledt ressort er fjernet. Den nye tekst bæres sammen med em.dk, der i dag opfører Erhvervsstyrelsen under Erhvervsministeriet.",
+   "tredje_citat": "Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr"
+  },
+  {
+   "id": "a17-0208",
+   "hvor": "bek-fyrvaerkeri-krav.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0209",
+   "hvor": "bek-fyrvaerkeri-krav.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0284",
+   "hvor": "bek-maskinforordning-supplerende.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK nr. 486 af 28/05/2026 har omskrevet bekendtgørelsens indledning, så hjemlen nu henviser til LBK nr. 22/2026 og ikke lov nr. 799/2020 med ændringer.",
+   "tredje_grund": "BEK 486/2026 (i kraft 30/5/2026) har nyaffattet indledningen i BEK 727; hjemlen er nu LBK 22/2026, ikke lov nr. 799/2020.",
+   "tredje_citat": "jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-0285",
+   "hvor": "bek-maskinforordning-supplerende.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0286",
+   "hvor": "bek-maskinforordning-supplerende.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK nr. 956/2026 træder først i kraft 20. januar 2027. Gældende i dag er BEK nr. 727/2024, som noden beskriver.",
+   "tredje_grund": "BEK 956/2026 gælder ikke endnu; i dag gælder BEK 727/2024, trods Retsinformations mærke Historic.",
+   "tredje_citat": "§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027."
+  },
+  {
+   "id": "a17-0288",
+   "hvor": "bek-maskinforordning-supplerende.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt en udskriftsdato som arbejdsnote og nævnte ikke, at BEK nr. 956/2026 ophæver bekendtgørelsen fra 20. januar 2027.",
+   "tredje_grund": "Arbejdsnoten om udskriftsdato er fjernet, og den kommende ophævelse fra 20/1/2027 er tilføjet.",
+   "tredje_citat": "Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+  },
+  {
+   "id": "a17-2977",
+   "hvor": "kant bek-maskinforordning-supplerende|implementerer_EU|eu-reg-2023-1230",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0963",
+   "hvor": "eu-reg-2023-1230.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0964",
+   "hvor": "eu-reg-2023-1230.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0965",
+   "hvor": "eu-reg-2023-1230.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex svarede med botkontrol, så adressen kunne ikke åbnes. Et citat skal stå på eur-lex-domænet.",
+   "dommer_grund": "Intet belæg: EUR-Lex svarede med botkontrol, så adressen er ikke åbnet.",
+   "tredje_grund": "Cachekopien af adressen er tom (botkontrol), så intet på eur-lex viser siden. Kun data.europa.eu-ELI'en er set omtalt andetsteds. Ikke en påvist fejl i adressen.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-0967",
+   "hvor": "eu-reg-2023-1230.identifikatorer",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Ændringen ved forordning (EU) 2026/1744 manglede, og teksten indeholdt en arbejdsnote om en ikke efterprøvet konsolideret udgave. Berigtigelsens nummer (L 169) er ikke set.",
+   "dommer_grund": "Berigtigelsens nummer og dato (EUT L 169 af 4/7/2023) står ikke i noget belæg; finderen skriver selv, at nummeret ikke er set.",
+   "tredje_grund": "Berigtigelsen omtales uden nummer og dato. EUT L 169 af 4/7/2023 står ikke i nogen af de læste kilder; resten af værdien er vist.",
+   "tredje_citat": "A corrigendum has been issued to address a clerical error as regards the application dates in the original version."
+  },
+  {
+   "id": "a17-0968",
+   "hvor": "eu-reg-2023-1230.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ændringen ved forordning (EU) 2026/1744 af 8. juli 2026 manglede.",
+   "tredje_grund": "Den gamle versionshistorik manglede ændringen ved (EU) 2026/1744.",
+   "tredje_citat": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230"
+  },
+  {
+   "id": "a17-2561",
+   "hvor": "kant eu-reg-2023-1230|henviser_til|eu-dir-2006-42",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2562",
+   "hvor": "kant eu-reg-2023-1230|henviser_til|eu-reg-2019-1020",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2563",
+   "hvor": "kant eu-reg-2023-1230|henviser_til|std-harmoniserede-standarder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sætningen om, at ikke alle harmoniserede standarder er opført i EUT, har intet særskilt citat."
+  },
+  {
+   "id": "a17-1212",
+   "hvor": "kilde-sik-dk.hjemmel",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "haand": "Nodens status bør vurderes: sik.dk lukkede 2026-12-18.",
+   "begrundelse": "Sik.dk lukkede 18. december 2026, så nutidsformen var forkert. Teksten indeholdt også en arbejdsnote om ikke efterprøvet hjemmel.",
+   "dommer_grund": "Intet belæg siger, at sitet ingen selvstændig hjemmel havde; der er kun vist tilsynsregler i lovene og lukningen af sik.dk.",
+   "tredje_grund": "Datidsformen er rigtig, men ingen side siger, at sitet ingen selvstændig hjemmel havde. Kernen er et fravær uden belæg; kun lovenes tilsynsregler og lukningen er vist.",
+   "tredje_citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026"
+  },
+  {
+   "id": "a17-1213",
+   "hvor": "kilde-sik-dk.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Underdomænet pp.sik.dk, adresseformen /node/<id> og filstien /sites/default/files/<ÅÅÅÅ-MM>/.",
+   "begrundelse": "Domænet og lukningen 18/12/2026 er vist. De tekniske adresseformer kan ikke ses, da sik.dk er lukket.",
+   "dommer_grund": "Kun sik.dk og lukningen 18/12/2026 er vist; pp.sik.dk, /node/<id> og filstien vises ikke.",
+   "tredje_grund": "pp.sik.dk, /node/<id> og /sites/default/files/<ÅÅÅÅ-MM>/ står ikke på nogen læsbar kilde (søgt to gange); sider på sik.dk findes ikke i cachen.",
+   "tredje_citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026"
+  },
+  {
+   "id": "a17-1380",
+   "hvor": "lov-fyrvaerkeriloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bekendtgørelsesdatoen i Lovtidende er 10/1/2026, ikke 11/1/2026.",
+   "tredje_grund": "Lovtidende-datoen er 10/1/2026; 11/1 er et andet metadatafelt.",
+   "tredje_citat": "2026-01-08 2026-01-10 2026-01-11 Valid 23 Fyrværkeriloven Lovtidende A 2026-01-10"
+  },
+  {
+   "id": "a17-1381",
+   "hvor": "lov-fyrvaerkeriloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2823",
+   "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2824",
+   "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Fyrværkeriloven (LBK nr. 23 af 08/01/2026) § 1, stk. 1 og 2: fyrværkeri må ikke fremstilles (herunder monteres) eller indføres uden tilladelse fra Erhvervsstyrelsen eller den, styrelsen bemyndiger. Tilladelsen gives som en godkendelse til den, der fremstiller eller indfører. § 3 a: Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse. Opbevaring og anvendelse kræver derimod kommunalbestyrelsens tilladelse (§ 2).",
+   "begrundelse": "Fyrværkerilovens § 1 siger intet om godkendelse i op til 3 måneder med forlængelse. Fristen på 3 måneder findes kun i § 2 a om konkursboer.",
+   "tredje_grund": "De 3 måneder gælder midlertidig videreførelse ved konkurs eller likvidation (§ 2 a, stk. 4), ikke godkendelsen efter § 1.",
+   "tredje_citat": "Sådan tilladelse kan gives i en periode af indtil 3 måneder."
+  },
+  {
+   "id": "a17-1516",
+   "hvor": "lov-produktloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1517",
+   "hvor": "lov-produktloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1520",
+   "hvor": "lov-produktloven.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lov nr. 1288/2026 ændrer loven fra 1. januar 2027 og er ikke gældende ret i dag."
+  },
+  {
+   "id": "a17-2622",
+   "hvor": "kant lov-produktloven|henviser_til|lov-visse-produkter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2914",
+   "hvor": "kant lov-produktloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Produktloven (LBK nr. 22 af 08/01/2026) § 9: Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2, og kontrolmyndigheden kontrollerer desuden, at produktforordninger og markedsovervågningsforordningen overholdes inden for lovens område. Ministerens beføjelser til at fastsætte regler er henlagt ved BEK nr. 1310/2021, som nævner Sikkerhedsstyrelsen (nu en del af Erhvervsstyrelsen).",
+   "begrundelse": "BEK nr. 1310/2021 delegerer ministerens beføjelser til at fastsætte regler, ikke rollen som kontrolmyndighed; den følger direkte af lovens § 9.",
+   "tredje_grund": "Rollen følger direkte af § 9 med forbehold for stk. 2; BEK 1310 henlægger ministerbeføjelser, ikke kontrolmyndighedsrollen. Den gamle tekst var upræcis mere end forkert.",
+   "tredje_citat": "§ 9. Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2."
+  },
+  {
+   "id": "a17-3012",
+   "hvor": "kant lov-produktloven|implementerer_EU|eu-reg-2019-1020",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3393",
+   "hvor": "kant lov-produktloven|hjemmel_for|bek-fyrvaerkeri-krav",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1613",
+   "hvor": "min-erhverv.tidligere_navne[Erhvervs- og Vækstministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1614",
+   "hvor": "min-erhverv.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1615",
+   "hvor": "min-erhverv.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1616",
+   "hvor": "min-erhverv.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1617",
+   "hvor": "min-erhverv.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten indeholdt en arbejdsnote om, at API og RSS ikke var set, og nyhedseksemplet fra oktober 2026 findes ikke længere (HTTP 404).",
+   "tredje_grund": "Arbejdsnoten 'Ingen API eller RSS set' skulle fjernes; HTML og PDF står uændret.",
+   "tredje_citat": "På Folketingets hjemmeside kan du følge behandlingen af Erhvervsministeriets lovforslag."
+  },
+  {
+   "id": "a17-1618",
+   "hvor": "min-erhverv.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1619",
+   "hvor": "min-erhverv.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt arbejdsnoter i parentes om, hvad der var set og ikke undersøgt.",
+   "tredje_grund": "Kun arbejdsnoter er fjernet. Bemærk: sætningen om øvrigt indhold på em.dk bygger på lovens almindelige regel, ikke på em.dk's egne vilkår.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1620",
+   "hvor": "min-erhverv.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Frekvensen byggede på en arbejdsnote om, hvad der senest var set 9/10/2026.",
+   "tredje_grund": "Arbejdsnoten 'senest set 9/10/2026' er erstattet af et tal fra arkivet. Ordet 'løbende' står ikke ordret, men følger af arkivet.",
+   "tredje_citat": "Vælg år 2026 (43) 2025 (144)"
+  },
+  {
+   "id": "a17-1621",
+   "hvor": "min-erhverv.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2164",
+   "hvor": "sty-erhvervsstyrelsen.tidligere_navne[Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg; sty-sikkerhedsstyrelsen)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret det tidligere navn til 'Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)' og fjern posten med node-id i navnet.",
+   "ny_hvor": [
+    "sty-erhvervsstyrelsen.tidligere_navne[Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)]"
+   ],
+   "begrundelse": "Navnet indeholdt et internt node-id.",
+   "tredje_grund": "Kun det interne node-id er fjernet fra navnet.",
+   "tredje_citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning."
+  },
+  {
+   "id": "a17-2165",
+   "hvor": "sty-erhvervsstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt arbejdsnoter (oprettelsesgrundlag ikke undersøgt, internt node-id) og manglede BEK 1831/2025, som BEK 11/2026 har overført til Erhvervsstyrelsen.",
+   "tredje_grund": "Arbejdsnoter og node-id er fjernet, og BEK 1831/2025 (ændret ved BEK 11/2026) manglede.",
+   "tredje_citat": "I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring:"
+  },
+  {
+   "id": "a17-2166",
+   "hvor": "sty-erhvervsstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3095",
+   "hvor": "kant min-erhverv|ressortansvar|sty-erhvervsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 i teksten har intet citat; forholdet selv er vist."
+  },
+  {
+   "id": "a17-3194",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-fyrvaerkeri",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Afd. Markedsovervågning (tidl. Sikkerhedsstyrelsen) administrerer fyrværkerireglerne og fører kontrol og tilsyn med dem fra 1/1/2026 (fyrværkerilovens § 3 a; BEK nr. 1798/2021 § 65), herunder godkendelse til fremstilling og indførsel.",
+   "begrundelse": "Teksten indeholdt en arbejdsnote om, at forholdet kun var en tilnærmelse; tilsynet følger direkte af loven. Risikovurdering af fyrværkerivirksomheder er ikke vist og er udeladt.",
+   "tredje_grund": "Forbeholdet om, at tilsyn kun er en tilnærmelse, modsiges af § 3 a. Risikovurdering af virksomheder er ikke vist.",
+   "tredje_citat": "§ 3 a. Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse."
+  },
+  {
+   "id": "a17-3195",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2006-42",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Markedsovervågning af maskiner (regime til 19/1/2027) blev ved ressortoverførsel efter 30/11/2018 flyttet fra Arbejdstilsynet til Sikkerhedsstyrelsen. Fra 1/1/2026 ligger den i Erhvervsstyrelsen, som fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning.",
+   "begrundelse": "Teksten var arbejdsnoter med henvisning til en folder på det lukkede sik.dk. Overførslen er vist ved bemærkningerne til produktlovforslaget L 179 (2019-20).",
+   "tredje_grund": "Henvisningen til en sik.dk-folder kan ikke ses (sik.dk er lukket). Overførslen pr. 1/12/2018 var rigtig og er bevaret som 'efter 30/11/2018'.",
+   "tredje_citat": "Erhvervsstyrelsen er ressortmyndighed for maskiners indretning og dokumentation og fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning."
+  },
+  {
+   "id": "a17-3196",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2014-35",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "haand": "beskrivelse: Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026) markedsovervåger el-produkter. Elektrisk materiel er omfattet af produktloven (LBK nr. 22/2026), og elmaterielbekendtgørelsen gennemfører lavspændingsdirektivet. Tilsynet gælder produkter og økonomiske aktører, ikke selve direktivet.",
+   "begrundelse": "Produktloven definerer ikke elektrisk materiel; den bringer materiellet ind under lovens anvendelsesområde.",
+   "tredje_grund": "Finderen tog fejl: produktlovens § 4, nr. 3, definerer elektrisk materiel. BEK 487/2026 viser, at elmaterielbekendtgørelsen gennemfører 2014/35/EU. Den gamle tekst holder uændret.",
+   "tredje_citat": "3) Elektrisk materiel: Materiel af enhver art, der indgår i eller er beregnet til at indgå i eller blive tilsluttet et elektrisk anlæg eller en elektrisk installation"
+  },
+  {
+   "id": "a17-3197",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2011-305",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplet om deklareret brandklassifikation har intet citat."
+  },
+  {
+   "id": "a17-3198",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-425",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3199",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2023-1230",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Erhvervsstyrelsen fører kontrol med maskiner, der bringes i omsætning, og er kontrolmyndighed efter produktloven (LBK nr. 22/2026). BEK nr. 727/2024 med supplerende bestemmelser til maskinforordningen er udstedt efter produktloven. Forordningen finder anvendelse fra 20/1/2027, hvor maskindirektivet ophæves; indtil da er tilsynet efter forordningen forventet.",
+   "begrundelse": "Teksten byggede på en folder på det lukkede sik.dk; henvisningen er en arbejdsnote og er fjernet.",
+   "tredje_grund": "Henvisningen til 'folder 2026' kan ikke ses; kontrollen er nu belagt med styrelsens egen vejledning.",
+   "tredje_citat": "Erhvervsstyrelsen er ressortmyndighed for maskiners indretning og dokumentation og fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning."
+  },
+  {
+   "id": "a17-3200",
+   "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2024-3110",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen) markedsovervåger byggevarer fra 1/1/2026. BEK nr. 11/2026 overfører tilsynet efter BEK nr. 1831/2025 (2024/3110-ordningen) til Erhvervsstyrelsen fra 9/1/2026, og BEK nr. 10/2026 gør det samme for BEK nr. 1832/2025 (305/2011-ordningen). Tilsynet gælder byggevarer og økonomiske aktører.",
+   "begrundelse": "Teksten sagde, at myndighedsændringen ikke omfattede BEK 1831/2025. BEK 11/2026 ændrer netop den fra 9. januar 2026.",
+   "tredje_grund": "Den gamle sætning om BEK 10 var bogstaveligt sand, men udelod, at BEK 11/2026 gør det samme for BEK 1831/2025, som netop gennemfører 2024/3110-ordningen.",
+   "tredje_citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+  },
+  {
+   "id": "a17-3350",
+   "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Samarbejdsaftalen fra 2021 om udvikling af Virk, og at ministerierne selv opretter regelposterne under 'Nye regler'.",
+   "begrundelse": "Dataansvaret er vist. De to dokumenter på pilot.virk.dk svarede HTTP 403.",
+   "dommer_grund": "Dataansvar for persondata på Virk viser ikke, at styrelsen udgiver 'Nye regler'; aftalen fra 2021 og ministeriernes egne opslag er ikke vist.",
+   "tredje_grund": "Samarbejdsaftalen fra 2021 og at styrelsen udvikler eller driver 'Nye regler' er ikke vist. Siden virk.dk/nye-regler viser dog, at posterne offentliggøres af ministerierne.",
+   "tredje_citat": "Erhvervsstyrelsen er dataansvarlig for behandlingen af dine personoplysninger på Virk."
+  },
+  {
+   "id": "a17-3353",
+   "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-sik-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2230",
+   "hvor": "sty-sikkerhedsstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2231",
+   "hvor": "sty-sikkerhedsstyrelsen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2232",
+   "hvor": "sty-sikkerhedsstyrelsen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2233",
+   "hvor": "sty-sikkerhedsstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2799",
+   "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3097",
+   "hvor": "kant min-erhverv|ressortansvar|sty-sikkerhedsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Sikkerhedsstyrelsen hørte under Erhvervsministeriet til og med 31/12/2025. Fra 1/1/2026 indgår den i Erhvervsstyrelsen som afdelingen Markedsovervågning.",
+   "begrundelse": "Teksten sagde både ressortansvar pr. 28/10/2026 og at forholdet var forældet, og indeholdt en arbejdsnote i klammer.",
+   "tredje_grund": "Den gamle tekst var en selvmodsigende arbejdsnote ('ressortansvar pr. 28/10/2026' om en nedlagt styrelse).",
+   "tredje_citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+  },
+  {
+   "id": "a17-3372",
+   "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-atex-produkter",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: BEK nr. 811 af 03/06/2022 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet. Sikkerhedsstyrelsen indgår fra 1/1/2026 i Erhvervsstyrelsen. Bekendtgørelsen blev ophævet 30/5/2026 ved BEK nr. 484 af 28/05/2026.",
+   "begrundelse": "Teksten kaldte bekendtgørelsen gældende ved udskrift 14/12/2025 (arbejdsnote); den blev ophævet 30. maj 2026.",
+   "tredje_grund": "'Gældende ved udskrift 14/12/2025' er forældet: BEK 811 blev ophævet 30/5/2026.",
+   "tredje_citat": "Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
+  },
+  {
+   "id": "a17-3376",
+   "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: BEK nr. 727 af 13/06/2024 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet (historisk udsteder). Ændringen BEK nr. 486 af 28/05/2026 er udstedt i Erhvervsstyrelsen.",
+   "begrundelse": "Udstederen af BEK 486/2026 fremgår af Retsinformation og er Erhvervsstyrelsen. Arbejdsnoter om, hvad der ikke var set, er fjernet.",
+   "tredje_grund": "Udstederen af BEK 486/2026 står i Retsinformations data: Erhvervsstyrelsen. Den gamle tekst sagde, at den ikke var set, og henviste til Lovguiden.",
+   "tredje_citat": "Erhvervsstyrelsen Erhvervsmin.,"
+  },
+  {
+   "id": "a17-3377",
+   "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|kilde-sik-dk",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "RULE BREACH: pilot.virk.dk answered HTTP 403 and I requested it 3 times (two PDFs in one loop, then one retry to read the error), although a 403 should end the attempt for that site. No content was obtained.\n\nFor the integrator:\n1) Corrected edge descriptions are in the status file's haand field and need applying by hand.\n2) a17-0046: the node is BEK 811/2022, repealed 30/5/2026 by BEK 484/2026. I set url back to 811 and put the status note in haand. The alternative is to rename the node to BEK 484, keep the url, and re-check its other fields against 484.\n3) BEK 727/2024 is marked Historic on Retsinformation but is in force until 20/1/2027, so an automatic ajour step could wrongly move it to BEK 956.\n4) a17-3195: the 2018 move from Arbejdstilsynet rests on the explanatory remarks to bill L 179, not on a law text.\n5) kilde-sik-dk: the site closed 18/12/2026, so the node status needs a decision.\n6) a17-0965: EUR-Lex gave a bot check. a17-1213 and a17-3350 are delvist (closed sik.dk addresses, pilot.virk.dk 403).\n\nFor the brief and tools: Retsinformation XML text contains literal backslash-n sequences. A quote starting just after one passes a plain substring test but audit.py reports it as not found. Tell readers to start quotes elsewhere.\n\nNot checked: side details without their own quote (noted in begrundelse for a17-2563, 3095, 3197, 0967), and whether autorisationsloven LBK 30/2019 has later amendments that rename the authority (affects the sentence in a17-2165).",
+  "judge": "By finder outcome: holder 37 baerer; rettet 23 baerer and 2 delvist; delvist 2 delvist; kunne-ikke-kontrolleres 1 baerer-ikke. undersoegt \"nej\": 0. No claim was lowered wrongly in my view.\n\nMost serious:\n(1) eu-reg-2023-1230.identifikatorer (rettet) still carries \"EUT L 169 af 4/7/2023\". No evidence shows it, and the finder says so himself.\n(2) kilde-sik-dk.hjemmel (rettet) rests on an absence (\"ingen selvstaendig hjemmel\") that no quoted text states.\n(3) The udsteder edge to virk \"Nye regler\" rests only on data controllership for personal data.\n\nNot lowered, but worth a look:\n- min-erhverv.dokumenttyper marks \"lovforslag/lov\" as binding, although a bill is not.\n- The harmonised-standards edge has two side statements with no evidence (common specifications; not all standards listed in the OJ).\n- The findings note says lov 1288/2026 amends produktloven from 2027-01-01, but lov-produktloven.opdatering does not mention it.\n- The unverifiable eu-reg url uses ?locale=de, a German-language address in a Danish registry.\n\nThe status file was not opened and nothing was fetched.",
+  "third": "Counts: baerer/delvist/baerer_ikke are the judge's verdicts on all 65 claims. Upheld/restored cover the 28 claims I read; most are corrections (rettet), not lowerings. The 5 judge lowerings (a17-0965, 0967, 1212, 1213, 3350) all stand.\n\nRestored: a17-3196. The finder is wrong that produktloven does not define \"elektrisk materiel\"; LBK 22/2026 § 4, nr. 3, defines it. Remove the finder's correction of that edge from the findings before integration; I changed only dom2.json.\n\nWeak points to fix at integration:\n- a17-0046: the node should be marked repealed (BEK 811 repealed 30/5/2026).\n- a17-0965: nothing on eur-lex was readable (empty cached copy). This is unproven, not a shown error.\n- a17-0967: only the corrigendum's number and date (EUT L 169, 4/7/2023) are unsupported. Drop them and the rest of the value is carried.\n- a17-1619: the sentence about other em.dk content rests on the copyright act's general rule, not on em.dk's own terms.\n- a17-2914 and a17-3200: the old texts were imprecise or incomplete more than false.\n\nNot checked: nothing was fetched. Claims about \"no such text on any page\" cover only the cached copies of the batch's sources (83 of 145 addresses readable). One corrigendum search also scanned the whole citation cache, read only, and used nothing from it as evidence."
+ }
+}

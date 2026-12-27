@@ -1,0 +1,66 @@
+[
+ {
+  "id": "n629",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-gst-opgaver.identifikatorer",
+   "rettelse sty-geodatastyrelsen.hjemmel"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 1791/2025 ophæver 987/2024; BEK 601 og 602 henviser til forgængeren. Navn, delegationskant og styrelsens hjemmel rettet. Bek-matrikels note indeholder ikke længere den citerede sætning."
+ },
+ {
+  "id": "n463",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Vedtægternes §§ 20-21 bekræfter noten. ingest.begrundelse har ingen rettelsesvej og rettes gennem forslaget."
+ },
+ {
+  "id": "n439",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-radioudstyrsloven|hjemmel_for|sty-sikkerhedsstyrelsen"
+  ],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "Ressortkanten holder. Også kontrolmyndigheden er afklaret: § 32 udpeger Sikkerhedsstyrelsen. Klimadatastyrelsen i metadata er ikke efterprøvet som myndighed."
+ },
+ {
+  "id": "n601",
+  "udfald": "rettet",
+  "paastande": [
+   "kant bek-skibstilsynsraadet-forretningsorden|hjemmel_for|raad-skibstilsynsraadet"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 883/1996 er Valid og er rådets forretningsorden; kanten manglede. Retsinformation viser kun titel og metadata, ikke brødtekst."
+ },
+ {
+  "id": "n409",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-arbejdsmiljoeklagenaevnet.adgang",
+   "rettelse naevn-arbejdsmiljoeklagenaevnet.opdatering"
+  ],
+  "forslag": [
+   5
+  ],
+  "begrundelse": "Årsberetning 2025 findes (02/09/2026). Adgang og opdatering ajourført; dokumenttypens 2024-tal er historisk korrekt og ikke ændret."
+ },
+ {
+  "id": "n474",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-disciplinaernaevnet-ejendomsmaeglere.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Lov 733/2023 indfører kritik og betinget frakendelse; nævnets side bekræfter bødemaksima. 'bindende' er bevaret uændret uden nyt citat. Noden har ikke formuleringen 'kan være højere'."
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [],
+ "huller": [],
+ "rettelser": [
+  {
+   "id": "kilde-bke-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 23: Byggeklageenheden behandler klager over kommunernes afgørelser efter byggeloven; enhedens afgørelser kan ikke indbringes for anden administrativ myndighed (§ 23, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenheden behandler klager over kommunernes afgørelser efter byggeloven og regler udstedt i medfør af byggeloven."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-klager/",
+     "citat": "Byggeklageenhedens afgørelser er endelige og kan derfor ikke indbringes for anden administrativ myndighed, jf. byggelovens § 23, stk. 2."
+    }
+   ]
+  },
+  {
+   "id": "kilde-danskelove",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Lovside /<kortnavn>, paragrafside /<kortnavn>/<nr> (bogstavparagraffer uden mellemrum, fx /hvidvaskloven/46d) og alfabetisk register /register/<bogstav> over kortnavne. Intet API eller bulkudtræk er set.",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/register/a",
+     "citat": "A-skattelåneloven Adgangsreguleringsloven Administrativ bistandsloven Adoptionsloven"
+    },
+    {
+     "url": "https://danskelove.dk/hvidvaskloven",
+     "citat": "Lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme"
+    },
+    {
+     "url": "https://danskelove.dk/hvidvaskloven/46d",
+     "citat": "§ 46 d Registrering må ikke finde sted, hvis det forhold, der ønskes registreret, ikke opfylder bestemmelser i denne lov"
+    }
+   ]
+  }
+ ],
+ "noter": "Hedensted-PDF'en giver HTTP 404. dokumenttyper på kilde-bke-afgoerelser er ikke genleveret: intet citat siger 'bindende'; kk.dk- og lovguiden-kilderne består. Den døde URL bør fjernes fra dokumenttyper.kilder, adgang.kilder og kanten til bek-br18."
+}

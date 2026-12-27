@@ -1,0 +1,230 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://www.fanke.dk/soeg-i-afgoerelser/",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+     "citat": "Søg i afgørelser - Det finansielle ankenævn"
+    },
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+     "citat": "Det finansielle ankenævn behandler klager fra private kunder over pengeinstitutter, realkreditinstitutter og investeringsfonde."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer i formen nummer/år (fx 610/2026). Søgningen har markeringerne IF (virksomheden vil ikke følge afgørelsen), OF (offentliggjort i årsberetningen, principiel) og SD (senere dom).",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/afgoerelser/afgoerelse/?VerdictId=0e80e74c-56d7-4d99-a5dc-a5d2d30f1aa9&Mark=&siteid=1",
+     "citat": "Sagsnummer: 610/2026"
+    },
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+     "citat": "skriver du \"yyy/20XX\" i søgeboksen - hvor yyy er nummeret og 20XX er årstallet"
+    },
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+     "citat": "vises afgørelser, hvor den finansielle virksomhed har meddelt, at det ikke vil følge afgørelsen."
+    },
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+     "citat": "vises afgørelser, som anses for \"principielle\""
+    },
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+     "citat": "vises afgørelser, hvor klagen senere er blevet behandlet ved domstolene. Der er da et link til den afsagte dom."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Vedtægter for Det finansielle ankenævn § 28, stk. 2: nævnets afgørelser offentliggøres på nævnets hjemmeside uden angivelse af klagerens identitet.",
+   "belaeg": [
+    {
+     "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+     "citat": "Det finansielle ankenævn (Ankenævnet) er oprettet af Finans Danmark og Forbrugerrådet Tænk."
+    },
+    {
+     "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+     "citat": "Stk. 2. Ankenævnets afgørelser offentliggøres i overensstemmelse med databeskyttelsesforordningen og databeskyttelseslovens regler på Ankenævnets hjemmeside uden angivelse af klagerens og eventuelle tredjemænds identitet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "blandet",
+     "note": "virksomheden kan inden 30 kalenderdage meddele, at den ikke vil være bundet"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+     "citat": "Du kan søge i samtlige afgørelser truffet af Ankenævnet."
+    },
+    {
+     "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+     "citat": "Ønsker den finansielle virksomhed ikke at være bundet af Ankenævnets afgørelse, skal det skriftligt meddele dette til Ankenævnet inden 30 kalenderdage fra forkyndelsen af afgørelsen"
+    },
+    {
+     "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+     "citat": "Ankenævnets afgørelse kan tvangsfuldbyrdes over for den finansielle virksomhed efter udløbet af fristerne i § 20, stk. 4, og § 24, stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "hjemmel",
+   "tekst": "Lov om finansiel virksomhed (LBK nr. 432 af 16/04/2026) § 354 a, stk. 1, og hvidvaskloven (LBK nr. 433 af 17/04/2026) § 55, stk. 1: Finanstilsynet offentliggør reaktionerne på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Bekendtgørelse af lov om finansiel virksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Finanstilsynet skal offentliggøre oplysningerne på tilsynets hjemmeside."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+     "citat": "Bekendtgørelse af lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme (hvidvaskloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+     "citat": "eller af Finanstilsynet efter delegation fra Finanstilsynets bestyrelse skal offentliggøres af Finanstilsynet på Finanstilsynets hjemmeside, jf. dog stk. 6."
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "inspektionsredegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tilsynsreaktion",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser",
+     "citat": "Her finder du et samlet arkiv med Finanstilsynets inspektionsredegørelser og tilsynsreaktioner."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-138",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32009L0138",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV 2009/138/EF"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32009L0138",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2013-36",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32013L0036",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV 2013/36/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32013L0036",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-65",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32014L0065",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV 2014/65/EU"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32014L0065",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2015-849",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32015L0849",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2015/849 af 20. maj 2015"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32015L0849",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "kilde-dfa-afgoerelser: noten siger afgørelser er vejledende for virksomhederne; vedtægternes §§ 20-21 viser, at de kan tvangsfuldbyrdes, medmindre virksomheden siger fra."
+}

@@ -1,0 +1,103 @@
+{
+ "omraade": "retspleje",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "betalingsmur"
+   ],
+   "note": "Selvbetjeningsløsning til ansøgninger om bygge- og miljøtilladelser. Systemsnitflade for fagsystemer, som kræver autentifikation med OCES-certifikat.",
+   "belaeg": [
+    {
+     "url": "https://kombit.dk/loesninger/byg-og-miljoe",
+     "citat": "Byg og Miljø er en digital selvbetjeningsløsning, som anvendes af både borgere og virksomheder til ansøgninger om bygge- og miljøtilladelser."
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Her findes information til tredjepartsleverandører om tilslutningen til snitflade i Byg og Miljø."
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Fagsystemet tilgår systemsnitfladen ved at autentificere med et OCES-certifikat."
+    }
+   ]
+  },
+  {
+   "id": "kilde-indsamlingsnaevnets-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "seneste afgørelser på siden er fra 18. november 2026 og 14. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet har den 18. november 2026 truffet afgørelse om at tilbagekalde Dansk Sejlunions indsamlingstilladelse."
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "seneste afgørelser på siden er fra 18. november 2026 og 14. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet har den 18. november 2026 truffet afgørelse om at tilbagekalde Dansk Sejlunions indsamlingstilladelse."
+    }
+   ]
+  },
+  {
+   "id": "raad-retslaegeraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rådets årsberetninger ligger på Civilstyrelsens side som PDF; årsberetningen for 2025 er en HTML-side.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+     "citat": "Her kan du finde alle Retslægerådets årsberetninger."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+     "citat": "Retslægerådets årsberetning 2023 (PDF)"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "I 2025 har Civilstyrelsen, hvor Retslægerådets sekretariat er placeret, været igennem en periode med organisatoriske ændringer."
+    }
+   ]
+  },
+  {
+   "id": "raad-retslaegeraadet",
+   "felt": "opdatering",
+   "frekvens": "årlig beretning, som offentliggøres",
+   "versionshistorik": "Årsberetninger listet tilbage til 1988; flere er midlertidigt utilgængelige.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+     "citat": "Rådet afgiver en årlig beretning om sin virksomhed til justitsministeren. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+     "citat": "Årsberetning 1989 (PDF) - midlertidig utilgængelig Årsberetning 1988 (PDF) - midlertidig utilgængelig"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "b08: ingen af stedernes sider har vilkår for genbrug. Flere verificerede kilder på bygningsreglementet.dk svarer 404 (se rapport)."
+}

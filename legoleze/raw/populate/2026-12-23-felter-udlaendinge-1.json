@@ -1,0 +1,189 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-forretningsorden-flygtningenaevnet",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Bekendtgørelse om forretningsorden for Flygtningenævnet I medfør af § 56, stk. 9, i udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 9. Flygtningenævnet fastsætter selv sin forretningsorden."
+    }
+   ],
+   "tekst": "Udlændingelovens § 56, stk. 9: Flygtningenævnet fastsætter selv sin forretningsorden; bekendtgørelsen er udstedt i medfør af bestemmelsen."
+  },
+  {
+   "id": "bek-forretningsorden-udlaendingenaevnet",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Bekendtgørelse om forretningsorden for Udlændingenævnet I medfør af § 52 a, stk. 10, i udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 10. Udlændingenævnet fastsætter selv sin forretningsorden."
+    }
+   ],
+   "tekst": "Udlændingelovens § 52 a, stk. 10: Udlændingenævnet fastsætter selv sin forretningsorden; bekendtgørelsen er udstedt i medfør af bestemmelsen."
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed i henhold til nævnets bevilling på Finansloven § 14.41.02"
+    }
+   ],
+   "tekst": "Rapporten udgives årligt i henhold til Flygtningenævnets bevilling på finanslovens § 14.41.02."
+  },
+  {
+   "id": "kilde-fln-baggrundsmateriale",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "Vælg \" land \" i drop-down-menuen og vælg eventuelt bilagsnummer."
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "Publiceret 04.12.2026 Bilag 196 Amnesty International (AI)"
+    }
+   ],
+   "andet": "Materialet findes efter land og bilagsnummer, fx Bilag 196."
+  },
+  {
+   "id": "kilde-fln-baggrundsmateriale",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Sekretariatet forestår den løbende ajourføring og supplering af Flygtningenævnets baggrundsoplysninger om de generelle forhold i de lande, hvorfra Danmark modtager asylansøgere."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Sekretariatet opdaterer løbende Flygtningenævnets hjemmeside www.fln.dk med blandt andet resuméer af nævnets afgørelser, nævnets baggrundsmateriale"
+    }
+   ],
+   "tekst": "Forretningsordenen for Flygtningenævnet §§ 25-26: sekretariatet ajourfører nævnets baggrundsoplysninger og opdaterer hjemmesiden med baggrundsmaterialet."
+  },
+  {
+   "id": "kilde-fln-baggrundsmateriale",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "generelle guidelines fra UNHCR og EUAA om overordnede asylretlige emner"
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "terrorlister fra EU og FN, rapporter om forholdene for bestemte persongrupper i en flerhed af lande, General Comments fra FN´s komitéer m.v."
+    }
+   ],
+   "liste": [
+    {
+     "type": "guidelines (UNHCR, EUAA)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "terrorliste (EU, FN)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "rapport om forholdene i lande",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "General Comments (FN-komitéer)",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-beretninger",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Formandskabet afgiver en årlig beretning om Flygtningenævnets virksomhed. Beretningen offentliggøres."
+    }
+   ],
+   "tekst": "Forretningsordenen for Flygtningenævnet § 16: formandskabet afgiver en årlig beretning om nævnets virksomhed, som offentliggøres."
+  },
+  {
+   "id": "kilde-nyidanmark",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.nyidanmark.dk/da/Om-nyidanmark",
+     "citat": "officielle internetportal om reglerne for indrejse og ophold i Danmark"
+    },
+    {
+     "url": "https://www.nyidanmark.dk/da",
+     "citat": "Seneste nyt 18-12-2026 Opdateret lønstatistik med virkning for ansøgninger indgivet fra 1. januar 2027"
+    }
+   ],
+   "liste": [
+    {
+     "type": "information om reglerne for indrejse og ophold",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "nyhed",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-udln-aarsberetninger",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "hermed foreligger nævnets 13. beretning"
+    }
+   ],
+   "andet": "Beretningerne benævnes efter år, fx 'Udlændingenævnets årsberetning 2025', og nummereres løbende (13. beretning)."
+  },
+  {
+   "id": "kilde-udln-aarsberetninger",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Formandskabet afgiver en årlig beretning om Udlændingenævnets virksomhed. Beretningen offentliggøres."
+    }
+   ],
+   "tekst": "Forretningsordenen for Udlændingenævnet § 21: formandskabet afgiver en årlig beretning om nævnets virksomhed, som offentliggøres."
+  },
+  {
+   "id": "kilde-udln-aarsberetninger",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025. Udlændingenævnets årsberetning 2024."
+    }
+   ],
+   "liste": [
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var ikke tilgængelig (turens fælles budget var opbrugt)."
+}

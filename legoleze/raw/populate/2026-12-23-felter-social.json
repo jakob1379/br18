@@ -1,0 +1,196 @@
+{
+ "omraade": "social",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-boerne-og-ungeudvalg",
+   "felt": "hjemmel",
+   "tekst": "Retssikkerhedslovens § 18: kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen og træffer afgørelse i sager efter barnets lov § 142.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen, jf. § 72 i barnets lov, og træffer afgørelse i sager vedrørende børn og unge, jf. § 142 i barnets lov."
+    }
+   ]
+  },
+  {
+   "id": "naevn-boerne-og-ungeudvalg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "bl.a. anbringelse uden samtykke; kan indbringes for Ankestyrelsen"
+    },
+    {
+     "type": "indstilling om adoption uden samtykke",
+     "bindende": "ukendt",
+     "note": "afgives til Ankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Afgørelser truffet af børne- og ungeudvalget, jf. § 142, kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen, jf. § 72 i barnets lov, og træffer afgørelse i sager vedrørende børn og unge"
+    }
+   ]
+  },
+  {
+   "id": "naevn-socialfaglige-naevn-magtanvendelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "tilladelse til magtanvendelse efter kommunens indstilling"
+    },
+    {
+     "type": "principiel udtalelse",
+     "bindende": "ukendt",
+     "note": "om anvendelse af tryghedsskabende velfærdsteknologi"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+     "citat": "Nævnet træffer afgørelse efter indstilling fra kommunen. Kommunen skal derfor have Nævnets tilladelse, inden de gør brug af magtanvendelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+     "citat": "At afgive og offentliggøre principielle udtalelser om anvendelse af tryghedsskabende velfærdsteknologi."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+     "citat": "Nævnet offentliggør en gang årligt en beretning om sin virksomhed i det forløbne år."
+    }
+   ]
+  },
+  {
+   "id": "org-dukh",
+   "felt": "hjemmel",
+   "tekst": "Servicelovens § 15 og barnets lov § 163: en uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer, herunder børn og unge og deres familier, med nedsat fysisk eller psykisk funktionsniveau.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til børn og unge med nedsat fysisk eller psykisk funktionsniveau og deres familier."
+    },
+    {
+     "url": "https://dukh.dk/Om-DUKH/Hvem-er-DUKH",
+     "citat": "Den Uvildige Konsulentordning på Handicapområdet (DUKH) er etableret i 2002 med udgangspunkt i servicelovens § 15"
+    }
+   ]
+  },
+  {
+   "id": "raad-boerneraadet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "høringssvar og rådgivning",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "årsrapport og årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/580",
+     "citat": "At rådgive Folketing, regering og myndigheder i alle spørgsmål af generel karakter, der har betydning for børns vilkår i samfundet til sikring af børns rettigheder, behov og interesser for eksempel ved at afgive høringssvar i forbindelse med lovgivningsinitiativer."
+    },
+    {
+     "url": "https://www.boerneraadet.dk/om-boerneraadet/boerneraadets-formaal-og-lovgrundlag/aarsrapporter-og-aarsberetninger/",
+     "citat": "Børnerådets årsberetninger giver et tilbageblik på Børnerådets aktiviteter, indsatsområder, anbefalinger og visioner gennem årene."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-centrale-handicapraad",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "rådgivning og anbefalinger",
+     "bindende": "vejledende",
+     "note": "ingen afgørelser i klagesager"
+    },
+    {
+     "type": "årsberetning og årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/580",
+     "citat": "Folketinget, ministre og centrale offentlige myndigheder kan rådføre sig med Det Centrale Handicapråd i alle anliggender af mere generel karakter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/580",
+     "citat": "Det Centrale Handicapråd kan ikke tage konkrete klagesager op til behandling."
+    },
+    {
+     "url": "https://dch.dk/om-raadet/hvem-er-vi",
+     "citat": "de anbefalinger der kommer fra rådet, er afstemt blandt en bredere kreds af vigtige samfundsaktører"
+    },
+    {
+     "url": "https://dch.dk/om-raadet/aarsberetninger-aarsrapporter",
+     "citat": "Her finder du de seneste årsberetninger og årsrapporter fra Det Centrale Handicapråd."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-socialtilsynene",
+   "felt": "url",
+   "vaerdi": "https://www.socialtilsyn.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.socialtilsyn.dk/",
+     "citat": "Her kan du se, hvilke kommuner de fem socialtilsyn fører tilsyn med."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-socialtilsynene",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "bl.a. skærpet tilsyn, påbud og ophør af godkendelse; kan påklages"
+    },
+    {
+     "type": "årsrapport om tilbuddenes kvalitet",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/242",
+     "citat": "træffe afgørelse om at udstede påbud, hvis overholdelse kan gøres til en betingelse for fortsat godkendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/242",
+     "citat": "Socialtilsynets afgørelser efter denne lov kan påklages af de personer, tilbud, myndigheder, foreninger eller private virksomheder, der er adressater for socialtilsynets afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/242",
+     "citat": "Socialtilsynet skal udarbejde en årsrapport om tilbuddenes kvalitet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var ikke tilgængelig (delt budget opbrugt); kun katalog, Retsinformation og instansernes egne sider er brugt."
+}

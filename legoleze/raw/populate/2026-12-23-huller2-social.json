@@ -1,0 +1,399 @@
+{
+ "omraade": "social",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "raad-socialt-udsatte",
+   "beskrivelse": "Uafhængigt råd under Socialministeriet, bistået af et sekretariat i ministeriets regi.",
+   "belaeg": [
+    {
+     "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+     "citat": "Rådet for Socialt Udsatte er et uafhængigt råd under Socialministeriet og bistås af et sekretariat i samme ministeriums regi."
+    },
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation",
+     "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen Familieretshuset Social- og Boligstyrelsen Børnerådet Det Centrale Handicapråd Rådet for Socialt Udsatte"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "org-dukh",
+   "beskrivelse": "DUKH er en selvejende institution tilknyttet Socialministeriet (Målplan 2027).",
+   "belaeg": [
+    {
+     "url": "https://www.dukh.dk/ref.aspx?id=76748",
+     "citat": "Den Uvildige Konsulentordning på Handicapområdet er etableret i 2002 som en selvejende institution tilknyttet Socialministeriet."
+    },
+    {
+     "url": "https://www.dukh.dk/ref.aspx?id=76748",
+     "citat": "Målplanen dækker følgende periode: 2027"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "tilsyn",
+   "to": "org-dukh",
+   "beskrivelse": "Social- og Boligstyrelsen fører tilsyn med DUKH (vedtægternes § 1, stk. 4); tilsynet varetages for ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.dukh.dk/ref.aspx?id=11506",
+     "citat": "Stk. 4 Social- og Boligstyrelsen fører tilsyn med DUKH. Tilsynet omfatter:"
+    },
+    {
+     "url": "https://www.dukh.dk/ref.aspx?id=76748",
+     "citat": "Social- og Boligstyrelsen varetager ministeriets tilsyn med centret."
+    }
+   ]
+  },
+  {
+   "from": "lov-serviceloven",
+   "type": "hjemmel_for",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "Servicelovens § 13: den nationale videns- og specialrådgivningsorganisation i styrelsen giver gratis vejledende specialrådgivning. § 14, stk. 4-6: styrelsen fører stikprøvekontrol med Tilbudsportalens oplysninger og kan træffe afgørelse om påbud og om at markere forholdet i portalen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Den nationale videns- og specialrådgivningsorganisation i Social- og Boligstyrelsen bistår kommuner og borgere med gratis vejledende specialrådgivning i de mest specialiserede og komplicerede enkeltsager."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen fører stikprøvekontrol med, 1) at tilbud og plejefamilier, som skal være registreret i Tilbudsportalen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen kan træffe afgørelse om at udstede et påbud til et registreret tilbud, hvis"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen kan træffe afgørelse om at markere forholdet i Tilbudsportalen, hvis et tilbud ikke har fulgt et påbud efter stk. 5 inden 4 uger."
+    }
+   ]
+  },
+  {
+   "from": "lov-barnets-lov",
+   "type": "hjemmel_for",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "Barnets lov § 160: styrelsen følger udviklingen i målgrupper, tilbud og indsatser. § 165: VISO i styrelsen giver gratis vejledende specialrådgivning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Social- og Boligstyrelsen skal følge udviklingen i målgrupper, tilbud og indsatser og indsamle og formidle viden om effekten af indsatserne på det mest specialiserede socialområde for børn og unge"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Den nationale videns- og specialrådgivningsorganisation – VISO § 165. Den nationale videns- og specialrådgivningsorganisation i Social- og Boligstyrelsen bistår kommunalbestyrelser og borgere med gratis vejledende specialrådgivning"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "delegation",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "BEK nr. 520 af 09/06/2026, § 1: socialministerens forpligtelser og beføjelser vedrørende Tilbudsportalen efter servicelovens § 14, stk. 1 og 8, er delegeret til Social- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+     "citat": "Følgende forpligtelser og beføjelser i medfør af lov om social service vedrørende Tilbudsportalen delegeres fra socialministeren til Social- og Boligstyrelsen: 1) Indsamling og formidling af oplysninger om kommunale, regionale og private tilbud i en landsdækkende oversigt (Tilbudsportalen), jf. § 14, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+     "citat": "2) Fastsættelse af nærmere regler om Tilbudsportalen, jf. § 14, stk. 8, 1. pkt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+     "citat": "2026 2026-06-09 2026-06-12 2026-06-12 Valid 520 Lovtidende A"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-socialfaglige-naevn-magtanvendelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "tilladelse til magtanvendelse efter kommunens indstilling; kan indbringes for Ankestyrelsen inden 4 uger (servicelovens § 134, stk. 1), hvis afgørelse ikke kan indbringes for anden administrativ myndighed (retssikkerhedslovens § 50, stk. 4)"
+    },
+    {
+     "type": "principiel udtalelse",
+     "bindende": "ukendt",
+     "note": "om anvendelse af tryghedsskabende velfærdsteknologi"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+     "citat": "Nævnet træffer afgørelse efter indstilling fra kommunen. Kommunen skal derfor have Nævnets tilladelse, inden de gør brug af magtanvendelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "afgørelser truffet af Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap efter § 131 b kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Stk. 4. Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+     "citat": "At afgive og offentliggøre principielle udtalelser om anvendelse af tryghedsskabende velfærdsteknologi."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+     "citat": "Sekretariatet udarbejder årsberetningen, jf. § 15, i samarbejde med nævnet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "identifikatorer",
+   "andet": "Hvert tilbud har et unikt tilbuds-id på tre bogstaver og fire tal adskilt med en bindestreg (formen XXX-0000).",
+   "belaeg": [
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "Tilbudsportalen er oprettet således, at alle tilbud er kendetegnet ved et unikt tilbuds-id. Alle tilbuds-id består af tre bogstaver og fire tal, adskilt med en bindestreg fx XXX-0000."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API",
+    "bulk"
+   ],
+   "note": "Alle kan søge blandt sociale tilbud uden login. System-til-system-adgang (ElasticSearch og JSON) er gratis, men kræver godkendelse hos Social- og Boligstyrelsen; den udstiller tilbud med historik, ikke plejefamilier. Styrelsen formidler desuden data hvert kvartal, og datasæt med oplysninger om tilbud og afdelinger er frit tilgængelige på dens hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "Alle kan frit tilgå og søge blandt sociale tilbud på Tilbudsportalen uden at logge ind."
+    },
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "Det er muligt for brugere, som forinden er godkendt af Social- og Boligstyrelsen, at tilgå data fra Tilbudsportalen fra egne systemer i stedet for via enkeltopslag på Tilbudsportalen."
+    },
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "System-til-system adgangen er baseret på ElasticSearch og JSON."
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+     "citat": "Det er gratis at benytte løsningen."
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+     "citat": "I system-til-systemadgangen udstilles udelukkende data angående tilbud. Der udstilles altså ikke data om plejefamilier eller øvrige personoplysninger. Løsningen indeholder historik for tilbuddene"
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+     "citat": "Løsningen giver mulighed for at hente en større mængde data og/eller løbende foretage søgninger i data via ElasticSearch."
+    },
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "Social- og Boligstyrelsen formidler hver kvartal data og centrale nøgletal om sociale tilbud i Danmark på baggrund af data fra Tilbudsportalen."
+    },
+    {
+     "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+     "citat": "hente datasæt med oplysninger om tilbud og afdelinger. De nævnte data er frit tilgængelige på Social- og Boligstyrelsens hjemmeside"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "licens",
+   "tekst": "Social- og Boligstyrelsens licensaftale om adgang til data fra Tilbudsportalen: \"Myndigheden giver en tidsmæssig, geografisk, ikke-eksklusiv og ubegrænset brugsret til data\"; data kan bl.a. kopieres, distribueres, offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Krav: kildeangivelsen \"Indeholder data fra Tilbudsportalen, som benyttes i henhold til brugsvilkår for danske offentlige data.\"; behov ud over enkeltopslag skal forelægges myndigheden.",
+   "belaeg": [
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+     "citat": "Licensaftale om opsætning af adgang til data fra Tilbudsportalen"
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+     "citat": "Social- og Boligstyrelsen (herefter Myndigheden) som er dataejer til data om sociale tilbud fra Tilbudsportalen (herefter data), giver på nedenstående vilkår brugsret til data."
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+     "citat": "Myndigheden giver en tidsmæssig, geografisk, ikke-eksklusiv og ubegrænset brugsret til data, som frit bl.a. kan: • kopieres, distribueres og offentliggøres, • ændres og sammensættes med andet materiale, • bruges kommercielt og ikke-kommercielt."
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+     "citat": "I udgangspunktet skal anvender af data benytte sig af enkeltopslag. Såfremt der er behov ud over enkeltopslag, skal dette forelægges myndigheden"
+    },
+    {
+     "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+     "citat": "Ved brug af data skal følgende angives: ”Indeholder data fra Tilbudsportalen, som benyttes i henhold til brugsvilkår for danske offentlige data.”"
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "De sociale nævn (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsen)",
+   "periode": "til 1. juli 2013",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "Sager, der er indbragt for de sociale nævn eller beskæftigelsesankenævnene, og som ved lovens ikrafttræden ikke er færdigbehandlet, færdigbehandles af Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "Loven træder i kraft den 1. juli 2013."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "I § 61, 1. pkt., ændres »det sociale nævn« til: »Ankestyrelsen«, og 2. pkt. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/930",
+     "citat": "Kapitel 7 De sociale nævn § 44. Det sociale nævn behandler klager over afgørelser, der er truffet af kommunalbestyrelsen, i det omfang det er fastsat i loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "udgår »det sociale nævn, beskæftigelsesankenævnet eller«. 4. Kapitel 7 ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Beskæftigelsesankenævnene (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsens Beskæftigelsesudvalg)",
+   "periode": "til 1. juli 2013",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "Sager, der er indbragt for de sociale nævn eller beskæftigelsesankenævnene, og som ved lovens ikrafttræden ikke er færdigbehandlet, færdigbehandles af Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "Loven træder i kraft den 1. juli 2013."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "I § 60, stk. 2, ændres »beskæftigelsesankenævnet« til: »Ankestyrelsens Beskæftigelsesudvalg«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+     "citat": "udgår »det sociale nævn, beskæftigelsesankenævnet eller«. 4. Kapitel 7 ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 519 af 16/05/2023, § 1: styrelsen varetager administration og regulering på de delegerede dele af bolig- og byggeområdet; udstedt bl.a. i medfør af § 184 a i lov om almene boliger m.v. Socialområdet: servicelovens § 13 og barnets lov § 165 (den nationale videns- og specialrådgivningsorganisation, VISO, i styrelsen giver gratis vejledende specialrådgivning), servicelovens § 14, stk. 4-6 (stikprøvekontrol med Tilbudsportalen, påbud og markering i portalen) og barnets lov § 160 (følger udviklingen i målgrupper, tilbud og indsatser).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Social- og Boligstyrelsen varetager administration og regulering på de i kapitel 2 delegerede dele af boligområdet og de i kapitel 6 delegerede dele af byggeområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "I medfør af § 184 a i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1877 af 27. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "2023 2023-05-16 2023-05-17 2026-09-26 Valid 519 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Den nationale videns- og specialrådgivningsorganisation i Social- og Boligstyrelsen bistår kommuner og borgere med gratis vejledende specialrådgivning i de mest specialiserede og komplicerede enkeltsager."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Den nationale videns- og specialrådgivningsorganisation – VISO § 165. Den nationale videns- og specialrådgivningsorganisation i Social- og Boligstyrelsen bistår kommunalbestyrelser og borgere med gratis vejledende specialrådgivning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen fører stikprøvekontrol med, 1) at tilbud og plejefamilier, som skal være registreret i Tilbudsportalen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen kan træffe afgørelse om at udstede et påbud til et registreret tilbud, hvis"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Social- og Boligstyrelsen kan træffe afgørelse om at markere forholdet i Tilbudsportalen, hvis et tilbud ikke har fulgt et påbud efter stk. 5 inden 4 uger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Social- og Boligstyrelsen skal følge udviklingen i målgrupper, tilbud og indsatser og indsamle og formidle viden om effekten af indsatserne på det mest specialiserede socialområde for børn og unge"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "opdatering",
+   "frekvens": "Nye principmeddelelser hvert år: principdatabasens årsfilter viser 42 for 2026, 20 for 2025, 32 for 2024 og 40 for 2023.",
+   "versionshistorik": "Databasen kan filtreres på status: gældende eller historisk.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+     "citat": "Vælg år 2026 (42) 2025 (20) 2024 (32) 2023 (40) 2022 (52)"
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+     "citat": "Bekendtgørelse om beskrivelse af personens forudsætninger for at arbejde Status Gældende Historisk Emneord"
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "Alle principmeddelelserne er offentlige og kan ses i vores principdatabase."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Principmeddelelserne ligger i Ankestyrelsens principdatabase på ast.dk, og tilsynsudtalelserne søges på siden Tilsynets udtalelser; udtalelser findes som PDF. Man kan abonnere på et nyhedsbrev om nye principmeddelelser.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "Alle principmeddelelserne er offentlige og kan ses i vores principdatabase."
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+     "citat": "Ankestyrelsen udsender og offentliggør visse afgørelser i anonymiseret form som principmeddelelser."
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Tilsynets udtalelser Søg Søg Clear Vis kun eksakte resultater Emne Aktindsigt Andre Budget, regnskab og revision"
+    },
+    {
+     "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+     "citat": "Tilsynsudtalelse om Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+    },
+    {
+     "url": "https://www.ast.dk/tilmeld-dig-nyhedsbrev",
+     "citat": "Vælg nyhedsbrev(e): * Nyt fra Ankestyrelsen Nye Principmeddelelser"
+    }
+   ]
+  },
+  {
+   "id": "raad-socialt-udsatte",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 34734577",
+   "belaeg": [
+    {
+     "url": "https://udsatte.dk/gdrp-cookiepolitik",
+     "citat": "Rådet for Socialt Udsatte Store Torvegade 26, st. 3700 Rønne www.udsatte.dk E-mail: post@udsatte.dk CVR-nr.: 34734577"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var opbrugt for hele kørslen (0 søgninger udført); alt er fundet ad sidernes egne links, retsakternes tekst og kataloget. org-dukh har ministerium \"ingen\", men er efter Målplan 2027 en selvejende institution tilknyttet Socialministeriet; ministerium er ikke et rettelsesfelt. BEK 421/2025 (VISO), BEK 520/2026 (delegation, Tilbudsportalen) og BEK 163/2026 (afskæring af klage på tilskudsområdet) er ikke noder. Kilden 288_Glostrup_Kommune på ast.dk (adgang på sty-ankestyrelsen og kilde-ast-principmeddelelser) svarer 404.\nOrkestrator 2026-12-23: node raad-socialt-udsatte fjernet: runde 12 har oprettet noden; feltet identifikatorer, som registry'et har som ukendt, leveres som rettelse\nOrkestrator 2026-12-23: nøglen \"raad-socialt-udsatte.identifikatorer\" er ændret til \"rettelse raad-socialt-udsatte.identifikatorer\" i dom-filen og i 0 post(er) i statusfilen\nOrkestrator 2026-12-23: rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse] fjernet: samme tidligere navn leveres i klage-tilsyn-praksis-1"
+}

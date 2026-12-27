@@ -1,0 +1,126 @@
+[
+ {
+  "kant": "bek-byggevarer-cpr2024|henviser_til|std-harmoniserede-standarder-cpr",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+    "citat": "er omfattet af en harmoniseret ydeevnestandard, udstedt i henhold til 2024/3110-forordningens artikel 5"
+   }
+  ],
+  "begrundelse": "BEK 1831/2025 § 1 omfatter selv byggevarer under harmoniserede ydeevnestandarder."
+ },
+ {
+  "kant": "bv-bfa-branchevejledninger|henviser_til|kilde-at-dk",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://bfa-ba.dk/wp-content/uploads/2018/10/Branchevejledning-om-stoev-2-print.pdf",
+    "citat": "www.at.dk - love og bekendgørelser om arbejdsmiljø"
+   }
+  ],
+  "begrundelse": "En branchevejledning på bfa-ba.dk henviser direkte til at.dk."
+ },
+ {
+  "kant": "bv-sbi-anvisninger|henviser_til|bek-br18",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/oversigt?7331efd4_page=7",
+    "citat": "SBi-anvisning 272, Anvisning om Bygningsreglement 2018, forklarer og fortolker bestemmelserne i BR18 som de gælder fra 1. juli 2020"
+   }
+  ],
+  "begrundelse": "Udgiverens egen oversigt siger, at anvisningen fortolker BR18."
+ },
+ {
+  "kant": "eu-dom-c-588-21-p|henviser_til|eu-reg-2012-1025",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+    "citat": "There, the Court emphasised the “central role” of the Commission in the European standardisation system and drawing up harmonised standards in the sense of Regulation (EU) 1025/2012."
+   },
+   {
+    "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+    "citat": "Judgment of 5 March 2024, Public.Resource.Org et Right to Know v Commission C-588/21 P."
+   }
+  ],
+  "begrundelse": "Kommissionens arbejdsdokument viser dommens henvisning til forordningen; EUR-Lex-teksten kunne ikke hentes."
+ },
+ {
+  "kant": "eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "EUR-Lex og curia kunne ikke hentes. Kommissionens evaluering af 1025/2012 knytter ikke C-588/21 P til byggevarer; kun C-613/14. Kræver dommens tekst eller Kommissionens CPR-dokument om dommen."
+ },
+ {
+  "kant": "kilde-eurlex|henviser_til|eu-dec-2011-833",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "EUR-Lex' juridiske meddelelse og genbrugsside returnerer tomt for værktøj og WebFetch. Kommissionens juridiske meddelelse gælder ikke EUR-Lex. Kræver siden hentet i browser."
+ },
+ {
+  "kant": "kilde-ft-oda|henviser_til|kilde-folketingstidende",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "ft.dk og folketingstidende.dk afviser hentning (403/tom). Kræver ODA-dokumentation eller et ODA-svar, der viser filadresserne til Folketingstidende."
+ },
+ {
+  "kant": "kilde-retsinformation|henviser_til|kilde-eurlex",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9186",
+    "citat": "Den konsoliderede udgave af tilsætningsstofforordningen kan findes på portalen for EU-lovgivning, EUR-lex: eur-lex.europa.eu"
+   }
+  ],
+  "begrundelse": "Gældende vejledning på Retsinformation henviser til EUR-Lex. Selve EU-noternes links er ikke dokumenteret."
+ },
+ {
+  "kant": "kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ingen officiel kilde viser krydshenvisning mellem UfR og Domsdatabasen; kun sekundære beskrivelser af dækningen. Kræver Domsdatabasens eller Karnovs egen dokumentation."
+ },
+ {
+  "kant": "vejl-br18-vejledninger|henviser_til|bv-dbi-vejledninger",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+    "citat": "Alment teknisk fælleseje (ATF) består blandt andet af gældende europæiske standarder udarbejdet af CEN, ISO-standarder og danske standarder, SBi-anvisninger, DBI´s vejledninger og retningslinjer"
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+    "citat": "DBI retningslinje 232 Automatisk brandalarmanlæg, Projektering, drift, kontrol og vedligeholdelse."
+   }
+  ],
+  "begrundelse": "Vejledningen til kapitel 29 og bilag 12 nævner DBI's retningslinjer."
+ },
+ {
+  "kant": "vejl-br18-vejledninger|henviser_til|bv-sbi-anvisninger",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+    "citat": "Alment teknisk fælleseje (ATF) består blandt andet af gældende europæiske standarder udarbejdet af CEN, ISO-standarder og danske standarder, SBi-anvisninger, DBI´s vejledninger og retningslinjer"
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/14/vejledninger/version-2-fugt_og_vaadrum/kap-1_0/",
+    "citat": "Der henvises til SBi-anvisning 278, Fugt - Projektering og udførelse (Brandt, 2022)."
+   }
+  ],
+  "begrundelse": "Vejledningerne henviser til SBi-anvisninger. Ordet 'præaccepterede' er udeladt."
+ }
+]

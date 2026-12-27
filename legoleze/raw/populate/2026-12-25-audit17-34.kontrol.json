@@ -1,0 +1,1178 @@
+[
+ {
+  "hvor": "kant bek-plandata|hjemmel_for|kilde-plandata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|bek-plandata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-stoejkortlaegning",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant bek-stoejkortlaegning|implementerer_EU|eu-dir-2002-49",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant bek-udledning-forurenende-stoffer|henviser_til|bek-miljoemaal",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-udledning-forurenende-stoffer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-mst-dk",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/zrvmzkvr/20260225-avv-afgoerelse-om-ikke-miljoevurdering-inkl-bilag.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-havstrategiloven|implementerer_EU|eu-dir-2008-56",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant org-karnov-group|udsteder|kilde-ugeskrift-for-retsvaesen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant plan-lokalplan|henviser_til|plan-kommuneplan",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/vejledning-til-kommuneplaner/kommuneplantillaeg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant bek-stoejkortlaegning|hjemmel_for|plan-stoejhandlingsplaner",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-stoejhandlingsplaner",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://aarhus.dk/media/ieyfyk3w/stoejhandlingsplan-2024_endelig.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse bek-plandata.tidligere_navne[Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk]",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "noden har allerede navnet"
+ },
+ {
+  "hvor": "rettelse bek-plandata.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-plandata.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-plandata.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9368",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02002L0049-20200325",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0049",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E192",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32008L0056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2008/56/2017-06-07",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/affaldstilsyn",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/zrvmzkvr/20260225-avv-afgoerelse-om-ikke-miljoevurdering-inkl-bilag.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.tidligere_navne[PlansystemDK]",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/776",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/776",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "noden har allerede navnet"
+ },
+ {
+  "hvor": "rettelse kilde-plandata.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://plandata.dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/Media/638821343201526754/ndringer%20i%20Plandata_tredjeparter.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://karnovgroup.dk",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/ugeskrift-retsvaesen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-havstrategiloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/522",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/522",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-havstrategiloven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-karnov-group.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://shop.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-karnov-group.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://shop.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://databaser.ub.gu.se/karnov-danmark/188669",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog?segments=jura",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-karnov-group.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-karnov-group.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/karnov-group-launches-legal-information-solution-for-municipalities-in-denmark/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://karnovgroup.dk",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://shop.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-karnov-group.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://shop.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.krak.dk/karnov+group+denmark+a%252fs+k%c3%b8benhavn+k/66608774/firma",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2026/08/wkr0006-30.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/wp-content/uploads/sites/2/2025/05/karnov-group-ab-publ-prospectus-29-march-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/acquisitions-of-own-ordinary-shares-of-series-a-in-karnov-group-48/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.com/en/financials/financial-reports-and-presentations/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.randers.dk/lokalplaner/plan216.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://plst.dk/Media/637913184733476892/vejledning_-_aflysning_og_delvis_aflysning_af_lokalplaner_i_plandata.dk__.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning/planers-tilvejebringelse-og-ophaevelse",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frederiksberg.dk/media/qj3h30cm/stoejhandlingsplan-2024-2029.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

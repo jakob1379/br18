@@ -1,0 +1,441 @@
+[
+ {
+  "id": "a17-0044",
+  "hvor": "bek-atex-produkter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0045",
+  "hvor": "bek-atex-produkter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0046",
+  "hvor": "bek-atex-produkter.url",
+  "udfald": "rettet",
+  "begrundelse": "Adressen pegede på BEK nr. 484/2026, men noden er BEK nr. 811/2022. BEK 484 ophævede 811 den 30. maj 2026.",
+  "haand": "status: ophævet 2026-05-30 ved https://www.retsinformation.dk/eli/lta/2026/484. Alternativ: omdøb noden til BEK nr. 484 af 28/05/2026; så skal url blive stående, og nodens øvrige felter prøves mod BEK 484."
+ },
+ {
+  "id": "a17-0205",
+  "hvor": "bek-fyrvaerkeri.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Salgsperioden er 15.-31. december, ikke 27.-30. december; 27.-30. er kun forhandleres demonstration. Noten indeholdt desuden et internt node-id."
+ },
+ {
+  "id": "a17-0206",
+  "hvor": "bek-fyrvaerkeri.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3088",
+  "hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en arbejdsnote om, at ressortet var udledt og ikke set. Ressortet fremgår af bekendtgørelsens egne oplysninger.",
+  "haand": "beskrivelse: Fyrværkeribekendtgørelsen hører under Erhvervsministeriet. Området varetages af Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen)."
+ },
+ {
+  "id": "a17-0208",
+  "hvor": "bek-fyrvaerkeri-krav.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0209",
+  "hvor": "bek-fyrvaerkeri-krav.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0284",
+  "hvor": "bek-maskinforordning-supplerende.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK nr. 486 af 28/05/2026 har omskrevet bekendtgørelsens indledning, så hjemlen nu henviser til LBK nr. 22/2026 og ikke lov nr. 799/2020 med ændringer."
+ },
+ {
+  "id": "a17-0285",
+  "hvor": "bek-maskinforordning-supplerende.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0286",
+  "hvor": "bek-maskinforordning-supplerende.url",
+  "udfald": "rettet",
+  "begrundelse": "BEK nr. 956/2026 træder først i kraft 20. januar 2027. Gældende i dag er BEK nr. 727/2024, som noden beskriver."
+ },
+ {
+  "id": "a17-0288",
+  "hvor": "bek-maskinforordning-supplerende.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en udskriftsdato som arbejdsnote og nævnte ikke, at BEK nr. 956/2026 ophæver bekendtgørelsen fra 20. januar 2027."
+ },
+ {
+  "id": "a17-2977",
+  "hvor": "kant bek-maskinforordning-supplerende|implementerer_EU|eu-reg-2023-1230",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0963",
+  "hvor": "eu-reg-2023-1230.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0964",
+  "hvor": "eu-reg-2023-1230.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0965",
+  "hvor": "eu-reg-2023-1230.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarede med botkontrol, så adressen kunne ikke åbnes. Et citat skal stå på eur-lex-domænet."
+ },
+ {
+  "id": "a17-0967",
+  "hvor": "eu-reg-2023-1230.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Ændringen ved forordning (EU) 2026/1744 manglede, og teksten indeholdt en arbejdsnote om en ikke efterprøvet konsolideret udgave. Berigtigelsens nummer (L 169) er ikke set."
+ },
+ {
+  "id": "a17-0968",
+  "hvor": "eu-reg-2023-1230.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ændringen ved forordning (EU) 2026/1744 af 8. juli 2026 manglede."
+ },
+ {
+  "id": "a17-2561",
+  "hvor": "kant eu-reg-2023-1230|henviser_til|eu-dir-2006-42",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2562",
+  "hvor": "kant eu-reg-2023-1230|henviser_til|eu-reg-2019-1020",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2563",
+  "hvor": "kant eu-reg-2023-1230|henviser_til|std-harmoniserede-standarder",
+  "udfald": "holder",
+  "begrundelse": "Sætningen om, at ikke alle harmoniserede standarder er opført i EUT, har intet særskilt citat."
+ },
+ {
+  "id": "a17-1212",
+  "hvor": "kilde-sik-dk.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Sik.dk lukkede 18. december 2026, så nutidsformen var forkert. Teksten indeholdt også en arbejdsnote om ikke efterprøvet hjemmel.",
+  "haand": "Nodens status bør vurderes: sik.dk lukkede 2026-12-18."
+ },
+ {
+  "id": "a17-1213",
+  "hvor": "kilde-sik-dk.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Domænet og lukningen 18/12/2026 er vist. De tekniske adresseformer kan ikke ses, da sik.dk er lukket.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+    "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   }
+  ],
+  "mangler": "Underdomænet pp.sik.dk, adresseformen /node/<id> og filstien /sites/default/files/<ÅÅÅÅ-MM>/.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.sik.dk/node/987",
+   "https://pp.sik.dk/about-us",
+   "https://erhvervsstyrelsen.dk/markedsovervaagning"
+  ]
+ },
+ {
+  "id": "a17-1380",
+  "hvor": "lov-fyrvaerkeriloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsesdatoen i Lovtidende er 10/1/2026, ikke 11/1/2026."
+ },
+ {
+  "id": "a17-1381",
+  "hvor": "lov-fyrvaerkeriloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2823",
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2824",
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Fyrværkerilovens § 1 siger intet om godkendelse i op til 3 måneder med forlængelse. Fristen på 3 måneder findes kun i § 2 a om konkursboer.",
+  "haand": "beskrivelse: Fyrværkeriloven (LBK nr. 23 af 08/01/2026) § 1, stk. 1 og 2: fyrværkeri må ikke fremstilles (herunder monteres) eller indføres uden tilladelse fra Erhvervsstyrelsen eller den, styrelsen bemyndiger. Tilladelsen gives som en godkendelse til den, der fremstiller eller indfører. § 3 a: Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse. Opbevaring og anvendelse kræver derimod kommunalbestyrelsens tilladelse (§ 2)."
+ },
+ {
+  "id": "a17-1516",
+  "hvor": "lov-produktloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1517",
+  "hvor": "lov-produktloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1520",
+  "hvor": "lov-produktloven.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Lov nr. 1288/2026 ændrer loven fra 1. januar 2027 og er ikke gældende ret i dag."
+ },
+ {
+  "id": "a17-2622",
+  "hvor": "kant lov-produktloven|henviser_til|lov-visse-produkter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2914",
+  "hvor": "kant lov-produktloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "BEK nr. 1310/2021 delegerer ministerens beføjelser til at fastsætte regler, ikke rollen som kontrolmyndighed; den følger direkte af lovens § 9.",
+  "haand": "beskrivelse: Produktloven (LBK nr. 22 af 08/01/2026) § 9: Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2, og kontrolmyndigheden kontrollerer desuden, at produktforordninger og markedsovervågningsforordningen overholdes inden for lovens område. Ministerens beføjelser til at fastsætte regler er henlagt ved BEK nr. 1310/2021, som nævner Sikkerhedsstyrelsen (nu en del af Erhvervsstyrelsen)."
+ },
+ {
+  "id": "a17-3012",
+  "hvor": "kant lov-produktloven|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3393",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-fyrvaerkeri-krav",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1613",
+  "hvor": "min-erhverv.tidligere_navne[Erhvervs- og Vækstministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1614",
+  "hvor": "min-erhverv.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1615",
+  "hvor": "min-erhverv.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1616",
+  "hvor": "min-erhverv.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1617",
+  "hvor": "min-erhverv.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt en arbejdsnote om, at API og RSS ikke var set, og nyhedseksemplet fra oktober 2026 findes ikke længere (HTTP 404)."
+ },
+ {
+  "id": "a17-1618",
+  "hvor": "min-erhverv.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1619",
+  "hvor": "min-erhverv.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsnoter i parentes om, hvad der var set og ikke undersøgt."
+ },
+ {
+  "id": "a17-1620",
+  "hvor": "min-erhverv.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensen byggede på en arbejdsnote om, hvad der senest var set 9/10/2026."
+ },
+ {
+  "id": "a17-1621",
+  "hvor": "min-erhverv.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.em.dk/",
+    "citat": "Erhvervsministeriet Vi arbejder for et stærkere dansk erhvervsliv"
+   },
+   {
+    "url": "https://www.em.dk/",
+    "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a17-2164",
+  "hvor": "sty-erhvervsstyrelsen.tidligere_navne[Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg; sty-sikkerhedsstyrelsen)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet indeholdt et internt node-id.",
+  "haand": "Ret det tidligere navn til 'Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)' og fjern posten med node-id i navnet.",
+  "ny_hvor": [
+   "sty-erhvervsstyrelsen.tidligere_navne[Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)]"
+  ]
+ },
+ {
+  "id": "a17-2165",
+  "hvor": "sty-erhvervsstyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsnoter (oprettelsesgrundlag ikke undersøgt, internt node-id) og manglede BEK 1831/2025, som BEK 11/2026 har overført til Erhvervsstyrelsen."
+ },
+ {
+  "id": "a17-2166",
+  "hvor": "sty-erhvervsstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+   },
+   {
+    "url": "https://www.em.dk/",
+    "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a17-3095",
+  "hvor": "kant min-erhverv|ressortansvar|sty-erhvervsstyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 i teksten har intet citat; forholdet selv er vist."
+ },
+ {
+  "id": "a17-3194",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-fyrvaerkeri",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en arbejdsnote om, at forholdet kun var en tilnærmelse; tilsynet følger direkte af loven. Risikovurdering af fyrværkerivirksomheder er ikke vist og er udeladt.",
+  "haand": "beskrivelse: Afd. Markedsovervågning (tidl. Sikkerhedsstyrelsen) administrerer fyrværkerireglerne og fører kontrol og tilsyn med dem fra 1/1/2026 (fyrværkerilovens § 3 a; BEK nr. 1798/2021 § 65), herunder godkendelse til fremstilling og indførsel."
+ },
+ {
+  "id": "a17-3195",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2006-42",
+  "udfald": "rettet",
+  "begrundelse": "Teksten var arbejdsnoter med henvisning til en folder på det lukkede sik.dk. Overførslen er vist ved bemærkningerne til produktlovforslaget L 179 (2019-20).",
+  "haand": "beskrivelse: Markedsovervågning af maskiner (regime til 19/1/2027) blev ved ressortoverførsel efter 30/11/2018 flyttet fra Arbejdstilsynet til Sikkerhedsstyrelsen. Fra 1/1/2026 ligger den i Erhvervsstyrelsen, som fører kontrol med, at maskiner opfylder reglerne, når de bringes i omsætning."
+ },
+ {
+  "id": "a17-3196",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2014-35",
+  "udfald": "rettet",
+  "begrundelse": "Produktloven definerer ikke elektrisk materiel; den bringer materiellet ind under lovens anvendelsesområde.",
+  "haand": "beskrivelse: Erhvervsstyrelsens afdeling Markedsovervågning (tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026) markedsovervåger el-produkter. Elektrisk materiel er omfattet af produktloven (LBK nr. 22/2026), og elmaterielbekendtgørelsen gennemfører lavspændingsdirektivet. Tilsynet gælder produkter og økonomiske aktører, ikke selve direktivet."
+ },
+ {
+  "id": "a17-3197",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2011-305",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet om deklareret brandklassifikation har intet citat."
+ },
+ {
+  "id": "a17-3198",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-425",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3199",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2023-1230",
+  "udfald": "rettet",
+  "begrundelse": "Teksten byggede på en folder på det lukkede sik.dk; henvisningen er en arbejdsnote og er fjernet.",
+  "haand": "beskrivelse: Erhvervsstyrelsen fører kontrol med maskiner, der bringes i omsætning, og er kontrolmyndighed efter produktloven (LBK nr. 22/2026). BEK nr. 727/2024 med supplerende bestemmelser til maskinforordningen er udstedt efter produktloven. Forordningen finder anvendelse fra 20/1/2027, hvor maskindirektivet ophæves; indtil da er tilsynet efter forordningen forventet."
+ },
+ {
+  "id": "a17-3200",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2024-3110",
+  "udfald": "rettet",
+  "begrundelse": "Teksten sagde, at myndighedsændringen ikke omfattede BEK 1831/2025. BEK 11/2026 ændrer netop den fra 9. januar 2026.",
+  "haand": "beskrivelse: Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen) markedsovervåger byggevarer fra 1/1/2026. BEK nr. 11/2026 overfører tilsynet efter BEK nr. 1831/2025 (2024/3110-ordningen) til Erhvervsstyrelsen fra 9/1/2026, og BEK nr. 10/2026 gør det samme for BEK nr. 1832/2025 (305/2011-ordningen). Tilsynet gælder byggevarer og økonomiske aktører."
+ },
+ {
+  "id": "a17-3350",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "udfald": "delvist",
+  "begrundelse": "Dataansvaret er vist. De to dokumenter på pilot.virk.dk svarede HTTP 403.",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+    "citat": "Erhvervsstyrelsen er dataansvarlig for behandlingen af dine personoplysninger på Virk."
+   }
+  ],
+  "mangler": "Samarbejdsaftalen fra 2021 om udvikling af Virk, og at ministerierne selv opretter regelposterne under 'Nye regler'.",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+   "https://pilot.virk.dk/assets/ShFro6rLJnJLbSchvsM0T/Samarbejdsaftale%20omkring%20Virk_2021.pdf",
+   "https://pilot.virk.dk/assets/7hga7OqhS6aWRupWoNq3yy/Saadan_opretter_du_regelaendringer_paa_virk.pdf",
+   "https://erhvervsstyrelsen.dk/om-hjemmesiden"
+  ]
+ },
+ {
+  "id": "a17-3353",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-sik-vejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2230",
+  "hvor": "sty-sikkerhedsstyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2231",
+  "hvor": "sty-sikkerhedsstyrelsen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2232",
+  "hvor": "sty-sikkerhedsstyrelsen.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2233",
+  "hvor": "sty-sikkerhedsstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+    "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000033 Erhvervsministeriet"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+    "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   }
+  ]
+ },
+ {
+  "id": "a17-2799",
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3097",
+  "hvor": "kant min-erhverv|ressortansvar|sty-sikkerhedsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Teksten sagde både ressortansvar pr. 28/10/2026 og at forholdet var forældet, og indeholdt en arbejdsnote i klammer.",
+  "haand": "beskrivelse: Sikkerhedsstyrelsen hørte under Erhvervsministeriet til og med 31/12/2025. Fra 1/1/2026 indgår den i Erhvervsstyrelsen som afdelingen Markedsovervågning."
+ },
+ {
+  "id": "a17-3372",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-atex-produkter",
+  "udfald": "rettet",
+  "begrundelse": "Teksten kaldte bekendtgørelsen gældende ved udskrift 14/12/2025 (arbejdsnote); den blev ophævet 30. maj 2026.",
+  "haand": "beskrivelse: BEK nr. 811 af 03/06/2022 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet. Sikkerhedsstyrelsen indgår fra 1/1/2026 i Erhvervsstyrelsen. Bekendtgørelsen blev ophævet 30/5/2026 ved BEK nr. 484 af 28/05/2026."
+ },
+ {
+  "id": "a17-3376",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+  "udfald": "rettet",
+  "begrundelse": "Udstederen af BEK 486/2026 fremgår af Retsinformation og er Erhvervsstyrelsen. Arbejdsnoter om, hvad der ikke var set, er fjernet.",
+  "haand": "beskrivelse: BEK nr. 727 af 13/06/2024 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet (historisk udsteder). Ændringen BEK nr. 486 af 28/05/2026 er udstedt i Erhvervsstyrelsen."
+ },
+ {
+  "id": "a17-3377",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|kilde-sik-dk",
+  "udfald": "holder"
+ }
+]

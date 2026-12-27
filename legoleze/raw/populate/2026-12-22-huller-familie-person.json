@@ -1,0 +1,168 @@
+{
+ "omraade": "familie-person",
+ "noder": [
+  {
+   "id": "naevn-adoptionssamraadet",
+   "navn": "Adoptionssamrådet",
+   "type": "nævn",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "familie-person"
+   ],
+   "hjemmel": {
+    "tekst": "Adoptionsloven § 25 a, stk. 1: socialministeren opretter et eller flere samråd, der efter Familieretshusets undersøgelse afgør, om en ansøger kan godkendes som adoptant.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+      "citat": "Socialministeren opretter et eller flere samråd, der efter undersøgelse foretaget af Familieretshuset afgør, om en ansøger kan godkendes som adoptant"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om godkendelse som adoptant",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+      "citat": "Samrådets afgørelser træffes ved flertal."
+     }
+    ]
+   },
+   "note": "Ingen egen hjemmeside fundet 22/12/2026; samrådets afgørelser kan indbringes for Adoptionsnævnet (adoptionsloven § 25 b, stk. 3)."
+  },
+  {
+   "id": "vejl-boernesagkyndige-undersoegelser",
+   "navn": "Vejledning om børnesagkyndige undersøgelser (VEJ nr. 9572 af 10/06/2026)",
+   "type": "vejledning",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "familie-person"
+   ],
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+      "citat": "Denne vejledning indeholder vejledende retningslinjer for børnesagkyndige undersøgelser i sager om forældremyndighed, barnets bopæl og samvær."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "lovtidende": "VEJ nr. 9572 af 10/06/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+      "citat": "Denne vejledning indeholder vejledende retningslinjer for børnesagkyndige undersøgelser i sager om forældremyndighed, barnets bopæl og samvær."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "vejledende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+      "citat": "Denne vejledning indeholder vejledende retningslinjer for børnesagkyndige undersøgelser i sager om forældremyndighed, barnets bopæl og samvær."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+      "citat": "Vejledningen har til formål at skabe ensartede og kvalitativt gode børnesagkyndige undersøgelser til brug for behandlingen af sager efter forældreansvarsloven"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "naevn-adoptionssamraadet",
+   "beskrivelse": "Adoptionsloven § 25 a: socialministeren opretter samrådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Socialministeren opretter et eller flere samråd, der efter undersøgelse foretaget af Familieretshuset afgør, om en ansøger kan godkendes som adoptant"
+    }
+   ]
+  },
+  {
+   "from": "lov-adoptionsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-adoptionssamraadet",
+   "beskrivelse": "§ 25 a, stk. 1: hjemmel til at oprette samrådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Socialministeren opretter et eller flere samråd, der efter undersøgelse foretaget af Familieretshuset afgør, om en ansøger kan godkendes som adoptant"
+    }
+   ]
+  },
+  {
+   "from": "naevn-adoptionsnaevnet",
+   "type": "klageinstans",
+   "to": "naevn-adoptionssamraadet",
+   "beskrivelse": "Adoptionsloven § 25 b, stk. 3: samrådets afgørelser kan indbringes for Adoptionsnævnet inden 6 måneder efter afgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Samrådets afgørelser i medfør af denne lov kan indbringes for Adoptionsnævnet inden 6 måneder efter samrådets afgørelse."
+    }
+   ]
+  },
+  {
+   "from": "naevn-adoptionsnaevnet",
+   "type": "tilsyn",
+   "to": "naevn-adoptionssamraadet",
+   "beskrivelse": "Adoptionsloven § 25 b, stk. 4: Adoptionsnævnet fører tilsyn med samrådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Adoptionsnævnet fører tilsyn med samrådet."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "vejl-boernesagkyndige-undersoegelser",
+   "beskrivelse": "Vejledningen er udstedt af Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+     "citat": "Socialmin., j.nr. 2026-510 Socialministeriet Vejledning om børnesagkyndige undersøgelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-adoptionsnaevnet",
+   "felt": "url",
+   "vaerdi": "https://ast.dk/naevn/adoptionsnaevnet",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/naevn/adoptionsnaevnet",
+     "citat": "Adoptionsnævnet er et uafhængigt klage- og tilsynsorgan."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Tilføjet node for Adoptionssamrådet og url for Adoptionsnævnet. Ankestyrelsen er sekretariat for nævnet (ast.dk: 'Ankestyrelsen stiller sekretariatsbistand til rådighed for nævnet'), men relationen passer ikke i en kanttype. Vejledningen om børnesagkyndige undersøgelser (VEJ 9572/2026) er oprettet som node; Familieretshuset har ingen søgbar afgørelsesdatabase fundet. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant lov-foraeldreansvarsloven|hjemmel_for|vejl-boernesagkyndige-undersoegelser (delvist: vejledningen vedrører sager efter loven, men loven er ikke dens hjemmel)."
+}

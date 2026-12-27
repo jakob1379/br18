@@ -1,0 +1,163 @@
+[
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden har ingen afgørelser; 'Offentliggjorte afgørelser', sitemap og /ejendomsvurdering viser ingen særskilt samling for vurderingsankenævn."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på skatteankestyrelsen.dk (nævnsside, footersider, sitemap)."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden har ingen dokumentliste eller datoer for afgørelser; sitemap og 'Offentliggjorte afgørelser' gennemgået."
+ },
+ {
+  "node": "sty-skatteankestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "sty-skatteankestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forside, footersider (afgørelser, privatliv, aktiv information) eller i sitemap."
+ },
+ {
+  "node": "sty-skatteankestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "raad-skatteraadet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "raad-skatteraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårstekst på skatteforvaltningen.dk (sitemap, cookies, privatliv), skat.dk (forside, sitemap) eller info.skat.dk-siderne."
+ },
+ {
+  "node": "raad-skatteraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårstekst på skatteforvaltningen.dk, skat.dk (forside, om-os, sitemap) eller info.skat.dk-siderne; én websøgning uden fund."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: 'Om hjemmesiden', cookiepolitik og abonnementsside på skim.dk har ingen vilkår for genbrug. Den nuværende tekst om ophavsretsloven står uændret."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårstekst på sktst.dk (forside, om-os, publikationer, sitemap)."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "kilde-ophavsretslicensnaevnets-kendelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet PDF."
+ },
+ {
+  "node": "kilde-ophavsretslicensnaevnets-kendelser",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; slks.dk forbyder digital kopiering. Vilkår for kum.dk ikke fundet."
+ },
+ {
+  "node": "kilde-radio-og-tv-naevnets-afgoerelser",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; slks.dk forbyder digital kopiering."
+ },
+ {
+  "node": "kilde-radio-og-tv-naevnets-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "kilde-slks-fredningsafgoerelser",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel værdi byggede på ophavsretsloven via sekundære sider; slks.dk har egne vilkår, der forbyder digital kopiering."
+ }
+]

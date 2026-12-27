@@ -1,0 +1,169 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "huller": [],
+ "noter": "Se P.forslag.json. p027: PDF'en svarer 200 i dag (redirect til cdn2.gopublic.dk). Fjernet før fletning: kilde-ast-principmeddelelser.identifikatorer: leveret af to batches; bolig-2 beholdt: den skriver ikke ét eksempel om til en fast praksis. Fjernet før fletning: kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven: leveret af to batches; bolig-2 beholdt, da den har to citater.",
+ "rettelser": [
+  {
+   "id": "lov-almenboligloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "LBK nr. 207 af 25/01/2026 (offentliggjort 30/01/2026). Den konsoliderer LBK 1171/2024 med ændringer ved § 22 i LOV 1655/2024, LOV 1685/2024, § 2 i LOV 1704/2024 og § 2 i LOV 747/2025."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bekendtgørelse af lov om almene boliger m.v. 2026 2026-01-25 2026-01-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Almenboligloven Lovtidende A 2026-01-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Herved bekendtgøres lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1171 af 11. november 2024, med de ændringer, der følger af § 22 i lov nr. 1655 af 30. december 2024, lov nr. 1685 af 30. december 2024, § 2 i lov nr. 1704 af 30. december 2024 og § 2 i lov nr. 747 af 20. juni 2025."
+    }
+   ]
+  },
+  {
+   "id": "naevn-beboerklagenaevn",
+   "felt": "hjemmel",
+   "tekst": "Almenlejeloven (LBK 928/2019 med senere ændringer) § 96: i kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter loven; flere kommuner kan i fællesskab etablere fælleskommunale nævn. § 97: en formand og to andre medlemmer. Formanden beskikkes efter indstilling fra kommunalbestyrelsen (lovteksten nævner Transport- og Boligministeriet) og skal have juridisk kandidateksamen; de to medlemmer udpeges af kommunalbestyrelsen efter indstilling fra de almene boligorganisationer og de større lejerforeninger. I sager efter kapitel 13 tiltrædes nævnet af en socialt sagkyndig uden stemmeret. Afgørelsesfristen står i § 105 og indbringelse for boligretten i § 106.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "Stk. 3. De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "Stk. 5. I sager om tvister efter kapitel 13 tiltrædes nævnet af en person, der er sagkyndig med hensyn til sociale forhold. Den socialt sagkyndige udpeges af kommunalbestyrelsen. Den socialt sagkyndige har ikke stemmeret"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 105. Beboerklagenævnet skal træffe afgørelse senest 4 uger fra det tidspunkt, hvor nævnet har modtaget svar efter § 102, stk. 2, eller efter § 103, stk. 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 106. Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten. Indbringelse må ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne. Ved beregningen af fristen ses der bort fra juli måned."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "hjemmel",
+   "tekst": "Retssikkerhedslovens § 70 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen (BEK nr. 1366 af 28/11/2023): afgørelser af principiel eller generel betydning offentliggøres anonymiseret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 70. Ankestyrelsens afgørelser skal være skriftlige og være begrundede. Afgørelserne offentliggøres efter regler, der fastsættes i Ankestyrelsens og Beskæftigelsesudvalgets forretningsordener."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "§ 20. Ankestyrelsen offentliggør i anonymiseret og eventuel resumeret form afgørelser, der har principiel eller generel betydning"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "principafgørelse",
+     "bindende": "bindende",
+     "note": "udsendes som principmeddelelser"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "Ankestyrelsen udsender principielle afgørelser som principmeddelelser."
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "En principiel afgørelse er en bindende retskilde, som kommunerne og andre myndigheder skal bruge, når de afgør tilsvarende sager."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Principmeddelelserne ligger i Ankestyrelsens principdatabase på ast.dk og findes også som KEN-dokumenter (PDF) på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+     "citat": "Alle principmeddelelserne er offentlige og kan ses i vores principdatabase."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241255",
+     "citat": "KEN nr 10072 af 19/12/2023 (Gældende)"
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-almenlejeloven",
+   "type": "hjemmel_for",
+   "to": "naevn-beboerklagenaevn",
+   "beskrivelse": "Almenlejeloven regulerer beboerklagenævnene: nedsættelse i kommuner med almene boliger (§ 96), sammensætning (§ 97), afgørelsesfrist (§ 105) og indbringelse for boligretten (§ 106).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 105. Beboerklagenævnet skal træffe afgørelse senest 4 uger fra det tidspunkt, hvor nævnet har modtaget svar efter § 102, stk. 2, eller efter § 103, stk. 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+     "citat": "§ 106. Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten. Indbringelse må ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne. Ved beregningen af fristen ses der bort fra juli måned."
+    }
+   ]
+  },
+  {
+   "from": "dom-landsretterne",
+   "type": "klageinstans",
+   "to": "dom-boligretten",
+   "beskrivelse": "Anke af boligrettens domme til landsretten efter retsplejelovens § 368, stk. 1 (angår sagen krav, der efter påstanden har en værdi af højst 50.000 kr., kræver anken Procesbevillingsnævnets tilladelse), og kære af kendelser og beslutninger efter § 389. Landsretten kan afvise anke efter § 368 a.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 368. Domme afsagt af en byret kan af parterne ankes til den landsret, i hvis kreds byretten ligger. Angår sagen krav, der efter påstanden har en økonomisk værdi af højst 50.000 kr., kan dommen kun ankes med Procesbevillingsnævnets tilladelse, jf. stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Reglerne i dette kapitel anvendes på byretssager, herunder boligretssager, om følgende krav"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 389. Kendelser og beslutninger, der er afsagt af en byret, kan, medmindre andet er bestemt i loven, kæres til den landsret, i hvis kreds byretten ligger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 368 a. Landsretten kan afvise at behandle en sag i 2. instans, hvis der ikke er udsigt til, at sagen vil få et andet udfald end i byretten"
+    }
+   ]
+  }
+ ]
+}

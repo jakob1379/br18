@@ -1,0 +1,527 @@
+[
+ {
+  "id": "a18-0005",
+  "hvor": "bek-andelsbolig-oplysningspligt.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2373",
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. juli 2026.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2384",
+  "hvor": "bek-brand-telte-campingomraader.tidligere_navne[Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 553 af 21/06/2001)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-brand-telte-campingomraader",
+    "felt": "tidligere_navne",
+    "navn": "Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 553 af 21/06/2001)",
+    "periode": "2001–2014, ophævet ved BEK 1382/2014 fra 1/1/2015",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/1382",
+      "citat": "§ 4. Bekendtgørelsen træder i kraft den 1. januar 2015. Stk. 2. Følgende regler ophæves: 1) Bekendtgørelse nr. 553 af 21. juni 2001 om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0010",
+  "hvor": "bek-brs-henlaeggelse.tidligere_navne[Tilsvarende henlæggelsesbekendtgørelse fra 2009]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "bek-brs-henlaeggelse.tidligere_navne[Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1557 af 11/12/2009)]"
+  ],
+  "haand": "fjern det gamle navn Tilsvarende henlæggelsesbekendtgørelse fra 2009; hæv mærket",
+  "begrundelse": "Navnet var en omskrivning; nu står den ophævede bekendtgørelses titel og nummer.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-brs-henlaeggelse",
+    "felt": "tidligere_navne",
+    "navn": "Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1557 af 11/12/2009)",
+    "periode": "2009 – 14/01/2016",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+      "citat": "Bekendtgørelsen træder i kraft den 15. januar 2016. Stk. 2. Bekendtgørelse nr. 1557 af 11. december 2009 om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2826",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-ophaevelse-2021",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen har ingen indledning med hjemmel, og Retsinformation anfører ingen lov, den vedrører.",
+  "mangler": "At BEK 2340/2021 er udstedt i medfør af beredskabsloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Bekendtgørelse om ophævelse af visse bekendtgørelser på Beredskabsstyrelsens område § 1. Følgende bekendtgørelser ophæves:"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen vises uden indledning; intet i belægget nævner beredskabsloven som hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0012",
+  "hvor": "bek-bygge-og-anlaeg.tidligere_navne[BEK nr. 1516 af 16/12/2010 om bygge- og anlægsarbejde]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-bygge-og-anlaeg",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1516 af 16/12/2010 om bygge- og anlægsarbejde",
+    "periode": "2010–2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1989",
+      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2021. Stk. 2. Bekendtgørelse nr. 1516 af den 16. december 2010 om bygge- og anlægsarbejde ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2107",
+      "citat": "§ 74. Bekendtgørelsen træder i kraft den 1. januar 2022. Stk. 2. Bekendtgørelse nr. 1989 af den 9. december 2020 om bygge- og anlægsarbejde ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-3018",
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (den rigtige, fra lov-beskikkede-bygningssagkyndige, findes allerede)",
+  "begrundelse": "Hjemlen er § 14 i lov 1532/2010; lov 1273/2026 er ikke i kraft. Kanten fra lov-beskikkede-bygningssagkyndige findes allerede.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "I medfør af § 14 i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 29. Loven træder i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 32. Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves."
+   }
+  ],
+  "grunde": [
+   "Forskriften er udstedt efter § 14 i lov 1532/2010; lov 1273/2026 træder først i kraft 1. januar 2027 og kan ikke være hjemlen."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0016",
+  "hvor": "bek-co2-kvoter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3132",
+  "hvor": "kant lov-den-danske-klimaskovfond|hjemmel_for|bek-delegation-miljoestyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 37 delegerer opgaver efter loven, men indledningen nævner den ikke blandt hjemmelslovene.",
+  "mangler": "At indledningen til BEK 1514/2021 nævner lov om Den Danske Klimaskovfond som hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+    "citat": "§ 37. Følgende opgaver og beføjelser i henhold til lov om Den Danske Klimaskovfond delegeres fra miljøministeren til Miljøstyrelsen:"
+   }
+  ],
+  "grunde": [
+   "§ 37 delegerer opgaver efter loven, men ingen vist tekst angiver loven som bekendtgørelsens hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0018",
+  "hvor": "bek-drikkevand-byggevarer.tidligere_navne[Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "bek-drikkevand-byggevarer.tidligere_navne[Bekendtgørelse om udstedelse af godkendelser for byggevarer i kontakt med drikkevand (BEK nr. 31 af 21/01/2013 og nr. 666 af 20/05/2015)]"
+  ],
+  "haand": "fjern det gamle navn Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation); hæv mærket",
+  "begrundelse": "Navnet var en omskrivning med en arbejdsnote. BEK 31/2013 blev ophævet allerede i 2015 af BEK 666/2015 med samme titel, som gjaldt til 1/7/2016.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-drikkevand-byggevarer",
+    "felt": "tidligere_navne",
+    "navn": "Bekendtgørelse om udstedelse af godkendelser for byggevarer i kontakt med drikkevand (BEK nr. 31 af 21/01/2013 og nr. 666 af 20/05/2015)",
+    "periode": "2013 – 30/06/2016",
+    "belaeg": [
+     {
+      "url": "https://retsinformation.dk/api/pdf/145108",
+      "citat": "BEK nr 31 af 21/01/2013 (Historisk) Bekendtgørelse om udstedelse af godkendelser for byggevarer i kontakt med drikkevand"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/666",
+      "citat": "Stk. 5. Bekendtgørelse nr. 31 af 21. januar 2013 om udstedelser af godkendelser for byggevarer i kontakt med drikkevand ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2016. Stk. 2. Bekendtgørelse nr. 666 af 20. maj 2015 om udstedelse af godkendelser for byggevarer i kontakt med drikkevand ophæves"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2835",
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2010-31",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten byggede på vejledningen og havde en arbejdsnote om revision; nu gengiver den fodnoten. Datoen for ophævelsen af 2010/31 er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0040",
+  "hvor": "bek-restprodukter.tidligere_navne[BEK nr. 1662 af 2010 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder (tidligere version)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-restprodukter",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1662 af 2010 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder (tidligere version)",
+    "periode": "2010 – 2016",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1414",
+      "citat": "§ 17. Bekendtgørelsen træder i kraft den 1. januar 2016. Stk. 2. Bekendtgørelse nr. 1662 af 21. december 2010 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder og om anvendelse af sorteret, uforurenet bygge- og anlægsaffald ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1672",
+      "citat": "§ 21. Bekendtgørelsen træder i kraft den 1. januar 2017. Stk. 2. Bekendtgørelse nr. 1414 af 30. november 2015 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder og om anvendelse af sorteret, uforurenet bygge- og anlægsaffald ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0044",
+  "hvor": "bek-tilslutning-varme.tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "bek-tilslutning-varme.tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (BEK nr. 904 af 24/06/2016)]"
+  ],
+  "haand": "fjern det gamle navn Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven); hæv mærket",
+  "begrundelse": "Titlen skiftede ikke i 2025 med BEK 1179, men i 2022 med BEK 705, der afløste BEK 904/2016. En udgave fra 2021 er ikke vist og er taget ud.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-tilslutning-varme",
+    "felt": "tidligere_navne",
+    "navn": "Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (BEK nr. 904 af 24/06/2016)",
+    "periode": "2016 – 30/06/2022 (afløst af BEK nr. 705 af 23/05/2022, som fik den nuværende titel)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/705",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2022. Stk. 2. Bekendtgørelse nr. 904 af 24. juni 2016 om tilslutning m.v. til kollektive varmeforsyningsanlæg ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+      "citat": "Bekendtgørelsen træder i kraft den 11. oktober 2025. Stk. 2. Bekendtgørelse nr. 705 af 23. maj 2022 om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0049",
+  "hvor": "bv-build-anvisning-213.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0060",
+  "hvor": "bv-videncentret-selektiv-nedrivning.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Arbejdsnoter taget ud (ingen frekvens oplyst, øvrige udgaver ukendt).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0061",
+  "hvor": "cirk-retsinformation-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopien af cirkulæret (mt/1988/85) har hverken tekst eller indledning, så en hjemmelsbestemmelse kan ikke læses.",
+  "grunde": [
+   "Intet belæg; cirkulærets tekst og indledning kan ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0067",
+  "hvor": "eu-acer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Vilkåret var udstrakt til alle ACER's publikationer ud fra én rapport; nu nævnes de to publikationer, hvor det står.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1219",
+  "hvor": "eu-dir-2024-1711.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2333",
+  "hvor": "eu-reg-2004-883.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forordningsteksten trykker ikke CELEX-nummeret. Ingen adresse til Publikationskontorets aktside findes i data, og websøgning var ikke mulig.",
+  "mangler": "Nummeret 32004R0883 trykt på en officiel side.",
+  "grunde": [
+   "Intet belæg; CELEX-nummeret 32004R0883 er ikke vist på nogen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2337",
+  "hvor": "eu-reg-2009-987.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forordningsteksten trykker ikke CELEX-nummeret; det ses kun i adressen på et link, ikke som sidetekst. Websøgning var ikke mulig.",
+  "mangler": "Nummeret 32009R0987 trykt på en officiel side.",
+  "grunde": [
+   "Intet belæg; CELEX-nummeret 32009R0987 er ikke vist på nogen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0089",
+  "hvor": "eu-reg-2011-305.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Henvisningen til TEUF art. 114 er taget ud: den læsbare konsoliderede udgave har ingen præambel, og EUR-Lex gav en tom side for originalen.",
+  "grunde": [
+   "Traktathjemlen TEUF art. 114, feltets eneste oplysning om et retsgrundlag, er skåret væk, fordi den læste udgave mangler præambel. Siden modsiger den ikke; det er et snit for at få et løft, ikke en rettelse."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1791",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "ATP, der administrerer AFU, henviser til virk.dk, men linket går til en anden virk-adresse (indberet.virk.dk), og siden er Virks selvbetjeningsside.",
+  "mangler": "At virk.dk/myndigheder/stat/AFU er fondens egen side.",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/myndigheder/stat/AFU",
+    "citat": "Selvbetjening - Arbejdsmarkedets Fond for Udstationerede (AFU) | Virk"
+   },
+   {
+    "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/pension-arbejdsmarked",
+    "citat": "Information om AFU findes på: virk.dk"
+   }
+  ],
+  "grunde": [
+   "Virk-sidens titel under Myndigheder og ATP's 'Information om AFU findes på: virk.dk' bærer adressen; ATP's link går dog til anden virk-adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0094",
+  "hvor": "fond-blandede-byer.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0833",
+  "hvor": "kilde-aes-love-og-praksis.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "HTML og PDF blev belagt tidligere, men RSS-feedet dækker nyheder, ikke denne kilde. Værdien RSS bør vurderes af et menneske.",
+  "mangler": "Et RSS-feed for Love og praksis; aes.dk's feed er for nyheder.",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+    "citat": "På aes.dk tilbyder vi brugen af RSS-feed til at følge med i nyheder og seneste nyt."
+   }
+  ],
+  "grunde": [
+   "Kun RSS for nyheder er vist, ikke for Love og praksis; HTML og PDF er ikke belagt her."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3139",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-christiania-aftaler",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Læs mere om aftalerammen for Christiania og staten (pdf) Læs mere om aftale nr. 1 mellem Christiania og staten - om overdragelse af ejendomme (pdf)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0118",
+  "hvor": "kilde-curia.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "i overensstemmelse med Domstolens eller Rettens afgørelse, som på tilsvarende måde er bindende for andre nationale retter i sager vedrørende en tilsvarende problemstilling",
+  "handling": "loeft"
+ }
+]

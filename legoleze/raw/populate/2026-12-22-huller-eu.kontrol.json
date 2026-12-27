@@ -1,0 +1,179 @@
+[
+ {
+  "hvor": "bek-ve-tilladelsesproces.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-ve-tilladelsesproces.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-ve-tilladelsesproces.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249609",
+   "DocumentTitle": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE",
+   "Year": "2025",
+   "DiesSigni": "2025-05-15",
+   "Status": "Valid",
+   "Number": "487",
+   "PopularTitle": "VE-tilladelsesprocesbekendtgørelsen ",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-ve-tilladelsesproces.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249609",
+   "DocumentTitle": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE",
+   "Year": "2025",
+   "DiesSigni": "2025-05-15",
+   "Status": "Valid",
+   "Number": "487",
+   "PopularTitle": "VE-tilladelsesprocesbekendtgørelsen ",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/487",
+   "lovtidende": "BEK nr. 487 af 15/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-gasforsyningsloven|implementerer_EU|eu-dir-2024-1788",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "ukendt → verificeret"
+ },
+ {
+  "hvor": "kant bek-planlov-habitat|implementerer_EU|eu-dir-2009-147",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-ve-loven|hjemmel_for|bek-ve-tilladelsesproces",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-ve-tilladelsesproces|implementerer_EU|eu-dir-2023-2413",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-gasforsyningsloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-habitat.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-habitat.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

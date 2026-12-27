@@ -1,0 +1,129 @@
+[
+ {
+  "emne": "Klageadgang efter elsikkerhedsloven",
+  "udfald": "lukket",
+  "paastande": [
+   "org-kontrolorganer-elsikkerhed.hjemmel",
+   "kant lov-elsikkerhedsloven|hjemmel_for|org-kontrolorganer-elsikkerhed",
+   "kant sty-erhvervsstyrelsen|klageinstans|org-kontrolorganer-elsikkerhed"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/57"
+  ],
+  "begrundelse": "Trin 2: §§ 13, 24, 33 og 34 læst i LBK 57/2026. Den manglende node er lavet som samlenode for de bemyndigede kontrolorganer; § 33, stk. 1, er foreslået som note."
+ },
+ {
+  "emne": "Produktbekendtgørelser (elevatorer, trykbærende udstyr, tovbaner, maskiner): numre, hjemmel og udsteder",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-tovbaner.hjemmel",
+   "bek-tovbaner.identifikatorer",
+   "kant lov-produktloven|hjemmel_for|bek-tovbaner",
+   "kant min-erhverv|ressortansvar|bek-tovbaner",
+   "kant sty-sikkerhedsstyrelsen|udsteder|bek-tovbaner",
+   "kant sty-erhvervsstyrelsen|udsteder|bek-elevatorer",
+   "kant sty-arbejdstilsynet|udsteder|bek-elevatorer",
+   "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2014-33"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (nu node, bek-tovbaner) har produktloven som hjemmel i deres nuværende affattelse, og Erhvervsstyrelsens markedsovervågning er lagt som kant til elevatordirektivet. Åbent: udstederne. Sikkerhedsstyrelsen som udsteder af bek-tovbaner og Arbejdstilsynet som udsteder af bek-elevatorer er kun sandsynlige; ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen har udstedt grundbekendtgørelserne (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/2517",
+   "https://www.retsinformation.dk/eli/lta/2026/490",
+   "https://www.retsinformation.dk/eli/lta/2026/491",
+   "https://www.retsinformation.dk/eli/lta/2015/1540",
+   "https://www.retsinformation.dk/eli/lta/2015/190",
+   "https://www.retsinformation.dk/eli/lta/2026/22",
+   "https://www.retsinformation.dk/eli/lta/2026/959",
+   "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+   "https://erhvervsstyrelsen.dk/behandling-af-personoplysninger-i-forbindelse-med-elevatorer"
+  ],
+  "begrundelse": "Trin 1, 2, 3 og 4: tovbanebekendtgørelsen har fået node, og udstedere og markedsovervågning er belagt med bekendtgørelsernes tekst og styrelsens side."
+ },
+ {
+  "emne": "Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-radioudstyrsloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-radioudstyrsloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/958",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+   "https://erhvervsstyrelsen.dk/behandling-af-personoplysninger-i-forbindelse-med-emc-og-red",
+   "https://erhvervsstyrelsen.dk/om-markedsovervaagning"
+  ],
+  "begrundelse": "Trin 1, 2 og 4: afdelingen Markedsovervågning i Erhvervsstyrelsen har overtaget opgaverne, og styrelsens side fra december 2026 viser, at den behandler sager om EMC og RED."
+ },
+ {
+  "emne": "Tilsyn med el-, VVS- og gasinstallationer og Evida",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-elsikkerhedsloven",
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-gassikkerhedsloven",
+   "kant kommune-alle|tilsyn|bek-br18",
+   "kant min-finans|ressortansvar|org-evida",
+   "kant lov-gassikkerhedsloven|hjemmel_for|org-evida",
+   "kant org-evida|tilsyn|lov-gassikkerhedsloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Erhvervsstyrelsens tilsyn er lagt på elsikkerhedsloven og gassikkerhedsloven, og Evida er node (org-evida) med ejer, ressort og tilsynsrolle efter gassikkerhedsloven. Åbent: kommunernes tilsyn med VVS og kloak er lagt som tilsyn med BR18 og er kun sandsynligt (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/57",
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2019/30",
+   "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg",
+   "https://evida.dk/om-evida/",
+   "https://evida.dk/om-evida/organisation/",
+   "https://evida.dk/om-evida/opgaver/",
+   "https://evida.dk/om-evida/okonomisk-regulering/"
+  ],
+  "begrundelse": "Trin 1, 2 og 4: tilsynet er lagt på lovene og bygningsreglementet i stedet for på installationer. Evidas ejer og ressort er belagt med selskabets egne sider."
+ },
+ {
+  "emne": "Delegationsbekendtgørelse for Erhvervsstyrelsen efter fusionen 1/1/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-sikkerhedsstyrelsen-henlaeggelse.identifikatorer",
+   "kant min-erhverv|udsteder|bek-sikkerhedsstyrelsen-henlaeggelse",
+   "kant lov-produktloven|hjemmel_for|bek-sikkerhedsstyrelsen-henlaeggelse",
+   "kant bek-sikkerhedsstyrelsen-henlaeggelse|hjemmel_for|sty-erhvervsstyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK nr. 1310 af 14/06/2021 er stadig delegationsgrundlaget: Erhvervsstyrelsen udstedte BEK nr. 959 af 4. november 2026 efter dens § 1, nr. 28, og Retsinformation viser ingen nyere delegation 23/12/2026. Den er node (bek-sikkerhedsstyrelsen-henlaeggelse) med hjemmel og kant til Erhvervsstyrelsen. Åbent er kun, at Erhvervsministeriet som udsteder er sandsynligt.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/1310",
+   "https://www.retsinformation.dk/eli/lta/2026/959",
+   "https://www.retsinformation.dk/eli/lta/2026/22",
+   "https://www.retsinformation.dk/eli/lta/2026/57",
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://www.retsinformation.dk/eli/lta/2026/1273",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "Trin 1, 2 og 3: BEK 959/2026 viser, at Erhvervsstyrelsen bruger BEK 1310/2021. Retsinformations henvisninger viser ingen nyere delegation 23/12/2026; det kan ikke citeres."
+ },
+ {
+  "emne": "Erhvervsankenævnets oprettelsesgrundlag og autorisationslovens klageparagraf",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse lov-erhvervsankenaevnsloven.tidligere_navne[Lov om Industriministeriets Erhvervsankenævn (lov nr. 858 af 23. december 1987)]"
+  ],
+  "daekket_af": [
+   "lov-erhvervsankenaevnsloven|hjemmel_for|naevn-erhvervsankenaevnet"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/1987/858",
+   "https://www.retsinformation.dk/eli/lta/2013/1374",
+   "https://www.retsinformation.dk/eli/lta/1994/1154",
+   "https://www.retsinformation.dk/eli/lta/2019/30"
+  ],
+  "begrundelse": "Trin 2 og 3: LBK 1374/2013 bekendtgør lov 858/1987, som Retsinformation fører under titlen Lov om Industriministeriets Erhvervsankenævn. Autorisationslovens § 35 er læst og foreslået som note."
+ }
+]

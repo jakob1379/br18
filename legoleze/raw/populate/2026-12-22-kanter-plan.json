@@ -1,0 +1,128 @@
+{
+ "omraade": "plan",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-lokalplaner-og-kulturarv",
+   "type": "henviser_til",
+   "to": "lov-bygningsfredningsloven",
+   "beskrivelse": "Guidens kapitel 2 henviser til bygningsfredningslovens kapitel 5 om reglerne for bevaringsværdige bygninger.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/2-hvad-er-kulturarv/",
+     "citat": "Find reglerne om de bevaringsværdige bygninger i bygningsfredningslovens kapitel 5."
+    }
+   ]
+  },
+  {
+   "from": "bek-bbr-finansiering-kombit",
+   "type": "hjemmel_for",
+   "to": "org-kombit",
+   "beskrivelse": "BEK 836/2017 § 1: Kombit A/S bemyndiges til den løbende drift og udvikling af BBR.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+     "citat": "Kombit A/S bemyndiges til at varetage den løbende drift og udvikling af Bygnings- og Boligregistret (BBR)."
+    }
+   ]
+  },
+  {
+   "from": "lov-museumsloven",
+   "type": "hjemmel_for",
+   "to": "org-statsanerkendte-museer",
+   "beskrivelse": "Museumsloven giver statsanerkendte kulturhistoriske museer opgaver: § 23, stk. 2 (inddragelse ved kommune- og lokalplaner) og § 27, stk. 2 (anmeldelse af fortidsminder fundet under jordarbejde).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Planmyndighederne skal inddrage vedkommende statslige eller statsanerkendte kulturhistoriske museum, når der udarbejdes en kommuneplan eller lokalplan, der berører bevaringsværdier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Fortidsmindet skal straks anmeldes til kulturministeren eller det nærmeste statslige eller statsanerkendte kulturhistoriske museum."
+    }
+   ]
+  },
+  {
+   "from": "naevn-miljoe-og-foedevareklagenaevnet",
+   "type": "klageinstans",
+   "to": "org-udbetaling-danmark",
+   "beskrivelse": "Lov om visse landdistriktsrelaterede tilskudsordninger (LBK 34/2017) § 19, stk. 3: Udbetaling Danmarks afgørelser efter § 18, stk. 2, kan påklages til nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/34",
+     "citat": "Udbetaling Danmarks afgørelser efter § 18, stk. 2, kan påklages til Miljø- og Fødevareklagenævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-kolonihaveloven",
+   "beskrivelse": "Ministeriet har ansvaret for lovgivningen om kolonihaver.",
+   "belaeg": [
+    {
+     "url": "https://www.bltm.dk/by-og-land",
+     "citat": "Herudover har ministeriet ansvaret for lovgivning om blandt andet turisme, sommerhuse, campering og kolonihaver"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-landinspektoernaevnet",
+   "beskrivelse": "Efter BEK 1138/2024 § 2 udpeger klima-, energi- og forsyningsministeren nævnets medlemmer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+     "citat": "Nævnets 3 medlemmer udpeges af klima-, energi- og forsyningsministeren efter indstilling fra henholdsvis Justitsministeriet, Geodatastyrelsen og Praktiserende Landinspektørers Forening."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-landinspektoerloven",
+   "beskrivelse": "Geodatastyrelsen, en del af ministeriet, varetager opgaver og beføjelser efter landinspektørloven (BEK 1791/2025 § 6).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Geodatastyrelsen varetager opgaver og alle administrative beføjelser ifølge lov om landinspektørvirksomhed"
+    },
+    {
+     "url": "https://gst.dk/om-os",
+     "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-landinspektoernaevnet",
+   "beskrivelse": "Landinspektørnævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra Geodatastyrelsen (BEK 1791/2025 § 6, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Landinspektørnævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra Geodatastyrelsen."
+    },
+    {
+     "url": "https://gst.dk/om-os",
+     "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-museumsloven",
+   "beskrivelse": "Kulturministeren har beføjelserne efter museumsloven, jf. BEK 876 af 6. oktober 2026 om henlæggelse til Slots- og Kulturstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/876",
+     "citat": "Slots- og Kulturstyrelsen varetager de opgaver og beføjelser, der efter museumslovens kapitel 6, 6 a, 7 a, 9, 11 og 12 tilkommer kulturministeren"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "bek-habitat->lov-planloven og lov-planloven->lov-miljoevurderingsloven har ingen tekstlig henvisning og bør fjernes (korrekte kanter findes: lov-planloven hjemmel_for bek-planlov-habitat; lov-miljoevurderingsloven henviser_til lov-planloven). sty-miljoestyrelsen tilsyn kommune-alle er fejltypet (indsigelsesret, ikke tilsyn). naevn-landinspektoernaevnet.hjemmel nævner BEK 987/2024, som er afløst af BEK 1791/2025. bek-planlov-habitat har status ukendt og 'præcis titel ikke set', men BEK 1383/2016 er gældende. org-udbetaling-danmark.hjemmel: L 20 er vedtaget som LOV 761 af 08/09/2026."
+}

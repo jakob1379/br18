@@ -1,0 +1,53 @@
+[
+ {
+  "hvor": "lov-vejafgift.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-vejafgift.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-vejafgift.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun ELI-URL fremgår; LBK-nummer 647 og dato 28/05/2025 står ikke i belægget."
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-vejafgift",
+  "dom": "delvist",
+  "grund": "Belægget viser kun, at ministeren fremsatte et lovforslag; ressortansvar for loven fremgår ikke."
+ },
+ {
+  "hvor": "kant lov-vejafgift|hjemmel_for|org-sund-og-baelt-holding",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-vejdirektoratet|klageinstans|org-sund-og-baelt-holding",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|delegation|org-sund-og-baelt-holding",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Kilden er en bekendtgørelse fra 2023; den viser ikke, at delegationen hører under By-, Land- og Transportministeriet i dag.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "dom": "delvist",
+  "grund": "Belægget viser ophævelse af masteloven, men ikke ressortansvar, ministeriet eller lovtitlen."
+ },
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

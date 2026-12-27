@@ -1,0 +1,184 @@
+[
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu citeret fra listeside og PDF."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsiden, praksis, årsberetninger, sitemap og årsberetning 2025 (PDF) har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi; årlig citeret fra beretningen på udln.dk."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Stadig HTML; note strammet, ubelagte udsagn om API og 404 fjernet."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsiden, praksis, årsberetninger, sitemap og årsberetning 2025 (PDF) har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Løbende nu belagt af årsberetning 2025; versionshistorik ukendt."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-praksissider og PDF-årsberetning."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, om os, sitemap og årsberetning 2025 på udln.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; løbende resuméer og beretninger 2013-2025."
+ },
+ {
+  "node": "sty-uddannelses-og-forskningsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-uddannelses-og-forskningsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, cookieside, publikationsside og en publikations-PDF på ufsn.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-uddannelses-og-forskningsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nyhedsdatoer og årsvalg."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, cookieside og årsrapport 2025 på ufst.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsrapporter 2019-2025."
+ },
+ {
+  "node": "min-udlaendinge-og-integration",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "min-udlaendinge-og-integration",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst byggede på ophavsretsloven og lovguiden; erstattet af publikationens egne vilkår."
+ },
+ {
+  "node": "min-udlaendinge-og-integration",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer og publikationsarkiv."
+ },
+ {
+  "node": "min-udenrigs",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Stadig HTML; ubelagt Ritzau- og søgeresultatstekst fjernet."
+ },
+ {
+  "node": "min-udenrigs",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, om os, presse, abonnementssider, sitemap og websøgning viste ingen genbrugsvilkår for um.dk."
+ },
+ {
+  "node": "min-udenrigs",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kun dateret rejsevejledning (nyhedslisten udfyldes ikke i råsiden)."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant'; rapport på us.dk har citeringsvilkår (gælder kun rapporten)."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer og årsvalg."
+ },
+ {
+  "node": "min-undervisning",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst byggede på ophavsretsloven og lovguiden; kun RSS-siden siger noget om genbrug."
+ },
+ {
+  "node": "min-undervisning",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer og publikationsarkiv."
+ }
+]

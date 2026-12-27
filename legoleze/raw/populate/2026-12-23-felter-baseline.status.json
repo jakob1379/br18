@@ -1,0 +1,65 @@
+[
+ {
+  "node": "min-forskning-uddannelse-og-digitalisering",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "ufm.dk videresender nu til fudm.dk, ministeriets egen forside."
+ },
+ {
+  "node": "min-oekonomi-og-indenrigs",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "CVR, EAN og journalnummerform fra oim.dk og Retsinformation; feltet var tomt."
+ },
+ {
+  "node": "min-oekonomi-og-indenrigs",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; bekendtgørelse og Økonomisk Redegørelse belagt."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "SKIM-forkortelse, sum.dk og gamle adresser udgået; CVR, EAN og journalnummer fra officielle sider."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "min-udenrigs",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "min-udlaendinge-og-integration",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "min-udlaendinge-og-integration",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "sty-styrelsen-for-samfundssikkerhed",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden/Rigsrevisionen-kilder erstattet; påbud belagt i BEK 1069; trusselsvurdering i stedet for Nationalt Risikobillede."
+ }
+]

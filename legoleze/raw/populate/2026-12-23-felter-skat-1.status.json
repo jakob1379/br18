@@ -1,0 +1,128 @@
+[
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden er en JavaScript-skal uden tekst eller titel, så adressen kan ikke belægges med citat fra egen side. info.skat.dk og skatteankestyrelsen.dk henviser til den."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Databasens sider kan ikke læses (JavaScript). BEK 2373 viser kun, at journalnummer bevares, ikke databasens nummerering. Ingen websøgning tilbage."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; publiceringsbestemmelsen fundet."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede Skatterådet, jf. info.skat.dk."
+ },
+ {
+  "node": "kilde-juridisk-vejledning",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: 'Om Den juridiske vejledning' (info.skat.dk oid=80433) angiver cirkulærestatus, men ingen bestemmelse, der opretter eller bemyndiger vejledningen."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kun endelser med fundne eksempler; SANST og HR udeladt, ØLR tilføjet."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Gennemgået skatteforvaltningsloven (søgning på offentliggørelse), forretningsordenen for Landsskatteretten og info.skat.dk; ingen bestemmelse om SKM-databasen fundet."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Afgørelseslisten indlæses med JavaScript ('Henter data...'); intet nummersystem kan læses. Ingen websøgning tilbage."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fælles ankenævnsside erstattet af nævnstypens egen side."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; journalnummer bevares ved offentliggørelse."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; nu med ordrette citater og § 35 f for bindende virkning."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fælles ankenævnsside erstattet af nævnstypens egen side."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; journalnummer bevares ved offentliggørelse."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; nu med ordrette citater og § 35 f for bindende virkning."
+ }
+]

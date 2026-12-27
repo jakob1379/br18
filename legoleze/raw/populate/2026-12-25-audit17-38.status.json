@@ -1,0 +1,392 @@
+[
+ {
+  "id": "a17-0293",
+  "hvor": "bek-miljoeaktiviteter.tidligere_navne[BEK nr. 467 af 2016 om miljøregulering af visse aktiviteter (tidligere version)]",
+  "udfald": "rettet",
+  "begrundelse": "Bekendtgørelsen trådte i kraft 1/7/2016 (§ 25); 23/05/2016 er underskriftsdatoen.",
+  "haand": "tidligere navn: periode"
+ },
+ {
+  "id": "a17-0294",
+  "hvor": "bek-miljoeaktiviteter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0295",
+  "hvor": "bek-miljoeaktiviteter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0296",
+  "hvor": "bek-miljoeaktiviteter.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2865",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-miljoeaktiviteter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0988",
+  "hvor": "eu-reg-2024-1781.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0989",
+  "hvor": "eu-reg-2024-1781.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0990",
+  "hvor": "eu-reg-2024-1781.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0992",
+  "hvor": "eu-reg-2024-1781.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "ELI-nummeret var sidens adresse; EUR-Lex angiver ELI som http://data.europa.eu/eli/reg/2024/1781/oj."
+ },
+ {
+  "id": "a17-2567",
+  "hvor": "kant eu-reg-2024-1781|henviser_til|eu-dir-2009-125",
+  "udfald": "rettet",
+  "begrundelse": "Overgangsordningen har to frister (31/12/2026 og 31/12/2030), og 2030-fristen gælder kun tekniske ændringer. Arbejdsbemærkning om sekundær gengivelse fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0993",
+  "hvor": "eu-reg-2024-1991.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0994",
+  "hvor": "eu-reg-2024-1991.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0995",
+  "hvor": "eu-reg-2024-1991.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0997",
+  "hvor": "eu-reg-2024-1991.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkning om søgeresultat fjernet; rettelsessiden viser selv, at berigtigelsen gælder den danske udgave."
+ },
+ {
+  "id": "a17-2568",
+  "hvor": "kant eu-reg-2024-1991|henviser_til|eu-dir-1992-43",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1137",
+  "hvor": "kilde-ft-oda.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1138",
+  "hvor": "kilde-ft-oda.dokumenttyper",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "ft.dk svarer 403. Ingen anden læsbar officiel side viser kildens dokumenttyper og deres bindende virkning (Folketingets forretningsorden nævner dem ikke som bindende eller vejledende)."
+ },
+ {
+  "id": "a17-1139",
+  "hvor": "kilde-ft-oda.url",
+  "udfald": "holder",
+  "begrundelse": "www.ft.dk svarer 403; vist på Folketingets eget underdomæne oda.ft.dk (kopi af 23/12)."
+ },
+ {
+  "id": "a17-1140",
+  "hvor": "kilde-ft-oda.adgang",
+  "udfald": "delvist",
+  "begrundelse": "PDF ses (link til Folketingets betænkning i Miljøstyrelsens tillæg). HTML kunne ikke ses, da ft.dk svarer 403.",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf",
+    "citat": "https://www.ft.dk/ripdf/samling/20161/lovforslag/l121/20161_l121_betaenkning.pdf"
+   }
+  ],
+  "mangler": "HTML-adgang til dokumenterne",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.ft.dk/samling/20241/lovforslag/l125/beh1/forhandling.htm",
+   "https://oda.ft.dk/",
+   "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf"
+  ],
+  "haand": "Noten begynder med arbejdsordene 'URL-mønstre set:'; bør skrives om."
+ },
+ {
+  "id": "a17-1141",
+  "hvor": "kilde-ft-oda.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sidedetalje uden citat: eksemplet 20251 på samlingsnummer."
+ },
+ {
+  "id": "a17-1143",
+  "hvor": "kilde-hoeringsportalen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1144",
+  "hvor": "kilde-hoeringsportalen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2454",
+  "hvor": "kilde-jurabibliotek.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2455",
+  "hvor": "kilde-jurabibliotek.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ændringslove er love og dermed bindende, ikke vejledende forarbejder. Ingen kilde siger, om cirkulærer, forarbejder og litteratur er bindende eller vejledende."
+ },
+ {
+  "id": "a17-2456",
+  "hvor": "kilde-jurabibliotek.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2457",
+  "hvor": "kilde-jurabibliotek.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Forkortelsen LSV ses ikke på nogen af siderne."
+ },
+ {
+  "id": "a17-2458",
+  "hvor": "kilde-jurabibliotek.licens",
+  "udfald": "rettet",
+  "begrundelse": "Vilkårene forbyder enhver maskinel tilgang; der står ikke 'uden aftale'."
+ },
+ {
+  "id": "a17-1527",
+  "hvor": "lov-regionsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1528",
+  "hvor": "lov-regionsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1529",
+  "hvor": "lov-regionsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2917",
+  "hvor": "kant lov-regionsloven|hjemmel_for|region-alle",
+  "udfald": "rettet",
+  "begrundelse": "Teksten var en arbejdsbemærkning uden paragraffer; § 3, stk. 1, og § 5 er sat ind.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2918",
+  "hvor": "kant lov-regionsloven|hjemmel_for|sty-ankestyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til Lovguiden er erstattet af overgangslovens § 176 selv.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1863",
+  "hvor": "org-danske-regioner.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljer uden citat: 'Ingen myndighedskompetence' og 'strukturreformen'. Vedtægterne fra 2006 gælder fra 1/1/2007. Overenskomster indgås formelt af Regionernes Lønnings- og Takstnævn, som Danske Regioner er sekretariat for."
+ },
+ {
+  "id": "a17-1864",
+  "hvor": "org-danske-regioner.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at høringssvar er vejledende."
+ },
+ {
+  "id": "a17-1865",
+  "hvor": "org-danske-regioner.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1866",
+  "hvor": "org-danske-regioner.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningerne 'Kun metadata' og 'Ingen API eller RSS fundet' fjernet; adgangsformerne er uændrede."
+ },
+ {
+  "id": "a17-1867",
+  "hvor": "org-danske-regioner.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1896",
+  "hvor": "org-kombit.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "KL ejer KOMBIT gennem KL2019 A/S; bestyrelsen har også medarbejdervalgte medlemmer. 'Non-profit', 'øverste myndighed' og 'ikke en del af den offentlige forvaltning' er udeladt, da ingen læsbar kilde viser det (ft.dk svarer 403). Proff-bemærkningen fjernet."
+ },
+ {
+  "id": "a17-1897",
+  "hvor": "org-kombit.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "'Vejledende' bygger på, at dokumenterne selv hedder vejledninger."
+ },
+ {
+  "id": "a17-1898",
+  "hvor": "org-kombit.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1899",
+  "hvor": "org-kombit.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3291",
+  "hvor": "kant org-kombit|udsteder|kilde-byg-og-miljoe",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1915",
+  "hvor": "org-statsforvaltningen.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljer uden officielt citat: startdatoen 1/1/2007, '§ 1' i lov 542/2005 og hovedkontoret i Aabenraa. Retsinformation viser kun metadata for lov 542/2005."
+ },
+ {
+  "id": "a17-1916",
+  "hvor": "org-statsforvaltningen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at byggeklageafgørelser er bindende; 'endelig' er ikke nok."
+ },
+ {
+  "id": "a17-1917",
+  "hvor": "org-statsforvaltningen.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1918",
+  "hvor": "org-statsforvaltningen.baseline",
+  "udfald": "delvist",
+  "begrundelse": "Navn og nedlæggelse ses. Hverken typen styrelse eller Økonomi- og Indenrigsministeriet som ressort står på en læsbar officiel side.",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/om-familieretshuset/",
+    "citat": "Familieretshuset åbnede 1. april 2019 og erstattede Statsforvaltningen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/647",
+    "citat": "§ 1. Statsforvaltningen varetager den regionale statslige forvaltning."
+   }
+  ],
+  "mangler": "Ministerium (min-oekonomi-og-indenrigs) og type (styrelse)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2019/203",
+   "https://naevneneshus.dk/media/ouihtugx/aarsrapport-2019-naevnenes-hus.pdf",
+   "https://familieretshuset.dk/om-familieretshuset/",
+   "https://www.retsinformation.dk/eli/lta/2013/647",
+   "https://www.retsinformation.dk/eli/lta/2017/176",
+   "https://www.ft.dk/samling/20161/almdel/sou/spm/308/svar/1393811/1737916.pdf"
+  ]
+ },
+ {
+  "id": "a17-3158",
+  "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|org-statsforvaltningen",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Ingen side viser et ressortministerium pr. 28/10/2026 for en instans, der blev nedlagt 1/4/2019. Kun efterfølgeren Familieretshuset har et ressort i dag (Socialministeriet).",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/om-familieretshuset/",
+    "citat": "Familieretshuset åbnede 1. april 2019 og erstattede Statsforvaltningen."
+   }
+  ],
+  "forslag": "ukendt",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2019/203",
+   "https://naevneneshus.dk/media/ouihtugx/aarsrapport-2019-naevnenes-hus.pdf",
+   "https://familieretshuset.dk/om-familieretshuset/",
+   "https://www.retsinformation.dk/eli/lta/2013/647",
+   "https://www.ft.dk/samling/20161/almdel/sou/spm/308/svar/1393811/1737916.pdf"
+  ],
+  "haand": "Overvej at fjerne den gamle kant: et nutidigt ressortansvar for en nedlagt instans giver ikke mening."
+ },
+ {
+  "id": "a17-2327",
+  "hvor": "vejl-at-bygherrens-pligter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2328",
+  "hvor": "vejl-at-bygherrens-pligter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2331",
+  "hvor": "vejl-at-bygherrens-pligter.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2640",
+  "hvor": "kant vejl-at-bygherrens-pligter|henviser_til|bek-bygherrens-pligter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3330",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-bygherrens-pligter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2390",
+  "hvor": "vejl-lokalplaner-og-kulturarv.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2391",
+  "hvor": "vejl-lokalplaner-og-kulturarv.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2392",
+  "hvor": "vejl-lokalplaner-og-kulturarv.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2665",
+  "hvor": "kant vejl-lokalplaner-og-kulturarv|henviser_til|lov-planloven",
+  "udfald": "rettet",
+  "begrundelse": "'udledt af guidens emne' var en arbejdsbemærkning; guidens første kapitel nævner selv planloven.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3379",
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|vejl-lokalplaner-og-kulturarv",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2410",
+  "hvor": "vejl-mst-vejledninger.adgang",
+  "udfald": "holder",
+  "begrundelse": "ELI vist ved, at VEJ 10010 åbnes på sin ELI-adresse; HTML ved publikationslisten på mst.dk."
+ },
+ {
+  "id": "a17-2411",
+  "hvor": "vejl-mst-vejledninger.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Nyere vejledninger har fortløbende numre (nr. 56, nr. 83), ikke N/ÅÅÅÅ, og ISBN begynder ikke altid med 978-87-7038. Eksemplet nr. 4/2007 er udeladt, da det ikke kunne ses."
+ },
+ {
+  "id": "a17-2412",
+  "hvor": "vejl-mst-vejledninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, hvor ofte der udgives; frekvensen er sat til ukendt med de viste datoer. 'Ingen samlet versionsoversigt fundet' fjernet."
+ },
+ {
+  "id": "a17-2671",
+  "hvor": "kant vejl-mst-vejledninger|henviser_til|bek-miljoeaktiviteter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3362",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-mst-vejledninger",
+  "udfald": "holder"
+ }
+]

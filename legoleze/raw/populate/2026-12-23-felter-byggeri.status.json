@@ -1,0 +1,79 @@
+[
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var siden 'Til ejere'; selve afgørelsesportalen er byg.naevneneshus.dk (JavaScript-side, kun titlen kan læses)."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet sagsnummer og klagenummer med eksempel; UUID-adressen belagt."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forsiden kan nu åbnes; var 'ikke fundet'."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt; udeladt ubelagt bemærkning om manglende ELI/Lovtidende-numre."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt; uofficiel gengivelse fremgår af vilkårene."
+ },
+ {
+  "node": "std-ds-en-iso-iec-17024",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "iso.org giver 403; webshop.ds.dk-siden linket fra BR18-vejledningen er tom uden JavaScript. Ingen side kunne åbnes og citeres."
+ },
+ {
+  "node": "std-ds-en-iso-iec-17024",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fra 'blandet' til 'bindende': BEK 1693/2023 § 3 kræver akkreditering efter standarden."
+ },
+ {
+  "node": "sty-naevnenes-hus",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var jobopslag og årsrapporter; nu lovbestemmelser om sekretariatsopgaven. Ingen oprettelsesbestemmelse fundet."
+ },
+ {
+  "node": "vejl-ab18",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; standardvilkår, gælder ved parternes vedtagelse (§ 1)."
+ },
+ {
+  "node": "vejl-abr18",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; standardvilkår, gælder ved parternes vedtagelse (§ 1)."
+ },
+ {
+  "node": "vejl-abt18",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; standardvilkår, gælder ved parternes vedtagelse (§ 1)."
+ }
+]

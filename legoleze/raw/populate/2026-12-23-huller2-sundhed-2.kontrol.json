@@ -1,0 +1,221 @@
+[
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/sitemap.xml",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/25ab01/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/25ab01/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-abortnaevnet|udsteder|kilde-stpk-abortnaevnet-resumeer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-abortankenaevnet|udsteder|kilde-stpk-abortankenaevnet-resumeer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/sundhed/digitalisering-og-data/digitale-samarbejdsparter-og-projekter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/sundhed/digitalisering-og-data/digitale-samarbejdsparter-og-projekter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/ministeriet/aarsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/ministeriet/aarsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|naevn-abortnaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|naevn-abortankenaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse naevn-abortnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "sat: siden er et emne på en anden myndigheds hjemmeside, ikke vist som organets egen"
+ }
+]

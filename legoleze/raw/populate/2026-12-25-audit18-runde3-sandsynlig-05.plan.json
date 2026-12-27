@@ -1,0 +1,551 @@
+[
+ {
+  "id": "a18-0516",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "sty-konkurrence-og-forbrugerstyrelsen",
+    "felt": "tidligere_navne",
+    "navn": "Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)",
+    "periode": "–2010",
+    "belaeg": [
+     {
+      "url": "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf",
+      "citat": "Forbrugerstyrelsen og Konkurrencestyrelsen fusionerede den 19. august 2010. Den nye styrelse hedder Konkurrence- og Forbrugerstyrelsen."
+     },
+     {
+      "url": "https://www.kfst.dk/media/u3ghj3cp/effektivt-offentligt-indkoeb-01092010-analyse.pdf",
+      "citat": "Fra den 19. august 2010 er Konkurrencestyrelsen og Forbrugerstyrelsen fusioneret til én styrelse: Konkurrence- og Forbrugerstyrelsen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0556",
+  "hvor": "sty-planstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen læst side siger, hvornår eller hvordan styrelsen blev oprettet eller nedlagt. Lovforslag L 16 (1992-93) på folketingstidende.dk skal efter et søgeresultat nævne nedlæggelse pr. 1. januar 1993, ikke 1992; siden må værktøjet ikke hente. En person bør læse det.",
+  "mangler": "Oprettelsen af Planstyrelsen, dens nedlæggelse i 1992 og placeringen af Landsplanafdelingen i departementet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+    "citat": "Afgørelser og vejledende udtalelser fra Planstyrelsen, som Planstyrelsen udsendte fra 1986 til oktober 1992"
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun, at Planstyrelsen udsendte afgørelser 1986-1992; intet om oprettelse, planreform, nedlæggelse, departementets overtagelse eller hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0562",
+  "hvor": "sty-planstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien hviler på, at styrelsen er nedlagt, og det siger ingen læst side. Vejledningen fra 2019 skriver kun »den daværende Planstyrelsen«.",
+  "mangler": "En officiel side, der siger, at Planstyrelsen er nedlagt",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+    "citat": "Afgørelser og vejledende udtalelser fra Planstyrelsen, som Planstyrelsen udsendte fra 1986 til oktober 1992"
+   }
+  ],
+  "grunde": [
+   "Ingen tekst siger, at Planstyrelsen er nedlagt; udsendelsesperioden 1986-1992 viser kun, hvornår afgørelserne blev udsendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0563",
+  "hvor": "sty-planstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "»Den daværende Planstyrelsen« viser, at styrelsen ikke findes mere, men ikke at den er nedlagt, og ikke at den hørte under Miljøministeriet.",
+  "mangler": "Nedlæggelsen af Planstyrelsen og dens placering under Miljøministeriet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+    "citat": "Afgørelser og vejledende udtalelser fra Planstyrelsen, som Planstyrelsen udsendte fra 1986 til oktober 1992"
+   }
+  ],
+  "grunde": [
+   "Hverken nedlæggelsen eller placeringen under Miljøministeriet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0604",
+  "hvor": "vejl-at-vejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Se vejledning om Arbejdsstedets indretning",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0605",
+  "hvor": "vejl-at-vejledninger.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9. Arbejdstilsynets side om hjemmesiden og oversigten over vejledninger har ingen ord om genbrug eller ophavsret.",
+  "mangler": "Arbejdstilsynets egne vilkår for genbrug eller ophavsret til AT-vejledningerne",
+  "grunde": [
+   "Ingen belæg; værdien er en slutning fra ophavsretsloven, og intet citat om genbrug eller ophavsret vises."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2351",
+  "hvor": "kilde-tilsynsindblikket.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om Tilsynsindblikket beskriver, hvad man kan søge på, men afgørelserne ligger i en indlejret Power BI-rapport på publicdata.at.dk. Den gav kun en titel, ingen afgørelser som tekst.",
+  "mangler": "En side, der viser afgørelserne eller listen over dem som tekst",
+  "belaeg": [
+   {
+    "url": "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+    "citat": "Her kan man fremsøge afgørelser og sortere efter branche, geografi og arbejdsmiljøproblem."
+   }
+  ],
+  "grunde": [
+   "Citatet fra at.dk/.../tilsynsindblikket-hvad-kan-du-se med kontekst viser opslag, 6 måneder, sortering og Excel-eksport på nettet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0283",
+  "hvor": "naevn-naturklagenaevnet.tidligere_navne[Overfredningsnævnet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "hæv mærket",
+  "begrundelse": "Afløsningen og datoen er vist. Begyndelsesåret 1917 er en sidedetalje uden citat.",
+  "grunde": [
+   "Startåret 1917 i perioden står hverken i citat eller kontekst; kun afløsningen pr. 1. juli 1992 er vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2811",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-lejeloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen flytter sagsområdet »privat udlejning«, men nævner ikke lejeloven, hverken ved navn eller nummer. Teksten på kanten siger det selv.",
+  "mangler": "Et sted i BEK 514/2026, der nævner lejeloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "grunde": [
+   "Lejeloven nævnes ikke, så henvisningen er ikke vist. Undersøgt nej: kun bekendtgørelsen selv er åbnet, ingen anden officiel kilde søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0123",
+  "hvor": "kilde-dk-jord.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ordene står på geodata-info.dk, men siden er ikke kildens egen eller en primær side i registret, og ingen anden uafhængig side gentager dem. miljoeportal.dk afviste forespørgslen (403).",
+  "mangler": "Vilkår for DKjord på Danmarks Miljøportals egen side eller på endnu en uafhængig side",
+  "belaeg": [
+   {
+    "url": "https://geodata-info.dk/srv/api/records/3b8d9d7b-b840-4e14-82a2-190a67fda4bd",
+    "citat": "Tema på Danmarks Arealinformation Ingen restriktioner"
+   }
+  ],
+  "grunde": [
+   "Kun V1-posten er citeret; at V2-temaet også har »Ingen restriktioner«, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1171",
+  "hvor": "kilde-dkbb-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: at portalen først vises i en browser, og »nogle kendelser« som PDF; ét eksempel er vist. HTML hviler på Nævnenes Hus' beskrivelse af portalerne og portalens sitemap; selve afgørelsessiderne kunne ikke læses uden script.",
+  "grunde": [
+   "»Kendelse 8127 findes som PDF« holder ikke: PDF'en indeholder kun skønsmandens erklæring i sag 8127, ingen afgørelse fra nævnet. At afgørelser findes som PDF, er dermed ikke vist."
+  ],
+  "tredje_citat": "Det er skønsmandens vurdering, at der ikke er begået fejl eller forsømmelser ved udarbejdelsen af tilstandsrapporten.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0137",
+  "hvor": "kilde-eurlex-nim.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "EUR-Lex' egen side om genbrug er tom for værktøjet. Et svar fra Kommissionens sprogdatarum gælder EU-retsakter, ikke nationale gennemførelsesforanstaltninger, og siger ikke »gratis«.",
+  "mangler": "EUR-Lex' egne vilkår for genbrug af oplysninger om nationale gennemførelsesforanstaltninger, herunder at det er gratis",
+  "belaeg": [
+   {
+    "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+    "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice"
+   }
+  ],
+  "grunde": [
+   "Citatet gælder EU-retsakter, ikke nationale gennemførelsesforanstaltninger; »gratis« og afgørelse 2011/833/EU vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0138",
+  "hvor": "kilde-eurlex-nim.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets dokument siger, at medlemsstaterne meddeler gennemførelsen gennem et system, men ikke hvornår EUR-Lex derefter ajourføres. EUR-Lex' egen side er tom for værktøjet.",
+  "mangler": "Ord om, hvornår EUR-Lex ajourfører de nationale gennemførelsesforanstaltninger",
+  "belaeg": [
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+    "citat": "The transposition of European directives into national law is notified by Member States through a notification system"
+   }
+  ],
+  "grunde": [
+   "Medlemsstaternes meddelelsessystem er vist, men ikke hvornår EUR-Lex ajourføres."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0987",
+  "hvor": "kilde-fkn-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: at portalen først vises, når siden åbnes i en browser. HTML hviler på Nævnenes Hus' beskrivelse af portalerne og portalens sitemap; selve afgørelsessiderne kunne ikke læses uden script.",
+  "tredje_citat": "Her kan personer med læsevanskeligheder downloade et værktøj til oplæsning af tekster på afgørelsesportalen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0989",
+  "hvor": "kilde-fkn-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Reglerne pålægger Nævnenes Hus at offentliggøre afgørelserne elektronisk, men intet sted står »løbende« eller en anden hyppighed.",
+  "mangler": "Ordet »løbende« eller en anden hyppighed for offentliggørelse af Forbrugerklagenævnets afgørelser",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+    "citat": "Nævnenes Hus offentliggør information og statistik om forskellige forhold inden for forbrugerklageområdet, herunder nævnets afgørelser"
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+    "citat": "Før 1. januar 2027 er det som udgangspunkt alene principielle afgørelser der er offentliggjort."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelsespligten er vist, men hverken »løbende« eller anden hyppighed."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2493",
+  "hvor": "kilde-kom-traktatbrudsregister.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne beskriver søgningen, men søgeværktøjet selv giver kun en overskrift uden sager som tekst.",
+  "mangler": "En side, der viser traktatbrudssagerne eller listen over dem som tekst",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "citat": "Search the database of infringement cases by decision, status, type, number, Member State, policy area or title."
+   }
+  ],
+  "grunde": [
+   "Citatet fra ec.europa.eu/implementing-eu-law/home viser søgeværktøj på nettet efter afgørelse, status, type, nummer, medlemsstat og politikområde."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0174",
+  "hvor": "kilde-ministerialtidende.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "To officielle sider siger, at årgangene 2008-2012 fortsat er tilgængelige, men ikke i hvilket format. ministerialtidende.dk viser intet indhold uden script. ELI-delen er vist ved adressen /eli/mt/2012/93.",
+  "mangler": "En side, der viser dokumenter fra Ministerialtidende eller listen over dem som tekst (HTML)",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+    "citat": "Forskrifter, der tilhører årgangene 2008-2012, er fortsat tilgængelige på denne hjemmeside."
+   },
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "citat": "As of 1 January 2013, Ministerialtidende is no longer operative although, year 2008 through 2012 are still available."
+   }
+  ],
+  "grunde": [
+   "ELI-adressen /eli/mt/2012/93 har intet belæg; ELI-værdien er derfor ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1302",
+  "hvor": "kilde-tinglysningssystemet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "haand": "Bemærkningen »BEK 763/2009 er læst i sin oprindelige ordlyd« kan slettes i noten",
+  "begrundelse": "Opslag i tingbogen kræver digital signatur, men betalingen udgik af § 35, stk. 2, den 1. juli 2013 (BEK 670/2013), så »betalingsmur« ville vildlede. Ingen side viser oplysninger som tekst eller et API. Ændringerne af BEK 763/2009 er nu læst; ingen ændrer § 35, stk. 1.",
+  "mangler": "HTML eller API vist på tinglysningssystemets egne sider",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+    "citat": "Den digitale signatur skal endvidere anvendes ved adgang til oplysninger om tidligere foretagne tinglysninger, anmeldelser, opslag mv. (funktionen ”mine tinglysninger”), ved opslag i tingbogen og andelsboligbogen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+    "citat": "Uanset 1. pkt. kan der opnås adgang til udvalgte summariske oplysninger i tingbogen og andelsboligbogen uden anvendelse af digital signatur."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+    "citat": "Oplysningerne i tinglysningssystemet er offentligt tilgængelige, jf. dog stk. 4."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/670",
+    "citat": "I § 35, stk. 2, udgår »mod betaling af de i retsafgiftsloven fastsatte afgifter«."
+   }
+  ],
+  "grunde": [
+   "Citaterne fra BEK 763/2009 § 35, stk. 1, og BEK 1634/2021 § 1, stk. 2, siger hele noten; værdien er »ukendt«."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2841",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-271",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "»(uden kilde)« er taget ud; kilden er tabel 1 i BEK 1669/2025. Miljøbeskyttelseslovens egen fodnote nævner ikke direktivet; belægget er bekendtgørelsens opregning af de love, der gennemfører det.",
+  "grunde": [
+   "Teksten »spildevandsbekendtgørelsen (BEK 1669/2025, tabel 1)« udpeger den forkerte bekendtgørelse: BEK 1669/2025 er indsatsbekendtgørelsen. Lovens egen fodnote om gennemførte direktiver nævner heller ikke 91/271/EØF."
+  ],
+  "tredje_citat": "Bekendtgørelse om indsatsprogrammer for vandområdedistrikter",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2842",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2002-49",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Støjbekendtgørelsen er gældende, gennemfører direktivet og er udstedt efter § 14 a. Men lovens egen fodnote nævner ikke direktivet, og ændringsloven fra 2004 er kun metadata; dens titel taler om en bemyndigelse til at implementere det.",
+  "mangler": "Et sted i miljøbeskyttelsesloven eller LOV 314/2004, der nævner direktiv 2002/49/EF",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2004/314",
+    "citat": "Lov om ændring af lov om miljøbeskyttelse\\n(Bemyndigelse til implementering af støjdirektivet m.v.)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "citat": "I medfør af § 14 a i lov om miljøbeskyttelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2002/49/EF af 25. juni 2002 om vurdering og styring af ekstern støj"
+   }
+  ],
+  "grunde": [
+   "Citaterne fra BEK 2092/2021 (»I medfør af § 14 a«, »gennemfører ... 2002/49/EF«) og LOV 314/2004's titel bærer koblingen via bekendtgørelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2831",
+  "hvor": "kant bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun en høring omtaler gennemførelse af direktiv 2024/1275, og et udkast er ikke gældende ret. Retsinformation knytter kun direktiv 2012/27 til BR18.",
+  "mangler": "En fodnote eller bestemmelse i BR18 eller en ændring af det, der nævner direktiv (EU) 2024/1275",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71068",
+    "citat": "Høring om udkast til bekendtgørelse, der implementerer det omarbejdede bygningsdirektiv (EU-direktiv 2024/1275) i dansk ret."
+   }
+  ],
+  "grunde": [
+   "Kun høring over et udkast; intet viser, at gældende BR18 gennemfører 2024/1275, eller fodnoten om 2010/31/EU."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1787",
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Retsinformations data om beslutningen nævner loven, men det er en henvisning, ikke en hjemmel. Beslutningen har ingen indledning med hjemmel, og de ældre dokumenter er kun metadata.",
+  "mangler": "En indledning eller bestemmelse, der siger, at folketingsbeslutningen har hjemmel i lov om statsrevisorerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "A19970000429 1997-01-07 Bekendtgørelse af lov om statsrevisorerne"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ],
+  "grunde": [
+   "Metadata nævner lovbekendtgørelsen uden feltbetegnelse; at beslutningen føres under loven som hjemmel, vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3089",
+  "hvor": "kant lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Beslutningen har ingen indledning, der nævner en hjemmel. Den siger kun, at den træder i kraft samtidig med loven. Lovens tekst findes kun som metadata.",
+  "mangler": "En bestemmelse i lov om statsrevisorerne, der giver hjemmel til folketingsbeslutningen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "citat": "Denne folketingsbeslutning træder i kraft samtidig med lov om statsrevisorerne."
+   }
+  ],
+  "grunde": [
+   "Samtidig ikrafttræden er ikke hjemmel; ingen præambel eller lovbestemmelse giver grundlaget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2798",
+  "hvor": "bek-tvangsbehandling-herstedvester.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: BEK 852/2002 har hverken indledning eller tekst på Retsinformation. Straffuldbyrdelseslovens § 45, stk. 2, giver i dag bemyndigelsen, men at bekendtgørelsen er udstedt efter den, står ikke nogen steder.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "Justitsministeren kan efter forhandling med sundhedsministeren fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester af indsatte"
+   }
+  ],
+  "grunde": [
+   "Ingen tekst viser, at BEK 852/2002 er udstedt efter § 45, stk. 2; kun metadata."
+  ],
+  "handling": "uaendret"
+ }
+]

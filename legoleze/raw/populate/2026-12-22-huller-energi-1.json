@@ -1,0 +1,249 @@
+{
+ "omraade": "energi",
+ "noder": [
+  {
+   "id": "lov-ecodesignproduktloven",
+   "navn": "Lov om supplerende bestemmelser til forordning om miljøvenligt design for bæredygtige produkter (ecodesignproduktloven)",
+   "type": "lov",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+      "citat": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/431",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+      "citat": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/431",
+    "lovtidende": "LOV nr. 431 af 06/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+      "citat": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-effektiv-energianvendelse",
+   "type": "hjemmel_for",
+   "to": "bek-energieffektivisering-offentlige",
+   "beskrivelse": "BEK 1193/2025 er udstedt i medfør af bl.a. § 2 a, § 4, stk. 3, § 12, § 13, stk. 2 og 3, § 14, stk. 3, § 19, § 20, stk. 4, § 21 a, § 21 b og § 22, stk. 2 i lov om fremme af effektiv energianvendelse og drivhusgasreduktion (LBK 1036/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "I medfør af § 2 a, § 4, stk. 3, § 12, § 13, stk. 2 og 3, § 14, stk. 3, § 19, § 20, stk. 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "from": "lov-energimaerkningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-energieffektivisering-offentlige",
+   "beskrivelse": "BEK 1193/2025 er også udstedt i medfør af § 2 a, § 20, § 21, § 22, § 29, stk. 4, § 31, stk. 1, og 32, stk. 3 i lov om fremme af energibesparelser i bygninger (præamblen henviser til LBK 1923/2021).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "§ 2 a, § 20, § 21, § 22, § 29, stk. 4, § 31, stk. 1, og 32, stk. 3, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "from": "lov-effektiv-energianvendelse",
+   "type": "hjemmel_for",
+   "to": "bek-energisyn",
+   "beskrivelse": "BEK 1092/2026 er udstedt i medfør af bl.a. § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2 i lov om fremme af effektiv energianvendelse og drivhusgasreduktion (LBK 1036/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "from": "lov-gasforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Gasforsyningslovens § 51, stk. 1: Energiklagenævnet behandler klager over afgørelser truffet af ministeren eller Forsyningstilsynet efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler udstedt i henhold til loven."
+    }
+   ]
+  },
+  {
+   "from": "sty-civilstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-hoeringsportalen",
+   "beskrivelse": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen; hvert ministerium lægger selv sit materiale op.",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/About",
+     "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for ecodesign og energimærkning af energirelaterede produkter; Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Erhvervsstyrelsen har ansvaret for markedsovervågning af produkterne på det danske marked. Vi kontrollerer den tekniske dokumentation, får produkter prøvet på akkrediterede prøvningslaboratorier og kontrollerer energimærkningen i butikker og ved fjernsalg."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2017-1369",
+   "beskrivelse": "Erhvervsstyrelsen kontrollerer energimærkningen af energirelaterede produkter i butikker og ved fjernsalg; Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Erhvervsstyrelsen har ansvaret for markedsovervågning af produkterne på det danske marked. Vi kontrollerer den tekniske dokumentation, får produkter prøvet på akkrediterede prøvningslaboratorier og kontrollerer energimærkningen i butikker og ved fjernsalg."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/markedsovervaagning",
+     "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignproduktloven",
+   "beskrivelse": "Loven hører under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)"
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignproduktloven",
+   "type": "hjemmel_for",
+   "to": "sty-sikkerhedsstyrelsen",
+   "beskrivelse": "§ 6, stk. 1 lægger kontrollen med loven og ecodesignforordningen hos Sikkerhedsstyrelsen (nu lagt ind under Erhvervsstyrelsen); loven er ikke ændret til at nævne Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "Sikkerhedsstyrelsen fører kontrol med overholdelsen af denne lov og regler fastsat i medfør af denne lov, ecodesignforordningen og dertilhørende delegerede retsakter og gennemførelsesretsakter og markedsovervågningsforordningen"
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignproduktloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2024-1781",
+   "beskrivelse": "Loven supplerer ESPR og medtager visse af forordningens bestemmelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "I loven er der medtaget visse bestemmelser fra Europa-Parlamentets og Rådets forordning (EU) 2024/1781 af 13. juni 2014 om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-energieffektivisering-offentlige",
+   "felt": "hjemmel",
+   "tekst": "I medfør af § 2 a, § 4, stk. 3, § 12, § 13, stk. 2 og 3, § 14, stk. 3, § 19, § 20, stk. 4, § 21 a, § 21 b og § 22, stk. 2 i lov om fremme af effektiv energianvendelse og drivhusgasreduktion (LBK 1036/2024) og § 2 a, § 20, § 21, § 22, § 29, stk. 4, § 31, stk. 1, og 32, stk. 3 i lov om fremme af energibesparelser i bygninger (LBK 1923/2021).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "I medfør af § 2 a, § 4, stk. 3, § 12, § 13, stk. 2 og 3, § 14, stk. 3, § 19, § 20, stk. 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "§ 2 a, § 20, § 21, § 22, § 29, stk. 4, § 31, stk. 1, og 32, stk. 3, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "id": "bek-energisyn",
+   "felt": "hjemmel",
+   "tekst": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2 i lov om fremme af effektiv energianvendelse og drivhusgasreduktion (LBK 1036/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "id": "bek-ekn-forretningsorden",
+   "felt": "hjemmel",
+   "tekst": "I medfør af § 2, stk. 6, § 3, stk. 2, § 6, stk. 6, og § 12, stk. 1, i lov nr. 468 af 14. maj 2025 om Energiklagenævnet og efter forhandling med klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/824",
+     "citat": "I medfør af § 2, stk. 6, § 3, stk. 2, § 6, stk. 6, og § 12, stk. 1, i lov nr. 468 af 14. maj 2025 om Energiklagenævnet og efter forhandling med klima-, energi- og forsyningsministeren, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "lov-gasforsyningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1286",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Bekendtgørelse af lov om gasforsyning"
+    }
+   ]
+  },
+  {
+   "id": "lov-gasforsyningsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1286",
+   "lovtidende": "LBK nr. 1286 af 03/11/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Bekendtgørelse af lov om gasforsyning"
+    }
+   ]
+  },
+  {
+   "id": "kilde-hoeringsportalen",
+   "felt": "hjemmel",
+   "tekst": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen; hvert ministerium har ansvaret for at lægge og opdatere eget materiale.",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/About",
+     "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/About",
+     "citat": "Hvert ministerium har ansvaret for at lægge og opdatere eget materiale på Høringsportalen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "kilde-hoeringsportalen har ministerium min-forskning-uddannelse-og-digitalisering, men siden drives af Civilstyrelsen (sty-civilstyrelsen, min-justits), jf. hoeringsportalen.dk/About; ministerium kan ikke rettes via rettelser. Hjemmelsteksten for noden nævner stadig en ubekræftet Digitaliseringsstyrelses-antagelse. sty-sikkerhedsstyrelsen er lagt ind under Erhvervsstyrelsen (erhvervsstyrelsen.dk/markedsovervaagning); lov-ecodesignloven § 6 er nu mærkningsbemyndigelse, kontrol ligger i lov-ecodesignproduktloven § 6. BEK 1439/2026 (Energistyrelsens opgaver) er ikke på ny node. EPBD-lovene er ikke udstedt pr. kataloget (11/11/2026)."
+}

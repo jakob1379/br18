@@ -1,0 +1,228 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-ankenaevnet-for-forsikring",
+   "felt": "adgang",
+   "belaeg": [
+    {
+     "url": "https://ankeforsikring.dk/kendelser",
+     "citat": "Klik på et afgørelsesnummer for at hente afgørelsen i PDF-format"
+    },
+    {
+     "url": "https://ankeforsikring.dk/kendelser",
+     "citat": "Det ser ud til, at JavaScript ikke er aktiveret for din browser. Aktivér JavaScript, og prøv igen."
+    },
+    {
+     "url": "https://ankeforsikring.dk/",
+     "citat": "Vi har mere end 45.000 afgørelser i vores database."
+    }
+   ],
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kendelser hentes som PDF fra søgesiden, hvis liste kræver JavaScript. Databasen har mere end 45.000 afgørelser."
+  },
+  {
+   "id": "org-ankenaevnet-for-forsikring",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://ankeforsikring.dk/kendelser",
+     "citat": "hvor vi vil sende dig en e-mail hver gang, der lægges nye afgørelser på hjemmesiden, som matcher kriterierne"
+    },
+    {
+     "url": "https://ankeforsikring.dk/om-ankeforsikring/Aarsberetning/Aarsberetning-2025.pdf",
+     "citat": "Nævnets kendelser offentliggøres i anonymiseret form på ankeforsikring.dk."
+    },
+    {
+     "url": "https://ankeforsikring.dk/om-ankeforsikring/Aarsberetning/Aarsberetning-2025.pdf",
+     "citat": "Et mindre antal af nævnets afgørelser offentliggøres ikke på hjemmesiden."
+    },
+    {
+     "url": "https://ankeforsikring.dk/om-ankeforsikring/Aarsberetning/Aarsberetning-2025.pdf",
+     "citat": "I 2025 blev 9 sager ikke offentliggjort."
+    },
+    {
+     "url": "https://ankeforsikring.dk/om-ankeforsikring/Aarsberetning/Aarsberetning-2025.pdf",
+     "citat": "I stedet offentliggøres den nye afgørelse, som nævnet træffer, og som erstatter den tidligere afgørelse."
+    }
+   ],
+   "frekvens": "Nye afgørelser lægges på hjemmesiden; man kan abonnere på en søgning og få e-mail, hver gang der kommer nye.",
+   "versionshistorik": "Kendelser offentliggøres anonymiseret, dog ikke et mindre antal (9 sager i 2025). Genoptages en hel sag, offentliggøres den nye afgørelse, som erstatter den tidligere."
+  },
+  {
+   "id": "sty-rigsadvokaten",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Rigsadvokatmeddelelsen opdateres løbende som følge af ny lovgivning, retspraksis mv."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Du kan finde tidligere versioner af dokumenter i tidslinjen, som findes i venstre side af dokumentet"
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "For at finde historiske dokumenter skal der sættes ✔ i boksen ”Historisk” nederst i venstre kolonne."
+    }
+   ],
+   "frekvens": "Rigsadvokatmeddelelsen opdateres løbende som følge af ny lovgivning, retspraksis mv.",
+   "versionshistorik": "Tidligere versioner af et dokument findes i dokumentets tidslinje; historiske dokumenter kan søges frem ved at markere 'Historisk'."
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Rigsadvokatmeddelelsen opdateres løbende som følge af ny lovgivning, retspraksis mv."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Du kan finde tidligere versioner af dokumenter i tidslinjen, som findes i venstre side af dokumentet"
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "For at finde historiske dokumenter skal der sættes ✔ i boksen ”Historisk” nederst i venstre kolonne."
+    }
+   ],
+   "frekvens": "løbende, som følge af ny lovgivning, retspraksis mv.",
+   "versionshistorik": "Tidligere versioner af et dokument findes i dokumentets tidslinje; historiske dokumenter kan søges frem ved at markere 'Historisk'."
+  },
+  {
+   "id": "bv-build-anvisning-213",
+   "felt": "licens",
+   "belaeg": [
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Vi har ophavsret til produktet efter gældende ophavsretlige regler. Mekanisk, fotografisk, digital eller anden gengivelse af vores produkter og ydelser, såvel papirudgaver som de digitale eller dele deraf, er ikke tilladt."
+    },
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Det er ikke tilladt at foretage tekst- eller datamining af digitale værktøjer, data, tekster, bøger og andre produkter eller ydelser, som Molio stiller til rådighed."
+    },
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Specielt ved Anvisninger.dk Abonnementet starter ved bestilling og løber 12 måneder ad gangen med automatisk årlig fornyelse."
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Udgiver BUILD, Aalborg Universitet Læs e-bog Kræver Pro"
+    }
+   ],
+   "tekst": "Molios salgsbetingelser (som dækker Anvisninger.dk): \"Mekanisk, fotografisk, digital eller anden gengivelse af vores produkter og ydelser, såvel papirudgaver som de digitale eller dele deraf, er ikke tilladt.\" og \"Det er ikke tilladt at foretage tekst- eller datamining af digitale værktøjer, data, tekster, bøger og andre produkter eller ydelser, som Molio stiller til rådighed.\" E-bogen kræver Pro-abonnement."
+  },
+  {
+   "id": "bv-build-anvisning-213",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Udgave 6 Udgivelsesår 2018"
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Rettelsesblad til 6. udgave, februar 2021 (PDF) Rettelsesblad til 6. udgave, 2025 (PDF) Rettelsesblad til 6. udgave, 2026 (PDF)"
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Udgave 2 Udgivelsesår 2011"
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "Rettelsesblad til 2. udgave, juni 2012 (PDF)"
+    }
+   ],
+   "frekvens": "6. udgave (2018) har rettelsesblade fra februar 2021, 2025 og 2026.",
+   "versionshistorik": "Siden viser også 2. udgave fra 2011 med eget rettelsesblad."
+  },
+  {
+   "id": "bv-sbi-anvisninger",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.anvisninger.dk/priser",
+     "citat": "Vi opdaterer hele tiden vores katalog, så du har mere at læse."
+    },
+    {
+     "url": "https://www.anvisninger.dk/oversigt",
+     "citat": "Hver anvisning vises én gang med den nyeste udgave – tidligere udgaver finder du på anvisningens egen side."
+    },
+    {
+     "url": "https://www.anvisninger.dk/oversigt",
+     "citat": "Udgivelsesår 1958 – 2026"
+    }
+   ],
+   "frekvens": "løbende: kataloget opdateres ifølge siden hele tiden",
+   "versionshistorik": "Oversigten dækker udgivelsesår 1958–2026 og viser nyeste udgave; tidligere udgaver findes på anvisningens egen side."
+  },
+  {
+   "id": "dom-arbejdsretten",
+   "felt": "adgang",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser/afgoerelser/2026/arbejdsrettens-dom-af-14-december-2026-i-sag-2025-645",
+     "citat": "Sagen angik, om Kemp & Lauritzen havde misbrugt sin ledelsesret efter Hovedaftalens § 4, stk. 1"
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser/afgoerelser/2026/arbejdsrettens-dom-af-14-december-2026-i-sag-2025-645",
+     "citat": "Kemp & Lauritzen blev derfor frifundet. Læs afgørelse (PDF)"
+    }
+   ],
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Alle Arbejdsrettens domme offentliggøres på arbejdsretten.dk, hvor en afgørelse har sin egen side med resumé og link til PDF."
+  },
+  {
+   "id": "dom-arbejdsretten",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Arbejdsrettens domme offentliggøres umiddelbart efter afsigelsen på www.arbejdsretten.dk."
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+    }
+   ],
+   "frekvens": "løbende; domme offentliggøres umiddelbart efter afsigelsen",
+   "versionshistorik": "ukendt"
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "adgang",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser/afgoerelser/2026/arbejdsrettens-dom-af-14-december-2026-i-sag-2025-645",
+     "citat": "Sagen angik, om Kemp & Lauritzen havde misbrugt sin ledelsesret efter Hovedaftalens § 4, stk. 1"
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser/afgoerelser/2026/arbejdsrettens-dom-af-14-december-2026-i-sag-2025-645",
+     "citat": "Kemp & Lauritzen blev derfor frifundet. Læs afgørelse (PDF)"
+    }
+   ],
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Alle domme fra Arbejdsretten og tjenestemandsretterne samt udvalgte afgørelser fra retsformænd, faglige voldgiftsretter og afskedigelsesnævn; en afgørelse har egen side med link til PDF."
+  }
+ ],
+ "huller": [],
+ "noter": "VIGTIGT: Molios salgsbetingelser (molio.dk/support/information/salgsbetingelser/, linket fra anvisninger.dk) forbyder gengivelse og tekst- og datamining; det rammer også bv-sbi-anvisninger (verificeret licens, ikke rettet her) og ingest til søgekorpus. Arbejdsrettens søgeside har en RSS-knap, som script viser; ikke registreret som RSS.\nFjernet ved fletningen (trin 2): kilde-vidensbasen.opdatering; dommen er delvist: \"løbende\" er sagt om Rigsadvokatmeddelelsen, ikke om hele Vidensbasen."
+}

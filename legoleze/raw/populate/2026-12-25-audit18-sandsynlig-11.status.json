@@ -1,0 +1,311 @@
+[
+ {
+  "id": "a18-2978",
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om, at loven ikke nævner en bestemt ret, er en arbejdsbemærkning og er fjernet."
+ },
+ {
+  "id": "a18-3136",
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0856",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0857",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0858",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om scriptindlæsning er en arbejdsbemærkning og er fjernet."
+ },
+ {
+  "id": "a18-2594",
+  "hvor": "kilde-kfe.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2596",
+  "hvor": "kilde-kfe.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2597",
+  "hvor": "kilde-kfe.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0958",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0959",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Formatet ÅÅ-NNNNN passer ikke; løbenummeret kan have seks cifre (23-101424)."
+ },
+ {
+  "id": "a18-0961",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2601",
+  "hvor": "kilde-pandektesbyg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2602",
+  "hvor": "kilde-pandektesbyg.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2587",
+  "hvor": "kilde-tbb.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2589",
+  "hvor": "kilde-tbb.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2590",
+  "hvor": "kilde-tbb.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2351",
+  "hvor": "kilde-tilsynsindblikket.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden omtaler søgning i afgørelser, men viser ikke formatet.",
+  "belaeg": [
+   {
+    "url": "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+    "citat": "Her kan man fremsøge afgørelser og sortere efter branche, geografi og arbejdsmiljøproblem."
+   }
+  ],
+  "mangler": "En side, der viser afgørelserne eller listen over dem som tekst",
+  "soegt": [
+   "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+   "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/",
+   "https://www.retsinformation.dk/eli/lta/2026/611"
+  ]
+ },
+ {
+  "id": "a18-1035",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+  "udfald": "rettet",
+  "begrundelse": "Omdøbningsdatoen var ukendt; lov nr. 2152 af 27/11/2021 omdøbte pr. 1/1/2022.",
+  "haand": "hæv mærket; periode: – 31/12/2021 (omdøbt til Ankenævnet vedrørende Oplæringsvirksomheder pr. 1/1/2022 ved lov nr. 2152 af 27/11/2021)"
+ },
+ {
+  "id": "a18-1036",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende eller årsberetningen vejledende; bindende sat til ukendt."
+ },
+ {
+  "id": "a18-1037",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten om formatet er rettet til det, kilderne viser: løbenummer og år."
+ },
+ {
+  "id": "a18-2143",
+  "hvor": "naevn-faglige-udvalg-erhvervsuddannelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0844",
+  "hvor": "naevn-jernbanenaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0845",
+  "hvor": "naevn-jernbanenaevnet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0846",
+  "hvor": "naevn-jernbanenaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om scriptindlæsning er en arbejdsbemærkning og er fjernet."
+ },
+ {
+  "id": "a18-0951",
+  "hvor": "naevn-ligebehandlingsnaevnet.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0953",
+  "hvor": "naevn-ligebehandlingsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvens og versionshistorik er rettet til det, siderne viser om afgørelser og nyhedsbreve."
+ },
+ {
+  "id": "a18-0271",
+  "hvor": "naevn-miljoeklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger ordret, at afgørelserne er bindende; kun afgørelser er vist, bindende sat til ukendt."
+ },
+ {
+  "id": "a18-0273",
+  "hvor": "naevn-miljoeklagenaevnet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "De anførte kilder er ft.dk (afvist site) og en download; ingen anden officiel side om nævnets offentliggørelse blev fundet."
+ },
+ {
+  "id": "a18-0275",
+  "hvor": "naevn-miljoeklagenaevnet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side med nævnets vilkår; ophavsretsloven § 9 alene bærer ikke konklusionen.",
+  "mangler": "Nævnets egne vilkår for genbrug af afgørelserne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2010/879",
+   "websøgning: Miljøklagenævnet hjemmeside og forretningsorden"
+  ]
+ },
+ {
+  "id": "a18-0283",
+  "hvor": "naevn-naturklagenaevnet.tidligere_navne[Overfredningsnævnet]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne viser Overfredningsnævnet, men ikke at Naturklagenævnet afløste det.",
+  "belaeg": [
+   {
+    "url": "https://jura.ku.dk/jurabog/pdf/offentlige-udredninger/Naturfredningsloven_almindelig_fremstilling_og_kommentarer_1973.pdf",
+    "citat": "D e lokale fredningsnævn og overfredningsnævnet institueredes allerede ved Lov 17"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "§ 104. De hidtidige fredningsnævn og Overfredningsnævnet opretholdes i indtil et år efter denne lovs ikrafttræden til at færdigbehandle verserende sager efter de hidtil gældende regler."
+   }
+  ],
+  "mangler": "At Naturklagenævnet afløste Overfredningsnævnet pr. 1/7/1992",
+  "soegt": [
+   "https://jura.ku.dk/jurabog/pdf/offentlige-udredninger/Naturfredningsloven_almindelig_fremstilling_og_kommentarer_1973.pdf",
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://sgavmst.dk/media/dailriox/handlingsplan-for-fredning-2005.pdf",
+   "https://www.retsinformation.dk/eli/lta/1992/9",
+   "sgavmst.dk nyhedsbreve om naturbeskyttelsesloven; folketingstidende.dk ikke forsøgt"
+  ]
+ },
+ {
+  "id": "a18-0284",
+  "hvor": "naevn-naturklagenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Listen er begrænset til det, kilderne viser; bindende virkning er ikke dokumenteret."
+ },
+ {
+  "id": "a18-0286",
+  "hvor": "naevn-naturklagenaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdien er rettet til det, kilderne viser: PDF og NKO."
+ },
+ {
+  "id": "a18-0954",
+  "hvor": "naevn-tvistighedsnaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt og noten rettet."
+ },
+ {
+  "id": "a18-2612",
+  "hvor": "org-djoef.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Tidsskrift er ikke vist; kun udgivelsen KfE med kendelser."
+ },
+ {
+  "id": "a18-3180",
+  "hvor": "kant org-djoef|udsteder|kilde-kfe",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3179",
+  "hvor": "kant org-karnov-group|udsteder|kilde-tbb",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2606",
+  "hvor": "org-pandektes.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2609",
+  "hvor": "org-pandektes.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3181",
+  "hvor": "kant org-pandektes|udsteder|kilde-pandektesbyg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2155",
+  "hvor": "raad-grundlaeggende-erhvervsrettede-uddannelser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0466",
+  "hvor": "std-en-13501.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0468",
+  "hvor": "std-en-13501.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "EN 13501:2002, uregelmæssig revision og revisionsforslagenes status (kun set hos en forhandler) har ingen officiel kilde og er fjernet."
+ },
+ {
+  "id": "a18-3022",
+  "hvor": "kant std-en-13501|henviser_til|eu-reg-2016-364",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2879",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-elevatorer",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen var en arbejdsbemærkning; udstedelsen og navneændringen i teksten er skrevet klart."
+ },
+ {
+  "id": "a18-2881",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-anvendelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3137",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-tilsynsindblikket",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0841",
+  "hvor": "sty-banedanmark.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Undtagelsen for S-banen i § 16, stk. 1, manglede, og hjemmelen for BEK 855/2023 er præciseret."
+ },
+ {
+  "id": "a18-0842",
+  "hvor": "sty-banedanmark.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt."
+ },
+ {
+  "id": "a18-0843",
+  "hvor": "sty-banedanmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Pressemeddelelser er ikke vist og er fjernet."
+ },
+ {
+  "id": "a18-0848",
+  "hvor": "sty-havarikommissionen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bindende virkning er ikke dokumenteret; bindende sat til ukendt."
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "kant": "kilde-mfkn-afgoerelser|henviser_til|lov-kystbeskyttelsesloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+    "citat": "Miljø- og Fødevareklagenævnet har truffet afgørelse efter kystbeskyttelseslovens 1 § 16 a, stk. 1, jf. § 18, stk. 1, og miljøvurderingslovens § 21, jf. § 49, stk. 1."
+   }
+  ],
+  "begrundelse": "MFKN-afgørelse truffet efter loven."
+ },
+ {
+  "kant": "kilde-mfkn-afgoerelser|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+    "citat": "Miljø- og Fødevareklagenævnet har truffet afgørelse efter kystbeskyttelseslovens 1 § 16 a, stk. 1, jf. § 18, stk. 1, og miljøvurderingslovens § 21, jf. § 49, stk. 1."
+   }
+  ],
+  "begrundelse": "Samme MFKN-afgørelse anvender loven."
+ },
+ {
+  "kant": "kilde-pkn-afgoerelser|henviser_til|eu-dir-2011-92",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://pkn.naevneneshus.dk/api/publication/44ab5823-c3d5-471c-92a5-0faf74acc580",
+    "citat": "Svarende til den forståelse af udtrykket ”materielle goder” i VVM-direktivet, som har fundet udtryk i EU-domstolens dom af 14. marts 2013 i sagen C-420/11, Jutta Leth."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011 om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM-direktivet)"
+   }
+  ],
+  "begrundelse": "PKN-afgørelse nævner VVM-direktivet; lovens fodnote identificerer det."
+ },
+ {
+  "kant": "min-justits|klageinstans|sty-rigsadvokaten",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+    "citat": "Justitsministeren behandler klager over afgørelser truffet af rigsadvokaten som 1. instans, jf. dog bestemmelsen i § 1018 e, stk. 4."
+   }
+  ],
+  "begrundelse": "Retsplejelovens § 98, stk. 4, siger det direkte."
+ },
+ {
+  "kant": "naevn-klagenaevnet-for-udbud|klageinstans|kommune-alle",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "citat": "Klagenævnet for Udbud træffer afgørelse om, hvorvidt der er sket en overtrædelse af de regler, der er nævnt i § 1, stk. 2 og 3."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "citat": "Loven finder endvidere anvendelse ved håndhævelsen af 1) udbudsloven og regler udstedt i medfør af denne lov"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/116",
+    "citat": "Ordregiver: Statslige, regionale og kommunale myndigheder, offentligretlige organer"
+   },
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/atea-mod-kbh.pdf",
+    "citat": "Klagenævnet for Udbud J.nr.: 2011-0025171 (Katja Høegh, Jens Fejø) 19. januar 2012 KENDELSE Atea A/S (advokat Lotte Hummelshøj, København) mod Københavns Kommune"
+   }
+  ],
+  "begrundelse": "Loven, udbudsloven og en kendelse mod en kommune."
+ },
+ {
+  "kant": "naevn-landsskatteretten|klageinstans|sty-skattestyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1660",
+    "citat": "Afgørelser, truffet af Skattestyrelsen, kan indbringes for Landsskatteretten efter skatteforvaltningslovens § 11."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsens § 26, stk. 2, siger det; gældende."
+ },
+ {
+  "kant": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|min-kultur",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+    "citat": "Kulturministerens afgørelser efter § 29 h, stk. 2, og § 29 q, stk. 2, 1. pkt., kan påklages til Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "begrundelse": "Museumslovens § 29 t, stk. 2."
+ },
+ {
+  "kant": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-naturstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "Afgørelser truffet af Naturstyrelsen efter bekendtgørelsens §§ 12-18 kan ikke påklages til ministeren. Afgørelserne kan påklages til Miljø- og Fødevareklagenævnet eller en taksationskommission i det omfang, det fremgår af loven."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsens § 28; gældende."
+ },
+ {
+  "kant": "sty-miljoestyrelsen|klageinstans|fond-danak",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1389",
+    "citat": "Alle afgørelser, som DANAK træffer vedrørende laboratorieinspektion og revision af forsøg, kan indbringes for Miljøstyrelsen."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsens § 15, stk. 4; gældende."
+ }
+]

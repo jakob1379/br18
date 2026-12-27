@@ -1,0 +1,58 @@
+[
+ {
+  "node": "naevn-arbejdsmiljoeklagenaevnet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen var rigtig; nu citeret fra nævnets egen side."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; Arbejdstilsynets findeside for autoriserede rådgivere. Siden viser kun titlen som tekst."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: BEK 1867/2023 indfører intet autorisationsnummer; Arbejdstilsynets findeside viser heller ingen."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Rådgivning efter rådgivningspåbud' var ikke et dokument; BEK 1842/2023 kræver en redegørelse ved undersøgelsespåbud."
+ },
+ {
+  "node": "org-bfa-bygge-og-anlaeg",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; udgivelserne bærer varenummer og ISBN."
+ },
+ {
+  "node": "sty-civilstyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Pegede på fondskontorets underside; nu styrelsens om os-side."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Vejlednings bindende virkning uden citat, nu ukendt; FAQ/foldere udgået; markedsovervågningsafgørelser samlet under afgørelse."
+ },
+ {
+  "node": "vejl-at-vejledninger",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen var rigtig; nu citeret fra siden."
+ }
+]

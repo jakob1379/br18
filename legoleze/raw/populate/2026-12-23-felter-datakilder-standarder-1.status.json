@@ -1,0 +1,65 @@
+[
+ {
+  "node": "kilde-datafordeleren",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Matrikelnr./ejerlav udeladt (intet citat); BFE belagt fra gst.dk, id_lokalId fra Datafordelerens GraphQL-guide."
+ },
+ {
+  "node": "kilde-datafordeleren",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Delaftale 7-linket er dødt; påstanden 'ingen lov' og årstal udeladt. Belagt fra datafordeler.dk. Ingen opretter-bestemmelse fundet."
+ },
+ {
+  "node": "kilde-ens-dk",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "HB2026-høring og nyhedsbrevnummer udeladt: PDF-kilderne er døde, HB2026 ikke fundet. Gældende er HB2023."
+ },
+ {
+  "node": "kilde-folketingstidende",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forretningsordenen 2025/9860 er historisk; 2026/9299 gælder. Den nævner ikke Folketingstidende, kun offentliggørelse på Folketingets hjemmesider."
+ },
+ {
+  "node": "kilde-mfkn-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Publiceringsbestemmelsen fundet: forretningsordenens § 15."
+ },
+ {
+  "node": "kilde-miljoeportal",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Dataansvarsaftalen (403) erstattet af gældende BEK 658/2014. Dækker kun DKjord, ikke Arealinformation."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Nummereres pr. år' og gammel ISBN-URL udeladt; nyere eksempel fra mst.dk."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: en hjemmeside har ingen oprettende bestemmelse; intet fundet viser en. Miljøbeskyttelsesloven er kun hjemmel for formidlede regler."
+ },
+ {
+  "node": "kilde-plandata",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Planid belagt fra PLST's indberetningsvejledning (tildeles automatisk, uforanderligt); formatet udeladt."
+ }
+]

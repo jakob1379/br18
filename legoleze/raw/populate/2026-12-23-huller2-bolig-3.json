@@ -1,0 +1,353 @@
+{
+ "omraade": "bolig",
+ "noder": [
+  {
+   "id": "kilde-christiania-aftaler",
+   "navn": "Aftalerne mellem staten og Christiania (Fonden Fristaden Christiania)",
+   "type": "dokumentkilde",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "aftale",
+      "bindende": "ukendt",
+      "note": "Aftale af 22/6/2011, fem gennemførelsesaftaler (nr. 1-4 om ejendoms- og brugsrettigheder, nr. 5 om fondens forpligtelser), to tillægsaftaler til aftale 5 og en tillægsaftale af 30/8/2022."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Den 22. juni 2011 blev der indgået en aftale mellem Christiania og staten om en samlet løsning for det fremtidige ejerskab på Christianiaområdet."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Realiseringen af 22. juni aftalen sker gennem fem aftaler. Aftale 1-4 vedrører ejendoms- og brugsrettigheder og aftale 5 regulerer Fondens forpligtelser til renovering, drift og vedligeholdelse af de bygninger og arealer, som fortsat ejes af staten."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Der er udarbejdet to tillægsaftaler til aftale 5, og de omhandler arbejdet med genopretning af volden og statens bygninger."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Den 30. august 2022 indgik Fonden Fristaden Christiania og staten en tillægsaftale til aftalen fra 2011."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Her kan du læse mere om de aftaler, der er indgået mellem staten og Christiania."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Siden beskriver aftalerne; hver aftale er en PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Her kan du læse mere om de aftaler, der er indgået mellem staten og Christiania."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Læs mere om aftalerammen for Christiania og staten (pdf) Læs mere om aftale nr. 1 mellem Christiania og staten - om overdragelse af ejendomme (pdf)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Gennemførelsesaftalerne er nummereret 1-5, fx aftale nr. 5 om forpligtelser.",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Realiseringen af 22. juni aftalen sker gennem fem aftaler. Aftale 1-4 vedrører ejendoms- og brugsrettigheder og aftale 5 regulerer Fondens forpligtelser til renovering, drift og vedligeholdelse af de bygninger og arealer, som fortsat ejes af staten."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Læs mere om aftale nr. 5 mellem Christiania og staten - om forpligtelser (pdf)"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "sbst.dk: \"Tekst, logo og billeder er beskyttet af ophavsret. Teksten kan citeres, hvis der bruges kildeangivelse eventuelt i form af et link.\"",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/om-os/organisation/om-sbstdk",
+      "citat": "Tekst, logo og billeder er beskyttet af ophavsret. Teksten kan citeres, hvis der bruges kildeangivelse eventuelt i form af et link."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Aftale af 22/6/2011, købs- og lejeaftaler fra 2012 og tillægsaftale af 30/8/2022.",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Den 22. juni 2011 blev der indgået en aftale mellem Christiania og staten om en samlet løsning for det fremtidige ejerskab på Christianiaområdet."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Den 30. august 2022 indgik Fonden Fristaden Christiania og staten en tillægsaftale til aftalen fra 2011."
+     },
+     {
+      "url": "https://www.sbst.dk/Media/638206973635359369/Till%C3%A6gsaftale%20300822.pdf",
+      "citat": "så gælder aftalen fra 2011 samt købs- og lejeaftaler fra 2012"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "aftalen af 22. juni 2011 mellem staten og Christiania",
+    "tillægsaftale af 30. august 2022"
+   ],
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 2,
+    "begrundelse": "Få statiske PDF-aftaler med snæver geografisk rækkevidde."
+   },
+   "note": "Ordningen, der afløste Christianialoven. Social- og Boligstyrelsen (under Socialministeriet) administrerer aftalerne; sager vedrørende Christiania er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026 § 11."
+  },
+  {
+   "id": "fond-fristaden-christiania",
+   "navn": "Fonden Fristaden Christiania",
+   "type": "fond",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Aftalen af 22/6/2011 mellem staten og Christiania: Christiania stifter en fond, som skal være ejer og lejer af bygninger og jordstykker på Christiania. Fonden blev stiftet 26/9/2011.",
+    "belaeg": [
+     {
+      "url": "https://www.sbst.dk/Media/638206967879785501/37_22-juni-aftaletekst%20(1).pdf",
+      "citat": "Aftalen indebærer derfor, at Christiania stifter en fond, som fremover vil være ejer og lejer af bygninger og jordstykker på Christiania."
+     },
+     {
+      "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+      "citat": "Den 22. juni 2011 blev der indgået en aftale mellem Christiania og staten om en samlet løsning for det fremtidige ejerskab på Christianiaområdet."
+     },
+     {
+      "url": "https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf",
+      "citat": "Fonden blev stiftet den 26. september 2011."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Fonden Fristaden Christiania"
+   ],
+   "note": "Fond og statens aftalepart på Christianiaområdet. Social- og Boligstyrelsen er grundejer og udlejer og følger op på aftalerne; det er opfølgning på en aftale og er derfor ikke lagt ind som tilsyn."
+  },
+  {
+   "id": "reg-lbf-renoveringsstoette",
+   "navn": "Landsbyggefondens regulativ om støtte til opretning m.v. (renoveringsregulativet, i kraft 1/12/2023)",
+   "type": "regulativ",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om almene boliger m.v. § 95, stk. 1: fastsat af Landsbyggefondens bestyrelse med godkendelse fra social- og boligministeren; regler om støtte efter lovens §§ 91, 91 b, 92 b og 92 c.",
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "I medfør af lov om almene boliger m.v., § 95, stk. 1, har bestyrelsen for Landsbyggefonden med godkendelse fra social- og boligministeren fastsat følgende regler om støtte efter lovens § 91, 91 b, 92 b og 92 c."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "regulativ",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "REGULATIV OM STØTTE FRA LANDSBYGGEFONDEN TIL OPRETNING, UDBEDRING, VEDLIGEHOLDELSE, FORBEDRING, OMBYGNING, SAMMENLÆGNING AF LEJLIGHEDER OG FÆLLESAREALER I ALMENT BYGGERI SAMT INFRASTRUKTURÆNDRINGER I UDSATTE ALMENE BOLIGOMRÅDER"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "REGULATIV OM STØTTE FRA LANDSBYGGEFONDEN TIL OPRETNING, UDBEDRING, VEDLIGEHOLDELSE, FORBEDRING, OMBYGNING, SAMMENLÆGNING AF LEJLIGHEDER OG FÆLLESAREALER I ALMENT BYGGERI SAMT INFRASTRUKTURÆNDRINGER I UDSATTE ALMENE BOLIGOMRÅDER"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "REGULATIV OM STØTTE FRA LANDSBYGGEFONDEN TIL OPRETNING, UDBEDRING, VEDLIGEHOLDELSE, FORBEDRING, OMBYGNING, SAMMENLÆGNING AF LEJLIGHEDER OG FÆLLESAREALER I ALMENT BYGGERI SAMT INFRASTRUKTURÆNDRINGER I UDSATTE ALMENE BOLIGOMRÅDER"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Regulativet er vedtaget af bestyrelsen 24/11/2023, godkendt af ministeriet ved brev af 28/11/2023, i kraft 1/12/2023.",
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "Således vedtaget af bestyrelsen den 24. november 2023 til ikrafttræden 1. december 2023. Social-, Bolig- og Ældreministeriet har godkendt regulativet ved brev af 28. november 2023."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Regulativet trådte i kraft 1/12/2023. Et tidligere regulativ trådte i kraft 1/6/2021 og afløste regulativet af 30/3/2015.",
+    "belaeg": [
+     {
+      "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+      "citat": "Regulativet træder i kraft den 1. december 2023."
+     },
+     {
+      "url": "https://lbf.dk/media/drpblcym/vejledning-regulativ-om-stoette-fra-landsbyggefondentil-opretning-mv.pdf",
+      "citat": "Samtidig med ikrafttræden den 1. juni 2021 bortfalder Regulativet om renoveringsstøtteordningen mv. af 30. marts 2015."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Regulativ om støtte fra Landsbyggefonden til opretning"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Reglerne for renoveringsstøtte til almene boliger; én PDF."
+   },
+   "note": "På lbf.dk/om-landsbyggefonden/regler-og-satser står regulativet i oversigten over regulativer under 'Se flere' med datoen 1/12/2023; 2021-regulativet med samme titel står blandt de historiske. Vejledningen om støtte til opretning m.v. henviser stadig til 2021-regulativet. § 1 dækker tilsagn i perioden 2021-2026."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-christiania-aftaler",
+   "beskrivelse": "Social- og Boligstyrelsen offentliggør aftalerne på sbst.dk og administrerer aftalen mellem fonden og staten.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+     "citat": "Her kan du læse mere om de aftaler, der er indgået mellem staten og Christiania."
+    },
+    {
+     "url": "https://www.sbst.dk/bolig/christiania/statens-opgaver",
+     "citat": "Social- og Boligstyrelsen er grundejer og udlejer og administrerer aftalen mellem Fonden og staten."
+    }
+   ]
+  },
+  {
+   "from": "kilde-christiania-aftaler",
+   "type": "hjemmel_for",
+   "to": "fond-fristaden-christiania",
+   "beskrivelse": "Aftalen fra 2011 indebar, at Christiania stiftede fonden som ejer og lejer af bygninger og jordstykker på Christiania.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638206967879785501/37_22-juni-aftaletekst%20(1).pdf",
+     "citat": "Aftalen indebærer derfor, at Christiania stifter en fond, som fremover vil være ejer og lejer af bygninger og jordstykker på Christiania."
+    },
+    {
+     "url": "https://www.sbst.dk/Media/638206973635359369/Till%C3%A6gsaftale%20300822.pdf",
+     "citat": "Aftalen fra 2011 indebar oprettelse af Fonden Fristaden Christiania"
+    }
+   ]
+  },
+  {
+   "from": "kilde-christiania-aftaler",
+   "type": "henviser_til",
+   "to": "lov-christianialoven",
+   "beskrivelse": "Rammeaftalen er indgået med udgangspunkt i Christianialoven.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/Media/638206967879785501/37_22-juni-aftaletekst%20(1).pdf",
+     "citat": "Staten og Christiania har med udgangspunkt i christianialoven indgået følgende rammeaftale med henblik på overdragelse af Christianiaområdet til en ny fond."
+    }
+   ]
+  },
+  {
+   "from": "fond-landsbyggefonden",
+   "type": "udsteder",
+   "to": "reg-lbf-renoveringsstoette",
+   "beskrivelse": "Regulativet er vedtaget af Landsbyggefondens bestyrelse 24/11/2023.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "I medfør af lov om almene boliger m.v., § 95, stk. 1, har bestyrelsen for Landsbyggefonden med godkendelse fra social- og boligministeren fastsat følgende regler om støtte efter lovens § 91, 91 b, 92 b og 92 c."
+    },
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "Således vedtaget af bestyrelsen den 24. november 2023 til ikrafttræden 1. december 2023. Social-, Bolig- og Ældreministeriet har godkendt regulativet ved brev af 28. november 2023."
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "reg-lbf-renoveringsstoette",
+   "beskrivelse": "Regulativet er fastsat i medfør af § 95, stk. 1, i lov om almene boliger m.v.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "I medfør af lov om almene boliger m.v., § 95, stk. 1, har bestyrelsen for Landsbyggefonden med godkendelse fra social- og boligministeren fastsat følgende regler om støtte efter lovens § 91, 91 b, 92 b og 92 c."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "regulativ",
+     "bindende": "ukendt",
+     "note": "Samlingen omfatter bl.a. regulativ 01/10 2025 (indbetaling til landsdispositionsfonden og nybyggerifonden), 01/07 2024 (midlertidig huslejenedsættelse), 01/01 2024 (garantiordning for afdelingsmidler), 01/12 2023 (særlig driftsstøtte) og regulativet om støtte til opretning m.v., i kraft 1. december 2023. Et ældre regulativ om støtte til opretning m.v. står som historisk."
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Uddyber reglerne i regulativerne, bl.a. vejledningen om støtte til opretning m.v."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse Regulativ 01/01 2024 Landsbyggefondens garantiordning for afdelingsmidler Regulativ 01/12 2023 Særlig driftsstøtte fra Landsbyggefonden (Landsdispositionsfonden)"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Landsbyggefonden har udarbejdet vejledninger for en del af fondens arbejdsområder og uddyber reglerne, der er fastsat i regulativerne. Oversigt over vejledninger Vejledning Støtte fra Landsbyggefonden til opretning m.v."
+    },
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "REGULATIV OM STØTTE FRA LANDSBYGGEFONDEN TIL OPRETNING, UDBEDRING, VEDLIGEHOLDELSE, FORBEDRING, OMBYGNING, SAMMENLÆGNING AF LEJLIGHEDER OG FÆLLESAREALER I ALMENT BYGGERI SAMT INFRASTRUKTURÆNDRINGER I UDSATTE ALMENE BOLIGOMRÅDER"
+    },
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "Regulativet træder i kraft den 1. december 2023."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Fonden Fristaden Christiania: egen side, CVR-nummer og fondsmyndighed",
+   "type": "ikke-fundet",
+   "beskrivelse": "Fondens egen hjemmeside, dens CVR-nummer og den myndighed, der fører fondstilsyn med den, er ikke fundet på en officiel side, som kan hentes (23/12/2026). Vedtægtsudkastet fra 2011 (bilag A på sbst.dk) nævner 'fondsmyndigheden' og erhvervsfondslovens § 43 uden at sige, hvilken myndighed det er. Fondens årsrapporter ligger som svar til aktstykke 341 (2021-22) på ft.dk, som svarer 403. Et opslag i Erhvervsstyrelsens CVR-register vil afgøre det.",
+   "noder": [
+    "fond-fristaden-christiania"
+   ],
+   "kilder": [
+    "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+    "https://www.sbst.dk/Media/638211148927022698/38_bilag-a_vedtaegter-for-fonden-fristaden-christiania.pdf",
+    "https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf"
+   ]
+  }
+ ],
+ "noter": "naevn-tilstandsrapporter: loven træder først i kraft 1/1/2027; feltet siger det udtrykkeligt. BEK 514/2026 § 11 bærer, at sager vedrørende Christiania hører under Børne-, Ældre- og Boligministeriet. Kanten fond-landsbyggefonden|udsteder|reg-lbf-regulativer nævner kun det historiske opretningsregulativ; det gældende er nu en egen node. Fondens opfølgning fra SBST er bevidst ikke lagt ind som tilsyn.\nOrkestrator 2026-12-23: rettelse naevn-tilstandsrapporter.dokumenttyper fjernet: samme felt rettes i bolig-2, hvis tekst siger, at loven træder i kraft 1/1/2027"
+}

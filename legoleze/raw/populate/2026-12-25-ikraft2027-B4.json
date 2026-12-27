@@ -1,0 +1,53 @@
+[
+ {
+  "akt": "lta-2026-759",
+  "eli": "https://www.retsinformation.dk/eli/lta/2026/759",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "citat": "§ 57. Loven træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-husdyrbrugloven",
+   "lov-mfkn-loven",
+   "lov-miljoebeskyttelsesloven",
+   "lov-miljoemaalsloven",
+   "lov-miljoeskadeloven",
+   "lov-vandplanlaegningsloven"
+  ],
+  "aendringer": [
+   {
+    "node": "lov-husdyrbrugloven",
+    "hvad_er_forkert_fra_2027": "Feltet navn bruger titlen 'Lov om husdyrbrug og anvendelse af gødning m.v.'. Lovens titel bliver 'Lov om husdyrbrug m.v.'.",
+    "ny_vaerdi_eller_kant": {
+     "navn": "Lov om husdyrbrug m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)",
+     "tidligere_navne_tilfoej": {
+      "navn": "Lov om husdyrbrug og anvendelse af gødning m.v.",
+      "periode": "indtil 31/12/2026"
+     }
+    },
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "§ 58. I lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025, foretages følgende ændringer: 1. Lovens titel affattes således: Lov om husdyrbrug m.v."
+    }
+   }
+  ],
+  "ingen_aendring": [
+   "lov-mfkn-loven",
+   "lov-miljoebeskyttelsesloven",
+   "lov-miljoemaalsloven",
+   "lov-miljoeskadeloven",
+   "lov-vandplanlaegningsloven"
+  ],
+  "aabne": [
+   "Uden for gruppe B4: LOV nr. 1304 af 15/12/2026 er udstedt efter katalogets udtræk, ændrer husdyrbrugloven (§ 1) og gødskningsloven (§ 2) og træder i kraft 1/1/2027 (§ 3, stk. 1: 'Loven træder i kraft den 1. januar 2027.'). § 1 føjer direktiv (EU) 2024/1785 til husdyrbruglovens titelfodnote, så en kant lov-husdyrbrugloven implementerer_EU eu-dir-2024-1785 bør vurderes. § 3, stk. 2, har en overgangsregel til 8/10/2030. Akten er kun læst i uddrag her: https://www.retsinformation.dk/eli/lta/2026/1304",
+   "Registret har ingen node for gødskningsloven (LOV 759/2026) og havde ingen for den ophævede lov om jordbrugets anvendelse af gødning (LBK 1053/2025). Ingen eksisterende node eller kant bliver forkert af det, men den nye lov (klage til Miljø- og Fødevareklagenævnet i § 45, kontrol ved minister og kommunalbestyrelse i § 34, nitratdirektivet) er ikke dækket.",
+   "bek-landbrugsstyrelsens-opgaver-og-befoejelser (BEK 1273/2017) har i indledningen også § 26, stk. 3, i lov om jordbrugets anvendelse af gødning. Regler udstedt efter den ophævede lov forbliver i kraft (LOV 759, § 57, stk. 4), og registret har ingen hjemmelskant fra den lov.",
+   "bek-husdyrgodkendelse gengiver i hjemmel.tekst lovens gamle titel. Det er bekendtgørelsens egen henvisning og er ikke talt som en fejl.",
+   "Loven ændrer også lov om afgift af kvælstof (LBK 344/2025, § 59) og LOV 407/2023 (§ 65). Ingen af dem har en node i registret.",
+   "Hjemmel i den ophævede lov er søgt i lokal XML og i Retsinformations liste under LBK 1053/2025 (én bekendtgørelse, ikke i registret). 90 af registrets 337 bekendtgørelser har ingen lokal XML og er ikke læst."
+  ]
+ }
+]

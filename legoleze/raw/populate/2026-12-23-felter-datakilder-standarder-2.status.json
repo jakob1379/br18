@@ -1,0 +1,51 @@
+[
+ {
+  "node": "kilde-statstidende",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Kun privat aggregator viser nummeret; ingen officiel side beskriver ordningen."
+ },
+ {
+  "node": "lov-videreanvendelsesloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument; ELI-adressen uden /pdf. Retsinformation viser status Valid."
+ },
+ {
+  "node": "org-build-aau",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme ordning; nye eksempler med citat (de gamle sider var døde eller utilgængelige)."
+ },
+ {
+  "node": "org-danmarks-miljoeportal",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kortet til det citerbare (årsrapport 2019). Intet særskilt lovgrundlag fundet; miljoeportal.dk's PDF'er afvises med 403."
+ },
+ {
+  "node": "org-molio",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ikke fundet; forsiden findes."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Numre bekræftet. Stiftelsesdato 6/9-2024 udeladt (ikke citeret)."
+ },
+ {
+  "node": "org-teknologisk-institut",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'vejledende' havde intet citat; nu ukendt. Delt i to typer, som kan citeres."
+ }
+]

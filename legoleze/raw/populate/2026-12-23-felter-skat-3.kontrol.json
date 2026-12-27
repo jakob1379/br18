@@ -1,0 +1,208 @@
+[
+ {
+  "hvor": "rettelse sty-skattestyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sktst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-skattestyrelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468019&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sktst.dk/udbud-cvr-og-ean",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-skattestyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468019&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sktst.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-spillemyndigheden.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://spillemyndigheden.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-spillemyndigheden.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=71002",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-toldstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-toldstyrelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://toldst.dk/om-styrelsen/kontakt/udbud-cvr-og-ean",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-toldstyrelsen.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://toldst.dk/erhverv/toldbevillinger/systemvejledninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-udviklings-og-forenklingsstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ufst.dk/om-styrelsen/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-udviklings-og-forenklingsstyrelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ufst.dk/udbud-cvr-og-ean",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-udviklings-og-forenklingsstyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ufst.dk/om-styrelsen/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufst.dk/om-styrelsen/vores-opgaver/arsrapport",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-it-tilsynet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://itti.dk/om-it-tilsynet/kontakt/cvr-og-ean",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://itti.dk/publikationer/arlig-redegoerelse-2025",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-it-tilsynet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://itti.dk/publikationer/tilsynsplan-2026",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://itti.dk/publikationer/arsrapport-2025",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

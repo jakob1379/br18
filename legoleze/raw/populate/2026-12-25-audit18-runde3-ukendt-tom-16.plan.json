@@ -1,0 +1,492 @@
+[
+ {
+  "id": "a18-0809",
+  "hvor": "org-a-kasser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af a-kasser. Der søges ikke efter et fælles websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg. Kun én side åbnet og ingen søgning efter en anden kilde."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2572",
+  "hvor": "org-ankenaevnet-for-tekniske-installationer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "De læste sider viser hverken sagsnumre eller CVR-nummer for nævnet. Webstedet afbrød forbindelsen ved siderne med udvalgte afgørelser 2018-2021 og el-eftersyn, så de er ikke læst; derefter er der ikke hentet mere derfra.",
+  "mangler": "Nummersystem for afgørelserne eller nævnets registernummer",
+  "grunde": [
+   "Intet belæg for noget nummersystem eller nogen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0834",
+  "hvor": "kilde-aes-love-og-praksis.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke kontakt-, nyheds-, statistik- og engelsksiden har ord om ophavsret eller genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1214",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven § 47 og bekendtgørelsen om nævnet kræver ingen årsberetning. Heller ikke bekendtgørelsen om Tvistighedsnævnet, som beretningen er fælles med. Nærmest er pligten til at tage referat af møderne.",
+  "mangler": "En regel om, at Ankenævnet vedrørende Oplæringsvirksomheder afgiver eller offentliggør en årsberetning",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1517",
+    "citat": "Der tages referat af nævnets møder med en kort gengivelse af forhandlingerne og deres udfald."
+   }
+  ],
+  "grunde": [
+   "Reglen kræver kun mødereferater; intet grundlag for årsberetning eller offentliggørelse er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1215",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnenes Hus har ingen ord om ophavsret eller genbrug på de åbnede sider, heller ikke om kontakt, informationer, afgørelsesportaler, cookies og privatliv.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1387",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Auditørkorpsets egne sider siger, at beretningen udgives hvert år, men nævner ingen regel. Den militære retsplejelov har kun metadata i kopien.",
+  "mangler": "En regel om, at Auditørkorpset skal udgive en årsberetning",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/da/om-os/",
+    "citat": "Auditørkorpset udgiver hvert år en beretning om det forrige års begivenheder"
+   }
+  ],
+  "grunde": [
+   "Siden viser årlig udgivelse, men ingen regel eller retsgrundlag."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1388",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om ophavsret eller genbrug på forsiden, kontakt, links og om os eller i tre ældre beretninger.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2246",
+  "hvor": "kilde-autoriserede-stednavne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om udvalget, autorisering og anbefalinger beskriver ingen nummerering af navnene. En tidligere læsning af Excel-listen fandt heller ingen kolonne med et nummer for navnet.",
+  "mangler": "En identifikator for de enkelte autoriserede stednavne",
+  "grunde": [
+   "Intet belæg for noget nummersystem eller nogen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2134",
+  "hvor": "kilde-cde-forbudsliste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen viser rækkenumre og datoer, ikke et fast nummer. Der er ikke fundet en ny side at slå op på.",
+  "mangler": "Et nummersystem for forbudslisten eller dens poster",
+  "grunde": [
+   "Intet belæg for noget nummersystem eller nogen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2135",
+  "hvor": "kilde-cde-forbudsliste.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udlændingestyrelsens landerapporter på cde.dk har en regel om citat med kildeangivelse, men den gælder styrelsens publikationer. Intet knytter den til forbudslisten.",
+  "mangler": "Vilkår for genbrug eller ophavsret, der gælder forbudslisten eller hele cde.dk",
+  "belaeg": [
+   {
+    "url": "https://cde.dk/media/fjnp5hor/iran-return-update-2026.pdf",
+    "citat": "The Danish Immigration Service’s publications can be quoted with clear source reference."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder Udlændingestyrelsens publikationer, ikke forbudslisten eller cde.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2131",
+  "hvor": "kilde-cde-landerapporter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne og rapporterne henviser til EUAA's metodiske standarder. Det er en metode, ikke en regel om, at rapporterne skal udarbejdes eller offentliggøres.",
+  "mangler": "En regel, der siger, at landerapporterne udarbejdes eller offentliggøres",
+  "belaeg": [
+   {
+    "url": "https://cde.dk/landedokumentation/",
+    "citat": "Vores research og formidling følger de faglige metodiske standarder, som er fastlagt af European Union Agency for Asylum (EUAA)."
+   }
+  ],
+  "grunde": [
+   "EUAA's standarder er metode; ingen regel om udarbejdelse eller offentliggørelse er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2132",
+  "hvor": "kilde-cde-landerapporter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "To rapporter fra 2026 har titel, måned og udgiver i kolofonen, men intet rapportnummer, ISBN eller ISSN. En tredje PDF kunne ikke læses som tekst.",
+  "mangler": "Et nummersystem for landerapporterne",
+  "grunde": [
+   "Intet belæg for noget nummersystem eller nogen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2392",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun ophavsretsmærket i sidefoden; siden har ingen vilkår for genbrug, og det siger værdien ikke noget om.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1334",
+  "hvor": "kilde-cpr-orienteringsbreve.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen om folkeregistrering siger, at ministeriet løbende udsender brevene, og at de findes på cpr.dk. Det beskriver praksis; vejledningen nævner ingen bestemmelse som grundlag, og en vejledning er ikke selv en regel. CPR-loven nævner ikke brevene.",
+  "mangler": "En regel, der siger, at CPR-kontoret udsender eller offentliggør orienteringsbreve til kommunerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9806",
+    "citat": "Endelig udsender Indenrigs- og Sundhedsministeriet løbende orienteringsbreve til kommunerne, hvor der orienteres om ny lovgivning på CPR-området"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9806",
+    "citat": "Orienteringsbrevene kan ligeledes findes på www.cpr.dk under lovgivning."
+   }
+  ],
+  "grunde": [
+   "Vejledningen beskriver praksis; ingen bestemmelse som grundlag for brevene er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1335",
+  "hvor": "kilde-cpr-orienteringsbreve.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om ophavsret eller genbrug på kontakt-, download- og spørgsmålssiderne eller i årsrapport og resultatplan.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2655",
+  "hvor": "kilde-danva-publikationer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vedtægternes § 5 nævner vidensformidling i almindelighed, ikke vejledninger, analyser, rapporter eller udgivelser. Det kræver en slutning at gøre den til grundlag for publikationerne.",
+  "mangler": "En bestemmelse i vedtægter eller lov, der nævner DANVAs publikationer eller vejledninger",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/media/2599/danva_vedtaegter_2016.pdf",
+    "citat": "fremme af vidensformidling, udvikling (fx teknologiudvikling og demonstrationsprojekter) og samarbejde i den danske vandsektor"
+   }
+  ],
+  "grunde": [
+   "Vedtægten nævner kun vidensformidling generelt, ikke publikationerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2657",
+  "hvor": "kilde-danva-publikationer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Undersiderne viser kun datoer for de enkelte vejledninger. Kun magasinet DANSKVAND har en angivet takt, og kilden her er vejledninger, analyser og rapporter.",
+  "mangler": "Ord om, hvornår vejledninger, analyser og rapporter opdateres, eller hvilken periode de dækker",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/publikationer/magasinet-danskvand/",
+    "citat": "Der udgives 6 udgaver om året med forskellige aktuelle temaer i fokus."
+   }
+  ],
+  "grunde": [
+   "Takten gælder magasinet DANSKVAND, ikke vejledninger, analyser og rapporter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1248",
+  "hvor": "kilde-dkpto-pvsonline.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Varemærkeloven nævner styrelsens hjemmeside; reglerne om patent og design siger, at styrelsen fører registret. Brugsmodeller er udeladt: teksten til bekendtgørelsen om dem kunne ikke læses. Ændringslovene fra 2024 og 2025 rører ikke § 11, stk. 4.",
+  "grunde": [
+   "Værdien siger, at PVSonline giver adgang til at søge i registrene, også designregisteret. PVSonlines egen forside siger, at der indtil videre ikke er adgang til designsager. Designdelen og slutsætningen er dermed modsagt."
+  ],
+  "tredje_citat": "Der er indtil videre ikke adgang til designsager i PVS online",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1548",
+  "hvor": "kilde-dors-rapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om ophavsret, gengivelse eller citat på siderne om offentliggørelse, presse, spærretid og hjemmesiden. Rapportens kolofon har kun pris, oplag, ISBN og ISSN.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1915",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke presse-, data-, cookie- og privatlivssiden har ord om ophavsret eller genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1203",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenens § 7 kræver en årlig beretning på Civilstyrelsens hjemmeside. Den nævner ikke resuméer af enkelte afgørelser, og de to ændringer af den gør det heller ikke. Resuméerne begrundes på siden med almen interesse, ikke med en regel.",
+  "mangler": "En regel, der siger, at Erstatningsnævnet offentliggør resuméer af konkrete afgørelser",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/773",
+    "citat": "Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+    "citat": "Erstatningsnævnet vil fra 2026 løbende offentliggøre resuméer af konkrete afgørelser, der belyser nævnets praksis på offererstatningsområdet og vurderes at have generel interesse."
+   }
+  ],
+  "grunde": [
+   "§ 7 gælder årsberetningen; ingen regel om resuméer af konkrete afgørelser er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1204",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Registeret viser, at webstedets øvrige sider er gennemgået uden fund den 23. december 2026. Ingen ny side med vilkår er fundet.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0750",
+  "hvor": "kilde-finanstilsynet-lovsamling.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om information på hjemmesiden og siden om styrelsens logo er læst. Ingen af dem har vilkår for genbrug af lovsamlingen.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1181",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bekendtgørelsen giver styrelsen opgaven at fastsætte regler og udarbejde vejledninger; den nævner ikke webstedet. Styrelsen hører i dag under Erhvervsministeriet, men bekendtgørelsen er fortsat gældende.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1182",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om data, design og web, logo og designguide, webtilgængelighed og portaler har ingen ord om ophavsret eller genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1414",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Tre studieordninger er læst uden kolofon med ophavsret eller vilkår. Heller ikke forsiden, kontakt, biblioteket eller privatlivspolitikken har det.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet citat om genbrug eller ophavsret; kildens vilkår er ikke vist."
+  ],
+  "handling": "uaendret"
+ }
+]

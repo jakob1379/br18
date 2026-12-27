@@ -1,0 +1,58 @@
+[
+ {
+  "id": "n348",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse min-udlaendinge-og-integration.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Ministeriets om os-side bærer udlændinge- og integrationsområdet; § 20 i BEK 514/2026 bevaret."
+ },
+ {
+  "id": "n031",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Tilsyn og håndhævelse står i kapitel 7 (fra § 17, håndhævelse §§ 20 og 23), ikke §§ 17-22 alene. Etableringsteksten udgår af hjemmel; datoen står i opdatering.versionshistorik."
+ },
+ {
+  "id": "n494",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse min-oekonomi-og-indenrigs.url",
+   "rettelse min-oekonomi-og-indenrigs.adgang"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "oem.dk videresender til www.oim.dk; gamle undersider giver 404. Øvrige oem.dk-kilder på url- og baseline-felterne bør fjernes."
+ },
+ {
+  "id": "n498",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse min-udenrigs.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "CVR tilføjet. Pressevagt-mailen udgår: den står ikke længere på den citerede side."
+ },
+ {
+  "id": "n499",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-delegation-cer-samsik.hjemmel",
+   "bek-delegation-cer-samsik.url",
+   "bek-delegation-cer-samsik.identifikatorer",
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-delegation-cer-samsik",
+   "kant min-samfundssikkerhed-og-beredskab|delegation|sty-styrelsen-for-samfundssikkerhed",
+   "kant bek-delegation-cer-samsik|hjemmel_for|sty-styrelsen-for-samfundssikkerhed",
+   "rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "BEK 936/2026 er i kraft; node, kanter og hjemmel leveret; forældet notesætning foreslås slettet."
+ }
+]

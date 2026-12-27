@@ -1,0 +1,524 @@
+{
+ "omraade": "audit18-sandsynlig-10",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsens § 4, nr. 19, litra c: Arbejdstilsynet er risikomyndighed som den myndighed, der fører kontrol med arbejdsmiljøet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "19) Risikomyndighederne: a) Kommunalbestyrelsen, når den er godkendelses- og tilsynsmyndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Arbejdstilsynet som den myndighed, der fører kontrol med arbejdsmiljøet efter lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsens § 4, nr. 19, litra g, nævner Sikkerhedsstyrelsen som risikomyndighed, når den er tilladelses- og tilsynsmyndighed efter fyrværkeriloven. Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen, som efter fyrværkerilovens § 1 giver tilladelserne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Sikkerhedsstyrelsen, når den er tilladelses- og tilsynsmyndighed i sager efter lov om fyrværkeri og andre pyrotekniske artikler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Risikomyndighederne fører inden for hvert deres område tilsyn med risikovirksomhedernes overholdelse af reglerne i denne bekendtgørelse."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Fyrværkeri og andre pyrotekniske artikler må ikke fremstilles, herunder monteres, eller indføres uden tilladelse af Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil."
+    }
+   ]
+  },
+  {
+   "from": "kilde-bke-afgoerelser",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "Byggeklageenhedens afgørelser henviser til BR18, fx en afgørelse om en nabos klage, hvor BR18 § 394, stk. 2, er påberåbt.",
+   "belaeg": [
+    {
+     "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+     "citat": "Desuden har klageren anført, at der ikke er sket tinglysning af de fælles friarealer på ejendommen i overensstemmelse med BR18, § 394, stk. 2."
+    },
+    {
+     "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+     "citat": "Afgørelsen vil blive offentliggjort på https://byg.naevneneshus.dk/. Personoplysninger vil blive anonymiseret."
+    },
+    {
+     "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+     "citat": "Byggeklageenheden kan ikke behandle klagen, da klageren ikke er klageberettiget."
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Lovens § 10 lægger kontrollen hos erhvervsministeren eller den, ministeren bemyndiger hertil. Erhvervsstyrelsen er i dag kontrolmyndighed for ecodesign og energimærkning; Sikkerhedsstyrelsens opgaver er gået over til styrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "eller den, ministeren bemyndiger hertil, fører kontrol med overholdelse af loven, regler fastsat i medfør af loven"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Erhvervsstyrelsen er kontrolmyndighed for ecodesign og energimærkning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet, efter at Sikkerhedsstyrelsen er blevet en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Lovbekendtgørelsens titelnote: loven har medtaget visse bestemmelser fra markedsovervågningsforordningen (EU) 2019/1020.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "Bekendtgørelse af lov om miljøvenligt design af energirelaterede produkter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "I loven er der medtaget visse bestemmelser fra Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse"
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "lov-fyrvaerkeriloven",
+   "beskrivelse": "Fyrværkerilovens § 2 a: afgørelse om tilbagekaldelse af godkendelse eller tilladelse skal på begæring af indehaveren indbringes for domstolene af anklagemyndigheden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "En afgørelse om tilbagekaldelse, jf. 1. pkt., skal på begæring af indehaveren af godkendelsen eller tilladelsen indbringes for domstolene af anklagemyndigheden efter fremgangsmåden i straffelovens § 78, stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Herved bekendtgøres lov om fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "Gassikkerhedslovens § 31, stk. 3 (LBK nr. 257 af 09/02/2026): erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af gasapparatforordningen. BEK nr. 239/2018 om gasmateriel, udstedt efter gassikkerhedsloven, gennemfører forordningen (§ 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Bekendtgørelse af lov om sikkerhed for gasanlæg, gasinstallationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og gasmateriel (gassikkerhedsloven) fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "§ 2. Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "2026 2026-02-09 2026-02-09 2026-12-12 Valid 257"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for produkterne i produktloven, herunder gasapparater. BEK nr. 485 af 28/05/2026 sætter styrelsen ind i BEK nr. 239/2018, som gennemfører gasapparatforordningen.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Gasapparater og andet gasmateriel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "§ 2. Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "2026 2026-05-28 2026-05-28 2026-05-29 Valid 485"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-trykbaerende-udstyr",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for produktlovens produkter, herunder trykbærende udstyr.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Trykbærende udstyr, transportabelt trykbærende udstyr og simple trykbeholdere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "I bekendtgørelse nr. 190 af 19. februar 2015 om indretning m.v. af trykbærende udstyr, som ændret ved bekendtgørelse nr. 480 af 25. maj 2016, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "Overalt i bekendtgørelsen ændres »Arbejdstilsynet« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "from": "vejl-sik-vejledninger",
+   "type": "henviser_til",
+   "to": "lov-elsikkerhedsloven",
+   "beskrivelse": "Erhvervsstyrelsens engelske vejledning om elinstallationer og elmateriel henviser til elsikkerhedsloven og gengiver den i uofficiel oversættelse.",
+   "belaeg": [
+    {
+     "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+     "citat": "Electrical installations and equipment – Executive Orders and Electrical Safety Act"
+    },
+    {
+     "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+     "citat": "Read the Danish rules for designing, erecting and operating installations, and the act that sets the general safety requirements, in unofficial English translation."
+    },
+    {
+     "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+     "citat": "The content has been moved from sikkerhedsstyrelsen.dk and merged into one guide after the Danish Safety Technology Authority became part of the Danish Business Authority."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-sik-dk",
+   "felt": "opdatering",
+   "frekvens": "Vejledninger fra sik.dk offentliggøres løbende; siden er opdateret 21. december 2026.",
+   "versionshistorik": "sik.dk lukkede 18. december 2026; indholdet er samlet i færre vejledninger på erhvervsstyrelsen.dk.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav. Opdateret 21. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "lov-fyrvaerkeriloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (lov)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+     "citat": "Bekendtgørelse af lov om fyrværkeri og andre pyrotekniske artikler 2026 2026-01-08 2026-01-10 2026-01-11 Valid 23 Fyrværkeriloven Lovtidende A 2026-01-10 Fyrværkeriloven Nej Katrine Winding Heidi Osmann Pedersen Erhvervsstyrelsen Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. EMN- 00-01-000027 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse af lov om fyrværkeri og andre pyrotekniske artikler Herved bekendtgøres lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 2 af 3. januar 2019,"
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "tidligere_navne",
+   "navn": "Kriminalforsorgen (Direktoratet for Kriminalforsorgen)",
+   "periode": "–31/10/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "»Kriminalforsorgen« har den 1. november 2025 ændret navn til »Danmarks Fængsler«."
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og orientering om klageadgang som tekst på siden; udgivelser (rapporter, udtalelser) som PDF-filer på udgivelsessiden.",
+   "belaeg": [
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+     "citat": "Ny digital adgang gør det muligt for indsatte i lukkede fængsler og arrester at være i kontakt med offentlige myndigheder, banker m.v. under deres indsættelse."
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/manglende-klageadgang/",
+     "citat": "Der har været manglende klageadgang i en række personaleretlige afgørelser om afskedigelse og disciplinære sanktioner truffet af Styrelsen for Danmarks Fængsler i 1. instans."
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+     "citat": "Du kan finde alle udgivelser, brochurer og rapporter på denne side."
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+     "citat": "Styrelsen for Danmarks Fængslers udtalelse om indsattes adgang til prøveløsladelse"
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/wp-content/uploads/2026/11/styrelsen-for-danmarks-faengslers-udtalelse-om-indsattes-adgang-til-proeveloesladelse.pdf",
+     "citat": "Styrelsen for Danmarks Fængsler Dato: Klassifikation.: Sagsnr..: Sagsbeh.: Justitsministeriets departement Sendes med Digital Post Indsattes adgang til prøveløsladelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "prognose og varsel",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "data (vejr, klima, geografiske data og grunddata)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning (fx om geografi i lovgivningen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+     "citat": "DMI, Kort og Grunddata leverer prognoser, varsling, viden og data om vejr, vand, geografiske data og grunddata."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Læs mere om de enkelte love, bekendtgørelser og vejledninger her på siden"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Vejledning om geografi i lovgivningen Formålet med vejledningen er at løfte kvaliteten af stedbestemmelser i lovgivningen (retsgeografi)"
+    },
+    {
+     "url": "https://dmikg.dk/Media/638822017827472110/vejledning%20-%20endelig%20udgave%2013%20okt%202023.PDF",
+     "citat": "Det er baggrunden for, at Digitaliseringsstyrelsen og Styrelsen for Dataforsyning og Infrastruktur har udarbejdet denne vejledning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+     "citat": "pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur og pr. 15. august 2024 Klimadatastyrelsen"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+     "citat": "Danmarks Meteorologiske Institut (DMI) og Klimadatastyrelsen (KDS) blev den 1. december 2026 fusioneret til én samlet styrelse under navnet DMI, Kort og Grunddata."
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og lovstof står som tekst på dmikg.dk; vejledninger kan bl.a. hentes som PDF. Lovstofsiden linker til Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+     "citat": "Dataforsyningen er nu flyttet til en ny driftsplatform. Det markerer en vigtig milepæl for DMI, Kort og Grunddata"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Klimadatastyrelsen har helt eller delvist ansvar for følgende love: Lov om stedbestemt information, Lov om infrastruktur for geografisk information i den Europæiske Union (INSPIRE), Lov om Ledningsejerregistret (LER-loven) og Adresseloven."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "BEK nr 485 af 14/05/2025. Læs bekendtgørelse på retsinformation.dk"
+    },
+    {
+     "url": "https://dmikg.dk/Media/638822017827472110/vejledning%20-%20endelig%20udgave%2013%20okt%202023.PDF",
+     "citat": "Vejledning om geografi i lovgivningen Oktober 2023 Indhold"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "opdatering",
+   "frekvens": "nyheder, bl.a. publiceret 07/12/2026",
+   "versionshistorik": "nyhedsarkiv med nyheder tilbage til mindst 2016",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+     "citat": "Publiceret 07-12-2026"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+     "citat": "Nyheder Nyhedsarkiv 2026 dec Dataforsyningen er flyttet til ny driftsplatform (2)"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2016/jan/en-ny-danmarks-hoejdemodel-er-klar",
+     "citat": "Nyhedsarkiv 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2016/jan/en-ny-danmarks-hoejdemodel-er-klar",
+     "citat": "En ny Danmarks Højdemodel er klar Publiceret 24-01-2016"
+    }
+   ]
+  },
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bl.a. påbud og forbud)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "autorisation og godkendelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx om kontrol med eksport af produkter med dobbelt anvendelse"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Det er ulovligt ikke at efterkomme et påbud eller forbud fra Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/365",
+     "citat": "Bekendtgørelse om kontrol med eksport m.v. af produkter og teknologi med dobbelt anvendelse (”dual-use”)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/365",
+     "citat": "Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 2025-12604"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledninger",
+     "citat": "Få overblik over Erhvervsstyrelsens vejledninger."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (produkt- og sikkerhedsregler, fx om maskiner; myndighedsnavnet ændres løbende til Erhvervsstyrelsen ved ændringsbekendtgørelser fra 2026)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "afgørelse/påbud (markedsovervågning af produkter)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning (tidligere på sik.dk, som lukkede 18/12/2026; indholdet er samlet i vejledninger på erhvervsstyrelsen.dk)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "register/offentliggjort liste (fx registrerede e-cigaretprodukter) og offentliggjorte kontrolresultater",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om maskiner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Sikkerhedsstyrelsen Erhvervsmin.,\\nSikkerhedsstyrelsen, j.nr. 215-13-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "Sikkerhedsstyrelsen kan træffe afgørelse om forbud mod at bringe et produkt i omsætning, gøre det tilgængeligt på markedet eller tage det i brug"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "straffes med bøde den, der undlader at efterkomme forbud efter § 11, stk. 1, eller påbud efter § 12, stk. 1, eller §§ 13 eller 14."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Autorisationsregistret og de andre registre fra sik.dk ligger under 'Registre og oversigter'."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-erhvervsstyrelsen",
+     "citat": "Registre og oversigter Autorisation - Gas - E-cigaretter - Tobak - Fyrværkeri - Metrologi"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1321",
+     "citat": "Sikkerhedsstyrelsen kan offentliggøre resultater af kontrol om den, der er ansvarlig for produktet, har overholdt regler om ecodesign."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

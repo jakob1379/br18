@@ -1,0 +1,96 @@
+[
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|naevn-arbejdsmiljoeklagenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|sty-arbejdstilsynet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|sty-erhvervsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-autoriserede-arbejdsmiljoeraadgivere",
+  "udfald": "forkert",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+    "citat": "Samtidigt ophæves følgende bekendtgørelser: 1) Bekendtgørelse nr. 259 af 20. marts 2007 om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud)."
+   }
+  ],
+  "begrundelse": "Retsakten BEK 259/2007 er ophævet fra 1/2 2013; kun overgang for tidligere afgivne påbud."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-graensevaerdier-kemiske-agenser",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-kemiske-agenser",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-offentliggoerelse-arbejdsmiljoe",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-personlige-vaernemidler",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "udfald": "forkert",
+  "rigtig": "min-beskaeftigelse-og-ligestilling|udsteder|bek-skiftende-arbejdssteder",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256909",
+    "citat": "Beskæftigelses- og Ligestillingsministeriet, den 29. juni 2026 Ane Halsboe-Jørgensen / Marianne Sørensen"
+   }
+  ],
+  "begrundelse": "Gældende BEK 618/2026 er underskrevet i ministeriet, ikke i Arbejdstilsynet; BEK 602/2026 er ophævet ved 618."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-anvendelse",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ },
+ {
+  "kant": "sty-erhvervsstyrelsen|udsteder|bek-trykbaerende-udstyr",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Citat fra lov, underskriftslinje eller officiel side bærer kanten."
+ }
+]

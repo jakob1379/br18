@@ -1,0 +1,204 @@
+{
+ "omraade": "plan",
+ "noder": [
+  {
+   "id": "bek-bbr-finansiering-kombit",
+   "navn": "Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om bygnings- og boligregistrering § 1, stk. 3, og § 1 a, stk. 1, 5 og 6",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+      "citat": "I medfør af § 1, stk. 3, og § 1 a, stk. 1, 5 og 6, i lov om bygnings- og boligregistrering"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+      "citat": "I medfør af § 1, stk. 3, og § 1 a, stk. 1, 5 og 6, i lov om bygnings- og boligregistrering, jf. lovbekendtgørelse nr. 1080 af 5. september 2013, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/836",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+      "citat": "Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/836",
+    "lovtidende": "BEK nr. 836 af 27/06/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+      "citat": "Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "bek-bbr-finansiering-kombit",
+   "beskrivelse": "Bekendtgørelsen hører under Skatte- og Vækstministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+     "citat": "Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S"
+    }
+   ]
+  },
+  {
+   "from": "lov-bbr-loven",
+   "type": "hjemmel_for",
+   "to": "bek-bbr-finansiering-kombit",
+   "beskrivelse": "Udstedt i medfør af BBR-lovens § 1, stk. 3, og § 1 a, stk. 1, 5 og 6.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+     "citat": "I medfør af § 1, stk. 3, og § 1 a, stk. 1, 5 og 6, i lov om bygnings- og boligregistrering"
+    }
+   ]
+  },
+  {
+   "from": "bek-bbr-finansiering-kombit",
+   "type": "hjemmel_for",
+   "to": "org-kombit",
+   "beskrivelse": "Bemyndigelsen efter BBR-lovens § 1 a gik til Kombit A/S, ikke til Vurderingsstyrelsen: Kombit A/S bemyndiges til den løbende drift og udvikling af BBR.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+     "citat": "Kombit A/S bemyndiges til at varetage den løbende drift og udvikling af Bygnings- og Boligregistret (BBR)."
+    }
+   ]
+  },
+  {
+   "from": "naevn-planklagenaevnet",
+   "type": "klageinstans",
+   "to": "sty-plan-og-landdistriktsstyrelsen",
+   "beskrivelse": "Sommerhuslovens § 10 e: afgørelser truffet efter §§ 2 og 8 kan påklages til Planklagenævnet; klagefrist 4 uger efter at afgørelsen er meddelt. Plan- og Landdistriktsstyrelsen udøver ministerens opgave med at meddele tilladelse til udlejning efter § 2, stk. 1 (BEK 470/2023 § 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/400",
+     "citat": "Afgørelser truffet efter §§ 2 og 8 af ministeren for byer og landdistrikter, afgørelser truffet efter forskrifter fastsat i medfør af § 3, eller afgørelser truffet efter bemyndigelse af en kommunalbestyrelse, jf. § 2, stk. 2, kan påklages til Planklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/400",
+     "citat": "Klage over afgørelser efter stk. 1 skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Følgende opgaver og beføjelser, som er tillagt ministeren for landdistrikter efter lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., udøves af Plan- og Landdistriktsstyrelsen: 1) Meddele tilladelse til udlejning eller fremleje m.v., jf. lovens § 2, stk. 1, jf. § 1."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1992-43",
+   "beskrivelse": "Fodnoten til LBK 572/2024: loven gennemfører dele af habitatdirektivet 92/43/EØF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt vilde dyr og planter"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2009-147",
+   "beskrivelse": "Fodnoten til LBK 572/2024: loven gennemfører dele af fuglebeskyttelsesdirektivet 2009/147/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-bbr-loven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/797",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/797",
+     "citat": "Herved bekendtgøres lov om bygnings- og boligregistrering, jf. lovbekendtgørelse nr. 1080 af 5. september 2013"
+    }
+   ]
+  },
+  {
+   "id": "lov-kolonihaveloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/790",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/790",
+     "citat": "Bekendtgørelse af lov om kolonihaver 2007 2007-06-21"
+    }
+   ]
+  },
+  {
+   "id": "bek-plst-henlaeggelse",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/470",
+   "lovtidende": "BEK nr. 470 af 08/05/2023",
+   "andet": "§ 1: PLST varetager administrationen af bl.a. planloven, sommerhus-/campingloven og kolonihaveloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen I medfør af § 52, stk. 3 og 4, i lov om planlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Plan- og Landdistriktsstyrelsen varetager administrationen af lov om planlægning, lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v., lov om kolonihaver"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Kombit-bemyndigelsens nuværende varighed og BBR-driftsansvar",
+   "type": "uklart",
+   "beskrivelse": "BEK 836/2017 er ændret 2021, 2023, 2024 og 2025; udløbsdatoen for bemyndigelsen til Kombit A/S efter ændringerne er ikke læst (grundteksten siger 30/6/2021). Kommuneinfo-siden nævner i dag BBR-kontoret i DMI, Kort og Grunddata, uden at rollen er belagt.",
+   "noder": [
+    "bek-bbr-finansiering-kombit",
+    "org-kombit",
+    "lov-bbr-loven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2017/836"
+   ]
+  },
+  {
+   "emne": "Direktiv 2018/1972 (EECC) i planlovens fodnote",
+   "type": "ikke-fundet",
+   "beskrivelse": "Fodnoten til LBK 572/2024 nævner også direktiv 2018/1972/EU (elektronisk kommunikation), men der er ingen EU-node og ingen kant fra lov-planloven.",
+   "noder": [
+    "lov-planloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/572"
+   ]
+  }
+ ],
+ "noter": "Plan-2. lov-planloven → eu-dir-2012-18 (sikkerhed ukendt): fodnoten i LBK 572/2024 nævner kun 92/43, 2009/147 og 2018/1972, så kanten har ingen støtte. Tilsynskanten sty-vurderingsstyrelsen → kommune-alle står som verificeret, men BBR-lovens § 3, stk. 3 lægger tilsynet hos skatteministeren, og ki.bbr.dk-siden i kanten er nu en login-side. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant sty-naturstyrelsen|udsteder|vejl-planloven-vejledninger (delvist: belægget viser, hvor vejledningerne kan ses, ikke hvem der udsteder dem)."
+}

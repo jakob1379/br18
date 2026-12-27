@@ -1,0 +1,47 @@
+[
+ {
+  "id": "p088",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 1257/2019's indledning angiver paragrafferne for begge love. Kanterne er allerede verificeret, derfor omskriv-kant."
+ },
+ {
+  "id": "p131",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "LBK 257/2026 nævner kun forordning 2016/426 i § 31, stk. 3. implementerer_EU-kanten foreslås fjernet; henviser_til og bek-gasmateriels kant består."
+ },
+ {
+  "id": "p162",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ean-afgoerelser.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Noten holder: siden linker filer for 2018-2024 (2018-linket har ingen synlig tekst); 'Årsberetning 2025' har tom href, så ingen fil."
+ },
+ {
+  "id": "p210",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-radioudstyrsloven.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 941/2025 er historisk. BEK 1037/2026 træder først i kraft 1/1/2027; gældende i dag er BEK 501/2026 (Retsinformation markerer den dog allerede historisk)."
+ },
+ {
+  "id": "p361",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Siden bekræfter i indlejrede data: DS 469:2013/Till.1:2026, M401429, publishedDate 2026-09-28, status Udgivet. Værktøjet læser siden som tom; verificeret felt afviser rettelsen. Tilføj i hånden."
+ }
+]

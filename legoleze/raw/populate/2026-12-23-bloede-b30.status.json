@@ -1,0 +1,121 @@
+[
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "HTML fjernet: portalen udfyldes med script, ingen dokumenttekst kunne læses; PDF belagt."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: portalens forside og sitemap, Tvistighedsnævnets sider og afgørelsesportaler hos naevneneshus.dk og websøgning viser ingen vilkår."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: portalen udfyldes med script; sitemap har kun faste sider; nævnets sider og årsberetning 2025 oplyser ikke hyppighed eller arkivets start."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF. Intet dokumenteret API eller RSS set."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var \"ikke relevant (instans)\"; sitet har udtrykkelige genbrugsvilkår."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-naturstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ubelagt § 9-slutning erstattet af geodatavilkår; ingen generelle webvilkår set."
+ },
+ {
+  "node": "sty-naturstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med daterede nyheder og årsfilter."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML belagt."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: Om nyidanmark, Om internetportalen, Cookies, Presse, Tal og statistik, Lovstof og websøgning har ingen genbrugsvilkår."
+ },
+ {
+  "node": "min-oekonomi-og-indenrigs",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, persondatapolitik, nyheder, publikationer og nyhedsbrev har ingen vilkår. Nuværende § 9-tekst står ikke på sitet."
+ },
+ {
+  "node": "min-oekonomi-og-indenrigs",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-fob-database",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "ombud-folketingets-ombudsmand",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "vejl-fob-myndighedsguiden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: arkivsiden, Om os, cookies, privatlivspolitik og sitemap har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ }
+]

@@ -1,0 +1,168 @@
+[
+ {
+  "hvor": "rettelse kilde-datafordeleren.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-datafordeleren.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-folketingstidende.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mfkn-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

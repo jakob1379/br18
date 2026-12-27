@@ -1,0 +1,76 @@
+[
+ {
+  "kant": "lov-kystbeskyttelsesloven|henviser_til|lov-naturbeskyttelsesloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Lovens § 3 a henviser udtrykkeligt til naturbeskyttelsesloven."
+ },
+ {
+  "kant": "plan-natura2000-planer|henviser_til|eu-dir-1992-43",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Natura 2000-planen nævner habitatdirektivets forpligtelse."
+ },
+ {
+  "kant": "plan-natura2000-planer|henviser_til|eu-dir-2009-147",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Natura 2000-planen nævner fuglebeskyttelsesdirektivets forpligtelse."
+ },
+ {
+  "kant": "plan-vandomraadeplaner|implementerer_EU|eu-dir-2000-60",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Styrelsens side kalder planerne et centralt element i gennemførelsen af direktivet."
+ },
+ {
+  "kant": "naevn-miljoeklagenaevnet|klageinstans|kommune-alle",
+  "udfald": "forkert",
+  "rigtig": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+    "citat": "Overalt i loven ændres »Miljøklagenævnet« til: »Natur- og Miljøklagenævnet«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Verserende klagesager i Natur- og Miljøklagenævnet eller Klagecenter for Fødevarer, Landbrug og Fiskeri, der ikke er færdigbehandlet ved denne lovs ikrafttræden, færdigbehandles og afgøres af Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "begrundelse": "Miljøklagenævnet findes ikke længere: afløst af Natur- og Miljøklagenævnet (2011) og derefter Miljø- og Fødevareklagenævnet (2017). Rigtig kant findes allerede."
+ },
+ {
+  "kant": "min-miljoe|ressortansvar|lov-naturbeskyttelsesloven",
+  "udfald": "forkert",
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|lov-naturbeskyttelsesloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "1) fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "begrundelse": "Beskyttede områder og strandbeskyttelseslinjen forlod Miljøministeriet i 2024; ministeriet hedder nu Natur og Dyrevelfærd. Delegeret sagsbehandling er ikke ressortansvar."
+ },
+ {
+  "kant": "min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Underskriftsfeltet viser udstedende ministerium (forgængeren); Retsinformation fører den under Miljøministeriet."
+ },
+ {
+  "kant": "sty-groen-arealomlaegning-og-vandmiljoe|udsteder|plan-natura2000-planer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "SGAV offentliggør planerne og angiver at have udarbejdet dem; 2023-planerne nævner Miljøstyrelsen som udgiver."
+ }
+]

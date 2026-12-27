@@ -1,0 +1,658 @@
+{
+ "omraade": "audit18-sandsynlig-07",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-huslejenaevn",
+   "beskrivelse": "Ombudsmandslovens § 7, stk. 1: ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning. Efter § 7, stk. 3, behandler han dog ikke klager over nævn, der afgør tvister mellem private, herunder huslejenævn, selv om de i øvrigt betragtes som en del af den offentlige forvaltning. Han kan af egen drift optage en sag til undersøgelse (§ 17, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Stk. 3. Ombudsmanden behandler ikke klager over nævn, der i betryggende former træffer afgørelse om tvister mellem private, selv om vedkommende nævn i anden sammenhæng betragtes som tilhørende den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+     "citat": "Visse nævn, der afgør tvister mellem private, selv om de i øvrigt betragtes som en del af den offentlige forvaltning – det gælder f.eks. hegnssyn, huslejenævn og Forbrugerklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 17. Ombudsmanden kan af egen drift optage en sag til undersøgelse."
+    }
+   ]
+  },
+  {
+   "from": "sty-uddannelses-og-forskningsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-universiteterne",
+   "beskrivelse": "Universitetslovens § 34, stk. 1: retlige spørgsmål ved universitetets afgørelser om studerendes forhold; ministerens beføjelser er delegeret til styrelsen (BEK nr. 341 af 25/02/2026 § 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/391",
+     "citat": "§ 34. Retlige spørgsmål ved universitetets afgørelser om studerendes forhold kan indbringes for ministeren efter regler fastsat af denne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/341",
+     "citat": "§ 1. Beføjelser, der er tillagt uddannelses- og forskningsministeren i universitetsloven, delegeres til Uddannelses- og Forskningsstyrelsen, jf. dog stk. 2."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til Uddannelses- og Forskningsstyrelsen, hvis du er studerende på eller ansøger til en uddannelse på en uddannelsesinstitution under Uddannelses- og Forskningsministeriet."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til styrelsen over retlige forhold ved en konkret afgørelse, som uddannelsesinstitutionen har truffet i din sag."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/391",
+     "citat": "§ 1. Loven gælder for universiteter under Uddannelses- og Forskningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-uddannelses-og-forskningsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-erhvervsakademierne",
+   "beskrivelse": "Lovens § 48, stk. 2: retlige spørgsmål vedrørende afgørelser om en studerendes retsstilling; ministerens beføjelser er delegeret til styrelsen (BEK nr. 341 af 25/02/2026 § 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/786",
+     "citat": "Stk. 2. Retlige spørgsmål vedrørende afgørelser om en studerendes retsstilling kan altid indbringes for uddannelses- og forskningsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/341",
+     "citat": "§ 2. Beføjelser, der er tillagt uddannelses- og forskningsministeren i lov om erhvervsakademier for videregående uddannelser, delegeres til Uddannelses- og Forskningsstyrelsen, jf. dog stk. 2."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til Uddannelses- og Forskningsstyrelsen, hvis du er studerende på eller ansøger til en uddannelse på en uddannelsesinstitution under Uddannelses- og Forskningsministeriet."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til styrelsen over retlige forhold ved en konkret afgørelse, som uddannelsesinstitutionen har truffet i din sag."
+    },
+    {
+     "url": "https://ufm.dk/ministeriet/organisation/institutioner-under-ministeriet/",
+     "citat": "Oversigt over institutioner, der hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet. Uddannelsesinstitutioner Erhvervsakademier Erhvervsakademi København"
+    }
+   ]
+  },
+  {
+   "from": "sty-uddannelses-og-forskningsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-professionshoejskolerne",
+   "beskrivelse": "Lovens § 48, stk. 2: retlige spørgsmål vedrørende afgørelser om en studerendes retsstilling; ministerens beføjelser er delegeret til styrelsen (BEK nr. 341 af 25/02/2026 § 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/779",
+     "citat": "Stk. 2. Retlige spørgsmål vedrørende afgørelser om en studerendes retsstilling kan altid indbringes for uddannelses- og forskningsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/341",
+     "citat": "§ 3. Beføjelser, der er tillagt uddannelses- og forskningsministeren i lov om professionshøjskoler for videregående uddannelser, delegeres til Uddannelses- og Forskningsstyrelsen, jf. dog stk. 2."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til Uddannelses- og Forskningsstyrelsen, hvis du er studerende på eller ansøger til en uddannelse på en uddannelsesinstitution under Uddannelses- og Forskningsministeriet."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/studerende/klagevejledning/",
+     "citat": "Du kan klage til styrelsen over retlige forhold ved en konkret afgørelse, som uddannelsesinstitutionen har truffet i din sag."
+    },
+    {
+     "url": "https://ufm.dk/ministeriet/organisation/institutioner-under-ministeriet/",
+     "citat": "Oversigt over institutioner, der hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    },
+    {
+     "url": "https://ufm.dk/ministeriet/organisation/institutioner-under-ministeriet/",
+     "citat": "Professionshøjskoler m.v. Danmarks Medie- og Journalisthøjskole Den Frie Lærerskole i Ollerup Københavns Professionshøjskole"
+    }
+   ]
+  },
+  {
+   "from": "vejl-brs-vejledninger",
+   "type": "henviser_til",
+   "to": "bek-driftsmaessige-forskrifter",
+   "beskrivelse": "Historisk: Beredskabsstyrelsens meddelelser om de driftsmæssige forskrifter henviser til BEK nr. 212 af 27/03/2008, fx meddelelse nr. 22 (19/12/2019) og præciseringen af den (10/01/2020).",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2020/-pracisering-af-meddelelse-nr-22-.pdf",
+     "citat": "Ved Beredskabsstyrelsens Meddelelse nr. 22 - udsendt d. 19. december 2019 - oplyste Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2020/-pracisering-af-meddelelse-nr-22-.pdf",
+     "citat": "Beredskabsstyrelsens bekendtgørelse nr. 212 af 27. marts 2008 driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2020/-pracisering-af-meddelelse-nr-22-.pdf",
+     "citat": "Fra: Beredskabsstyrelsen, Brandforebyggelse Til: Samtlige kommunale redningsberedskaber"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "tidligere_navne",
+   "navn": "Sundhedsministeriet",
+   "periode": "2021-01-21 – 2022-12-15",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "I juni 2015 blev ministeriet til Sundheds- og Ældreministeriet og i januar 2021 blev ministeriet igen til Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "Sundhedsminister, tiltrædelse: 21.01.2021-15. december 2022"
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "Sundhedsministeriets historie | Sundheds- og Kirkeministeriet"
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "tidligere_navne",
+   "navn": "Sundheds- og Ældreministeriet",
+   "periode": "2015-06 – 2021-01-21",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "I juni 2015 blev ministeriet til Sundheds- og Ældreministeriet og i januar 2021 blev ministeriet igen til Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "Sundheds- og ældreminister, tiltrædelse: 27.06.2019-21.01.2021"
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/ministeriets-historie/sundhedsministeriet",
+     "citat": "Sundhedsministeriets historie | Sundheds- og Kirkeministeriet"
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "cirkulære",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "cirkulæreskrivelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "publikation",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1013",
+     "citat": "Sundheds- og Kirkeministeriet Bekendtgørelse om patient- og pårørendeudvalg I medfør af § 204, stk. 3, i sundhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9898",
+     "citat": "Sundheds- og Kirkeministeriet Cirkulære om ændring af cirkulære om fællesinstruks for folkekirkens konsulenter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10265",
+     "citat": "Sundheds- og Kirkeministeriet Cirkulæreskrivelse om regulering for 2027 af godtgørelse til forældre, der har mistet et barn"
+    },
+    {
+     "url": "https://www.skim.dk/publikationer",
+     "citat": "Publikationer | Sundheds- og Kirkeministeriet"
+    },
+    {
+     "url": "https://www.skim.dk/publikationer",
+     "citat": "Seneste publikationer på sundhedsområdet:"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landinspektoernaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser står i en søgbar liste på landinspektoernaevnet.dk med PDF pr. kendelse; listen går tilbage til 1999.",
+   "belaeg": [
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "Landinspektørnævnets kendelser efter nr. og dato: Søg i kendelserne Søg Søg her Ryd Nr. Emne Dato 642 Landinspektørs manglende ret til at færdes på en ejendom 10-03-2026"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "195 Landinspektør ikke rekvireret til at foretage tinglysning af vejret. 29-01-1999"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/Media/639099533814708552/642.pdf",
+     "citat": "Om en landinspektørs manglende ret til at færdes på en ejendom Landinspektørfirmaet R blev rekvireret af ejeren af en naboejendom til at foretage afsætning af et kotepunkt"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landinspektoernaevnet",
+   "felt": "opdatering",
+   "frekvens": "Seneste kendelser på listen bl.a. 10/3/2026 og 12/12/2025; statistikken er opdateret 23/9/2025.",
+   "versionshistorik": "Kendelser tilbage til 1999.",
+   "belaeg": [
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "642 Landinspektørs manglende ret til at færdes på en ejendom 10-03-2026"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "616 Landinspektørs manglende afmærkning i forbindelse med en skelforretning 12-12-2025"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/statistik",
+     "citat": "Statistikken er opdateret den 23. september 2025."
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "195 Landinspektør ikke rekvireret til at foretage tinglysning af vejret. 29-01-1999"
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/1413",
+   "lovtidende": "BEK nr. 1413 af 27/11/2015",
+   "andet": "Lovgrundlag: vejloven LBK nr. 435 af 24/04/2024 §§ 105-106",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "Bekendtgørelse om taksationskommissioner og overtaksationskommissioner 2015 2015-11-27 2015-12-05"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "Valid 1413 Lovtidende A 2015-12-23"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "Taksationsmyndighedernes opgaver i henhold til lov om offentlige veje § 3. Foruden at fastsætte erstatninger i tilfælde af ekspropriation træffer taksationskommissionerne og overtaksationskommissionerne afgørelse i klager"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Taksationsmyndigheder § 105. Til afgørelse af erstatningsspørgsmål nedsætter transportministeren taksationskommissioner og fastsætter deres forretningsområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Bekendtgørelse af lov om offentlige veje m.v. 2024 2024-04-24 2024-05-02"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Valid 435 Vejloven Lovtidende A 2024-05-04"
+    }
+   ]
+  },
+  {
+   "id": "plan-indsatsplan-grundvand",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Kan indeholde både bindende retningslinjer for kommunens administration og ikke-bindende anbefalinger"
+    },
+    {
+     "type": "vejledning (Miljøstyrelsens vejledning om indsatsplaner)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "En anbefaling i indsatsplanen beskriver, hvilke indsatser der bør gennemføres, såfremt det er muligt, men er ikke bindende for kommunalbestyrelsen. Anbefalinger bør holdes på et minimum, og i stedet bør der angives bindende retningslinjer for kommunens administration."
+    },
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "Retningslinjerne er bindende anvisninger på, hvordan kommunalbestyrelsen fremadrettet vil administrere en given forureningskilde inden for det pågældende område."
+    },
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "Vejledningens anvisninger er ikke bindende eller udtømmende. Vejledningen bør derfor ses som et supplerende og uddybende materiale"
+    }
+   ]
+  },
+  {
+   "id": "plan-varmeplanlaegning",
+   "felt": "hjemmel",
+   "tekst": "Varmeforsyningslovens §§ 3 og 4 (LBK nr. 465 af 07/05/2026): kommunalbestyrelsen planlægger varmeforsyningen og godkender projekter. Projektbekendtgørelsen (BEK nr. 1091 af 08/09/2025) § 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 3. Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "§ 4. Kommunalbestyrelsen godkender projekter for etablering af nye kollektive varmeforsyningsanlæg eller udførelsen af større ændringer i eksisterende anlæg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 2026 2026-05-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg 2025 2025-09-08"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Valid 1091 Projektbekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "§ 3. Kommunalbestyrelsen skal udføre en planlægning for varmeforsyningen i kommunen, bl.a. til brug for kommunalbestyrelsens behandling og godkendelse af projekter for kollektive varmeforsyningsanlæg."
+    }
+   ]
+  },
+  {
+   "id": "plan-varmeplanlaegning",
+   "felt": "opdatering",
+   "frekvens": "Projektbekendtgørelsen er senest udstedt 08/09/2025 (BEK nr. 1091), og varmeforsyningsloven er senest bekendtgjort 07/05/2026 (LBK nr. 465).",
+   "versionshistorik": "BEK nr. 697 af 06/06/2023 er ophævet ved BEK nr. 1091 af 08/09/2025. Energistyrelsens vejledning til projektbekendtgørelsen fra juli 2021 er udarbejdet til BEK nr. 181 af 04/05/2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg 2025 2025-09-08"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Valid 1091 Projektbekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Stk. 2. Bekendtgørelse nr. 697 af 6. juni 2023 om godkendelse af projekter for kollektive varmeforsyningsanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 2026 2026-05-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Valid 465 Varmeforsyningsloven"
+    },
+    {
+     "url": "https://ens.dk/media/2257/download",
+     "citat": "Vejledning til projektbekendtgørelsen, juli 2021 Vejledning udarbejdet til BEK nr. 181 af 04/5/2021"
+    }
+   ]
+  },
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Styrelsen for Fødevarer, Landbrug og Fiskeri",
+   "periode": "1/1/2026–6/7/2026",
+   "belaeg": [
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+     "citat": "Fødevarestyrelsen og Landbrugs- og Fiskeristyrelsen er fra 1. januar 2026 én samlet styrelse med navnet: Styrelsen for Fødevarer, Landbrug og Fiskeri."
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+     "citat": "Fra den 6. juli 2026 er ressortomlægningen af Styrelsen for Fødevarer, Landbrug og Fiskeri trådt i kraft."
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+     "citat": "Hovedparten af fødevare- og veterinærområdet videreføres i Erhvervsministeriet som Fødevarestyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "afgørelser i forbindelse med kontrol kan påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "type": "kontrolrapport",
+     "bindende": "ukendt",
+     "note": "offentliggøres på findsmiley.dk (smiley-ordningen)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen/klage-og-whistleblower/klage-som-virksomhed/klage-over-foedevarestyrelsens-afgoerelser",
+     "citat": "Som virksomhed har du ret til at klage over afgørelser truffet af Fødevarestyrelsen i forbindelse med kontrol."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen/klage-og-whistleblower/klage-som-virksomhed/klage-over-foedevarestyrelsens-afgoerelser",
+     "citat": "Klager over afgørelser bliver behandlet af Miljø- og Fødevareklagenævnet."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen/klage-og-whistleblower/klage-som-virksomhed/klage-over-foedevarestyrelsens-afgoerelser",
+     "citat": "Når styrelsen har været på et kontrolbesøg, får virksomheden en kontrolrapport"
+    },
+    {
+     "url": "https://www.findsmiley.dk/in-english",
+     "citat": "The Danish Veterinary and Food Authority (DVFA) inspects food businesses registered with the DVFA. With the Smiley Scheme, the inspection results from the recent inspections are made publicly available on findsmiley.dk."
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Plantedirektoratet",
+   "periode": "– senest januar 2012 (afløst af NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/73",
+     "citat": "I § 5, stk. 2, ændres »Plantedirektoratet« til: »NaturErhvervstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/73",
+     "citat": "2012 2012-01-27 2012-01-28"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/946",
+     "citat": "ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen«"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "FødevareErhverv",
+   "periode": "–2011-09-30 (sammenlagt i NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+     "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. oktober 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 401 af 3. maj 2011 om FødevareErhvervs opgaver og beføjelser, bekendtgørelse nr. 402 af 3. maj 2011 om Fiskeridirektoratets opgaver og beføjelser og bekendtgørelse nr. 124 af 26. februar 2008 om Plantedirektoratets opgaver og beføjelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/76",
+     "citat": "2. Overalt i bekendtgørelsen ændres »FødevareErhverv« til: »NaturErhvervstyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/946",
+     "citat": "ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen«"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Direktoratet for FødevareErhverv",
+   "periode": "– senest september 2008 (derefter FødevareErhverv, der 1. oktober 2011 indgik i NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+     "citat": "1. Overalt i bekendtgørelsen ændres »Direktoratet for FødevareErhverv« til: »FødevareErhverv«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+     "citat": "2008 2008-09-05 2008-09-09"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+     "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. oktober 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 401 af 3. maj 2011 om FødevareErhvervs opgaver og beføjelser, bekendtgørelse nr. 402 af 3. maj 2011 om Fiskeridirektoratets opgaver og beføjelser og bekendtgørelse nr. 124 af 26. februar 2008 om Plantedirektoratets opgaver og beføjelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/76",
+     "citat": "2. Overalt i bekendtgørelsen ændres »FødevareErhverv« til: »NaturErhvervstyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/946",
+     "citat": "ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen«"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "NaturErhvervstyrelsen fik navnet Landbrugs- og Fiskeristyrelsen, som ved kgl. res. af 7/8/2017 ophørte som institution; Landbrugsstyrelsen blev rammen for landbrugsområdet. Ved kgl. res. af 29/8/2024 blev hovedparten sammenlagt med omkring halvdelen af Miljøstyrelsen i Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV), og dele blev overført til en ny Landbrugs- og Fiskeristyrelse. Den blev 1/1/2026 lagt sammen med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri, hvis opgaver 6/7/2026 blev fordelt på fem ministerområder. Planter og biosikkerhed ligger nu i SGAV.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/946",
+     "citat": "ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen«"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+    },
+    {
+     "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+     "citat": "Som følge af den kongelige resolution af 29. august 2024 blev dele af Landbrugsstyrelsen overført til den nye Landbrugsog Fiskeristyrelse, mens hovedparten af Landbrugsstyrelsen blev sammenlagt med omkring halvdelen af Miljøstyrelsen i den nye Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+     "citat": "Fødevarestyrelsen og Landbrugs- og Fiskeristyrelsen er fra 1. januar 2026 én samlet styrelse med navnet: Styrelsen for Fødevarer, Landbrug og Fiskeri."
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+     "citat": "Fra den 6. juli 2026 er ressortomlægningen af Styrelsen for Fødevarer, Landbrug og Fiskeri trådt i kraft. Det betyder, at styrelsens opgaver fremover er fordelt på fem ministerområder."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+     "citat": "stadfæstet minimum 70 pct. af Landbrugsstyrelsens påklagede afgørelser i Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Udarbejdelse af kontrolinstrukser og vejledninger til både kunder og sagsbehandlere"
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Styrelsen har i en årrække arbejdet målrettet med at forbedre serviceoplevelsen i kundernes møde med Landbrugsstyrelsen, for eksempel i ansøgningsskemaer, vejledninger, breve, telefonservice og kontrolbesøg."
+    }
+   ]
+  },
+  {
+   "id": "sty-uddannelses-og-forskningsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "SU-lovens § 1, stk. 4: uddannelsesstøtte indtil kandidatgrad og udlandsstipendium administreres af Uddannelses- og Forskningsstyrelsen og Udbetaling Danmark. Lov nr. 761 af 08/09/2026, der trådte i kraft 1/10/2026, har indsat Udbetaling Danmark i bestemmelsen og overført SU-opgaver dertil ved i store dele af loven at ændre »styrelsen« til »Udbetaling Danmark«; enkelte dele træder først i kraft i 2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+     "citat": "Stk. 4. Uddannelsesstøtte til uddannelse indtil kandidatgrad og udlandsstipendium til studieophold i udlandet som led i en dansk videregående uddannelse eller til en uddannelse på kandidatniveau i udlandet administreres af Uddannelses- og Forskningsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "I § 1, stk. 4, indsættes efter »Uddannelses- og Forskningsstyrelsen«: »og Udbetaling Danmark«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "ændres »styrelsen« til: »Udbetaling Danmark«. 2. Overalt i loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Loven træder i kraft den 1. oktober 2026, jf. dog stk. 2 og 3. Stk. 2. § 2, nr. 7 og 9, § 3, nr. 5, 6, 8 og 12, og § 4, nr. 6, 10, 13 og 16, træder i kraft den 1. maj 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Valid 761 Lovtidende A 2026-09-08"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "(Overførsel af opgaver fra Uddannelses- og Forskningsstyrelsen og uddannelsesinstitutioner til Udbetaling Danmark og Arbejdsgivernes Uddannelsesbidrag) 2026 2026-09-08"
+    }
+   ]
+  },
+  {
+   "id": "sty-uddannelses-og-forskningsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/341",
+     "citat": "Afgørelser truffet af Uddannelses- og Forskningsstyrelsen efter delegation i medfør af denne bekendtgørelses §§ 1-18 kan ikke påklages til uddannelses- og forskningsministeren."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Klage over Akkrediteringsrådet bør afgøres i hånden: BEK 341 § 10 og BEK 1043 § 11 peger på Uddannelses- og Forskningsstyrelsen, rådets klagevejledning på ministeriet."
+}

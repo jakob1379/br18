@@ -1,0 +1,74 @@
+[
+ {
+  "note": "p003",
+  "element": "kilde-tris",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Byggevareudkastet 2025/0520/DK angav ikrafttræden 8/1/2026 og beskriver 10-15 års parallel anvendelse af 305/2011 og 2024/3110; om udkastet svarer til BEK 1831, 1832 eller begge, er ikke fastslået.",
+  "til": "Byggevareudkastet 2025/0520/DK angav ikrafttræden 8/1/2026 og beskriver 10-15 års parallel anvendelse af 305/2011 og 2024/3110; udkastet undtager byggevarer omfattet af bekendtgørelsen efter den reviderede byggevareforordning og svarer til BEK 1832/2025 (forordning 305/2011), ikke BEK 1831/2025.",
+  "belaeg": [
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+    "citat": "2025/0520/DK (Denmark) Bekendtgørelse om markedsføring og markedsovervågning af byggevarer"
+   },
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+    "citat": "bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "citat": "bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning."
+   }
+  ],
+  "begrundelse": "Udkastets anvendelsesområde er det samme som BEK 1832/2025 § 1; spørgsmålet er afgjort."
+ },
+ {
+  "note": "p178",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "(c) jordforureningsloven (sandsynlig, sekundærkilde MRF)",
+  "til": "(c) jordforureningsloven (LBK 964/2026) § 77, stk. 1, nr. 1, medmindre andet fremgår af lovens øvrige bestemmelser; afgørelser efter lovens kapitel 2 kan ikke påklages til anden administrativ myndighed (§ 16)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "1) Kommunalbestyrelsens og regionsrådets afgørelser efter loven eller regler udstedt i medfør af loven, medmindre andet fremgår af lovens øvrige bestemmelser."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "Regionsrådets og kommunalbestyrelsens afgørelser efter bestemmelserne i dette kapitel kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "§ 16 i kapitel 2 afskærer klage over kapitel 2-afgørelser."
+ },
+ {
+  "note": "p215",
+  "element": "kilde-mst-dk",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url er den eneste generelle mst.dk-side i baseline (forsiden ikke set). Affaldssiderne (fx .../indsamleruddannelsen/affaldsregulering) kan være forældede efter overførslen af affald til Energistyrelsen 3/6/2026.",
+  "til": "Affaldssiderne (fx .../indsamleruddannelsen/affaldsregulering) kan være forældede efter overførslen af affald til Energistyrelsen 3/6/2026.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/",
+    "citat": "Velkommen til Miljøstyrelsen Vi er myndighed på miljø, fiskeri, kyst- og havnaturområdet."
+   }
+  ],
+  "begrundelse": "Forsiden er nu set og er ny url; sætningen om url er forældet."
+ },
+ {
+  "note": "p279",
+  "element": "org-danmarks-miljoeportal",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Partnerskab mellem staten (Ministeriet for Natur og Dyrevelfærd), KL og Danske Regioner. I 2026 trådte vicedirektør i Miljøstyrelsen Trine Bødker ind i bestyrelsen. | Type valgt som offentlig-virksomhed (nodetypelisten har ikke 'partnerskab'); baseline-id org-. URL er portalens forside. Ressortkanten fra min-natur-og-dyrevelfaerd gælder kun den statslige part. | Partnerskab mellem stat, KL og Danske Regioner. Data findes i kilde-miljoeportal. I 2026 trådte en vicedirektør i Miljøstyrelsen ind i bestyrelsen (baseline). | Partnerskab og selvstændig juridisk enhed, ikke virksomhed. Typen offentlig-virksomhed er det nærmeste match.",
+  "til": "Fællesoffentligt partnerskab mellem staten (Ministeriet for Natur og Dyrevelfærd), KL og Danske Regioner; selvstændig juridisk enhed, ikke en virksomhed. Typen offentlig-virksomhed er det nærmeste match (nodetypelisten har ikke 'partnerskab'); baseline-id org-. URL er portalens forside, og data findes i kilde-miljoeportal. Ressortkanten fra min-natur-og-dyrevelfaerd gælder kun den statslige part. I 2026 trådte vicedirektør i Miljøstyrelsen Trine Bødker ind i bestyrelsen (baseline).",
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+    "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab ejet af staten, kommunerne og regionerne"
+   }
+  ],
+  "begrundelse": "Ren sammenskrivning uden gentagelser; ingen nye oplysninger."
+ }
+]

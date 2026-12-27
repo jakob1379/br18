@@ -7,9 +7,29 @@
 ## development
 - execute commands inside the nix devshell using `nix develop -c <command>`
 - add programs to devshell in flake.nix when you need them
+- use flake.nix to manage the environment
+- pick the subagent model per job: Haiku for high-volume checkable work (judging, extraction, classification), Sonnet for well-scoped research, coding and review, Opus for long or hard agentic work; look up the current models in https://platform.claude.com/docs/en/about-claude/models/choosing-a-model
 - manage python dependencies using uv (`nix develop -c uv ...`)
 - prefer using bash tools over custom python scripts.
 
 ## references
 use context 7 or the @librarian of simply websearch
 - make full usage of the features in [zensical](https://zensical.org/docs/authoring/) to make a similar layout as the origin
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in Linear: team `Jgalabs`, label `br18`, project `Legoleze` for legoleze work. Open issues are the list of what to do next, also after a context compaction. See `.agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default triage labels, in the Linear label group `triage`. See `.agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context, with ADRs in `adr/` at the repo root because `docs/` is the published site. See `.agents/domain.md`.
+
+## Generated site for legoleze
+
+`legoleze/web/` is a second zensical site, generated from the data in `legoleze/`. Commands and rules: `legoleze/AGENTS.md`.

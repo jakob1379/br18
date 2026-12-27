@@ -1,0 +1,169 @@
+[
+ {
+  "emne": "Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+   "kant min-miljoe|delegation|sty-miljoestyrelsen",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+   "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+   "kant min-miljoe|delegation|sty-kystdirektoratet",
+   "bek-delegation-miljoestyrelsen.hjemmel",
+   "bek-delegation-miljoestyrelsen.url",
+   "bek-delegation-miljoestyrelsen.identifikatorer",
+   "bek-delegation-naturstyrelsen.hjemmel",
+   "bek-delegation-naturstyrelsen.url",
+   "bek-delegation-naturstyrelsen.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://www.retsinformation.dk/eli/lta/2020/269"
+  ],
+  "begrundelse": "Katalog, lov og tekst på begge BEK'er og en søgning; ingen delegation for SGAV eller ny for Kystdirektoratet.",
+  "ny_beskrivelse": "Fundet 2026-12-22: BEK 1514/2021 (Miljøstyrelsen) er gældende og står under Miljøministeriet; BEK 269/2020 (Naturstyrelsen, herunder Kystdirektoratet) er gældende men står stadig under Ministeriet for Natur og Dyrevelfærd og placerer Kystdirektoratet under Naturstyrelsen. Åbent: en tilpasning efter flytningen af Kystdirektoratet 29/8/2024 og en delegations-BEK for SGAV er ikke fundet i katalog, Retsinformation eller to søgninger."
+ },
+ {
+  "emne": "Drikkevandsbekendtgørelsen og BEK 625/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-vandforsyningsloven|hjemmel_for|bek-udpegning-drikkevandsressourcer",
+   "kant min-miljoe|ressortansvar|bek-udpegning-drikkevandsressourcer",
+   "kant kommune-alle|tilsyn|lov-vandforsyningsloven",
+   "bek-udpegning-drikkevandsressourcer.hjemmel",
+   "bek-udpegning-drikkevandsressourcer.url",
+   "bek-udpegning-drikkevandsressourcer.identifikatorer",
+   "rettelse bek-spildevand.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/625",
+   "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "https://www.retsinformation.dk/eli/lta/2024/1149"
+  ],
+  "begrundelse": "BEK 625/2026 er udpegning af drikkevandsressourcer, ikke drikkevandsbekendtgørelsen (BEK 1272/2025, allerede node med EU-kant). LBK 1149/2024 er gældende. Tilsyn og spildevands-url leveret."
+ },
+ {
+  "emne": "EUR-Lex-URL'er, EU-ELI og CELEX ikke verificeret",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "eu-echa",
+   "eu-dir-2010-75",
+   "eu-dir-2024-1275",
+   "eu-dir-2010-31",
+   "eu-dir-2023-1791",
+   "eu-dir-2023-2413",
+   "eu-reg-2024-1781",
+   "eu-dir-2009-125",
+   "eu-reg-2017-1369",
+   "eu-dir-2024-1788",
+   "eu-reg-2023-1804",
+   "eu-dir-2023-959",
+   "eu-dir-2019-944",
+   "eu-reg-2024-3110",
+   "eu-reg-2012-1025",
+   "eu-reg-2011-305",
+   "eu-dir-2019-1024",
+   "eu-reg-2023-138",
+   "eu-dir-2015-1535",
+   "eu-reg-2001-1049",
+   "eu-dec-2011-833",
+   "eu-dom-c-588-21-p",
+   "eu-dir-1999-92",
+   "eu-dir-2014-34",
+   "eu-reg-2016-364",
+   "eu-dir-2002-49",
+   "eu-dir-2005-36",
+   "eu-dir-2006-42",
+   "eu-dir-2007-60",
+   "eu-dir-2009-148",
+   "eu-dir-2012-27",
+   "eu-dir-2014-35",
+   "eu-dir-2014-94",
+   "eu-dir-2018-2001",
+   "eu-dir-2024-1785",
+   "eu-reg-2006-1907",
+   "eu-reg-2016-426",
+   "eu-reg-2019-1020",
+   "eu-reg-2023-1230",
+   "eu-reg-2024-1991",
+   "eu-dir-2008-98",
+   "eu-dir-2011-92",
+   "eu-dir-2024-3019",
+   "eu-dir-2009-104",
+   "eu-dir-2014-33",
+   "eu-dir-2014-68",
+   "kilde-eurlex",
+   "eu-echa"
+  ],
+  "kilder": [],
+  "begrundelse": "Alle EU-noder har nu verificeret url og CELEX i registry (kontrolleret 2026-12-22)."
+ },
+ {
+  "emne": "MFKN's forretningsorden (BEK 131/2017)",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-mfkn-forretningsorden",
+   "lov-mfkn-loven|hjemmel_for|bek-mfkn-forretningsorden"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/131"
+  ],
+  "begrundelse": "Noden findes med BEK 131/2017, ELI og hjemmel verificeret; Retsinformation viser den som gældende."
+ },
+ {
+  "emne": "PCB-regler",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-pcb.hjemmel",
+   "bek-pcb.url",
+   "bek-pcb.identifikatorer",
+   "kant min-klima-energi-og-forsyning|ressortansvar|bek-pcb",
+   "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-pcb"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1144",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2024/496"
+  ],
+  "begrundelse": "Katalog, lov og tekst på 1144, 810 og 496; PCB-krav i affaldsregler ikke modellerbare som kanter.",
+  "ny_beskrivelse": "Særskilt PCB-bekendtgørelse findes: BEK 1144/2024 (gældende, nu node bek-pcb). I BEK 810/2026 nævner § 66 PCB-holdigt affald (udsortering). Miljøscreening og miljøkortlægning for problematiske stoffer, herunder PCB, ligger i BEK 496/2024 (selektiv nedrivning), ikke i 810/2026. Åbent: om screeningskravet for 1950-1977-bygninger er knyttet til PCB i en vejledning; ikke fundet 2026-12-22."
+ },
+ {
+  "emne": "Støjvejledninger og miljøaktivitetsbekendtgørelsens status",
+  "udfald": "delvist",
+  "paastande": [
+   "vejl-stoej-transformationsomraader.dokumenttyper",
+   "vejl-stoej-transformationsomraader.url",
+   "vejl-stoej-transformationsomraader.identifikatorer",
+   "kant min-miljoe|ressortansvar|vejl-stoej-transformationsomraader",
+   "kant sty-miljoestyrelsen|udsteder|vejl-stoej-transformationsomraader"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/844",
+   "https://www.retsinformation.dk/eli/lta/2021/2092",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10010"
+  ],
+  "begrundelse": "lov på begge BEK'er og katalog over vejledninger; kun tillægget lagt ind.",
+  "ny_beskrivelse": "2026-12-22: BEK 844/2017 og BEK 2092/2021 er begge Valid i Retsinformation under Miljøministeriet og ikke afløst. Støjvejledninger: vejledning nr. 5/1984 Ekstern støj fra virksomheder (VEJ 14018/1984) er gældende med tillæg VEJ 10010/2025 (nu node); VEJ 14018 har forældet ministeriefelt. Åbent: samlet oversigt over MST's øvrige støjvejledninger (fx retsinfo/1993/60283) er ikke modelleret."
+ },
+ {
+  "emne": "Instansnavne i gennemgående navneskift, som registry'et ikke kender",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-landbrugsstyrelsen.tidligere_navne[FødevareErhverv]"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://lex.dk/NaturErhvervstyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2012/76",
+   "https://www.retsinformation.dk/eli/lta/2016/1215"
+  ],
+  "begrundelse": "Registry dækker SVANA; FødevareErhverv belagt med lex.dk; de to øvrige navne uden officiel kilde.",
+  "ny_beskrivelse": "Styrelsen for Vand- og Naturforvaltning er allerede tidligere navn på sty-miljoestyrelsen; FødevareErhverv lagt ind på sty-landbrugsstyrelsen (lex.dk). Åbent: 'Direktoratet for FødevareErhverv' og 'Udlændinge-, Integrations- og Boligministeriet' (ministeriets navn 2016, ingen kilde til omdøbningsdato) er ikke belagt 2026-12-22."
+ }
+]

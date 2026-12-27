@@ -1,0 +1,33 @@
+{
+ "omraade": "social",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-retssikkerhedsloven-social",
+   "type": "hjemmel_for",
+   "to": "naevn-boerne-og-ungeudvalg",
+   "beskrivelse": "Retssikkerhedslovens § 18: kommunalbestyrelsen nedsætter børne- og ungeudvalget, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen og træffer afgørelse i sager efter barnets lov § 142.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen, jf. § 72 i barnets lov, og træffer afgørelse i sager vedrørende børn og unge, jf. § 142 i barnets lov."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "org-dukh",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 26643058",
+   "belaeg": [
+    {
+     "url": "https://dukh.dk/",
+     "citat": "mail@dukh.dk , sikkerpost@dukh.dk CVR: 26643058"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "krydsref_moenstre på tilsyn-socialtilsynene foreslås i forslagsfilen; feltet har ingen vej i værktøjet."
+}

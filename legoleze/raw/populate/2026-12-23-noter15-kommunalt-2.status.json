@@ -1,0 +1,49 @@
+[
+ {
+  "id": "m024",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse reg-byggesagsgebyr.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Lovguiden-sætningen er fjernet; versionshistorik bygger nu på Horsens og Syddjurs 2026. Rebild (403) kunne ikke citeres; Thisted-eksemplet udgik."
+ },
+ {
+  "id": "m037",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ast-tilsynsudtalelser.url",
+   "rettelse kilde-ast-tilsynsudtalelser.adgang",
+   "rettelse kilde-ast-tilsynsudtalelser.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel url omdirigerer til /tilsyn/tilsynets-udtalelser. _ube_-stier og UUID erstattet. Intet API eller bulk fundet."
+ },
+ {
+  "id": "m213",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-indsatsplan-grundvand.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1106/2024 §§ 8 og 10 bekræftet. Fraværet af offentlig national samling er flyttet til et hul."
+ },
+ {
+  "id": "m072",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-varmeplanlaegning.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Ny url: Energistyrelsens side om regulering af varmeområdet, der nævner kommunalbestyrelsen som planmyndighed."
+ },
+ {
+  "id": "m240",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-raastofplan.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Vedtagelse 2/6/2026 og otte klager bekræftet. Nordjylland-sætningen udgik (kun lovguiden som kilde); 'fælles plan' omskrevet til det, regionssiden siger."
+ }
+]

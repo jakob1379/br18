@@ -1,0 +1,46 @@
+[
+ {
+  "emne": "Lovguiden som eneste kilde til mange numre",
+  "udfald": "foraeldet",
+  "resultat": "omskrevet",
+  "grund": "lagt tilbage efter blind kontrol: Kun numrene i eksemplet var belagt; andre påstande hviler stadig alene på Lovguiden (optalt i registry)."
+ },
+ {
+  "emne": "Arbejdsmiljøklagenævnets afgørelser",
+  "udfald": "lukket",
+  "resultat": "omskrevet",
+  "grund": "ikke verificeret: kilde-tilsynsindblikket.adgang, kant sty-arbejdstilsynet|udsteder|kilde-tilsynsindblikket, kant naevn-arbejdsmiljoeklagenaevnet|udsteder|kilde-retsinformation",
+  "efter_review": "felt rettet: Kontrollens indvending om eksemplet eli/retsinfo/2026/9036 holder ikke: det står i noten på kilde-ast-amkn. Typen er rettet, fordi afgørelserne ligger på Retsinformation med ELI-adresse og HTML."
+ },
+ {
+  "emne": "Bemyndigelse/delegation fra ministeren til Arbejdstilsynet",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: Hjemlen hviler på en sandsynlig påstand, og oplysningen om, hvad delegationskanten citerer, var faldet ud. BEK 594 og 609/2026 og BEK 254/2007 er efterset i den gemte tekst og kataloget."
+ },
+ {
+  "emne": "Bødeniveau og fængselsstraf i arbejdsmiljøsager",
+  "udfald": "foraeldet",
+  "resultat": "fjernet",
+  "grund": ""
+ },
+ {
+  "emne": "De 19 sammenskrevne arbejdsmiljøbekendtgørelser 1/7/2026: numre og indhold",
+  "udfald": "lukket",
+  "resultat": "fjernet",
+  "grund": ""
+ },
+ {
+  "emne": "Klagevej for Erhvervsstyrelsens markedsovervågningsafgørelser og Færdselsstyrelsens AFIR-afgørelser",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": ""
+ },
+ {
+  "emne": "Overførsel af naturgasområdet fra Arbejdstilsynet",
+  "udfald": "lukket",
+  "resultat": "omskrevet",
+  "grund": "ikke verificeret: kant min-statsministeriet|ressortansvar|bek-ressortoverfoersel-2023-174"
+ }
+]

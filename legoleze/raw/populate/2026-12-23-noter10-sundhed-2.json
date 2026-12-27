@@ -1,0 +1,86 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "naevn-ankenaevnet-for-patienterstatningen",
+   "type": "udsteder",
+   "to": "kilde-stpk-erstatningsdomme",
+   "beskrivelse": "Ankenævnet offentliggør domme afsagt i sine sager på Styrelsen for Patientklagers hjemmeside (årsberetning 2025).",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Dommene offentliggøres på Styrelsen for Patientklagers hjemmeside som kort referat og i fuldt, anonymiseret omfang; enkeltdomme ligger som PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    },
+    {
+     "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+     "citat": "Ankenævnet for Patienterstatningen"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "ikke angivet",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "naevn-abortnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "tilladelse til abort og fosterreduktion; kan indbringes for Abortankenævnet"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt",
+     "note": "om nævnets virksomhed; offentliggøres på Styrelsen for Patientklagers hjemmeside (BEK 552/2025 § 20)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren opretter Abortnævnet, der træffer afgørelse i sager om anmodning om tilladelse til abort og fosterreduktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Abortnævnets afgørelser kan indbringes for Abortankenævnet, jf. § 98."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+     "citat": "Abortnævnet udarbejder en årsberetning om Abortnævnets virksomhed, som offentliggøres på Styrelsen for Patientklagers hjemmeside."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "url på kilde-stpk-erstatningsdomme er død (404 2026-12-23) og ingen oversigtsside findes; fjern url.vaerdi (sikkerhed ukendt)."
+}

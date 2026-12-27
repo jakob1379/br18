@@ -1,0 +1,448 @@
+[
+ {
+  "hvor": "kilde-kulturarvskortet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "VEJ#LOKDOK15",
+   "UniqueDocumentId": "257645",
+   "DocumentTitle": "Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+   "Year": "2026",
+   "DiesSigni": "2026-09-18",
+   "Status": "Valid",
+   "Number": "10056",
+   "PopularTitle": "Kølevejledningen",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "VEJ#LOKDOK15",
+   "UniqueDocumentId": "257645",
+   "DocumentTitle": "Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+   "Year": "2026",
+   "DiesSigni": "2026-09-18",
+   "Status": "Valid",
+   "Number": "10056",
+   "PopularTitle": "Kølevejledningen",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+   "lovtidende": "VEJ nr. 10056 af 18/09/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "fjernet: BEK 130/2017 er ophævet; meta-reglen for historiske kanter fjerner hjemmel_for til en ophævet forskrift"
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-kulturarvskortet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant kilde-fbb|henviser_til|kilde-kulturarvskortet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/miljoe/klimatilpasning/klimatilpasning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oversvommelse.kyst.dk/om-direktivet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oversvommelse.kyst.dk/om-direktivet/proces-for-direktivet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/om-ministeriet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-fjernkoelingsprojekter",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "sat til sandsynlig: kilden viser vejledningens ministerium, ikke bekendtgørelsens"
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|hjemmel_for|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-fjernkoelingsprojekter|hjemmel_for|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|vejl-koelebekendtgoerelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant vejl-koelebekendtgoerelsen|henviser_til|bek-fjernkoelingsprojekter",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-almenlejeloven|hjemmel_for|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fbb.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fbb.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/find-dit-brandvasen/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mssb.dk/media/ojxnv0cz/rapport-ekspertpanel-for-beredskabsomraadet.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-beboerklagenaevn.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

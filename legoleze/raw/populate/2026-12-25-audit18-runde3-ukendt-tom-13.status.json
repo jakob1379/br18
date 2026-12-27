@@ -1,0 +1,285 @@
+[
+ {
+  "id": "a18-2218",
+  "hvor": "kilde-medieraadets-filmvurderinger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om filmvurdering og pjecen med kriterier siger intet om genbrug. Selve databasens side kunne ikke hentes.",
+  "mangler": "værdien (databasens vilkår for genbrug)",
+  "soegt": [
+   "https://medieraadet.dk/",
+   "https://medieraadet.dk/film",
+   "https://cdn.medieraadet.dk/medieraadet/Media/638379659599520996/2013Kriterier%20for%20filmvurdering_vers_jan2019.pdf"
+  ]
+ },
+ {
+  "id": "a18-2219",
+  "hvor": "kilde-medieraadets-filmvurderinger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Perioden er vist; hvor ofte databasen opdateres, står ikke."
+ },
+ {
+  "id": "a18-2670",
+  "hvor": "kilde-mst-stoejvejledninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden lister regler og vejledninger, men nævner ingen regel om selve oversigten; det gør vejledningerne heller ikke.",
+  "mangler": "værdien (regel om, at vejledningerne offentliggøres i oversigten)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/media/5cufhhw4/ekstern_stoej_ved_etablering_af_midlertidige_opholdssteder_til_flygtninge_2016.pdf",
+   "https://www2.mst.dk/Udgiv/publikationer/2024/01/978-87-7038-577-0.pdf"
+  ]
+ },
+ {
+  "id": "a18-2671",
+  "hvor": "kilde-mst-stoejvejledninger.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder kun de to vejledninger; for oversigten som helhed og de nyeste vejledninger (2025 og 2026) er der ingen vilkår."
+ },
+ {
+  "id": "a18-2672",
+  "hvor": "kilde-mst-stoejvejledninger.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen ord om, at oversigten opdateres, eller hvilken periode den dækker.",
+  "mangler": "værdien (hvor ofte oversigten opdateres)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/media/5cufhhw4/ekstern_stoej_ved_etablering_af_midlertidige_opholdssteder_til_flygtninge_2016.pdf",
+   "https://www2.mst.dk/Udgiv/publikationer/2024/01/978-87-7038-577-0.pdf"
+  ]
+ },
+ {
+  "id": "a18-2127",
+  "hvor": "kilde-nidc-landenotater.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Udlændingelovens § 40 i er grundlaget for centeret. Databasen med landeinformation nævnes på centerets side som en opgave, men uden en regel.",
+  "mangler": "en regel, som siger, at de landespecifikke notater skal udarbejdes eller offentliggøres",
+  "soegt": [
+   "https://nidc.dk/da/Om-Nationalt-ID-center/Lovgrundlag-og-formål",
+   "https://nidc.dk/da/Notater-oo-guides",
+   "https://www.retsinformation.dk/eli/lta/2026/953"
+  ],
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Lovgrundlag-og-formål",
+    "citat": "Opbygge, vedligeholde og videreudvikle NIDCs ID-database med lande- og dokumentspecifikke informationer relateret til ID-området"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+    "citat": "Nationalt ID-center afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder i forhold til spørgsmål om fastlæggelse og kontrol af identiteten på udlændinge"
+   }
+  ]
+ },
+ {
+  "id": "a18-2129",
+  "hvor": "kilde-nidc-landenotater.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Notaterne står med titel og dato; årsberetningerne nævner antal, men ingen numre.",
+  "mangler": "værdien (nummersystem for notaterne)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Notater-oo-guides",
+   "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf"
+  ]
+ },
+ {
+  "id": "a18-2130",
+  "hvor": "kilde-nidc-landenotater.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken siden med notater, cookiesiden eller årsberetningen siger noget om genbrug.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Notater-oo-guides",
+   "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf",
+   "https://nidc.dk/da/Cookies"
+  ]
+ },
+ {
+  "id": "a18-0782",
+  "hvor": "kilde-nyidanmark.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Dækker kun dele af portalens indhold; en samlet regel om portalen er ikke fundet."
+ },
+ {
+  "id": "a18-0783",
+  "hvor": "kilde-nyidanmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder skemaerne; sider, nyheder og praksisnotater har ikke vist et nummer."
+ },
+ {
+  "id": "a18-0784",
+  "hvor": "kilde-nyidanmark.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om portalen siger, at reglerne er gengivet i forenklet form, men intet om genbrug.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen",
+   "https://us.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen",
+    "citat": "oplysningerne om udlændingereglerne på nyidanmark.dk er en forenklet og redigeret gengivelse af lovgivning, regler og praksis"
+   }
+  ]
+ },
+ {
+  "id": "a18-2136",
+  "hvor": "kilde-us-sanktionsliste-forkyndere.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken listen, siden om sanktionslisten eller siden om portalen har vilkår for genbrug.",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+   "https://nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Den-nationale-sanktionsliste/",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen"
+  ]
+ },
+ {
+  "id": "a18-1803",
+  "hvor": "fond-arbejdsmarkedets-feriefond.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bekendtgørelsens §§ 14 og 16 viser hyppigheden, fondens side perioden."
+ },
+ {
+  "id": "a18-1792",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Listen over udenlandske arbejdsgivere ligger også på Virk, men dens format er ikke vist og er ikke taget med."
+ },
+ {
+  "id": "a18-1793",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Fondens sider på Virk og loven nævner intet nummer; ATP viser kun sit eget CVR-nummer.",
+  "mangler": "CVR-nummer eller anden identifikator for fonden",
+  "soegt": [
+   "https://virk.dk/myndigheder/stat/AFU",
+   "https://virk.dk/vejledning/afu/afu-udenlandsk-arbejdsgiver/",
+   "https://www.retsinformation.dk/eli/lta/2024/916",
+   "https://www.atp.dk/atp-som-administrator/pension-og-sikring/aub"
+  ]
+ },
+ {
+  "id": "a18-1343",
+  "hvor": "fond-danmarks-frie-forskningsfond.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. LBK 152/2025 § 20 siger hvert tredje år for strategien; LOV 1646/2025 ændrede det til hvert fjerde år fra 1. januar 2026."
+ },
+ {
+  "id": "a18-1352",
+  "hvor": "fond-danmarks-innovationsfond.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Loven viser hyppigheden (§§ 11 og 26 b), fondens side perioden."
+ },
+ {
+  "id": "a18-0599",
+  "hvor": "tilsyn-energitilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Tilsynet er nedlagt; værdien beskriver dets årspublikation. Et journalnummersystem for afgørelserne er ikke fundet."
+ },
+ {
+  "id": "a18-1716",
+  "hvor": "vejl-sager-vedroerende-groenland.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen har ingen indledning med hjemmel, og ministeriets side siger kun, at den er udstedt.",
+  "mangler": "en bestemmelse, som vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9001",
+   "https://stm.dk/statsministeriet/rigsfaellesskabet/groenland/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://stm.dk/statsministeriet/rigsfaellesskabet/groenland/",
+    "citat": "Statsministeriet har udstedt vejledning om ministeriers behandling af sager vedrørende Grønland"
+   }
+  ]
+ },
+ {
+  "id": "a18-1151",
+  "hvor": "bek-ophaevelse-maskiner.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen har kun §§ 1-2 og ingen indledning med hjemmel. Den ophævede bekendtgørelses hjemmel er ikke en hjemmel for ophævelsen.",
+  "mangler": "den bestemmelse, som ophævelsen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/961",
+   "https://www.retsinformation.dk/eli/lta/2021/1094"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027."
+   }
+  ]
+ },
+ {
+  "id": "a18-1927",
+  "hvor": "cirk-medarbejder-og-kompetencestyrelsen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæret går direkte til § 1 uden indledning med hjemmel.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+   "Retsinformations egne oplysninger om cirkulæret, som ikke nævner nogen hjemmel"
+  ]
+ },
+ {
+  "id": "a18-2188",
+  "hvor": "cirk-soroe-akademis-skole.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæret har ingen indledning med hjemmel. Loven siger, at skolen er en statsinstitution, men giver ikke hjemmel til cirkulæret; skolens sider gør heller ikke.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+   "https://www.retsinformation.dk/eli/lta/2026/366",
+   "https://soroeakademi.dk/om/formalia",
+   "https://soroeakademi.dk/om/skolebestyrelse/vedtaegter"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/366",
+    "citat": "Sorø Akademis Skole er en statsinstitution under Børne- og Undervisningsministeriet."
+   }
+  ]
+ },
+ {
+  "id": "a18-1954",
+  "hvor": "cirk-statens-it-raad.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæret uddyber Budgetvejledningen, og Budgetvejledningen henviser til cirkulæret; ingen af dem siger, at det er udstedt efter en bestemmelse.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9952",
+   "https://fm.dk/media/izyks0qa/budgetvejledning-2021_a.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+    "citat": "Cirkulæret uddyber reglerne for afholdelse af udgifter i staten til it og reglerne for forelæggelse ved Statens It-råd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9952",
+    "citat": "For disse it-projekter skal der foretages en risikovurdering ved Statens It-råd, jf. Cirkulære om Statens It-råd."
+   }
+  ]
+ },
+ {
+  "id": "a18-1227",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Loven viser hyppigheden; en periode for offentliggjorte dokumenter er ikke fundet."
+ },
+ {
+  "id": "a18-0331",
+  "hvor": "org-dansk-fjernvarme.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder kun ordbogen; for foreningens andre udgivelser er der ikke fundet vilkår."
+ },
+ {
+  "id": "a18-2387",
+  "hvor": "org-danske-beredskaber.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder nyhedsbrevene til medlemmer; andet om opdatering eller periode er ikke fundet."
+ }
+]

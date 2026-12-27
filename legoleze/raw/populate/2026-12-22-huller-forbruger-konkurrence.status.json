@@ -1,0 +1,71 @@
+[
+ {
+  "emne": "Forbrugerombudsmandens sager og retningslinjer: licens",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Om hjemmesiden, find-sager og retningslinjesiden på forbrugerombudsmanden.dk er læst 2026-12-22 igen, og en websøgning gav intet: ingen tekst om ophavsret eller vilkår for genbrug.",
+  "kilder": [
+   "https://forbrugerombudsmanden.dk/om-os/om-hjemmesiden/",
+   "https://forbrugerombudsmanden.dk/find-sager"
+  ],
+  "begrundelse": "Om hjemmesiden og find-sager genlæst, websøgning på ophavsret/vilkår; intet vilkår publiceret."
+ },
+ {
+  "emne": "Listen over godkendte private ankenævn: opdatering og licens",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Siden og dens fodlinks (tilgængelighedserklæring, cookies, privatlivspolitik) er gennemgået 2026-12-22: ingen dato for ajourføring, ingen opdateringsfrekvens og ingen vilkår for genbrug.",
+  "kilder": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/"
+  ],
+  "begrundelse": "Siden og fodlinks gennemgået; hverken dato, frekvens eller vilkår står der."
+ },
+ {
+  "emne": "Hvilken domstol Forbrugerombudsmandens sager føres ved",
+  "udfald": "lukket",
+  "paastande": [
+   "kant dom-soe-og-handelsretten|domstolsproevelse|ombud-forbrugerombudsmanden"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1298"
+  ],
+  "begrundelse": "Retsplejelovens § 225, stk. 2, nr. 3 (ikke markedsføringsloven) giver Sø- og Handelsretten som valgfrit værneting; byret ellers, § 224. Fundet med tekst på retsplejeloven.",
+  "ny_beskrivelse": "Retsplejelovens § 225, stk. 2, nr. 3 (LBK 1298/2025, læst 2026-12-22): sager, hvor Forbrugerombudsmanden er part og anvendelsen af bl.a. markedsføringsloven har væsentlig betydning, kan anlægges ved Sø- og Handelsretten, medmindre parterne har aftalt andet; ellers behandles sagen i 1. instans ved byret (§ 224). Reglen er værneting, som ingen kanttype udtrykker; prøvelsen af ombudsmandens påbud (markedsføringslovens § 32, stk. 3) er kanten dom-domstolene|domstolsproevelse|ombud-forbrugerombudsmanden. Åbent: hvor værnetingsreglen skal stå i registry'et."
+ },
+ {
+  "emne": "Ministerium for forbrugeraftaleloven og købeloven efter 3/6/2026",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-justits|ressortansvar|lov-koebeloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Købeloven: lov nr. 723 af 1/9/2026 fra Justitsministeriet ændrer købeloven. Forbrugeraftaleloven: ingen 2026-lov eller side ændrer den; kgl. resolution af 3/6/2026 (stm.dk og Retsinformation) nævner hverken forbrugeraftale- eller købelovens område under ressortændringerne, men det er et fravær, der ikke kan citeres. Ressortet er ikke bekræftet positivt for forbrugeraftaleloven, søgt 2026-12-22.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/723",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/1184"
+  ],
+  "begrundelse": "lov og tekst kørt på begge love og 2026/723; resolutionen genlæst; kun købeloven har en 2026-akt fra Justitsministeriet."
+ },
+ {
+  "emne": "Afgørelsesdatabaser for Ankenævnet for Forsikring og Byggeriets Ankenævn",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse org-ankenaevnet-for-forsikring.adgang",
+   "rettelse org-ankenaevnet-for-forsikring.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ankenævnet for Forsikring: adgang og nummersystem er nu kortlagt; vilkår for genbrug findes ikke på ankeforsikring.dk (søgt 2026-12-22). Byggeriets Ankenævn: forside, menu og 'Værd at vide' viser ingen kendelsesdatabase, og en websøgning fandt ingen; offentliggørelse, nummersystem og vilkår er ukendte. De øvrige 12 godkendte nævn er stadig ikke oprettet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://ankeforsikring.dk/kendelser",
+   "https://www.ankeforsikring.dk/",
+   "https://ankeforsikring.dk/adm-ankenaevnet/Sider/viewdoc.aspx?CN=101759",
+   "https://www.byggerietsankenaevn.dk/vard-at-vide/"
+  ],
+  "begrundelse": "Begge nævns sider og en kendelse åbnet, to websøgninger; Byggeriets database ikke fundet, ingen genbrugsvilkår."
+ }
+]

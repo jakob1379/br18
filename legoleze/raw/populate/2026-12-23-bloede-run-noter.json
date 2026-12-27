@@ -1,0 +1,1199 @@
+{
+ "registry_fejl": [
+  {
+   "batch": "b40",
+   "note": "sty-soefartsstyrelsen: noten kalder styrelsen '(dma.dk)', men sitet ligger på soefartsstyrelsen.dk, sidetitlerne viser 'sfs.dk' og mailen er sfs@dma.dk; domænet bør efterses."
+  },
+  {
+   "batch": "b40",
+   "note": "sty-soefartsstyrelsen, sty-spillemyndigheden, sty-statens-serum-institut: licens stod som 'ikke relevant (instans)', men Søfartsstyrelsens og SSI's sites har egne vilkår for genbrug."
+  },
+  {
+   "batch": "b40",
+   "note": "sty-statens-serum-institut: ssi.dk forbyder gengivelse uden forudgående skriftlig tilladelse (kun uredigeret, ikke-kommerciel brug). Afklares før SSI-indhold indlæses i søgekorpusset."
+  },
+  {
+   "batch": "b40",
+   "note": "sty-sundhedsstyrelsen: url er ikke blandt de afklarede felter, og www.sst.dk svarede HTTP 429."
+  },
+  {
+   "batch": "b40",
+   "note": "sty-star og sty-spillemyndigheden: ingen dokumenttyper på noden; sty-star mangler også hjemmel (mindstekrav for instanser)."
+  },
+  {
+   "batch": "b20",
+   "note": "vejl-udstykningskontrol: url og navn peger på versionen pr. 17.6.2021. gst.dk har en version pr. 7.7.2025 (web og PDF) knyttet til BEK 601/2025. Noten 'muligvis ikke opdateret' og 'der er ikke fundet en opdateret vejledning' er forkerte."
+  },
+  {
+   "batch": "b20",
+   "note": "naevn-landinspektoernaevnet: nævnet har eget site, https://landinspektoernaevnet.dk/, med offentliggjorte kendelser tilbage til 1999. Den gamle adgang.note og licens.tekst ('ikke fundet offentliggjort') er forkerte."
+  },
+  {
+   "batch": "b20",
+   "note": "naevn-landinspektoernaevnet: noten 'Status pr. 2026 ikke set direkte' er forældet. Sitet viser kendelse nr. 642 af 10/3/2026 og de tre nuværende medlemmer."
+  },
+  {
+   "batch": "b20",
+   "note": "sty-geodatastyrelsen: adgang- og licens-kilderne var lovguiden.dk. gst.dk dækker nu felterne. REST-tjenesterne på Datafordeleren er udgået til fordel for GraphQL (gst.dk, 4/12/2025)."
+  },
+  {
+   "batch": "b20",
+   "note": "kilde-ft-oda: opdatering kildes til github.com. Licenskravet om kildeangivelse hviler på en PDF, som www.ft.dk svarer 403 på. https://oda.ft.dk/ kan hentes, så adgang.note ('ODA-endpointet er ikke set') kan ajourføres."
+  },
+  {
+   "batch": "b20",
+   "note": "bv-videncentret-selektiv-nedrivning: id'et siger 'videncentret', men PDF'en er udgivet af brancheinitiativet Værdibyg med støtte fra Grundejernes Investeringsfond."
+  },
+  {
+   "batch": "b01",
+   "note": "kilde-afgoerelsesdatabasen: navnet siger 'Landsskatterettens og Skatterådets afgørelser', men forsiden og Skatteankestyrelsen nævner kun Landsskatteretten."
+  },
+  {
+   "batch": "b01",
+   "note": "kilde-afgoerelsesdatabasen: noten er forældet. Databasen drives af Schultz på vegne af Skatteankestyrelsen; lister og dokumenttekst hentes som JSON, uden dokumenteret API. Feltet url er ikke blandt de verificerede."
+  },
+  {
+   "batch": "b01",
+   "note": "kilde-aes-love-og-praksis: det verificerede adgang-felt siger kun HTML og 'Webside uden API', men vejledningslisten linker PDF'er, og aes.dk har RSS for nyheder."
+  },
+  {
+   "batch": "b01",
+   "note": "kilde-abtm-afgoerelser: det verificerede adgang-felt mangler PDF ('Download afgørelse som PDF' på afgørelsessiden)."
+  },
+  {
+   "batch": "b01",
+   "note": "kilde-abtm-afgoerelser: hjemmel siger udvalgte afgørelser (vedtægternes § 29), mens forsiden skriver 'alle afgørelser fra ankenævnet'."
+  },
+  {
+   "batch": "b01",
+   "note": "org-build-aau: Molio har overtaget drift og distribution af anvisninger.dk fra 1/7/2025 (nyhed på anvisninger.dk). Molios salgsbetingelser forbyder tekst- og datamining, så anvisningerne bør ikke indlæses i korpus uden aftale."
+  },
+  {
+   "batch": "b01",
+   "note": "org-arbejdsmarkedets-erhvervssikring: aes.dk oplyser, at en ny enhed (ESUA) i ATP fra 1/1/2027 behandler arbejdsskader for statsligt udsendte."
+  },
+  {
+   "batch": "b08",
+   "note": "vejl-br18-brandvejledninger: kilden https://bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510.pdf (identifikatorer, hjemmel) svarer nu 404"
+  },
+  {
+   "batch": "b08",
+   "note": "vejl-br18-brandvejledninger og vejl-br18-vejledninger: kilden https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf (hjemmel, dokumenttyper) svarer nu 404"
+  },
+  {
+   "batch": "b08",
+   "note": "raad-retslaegeraadet: note siger, at det ikke er belagt, hvad rådet afgiver eller hvordan det er sammensat; https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet beskriver begge dele"
+  },
+  {
+   "batch": "b08",
+   "note": "raad-retslaegeraadet: note siger, at lovens og forretningsordenens bestemmelser ikke er tilgængelige; årsberetningen 2025 gengiver dem (https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025)"
+  },
+  {
+   "batch": "b08",
+   "note": "kilde-bygningsreglementet-dk, reg-byggesagsgebyr, vejl-br18-brandvejledninger, vejl-br18-vejledninger: licens.tekst er egne juridiske slutninger om ophavsretslovens § 9 uden støtte på nodens sider, delvist med lovguiden.dk/themis.dk som kilde"
+  },
+  {
+   "batch": "b08",
+   "note": "reg-byggesagsgebyr: opdatering (verificeret) bruger lovguiden.dk som kilde"
+  },
+  {
+   "batch": "b02",
+   "note": "bv-sbi-anvisninger (vigtigst): den verificerede licens mangler, at Molios salgsbetingelser (molio.dk/support/information/salgsbetingelser/, linket fra anvisninger.dk) forbyder gengivelse og tekst- og datamining. Feltet stod ikke på listen og er ikke rettet. Det bør afgøre, om anvisningerne må indgå i søgekorpus."
+  },
+  {
+   "batch": "b02",
+   "note": "bv-build-anvisning-213: anvisningens side viser 6. udgave (2018) og 2. udgave (2011). Den gamle tekst i opdatering om '4. udgave' var forkert eller ubelagt."
+  },
+  {
+   "batch": "b02",
+   "note": "org-ankenaevnet-for-forsikring: nodens note siger, at vilkår for genbrug ikke er undersøgt. De er nu eftersøgt uden fund."
+  },
+  {
+   "batch": "b02",
+   "note": "kilde-rigsadvokatmeddelelsen: den verificerede adgang nævner ikke PDF. Det er ikke undersøgt nærmere."
+  },
+  {
+   "batch": "b04",
+   "note": "kilde-regler-at-dk: the node url and the AT-vejledning page tried (indretning-arbejdssteder-a-0-2) answer 301 to retsinformation.dk. The verified url, adgang (searchable rule portal) and identifikatorer are probably outdated. The front page is now a database of court judgments since 2000."
+  },
+  {
+   "batch": "b04",
+   "note": "org-autoriserede-arbejdsmiljoeraadgivere: adgang 'ikke-relevant' looks wrong. The at.dk find-advisor page appears to embed a list of advisors for script rendering; it is not visible as page text."
+  },
+  {
+   "batch": "b04",
+   "note": "sty-ankestyrelsen: licens rests on themis.dk, lovguiden.dk and ophavsretsloven, not on any ast.dk page. The same kind of unsupported § 9 reasoning is on naevn-arbejdsmiljoeklagenaevnet, kilde-at-dk and vejl-at-vejledninger."
+  },
+  {
+   "batch": "b04",
+   "note": "sty-arbejdstilsynet: adgang.note says the at.dk root was not observed and that url is a PDF, but url is https://at.dk/, which opens."
+  },
+  {
+   "batch": "b04",
+   "note": "naevn-klagenaevnet-specialundervisning: the url field (ast.dk without www) redirects to www.ast.dk. The meddelelser page is now /meddelelser-fra-klagenaevnet, while identifikatorer.kilder holds the old address (it still redirects)."
+  },
+  {
+   "batch": "b04",
+   "note": "kilde-at-dk and sty-arbejdstilsynet: at.dk news of 16.12.2026 says Produktregisteret closes 1/1/2027. Check any registry node or note that depends on it."
+  },
+  {
+   "batch": "b03",
+   "note": "org-afskedigelsesnaevnet, org-faglige-voldgiftsretter, naevn-adoptionsnaevnet, naevn-ankenaevnet-for-su: licens 'ikke relevant (instans)' (sandsynlig) har ingen kilde."
+  },
+  {
+   "batch": "b03",
+   "note": "kilde-ast-principmeddelelser, kilde-ast-tilsynsudtalelser: licens (sandsynlig) er en egen juridisk slutning; den ene har lovguiden.dk og themis.dk som kilder."
+  },
+  {
+   "batch": "b03",
+   "note": "kilde-ast-tilsynsudtalelser: url ast.dk/tilsynet/udtalelser/udtalelsesdatabase viser nu siden 'Tilsynets udtalelser'; sitemap har stierne under www.ast.dk/tilsyn/tilsynets-udtalelser. adgang.note (_ube_-stier, UUID-poster) og identifikatorer bør efterses."
+  },
+  {
+   "batch": "b03",
+   "note": "kilde-ast-amkn: url peger på årsberetning 2024, men 2025-udgaven (02-09-2026) findes. adgang 'PDF' og noten 'kun PDF set' er forældet, da nyhedsbrevene 2026 har egne HTML-adresser. Navnesiden er www.ast.dk/naevn/arbejdsmiljoklagenaevnet, nyhedsbrevene ligger under arbejdsmiljoeklagenaevnet."
+  },
+  {
+   "batch": "b03",
+   "note": "kilde-k-meddelelser-specialundervisning: identifikatorer siger 'mindst nr. 48', men nr. 49 findes (udgivet 22/11/2024). ministerium er min-undervisning, mens siden ligger på ast.dk under Ankestyrelsen; ikke efterprøvet."
+  },
+  {
+   "batch": "b03",
+   "note": "org-afskedigelsesnaevnet: noten siger, at offentliggørelsen kun er belagt via én kendelse og en søgefacet; årsberetning 2025 (arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf) siger, at afgørelser fra afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside."
+  },
+  {
+   "batch": "b03",
+   "note": "naevn-adoptionsnaevnet: en afgørelsesdatabase på www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser har ingen egen dokumentkilde-node, så vidt batchen viser (ikke søgt i registry)."
+  },
+  {
+   "batch": "b09",
+   "note": "kilde-danskelove: hjemmel (verificeret) siger 'i samarbejde med Legal Desk ApS'; vilkårssiden, som hjemmel citerer, nævner i dag ikke Legal Desk, kun ejeren og CVR 21095575."
+  },
+  {
+   "batch": "b09",
+   "note": "kilde-datafordeleren: siden 'Kerneopgaven vi løser' på datafordeler.dk nævner stadig Klimadatastyrelsen som operatør, mens om-siden siger DMIKG. Nodens note stemmer med om-siden."
+  },
+  {
+   "batch": "b09",
+   "note": "org-dansk-retursystem: dokumenttyper er ikke udfyldt, og ingen offentliggjorte afgørelser efter pantbekendtgørelsen blev fundet på de besøgte sider."
+  },
+  {
+   "batch": "b07",
+   "note": "kilde-huslejenaevn-dk (ikke i min batch): kilder og API-værdi hviler på cms.huslejenaevn.dk/umbraco/delivery-ruter og identifikatorer på en JS-asset. Det ligner udokumenterede ruter; kontrollér, at API tilbydes på en side."
+  },
+  {
+   "batch": "b07",
+   "note": "naevn-huslejenaevn: adgang og opdatering hviler på Lovguiden og gamle ministersvar. adgang.note henviser til samme CMS-rute."
+  },
+  {
+   "batch": "b07",
+   "note": "plan-risikobaseret-dimensionering og vejl-brs-vejledninger er uenige: den ene siger, at 2025-vejledningen erstattede 2019-vejledningen, den anden 2010-vejledningen. brs.dk's dimensioneringsside viser 2010-vejledningen som historisk materiale."
+  },
+  {
+   "batch": "b07",
+   "note": "plan-risikobaseret-dimensionering: brs.dk skriver 'BEK nr. 1211 af 23. oktober 2025', registry 13/10/2025. Kontrollér mod Retsinformation."
+  },
+  {
+   "batch": "b07",
+   "note": "vejl-brs-vejledninger: brs.dk viser nu en brandsynsvejledning 2026 (26/5/2026) og markerer 2025-udgaven HISTORISK; spørgsmålet i note om den aktuelle link-URL kan afklares fra meddelelsessiden."
+  },
+  {
+   "batch": "b05",
+   "note": "kilde-parallelsamfundslister: note siger, at listen over omdannelsesområder for 2026 ikke er set; den linkes fra https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/parallelsamfund sammen med lister over udsatte boligområder, forebyggelsesområder og kombineret udlejning"
+  },
+  {
+   "batch": "b05",
+   "note": "kilde-parallelsamfundslister licens: nuværende værdi er en egen juridisk slutning med lovguiden.dk og themis.dk som kilder; baebm.dk har ingen vilkårstekst, der kan erstatte den"
+  },
+  {
+   "batch": "b05",
+   "note": "org-udbetaling-danmark: dokumenttyper har kun afgørelse; ATP udgiver også UDK's årsrapporter 2015-2025"
+  },
+  {
+   "batch": "b05",
+   "note": "org-seniorpensionsenheden: dokumenttyper har kun afgørelse; ATP udgiver også årsrapporter 2021-2025"
+  },
+  {
+   "batch": "b05",
+   "note": "tilsyn-bevismiddeltilsynet: dokumenttyper har kun tilsynsrapport; sitet udgiver også årsberetninger, årsrapporter (sammen med Politiklagemyndigheden) og statistik over orienteringssager"
+  },
+  {
+   "batch": "b06",
+   "note": "kilde-huslejenaevn-dk: adgang 'API' (verificeret) og dokumenttyper hviler på cms.huslejenaevn.dk/umbraco/delivery/api-adresser; kontrollér, at webstedet selv tilbyder API'et. Ellers er det en udokumenteret rute, som briefen forbyder. Forsiden er en scriptskal, så jeg har ikke kunnet se det."
+  },
+  {
+   "batch": "b06",
+   "note": "naevn-beboerklagenaevn: adgang.note siger 'databaserne kan fås via API' på samme grundlag, og opdatering.versionshistorik ('Fireårige beskikkelsesperioder') beskriver nævnets beskikkelse, ikke dokumenternes historik."
+  },
+  {
+   "batch": "b06",
+   "note": "naevn-beboerklagenaevn: licens er en slutning ud fra ophavsretslovens § 9 og ikke vilkår fra nodens eget websted."
+  },
+  {
+   "batch": "b06",
+   "note": "raad-raadgivende-udvalg-trossamfund: udvalgets side på blkm.dk nævner stadig 'By-, Land- og Kirkeministeriet' i teksten, mens sidefoden siger 'Sundheds- og Kirkeministeriet'."
+  },
+  {
+   "batch": "b11",
+   "note": "VIGTIGST, kilde-ds-webshop og alle std-*-noder: https://www.ds.dk/da/kundeservice/ai-vilkaar kræver licens for at bruge danske standarder i AI-værktøjer, tillader kun lukket internt miljø og siger, at tekst- og datamining-reglerne ikke giver grundlag. Standardtekst bør ikke i søgekorpusset uden aftale."
+  },
+  {
+   "batch": "b11",
+   "note": "std-dansk-standard, std-ds-418, std-ds-en-1717, std-ds-hd-60364: det verificerede licens-felt nævner ikke AI-vilkårene."
+  },
+  {
+   "batch": "b11",
+   "note": "std-ds-en-1717: nodens temaside linker til webshopadressen for DS/EN 1717:2002 (ds-en-1717-2002), mens registry'et angiver DS/EN 1717:2025+A1:2026 som nyeste udgave. Den nyere udgave er ikke efterprøvet."
+  },
+  {
+   "batch": "b11",
+   "note": "kilde-domsdatabasen: adgang (verificeret) mangler RSS; https://domsdatabasen.dk/abonner-paa-domme/ tilbyder RSS-feeds."
+  },
+  {
+   "batch": "b11",
+   "note": "kilde-domsdatabasen: adgang-noten siger, at API-dokumentationen ikke er set. Vejledningen om API-adgang (version 1.3, 22/1/2024) beskriver et REST API med dokumenter i HTML, visse historiske i PDF, og højst ét ændringsdownload om dagen. Feltets kilder omfatter lovguiden.dk."
+  },
+  {
+   "batch": "b10",
+   "note": "sty-patent-og-varemaerkestyrelsen: PVSonline-vilkårene (https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline) kræver, at databasen kun benyttes via styrelsens hjemmeside, og forudgående tilladelse til kommerciel eller usædvanlig brug. Afklar før ingest. Jeg hentede ikke flere sider derfra efter at have læst dem, ud over review-kommandoens efterprøvning af citaterne."
+  },
+  {
+   "batch": "b10",
+   "note": "sty-patent-og-varemaerkestyrelsen: PVSonline (søgedatabasen) og Tidender (digitalt arkiv) findes ikke som dokumentkilde-noder i det, jeg har set i batchen; ikke kontrolleret mod hele registry'et."
+  },
+  {
+   "batch": "b10",
+   "note": "raad-det-dyreetiske-raad: om-rådet-siden linker til cirkulære nr. 9418 af 4. juli 2013 (retsinformation.dk/eli/retsinfo/2013/9418); ikke læst, men kan være relevant for notens spørgsmål om forretningsordenen."
+  },
+  {
+   "batch": "b10",
+   "note": "licens 'ikke relevant (instans)' på raad-dataraadet, tilsyn-datatilsynet, raad-det-centrale-handicapraad, raad-det-dyreetiske-raad, raad-det-veterinaere-sundhedsraad og sty-digitaliseringsstyrelsen er ubelagt og bliver stående; overvej at fjerne 'sandsynlig'."
+  },
+  {
+   "batch": "b10",
+   "note": "sty-dmi-kort-og-grunddata: vilkårssiden taler stadig om Klimadatastyrelsen, ikke DMI, Kort og Grunddata; CC BY 4.0 gælder frie geografiske data, ikke nødvendigvis sidens tekster eller DMI's data."
+  },
+  {
+   "batch": "b13",
+   "note": "kilde-energidataservice licens (verificeret): /terms-and-conditions undtager Day-Ahead Prices, Elspot Prices, Imbalance Price, Gas Daily Balancing Price og Gas Monthly Neutral Price fra CC BY 4.0. Registry-teksten nævner ingen undtagelser."
+  },
+  {
+   "batch": "b13",
+   "note": "org-energinet licens og adgang (verificeret): www.energinet.dk/robots.txt har 'Content-Signal: search=yes,ai-train=no,use=reference', Disallow for bl.a. ClaudeBot, anthropic-ai og CCBot og et forbehold efter DSM-direktivets art. 4. Det er relevant for korpus-ingest og står ikke i registry'et."
+  },
+  {
+   "batch": "b13",
+   "note": "kilde-ens-dk, sty-energistyrelsen, vejl-ens-energivejledninger: ens.dk/om-os/datapolitik har eksplicitte genbrugsvilkår. Noter om at vilkår ikke er fundet eller er uafklarede, er forældede."
+  },
+  {
+   "batch": "b13",
+   "note": "plan-varmeplanlaegning: node-url er Energistyrelsens guide til kollektive varmeforsyningsanlæg, mens dokumenterne (projektgodkendelser, varmeplaner) ligger på kommunale sites; url passer dårligt til noden."
+  },
+  {
+   "batch": "b13",
+   "note": "sty-energistyrelsen adgang: den gamle note siger, at der intet API findes til ens.dk eller EMO. Det kan ikke citeres og er udeladt."
+  },
+  {
+   "batch": "b15",
+   "note": "kilde-edpb-retningslinjer: url (markeret verificeret) videresender nu til https://www.edpb.europa.eu/public-consultations_en (kun høringer). Retningslinjerne findes på /documents_en. url og kilderne til identifikatorer og dokumenttyper bør efterses."
+  },
+  {
+   "batch": "b15",
+   "note": "kilde-edpb-oss-register: url videresender nu til https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en."
+  },
+  {
+   "batch": "b15",
+   "note": "kilde-edpb-oss-register: registersiden oplyser, at ikke alle afgørelser er med (bl.a. DE Niedersachsen, LT og NL helt eller delvist). Det bør stå i note."
+  },
+  {
+   "batch": "b15",
+   "note": "eu-dir-2008-105 og eu-dir-2022-2555: dokumenttyper.bindende er 'ukendt', mens de andre direktiver har 'bindende' (set i batchfilen, ikke undersøgt)."
+  },
+  {
+   "batch": "b16",
+   "note": "kilde-familieretshuset-lovsamling: dokumenttyper mangler vejledning; siden /lovsamling/adoption/ har afsnittet 'Vejledninger og cirkulærer' med VEJ-dokumenter (ikke leveret, feltet var verificeret)."
+  },
+  {
+   "batch": "b16",
+   "note": "kilde-eu-tidende: licens (sandsynlig) hviler på tredjepartssider (lawplayer.com, emsa.europa.eu) og en ulæst EUR-Lex-meddelelse."
+  },
+  {
+   "batch": "b16",
+   "note": "kilde-eurlex-nim: licens (sandsynlig) citerer EUR-Lex-sider, der nu svarer med botcheck; adgang med API er kun udledt af Cellar, ikke efterprøvet."
+  },
+  {
+   "batch": "b16",
+   "note": "eu-reg-2016-679 og eu-dir-2016-680: publications.europa.eu leverer dansk XHTML og PDF via /resource/celex/; noden 'eu-reg-2016-679' nævner i note kun den engelske EU-Tidende L 119 dér."
+  },
+  {
+   "batch": "b16",
+   "note": "eu-reg-2013-575 og eu-dir-2024-1711: url peger på eur-lex, som svarer med botcheck; op.europa.eu eller Cellar kan hentes."
+  },
+  {
+   "batch": "b14",
+   "note": "sty-erhvervsstyrelsen: adgang.note ('Ingen API kendt') er forkert. https://erhvervsstyrelsen.dk/registre tilbyder CSV og webservice for bl.a. autorisationsregistret, og /registre/autorisationsregister/export-info dokumenterer JSON-eksport. Feltet er verificeret og derfor ikke rettet."
+  },
+  {
+   "batch": "b14",
+   "note": "sty-erhvervsstyrelsen: noten siger, at sik.dk-indhold er på vej; https://erhvervsstyrelsen.dk/sikdk-er-lukket siger, at sik.dk lukkede 18/12/2026 og at registrene nu er samlet på erhvervsstyrelsen.dk. Registrene mangler muligvis som datakilde."
+  },
+  {
+   "batch": "b14",
+   "note": "vejl-sik-vejledninger: dokumenttyper.note og adgang.vaerdier bør tjekkes mod de omskrevne vejledninger; vejledningsoversigten viser 212 vejledninger for hele styrelsen, ikke kun de tidligere SIK-områder."
+  },
+  {
+   "batch": "b14",
+   "note": "naevn-erstatningsnaevnet: url https://www.erstatningsnaevnet.dk/ omdirigerer til https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet."
+  },
+  {
+   "batch": "b14",
+   "note": "eu-acer: dokumenttyper.kilder peger på REMIT-vejledningens 3. udgave; den gældende udgave på https://www.acer.europa.eu/remit/about-remit/remit-guidance er 6.1."
+  },
+  {
+   "batch": "b14",
+   "note": "eu-domstolen: adgang.note (verificeret) siger, at InfoCuria opdateres dagligt med kilde i FAQ-siden p1_1000069819, som nu svarer 403. Lanceringsartiklen siger ikke 'dagligt'."
+  },
+  {
+   "batch": "b14",
+   "note": "eu-echa: url-, hjemmel- og adgangsfelterne hviler på sekundære kilder (AIHA, textination, LinkedIn, certifico)."
+  },
+  {
+   "batch": "b17",
+   "note": "kilde-fln-aarsrapporter: listen på fln.dk er ikke kun Flygtningenævnets egne årsrapporter. 2019 er Udlændinge- og Integrationsdepartementets 'Finansielt regnskab', 2023 og 2024 er Hjemrejsestyrelsens årsrapporter, og 2014 er ifølge filnavnet Civilstyrelsens. Navn, dokumenttype og versionshistorik bør rettes."
+  },
+  {
+   "batch": "b17",
+   "note": "org-ankenaevnet-for-fondsmaeglerselskaber: noten siger, at databasens dækning ikke er undersøgt. Søgesiden tilbyder kun Pengeinstitutter, Realkreditinstitutter, Investeringsfonde og Basal erhvervskonto; nævnets afgørelser ligger på en egen liste som PDF."
+  },
+  {
+   "batch": "b17",
+   "note": "kilde-finanstilsynet-tilsynsreaktioner: hvidvasklovens § 55, stk. 2 (LBK 433/2026) siger, at offentliggjorte reaktioner forbliver på hjemmesiden i mindst 5 år. Det er udeladt af versionshistorik, fordi citatet ikke er fra kildens egen side; det kan evt. stå i note."
+  },
+  {
+   "batch": "b12",
+   "note": "std-ds-469: en søgning viser DS 469:2013/Till.1:2026 (webshop.ds.dk M401429); det mangler i identifikatorer. Ikke efterprøvet, siden kan ikke læses uden script."
+  },
+  {
+   "batch": "b12",
+   "note": "std-ds-432 og std-ds-469: Molio-kilderne i det gamle opdatering-felt svarer 404."
+  },
+  {
+   "batch": "b12",
+   "note": "kilde-retskrivningsordbogen: noten om, at adgang og licens ikke er belagt, er forældet efter denne runde. identifikatorer bør opdateres efter 5/1-2027, hvor version 5.2 afløser 5.1."
+  },
+  {
+   "batch": "b12",
+   "note": "tilsyn-dyreforsoegstilsynet: tilsynets side om rådet skriver stadig, at medlemmerne udpeges af ministeren for fødevarer, landbrug og fiskeri; nodens ministerium er min-natur-og-dyrevelfaerd. Kontrollér."
+  },
+  {
+   "batch": "b12",
+   "note": "naevn-ankenaevnet-paa-energiomraadet: dokumenttyper hviler bl.a. på lovguiden.dk, som ikke må hentes."
+  },
+  {
+   "batch": "b21",
+   "note": "kilde-huslejenaevn-dk: de verificerede felter adgang, dokumenttyper og url hviler på cms.huslejenaevn.dk/umbraco/delivery/api, en udokumenteret JSON-rute, som briefet forbyder at kalde. identifikatorer hviler på en script-fil. Bør kontrolleres igen."
+  },
+  {
+   "batch": "b21",
+   "note": "kilde-huslejenaevn-dk: den gamle opdatering-værdi (sandsynlig) bygger på eu.dk, ft.dk, kk.dk og sm.dk, ikke på nodens eget websted. Feltet står uændret."
+  },
+  {
+   "batch": "b21",
+   "note": "kilde-hoeringsportalen: adgang (verificeret HTML, PDF) mangler RSS/Atom. https://hoeringsportalen.dk/Syndication og /Syndication/HearingsFeed tilbyder feeds, og About-siden omtaler RSS-feed."
+  },
+  {
+   "batch": "b21",
+   "note": "kilde-hoeringsportalen: adgang.note siger 'Portalens indgang er ikke set'. Forsiden, /About, /Syndication og /Hearing kan hentes. Søgelisten på /Hearing kræver JavaScript."
+  },
+  {
+   "batch": "b21",
+   "note": "naevn-jernbanenaevnet: nodens side om opgaver siger, at nævnets øvrige medlemmer udpeges af erhvervsministeren, mens ministerium er min-by-land-og-transport. Siden kan være forældet; ressort er ikke undersøgt her."
+  },
+  {
+   "batch": "b21",
+   "note": "kilde-jurabibliotek: adgang og opdatering (sandsynlig) stammer fra sider på jurabibliotek.ai/.dk, selvom de verificerede vilkår forbyder maskinel tilgang uden aftale. Orkestratoren bør tage stilling til, om domænet må hentes igen."
+  },
+  {
+   "batch": "b19",
+   "note": "org-finansiel-stabilitet: fs.dk/ansvarsfraskrivelse forbyder gengivelse, kopiering og videredistribution uden skriftligt samtykke; bør holdes ude af korpus eller kræve tilladelse."
+  },
+  {
+   "batch": "b19",
+   "note": "kilde-forsyningstilsynet-afgoerelser: opdatering byggede på lovguiden.dk (nu erstattet). Databasens FAQ har ifølge et søgeresultat et svar 'Ja' til deling af indhold, men siden udfyldes af script og er ikke læst; bør læses i en browser."
+  },
+  {
+   "batch": "b19",
+   "note": "naevn-fredningsnaevn: den gamle adgang-note henviser til naturstyrelsen.dk og MFKN, men fredningsnaevn.dk udgiver selv kendelser som PDF under Annonceringer."
+  },
+  {
+   "batch": "b19",
+   "note": "kilde-folketingstidende: licensteksten bygger på ft.dk-vilkår, der ikke er set, og en slutning om ophavsretslovens § 9; begge værter svarer med botkontrol."
+  },
+  {
+   "batch": "b19",
+   "note": "naevn-fredningsnaevn og vejl-forsyningstilsynet-vejledninger: licensteksterne er egne juridiske slutninger uden belæg fra sitet."
+  },
+  {
+   "batch": "b22",
+   "note": "kilde-ugeskrift-for-retsvaesen and org-karnov-group: Karnov's licence terms (PDF, 12.10.26) reserve all rights, including text and data mining under DSM art. 4. A corpus must not ingest Karnov content. The UfR note ('Ikke søgt; baseret på faglig viden') should be updated."
+  },
+  {
+   "batch": "b22",
+   "note": "kilde-ugeskrift-for-retsvaesen: the old licens text about Schultz v. Karnov on use of UfR numbers (source plesner.com) is dropped by the rettelse. Consider moving it to note."
+  },
+  {
+   "batch": "b22",
+   "note": "naevn-ankenaevn-koebenhavn: kk.dk publishes annual xlsx files with rows for all of the board's rent-size decisions (statistics pages, 2022-2025). These are case data, not decision texts. The node note and ingest assessment do not mention them."
+  },
+  {
+   "batch": "b22",
+   "note": "naevn-ankenaevn-koebenhavn: the rettelser drop the old adgang and opdatering remarks on huslejenaevn.dk, Lovguiden and the 'Aftale om fremtidens huslejenævn' reorganisation risk. The latter belongs in note."
+  },
+  {
+   "batch": "b22",
+   "note": "tilsyn-vandsektortilsynet, raad-konkurrenceraadet, sty-konkurrence-og-forbrugerstyrelsen: kfst.dk has no reuse terms. The vandsektortilsyn licens remains an unquoted section 9 inference."
+  },
+  {
+   "batch": "b23",
+   "note": "plan-klimatilpasning: noten 'vedtagelsen ikke bekræftet pr. 28/10/2026' ser forældet ud. PLST-nyhed, opdateret 18/12/2026, siger, at de nye regler træder i kraft 1/1/2027, og at vejledningen udkommer i uge 1 2027 (https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning)."
+  },
+  {
+   "batch": "b23",
+   "note": "plan-klimatilpasning: det gamle opdatering.versionshistorik med lovforløbet (L 86, L 22, høringer) erstattes af planstatus i Plandata. Flyt evt. lovforløbet til note, før det går tabt ved apply."
+  },
+  {
+   "batch": "b23",
+   "note": "naevn-ekspropriationskommissionerne: adgang, licens og opdatering dækker kun Det Jyske Kommissariat (kommissarius.dk). Øerne og taksationskommissionerne er ikke undersøgt."
+  },
+  {
+   "batch": "b27",
+   "note": "kilde-ean-afgoerelser: url peger på en enkelt PDF-kendelse fra 2021; portalen er https://ean.naevneneshus.dk (linket fra nævnssiden)."
+  },
+  {
+   "batch": "b27",
+   "note": "kilde-ean-afgoerelser: adgang (verificeret) har kun PDF og mangler portalen; dens sitemap har adresser til enkeltafgørelser under /afgoerelse/."
+  },
+  {
+   "batch": "b27",
+   "note": "kilde-ean-afgoerelser: licens (verificeret) har en kilde på themis.dk, som ikke er nævnets eget site."
+  },
+  {
+   "batch": "b27",
+   "note": "kilde-fkn-afgoerelser: nævnets side (dateret 14.12.2026) siger, at nævnet fra 1. januar 2027 kan offentliggøre alle afgørelser anonymiseret. opdatering og note bør ses igennem efter den dato."
+  },
+  {
+   "batch": "b27",
+   "note": "kilde-dnfe-kendelser: den verificerede opdatering kilder til /api/sitesettings, en udokumenteret JSON-rute, som ikke bør bruges som kilde."
+  },
+  {
+   "batch": "b25",
+   "note": "kilde-dma: adgang (verificeret) siger, at intet API er fundet, men dma.mst.dk's forside linker en WFS-service (https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities; svarer 200) og en listeservice. WFS-svaret har titlen 'Miljoeaktoerer'; om den også giver dokumenter, er ikke undersøgt."
+  },
+  {
+   "batch": "b25",
+   "note": "sty-motorstyrelsen: dokumenttyper har kun styresignal, men motorst.dk/bindende-svar viser, at styrelsen også træffer afgørelser om bindende svar."
+  },
+  {
+   "batch": "b25",
+   "note": "naevn-miljoemaerkenaevnet: nævnets side siger stadig, at medlemmerne udpeges af miljøministeren; registry har klima-, energi- og forsyningsministeren siden 3/6/2026. Klageafgørelser er ikke set publiceret på siden."
+  },
+  {
+   "batch": "b29",
+   "note": "kilde-teleklagenaevn-afgoerelser: adgang=API (verificeret) hviler på en udokumenteret JSON-rute (/api/publication, /api/sitesettings); API bør fjernes. identifikatorer hviler på samme rute."
+  },
+  {
+   "batch": "b29",
+   "note": "naevn-teleklagenaevnet: identifikatorer hviler på den udokumenterede rute /api/publication."
+  },
+  {
+   "batch": "b29",
+   "note": "kilde-rn-kendelser: opdatering (verificeret, 'hver mandag') hviler på /api/sitesettings, en udokumenteret rute."
+  },
+  {
+   "batch": "b29",
+   "note": "kilde-rn-kendelser: rettelsen af adgang fjerner HTML, fordi afgørelsessiderne udfyldes med script og ikke kan citeres. Portalen viser dem sandsynligvis i en browser; orkestratoren bør tage stilling."
+  },
+  {
+   "batch": "b29",
+   "note": "naevn-teleklagenaevnet: note og nævnsside nævner kun Erhvervsstyrelsen og Energistyrelsen, men årsberetningen for 2025 omtaler også en sag om Digitaliseringsstyrelsens afgørelse."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-byggeklageenheden: licens bygger på ubelagt juridisk slutning (ophavsretslovens § 9); ingen side på naevneneshus.dk siger det."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-erhvervsankenaevnet: licens er ligeledes en ubelagt juridisk slutning."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-konkurrenceankenaevnet: licens er ligeledes ubelagt. Nævnets egen side siger, at afgørelser offentliggøres på kfst.dk."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-byggeklageenheden: adgang.note (allerede verificeret) siger, at portalens søgeside og fuldstændighed ikke er set; byg.naevneneshus.dk/sitemap.xml lister ca. 2400 afgørelsessider."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-forbrugerklagenaevnet: fra 1/1/2027 kan nævnet beslutte at offentliggøre alle afgørelser anonymiseret (siden 'tidligere-afgoerelser', dateret 14.12.2026). Adgang og note bør genbesøges efter den dato."
+  },
+  {
+   "batch": "b28",
+   "note": "naevn-byfornyelsesnaevnet, naevn-ankenaevnet-patenter-varemaerker m.fl.: afgørelsesportalerne har sitemap.xml med afgørelsesadresser, men siderne er script-skaller, så adgang kan ikke belægges med citat."
+  },
+  {
+   "batch": "b26",
+   "note": "vejl-vindmoeller: url (mst.dk/media/k13eat4o/...jan2022.pdf), verificeret, svarer 404 den 23/12/2026; mst.dk's side om vindmøllestøj linker stadig til den. url, adgang, hjemmel og dokumenttyper bygger på den."
+  },
+  {
+   "batch": "b26",
+   "note": "vejl-vindmoeller: Retsinformations metadata for VEJ 9317 nævner 'Sundheds- og Kirkeministeriet', mens noden har min-by-land-og-transport. Kun set i rå XML; bør efterprøves."
+  },
+  {
+   "batch": "b26",
+   "note": "vejl-indsatsprogrammer: url og titel peger på udgaven af 3. april 2025 af VEJ 9210/2024, som er erstattet af VEJ nr. 10254 af 18/12/2025."
+  },
+  {
+   "batch": "b26",
+   "note": "vejl-indsatsprogrammer: ministerium min-natur-og-dyrevelfaerd stemmer med VEJ 10254 (udsteder SGAV); nodens note om usikker udgiverstyrelse kan lukkes."
+  },
+  {
+   "batch": "b26",
+   "note": "kilde-apv-afgoerelser og kilde-dkbb-afgoerelser: verificerede felter (url, opdatering, identifikatorer, dokumenttyper) citerer udokumenterede JSON-ruter (/api/sitesettings, /api/publication/ID), som rundens regler ikke tillader."
+  },
+  {
+   "batch": "b26",
+   "note": "kilde-bke-afgoerelser: noten siger, at portalen ikke er set; portalens sitemap.xml lister afgørelsessider. hjemmel citerer naevneneshus.dk; siden .../byggeklageenheden/om-naevnet/ findes ikke."
+  },
+  {
+   "batch": "b26",
+   "note": "sty-kystdirektoratet: kyst.dk videresender nu til mst.dk. Afgørelser fra 21. december 2026 på mst.dk underskrives stadig 'Kystdirektoratet'."
+  },
+  {
+   "batch": "b26",
+   "note": "sty-miljoestyrelsen: adgang-noten siger, at Kystdirektoratets afgørelser også ligger på kyst.dk/media/...; ikke efterprøvet, men kyst.dk's forside videresender til mst.dk."
+  },
+  {
+   "batch": "b24",
+   "note": "min-natur-og-dyrevelfaerd: url https://mgtp.dk/ (verificeret) viderestiller med 301 via www.mgtp.dk til https://www.mndv.dk/. Notens 'et nyt domæne efter 3/6/2026 er ikke set' er forældet."
+  },
+  {
+   "batch": "b24",
+   "note": "min-natur-og-dyrevelfaerd: mndv.dk/nyheder har stadig teksten 'Find nyheder fra Ministeriet For Grøn Trepart' (kun til orientering)."
+  },
+  {
+   "batch": "b24",
+   "note": "reg-lbf-regulativer: PDF'en lbf.dk/media/rgaiajyv/regulativ-renovering-november-2023.pdf i den gamle kilde kan ikke længere hentes."
+  },
+  {
+   "batch": "b24",
+   "note": "reg-lbf-regulativer: LBF Orienterer 1018 (18/12-2026) melder, at Landsbyggefondens rammer videreføres i 2027. Selve siden er ikke læst, så tjek det mod noten om rammer efter 2026."
+  },
+  {
+   "batch": "b24",
+   "note": "fond-landsbyggefonden: den verificerede adgang har som kilde den gamle adresse /om-lbf/aarsberetninger/; siden ligger nu på /om-landsbyggefonden/aarsberetninger."
+  },
+  {
+   "batch": "b24",
+   "note": "naevn-procesbevillingsnaevnet: url er en lex.dk-artikel, ikke nævnets eget site. lex.dk's vilkår ('begrænset genbrug') må ikke bruges som nævnets licens."
+  },
+  {
+   "batch": "b24",
+   "note": "kilde-miljoeportal: den verificerede adgang og licens hviler på miljoeportal.dk og support.miljoeportal.dk, som nu viser bot-tjek for automatiske hentninger."
+  },
+  {
+   "batch": "b24",
+   "note": "kilde-dk-jord: lov om forurenet jord er nu LBK 964 af 19/10/2026 ifølge Retsinformations henvisninger for BEK 658/2014."
+  },
+  {
+   "batch": "b30",
+   "note": "vejl-fob-myndighedsguiden: adgang (verificeret) har ELI blandt værdierne, og noten handler generelt om vejledninger på Retsinformation, ikke om guiden. identifikatorer på samme node siger, at guiden intet VEJ-nr. har i Retsinformation. ELI ser forkert ud."
+  },
+  {
+   "batch": "b30",
+   "note": "vejl-fob-myndighedsguiden: licens indeholder en anbefaling ('Status bør angives som ...') og hviler på lovguiden.dk; den står uændret."
+  },
+  {
+   "batch": "b30",
+   "note": "kilde-patienterstatningen-afgoerelser: note siger, at opdateringsfrekvens ikke er fundet; det bliver forældet, når opdatering flettes."
+  },
+  {
+   "batch": "b30",
+   "note": "min-oekonomi-og-indenrigs, kilde-fob-database, ombud-folketingets-ombudsmand: licens står på ophavsretsloven § 9 (min-oekonomi også via lovguiden.dk), ikke på vilkår fra sitet; ombudsmandsdelen er efter egen tekst en slutning."
+  },
+  {
+   "batch": "b31",
+   "note": "vejl-nationale-interesser: opdatering.versionshistorik 'ældre udgaver ikke fundet' ser forkert ud. plst.dk/landsplanlaegning/nationale-interesser siger, at oversigten fra 1/10/2025 erstatter oversigten fra 2023, og plst.dk's sitemap har en publikationsside fra 2018 om samme oversigt (ikke åbnet)."
+  },
+  {
+   "batch": "b31",
+   "note": "vejl-nationale-interesser: opdatering hviler på lovguiden.dk, selv om PLST's egen side oplyser udgivelsesdatoen."
+  },
+  {
+   "batch": "b31",
+   "note": "Planområdet (bl.a. sty-plan-og-landdistriktsstyrelsen): plst.dk skriver (09-12-2026, opdateret 18/12), at nye klimatilpasningsregler træder i kraft 1/1/2027, og at den endelige vejledning offentliggøres i uge 1 2027. Genbesøg efter den dato."
+  },
+  {
+   "batch": "b35",
+   "note": "vejl-miljoevurdering-planer og vejl-planloven-vejledninger: det gamle licens.hjemmel ('Lov om ophavsret § 9 (fortolkning)') bliver stående efter fletning, for check afviser nøglen i en rettelse; fjern det i hånden."
+  },
+  {
+   "batch": "b35",
+   "note": "vejl-individuel-maaling: note siger 'Ifølge søgeresultatet ... URL'en er ikke set direkte'; dokumentet er nu åbnet og står som (Gældende), så noten er forældet."
+  },
+  {
+   "batch": "b35",
+   "note": "vejl-lokalplanlaegning: Retsinformations dokumentdata for 2009/9922 nævner Erhvervsministeriet, noden står under min-by-land-og-transport; sandsynligvis forældet ressortfelt, ikke undersøgt."
+  },
+  {
+   "batch": "b35",
+   "note": "vejl-naturbeskyttelse-vejledninger: licensen dækker kun udgaverne på Retsinformation; vilkår for MST-publikationerne på mst.dk er ikke fundet (ét søgekald, mst.dk ikke gennemgået)."
+  },
+  {
+   "batch": "b35",
+   "note": "vejl-planloven-vejledninger: vilkår for udgaverne på plst.dk er ikke undersøgt."
+  },
+  {
+   "batch": "b37",
+   "note": "raad-el-og-gasteknisk-sikkerhed: url og kilderne til det verificerede felt adgang er døde. De prøvede sik.dk-sider (rådssiden, rådsmødet 20/3-2025, nyheder/884) viderestiller til erhvervsstyrelsen.dk/energi-produkter-og-sundhed, hvor rådet ikke ses omtalt. En websøgning siger, at sik.dk lukkede 18/12-2026 (ikke bekræftet på en officiel side). 'HTML på sik.dk' holder ikke længere."
+  },
+  {
+   "batch": "b37",
+   "note": "raad-el-og-gasteknisk-sikkerhed: værdien 'funktionsperioden udløber 31/12/2026' i opdatering kunne ikke belægges. BEK 1170/2024 ophæves ifølge nodens note 1/1-2027, så status bør vurderes om få dage."
+  },
+  {
+   "batch": "b32",
+   "note": "org-ramboll-certificering: Rambølls vilkår forbyder gengivelse, permanent lagring og retransmission uden skriftlig tilladelse; må ikke ingestes uden tilladelse."
+  },
+  {
+   "batch": "b32",
+   "note": "sty-politiklagemyndigheden: løbende referatsamling under Afgørelser (fra 9/12/2026) mangler som dokumentkildenode og udsteder-kant (lagt under huller)."
+  },
+  {
+   "batch": "b32",
+   "note": "sty-politiklagemyndigheden: dokumenttyper nævner ikke de offentliggjorte referater."
+  },
+  {
+   "batch": "b32",
+   "note": "plan-detailhandel-hovedstadsomraadet og plan-fingerplan-2019: Retsinformations gældende hjemmelslov er nu LBK 572/2024, mens hjemmel henviser til LBK 287/2018, som bekendtgørelserne er udstedt efter."
+  },
+  {
+   "batch": "b32",
+   "note": "plan-fingerplan-2019: oplysningerne om revisionen igangsat i 2025 udgik af opdatering (kilder på andre sites); flyt evt. til note."
+  },
+  {
+   "batch": "b33",
+   "note": "plan-kyst-sommerhusomraader-2025 and plan-kyst-udviklingsomraader-2025: opdatering said in force 1/10/2025, but both BEK texts say 2 October 2025 (fixed in the rettelser; check any other field or note repeating 1/10 as the in-force date)."
+  },
+  {
+   "batch": "b33",
+   "note": "plan-kyst-sommerhusomraader-2025: note refers to ministry id min-by-land-og-kirke, which is not in the current ministry id list."
+  },
+  {
+   "batch": "b18",
+   "note": "kilde-fln-beretninger: den rå listeside har ingen poster (kun 'Senest opdateret: 21-06-2018'); de verificerede felter adgang og opdatering (tilbage til 1983-1987) bør kontrolleres mod den side"
+  },
+  {
+   "batch": "b18",
+   "note": "raad-menighedsraadene, tilsyn-biskopperne, tilsyn-provstiudvalgene: den nye licens gælder folkekirken.dk's egne tekster, ikke organernes afgørelser; må ikke læses som genbrugsvilkår for afgørelser"
+  },
+  {
+   "batch": "b18",
+   "note": "raad-menighedsraadene: websøgningen viste en anden adresse for samme side (/om-folkekirken/organisation/sogn/...); den registrerede adresse svarer stadig 200"
+  },
+  {
+   "batch": "b39",
+   "note": "Vigtigst: slks.dk's copyright-tekst (https://slks.dk/om-styrelsen/om-slksdk/) siger, at materialet ikke må kopieres i digital form eller anvendes kommercielt. Det rammer alle slks-noder og korpusindhentning; afklar med styrelsen."
+  },
+  {
+   "batch": "b39",
+   "note": "vejl-lokalplaner-og-kulturarv og vejl-save: licens har en gammel nøgle 'hjemmel' (Lov om ophavsret § 9 (fortolkning)). check afviser nøglen i en rettelse, så den bliver stående under den nye sikkerhed. Fjern den i hånden efter apply."
+  },
+  {
+   "batch": "b39",
+   "note": "sty-slots-og-kulturstyrelsen: note siger, at url peger på guiden 'Lokalplaner og kulturarv', men url er https://slks.dk/."
+  },
+  {
+   "batch": "b39",
+   "note": "sty-slots-og-kulturstyrelsen: verificeret dokumenttyper og adgang har kilder på lovguiden.dk og landskabsarkitekter.dk (ikke egne sider)."
+  },
+  {
+   "batch": "b39",
+   "note": "raad-det-saerlige-bygningssyn: note gentager sig selv (to sammenføjede versioner)."
+  },
+  {
+   "batch": "b39",
+   "note": "naevn-ophavsretslicensnaevnet: adgang mangler PDF. Kendelserne linkes som .pdf-filer, men ingen blev åbnet efter vilkårslæsningen."
+  },
+  {
+   "batch": "b34",
+   "note": "vejl-forvaltningsloven (adgang): HTML og PDF er sandsynligvis forkerte eller i hvert fald ubekræftede. ELI-XML for retsinfo/1986/11740 har kun metadata, og /api/pdf/60828 svarer 404 (set 23/12/2026)."
+  },
+  {
+   "batch": "b34",
+   "note": "vejl-almen-udlejning, vejl-boernesagkyndige-undersoegelser, vejl-bygge-anlaegsaffald-2019 (licens): den gamle nøgle 'hjemmel' ('Lov om ophavsret § 9 (fortolkning)') overlever rettelsen, fordi check afviser nøglen i en rettelse. Fjern den ved fletningen."
+  },
+  {
+   "batch": "b34",
+   "note": "vejl-at-bygge-og-anlaeg: de verificerede felter adgang, hjemmel og dokumenttyper har 2025/10211/pdf som kilde, som nu er historisk. Gældende er VEJ 10135/2026."
+  },
+  {
+   "batch": "b34",
+   "note": "vejl-boligstoette-satser: de verificerede felter adgang og dokumenttyper (og delvist hjemmel) bygger på 2025/10077, som er historisk. Gældende er VEJ 9336/2026."
+  },
+  {
+   "batch": "b36",
+   "note": "vejl-tilsyn-almen-boligsektor: url (markeret verificeret) giver 404 (sbst.dk/Media/638282160381250827/... redirecter til cdn2.gopublic.dk). SBST's nyhed linker nu https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf (udgivet 26/6/2023). Feltet adgang og dokumenttyper har den døde adresse i kilder."
+  },
+  {
+   "batch": "b36",
+   "note": "vejl-almen-vejledninger: dokumenttyper har samme døde tilsyns-PDF i kilder. Kataloget viser desuden VEJ 9225/2018 (egenkontrol), 9706/2023 (kommunal garanti) og 9593/2025 (sideaktiviteter) som gældende vejledninger på almenområdet, som samlingens identifikatorer ikke nævner."
+  },
+  {
+   "batch": "b36",
+   "note": "sty-styrelsen-for-samfundssikkerhed: adgang (verificeret) siger 'API og RSS er ikke set'. samsik.dk har RSS på https://samsik.dk/feed/."
+  },
+  {
+   "batch": "b36",
+   "note": "sty-social-og-boligstyrelsen: sbst.dk linker et RSS-feed fra nyhedsbrevssiden, og adgang har ikke RSS. Udgivelsessiden siger, at bolig- og byggeriudgivelser ligger i en særlig materialebank."
+  },
+  {
+   "batch": "b36",
+   "note": "sty-social-og-boligstyrelsen: adgang har kun et Retsinformation-dokument som kilde, selv om noten handler om PDF på sbst.dk."
+  },
+  {
+   "batch": "b36",
+   "note": "sty-groen-arealomlaegning-og-vandmiljoe: adgang-noten siger 'PDF under sgavmst.dk/media/', men styrelsen offentliggør nu afgørelser som annonceringer på https://www.sgav.dk/alle-nyheder/annonceringer."
+  },
+  {
+   "batch": "b38",
+   "note": "slks-kilder (kilde-ophavsretslicensnaevnets-kendelser, kilde-radio-og-tv-naevnets-afgoerelser, kilde-slks-fredningsafgoerelser og formentlig alle andre slks.dk-noder): https://slks.dk/om-styrelsen/om-slksdk/ forbyder kopiering af materialet i digital form og kommerciel brug. Det bør afklares før ingest."
+  },
+  {
+   "batch": "b38",
+   "note": "kilde-slks-fredningsafgoerelser: verificeret opdatering.versionshistorik begynder med 'Ingen.' og bygger delvis på en PDF på landskabsarkitekter.dk, altså ikke styrelsens eget site."
+  },
+  {
+   "batch": "b38",
+   "note": "kilde-ophavsretslicensnaevnets-kendelser: slks.dk viser en Sag nr. 133 dateret 06.05.2026, som ikke stod på kum.dk-listen i den tekst, jeg læste. Navnet '(slks.dk og kum.dk)' passer, men kum-listen ser ikke ud til at være ført ajour med nye sager."
+  },
+  {
+   "batch": "b38",
+   "note": "min-sundhed-og-kirke: licens.kilder indeholder lovguiden.dk (sekundær kilde, som agenter ikke må hente). Siden 'Om hjemmesiden' på skim.dk taler stadig om Indenrigs- og Sundhedsministeriet."
+  },
+  {
+   "batch": "b42",
+   "note": "naevn-ankenaevnet-for-tilsynsafgoerelser: noten siger 'Nyt nævn', men stpk.dk har nævnets årsberetninger tilbage til 2021."
+  },
+  {
+   "batch": "b42",
+   "note": "naevn-abortankenaevnet: dokumenttyper nævner kun afgørelse; stpk.dk/viden/publikationer/ har årsberetninger 2018-2025."
+  },
+  {
+   "batch": "b42",
+   "note": "naevn-tvangsbehandlingsnaevnet: dokumenttypen hedder 'årsrapport', stpk.dk kalder den 'årsberetning' (én samlet for 2018-2025)."
+  },
+  {
+   "batch": "b42",
+   "note": "naevn-sundhedsvaesenets-disciplinaernaevn: afgørelser med navn på sundhedspersonen ligger kun på stpk.dk og sundhed.dk i to år. Søgekorpusset skal fjerne dem tilsvarende, ellers opbevarer det navngivne kritikafgørelser længere end kilden."
+  },
+  {
+   "batch": "b42",
+   "note": "licens på alle 9 noder: 'ikke relevant (instans)' står som sandsynlig uden kilder. Noderne har offentliggjorte dokumenter eller klagevejledning, og stpk.dk har ingen fundne genbrugsvilkår; værdien bør være ukendt."
+  },
+  {
+   "batch": "b41",
+   "note": "kilde-statstidende: robots.txt has 'Disallow: /' for all agents, allowing only the front page, faq, contact, about, personaldataprocessing, signing and offentlig/vejledninger. This limits ingest by crawling and should be weighed against the verified adgang note on REST-API access."
+  },
+  {
+   "batch": "b41",
+   "note": "kilde-statstidende: statstidende.dk/about and /faq, both sources of the 'verificeret' adgang, returned only 'You need to enable JavaScript' in raw form on 23/12/2026, so their quotes cannot be re-checked by machine."
+  },
+  {
+   "batch": "b41",
+   "note": "sty-stil: news of 18/12/2026 says external users and systems have no access to the Ministry of Education's IT systems from 23/12/2026 15:00 to 4/1/2027 08:00, with some exceptions. Fetches of the STIL data API in that window may fail."
+  },
+  {
+   "batch": "b41",
+   "note": "kilde-stpk-disciplinaernaevn-afgoerelser: stpk's annual report 2025 says all decisions meeting the listed criteria must be published with the health professional's name, and are published for two years. The dokumenttyper note 'udvalgte afgørelser' misses this, and the corpus needs a removal rule."
+  },
+  {
+   "batch": "b41",
+   "note": "kilde-stpk-klageafgoerelser: the old adgang note also described the Psykiatriske Ankenævn, Abortnævnet, Abortankenævnet and tilsynsafgørelser collections. The new note drops that; check that each has its own node."
+  },
+  {
+   "batch": "b41",
+   "note": "min-statsministeriet: licens (not changed) and dokumenttyper cite lovguiden.dk pages as sources."
+  },
+  {
+   "batch": "b41",
+   "note": "kilde-kgl-res-2024-08-29 and -2026-06-03: licens (not changed) cites lovguiden.dk and danskelove.dk, not any stm.dk page."
+  },
+  {
+   "batch": "b51",
+   "note": "tf-energinet-forskrifter: url er 'ikke fundet', men energinet.dk's sitemap har https://www.energinet.dk/regler/ (ikke åbnet, derfor ikke leveret)."
+  },
+  {
+   "batch": "b51",
+   "note": "tf-energinet-forskrifter: adgang.note siger 'En indeksside er ikke set'; /regler/ bør vurderes, hvis brugen af sitet er afklaret."
+  },
+  {
+   "batch": "b51",
+   "note": "tf-energinet-forskrifter og andre Energinet-noder: energinet.dk/robots.txt forbeholder rettigheder efter DSM art. 4 (ai-train=no, use=reference) og afviser ClaudeBot og anthropic-ai. Afklar, før korpusset henter PDF'er derfra."
+  },
+  {
+   "batch": "b49",
+   "note": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad: url står som 'ikke fundet', men rådet har https://shw.dk/ (SEA HEALTH & WELFARE); noten 'hjemmeside ikke undersøgt' er forældet"
+  },
+  {
+   "batch": "b49",
+   "note": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad: shw.dk's vilkår pkt. 11 forbyder brug af indhold uden udtrykkelig tilladelse; udelad fra korpus uden tilladelse"
+  },
+  {
+   "batch": "b49",
+   "note": "plan-indsatsplan-grundvand: adgang.note siger, at der ikke er fundet nogen national samling, men BEK 1106/2024 §§ 8 og 10 kræver planerne indsendt som pdf til Miljøstyrelsen og oplysninger indberettet via Danmarks Arealinformation med link til planen"
+  },
+  {
+   "batch": "b49",
+   "note": "plan-indsatsplan-grundvand: den gamle Gladsaxe-PDF (kilde i opdatering og identifikatorer) er død"
+  },
+  {
+   "batch": "b49",
+   "note": "plan-indsatsplan-grundvand: licens.tekst er en egen juridisk slutning, kildet til themis.dk og lovguiden.dk, ikke til en officiel side"
+  },
+  {
+   "batch": "b44",
+   "note": "bv-tekniq-vejledninger / org-tekniq: tekniq.dk/brancheviden/fagomraaderne/... viderestiller nu til /din-virksomhed/fagomraaderne/...; url og note (adgang) på bv-tekniq-vejledninger siger det omvendte"
+  },
+  {
+   "batch": "b44",
+   "note": "bv-tekniq-vejledninger: note siger, at EMC-siden nævner LBK 958/2022 som lov; siden selv kalder den skiftevis 'Bekendtgørelse af lov' og lov, hvilket er uden betydning for noden, men EMC-området angives at være reguleret af Klimadatastyrelsen"
+  },
+  {
+   "batch": "b44",
+   "note": "kilde-tilbudsportalen: robots.txt udelukker /tilbudsregister/ og plejefamiliesøgningen; det bør indgå i ingest-vurderingen"
+  },
+  {
+   "batch": "b44",
+   "note": "org-teknologisk-institut: almindelige vilkår for kundeopgaver (sept. 2026) siger, at rapporter kun må anvendes eller gengives i deres helhed; gælder ikke hjemmesiden, men bør ses før indeksering af rapporter"
+  },
+  {
+   "batch": "b47",
+   "note": "kommunale og regionale licensfelter (kilde-kommunale-dagsordener, kommune-redningsberedskaber, kommune-alle): værdien er en juridisk slutning efter ophavsretslovens § 9, ikke vilkår angivet af en side; kommune-alle har den som verificeret med lovguiden.dk som kilde"
+  },
+  {
+   "batch": "b47",
+   "note": "fond-blandede-byer: verificeret identifikatorer og hjemmel har lovguiden.dk som kilde, som briefen forbyder at hente"
+  },
+  {
+   "batch": "b47",
+   "note": "fond-blandede-byer: opdatering indeholdt lovhistorik (L 18, vedtagelse ubekræftet pr. 28/10/2026), som hører hjemme i note eller hjemmel og bør efterses; L 18 er ikke efterprøvet i denne runde"
+  },
+  {
+   "batch": "b47",
+   "note": "kilde-eu-dk, dom-den-saerlige-klageret, dom-soe-og-handelsretten, dom-tinglysningsretten: url står som 'ikke fundet', men eu.dk og domstol.dk findes (svarer 403 på maskinhentning, så sidernes indhold er ikke efterprøvet)"
+  },
+  {
+   "batch": "b47",
+   "note": "kilde-stpk-erstatningsdomme: url står som 'ikke fundet'; der er ikke fundet en oversigtsside for dommene, kun enkelte PDF-filer på stpk.dk"
+  },
+  {
+   "batch": "b43",
+   "note": "kilde-stuk-tilsynsberetninger: adgang-noten sagde, at beretningerne ligger på uvm.dk; stukuvm.dk linker nu selv PDF'erne under stukuvm.dk/media (planer 2020-2026, beretninger 2019-2025)."
+  },
+  {
+   "batch": "b43",
+   "note": "kilde-stuk-tilsynsberetninger: det verificerede felt opdatering.versionshistorik nævner kun beretningen for 2024; stukuvm.dk har nu 2019-2025."
+  },
+  {
+   "batch": "b43",
+   "note": "sty-sundhedsdatastyrelsen: stedet lukker 1/1/2027 og henviser til digitalsundheddanmark.dk (Digital Sundhed Danmark); url, adgang og opdatering skal genbesøges efter nytår."
+  },
+  {
+   "batch": "b43",
+   "note": "org-sund-og-baelt-holding: finanskalender-nyheden for A/S Øresund 2027 har en brødtekst, der skriver 'Finanskalender for 2026'; det er kildens fejl, ikke registryets."
+  },
+  {
+   "batch": "b45",
+   "note": "min-undervisning: det verificerede adgang-felt mangler RSS og siger, at RSS ikke er set; uvm.dk/aktuelt/rss-feeds/ tilbyder RSS-feeds."
+  },
+  {
+   "batch": "b45",
+   "note": "kilde-udln-praksis: de åbnede praksissider viser kun korte introtekster, ingen resuméer af afgørelser i råsiden. Årsberetning 2025 (s. om ny hjemmeside) nævner søgning med filtrering på nationalitet og afgørelsesdato, så resuméerne skal hentes en anden vej, som ikke er fundet."
+  },
+  {
+   "batch": "b45",
+   "note": "sty-uddannelses-og-forskningsstyrelsen: en nyhed på ufsn.dk siger, at SU-administrationen overdrages til ATP den 1. oktober 2026. Tjek hjemmel og kanter for SU."
+  },
+  {
+   "batch": "b46",
+   "note": "kilde-advokatnaevnet-afgoerelser: verificeret adgang har 'API' og en kilde på det udokumenterede endpoint /umbraco/api/content-list; det strider mod reglen om, at udokumenterede JSON-ruter aldrig registreres som API."
+  },
+  {
+   "batch": "b46",
+   "note": "sty-vurderingsstyrelsen: den gamle adgang-note om BBR via Datafordeleren er forældet (BBR overdraget 1/11/2026; vurdst.dk/bbr/generelt-om-data giver 404). Rettelsen fjerner API; kontrollér, at de gamle kilder, herunder lovguiden, ikke bliver hængende. Dokumenttyper om BBR er kun historiske."
+  },
+  {
+   "batch": "b46",
+   "note": "sty-vejdirektoratet: kilder til licens og opdatering bygger på Retsinformation § 9 (egen slutning) og lovguiden.dk, som ikke må hentes; værdierne er ikke belagt af eget site."
+  },
+  {
+   "batch": "b46",
+   "note": "org-arbejdsgivernes-uddannelsesbidrag: uvm.dk siger 'AUB udsteder bekendtgørelser om de ordninger, der administreres af AUB'; dokumenttyper har kun afgørelse."
+  },
+  {
+   "batch": "b46",
+   "note": "fond-loenmodtagernes-garantifond: noden har ingen dokumenttyper, selv om virk.dk har LG's vejledning, klagevejledning og nyhedsbreve."
+  },
+  {
+   "batch": "b46",
+   "note": "org-voldgiftsnaevnet-byggeri: identifikatorer peger på 2024-uploads; biblioteket linker nu også 'procesregler-samlet' (2026/11), som bør tjekkes."
+  },
+  {
+   "batch": "b50",
+   "note": "std-ds-en-50110 og std-en-13501 (licens, verificeret): Dansk Standards AI-vilkår mangler. https://www.ds.dk/da/kundeservice/ai-vilkaar siger, at AI-brug som udgangspunkt kræver licensaftale via Standard Distribute, kun i internt lukket AI-miljø, og at standarderne ikke må bruges til at træne offentlige eller eksterne AI-værktøjer. Det rammer et søgekorpus direkte."
+  },
+  {
+   "batch": "b50",
+   "note": "std-en-13501 (licens): teksten siger '(sandsynlig)', men feltet er markeret verificeret."
+  },
+  {
+   "batch": "b50",
+   "note": "plan-raastofplan (opdatering.versionshistorik, verificeret): 'forslag til Råstofplan 2026 var i høring' er forældet. https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026 siger, at Råstofplan 2026 er gældende, vedtaget 2. juni 2026, med otte klager til klagenævnet."
+  },
+  {
+   "batch": "b48",
+   "note": "naevn-ungdomskriminalitetsnaevnet: url er 'ikke fundet', men websøgning viser https://www.domstol.dk/ungdomskriminalitetsnaevnet/ (siden ikke åbnet, 403 botcheck; ikke belagt)"
+  },
+  {
+   "batch": "b48",
+   "note": "naevn-ungdomskriminalitetsnaevnet: note om hjemmesiden ungdomskriminalitetsnaevnet.dk og sekretariat i politiet er sandsynligvis forældet; websøgning tyder på, at nævnet nu ligger hos Danmarks Domstole (ikke belagt)"
+  },
+  {
+   "batch": "b48",
+   "note": "naevn-taksationskommissionen: licens-teksten er en juridisk vurdering uden kilde (ophavsretslovens § 9)"
+  },
+  {
+   "batch": "b48",
+   "note": "naevn-taksationsmyndighederne: adgang.note bygger på modelviden uden kilde"
+  },
+  {
+   "batch": "b48",
+   "note": "naevn-taksationskommissionen: hjemmel har kilder på lovguiden.dk og danskelove.dk, ikke Retsinformation"
+  }
+ ],
+ "problemer": [
+  {
+   "batch": "b40",
+   "note": "www.sst.dk svarede HTTP 429 (ikke omgået), så de tre felter på sty-sundhedsstyrelsen står. Spillemyndighedens oversigt hentes med script: datoerne er fra enkeltsider fundet via sitemap, sorteret efter lastmod, så der kan findes ældre eller nyere afgørelser. To licens-/opdateringsvurderinger bør efterses: raad-skibstilsynsraadet licens bygger på Søfartsstyrelsens sitevilkår, og kilde-star-love-og-regler opdatering er kun henvisningssidens opdateringsdato. check: OK; review: 35 citater, alle genfundet."
+  },
+  {
+   "batch": "b20",
+   "note": "www.ft.dk svarede HTTP 403 og er ikke omgået; kilde-ft-oda's to felter står. PDF'er på landinspektoernaevnet.dk omdirigerer til cdn1.gopublic.dk, som ikke kommer med i `populate.py hosts`, så værten skal tilføjes manuelt til netværkstilladelsen. Alle 12 påstande har fundne citater; der er ikke kørt apply eller lavet commit."
+  },
+  {
+   "batch": "b01",
+   "note": "17 fields are rettet and 8 are staar, all 8 being licence fields with no terms page found. All quotes in the final review were found. The files are legoleze/raw/populate/2026-12-23-bloede-b01.json, with matching .status.json and .review.json. Weak points for the judges: (1) Afgørelsesdatabasen and Advokatsamfundet evidence comes from JSON routes found in the sites' own script or page attributes; (2) the Afgørelsesdatabasen date quotes show bare values without field names; (3) the HTML value there rests on plain-text document content, since the page is script-rendered. The search help PDF (dop-cms-1.app.ccta.dk) returned 502."
+  },
+  {
+   "batch": "b08",
+   "note": "populate.py hosts listede retsinformation.dk, selvom fundfilen ingen adresser har derfra (ikke undersøgt hvorfor); jeg udelod værten ved review. Civilstyrelsens /Media/-PDF'er omdirigerer til cdn2.gopublic.dk, som skal på netværkslisten. kilde-byg-og-miljoe.adgang er sat til API+betalingsmur ud fra KOMBITs sider (operatøren, ikke bygogmiljoe.dk); 'betalingsmur' dækker her certifikat-login, ikke betaling, så kontrollér den."
+  },
+  {
+   "batch": "b02",
+   "note": "En WebSearch-opsummering hævdede, at anklagemyndighedens privatlivspolitik har genbrugsvilkår. Den nuværende side har ingen, så det er ikke brugt. Licensvilkår-siden på molio.dk er bevidst ikke hentet, fordi hentningen stoppede efter forbuddet i salgsbetingelserne. Review hentede kun allerede læste sider. Arbejdsrettens søgeside har en RSS-knap, der vises af script; den er ikke registreret som RSS. Filer: legoleze/raw/populate/2026-12-23-bloede-b02.json, .status.json og .review.json. Intet er applied eller committet."
+  },
+  {
+   "batch": "b04",
+   "note": "populate.py hosts lists www. variants (www.at.dk, www.regler.at.dk) that were never opened; they were left out of allowed_domains. ast.dk PDFs redirect to cdn.ast.dk, which also has to be allowed. No other tool problems."
+  },
+  {
+   "batch": "b03",
+   "note": "populate.py tekst rammer ikke sitemap.xml på arbejdsretten.dk (404). ast.dk/Media omdirigerer til cdn.ast.dk, som skal i allowed_domains. RSS-knappen på arbejdsretten.dk's søgeside er skjult og scriptstyret, så RSS er ikke angivet. Filer: legoleze/raw/populate/2026-12-23-bloede-b03.json, .status.json og .review.json; check gav OK."
+  },
+  {
+   "batch": "b09",
+   "note": "Ingen værktøjsfejl. Licensen for Datatilsynets vejledninger bygger på kolofonen i to PDF'er (cloud 2022, cookies 2025), ikke på vilkår for hele samlingen. Datafordelerens versionshistorik mister den gamle, ubekræftede påstand om registre uden tidsdimension. Alle 29 citatforekomster i reviewfilen blev genfundet."
+  },
+  {
+   "batch": "b07",
+   "note": "bsf.dk's sider fylder indholdet ind med script, så populate.py tekst ser kun titlen. Belæg er derfor taget fra PDF'er og sitemap.xml. Sætningen 'Årsberetningen udgives hvert år i maj' står kun i sidens indlejrede data og er ikke citeret. huslejenaevn.dk kan ikke læses råt. kilde-brs-dk-licensen bygger kun på én publikations eftertryksklausul og dækker ikke hele brs.dk. Filer: legoleze/raw/populate/2026-12-23-bloede-b07.json, .status.json og .review.json."
+  },
+  {
+   "batch": "b05",
+   "note": "Alle 54 citater blev genfundet. atp-anke.dk skriver stort Å dekomponeret (A + kombinerende ring), så citater med 'Årsberetning' skal bruge samme form; de er skrevet sådan. PDF'en for ATP-koncernens årsrapport 2025 gav ingen tekst i 'populate.py tekst', så en kvartalsmeddelelse er brugt i stedet. Vurderingssvage punkter: (1) org-udbetaling-danmark adgang skifter fra 'ikke-relevant' til HTML+PDF på grundlag af årsrapporter og ATP's omtaleside, ikke afgørelser; orkestratoren bør tage stilling. (2) RSS for Bevismiddeltilsynet er belagt med tekst fra selve /feed/, da feed-linket i sidens HTML ikke har synlig tekst. (3) Banedanmarks 'licens' dækker kun de tekniske regler og handler om download og ansvarsfraskrivelse, ikke en genbrugslicens."
+  },
+  {
+   "batch": "b06",
+   "note": "Ingen værktøjsfejl i de leverede filer (check OK, alle citater genfundet). Én netværksafvisning af www.was.digst.dk, som ikke var nødvendig. Tre rettelser er smalle: licens for BFA og BL bygger kun på en ©-/Copyright-linje, og opdatering for trossamfundsregistret bygger på sidens 'Opdateret'-stempel, ikke på en angivet frekvens."
+  },
+  {
+   "batch": "b11",
+   "note": "domstol.dk svarer 403 med botcheck (forside og robots.txt) og er ikke omgået; sty-domstolsstyrelsen licens og opdatering står derfor, og domstolene/boligretten bygger på domsdatabasen.dk. Boligret-claimet er det svageste (dækker via byretterne) og kan få 'delvist'. Efter læsningen af DS' AI-vilkår stoppede jeg egne hentninger fra ds.dk, så std-ds-en-1717 og std-ds-418 opdatering står; forsider m.m. var hentet inden, og review-trinnet hentede de citerede sider igen. Ingen websøgninger."
+  },
+  {
+   "batch": "b10",
+   "note": "Filer skrevet: legoleze/raw/populate/2026-12-23-bloede-b10.json, .status.json og .review.json; check gav OK. PDF'er på dmaib.dk og dmikg.dk omdirigerer til cdn1.gopublic.dk, som `populate.py hosts` ikke lister; uden den vært i allowed_domains giver `tekst` blot 'ukendt: 0 træf'. Nogle DCH-PDF'er (2024, 2025) gav også 'ukendt'. dmaib-licensteksten er kun set i én rapport (BORNØ 2025). Flere opdatering-værdier bygger på viste datoer og antal, ikke på en udtalt frekvens."
+  },
+  {
+   "batch": "b13",
+   "note": "blokeret=1 er org-energinet opdatering: ikke 403/429, men robots.txt forbyder Claude-agenter. Jeg havde hentet /Om-os/, robots.txt og sitemap.xml derfra, før jeg læste forbuddet, og stoppede derefter. Autorisationsregistrets 'register was updated'-tidspunkt skifter mellem hentninger; citatet er fra værktøjets cachede kopi (22/12/2026 21:00) og vil ikke genfindes på en frisk hentning."
+  },
+  {
+   "batch": "b15",
+   "note": "eur-lex.europa.eu svarede med bot-tjek (HTTP 202, x-amzn-waf-action: challenge) på juridisk meddelelse og CELEX:32013L0036. Jeg stoppede der og omgik det ikke, så alle 18 felter på de 6 direktiver står. De øvrige direktivadresser blev ikke prøvet, og ingen websøgning blev brugt. Cellar/API på Publikationskontoret blev ikke prøvet. Orkestratoren bør tage stilling til, om den er en tilladt vej for EU-retsakter. Filerne er legoleze/raw/populate/2026-12-23-bloede-b15.json, .status.json og .review.json; check gav OK, og alle citater blev genfundet. Intet er flettet eller committet."
+  },
+  {
+   "batch": "b16",
+   "note": "EUR-Lex svarede 202 med AWS WAF-challenge på alle prøvede sider og blev ikke omgået. 8 af de 10 blokerede felter afhænger alene af EUR-Lex. De 2 sidste (opdatering for GDPR og 2016/680) har desuden ingen versionsliste på publikationssiden. Adgang for 2024/1711 og CRR er belagt via Cellar, selv om nodernes url er EUR-Lex, så kontrollanten bør vurdere, om det tæller som samlingens egen side. Cellar-adresserne til PDF og XHTML er fundet ved indholdsforhandling på det dokumenterede REST-interface. 10 påstande i review-filen, alle citater genfundet."
+  },
+  {
+   "batch": "b14",
+   "note": "echa.europa.eu og chem.echa.europa.eu svarede 403 (Azure WAF) og blev ikke omgået. InfoCuria fylder siderne med script, så kilde-curia kunne ikke belægges; de 2 staar-felter er hverken talt som findes_ikke eller blokeret. curia-FAQ-siden svarede 403. Ingen apply eller commit kørt."
+  },
+  {
+   "batch": "b17",
+   "note": "Ingen værktøjsproblemer. check giver OK, og alle citater i review-filen er genfundet. Versionshistorik 'år 1984 og frem' for Finanstilsynet hviler på en sitemap-adresse og kan blive underkendt af dommeren. FLN-licensen dækker kun forbeholdene i de åbnede PDF'er (2019, 2023, 2024), ikke selve hjemmesiden."
+  },
+  {
+   "batch": "b12",
+   "note": "webshop.ds.dk er en script-side, så populate.py får en tom side; DS-felterne er belagt fra www.ds.dk. PDF'er på dyreforsoegstilsynet.dk omdirigerer til cdn2.gopublic.dk, så den vært skal være tilladt ved apply (hosts-kommandoen viser den ikke). Kontrollanten bør se særligt på: kilde-emo opdatering bygger på en ens.dk-rapport med tal til 2014, og COR's fri brug gælder ordregisteret, ikke hele ordbogsteksten."
+  },
+  {
+   "batch": "b21",
+   "note": "Skrevet: legoleze/raw/populate/2026-12-23-bloede-b21.json, .status.json og .review.json. check gav OK, og alle 43 citatopslag i review blev genfundet. Ikke commit og ikke apply. Licensklausulen for Havarikommissionen er set på enkelte statements og redegørelser, ikke som generelle vilkår for webstedet. Høringsportalens klausul gælder kun feeds. Feed-citatet med dato 22/12/2026 falder ud af feedet, når nyere høringer kommer til. Jurabibliotek (2 felter) blev ikke hentet på grund af vilkårene. Huslejenævn.dk (2 felter) kunne ikke læses uden udokumenteret API."
+  },
+  {
+   "batch": "b19",
+   "note": "Sandkassen nåede alle værter, men folketingstidende.dk og ft.dk gav 403 med Cloudflare-kontrol. fs.dk gav 403 til curls standard-User-Agent, men 200 til projektets egen (registry-citatkontrol), som derefter blev brugt. Efter at fs.dk's forbud var læst, kørte samme kommando videre og hentede yderligere fem fs.dk-sider (nyheder, meddelelser, nyhedsservice, kommunikationspolitik, årsrapporter); de er ikke brugt som belæg, og derfor står adgang og opdatering for fs.dk. Review-kørslen genhentede kun ansvarsfraskrivelsen på fs.dk (to kørsler, muligvis fra cache). afg.forsyningstilsynet.dk udfyldes af script og kan ikke læses af værktøjet. Ét WebFetch-kald på FAQ-siden gav tomt indhold."
+  },
+  {
+   "batch": "b22",
+   "note": "Fetching from karnovgroup.dk stopped after the text-and-data-mining reservation was found; the review step only re-read pages already opened. The kefm.dk PDF redirects to cdn2.gopublic.dk, which had to be added to the allowed hosts. The KK 'bulk' value rests on the statistics page's Excel files and may be judged weak by the strict reviewer."
+  },
+  {
+   "batch": "b23",
+   "note": "populate.py check afviser adresser med mellemrum, så KOMBIT-PDF'en måtte procent-kodes. Den redirecter til cdn.kombit.dk, som ikke står i outputtet fra 'hosts'. Uden den vært i allowed_domains gav review genfundet=false. Efter tilføjelsen blev alle 44 citater genfundet. kommissarius.dk linker et RSS-feed i sidehovedet, men /feed/ svarer HTTP 500, så RSS er ikke registreret."
+  },
+  {
+   "batch": "b27",
+   "note": "Portalerne *.naevneneshus.dk udfyldes med script, så HTML-adgang for dnfe og fkn hviler på sitemap-adresser og en henvisningsside på naevneneshus.dk. Kontrollanten kan vurdere det som delvist."
+  },
+  {
+   "batch": "b25",
+   "note": "populate.py hosts foreslår også værter, der ikke er åbnet (retsinformation.dk, www.-varianter); kun åbnede værter er brugt i allowed_domains. licens for kilde-mst-dk hviler kun på påtegningen i én publikation (Affaldsstatistik 2022), ikke på generelle vilkår for mst.dk. Filer: legoleze/raw/populate/2026-12-23-bloede-b25.json, .status.json og .review.json; check er OK, og der er hverken kørt apply eller lavet commit."
+  },
+  {
+   "batch": "b29",
+   "note": "Ingen værktøjsproblemer. Portalerne på underdomænerne er scriptfyldte, så deres lister og vilkårssider kan ikke læses råt. Licensfelterne står uændret med de gamle, ubelagte værdier."
+  },
+  {
+   "batch": "b28",
+   "note": "Portalsiderne (*.naevneneshus.dk) kan kun læses med script, så byfornyelsesnævnets adgang og opdatering står. Adgang-noterne nævner portaler, hvis indhold ikke er læst direkte. Filer: legoleze/raw/populate/2026-12-23-bloede-b28.json, .status.json og .review.json."
+  },
+  {
+   "batch": "b26",
+   "note": "populate.py tekst markerer byggeklageenheden/om-naevnet som død, og portalernes sitemap.xml angiver utf-16, men er reelt 8-bit, så iconv ødelægger dem. byg opdatering står, fordi portalen udfyldes med script. Licenserne for mst.dk og vejledningerne er kun udgivelsens eller Retsinformations egne vilkår, ikke generelle vilkår for mst.dk. Fundet er ikke applied eller committet."
+  },
+  {
+   "batch": "b24",
+   "note": "miljoeportal.dk, support.miljoeportal.dk og domstol.dk svarede 403 med Cloudflare-bot-tjek og er ikke omgået. www.procesbevillingsnaevnet.dk gav 502/timeout. arealdata.miljoeportal.dk er en tom scriptside. lovguiden.dk er ikke hentet, da briefen forbyder det (3 felter staar). Feltet opdatering for kilde-miljoeportal og org-danmarks-miljoeportal hviler på BEK 658/2014 og dækker kun jordforureningsdata; en streng dommer kan sænke dem."
+  },
+  {
+   "batch": "b30",
+   "note": "kilde-tvistighedsnaevnet-kendelser.adgang: HTML er taget ud (kun PDF), fordi portalen udfyldes med script og ingen dokumenttekst kunne læses. Det betyder ikke, at portalen ikke viser afgørelser som HTML i en browser. sty-naturstyrelsen.licens dækker nu kun geodatavilkår; der er ikke fundet generelle webvilkår, og den gamle § 9-slutning er væk. Frekvensen for Naturstyrelsen, ØIM og Patienterstatningen er daterede eksempler, ikke en målt takt. Ét citat blev først ikke genfundet (oim 1995-arkivet) og er rettet."
+  },
+  {
+   "batch": "b31",
+   "note": "CC BY 4.0 på kilde-plandata, plan-kommuneplan og plan-lokalplan gælder datalagene (WFS/WMS/WMTS og kort). Siden nævner ikke plan-PDF'erne, så det må ikke læses som licens på selve plandokumenterne. politi.dk/sitemap.xml gav timeout efter 40 s, og politi.dk har ingen robots.txt (404). Politiets nyhedsliste og Patienterstatningens arkivliste udfyldes af script og er beskrevet sådan i note; de negative eller tekniske led dér er ikke citerbare og kan blive underkendt af dommeren. RSS på politi.dk peger på via.ritzau.dk og dækker kun korte operative meddelelser (Politi Update); feeds er ikke åbnet. Licens for politiklagemyndigheden er kun sidefodens copyright-linje. Filer: legoleze/raw/populate/2026-12-23-bloede-b31.json, .status.json og .review.json."
+  },
+  {
+   "batch": "b35",
+   "note": "Alle 41 belæg blev genfundet, og check skriver OK. Licensen på alle ni noder bygger på Retsinformations side om åbne data (static/api.html), som handler om data hentet fra Retsinformation; en streng kontrollant kan mene, at den ikke afgør ophavsretten til de enkelte vejledninger. ELI-/pdf-adresserne giver dokumentdata (XML-agtig tekst) i stedet for ren PDF-tekst, så enkelte citater er metadatalinjer. Filer: legoleze/raw/populate/2026-12-23-bloede-b35.json, .status.json og .review.json."
+  },
+  {
+   "batch": "b37",
+   "note": "rss.skat.dk-feedet gav SSL-certifikatfejl med curl (ikke omgået); RSS er belagt alene af linket 'Abonner som RSS' på info.skat.dk. afgoerelsesdatabasen.dk fyldes af script, så dens indhold er ikke læst. De to nye licenstekster for planerne bygger kun på ©-mærkninger i PDF-kolofoner (for Natura 2000 kun på baggrundskortene og kun i N109-planen) og siger intet om genbrug af selve planteksten; de erstatter den gamle ubelagte § 9-vurdering."
+  },
+  {
+   "batch": "b32",
+   "note": "Alle 25 citater blev genfundet. Filer: legoleze/raw/populate/2026-12-23-bloede-b32.{json,status.json,review.json}. Rambøll: node-siden blev hentet før vilkårene blev læst; adgang bygger på den cachede side, ingen yderligere hentning. RSS-feeds på politiklagemyndigheden.dk og pressenaevnet.dk står kun i sidehovedet og er ikke medtaget som adgang. Intet værktøjsproblem."
+  },
+  {
+   "batch": "b33",
+   "note": "The two ft.dk bilag behind the old plan 'opdatering' values answered HTTP 403 and were not worked around; the 2019, 2021 and 2025 rounds are quoted from Retsinformation instead. No page states how often these documents are updated, so 'frekvens' gives only the rounds or the document date, with 'ukendt' where that is all there is. The licence text on all 9 nodes rests on the Civilstyrelsen open-data terms page (static/api.html). PDFs for BEK 1153/2025 and the three AB documents were opened and returned application/pdf."
+  },
+  {
+   "batch": "b18",
+   "note": "check gav OK, og alle citater blev genfundet. Et Bash-kald hang, fordi grep uden filnavn læste stdin; det blev stoppet og kørt om. PDF-belægget for HTML/PDF på FLN er et tredjepartsdokument (Amnesty, CC BY-NC-ND) i nævnets baggrundsmateriale: materialet kan altså have egne ophavsretsvilkår, selv om fln.dk ingen vilkårsside har. Statusfilens 12 'staar' har alle begrundelsen 'Findes ikke:'."
+  },
+  {
+   "batch": "b39",
+   "note": "Efter at have læst slks.dk's vilkår hentede jeg ingen yderligere slks-sider. Siderne var hentet med curl før det, så jeg lagde dem i kontrollens cache ($TMPDIR/legoleze-citatkontrol), for at review ikke hentede dem igen. Noden-, SAVE- og udtalelses-PDF'erne kom fra cachen. Et eventuelt senere apply efter cachens udløb (7 dage) henter slks.dk igen. Findings: legoleze/raw/populate/2026-12-23-bloede-b39.json (med .status.json og .review.json)."
+  },
+  {
+   "batch": "b34",
+   "note": "populate.py tekst på en /eli/.../pdf-adresse henter XML, ikke PDF'en, så sådan et citat beviser ikke, at der findes en PDF. Jeg har brugt /api/pdf/<dokument-id> til PDF-belæg. Ingen WebSearch. Alle citater blev genfundet. Jeg har ikke søgt efter en 2027-satsvejledning."
+  },
+  {
+   "batch": "b36",
+   "note": "populate.py tekst melder PDF'er på sbst.dk som 'død' eller 'ukendt' uden at vise, at årsagen er redirect til cdn2.gopublic.dk; værten skal med i allowed_domains. 'hosts' lister ikke cdn2.gopublic.dk. Ingen WebFetch brugt, kun curl og populate.py."
+  },
+  {
+   "batch": "b38",
+   "note": "slks.dk: efter at have læst vilkårene hentede jeg ingen nye sider derfra, men review-trinnet hentede de allerede læste slks-sider igen for at kontrollere citaterne (apply vil gøre det samme). Skatterådets årsberetningsside skriver 'Årsberetning 2025' med dekomponerede tegn (NFD), så citatet er skrevet tilsvarende. PDF'en på skim.dk omdirigerer til cdn2.gopublic.dk, som skal være tilladt ved apply. rss.skat.dk kunne ikke hentes; RSS er kun belagt med linket 'Abonner som RSS' på info.skat.dk. info.skat.dk's robots.txt udelukker PDF-filer; jeg hentede ingen derfra. Filer: legoleze/raw/populate/2026-12-23-bloede-b38.{json,status.json,review.json}."
+  },
+  {
+   "batch": "b42",
+   "note": "Ingen værktøjsproblemer. Alle 44 citater blev genfundet. Afgørelsesoversigterne på stpk.dk udfyldes af script, så HTML-belægget kommer fra enkelte dokumentsider; 'seneste' og 'mindst tilbage til' bygger på et udvalg af sider, undtagen disciplinærnævnets seneste datoer, der står på /afgorelser-og-domme/. Filer: legoleze/raw/populate/2026-12-23-bloede-b42.json, .status.json og .review.json."
+  },
+  {
+   "batch": "b41",
+   "note": "No tool failures; `check` passes and all review quotes were found. One plain curl of the stil.dk front page broke with an SSL EOF, and the other fetches of stil.dk worked. The Statstidende licens rests on BEK 349/2014 and robots.txt, not on a terms page, so a strict judge may mark it delvist. The judge file (.dom.json) is not written; that is the controller's step. Files are legoleze/raw/populate/2026-12-23-bloede-b41.json, .status.json and .review.json."
+  },
+  {
+   "batch": "b51",
+   "note": "Jeg stoppede hentningen fra energinet.dk efter forbeholdet i robots.txt, jf. briefens stopregel. Kun robots.txt blev hentet igen til kontrol. Eventuelle vilkårs- eller ophavsretssider er derfor ikke læst, og websøgningen blev sprunget over. Forsiden og sitemap.xml blev hentet i samme kald som robots.txt, før den var læst. Ingen værktøjsfejl. Filerne er legoleze/raw/populate/2026-12-23-bloede-b51.json, .status.json og .review.json i worktreet."
+  },
+  {
+   "batch": "b49",
+   "note": "Alle citater blev genfundet, og check gav OK. Filerne er legoleze/raw/populate/2026-12-23-bloede-b49.json, .status.json og .review.json. Efter at have læst shw.dk's forbud hentede jeg ikke flere sider derfra; nyheds- og magasinsiderne var hentet i samme kommando før læsningen, og review-trinnet læste de citerede sider. Licensfelterne for de to planer står uden citerbar kilde."
+  },
+  {
+   "batch": "b44",
+   "note": "populate.py hosts listede retsinformation.dk, cdn-varianter og www-varianter, jeg ikke havde åbnet; review blev kørt kun med egne åbnede værter. Intet andet."
+  },
+  {
+   "batch": "b47",
+   "note": "domstol.dk og eu.dk svarede 403 på alle hentede sider, også robots.txt og sitemap.xml; de blev ikke omgået, så 11 felter står. www.stpk.dk/robots.txt gav ingen forbindelse. Alle 12 citater i review-filen blev genfundet. Filerne er legoleze/raw/populate/2026-12-23-bloede-b47.json, .status.json og .review.json; intet er applied eller committet."
+  },
+  {
+   "batch": "b43",
+   "note": "Alle 35 kildesider blev hentet, og ingen citater manglede. Listerne på stpk.dk, sundogbaelt.dk (udgivelser) og svmn.dk fyldes med script. De script-ruter, der står i sidernes kode, er ikke kaldt. stps.dk/robots.txt afviser CCBot på tilsynsrapporter, påbud, nyheder og media. Der er ingen generel regel for andre klienter, men det bør vurderes før høstning til korpusset. Licensen for org-sund-og-baelt-holding dækker kun billedarkivet, ikke dokumenterne. Versionshistorikken for taksationsmyndigheden bygger på datoer i tabellerne på sitemap-siderne (ældste fundne 17-11-2009). Filerne er skrevet som legoleze/raw/populate/2026-12-23-bloede-b43.json, .status.json og .review.json; apply er ikke kørt, og intet er committet."
+  },
+  {
+   "batch": "b45",
+   "note": "Alle 44 citater blev genfundet, og check er OK. Tre licensværdier er smalle og bør læses før apply: min-udlaendinge-og-integration bygger på én ministeriepublikation (PDF), sty-udlaendingestyrelsen på én fælles landerapport om Rwanda, og min-undervisning kun på sætningen om RSS-nyheder. Ingen af dem er generelle vilkår for webstedet. De tre erstatter eller udfylder 'ikke relevant' eller en tekst bygget på ophavsretsloven. min-udenrigs opdatering hviler på én dateret rejsevejledning (Norge). `hosts` lister også retsinformation.dk, som filen ikke henviser til; den host blev udeladt ved review. Sitemap på uvm.dk omdirigerer til stukuvm.dk og blev ikke brugt. Ingen commit, ingen apply."
+  },
+  {
+   "batch": "b46",
+   "note": "Vejdirektoratet.dk fylder indhold og sidefod ind med script, så populate.py tekst finder intet; de to felter (licens, opdatering) står uden afgørelse af, om siden findes, og er ikke talt som 'Findes ikke'. uvm.dk/sitemap.xml viderestiller til stukuvm.dk, som ikke blev hentet. LG- og AUB-adgang bygger på virk.dk-vejledningerne (vejledning, ikke afgørelser)."
+  },
+  {
+   "batch": "b50",
+   "note": "domstol.dk svarede 403 med botkontrol (også robots.txt) og blev ikke omgået, så dommerrådets adgang og licens står. Opdatering er belagt med retsplejelovens § 43 d. regionh.dk sendte til et sikkerhedstjek, så regionsvilkårene dækker kun Sjælland og Syddanmark; rm.dk og rn.dk er ikke afklaret. webshop.ds.dk udfyldes med script, og webstore.ansi.org svarede 403, så udgavehistorikken for de to standarder er skåret til DS/EN 50110-1:2023 og 'ukendt'. Det fjerner tidligere sandsynlige oplysninger, så tjek det før apply. Licensfelterne for plan-raastofplan og region-alle erstatter § 9-slutningen med hjemmesidevilkår; § 9-ræsonnementet forsvinder. Kontrollanten (dom.json) er ikke kørt."
+  },
+  {
+   "batch": "b48",
+   "note": "domstol.dk svarer 403 med Cloudflare-botcheck (ikke omgået); ungdomskriminalitetsnaevnet.dk svarer ikke (502 i curl, timeout i WebFetch). Før botchecket blev set, hentede jeg også robots.txt, sitemap og PDF-adresser på domstol.dk; intet derfra er brugt. 'populate.py tekst' viser kun 'ukendt: 0 træf' ved 403, så en blokering ligner en tom side. Ingen .dom.json skrevet (kontrollantens opgave)."
+  }
+ ],
+ "efter-review": {
+  "registry_fejl": [
+   "vejl-indsatsprogrammer: noden beskriver den konsoliderede udgave af 3. april 2025. Den nyere vejledning er VEJ nr. 10254 på Retsinformation; om noden skal flyttes dertil, er ikke afgjort.",
+   "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad: url står som ikke fundet, men shw.dk er rådets eget site og er kilde på andre af nodens felter."
+  ],
+  "problemer": [
+   "Om HTML skal tælle som adgangsform, når kun oversigten over dokumenter er en webside og selve dokumenterne er PDF, er et spørgsmål om konvention (JGA-591); intet er ændret."
+  ]
+ }
+}

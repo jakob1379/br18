@@ -1,0 +1,61 @@
+{
+ "omraade": "blandet",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-personlige-vaernemidler-indretning",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2016-425",
+   "beskrivelse": "§ 1: bekendtgørelsen fastsætter supplerende krav til forordning (EU) 2016/425 om personlige værnemidler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/210",
+     "citat": "§ 1. Denne bekendtgørelse fastsætter supplerende krav til Europa-Parlamentets og Rådets forordning (EU) 2016/425 af 9. marts 2016 om personlige værnemidler"
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "naevn-ekspropriationskommissionerne",
+   "beskrivelse": "Ekspropriationsproceslovens § 26, stk. 1: sag om ekspropriationsaktens lovlighed skal indbringes for domstolene inden 6 måneder efter, at ekspropriationskommissionens bestemmelse om ekspropriation er truffet; sag om erstatningen inden 6 måneder efter, at taksationskommissionens kendelse er afsendt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Sag om ekspropriationsaktens lovlighed skal indbringes for domstolene inden 6 måneder efter, at ekspropriationskommissionens bestemmelse om ekspropriation er truffet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/386",
+     "citat": "Sag om erstatningen skal indbringes for domstolene inden 6 måneder efter, at taksationskommissionens kendelse er afsendt"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-kontinentalsokkelloven",
+   "felt": "identifikatorer",
+   "andet": "Afløste LBK nr. 1189 af 21/09/2018. Ændret ved § 19 i lov nr. 468 af 14/05/2025 og § 9 i lov nr. 560 af 27/05/2025. § 2 i lov nr. 1299 af 15/12/2026 ændrer loven med virkning fra 1/1/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+     "citat": "jf. lovbekendtgørelse nr. 1189 af 21. september 2018 med de ændringer, der følger af § 2 i lov nr. 744 af 13. juni 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "jf. lovbekendtgørelse nr. 199 af 27. februar 2024, som ændret ved § 19 i lov nr. 468 af 14. maj 2025 og § 9 i lov nr. 560 af 27. maj 2025, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "2026 2026-12-15 2026-12-15 2026-12-16 Valid 1299 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "§ 3 Loven træder i kraft den 1. januar 2027."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p071: kanten er allerede verificeret, så apply vil afvise genleveringen; integratoren bør fjerne lovguiden.dk fra kantens kilder og sætte https://www.retsinformation.dk/eli/lta/2018/210."
+}

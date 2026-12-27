@@ -1,0 +1,113 @@
+[
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-hvileperiode",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1017",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant bek-hvileperiode|implementerer_EU|eu-dir-2003-88",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1017",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://media.poulschmith.dk/media/z1gppwz1/raadets-direktiv-af-4-november-2003.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant bek-vibrationer|implementerer_EU|eu-dir-2002-44",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-vibrationer-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-vibrationer-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-biologiske-agenser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1270",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-eksisterende-elevatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-indretningskrav-til-eksisterende-elevatorer-mv-der-ikke-er-ce-maerket-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-indretningskrav-til-eksisterende-elevatorer-mv-der-ikke-er-ce-maerket-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-elektromagnetiske-felter",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-eksponering-for-elektromagnetiske-felter-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-eksponering-for-elektromagnetiske-felter-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-unges-arbejde",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1713",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

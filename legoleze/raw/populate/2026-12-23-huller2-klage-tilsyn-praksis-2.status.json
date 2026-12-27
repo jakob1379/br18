@@ -1,0 +1,127 @@
+[
+ {
+  "emne": "EU-niveau for klage og håndhævelse",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-dir-1989-665.hjemmel",
+   "eu-dir-1989-665.dokumenttyper",
+   "eu-dir-1989-665.url",
+   "eu-dir-1989-665.identifikatorer",
+   "eu-dir-1992-13.hjemmel",
+   "eu-dir-1992-13.dokumenttyper",
+   "eu-dir-1992-13.url",
+   "eu-dir-1992-13.identifikatorer",
+   "eu-dir-2014-24.hjemmel",
+   "eu-dir-2014-24.dokumenttyper",
+   "eu-dir-2014-24.url",
+   "eu-dir-2014-24.identifikatorer",
+   "eu-dir-2014-25.hjemmel",
+   "eu-dir-2014-25.dokumenttyper",
+   "eu-dir-2014-25.url",
+   "eu-dir-2014-25.identifikatorer",
+   "lov-udbudsloven.hjemmel",
+   "lov-udbudsloven.dokumenttyper",
+   "lov-udbudsloven.url",
+   "lov-udbudsloven.identifikatorer",
+   "kant eu-dir-2007-66|henviser_til|eu-dir-1989-665",
+   "kant eu-dir-2007-66|henviser_til|eu-dir-1992-13",
+   "kant lov-udbudsloven|implementerer_EU|eu-dir-2014-24",
+   "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-udbudsloven",
+   "kant lov-klagenaevn-for-udbud-loven|henviser_til|eu-dir-2014-25",
+   "kant min-erhverv|ressortansvar|lov-udbudsloven"
+  ],
+  "daekket_af": [
+   "eu-domstolen"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/448",
+   "https://www.retsinformation.dk/eli/lta/2025/116",
+   "https://www.retsinformation.dk/eli/lta/2022/1078",
+   "http://publications.europa.eu/resource/cellar/1fd21fd7-c17f-4d79-af35-319f77d1a459.0007.01/DOC_1",
+   "http://publications.europa.eu/resource/cellar/8811836f-091b-4b4d-9349-906147ea02e9.0001.01/DOC_1",
+   "http://publications.europa.eu/resource/cellar/aa61f069-b654-11e3-86f9-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0003.03/DOC_1"
+  ],
+  "begrundelse": "92/13, 89/665, 2014/24, 2014/25 og udbudsloven leveret som noder med kanter. EU-Domstolens præjudicielle rolle står i eu-domstolen.hjemmel; en kanttype til den er konvention. Læst: lov og tekst på Retsinformation, Cellar.",
+  "ny_beskrivelse": "Direktiverne 89/665/EØF, 92/13/EØF, 2014/24/EU og 2014/25/EU og udbudsloven er nu noder med kanter. Åbent: identifikatorerne på 2014/24/EU og 2014/25/EU og ressorten for udbudsloven er kun sandsynlige, og EU-Domstolens præjudicielle rolle passer ikke i nogen kanttype (2026-12-23)."
+ },
+ {
+  "emne": "Ombudsmandens udtalelsesdatabase",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Udtalelsesdatabasen ligger på ombudsmanden.dk/find-viden/udtalelser (FOB-sager fra 1980). Der er intet RSS-feed og ingen API at finde på webstedet; det tilbyder et nyhedsbrev pr. mail og et sitemap (ombudsmanden.dk/sitemap.xml, robots.txt tillader alt), som lister udtalelsernes adresser med ændringsdato. Udtalelserne ligger også på Retsinformation (/eli/fob/). Kontrolleret 2026-12-23 på find-viden, udtalelser, abonnementssiden, FOB-listen, robots.txt og sidens kildekode. Hullet lukkes kun, hvis ombudsmanden selv åbner et feed eller en API.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.ombudsmanden.dk/find-viden/udtalelser",
+   "https://www.ombudsmanden.dk/find-viden/abonner-paa-nyheder",
+   "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen",
+   "https://www.ombudsmanden.dk/robots.txt",
+   "https://www.ombudsmanden.dk/sitemap.xml",
+   "https://www.retsinformation.dk/static/api.html"
+  ],
+  "begrundelse": "Feed og API findes ikke på webstedet. Sitemap og Retsinformation er fundet som veje og foreslået som note. Læst: egne sider, robots.txt, sitemap, kildekode, Retsinformations API-vilkår. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit",
+  "udfald": "delvist",
+  "paastande": [
+   "kant naevn-konkurrenceankenaevnet|klageinstans|raad-konkurrenceraadet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kataloget har 552 klageinstans-kanter og 585 tilsyn-kanter fra instans til lov eller forskrift (metode bestemmelse, sandsynlig; 551 og 585, før et navneskift i nævnte paragraffer 2026-12-20 gav Nævnenes Hus klagekanten til byggeloven, JGA-554; 543 og 583, før teksterne til ændringsforskrifterne bag gældende ret samme dag blev hentet og gav 8 og 2 kanter, JGA-300; 544 og 584, før dommene over de nye kanter 2026-12-20 fjernede 2 og 1 og satte 1 klageinstans-kant tilbage; 543 og 583, før loftet på 80 klage- og tilsynssætninger pr. dokument blev fjernet og 'har pligt til at føre tilsyn' kom med 2026-12-17 (rettelser efter review); 519 og 569, før læseren samme dag fik 17 navne mere og registry'et 8 instansnoder, JGA-544; 528 og 570, før listen over forældede kanter samme dag fjernede 10 og 1 og lagde 1 klageinstans-kant ind, JGA-547; 530 og 571, før 'regler om adgang til at klage til X' og tilsyn med personer under dom 2026-12-17 holdt op med at give kanter, JGA-301; 529 og 571, før læseren 2026-11-27 fik navnet 'Politiklagemyndigheden', JGA-201; 538 og 573, før tilsyn med den dømte og ministerens bemyndigelse til at åbne klageadgang samme dag holdt op med at give kanter, JGA-203; 543 og 573 før 2026-11-24, da fire kanter fra boligretten blev til domstolsproevelse og kanten fra Højesteret til retsplejeloven udgik, JGA-204; 483 og 512 før 2026-11-23, da tekstindekset fik 605 nye dokumenter, JGA-144, 542 og 571 før 2026-11-24, da teksten til tre nye versioner og 48 andre dokumenter kom med, JGA-198, og 542 og 573, før læseren samme dag fik navnet 'Styrelsen for Danmarks Fængsler'), læst med regulære udtryk af de hentede dokumenters paragraffer. I evalueringssættets runde 3, trukket efter at læseren var skrevet, var 23 af 24 klageinstanser rigtige og ingen manglede; den myndighed, der træffer afgørelsen, stod på kanten i 12 af 14 tilfælde; for tilsyn var 15 af 15 rigtige, men 11 af facits 26 manglede, fordi læseren kun kendte få formuleringer. Fra 2026-11-16 læses også 'påser, at', 'kontrollerer', 'er tilsynsmyndighed' og 'styrelsens kontrol med' (JGA-134); runde 3 giver derefter 27 rigtige, 2 forkerte og 4 manglende tilsynsmyndigheder, men runde 3 er nu brugt til at rette læseren. De 2 forkerte står i teksten ('Kommunalbestyrelsen eller regionsrådet er dog tilsynsmyndighed', 'Energinets tilsyn med overholdelse af forskrifterne'), men ikke i facit. Runde 1-3 er dermed alle brugt til at rette læseren, og runde 4 er trukket bagefter (49 dokumenter, samme grupper som runde 3). Dens første måling (kontrol-4.json, 2026-11-21) er den uafhængige: klageinstans 16 rigtige, 4 forkerte og 2 manglende; afgørende myndighed 11 rigtige, 1 forkert og 7 manglende; tilsynsmyndighed 20 rigtige, 1 forkert og 6 manglende. 3 af de 4 forkerte klageinstanser står i teksten, men ikke i facit; den fjerde er en erstatning, ikke en klage ('indbringe erstatningsspørgsmålet for taksationsmyndighederne'). Den forkerte tilsynsmyndighed står i en sætning om bekendtgørelsens anvendelsesområde ('finder anvendelse på Arbejdstilsynets tilsyn med'). De manglende tilsynsmyndigheder står i formuleringer, læseren ikke kender ('forestår … kontrol', 'gennemfører rutineinspektioner', 'er … bygningsmyndighed og påser', 'Ministeren fører tilsyn' uden titel, 'ministerens omkostninger forbundet med tilsyn', adgang til ejendom 'for at kontrollere'). JGA-134 gav 85 nye tilsyn-kanter (431 til 516); commit f5f91a453 siger, at 80 nye kanter er gennemset i hånden, og at højst 3 er forkerte (sagsbehandling, ikke tilsyn: 'påse, om betingelserne er opfyldt'), men hvilke 80 er ikke gemt, så 5 er måske ikke gennemset, og der er ingen dom pr. kant; før 'påser' og 'kontrollerer' blev begrænset til sætninger om at overholde noget, var 18 af 50 tilfældige nye kanter forkerte. I et håndgennemsyn af 52 tilfældige klageinstans-kanter uden for evalueringssættet var 2 forkerte (en sag, ikke en klage, blev indbragt for instansen); det mønster er siden udelukket. Læseren gemmer alle afgørende myndigheder i sætningen ('truffet af ministeren eller af Forsyningstilsynet'), men kun den første i en opregning med komma. 'Kirkeministeren' er Sundheds- og Kirkeministeriet, der har kirkeområdet i dag, og 'Direktoratet for Kriminalforsorgen' og 'Styrelsen for Danmarks Fængsler' er Danmarks Fængsler. Titlen på et nedlagt ministerium, hvis område er delt ('by-, land- og kirkeministeren', 'indenrigs- og boligministeren'), peger stadig på det nedlagte ministerium, og 'Trafik- og Byggestyrelsen' læses ikke, fordi det er tidligere navn for både Trafikstyrelsen og Trafik-, Bygge- og Boligstyrelsen, og hvilken der menes, afhænger af området. Tre forbehold: en instans uden node i registry'et giver ingen kant ('ankenævnet', 'det i henhold til … nedsatte ankenævn'; ministerens titel læses siden 2026-11-16 som ministeriet, og fortegnelsen over navne uden node står i raw/populate/2026-11-16-unavngivne.tsv); kanten gengiver dokumentets tekst, som den er udstedt (fra 2026-11-27, JGA-202, følges dog et gennemgående navneskift i en hentet ændringsforskrift, der er trådt i kraft, og fra 2026-12-20, JGA-554, et navneskift i nævnte paragraffer, så byggeloven i LBK nr. 1178 af 2016 nu peger på Nævnenes Hus og ikke på statsforvaltningen: 18 kanter med feltet omdoebt_ved; andre senere ændringer ses kun som senere_aendret_ved); og uden for tekstlagets udsnit (de otte domæner og registry'ets dokumenter) er teksten ikke hentet. 28 par af klageinstans og afgørende myndighed fra kanterne findes ikke som klageinstans-kant mellem de to instanser i registry'et; tre med to uafhængige dokumenter bag er lagt ind 2026-11-15 (Energiklagenævnet over Arbejdstilsynet på offshoreområdet, Forsyningstilsynet over Energinet, Ankestyrelsen over Familieretshuset), og flere af de øvrige navngiver en forkert afgørende myndighed eller en nedlagt instans. Efter at ministerens titel læses som ministeriet, er der 47 sådanne par, og 50, efter at læseren gemmer alle afgørende myndigheder. De 50 er gennemgået 2026-11-21 (raw/populate/2026-11-21-klagepar.tsv): 12 par er lagt ind som 11 kanter (8 verificeret, 3 sandsynlig efter kontrollantens dom), 26 er afvist (nedlagt eller forkert myndighed, smal afgørelsestype, læsefejl), og 12 står åbne, fordi kun én forskrift nævner ruten, eller fordi den nuværende myndighed ikke er afklaret. De 12 er gennemgået igen 2026-11-23 (JGA-143, raw/populate/2026-11-23-jga143.tsv), og to uafhængige dommere har læst hver påstand (raw/populate/2026-11-23-jga143.domme.json): én forskrift, der selv angiver ruten, er nok til sandsynlig. 7 er lagt ind som sandsynlig: Miljø- og Fødevareklagenævnet over Naturstyrelsen (BEK nr. 269 af 2020 § 28) og 6 i raw/populate/2026-11-23-jga143-klagepar.* (Miljøstyrelsen over DANAK, Landsskatteretten over Skattestyrelsen, Miljø- og Fødevareklagenævnet over Kulturministeriet, Justitsministeriet over Rigsadvokaten, Teleklagenævnet over Digitaliseringsstyrelsen, Ankestyrelsen over Det Socialfaglige Nævn vedrørende Magtanvendelse). 5 stod åbne indtil 2026-12-23 (runde 14): Konkurrenceankenævnet over Konkurrencerådet er nu leveret med nævnets egen side som belæg ('Nævnet behandler klager over afgørelser, truffet af Konkurrencerådet'); Teleklagenævnet over Klimadatastyrelsen kræver ingen kant, fordi Digitaliseringsstyrelsen i dag udøver beføjelsen efter radioudstyrslovens § 30 (BEK nr. 1037 af 23/11/2026) og allerede har kanten fra Teleklagenævnet; de to par for Energiklagenævnet er dækket af kanterne til Erhvervsstyrelsen og Arbejdstilsynet; Forbrugerklagenævnet over Konkurrence- og Forbrugerstyrelsen er fortsat åben. Baggrunden for de fem: Konkurrenceankenævnet over Konkurrencerådet og Forbrugerklagenævnet over Konkurrence- og Forbrugerstyrelsen blev lagt ind og fjernet igen efter review samme dag: den første hviler kun på nævnets egen bekendtgørelse (BEK nr. 496 af 2021 § 1, 'i det omfang det er fastsat i konkurrenceloven'), en bestemmelse, der afgrænser klageorganets kompetence (en kendt fejlklasse i meta.begraensninger), og konkurrenceloven angiver ikke selv ruten; den anden hviler på forbrugerklageloven som udstedt (LOV nr. 524 af 2015 § 43, stk. 2), uden at ændringslovene er læst, citatet nævner nævnets formand, og BEK nr. 65 af 2019 nævner Nævnenes Hus, så den afgørende myndighed er sandsynligvis forkert. Teleklagenævnet over Klimadatastyrelsen står åben, fordi radioudstyrsloven nævner Styrelsen for Dataforsyning og Infrastruktur, og Retsinformation fører loven under digitaliseringsområdet, så hvilken styrelse der træffer afgørelserne i dag, er ikke fundet; Energiklagenævnet over Erhvervsministeriet og over Beskæftigelses- og Ligestillingsministeriet, fordi ministerens beføjelser efter CO2-kvoteloven og offshoresikkerhedsloven udøves af Erhvervsstyrelsen og Arbejdstilsynet (BEK nr. 1525 af 2025 § 1, BEK nr. 1354 af 2019 § 2), og registry'et har Energiklagenævnet over de to styrelser. De to kanter til Udbetaling Danmark er sænket til sandsynlig, fordi lov om Udbetaling Danmark § 4 a ikke selv angiver klageruten. Læsefejl i kanterne: Jernbanenævnet over Ankenævnet for Bus, Tog og Metro (sætningen afgrænser kompetencen), Forbrugerklagenævnet over Konkurrence- og Forbrugerstyrelsen (§ 19 handler om forbrugeres klager over erhvervsdrivende), Landsskatteretten over klima-, energi- og forsyningsministeren (§ 11, stk. 5, handler om told- og skatteforvaltningens pålæg); 'social- og boligministeren' læses som Socialministeriet og 'indenrigs- og sundhedsministeren' som Sundheds- og Kirkeministeriet, selv om området nu ligger hos Børne-, Ældre- og Boligministeriet og Økonomi- og Indenrigsministeriet. Uden for de otte domæner er præcisionen målt i en stikprøve med fast frø (20261121, 2026-11-21, JGA-137): klageinstans 80 rigtige og 19 forkerte af 100 (81 %; 1 kan ikke afgøres), afgørende myndighed rigtig på 39 af 40, tilsyn 92 rigtige og 8 forkerte af 100 (92 %), målt før rettelserne (dk-regulering/eval/README.md). Fire fejlklasser er rettet i læseren (dom, der ankes til en domstol; overgangsregel; 'til brug for X's tilsyn med'; 'X's afgørelseskompetence'): 7 klageinstans- og 3 tilsyn-kanter er fjernet, ingen tilføjet, og én forkert afgørende myndighed er fjernet; de 7 af stikprøvens kanter, der forsvandt, var alle dømt forkerte. De øvrige fejlklasser står i meta.begraensninger med eksempler. Det betyder, at omkring hver femte klageinstans-kant og hver tolvte tilsyn-kant uden for de otte domæner må antages at være forkert, oftest fordi sætningen nævner klageorganet uden at give klageadgang over en myndigheds afgørelse efter dokumentet. Løst 2026-11-24 (JGA-199, mulighed 2: mærk kanten): kanter læst af et dokument, der ikke er gældende, mest afløserkandidaternes ophævede love fra JGA-144, viste før kun deres status gennem dokumentet, så en søgning, der fulgte kanterne uden at slå dokumentet op, kunne vise en ophævet klagevej som gældende. Nu har de 95 af de 1.101 kanter feltet dokumentstatus (historisk; 100 af 1.111 før 2026-11-27, JGA-203 og JGA-201), og scripts/build.py kræver det på netop de kanter. Feltet viser status pr. katalogets statusdato, ikke den dag, bestemmelsen holdt op med at gælde. Løst 2026-11-24 (JGA-198, efter review): 'Styrelsen for Danmarks Fængsler' blev ikke fundet af læseren, fordi nodens navn er 'Danmarks Fængsler (Styrelsen for Danmarks Fængsler)', og myndigheder() kun tager navnet med og uden parentesen, ikke teksten i den. Navnet står nu i eksport.ALIAS, og LBK nr. 982 af 2026 § 111 giver klageinstans-kanten fra Danmarks Fængsler, så klageruten ikke længere kun står på den historiske LBK nr. 201 af 2023 ('Direktoratet for Kriminalforsorgen'). Kanten udgik igen 2026-11-27 (JGA-203): § 111, stk. 3, er en bemyndigelse ('Justitsministeren kan fastsætte regler om, at afgørelser … kan påklages til Styrelsen for Danmarks Fængsler'), og læseren giver ikke længere en klageinstans-kant for den; kanten fra LBK nr. 201 af 2023 udgik af samme grund. Aliaset gav ingen andre kanter i kataloget. Kendt begrænsning: 51 instansnoder har et navn på formen 'X (Y)', og i 46 af dem er Y ikke en nøgle for læseren (i de fem andre er det: KL, Danmarks Fængsler og de tre nedenfor). De fleste er forkortelser (ECHA, DS, STAR) eller præciseringer ('kommunale', 'efter vejloven', '98 kommunalbestyrelser'), som ville blive falske nøgler, hvis læseren tog teksten i parentesen med; derfor står de rigtige navne enkeltvis i eksport.ALIAS. Løst 2026-11-27 (JGA-201): de seks navne i parentes, der kunne være rigtige alternative navne, er gennemgået mod noden og mod de hentede tekster. Tre er navne på instansen og står nu i ALIAS: 'Politiklagemyndigheden' og 'Det Uafhængige Tilsyn med Bevismidler' (retsplejeloven, LBK nr. 1298 af 2025, § 118 og § 118 a, bruger selv begge former) og 'Dansk Vand- og Spildevandsforening' (BEK nr. 824 af 2025). 'Branchefællesskabet for arbejdsmiljø i bygge og anlæg' er ikke et alias (lagt ind 2026-11-27 og taget ud igen 2026-11-28: det fulde navn står ikke i nogen hentet tekst, og 'branchefællesskabet' alene bruges i BEK nr. 209 af 2025 om et hvilket som helst branchefællesskab). Kun det første ændrer kataloget: én ny klageinstans-kant fra Politiklagemyndigheden til retsplejeloven (§ 118, 'Politiklagemyndigheden behandler klager over politiet'; 529 klageinstans-kanter før, 530 efter); de to andre står ikke på instansens plads i nogen hentet klage-, tilsyns- eller domstolssætning. 'ladepunktsoperatører' og 'teleudbydere' er ikke taget med: de betegner en gruppe af private parter, der er genstand for tilsyn, og læseren sætter ethvert kendt navn på instansens plads, så 'kontrollerer teleudbyderes overholdelse' ville give en tilsyn-kant fra gruppen. 'ladepunktsoperatør' står kun i ét hentet lovforslag og i ingen hentet lov eller bekendtgørelse. Forbehold: retsplejelovens § 1019 k ('Hvis der klages over personale i politiet, skal kopi af notitsen sendes til Politiklagemyndigheden') ville blive læst som en klageadgang, hvis tekstindeksets loft på 80 klage- og tilsynssætninger pr. dokument blev hævet; instansen er den rigtige, læsningen er forkert.",
+  "kilder": [
+   "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/",
+   "https://www.retsinformation.dk/eli/lta/2021/496",
+   "https://www.retsinformation.dk/eli/lta/2024/1150",
+   "https://www.retsinformation.dk/eli/lta/2022/958",
+   "https://www.retsinformation.dk/eli/lta/2026/1037",
+   "https://www.retsinformation.dk/eli/lta/2015/524"
+  ],
+  "begrundelse": "Et af de fem åbne klagepar er leveret, tre er dækket af kanter, registry'et har. Resten beskriver læserens målte præcision og grænser og kan ikke afgøres med en officiel side."
+ },
+ {
+  "emne": "Almindelig domstolsprøvelse (grundlovens § 63) er ikke en kant",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Konvention: domstolsproevelse dækker kun en særlig vej i loven. Den almindelige adgang efter grundlovens § 63 kan kun vises, hvis kanttypen udvides, eller der oprettes en fælles regel. Reglen står allerede i noten på dom-domstolene."
+ },
+ {
+  "emne": "Senere ændringsforskrifter læses kun, når teksten er hentet, og kun for gennemgående navneskift, ny indledning og ny titelfodnote",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Handler om læserens grænser i eksport.py, ikke om et manglende faktum. Lukkes ved kodeændring, ny eksportdato eller afgørelse om enkelte kanter, ikke ved opslag på en officiel side. Ingen kilder åbnet."
+ },
+ {
+  "emne": "Instanserne fra JGA-544 har kun hjemmel",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-kultur|ressortansvar|naevn-tipsungdomsnaevnet",
+   "kant min-social|ressortansvar|naevn-ankenaevnet-for-su",
+   "kant min-erhverv|ressortansvar|naevn-byfornyelsesnaevnet",
+   "kant min-sundhed-og-kirke|ressortansvar|naevn-ankenaevnet-for-besoegsrestriktioner",
+   "rettelse naevn-ankenaevnet-for-besoegsrestriktioner.dokumenttyper",
+   "rettelse org-dansk-retursystem.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "De otte instanser fra JGA-544 har url og dokumenttyper. Offentliggørelsen er undersøgt for alle otte: Ankenævnet for Besøgsrestriktioner har ingen offentliggjorte afgørelser på stpk.dk (hverken menuen Afgørelser eller publikationssiden har nævnet med), og Styrelsen for Patientklagers årsrapporter siger, at der ikke var sager i 2022 og 2025. Ministeriet er 2026-12-23 belagt med nutidige sider for Tipsungdomsnævnet (kum.dk), Ankenævnet for SU (sm.dk), Byfornyelsesnævnet (em.dk) og Ankenævnet for Besøgsrestriktioner (resultatplan 2026). Åbent: Miljømærkenævnets ministerium. Nævnets årsberetning 2025 siger, at miljømærkerne er omlagt til klima-, energi- og forsyningsministeren, men nævner ikke nævnet, og Retsinformation fører BEK nr. 1277 af 2021 under Miljøministeriet; kefm.dk/ministeriet og BEK nr. 514 af 2026 nævner ikke miljømærkerne. En ny miljømærkebekendtgørelse eller en side hos Energistyrelsen eller ministeriet, der nævner nævnet, afgør det.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.stpk.dk/om-os/naevn/besogsrestriktioner/",
+   "https://www.stpk.dk/afgorelser-og-domme/",
+   "https://www.stpk.dk/viden/publikationer/",
+   "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+   "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/tipsungdomsnaevnet",
+   "https://sm.dk/ministeriet/organisation",
+   "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+   "https://www.kefm.dk/ministeriet",
+   "https://www.retsinformation.dk/eli/lta/2021/1277",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Fire ministerier belagt med nutidige sider, to dokumenttyper leveret på ny, besøgsrestriktioners offentliggørelse afklaret. Læst: nævnenes, styrelsens og ministeriernes sider, årsrapporter, lovtekster, ressortbekendtgørelse. WebSearch var opbrugt."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "note": "p097",
+  "element": "Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Teleklagenævnet over Klimadatastyrelsen er fortsat åben, fordi det ikke er belagt, hvilken styrelse der træffer afgørelserne i dag;",
+  "til": "Teleklagenævnet over Klimadatastyrelsen er lukket uden kant: tilsynet med radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen, og kanten naevn-teleklagenaevnet|klageinstans|sty-digitaliseringsstyrelsen viser klagevejen;",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+    "citat": "Digitaliseringsstyrelsen fører tilsyn med apparater og radioudstyr (og faste anlæg), når de er taget i brug"
+   }
+  ],
+  "begrundelse": "Myndigheden i dag er belagt; radioudstyrslovens ordlyd nævner stadig det gamle styrelsesnavn."
+ },
+ {
+  "note": "p097",
+  "element": "Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Teleklagenævnet over Klimadatastyrelsen stod åben, fordi radioudstyrsloven nævner Styrelsen for Dataforsyning og Infrastruktur, og Retsinformation fører loven under digitaliseringsområdet, så hvilken styrelse der træffer afgørelserne i dag, er ikke fundet;",
+  "til": "Teleklagenævnet over Klimadatastyrelsen stod åben, fordi radioudstyrslovens § 45 nævner Styrelsen for Dataforsyning og Infrastruktur; tilsynet med apparater og radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen;",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+    "citat": "Digitaliseringsstyrelsen fører tilsyn med apparater og radioudstyr (og faste anlæg), når de er taget i brug"
+   }
+  ],
+  "begrundelse": "Sætningen 'er ikke fundet' gælder ikke længere."
+ }
+]

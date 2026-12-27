@@ -1,0 +1,42 @@
+[
+ {
+  "emne": "Fagministrenes § 29-indsigelse efter L 116",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "plst.dk's side om nationale interesser (set 2026-12-22) lister pr. ministerium en 'ansvarlig myndighed' med mail (bl.a. Energistyrelsen, Slots- og Kulturstyrelsen, Miljøstyrelsen, SGAV, Trafikstyrelsen, Vejdirektoratet, Forsvarets Etablissements- og Terrænkommando), men siger ikke, at de fremsætter indsigelse efter § 29 eller på hvilket delegationsgrundlag. Ingen delegationsbreve for disse fundet i to websøgninger. Status efter 3/6/2026 for Miljøstyrelsens delegationsbrev fra 2025 er stadig ukendt.",
+  "ny_type": "ikke-fundet",
+  "kilder": [],
+  "begrundelse": "Rettelse efter blindt review af runde 6: et åbent spørgsmål var faldet ud af teksten."
+ },
+ {
+  "emne": "Tilsynet med cookiereglerne",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Digitaliseringsstyrelsen fører tilsyn med cookiereglerne (borger.dk, set 2026-12-22), og cookiebekendtgørelsen (BEK 1148/2011) er nu en node; vejledningen VEJ 10189/2019 nævner stadig Erhvervsstyrelsen. Åbent: hvilket ministerium der har ressortet for bekendtgørelsen i dag; Retsinformations ministeriefelt viser Erhvervs- og Vækstministeriet. Nodens felt ministerium (min-forskning-uddannelse-og-digitalisering) er derfor ikke belagt; kontrollanten afviste ressortkanten derfra.",
+  "ny_type": "ikke-fundet",
+  "kilder": [],
+  "begrundelse": "Rettelse efter blindt review af runde 6: et åbent spørgsmål var faldet ud af teksten."
+ },
+ {
+  "emne": "Vilkår for genbrug af afgørelser på arbejdsretten.dk",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afgørelsessiden, regler-siden og menuen på arbejdsretten.dk er læst 2026-12-22: kun links til Privatlivspolitik og Tilgængelighedserklæring (was.digst.dk), ingen vilkårs-, ophavsrets- eller arkivtekst. Arkivets startår er ikke angivet på siden. Fuldstændighed (alle domme eller kun udvalgte kendelser) er stadig ikke belagt; arbejdsretslovens § 28, stk. 7, siger blot, at voldgiftskendelser kan offentliggøres efter anonymisering.",
+  "ny_type": "ikke-fundet",
+  "kilder": [],
+  "begrundelse": "Rettelse efter blindt review af runde 6: et åbent spørgsmål var faldet ud af teksten."
+ },
+ {
+  "emne": "Seks retsakter er historiske hos Retsinformation uden afløser i registry'et",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "populate.py ajour 2026-12-20 fandt seks aktive noder, hvis dokument Retsinformation har markeret historisk 2026-12-07 til 2026-12-15, og hvis afløser ikke er en version med samme titel: bek-vd-opgaver (BEK nr. 845 af 2025, afløst af BEK nr. 1181 af 02/12/2026 om Vejdirektoratets opgaver og beføjelser samt klageadgang), lov-masteloven (LBK nr. 420 af 2021, afløst af teleinfrastrukturloven, lov nr. 1274 af 15/12/2026), lov-tilbudsloven (LBK nr. 1410 af 2007, ophævet ved lov nr. 1290 af 15/12/2026 § 3), lov-aktiv-beskaeftigelsesindsats (LBK nr. 280 af 2024) og lov-organisering-beskaeftigelsesindsatsen (LBK nr. 254 af 2024), begge afløst af lov nr. 1272 af 15/12/2026 om en aktiv beskæftigelsesindsats, og lov-beskikkede-bygningssagkyndige (lov nr. 1532 af 2010, afløst af lov nr. 1273 af 15/12/2026 om autorisation af virksomheder på huseftersynsområdet). Nodernes navn, hjemmel og kanter er ikke ført over på afløserne, og nodernes status er ikke ændret; hver node har en katalog_note om det historiske dokument, og noten nævner afløseren, som er læst ved hånd hos Retsinformation 2026-12-20 (BEK nr. 1181/2026 er hentet og ophæver BEK nr. 845/2025 i § 40, stk. 2, fra 1/1/2027). Pr. 2026-12-22 er én afløser oprettet som node: lov-huseftersyn-autorisation (lov nr. 1273 af 2026); kanterne fra lov-beskikkede-bygningssagkyndige er ikke ført over, og de øvrige afløsere er stadig ikke noder.",
+  "ny_type": "uklart",
+  "kilder": [],
+  "begrundelse": "Rettelse efter blindt review af runde 6: et åbent spørgsmål var faldet ud af teksten."
+ }
+]

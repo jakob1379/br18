@@ -1,0 +1,188 @@
+[
+ {
+  "hvor": "kant lov-ve-loven|hjemmel_for|sty-energistyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/tilskud-og-puljer/afregning-sol-og-vind",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-spildevand|henviser_til|kilde-plandata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-tilslutning-varme|henviser_til|kilde-plandata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-emo.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.emoweb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tjekenergimaerke.emoweb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tjekenergimaerke.emoweb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tf-energinet-forskrifter.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse reg-affaldsregulativer.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nstar.ens.dk/PublicMunicipalityStatusPage.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nstar.ens.dk/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse std-en-13501.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ds.dk/en/standards/buy-standards",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ds.dk/en/standards/buy-standards",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/our-services/read-only-portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/our-services/read-only-portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/our-services/read-only-portal",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

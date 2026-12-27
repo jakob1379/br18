@@ -1,0 +1,405 @@
+[
+ {
+  "id": "a17-0041",
+  "hvor": "bek-at-offshore-opgaver.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner også § 4 a og § 52, stk. 2, og i § 61 kun stk. 3 og 8."
+ },
+ {
+  "id": "a17-0042",
+  "hvor": "bek-at-offshore-opgaver.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0043",
+  "hvor": "bek-at-offshore-opgaver.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2687",
+  "hvor": "kant bek-at-offshore-opgaver|hjemmel_for|sty-arbejdstilsynet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2889",
+  "hvor": "kant lov-offshoresikkerhedsloven|hjemmel_for|bek-at-offshore-opgaver",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner også § 4 a og § 52, stk. 2, ikke kun § 61.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0048",
+  "hvor": "bek-autorisation.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Ordene 'med senere ændringer' har intet citat; Retsinformation viser ingen senere ændringslove til LBK 30/2019."
+ },
+ {
+  "id": "a17-0049",
+  "hvor": "bek-autorisation.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0050",
+  "hvor": "bek-autorisation.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2758",
+  "hvor": "kant lov-autorisationsloven|hjemmel_for|bek-autorisation",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3373",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-autorisation",
+  "udfald": "holder",
+  "begrundelse": "Lovtidende-datoen 15/6/2024 ses ikke: Retsinformations XML har en kundgørelsesdato 2025-03-22, som ikke kan passe for en bekendtgørelse i kraft 1/7/2024."
+ },
+ {
+  "id": "a17-0081",
+  "hvor": "bek-brs-ophaevelse-2021.hjemmel",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Ophævelsesbekendtgørelsen har ingen indledning med hjemmel. Kun de ophævede bekendtgørelser ses udstedt efter beredskabsloven. Websøgning var ikke mulig.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Bekendtgørelse om ophævelse af visse bekendtgørelser på Beredskabsstyrelsens område 2021 2021-12-09"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2008/174",
+    "citat": "I medfør af § 33, stk. 2, og § 70, stk. 4 og 5, i beredskabsloven, jf. lovbekendtgørelse nr. 137 af 1. marts 2004"
+   }
+  ],
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2021/2340",
+   "https://www.brs.dk/link/637b02a4498b4616af1a157b254ef8e3.aspx",
+   "https://www.retsinformation.dk/eli/lta/2008/174"
+  ],
+  "forslag": "sandsynlig"
+ },
+ {
+  "id": "a17-0082",
+  "hvor": "bek-brs-ophaevelse-2021.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0083",
+  "hvor": "bek-brs-ophaevelse-2021.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2517",
+  "hvor": "kant bek-brs-ophaevelse-2021|henviser_til|bek-driftsmaessige-forskrifter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3333",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-brs-ophaevelse-2021",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0141",
+  "hvor": "bek-driftsmaessige-forskrifter.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 212/2008 har også direkte hjemmel i beredskabsloven (§ 33, stk. 2, og § 70, stk. 4 og 5); teksten manglede den og havde en arbejdsnote om paragraffen."
+ },
+ {
+  "id": "a17-0142",
+  "hvor": "bek-driftsmaessige-forskrifter.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten sagde ophævet pr. 31/12/2021; BEK 2340 og BRS siger 1/1/2022."
+ },
+ {
+  "id": "a17-0143",
+  "hvor": "bek-driftsmaessige-forskrifter.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0152",
+  "hvor": "bek-ekn-forretningsorden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0153",
+  "hvor": "bek-ekn-forretningsorden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0155",
+  "hvor": "bek-ekn-forretningsorden.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Sjælden' står ingen steder; datoer sat i stedet. Arbejdsnote om Lovguiden fjernet. 'Elforsyningslovens § 89, stk. 5' udeladt: BEK 664 har ingen brødtekst i XML."
+ },
+ {
+  "id": "a17-2811",
+  "hvor": "kant lov-energiklagenaevnsloven|hjemmel_for|bek-ekn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3246",
+  "hvor": "kant min-erhverv|udsteder|bek-ekn-forretningsorden",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en arbejdsnote om, hvor oplysningen kom fra.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0185",
+  "hvor": "bek-energimaerkning-gebyrer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0186",
+  "hvor": "bek-energimaerkning-gebyrer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0187",
+  "hvor": "bek-energimaerkning-gebyrer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2525",
+  "hvor": "kant bek-energimaerkning-gebyrer|henviser_til|bek-energimaerkning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2814",
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-energimaerkning-gebyrer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0431",
+  "hvor": "bek-vandloebsregulativer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Delegationsbekendtgørelsens nummer står i indledningen; teksten sagde, at det ikke var set."
+ },
+ {
+  "id": "a17-0432",
+  "hvor": "bek-vandloebsregulativer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0433",
+  "hvor": "bek-vandloebsregulativer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2707",
+  "hvor": "kant bek-vandloebsregulativer|hjemmel_for|reg-vandloebsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2935",
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|bek-vandloebsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0456",
+  "hvor": "bv-bfa-branchevejledninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0457",
+  "hvor": "bv-bfa-branchevejledninger.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0458",
+  "hvor": "bv-bfa-branchevejledninger.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2537",
+  "hvor": "kant bv-bfa-branchevejledninger|henviser_til|bek-bygge-og-anlaeg",
+  "udfald": "rettet",
+  "begrundelse": "Vejledningen er udgivet januar 2026; oktober 2026 er datoen på en nyhed om den.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3283",
+  "hvor": "kant org-bfa-bygge-og-anlaeg|udsteder|bv-bfa-branchevejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0475",
+  "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Siderne er fagsider; hverken ordet branchevejledning eller noget om vejledende karakter. Batterivejledningen, som oversigten over el-sikkerhed nævner, er udgivet af SafeBESS-projektet.",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+    "citat": "ECM – elektronisk sameksistens Opdateret: 29. maj 2026 Elektriske apparater kan påvirke hinanden."
+   },
+   {
+    "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+    "citat": "Som medlem af TEKNIQ kan du anmelde en overtrædelse af autorisationsloven via TEKNIQ."
+   }
+  ],
+  "soegt": [
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/batterianlaeg-i-private-husstande/"
+  ],
+  "forslag": "sandsynlig"
+ },
+ {
+  "id": "a17-0476",
+  "hvor": "bv-tekniq-vejledninger.url",
+  "udfald": "holder",
+  "begrundelse": "Siden er TEKNIQs egen emneside om EMC, ikke en samlet side for vejledningerne; en samlet side er ikke fundet."
+ },
+ {
+  "id": "a17-2538",
+  "hvor": "kant bv-tekniq-vejledninger|henviser_til|lov-autorisationsloven",
+  "udfald": "holder",
+  "begrundelse": "Forbindelsen er vist; at siden er en 'branchevejledning', står der ikke."
+ },
+ {
+  "id": "a17-2539",
+  "hvor": "kant bv-tekniq-vejledninger|henviser_til|lov-radioudstyrsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3293",
+  "hvor": "kant org-tekniq|udsteder|bv-tekniq-vejledninger",
+  "udfald": "holder",
+  "begrundelse": "TEKNIQ udgiver siderne; ordet 'branchevejledninger' står der ikke."
+ },
+ {
+  "id": "a17-0477",
+  "hvor": "bv-videncentret-selektiv-nedrivning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0478",
+  "hvor": "bv-videncentret-selektiv-nedrivning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0479",
+  "hvor": "bv-videncentret-selektiv-nedrivning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0480",
+  "hvor": "bv-videncentret-selektiv-nedrivning.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2540",
+  "hvor": "kant bv-videncentret-selektiv-nedrivning|henviser_til|bek-selektiv-nedrivning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1049",
+  "hvor": "kilde-autorisationsregister.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Gas har ikke et separat register efter gaslovgivningen: virksomhedsgodkendelser på gasområdet står i samme register (§ 11, stk. 4)."
+ },
+ {
+  "id": "a17-3348",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-autorisationsregister",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1273",
+  "hvor": "lov-autorisationsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1274",
+  "hvor": "lov-autorisationsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1491",
+  "hvor": "lov-offshoresikkerhedsloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Titlen er ikke uændret: lov 1499/2014 § 1, nr. 1, ændrede den. Sætningen om ressortoverførsel pr. 1/1/2015 er udeladt: ingen officiel kilde nået (ft.dk og eu.dk svarede 403)."
+ },
+ {
+  "id": "a17-1492",
+  "hvor": "lov-offshoresikkerhedsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2890",
+  "hvor": "kant lov-offshoresikkerhedsloven|hjemmel_for|sty-arbejdstilsynet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3010",
+  "hvor": "kant lov-offshoresikkerhedsloven|implementerer_EU|eu-dir-2013-30",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1843",
+  "hvor": "org-bfa-bygge-og-anlaeg.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten henviste til Lovguiden som kilde for den gældende lov."
+ },
+ {
+  "id": "a17-1844",
+  "hvor": "org-bfa-bygge-og-anlaeg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1845",
+  "hvor": "org-bfa-bygge-og-anlaeg.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1846",
+  "hvor": "org-bfa-bygge-og-anlaeg.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1919",
+  "hvor": "org-tekniq.tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "udfald": "delvist",
+  "begrundelse": "Navnet står i en bekendtgørelse fra 2011. Fusion og årstal ses kun i en branchenyhed og en LEI-post; TEKNIQs egne sider nævner dem ikke.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+    "citat": "Tekniq - Installatørernes Organisation"
+   }
+  ],
+  "soegt": [
+   "https://www.tekniq.dk/nyheder/tekniq-klar-til-at-udfordre/",
+   "https://tekniq.dk/om-tekniq/about-tekniq",
+   "https://lei.bloomberg.com/leis/view/549300GNK5FY4SJFRK18",
+   "https://www.securityworldmarket.com/dk/Nyhedsarkiv/tekniq-og-arbejdsgiverne-fusionerer1",
+   "https://www.retsinformation.dk/eli/lta/2011/887"
+  ],
+  "forslag": "sandsynlig",
+  "mangler": "Fusionen med Arbejdsgiverne i 2019 og at navnet blev brugt til da"
+ },
+ {
+  "id": "a17-1920",
+  "hvor": "org-tekniq.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1921",
+  "hvor": "org-tekniq.dokumenttyper",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Siderne er fagsider; hverken ordet branchevejledning eller noget om vejledende karakter. Batterivejledningen, som oversigten over el-sikkerhed nævner, er udgivet af SafeBESS-projektet.",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+    "citat": "ECM – elektronisk sameksistens Opdateret: 29. maj 2026 Elektriske apparater kan påvirke hinanden."
+   },
+   {
+    "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+    "citat": "Som medlem af TEKNIQ kan du anmelde en overtrædelse af autorisationsloven via TEKNIQ."
+   }
+  ],
+  "soegt": [
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/",
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/batterianlaeg-i-private-husstande/"
+  ],
+  "forslag": "sandsynlig"
+ }
+]

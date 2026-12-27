@@ -1,0 +1,461 @@
+{
+ "omraade": "skat",
+ "noder": [
+  {
+   "id": "lov-toldloven",
+   "navn": "Toldloven",
+   "type": "lov",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "domaener": [
+    "skat"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+      "citat": "Herved bekendtgøres toldloven, jf. lovbekendtgørelse nr. 28 af 11. januar 2018"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+      "citat": "Herved bekendtgøres toldloven, jf. lovbekendtgørelse nr. 28 af 11. januar 2018"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/29",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+      "citat": "Herved bekendtgøres toldloven, jf. lovbekendtgørelse nr. 28 af 11. januar 2018"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/29",
+    "lovtidende": "LBK nr. 29 af 04/01/2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+      "citat": "Herved bekendtgøres toldloven, jf. lovbekendtgørelse nr. 28 af 11. januar 2018"
+     }
+    ]
+   },
+   "note": "Lovens egne klageregler gælder kun særlige pålæg og bødeforelæg; øvrige toldafgørelser følger skatteforvaltningsloven."
+  },
+  {
+   "id": "lov-inddrivelsesloven",
+   "navn": "Lov om inddrivelse af gæld til det offentlige (gældsinddrivelsesloven)",
+   "type": "lov",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "domaener": [
+    "skat"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+      "citat": "Herved bekendtgøres lov om inddrivelse af gæld til det offentlige, jf. lovbekendtgørelse nr. 1063 af 26. september 2024"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+      "citat": "Herved bekendtgøres lov om inddrivelse af gæld til det offentlige, jf. lovbekendtgørelse nr. 1063 af 26. september 2024"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/940",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+      "citat": "Herved bekendtgøres lov om inddrivelse af gæld til det offentlige, jf. lovbekendtgørelse nr. 1063 af 26. september 2024"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/940",
+    "lovtidende": "LBK nr. 940 af 22/09/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+      "citat": "Herved bekendtgøres lov om inddrivelse af gæld til det offentlige, jf. lovbekendtgørelse nr. 1063 af 26. september 2024"
+     }
+    ]
+   },
+   "note": "§ 17 regulerer klage over inddrivelsesafgørelser."
+  },
+  {
+   "id": "kilde-spillemyndigheden-juridisk-vejledning",
+   "navn": "Spillemyndighedens juridiske vejledning om spil (info.skat.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "domaener": [
+    "skat"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Resumé Denne vejledning handler om Spillemyndigheden"
+     },
+     {
+      "url": "https://spillemyndigheden.dk/vejledninger/spillemyndighedens-juridiske-vejledning",
+      "citat": "Spillemyndighedens juridiske vejledning Lovgivningen for alle spilområder. Link til juridisk vejledning"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://info.skat.dk/data.aspx?oid=71002",
+    "belaeg": [
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Spil 2026-2 Dato for offentliggørelse 31 Jul 2026 08:22"
+     },
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Resumé Denne vejledning handler om Spillemyndigheden"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Afsnittene ligger som websider på info.skat.dk.",
+    "belaeg": [
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Resumé Denne vejledning handler om Spillemyndigheden"
+     },
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=2046885",
+      "citat": "info.skat.dk er én af Skatteforvaltningens digitale indgange til juridiske informationer og driftsmeddelelser"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Udgaver betegnes med år og nummer, fx \"Spil 2026-2\"; afsnit nummereres J.A.1 osv., fx J.A.24 Spilleverandører.",
+    "belaeg": [
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Spil 2026-2 Dato for offentliggørelse 31 Jul 2026 08:22"
+     },
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "J.A.24 Spilleverandører J.A.24.1 Tilladelse J.A.24.2 Krav til ansøgere"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Udgaven Spil 2026-2 er offentliggjort 31-07-2026.",
+    "versionshistorik": "Afsnit J.A.1.1 viser nummererede versioner med gyldighedsperiode, fx version 2.17 (30.01.26 - 30.07.26) og 2.18 (fra 31.07.26).",
+    "belaeg": [
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=71002",
+      "citat": "Spil 2026-2 Dato for offentliggørelse 31 Jul 2026 08:22"
+     },
+     {
+      "url": "https://info.skat.dk/data.aspx?oid=2046885",
+      "citat": "Version: 2.17 - 30.01.26 - 30.07.26 Version: 2.18 - 31.07.26"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Samlet vejledning til spillelovgivningen i samme HTML-struktur som Den juridiske vejledning; genbrugsvilkår er ikke fundet."
+   },
+   "krydsref_moenstre": [
+    "J\\.A\\.\\d+(\\.\\d+)*"
+   ],
+   "note": "Selvstændig vejledning ved siden af Den juridiske vejledning."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "lov-toldloven",
+   "beskrivelse": "Toldloven hører under Skatte- og Vækstministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+     "citat": "Herved bekendtgøres toldloven, jf. lovbekendtgørelse nr. 28 af 11. januar 2018"
+    },
+    {
+     "url": "https://svmn.dk/love/gaeldende-love/toldloven",
+     "citat": "Skatte- og Vækstministeriet Love Gældende love Toldloven Toldloven Læs loven inkl. bekendtgørelser, cirkulærer, afgørelser, kendelser mv"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "lov-inddrivelsesloven",
+   "beskrivelse": "Loven hører under Skatte- og Vækstministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+     "citat": "Herved bekendtgøres lov om inddrivelse af gæld til det offentlige, jf. lovbekendtgørelse nr. 1063 af 26. september 2024"
+    },
+    {
+     "url": "https://svmn.dk/love/gaeldende-love/gaeldsinddrivelsesloven",
+     "citat": "Skatte- og Vækstministeriet Love Gældende love Gældsinddrivelsesloven Gældsinddrivelsesloven Lov om inddrivelse af gæld til det offentlige."
+    }
+   ]
+  },
+  {
+   "from": "lov-inddrivelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-gaeldsstyrelsen",
+   "beskrivelse": "§ 2, stk. 1: restanceinddrivelsesmyndigheden forestår inddrivelsen; ministeren kan bemyndige en anden til at være restanceinddrivelsesmyndighed. Gældsstyrelsen varetager opgaven i Skatteforvaltningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+     "citat": "Skatte- og vækstministeren eller den, ministeren bemyndiger dertil, er restanceinddrivelsesmyndighed. Restanceinddrivelsesmyndigheden forestår inddrivelse af fordringer, jf. § 1, stk. 1 og 2."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1949210",
+     "citat": "Gældsstyrelsen varetager opgaven som restanceinddrivelsesmyndighed i Skatteforvaltningen."
+    }
+   ]
+  },
+  {
+   "from": "lov-toldloven",
+   "type": "hjemmel_for",
+   "to": "sty-skatteforvaltningen",
+   "beskrivelse": "§ 10, stk. 1: told- og skatteforvaltningen opkræver told og afgifter af varer, som indføres i det danske toldområde, og fører tilsyn og kontrol. Opgaverne varetages af Skatteforvaltningen (BEK 804/2018 § 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/29",
+     "citat": "Told- og skatteforvaltningen opkræver told og afgifter af varer, som ikke er i fri omsætning i EU's toldområde, og som indføres i det danske toldområde, og fører det fornødne tilsyn og kontrol i forbindelse hermed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "De opgaver, der ved skatteforvaltningslovens § 1 er tillagt told- og skatteforvaltningen, varetages af Skatteforvaltningen."
+    }
+   ]
+  },
+  {
+   "from": "naevn-landsskatteretten",
+   "type": "klageinstans",
+   "to": "sty-gaeldsstyrelsen",
+   "beskrivelse": "Inddrivelseslovens § 17, stk. 1: klager over restanceinddrivelsesmyndighedens afgørelser om inddrivelse kan indbringes for Landsskatteretten, medmindre andet er bestemt i lovgivningen eller regler udstedt i medfør heraf. Klagen indgives skriftligt til restanceinddrivelsesmyndigheden og skal være modtaget senest 3 måneder efter modtagelsen af afgørelsen. Gældsstyrelsen varetager opgaven som restanceinddrivelsesmyndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+     "citat": "Klager over restanceinddrivelsesmyndighedens afgørelser om inddrivelse af fordringer m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/940",
+     "citat": "kan indbringes for Landsskatteretten, medmindre andet er bestemt i lovgivningen eller regler udstedt i medfør heraf. Klagen skal indgives skriftligt til restanceinddrivelsesmyndigheden og skal være modtaget senest 3 måneder efter modtagelsen af den afgørelse, der klages over."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1949210",
+     "citat": "Gældsstyrelsen varetager opgaven som restanceinddrivelsesmyndighed i Skatteforvaltningen."
+    }
+   ]
+  },
+  {
+   "from": "naevn-landsskatteretten",
+   "type": "klageinstans",
+   "to": "sty-toldstyrelsen",
+   "beskrivelse": "Skatteforvaltningslovens § 11, stk. 1, nr. 1: Landsskatteretten afgør klager over told- og skatteforvaltningens afgørelser, når klagen ikke afgøres af skatteankeforvaltningen eller et ankenævn. Toldstyrelsen er en del af Skatteforvaltningen, som varetager told- og skatteforvaltningens opgaver (BEK 804/2018 § 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over: 1) Told- og skatteforvaltningens afgørelser, hvor klagen ikke afgøres af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn eller et motorankenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "De opgaver, der ved skatteforvaltningslovens § 1 er tillagt told- og skatteforvaltningen, varetages af Skatteforvaltningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Skatteforvaltningen, der er en myndighed, består af Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du",
+     "citat": "Hvis du er utilfreds med en afgørelse om told eller med selve sagsbehandlingen, kan du enten klage over afgørelsen eller gøre indsigelse over sagsbehandlingen."
+    }
+   ]
+  },
+  {
+   "from": "sty-skatteankestyrelsen",
+   "type": "klageinstans",
+   "to": "sty-toldstyrelsen",
+   "beskrivelse": "BEK 967/2023 § 1, stk. 1, nr. 142: Skatteankestyrelsen afgør klager over afgørelser efter toldloven, bortset fra bl.a. afgørelser om fastlæggelse af told og afgifter, varers tarifering, oprindelse og toldværdi. Toldstyrelsen er en del af Skatteforvaltningen (BEK 804/2018 § 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/967",
+     "citat": "Skatteankestyrelsen afgør klager over afgørelser truffet efter de nedenfor nævnte love m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/967",
+     "citat": "Toldloven bortset fra afgørelser om fastlæggelse af told og afgifter, varers tarifering, bindende tariferingsoplysninger, varers oprindelse, bindende oprindelsesoplysninger, varers toldværdi, toldskylds opståen, godtgørelse af og fritagelse for told og afgifter samt hæftelse for told og afgifter i henhold til denne lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Skatteforvaltningen, der er en myndighed, består af Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du",
+     "citat": "Hvis du er utilfreds med en afgørelse om told eller med selve sagsbehandlingen, kan du enten klage over afgørelsen eller gøre indsigelse over sagsbehandlingen."
+    }
+   ]
+  },
+  {
+   "from": "sty-spillemyndigheden",
+   "type": "udsteder",
+   "to": "kilde-spillemyndigheden-juridisk-vejledning",
+   "beskrivelse": "Spillemyndigheden udgiver sin egen juridiske vejledning om spil.",
+   "belaeg": [
+    {
+     "url": "https://spillemyndigheden.dk/vejledninger/spillemyndighedens-juridiske-vejledning",
+     "citat": "Spillemyndighedens juridiske vejledning Lovgivningen for alle spilområder. Link til juridisk vejledning"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80433",
+     "citat": "Dertil kommer Spillemyndighedens selvstændige vejledning om spil."
+    }
+   ]
+  },
+  {
+   "from": "kilde-juridisk-vejledning",
+   "type": "henviser_til",
+   "to": "kilde-spillemyndigheden-juridisk-vejledning",
+   "beskrivelse": "Den juridiske vejledning nævner Spillemyndighedens selvstændige vejledning om spil.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80433",
+     "citat": "Dertil kommer Spillemyndighedens selvstændige vejledning om spil."
+    }
+   ]
+  },
+  {
+   "from": "kilde-spillemyndigheden-juridisk-vejledning",
+   "type": "henviser_til",
+   "to": "lov-spilleloven",
+   "beskrivelse": "Afsnit J.A.1.1 nævner lov om spil (spilleloven) blandt de love, Spillemyndigheden administrerer.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2046885",
+     "citat": "Spillemyndigheden administrerer følgende love: Lov om spil"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2046885",
+     "citat": "også kaldet spilleloven, samt tilhørende bekendtgørelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "tilsyn-it-tilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årlig redegørelse til skatteministeren",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "udtalelse til told- og skatteforvaltningen",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tilsynsplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "undersøgelsesrapport med anbefalinger til Skatteforvaltningen",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+     "citat": "Tilsynet afgiver en årlig redegørelse om sin virksomhed til skatteministeren. Redegørelsen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+     "citat": "Tilsynet kan som led i sin virksomhed afgive udtalelser til told- og skatteforvaltningen."
+    },
+    {
+     "url": "https://itti.dk/publikationer/tilsynsplan-2026",
+     "citat": "Tilsynsplanen introducerer It-tilsynet, dets arbejde og planlagte aktiviteter for året."
+    },
+    {
+     "url": "https://itti.dk/publikationer/arsrapport-2025",
+     "citat": "Årsrapporten giver et retvisende billede af It-tilsynets økonomiske og faglige resultater for 2025."
+    },
+    {
+     "url": "https://itti.dk/media/5h5ptz40/arlig-redegoerelse-2025.pdf",
+     "citat": "It-tilsynet udtaler sig på denne baggrund om observationer og tilknyttede anbefalinger med forslag til implementering i en samlet rapport per undersøgelse, som oversendes til Skatteforvaltningen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-afgoerelsesdatabasen",
+   "felt": "identifikatorer",
+   "andet": "Journalnummeret bevares, når Landsskatterettens og Skatterådets afgørelser anonymiseres til offentliggørelse (BEK 2373/2021 § 17 og BEK 1035/2005 § 15). Eksempel på et sagsnummer fra Landsskatteretten: 14-4910464.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "skal navne på fysiske eller juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+     "citat": "Skatterådets forretningsorden, jf. bekendtgørelse nr. 1035 af 25. oktober 2005, § 15, har følgende ordlyd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+     "citat": "andre personhenførbare data bortset fra rådets journalnumre fjernes eller erstattes af anonymiserede betegnelser"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/Media/638436681267082822/Skattestyrelsens_anvendelse_af_administrative_afg%C3%B8relser__der_ikke_har_et_SKM-nummer.pdf",
+     "citat": "afgørelse fra Landsskatteretten i sagen 14-4910464"
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+     "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1094/2026 afløser først BEK 967/2023 den 1. januar 2027 (§ 2), selv om Retsinformation allerede har mærket BEK 967 Historic. Efter årsskiftet er toldlovens nummer i § 1, stk. 1, 141 i stedet for 142; ret kanten sty-skatteankestyrelsen|klageinstans|sty-toldstyrelsen dér. bek-skatteankestyrelsen-visse-klager peger allerede på BEK 1094/2026. Noterne på sty-gaeldsstyrelsen og sty-toldstyrelsen om ikke-gennemgåede klageveje er forældede. Genbrugsvilkår for den nye kilde-spillemyndigheden-juridisk-vejledning er heller ikke fundet; hullet om Den juridiske vejledning og SKM-databasen dækker også den. WebSearch var opbrugt; søgning skete gennem sidernes egne links og sitemaps."
+}

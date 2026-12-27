@@ -1,0 +1,58 @@
+[
+ {
+  "node": "bek-oversvoemmelsesrisiko",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Retsinformation viser status Valid. Udokumenteret andet-tekst om Halsnæs og manglende status er fjernet."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; EUR-Lex' danske side."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "CELEX bekræftet på EUR-Lex; ELI tilføjet."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; traktathjemlen fra præamblen."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom."
+ },
+ {
+  "node": "plan-natura2000-planer",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SGAV's side for planperioden 2022-2027."
+ },
+ {
+  "node": "plan-vandomraadeplaner",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst sagde, at de nye bekendtgørelsesnumre ikke var fundet (1668-1670/2025), og brugte en PDF, der nu giver 404."
+ },
+ {
+  "node": "vejl-naturbeskyttelse-vejledninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: VEJ 10226/2019 og VEJ 9159/2023 har ingen 'I medfør af'-indledning; de beskriver administrationen af §§ 3 og 16-19. Nuværende værdi er korrekt."
+ }
+]

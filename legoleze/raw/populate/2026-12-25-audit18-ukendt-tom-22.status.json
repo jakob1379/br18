@@ -1,0 +1,515 @@
+[
+ {
+  "id": "a18-1648",
+  "hvor": "bek-offererstatning-groenland.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bekendtgørelsen har ingen \"I medfør af\"-indledning; hjemlen er den, anordningen bygger på (lovens § 20)."
+ },
+ {
+  "id": "a18-1649",
+  "hvor": "bek-offererstatning-groenland.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1151",
+  "hvor": "bek-ophaevelse-maskiner.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen har kun §§ 1-2 uden indledning med hjemmel; Retsinformations oplysninger nævner kun den ophævede BEK 1094/2021.",
+  "mangler": "hvilken bestemmelse ophævelsesbekendtgørelsen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/961",
+   "Retsinformations oplysninger om BEK 961/2026 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves."
+   }
+  ]
+ },
+ {
+  "id": "a18-1927",
+  "hvor": "cirk-medarbejder-og-kompetencestyrelsen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæret går direkte til § 1 uden indledning med hjemmel.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+   "Retsinformations oplysninger om CIR1H 9475/2023 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+    "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne."
+   }
+  ]
+ },
+ {
+  "id": "a18-1928",
+  "hvor": "cirk-medarbejder-og-kompetencestyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-2797",
+  "hvor": "cirk-retsinformation-pligtaflevering.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien af cirkulære 27/1996 har hverken indledning eller bestemmelser."
+ },
+ {
+  "id": "a18-2188",
+  "hvor": "cirk-soroe-akademis-skole.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæret går direkte til § 1 uden indledning med hjemmel.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+   "Retsinformations oplysninger om CIR1H 9377/2024 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+    "citat": "Dette cirkulære regulerer Sorø Akademis Skoles styrings- og ledelsesforhold."
+   }
+  ]
+ },
+ {
+  "id": "a18-2189",
+  "hvor": "cirk-soroe-akademis-skole.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-1954",
+  "hvor": "cirk-statens-it-raad.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen hjemmel angivet; cirkulæret siger kun, at det uddyber reglerne i Budgetvejledningen.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+   "Retsinformations oplysninger om CIR1H 10064/2025 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+    "citat": "Cirkulæret uddyber reglerne for afholdelse af udgifter i staten til it og reglerne for forelæggelse ved Statens It-råd, som fremgår af Budgetvejledningens pkt. 2.2.18 It"
+   }
+  ]
+ },
+ {
+  "id": "a18-1955",
+  "hvor": "cirk-statens-it-raad.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-1225",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. AUB's egen side om personoplysninger. CVR 43405810 på atp.dk er ATP-koncernens og er ikke brugt."
+ },
+ {
+  "id": "a18-1227",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun en enkelt sides opdateringsdato på virk.dk; ingen ord om ajourføring af en kilde.",
+  "mangler": "hvor ofte AUB's offentliggørelser ajourføres, og hvilken periode de dækker",
+  "soegt": [
+   "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+   "https://www.atp.dk/atp-som-administrator/pension-og-sikring/aub",
+   "https://virk.dk/vejledning/aub/aub-arbejdsgiver/aub-behandling-af-personoplysninger-arbejdsgiver/"
+  ]
+ },
+ {
+  "id": "a18-0330",
+  "hvor": "org-dansk-fjernvarme.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0331",
+  "hvor": "org-dansk-fjernvarme.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken forsiden, cookie- og persondatapolitikken eller udgivelsessiden har vilkår for genbrug.",
+  "mangler": "foreningens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://danskfjernvarme.dk/",
+   "https://danskfjernvarme.dk/cookie-og-persondatapolitik",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser"
+  ]
+ },
+ {
+  "id": "a18-2385",
+  "hvor": "org-danske-beredskaber.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2387",
+  "hvor": "org-danske-beredskaber.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nyhedsbrevssiden viser kun breve for enkelte måneder i 2026, ingen hyppighed.",
+  "mangler": "ord om, hvor ofte foreningens udgivelser ajourføres",
+  "soegt": [
+   "https://danskeberedskaber.dk/",
+   "https://danskeberedskaber.dk/nyhedsbrev/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/nyhedsbrev/",
+    "citat": "Læs vores nyhedsbreve fra 2026, og få indblik i nyheder, aktiviteter og begivenheder fra Danske Beredskaber."
+   }
+  ]
+ },
+ {
+  "id": "a18-2581",
+  "hvor": "org-parkeringsklagenaevnet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2582",
+  "hvor": "org-parkeringsklagenaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder årsrapporten; for de udvalgte afgørelser oplyses ingen."
+ },
+ {
+  "id": "a18-1157",
+  "hvor": "org-ramboll-certificering.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne nævner akkrediteringen af DANAK uden nummer.",
+  "mangler": "akkrediteringsnummer, CVR-nummer eller anden nummerering",
+  "soegt": [
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "https://www.ramboll.com/da-dk/danak",
+   "https://www.ramboll.com/da-dk/certificeringer-og-autorisationer",
+   "https://brandcentral.ramboll.com/s/58/NMdSrSTj",
+   "WebSearch: DANAK akkrediteringsregister Rambøll"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+    "citat": "Rambøll er akkrediteret af DANAK til at certificere brandrådgivere inden for brandklasse 2, brandklasse 3 og 4 og til at foretage tredjepartskontrol."
+   }
+  ]
+ },
+ {
+  "id": "a18-1158",
+  "hvor": "org-ramboll-certificering.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen ord om ajourføring eller dækket periode.",
+  "mangler": "hvor ofte ordningens sider eller dokumenter ajourføres",
+  "soegt": [
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "https://www.ramboll.com/da-dk/danak",
+   "https://www.ramboll.com/da-dk/certificeringer-og-autorisationer"
+  ]
+ },
+ {
+  "id": "a18-0394",
+  "hvor": "plan-jordforurening-indsatsplaner.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer"
+  ]
+ },
+ {
+  "id": "a18-0395",
+  "hvor": "plan-jordforurening-indsatsplaner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer"
+  ]
+ },
+ {
+  "id": "a18-1088",
+  "hvor": "raad-dommerudnaevnelsesraadet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets egen side og årsberetninger ligger på domstol.dk, som afviser værktøjet. Justitsministeriets side viser hverken rådets dokumenter eller numre for rådet (kun ministeriets CVR og EAN)."
+ },
+ {
+  "id": "a18-1089",
+  "hvor": "raad-dommerudnaevnelsesraadet.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets egen side og årsberetninger ligger på domstol.dk, som afviser værktøjet. Justitsministeriets side viser hverken rådets dokumenter eller numre for rådet (kun ministeriets CVR og EAN)."
+ },
+ {
+  "id": "a18-1122",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver udvalget, men viser ingen dokumenter fra det.",
+  "mangler": "hvor og i hvilket format udvalgets udtalelser eller retningslinjer kan læses",
+  "soegt": [
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "https://blkm.dk/publikationer",
+   "https://www.retsinformation.dk/eli/lta/2018/1046",
+   "WebSearch: Det Rådgivende Udvalg vedrørende Trossamfund retningslinjer udtalelser"
+  ],
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+    "citat": "Udvalget mødes to gange årligt og afgiver blandt andet indstilling til kirkeministeren om, hvorvidt et trossamfund kan anerkendes."
+   }
+  ]
+ },
+ {
+  "id": "a18-1123",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen numre for udvalget på siderne.",
+  "mangler": "nummerering af udvalgets sager eller udtalelser, CVR- eller EAN-nummer",
+  "soegt": [
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "https://blkm.dk/publikationer",
+   "https://www.retsinformation.dk/eli/lta/2018/1046",
+   "WebSearch: Det Rådgivende Udvalg vedrørende Trossamfund retningslinjer udtalelser"
+  ]
+ },
+ {
+  "id": "a18-2110",
+  "hvor": "raad-socialt-udsatte.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. API, RSS og bulk er ikke set."
+ },
+ {
+  "id": "a18-2112",
+  "hvor": "raad-socialt-udsatte.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0655",
+  "hvor": "sty-administrations-og-servicestyrelsen.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne beskriver interne service- og administrationsopgaver, ingen dokumenttyper.",
+  "mangler": "hvilke dokumenttyper styrelsen udsteder",
+  "soegt": [
+   "https://adst.dk/",
+   "https://adst.dk/om-styrelsen/vores-opgaver"
+  ],
+  "belaeg": [
+   {
+    "url": "https://adst.dk/om-styrelsen/vores-opgaver",
+    "citat": "Vi løfter opgaven ved effektivt at varetage en lang række fælles administrations- og servicefunktioner."
+   }
+  ]
+ },
+ {
+  "id": "a18-0656",
+  "hvor": "sty-administrations-og-servicestyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Styrelsens side angiver numrene som Skatteforvaltningens."
+ },
+ {
+  "id": "a18-0496",
+  "hvor": "sty-dataforsyning-og-infrastruktur.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Styrelsens egne vilkår fra december 2022 (styrelsen under navnet SDFI)."
+ },
+ {
+  "id": "a18-0497",
+  "hvor": "sty-dataforsyning-og-infrastruktur.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Den anførte side findes ikke længere; vilkårene nævner ingen hyppighed.",
+  "mangler": "hvor ofte styrelsens kilder blev ajourført, eller hvilken periode de dækkede",
+  "soegt": [
+   "https://www.klimadatastyrelsen.dk/om-klimadatastyrelsen/lovstof (findes ikke længere)",
+   "https://www.SDFE.dk/Media/638052180760639799/Vilk%C3%A5r%20for%20brug%20af%20frie%20geografiske%20data,%20opdateret%20november%202022.pdf"
+  ]
+ },
+ {
+  "id": "a18-0524",
+  "hvor": "sty-kort-og-matrikelstyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kort- og Matrikelstyrelsens websted findes ikke længere, og nodens adresse (lex.dk) kan ikke bruges som belæg. Én søgning gav ingen officiel side fra styrelsen."
+ },
+ {
+  "id": "a18-0525",
+  "hvor": "sty-kort-og-matrikelstyrelsen.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kort- og Matrikelstyrelsens websted findes ikke længere, og nodens adresse (lex.dk) kan ikke bruges som belæg. Én søgning gav ingen officiel side fra styrelsen."
+ },
+ {
+  "id": "a18-0590",
+  "hvor": "sty-vurderingsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0591",
+  "hvor": "sty-vurderingsstyrelsen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken forsiden eller cookiesiden har vilkår for genbrug.",
+  "mangler": "styrelsens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://vurdst.dk/",
+   "https://vurdst.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-0593",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: adgang for et dokument på retsinformation.dk udfyldes af registrets regel; kopien kan ikke vise PDF."
+ },
+ {
+  "id": "a18-2750",
+  "hvor": "vejl-abort-og-fosterreduktion.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-1187",
+  "hvor": "vejl-bygge-anlaegsaffald-2019.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen nævner de regelsæt, den handler om, men ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+   "Retsinformations oplysninger om VEJ 9139/2019 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "citat": "Reglerne om håndtering af bygge- og anlægsaffald findes bl.a. i miljøbeskyttelsesloven"
+   }
+  ]
+ },
+ {
+  "id": "a18-2754",
+  "hvor": "vejl-gratis-vaccination.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen gengiver BEK 1139/2025, men hverken den eller bekendtgørelsen angiver en hjemmel til vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+   "https://www.retsinformation.dk/eli/lta/2025/1139"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+    "citat": "Ifølge bekendtgørelse nr. 1139 af 17. september 2025 om gratis vaccination mod visse smitsomme sygdomme m.v., tilbydes gratis vaccination mod nedenstående sygdomme:"
+   }
+  ]
+ },
+ {
+  "id": "a18-2755",
+  "hvor": "vejl-gratis-vaccination.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-2636",
+  "hvor": "vejl-koelebekendtgoerelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-2721",
+  "hvor": "vejl-kystbeskyttelse-fravigelse.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen beskriver en proces efter kysthabitatbekendtgørelsen, men angiver ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+   "https://www.retsinformation.dk/eli/lta/2020/654"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "citat": "Formålet med denne vejledning er at beskrive processen i forbindelse med habitatvurderinger og i særlige tilfælde fravigelse i relation til kystbeskyttelsesprojekter"
+   }
+  ]
+ },
+ {
+  "id": "a18-2759",
+  "hvor": "vejl-registrering-af-behandlingssteder.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvilke regler den præciserer, men ikke, hvilken bestemmelse den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+   "Retsinformations oplysninger om VEJ 9566/2025 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+    "citat": "Denne vejledning præciserer reglerne i bekendtgørelse nr. 519 af 19. maj 2025 om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v."
+   }
+  ]
+ },
+ {
+  "id": "a18-2760",
+  "hvor": "vejl-registrering-af-behandlingssteder.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-1721",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hjemmestyreloven er grundlag for ordningen, ikke angivet som hjemmel for vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+   "Retsinformations oplysninger om VEJ 9000/2023 (populate.py lov)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+    "citat": "Hjemmestyreordningen blev etableret ved lov nr. 137 af 23. marts 1948 om Færøernes Hjemmestyre (hjemmestyreloven), som stadig er gældende."
+   }
+  ]
+ },
+ {
+  "id": "a18-1722",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ },
+ {
+  "id": "a18-2708",
+  "hvor": "vejl-spildevand.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen beskriver reglerne i den daværende spildevandsbekendtgørelse og miljøbeskyttelsesloven uden at angive en hjemmel.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+   "https://www.retsinformation.dk/eli/lta/2025/1446"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "citat": "Denne vejledning beskriver med udgangspunkt i spildevandsbekendtgørelsen"
+   }
+  ]
+ },
+ {
+  "id": "a18-2685",
+  "hvor": "vejl-stoej-vindmoeller.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen henviser til BEK 995/2024, men angiver ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+   "https://www.retsinformation.dk/eli/lta/2024/995"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+    "citat": "Den seneste bekendtgørelse om støj fra vindmøller trådte i kraft den 1. september 2024, og det er denne bekendtgørelse, der generelt refereres til i vejledningen her"
+   }
+  ]
+ },
+ {
+  "id": "a18-2765",
+  "hvor": "vejl-tavshedspligt-over-for-paaroerende.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder."
+ }
+]

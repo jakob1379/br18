@@ -1,0 +1,56 @@
+[
+ {
+  "id": "p318",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-straffuldbyrdelsesloven.hjemmel",
+   "rettelse lov-straffuldbyrdelsesloven.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilden skiftet til LBK 982/2026, som Retsinformation viser som gældende."
+ },
+ {
+  "id": "p319",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-tvangsbehandling-herstedvester.hjemmel",
+   "bek-tvangsbehandling-herstedvester.dokumenttyper",
+   "bek-tvangsbehandling-herstedvester.url",
+   "bek-tvangsbehandling-herstedvester.identifikatorer",
+   "kant min-justits|ressortansvar|bek-tvangsbehandling-herstedvester",
+   "kant lov-straffuldbyrdelsesloven|hjemmel_for|bek-tvangsbehandling-herstedvester"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Node og kanter leveret. Bekendtgørelsens indledning findes ikke i XML; hjemlen hviler på § 45, stk. 2."
+ },
+ {
+  "id": "p320",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Begge skrivemåder bekræftet på kilderne; mønster foreslået, da værktøjet ikke kan rette feltet."
+ },
+ {
+  "id": "p322",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Fodnoter i LBK 982/2026 giver 1. november 2025; leveret som forslag, da et eksisterende tidligere navn ikke kan rettes med værktøjet."
+ },
+ {
+  "id": "p323",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-justits|klageinstans|sty-danmarks-faengsler"
+  ],
+  "forslag": [],
+  "begrundelse": "Klagevejen står i gældende § 2, stk. 7 (sidens 'stk. 6' er ældre nummerering)."
+ }
+]

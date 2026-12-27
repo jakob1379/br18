@@ -1,0 +1,1159 @@
+{
+ "omraade": "justits",
+ "noder": [
+  {
+   "id": "lov-pet-loven",
+   "navn": "Lov om Politiets Efterretningstjeneste (PET-loven)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+      "citat": "Bekendtgørelse af lov om Politiets Efterretningstjeneste (PET)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "lovtidende": "LBK nr. 231 af 07/03/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+      "citat": "Bekendtgørelse af lov om Politiets Efterretningstjeneste (PET)"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+      "citat": "Bekendtgørelse af lov om Politiets Efterretningstjeneste (PET)"
+     }
+    ]
+   },
+   "note": "Lovbekendtgørelsen skal læses sammen med senere ændringslove, bl.a. lov nr. 666 af 11. juni 2024 (Styrkelse af tilsynet med efterretningstjenesterne), hvis § 1 har affattet § 16, stk. 1, 2 og 4, på ny."
+  },
+  {
+   "id": "raad-politiklageraadet",
+   "navn": "Politiklagerådet",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/politiklageraadet/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/politiklageraadet/",
+      "citat": "Politiklagerådet er Den Uafhængige Politiklagemyndigheds øverste ledelse og har det overordnede ansvar for myndighedens virksomhed."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Retsplejelovens § 118 b: øverste ledelse for Politiklagemyndigheden og Bevismiddeltilsynet med det overordnede ansvar for deres virksomhed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Politiklagerådet er Politiklagemyndighedens og Bevismiddeltilsynets øverste ledelse og har det overordnede ansvar for myndighedernes virksomhed."
+     }
+    ]
+   },
+   "note": "Øverste ledelse af Politiklagemyndigheden og Bevismiddeltilsynet; relationen passer ikke i en kanttype."
+  },
+  {
+   "id": "lov-offerfonden",
+   "navn": "Lov om Offerfonden",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/603",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+      "citat": "Lov om Offerfonden VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/603",
+    "lovtidende": "LOV nr. 603 af 12/06/2013",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+      "citat": "Lov om Offerfonden VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+      "citat": "Lov om Offerfonden VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-offerfonden",
+   "navn": "Rådet for Offerfonden",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.civilstyrelsen.dk/sagsomraader/raadet-for-offerfonden",
+    "belaeg": [
+     {
+      "url": "https://www.civilstyrelsen.dk/sagsomraader/raadet-for-offerfonden",
+      "citat": "Offerfonden er oprettet af Folketinget med virkning fra den 1. januar 2014 med det formål at yde tilskud til projekter og aktiviteter"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Lov om Offerfonden § 2: fondens midler administreres af et råd, der oprettes af Justitsministeriet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+      "citat": "Fondens midler administreres af et råd, der oprettes af Justitsministeriet."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1588",
+      "citat": "Rådet træffer afgørelse i sager om tilskud"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+      "citat": "Rådet aflægger årligt en beretning til justitsministeren om fondens virksomhed det foregående år."
+     }
+    ]
+   },
+   "note": "Sekretariatet er en del af Civilstyrelsen."
+  },
+  {
+   "id": "bek-advokatuddannelsen",
+   "navn": "Bekendtgørelse om obligatorisk grunduddannelse som betingelse for at få beskikkelse som advokat (BEK nr. 1473 af 12/12/2007)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/1473",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Bekendtgørelse om obligatorisk grunduddannelse som betingelse for at få beskikkelse som advokat"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/1473",
+    "lovtidende": "BEK nr. 1473 af 12/12/2007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Bekendtgørelse om obligatorisk grunduddannelse som betingelse for at få beskikkelse som advokat"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af retsplejelovens § 119, stk. 5.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "I medfør af § 119, stk. 5, i lov om rettens pleje"
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-kursusudvalget-advokatuddannelsen",
+   "navn": "Justitsministeriets Kursusudvalg for advokatuddannelsen",
+   "type": "nævn",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+      "citat": "Justitsministeriets Kursusudvalg fastlægger rammerne for advokatuddannelsen, den skriftlige eksamen og retssagsprøven."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "BEK nr. 1473 af 2007 § 9: Justitsministeriet nedsætter udvalget; § 15: udvalget afgør klager over den teoretiske eksamen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Justitsministeriet nedsætter et kursusudvalg, der har til opgave at fastsætte retningslinjer for indholdet og tilrettelæggelsen af grunduddannelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Kursusudvalget kan beslutte at fastholde bedømmelsen, at ophæve eksaminationen eller at ændre bedømmelsen"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "retningslinje",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Kursusudvalget fastsætter endvidere nærmere retningslinjer for retssagsprøven"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+      "citat": "Behandlingen af en klage over den teoretiske eksamen eller retssagsprøven skal så vidt muligt være afsluttet"
+     }
+    ]
+   },
+   "note": "Klageinstans ved eksamen og retssagsprøve; førsteinstansen er eksaminator, censor eller dommere og har ingen node. Sekretariat i Advokatsamfundet."
+  },
+  {
+   "id": "bek-offererstatning-groenland",
+   "navn": "Bekendtgørelse af anordning om ikrafttræden for Grønland af lov om erstatning fra staten til ofre for forbrydelser",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/286",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+      "citat": "Bekendtgørelse af anordning om ikrafttræden for Grønland af lov om erstatning fra staten til ofre for forbrydelser"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/286",
+    "lovtidende": "BEK nr. 286 af 16/02/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+      "citat": "Bekendtgørelse af anordning om ikrafttræden for Grønland af lov om erstatning fra staten til ofre for forbrydelser"
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-erstatningsnaevnet-groenland",
+   "navn": "Det Grønlandske Nævn vedrørende Erstatning fra Staten til Ofre for Forbrydelser",
+   "type": "nævn",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/erstatningsnaevn-for-groenland-og-faeroeerne/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/erstatningsnaevn-for-groenland-og-faeroeerne/",
+      "citat": "Det Grønlandske Nævn vedrørende Erstatning fra Staten til Ofre for Forbrydelser Nævnet behandler sager om erstatning til ofre for forbrydelser"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Anordningens § 10 b: afgørelse om erstatning for overtrædelser begået i Grønland træffes af et særligt grønlandsk nævn; § 16: nævnet har den endelige administrative afgørelse.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+      "citat": "Afgørelse om erstatning for skader, der er forvoldt ved overtrædelser, der er begået i Grønland, træffes af et særligt grønlandsk nævn."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+      "citat": "Nævnet har den endelige administrative afgørelse af de sager, der indbringes for nævnet."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+      "citat": "Afgørelse om erstatning for skader, der er forvoldt ved overtrædelser, der er begået i Grønland, træffes af et særligt grønlandsk nævn."
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-retsplejeraadet",
+   "navn": "Retsplejerådet",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+      "citat": "Retsplejerådet bidrager til, at retsplejelovens regler følger samfundsudviklingen og er tidssvarende."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Nedsat 19. december 1961 som stående udvalg; afgiver efter Justitsministeriets anmodning indstilling om reform af den civile retspleje.",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+      "citat": "Retsplejerådet blev nedsat den 19. december 1961 som stående udvalg"
+     },
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+      "citat": "Retsplejerådets opgave er således efter Justitsministeriets anmodning at afgive indstilling om ændringer med henblik på reform af den civile retspleje."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+      "citat": "at afgive indstilling om ændringer med henblik på reform af den civile retspleje"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-straffelovraadet",
+   "navn": "Straffelovrådet",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+      "citat": "Straffelovrådet blev nedsat i 1960"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Nedsat i 1960; afgiver efter Justitsministeriets anmodning indstilling om strafferetlige lovgivningsspørgsmål.",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+      "citat": "Straffelovrådet blev nedsat i 1960 og har navnlig til opgave efter Justitsministeriets anmodning at afgive indstilling om strafferetlige lovgivningsspørgsmål"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+      "citat": "at afgive indstilling om strafferetlige lovgivningsspørgsmål"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-strafferetsplejeudvalget",
+   "navn": "Strafferetsplejeudvalget",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+      "citat": "Strafferetsplejeudvalget blev nedsat i 1968"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Nedsat i 1968 til at gennemgå og foreslå revision af efterforskningsstadiets regler, herunder straffeprocessuelle tvangsmidler.",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+      "citat": "Strafferetsplejeudvalget blev nedsat i 1968 med den opgave at gennemgå og fremkomme med forslag til revision af den del af straffeprocessen, der også betegnes efterforskningsstadiet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "forslag",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+      "citat": "fremkomme med forslag til revision af den del af straffeprocessen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-konkursraadet",
+   "navn": "Konkursrådet",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+      "citat": "Konkursrådet blev nedsat den 12. januar 2001 som stående udvalg"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Nedsat 12. januar 2001 som stående udvalg; afgiver efter Justitsministeriets anmodning indstilling om ændringer i konkursloven.",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+      "citat": "Konkursrådet blev nedsat den 12. januar 2001 som stående udvalg og afgiver efter Justitsministeriets anmodning indstilling om ændringer i konkursloven"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+      "citat": "afgiver efter Justitsministeriets anmodning indstilling om ændringer i konkursloven"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-tilsynsraadet-indsattes-beskaeftigelse",
+   "navn": "Tilsynsrådet vedrørende beskæftigelse af indsatte",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+      "citat": "Tilsynsrådet har til opgave at drøfte almindelige spørgsmål om beskæftigelse af de indsatte i Danmarks Fængslers institutioner"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+      "citat": "Tilsynsrådet har desuden til opgave at afgive udtalelser til fængselskredsene over klager fra det private erhverv vedrørende beskæftigelsen af de indsatte"
+     }
+    ]
+   },
+   "note": "Udtaler sig om klager fra det private erhverv; afgørelsen ligger hos fængselskredsene."
+  },
+  {
+   "id": "raad-kriminalpraeventive-raad",
+   "navn": "Det Kriminalpræventive Råd (DKR)",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://dkr.dk/om-dkr/om-os/organisationen",
+    "belaeg": [
+     {
+      "url": "https://dkr.dk/om-dkr/om-os/organisationen",
+      "citat": "Det Kriminalpræventive Råd (DKR) har til formål at fremme et trygt samfund ved at forebygge og oplyse om kriminalitet."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Nedsat af justitsministeren; uafhængigt råd, der ikke er underlagt ministeren.",
+    "belaeg": [
+     {
+      "url": "https://dkr.dk/om-dkr/om-os/organisationen",
+      "citat": "Selvom DKR er nedsat af justitsministeren, er rådet ikke underlagt ministeren."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/det-kriminalpraeventive-raad/",
+      "citat": "Rådet arbejder for at forebygge kriminalitet bl.a. gennem oplysningskampagner, rapporter og vidensdeling"
+     }
+    ]
+   },
+   "note": "Rigspolitiet stiller sekretariat til rådighed."
+  },
+  {
+   "id": "raad-groenlands-retsvaesen",
+   "navn": "Rådet for Grønlands Retsvæsen",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-groenlands-retsvaesen/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-groenlands-retsvaesen/",
+      "citat": "Rådet har til formål at varetage koordinationen mellem Grønlands Selvstyre og rigsmyndighederne om kriminal- og retsplejelovgivningen"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 742: koordinerer mellem Grønlands hjemmestyre og rigsmyndighederne om kriminal- og retsplejelovgivningen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Der oprettes et råd, Rådet for Grønlands Retsvæsen, som skal varetage koordinationen mellem Grønlands hjemmestyre og rigsmyndighederne om kriminal- og retsplejelovgivningen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-groenlandske-kriminalpraeventive-raad",
+   "navn": "Det Grønlandske Kriminalpræventive Råd (PiSiu)",
+   "type": "råd",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/det-groenlandske-kriminalpraeventive-raad/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/det-groenlandske-kriminalpraeventive-raad/",
+      "citat": "Det Grønlandske Kriminalpræventive Råd virker inden for gældende lovgivning for forebyggelse af kriminalitet"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 744: virker for forebyggelse af kriminalitet og rådgiver lokale SSPK-udvalg.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Der oprettes et råd, Det Grønlandske Kriminalpræventive Råd, som inden for gældende lovgivning skal virke for forebyggelse af kriminalitet"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-pet-loven",
+   "beskrivelse": "PET-loven er den retlige ramme for PET, som hører under Justitsministeriets ressortområde.",
+   "belaeg": [
+    {
+     "url": "https://pet.dk/pet",
+     "citat": "PET hører under Justitsministeriets ressortområde, og chefen for PET refererer til justitsministeren."
+    },
+    {
+     "url": "https://pet.dk/pet",
+     "citat": "De juridiske rammer for PET’s virksomhed er fastlagt i PET-loven med tilhørende bekendtgørelser"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-politiklageraadet",
+   "beskrivelse": "Står på Justitsministeriets liste; medlemmerne beskikkes af justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Medlemmerne beskikkes af justitsministeren for 4 år ad gangen."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "raad-politiklageraadet",
+   "beskrivelse": "§ 118 b: rådet er øverste ledelse for de to myndigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Politiklagerådet er Politiklagemyndighedens og Bevismiddeltilsynets øverste ledelse og har det overordnede ansvar for myndighedernes virksomhed."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-offerfonden",
+   "beskrivelse": "Justitsministeren udnævner rådet, der behandler ansøgninger efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-offerfonden/",
+     "citat": "Formanden og de andre medlemmer udnævnes af justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-offerfonden",
+   "beskrivelse": "Rådet står på Justitsministeriets liste; justitsministeren udnævner medlemmerne.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-offerfonden/",
+     "citat": "Formanden og de andre medlemmer udnævnes af justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "lov-offerfonden",
+   "type": "hjemmel_for",
+   "to": "raad-offerfonden",
+   "beskrivelse": "§ 2, stk. 1: rådet administrerer fondens midler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/603",
+     "citat": "Fondens midler administreres af et råd, der oprettes af Justitsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-advokatuddannelsen",
+   "beskrivelse": "Bekendtgørelsen om advokatuddannelsen bærer Justitsministeriets kursusudvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/",
+     "citat": "Udvalget er nedsat i henhold til bekendtgørelse nr. 1473 af 12. december 2007 om obligatorisk grunduddannelse som betingelse for at få beskikkelse som advokat."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "bek-advokatuddannelsen",
+   "beskrivelse": "Retsplejelovens § 119, stk. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+     "citat": "I medfør af § 119, stk. 5, i lov om rettens pleje"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-kursusudvalget-advokatuddannelsen",
+   "beskrivelse": "Justitsministeriets eget kursusudvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+     "citat": "Justitsministeriet nedsætter et kursusudvalg"
+    }
+   ]
+  },
+  {
+   "from": "bek-advokatuddannelsen",
+   "type": "hjemmel_for",
+   "to": "naevn-kursusudvalget-advokatuddannelsen",
+   "beskrivelse": "§ 9 nedsætter udvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1473",
+     "citat": "Justitsministeriet nedsætter et kursusudvalg, der har til opgave at fastsætte retningslinjer for indholdet og tilrettelæggelsen af grunduddannelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-offererstatning-groenland",
+   "beskrivelse": "Udstedt af Justitsministeriet; nævnet efter anordningen står på ministeriets liste.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/erstatningsnaevn-for-groenland-og-faeroeerne/",
+     "citat": "Nævnet behandler sager om erstatning til ofre for forbrydelser, når skaden er forvoldt ved kriminallovsovertrædelser, der er begået i Grønland."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-erstatningsnaevnet-groenland",
+   "beskrivelse": "Står på Justitsministeriets liste over råd, nævn og udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/erstatningsnaevn-for-groenland-og-faeroeerne/",
+     "citat": "Det Grønlandske Nævn vedrørende Erstatning fra Staten til Ofre for Forbrydelser"
+    }
+   ]
+  },
+  {
+   "from": "bek-offererstatning-groenland",
+   "type": "hjemmel_for",
+   "to": "naevn-erstatningsnaevnet-groenland",
+   "beskrivelse": "§ 10 b: et særligt grønlandsk nævn træffer afgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/286",
+     "citat": "Afgørelse om erstatning for skader, der er forvoldt ved overtrædelser, der er begået i Grønland, træffes af et særligt grønlandsk nævn."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-retsplejeraadet",
+   "beskrivelse": "Stående udvalg under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+     "citat": "Rådet virker endvidere som rådgivende organ for Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-straffelovraadet",
+   "beskrivelse": "Rådgiver Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+     "citat": "efter Justitsministeriets anmodning at afgive indstilling om strafferetlige lovgivningsspørgsmål"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-strafferetsplejeudvalget",
+   "beskrivelse": "Udvalg på Justitsministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+     "citat": "Strafferetsplejeudvalget blev nedsat i 1968"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-konkursraadet",
+   "beskrivelse": "Rådgivende organ for Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+     "citat": "Konkursrådet er også rådgivende organ for Justitsministeriet med hensyn til insolvensretlige bestemmelser"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-tilsynsraadet-indsattes-beskaeftigelse",
+   "beskrivelse": "Står på Justitsministeriets liste over råd, nævn og udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+     "citat": "Tilsynsrådet har til opgave at drøfte almindelige spørgsmål om beskæftigelse af de indsatte"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-kriminalpraeventive-raad",
+   "beskrivelse": "Står på Justitsministeriets liste; formanden udpeges af justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/det-kriminalpraeventive-raad/",
+     "citat": "Rådets formand og næstformand er udpeget af justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-groenlands-retsvaesen",
+   "beskrivelse": "Står på Justitsministeriets liste; departementschefen i Justitsministeriet er formand.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/raadet-for-groenlands-retsvaesen/",
+     "citat": "Formand Departementschef i Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "raad-groenlands-retsvaesen",
+   "beskrivelse": "§ 742 opretter rådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Der oprettes et råd, Rådet for Grønlands Retsvæsen"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-groenlandske-kriminalpraeventive-raad",
+   "beskrivelse": "Står på Justitsministeriets liste over råd, nævn og udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/det-groenlandske-kriminalpraeventive-raad/",
+     "citat": "Det Grønlandske Kriminalpræventive Råd er nedsat i medfør af den grønlandske retsplejelovs § 744."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "raad-groenlandske-kriminalpraeventive-raad",
+   "beskrivelse": "§ 744 opretter rådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Der oprettes et råd, Det Grønlandske Kriminalpræventive Råd"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-domsdatabasen",
+   "beskrivelse": "Bekendtgørelsen regulerer Domstolsstyrelsens database; styrelsen hører under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/",
+     "citat": "Domstolsstyrelsen hører under Justitsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-retshaandhaevelsesloven",
+   "beskrivelse": "Justitsministeriet har 28. august 2026 udstedt bekendtgørelse efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/711",
+     "citat": "Justitsmin., j.nr. 2019-00356 Justitsministeriet Bekendtgørelse for Grønland om virkning for Grønlands Fængsler og domstolene af anordning om ikrafttræden for Grønland af lov om retshåndhævende myndigheders behandling af personoplysninger"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-dataraadet-forretningsorden",
+   "beskrivelse": "Datarådet står på Justitsministeriets liste og nedsættes af justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+     "citat": "er nedsat af justitsministeren, og rådet fastsætter selv sin forretningsorden."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-politiklagemyndigheden",
+   "beskrivelse": "Myndighed på Justitsministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) har blandt andet til opgave at undersøge og træffe afgørelse i sager om politipersonalets adfærd i tjenesten"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-erstatningsnaevnet",
+   "beskrivelse": "Står på Justitsministeriets liste; nedsat af justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/erstatningsnaevnet/",
+     "citat": "Erstatningsnævnet er nedsat af justitsministeren"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-ungdomskriminalitetsnaevnet",
+   "beskrivelse": "Uafhængigt nævn på Justitsministeriets liste over råd, nævn og udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ungdomskriminalitetsnaevnet/",
+     "citat": "Ungdomskriminalitetsnævnet er et uafhængigt nævn, som arbejder med at forebygge ungdomskriminalitet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-vaergemaalsloven",
+   "beskrivelse": "Civilstyrelsen på Justitsministeriets område er klageinstans i værgemålssager.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+     "citat": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-indsamlingsnaevnet",
+   "beskrivelse": "Står på Justitsministeriets liste; nedsat af justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/indsamlingsnaevnet/",
+     "citat": "Indsamlingsnævnet er et uafhængigt nævn nedsat af justitsministeren"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-medieansvarsloven",
+   "beskrivelse": "Pressenævnet, som loven opretter, står på Justitsministeriets liste.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/pressenaevnet/",
+     "citat": "Pressenævnet er et offentligt, uafhængigt nævn, der træffer afgørelser i klager over medier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Der oprettes et Pressenævn bestående af en formand og en næstformand og 6 andre medlemmer, der beskikkes af justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "tilsyn-bevismiddeltilsynet",
+   "beskrivelse": "Justitsministeren udnævner tilsynets direktør (genudnævnelse 1. september 2026).",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/charlotte-storgaard-er-genudnaevnt-som-direktoer-for-politiklagemyndigheden-og-bevismiddeltilsynet/",
+     "citat": "Justitsministeren har efter indstilling fra Politiklagerådet genudnævnt den nuværende direktør for Politiklagemyndigheden og Bevismiddeltilsynet, Charlotte Storgaard, i stillingen."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-det-veterinaere-sundhedsraad",
+   "beskrivelse": "Fødevarestyrelsens kontaktside: rådet og dets sekretariat er overdraget til Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Det Veterinære Sundhedsråd og Sekretariatet for Det Veterinære Sundhedsråd er overdraget til Justitsministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Hjemmel for Tilsynsrådet vedrørende beskæftigelse af indsatte",
+   "type": "ikke-fundet",
+   "beskrivelse": "Hverken Justitsministeriets side, beskæftigelsesbekendtgørelsen (BEK 1016/2022), beskæftigelsesvejledningen (2022) eller straffuldbyrdelsesloven (LBK 982/2026) gav en tekst om rådet.",
+   "noder": [
+    "raad-tilsynsraadet-indsattes-beskaeftigelse"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/"
+   ]
+  },
+  {
+   "emne": "Bibeskæftigelsesnævnets oversigter og redegørelser",
+   "type": "ikke-fundet",
+   "beskrivelse": "Nævnets side på domstol.dk svarede HTTP 403; samlingen er derfor ikke kortlagt.",
+   "noder": [
+    "naevn-bibeskaeftigelsesnaevnet"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/"
+   ]
+  },
+  {
+   "emne": "Vilkår og nummersystem for TET's redegørelser",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet en vilkårs- eller ophavsretstekst eller et nummersystem på tet.dk.",
+   "noder": [
+    "kilde-tet-redegoerelser"
+   ],
+   "kilder": [
+    "https://tet.dk/redegoerelser/"
+   ]
+  },
+  {
+   "emne": "Betænkninger fra Retsplejerådet, Straffelovrådet, Strafferetsplejeudvalget og Konkursrådet",
+   "type": "andet",
+   "beskrivelse": "Justitsministeriets oversigt over betænkninger viser ingen poster i sidens statiske tekst; samlingen er ikke oprettet som kilde.",
+   "noder": [
+    "raad-retsplejeraadet",
+    "raad-straffelovraadet",
+    "raad-strafferetsplejeudvalget",
+    "raad-konkursraadet"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/udgivelser/betaenkninger/"
+   ]
+  },
+  {
+   "emne": "Justitsministeriets ansvar for vagtvirksomhedsloven efter 3. juni 2026",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen ressortkilde fra efter regeringsdannelsen er fundet; kanten er ikke leveret igen.",
+   "noder": [
+    "lov-vagtvirksomhed"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/"
+   ]
+  }
+ ],
+ "noter": "Ikke tilføjet fra Justitsministeriets liste (loft på 15): Det Færøske Erstatningsnævn for Voldsofre og Dommerudnævnelsesrådet vedrørende internationale dommerstillinger (https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/), Udvalget for selvstændig kriminalisering af krigsforbrydelser mv. (midlertidigt lovudvalg), Dataetisk Råd (ministeriets underside henviser til Indenrigs- og Sundhedsministeriet og ser forældet ud; ressortet skal afklares), Undersøgelseskommissionen om SKAT og FE-kommission II (midlertidige). Organisationsdiagrammet nævner desuden Retspsykiatrisk Klinik. Fra 1. januar 2027: ny styrelse Dyrevelfærdskontrollen under Justitsministeriet (https://www.justitsministeriet.dk/pressemeddelelse/direktoer-for-dyrevelfaerdskontrollen/); ikke oprettet, da den ikke findes endnu. Fødevarestyrelsens kontaktside siger også, at Dyrevelfærdskontrollen og EKC allerede er overdraget til Justitsministeriet. Advokatnævnet og Dommerudnævnelsesrådet står på ministeriets liste, men har ministerium 'ingen' og ingen ressortansvar-kant; det er ikke ændret.\n\nIntegration af runde 12 (23/12/2026): noden lov-retsplejelov-groenland er taget ud: samme lov (LBK nr. 1007 af 27/06/2025) fra batchen domstole; kanten min-justits|ressortansvar|lov-retsplejelov-groenland er taget ud: samme kant som min-justits|ressortansvar|lov-retsplejeloven-for-groenland fra batchen domstole, som beholdes; kanten lov-retsplejelov-groenland|hjemmel_for|raad-groenlands-retsvaesen peger nu på lov-retsplejeloven-for-groenland: lov-retsplejeloven-for-groenland|hjemmel_for|raad-groenlands-retsvaesen; dommen i .dom.json er flyttet med nøglen; kanten lov-retsplejelov-groenland|hjemmel_for|raad-groenlandske-kriminalpraeventive-raad peger nu på lov-retsplejeloven-for-groenland: lov-retsplejeloven-for-groenland|hjemmel_for|raad-groenlandske-kriminalpraeventive-raad; dommen i .dom.json er flyttet med nøglen; noden sty-pet er taget ud: samme tjeneste fra batchen uafhaengige, med flere belagte dokumenttyper; kanten min-justits|ressortansvar|sty-pet er taget ud: samme kant som min-justits|ressortansvar|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes; kanten lov-pet-loven|hjemmel_for|sty-pet er taget ud: samme kant som lov-pet-loven|hjemmel_for|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes; kanten tilsyn-efterretningstjenesterne|tilsyn|sty-pet er taget ud: samme kant som tilsyn-efterretningstjenesterne|tilsyn|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes; noden kilde-tet-redegoerelser er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden tilsyn-efterretningstjenesterne er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden naevn-bibeskaeftigelsesnaevnet er taget ud: samme node fra batchen domstole beholdes, fordi dens felter er bedst eller lige så godt belagt; kanten min-justits|ressortansvar|naevn-bibeskaeftigelsesnaevnet er taget ud: samme kant fra batchen domstole beholdes (dom baerer mod baerer); kanten lov-retsplejeloven|hjemmel_for|naevn-bibeskaeftigelsesnaevnet er taget ud: samme kant fra batchen domstole beholdes (dom baerer mod baerer); kanten min-justits|ressortansvar|tilsyn-efterretningstjenesterne er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten lov-pet-loven|hjemmel_for|tilsyn-efterretningstjenesterne er taget ud: samme kant fra batchen uafhaengige beholdes (dom baerer mod baerer); noten på lov-pet-loven er rettet til, så den passer med de øvrige batches."
+}

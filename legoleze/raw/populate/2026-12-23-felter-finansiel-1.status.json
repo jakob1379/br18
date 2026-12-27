@@ -1,0 +1,79 @@
+[
+ {
+  "node": "kilde-dfa-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen var rigtig; nu belagt fra selve siden."
+ },
+ {
+  "node": "kilde-dfa-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "OF betyder offentliggjort i årsberetningen (principiel), ikke \"særligt interessant\"; eksempel opdateret."
+ },
+ {
+  "node": "kilde-dfa-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; vedtægternes § 28, stk. 2."
+ },
+ {
+  "node": "kilde-dfa-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "kilde-finanstilsynet-lovsamling",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken finanstilsynet.dk/lovgivning/dansk-lovsamling eller to websøgninger viser en bestemmelse, der opretter eller kræver lovsamlingen."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst lagde virksomhedens offentliggørelse på nr. 6 også; detaljer om frist, 5 år og forbrugerområdet udeladt."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ }
+]

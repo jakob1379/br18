@@ -1,0 +1,180 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-ve-loven",
+   "type": "hjemmel_for",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Støtte efter VE-loven administreres af Energistyrelsen: ministeren udbetaler pristillæg (§ 56, stk. 3), og Energistyrelsen udøver ministerens beføjelser efter VE-loven (BEK nr. 244 af 03/02/2026, § 4, nr. 4). Opgaverne blev overført fra Energinet til ministeren den 1. januar 2018 ved lov nr. 1667 af 26. december 2017. Energinet yder fortsat betaling for nedregulering af havvindmølleparker omfattet af § 37 (§ 35, stk. 1) og sælger elproduktion fra visse støttede anlæg og udbetaler salgssummen (§ 52, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Klima-, energi- og forsyningsministeren kan med frigørende virkning udbetale pristillæg og andre ydelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "(Rørledningsloven). 4) Lov om fremme af vedvarende energi. 5) Lov om elforsyning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Lov nr. 1667 af 26. december 2017 (Overførsel af opgaver fra Energinet til energi-, forsynings- og klimaministeren m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+     "citat": "§ 13 Stk. 1. Loven træder i kraft den 1. januar 2018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+     "citat": "og § 56, stk. 1 og 3, ændres »Energinet.dk« til: »Energi-, forsynings- og klimaministeren«"
+    },
+    {
+     "url": "https://ens.dk/tilskud-og-puljer/afregning-sol-og-vind",
+     "citat": "vil du modtage en fast afregningspris for din overskudsproduktion af Energistyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 35. Energinet yder betaling til elproducenten for tab som følge af nedregulering af elproduktion fra havvindmølleparker omfattet af § 37"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "§ 52. Energinet skal sælge elproduktion fra vindmøller omfattet af §§ 39 eller 41 og andre VE-elproduktionsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "ved en udpeget elektricitetsmarkedsoperatør og udbetale salgssummen til anlægsejeren"
+    }
+   ]
+  },
+  {
+   "from": "bek-spildevand",
+   "type": "henviser_til",
+   "to": "kilde-plandata",
+   "beskrivelse": "§ 12, stk. 1: kommunalbestyrelsen indberetter digitalt til Plandata.dk oplysninger om eksisterende og planlagte kloakoplande og om områder, hvor den er indstillet på at ophæve tilslutningsretten og -pligten.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Kommunalbestyrelsen indberetter digitalt til registret Plandata.dk oplysninger om følgende: 1) Eksisterende og planlagte kloakoplande"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "2) Områder, hvor kommunalbestyrelsen er indstillet på at ophæve tilslutningsretten og -pligten helt eller delvis"
+    }
+   ]
+  },
+  {
+   "from": "bek-tilslutning-varme",
+   "type": "henviser_til",
+   "to": "kilde-plandata",
+   "beskrivelse": "§ 11: kommunalbestyrelsen indberetter ændringer i oplysninger om pålagt tilslutningspligt, forblivelsespligt og forbud efter § 8 digitalt på Plandata.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+     "citat": "Kommunalbestyrelsen indberetter ændringer i oplysninger om pålagt tilslutningspligt, forblivelsespligt og forbud efter § 8, digitalt på Plandata.dk"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-emo",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "PDF"
+   ],
+   "note": "Energistyrelsen offentliggør energimærkningsrapporterne (BEK nr. 549 af 15/05/2023, § 9, stk. 1). Værktøjet Tjek Energimærke (tjekenergimaerke.emoweb.dk) giver opslag på én adresse eller på flere adresser ad gangen med en Excel-skabelon (maks. 3000 linjer), og rapporten kan hentes som PDF og XML. EMOData-servicen giver adgang til energimærkningsdata via API'er og kræver en brugerkonto.",
+   "belaeg": [
+    {
+     "url": "https://www.emoweb.dk/",
+     "citat": "EMOData-servicen giver adgang til energimærkningsdata via API’er. Adgang til systemet kræver en brugerkonto."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Energimærkningsrapporter genereres af Energistyrelsen og offentliggøres af Energistyrelsen"
+    },
+    {
+     "url": "https://tjekenergimaerke.emoweb.dk/",
+     "citat": "Her kan du nemt finde energimærket for en bygning ved at søge på adressen"
+    },
+    {
+     "url": "https://tjekenergimaerke.emoweb.dk/",
+     "citat": "Du kan søge efter energimærker for flere adresser på én gang. Start med at downloade og udfylde vores Excel-skabelon (maks. 3000 linjer)"
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+     "citat": "Nyt felt: XML – mulighed for download af XML-fil for den relevante energimærkningsrapport Nyt felt: Mulighed for download af energimærkningsrapport i PDF-format"
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "url",
+   "vaerdi": "https://energinet.dk/regler/el/elmarked/",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+     "citat": "De gældende markedsforskrifter kan læses på Energinets hjemmeside: Regler for elmarkedet (energinet.dk)"
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kommunalbestyrelsen skal offentliggøre regulativerne ved indrapportering til den nationale regulativdatabase på nstar.ens.dk (BEK nr. 1743 af 30/12/2024, § 3, stk. 4). Databasen har en oversigt over kommunerne med godkendelsesdato og PDF, delt i husholdningsaffald og erhvervsaffald, og en side, hvor regulativer kan søges og sammenlignes.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Kommunalbestyrelsen skal offentliggøre de efter stk. 1 vedtagne regulativer ved indrapportering til den nationale regulativdatabase, der er tilgængelig på https://nstar.ens.dk/"
+    },
+    {
+     "url": "https://nstar.ens.dk/PublicMunicipalityStatusPage.aspx",
+     "citat": "Husholdningsaffald Erhvervsaffald Tilgængelighedserklæring Kommune Godkendt Pdf Albertslund"
+    },
+    {
+     "url": "https://nstar.ens.dk/Search.aspx",
+     "citat": "Søg og sammelign regulativer Fremviser N STAR"
+    }
+   ]
+  },
+  {
+   "id": "std-en-13501",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Standarder købes hos Dansk Standard. DS/EN 13501-1:2018 står på listen over indhold i Dansk Standards Read Only Portal, hvor den registrerede bruger har læseadgang uden ret til at downloade eller udskrive.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database. You can order them in our webshop"
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "The contents of the standard are similar to those in the EN or ISO standard you can purchase in another country"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "DS/EN 13501-1:2018, Fire classification of construction products and building elements – Part 1"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "Content available via the Read Only Portal DS/CEN/TS 16614-1:2020"
+    },
+    {
+     "url": "https://www.ds.dk/en/our-services/read-only-portal",
+     "citat": "granted for direct information of the registered user only and under read-only format, without any right to download, print"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "VE-støtten: BEK 244/2026 er mærket Historic på Retsinformation fra 18/12/2026, men gælder til og med 31/12/2026; BEK 1439/2026 § 21 træder i kraft 1/1/2027 og har samme § 4, nr. 4. Kanten naevn-energiklagenaevnet|klageinstans|org-energinet er verificeret, men dens slutning (Energinet træffer fortsat påklagelige afgørelser efter VE-loven) modsiges af lov 1667/2017 § 13, stk. 4, og VE-lovens § 66, stk. 1; se forslag. kilde-emo.adgang: betalingsmur er udeladt, fordi ingen side nævner betaling, kun brugerkonto. energinet.dk er ikke hentet ud over robots.txt, fordi robots.txt afviser Anthropics robotter ved navn. ds.dk er ikke hentet videre, efter at portalens vilkår med forbehold mod tekst- og datamining var læst."
+}

@@ -1,0 +1,480 @@
+[
+ {
+  "id": "m011",
+  "runde": "bloede11",
+  "batch": "b20",
+  "noter15": "miljoe",
+  "note": "bv-videncentret-selektiv-nedrivning: id'et siger 'videncentret', men PDF'en er udgivet af brancheinitiativet Værdibyg med støtte fra Grundejernes Investeringsfond.",
+  "elementer": [
+   "bv-videncentret-selektiv-nedrivning"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Forslaget om bv-videncentret-selektiv-nedrivning.navn er ikke anvendt: Citatet viser ikke nummeret 56. Siden har 'Værdibyg Vejledning 56' lige før citatet; tilføj det som belæg, så holder navnet.",
+  "agent": "Konvention: id-omdøbning har ingen vej i værktøjet og er et navnevalg. Stavefejlen i navn og udgiveren er belagt og foreslået rettet."
+ },
+ {
+  "id": "m030",
+  "runde": "bloede11",
+  "batch": "b04",
+  "noter15": "arbejdsmiljoe-3",
+  "note": "org-autoriserede-arbejdsmiljoeraadgivere: adgang 'ikke-relevant' looks wrong. The at.dk find-advisor page appears to embed a list of advisors for script rendering; it is not visible as page text.",
+  "elementer": [
+   "org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "at.dk-siden har 41 firmaer (companyName) i en data-attribut, der først vises med script; intet citat kan verificeres. Afgøres ved konvention: tæller script-gengivet liste som HTML?",
+  "agent": "at.dk-siden har 41 firmaer (companyName) i en data-attribut, der først vises med script; intet citat kan verificeres. Afgøres ved konvention: tæller script-gengivet liste som HTML?"
+ },
+ {
+  "id": "m079",
+  "runde": "bloede11",
+  "batch": "b16",
+  "noter15": "klage-praksis-kilder-eu-1",
+  "note": "kilde-eu-tidende: licens (sandsynlig) hviler på tredjepartssider (lawplayer.com, emsa.europa.eu) og en ulæst EUR-Lex-meddelelse.",
+  "elementer": [
+   "kilde-eu-tidende"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "EUR-Lex svarede med AWS WAF-botkontrol (202, x-amzn-waf-action: challenge), ikke omgået. Publikationskontorets ophavsretsside henviser blot til EUR-Lex' egen meddelelse. Kræver manuel læsning i browser; derefter fjernes tredjepartskilderne.",
+  "agent": "EUR-Lex svarede med AWS WAF-botkontrol (202, x-amzn-waf-action: challenge), ikke omgået. Publikationskontorets ophavsretsside henviser blot til EUR-Lex' egen meddelelse. Kræver manuel læsning i browser; derefter fjernes tredjepartskilderne."
+ },
+ {
+  "id": "m089",
+  "runde": "bloede11",
+  "batch": "b14",
+  "noter15": "miljoe",
+  "note": "eu-echa: url-, hjemmel- og adgangsfelterne hviler på sekundære kilder (AIHA, textination, LinkedIn, certifico).",
+  "elementer": [
+   "eu-echa"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": true,
+  "grund": "Hjemmel er rettet; adgang er uændret, fordi ECHA's egne sider svarer 403.",
+  "agent": "Hjemmel rettet med officielle kilder. Adgang står: echa.europa.eu og chem.echa.europa.eu svarer 403, EUR-Lex tom side. Kræver adgang til ECHA's egne sider."
+ },
+ {
+  "id": "m090",
+  "runde": "bloede11",
+  "batch": "b17",
+  "noter15": "blandet-2",
+  "note": "kilde-fln-aarsrapporter: listen på fln.dk er ikke kun Flygtningenævnets egne årsrapporter. 2019 er Udlændinge- og Integrationsdepartementets 'Finansielt regnskab', 2023 og 2024 er Hjemrejsestyrelsens årsrapporter, og 2014 er ifølge filnavnet Civilstyrelsens. Navn, dokumenttype og versionshistorik bør rettes.",
+  "elementer": [
+   "kilde-fln-aarsrapporter",
+   "naevn-flygtningenaevnet|udsteder|kilde-fln-aarsrapporter"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget om kilde-fln-aarsrapporter.navn er ikke anvendt: Konvention: 'til' er et selvvalgt navn, intet citat viser det. Siden hedder stadig 'Flygtningenævnets årsrapporter'; Hjemrejsestyrelsens rapport er ikke 'om Flygtningenævnet'.",
+  "agent": "Navn, dokumenttype, versionshistorik og udsteder-kant rettet. Civilstyrelsens 2014-PDF har ingen læsbar tekst og er ikke brugt som belæg."
+ },
+ {
+  "id": "m093",
+  "runde": "bloede11",
+  "batch": "b12",
+  "noter15": "el-gas-vvs-1",
+  "note": "std-ds-469: en søgning viser DS 469:2013/Till.1:2026 (webshop.ds.dk M401429); det mangler i identifikatorer. Ikke efterprøvet, siden kan ikke læses uden script.",
+  "elementer": [
+   "std-ds-469"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Webshoppens sidedata viser DS 469:2013/Till.1:2026 (M401429, Udgivet 28/9/2026), men kun i script; kontrolværktøjet kan ikke læse det. Tilføj i hånden i identifikatorer.",
+  "agent": "Webshoppens sidedata viser DS 469:2013/Till.1:2026 (M401429, Udgivet 28/9/2026), men kun i script; kontrolværktøjet kan ikke læse det. Tilføj i hånden i identifikatorer."
+ },
+ {
+  "id": "m098",
+  "runde": "bloede11",
+  "batch": "b21",
+  "noter15": "bolig-2",
+  "note": "kilde-huslejenaevn-dk: de verificerede felter adgang, dokumenttyper og url hviler på cms.huslejenaevn.dk/umbraco/delivery/api, en udokumenteret JSON-rute, som briefet forbyder at kalde. identifikatorer hviler på en script-fil. Bør kontrolleres igen.",
+  "elementer": [
+   "kilde-huslejenaevn-dk"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: rettelse kilde-huslejenaevn-dk.dokumenttyper (ny sikkerhed er lavere end feltets). Kontrollanten: Anden kontrollant: Registrene og deres indhold beskrives som planlagte (\"vil udstille\", \"når færdigimplementeret\"); påstanden angiver dem som nuværende dokumenttyper.",
+  "agent": "Kun dokumenttyper kan belægges uden API-ruten. huslejenaevn.dk er script-skal (kun titel), så url, adgang (inkl. API) og identifikatorer kan ikke efterprøves; API-værdien bør ikke stå verificeret."
+ },
+ {
+  "id": "m105",
+  "runde": "bloede11",
+  "batch": "b19",
+  "noter15": "energi-1",
+  "note": "kilde-forsyningstilsynet-afgoerelser: opdatering byggede på lovguiden.dk (nu erstattet). Databasens FAQ har ifølge et søgeresultat et svar 'Ja' til deling af indhold, men siden udfyldes af script og er ikke læst; bør læses i en browser.",
+  "elementer": [
+   "kilde-forsyningstilsynet-afgoerelser"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Læst i browser: 'MÅ MAN DELE INDHOLD FRA AFGØRELSESDATABASEN? Ja. Alt materiale i afgørelsesdatabasen er offentligt tilgængeligt.' (Introduktion, version 31, spm. 6, dokument eb495069e60043a1878ab9ec39685c46). Siden udfyldes af script, så værktøjet kan ikke genfinde citatet.",
+  "agent": "Læst i browser: 'MÅ MAN DELE INDHOLD FRA AFGØRELSESDATABASEN? Ja. Alt materiale i afgørelsesdatabasen er offentligt tilgængeligt.' (Introduktion, version 31, spm. 6, dokument eb495069e60043a1878ab9ec39685c46). Siden udfyldes af script, så værktøjet kan ikke genfinde citatet."
+ },
+ {
+  "id": "m121",
+  "runde": "bloede11",
+  "batch": "b27",
+  "noter15": "blandet-3",
+  "note": "kilde-dnfe-kendelser: den verificerede opdatering kilder til /api/sitesettings, en udokumenteret JSON-rute, som ikke bør bruges som kilde.",
+  "elementer": [
+   "kilde-dnfe-kendelser"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Kilden er en udokumenteret rute; ingen læsbar side viser frekvensen. Feltet stod i forvejen som sandsynlig efter runde 13.",
+  "agent": "Abonnementssiden og portalen har ingen tekst uden script; ingen anden side viser 'hver mandag'. Værktøjet kan ikke sænke sikkerheden: integratoren bør sænke opdatering til sandsynlig, også på søsterportalerne."
+ },
+ {
+  "id": "m149",
+  "runde": "bloede11",
+  "batch": "b24",
+  "noter15": "klage-praksis-kilder-eu-2",
+  "note": "naevn-procesbevillingsnaevnet: url er en lex.dk-artikel, ikke nævnets eget site. lex.dk's vilkår ('begrænset genbrug') må ikke bruges som nævnets licens.",
+  "elementer": [
+   "naevn-procesbevillingsnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "http://www.procesbevillingsnaevnet.dk videresender (302) til https://domstol.dk/procesbevillingsnaevnet, som svarede 403; ikke omgået. Kræver, at siden kan åbnes.",
+  "agent": "http://www.procesbevillingsnaevnet.dk videresender (302) til https://domstol.dk/procesbevillingsnaevnet, som svarede 403; ikke omgået. Kræver, at siden kan åbnes."
+ },
+ {
+  "id": "m162",
+  "runde": "bloede11",
+  "batch": "b35",
+  "noter15": "blandet-1",
+  "note": "vejl-naturbeskyttelse-vejledninger: licensen dækker kun udgaverne på Retsinformation; vilkår for MST-publikationerne på mst.dk er ikke fundet (ét søgekald, mst.dk ikke gennemgået).",
+  "elementer": [
+   "vejl-naturbeskyttelse-vejledninger"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Ingen vilkår fundet på mst.dk (sidefod, sitemap, designguide, to PDF'er, en websøgning). Hul registreret; en skriftlig vilkårstekst fra Miljøstyrelsen ville afgøre det.",
+  "agent": "Ingen vilkår fundet på mst.dk (sidefod, sitemap, designguide, to PDF'er, en websøgning). Hul registreret; en skriftlig vilkårstekst fra Miljøstyrelsen ville afgøre det."
+ },
+ {
+  "id": "m193",
+  "runde": "bloede11",
+  "batch": "b38",
+  "noter15": "plan-kultur-kommunalt",
+  "note": "kilde-slks-fredningsafgoerelser: verificeret opdatering.versionshistorik begynder med 'Ingen.' og bygger delvis på en PDF på landskabsarkitekter.dk, altså ikke styrelsens eget site.",
+  "elementer": [
+   "kilde-slks-fredningsafgoerelser"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "slks.dk's vilkår forbyder digital kopiering; efter at have læst dem hentes ikke flere slks.dk-sider. Afklaring med styrelsen eller et allerede tilladt slks.dk-citat om arkivets omfang vil afgøre versionshistorik.",
+  "agent": "slks.dk's vilkår forbyder digital kopiering; efter at have læst dem hentes ikke flere slks.dk-sider. Afklaring med styrelsen eller et allerede tilladt slks.dk-citat om arkivets omfang vil afgøre versionshistorik."
+ },
+ {
+  "id": "m208",
+  "runde": "bloede11",
+  "batch": "b51",
+  "noter15": "energi-1",
+  "note": "tf-energinet-forskrifter: url er 'ikke fundet', men energinet.dk's sitemap har https://www.energinet.dk/regler/ (ikke åbnet, derfor ikke leveret).",
+  "elementer": [
+   "tf-energinet-forskrifter"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "energinet.dk/robots.txt (læst i dag) har 'User-agent: ClaudeBot / Disallow: /'. /regler/ er derfor ikke åbnet. Afklares ved at et menneske ser siden, eller ved tilladelse fra Energinet.",
+  "agent": "energinet.dk/robots.txt (læst i dag) har 'User-agent: ClaudeBot / Disallow: /'. /regler/ er derfor ikke åbnet. Afklares ved at et menneske ser siden, eller ved tilladelse fra Energinet."
+ },
+ {
+  "id": "m209",
+  "runde": "bloede11",
+  "batch": "b51",
+  "noter15": "energi-1",
+  "note": "tf-energinet-forskrifter: adgang.note siger 'En indeksside er ikke set'; /regler/ bør vurderes, hvis brugen af sitet er afklaret.",
+  "elementer": [
+   "tf-energinet-forskrifter"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Samme forbehold som m208: robots.txt udelukker ClaudeBot, så indekssiden kan ikke vurderes her.",
+  "agent": "Samme forbehold som m208: robots.txt udelukker ClaudeBot, så indekssiden kan ikke vurderes her."
+ },
+ {
+  "id": "m223",
+  "runde": "bloede11",
+  "batch": "b47",
+  "noter15": "blandet-4",
+  "note": "kilde-eu-dk, dom-den-saerlige-klageret, dom-soe-og-handelsretten, dom-tinglysningsretten: url står som 'ikke fundet', men eu.dk og domstol.dk findes (svarer 403 på maskinhentning, så sidernes indhold er ikke efterprøvet)",
+  "elementer": [
+   "kilde-eu-dk",
+   "dom-den-saerlige-klageret",
+   "dom-soe-og-handelsretten",
+   "dom-tinglysningsretten"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "https://www.eu.dk/ og https://domstol.dk/ svarede HTTP 403 den 23/12/2026; ikke omgået. Kræver adgang til siderne, fx manuel kontrol i browser.",
+  "agent": "https://www.eu.dk/ og https://domstol.dk/ svarede HTTP 403 den 23/12/2026; ikke omgået. Kræver adgang til siderne, fx manuel kontrol i browser."
+ },
+ {
+  "id": "m241",
+  "runde": "bloede11",
+  "batch": "b48",
+  "noter15": "strafferet-politi",
+  "note": "naevn-ungdomskriminalitetsnaevnet: url er 'ikke fundet', men websøgning viser https://www.domstol.dk/ungdomskriminalitetsnaevnet/ (siden ikke åbnet, 403 botcheck; ikke belagt)",
+  "elementer": [
+   "naevn-ungdomskriminalitetsnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net.",
+  "agent": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net."
+ },
+ {
+  "id": "m247",
+  "runde": "noter10",
+  "batch": "arbejdsmiljoe-1",
+  "noter15": "arbejdsmiljoe-1",
+  "note": "kilde-lovguiden: søgeresultat viser forbud mod automatiseret/systematisk brug uden skriftlig aftale. Registret har ca. 2782 linjer med lovguiden.dk, og populate.py henter sådanne sider; egen brug bør afklares, før der høstes mere.",
+  "elementer": [
+   "kilde-lovguiden"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: egen brug af lovguiden.dk kræver en beslutning. Vilkårene er ikke læst, fordi briefen forbyder hentning; et vilkårscitat fra en tilladt kilde eller fra udgiveren ville afgøre licensfeltet.",
+  "agent": "Konvention: egen brug af lovguiden.dk kræver en beslutning. Vilkårene er ikke læst, fordi briefen forbyder hentning; et vilkårscitat fra en tilladt kilde eller fra udgiveren ville afgøre licensfeltet."
+ },
+ {
+  "id": "m276",
+  "runde": "noter10",
+  "batch": "digitalisering-tele",
+  "noter15": "persondata",
+  "note": "bek-cookiebekendtgoerelsen: ingen kant til sty-digitaliseringsstyrelsen, selv om styrelsen fører tilsyn med bekendtgørelsen (digst.dk cookievejledningen). Domæne er kun persondata.",
+  "elementer": [
+   "bek-cookiebekendtgoerelsen"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: domæne-tag er en klassifikation, ikke en faktuel påstand; om en bekendtgørelse udstedt efter teleloven også skal have digitalisering-tele, er et valg. domaener er uændret ['persondata'].",
+  "agent": "Bekendtgørelsen er udstedt efter teleloven; domænet digitalisering-tele foreslås tilføjet."
+ },
+ {
+  "id": "m298",
+  "runde": "noter10",
+  "batch": "miljoe-2",
+  "noter15": "miljoe",
+  "note": "sty-kystdirektoratet (status/navn): nogle mst.dk-afgørelser fra okt.-dec. 2026 skriver 'Miljøstyrelsen (tidl. Kystdirektoratet)' (fx sag 2025-131674), andre fra dec. 2026 bruger stadig 'Kystdirektoratet'; navneskiftet bør undersøges",
+  "elementer": [
+   "sty-kystdirektoratet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": true,
+  "grund": "Noten og klagekanten er rettet med de nye iagttagelser; datoen for navneskiftet er ikke fundet.",
+  "agent": "Ingen officiel dato for navneskiftet. mst.dk bruger 'tidl. Kystdirektoratet' 28/10/2026, men 'Kystdirektoratet' 21/12/2026. Kun sekundær kilde (sommerhusejerne.dk) daterer til september 2026."
+ },
+ {
+  "id": "m306",
+  "runde": "noter10",
+  "batch": "sundhed-1",
+  "noter15": "blandet-2",
+  "note": "Ingen node for Digital Sundhed Danmark, Det Forberedende Digital Sundhed Danmark eller lov nr. 1758/2025 om Digital Sundhed Danmark",
+  "elementer": [],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Loven og det forberedende organ er oprettet. Noden org-digital-sundhed-danmark er taget ud, fordi institutionen først etableres 1/1/2027 (BEK nr. 1261/2026); den kan lægges ind efter den dato.",
+  "agent": "Lov 1758/2025 og begge organer tilføjet. Digital Sundhed Danmark etableres 1/1/2027 (BEK 1261/2026)."
+ },
+ {
+  "id": "m316",
+  "runde": "noter10",
+  "batch": "efter-review",
+  "noter15": "miljoe",
+  "note": "kyst.dk er lagt om til mst.dk/erhverv/kyster-og-klimatilpasning, og de gamle filer på kyst.dk/media svarer HTTP 404 (kontrolleret for 2026-11873-afgoerelse.pdf og 2025-5174-afgoerelse.pdf). Adresser på kyst.dk er stadig kilde på sty-kystdirektoratet.baseline, sty-miljoestyrelsen (adgang og identifikatorer), fem kanter og tre huller.",
+  "elementer": [
+   "sty-kystdirektoratet",
+   "sty-miljoestyrelsen",
+   "lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+   "lov-naturbeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+   "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-kystdirektoratet",
+   "min-miljoe|ressortansvar|sty-kystdirektoratet",
+   "sty-kystdirektoratet|tilsyn|kommune-alle"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": true,
+  "grund": "13 døde kyst.dk-kilder er fjernet. Tre står, fordi de er eneste belæg for en sætning, der stadig står: 0g4a1jtq på lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet og de to årsrapporter på sty-miljoestyrelsen.identifikatorer (det tidligere CVR-nummer). Forslaget om lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet.beskrivelse er ikke anvendt: Ét mst.dk-dokument fra 2025 viser ikke, at afgørelser ikke publiceres på kyst.dk. De to kyst.dk-links giver 404, men citatet bærer ikke ændringen.",
+  "agent": "Adgang og kantbeskrivelser rettet. Døde kilder på kanter, huller og identifikatorer kan ikke fjernes via filerne; integrator skal fjerne dem (liste i fundfilens noter)."
+ },
+ {
+  "id": "m326",
+  "runde": "noter10-rest",
+  "batch": "el-gas-vvs-2",
+  "noter15": "el-gas-vvs-1",
+  "note": "sty-sikkerhedsstyrelsen: url https://www.sik.dk/ er forældet; erhvervsstyrelsen.dk/energi-produkter-og-sundhed oplyser, at sik.dk lukkede 18/12/2026. Kilder på sik.dk andre steder i registret bør også tjekkes.",
+  "elementer": [
+   "raad-el-og-gasteknisk-sikkerhed",
+   "sty-sikkerhedsstyrelsen",
+   "kilde-sik-dk"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Rådets url og adgang er sat til ukendt, og Sikkerhedsstyrelsen og kilde-sik-dk er flyttet. Adresser på sik.dk, som lukkede 18/12/2026, er stadig kilde på 16 noder, 25 kanter og 7 huller; de er ikke gennemgået enkeltvis.",
+  "agent": "Rådets adgang rettet; url som i m335. Styrelsen og kilde-sik-dk er allerede flyttet. Øvrige sik.dk-kilder er ikke gennemgået enkeltvis."
+ },
+ {
+  "id": "m327",
+  "runde": "noter10-rest",
+  "batch": "arbejdsmiljoe-2",
+  "noter15": "arbejdsmiljoe-3",
+  "note": "kilde-lovguiden: ifølge søgeresultat (siden ikke hentet) drives den af Lovguiden AI ApS, CVR 46562747, og datapolitikken forbyder scraping og crawling uden skriftlig aftale. Det bør efterses i licens/adgang og i vores egen brug.",
+  "elementer": [
+   "kilde-lovguiden"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Ikke hentet: briefen forbyder hentning af lovguiden.dk. Afgøres ved, at et menneske læser lovguiden.dk/information/datapolitik i browser.",
+  "agent": "Ikke hentet: briefen forbyder hentning af lovguiden.dk. Afgøres ved, at et menneske læser lovguiden.dk/information/datapolitik i browser."
+ },
+ {
+  "id": "m333",
+  "runde": "noter10-rest",
+  "batch": "brand",
+  "noter15": "brand-2",
+  "note": "std-en-13501: DS' webshop viser DS/EN 13501-1:2018 og DS/EN 13501-2:2023 (M316960, M351766); siderne kan ikke citeres maskinelt, fordi indholdet kræver JavaScript.",
+  "elementer": [
+   "std-en-13501"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "DS/EN 13501-2:2023 er lagt ind i identifikatorer efter review. DS-udgaven af del 1 (DS/EN 13501-1) er ikke belagt; se m362.",
+  "agent": "Kun delvist: DS/EN 13501-2:2023 ses hos NSAI's butik. DS-årstal for del 1 og url til DS' egen side mangler (webshop.ds.dk kræver script). Euroklasse-, L-klasse- og R/E/I-opremsningen er forkortet til det citerbare."
+ },
+ {
+  "id": "m336",
+  "runde": "noter10-rest",
+  "batch": "klage-tilsyn-praksis-2",
+  "noter15": "klage-tilsyn-praksis",
+  "note": "dom-hoejesteret: url er stadig http://www.hoejesteret.dk/ (ikke efterprøvet).",
+  "elementer": [
+   "dom-hoejesteret"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "hoejesteret.dk giver 302 til domstol.dk/hoejesteret, som svarer 403. Kræver browseradgang; spærringen omgås ikke.",
+  "agent": "hoejesteret.dk giver 302 til domstol.dk/hoejesteret, som svarer 403. Kræver browseradgang; spærringen omgås ikke."
+ },
+ {
+  "id": "m340",
+  "runde": "noter10-rest",
+  "batch": "strafferet-politi",
+  "noter15": "strafferet-politi",
+  "note": "naevn-ungdomskriminalitetsnaevnet: url er stadig ikke fundet",
+  "elementer": [
+   "naevn-ungdomskriminalitetsnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net.",
+  "agent": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net."
+ },
+ {
+  "id": "m342",
+  "runde": "noter10-rest",
+  "batch": "arbejdsmiljoe-3",
+  "noter15": "arbejdsmiljoe-3",
+  "note": "org-autoriserede-arbejdsmiljoeraadgivere: note og krydsref_moenstre bygger på en 2013-kilde. BEK 1867/2023 er gældende og har 5 autorisationsområder; 'emnearbejdsmiljørådgiver' er ikke set i den. Kompetencepåbud bortfaldt 1/2/2024 (at.dk nyhed 01.02.2024).",
+  "elementer": [
+   "org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: skal krydsref_moenstre dække ældre betegnelser? 'emnearbejdsmiljørådgiver' giver 0 træf i BEK 1867/2023 og BEK 258/2007; ældre brug er ikke påvist.",
+  "agent": "Konvention: skal krydsref_moenstre dække ældre betegnelser? 'emnearbejdsmiljørådgiver' giver 0 træf i BEK 1867/2023 og BEK 258/2007; ældre brug er ikke påvist."
+ },
+ {
+  "id": "m343",
+  "runde": "noter10-rest",
+  "batch": "",
+  "noter15": "klage-tilsyn-praksis",
+  "note": "lov-retsplejeloven: gældende er LBK 1330/2026, men katalog_id er lta-2025-1298, og en række noder, kanter og huller har stadig LBK 1298/2025 som kilde. Paragrafferne er ikke læst igen i LBK 1330/2026.",
+  "elementer": [
+   "lov-retsplejeloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Hullet om arveloven har fået arvelovens egen LBK 1347/2021 som kilde (m311). katalog_id på lov-retsplejeloven er stadig lta-2025-1298; det følger, når kataloget får LBK 1330/2026.",
+  "agent": "Hullets kilde flyttes til LBK 1330/2026. katalog_id står fortsat på lta-2025-1298, fordi det lokale katalog ikke har 1330."
+ },
+ {
+  "id": "m362",
+  "runde": "noter10-problemer",
+  "batch": "brand",
+  "noter15": "brand-1",
+  "note": "No notes wait for Retsinformation. n431 stays open: webshop.ds.dk and intertekinform.com pages gave no text, globalspec returned 403 to WebFetch. The populate.py 'tekst' command also read the EUR-Lex TXT/HTML address as empty; the EUR-Lex ALL page and legislation.gov.uk worked. The n178 removal rests on a full-text search with no hit for '13501', which the two quotes cannot show by themselves, so the blind checker of the proposal may reject it again.",
+  "elementer": [
+   "std-en-13501"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Ingen officiel side med DS-udgavens årstal fundet (to søgninger). ds.dk-webshoppens produktside med maskinlæsbar tekst eller officielt dokument med 'DS/EN 13501-1:ÅÅÅÅ' afgør det.",
+  "agent": "Ingen officiel side med DS-udgavens årstal fundet (to søgninger). ds.dk-webshoppens produktside med maskinlæsbar tekst eller officielt dokument med 'DS/EN 13501-1:ÅÅÅÅ' afgør det."
+ },
+ {
+  "id": "m368",
+  "runde": "noter10-problemer",
+  "batch": "klage-tilsyn-praksis",
+  "noter15": "klage-tilsyn-praksis",
+  "note": "n645 and n638 are only partly done, although marked rettet. The 1298/2025 source URLs on verified edges and node fields are still there, because apply refuses to replace sources on claims already verificeret. Swap them to 2026/1330 by hand: the cited paragraphs have the same content (details in the findings file's noter). katalog_id on lov-retsplejeloven cannot point to 1330 until the local catalog contains it. domstol.dk returns 403, so n264 (Højesteret URL) still needs a browser check. No Retsinformation waits.",
+  "elementer": [
+   "dom-hoejesteret",
+   "lov-retsplejeloven"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "domstol.dk svarer 403 (23/12), så Højesterets url kan ikke efterprøves; browseradgang kræves. Kataloget har ikke lta-2026-1330, så katalog_id kan ikke flyttes.",
+  "agent": "domstol.dk svarer 403 (23/12), så Højesterets url kan ikke efterprøves; browseradgang kræves. Kataloget har ikke lta-2026-1330, så katalog_id kan ikke flyttes."
+ },
+ {
+  "id": "m370",
+  "runde": "noter10-problemer",
+  "batch": "energi-1",
+  "noter15": "energi-2",
+  "note": "Alle filer er i legoleze/raw/populate/ (2026-12-23-noter10-energi-1.*). ft.dk gav 403, og EUR-Lex gav tomme svar, så lovforslaget til LOV 1300/2026 og direktivets ophævelsesartikel er ikke læst. n084/n236: kanten til 2024/1788 bygger kun på forgængerdirektivet 2009/73/EF og bør forblive sandsynlig. Kun beskrivelsen foreslås omskrevet. n504: url dækker stadig kun energimærkning. BEK 1136/2026 træder i kraft 1/1/2027 og skal vurderes som node derefter. 2 af de 13 forslagscitaters tjek og alle rettelsescitater er fundet; ingen mangler.",
+  "elementer": [
+   "vejl-ens-energivejledninger"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: sitemap på ens.dk viste ingen fælles side for alle områderne; vejledninger ligger pr. område. Valget er at beholde energimærkningssiden eller dele noden. BEK 1136/2026 vurderes først efter 1/1/2027.",
+  "agent": "Konvention: sitemap på ens.dk viste ingen fælles side for alle områderne; vejledninger ligger pr. område. Valget er at beholde energimærkningssiden eller dele noden. BEK 1136/2026 vurderes først efter 1/1/2027."
+ },
+ {
+  "id": "m384",
+  "runde": "noter10-problemer",
+  "batch": "strafferet-politi",
+  "noter15": "strafferet-politi",
+  "note": "Kanterne i n381 kan ikke få ny kilde via apply. De ligger som 30 omskriv-kant-forslag, og ved anvendelse skal eli/lta/2025/1298 udskiftes med eli/lta/2026/1330 i kantens kilder, ellers flyttes intet. Flere dokumenttyper-rettelser ændrer bindende fra 'bindende' til 'ukendt' efter briefets regel, fordi kun endelighed er belagt; det er et bevidst tab af oplysning, som kan droppes. n053 står: ungdomskriminalitetsnaevnet.dk svarede ikke (502 og timeout), domstol.dk gav 403. Ingen noter venter på Retsinformation. Den blinde dommer har ikke kørt endnu.",
+  "elementer": [
+   "naevn-ungdomskriminalitetsnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net. Kun url udestod.",
+  "agent": "ungdomskriminalitetsnaevnet.dk kunne ikke åbnes (502, WebFetch uden svar), domstol.dk gav 403. Kræver at siden kan åbnes fra et andet net. Kun url udestod."
+ },
+ {
+  "id": "efter-review-1",
+  "runde": "noter15",
+  "batch": "efter-review",
+  "noter15": "efter-review",
+  "note": "bek-affald-import-eksport står på BEK 1006/2026, som først træder i kraft 1/1/2027 (§ 18) og først da ophæver BEK 1365/2024; noten er tom. bek-asbest (1002/2026), bek-bygherrens-pligter (1003/2026), bek-gasanlaeg (1251/2026), bek-roerledninger-gas (1252/2026) og bek-skatteankestyrelsen-visse-klager (1094/2026) viser også bekendtgørelser fra 1/1/2027 uden at nævne det i note, identifikatorer eller hjemmel.",
+  "elementer": [
+   "bek-affald-import-eksport",
+   "bek-asbest",
+   "bek-bygherrens-pligter",
+   "bek-gasanlaeg",
+   "bek-roerledninger-gas",
+   "bek-skatteankestyrelsen-visse-klager"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: om en node skal stå på en udstedt bekendtgørelse, der endnu ikke er i kraft, afgøres i JGA-591 og JGA-593. Intet er ændret.",
+  "agent": ""
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "hvor": "rettelse bek-certificering.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mrf.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-boern-aeldre-og-bolig.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "node": "bv-tekniq-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitikken, vejledningssiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "bv-tekniq-vejledninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; sitet siger løbende, og siderne har opdateringsdato."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML bekræftet; den uverificerede bemærkning om medlemsforbehold er erstattet med det, siden viser."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitikken, fagsiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "'løbende' nu belagt med sitets egen ordlyd."
+ },
+ {
+  "node": "org-teknologisk-institut",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: /vilkaar og vilkårs-PDF gælder kundeopgaver (rapporter må kun gengives i deres helhed), ikke hjemmesiden; intet på privatlivssiden, i CE-guiden eller sitemap."
+ },
+ {
+  "node": "org-teknologisk-institut",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; vilkårssiden viser datoen for gældende udgaver."
+ },
+ {
+  "node": "naevn-teleankenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; afgørelserne står som websider."
+ },
+ {
+  "node": "naevn-teleankenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, afgørelseslisten, om-TA eller de to persondatapolitikker."
+ },
+ {
+  "node": "kilde-tilbudsportalen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML bekræftet med søgesidens resultatliste."
+ },
+ {
+  "node": "kilde-tilbudsportalen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, Om Tilbudsportalen, Support og hjælp eller nyhedssiden; websøgning fandt ingen offentliggjorte vilkår på sitet."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; afgørelserne står som websider."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, privatlivspolitikken, linksiden, forretningsordenen eller afgørelsessiderne."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; websider og PDF."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, cookie- og nyhedsbrevssiderne, toldlovgivningssiden eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML og PDF bekræftet; noten om API og Retsinformation udgået."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på lovlisten, BL-siden, om-siden, nyhedssiden eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'løbende' havde intet belæg; erstattet af daterede udgaver."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, om-siden, nyhedsbrevssiden, lovlisten, publikationslisten eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "hvor": "rettelse fond-impact-fund-denmark.dokumenttyper",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse fond-impact-fund-denmark.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse fond-impact-fund-denmark.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse fond-impact-fund-denmark.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-administration.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-administration.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-administration.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-it.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-it.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statens-it.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statsadvokaterne.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-statsadvokaterne.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-studievalg-danmark.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-studievalg-danmark.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse sty-studievalg-danmark.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse tilsyn-efterretningstjenesterne.adgang",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse tilsyn-efterretningstjenesterne.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse tilsyn-efterretningstjenesterne.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse vejl-fredningsbestemmelser-2004.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "sty-statsadvokaterne.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "EAN og CVR står i Rigsadvokatens adresseblok; ingen numre eller nummersystem vises for statsadvokaterne.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "sty-sundhedsstyrelsen.adgang",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg; sst.dk svarede HTTP 429.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "sty-sundhedsstyrelsen.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg; sst.dk svarede HTTP 429.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "sty-sundhedsstyrelsen.opdatering",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg; sst.dk svarede HTTP 429.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-aeldretilsynet.adgang",
+    "dom": "delvist",
+    "grund": "Tilbagemeldingen lægges på plejeoversigten, men formatet fremgår ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-aeldretilsynet.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for numre eller nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-aeldretilsynet.opdatering",
+    "dom": "delvist",
+    "grund": "Offentliggørelse på plejeoversigten vises, men hverken hyppighed eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-biskopperne.adgang",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for adgangsformen.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-biskopperne.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for numre eller nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-biskopperne.opdatering",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for opdatering eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-provstiudvalgene.adgang",
+    "dom": "delvist",
+    "grund": "Protokollen skal offentliggøres, men formatet fremgår ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-provstiudvalgene.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for numre eller nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-provstiudvalgene.opdatering",
+    "dom": "delvist",
+    "grund": "Offentliggørelsespligten vises, men hverken hyppighed eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-stiftsoevrighederne.adgang",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for adgangsformen.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-stiftsoevrighederne.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for numre eller nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "tilsyn-stiftsoevrighederne.opdatering",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for opdatering eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-fredningsbestemmelser-2004.hjemmel",
+    "dom": "delvist",
+    "grund": "Titlen nævner lovbekendtgørelsen, vejledningen handler om, men ingen bestemmelse, den er udstedt efter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-fredningsbestemmelser-2004.licens",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for vilkår for genbrug.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-klager-over-mobning.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for nummer eller anden identifikator.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-klager-over-mobning.licens",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for vilkår for genbrug.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-klager-over-mobning.opdatering",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for opdatering eller versionshistorik.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-brugsmodeller.hjemmel",
+    "dom": "delvist",
+    "grund": "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-brugsmodeller.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-brugsmodeller.licens",
+    "dom": "baerer-ikke",
+    "grund": "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt.",
+    "undersoegt": "nej"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-design.hjemmel",
+    "dom": "delvist",
+    "grund": "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-design.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-design.licens",
+    "dom": "baerer-ikke",
+    "grund": "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt.",
+    "undersoegt": "nej"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-patenter.hjemmel",
+    "dom": "delvist",
+    "grund": "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-patenter.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-patenter.licens",
+    "dom": "baerer-ikke",
+    "grund": "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt.",
+    "undersoegt": "nej"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-varemaerker.hjemmel",
+    "dom": "delvist",
+    "grund": "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-varemaerker.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for nummersystem.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-pvs-guidelines-varemaerker.licens",
+    "dom": "baerer-ikke",
+    "grund": "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt.",
+    "undersoegt": "nej"
+  }
+]

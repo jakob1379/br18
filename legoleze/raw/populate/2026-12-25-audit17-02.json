@@ -1,0 +1,1152 @@
+{
+ "omraade": "audit17-02",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kilde-fob-database",
+   "type": "henviser_til",
+   "to": "lov-forvaltningsloven",
+   "beskrivelse": "Ombudsmandens udtalelser anvender forvaltningslovens regler, fx FOB 2016-49 om Væksthus Nordjylland.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2016/49",
+     "citat": "Dermed er Væksthus Nordjylland også omfattet af forvaltningslovens § 1, stk. 2, nr. 2."
+    }
+   ]
+  },
+  {
+   "from": "kilde-fob-database",
+   "type": "henviser_til",
+   "to": "lov-miljoeoplysningsloven",
+   "beskrivelse": "Ombudsmandens udtalelser behandler aktindsigt efter miljøoplysningsloven.",
+   "belaeg": [
+    {
+     "url": "https://ombudsmanden.dk/Media/638452355888952765/2024-1%20Ekstraheringspligt%20ved%20oplysninger%20af%20relevans%20for%20sagen....pdf",
+     "citat": "Journalisten klagede til ombudsmanden over, at myndighederne ikke havde anvendt miljøoplysningsloven i sagen."
+    },
+    {
+     "url": "https://ombudsmanden.dk/Media/638452355888952765/2024-1%20Ekstraheringspligt%20ved%20oplysninger%20af%20relevans%20for%20sagen....pdf",
+     "citat": "Ombudsmanden var enig i, at sagen skulle behandles efter offentlighedsloven og ikke miljøoplysningsloven."
+    }
+   ]
+  },
+  {
+   "from": "kilde-fob-database",
+   "type": "henviser_til",
+   "to": "lov-offentlighedsloven",
+   "beskrivelse": "Ombudsmandens udtalelser anvender offentlighedsloven (fx FOB 2016-49 om Væksthus Nordjylland)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2016/49",
+     "citat": "Væksthus Nordjylland er omfattet af ombudsmandens kompetence og af offentlighedsloven og forvaltningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2016/49",
+     "citat": "Samtidig udtalte han, at Væksthus Nordjylland var omfattet af offentlighedslovens § 3, stk. 1, nr. 2."
+    }
+   ]
+  },
+  {
+   "from": "kilde-pkn-afgoerelser",
+   "type": "henviser_til",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Planklagenævnet prøver miljøvurdering (screening og SMV) af planer efter miljøvurderingslovens §§ 8-13. Klagen indgives via planlovens § 58, stk. 1, nr. 3, og kun retlige spørgsmål kan påklages. VVM-afgørelser om projekter (§§ 21 og 25) påklages efter miljøvurderingslovens § 49 til Miljø- og Fødevareklagenævnet, ikke til Planklagenævnet; screeningsafgørelser om visse projekter på havet påklages dog til Energiklagenævnet (BEK nr. 576/2025).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "sager om miljøvurdering af kommune- og lokalplaner efter miljøvurderingsloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 2. Myndighedens afgørelse, som træffes ved gennemførelsen af en miljøvurdering efter § 8, stk. 1, kan påklages efter reglerne fastsat i den lovgivning, som planen eller programmet udarbejdes i henhold til."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsens afgørelser om andre forhold, der er omfattet af denne lov og regler udstedt i medfør af loven, for så vidt angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "§ 49. Afgørelser efter § 21, for så vidt angår retlige spørgsmål, afgørelser efter § 25 og afgørelser efter § 46 kan påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/576",
+     "citat": "vedrørende projekter på havet omfattet af § 17, stk. 4, nr. 1 og 2 kan påklages til Energiklagenævnet, for så vidt angår retlige spørgsmål."
+    }
+   ]
+  },
+  {
+   "from": "kilde-pkn-afgoerelser",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "Afgørelser efter planloven, fx § 58, stk. 1, nr. 3 og § 60, stk. 1 (lokalplantillæg)",
+   "belaeg": [
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/21-01733-8_Afgørelse_2102142_4_0_anonymiseret.pdf",
+     "citat": "En kommunes vedtagelse af et lokalplantillæg efter planloven kan påklages til Planklagenævnet, jf. § 58, stk. 1, nr. 3, i planloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 60. Klage over afgørelser, der er nævnt i § 58, stk. 1, og § 58 a, skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "naevn-planklagenaevnet",
+   "type": "udsteder",
+   "to": "kilde-pkn-afgoerelser",
+   "beskrivelse": "Nævnets anonymiserede afgørelser på pkn.naevneneshus.dk",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/21-01733-8_Afgørelse_2102142_4_0_anonymiseret.pdf",
+     "citat": "Planklagenævnet Toldboden 2 8800 Viborg Tlf. 72 40 56 00 CVR-nr. 37 79 55 26 www.naevneneshus.dk Planklagenævnet har modtaget en klage over afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "§ 48, stk. 2: afgørelser ved miljøvurdering af en plan påklages efter reglerne i den lovgivning, planen udarbejdes efter – for kommune- og lokalplaner planlovens § 58 (Planklagenævnet); projekttilladelser påklages til MFKN (§ 49, stk. 1)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 2. Myndighedens afgørelse, som træffes ved gennemførelsen af en miljøvurdering efter § 8, stk. 1, kan påklages efter reglerne fastsat i den lovgivning, som planen eller programmet udarbejdes i henhold til."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsens afgørelser om andre forhold, der er omfattet af denne lov og regler udstedt i medfør af loven, for så vidt angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "§ 49. Afgørelser efter § 21, for så vidt angår retlige spørgsmål, afgørelser efter § 25 og afgørelser efter § 46 kan påklages til Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Planklagenævnet er klageinstans for miljøvurdering (og screening) af planer vedtaget efter planloven, fx lokalplaner og kommuneplantillæg, kun for retlige spørgsmål. Hjemlen er planlovens § 58, stk. 1, nr. 3, som miljøvurderingslovens § 48 henviser til, og klagen har som udgangspunkt ikke opsættende virkning. Afgørelser om konkrete projekter (screening efter § 21, § 25-tilladelser, tilsyn efter § 46) påklages derimod til MFKN efter miljøvurderingslovens § 49; screeningsafgørelser om visse projekter på havet påklages dog til Energiklagenævnet (BEK nr. 576/2025). Findes der ingen klageadgang i den lovgivning, planen udarbejdes efter, kan afgørelsen om miljøvurdering påklages til MFKN (§ 48, stk. 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 2. Myndighedens afgørelse, som træffes ved gennemførelsen af en miljøvurdering efter § 8, stk. 1, kan påklages efter reglerne fastsat i den lovgivning, som planen eller programmet udarbejdes i henhold til."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsens afgørelser om andre forhold, der er omfattet af denne lov og regler udstedt i medfør af loven, for så vidt angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "§ 7. En klage har ikke opsættende virkning, medmindre dette er fastsat i eller i henhold til anden lovgivning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "§ 49. Afgørelser efter § 21, for så vidt angår retlige spørgsmål, afgørelser efter § 25 og afgørelser efter § 46 kan påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/576",
+     "citat": "vedrørende projekter på havet omfattet af § 17, stk. 4, nr. 1 og 2 kan påklages til Energiklagenævnet, for så vidt angår retlige spørgsmål."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "giver den pågældende lov ikke mulighed for klage, kan myndighedens afgørelse, som træffes ved gennemførelsen af en miljøvurdering efter § 8, stk. 1, påklages til Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "hjemmel_for",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Efter miljøvurderingslovens § 17, stk. 4 er klima-, energi- og forsyningsministeren myndighed for en række projekter på havet. Stk. 4, nr. 2 blev ændret ved lov nr. 499/2025: 'vand og vind' blev til 'vedvarende energikilder'. Energistyrelsen udøver ministerens beføjelser efter loven (BEK nr. 244 af 3/2/2026, § 4, stk. 1, nr. 27) og har fx efter loven udarbejdet den sammenfattende redegørelse for planen for Hesselø Havvindmøllepark.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 4. Klima-, energi- og forsyningsministeren er myndighed for behandling af sager vedrørende projekter på havområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/499",
+     "citat": "ændres »vand og vind« til: »vedvarende energikilder«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "27) Lov om miljøvurderinger."
+    },
+    {
+     "url": "https://ens.dk/energikilder/hesseloe-havvindmoellepark",
+     "citat": "Energistyrelsen har efter miljøvurderingsloven (LBK nr. 4 af 03/01/2023) udarbejdet en sammenfattende redegørelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2001-42",
+   "beskrivelse": "Loven gennemfører SMV-direktivet 2001/42/EF for planer og programmer (EU-note i L 147 2015-16 og LOV 425/2016)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2001/42/EF af 27. juni 2001 om vurdering af bestemte planers og programmers indvirkning på miljøet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/425",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2001/42/EF af 27. juni 2001 om vurdering af bestemte planers og programmers indvirkning på miljøet"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2011-92",
+   "beskrivelse": "Loven gennemfører VVM-direktivet 2011/92/EU som ændret ved 2014/52/EU for konkrete projekter (EU-note i LOV 425/2016)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011 om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM-direktivet)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2014/52/EU af 16. april 2014 om ændring af direktiv 2011/92/EU"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2014-52",
+   "beskrivelse": "Ændringsdirektivet (baggrund for 2016-loven)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/425",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2014/52/EU af 16. april 2014 om ændring af direktiv 2011/92/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2014/52/EU af 16. april 2014 om ændring af direktiv 2011/92/EU"
+    }
+   ]
+  },
+  {
+   "from": "lov-ombudsmandsloven",
+   "type": "hjemmel_for",
+   "to": "kilde-fob-database",
+   "beskrivelse": "Grundlag for udtalelser og den årlige beretning (§ 11, jf. FOB 2013).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 22. Ombudsmanden kan fremsætte kritik, afgive henstillinger samt i øvrigt fremsætte sin opfattelse af en sag."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf",
+     "citat": "I overensstemmelse med ombudsmandslovens § 11, stk. 1 og 2, (lovbekendtgørelse nr. 349 af 22. marts 2013) afgiver jeg hermed beretning for 2025."
+    }
+   ]
+  },
+  {
+   "from": "lov-ombudsmandsloven",
+   "type": "hjemmel_for",
+   "to": "ombud-folketingets-ombudsmand",
+   "beskrivelse": "Ombudsmandsloven gennemfører grundlovens ombudsmandsbestemmelse og regulerer ombudsmandens virksomhed (nuværende lov fra 1996)",
+   "belaeg": [
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "§ 55. Ved lov bestemmes, at folketinget vælger en eller to personer, der ikke er medlemmer af folketinget, til at have indseende med statens civile og militære forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 31. Denne lov træder i kraft den 1. januar 1997."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Ombudsmandens kompetence omfatter hele den kommunale forvaltning (ombudsmandsloven, lov nr. 473 af 1996, § 7, i kraft 1/1/1997; §§ 8 og 12 om særlige hensyn og underretning af kommunalbestyrelsen). Beretningen for 2025 indeholder kommunale sager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 8. Ved bedømmelsen af kommuner og regioner skal ombudsmanden tage hensyn til de særlige vilkår, hvorunder disse myndigheder virker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Med hensyn til mangler ved bestemmelser, som er fastsat af en kommune eller en region, skal ombudsmanden give meddelelse til vedkommende kommunalbestyrelse eller regionsråd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 31. Denne lov træder i kraft den 1. januar 1997."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf",
+     "citat": "De fleste klager vedrører kommuner, Udbetaling Danmark"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-byggeklageenheden",
+   "beskrivelse": "Folketingets Ombudsmand behandler klager over Byggeklageenhedens afgørelser, fx FOB 2022-29.",
+   "belaeg": [
+    {
+     "url": "https://ombudsmanden.dk/media/52438/pdf.pdf",
+     "citat": "FOB 2022-29 Nabo havde ikke fået en rigtig begrundelse for manglende klageberettigelse"
+    },
+    {
+     "url": "https://ombudsmanden.dk/media/52438/pdf.pdf",
+     "citat": "Et par klagede til Byggeklageenheden over, at en kommune havde udstedt en byggetilladelse"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-konkurrenceankenaevnet",
+   "beskrivelse": "Konkurrenceankenævnet er undergivet Ombudsmandens kontrol (ombudsmandslovens § 7, om den offentlige forvaltning).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen/alle-offentliggjorte-fob-sager-fra-1955-",
+     "citat": "Konkurrenceankenævnets opkrævning af gebyr ved klage over afslag på aktindsigt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10247",
+     "citat": "Konkurrenceankenævnet behandler klager over Konkurrence- og Forbrugerstyrelsens afgørelser"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Ombudsmandsloven: kan efterprøve nævnets forvaltning",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2020/13",
+     "citat": "Ombudsmanden henstillede derfor til Miljø- og Fødevareklagenævnet og Erhvervsministeriet at overveje"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Folketingets Ombudsmand behandler klager over Planklagenævnet og har fx i 2020 udtalt sig om nævnets sagsbehandlingstid.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf",
+     "citat": "Planklagenævnets afgørelser kan påklages til Folketingets Ombudsmand, som kan behandle klager over offentlige myndigheder."
+    },
+    {
+     "url": "https://ombudsmanden.dk/Media/638411711305020311/15042020%20Udtalelse_om_sagsbehandlingstiden_i_Planklagenævnet.pdf",
+     "citat": "min vurdering af Planklagenævnets sagsbehandlingstid mv."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "org-udbetaling-danmark",
+   "beskrivelse": "Folketingets Ombudsmand behandler klager over Udbetaling Danmark, fx FOB 2025-2.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "henstillede til Udbetaling Danmark at genoptage sagen. (Sag nr. 24/02876)"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "2025-2 FOB 2025-2 Myndigheder kan ikke generelt undlade at ekstrahere forkerte oplysninger"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf",
+     "citat": "De fleste klager vedrører kommuner, Udbetaling Danmark"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Ombudsmandens kompetence omfatter også regional forvaltning (ombudsmandsloven §§ 7-8; § 12 om underretning af regionsrådet ved mangler i regler fastsat af en region).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 8. Ved bedømmelsen af kommuner og regioner skal ombudsmanden tage hensyn til de særlige vilkår, hvorunder disse myndigheder virker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Med hensyn til mangler ved bestemmelser, som er fastsat af en kommune eller en region, skal ombudsmanden give meddelelse til vedkommende kommunalbestyrelse eller regionsråd."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-miljoestyrelsen",
+   "beskrivelse": "Ombudsmandstilsyn med statslig forvaltning",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://ombudsmanden.dk/media/52371/2008-8-1.pdf",
+     "citat": "Genstanden for min undersøgelse har været Miljøstyrelsens og Miljøministeriets afgørelser af 17. november 2006, 24. april 2007 og 4. februar 2008."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-naevnenes-hus",
+   "beskrivelse": "Folketingets Ombudsmand fører tilsyn med Nævnenes Hus og har fx i 2020 udtalt sig om sagsbehandlingstiden i Byggeklageenheden i Nævnenes Hus.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://ombudsmanden.dk/Media/638411711285211537/15042020%20Udtalelse_om_sagsbehandlingstiden_i_Byggeklageenheden.pdf",
+     "citat": "Byggeklageenheden i Nævnenes Hus om en række oplysninger om enhedens sagsbehandlingstider."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "udsteder",
+   "to": "kilde-fob-database",
+   "beskrivelse": "Udtalelser og beretninger",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden",
+     "citat": "Ombudsmandens nyheder Myndighedsguiden Principielle udtalelser siden 1980 Tilsynsrapporter Egen drift-undersøgelser Årsberetninger Andre publikationer"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-fob-database",
+   "felt": "hjemmel",
+   "tekst": "Ombudsmandsloven (LBK nr. 349 af 22/03/2013), bl.a. § 11 om beretning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/om-ombudsmanden/lovgrundlag",
+     "citat": "LBK nr 349 af 22/03/2013 bekendtgørelse af lov om Folketingets Ombudsmand"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fob-database",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udtalelse",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "beretning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+     "citat": "kan han ikke ændre myndighedernes afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 22. Ombudsmanden kan fremsætte kritik, afgive henstillinger samt i øvrigt fremsætte sin opfattelse af en sag."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden",
+     "citat": "Ombudsmandens nyheder Myndighedsguiden Principielle udtalelser siden 1980 Tilsynsrapporter Egen drift-undersøgelser Årsberetninger Andre publikationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fob-database",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI"
+   ],
+   "note": "'Find viden' på ombudsmanden.dk samler nyheder, Myndighedsguiden, principielle udtalelser fra 1980 og frem, tilsynsrapporter, undersøgelser af egen drift og beretninger. Udtalelserne ligger som HTML (/find-viden/udtalelser/<år>/<år>-<nr>) og som PDF (/Media/<id>/... samt ældre /media/<nr>/...pdf). De er også offentliggjort på Retsinformation med ELI-mønsteret /eli/fob/<år>/<nr>, fx https://www.retsinformation.dk/eli/fob/2009/0406, som er FOB 2009 4-6.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden",
+     "citat": "Ombudsmandens nyheder Myndighedsguiden Principielle udtalelser siden 1980 Tilsynsrapporter Egen drift-undersøgelser Årsberetninger Andre publikationer"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser",
+     "citat": "FOB-sager fra 1980 til i dag"
+    },
+    {
+     "url": "https://ombudsmanden.dk/media/53472/20094-6.pdf",
+     "citat": "2009 4-6 Socialt nævn skulle realitetsbehandle klage over manglende partshøring i inddrivelsessag"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2009/0406",
+     "citat": "Socialt nævn skulle realitetsbehandle klage over manglende partshøring i inddrivelsessag"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "Opfølgning 04-04-2025 Opfølgning er tilføjet i den vedhæftede PDF."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fob-database",
+   "felt": "identifikatorer",
+   "journalnr": "Sag nr. ÅÅ/NNNNN (fx 24/02876)",
+   "andet": "FOB ÅÅÅÅ-NN (fx FOB 2016-49); URL-mønster /find-viden/udtalelser/<ÅÅÅÅ>/<ÅÅÅÅ>-<nr> (fx 2025-2, 2026-4)",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "henstillede til Udbetaling Danmark at genoptage sagen. (Sag nr. 24/02876)"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "2025-2 FOB 2025-2 Myndigheder kan ikke generelt undlade at ekstrahere forkerte oplysninger"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2026/2026-4",
+     "citat": "FOB 2026-4 Kommunes håndtering af lærers udtalelser til avis skete ikke med respekt for lærerens ytringsfrihed 03-02-2026"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/henvisning-til-ombudsmandens-sager",
+     "citat": "beretningsnumrene har følgende syntaks: FOB 2017-5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2016/49",
+     "citat": "Væksthus Nordjylland er omfattet af ombudsmandens kompetence og af offentlighedsloven og forvaltningsloven"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fob-database",
+   "felt": "opdatering",
+   "frekvens": "udtalelser offentliggøres enkeltvis med dato og nummer (FOB ÅÅÅÅ-NN, fx FOB 2025-2 af 27/2-2025 og FOB 2026-4 af 3/2-2026); årlig beretning til Folketinget, som offentliggøres (ombudsmandslovens § 11, stk. 1)",
+   "versionshistorik": "en udtalelse kan få tilføjet en opfølgning i den vedhæftede PDF",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "2025-2 FOB 2025-2 Myndigheder kan ikke generelt undlade at ekstrahere forkerte oplysninger"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2026/2026-4",
+     "citat": "FOB 2026-4 Kommunes håndtering af lærers udtalelser til avis skete ikke med respekt for lærerens ytringsfrihed 03-02-2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "Opfølgning 04-04-2025 Opfølgning er tilføjet i den vedhæftede PDF."
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "tidligere_navne",
+   "navn": "Natur- og Miljøklagenævnets afgørelser (plansager)",
+   "periode": "2011 – 2017-01-31",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "Nævnet blev oprettet pr. 1. februar 2017 og var tidligere en del af Natur- og Miljøklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/736",
+     "citat": "Bekendtgørelse af lov om Natur- og Miljøklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/736",
+     "citat": "§ 20. Loven træder i kraft den 1. januar 2011."
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 20 af 11/01/2024 om forretningsorden for Planklagenævnet, § 8: nævnet offentliggør løbende sine afgørelser i anonymiseret form på afgørelsesportalen og redegør særskilt for de principielle afgørelser (PKNO'er). BEK'en er udstedt i medfør af § 9 i lov om Planklagenævnet (oprindeligt lov nr. 1658 af 20/12/2016, som ændret i december 2023) og trådte i kraft 15/01/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "I medfør af § 9 i lov nr. 1658 af 20. december 2016 om Planklagenævnet, som ændret ved lov nr. 1790 af 28. december 2023, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Bekendtgørelsen træder i kraft den 15. januar 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "2024 2024-01-11 2024-01-11 2024-01-12 Valid 20 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "PKNO-referat af principiel afgørelse",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/Afgørelse_2608951_18_0_anonymiseret.pdf",
+     "citat": "Det betyder, at kommunens afgørelse ikke længere gælder i forhold til dette dokument."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "PKNO’erne anvendes til at orientere navnlig de relevante myndigheder, rådgivere og klagere mere generelt om principielle afgørelser truffet i nævnet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://pkn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "https://pkn.naevneneshus.dk/"
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/21-01733-8_Afgørelse_2102142_4_0_anonymiseret.pdf",
+     "citat": "Planklagenævnet Toldboden 2 8800 Viborg Tlf. 72 40 56 00 CVR-nr. 37 79 55 26 www.naevneneshus.dk Planklagenævnet har modtaget en klage over afgørelsen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "identifikatorer",
+   "journalnr": "'ÅÅ/NNNNN' (fx 21/10713)",
+   "belaeg": [
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/Afgørelse_2608951_18_0_anonymiseret.pdf",
+     "citat": "17. december 2021 Sagsnr.: 21/10713"
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/21-00725-10_Afgørelse_2041757_7_0_anonymiseret.pdf",
+     "citat": "8. februar 2021 Sagsnr.: 21/00725"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1: love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Stk. 2: det gælder ikke værker, der fremtræder som selvstændige bidrag i aktstykkerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "kilde-pkn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "åbenlyse skrivefejl kan berigtiges; den berigtigede afgørelse træder i stedet for den oprindelige",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Formanden kan til enhver tid berigtige åbenlyse skrivefejl i nævnsafgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Den berigtigede afgørelse træder i stedet for den oprindelige."
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoevurderingsloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)",
+   "periode": "2016/2017 – 2025 (titel ændret ved LOV 560/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/425",
+     "citat": "Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/425",
+     "citat": "Loven træder i kraft den 16. maj 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+     "citat": "Lovens titel affattes således: Lov om miljøvurderinger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+     "citat": "Loven træder i kraft den 1. juli 2025."
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoevurderingsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Bekendtgørelse af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoevurderingsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Bekendtgørelse af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    }
+   ]
+  },
+  {
+   "id": "lov-ombudsmandsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    }
+   ]
+  },
+  {
+   "id": "lov-ombudsmandsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    }
+   ]
+  },
+  {
+   "id": "lov-ombudsmandsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/349/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 7. Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "tidligere_navne",
+   "navn": "Ministeriet for Grøn Trepart",
+   "periode": "2024-08-29 – 2026-06-03",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 2. Der oprettes et Ministerium for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "kongelig resolution af 29. august 2024"
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "hjemmel",
+   "tekst": "Kgl. res. af 3. og 5. juni 2026 og BEK nr. 514 af 08/06/2026 §§ 2-3: navneskifte fra Ministeriet for Grøn Trepart og overtagelse af forretningerne fra det nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeri, med visse undtagelser. Beskyttede og fredede områder, strandbeskyttelseslinjen, skove og vandmiljø (undtagen akvakultur, miljøfarlige stoffer og spildevandslovgivningen) blev overført fra Miljøministeriet ved kgl. res. af 29/8/2024 (BEK nr. 1005 af 29/08/2024). Naturstyrelsen er en af ministeriets institutioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje, sager vedrørende skove"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "samt sager vedrørende vandmiljø bortset fra akvakultur, miljøfarlige stoffer og spildevandslovgivningen"
+    },
+    {
+     "url": "https://www.mndv.dk/",
+     "citat": "Ministeriets institutioner Styrelsen for Grøn Arealomlægning og Vandmiljø Naturstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "kongelig resolution af 29. august 2024"
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "identifikatorer",
+   "andet": "Retsinformation-ressortbetegnelse 'Ministeriet for Natur og Dyrevelfærd'",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/accn/B20260064005",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om tilskud til vådområder og lavbundsprojekter"
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke ophavsretligt beskyttede (ophavsretslovens § 9, stk. 1). Selvstændige værker i dem er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "tidligere_navne",
+   "navn": "Natur- og Miljøklagenævnet (planlovssager)",
+   "periode": "2011 – 2017-01-31",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "Nævnet blev oprettet pr. 1. februar 2017 og var tidligere en del af Natur- og Miljøklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/736",
+     "citat": "Bekendtgørelse af lov om Natur- og Miljøklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/736",
+     "citat": "§ 20. Loven træder i kraft den 1. januar 2011."
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "anonymiseret PDF på pkn.naevneneshus.dk"
+    },
+    {
+     "type": "principielle afgørelser (PKNO-referater)",
+     "bindende": "vejledende",
+     "note": "nævnt i forretningsordenens § 8"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/Afgørelse_2608951_18_0_anonymiseret.pdf",
+     "citat": "Det betyder, at kommunens afgørelse ikke længere gælder i forhold til dette dokument."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "PKNO’erne anvendes til at orientere navnlig de relevante myndigheder, rådgivere og klagere mere generelt om principielle afgørelser truffet i nævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "url",
+   "vaerdi": "https://pkn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "https://pkn.naevneneshus.dk/"
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/21-01733-8_Afgørelse_2102142_4_0_anonymiseret.pdf",
+     "citat": "Planklagenævnet Toldboden 2 8800 Viborg Tlf. 72 40 56 00 CVR-nr. 37 79 55 26 www.naevneneshus.dk Planklagenævnet har modtaget en klage over afgørelsen."
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Åbenlyse skrivefejl i en afgørelse kan berigtiges; den berigtigede afgørelse træder i stedet for den oprindelige. Principielle afgørelser udgives nummereret som PKNO (fx PKNO nr. 29 af 11. april 2023 og nr. 40 af 18. februar 2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form og redegør særskilt for nævnets principielle afgørelser (PKNO’er)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Formanden kan til enhver tid berigtige åbenlyse skrivefejl i nævnsafgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Den berigtigede afgørelse træder i stedet for den oprindelige."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "PKNO nr. 29 af 11. april 2023"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/3bbpwlh5/aarsberetning-planklagenaevnet-2024.pdf",
+     "citat": "PKNO nr. 40 af 18. februar 2024"
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "hjemmel",
+   "tekst": "Grundlovens § 55 og lov om Folketingets Ombudsmand (LBK nr. 349 af 22/03/2013).",
+   "belaeg": [
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "§ 55. Ved lov bestemmes, at folketinget vælger en eller to personer, der ikke er medlemmer af folketinget, til at have indseende med statens civile og militære forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Bekendtgørelse af lov om Folketingets Ombudsmand Herved bekendtgøres lov nr. 473 af 12. juni 1996"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/om-ombudsmanden/lovgrundlag",
+     "citat": "LBK nr 349 af 22/03/2013 bekendtgørelse af lov om Folketingets Ombudsmand"
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udtalelse",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "beretning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+     "citat": "kan han ikke ændre myndighedernes afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 22. Ombudsmanden kan fremsætte kritik, afgive henstillinger samt i øvrigt fremsætte sin opfattelse af en sag."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden",
+     "citat": "Ombudsmandens nyheder Myndighedsguiden Principielle udtalelser siden 1980 Tilsynsrapporter Egen drift-undersøgelser Årsberetninger Andre publikationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "url",
+   "vaerdi": "https://www.ombudsmanden.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/",
+     "citat": "Folketingets Ombudsmand Ombudsmanden er valgt af Folketinget."
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forsiden er ombudsmanden.dk. Under 'Find viden' ligger principielle udtalelser siden 1980, årslister (/find-viden/udtalelser/<år>), beretninger og tilsynsrapporter. Offentliggjorte sager findes også på Offentlighedsportalen og Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden",
+     "citat": "Ombudsmandens nyheder Myndighedsguiden Principielle udtalelser siden 1980 Tilsynsrapporter Egen drift-undersøgelser Årsberetninger Andre publikationer"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser",
+     "citat": "FOB-sager fra 1980 til i dag"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen",
+     "citat": "I ombudsmandens beretninger, her på hjemmesiden under Udtalelser og på eksterne hjemmesider, som f.eks. Offentlighedsportalen eller Retsinformation."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/Media/639111390641827689/Folketingets%20Ombudsmands%20beretning%202025.pdf",
+     "citat": "De omtalte nyheder og FOB-sager er offentliggjort på ombudsmanden.dk"
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte sager citeres efter udgivelsesår: til og med 2008 som FOB ÅÅÅÅ.SS (fx FOB 2008.79), 2009-2011 som FOB år, ministerområdenummer og løbenummer (fx FOB 2009 9-4) og fra 2012 som FOB ÅÅÅÅ-NN (fx FOB 2017-5); uoffentliggjorte sager citeres med sagsnummer (ombudsmandens vejledning om henvisning).",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/henvisning-til-ombudsmandens-sager",
+     "citat": "FOB ÅÅÅÅ.SS eller FOB ÅÅÅ, s. SSS, f.eks. FOB 2008.79 eller FOB 2008, s. 79."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/henvisning-til-ombudsmandens-sager",
+     "citat": "I disse år har beretningsnumrene følgende syntaks: FOB 2009 9-4 (FOB år-ministerområdenr.-løbenr.)."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/henvisning-til-ombudsmandens-sager",
+     "citat": "beretningsnumrene har følgende syntaks: FOB 2017-5."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/henvisning-til-ombudsmandens-sager",
+     "citat": "bør der henvises til f.eks. ”Folketingets Ombudsmands sag j.nr. …”"
+    }
+   ]
+  },
+  {
+   "id": "ombud-folketingets-ombudsmand",
+   "felt": "opdatering",
+   "frekvens": "Udtalelser offentliggøres med årsnummerering (FOB ÅÅÅÅ-NN), også på Retsinformation (eli/fob/ÅÅÅÅ/NN). Desuden årlig beretning til Folketinget.",
+   "versionshistorik": "En udtalelse kan få tilføjet en opfølgning i den vedhæftede PDF. Ældre beretninger findes digitaliseret (fx beretningen for 1982 hos jura.ku.dk).",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "2025-2 FOB 2025-2 Myndigheder kan ikke generelt undlade at ekstrahere forkerte oplysninger"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/2025/2025-2",
+     "citat": "Opfølgning 04-04-2025 Opfølgning er tilføjet i den vedhæftede PDF."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "§ 11. Ombudsmanden afgiver en årlig beretning til Folketinget om sin virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2009/0406",
+     "citat": "Socialt nævn skulle realitetsbehandle klage over manglende partshøring i inddrivelsessag"
+    },
+    {
+     "url": "https://jura.ku.dk/jurabog/pdf/folketingets-ombudsmands-beretninger/ombudsmanden_beretning_for_aaret_1982_1983.pdf",
+     "citat": "Folketingets ombudsmands beretning for året 1982"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Datoen for den kongelige resolution af 29. august 2024 er føjet til belægget for ministeriets navn og hjemmel. Henvisningen til et ministersvar, der ikke kunne læses, er erstattet af ombudsmandslovens § 7. Ombudsmandens rapporter kaldes nu tilsynsrapporter, som siden selv gør. Bekendtgørelsens dato er føjet til belægget for Planklagenævnets forretningsorden. Sætningen om landsplandirektiver er erstattet af det, som miljøvurderingslovens § 48, stk. 4, siger."
+}

@@ -1,0 +1,666 @@
+{
+ "omraade": "audit17-P2",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-undergrundsloven",
+   "type": "hjemmel_for",
+   "to": "bek-co2-forskningslagring",
+   "beskrivelse": "BEK 261/2026 er udstedt i medfør af undergrundslovens § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+     "citat": "I medfør af § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6, i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt"
+    }
+   ]
+  },
+  {
+   "from": "bek-elinstallationer",
+   "type": "henviser_til",
+   "to": "std-ds-hd-60364",
+   "beskrivelse": "Bygger på HD 60364",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Udføres en elektrisk installation efter den i Danmark gældende udgave af standardserien for elektriske lavspændingsinstallationer HD 60364, anses sikkerhedskravet i elsikkerhedslovens § 3"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+     "citat": "Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "Med Elinstallationspakken får du online adgang til de mere end 40 standarder i DS/HD 60364-serien på dansk eller engelsk."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoevurderingsloven",
+   "type": "hjemmel_for",
+   "to": "bek-miljoevurdering",
+   "beskrivelse": "BEK 1608/2024 udstedt i medfør af miljøvurderingsloven (LBK 4/2023); ændret ved BEK 430/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "§ 44, stk. 3, i lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM), jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/430",
+     "citat": "I bekendtgørelse nr. 1608 af 9. december 2024 om miljøvurdering af planer og programmer og af konkrete projekter foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "from": "bek-oversvoemmelsesrisiko",
+   "type": "hjemmel_for",
+   "to": "plan-risikostyringsplaner",
+   "beskrivelse": "BEK nr. 894 af 21/06/2016, § 6: kommunalbestyrelsen udarbejder en risikostyringsplan efter bilag 2 for de områder, Kystdirektoratet har udpeget efter § 3, og sender den vedtagne plan til Kystdirektoratet (§ 9, stk. 4). Gælder kun oversvømmelse fra havet, fjorde og søterritoriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "§ 6. Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med bekendtgørelsens bilag 2 for områder udpeget efter § 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "§ 3. Kystdirektoratet udpeger risikoområder omfattet af denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Stk. 4. Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2003-87",
+   "beskrivelse": "Loven gælder for udledninger og aktiviteter omfattet af EU's kvotedirektiv.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "§ 1. Loven finder anvendelse på udledning (emission) af drivhusgasser og aktiviteter, der er omfattet af kvotedirektivet, jf. Europa-Parlamentets og Rådets direktiv 2003/87/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2003/87/EF af 13. oktober 2003 om et system for handel med kvoter for drivhusgasemissioner i Unionen"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoeskadeloven",
+   "type": "henviser_til",
+   "to": "lov-miljoebeskyttelsesloven",
+   "beskrivelse": "§ 2 opregner miljøbeskyttelsesloven blandt de love, hvis afgørelser kan udløse behandling efter miljøskadeloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/923",
+     "citat": "§ 2. Loven finder anvendelse på en miljøskade eller en overhængende fare for en miljøskade, som skal behandles efter denne lov ifølge en afgørelse truffet efter 1) lov om miljøbeskyttelse,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/923",
+     "citat": "Bekendtgørelse af lov om undersøgelse, forebyggelse og afhjælpning af miljøskader (miljøskadeloven)"
+    }
+   ]
+  },
+  {
+   "from": "fond-landsbyggefonden",
+   "type": "udsteder",
+   "to": "reg-lbf-regulativer",
+   "beskrivelse": "Landsbyggefonden udsteder regulativer, bl.a. om indbetaling til landsdispositionsfonden og nybyggerifonden, midlertidig huslejenedsættelse, garantiordning for afdelingsmidler og særlig driftsstøtte. Det tidligere regulativ om støtte til opretning m.v. er historisk; det gældende regulativ om støtten trådte i kraft 1. december 2023.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Landsbyggefonden arbejder inden for fastsatte rammer, der udmøntes i regulativer"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse Regulativ 01/01 2024 Landsbyggefondens garantiordning for afdelingsmidler Regulativ 01/12 2023 Særlig driftsstøtte fra Landsbyggefonden (Landsdispositionsfonden)"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over historiske regulativer og vejledninger Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+    },
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "REGULATIV OM STØTTE FRA LANDSBYGGEFONDEN TIL OPRETNING,"
+    },
+    {
+     "url": "https://lbf.dk/media/ispj0jfb/regulativ-renovering-november-2023.pdf",
+     "citat": "Regulativet træder i kraft den 1. december 2023."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "sty-kystdirektoratet",
+   "beskrivelse": "Kystdirektoratet hører under Miljøministeriet. Det overgik med ressortændringen i 2024 fra Naturstyrelsen til Miljøstyrelsen og er siden september 2026 en fuldt integreret del af styrelsens fælles identitet; hele organisationen optræder under navnet Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+     "citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet."
+    },
+    {
+     "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+     "citat": "Fremover vil hele organisationen derfor optræde under navnet Miljøstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/966",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om vurdering og styring af luftkvaliteten"
+    },
+    {
+     "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+     "citat": "Med ændringen overgik Kystdirektoratet ligeledes fra Natur- til Miljøstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-naevnenes-hus",
+   "type": "udsteder",
+   "to": "kilde-bke-afgoerelser",
+   "beskrivelse": "Byggeklageenheden er en enhed i Nævnenes Hus: klager efter byggelovens § 23 indgives til 'Nævnenes Hus, Byggeklageenheden'. Afgørelserne offentliggøres på Nævnenes Hus' afgørelsesportal byg.naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf",
+     "citat": "Byggeklageenheden i Nævnenes Hus er administrativ rekursinstans for kommunernes afgørelser efter byggeloven."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-kommuner/",
+     "citat": "Klage til Nævnenes Hus, Byggeklageenheden Klagen skal sendes til Byggeklageenheden gennem klageportalen"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenhedens afgørelsesportal Her finder du afgørelser fra Byggeklageenheden."
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Byggeklageenheden https://byg.naevneneshus.dk"
+    }
+   ]
+  },
+  {
+   "from": "vejl-planloven-vejledninger",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "Vejledningerne fortolker planloven (bl.a. §§ 34-38 om landzone og reglerne om lokalplanlægning); ingen hjemmelsrelation",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Vejledningen omhandler planlovens §§ 34-38"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledningen erstatter alle de afsnit, der handler om lokalplanlægning i Vejledning om Planloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Ifølge planlovens § 18 må der ikke retligt eller faktisk etableres forhold i strid med bestemmelserne i en lokalplan."
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-satsvejledning-leje-almen",
+   "beskrivelse": "VEJ 9886/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Ellen Klarskov Lauritzen Social- og Boligstyrelsen Social- og Boligmin., Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9886",
+     "citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-elanlaeg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "Bekendtgørelse om sikkerhed for udførelse af elektriske anlæg 2016 2016-08-18 2016-08-20 2026-01-20 Valid 1114"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1114",
+     "citat": "§ 34, stk. 2, og § 39 i lov nr. 525 af 29. april 2015 om sikkerhed ved elektriske anlæg, elektriske installationer og elektrisk materiel (elsikkerhedsloven) fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-indsatsprogrammer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning (VEJ nr. 10254 af 18/12/2025 til bekendtgørelse om indsatsprogrammer)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1669",
+     "citat": "Bekendtgørelse om indsatsprogrammer for vandområdedistrikter 2025 2025-12-08 2025-12-17 2026-06-23 Valid 1669"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter 2025 2025-12-18 2025-12-19 2026-06-23 Valid 10254"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Vejledningen skal således være en støtte til bl.a. kommunerne, når de i deres administration af sektorlovgivningen skal sikre gennemførelsen af de foranstaltninger"
+    }
+   ]
+  },
+  {
+   "id": "bek-klagenaevn-sagsbehandlingslofter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1555",
+     "citat": "Bekendtgørelse om mål for sagsbehandlingstider i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet I medfør af § 22, stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "bek-psykisk-arbejdsmiljoe",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/605/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+     "citat": "Bekendtgørelse om psykisk arbejdsmiljø 2026 2026-06-29 2026-06-29 2026-06-30 Valid 605"
+    }
+   ]
+  },
+  {
+   "id": "bek-risikobaseret-dimensionering",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Bekendtgørelse om risikobaseret dimensionering og plan for det kommunale redningsberedskab 2025 2025-10-13 2025-10-13 2025-12-23 Valid 1211"
+    }
+   ]
+  },
+  {
+   "id": "bek-sbst-opgaver",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/519/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2023 2023-05-16 2023-05-17 2026-09-26 Valid 519"
+    }
+   ]
+  },
+  {
+   "id": "bek-sideaktiviteter-almene",
+   "felt": "hjemmel",
+   "tekst": "§ 32 og § 185, stk. 1, nr. 2, i lov om almene boliger m.v.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/953",
+     "citat": "I medfør af § 32 og § 185, stk. 1, nr. 2, i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1171 af 11. november 2024, fastsættes"
+    }
+   ]
+  },
+  {
+   "id": "bek-sideaktiviteter-almene",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/953/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/953",
+     "citat": "Bekendtgørelse om sideaktiviteter i almene boligorganisationer m.v. 2025 2025-06-26 2025-06-30 2026-01-31 Valid 953"
+    }
+   ]
+  },
+  {
+   "id": "bek-skatteforvaltningens-opgaver",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Bekendtgørelse om varetagelsen af told- og skatteforvaltningens opgaver I medfør af § 14, stk. 3, og § 64 i skatteforvaltningsloven"
+    }
+   ]
+  },
+  {
+   "id": "bek-systemansvar",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/895",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. 2026 2026-10-09 2026-10-15 2026-10-16 Valid 895"
+    }
+   ]
+  },
+  {
+   "id": "bek-varme-prisregulering-indberetning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/951",
+     "citat": "Bekendtgørelse om anmeldelse af tariffer, omkostningsfordelinger og andre betingelser for levering af fjernvarme samt varmeproduktionsomkostninger til brug for fastsættelse af prisloft m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+     "citat": "Bekendtgørelsens titel affattes således: Bekendtgørelse om anmeldelse af oplysninger til brug for tilsyn med varmeforsyningslovens prisregulering, fastsættelse af prisloft m.v."
+    }
+   ]
+  },
+  {
+   "id": "bv-sbi-anvisninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "branchevejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.build.aau.dk/launch-of-publishing-partnership-n110057",
+     "citat": "SBi instructions, which describe good building practices based on research and experience-based knowledge."
+    },
+    {
+     "url": "https://www.anvisninger.dk/nyheder/ny-sbi-anvisninger-om-altaner-i-eksisterende-byggeri",
+     "citat": "SBi-anvisningerne er byggeriets vejledninger til, hvordan du løser byggeopgaver i overensstemmelse med gældende lovgivning og god praksis."
+    }
+   ]
+  },
+  {
+   "id": "dom-landsretterne",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9 (LBK nr. 1093 af 20/08/2023 med senere ændringer): retsafgørelser er ikke genstand for ophavsret. Selvstændige bidrag er undtaget (§ 9, stk. 2). Redaktionelle tilføjelser i UfR/Karnov er ikke omfattet af § 9.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "kilde-domsdatabasen",
+   "felt": "url",
+   "vaerdi": "https://domsdatabasen.dk",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk",
+     "citat": "Domsdatabasen har offentliggjort afgørelser siden januar 2022."
+    },
+    {
+     "url": "https://domsdatabasen.dk",
+     "citat": "Domstolsstyrelsen Adresse Domstolsstyrelsen Amagerfælledvej 56 2300 København S Mail domsdatabasen@domstolsstyrelsen.dk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "identifikatorer",
+   "eli": "eli/lta/2024/1005",
+   "lovtidende": "BEK nr. 1005 af 29/08/2024 (Lovtidende A, offentliggjort 30/08/2024)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "2024 2024-08-29 2024-08-30 2024-08-30 Valid 1005 Lovtidende A 2024-08-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene Efter statsministerens indstilling er der ved kongelig resolution af 29. august 2024"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "identifikatorer",
+   "andet": "Notifikationsnummer på formen år/løbenummer/DK (fx 2025/0520/DK og 2010/737/DK). Notifikationens side har sit eget id i adressen; for 2025/0520/DK er det 27262.",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "Notiﬁkationsnummer : 2025/0520/DK (Denmark)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/501",
+     "citat": "Notifikationsnr. 2010/737/DK"
+    }
+   ]
+  },
+  {
+   "id": "lov-elsikkerhedsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/57/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Bekendtgørelse af lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven) 2026 2026-01-19 2026-01-19 2026-11-05 Valid 57"
+    }
+   ]
+  },
+  {
+   "id": "lov-finansiel-virksomhed",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Bekendtgørelse af lov om finansiel virksomhed 2026 2026-04-16 2026-04-20 2026-12-16 Valid 432"
+    }
+   ]
+  },
+  {
+   "id": "lov-landinspektoerloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/680",
+     "citat": "Bekendtgørelse af lov om landinspektørvirksomhed 2013 2013-06-17 2013-06-19 2025-12-30 Valid 680"
+    }
+   ]
+  },
+  {
+   "id": "lov-lovtidendeloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1098",
+     "citat": "Bekendtgørelse af lov om udgivelsen af en Lovtidende 2016 2016-08-10 2016-08-12 2024-05-18 Valid 1098"
+    }
+   ]
+  },
+  {
+   "id": "lov-restrukturering-og-afvikling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Bekendtgørelse af lov om restrukturering og afvikling af visse finansielle virksomheder 2019 2019-01-04 2019-01-11 2026-05-21 Valid 24"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "tidligere_navne",
+   "navn": "Ældreministeriet",
+   "periode": "2024-08-29 – 2026-06-03",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "der ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Der oprettes et Ældreministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "Amalienborg, den 3. juni 2026"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet"
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "hjemmel",
+   "tekst": "Støjbekendtgørelsen (BEK 2092/2021), jf. MBL § 14 a",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "I medfør af § 14 a i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1218 af 25. november 2019, og efter forhandling med transportministeren, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Senest den 18. juli 2024 og herefter hvert 5. år skal der være udarbejdet støjhandlingsplaner for de større, samlede byområder"
+    },
+    {
+     "url": "https://mst.dk/media/s2fmwqed/roedovre-stoejhandlingsplan-2024.pdf",
+     "citat": "Bekendtgørelse nr. 2092 af 1. december 2021 om kortlægning af ekstern støj og udarbejdelse af handlingsplaner (støjbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "id": "raad-konkurrenceraadet",
+   "felt": "url",
+   "vaerdi": "https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet",
+     "citat": "Konkurrencerådet træffer afgørelser i principielle og større sager og beslutter, om en sag skal indbringes for domstolene"
+    },
+    {
+     "url": "https://kfst.dk/om-os/organisation/raad-og-naevn/konkurrenceraadet",
+     "citat": "Konkurrence- og Forbrugerstyrelsen laver sagsoplæg og indstillinger til rådsmøderne og varetager den daglige sagsbehandling."
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Principmeddelelser markeres som gældende eller historiske. Fx står principmeddelelse 34-23 af 19/12/2023 som gældende på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241255",
+     "citat": "KEN nr 10072 af 19/12/2023 (Gældende) Ankestyrelsens principmeddelelse 34­23 om boligstøtte"
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/principmeddelelser/2020/e168bd4c-d19d-4a84-9ab1-1789a769ac4f",
+     "citat": "Principmeddelelsen er en sammenskrivning af følgende tidligere principmeddelelse, som herefter ikke længere gælder (historisk)."
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "url",
+   "vaerdi": "https://www.klimadatastyrelsen.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.klimadatastyrelsen.dk/",
+     "citat": "DMI og Klimadatastyrelsen er nu DMI, Kort og Grunddata"
+    },
+    {
+     "url": "https://www.klimadatastyrelsen.dk/",
+     "citat": "OBS: Siden er under opbygning i forbindelse med etablering af DMI, Kort og Grunddata"
+    }
+   ]
+  },
+  {
+   "id": "vejl-indsatsprogrammer",
+   "felt": "hjemmel",
+   "tekst": "Vejledning til bek. om indsatsprogrammer",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter 2025 2025-12-18 2025-12-19 2026-06-23 Valid 10254"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Denne vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter understøtter den praktiske gennemførelse af indsatsprogrammerne"
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoeoplysningsloven",
+   "felt": "hjemmel",
+   "tekst": "Vejledning til miljøoplysningsloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Ved lov nr. 292 af 27. april 1994 om aktindsigt i miljøoplysninger (miljøoplysningsloven)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 261/2026 (bek-co2-forskningslagring) står som historisk på Retsinformation, men gælder indtil 1. januar 2027, hvor BEK 1263/2026 ophæver den. Nodenavnene på bek-klagenaevn-sagsbehandlingslofter og bek-varme-prisregulering-indberetning indeholder arbejdsbemærkninger. Lovens fodnote er føjet til belægget for, at kvoteloven gennemfører direktiv 2003/87/EF. Teksten om Kystdirektoratet følger nu nyhedens ord om styrelsens fælles identitet."
+}

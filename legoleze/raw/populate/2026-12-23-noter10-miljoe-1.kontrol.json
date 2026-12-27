@@ -1,0 +1,75 @@
+[
+ {
+  "hvor": "kant vejl-stoej-transformationsomraader|henviser_til|lov-planloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-miljoemaerkenaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-kystdirektoratet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+    "status": "ok",
+    "andel": 0.83
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden datoerne for BEK 269/2020 og 797/2016, som kontrollanten ikke så i citaterne; resten står på citaterne. Overførslen i 2014 står i nodens note."
+ }
+]

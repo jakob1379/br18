@@ -1,0 +1,330 @@
+[
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-maskinforordning-supplerende|implementerer_EU|eu-reg-2023-1230",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant eu-reg-2023-1230|henviser_til|eu-dir-2006-42",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant eu-reg-2023-1230|henviser_til|eu-reg-2019-1020",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant eu-reg-2023-1230|henviser_til|std-harmoniserede-standarder",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-produktloven|henviser_til|lov-visse-produkter",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-produktloven|implementerer_EU|eu-reg-2019-1020",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-fyrvaerkeri-krav",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-fyrvaerkeri",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2006-42",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2014-35",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2011-305",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-425",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2023-1230",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2024-3110",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-sik-vejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|sty-sikkerhedsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-atex-produkter",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|kilde-sik-dk",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-atex-produkter.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-atex-produkter.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-atex-produkter.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-fyrvaerkeri.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-fyrvaerkeri.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-fyrvaerkeri-krav.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-fyrvaerkeri-krav.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-maskinforordning-supplerende.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-maskinforordning-supplerende.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-maskinforordning-supplerende.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-maskinforordning-supplerende.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-reg-2023-1230.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-reg-2023-1230.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-reg-2023-1230.identifikatorer",
+  "dom": "delvist",
+  "grund": "Berigtigelsens nummer og dato (EUT L 169 af 4/7/2023) står ikke i noget belæg; finderen skriver selv, at nummeret ikke er set."
+ },
+ {
+  "hvor": "rettelse eu-reg-2023-1230.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-sik-dk.hjemmel",
+  "dom": "delvist",
+  "grund": "Intet belæg siger, at sitet ingen selvstændig hjemmel havde; der er kun vist tilsynsregler i lovene og lukningen af sik.dk."
+ },
+ {
+  "hvor": "rettelse lov-fyrvaerkeriloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-fyrvaerkeriloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-produktloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-produktloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-produktloven.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.tidligere_navne[Erhvervs- og Vækstministeriet]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-erhverv.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.tidligere_navne[Sikkerhedsstyrelsen (fusioneret ind 1/1/2026 som afd. Markedsovervågning, Esbjerg)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-sikkerhedsstyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-sikkerhedsstyrelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-sikkerhedsstyrelsen.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "eu-reg-2023-1230.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg: EUR-Lex svarede med botkontrol, så adressen er ikke åbnet.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-sik-dk.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun sik.dk og lukningen 18/12/2026 er vist; pp.sik.dk, /node/<id> og filstien vises ikke.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "min-erhverv.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "sty-erhvervsstyrelsen.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "dom": "delvist",
+  "grund": "Dataansvar for persondata på Virk viser ikke, at styrelsen udgiver 'Nye regler'; aftalen fra 2021 og ministeriernes egne opslag er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-sikkerhedsstyrelsen.baseline",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

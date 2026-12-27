@@ -1,0 +1,307 @@
+[
+ {
+  "hvor": "kant vejl-br18-brandvejledninger|henviser_til|bek-certificering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-certificering|hjemmel_for|org-certificeringsorganer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-certificering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-certificering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-certificering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-danak-byggevarer|hjemmel_for|fond-danak",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-danak-byggevarer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-danak-byggevarer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2011-305",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2024-3110",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2018-844",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|sty-social-og-boligstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-sbst-opgaver",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|bek-sbst-opgaver",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-sbst-opgaver",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|org-skorstensfejere",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-skorstensfejer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-drikkevand-byggevarer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-ladestandere",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|reg-byggesagsgebyr",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2018-844",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-nfa",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-byggesagsgebyr.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-certificering.tidligere_navne[BEK nr. 674 af 2019 (tidligere version)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-certificering.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-certificering.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-danak-byggevarer.tidligere_navne[Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer for byggevarer (BEK nr. 1420 af 2017, Trafik-, Bygge- og Boligstyrelsen, efter forordning 305/2011)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-danak-byggevarer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-danak-byggevarer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-danak-byggevarer.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-drikkevand-byggevarer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-drikkevand-byggevarer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ladestandere.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ladestandere.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ladestandere.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-sbst-opgaver.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-sbst-opgaver.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-skorstensfejer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-skorstensfejer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-skorstensfejer.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-skorstensfejer.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-byggeloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-byggeloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-byggeloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-certificeringsorganer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.tidligere_navne[Arbejdsmiljøinstituttet (AMI)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-nfa.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

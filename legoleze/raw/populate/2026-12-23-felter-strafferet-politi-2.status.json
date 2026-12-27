@@ -1,0 +1,65 @@
+[
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; hjemlen er rpl. § 99, stk. 2, i gældende LBK 1330/2026."
+ },
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'blandet' havde intet belæg; siden viser cirkulærestatus og retningslinjer, men siger ikke om de binder."
+ },
+ {
+  "node": "sty-politiklagemyndigheden",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tomt før; journalnummer med eksempel fra årsberetning 2024."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet fælles nummersystem fundet på politi.dk (forside, rigspolitiet), i retsplejeloven-uddrag eller kataloget; websøgning ikke mulig."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Intet citat siger, at afgørelserne binder, så 'bindende' er sat til ukendt; henvisninger opdateret til LBK 1330/2026."
+ },
+ {
+  "node": "sty-rigspolitiet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tomt før; journalnummer fra Rigspolitiets eget cirkulære på Retsinformation."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forsiden nævner kun statsadvokaterne i menuen; om os-siden præsenterer dem."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet journalnummereksempel fundet på anklagemyndigheden.dk (forside, om os, kontakt, Vidensbasen) eller i kataloget; websøgning ikke mulig."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummer fundet på bevismiddeltilsynet.dk (tilsyn, orienteringssager, kontakt) eller i årsberetning 2022-2025 og årsrapport 2025; websøgning ikke mulig."
+ }
+]

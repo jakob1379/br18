@@ -1,0 +1,182 @@
+[
+ {
+  "hvor": "rettelse min-forskning-uddannelse-og-digitalisering.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fudm.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-oekonomi-og-indenrigs.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.oim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-oekonomi-og-indenrigs.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.oim.dk/ministeriet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-sundhed-og-kirke.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/ministeriet/kontakt-ministeriet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9898",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Formen er rettet: ministeriet bruger også løbenumre med flere cifre."
+ },
+ {
+  "hvor": "rettelse min-sundhed-og-kirke.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1013",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9898",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10265",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-udenrigs.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1225",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://um.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-udlaendinge-og-integration.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://uim.dk/kontakt/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/888",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Formen er rettet: ministeriet bruger også løbenumre med flere cifre."
+ },
+ {
+  "hvor": "rettelse min-udlaendinge-og-integration.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/888",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9586",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://uim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://uim.dk/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-styrelsen-for-samfundssikkerhed.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://samsik.dk/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://samsik.dk/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://samsik.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

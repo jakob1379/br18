@@ -1,0 +1,156 @@
+[
+ {
+  "node": "kilde-statstidende",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Belagt med BEK 349/2014 (masseudtræk) og robots.txt. Sitets egne vilkårssider er JavaScript-skaller og kunne ikke læses."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Nyheder som HTML og datavarehusets API."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stil.dk (om hjemmesiden, cookies, datavarehuset, forsiden). Tilgængelighedserklæringen ligger eksternt."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Nyhedsdatoer og arkivets årsliste."
+ },
+ {
+  "node": "kilde-kgl-res-2024-08-29",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, lovgivning, publikationer, PDF'en). Nuværende tekst bygger på sekundære lovsider, ikke stm.dk."
+ },
+ {
+  "node": "kilde-kgl-res-2024-08-29",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Dato og senere omdøbning nu citeret fra de to PDF'er på stm.dk."
+ },
+ {
+  "node": "kilde-kgl-res-2026-06-03",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Manglede kilde; PDF'en åbnet og citeret."
+ },
+ {
+  "node": "kilde-kgl-res-2026-06-03",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, lovgivning, publikationer, PDF'en). Nuværende tekst bygger på sekundære lovsider, ikke stm.dk."
+ },
+ {
+  "node": "kilde-kgl-res-2026-06-03",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Kun dokumentets dato kan belægges."
+ },
+ {
+  "node": "min-statsministeriet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, publikationer, fotoarkiv). Presseside har kun kreditering af multimedier. Nuværende tekst bygger på bl.a. lovguiden."
+ },
+ {
+  "node": "min-statsministeriet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før kun om forretningsfordelingsbekendtgørelser ud fra lovguiden m.v.; nu stm.dk's publikationer."
+ },
+ {
+  "node": "kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Datoer fra resumésider."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu citeret; script-udfyldt liste."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Startår var ikke angivet: ældste set 1999. Navngivne afgørelser offentliggøres kun i to år."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu citeret."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Historik var ikke angivet: ældste set offentliggjort 2014."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "PDF nu åbnet og citeret."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu citeret."
+ }
+]

@@ -1,0 +1,9 @@
+[
+  {"hvor": "kant min-erhverv|ressortansvar|lov-planklagenaevnsloven", "dom": "delvist", "grund": "Kun bekendtgørelsestekst, der nævner ministeren; hverken ressortbekendtgørelse, dateret ministeriefelt eller ikrafttrædelsesdato fremgår."},
+  {"hvor": "kant min-erhverv|ressortansvar|naevn-klagenaevnet-for-udbud", "dom": "delvist", "grund": "Bekendtgørelsestekst nævner ministeren, og årsrapporten er fra marts 2026; dagens ressort er ikke vist."},
+  {"hvor": "kant min-erhverv|ressortansvar|naevn-konkurrenceankenaevnet", "dom": "delvist", "grund": "Bekendtgørelsestekst nævner ministeren, og årsrapporten er fra marts 2026; dagens ressort er ikke vist."},
+  {"hvor": "kant min-statsministeriet|ressortansvar|lov-grundloven", "dom": "baerer", "grund": ""},
+  {"hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen", "dom": "delvist", "grund": "Databasen indeholder byretternes domme og drives af Domstolsstyrelsen; byretterne udgiver eller driver den ikke."},
+  {"hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen", "dom": "delvist", "grund": "Databasen indeholder Højesterets domme og drives af Domstolsstyrelsen; Højesteret udgiver eller driver den ikke."},
+  {"hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen", "dom": "delvist", "grund": "Databasen indeholder landsretternes domme og drives af Domstolsstyrelsen; landsretterne udgiver eller driver den ikke."}
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "id": "m045",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Siderne /afgoerelser/ og /huslejer/ på huslejenaevn.dk siger: 'Adgang til ... registrets oplysninger kan fås via API.' API-værdien står. CMS-kildeadresserne kan ikke erstattes: siderne er JS-renderede, så værktøjet kan ikke verificere citater."
+ },
+ {
+  "id": "m221",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-blandede-byer.hjemmel",
+   "rettelse fond-blandede-byer.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "lovguiden.dk erstattet med Retsinformation. § 89 c er ændret ved LOV 724/2026 (i kraft 4/9/2026), nu medtaget."
+ },
+ {
+  "id": "m189",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-social-og-boligstyrelsen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "RSS-feed og materialebank bekræftet på sbst.dk."
+ },
+ {
+  "id": "m036",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ast-tilsynsudtalelser.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "lovguiden.dk og themis.dk erstattet med LBK 1093/2023 § 9. Principmeddelelsers licens er allerede kildet dertil og uændret; slutningen er markeret som faglig."
+ },
+ {
+  "id": "m190",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-social-og-boligstyrelsen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "sbst.dk-kilder (udgivelser, vejlednings-PDF, nyhedsbreve) tilføjet til adgang."
+ },
+ {
+  "id": "m270",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-udbetaling-danmark.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "SU-afgørelser tilføjet (SU-lovens § 46 ved LOV 761/2026, i kraft 1/10/2026). bindende sat til ukendt: intet citat siger bindende. Hjemmel urørt: § 1 nr. 33 i UDK-loven nævner SU-loven."
+ },
+ {
+  "id": "m185",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-boligstoette-satser.hjemmel",
+   "rettelse vejl-boligstoette-satser.dokumenttyper",
+   "rettelse vejl-boligstoette-satser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilder flyttet til VEJ 9336/2026; vejledende belagt med Justitsministeriets VEJ 9594/2021."
+ },
+ {
+  "id": "m318",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-landsbyggefonden.dokumenttyper"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "cjghnapw svarer 404. Kilder erstattet; eksemplet om opretningsregulativet (historisk) fjernet; bindende sat til ukendt uden citat. Hullets kilde foreslået udskiftet."
+ }
+]

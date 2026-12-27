@@ -1,0 +1,107 @@
+[
+ {
+  "node": "sty-civilstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på om-os, cookies, sitemap eller ved websøgning."
+ },
+ {
+  "node": "sty-civilstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke relevant' var forkert: styrelsen udgiver daterede nyheder og afgørelser."
+ },
+ {
+  "node": "fond-danak",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, tilgængelighed, sitemap, AB18- og AMF07-PDF samt websøgning uden vilkår; kun Plones eget CMS-mærke."
+ },
+ {
+  "node": "fond-danak",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; nyhedslisten viser daterede kravdokumenter."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Stadig ukendt frekvens, nu belagt med vilkårenes ajourforbehold."
+ },
+ {
+  "node": "org-dansk-fjernvarme",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, cookie- og persondatapolitik, sitemap, en vejlednings-PDF og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; høringssvar og betingelser findes som HTML og PDF. Offentliggjorte afgørelser blev ikke fundet."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-os, privatliv- og cookiepolitik, leveringsbetingelser og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; høringssvarsiden har daterede poster."
+ },
+ {
+  "node": "org-danva",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; kun sidefodens ophavsretsmærke findes."
+ },
+ {
+  "node": "kilde-datafordeleren",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Påstanden om registre uden tidsdimension kunne ikke bekræftes og er fjernet; indlæsningsfrekvens tilføjet."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-hjemmesiden, afgørelsessiderne, sitemap og websøgning uden vilkår for afgørelserne."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu belagt med citater."
+ },
+ {
+  "node": "kilde-datatilsynet-vejledninger",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "PDF og HTML bekræftet med citater; usikker bemærkning om søgning fjernet."
+ },
+ {
+  "node": "kilde-datatilsynet-vejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; PDF-kolofoner tillader eftertryk med kildeangivelse."
+ }
+]

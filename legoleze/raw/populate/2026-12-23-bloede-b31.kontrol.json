@@ -1,0 +1,241 @@
+[
+ {
+  "hvor": "rettelse org-patienterstatningen.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-patienterstatningen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/feb/erstatning-for-forsoergertab-til-aegtefaelles-saerboern",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/1998/sep/galdelaekage-efter-galdestensoperation",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-plandata.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-kommuneplan.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-plan-og-landdistriktsstyrelsen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/publikationer-og-vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-plan-og-landdistriktsstyrelsen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/nyheder-paa-planinfo",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/publikationer-og-vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/publikationer-og-vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-politikredsene.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politi.dk/faa-politi-update-som-mobilapp-og-rss-feed",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-politikredsene.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politi.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-rigspolitiet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politi.dk/rigspolitiet/nyhedsliste/stigende-antal-indbrud/2026/12/18",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politi.dk/faa-politi-update-som-mobilapp-og-rss-feed",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-rigspolitiet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politi.dk/rigspolitiet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politi.dk/rigspolitiet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politi.dk/rigspolitiet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-politiklagemyndigheden-afgoerelser.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

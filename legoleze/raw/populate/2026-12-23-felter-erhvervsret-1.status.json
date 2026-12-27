@@ -1,0 +1,65 @@
+[
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; offentliggørelseshjemlen findes i BEK 892/2009 § 5."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Resumé 'vejledende' og dom 'bindende' har intet citat; sat til ukendt."
+ },
+ {
+  "node": "kilde-dkbb-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 20/2011 § 17, stk. 2."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 1258/2014 § 13, stk. 3."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien holder; nu belagt med citat."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 1264/2025 § 20."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede beslutninger om formalitet, som også kan offentliggøres."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer fra en kendelse."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede årsberetninger."
+ }
+]

@@ -1,0 +1,239 @@
+[
+ {
+  "id": "a18-0005",
+  "hvor": "bek-andelsbolig-oplysningspligt.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2373",
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2384",
+  "hvor": "bek-brand-telte-campingomraader.tidligere_navne[Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 553 af 21/06/2001)]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0010",
+  "hvor": "bek-brs-henlaeggelse.tidligere_navne[Tilsvarende henlæggelsesbekendtgørelse fra 2009]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet var en omskrivning; nu står den ophævede bekendtgørelses titel og nummer.",
+  "haand": "fjern det gamle navn Tilsvarende henlæggelsesbekendtgørelse fra 2009; hæv mærket",
+  "ny_hvor": [
+   "bek-brs-henlaeggelse.tidligere_navne[Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1557 af 11/12/2009)]"
+  ]
+ },
+ {
+  "id": "a18-2826",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-ophaevelse-2021",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Bekendtgørelse om ophævelse af visse bekendtgørelser på Beredskabsstyrelsens område § 1. Følgende bekendtgørelser ophæves:"
+   }
+  ],
+  "mangler": "At BEK 2340/2021 er udstedt i medfør af beredskabsloven.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2021/2340",
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "Retsinformations dokumentdata for BEK 2340/2021"
+  ],
+  "begrundelse": "Bekendtgørelsen har ingen indledning med hjemmel, og Retsinformation anfører ingen lov, den vedrører."
+ },
+ {
+  "id": "a18-0012",
+  "hvor": "bek-bygge-og-anlaeg.tidligere_navne[BEK nr. 1516 af 16/12/2010 om bygge- og anlægsarbejde]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-3018",
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "udfald": "modsagt",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "I medfør af § 14 i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 29. Loven træder i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 32. Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves."
+   }
+  ],
+  "begrundelse": "Hjemlen er § 14 i lov 1532/2010; lov 1273/2026 er ikke i kraft. Kanten fra lov-beskikkede-bygningssagkyndige findes allerede.",
+  "haand": "fjern den gamle kant (den rigtige, fra lov-beskikkede-bygningssagkyndige, findes allerede)"
+ },
+ {
+  "id": "a18-0016",
+  "hvor": "bek-co2-kvoter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3132",
+  "hvor": "kant lov-den-danske-klimaskovfond|hjemmel_for|bek-delegation-miljoestyrelsen",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+    "citat": "§ 37. Følgende opgaver og beføjelser i henhold til lov om Den Danske Klimaskovfond delegeres fra miljøministeren til Miljøstyrelsen:"
+   }
+  ],
+  "mangler": "At indledningen til BEK 1514/2021 nævner lov om Den Danske Klimaskovfond som hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://www.retsinformation.dk/eli/lta/2020/2186"
+  ],
+  "begrundelse": "§ 37 delegerer opgaver efter loven, men indledningen nævner den ikke blandt hjemmelslovene."
+ },
+ {
+  "id": "a18-0018",
+  "hvor": "bek-drikkevand-byggevarer.tidligere_navne[Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet var en omskrivning med en arbejdsnote. BEK 31/2013 blev ophævet allerede i 2015 af BEK 666/2015 med samme titel, som gjaldt til 1/7/2016.",
+  "haand": "fjern det gamle navn Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation); hæv mærket",
+  "ny_hvor": [
+   "bek-drikkevand-byggevarer.tidligere_navne[Bekendtgørelse om udstedelse af godkendelser for byggevarer i kontakt med drikkevand (BEK nr. 31 af 21/01/2013 og nr. 666 af 20/05/2015)]"
+  ]
+ },
+ {
+  "id": "a18-2835",
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2010-31",
+  "udfald": "rettet",
+  "begrundelse": "Teksten byggede på vejledningen og havde en arbejdsnote om revision; nu gengiver den fodnoten. Datoen for ophævelsen af 2010/31 er taget ud."
+ },
+ {
+  "id": "a18-0040",
+  "hvor": "bek-restprodukter.tidligere_navne[BEK nr. 1662 af 2010 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder (tidligere version)]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0044",
+  "hvor": "bek-tilslutning-varme.tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)]",
+  "udfald": "rettet",
+  "begrundelse": "Titlen skiftede ikke i 2025 med BEK 1179, men i 2022 med BEK 705, der afløste BEK 904/2016. En udgave fra 2021 er ikke vist og er taget ud.",
+  "haand": "fjern det gamle navn Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven); hæv mærket",
+  "ny_hvor": [
+   "bek-tilslutning-varme.tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (BEK nr. 904 af 24/06/2016)]"
+  ]
+ },
+ {
+  "id": "a18-0049",
+  "hvor": "bv-build-anvisning-213.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0060",
+  "hvor": "bv-videncentret-selektiv-nedrivning.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoter taget ud (ingen frekvens oplyst, øvrige udgaver ukendt)."
+ },
+ {
+  "id": "a18-0061",
+  "hvor": "cirk-retsinformation-afgoerelser.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien af cirkulæret (mt/1988/85) har hverken tekst eller indledning, så en hjemmelsbestemmelse kan ikke læses."
+ },
+ {
+  "id": "a18-0067",
+  "hvor": "eu-acer.licens",
+  "udfald": "rettet",
+  "begrundelse": "Vilkåret var udstrakt til alle ACER's publikationer ud fra én rapport; nu nævnes de to publikationer, hvor det står."
+ },
+ {
+  "id": "a18-1219",
+  "hvor": "eu-dir-2024-1711.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2333",
+  "hvor": "eu-reg-2004-883.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nummeret 32004R0883 trykt på en officiel side.",
+  "soegt": [
+   "http://publications.europa.eu/resource/cellar/21eb3af6-32c2-4bb4-be0f-99f6c51e9278.0001.01/DOC_1",
+   "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+   "lokale kopier gennemsøgt efter nummeret"
+  ],
+  "begrundelse": "Forordningsteksten trykker ikke CELEX-nummeret. Ingen adresse til Publikationskontorets aktside findes i data, og websøgning var ikke mulig."
+ },
+ {
+  "id": "a18-2337",
+  "hvor": "eu-reg-2009-987.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Nummeret 32009R0987 trykt på en officiel side.",
+  "soegt": [
+   "http://publications.europa.eu/resource/cellar/225fb4a7-3453-46f4-b1ed-ffe449c7ad43.0003.02/DOC_1",
+   "https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html",
+   "lokale kopier gennemsøgt efter nummeret"
+  ],
+  "begrundelse": "Forordningsteksten trykker ikke CELEX-nummeret; det ses kun i adressen på et link, ikke som sidetekst. Websøgning var ikke mulig."
+ },
+ {
+  "id": "a18-0089",
+  "hvor": "eu-reg-2011-305.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til TEUF art. 114 er taget ud: den læsbare konsoliderede udgave har ingen præambel, og EUR-Lex gav en tom side for originalen."
+ },
+ {
+  "id": "a18-1791",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/myndigheder/stat/AFU",
+    "citat": "Selvbetjening - Arbejdsmarkedets Fond for Udstationerede (AFU) | Virk"
+   },
+   {
+    "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/pension-arbejdsmarked",
+    "citat": "Information om AFU findes på: virk.dk"
+   }
+  ],
+  "mangler": "At virk.dk/myndigheder/stat/AFU er fondens egen side.",
+  "soegt": [
+   "https://virk.dk/myndigheder/stat/AFU",
+   "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/pension-arbejdsmarked"
+  ],
+  "begrundelse": "ATP, der administrerer AFU, henviser til virk.dk, men linket går til en anden virk-adresse (indberet.virk.dk), og siden er Virks selvbetjeningsside."
+ },
+ {
+  "id": "a18-0094",
+  "hvor": "fond-blandede-byer.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0833",
+  "hvor": "kilde-aes-love-og-praksis.adgang",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+    "citat": "På aes.dk tilbyder vi brugen af RSS-feed til at følge med i nyheder og seneste nyt."
+   }
+  ],
+  "mangler": "Et RSS-feed for Love og praksis; aes.dk's feed er for nyheder.",
+  "soegt": [
+   "https://www.aes.dk/presse-og-nyheder/rss-feed",
+   "https://aes.dk/love-og-praksis",
+   "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser"
+  ],
+  "begrundelse": "HTML og PDF blev belagt tidligere, men RSS-feedet dækker nyheder, ikke denne kilde. Værdien RSS bør vurderes af et menneske."
+ },
+ {
+  "id": "a18-3139",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-christiania-aftaler",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0118",
+  "hvor": "kilde-curia.dokumenttyper",
+  "udfald": "holder"
+ }
+]

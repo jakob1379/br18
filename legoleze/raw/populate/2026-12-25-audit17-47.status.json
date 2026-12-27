@@ -1,0 +1,405 @@
+[
+ {
+  "id": "a17-0058",
+  "hvor": "bek-bbr-ajourfoering.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0059",
+  "hvor": "bek-bbr-ajourfoering.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2759",
+  "hvor": "kant lov-bbr-loven|hjemmel_for|bek-bbr-ajourfoering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0277",
+  "hvor": "bek-lag.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0278",
+  "hvor": "bek-lag.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vejledningens titel siger programperioden 2023-2027, ikke 2024-2027. Intet citat siger, at den er vejledende; bindende sat til ukendt."
+ },
+ {
+  "id": "a17-0279",
+  "hvor": "bek-lag.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen med /pdf er kontrolleret som dokumentets adresse på ELI-siden; PDF-visningen kan ikke ses i kopien."
+ },
+ {
+  "id": "a17-0336",
+  "hvor": "bek-planlov-habitat.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0337",
+  "hvor": "bek-planlov-habitat.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2898",
+  "hvor": "kant lov-planloven|hjemmel_for|bek-planlov-habitat",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0405",
+  "hvor": "bek-tekniske-hjaelpemidler-anvendelse.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0406",
+  "hvor": "bek-tekniske-hjaelpemidler-anvendelse.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten nævnte trykbærende udstyr, som bekendtgørelsen ikke omtaler noget sted."
+ },
+ {
+  "id": "a17-0407",
+  "hvor": "bek-tekniske-hjaelpemidler-anvendelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1133",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1134",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdierne holder. Noten rettet: søgning på tværs af sektorer, portalens HTML- og PDF-endpoints og bemærkningen om API og RSS kan ikke vises; databasen er en tom skal uden JavaScript."
+ },
+ {
+  "id": "a17-1135",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf",
+    "citat": "Udmeldelse af prisloft for overskudsvarme for 2025 J.nr.: 24/02323"
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+    "citat": "Udmelding af prisloft for affaldsvarme 2026 J.nr.: 25/01237"
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/Media/639156359018602059/H%C3%B8ringsliste.pdf",
+    "citat": "Høringsliste J.nr.: 26/00132"
+   }
+  ],
+  "mangler": "Dokumentadressens form afg.forsyningstilsynet.dk/h/<portal-uuid>/<dokument-id> (og de to nævnte eksempelnumre)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://afg.forsyningstilsynet.dk/",
+   "https://forsyningstilsynet.dk/",
+   "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as"
+  ],
+  "begrundelse": "Journalnummerformen ÅÅ/NNNNN ses på tre dokumenter. Adresseformen står ikke som tekst på nogen side, og databasen kan ikke læses uden JavaScript."
+ },
+ {
+  "id": "a17-1324",
+  "hvor": "lov-ecodesignloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1325",
+  "hvor": "lov-ecodesignloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2992",
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-dir-2009-125",
+  "udfald": "rettet",
+  "begrundelse": "Relationen holder; beskrivelsen havde en arbejdsnote (faglig viden, ikke set), som er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1359",
+  "hvor": "lov-energinetloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1360",
+  "hvor": "lov-energinetloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2818",
+  "hvor": "kant lov-energinetloven|hjemmel_for|org-energinet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1392",
+  "hvor": "lov-grundloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1393",
+  "hvor": "lov-grundloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1394",
+  "hvor": "lov-grundloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1433",
+  "hvor": "lov-landdistriktsfonden.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1434",
+  "hvor": "lov-landdistriktsfonden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1435",
+  "hvor": "lov-landdistriktsfonden.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen med /pdf er kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-1480",
+  "hvor": "lov-nationalparkloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1481",
+  "hvor": "lov-nationalparkloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1482",
+  "hvor": "lov-nationalparkloven.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen med /pdf er kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-1555",
+  "hvor": "lov-vandloebsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2936",
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2937",
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|reg-vandloebsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1579",
+  "hvor": "lov-visse-produkter.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Retsinformation viser loven som historisk fra 4/11/2026, men ophævelsen (lov 799/2020 § 40) træder først i kraft 1/1/2027."
+ },
+ {
+  "id": "a17-1580",
+  "hvor": "lov-visse-produkter.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen med /pdf er kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-1582",
+  "hvor": "lov-visse-produkter.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1748",
+  "hvor": "naevn-ankenaevnet-paa-energiomraadet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1749",
+  "hvor": "naevn-ankenaevnet-paa-energiomraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdierne holder. Noten rettet: opdelingen i mapper, \"inkl. moms i 2025\" og bemærkningen om API og RSS er ikke vist eller er arbejdsnoter."
+ },
+ {
+  "id": "a17-3026",
+  "hvor": "kant naevn-ankenaevnet-paa-energiomraadet|klageinstans|org-energiforsyningsvirksomheder",
+  "udfald": "holder",
+  "begrundelse": "Kernen er vist. Henvisningen til et folketingsspørgsmål fra januar 2026 er ikke set; nævnets egen liste viser, at afgørelser ikke altid følges."
+ },
+ {
+  "id": "a17-1860",
+  "hvor": "org-dansk-fjernvarme.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Dokumenterne er ikke vist som vejledende; omdøbningen skete netop for at undgå den opfattelse. Leveringsbestemmelserne er som udgangspunkt del af aftalegrundlaget. Årstallet 1988 og sammenlægningen af bestemmelser er ikke vist."
+ },
+ {
+  "id": "a17-1861",
+  "hvor": "org-dansk-fjernvarme.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdierne holder. Noten havde en arbejdsnote om, at medlemsadgang ikke var verificeret; siden viser låste medlemssider."
+ },
+ {
+  "id": "a17-1862",
+  "hvor": "org-dansk-fjernvarme.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ad hoc, årstallet 1988, \"flere vejledninger opdateret 2023\" og sammenlægningen i én vejledning er ikke vist."
+ },
+ {
+  "id": "a17-1922",
+  "hvor": "org-teknologisk-institut.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1923",
+  "hvor": "org-teknologisk-institut.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1924",
+  "hvor": "org-teknologisk-institut.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "CVR-nummer, ejerform og adresse er vist. Registreringsdatoen 11/8/1964 er ikke set på en officiel side; årsrapporten angiver stiftet 1906."
+ },
+ {
+  "id": "a17-1928",
+  "hvor": "plan-affaldsplan.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2625",
+  "hvor": "kant plan-affaldsplan|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1991",
+  "hvor": "plan-varmeplanlaegning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1992",
+  "hvor": "plan-varmeplanlaegning.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Skanderborg-eksemplet har ingen kilde og er fjernet. Indberetningspligten står i BEK 1091/2025 § 25, så bemærkningen om en ældre kilde er fjernet."
+ },
+ {
+  "id": "a17-1993",
+  "hvor": "plan-varmeplanlaegning.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Skanderborg- og Allerød-eksemplerne er ikke fundet, og der er kun ét eksempel pr. titelform, så \"typiske titler\" er fjernet."
+ },
+ {
+  "id": "a17-2038",
+  "hvor": "reg-vandloebsregulativer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2039",
+  "hvor": "reg-vandloebsregulativer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2040",
+  "hvor": "reg-vandloebsregulativer.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2095",
+  "hvor": "std-en-13501.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2096",
+  "hvor": "std-en-13501.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "En DS-udgave af del 1 findes. FprA1 står ikke længere som under udarbejdelse (arbejdet afbrudt/sammenlagt). Sidedetaljer uden officiel side: datoer og TC 127 (kun genorma/NSAI), klasserne s3 og d2 (kun DI)."
+ },
+ {
+  "id": "a17-2190",
+  "hvor": "sty-kort-og-matrikelstyrelsen.hjemmel",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/131",
+    "citat": "Herved bekendtgøres lov nr. 749 af 7. december 1988 om Kort- og Matrikelstyrelsen med de ændringer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "Lov om ændring af lov om Kort- og Matrikelstyrelsen og forskellige andre love"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "1. Lovens titel affattes således: Lov om Geodatastyrelsen 2. Overalt i loven ændres »Kort- og Matrikelstyrelsen« til: »Geodatastyrelsen«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "§ 6 Loven træder i kraft den 1. januar 2013."
+   }
+  ],
+  "mangler": "Oprettelsen 1/1/1989 ved sammenlægning af Matrikeldirektoratet, Søkortarkivet og Geodætisk Institut; at Geodatastyrelsens årsrapport 2015 dater navneskiftet til 2012",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/1988/749",
+   "https://www.retsinformation.dk/eli/lta/2010/131",
+   "https://folketingstidende.dk/samling/20121/lovforslag/L71/20121_L71_efter_2behandling.pdf",
+   "https://www.eu.dk/samling/20121/lovforslag/L71/bilag/7/1189865.pdf",
+   "https://sdfe.dk/media/2916171/sdfe_aarsrapport-2015.pdf",
+   "https://admin.gst.dk/Media/638158460432406885/Årsrapport 2022.pdf"
+  ],
+  "begrundelse": "Loven og navneskiftet 1/1/2013 er vist, sammenlægningen ikke. Årsrapporten 2015 omtaler intet navneskifte i 2012. L 71 er ikke vist; folketingstidende.dk og eu.dk svarede 403.",
+  "haand": "Fjern sætningen om årsrapporten for 2015 i hjemmel: rapporten omtaler ikke navneskiftet."
+ },
+ {
+  "id": "a17-2191",
+  "hvor": "sty-kort-og-matrikelstyrelsen.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "Lov om ændring af lov om Kort- og Matrikelstyrelsen og forskellige andre love"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "1. Lovens titel affattes således: Lov om Geodatastyrelsen 2. Overalt i loven ændres »Kort- og Matrikelstyrelsen« til: »Geodatastyrelsen«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "§ 6 Loven træder i kraft den 1. januar 2013."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+    "citat": "2012 2012-12-23 2012-12-27 2021-01-08 Historic 1392 Lovtidende A"
+   }
+  ],
+  "mangler": "Lovforslagsnummeret L 71 og folketingsåret 2012-13",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2012/1392",
+   "https://folketingstidende.dk/samling/20121/lovforslag/L71/20121_L71_efter_2behandling.pdf",
+   "https://www.eu.dk/samling/20121/lovforslag/L71/bilag/7/1189865.pdf"
+  ],
+  "begrundelse": "Lovnummer, dato og ikrafttræden 1/1/2013 er vist. L 71 står ikke i lovteksten, og de to sider med lovforslaget svarede 403."
+ },
+ {
+  "id": "a17-2406",
+  "hvor": "vejl-miljoevurdering-planer.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vejledningen siger ikke, at den er vejledende; dens generelle bemærkning siger, at nogle vejledninger har bindende karakter."
+ },
+ {
+  "id": "a17-2670",
+  "hvor": "kant vejl-miljoevurdering-planer|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2683",
+  "hvor": "kant vejl-vindmoeller|henviser_til|bek-vindmoeller",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2684",
+  "hvor": "kant vejl-vindmoeller|henviser_til|lov-planloven",
+  "udfald": "holder"
+ }
+]

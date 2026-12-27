@@ -1,0 +1,103 @@
+[
+ {
+  "emne": "Tilsyn med socialtilsynene",
+  "paastande": [
+   "kant sty-ankestyrelsen|tilsyn|tilsyn-socialtilsynene"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/242",
+   "https://sbst.dk/Media/638657228082848871/Social-%20og%20Boligstyrelsens%20rapport%20om%20socialtilsynenes%20virksomhed%202023%20T.pdf"
+  ],
+  "udfald": "lukket",
+  "begrundelse": "Social- og Boligstyrelsens egen rapport 2023 siger, at tilsynet med lovligheden varetages af det kommunale tilsyn hos Ankestyrelsen. Lov læst med tekst-søgning; én websøgning."
+ },
+ {
+  "emne": "Egne web-steder for børne- og ungeudvalg, socialtilsyn og Det Socialfaglige Nævn",
+  "paastande": [
+   "rettelse naevn-socialfaglige-naevn-magtanvendelse.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/"
+  ],
+  "udfald": "delvist",
+  "ny_beskrivelse": "Nævnets side hos Familieretshuset er fundet og leveret som url. Åbent: de fem socialtilsyns egne sider (søgning 2026-12-22 gav kun tilsynmidt.silkeborg.dk som sekundært hit; ingen fælles side, og de fem er en samling kommunale funktioner) og børne- og ungeudvalget, som er kommunalt uden eget websted. sbst.dk Tilbudsportalen-siden linker ikke til socialtilsynene.",
+  "begrundelse": "Åbnede Familieretshusets nævnsside og sbst.dk; to websøgninger efter socialtilsynenes sider uden officiel forside."
+ },
+ {
+  "emne": "Klageadgang over Det Socialfaglige Nævns afgørelser",
+  "paastande": [
+   "kant sty-ankestyrelsen|klageinstans|naevn-socialfaglige-naevn-magtanvendelse"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/641",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/"
+  ],
+  "udfald": "delvist",
+  "ny_beskrivelse": "Klageadgangen er læst: servicelovens § 134, stk. 1 (4 uger) dækker nævnets afgørelser efter § 131 b, og Familieretshusets side bekræfter det. Åbent: endelighed. Retssikkerhedslovens bestemmelse om, at Ankestyrelsens afgørelser ikke kan indbringes for anden administrativ myndighed, er set (LBK 680/2026), og servicelovens § 135 om domstolsprøvelse nævner ikke § 131 b-afgørelser, men det er ikke leveret som belagt påstand.",
+  "begrundelse": "Læste § 134 og § 135 i LBK 641/2026 og retssikkerhedsloven; klagekanten genleveret med to kilder; endelighed ikke leveret."
+ },
+ {
+  "emne": "Tilbudsportalens identifikatorer, opdatering, licens og API",
+  "paastande": [
+   "bek-tilbudsportalen.hjemmel",
+   "bek-tilbudsportalen.url",
+   "bek-tilbudsportalen.identifikatorer",
+   "kant min-social|ressortansvar|bek-tilbudsportalen",
+   "kant lov-serviceloven|hjemmel_for|bek-tilbudsportalen",
+   "kant lov-socialtilsynsloven|hjemmel_for|bek-tilbudsportalen",
+   "rettelse kilde-tilbudsportalen.hjemmel",
+   "rettelse kilde-tilbudsportalen.opdatering"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/519",
+   "https://www.retsinformation.dk/eli/lta/2026/641",
+   "https://www.sbst.dk/tvaergaende-omrader/tilbudsportalen"
+  ],
+  "udfald": "delvist",
+  "ny_beskrivelse": "Gældende bekendtgørelse er BEK nr. 519 af 09/06/2026 (BEK 1560/2025 er historisk) og er nu leveret som node med hjemmel og opdateringsregler. Åbent 2026-12-22: tilbudsnumre/identifikatorer (kun DST's variabel 'tilbudsportal-id' fundet, side ikke hentbar), åbne data/API, licens og brugsvilkår; en websøgning efter åbne data gav intet.",
+  "begrundelse": "Læste BEK 519/2026 fuldt via tekst-søgning og sbst.dk; ny node, hjemmel og opdatering leveret; en websøgning efter åbne data/API gav intet."
+ },
+ {
+  "emne": "Rådet for Socialt Udsatte og Den Uvildige Konsulentordning på Handicapområdet (DUKH)",
+  "paastande": [
+   "org-dukh.hjemmel",
+   "org-dukh.url",
+   "org-dukh.dokumenttyper",
+   "kant lov-serviceloven|hjemmel_for|org-dukh"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://dukh.dk",
+   "https://www.retsinformation.dk/eli/lta/2026/641"
+  ],
+  "udfald": "delvist",
+  "ny_beskrivelse": "DUKH er oprettet som node med hjemmel i servicelovens § 15; ministerium/tilskudsgiver og organisationsform er ikke belagt (dukh.dk nævner dem ikke). Rådet for Socialt Udsatte: ikke oprettet; søgning 2026-12-22 fandt kun et jobopslag (sekretariat i Rønne, ansættelsesområde Socialministeriet) og ikke hjemmel; BEK 580/2022 omfatter ikke rådet.",
+  "begrundelse": "Åbnede dukh.dk og servicelovens § 15; to websøgninger (rådet og DUKH). DUKH-node leveret, rådet uden officiel hjemmel."
+ },
+ {
+  "emne": "Nedlagte sociale nævn, beskæftigelsesankenævn og Den Sociale Ankestyrelse",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2013/493"
+  ],
+  "udfald": "staar",
+  "ny_beskrivelse": "De sociale nævn og beskæftigelsesankenævnene er afløst af Ankestyrelsen ved lov nr. 493 af 21. maj 2013 (kapitel 7 i retssikkerhedsloven ophævet; set på Retsinformation); sekundær søgning peger på nedlæggelse 1. juli 2013. Ikrafttrædelsesdato og perioder er ikke belagt på en åbnet side, og Den Sociale Ankestyrelses navneskift er ikke fundet; ast.dk's publikationer var ikke hentbare.",
+  "begrundelse": "Én websøgning, Retsinformation lov 493/2013 og ast.dk-publikationer; ingen citerbar dato for nedlæggelse eller navneskift."
+ },
+ {
+  "emne": "Principmeddelelsernes vilkår, opdatering og RSS",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.ast.dk/for-myndigheder/principmeddelelser"
+  ],
+  "udfald": "staar",
+  "ny_beskrivelse": "Siden gentjekket 2026-12-22: ingen vilkår, RSS, API eller opdateringsfrekvens; den siger kun, at principielle afgørelser er en bindende retskilde. Under Tilsyn findes en side 'Nyhedsbreve', ikke åbnet.",
+  "begrundelse": "Søgte siden på RSS, abonnement, ophavsret, vilkår og opdatering uden træf."
+ }
+]

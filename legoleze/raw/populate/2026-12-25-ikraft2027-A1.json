@@ -1,0 +1,587 @@
+[
+ {
+  "node": "bek-ens-opgaver",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "note",
+    "staar": "Ministeren beholder visse større tilladelser, regeludstedelsen og de strategiske beslutninger.",
+    "boer_staa": "Styrelsen udøver også ministerens beføjelser til at fastsætte regler, medmindre de er delegeret til Forsyningstilsynet, gælder miljøbeskyttelsesloven (§ 5, stk. 3) eller er holdt tilbage i §§ 9-18, fx tidspunkt for ikrafttræden og regler om betaling for myndighedsbehandling. Ministeren beholder bl.a. visse større tilladelser.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om Energistyrelsens opgaver og beføjelser",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "lovtidende": "BEK nr. 1439 af 08/12/2026",
+    "andet": "I kraft 1/1/2027 og ophævede BEK nr. 244 af 03/02/2026 (§ 21, stk. 2). Tidligere udgaver: eli/lta/2017/1512, eli/lta/2022/1366, eli/lta/2024/910, eli/lta/2025/259, eli/lta/2025/840 og eli/lta/2026/244."
+   },
+   "katalog_id": "lta-2026-1439",
+   "hjemmel": "§ 3, stk. 3, i lov om energipolitiske foranstaltninger, § 37 i undergrundsloven, § 68, stk. 1, nr. 1, og § 70 i VE-loven, § 90, nr. 1, og § 92 i elforsyningsloven, § 24, stk. 2, § 52, nr. 2, og § 54 i gasforsyningsloven m.fl. samt den ulovbestemte adgang til at delegere til en underordnet myndighed."
+  },
+  "kanter": [
+   {
+    "kant": "lov-vandloebsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 78, stk. 1 og 3 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 78, stk. 1 og 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 78, stk. 1 og 3 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-ecodesignloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 13, stk. 2 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 13, stk. 2, i lov om miljøvenligt design af energirelaterede produkter, jf. lovbekendtgørelse nr. 2166 af 29. november 2021"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 13, stk. 2 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-miljoevurderingsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 43 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 43 i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 43 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-energinetloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 21 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 21 i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 21 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-undergrundsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 37 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 37 i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 37 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-co2-kvoteloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 20, stk. 1 og 2 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 20, stk. 1 og 2, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 20, stk. 1 og 2 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-ve-loven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 68, stk. 1, nr. 1, og § 70 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 68, stk. 1, nr. 1, og § 70 i lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1031 af 6. september 2024, som ændret ved lov nr. 468 af 14. maj 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 68, stk. 1, nr. 1, og § 70 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 19 og § 20, stk. 4, nr. 2 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 19 og § 20, stk. 4, nr. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 19 og § 20, stk. 4, nr. 2 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-vandforsyningsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 5, stk. 1 og 2 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 5, stk. 1 og 2, i lov om vandforsyning m.v., jf. lovbekendtgørelse nr. 1149 af 28. oktober 2024"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 5, stk. 1 og 2 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-vandsektorloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 25 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 25 i lov om vandsektorens organisering og økonomiske forhold (vandsektorloven), jf. lovbekendtgørelse nr. 265 af 6. marts 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 25 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-energimaerkningsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 29, stk. 4, nr. 2, og § 31, stk. 1 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 29, stk. 4, nr. 2, og § 31, stk. 1, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 29, stk. 4, nr. 2, og § 31, stk. 1 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-betalingsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 9 a i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 9 a i lov om betalingsregler for spildevandsforsyningsselskaber m.v., jf. lovbekendtgørelse nr. 1243 af 27. oktober 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 9 a i loven som hjemmel."
+   },
+   {
+    "kant": "lov-gasforsyningsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 24, stk. 2, § 52, nr. 2, og § 54 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 24, stk. 2, § 52, nr. 2, og § 54 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-varmeforsyningsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 24 b, stk. 1, og § 26 a, nr. 2 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 24 b, stk. 1, og § 26 a, nr. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 24 b, stk. 1, og § 26 a, nr. 2 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-elforsyningsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 90, nr. 1, og § 92 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 90, nr. 1, og § 92 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 80 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 80 i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 842 af 11. september 2026"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 80 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-ecodesignproduktloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 4, stk. 1 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 4, stk. 1, i lov nr. 431 af 6. maj 2025 om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v. og til forordning om markedsovervågning og produktoverensstemmelse m.v. (ecodesignproduktloven)"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 4, stk. 1 i loven som hjemmel."
+   },
+   {
+    "kant": "lov-fjernkoelingsloven|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner fortsat § 8 d, stk. 1 i loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 8 d, stk. 1, i lov om fjernkøling, jf. lovbekendtgørelse nr. 428 af 16. april 2026"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 nævner § 8 d, stk. 1 i loven som hjemmel."
+   },
+   {
+    "kant": "bek-ens-opgaver|henviser_til|lov-elforsyningsloven",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 henviser fortsat til § 90, nr. 1, og § 92. Kanten gentager hjemmelskanten den modsatte vej.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 henviser til § 90, nr. 1, og § 92 i loven."
+   },
+   {
+    "kant": "bek-ens-opgaver|henviser_til|lov-gasforsyningsloven",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK nr. 1439 af 08/12/2026 henviser fortsat til § 24, stk. 2, § 52, nr. 2, og § 54. Kanten gentager hjemmelskanten den modsatte vej.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1439 af 08/12/2026 henviser til § 24, stk. 2, § 52, nr. 2, og § 54 i loven."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-affaldsvarmeprisloft",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1131/2026, som træder i kraft 1/1/2027, er udstedt efter § 5, stk. 1, i BEK nr. 244/2026. Samme delegation står i § 5, stk. 1, i BEK nr. 1439/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "BEK nr. 1131/2026 er udstedt efter § 5, stk. 1, i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026 (§ 5, stk. 1)."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-energisyn",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1092/2026, der afløser BEK nr. 1138/2025 den 1/1/2027, er udstedt efter § 5, stk. 1, i BEK nr. 244/2026. Samme delegation står i § 5, stk. 1, i BEK nr. 1439/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "BEK nr. 1092 af 27/11/2026 er udstedt efter § 5, stk. 1, i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026 (§ 5, stk. 1)."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1263/2026, der afløser BEK nr. 261/2026 den 1/1/2027, angiver § 4, stk. 1, nr. 1, i BEK nr. 244/2026 (undergrundsloven) i stedet for § 5, stk. 1.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1263 af 04/12/2026 nævner § 4, stk. 1, nr. 1, i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|sty-energistyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, stk. 1, nr. 26, og § 5, stk. 1, i BEK nr. 1439/2026 giver styrelsen beføjelserne. Undtagelsen i den tidligere § 5, stk. 3, for regler efter miljøbeskyttelsesloven findes ikke længere, så beskrivelsen skal skrives om.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet."
+    },
+    "ny_beskrivelse": "BEK nr. 1439 af 08/12/2026 § 4, stk. 1, nr. 26, og § 5: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter miljøbeskyttelsesloven, herunder til at fastsætte regler, med de undtagelser, der følger af §§ 9 og 15."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-gas-certificering-tredjelande",
+    "afgoerelse": "beholdes",
+    "grund": "Forskriften er udstedt efter § 4, stk. 1, nr. 5 og 6 i BEK nr. 244/2026. Numrene i § 4, stk. 1, er de samme i BEK nr. 1439/2026 (nr. 5 er elforsyningsloven, nr. 6 gasforsyningsloven).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/631",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 5 og 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Forskriftens indledning nævner § 4, stk. 1, nr. 5 og 6 i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-gasforordningen-supplerende",
+    "afgoerelse": "beholdes",
+    "grund": "Forskriften er udstedt efter § 4, stk. 1, nr. 6 i BEK nr. 244/2026. Numrene i § 4, stk. 1, er de samme i BEK nr. 1439/2026 (nr. 5 er elforsyningsloven, nr. 6 gasforsyningsloven).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/632",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Forskriftens indledning nævner § 4, stk. 1, nr. 6 i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-gas-intern-overvaagning",
+    "afgoerelse": "beholdes",
+    "grund": "Forskriften er udstedt efter § 4, stk. 1, nr. 6 i BEK nr. 244/2026. Numrene i § 4, stk. 1, er de samme i BEK nr. 1439/2026 (nr. 5 er elforsyningsloven, nr. 6 gasforsyningsloven).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/633",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 6, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Forskriftens indledning nævner § 4, stk. 1, nr. 6 i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026."
+   },
+   {
+    "kant": "min-klima-energi-og-forsyning|udsteder|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1439/2026 delegerer klima-, energi- og forsyningsministerens beføjelser og står hos Retsinformation under ministeriet. Teksten har ingen underskrift.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    "ny_beskrivelse": "BEK nr. 1439 af 08/12/2026 om Energistyrelsens opgaver og beføjelser er udstedt af Klima-, Energi- og Forsyningsministeriet."
+   }
+  ],
+  "aabne": [
+   "BEK nr. 1439/2026 har ingen overgangsregel for forskrifter udstedt efter BEK nr. 244/2026. BEK nr. 1092, 1131 og 1263/2026, som træder i kraft 1/1/2027, nævner BEK nr. 244/2026 som delegationsgrundlag, selv om den ophæves samme dag. Virkningen heraf er ikke fastslået.",
+   "Syv kanter uden for noden har BEK nr. 244/2026 som kilde og skal have nyt belæg ved skiftet: min-klima-energi-og-forsyning|delegation|sty-energistyrelsen, lov-kontinentalsokkelloven|hjemmel_for|sty-energistyrelsen, lov-ve-loven|hjemmel_for|sty-energistyrelsen og min-klima-energi-og-forsyning|ressortansvar til lov-ecodesignloven, lov-effektiv-energianvendelse, lov-energimaerkningsloven og lov-fjernkoelingsloven.",
+   "Hullerne 'Klagevej for Energistyrelsens affaldsafgørelser efter 3/6/2026' (§ 4, nr. 26, og § 20) og 'Fagministrenes § 29-indsigelse efter L 116' (§ 8) henviser til BEK 244/2026. Paragrafnumrene er uændrede i BEK nr. 1439/2026.",
+   "Nodens note fortæller, hvad den bygger på (FAOLEX-resumé og Lovguiden), og kilderne til dokumenttyper er ikke officielle. Noten bør skrives om fra bekendtgørelsens egen tekst ved skiftet; sætningen om undtagelsen i § 5, stk. 3, udgår fra 1/1/2027. krydsref_moenstre med nr. 244 skal have nr. 1439 føjet til.",
+   "lta-2026-1439 findes endnu ikke i den lokale dokumentfortegnelse (den slutter før udstedelsen)."
+  ]
+ },
+ {
+  "node": "bek-gasanlaeg",
+  "i_dag": {
+   "dokument": "BEK nr. 1702 af 17/12/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1702",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1251 af 07/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1251",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om sikkerhed for gasanlæg",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "lovtidende": "BEK nr. 1251 af 07/12/2026",
+    "andet": "I kraft 1/1/2027 og ophævede BEK nr. 1702 af 17/12/2025 (§ 131). Gasanlæg, der er etableret og drives efter BEK nr. 1702/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 132)."
+   },
+   "katalog_id": "lta-2026-1251"
+  },
+  "kanter": [
+   {
+    "kant": "lov-gassikkerhedsloven|hjemmel_for|bek-gasanlaeg",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1251 af 07/12/2026 er udstedt efter samme bestemmelser i gassikkerhedsloven som forgængeren, nu med henvisning til LBK nr. 257/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "I medfør af § 5, stk. 1, nr. 1 og 3, og stk. 2 og 3, § 7, stk. 3, § 8, stk. 2, § 26, stk. 1 og 2, § 27, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. lovbekendtgørelse nr. 257 af 9. februar 2026, fastsættes efter bemyndigelse:"
+    },
+    "ny_beskrivelse": "BEK nr. 1251 af 07/12/2026 er udstedt i medfør af gassikkerhedsloven."
+   }
+  ],
+  "aabne": [
+   "BEK nr. 1702/2025 ophæves 1/1/2027, men gælder efter § 132 i BEK nr. 1251/2026 fortsat for driften af bestående anlæg, indtil de ændres væsentligt. Ejeren må afgøre, om det skal stå på noden.",
+   "Overgangsreglen lyder: Gasanlæg, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af gasanlæggene i henhold til § 24 i denne bekendtgørelse.",
+   "Noden har ingen ressortansvar- eller udsteder-kant, hverken før eller efter skiftet. Noten 'Gældende pr. 23/10/2026' og krydsref_moenstre skal skiftes ved ikrafttrædelsen.",
+   "lta-2026-1251 findes endnu ikke i den lokale dokumentfortegnelse."
+  ]
+ },
+ {
+  "node": "bek-roerledninger-gas",
+  "i_dag": {
+   "dokument": "BEK nr. 1703 af 17/12/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1703",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas og vejledning nr. 9005 af 1. juni 2001 naturgasanlæg – Vejledning om konstruktion, fremstilling, vedligeholdelse og drift af naturgasanlæg som tillæg til GPTC-Guide for Gas Transmission and Distribution Piping Systems, 1998 – At-vejledning F. 0.1 – Juli 2001 ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1252 af 07/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1252",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om sikkerhed for rørledninger til gas",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1252",
+    "lovtidende": "BEK nr. 1252 af 07/12/2026",
+    "andet": "I kraft 1/1/2027 og ophævede BEK nr. 1703 af 17/12/2025 (§ 123). Ophævede samtidig vejledning nr. 9005 af 01/06/2001 og At-vejledning F.0.1. Rørledninger, der er etableret og drives efter BEK nr. 1703/2025, kan fortsat drives efter den, indtil der foretages væsentlige ændringer (§ 124)."
+   },
+   "katalog_id": "lta-2026-1252"
+  },
+  "kanter": [
+   {
+    "kant": "lov-gassikkerhedsloven|hjemmel_for|bek-roerledninger-gas",
+    "afgoerelse": "beholdes",
+    "grund": "BEK nr. 1252 af 07/12/2026 er udstedt efter samme bestemmelser i gassikkerhedsloven som forgængeren, nu med henvisning til LBK nr. 257/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "I medfør af § 5, stk. 1, nr. 3, og stk. 2 og 3, § 7, stk. 3, § 8, stk. 2, § 26, stk. 1 og 2, § 27, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. lovbekendtgørelse nr. 257 af 9. februar 2025, fastsættes efter bemyndigelse:"
+    },
+    "ny_beskrivelse": "BEK nr. 1252 af 07/12/2026 er udstedt i medfør af gassikkerhedsloven."
+   }
+  ],
+  "aabne": [
+   "BEK nr. 1703/2025 ophæves 1/1/2027, men gælder efter § 124 i BEK nr. 1252/2026 fortsat for driften af bestående rørledninger, indtil de ændres væsentligt.",
+   "Overgangsreglen lyder: Rørledninger, der er etableret og drives efter reglerne i bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø, bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg eller bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas, kan fortsat drives efter reglerne i disse bekendtgørelser, indtil der foretages væsentlige ændringer af rørledningerne i henhold til § 21, stk. 2, i denne bekendtgørelse.",
+   "Indledningen til BEK nr. 1252/2026 skriver 'lovbekendtgørelse nr. 257 af 9. februar 2025'. Retsinformations henvisning går til LBK nr. 257 af 09/02/2026; årstallet i teksten ser ud til at være en fejl.",
+   "Nodens note handler om, hvornår status blev set, og bør erstattes ved skiftet. Noden har ingen ressortansvar- eller udsteder-kant.",
+   "lta-2026-1252 findes endnu ikke i den lokale dokumentfortegnelse."
+  ]
+ },
+ {
+  "node": "bek-co2-forskningslagring",
+  "i_dag": {
+   "dokument": "BEK nr. 261 af 09/02/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/261",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026 om geologisk lagring af CO 2 på under 100 kt med henblik på forskning, udvikling eller afprøvning af nye produkter og processer ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1263 af 04/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1263",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 1263 af 04/12/2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "lovtidende": "BEK nr. 1263 af 04/12/2026",
+    "andet": "I kraft 1/1/2027 og ophævede BEK nr. 261 af 09/02/2026 (§ 9, stk. 2)."
+   },
+   "katalog_id": "lta-2026-1263"
+  },
+  "kanter": [
+   {
+    "kant": "lov-undergrundsloven|hjemmel_for|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Samme bestemmelser i undergrundsloven som i BEK nr. 261/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "I medfør af § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6, i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, som ændret ved lov nr. 341 af 3. april 2025"
+    },
+    "ny_beskrivelse": "BEK nr. 1263/2026 er udstedt i medfør af undergrundslovens § 23 x, stk. 1, § 23 y, stk. 3, og § 24 e, stk. 6."
+   },
+   {
+    "kant": "sty-energistyrelsen|udsteder|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Udstedt efter delegationen til Energistyrelsen, nu angivet som § 4, stk. 1, nr. 1.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Energistyrelsen udsteder bekendtgørelsen efter delegation (BEK nr. 1263/2026, indledningen)."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner nu § 4, stk. 1, nr. 1, i stedet for § 5, stk. 1.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Indledningen til BEK nr. 1263/2026 nævner § 4, stk. 1, nr. 1, i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026."
+   }
+  ],
+  "aabne": [
+   "Noden er ikke ophævet uden afløser: BEK nr. 1263/2026 har samme titel og afløser BEK nr. 261/2026.",
+   "Ud over delegationsgrundlaget og ikrafttrædelsen ændres anvendelsesområdet: Bekendtgørelsen gælder på land og havområdet, jf. undergrundslovens § 1 a, nr. 2.",
+   "BEK nr. 1263/2026 nævner BEK nr. 244/2026, der ophæves samme dag, som den træder i kraft.",
+   "lta-2026-1263 findes endnu ikke i den lokale dokumentfortegnelse."
+  ]
+ },
+ {
+  "node": "bek-energisyn",
+  "i_dag": {
+   "dokument": "BEK nr. 1138 af 18/09/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1138",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+    "citat": "Bekendtgørelsen træder i kraft 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1138 af 18. september 2025 om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder ophæves, jf. dog stk. 3."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1092 af 27/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1092",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+    "citat": "Bekendtgørelsen træder i kraft 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1092",
+    "lovtidende": "BEK nr. 1092 af 27/11/2026",
+    "andet": "I kraft 1/1/2027 og ophævede BEK nr. 1138 af 18/09/2025 (§ 29, stk. 2). Ansøgninger om certificering modtaget før 1/1/2027 behandles efter de hidtidige regler (§ 29, stk. 4)."
+   },
+   "katalog_id": "lta-2026-1092",
+   "hjemmel": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion."
+  },
+  "kanter": [
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn",
+    "afgoerelse": "beholdes",
+    "grund": "Samme lov; hjemlen er udvidet med § 17 a og § 17 b.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "I medfør af § 2 a, § 15, § 16, § 17, § 17 a, § 17 b, § 18 a, § 20, stk. 4, nr. 2, § 21, stk. 3 og 4, § 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    },
+    "ny_beskrivelse": "BEK nr. 1092 af 27/11/2026 er udstedt i medfør af lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. LBK nr. 1036 af 12/09/2024, som ændret ved lov nr. 736 af 20/06/2025."
+   },
+   {
+    "kant": "bek-energisyn|implementerer_EU|eu-dir-2023-1791",
+    "afgoerelse": "beholdes",
+    "grund": "Fodnoten til BEK nr. 1092/2026 angiver, at den gennemfører dele af direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2023/1791/EU om energieffektivitet og ændring af forordning 2023/955 (omarbejdning)."
+    },
+    "ny_beskrivelse": "BEK nr. 1092 af 27/11/2026 gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet."
+   },
+   {
+    "kant": "sty-energistyrelsen|udsteder|bek-energisyn",
+    "afgoerelse": "beholdes",
+    "grund": "Udstedt efter delegationen til Energistyrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "Energistyrelsen har udstedt bekendtgørelsen efter bemyndigelse i § 5, stk. 1, i bekendtgørelse nr. 244 af 3/2/2026 om Energistyrelsens opgaver og beføjelser."
+   },
+   {
+    "kant": "bek-ens-opgaver|hjemmel_for|bek-energisyn",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner § 5, stk. 1, i BEK nr. 244/2026; samme delegation står i § 5, stk. 1, i BEK nr. 1439/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    },
+    "ny_beskrivelse": "BEK nr. 1092 af 27/11/2026 er udstedt efter § 5, stk. 1, i BEK nr. 244 af 03/02/2026, som fra 1/1/2027 er afløst af BEK nr. 1439 af 08/12/2026 (§ 5, stk. 1)."
+   }
+  ],
+  "aabne": [
+   "Kanten til direktivet har i dag beskrivelsen '(art. 11; faglig viden). Fodnoten er ikke set.' Fodnoten til den gældende BEK nr. 1138/2025 kan nu citeres, så beskrivelsen kan rettes allerede i dag: Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2023/1791/EU af 13. september 2023 om energieffektivitet og ændring af forordning 2023/955 (omarbejdning) Artikelnummeret 11 står ikke i fodnoten.",
+   "De hidtidige regler kan bruges af certificeringsorganer til og med 31/5/2027: Uanset bestemmelserne i stk. 1-2, er det til og med 31. maj 2027 muligt for certificeringsorganet at anvende de hidtidige bestemmelser",
+   "BEK nr. 1092/2026 nævner BEK nr. 244/2026, der ophæves samme dag, som den træder i kraft.",
+   "lov-effektiv-energianvendelse har BEK nr. 1138/2025 som kilde; det skal ses efter ved skiftet. Nodens note, identifikatorer.andet og krydsref_moenstre skal skiftes til nr. 1092.",
+   "lta-2026-1092 findes endnu ikke i den lokale dokumentfortegnelse."
+  ]
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "id": "n230",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-energimaerkning.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmelsparagrafferne er indsat ordret efter indledningen til BEK 549/2023."
+ },
+ {
+  "id": "n246",
+  "udfald": "staar",
+  "paastande": [
+   "eu-dir-2024-1711.identifikatorer",
+   "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2024-1711"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "LOV 1298/2026 træder først i kraft 1/1/2027, så VE-kanten er ikke leveret. Direktivnode, elforsyningskant (LOV 1677/2024) og hulrettelse er leveret."
+ },
+ {
+  "id": "n063",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-naturgenopretningsplan.hjemmel",
+   "bek-naturgenopretningsplan.dokumenttyper",
+   "bek-naturgenopretningsplan.url",
+   "bek-naturgenopretningsplan.identifikatorer",
+   "kant lov-naturbeskyttelsesloven|hjemmel_for|bek-naturgenopretningsplan",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-naturgenopretningsplan",
+   "kant bek-naturgenopretningsplan|henviser_til|eu-reg-2024-1991"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "BEK 786/2025 er gyldig og leveret som node med kanter; hullet rettes."
+ },
+ {
+  "id": "n304",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Ingen henvisning til planloven i BEK 1098/2023 eller 1058/2025; BEK 1383/2016 regulerer planforholdene. Kanten fjernes."
+ }
+]

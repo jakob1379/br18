@@ -1,0 +1,180 @@
+{
+ "omraade": "undervisning",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-folkeskoleloven",
+   "type": "hjemmel_for",
+   "to": "naevn-klagenaevnet-specialundervisning",
+   "beskrivelse": "§ 51 a: Klagenævnet for Specialundervisning nedsættes af undervisningsministeren; § 51, stk. 3: afgørelser om henvisning til specialundervisning kan inden 4 uger indbringes for nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+     "citat": "Klagenævnet for Specialundervisning nedsættes af undervisningsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+     "citat": "Afgørelser om henvisning eller afslag på henvisning til specialundervisning i henhold til § 21, stk. 1, samt afgørelse om at tilbagekalde en henvisning kan inden 4 uger fra afgørelsens meddelelse af forældrene, jf. § 54, stk. 1, indbringes for Klagenævnet for Specialundervisning, jf. § 51 a."
+    }
+   ]
+  },
+  {
+   "from": "lov-friskoleloven",
+   "type": "hjemmel_for",
+   "to": "sty-stuk",
+   "beskrivelse": "§ 9 f, stk. 1: ministeren fører tilsyn med frie grundskoler; STUK er ifølge sin tilsynsplan 2026 forpligtet til at føre tilsynet efter bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "Undervisningsministeren fører tilsyn med, at frie grundskoler overholder § 1, stk. 2-4, § 1 a og § 2, stk. 3, 1. pkt."
+    },
+    {
+     "url": "https://stukuvm.dk/media/31ohesyj/260519tilsynsplan-2026.pdf",
+     "citat": "STUK er forpligtet til at føre tilsyn, jf. § 9 f, stk. 1, jf. § 1, stk. 2, 1. pkt. i lov om friskoler og private grundskoler m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-gymnasieloven",
+   "type": "hjemmel_for",
+   "to": "sty-stuk",
+   "beskrivelse": "§ 70, stk. 1: ministeren fører tilsyn med undervisning, prøver og eksamen; STUK er ifølge sin tilsynsplan 2026 forpligtet til at føre tilsyn efter bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/624",
+     "citat": "Undervisningsministeren har det overordnede ansvar for og fører tilsyn med undervisning, prøver og eksamen i henhold til denne lov."
+    },
+    {
+     "url": "https://stukuvm.dk/media/31ohesyj/260519tilsynsplan-2026.pdf",
+     "citat": "STUK er forpligtet til at føre tilsyn, jf. § 70, stk. 1, i lov om de gymnasiale uddannelser"
+    }
+   ]
+  },
+  {
+   "from": "naevn-klagenaevnet-specialundervisning",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Folkeskoleloven § 51, stk. 9, og § 51 b: kommunalbestyrelsens afgørelser om henvisning til specialundervisning i behandlings- og specialundervisningstilbud kan inden 4 uger indbringes for nævnet; klagen indgives til den myndighed, der traf afgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+     "citat": "Kommunalbestyrelsens afgørelser om henvisning eller afslag på henvisning til specialundervisning i behandlings- og specialundervisningstilbud og specialundervisningstilbud på et børne- og ungehjem, jf. § 22, stk. 5, samt afgørelser om at tilbagekalde en henvisning kan inden 4 uger fra afgørelsens meddelelse af forældrene, jf. § 54, stk. 1, indbringes for Klagenævnet for Specialundervisning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+     "citat": "Klage til Klagenævnet for Specialundervisning, jf. § 51, stk. 3-5, 8 og 9, skal indgives til den myndighed, der har truffet afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-ankenaevn-praktikvirksomheder",
+   "beskrivelse": "Ressortansvaret for ankenævnet, herunder dets nedsættelse og virksomhed, overgik til erhvervsministeren 1. januar 2017; bekendtgørelsen regulerer nævnets virksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/754",
+     "citat": "Ressortansvaret for Ankenævnet vedrørende Praktikvirksomheder og Tvistighedsnævnet, herunder ansvaret for nævnenes nedsættelse og virksomhed, jf. § 47, stk. 2-4, og § 64 i lov om erhvervsuddannelser, overføres fra ministeren for børn, undervisning og ligestilling til erhvervs- og vækstministeren pr. 1. januar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1517",
+     "citat": "Bekendtgørelse om Ankenævnet vedrørende Praktikvirksomheder I medfør af § 47, stk. 4, i lov om erhvervsuddannelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+     "citat": "Ankenævnet nedsættes af erhvervsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevn-oplaeringsvirksomheder",
+   "beskrivelse": "Ressortansvaret for nævnet overgik til erhvervsministeren 1. januar 2017; nævnet nedsættes af erhvervsministeren (erhvervsuddannelsesloven § 47, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/754",
+     "citat": "Ressortansvaret for Ankenævnet vedrørende Praktikvirksomheder og Tvistighedsnævnet, herunder ansvaret for nævnenes nedsættelse og virksomhed, jf. § 47, stk. 2-4, og § 64 i lov om erhvervsuddannelser, overføres fra ministeren for børn, undervisning og ligestilling til erhvervs- og vækstministeren pr. 1. januar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+     "citat": "Ankenævnet nedsættes af erhvervsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-su",
+   "beskrivelse": "Ressortansvaret for Ankenævnet for Statens Uddannelsesstøtteordninger blev i 2015 overført til Social- og Indenrigsministeriet; loven står i dag under Social- og Boligministeriet, der 3. juni 2026 blev omdøbt til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+     "citat": "Ressortansvaret for Ankenævnet for Statens Uddannelsesstøtteordninger overføres fra Uddannelses- og Forskningsministeriet til Social- og Indenrigsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/269",
+     "citat": "Social- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "bek-stuk-opgaver",
+   "beskrivelse": "Bekendtgørelsen om STUK er udstedt af Børne- og Undervisningsministeriet, der 3. juni 2026 blev omdøbt til Undervisningsministeriet; STUK er en styrelse under Undervisningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1210",
+     "citat": "Styrelsen for Undervisning og Kvalitet varetager på Børne- og Undervisningsministeriets område følgende opgaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Børne- og Undervisningsministeriet ændres til Undervisningsministeriet."
+    },
+    {
+     "url": "https://stukuvm.dk/om-styrelsen/organisation/",
+     "citat": "Styrelsen for Undervisning og Kvalitet er en styrelse under Undervisningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "lov-institutioner-almengymnasiale",
+   "beskrivelse": "Loven hører under børne- og undervisningsministeren; ministeriet blev 3. juni 2026 omdøbt til Undervisningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/366",
+     "citat": "Loven omfatter institutioner, der er godkendt af børne- og undervisningsministeren til at udbyde og varetage uddannelsen til almen studentereksamen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Børne- og Undervisningsministeriet ændres til Undervisningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "naevn-klagenaevnet-specialundervisning",
+   "beskrivelse": "Nævnet nedsættes af undervisningsministeren (folkeskoleloven § 51 a); sekretariatet er placeret i Ankestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+     "citat": "Klagenævnet for Specialundervisning nedsættes af undervisningsministeren."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+     "citat": "Nævnet bliver betjent af et sekretariat, som er placeret i Ankestyrelsen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Noden naevn-ankenaevnet-for-su har ministerium min-forskning-uddannelse-og-digitalisering; bør være min-social (BEK 1229/2015 § 21). Dens url er 'ikke fundet', men nævnet har side på https://www.ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger. Nævnenes Hus' side linker stadig til 'Bekendtgørelse om Ankenævnet vedrørende praktikvirksomheder'."
+}

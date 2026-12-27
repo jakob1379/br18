@@ -1,0 +1,167 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "plan-natura2000-planer",
+   "felt": "licens",
+   "tekst": "Planen for N109 Romsø angiver 'Udgiver: Miljøstyrelsen' og mærker baggrundskortene '© Styrelsen for Dataforsyning og Effektivisering'.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+     "citat": "Udgiver: Miljøstyrelsen Redaktion: Miljøstyrelsen Fyn Dato: Juni 2023"
+    },
+    {
+     "url": "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+     "citat": "Baggrundskort: © Styrelsen for Dataforsyning og Effektivisering"
+    }
+   ]
+  },
+  {
+   "id": "plan-vandomraadeplaner",
+   "felt": "licens",
+   "tekst": "Plandokumentet (revideret april 2026) er mærket 'Copyright ©'.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Vandområdeplanerne 2021-2027 efter genbesøget Revideret april 2026"
+    },
+    {
+     "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+     "citat": "Publikationen kan downloades på www.sgavmst.dk Copyright ©"
+    }
+   ]
+  },
+  {
+   "id": "sty-siri",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Praksis omtales i nyheder på SIRI's portal nyidanmark.dk med praksisnotatet som PDF; siri.dk har en publikationsside med bl.a. årsrapport og kontrolresultater.",
+   "belaeg": [
+    {
+     "url": "https://nyidanmark.dk/da/Om-nyidanmark",
+     "citat": "Styrelsen for International Rekruttering og Integrations officielle internetportal om reglerne for indrejse og ophold i Danmark"
+    },
+    {
+     "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+     "citat": "SIRI har i dag offentliggjort et opdateret praksisnotat."
+    },
+    {
+     "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+     "citat": "Hent det nye praksisnotat (PDF)"
+    },
+    {
+     "url": "https://siri.dk/publikationer/",
+     "citat": "Her kan du finde vores årsrapport, mål- og resultatplan, kontrolresultater"
+    }
+   ]
+  },
+  {
+   "id": "sty-siri",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder på nyidanmark.dk dateret 18-12-2026 og 16-12-2026",
+   "versionshistorik": "praksisnotatet om formodningsreglen af 5. oktober 2026 erstatter versionen fra 2021; samlingens rækkevidde ukendt",
+   "belaeg": [
+    {
+     "url": "https://nyidanmark.dk/",
+     "citat": "18-12-2026 Den nationale sanktionsliste opdateret 16-12-2026 Lovforslag om forbud mod indgåelse"
+    },
+    {
+     "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+     "citat": "SIRI har 5. oktober opdateret sit praksisnotat om, hvordan vi anvender formod"
+    },
+    {
+     "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+     "citat": "Det nye praksisnotat erstatter den gamle version fra 2021."
+    }
+   ]
+  },
+  {
+   "id": "kilde-skm-databasen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Afgørelser vises som tekst på info.skat.dk med årsoversigter; oversigten går tilbage til år 2000, og siden tilbyder RSS-abonnement.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Abonner som RSS 2026 2025 2024 2023"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Her findes hele oversigten over afgørelser m.fl. helt tilbage til år 2000."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+     "citat": "Dato for udgivelse 16 dec 2026 08:47"
+    }
+   ]
+  },
+  {
+   "id": "kilde-skm-databasen",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "oversigt over afgørelser m.fl. tilbage til år 2000",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80436",
+     "citat": "der offentliggøres efter ajourføringsdatoen den 1. juli 2026, og som har betydning for told- og skatteforvaltningen, vil løbende blive offentliggjort på skat.dk"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Her findes hele oversigten over afgørelser m.fl. helt tilbage til år 2000."
+    }
+   ]
+  },
+  {
+   "id": "naevn-landsskatteretten",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Principielle afgørelser og afgørelser af almen interesse i arkivet på info.skat.dk; desuden afgørelser om ligning, moms, told og afgifter i en afgørelsesdatabase (afgoerelsesdatabasen.dk).",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten formidler sin praksis gennem udvælgelse og offentliggørelse af afgørelser af principiel eller almen interesse."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten offentliggør desuden afgørelser vedrørende ligning, moms, told og afgifter i en afgørelsesdatabase"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+     "citat": "SKM-nummer SKM2026.611.LSR Myndighed Landsskatteretten"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landsskatteretten",
+   "felt": "opdatering",
+   "frekvens": "i SKM-arkivet bl.a. en afgørelse udgivet 16-12-26",
+   "versionshistorik": "SKM-arkivet går tilbage til år 2000",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=939",
+     "citat": "Krav om bevilling 16-12-26 10-11-26 Miljøafgifter Afgørelse"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+     "citat": "SKM-nummer SKM2026.611.LSR Myndighed Landsskatteretten"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Her findes hele oversigten over afgørelser m.fl. helt tilbage til år 2000."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sik.dk-adresser viderestiller til erhvervsstyrelsen.dk/energi-produkter-og-sundhed (set 23/12-2026). rss.skat.dk-feedet gav certifikatfejl med curl; RSS er belagt af linket på info.skat.dk."
+}

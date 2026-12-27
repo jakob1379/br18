@@ -1,0 +1,204 @@
+{
+ "omraade": "baseline",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-telesektoren-sikkerhed",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "Lov om sikkerhed og beredskab i telesektoren § 4, stk. 2: Styrelsen for Samfundssikkerhed kan træffe afgørelse om, at en teleudbyder skal anses som vigtig teleudbyder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Styrelsen for Samfundssikkerhed kan træffe afgørelse om, at en teleudbyder, der er omfattet af § 3, stk. 2, nr. 1-4, skal anses som en vigtig teleudbyder."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-teleklagenaevnet",
+   "beskrivelse": "Ressortansvaret for Teleklagenævnet er overført til Erhvervsministeriet; medlemmerne udpeges af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "blev ressortansvaret for Teleklagenævnet, herunder afsnit VII i lov om elektroniske kommunikationsnet og -tjenester, pr. 1. januar 2017 overført fra Klima-, Energi- og Forsyningsministeriet til Erhvervsministeriet"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/om-naevnet/",
+     "citat": "Medlemmerne af Teleklagenævnet udpeges af Erhvervsministeren."
+    }
+   ]
+  },
+  {
+   "from": "sty-naevnenes-hus",
+   "type": "tilsyn",
+   "to": "naevn-teleankenaevnet",
+   "beskrivelse": "Nævnenes Hus fører på erhvervsministerens vegne overordnet tilsyn med, at de godkendte private ankenævn, herunder Teleankenævnet, overholder deres vedtægter.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Nævnenes Hus fører på erhvervsministerens vegne et overordnet tilsyn med, at de godkendte private ankenævn overholder deres vedtægter."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Teleankenævnet Teleankenævnet behandler klager mellem slutbrugere og teleudbydere vedrørende telefonabonnementer og internetabonnementer"
+    }
+   ]
+  },
+  {
+   "from": "naevn-teleklagenaevnet",
+   "type": "udsteder",
+   "to": "kilde-teleklagenaevn-afgoerelser",
+   "beskrivelse": "Teleklagenævnet offentliggør afgørelser (teleloven § 72), og nævnets side henviser til tidligere afgørelser fra nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Erhvervsstyrelsen og Teleklagenævnet offentliggør afgørelser, som træffes i henhold til § 33, stk. 2"
+    },
+    {
+     "url": "https://naevneneshus.dk/start-din-klage/teleklagenaevnet/",
+     "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "lov-bestyrelse-og-brug-af-folkekirkens-kirker",
+   "beskrivelse": "Sager vedrørende folkekirken hører siden BEK nr. 514 af 08/06/2026 (§§ 6 og 8) under Sundheds- og Kirkeministeriet; loven angår folkekirkens kirker.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+     "citat": "Bekendtgørelse af lov om bestyrelse og brug af folkekirkens kirker m.m."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "lov-folkekirkens-kirkebygninger-og-kirkegaarde",
+   "beskrivelse": "Sager vedrørende folkekirken hører siden BEK nr. 514 af 08/06/2026 (§§ 6 og 8) under Sundheds- og Kirkeministeriet; loven angår folkekirkens kirkebygninger og kirkegårde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1156",
+     "citat": "Bekendtgørelse af lov om folkekirkens kirkebygninger og kirkegårde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "naevn-klagenaevnet-for-udbud",
+   "beskrivelse": "Lov om Klagenævnet for Udbud § 8, stk. 1: en afgørelse fra klagenævnet kan indbringes for domstolene senest 8 uger efter meddelelsen til parterne; ellers er den endelig. § 8, stk. 2: afgørelser efter § 13, stk. 2, senest 8 uger efter meddelelsen til ordregiveren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "En afgørelse fra Klagenævnet for Udbud kan indbringes for domstolene, senest 8 uger efter at afgørelsen er meddelt parterne. Finder indbringelse ikke sted inden for denne frist, er afgørelsen endelig."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "En afgørelse efter § 13, stk. 2, kan indbringes for domstolene, senest 8 uger efter at afgørelsen er meddelt ordregiveren."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-konkurrenceloven",
+   "beskrivelse": "Konkurrenceloven hører under Erhvervsministeriet; BEK nr. 688 af 13/08/2026 efter lovens § 10, stk. 1, er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/688",
+     "citat": "I medfør af § 10, stk. 1, i konkurrenceloven, jf. lovbekendtgørelse nr. 1150 af 3. november 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/688",
+     "citat": "Martin Lidegaard Stefan Kobbernagel Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "udsteder",
+   "to": "cirk-retsinformation-afgoerelser",
+   "beskrivelse": "Justitsministeriet har udstedt cirkulære nr. 85 af 08/07/1988 om indlæggelse af afgørelser i Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/mt/1988/85",
+     "citat": "Cirkulære om indlæggelse af afgørelser i Retsinformation 1988 1988-07-08"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/mt/1988/85",
+     "citat": "Justitsmin. I. afd. j.nr. 1987-010-11. Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "naevn-advokatnaevnet",
+   "beskrivelse": "Retsplejeloven § 147 d: Advokatnævnets afgørelse efter § 147 c, stk. 1 og 2, kan indbringes for retten inden 4 uger efter meddelelsen. § 147 e: en afgørelse efter § 147 c, stk. 3, 4, 8 eller 9, kan forlanges indbragt for retten.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "Advokatnævnets afgørelse efter § 147 c, stk. 1 og 2, kan indbringes for retten af advokaten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "Indbringelse skal ske inden 4 uger efter, at afgørelsen er meddelt den pågældende. Sagsanlæg har opsættende virkning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "kan forlange en afgørelse efter § 147 c, stk. 3, 4, 8 eller 9, indbragt for retten."
+    }
+   ]
+  },
+  {
+   "from": "lov-retslaegeraadet",
+   "type": "hjemmel_for",
+   "to": "raad-retslaegeraadet",
+   "beskrivelse": "Reglerne om Retslægerådet findes i lov om Retslægerådet.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/relevant-lovgivning",
+     "citat": "Retslægerådet afgiver lægefaglige udtalelser i flere forskellige typer sager. Reglerne herom finder du i Lov om Retslægerådet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-indsamlingsnaevnet",
+   "beskrivelse": "Indsamlingsnævnet er oprettet ved indsamlingsloven § 9, og formand og øvrige medlemmer udpeges af justitsministeren; loven hører under Justitsministeriet (BEK nr. 912 af 21/10/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Til varetagelse af opgaver efter denne lov oprettes der et indsamlingsnævn bestående af 1 formand og yderligere 5 medlemmer, som udpeges af justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/912",
+     "citat": "Justitsmin., j.nr. 2026-00905"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LOV nr. 1274 af 15/12/2026 (teleinfrastrukturloven, i kraft 1/1/2027) gør Teleklagenævnet til klageinstans for visse afgørelser fra Digitaliseringsstyrelsen; tag den med efter ikrafttræden. Indsamlingsloven § 13 a (søgsmålsfrist 6 måneder) har ingen domstolsproevelse-kant i denne batch. Teleklagenævnets ressort bygger på resolutionen af 2016 og nævnets side; intet dokument efter 3/6/2026 nævner den."
+}

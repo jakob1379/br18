@@ -1,0 +1,769 @@
+[
+ {
+  "id": "a18-3152",
+  "hvor": "kant min-erhverv|ressortansvar|bek-elevatorer",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3211",
+  "hvor": "kant min-erhverv|ressortansvar|bek-fritidsfartoejer-personlige-fartoejer",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3210",
+  "hvor": "kant min-erhverv|ressortansvar|bek-fritidsfartoejer-sejladssikkerhed",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Fritidssejlads Fritidsfartøjer Bemanding af fritidsfartøjer",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3148",
+  "hvor": "kant min-erhverv|ressortansvar|bek-kls",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3154",
+  "hvor": "kant min-erhverv|ressortansvar|bek-sikkerhedsstyrelsen-henlaeggelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3149",
+  "hvor": "kant min-erhverv|ressortansvar|bek-tovbaner",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3099",
+  "hvor": "kant min-erhverv|ressortansvar|lov-danmarks-eksport-og-investeringsfond",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3171",
+  "hvor": "kant min-erhverv|ressortansvar|lov-hold-af-dyr",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Retsinformation viser stadig Fødevareministeriet på loven; BEK 514 nævner ikke veterinærområdet for Erhvervsministeriet, og \"hovedparten\" og bekendtgørelser efter loven viser ikke lovens ressort.",
+  "mangler": "Et officielt sted, der lægger lov om hold af dyr hos Erhvervsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+    "citat": "Hovedparten af fødevare- og veterinærområdet videreføres i Erhvervsministeriet som Fødevarestyrelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/967",
+    "citat": "Erhvervsministeriet Fødevarestyrelsen Bekendtgørelse om biosikringsforanstaltninger mod aviær influenza"
+   }
+  ],
+  "grunde": [
+   "Intet sted lægger selve loven hos Erhvervsministeriet; \"hovedparten\" af veterinærområdet og en bekendtgørelse efter loven viser ikke lovens ressort."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3101",
+  "hvor": "kant min-erhverv|ressortansvar|lov-maeglings-og-klageinstitutionen",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3204",
+  "hvor": "kant min-erhverv|ressortansvar|lov-maritim-fysisk-planlaegning",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "§ 4. Erhvervsministeren gennemfører en havplanlægning for de danske havområder",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3100",
+  "hvor": "kant min-erhverv|ressortansvar|lov-nordsoeenheden-og-nordsoefonden",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3183",
+  "hvor": "kant min-erhverv|ressortansvar|lov-udbudsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3098",
+  "hvor": "kant min-erhverv|ressortansvar|naevn-eksamensudvalget-revisorer",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3097",
+  "hvor": "kant min-erhverv|ressortansvar|naevn-maeglings-og-klageinstitutionen",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3096",
+  "hvor": "kant min-erhverv|ressortansvar|raad-danmarks-erhvervsfremmebestyrelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3055",
+  "hvor": "kant min-forsvar|ressortansvar|bek-disciplinarnaevn",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun ministeriefeltet på et ældre dokument viser Forsvarsministeriet; ministeriets lovstofside henviser blot til Retsinformation uden at nævne regelsættet, og lovprogrammet nævner det ikke.",
+  "mangler": "En ministerieside eller et dokument fra 3. juni 2026 eller senere, der lægger bekendtgørelsen om disciplinarnævn hos Forsvarsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2005/1118",
+    "citat": "Forsvarsministeriet Forsvarsmin., j.nr. 2. kt. 04-701-12 Forsvarsministeriet"
+   }
+  ],
+  "grunde": [
+   "Kun ministeriefeltet på en bekendtgørelse fra 2005; intet nutidigt andet belæg lægger den hos Forsvarsministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3059",
+  "hvor": "kant min-forsvar|ressortansvar|bek-forsvarets-dag",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3198",
+  "hvor": "kant min-forsvar|ressortansvar|bek-personoplysninger-forsvarets-internationale-virke",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3058",
+  "hvor": "kant min-forsvar|ressortansvar|bek-vaernepligtsnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3053",
+  "hvor": "kant min-forsvar|ressortansvar|cirk-hjemmevaernets-inddeling",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3224",
+  "hvor": "kant min-forsvar|ressortansvar|lov-center-for-cybersikkerhed",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "FE’s virksomhed er reguleret af FE-loven og CFCS-loven.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3048",
+  "hvor": "kant min-forsvar|ressortansvar|lov-fe-loven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3060",
+  "hvor": "kant min-forsvar|ressortansvar|lov-forsvarets-personel",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3047",
+  "hvor": "kant min-forsvar|ressortansvar|lov-forsvarsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3049",
+  "hvor": "kant min-forsvar|ressortansvar|lov-hjemmevaernsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3051",
+  "hvor": "kant min-forsvar|ressortansvar|lov-militaer-disciplinarlov",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun ministeriefeltet på et ældre dokument viser Forsvarsministeriet; ministeriets lovstofside henviser blot til Retsinformation uden at nævne regelsættet, og lovprogrammet nævner det ikke.",
+  "mangler": "En ministerieside eller et dokument fra 3. juni 2026 eller senere, der lægger militær disciplinarlov hos Forsvarsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2005/532",
+    "citat": "Forsvarsmin., 2. kt., j.nr. 04-701-7 Forsvarsministeriet"
+   }
+  ],
+  "grunde": [
+   "Kun ministeriefeltet på en lov fra 2005; intet nutidigt andet belæg lægger den hos Forsvarsministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3050",
+  "hvor": "kant min-forsvar|ressortansvar|lov-militaer-retsplejelov",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3056",
+  "hvor": "kant min-forsvar|ressortansvar|lov-vaernepligtsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3054",
+  "hvor": "kant min-forsvar|ressortansvar|naevn-disciplinarnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Lovteksten i Auditørkorpsets udgave nævner forsvarsministeren, men lovtekst bærer ikke ressort; ingen ministerieside eller nyt dokument nævner nævnet eller disciplinarloven.",
+  "mangler": "En nutidig ministerie- eller nævnsside, eller et dokument fra 3. juni 2026 eller senere, om Disciplinarnævnet under Forsvarsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/globalassets/fauk/dokumenter/publikationer/-militare-straffesager---love-og-bestemmelser-2026-.pdf",
+    "citat": "Stk. 2. Medlemmerne beskikkes af forsvarsministeren for 4 år"
+   },
+   {
+    "url": "https://www.fauk.dk/globalassets/fauk/dokumenter/publikationer/-militare-straffesager---love-og-bestemmelser-2026-.pdf",
+    "citat": "Stk. 4. Forsvarsministeren fastsætter nærmere regler om disciplinarnævnets virksomhed m.v."
+   }
+  ],
+  "grunde": [
+   "Lovteksten nævner forsvarsministeren, men intet viser nutidigt ressort for nævnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3057",
+  "hvor": "kant min-forsvar|ressortansvar|naevn-vaernepligtsnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3009",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3166",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3074",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-hegnsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Landbrugsstyrelsen bortset fra følgende områder: sager vedrørende deltagelse i landbrugs- og fiskerisamarbejdet i EU og internationalt, sager vedrørende hegnsloven",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2911",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-landbrugsejendomme",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2910",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-landbrugsstoetteloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2861",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Arbejdsnoter og sidepåstande uden belæg (omdøbning, ændringslove, VVM-myndigheder, lovguiden-kilder) er taget ud; der er ikke tilføjet noget om ventede ændringer.",
+  "grunde": [
+   "Den nye tekst siger, at ministeriet har udstedt bekendtgørelse nr. 1171. Den er underskrevet i Styrelsen for Grøn Arealomlægning og Vandmiljø efter bemyndigelse, og teksten nævner ikke, at den først gælder fra 1. januar 2027."
+  ],
+  "tredje_citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2862",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Henvisningerne til lovguiden, et udvalgssvar og ministeriets omdøbning er taget ud; resten er belagt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3170",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-jordkoebsnaevn",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen nutidig kilde nævner jordkøbsnævn; SGAV nævner kun jordfordelinger og jordfordelingskommissioner, og det er ikke vist, at nævnene findes i dag.",
+  "mangler": "At jordkøbsnævnene findes i dag og hører under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+    "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri Landbrugsstyrelsen Bekendtgørelse om jordkøbsnævn"
+   },
+   {
+    "url": "https://www.sgav.dk/persondatabeskyttelse",
+    "citat": "Gennemførelse af jordfordelinger, herunder sekretariatsbetjening af jordfordelingskommissioner"
+   }
+  ],
+  "grunde": [
+   "Intet viser, at jordkøbsnævnene findes i dag og hører under Ministeriet for Natur og Dyrevelfærd."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3168",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-plantenyhedsnaevnet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2908",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|raad-det-dyreetiske-raad",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dyrevelfærd er overført, men ingen side siger, at rådet hører under ministeriet; rådets egne sider nævner stadig fødevareministeren og har kun en e-mailadresse på mndv.dk.",
+  "mangler": "Et udsagn om, at Det Dyreetiske Råd hører under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+    "citat": "Opgaver vedrørende dyrevelfærd er overført til Ministeriet for Natur og Dyrevelfærd"
+   },
+   {
+    "url": "https://www.detdyreetiskeraad.dk/publikationer/2026/dyreetik-dyrevelfaerd-og-det-dyreetiske-raad-2026",
+    "citat": "Kontakt E-mail: detdyreetiskeraad@mndv.dk"
+   }
+  ],
+  "grunde": [
+   "Dyrevelfærd er overført, men intet siger, at rådet hører under ministeriet; en e-mailadresse på mndv.dk viser det ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3110",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|raad-udvalget-for-forsoegsdyr-og-alternativer",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side placerer udvalget under et ministerium; fødevarestyrelsens oversigt nævner kun Dyreforsøgstilsynet, og udvalgets sekretariat har adresser hos Fødevarestyrelsen.",
+  "mangler": "At Udvalget for Forsøgsdyr og Alternativer hører under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+    "citat": "Dyrevelfærd herunder Dyreforsøgstilsynet er overdraget til ministeriet for Natur og Dyrevelfærd ved styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om Dyreforsøgstilsynet; intet placerer Udvalget for Forsøgsdyr og Alternativer under ministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2909",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|tilsyn-dyreforsoegstilsynet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2864",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3142",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-soesikkerhed-henlaeggelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3140",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-tilsyn-henlaeggelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2865",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2921",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-soefartsstyrelsen-henlaeggelse",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Vurderingen \"overvejende Erhvervsministeriets beføjelser\" har intet citat og er erstattet af ordlyden i § 1.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3030",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-cer-loven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3114",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-danpilot",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2958",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-nis2",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2959",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-telesektoren-sikkerhed",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3113",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3112",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|naevn-disciplinaernaevnet-redningsberedskabet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3111",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|raad-cybersikkerhedsraadet",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser kun sekretariatet i Styrelsen for Samfundssikkerhed; rådet rådgiver regeringen, og ingen side lægger det under ministeriet.",
+  "mangler": "At selve Cybersikkerhedsrådet hører under Ministeriet for Samfundssikkerhed og Beredskab, eller at ministeren nedsætter det.",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+    "citat": "Kontakt sekretariatet for Cybersikkerhedsrådet på e-mail: cybersikkerhedsraadet@samsik.dk"
+   },
+   {
+    "url": "https://mssb.dk/ministeriet/",
+    "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+   }
+  ],
+  "grunde": [
+   "Kun en sekretariatsadresse hos SAMSIK; intet siger, at rådet hører under ministeriet eller nedsættes af ministeren."
+  ],
+  "handling": "uaendret"
+ }
+]

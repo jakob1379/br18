@@ -1,0 +1,69 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "rettelser": [],
+ "huller": [],
+ "kanter": [
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "BEK 1832/2025 § 4: tilsynet med forordning 305/2011 og bekendtgørelsens § 3; ved BEK 10/2026 er »Sikkerhedsstyrelsen« overalt ændret til »Erhvervsstyrelsen« fra 9/1/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 305/2011-forordningen, § 3 i denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2011",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Supplerer markedsovervågningsforordningen (EU) 2019/1020: § 6 giver markedsovervågningsmyndigheden beføjelse til at påbyde indhold fjernet fra en onlinegrænseflade eller en advarsel vist, svarende til forordningens artikel 14, stk. 4, litra k.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "5) Gøre tilgængelig på markedet: Som defineret i 305/2011-forordningens artikel 2, nr. 16, med de justeringer, der følger af markedsovervågningsforordningens artikel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "kan Sikkerhedsstyrelsen påbyde fjernelse af indhold, der henviser til de relaterede byggevarer, fra en onlinegrænseflade eller påbyde, at en advarsel til slutbrugerne udtrykkeligt vises"
+    },
+    {
+     "url": "https://www.sipotra.it/wp-content/uploads/2019/06/Legislazione-–-L-169.pdf",
+     "citat": "to require the removal of content referring to the related products from an online interface or to require the explicit display of a warning to end users when they access an online interface"
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Supplerer markedsovervågningsforordningen (EU) 2019/1020: § 6 giver markedsovervågningsmyndigheden beføjelse til at påbyde indhold fjernet fra en onlinegrænseflade eller en advarsel vist, svarende til forordningens artikel 14, stk. 4, litra k.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "6) Markedsovervågningsforordningen: Europa-Parlamentets og Rådets forordning (EU) 2019/1020 af 20. juni 2019 om markedsovervågning og produktoverensstemmelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "kan Sikkerhedsstyrelsen påbyde fjernelse af indhold, der henviser til de relaterede byggevarer, fra en onlinegrænseflade eller påbyde, at en advarsel til slutbrugerne udtrykkeligt vises"
+    },
+    {
+     "url": "https://www.sipotra.it/wp-content/uploads/2019/06/Legislazione-–-L-169.pdf",
+     "citat": "to require the removal of content referring to the related products from an online interface or to require the explicit display of a warning to end users when they access an online interface"
+    }
+   ]
+  }
+ ],
+ "noter": "Ikke ændret, bør ses: bek-byggevarer-cpr2011.tidligere_navne (BEK 1465) er 'sandsynlig' med henvisning til TRIS-udkastet, selv om BEK 1832/2025 § 10, stk. 2, selv ophæver BEK 1465. Kanterne kilde-tris og eu-dir-2015-1535 peger på cpr2024, mens cpr2024's identifikatorer.andet siger, at TRIS 2025/0520/DK vedrører BEK 1832. eu-reg-2019-1020 artikel 14 er citeret fra en kopi af EUT L 169 (sipotra.it), da EUR-Lex svarede med tom side."
+}

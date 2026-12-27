@@ -1,0 +1,792 @@
+[
+ {
+  "hvor": "rettelse fond-fristaden-christiania.url",
+  "paastand": "fond-fristaden-christiania: url = {\"vaerdi\": \"https://www.christiania.org/fonden/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.christiania.org/fonden/",
+    "citat": "Fonden Fristaden Christiania blev officielt stiftet af skuespiller Anne Marie Helger på Christianias fyrre års fødselsdag d. 26/9 – 2011",
+    "genfundet": true,
+    "kontekst": "onden – Christiania Skip to content Home Info Find Kontakt Jobs CA-lender Guide Artikler Foto Video Links Byggekontoret Fonden Toggle website search Menu Luk Home Info Find Kontakt Jobs CA-lender Guide Artikler Foto Video Links Byggekontoret Fonden Toggle website search Fonden Fristaden Christiania Fonden Fristaden Christiania blev officielt stiftet af skuespiller Anne Marie Helger på Christianias fyrre års fødselsdag d. 26/9 – 2011 Fonden har til formål at købe/eje og/eller leje eller på anden måde administrere Christianiaområdet, med henblik på at sikre Christianiaområdets fortsatte udvikling og beståen. Fonden kan samtidig medvirke til udbredelse af bæredygtighed og Christianiaområdets værdier og muligheder, jf. stk. 2-4, t"
+   },
+   {
+    "url": "https://www.christiania.org/fonden/",
+    "citat": "Sekretariatet er etableret af Christianias Kontaktgruppe til at bistå Fonden Fristaden Christiania (herefter Fonden)",
+    "genfundet": true,
+    "kontekst": "t bæredygtigt grundlag, og at de på området værende arkitektoniske og kulturbærende faciliteter i videst muligt omfang bevares og udvikles. Fonden kan derudover bl.a. fremme etableringen af alternative forsyningssystemer i samarbejde med de aktører som er hjemmehørende på Christiania. Sekretariatet Sekretariatet er etableret af Christianias Kontaktgruppe til at bistå Fonden Fristaden Christiania (herefter Fonden), Kontaktgruppen og det øvrige Christiania med administrative opgaver, herunder forvaltning af; infrastruktur, bygningsmassen, boligprocedure, fondsøkonomi og påbud. Sekretariatet er ansvarlige for forberedelse og facilitering af flere interne møder på Christiania, samt møder med myndigheder og eks"
+   }
+  ],
+  "id": "a18-2377",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-fristaden-christiania",
+   "felt": "url",
+   "vaerdi": "ikke fundet"
+  },
+  "begrundelse": "Værdi fundet. Siden ligger på Christianias fælles websted christiania.org under menupunktet Fonden; et særskilt websted for fonden er ikke åbnet."
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.dokumenttyper",
+  "paastand": "kilde-stpk-erstatningsdomme: dokumenttyper = {\"liste\": [{\"type\": \"dom\", \"bindende\": \"ukendt\", \"note\": \"Dom i en sag fra Ankenævnet for Patienterstatningen, offentliggjort i fuld, anonymiseret form.\"}, {\"type\": \"referat af dom\", \"bindende\": \"ukendt\", \"note\": \"Kort referat af dommen.\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Titel på udgivelsen: Årsberetning – Ankenævnet for Patienterstatningen 2025 Udgivet af: Styrelsen for Patientklager",
+    "genfundet": true,
+    "kontekst": "ÅRSBERETNING Ankenævnet for Patienterstatningen 2025 ÅRSBERETNING 2025 │ 2 KOLOFON Titel på udgivelsen: Årsberetning – Ankenævnet for Patienterstatningen 2025 Udgivet af: Styrelsen for Patientklager Olof Palmes Allé 18 H 8200 Aarhus N Telefon: 72 33 05 00 E-post: stpk@stpk.dk Udgivelsesår: 2026 Version: 1.0 Versionsdato: Juni 2026 DU KAN LÆSE VORES ÅRSBERETNINGER FOR 2021-2025 HER > ÅRSBERETNING 2025 │ 3 INDHOLD 1. FORORD ........................................................................"
+   },
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang.",
+    "genfundet": true,
+    "kontekst": "et, som gør, at ankenævnet er nødt til at ÅRSBERETNING 2025 │ 22 vurdere, om der er grundlag for at genoptage sagen og eventuelt nå frem til et andet resultat i en ny afgørelse. Hvis sagsøger er tilfreds med vores nye afgørelse, vælger denne ofte at hæve sagen eller i hvert fald tilpasse påstanden. Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang. Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside. 4.8.6. Hjemtagne retssager Siden april 2023 har vi ført byretssager ved rettergangsfuldmægtige fra sekretariatet. I 2023 var antallet af nye sagsanlæg og ank"
+   }
+  ],
+  "id": "a18-0728",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "dokumenttyper",
+   "liste": []
+  },
+  "begrundelse": "Værdi fundet. Bindende virkning er ikke angivet."
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.identifikatorer",
+  "paastand": "kilde-stpk-erstatningsdomme: identifikatorer = {\"andet\": \"Dommene har rettens sagsnummer (BS-nummer), fx BS-22191/2023-ESB og BS-59488/2023-ROS.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/es2fcstz/esbjerg110925-anonymiseret-dom.pdf",
+    "citat": "DOM afsagt den 11. september 2025 Sag BS-22191/2023-ESB A (advokat Anne Katrine Bay) mod Ankenævnet for Patienterstatningen",
+    "genfundet": true,
+    "kontekst": "R ET T EN I E SB JE RG DOM afsagt den 11. september 2025 Sag BS-22191/2023-ESB A (advokat Anne Katrine Bay) mod Ankenævnet for Patienterstatningen Denne afgørelse er truffet af dommer Henrik Tosti. Sagens baggrund og parternes påstande Retten har modtaget sagen den 3. maj 2023. Sagen drejer sig om, der er grundlag for at tilsidesætte Ankenævnet for Patienterstatningens afgørelse af 21. november 2022. Ved afgørelsen fandt ankenævnet, at der ik"
+   },
+   {
+    "url": "https://www.stpk.dk/media/durgjl0s/roskilde191125.pdf",
+    "citat": "DOM afsagt den 19. november 2025 Sag BS-59488/2023-ROS A (advokat Cecilie Christophersen Ravn) mod Ankenævnet for Patienterstatningen",
+    "genfundet": true,
+    "kontekst": "R ET TEN I R O SK ILD E DOM afsagt den 19. november 2025 Sag BS-59488/2023-ROS A (advokat Cecilie Christophersen Ravn) mod Ankenævnet for Patienterstatningen Denne afgørelse er truffet af dommer Thomas Smed. Sagens baggrund og parternes påstande Retten har modtaget sagen den 1. december 2023. A Sagen drejer sig for retten om, hvorvidt er berettiget til erstatning i medfør af § 20, stk. 1, nr. 3 eller nr. 4 i lov om klage- og erstatningsadgang inden for "
+   },
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang.",
+    "genfundet": true,
+    "kontekst": " │ 22 vurdere, om der er grundlag for at genoptage sagen og eventuelt nå frem til et andet resultat i en ny afgørelse. Hvis sagsøger er tilfreds med vores nye afgørelse, vælger denne ofte at hæve sagen eller i hvert fald tilpasse påstanden. Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang. Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside. 4.8.6. Hjemtagne retssager Siden april 2023 har vi ført byretssager ved rettergangsfuldmægtige fra sekretariatet. I 2023 var antallet af nye sagsanlæg og ank"
+   }
+  ],
+  "id": "a18-0731",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet. Samlingen har intet eget nummer, der er set; det er rettens sagsnummer."
+ },
+ {
+  "hvor": "rettelse tilsyn-paragraf-71-tilsynet.identifikatorer",
+  "paastand": "tilsyn-paragraf-71-tilsynet: identifikatorer = {\"andet\": \"Tilsynets bilag og spørgsmål er nummereret efter folketingssamling, fx »§ 71-tilsynet alm. del – bilag 13, folketingsåret 2025-26, 1. samling« og »§ 71-tilsynet alm. del – svar på spørgsmål 1, folketingsåret 2025-26, 1. samling«.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+    "citat": "Se § 71-tilsynet alm. del – svar på spørgsmål 1, folketingsåret 2025-26, 1. samling.",
+    "genfundet": true,
+    "kontekst": "også vægt på, at den enkelte patient bl.a. havde ret til adgang til frisk luft og til en daglig samtale med kvalificeret personale. Det blev oplyst, at hverken sundhedsloven eller lov om tvang i psykiatrien indeholder konkrete bestemmelser om socialpædagogisk støtte under indlæggelse i psykiatrien. Se § 71-tilsynet alm. del – svar på spørgsmål 1, folketingsåret 2025-26, 1. samling. 4.2 Tvangsanbragte børns mulighed for at have et fritidsjob og oprettelse af bankkonto Tilsynet spurgte erhvervsministeren, om ministeren, med bidrag fra Justitsministeriet vedrørende regelgrundlaget i værgemålsloven, ville oplyse, hvordan ministeren vil sikre, at tvangsanbragte børn har samme mul"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+    "citat": "Se § 71-tilsynet alm. del – bilag 13, folketingsåret 2025-26, 1. samling.",
+    "genfundet": true,
+    "kontekst": "nke om forsøg på indsmugling. Ved mistanke om forsøg herpå, afsøges udendørsarealerne grundigt, inden de unge får adgang til dem. I enkelte tilfælde, hvor der er massiv forekomst af forsøg på indsmugling, kan de unge afskæres fra at benytte udendørsarealerne med undtagelse af de indre gårdområder.« Se § 71-tilsynet alm. del – bilag 13, folketingsåret 2025-26, 1. samling. 6.2 Psykiatrisk Center Nordsjælland om 1-årsopfølgning på anmeldt tilsynsbesøg den 1. marts 2024 på Psykiatrisk Center Nordsjælland i Hillerød Den 4. november 2025 har tilsynet anmodet Psykiatrisk Center Nordsjælland om oplysninger om udviklingen siden tilsynsbesøget og konkret stillet følgende sp"
+   }
+  ],
+  "id": "a18-1742",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-paragraf-71-tilsynet",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet i årsberetningen: nummerering af bilag og spørgsmål."
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.adgang",
+  "paastand": "tilsyn-statsrevisorerne: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Rigsrevisionen viser Statsrevisorernes bemærkning til en beretning som tekst på beretningens side, og hele beretningen kan hentes som PDF.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager",
+    "citat": "Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00.",
+    "genfundet": true,
+    "kontekst": "rriere Til Folketinget Du er her: Forside Beretninger og notater Beretninger og notater Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000. Når du har fundet den sag, der interesserer dig, kan du se, om den er afsluttet, eller om vi fortsat følger den. Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00. Søg Søg Ryd Vælg år 2026 (28) 2025 (30) 2024 (33) 2023 (28) 2022 (35) 2021 (29) 2020 (33) 2019 (28) 2018 (30) 2017 (27) 2016 og ældre (499) Kontakt Rigsrevisionen Landgreven 4 1301 København K T: 33 92 84 00 E: info@rigsrevisionen.dk Mandag-fredag: 9.00-16.00​ CVR-nr.: 77806113 EAN-nr.: 5798000016"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+    "citat": "Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning:",
+    "genfundet": true,
+    "kontekst": "t er konsekvensen, at regionerne udbetaler tilskud til medicin, hvor effekten for patienterne ifølge ministeriet ikke står mål med prisen. Rigsrevisionen har selv taget initiativ til undersøgelsen i oktober 2025. Kort fortalt (PDF) Hele beretningen (PDF) Statsrevisorernes bemærkning til beretningen Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning: \"Sundheds- og Kirkeministeriet giver for nogle typer af medicin et klausuleret tilskud. Det er et tilskud, hvor ministeriet har fastsat betingelser for, hvilke patientgrupper der har ret til at få tilskuddet. Ministeriet skal følge med i brugen af tilskud til medicinen og kan revurdere betingelser"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+    "citat": "Kort fortalt (PDF) Hele beretningen (PDF)",
+    "genfundet": true,
+    "kontekst": " afhængighedsskabende medicin, samtidig med at der er tegn på muligt misbrug. Samlet set er konsekvensen, at regionerne udbetaler tilskud til medicin, hvor effekten for patienterne ifølge ministeriet ikke står mål med prisen. Rigsrevisionen har selv taget initiativ til undersøgelsen i oktober 2025. Kort fortalt (PDF) Hele beretningen (PDF) Statsrevisorernes bemærkning til beretningen Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning: \"Sundheds- og Kirkeministeriet giver for nogle typer af medicin et kl"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/Media/639319837311886536/sr0526.pdf",
+    "citat": "Rigsrevisionens beretning afgivet til Folketinget med Statsrevisorernes bemærkninger",
+    "genfundet": true,
+    "kontekst": "December 2026 — 5/2026 Rigsrevisionens beretning afgivet til Folketinget med Statsrevisorernes bemærkninger Forvaltning af tilskud til medicin 5/2026 Beretning om forvaltning af tilskud til medicin Statsrevisorerne fremsender denne beretning med deres bemærkninger til Folketinget og vedkommende minister, jf. § 3 i lov om statsrevisorerne og § 18, stk. 1, i lov om revisionen af statens regnskaber m.m. Køb"
+   }
+  ],
+  "id": "a18-1736",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet; dokumenterne vises af Rigsrevisionen. Statsrevisorernes egen side på ft.dk er ikke læst."
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.identifikatorer",
+  "paastand": "tilsyn-statsrevisorerne: identifikatorer = {\"andet\": \"De beretninger, Statsrevisorerne behandler og knytter bemærkninger til, har numre af formen nummer/år, fx beretning nr. 5/2026 og nr. 22/2025.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+    "citat": "Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin",
+    "genfundet": true,
+    "kontekst": "t er konsekvensen, at regionerne udbetaler tilskud til medicin, hvor effekten for patienterne ifølge ministeriet ikke står mål med prisen. Rigsrevisionen har selv taget initiativ til undersøgelsen i oktober 2025. Kort fortalt (PDF) Hele beretningen (PDF) Statsrevisorernes bemærkning til beretningen Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning: \"Sundheds- og Kirkeministeriet giver for nogle typer af medicin et klausuleret tilskud. Det er et tilskud, hvor ministeriet har fastsat betingelser for, hvilke patientgrupper der har ret til at få tilskuddet. Ministeriet sk"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/sep/beretning-om-forvaltning-af-tilladelser-til-og-tilsyn-med-havbrug",
+    "citat": "Den 7. september 2026 behandlede Statsrevisorerne Beretning nr. 22/2025 om forvaltning af tilladelser til og tilsyn med havbrug",
+    "genfundet": true,
+    "kontekst": "r er mindre restriktive krav til havbrugenes forurening, hvilket kan skade det omkringliggende havmiljø. Rigsrevisionen har igangsat undersøgelsen i november 2025 på baggrund af en anmodning fra Statsrevisorerne. Kort fortalt (PDF) Hele beretningen (PDF) Statsrevisorernes bemærkning til beretningen Den 7. september 2026 behandlede Statsrevisorerne Beretning nr. 22/2025 om forvaltning af tilladelser til og tilsyn med havbrug Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning: \"Et havbrug er opdræt af fisk i bure på havet. I Danmark er der 19 havbrug, som opdrætter ca. 10.000 tons regnbueørreder om året. Havbrugene har eksisteret siden starten af 1990’erne. Havbrug udleder bl.a. kvælstof, fosfor,"
+   }
+  ],
+  "id": "a18-1737",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet: nummereringen af de beretninger, bemærkningerne knytter sig til. CVR-nummer er ikke set."
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.opdatering",
+  "paastand": "tilsyn-statsrevisorerne: opdatering = {\"frekvens\": \"Statsrevisorerne mødes en gang om måneden undtagen i juli; deres bemærkninger kan ses på offentliggørelsesdagen, når mødet er slut.\", \"versionshistorik\": \"Rigsrevisionen viser de beretninger og notater, den har offentliggjort siden 2000.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.rigsrevisionen.dk/statsrevisorerne",
+    "citat": "Kollegiet består af 6 politikere, som er valgt for en 4-års periode, uafhængigt af folketingsvalg. De mødes én gang om måneden (bortset fra juli).",
+    "genfundet": true,
+    "kontekst": "er til Statsrevisorerne. Rigsrevisionen afgiver beretninger og notater til Statsrevisorerne. Statsrevisorerne bidrager med deres bemærkning til beretningen. Det er altså Statsrevisorerne, der vurderer, hvor kritisk en beretning anses for at være. Statsrevisorerne er udpeget af Folketingets partier. Kollegiet består af 6 politikere, som er valgt for en 4-års periode, uafhængigt af folketingsvalg. De mødes én gang om måneden (bortset fra juli). Statsrevisorerne udtaler sig til offentligheden om, hvilke initiativer der bør ske på baggrund af Rigsrevisionens beretninger og notater. Statsrevisorerne benytter sig af en kritikskala , når de vurderer kritikniveauet i bemærkningen. Statsrevisorkollegiet består af: Stephanie Lose (V), formand L"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager",
+    "citat": "Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00.",
+    "genfundet": true,
+    "kontekst": "rriere Til Folketinget Du er her: Forside Beretninger og notater Beretninger og notater Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000. Når du har fundet den sag, der interesserer dig, kan du se, om den er afsluttet, eller om vi fortsat følger den. Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00. Søg Søg Ryd Vælg år 2026 (28) 2025 (30) 2024 (33) 2023 (28) 2022 (35) 2021 (29) 2020 (33) 2019 (28) 2018 (30) 2017 (27) 2016 og ældre (499) Kontakt Rigsrevisionen Landgreven 4 1301 København K T: 33 92 84 00 E: info@rigsrevisionen.dk Mandag-fredag: 9.00-16.00​ CVR-nr.: 77806113 EAN-nr.: 5798000016"
+   },
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager",
+    "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000.",
+    "genfundet": true,
+    "kontekst": "Revisionssager | Rigsrevisionen Spring hovednavigationen over Nyheder Om os Giv os et praj Kontakt English menu Beretninger og notater Nu undersøger vi Sådan arbejder vi Job og karriere Til Folketinget Du er her: Forside Beretninger og notater Beretninger og notater Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000. Når du har fundet den sag, der interesserer dig, kan du se, om den er afsluttet, eller om vi fortsat følger den. Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00. Søg Søg Ryd Vælg år 20"
+   }
+  ],
+  "id": "a18-1739",
+  "udfald": "rettet",
+  "foer": {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet. Statsrevisorernes egen side på ft.dk er ikke læst."
+ },
+ {
+  "hvor": "fond-fristaden-christiania.dokumenttyper",
+  "paastand": "Fonden Fristaden Christiania: {\"id\": \"fond-fristaden-christiania\", \"felt\": \"dokumenttyper\", \"liste\": []}",
+  "belaeg": [],
+  "id": "a18-2376",
+  "udfald": "ikke-fundet",
+  "mangler": "Ingen dokumenttyper, fonden udsteder, er nævnt på en officiel side.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/?p=754"
+  ],
+  "begrundelse": "Fondens side har formål og sekretariat, men ingen liste over dokumenter."
+ },
+ {
+  "hvor": "fond-fristaden-christiania.adgang",
+  "paastand": "Fonden Fristaden Christiania: {\"id\": \"fond-fristaden-christiania\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-2378",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til fondens dokumenter.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/"
+  ],
+  "begrundelse": "Fondens side viser ingen dokumenter eller dokumentliste."
+ },
+ {
+  "hvor": "fond-fristaden-christiania.identifikatorer",
+  "paastand": "Fonden Fristaden Christiania: {\"id\": \"fond-fristaden-christiania\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2379",
+  "udfald": "ikke-fundet",
+  "mangler": "Fondens CVR-nummer på en side, der kan hentes.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf",
+   "https://www.civilstyrelsen.dk/Media/E/C/Fonden_Fristaden_Christiania_IN_01733_tilladelse.pdf"
+  ],
+  "begrundelse": "CVR 34 20 30 83 sås kun i søgeuddrag af årsrapporter på ft.dk, som afviser værktøjet."
+ },
+ {
+  "hvor": "fond-fristaden-christiania.opdatering",
+  "paastand": "Fonden Fristaden Christiania: {\"id\": \"fond-fristaden-christiania\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2381",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte fonden udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.christiania.org/fonden/",
+   "https://www.christiania.org/"
+  ],
+  "begrundelse": "Ingen ord om opdatering eller dækket periode."
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.hjemmel",
+  "paastand": "Domme fra erstatningsområdet (stpk.dk): {\"id\": \"kilde-stpk-erstatningsdomme\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager.",
+    "genfundet": true,
+    "kontekst": "et, som gør, at ankenævnet er nødt til at ÅRSBERETNING 2025 │ 22 vurdere, om der er grundlag for at genoptage sagen og eventuelt nå frem til et andet resultat i en ny afgørelse. Hvis sagsøger er tilfreds med vores nye afgørelse, vælger denne ofte at hæve sagen eller i hvert fald tilpasse påstanden. Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang. Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside. 4.8.6. Hjemtagne rets"
+   }
+  ],
+  "id": "a18-0727",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at dommene skal offentliggøres eller føres hos Styrelsen for Patientklager.",
+  "soegt": [
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/afgorelser-og-domme/"
+  ],
+  "begrundelse": "Årsberetningen siger, at domme offentliggøres, men nævner ingen regel."
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.url",
+  "paastand": "Domme fra erstatningsområdet (stpk.dk): {\"id\": \"kilde-stpk-erstatningsdomme\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang.",
+    "genfundet": true,
+    "kontekst": " │ 22 vurdere, om der er grundlag for at genoptage sagen og eventuelt nå frem til et andet resultat i en ny afgørelse. Hvis sagsøger er tilfreds med vores nye afgørelse, vælger denne ofte at hæve sagen eller i hvert fald tilpasse påstanden. Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang. Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside. 4.8.6. Hjemtagne retssager Siden april 2023 har vi ført byretssager ved rettergangsfuldmægtige fra sekretariatet. I 2023 var antallet af nye sagsanlæg og ank"
+   }
+  ],
+  "id": "a18-0729",
+  "udfald": "ikke-fundet",
+  "mangler": "Adressen på en samlet side med dommene.",
+  "soegt": [
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/afgorelser-og-domme/"
+  ],
+  "begrundelse": "Årsberetningen siger, at dommene ligger på styrelsens hjemmeside, uden adresse; oversigten over afgørelser og domme har ingen indgang til dem."
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.licens",
+  "paastand": "Domme fra erstatningsområdet (stpk.dk): {\"id\": \"kilde-stpk-erstatningsdomme\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0732",
+  "udfald": "ikke-fundet",
+  "mangler": "Stpk.dk's egne vilkår for genbrug af dommene.",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/",
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf"
+  ],
+  "begrundelse": "Sidens bundlinje har kun tilgængelighed, privatliv og cookies; årsberetningen har ingen vilkår."
+ },
+ {
+  "hvor": "org-certificeringsorganer.url",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0322",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for gruppen af certificeringsorganer.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "hvor": "org-certificeringsorganer.adgang",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0323",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til organernes dokumenter.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0324",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer for gruppen.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "hvor": "org-certificeringsorganer.licens",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"licens\", \"tekst\": \"Ikke undersøgt.\"}",
+  "belaeg": [],
+  "id": "a18-0325",
+  "udfald": "ikke-fundet",
+  "mangler": "Fælles vilkår for genbrug.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "hvor": "org-certificeringsorganer.opdatering",
+  "paastand": "Akkrediterede certificeringsorganer for brandrådgivere (og statikere): {\"id\": \"org-certificeringsorganer\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0326",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-statikere",
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "Søgning: DANAK akkrediterede certificeringsorganer for brandrådgivere og statikere"
+  ],
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"dokumenttyper\", \"liste\": []}",
+  "belaeg": [],
+  "id": "a18-1163",
+  "udfald": "ikke-fundet",
+  "mangler": "Dokumenttyper, udbyderne som gruppe udsteder.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1164",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for udbyderne.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1165",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1166",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "paastand": "DNS-tjenesteudbydere og topdomænenavneadministratorer: {\"id\": \"org-dns-topdomaeneudbydere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1168",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed."
+ },
+ {
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"dokumenttyper\", \"liste\": []}",
+  "belaeg": [],
+  "id": "a18-1053",
+  "udfald": "ikke-fundet",
+  "mangler": "Dokumenttyper, teleudbyderne som gruppe udsteder.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "hvor": "org-teleudbydere.url",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1054",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for teleudbyderne.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "hvor": "org-teleudbydere.adgang",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1055",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "hvor": "org-teleudbydere.identifikatorer",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1056",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "hvor": "org-teleudbydere.opdatering",
+  "paastand": "Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): {\"id\": \"org-teleudbydere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1058",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "Ingen anden kilde åbnet: gruppen er en lovbestemt kategori af virksomheder uden fælles organisation."
+  ],
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation."
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.url",
+  "paastand": "Civilforsvarsstyrelsen: {\"id\": \"sty-civilforsvarsstyrelsen\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0485",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet."
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.adgang",
+  "paastand": "Civilforsvarsstyrelsen: {\"id\": \"sty-civilforsvarsstyrelsen\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0486",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "paastand": "Civilforsvarsstyrelsen: {\"id\": \"sty-civilforsvarsstyrelsen\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen.",
+    "genfundet": true,
+    "kontekst": "elsen I 1989 brød Berlinmuren sammen, og i 1991 ophørte Sovjetunionen med at eksistere. Det vurderedes, at behovet for at opretholde en organisation, der var møntet på at yde civil beskyttelse i en krigssituation, forsvandt. Civilforsvarsloven og brandloven blev afløst af beredskabsloven i 1993, og Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen. I 2004 flyttede Beredskabsstyrelsen ressortministerium fra Indenrigsministeriet til Forsvarsministeriet. I 2018 blev Beredskabsstyrelsen omfattet af et forsvarsforliget 2018-2023. Det var første gang, Beredskabsstyrelsen blev omfattet af et forsvarsforlig, og det var med det seksårige forlig også "
+   }
+  ],
+  "id": "a18-0487",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "soegt": [
+   "https://www.brs.dk/da/om-os/historie/",
+   "Søgning: Statens Brandinspektion Civilforsvarsstyrelsen arkiv, forgængere"
+  ],
+  "begrundelse": "Beredskabsstyrelsens historie nævner sammenlægningen, men ingen numre."
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.licens",
+  "paastand": "Civilforsvarsstyrelsen: {\"id\": \"sty-civilforsvarsstyrelsen\", \"felt\": \"licens\", \"tekst\": \"Ikke undersøgt.\"}",
+  "belaeg": [],
+  "id": "a18-0488",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår."
+ },
+ {
+  "hvor": "sty-planstyrelsen.url",
+  "paastand": "Planstyrelsen: {\"id\": \"sty-planstyrelsen\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0558",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i begyndelsen af 1990'erne; en søgning viste ingen officiel side for styrelsen."
+ },
+ {
+  "hvor": "sty-planstyrelsen.adgang",
+  "paastand": "Planstyrelsen: {\"id\": \"sty-planstyrelsen\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0559",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "paastand": "Planstyrelsen: {\"id\": \"sty-planstyrelsen\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0560",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "soegt": [
+   "Søgning: Planstyrelsen Miljøministeriet nedlagt, styrelsens arkiv, publikationer og historie"
+  ],
+  "begrundelse": "Søgningen viste ingen officiel side om styrelsens numre."
+ },
+ {
+  "hvor": "sty-planstyrelsen.licens",
+  "paastand": "Planstyrelsen: {\"id\": \"sty-planstyrelsen\", \"felt\": \"licens\", \"tekst\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0561",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt; der er intet eget websted med vilkår."
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.url",
+  "paastand": "Statens Brandinspektion: {\"id\": \"sty-statens-brandinspektion\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-0570",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet."
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.adgang",
+  "paastand": "Statens Brandinspektion: {\"id\": \"sty-statens-brandinspektion\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-0571",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet."
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "paastand": "Statens Brandinspektion: {\"id\": \"sty-statens-brandinspektion\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen.",
+    "genfundet": true,
+    "kontekst": "elsen I 1989 brød Berlinmuren sammen, og i 1991 ophørte Sovjetunionen med at eksistere. Det vurderedes, at behovet for at opretholde en organisation, der var møntet på at yde civil beskyttelse i en krigssituation, forsvandt. Civilforsvarsloven og brandloven blev afløst af beredskabsloven i 1993, og Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen. I 2004 flyttede Beredskabsstyrelsen ressortministerium fra Indenrigsministeriet til Forsvarsministeriet. I 2018 blev Beredskabsstyrelsen omfattet af et forsvarsforliget 2018-2023. Det var første gang, Beredskabsstyrelsen blev omfattet af et forsvarsforlig, og det var med det seksårige forlig også "
+   }
+  ],
+  "id": "a18-0572",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller registernummer for inspektionen.",
+  "soegt": [
+   "https://www.brs.dk/da/om-os/historie/",
+   "https://www.retsinformation.dk/eli/lta/1987/929"
+  ],
+  "begrundelse": "Historiesiden og bekendtgørelsens stamoplysninger giver intet nummersystem for inspektionen."
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.licens",
+  "paastand": "Statens Brandinspektion: {\"id\": \"sty-statens-brandinspektion\", \"felt\": \"licens\", \"tekst\": \"Ikke undersøgt.\"}",
+  "belaeg": [],
+  "id": "a18-0573",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1573",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles side for de kommunale borgerrådgivere.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1574",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformen for borgerrådgiverne som gruppe.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1575",
+  "udfald": "ikke-fundet",
+  "mangler": "Et fælles nummersystem.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "paastand": "Borgerrådgivere (kommunale borgerrådgiverfunktioner): {\"id\": \"tilsyn-borgerraadgivere\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1577",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte borgerrådgiverne som gruppe udgiver noget.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser"
+  ],
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune."
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.url",
+  "paastand": "§ 71-tilsynet (Folketingets Tilsyn i henhold til grundlovens § 71): {\"id\": \"tilsyn-paragraf-71-tilsynet\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1740",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; årsberetningen henviser til Folketingets hjemmeside, og en søgning viste kun ft.dk."
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.adgang",
+  "paastand": "§ 71-tilsynet (Folketingets Tilsyn i henhold til grundlovens § 71): {\"id\": \"tilsyn-paragraf-71-tilsynet\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1741",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; de endelige tilsynsrapporter ligger dér."
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "paastand": "§ 71-tilsynet (Folketingets Tilsyn i henhold til grundlovens § 71): {\"id\": \"tilsyn-paragraf-71-tilsynet\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1744",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte tilsynet udgiver eller opdaterer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/ft/20252SS00001",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9299"
+  ],
+  "begrundelse": "Årsberetningen gælder ét folketingsår, men siger ikke, hvor ofte der udgives."
+ },
+ {
+  "hvor": "tilsyn-statsrevisorerne.url",
+  "paastand": "Statsrevisorerne: {\"id\": \"tilsyn-statsrevisorerne\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1735",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; statsrevisorerne.dk og Rigsrevisionens link fører til ft.dk."
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.url",
+  "paastand": "Udvalget vedrørende Efterretningstjenesterne: {\"id\": \"tilsyn-udvalget-vedroerende-efterretningstjenesterne\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [],
+  "id": "a18-1746",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; en søgning viste ingen anden side for udvalget."
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.adgang",
+  "paastand": "Udvalget vedrørende Efterretningstjenesterne: {\"id\": \"tilsyn-udvalget-vedroerende-efterretningstjenesterne\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [],
+  "id": "a18-1747",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; udvalgets egne dokumentlister ligger dér."
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "paastand": "Udvalget vedrørende Efterretningstjenesterne: {\"id\": \"tilsyn-udvalget-vedroerende-efterretningstjenesterne\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1748",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for udvalgets beretninger med to eksempler.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2014/937",
+   "https://www.retsinformation.dk/eli/ft/20101SS00002",
+   "Søgning: Udvalget vedrørende Efterretningstjenesterne, egen side og årlig beretning (kun ft.dk og Retsinformation)"
+  ],
+  "begrundelse": "Den ene læste beretning viser intet eget nummer i teksten."
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "paastand": "Udvalget vedrørende Efterretningstjenesterne: {\"id\": \"tilsyn-udvalget-vedroerende-efterretningstjenesterne\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed",
+    "genfundet": true,
+    "kontekst": "ngstjeneste. Stk. 3. Regeringen underretter udvalget, hvis en henstilling fra Tilsynet med Efterretningstjenesterne ikke følges. § 3. Udvalget kan enten mundtligt eller skriftligt over for regeringen tilkendegive sin opfattelse vedrørende de spørgsmål, som tages under behandling i udvalget. Stk. 2. Udvalget kan afgive beretning til Folketinget om sin virksomhed, herunder om, hvilke emner der har været under behandling i udvalget. Beretningen kan offentliggøres. § 4. Den bevillingsmæssige kontrol med efterretningstjenesterne er ikke omfattet af udvalgets indseende. Udvalget kan dog i forbindelse med indhentning af oplysninger hos regeringen blive gjort bek",
+    "paragraf": "§ 3"
+   }
+  ],
+  "id": "a18-1750",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvor ofte udvalget udgiver eller opdaterer.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2014/937",
+   "https://www.retsinformation.dk/eli/ft/20101SS00002"
+  ],
+  "begrundelse": "Loven siger, at udvalget kan afgive beretning, uden frekvens."
+ }
+]

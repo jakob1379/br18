@@ -1,0 +1,136 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "huller": [],
+ "kanter": [
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-biblioteksafgiftsnaevnet",
+   "beskrivelse": "Biblioteksafgiftsnævnet står på Kulturministeriets liste over nævn under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg",
+     "citat": "Se oversigt over alle nævn under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Oversigt over nævn. Klik og læs mere om hver enkelt. Navn Status Biblioteksafgiftsnævnet Nævn"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "tilsyn",
+   "to": "org-energimaerkningsfirmaer",
+   "beskrivelse": "Energistyrelsen fører tilsyn efter bekendtgørelsen (BEK 549/2023 § 37) og gennemfører tilsyn med kvaliteten, bl.a. risikobaseret, hvor udvalgte energimærkninger kontrolleres af en teknisk revisor eller ved skrivebordskontrol.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "§ 37. Energistyrelsen fører tilsyn med overholdelsen af lov om fremme af energibesparelser i bygninger og denne bekendtgørelse. Stk. 2. Energistyrelsen gennemfører tilsyn med kvaliteten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Energistyrelsen kan i forbindelse med en klagesag efter § 38 og i sager om tilsyn med kvaliteten efter § 37 påbyde det certificerede energimærkningsfirma at berigtige fejl og mangler i en energimærkning"
+    },
+    {
+     "url": "https://ens.dk/media/423/download",
+     "citat": "Valideringen kombineres med risikobaseret tilsyn, hvor kontrolkræfterne fokuseres på at lokalisere og kontrollere de energimærkninger, hvor der er indikation af fejl inden for specifikke kontrolområder."
+    },
+    {
+     "url": "https://ens.dk/media/423/download",
+     "citat": "foretaget af en energikonsulent udpeget af Energistyrelsen (teknisk revisor) eller ved en skrivebordskontrol."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "kilde-emo",
+   "beskrivelse": "Energimærkninger opbevares i Energistyrelsens database for energimærkninger; data gives via API i EMOData-servicen.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/media/423/download",
+     "citat": "Energimærkninger, der udstedes til bygningsejere, opbevares i Energistyrelsens database for energimærkninger."
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+     "citat": "Energistyrelsen har udviklet flere værktøjer, der understøtter energimærkningen af bygninger med forskellige data og statistik."
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+     "citat": "EMOData-servicen giver adgang til energimærkningsdata via API’er."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "vejl-ens-energivejledninger",
+   "beskrivelse": "Energistyrelsen udgiver retningslinjer for energikonsulenter i 'Håndbog for energikonsulenter'.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Energistyrelsens retningslinjer for energikonsulenter fremgår af 'Håndbog for energikonsulenter'"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bv-sbi-anvisninger",
+   "felt": "licens",
+   "tekst": "Molios salgsbetingelser (revideret december 2025), som anvisninger.dk linker til: »Mekanisk, fotografisk, digital eller anden gengivelse af vores produkter og ydelser, såvel papirudgaver som de digitale eller dele deraf, er ikke tilladt.« og »Det er ikke tilladt at foretage tekst- eller datamining af digitale værktøjer, data, tekster, bøger og andre produkter eller ydelser, som Molio stiller til rådighed.« Adgang på anvisninger.dk sker ved abonnement: Basis (gratis, 25 anvisninger) eller Pro (betalt, 180+).",
+   "belaeg": [
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Mekanisk, fotografisk, digital eller anden gengivelse af vores produkter og ydelser, såvel papirudgaver som de digitale eller dele deraf, er ikke tilladt."
+    },
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Det er ikke tilladt at foretage tekst- eller datamining af digitale værktøjer, data, tekster, bøger og andre produkter eller ydelser, som Molio stiller til rådighed."
+    },
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Specielt ved Anvisninger.dk Abonnementet starter ved bestilling og løber 12 måneder ad gangen med automatisk årlig fornyelse."
+    },
+    {
+     "url": "https://molio.dk/support/information/salgsbetingelser/",
+     "citat": "Revideret december 2025. Generelt Molio Lyskær 1"
+    },
+    {
+     "url": "https://www.anvisninger.dk/priser",
+     "citat": "Copyright © 2026 Anvisninger.dk Salgsbetingelser"
+    },
+    {
+     "url": "https://www.anvisninger.dk/priser",
+     "citat": "Et Basis abonnement er gratis og giver dig: - Adgang til 25 frit tilgængelige anvisninger"
+    },
+    {
+     "url": "https://www.anvisninger.dk/priser",
+     "citat": "Et betalt Pro abonnement giver dig: - Fuld adgang til alle 180+ digitale SBi-anvisninger"
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "adgang",
+   "note": "InfoCuria giver adgang til domme, forslag til afgørelser, kendelser, processkrifter, sagsresuméer og pressemeddelelser på alle 24 officielle EU-sprog. Søgningen har bl.a. boolske operatorer og filtrering. Ingen API eller bulk-download er set. PDF stammer fra den tidligere registrering og er ikke set direkte.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "users can find everything from judgments, Opinions and orders to procedural documents, case summaries, and press releases."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "InfoCuria is now available in all 24 official EU languages, enabling users to search and browse in their language of choice."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+     "citat": "Features such as automatic suggestions, approximate search, Boolean operators, filtering, refinement of results and text highlighting"
+    }
+   ]
+  }
+ ],
+ "noter": "sty-energistyrelsen-kanterne: apply hæver ikke verificerede kanter, så de døde ens.dk:443-kilder skal fjernes i hånden (se statusfilen)."
+}

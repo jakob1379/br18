@@ -1,0 +1,142 @@
+[
+ {
+  "node": "std-ds-432",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme forløb, nu med DS' egne kilder. 1994, 2000 og tillæg udeladt af teksten: ikke citeret. Molio-kilden giver 404."
+ },
+ {
+  "node": "std-ds-469",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fast revurderingsinterval findes. 1991 og gamle tillæg ikke citerbare. Webshoppen har ifølge søgning et Till.1:2026, som siden ikke kan citeres for."
+ },
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Løbende' var uden kilde; DS oplyser revurdering mindst hvert femte år."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Frit download og webservice findes for COR-udgaven."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. Fri brug er kun angivet for COR, ikke for hele ordbogsteksten."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Årlig opdatering er angivet."
+ },
+ {
+  "node": "raad-dansk-sprognaevn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. HTML, PDF og frit download."
+ },
+ {
+  "node": "raad-dansk-sprognaevn",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: nævnet udgiver dokumenter med © og et frit ordregister."
+ },
+ {
+  "node": "raad-dansk-sprognaevn",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, Guides og Praksisnyt, persondatapolitik, tilgængelighedserklæring (tom skabelon), sitemap og websøgning uden vilkår eller ophavsretstekst."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Ingen frekvensord; datoer gengivet."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, Om, Lovgivning, Cookies, sitemap og websøgning uden vilkår eller ophavsretstekst; persondatasiden ligger hos Fødevarestyrelsen."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Ingen frekvensord; datoer gengivet."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "HTML via sparenergi.dk udgår (værktøjet hedder Tjek Energimærke og viser ikke citerbar tekst). Brugerkonto og PDF tilføjet."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Versionshistorik udfyldt (2006). Nyere frekvenstal ikke fundet."
+ },
+ {
+  "node": "naevn-ankenaevnet-paa-energiomraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, Om ankenævnet, Privatlivspolitik, Cookies, Presse, sitemap og websøgning uden vilkår eller ophavsretstekst."
+ },
+ {
+  "node": "naevn-ankenaevnet-paa-energiomraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden-kilder erstattet af egen side; historik går til 2005, ikke 'ingen'."
+ }
+]

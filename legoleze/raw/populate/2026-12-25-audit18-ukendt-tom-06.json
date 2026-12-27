@@ -1,0 +1,575 @@
+{
+ "omraade": "audit18-ukendt-tom-06",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "Også fra de tidligere selskaber EKF, Vækstfonden og Danmarks Grønne Investeringsfond."
+    },
+    {
+     "type": "halvårsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "åbenhedsliste",
+     "bindende": "ukendt",
+     "note": "Lister over fondens aktiviteter."
+    },
+    {
+     "type": "produktvilkår",
+     "bindende": "ukendt",
+     "note": "Vilkår for nogle af fondens produkter, gældende og historiske."
+    },
+    {
+     "type": "politik",
+     "bindende": "ukendt",
+     "note": ""
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eifo.dk/om-os/aarsrapporter",
+     "citat": "På denne side kan du læse de nyeste årsrapporter fra EIFO og fra de tre tidligere selskaber EKF Danmarks Eksportkredit, Vækstfonden og Danmarks Grønne Investeringsfond."
+    },
+    {
+     "url": "https://eifo.dk/om-os/aarsrapporter",
+     "citat": "Danmarks Eksport- og Investeringsfond - Halvårsrapport 2026"
+    },
+    {
+     "url": "https://eifo.dk/vores-arbejde/aabenhedslister",
+     "citat": "Her kan du løbende finde lister over EIFOs seneste aktiviteter."
+    },
+    {
+     "url": "https://eifo.dk/footer-politikker/vilkaar",
+     "citat": "Find gældende og historiske vilkår for nogle af EIFOs produkter ved at vælge en kategori herunder."
+    },
+    {
+     "url": "https://eifo.dk/om-os/aarsrapporter",
+     "citat": "Politikker Her kan du finde og læse vores forskellige politikker."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Åbenhedslister og årsrapporter hentes fra fondens websted; åbenhedslisterne er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://eifo.dk/vores-arbejde/aabenhedslister",
+     "citat": "Her kan du løbende finde lister over EIFOs seneste aktiviteter."
+    },
+    {
+     "url": "https://eifo.dk/media/fdyomx3d/eifo-aabenhedslister-14-dec-uge-51-2026.pdf",
+     "citat": "Åbenhedslister Offentliggørelsesdato 14-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 43478206",
+   "belaeg": [
+    {
+     "url": "https://eifo.dk/om-os/aarsrapporter",
+     "citat": "© Danmarks Eksport- og Investeringsfond CVR: DK43478206"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "felt": "opdatering",
+   "frekvens": "hver 14. dag (åbenhedslisterne over fondens aktiviteter)",
+   "versionshistorik": "Data om fondens aktiviteter er offentliggjort siden 1. oktober 2024.",
+   "belaeg": [
+    {
+     "url": "https://eifo.dk/vores-arbejde/aabenhedslister",
+     "citat": "Listerne vil blive offentliggjort hver 14. dag."
+    },
+    {
+     "url": "https://eifo.dk/vores-arbejde/aabenhedslister",
+     "citat": "Siden den 1. oktober 2024 har EIFO offentliggjort data på alle vores aktiviteter."
+    }
+   ]
+  },
+  {
+   "id": "org-danpilot",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "halvårsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "ESG-rapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "politik",
+     "bindende": "ukendt",
+     "note": "Virksomhedens egne politikker."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.danpilot.dk/da-dk/about",
+     "citat": "Få indsigt i DanPilots resultater, udvikling og samfundsopgave gennem vores årsrapporter, nøgletal og øvrige publikationer."
+    },
+    {
+     "url": "https://www.danpilot.dk/da-dk/about",
+     "citat": "Seneste rapporter Halvårsrapport 2026 Se rapport Årsrapport 2025 Se rapport"
+    },
+    {
+     "url": "https://www.danpilot.dk/da-dk/about",
+     "citat": "ESG Rapport 2025 Se rapport"
+    },
+    {
+     "url": "https://www.danpilot.dk/da-dk/about",
+     "citat": "Vores politikker sætter rammerne for vores arbejde og understøtter vores ansvar over for medarbejdere, kunder, samarbejdspartnere og samfundet."
+    }
+   ]
+  },
+  {
+   "id": "org-danpilot",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rapporter, politikker og oplysninger om lodspligt ligger på virksomhedens websted, delvis som PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://www.danpilot.dk/da-dk/about",
+     "citat": "Seneste rapporter Halvårsrapport 2026 Se rapport Årsrapport 2025 Se rapport"
+    },
+    {
+     "url": "https://www.danpilot.dk/da-dk/rules-and-regulations",
+     "citat": "Se nedenstående PDF for information om lodspligt på Skagen Red."
+    }
+   ]
+  },
+  {
+   "id": "org-danpilot",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 30071735",
+   "belaeg": [
+    {
+     "url": "https://cdn.prod.website-files.com/6aaa7e526224ff45c2158ee5/6ae267694796bfb21aff9983_danpilot_a-rsrapport_2025_final-version.pdf.pdf",
+     "citat": "DanPilot Østre Havnevej 2, 5. CVR-nr.: 30071735"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-dekommissionering",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "arbejdsmiljøredegørelse",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "whistleblowerårsberetning",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "rapport om radioaktivitetsmålinger",
+     "bindende": "ukendt",
+     "note": "Udarbejdet af DTU Sustain på vegne af Dansk Dekommissionering."
+    },
+    {
+     "type": "projektgrundlag",
+     "bindende": "ukendt",
+     "note": "Om den langsigtede løsning for det radioaktive affald."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Dansk Dekommissionerings årsrapport 2025 indeholder beretning og bilag gældende for regnskabsåret 2025"
+    },
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Mål og resultatplan 2026"
+    },
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Arbejdsmiljøredegørelse 2024"
+    },
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Whistleblower årsberetning for 2025"
+    },
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "DTU Sustain udarbejder på vegne af DD halvårlige rapporter over radioaktivitetsmålinger i Risøs omegn."
+    },
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Projektgrundlag for Slutdepot – Langsigtet løsning for Danmarks radioaktive affald"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-dekommissionering",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Publikationerne kan søges frem på virksomhedens websted og hentes som PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "Søg på materialer udgivet af (og for/ med) Dansk Dekommissionering"
+    },
+    {
+     "url": "https://dekom.dk/wp-content/uploads/2026/03/DD-aarsrapport-2025-1.pdf",
+     "citat": "Årsrapport 2025 1 Indholdsfortegnelse: 1. Påtegning af det samlede regnskab"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-dekommissionering",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 26144744; EAN-nr. 5798000416871",
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/organisationen/",
+     "citat": "E-mail: dd@dekom.dk EAN-nr. 5798000416871 CVR-nr.: 26144744"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-dekommissionering",
+   "felt": "opdatering",
+   "frekvens": "halvårligt (rapporterne over radioaktivitetsmålinger i Risøs omegn)",
+   "versionshistorik": "Den seneste målerapport ligger på virksomhedens websted; ældre kan rekvireres hos Dansk Dekommissionering.",
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/publikationer/",
+     "citat": "DTU Sustain udarbejder på vegne af DD halvårlige rapporter over radioaktivitetsmålinger i Risøs omegn. Den seneste rapport publiceres her på hjemmesiden. Ældre rapporter kan rekvireres ved henvendelse til DD."
+    }
+   ]
+  },
+  {
+   "id": "org-dipd",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "rapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "guide",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "erfaringsopsamling",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "strategi",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "retningslinjer",
+     "bindende": "ukendt",
+     "note": "Retningslinjer for instituttets partnere."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dipd.dk/nyheder-viden",
+     "citat": "Find nyheder, rapporter, guider, erfaringsopsamlinger og andre udgivelser fra DIPD her."
+    },
+    {
+     "url": "https://dipd.dk/om-dipd/hvad-vi-laver",
+     "citat": "DIPD Årsrapport 2024 DIPD Årsrapport 2023"
+    },
+    {
+     "url": "https://dipd.dk/om-dipd/hvad-vi-laver",
+     "citat": "DIPD's strategi fastlægger vores mål, de måder vi arbejder på for at nå vores mål og de principper, vi arbejder på baggrund af."
+    },
+    {
+     "url": "https://dipd.dk/partnerskabsdokumenter",
+     "citat": "Guidelines DIPD Guidelines"
+    }
+   ]
+  },
+  {
+   "id": "org-dipd",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udgivelserne ligger på instituttets websted og kan hentes; årsrapporterne er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://dipd.dk/nyheder-viden",
+     "citat": "Alle publikationer kan downloades, men de er beskyttede af copyright."
+    },
+    {
+     "url": "https://dipd.dk/files/media/document/DIPD%20%C3%85rsrapport%202024.pdf",
+     "citat": "Building stronger democracies together Annual Report 2024"
+    }
+   ]
+  },
+  {
+   "id": "org-dipd",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 33292384; EAN-nr. 5798000009066",
+   "belaeg": [
+    {
+     "url": "https://dipd.dk/om-dipd/hvad-vi-laver",
+     "citat": "EAN 5798 00000 9066 CVR 33 29 23 84"
+    }
+   ]
+  },
+  {
+   "id": "org-dream",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Artikler og publikationer ligger på institutionens websted; publikationer kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://dreamgruppen.dk/vores-arbejde",
+     "citat": "Vores artikler præsenterer hovedresultater af DREAMs arbejde."
+    },
+    {
+     "url": "https://dreamgruppen.dk/publikationer/2026/juni/population-projection-2026",
+     "citat": "Download publikation som PDF"
+    }
+   ]
+  },
+  {
+   "id": "org-dream",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 10108330; EAN-nr. 5798000010505",
+   "belaeg": [
+    {
+     "url": "https://dreamgruppen.dk/om-os/kontakt",
+     "citat": "CVR-nr.: 10108330 CVRP-nr.: 1022827444 EAN-nr.: 5798000010505"
+    }
+   ]
+  },
+  {
+   "id": "org-dream",
+   "felt": "opdatering",
+   "frekvens": "årligt (befolkningsfremskrivningen)",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://dreamgruppen.dk/modeller-og-metoder/befolkning",
+     "citat": "I vores befolkningsfremskrivning vurderes størrelsen af den danske befolkning fremadrettet."
+    },
+    {
+     "url": "https://dreamgruppen.dk/modeller-og-metoder/befolkning",
+     "citat": "Fremskrivningen udarbejdes én gang årligt i samarbejde med Danmarks Statistik."
+    }
+   ]
+  },
+  {
+   "id": "org-naviair",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "halvårsrapport",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "bæredygtighedsrapport",
+     "bindende": "ukendt",
+     "note": "Fra 2024 en del af årsrapporten."
+    },
+    {
+     "type": "referat af virksomhedsmøde",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "vedtægter",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "luftfartsinformation (AIP)",
+     "bindende": "ukendt",
+     "note": "Udgives på vegne af Trafikstyrelsen."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Her finder du Naviairs årsrapporter og selskabsdokumenter."
+    },
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Halvårsrapporter Download halvårsrapport 2026"
+    },
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Bæredygtighedsrapporter Bemærk at fra 2024 indgår bæredygtighedsrapportering i Naviairs samlede årsrapport"
+    },
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Referater af virksomhedsmøder > Referat af ordinært virksomhedsmøde den 24. april 2026"
+    },
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Vedtægter > Vedtægter for den selvstændige offentlige virksomhed Naviair (28.4.2021)"
+    },
+    {
+     "url": "https://www.naviair.dk/kunder-piloter/",
+     "citat": "Naviair varetager på vegne af Trafikstyrelsen alle opgaver vedrørende AIS og Luftfartsinformation. Alle elektroniske AIS-informationerer, og AIP publikationer er tilgængelig i vores AIM system"
+    }
+   ]
+  },
+  {
+   "id": "org-naviair",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rapporter og selskabsdokumenter hentes fra virksomhedens websted; årsrapporten er en PDF-fil. Luftfartsinformationen ligger i systemet Naviair AIM.",
+   "belaeg": [
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "Her finder du Naviairs årsrapporter og selskabsdokumenter."
+    },
+    {
+     "url": "https://www.naviair.dk/media/bq5nfuy0/naviair_-_aarsrapport_2025.pdf",
+     "citat": "Årsrapport 2025 Naviair, Naviair Allé 1 | DK 2770 Kastrup | CVR-nr.: 26059763"
+    }
+   ]
+  },
+  {
+   "id": "org-naviair",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 26059763; EAN-nr. 5798000893375",
+   "belaeg": [
+    {
+     "url": "https://www.naviair.dk/om-naviair/publikationer/",
+     "citat": "EAN: 5798000893375 CVR: 26059763"
+    }
+   ]
+  },
+  {
+   "id": "org-soroe-akademis-skole",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "studie- og ordensregler",
+     "bindende": "ukendt",
+     "note": "Lokale regler for skolens elever."
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "Sanktioner efter studie- og ordensreglerne."
+    },
+    {
+     "type": "retningslinjer",
+     "bindende": "ukendt",
+     "note": ""
+    },
+    {
+     "type": "procedure",
+     "bindende": "ukendt",
+     "note": ""
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://soroeakademi.dk/gymnasium/studie-og-ordensregler",
+     "citat": "På Sorø Akademis Skole gælder følgende lokale studie- og ordensregler."
+    },
+    {
+     "url": "https://soroeakademi.dk/gymnasium/studie-og-ordensregler",
+     "citat": "Når Sorø Akademis Skole træffer en afgørelse om iværksættelse af en sanktion i medfør af studie- og ordensreglerne"
+    },
+    {
+     "url": "https://soroeakademi.dk/gymnasium/studie-og-ordensregler",
+     "citat": "2. Retningslinier for elevernes og lærernes samarbejde."
+    },
+    {
+     "url": "https://soroeakademi.dk/gymnasium/studie-og-ordensregler",
+     "citat": "6. Procedure for håndtering af snyd"
+    }
+   ]
+  },
+  {
+   "id": "org-soroe-akademis-skole",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 57507314; EAN-nr. 5798000555167; institutionsnummer 335008",
+   "belaeg": [
+    {
+     "url": "https://soroeakademi.dk/kontakt",
+     "citat": "CVR-nummer: 57507314 / EAN-nummer: 5798000555167 / Institutionsnummer: 335008"
+    }
+   ]
+  },
+  {
+   "id": "org-soroe-akademis-skole",
+   "felt": "opdatering",
+   "frekvens": "behandles årligt i skolerådet (studie- og ordensreglerne)",
+   "versionshistorik": "Studie- og ordensreglerne er sidst revideret i marts 2023.",
+   "belaeg": [
+    {
+     "url": "https://soroeakademi.dk/gymnasium/studie-og-ordensregler",
+     "citat": "Studie- og ordensreglerne behandles årligt i skolerådet og underskrives af rektor, elevrådsformand og lærernes tillidsrepræsentant. Sidst revideret marts 2023"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

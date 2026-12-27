@@ -1,0 +1,110 @@
+[
+ {
+  "hvor": "rettelse kilde-rigsadvokatmeddelelsen.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-rigsadvokatmeddelelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-politiklagemyndigheden.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-politikredsene.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Noten er præciseret: § 109, stk. 2, handler om klager over andre afgørelser end strafforfølgning."
+ },
+ {
+  "hvor": "rettelse sty-rigspolitiet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9454",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9454",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-statsadvokaterne.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

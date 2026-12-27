@@ -1,0 +1,392 @@
+[
+ {
+  "id": "a18-2747",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Spillemyndighedens side om vejledningen, siden for opgaveskrivere, pressepolitikken og privatlivspolitikken har ingen vilkår. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://spillemyndigheden.dk/vejledninger/spillemyndighedens-juridiske-vejledning",
+   "https://spillemyndigheden.dk/kontakt/skal-du-skrive-en-opgave",
+   "https://spillemyndigheden.dk/kontakt/pressepolitik",
+   "https://spillemyndigheden.dk/om-os/politikker/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-2348",
+  "hvor": "kilde-star-cka-aarsstatistik.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i STARs egne retningslinjer. De nævner arten statistik, ikke CKA's årsstatistik ved navn; ingen særregel om CKA's statistik er fundet."
+ },
+ {
+  "id": "a18-2350",
+  "hvor": "kilde-star-cka-aarsstatistik.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken årsstatistikken eller siderne om star.dk har tekst om ophavsret, gengivelse eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+   "https://star.dk/media/mmmkzspy/aarsstatistik-fra-center-for-klager-akasser-2025-1.pdf",
+   "https://star.dk/om-styrelsen/om-stardk",
+   "https://star.dk/om-styrelsen/om-stardk/informationspligt",
+   "https://star.dk/om-styrelsen/om-stardk/styrelsens-forskellige-hjemmesider",
+   "https://star.dk/om-styrelsen/om-stardk/leverancer-af-pdf-filer-og-videoer-til-styrelsen",
+   "https://star.dk/om-styrelsen/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-0829",
+  "hvor": "kilde-star-love-og-regler.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i STARs egne retningslinjer for informationspligten, som siden Om star.dk linker til."
+ },
+ {
+  "id": "a18-0831",
+  "hvor": "kilde-star-love-og-regler.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om star.dk, informationspligt, styrelsens hjemmesider og privatliv har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://star.dk/om-styrelsen/love-og-regler",
+   "https://star.dk/om-styrelsen/om-stardk",
+   "https://star.dk/om-styrelsen/om-stardk/informationspligt",
+   "https://star.dk/om-styrelsen/om-stardk/styrelsens-forskellige-hjemmesider",
+   "https://star.dk/om-styrelsen/om-stardk/leverancer-af-pdf-filer-og-videoer-til-styrelsen",
+   "https://star.dk/om-styrelsen/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-1040",
+  "hvor": "kilde-stuk-tilsynsberetninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i ministeriets retningslinjer, som STUKs side Om hjemmesiden linker til. De nævner redegørelser og rapporter, ikke tilsynsplaner og tilsynsberetninger ved navn; ingen særregel om dem er fundet."
+ },
+ {
+  "id": "a18-1041",
+  "hvor": "kilde-stuk-tilsynsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden Om hjemmesiden og ministeriets retningslinjer for aktiv information har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+   "https://stukuvm.dk/om-styrelsen/hjemmesiden/om-hjemmesiden/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/aktiv-information/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/"
+  ]
+ },
+ {
+  "id": "a18-1061",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er en tom side uden scripts. Ingen af de åbnede sider hos Nævnenes Hus har vilkår. naevneneshus.dk svarede ikke på et senere opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/noegletal/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ]
+ },
+ {
+  "id": "a18-1183",
+  "hvor": "kilde-trossamfundsregistret.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsens liste over registrets oplysninger har intet nummer, og listen viser heller ikke noget. CVR-nr. nævnes kun til brug for login.",
+  "mangler": "Et nummersystem for registrets opslag",
+  "soegt": [
+   "https://tsreg.blkm.dk",
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+   "https://www.skim.dk/andre-trossamfund/adgang-til-trossamfundsregistret",
+   "https://www.retsinformation.dk/eli/lta/2025/1592"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1592",
+    "citat": "§ 10. Trossamfundsregistret indeholder følgende oplysninger om trossamfund: 1) Navn og hjemsted for trossamfundet. 2) Antal myndige medlemmer af trossamfundet. 3) Trossamfundets vedtægter."
+   }
+  ]
+ },
+ {
+  "id": "a18-1184",
+  "hvor": "kilde-trossamfundsregistret.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Registret, begge ministeriers sider om det, ministeriets side om hjemmesiden og bekendtgørelsen om registret har ingen vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://tsreg.blkm.dk",
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+   "https://www.skim.dk/andre-trossamfund/adgang-til-trossamfundsregistret",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+   "https://www.retsinformation.dk/eli/lta/2025/1592"
+  ]
+ },
+ {
+  "id": "a18-0965",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er en tom side uden scripts. Ingen af de åbnede sider hos Nævnenes Hus har vilkår. naevneneshus.dk svarede ikke på et senere opslag og blev derfor opgivet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/noegletal/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ]
+ },
+ {
+  "id": "a18-0934",
+  "hvor": "kilde-vidensbasen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i en gældende del af Rigsadvokatmeddelelsen. Den dækker domme og afgørelser i basen; en regel om, at Rigsadvokatmeddelelsen selv ligger der, er ikke fundet."
+ },
+ {
+  "id": "a18-0935",
+  "hvor": "kilde-vidensbasen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Anklagemyndighedens side om Vidensbasen med ofte stillede spørgsmål siger, at basen kan benyttes af alle, men intet om genbrug af indholdet.",
+  "mangler": "Vilkår for genbrug af indholdet",
+  "soegt": [
+   "https://anklagemyndigheden.dk/forside/vidensbasen/",
+   "https://anklagemyndigheden.dk/om-os/statistik-og-viden/",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9741"
+  ],
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+    "citat": "Anklagemyndighedens Vidensbase kan benyttes af alle, uanset om man er logget på som bruger, og en stor del af Vidensbasens indhold er tilgængeligt for alle."
+   }
+  ]
+ },
+ {
+  "id": "a18-1177",
+  "hvor": "naevn-adoptionssamraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Familieretshusets sider beskriver samrådets rolle, men viser ingen dokumenter fra det. Adoptionsloven kræver ikke offentliggørelse af samrådets afgørelser.",
+  "mangler": "Samrådets egne afgørelser eller andre dokumenter på et websted",
+  "soegt": [
+   "https://familieretshuset.dk/emner/adoption/fremmedadoption-bliv-godkendt-som-adoptant/",
+   "https://familieretshuset.dk/emner/adoption/",
+   "https://familieretshuset.dk/media/4yyfm3pk/2025_familieretshuset_aarsrapport.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/669",
+   "https://www.ast.dk/naevn/adoptionsnaevnet/statistik-om-adoption"
+  ]
+ },
+ {
+  "id": "a18-1179",
+  "hvor": "naevn-adoptionssamraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om samrådet har ingen opdateringsdato, og Familieretshusets årsrapport og Ankestyrelsens adoptionssider siger intet om det.",
+  "mangler": "Oplysning om opdatering af samrådets side eller dokumenter",
+  "soegt": [
+   "https://familieretshuset.dk/emner/adoption/fremmedadoption-bliv-godkendt-som-adoptant/",
+   "https://familieretshuset.dk/emner/adoption/",
+   "https://familieretshuset.dk/media/4yyfm3pk/2025_familieretshuset_aarsrapport.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/669",
+   "https://www.ast.dk/naevn/adoptionsnaevnet/statistik-om-adoption"
+  ]
+ },
+ {
+  "id": "a18-0874",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets sider og forretningsorden viser ingen offentliggjorte kendelser. Søfartsstyrelsen oplyser, at udsendelsen af anonymiserede kendelser er ophørt.",
+  "mangler": "Offentliggjorte afgørelser eller andre dokumenter fra nævnet",
+  "soegt": [
+   "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-soefartsforhold/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/om-naevnet/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/vejledning/",
+   "https://naevneneshus.dk/om-os/noegletal/",
+   "https://www.retsinformation.dk/eli/lta/2013/1121",
+   "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet",
+    "citat": "Tidligere blev anonymiserede kendelser sendt ud, men denne praksis er desværre ophørt."
+   }
+  ]
+ },
+ {
+  "id": "a18-0876",
+  "hvor": "naevn-ankenaevnet-for-soefartsforhold.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets sider har ingen opdateringsdato, og forretningsordenen har ingen regel om beretning eller offentliggørelse.",
+  "mangler": "Oplysning om opdatering af nævnets side eller dokumenter",
+  "soegt": [
+   "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-soefartsforhold/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/om-naevnet/",
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-for-soefartsforhold/vejledning/",
+   "https://naevneneshus.dk/om-os/noegletal/",
+   "https://www.retsinformation.dk/eli/lta/2013/1121",
+   "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/soefarende-and-bemanding/laege-og-helbred/manual-for-soefartslaeger/kendelser-fra-ankenaevnet",
+    "citat": "Tidligere blev anonymiserede kendelser sendt ud, men denne praksis er desværre ophørt."
+   }
+  ]
+ },
+ {
+  "id": "a18-0673",
+  "hvor": "naevn-motorankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/2372",
+   "Søgning: SKM SANST motorankenævn, skatteankenævn, vurderingsankenævn afgørelse"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ]
+ },
+ {
+  "id": "a18-0675",
+  "hvor": "naevn-motorankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://www.retsinformation.dk/eli/lta/2021/2372"
+  ],
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-1237",
+  "hvor": "naevn-museumsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets side, de tre ansøgningssider og mødekalenderen viser ingen numre på afgørelser. CVR-nummeret på siden er Slots- og Kulturstyrelsens.",
+  "mangler": "Et nummersystem for nævnets afgørelser",
+  "soegt": [
+   "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+   "https://slks.dk/omraader/kulturinstitutioner/museer-1/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/ansoeg-om-statsanerkendelse/",
+   "https://slks.dk/omraader/kulturinstitutioner/museer-1/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/ansoeg-om-aendret-indplacering/",
+   "https://slks.dk/omraader/kulturinstitutioner/museer-1/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/ansoeg-om-aendring-af-ansvarsomraade/",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturinstitutioner/Museer/Museer_Ny__2025_/Moedekalender_for_Museumsnaevnet-opdateret.pdf"
+  ]
+ },
+ {
+  "id": "a18-1238",
+  "hvor": "naevn-museumsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: opdateringsdatoen står nederst på nævnets side. Ingen fast frekvens og intet om nævnets afgørelser."
+ },
+ {
+  "id": "a18-0665",
+  "hvor": "naevn-skatteankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/2372",
+   "https://www.retsinformation.dk/eli/lta/2022/1041",
+   "Søgning: SKM SANST motorankenævn, skatteankenævn, vurderingsankenævn afgørelse"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ]
+ },
+ {
+  "id": "a18-0667",
+  "hvor": "naevn-skatteankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://www.retsinformation.dk/eli/lta/2021/2372",
+   "https://www.retsinformation.dk/eli/lta/2022/1041"
+  ],
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-0669",
+  "hvor": "naevn-vurderingsankenaevn.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Afgørelser af almen interesse skal offentliggøres, men hverken sted eller format er nævnt, og ingen af nævnets egne afgørelser er set. info.skat.dk svarede ikke på to opslag og blev derfor opgivet.",
+  "mangler": "En side, der viser nævnets egne afgørelser som tekst eller fil",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/2372",
+   "Søgning: SKM SANST motorankenævn, skatteankenævn, vurderingsankenævn afgørelse"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+    "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4"
+   }
+  ]
+ },
+ {
+  "id": "a18-0671",
+  "hvor": "naevn-vurderingsankenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Skatteankestyrelsens hjemmeside opdateres løbende, men sætningen gælder hele hjemmesiden; intet siges om nævnets side eller afgørelser, og bekendtgørelsens regel om offentliggørelse har ingen frekvens.",
+  "mangler": "Oplysning om, hvor ofte nævnets side eller afgørelser opdateres, eller hvilken periode de dækker",
+  "soegt": [
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+   "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+   "https://skatteankestyrelsen.dk/om-os/ankenaevn",
+   "https://www.retsinformation.dk/eli/lta/2021/2372"
+  ],
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+    "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+   }
+  ]
+ },
+ {
+  "id": "a18-0807",
+  "hvor": "org-a-kasser.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle a-kasser; oversigten er STARs side, ikke a-kassernes egen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser",
+   "Reglen for grupper: ingen søgning efter fælles websted"
+  ]
+ }
+]

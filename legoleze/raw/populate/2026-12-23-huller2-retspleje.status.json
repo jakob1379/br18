@@ -1,0 +1,108 @@
+[
+ {
+  "emne": "Advokatnævnets publikationspraksis og hjemmeside",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-advokatnaevnet-afgoerelser.opdatering",
+   "rettelse kilde-advokatnaevnet-afgoerelser.hjemmel",
+   "rettelse naevn-advokatnaevnet.adgang"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/advokatnaevnets-regler-og-vedtaegter/",
+   "https://www.xn--advokatnvnet-edb.dk/media/bfjd1wlz/advokatnaevnets-forretningsorden-ikrafttraeden-1-marts-2025.pdf",
+   "https://www.xn--advokatnvnet-edb.dk/media/gqcjbh4m/advokatnaevnets-arsberetning-2025.pdf",
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/"
+  ],
+  "begrundelse": "Nævnets regelside, forretningsordenen fra 2025 og årsberetningen for 2025 viser, at retningslinjerne og 12-månedersfristen gælder i dag."
+ },
+ {
+  "emne": "Advokatrådets tilsynsobjekt og indklagelsesrelation",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Tilsynet over advokater (retsplejelovens § 143, stk. 2) og Advokatrådets indklagelse for Advokatnævnet står i hjemmel på raad-advokatraadet. De kan ikke blive kanter, før det er valgt, om registry'et skal have en node for en faggruppe (advokater) og en kanttype for at indbringe sager for et nævn. Der mangler ingen kilde.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "Konvention: lovgrundlaget er belagt i noden. Hullet spørger, om modellen skal have faggrupper som noder og en kanttype for indklagelse."
+ },
+ {
+  "emne": "Lovtekst for Retslægerådet og dets forretningsorden",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-retslaegeraadets-forretningsorden.hjemmel",
+   "bek-retslaegeraadets-forretningsorden.dokumenttyper",
+   "bek-retslaegeraadets-forretningsorden.url",
+   "bek-retslaegeraadets-forretningsorden.identifikatorer",
+   "kant lov-retslaegeraadet|hjemmel_for|bek-retslaegeraadets-forretningsorden",
+   "kant bek-retslaegeraadets-forretningsorden|hjemmel_for|raad-retslaegeraadet"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+   "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/relevant-lovgivning",
+   "https://www.retsinformation.dk/eli/lta/2001/1068",
+   "https://www.retsinformation.dk/eli/lta/2026/267"
+  ],
+  "begrundelse": "Lov 60/1961 og BEK 1068/2001 er gengivet i rådets årsberetning for 2025, afsnit 7.1. BEK 267/2026 har fuld tekst på Retsinformation.",
+  "ny_beskrivelse": "Rådets årsberetning for 2025 gengiver LOV 60/1961 og forretningsordenen BEK 1068/2001 som ændret ved BEK 442/2024; ændringen ved BEK 267/2026 har fuld tekst på Retsinformation. Forretningsordenen er node (bek-retslaegeraadets-forretningsorden) med hjemmel. Åbent: en samlet gældende forretningsorden er ikke fundet, og nodens dokumenttyper er kun sandsynlige (2026-12-23)."
+ },
+ {
+  "emne": "Dommerudnævnelsesrådets forretningsorden og redegørelse",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse raad-dommerudnaevnelsesraadet.url",
+   "bek-dommerudnaevnelsesraadets-forretningsorden.hjemmel",
+   "bek-dommerudnaevnelsesraadets-forretningsorden.dokumenttyper",
+   "bek-dommerudnaevnelsesraadets-forretningsorden.url",
+   "bek-dommerudnaevnelsesraadets-forretningsorden.identifikatorer",
+   "kant lov-retsplejeloven|hjemmel_for|bek-dommerudnaevnelsesraadets-forretningsorden",
+   "kant bek-dommerudnaevnelsesraadets-forretningsorden|hjemmel_for|raad-dommerudnaevnelsesraadet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbent er kun: 1) hvor den årlige redegørelse (retsplejelovens § 43 d) udgives, og 2) ordlyden af de bestemmelser i BEK 589/1999, som BEK 191/2023 ikke har affattet på ny; Retsinformation har kun metadata for BEK 589/1999. Justitsministeriets side om rådet linker til rådets egen side, https://www.domstol.dk/dommerudnaevnelsesraadet/, men domstol.dk svarer 403 til værktøjet (2026-12-23). Hullet kan lukkes ved at åbne den side i en browser. WebSearch var ikke til rådighed 2026-12-23.",
+  "kilder": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dommerudnaevnelsesraadet/",
+   "https://www.retsinformation.dk/eli/lta/2023/191",
+   "https://www.retsinformation.dk/eli/lta/1999/589",
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "Åbnede Justitsministeriets side, BEK 191/2023, BEK 589/1999 og retsplejelovens §§ 43 a-43 d, søgte i kataloget. Domstol.dk gav 403. Ingen websøgning (kvoten brugt)."
+ },
+ {
+  "emne": "Sø- og Handelsrettens og Tinglysningsrettens egne sider og afgørelsespraksis",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse dom-soe-og-handelsretten.adgang",
+   "rettelse dom-soe-og-handelsretten.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Sø- og Handelsrettens afgørelsespraksis er belagt via Domsdatabasen. Åbent er: 1) begge retters egne sider som url, og 2) om Tinglysningsretten offentliggør afgørelser; Domsdatabasens side om indholdet nævner ikke Tinglysningsretten. domstol.dk svarer 403 til værktøjet, og tinglysning.dk viser ingen tekst uden JavaScript (2026-12-23). EU's e-justice-portal linker til https://domstol.dk/tinglysningsretten/tingboegerne. Hullet kan lukkes ved at åbne retternes sider på domstol.dk i en browser. WebSearch var ikke til rådighed 2026-12-23.",
+  "kilder": [
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+   "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+   "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-specialised-courts/dk_da",
+   "https://e-justice.europa.eu/topics/registers-business-insolvency-land/land-registers-eu-countries/dk_da",
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/",
+   "https://www.tinglysning.dk/"
+  ],
+  "begrundelse": "Læste Domsdatabasens hjælpesider, e-justice, Justitsministeriets side om domstolene og tinglysning.dk. Domstol.dk gav 403. Ingen websøgning (kvoten brugt)."
+ },
+ {
+  "emne": "Den Særlige Klageret: url og afgørelsespraksis",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Klagerettens egen side og dens afgørelser ligger på domstol.dk, som svarer 403 til værktøjet (2026-12-23). Domsdatabasens side om indholdet nævner ikke klageretten, og e-justice og Justitsministeriet omtaler den uden adresse. Højesteret udfører klagerettens sekretariatsopgaver (retsplejelovens § 1 a, stk. 5). Hullet kan kun lukkes ved at åbne klagerettens side på domstol.dk i en browser. WebSearch var ikke til rådighed 2026-12-23.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+   "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-specialised-courts/dk_da",
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/"
+  ],
+  "begrundelse": "Læste retsplejelovens § 1 a, Domsdatabasens hjælpesider, e-justice og Justitsministeriets side. Domstol.dk gav 403. Ingen websøgning (kvoten brugt)."
+ }
+]

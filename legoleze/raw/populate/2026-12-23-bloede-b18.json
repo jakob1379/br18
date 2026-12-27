@@ -1,0 +1,180 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-fln-baggrundsmateriale",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Liste på fln.dk med en side pr. dokument og download som PDF. Fortrolige dokumenter er ikke tilgængelige på fln.dk.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/baggrundsmateriale/baggrundsmateriale-resource/2026/december/gambia-196/",
+     "citat": "Annual report on death sentences and executions 2025"
+    },
+    {
+     "url": "https://fln.dk/media/l5wbp34f/196-261214-gambia-ai-annual-report-on-death-sentences-and-executions-2025-udg-marts-2026-sitecoredato-04122026.pdf",
+     "citat": "DEATH SENTENCES AND EXECUTIONS 2025 Amnesty International is a movement of 10 million people"
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/om-baggrundsmaterialet/",
+     "citat": "Fortrolige dokumenter er ikke tilgængelige på fln.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-baggrundsmateriale",
+   "felt": "opdatering",
+   "frekvens": "løbende for gruppe I-lande, europæiske lande i gruppe II og Diverse emner; øvrige gruppe II-lande kun ved sager",
+   "versionshistorik": "rummer dokumenter tilbage til mindst 2. december 1953",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "Opdatering af baggrundsmaterialet foretages løbende. Gruppe 2-lande er lande, hvorfra der er få sager. Opdatering af baggrundsmaterialet foretages kun, når nævnet modtager en sag vedrørende en asylansøger fra det pågældende land"
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "Disse europæiske lande er kategoriseret som gruppe II-lande, men der foretages ligesom for gruppe I-landene en løbende opdatering af baggrundsmaterialet."
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/",
+     "citat": "som ikke knytter sig til særlige geografiske regioner (\"Diverse emner\"), opdateres løbende."
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/baggrundsmateriale-resource/1953/december/jordan-72/",
+     "citat": "Oversættelse af retlig samarbejdsaftale mellem Jordan og Syrien af 2. december 1953"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-praksis",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Søgbart arkiv på fln.dk/praksis/ med filtre, bl.a. afgørelsesår; resuméerne står som tekst på siden. Årsfilteret går fra 2004 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Nævnet stadfæstede i december 2026 Udlændingestyrelsens afgørelse vedrørende en mandlig statsborger fra Syrien."
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Afgørelsesår Alle 2004 2005 2006 2007 2008 2009 2010"
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "2022 2023 2024 2025 2026 Afgørelsesmåned"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-praksis",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "arkiv med årsfilter 2004-2026",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/",
+     "citat": "Flygtningnævnet udarbejder løbende resumé af et repræsentativt udvalg af nævnets afgørelser med henblik på offentliggørelse."
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Afgørelsesår Alle 2004 2005 2006 2007 2008 2009 2010"
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "2022 2023 2024 2025 2026 Afgørelsesmåned"
+    }
+   ]
+  },
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Resuméer af afgørelser står som tekst på fln.dk/praksis/; baggrundsmateriale kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Nævnet stadfæstede i december 2026 Udlændingestyrelsens afgørelse vedrørende en mandlig statsborger fra Syrien."
+    },
+    {
+     "url": "https://fln.dk/media/l5wbp34f/196-261214-gambia-ai-annual-report-on-death-sentences-and-executions-2025-udg-marts-2026-sitecoredato-04122026.pdf",
+     "citat": "DEATH SENTENCES AND EXECUTIONS 2025 Amnesty International is a movement of 10 million people"
+    },
+    {
+     "url": "https://fln.dk/baggrundsmateriale/baggrundsmateriale-resource/2026/december/gambia-196/",
+     "citat": "Annual report on death sentences and executions 2025"
+    }
+   ]
+  },
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "opdatering",
+   "frekvens": "løbende (resuméer af et repræsentativt udvalg af afgørelser)",
+   "versionshistorik": "praksisarkiv med årsfilter 2004-2026",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/",
+     "citat": "Flygtningnævnet udarbejder løbende resumé af et repræsentativt udvalg af nævnets afgørelser med henblik på offentliggørelse."
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Afgørelsesår Alle 2004 2005 2006 2007 2008 2009 2010"
+    },
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "2022 2023 2024 2025 2026 Afgørelsesmåned"
+    }
+   ]
+  },
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Lovstof, vejledninger og nyheder er sider på foedevarestyrelsen.dk; en vejledning kan hentes samlet som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+     "citat": "Fødevarestyrelsen har udarbejdet nedenstående vejledninger til bekendtgørelser og regler."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger/offentliggoerelsesvejledning",
+     "citat": "Hent den samlede vejledning i PDF-version her:"
+    }
+   ]
+  },
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "løbende (nyheder og lovgivningssider)",
+   "versionshistorik": "nyhedsoversigten kan filtreres på årene 2024, 2025 og 2026",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/nyheder/abonnement",
+     "citat": "Når du tilmelder dig en eller flere af vores nyheder, får du løbende nyheder om lige præcis det område, der interesserer dig."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/lovstof",
+     "citat": "Lovgivningen på de enkelte sider opdateres løbende"
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/nyheder",
+     "citat": "Vælg år 2026 (519) 2025 (532) 2024 (533)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Licensen for de tre folkekirke-noder gælder folkekirken.dk's tekster, ikke organernes egne afgørelser.\nFjernet ved fletningen (trin 2): raad-menighedsraadene.licens; dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter.\nFjernet ved fletningen (trin 2): tilsyn-biskopperne.licens; dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter.\nFjernet ved fletningen (trin 2): tilsyn-provstiudvalgene.licens; dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter."
+}

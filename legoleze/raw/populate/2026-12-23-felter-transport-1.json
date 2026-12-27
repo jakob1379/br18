@@ -1,0 +1,243 @@
+{
+ "omraade": "transport",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-abtm-afgoerelser",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/afgorelser",
+     "citat": "Afgørelser - Ankenævnet for Bus, Tog og Metro"
+    }
+   ],
+   "vaerdi": "https://www.abtm.dk/afgorelser"
+  },
+  {
+   "id": "kilde-abtm-afgoerelser",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/afgorelse/26-0185",
+     "citat": "Afgørelse 26-0185 Klageren blev pålagt en kontrolafgift på 1.000 kr."
+    }
+   ],
+   "andet": "Afgørelserne har sagsnummer, fx afgørelse 26-0185."
+  },
+  {
+   "id": "kilde-abtm-afgoerelser",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+     "citat": "§ 29. Ankenævnet skal oprette og ajourføre en hjemmeside. Hjemmesiden skal på en klar og lettilgængelig måde indeholde følgende oplysninger"
+    },
+    {
+     "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+     "citat": "13) udvalgte afgørelser. Klagers navn skal anonymiseres ved offentliggørelsen."
+    }
+   ],
+   "tekst": "Ankenævnets vedtægter § 29: hjemmesiden skal indeholde udvalgte afgørelser med anonymiseret klagernavn."
+  },
+  {
+   "id": "kilde-havarikommissionen-undersoegelsesresultater",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://havarikommissionen.dk/undersoegelsesresultater/soeg-i-luftfart",
+     "citat": "Sagsnr. 2026-242 2026-404 2025-401 2025-307"
+    }
+   ],
+   "andet": "Undersøgelserne har sagsnummer (Sagsnr.), fx 2025-401."
+  },
+  {
+   "id": "kilde-havarikommissionen-undersoegelsesresultater",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Bekendtgørelse af lov om luftfart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "§ 134. Transportministeren opretter en havarikommission, der har til formål at undersøge flyvehavarier og flyvehændelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "§ 134 a. Kommissionen undersøger endvidere ulykker og hændelser på jernbaneområdet, jf. lov om jernbane."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Den endelige rapport sendes til Trafikstyrelsen. Rapporten offentliggøres samtidig hermed, medmindre afgørende hensyn taler imod en offentliggørelse."
+    }
+   ],
+   "tekst": "Luftfartsloven (LBK nr. 570 af 19/05/2025) § 134 opretter havarikommissionen, § 134 a omfatter jernbaneområdet, og efter § 142, stk. 3, offentliggøres den endelige rapport."
+  },
+  {
+   "id": "kilde-havarikommissionen-undersoegelsesresultater",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://havarikommissionen.dk/undersoegelsesresultater",
+     "citat": "Undersøgelsesresultaterne kan opdeles i fem kategorier: Et statement En foreløbig redegørelse En redegørelse En foreløbig rapport En rapport"
+    }
+   ],
+   "liste": [
+    {
+     "type": "statement",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "foreløbig redegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "redegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "foreløbig rapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "rapport",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-jernbanenaevnet-afgoerelser",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+     "citat": "Du er her: Forside Lister Dokumenter"
+    },
+    {
+     "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+     "citat": "Jernbanenævnet holder lukket fra og med d. 24/12 til og med d. 3/1."
+    }
+   ],
+   "vaerdi": "https://www.jernbanenaevnet.dk/lister/publikationlisteside"
+  },
+  {
+   "id": "kilde-jernbanenaevnet-afgoerelser",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+     "citat": "i medfør af togpassagerrettighedsforordningen (forordning 2021/782) – j.nr. 2024-220562"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+     "citat": "Alle nævnets afgørelser i klage- og tilsynssager offentliggøres løbende på nævnets hjemmeside."
+    }
+   ],
+   "andet": "Nævnets sager har journalnumre (j.nr.), fx j.nr. 2024-220562."
+  },
+  {
+   "id": "kilde-jernbanenaevnet-afgoerelser",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+     "citat": "Bekendtgørelse om Jernbanenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+     "citat": "Jernbanenævnet offentliggør Jernbanenævnets afgørelser på Jernbanenævnets hjemmeside med de begrænsninger, der følger af almindelige forvaltningsretlige regler."
+    }
+   ],
+   "tekst": "BEK nr. 2424 af 13/12/2021 § 15, stk. 3: Jernbanenævnet offentliggør sine afgørelser på sin hjemmeside."
+  },
+  {
+   "id": "kilde-jernbanenaevnet-afgoerelser",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Jernbanenævnets afgørelser er bindende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+     "citat": "Disse anbefalinger gives i forbindelse med Jernbanenævnets årlige afgivelse af en årsberetning."
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-trafikstyrelsen-bl-bj",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside",
+     "citat": "Du er her: Forside Lovlisteside Lovlisteside Vælg en branche Havne Jernbanesikkerhed Kollektiv trafik Luftfart"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside",
+     "citat": "Kontakt Trafikstyrelsen Carsten Niebuhrs Gade 43 1577 København V"
+    }
+   ],
+   "vaerdi": "https://www.trafikstyrelsen.dk/lovlisteside"
+  },
+  {
+   "id": "kilde-trafikstyrelsen-bl-bj",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "Forskrifter og tekniske specifikationer, der udstedes af Trafikstyrelsen efter §§ 29 og 56 i jernbaneloven, kan udfærdiges som Bestemmelser for Jernbane (BJ)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "Tekniske forskrifter, der er undtaget fra kundgørelse i Lovtidende, jf. stk. 1, udfærdiges som Bestemmelser for Civil Luftfart (BL)"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler",
+     "citat": "Tilsynsplan Referat Analyse Certificate Bekendtgørelse BL 5-serien"
+    }
+   ],
+   "liste": [
+    {
+     "type": "BL (Bestemmelser for Civil Luftfart)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "BJ (Bestemmelser for Jernbane)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "love, bekendtgørelser og vejledninger (filtreret på branche)",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "naevn-jernbanenaevnet",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+     "citat": "i medfør af togpassagerrettighedsforordningen (forordning 2021/782) – j.nr. 2024-220562"
+    },
+    {
+     "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+     "citat": "Alle nævnets afgørelser i klage- og tilsynssager offentliggøres løbende på nævnets hjemmeside."
+    }
+   ],
+   "andet": "Nævnets sager har journalnumre (j.nr.), fx j.nr. 2024-220562."
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 169/2026 står som Historic i Retsinformation (7/12-2026), men gælder til 1/1-2027, hvor BEK 1182/2026 træder i kraft. Fjernet ved fletningen (trin 2): kilde-trafikstyrelsen-bl-bj.hjemmel; dommen er delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic."
+}

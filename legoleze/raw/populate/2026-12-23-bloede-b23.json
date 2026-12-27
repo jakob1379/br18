@@ -1,0 +1,323 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "PDF"
+   ],
+   "note": "Planerne findes i Plandata.dk; WFS giver adgang til geografiske vektorer og indhold, og den godkendte plan vedlægges som pdf.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "Med WFS får du adgang til planernes geografiske vektorer og indhold."
+    },
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "Kommunerne skal som del af registreringen vedlægge den plan, som kommunalbestyrelsen har godkendt. Planen skal vedlægges som pdf-fil."
+    }
+   ]
+  },
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "licens",
+   "tekst": "Plandata.dk: for alle datalag med kommunernes planlægning og lag ejet af Plan- og Landdistriktsstyrelsen er licensvilkårene CC BY 4.0.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "For alle datalag, der indeholder kommunernes planlægning, samt de lag, som Plan- og Landdistriktsstyrelsen er dataejer af, er licensvilkårene CC BY 4.0."
+    }
+   ]
+  },
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "opdatering",
+   "frekvens": "løbende (kommunerne indberetter nye planer og opdaterer gamle)",
+   "versionshistorik": "WFS-temaer efter planstatus: forslag, vedtaget og aflyst; hvor langt planerne går tilbage: ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+     "citat": "mens kommunerne står for løbende at opdatere indholdet af systemet, ved indberetning af nye planer og opdatere gamle"
+    },
+    {
+     "url": "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+     "citat": "De kommunalt indberettede planer har også en række forskellige suffiks, der henviser til hvilken status planerne har: forslag_v vedtaget_v aflyst_v"
+    }
+   ]
+  },
+  {
+   "id": "org-kombit",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Offentligt dokumentbibliotek på dok.kombit.dk med bl.a. vejledninger og rapporter; vilkårsdokumenter findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://dok.kombit.dk/",
+     "citat": "Dokumentbiblioteket indeholder blandt andet vejledninger, præsentationer, KLIK-opgaver, systemdokumentation, modeller, rapporter og meget andet. Alle dokumenter i dokumentbiblioteket er offentligt tilgængelige."
+    },
+    {
+     "url": "https://dok.kombit.dk/generelle-vilkaar",
+     "citat": "De generelle vilkår for samarbejde mellem KOMBIT og kommuner fastsætter de vilkår, som er ens for – og gælder for – alle projekter i KOMBIT."
+    },
+    {
+     "url": "https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilk%C3%A5r%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf",
+     "citat": "GENERELLE VILKÅR FOR SAMARBEJDE MELLEM KOMBIT OG KOMMUNER Version 1.0 5. juli 2019"
+    }
+   ]
+  },
+  {
+   "id": "org-kombit",
+   "felt": "opdatering",
+   "frekvens": "nyheder: 19 i 2026, 21 i 2025, 14 i 2024 og 13 i 2023",
+   "versionshistorik": "nyhedsarkiv fra 2023",
+   "belaeg": [
+    {
+     "url": "https://kombit.dk/aktuelt/nyheder",
+     "citat": "Vælg år 2026 (19) 2025 (21) 2024 (14) 2023 (13)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Det Jyske Kommissariats site: indkaldelser som tekst på siden og udskrifter af kommissionens forhandlingsprotokol som PDF.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/indkaldelser/",
+     "citat": "Med henblik på ombygning af Rute 26 Sallingsund – Hanstholm indkalder jeg i henhold til ekspropriationsprocesloven til."
+    },
+    {
+     "url": "https://kommissarius.dk/wp-content/uploads/2026/12/M-86-Besigtigelsesforretningen-den-26.10.2026-1.-haefte.pdf",
+     "citat": "UDSKRIFT AF FORHANDLINGSPROTOKOLLEN FOR STATSEKSPROPRIATIONSKOMMISSIONEN FOR JYLLAND RUTE 26 SALLINGSUND-HANSTHOLM"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "licens",
+   "tekst": "Sidefoden på kommissarius.dk: 'Copyright © kommissarius.dk'.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/kommissariatet/",
+     "citat": "Copyright © kommissarius.dk"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "opdatering",
+   "frekvens": "seneste besigtigelsesprotokoller lagt op 21/12 og 18/12 2026",
+   "versionshistorik": "protokoller og indkaldelser på siden tilbage til januar 2022",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+     "citat": "21/ 12/ 2026 150 kV Dybvad st., besigtigelses- og ekspropriationsforretningen den 01.12.2026 (1. hæfte)"
+    },
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+     "citat": "18/ 12/ 2026 Motorvejen Billund – Give, linjebesigtigelsesforretningen den 08. og 09.12.2026 (2. hæfte)"
+    },
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/page/15/",
+     "citat": "26/ 01/ 2022 Cykelsti Gudum – Borumvej, besigtigelsesforretningen den 26. januar 2022"
+    },
+    {
+     "url": "https://kommissarius.dk/indkaldelser/page/40/",
+     "citat": "03/ 01/ 2022 Elektrificering af jernbanestrækningen Aarhus – Randers, ekspropriationsforretning den 8. og 9. februar 2022"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mrf",
+   "felt": "opdatering",
+   "frekvens": "klagenævnsafgørelser hver måned fra mindst én instans (portalens beskrivelse); EU-domme løbende; nyhed af 2. oktober 2026",
+   "versionshistorik": "afgørelser og domme fra 1. januar 2021; fra 2020 kun EU-domme og enkelte danske domme",
+   "belaeg": [
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/om-miljoeretlig-forskningsportal/",
+     "citat": "Den respektive periode for udvælgelse af afgørelser fra de tre klagenævn sker forskudt, således at der hver måned offentliggøres afgørelser fra mindst én instans."
+    },
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/",
+     "citat": "Den 2. oktober 2026 er 40 afgørelser fra Miljø- og Fødevareklagenævnet fra 3. og 4. kvartal af 2025"
+    },
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/om-miljoeretlig-forskningsportal/",
+     "citat": "Forskningsportalen omfatter afgørelser og domme afsagt fra og med 1. januar 2021. Når portalen også omfatter 2020, gælder det alene EU-Domstolens domme af miljøretlig relevans og enkelte domme fra de danske domstole."
+    }
+   ]
+  },
+  {
+   "id": "min-kultur",
+   "felt": "opdatering",
+   "frekvens": "pressemeddelelser og nyheder; seneste set 21. og 18. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/aktuelt/nyheder",
+     "citat": "Læs Kulturministeriets udsendte pressemeddelelser samt udvalgte nyheder."
+    },
+    {
+     "url": "https://kum.dk/aktuelt/nyheder",
+     "citat": "21. december 2026 Ny medieaftale styrker lokaljournalistik og værner om det menneskeskabte"
+    },
+    {
+     "url": "https://kum.dk/aktuelt/nyheder",
+     "citat": "Medier 18. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kendelserne hentes som PDF fra nævnets side på kum.dk, ordnet efter år tilbage til 2016.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "Hent seneste kendelser: 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+    },
+    {
+     "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf",
+     "citat": "Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "få kendelser; nyeste på siden er sag nr. 2025-48 af 30. maj 2025",
+   "versionshistorik": "kendelser på siden fra 2016 og frem",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf",
+     "citat": "30. maj 2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "2016 Biblioteksafgiftsnævnets afgørelse i sag nr.: 15/00272"
+    },
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+     "citat": "2025 Biblioteksafgiftsnævnets afgørelse i sag nr. 2025-48 (Klage over biblioteksafgift fra Ole Færch) 2024 Biblioteksafgiftsnævnets afgørelse i sag nr. 2024-3142"
+    }
+   ]
+  },
+  {
+   "id": "raad-laegemiddelnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Referater og dagsordener ligger som PDF på nævnets sider hos Lægemiddelstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/~/media/65698EBCF4624EACA311BF4393A19285.ashx",
+     "citat": "Mødeindkaldelse Lægemiddelnævnet Møde nr. 2/2025 Dato: 11. december 2025"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+     "citat": "Referat fra møde 1/2026, 24. september 2026 Referat fra møde 2/2025, 11. december 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-laegemiddelnaevnet",
+   "felt": "opdatering",
+   "frekvens": "referat pr. møde; seneste møder 24. september 2026, 11. december 2025 og 26. juni 2025",
+   "versionshistorik": "referater på siden fra 24. september 2020 og frem",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+     "citat": "Referat fra møde 1/2026, 24. september 2026 Referat fra møde 2/2025, 11. december 2025 Referat fra møde 1/2025, 26. juni 2025"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+     "citat": "Referat fra møde 2/2020, 10. december 2020 Referat fra møde 1/2020, 24. september 2020"
+    }
+   ]
+  },
+  {
+   "id": "sty-laegemiddelstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder som HTML og via RSS-feed; bl.a. Lægemiddelnævnets dagsordener som PDF.",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+     "citat": "Lægemiddelstyrelsen bliver kompetent myndighed og tilsynsmyndighed for NIS2 fra 1. januar 2027 | 22. december 2026 | Fra 1. januar 2027 overtager Lægemiddelstyrelsen opgaven"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/~/media/65698EBCF4624EACA311BF4393A19285.ashx",
+     "citat": "Mødeindkaldelse Lægemiddelnævnet Møde nr. 2/2025 Dato: 11. december 2025"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/rss-feed/",
+     "citat": "Du kan få de seneste nyheder ved at abonnere på vores RSS feed."
+    }
+   ]
+  },
+  {
+   "id": "sty-laegemiddelstyrelsen",
+   "felt": "licens",
+   "tekst": "Citat: \"Du må gerne anvende og citere indhold fra vores hjemmeside og publikationer m.m., hvis du udtrykkeligt angiver Lægemiddelstyrelsen som kilde.\" Billeder og tegninger kræver desuden forudgående tilladelse; logoet må kun styrelsen bruge.",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+     "citat": "Du må gerne anvende og citere indhold fra vores hjemmeside og publikationer m.m., hvis du udtrykkeligt angiver Lægemiddelstyrelsen som kilde."
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+     "citat": "Du må gerne bruge vores billeder og tegninger i dine egne tekster og publikationer, hvis du udtrykkeligt angiver Lægemiddelstyrelsen som kilde, og forinden har fået Lægemiddelstyrelsens tilladelse."
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+     "citat": "Det er kun Lægemiddelstyrelsen, der må bruge Lægemiddelstyrelsens logo."
+    }
+   ]
+  },
+  {
+   "id": "sty-laegemiddelstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "nyheder: seneste 22. og 21. december 2026; 159 i 2026 og 161 i 2025",
+   "versionshistorik": "nyhedsarkiv fra 2005 og frem",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+     "citat": "| 22. december 2026 | Fra 1. januar 2027 overtager Lægemiddelstyrelsen opgaven"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+     "citat": "| 21. december 2026 | Det Europæiske Lægemiddelagentur, EMA, har vedtaget nye grænser"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+     "citat": "Alle (2584) Tid 2026 (159) 2025 (161) 2024 (224)"
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+     "citat": "2007 (3) 2006 (9) 2005 (2)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "plan-klimatilpasning: versionshistorikken med lovforløbet (L 86, L 22, høringer) er erstattet af planversioner i Plandata, fordi lovforløbet ikke er feltets indhold. PLST-nyhed (opdateret 18/12/2026, https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning): nye regler træder i kraft 1/1/2027; noden siger stadig, at vedtagelsen ikke er bekræftet.\nFjernet ved fletningen (trin 2): raad-laegemiddelnaevnet.licens; dommen er delvist: vilkårene er Lægemiddelstyrelsens om eget indhold og nævner ikke nævnet."
+}

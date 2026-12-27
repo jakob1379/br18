@@ -1,0 +1,977 @@
+{
+ "omraade": "audit18-sandsynlig-03",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-elevatorer",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet, som også fører hjemmelsloven, lov om produkter og markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "j.nr. 20155000141 Erhvervsministeriet Arbejdstilsynet Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse af lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fritidsfartoejer-personlige-fartoejer",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet (Retsinformations ministeriefelt); den er udstedt efter bemyndigelse til Søfartsstyrelsen, som er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "j.nr. 2019007672 Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om fritidsfartøjer og personlige fartøjer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os",
+     "citat": "Søfartsstyrelsen er en del af Erhvervsministeriet og arbejder for styrkelse af rammebetingelser for de maritime erhverv"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fritidsfartoejer-sejladssikkerhed",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet (Retsinformations ministeriefelt); den er udstedt efter bemyndigelse til Søfartsstyrelsen, som er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "j.nr. 2024107583 Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os",
+     "citat": "Søfartsstyrelsen er en del af Erhvervsministeriet og arbejder for styrkelse af rammebetingelser for de maritime erhverv"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-kls",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+     "citat": "j.nr. EMN-20-01-000042 Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet; BEK nr. 959, som er udstedt under Erhvervsministeriet, henviser til den som bemyndigelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "j.nr. EMN-00-02-000016 Erhvervsministeriet Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "j.nr. 00-02-000041 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ikrafttræden af § 40 i lov om produkter og markedsovervågning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "efter bemyndigelse i henhold til § 1, nr. 28 i bekendtgørelse nr. 1310 af 14. juni 2021 om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet, som også fører hjemmelsloven, lov om produkter og markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "j.nr. EMN-00-02-000044 Erhvervsministeriet Bekendtgørelse om tovbaneanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse af lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-danmarks-eksport-og-investeringsfond",
+   "beskrivelse": "Bekendtgørelse nr. 846 af 30/09/2026 efter loven er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+     "citat": "j.nr. 2021 – 13505 Erhvervsministeriet Lov om Danmarks Eksport- og Investeringsfond"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Statslige virksomheder under Erhvervsministeriet Danmarks Eksport- og Investeringsfond Nordsøfonden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/846",
+     "citat": "j.nr. 2026-8959 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om Grøn Investeringsordning"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-maeglings-og-klageinstitutionen",
+   "beskrivelse": "Institutionen efter loven sekretariatsbetjenes af Erhvervsstyrelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "j.nr. 2011-0026189 Erhvervsministeriet Erhvervs- og Vækstministeriet Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "§ 2. Erhvervsstyrelsen sekretariatsbetjener mæglings- og klageinstitutionen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus Fødevarestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-maritim-fysisk-planlaegning",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet med Søfartsstyrelsen som myndighed; Søfartsstyrelsen er en del af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/400",
+     "citat": "j.nr. 2019-55646 Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse af lov om maritim fysisk planlægning"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os",
+     "citat": "Søfartsstyrelsen er en del af Erhvervsministeriet og arbejder for styrkelse af rammebetingelser for de maritime erhverv"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-nordsoeenheden-og-nordsoefonden",
+   "beskrivelse": "Fonden efter loven ejes af staten ved erhvervsministeren og står på Erhvervsministeriets liste.",
+   "belaeg": [
+    {
+     "url": "https://nordsoefonden.dk/om/organisation",
+     "citat": "Nordsøfonden er en offentlig fond og ejes af den danske stat ved erhvervsministeren."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Statslige virksomheder under Erhvervsministeriet Danmarks Eksport- og Investeringsfond Nordsøfonden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+     "citat": "j.nr. 2022 – 6845 Erhvervsministeriet Bekendtgørelse af lov om Nordsøenheden og Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-udbudsloven",
+   "beskrivelse": "Udbudsloven hører under Erhvervsministeriet; ændringsloven, LOV nr. 1290 af 15/12/2026, er også ført under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/116",
+     "citat": "j.nr. 25/01361 Erhvervsministeriet Konkurrence- og Forbrugerstyrelsen Bekendtgørelse af udbudsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "j.nr. 26/01506 Erhvervsministeriet Lov om ændring af udbudsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "2026 2026-12-15 2026-12-15 2026-12-16 Valid 1290 Lovtidende A 2026-12-15"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-eksamensudvalget-revisorer",
+   "beskrivelse": "Nedsættes af Erhvervsstyrelsen (BEK 756/2026 § 1), som står på Erhvervsministeriets liste over styrelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "§ 1. Erhvervsstyrelsen nedsætter et eksamensudvalg, som består af 1 formand og 12 andre medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "j.nr. 2026-4850 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om Eksamensudvalget"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus Fødevarestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-maeglings-og-klageinstitutionen",
+   "beskrivelse": "Sekretariatsbetjenes af Erhvervsstyrelsen (lovens § 2), som står på Erhvervsministeriets liste over styrelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "§ 2. Erhvervsstyrelsen sekretariatsbetjener mæglings- og klageinstitutionen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "j.nr. 2011-0026189 Erhvervsministeriet Erhvervs- og Vækstministeriet Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus Fødevarestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "raad-danmarks-erhvervsfremmebestyrelse",
+   "beskrivelse": "Nedsættes af erhvervsministeren (erhvervsfremmelovens § 8) og sekretariatsbetjenes af Erhvervsstyrelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "§ 8. Erhvervsministeren nedsætter Danmarks Erhvervsfremmebestyrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "j.nr. 2024-2249 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse af lov om erhvervsfremme"
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/privatlivspolitik",
+     "citat": "Danmarks Erhvervsfremmebestyrelse bliver betjent af et sekretariat i Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus Fødevarestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "bek-forsvarets-dag",
+   "beskrivelse": "Bekendtgørelsen hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/66",
+     "citat": "j.nr. 2016/006528 Forsvarsministeriet Forsvarsministeriet Bekendtgørelse om Forsvarets Dag, herunder session og indkaldelse til værnepligtstjeneste mv."
+    },
+    {
+     "url": "https://www.fmn.dk/da/ministeriet/ministeromradet/forsvarskommandoen/",
+     "citat": "Særligt har Personelkommandoen ansvaret for gennemførsel af Forsvarets Dag til værnepligten. Som Forsvarsministeriets HR-organisation"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af værnepligtsloven og lov om forsvarets personel (Udsendelse af værnepligtige og modernisering af Forsvarets Dag m.v.) (Feb II)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "bek-personoplysninger-forsvarets-internationale-virke",
+   "beskrivelse": "Bekendtgørelsen hører under Forsvarsministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/594",
+     "citat": "j.nr. 2018/002019 Forsvarsministeriet Forsvarsministeriet Bekendtgørelse om behandling af personoplysninger i forbindelse med Forsvarets internationale operative virke"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "bek-vaernepligtsnaevnet",
+   "beskrivelse": "Bekendtgørelsen hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+     "citat": "j.nr. 2. kt. 04-475-5 Forsvarsministeriet Bekendtgørelse om Værnepligtsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+     "citat": "I medfør af § 12, stk. 2, i værnepligtsloven, jf. lovbekendtgørelse nr. 225 af 13. marts 2006"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af værnepligtsloven og lov om forsvarets personel (Udsendelse af værnepligtige og modernisering af Forsvarets Dag m.v.) (Feb II)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "cirk-hjemmevaernets-inddeling",
+   "beskrivelse": "Cirkulæret hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/186236",
+     "citat": "Cirkulære om Hjemmeværnets inddeling Ministerium: Forsvarsministeriet"
+    },
+    {
+     "url": "https://www.fmn.dk/da/ministeriet/ministeromradet/hjemmevarnet/",
+     "citat": "Hjemmeværnets opgaver og organisation mv. fremgår af bekendtgørelsen af lov om hjemmeværnet, lovbekendtgørelse nr. 198 af 9. februar 2007 (Hjemmeværnsloven)."
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af lov om hjemmeværnet (Modernisering af uddannelseskrav for frivillige i hjemmeværnet m.v.) (Feb I)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-center-for-cybersikkerhed",
+   "beskrivelse": "Lovens § 1, stk. 2 (LBK nr. 836/2019), beskriver centret som en del af Forsvarets Efterretningstjeneste, der ligger under Forsvarsministeriet. I 2024 blev centret overført til Ministeriet for Samfundssikkerhed og Beredskab bortset fra Netsikkerhedstjenesten og de øvrige dele, der varetager den operative defensive cyberindsats (BEK nr. 1005/2024, § 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+     "citat": "j.nr. 2019/004062 Forsvarsministeriet Forsvarsministeriet Bekendtgørelse af lov om Center for Cybersikkerhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+     "citat": "Stk. 2. Center for Cybersikkerhed er en del af Forsvarets Efterretningstjeneste."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005/pdf",
+     "citat": "sager vedrørende cybersikkerhed og digital informationssikkerhed, herunder Center for Cybersikkerhed bortset fra Netsikkerhedstjenesten og de øvrige dele af Center for Cybersikkerhed, som varetager den operative defensive cyberindsats"
+    },
+    {
+     "url": "https://www.fe-ddis.dk/da/om-os/",
+     "citat": "oversigt over de styrelser og myndigheder, der ligger under Forsvarsministeriet. Forsvarsministeriet Forsvaret Etablissement- og Terrænkommandoen Personelkommandoen Forsvarsakademiet Veterancentret HR-portalen Hjemmeværnet Forsvarets Efterretningstjeneste"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 1. Der oprettes Ministerium for Samfundssikkerhed og Beredskab, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.fmn.dk/da/ministeriet/ministeromradet/forsvarets-efterretningstjeneste/",
+     "citat": "FE’s virksomhed er reguleret af FE-loven og CFCS-loven."
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-fe-loven",
+   "beskrivelse": "FE-loven hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1287",
+     "citat": "j.nr. 2017/005969 Forsvarsministeriet Bekendtgørelse af lov om Forsvarets Efterretningstjeneste (FE)"
+    },
+    {
+     "url": "https://www.fmn.dk/da/ministeriet/ministeromradet/forsvarets-efterretningstjeneste/",
+     "citat": "Ministerområdet Forsvarets Efterretningstjeneste Forsvarets Efterretningstjeneste (FE) er Danmarks udenrigs- og militære efterretningstjeneste, den nationale it-sikkerhedsmyndighed, og ansvarlig for den militære sikkerhedstjeneste."
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-forsvarets-personel",
+   "beskrivelse": "Personelloven hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/667",
+     "citat": "Forsvarsmin., 2. kt., j.nr. 04-400-3 Forsvarsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/667",
+     "citat": "Bekendtgørelse af lov om forsvarets personel 2006 2006-06-20 2006-06-29 2026-01-08 Valid 667 Personelloven"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af værnepligtsloven og lov om forsvarets personel (Udsendelse af værnepligtige og modernisering af Forsvarets Dag m.v.) (Feb II)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-forsvarsloven",
+   "beskrivelse": "Forsvarsloven hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/582",
+     "citat": "j.nr. 2017/000334 Forsvarsministeriet Bekendtgørelse af lov om forsvarets formål, opgaver og organisation m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1491",
+     "citat": "j.nr. 2026/100485 Forsvarsministeriet Lov om ændring af lov om forsvarets formål, opgaver og organisation m.v."
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af lov om forsvarets formål, opgaver og organisation m.v. (Forsvarets rådighed over ejendom tilhørende enhver samt fortrolighed i forbindelse med undersøgelse af havarier m.v.) (Okt l) Lovforslaget har til formål at give forsvarsministeren hjemmel"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-hjemmevaernsloven",
+   "beskrivelse": "Hjemmeværnsloven hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/198",
+     "citat": "Forsvarsmin., j.nr. 5. kt. 04-2034-12 Forsvarsministeriet"
+    },
+    {
+     "url": "https://www.fmn.dk/da/ministeriet/ministeromradet/hjemmevarnet/",
+     "citat": "Hjemmeværnets opgaver og organisation mv. fremgår af bekendtgørelsen af lov om hjemmeværnet, lovbekendtgørelse nr. 198 af 9. februar 2007 (Hjemmeværnsloven)."
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af lov om hjemmeværnet (Modernisering af uddannelseskrav for frivillige i hjemmeværnet m.v.) (Feb I)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-militaer-retsplejelov",
+   "beskrivelse": "Militær retsplejelov hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2005/531",
+     "citat": "Forsvarsmin., 2. kt., j.nr. 04-701-5 Forsvarsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2005/531",
+     "citat": "Lov A A20050053130 AG000248 6436 Militær retsplejelov"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af militær straffelov og militær retsplejelov (Skærpet indsats over for euforiserende stoffer m.v. i tjenesten) (Nov II) Lovforslaget har til formål at give forsvarsministeren adgang"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-vaernepligtsloven",
+   "beskrivelse": "Værnepligtsloven hører under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/225",
+     "citat": "Forsvarsmin., j.nr. 2.kt. 04-440-1 Forsvarsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/225",
+     "citat": "Bekendtgørelse af værnepligtsloven 2006 2006-03-13 2006-03-31 2026-01-21 Valid 225 Værnepligtsloven"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af værnepligtsloven og lov om forsvarets personel (Udsendelse af værnepligtige og modernisering af Forsvarets Dag m.v.) (Feb II)"
+    }
+   ]
+  },
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "naevn-vaernepligtsnaevnet",
+   "beskrivelse": "Medlemmerne udpeges af forsvarsministeren, og Forsvarsministeriet udpeger nævnets sekretær.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+     "citat": "Nævnets medlemmer udpeges af forsvarsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+     "citat": "Stk. 3. Forsvarsministeriet udpeger en sekretær for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1371",
+     "citat": "j.nr. 2. kt. 04-475-5 Forsvarsministeriet Bekendtgørelse om Værnepligtsnævnet"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Forsvarsministeren Ændring af lov om Forsvarets Efterretningstjeneste (FE), lov om beskyttelse af whistleblowere og lov om Udvalget vedrørende Efterretningstjenesterne"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af værnepligtsloven og lov om forsvarets personel (Udsendelse af værnepligtige og modernisering af Forsvarets Dag m.v.) (Feb II)"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-delegation-naturstyrelsen",
+   "beskrivelse": "Bekendtgørelsen står under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "j.nr. 18/03327 Ministeriet for Natur og Dyrevelfærd Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+   "beskrivelse": "BEK 514/2026 § 2: det nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeris forretninger er overført til Ministeriet for Grøn Trepart, der efter § 3 hedder Ministeriet for Natur og Dyrevelfærd. Retsinformations ministeriefelt viser det nedlagte ministerium. Styrelsen for Grøn Arealomlægning og Vandmiljø under dette ministerium bruger bekendtgørelsens bemyndigelse i BEK 1047/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1273",
+     "citat": "j.nr. 17-1211-000002 Ministeriet for Fødevarer, Landbrug og Fiskeri Bekendtgørelse om Landbrugsstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart, dog således at følgende sagsområder overføres på følgende måde: 1) til Erhvervsministeriet: ressortansvaret for sager vedrørende fødevaresikkerhed, føde-varesundhed og fødevareforsyning samt fonden for plantebaserede fødevarer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) til Justitsministeriet: ressortansvaret for sager vedrørende kontrol med overholdelse af reglerne i dyrevelfærdsloven, 3) til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink og 4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1047",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om produktionsafgift"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1047",
+     "citat": "efter bemyndigelse i henhold til § 5, stk. 1, nr. 1, i bekendtgørelse nr. 1273 af 27. november 2017 om Landbrugsstyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-hegnsloven",
+   "beskrivelse": "Hegnsloven hørte under Ministeriet for Fødevarer, Landbrug og Fiskeri, hvis forretninger ved den seneste ressortændring gik til Ministeriet for Grøn Trepart, som samtidig blev til Ministeriet for Natur og Dyrevelfærd. Hegn er ikke blandt de sagsområder, bekendtgørelsen lægger til andre ministerier.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1040",
+     "citat": "j.nr. 23-110-000001 Ministeriet for Fødevarer, Landbrug og Fiskeri Bekendtgørelse af lov om hegn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart, dog således at følgende sagsområder overføres på følgende måde: 1) til Erhvervsministeriet: ressortansvaret for sager vedrørende fødevaresikkerhed, føde-varesundhed og fødevareforsyning samt fonden for plantebaserede fødevarer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) til Justitsministeriet: ressortansvaret for sager vedrørende kontrol med overholdelse af reglerne i dyrevelfærdsloven, 3) til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink og 4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-landbrugsejendomme",
+   "beskrivelse": "Det nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeris forretninger overføres til Ministeriet for Grøn Trepart (nu Natur og Dyrevelfærd), bortset fra de udskilte områder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/116",
+     "citat": "j.nr. 20-010-000007 Ministeriet for Fødevarer, Landbrug og Fiskeri Landbrugsstyrelsen Bekendtgørelse af lov om landbrugsejendomme"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart, dog således at følgende sagsområder overføres på følgende måde: 1) til Erhvervsministeriet: ressortansvaret for sager vedrørende fødevaresikkerhed, føde-varesundhed og fødevareforsyning samt fonden for plantebaserede fødevarer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) til Justitsministeriet: ressortansvaret for sager vedrørende kontrol med overholdelse af reglerne i dyrevelfærdsloven, 3) til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink og 4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.sgav.dk/persondatabeskyttelse",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø er en del af Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.sgav.dk/persondatabeskyttelse",
+     "citat": "Administration af regler for erhvervelse af landbrugsejendomme"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-landbrugsstoetteloven",
+   "beskrivelse": "Det nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeris forretninger overføres til Ministeriet for Grøn Trepart (nu Natur og Dyrevelfærd), bortset fra de udskilte områder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/115",
+     "citat": "j.nr. 20-010-000006 Ministeriet for Fødevarer, Landbrug og Fiskeri Landbrugsstyrelsen Bekendtgørelse af lov om administration af Det Europæiske Fællesskabs forordninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart, dog således at følgende sagsområder overføres på følgende måde: 1) til Erhvervsministeriet: ressortansvaret for sager vedrørende fødevaresikkerhed, føde-varesundhed og fødevareforsyning samt fonden for plantebaserede fødevarer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) til Justitsministeriet: ressortansvaret for sager vedrørende kontrol med overholdelse af reglerne i dyrevelfærdsloven, 3) til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink og 4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1047",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om produktionsafgift"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1047",
+     "citat": "Den Europæiske Garantifond for Landbruget m.v. (landbrugsstøtteloven), jf. lovbekendtgørelse nr. 115 af 6. februar 2020"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Retsinformation fører vandløbsloven (LBK nr. 1217 af 25/11/2019) under Ministeriet for Natur og Dyrevelfærd, og bekendtgørelse nr. 713 af 25/08/2026, udstedt efter lovens § 37, stk. 5, og § 78, stk. 3, er udstedt under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Bekendtgørelse af lov om vandløb"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om nationalt tilskud til kommunale projekter vedrørende vandløbsrestaurering"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "naevn-plantenyhedsnaevnet",
+   "beskrivelse": "Planteområdet er overdraget til Ministeriet for Natur og Dyrevelfærd (Styrelsen for Grøn Arealomlægning og Vandmiljø), og ministeriets bekendtgørelse om den nationale sortsliste (BEK 1194/2026) lægger anmeldelserne hos nævnet (§ 3).",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1194",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om registrering af sorter af planteformeringsmateriale på den nationale sortsliste"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1194",
+     "citat": "§ 3. Anmeldelse af en sort af arter, der er omfattet af bekendtgørelserne nævnt i § 1, stk. 1, til registrering på den nationale sortsliste skal indgives til Plantenyhedsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1013",
+     "citat": "j.nr. 20-1230-000006 Ministeriet for Fødevarer, Landbrug og Fiskeri Landbrugsstyrelsen Bekendtgørelse om Plantenyhedsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 2. Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart, dog således at følgende sagsområder overføres på følgende måde: 1) til Erhvervsministeriet: ressortansvaret for sager vedrørende fødevaresikkerhed, føde-varesundhed og fødevareforsyning samt fonden for plantebaserede fødevarer,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) til Justitsministeriet: ressortansvaret for sager vedrørende kontrol med overholdelse af reglerne i dyrevelfærdsloven, 3) til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink og 4) til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "tilsyn-dyreforsoegstilsynet",
+   "beskrivelse": "Dyreforsøgstilsynets område hører under Ministeriet for Natur og Dyrevelfærd: bekendtgørelse af 3/12/2026 om gebyrer for tilsynets tilladelser er udstedt der.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Dyrevelfærd herunder Dyreforsøgstilsynet er overdraget til ministeriet for Natur og Dyrevelfærd ved styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om gebyrer for tilladelser til dyreforsøg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "2026 2026-12-03 2026-12-18 2026-12-19 Valid 1422"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-henlaeggelse",
+   "beskrivelse": "BEK nr. 1913 af 15/12/2015 om henlæggelse til Beredskabsstyrelsen står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+     "citat": "2026-02-20 Valid 1913 Lovtidende A"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-soesikkerhed-henlaeggelse",
+   "beskrivelse": "BEK nr. 634 af 06/06/2025 hører under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "j.nr. 2025-296 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Styrelsen varetager ligeledes opgaver vedrørende sikkerhed og beredskab på havet."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-tilsyn-henlaeggelse",
+   "beskrivelse": "BEK nr. 27 af 14/01/1994 hører i dag under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+     "citat": "j.nr. 1992/2200-22 Ministeriet for Samfundssikkerhed og Beredskab"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+     "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Beredskabsstyrelsen har ansvar for det statslige redningsberedskab og fører tilsyn med, rådgiver og assisterer de kommunale beredskaber."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-eksplosionsfarlige-omraader",
+   "beskrivelse": "BEK nr. 590 af 26/06/2003 står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/590",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2003/590",
+     "citat": "Bekendtgørelse om klassifikation af eksplosionsfarlige områder 2003 2003-06-26 2003-06-27 2026-02-20 Valid 590"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Brandsikkerhed, herunder forebyggelse af brand ved brandfarlige virksomheder og oplag samt brandsyn."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-soefartsstyrelsen-henlaeggelse",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Ministeriet for Samfundssikkerhed og Beredskab. Den er udstedt i Erhvervsministeriet med hjemmel i bl.a. lodslovens § 33 a, og efter § 1 udøver Søfartsstyrelsen beføjelser, der efter de opregnede love er tillagt erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/261",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Søfartsstyrelsen Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/261",
+     "citat": "Nej Simon Kollerup Kristina Ravn Erhvervsministeriet Erhvervsmin."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/261",
+     "citat": "§ 33 a i lodsloven, jf. lovbekendtgørelse nr. 352 af 12. april 2016, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/261",
+     "citat": "§ 1. Beføjelser, som efter følgende love er tillagt erhvervsministeren, udøves af Søfartsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-cer-loven",
+   "beskrivelse": "CER-loven hører under ministeren for samfundssikkerhed og beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+     "citat": "j.nr. 2025-78 Ministeriet for Samfundssikkerhed og Beredskab Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "j.nr. 2026-553 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "2026 2026-10-27 2026-10-28 2026-10-28 Valid 936 Lovtidende A 2026-10-28"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-danpilot",
+   "beskrivelse": "Loven om DanPilot; virksomheden hører under ministeriet, og Retsinformation fører loven under det.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab Erhvervs- og Vækstministeriet Lov om Danpilot"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Der henhører ud over de to styrelser to virksomheder under ministeriet: Den statslige virksomhed, Dansk Dekommissionering, og den selvstændige, offentlige virksomhed, DanPilot."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-nis2",
+   "beskrivelse": "Retsinformation fører NIS 2-loven under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab, j.nr. 2025-77 Ministeriet for Samfundssikkerhed og Beredskab Lov om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven)"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-telesektoren-sikkerhed",
+   "beskrivelse": "Retsinformation fører loven om sikkerhed og beredskab i telesektoren under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Ministeriet for Samfundssikkerhed og Beredskab, j.nr. 2025-75 Ministeriet for Samfundssikkerhed og Beredskab Lov om sikkerhed og beredskab i telesektoren"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+   "beskrivelse": "Ankenævnet oprettes af ministeren for samfundssikkerhed og beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Stk. 4. Ankenævnet, der oprettes af ministeren for samfundssikkerhed og beredskab, består af en formand og to andre medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "j.nr. 2025-2227 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse af beredskabsloven"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Beredskabsstyrelsen har ansvar for det statslige redningsberedskab og fører tilsyn med, rådgiver og assisterer de kommunale beredskaber."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "naevn-disciplinaernaevnet-redningsberedskabet",
+   "beskrivelse": "Nævn for redningsberedskabet, som hører under ministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Stk. 5. Ministeren for samfundssikkerhed og beredskab fastsætter regler for udpegning af disciplinarnævnets medlemmer og for disciplinarnævnets og ankenævnets virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "j.nr. 2025-2227 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse af beredskabsloven"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Beredskabsstyrelsen har ansvar for det statslige redningsberedskab og fører tilsyn med, rådgiver og assisterer de kommunale beredskaber."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Belæg er suppleret med citater, som den anden læser fandt."
+}

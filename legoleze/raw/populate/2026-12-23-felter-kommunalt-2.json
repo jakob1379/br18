@@ -1,0 +1,190 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Vejle Kommune kalder sin plan bindende; Dragør Kommune kalder sin redegørende og strategisk."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://cdn.okolariet.dk/media/clrj0xlr/sammenfatning-risikostyringsplan-for-oversvømmelse-2021-2027.pdf",
+     "citat": "I planhierakiet er risikostyringsplanen over kommuneplan og lokalplaner. Planen er bindende og skal revideres hvert 6. år."
+    },
+    {
+     "url": "https://www.dragoer.dk/media/grnhq5is/risikostyringsplan-2021-dragoer-kommune_w.pdf",
+     "citat": "forholder sig derfor redegørende og strategisk til håndtering af risici forbundet med oversvømmelse i Dragør Kommune"
+    }
+   ]
+  },
+  {
+   "id": "plan-spildevandsplan",
+   "felt": "url",
+   "vaerdi": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "Spildevandsvejledningen til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    },
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "En vedtaget spildevandsplan udgør det retligt bindende grundlag for en kommunalbestyrelses administration af spildevandsområdet."
+    }
+   ]
+  },
+  {
+   "id": "plan-spildevandsplan",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Bindende grundlag for kommunens administration; binder ikke i sig selv spildevandsforsyningsselskabet ud over lovens § 32 b."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "En vedtaget spildevandsplan udgør det retligt bindende grundlag for en kommunalbestyrelses administration af spildevandsområdet."
+    },
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "Spildevandsplanen binder imidlertid ikke i sig selv spildevandsforsyningsselskabet, jf. dog lovens § 32 b, stk. 1"
+    }
+   ]
+  },
+  {
+   "id": "plan-stoejhandlingsplaner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-06/handlingsplan-for-vejstj-2024-2029-_2879.pdf",
+     "citat": "Københavns Kommunes fjerde lovpligtige støjhandlingsplan"
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-06/handlingsplan-for-vejstj-2024-2029-_2879.pdf",
+     "citat": "Der er ikke handlepligt, hvorfor handlingsplanens indsatser implementeres i det omfang, der tildeles midler i kommende budgetaftaler"
+    }
+   ]
+  },
+  {
+   "id": "plan-vandforsyningsplan",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Almene vandforsyninger må ikke anlægge ledninger i strid med planen (§ 14 a, stk. 2); retningslinjer kan være ikke-bindende (Langeland)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Almene vandforsyninger må ikke anlægge vandledninger i strid med vandforsyningsplaner."
+    },
+    {
+     "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+     "citat": "Vandforsyningsplanens retningslinjer er ikke retligt bindende for hverken borgere eller offentlige myndigheder."
+    }
+   ]
+  },
+  {
+   "id": "plan-varmeplanlaegning",
+   "felt": "url",
+   "vaerdi": "https://ens.dk/forsyning-og-forbrug/saadan-opsaetter-du-et-kollektivt-varmeforsyningsanlaeg",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/saadan-opsaetter-du-et-kollektivt-varmeforsyningsanlaeg",
+     "citat": "Kommunalbestyrelsen er varmeplan- og godkendelsesmyndighed."
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/saadan-opsaetter-du-et-kollektivt-varmeforsyningsanlaeg",
+     "citat": "det er kommunalbestyrelsens ansvar at udføre en planlægning for varmeforsyningen i kommunen i samarbejde med forsyningsselskaber og andre berørte parter"
+    }
+   ]
+  },
+  {
+   "id": "plan-varmeplanlaegning",
+   "felt": "hjemmel",
+   "tekst": "Varmeforsyningslovens §§ 3 og 4 (LBK nr. 465 af 07/05/2026): kommunalbestyrelsen planlægger varmeforsyningen og godkender projekter. Projektbekendtgørelsen (BEK nr. 1091 af 08/09/2025) § 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Kommunalbestyrelsen godkender projekter for etablering af nye kollektive varmeforsyningsanlæg eller udførelsen af større ændringer i eksisterende anlæg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Kommunalbestyrelsen skal udføre en planlægning for varmeforsyningen i kommunen, bl.a. til brug for kommunalbestyrelsens behandling og godkendelse af projekter"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "url",
+   "vaerdi": "https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase",
+     "citat": "Her kan du søge på tilsynsudtalelser tilbage fra 2007."
+    },
+    {
+     "url": "https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase",
+     "citat": "Tilsynet behandler mange forskellige sager og udtaler sig vejledende i nogle af dem."
+    }
+   ]
+  },
+  {
+   "id": "reg-affaldsregulativer",
+   "felt": "url",
+   "vaerdi": "https://nstar.ens.dk/",
+   "belaeg": [
+    {
+     "url": "https://nstar.ens.dk/",
+     "citat": "Velkommen til Energistyrelsens N ationale ST andard A ffalds R egulativer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Kommunalbestyrelsen skal offentliggøre de efter stk. 1 vedtagne regulativer ved indrapportering til den nationale regulativdatabase, der er tilgængelig på https://nstar.ens.dk/."
+    }
+   ]
+  },
+  {
+   "id": "reg-vandloebsregulativer",
+   "felt": "identifikatorer",
+   "andet": "Regulativet skal have en tydelig betegnelse af vandløbet (bekendtgørelse om regulativer for offentlige vandløb), fx 'vandløbsregulativ for Lilleå' (Faxe).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/919",
+     "citat": "Regulativet skal indeholde en tydelig betegnelse af vandløbet"
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/2024-07/Godkendelse%20af%20nyt%20vandl%C3%B8bsregulativ%20for%20Lille%C3%A5.pdf",
+     "citat": "Godkendelse af nyt vandløbsregulativ for Lilleå"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "reg-vandloebsregulativer.note siger ministerium min-natur-og-dyrevelfaerd, men feltet er 'ingen'."
+}

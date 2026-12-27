@@ -1,0 +1,21 @@
+[
+ {"hvor": "raad-socialt-udsatte.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "raad-socialt-udsatte.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "raad-socialt-udsatte.url", "dom": "baerer", "grund": ""},
+ {"hvor": "raad-socialt-udsatte.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|ressortansvar|raad-socialt-udsatte", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|ressortansvar|org-dukh", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-social-og-boligstyrelsen|tilsyn|org-dukh", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-serviceloven|hjemmel_for|sty-social-og-boligstyrelsen", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-barnets-lov|hjemmel_for|sty-social-og-boligstyrelsen", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|delegation|sty-social-og-boligstyrelsen", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-tilbudsportalen.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-tilbudsportalen.adgang", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-tilbudsportalen.licens", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse sty-ankestyrelsen.tidligere_navne[De sociale nævn (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsen)]", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse sty-ankestyrelsen.tidligere_navne[Beskæftigelsesankenævnene (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsens Beskæftigelsesudvalg)]", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse sty-social-og-boligstyrelsen.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-ast-principmeddelelser.opdatering", "dom": "delvist", "grund": "Frekvensen 'hvert år' står i intet citat; årsfilteret viser antal pr. år, ikke en udgivelsesfrekvens."},
+ {"hvor": "rettelse kilde-ast-principmeddelelser.adgang", "dom": "baerer", "grund": ""}
+]

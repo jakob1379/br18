@@ -1,0 +1,47 @@
+[
+ {
+  "id": "p079",
+  "udfald": "rettet",
+  "paastande": [
+   "cirk-retsinformation-pligtaflevering.dokumenttyper",
+   "cirk-retsinformation-pligtaflevering.url",
+   "cirk-retsinformation-pligtaflevering.identifikatorer",
+   "kant vejl-administrative-forskrifter|henviser_til|cirk-retsinformation-pligtaflevering"
+  ],
+  "forslag": [],
+  "begrundelse": "Node oprettet; vejledning om administrative forskrifter pkt. 8.2 bærer grundlaget. Retsinformation viser cirkulæret som Valid, men kun metadata."
+ },
+ {
+  "id": "p307",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "LOV 1290/2026 § 3 og § 4, stk. 3, ophæver loven fra 1/7/2027; kantens beskrivelse omskrives."
+ },
+ {
+  "id": "p374",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "XML har kun metadata og /pdf svarer 404; noteret på noden. HTML-visningen (JavaScript) er ikke efterprøvet; den arvede formatliste er uændret."
+ },
+ {
+  "id": "p375",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "domstol.dk/procesbevillingsnaevnet svarede 403 til WebFetch (24/12/2026); ikke omgået. Videresendelsen er derfor ikke efterprøvet. Afklares ved at åbne siden i browser."
+ },
+ {
+  "id": "p426",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Nævnets egen side på domstol.dk svarede 403; url må kun sættes til en åbnet side. Afklares ved at åbne siden i browser og citere den."
+ }
+]

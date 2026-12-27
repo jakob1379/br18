@@ -1,0 +1,509 @@
+[
+ {
+  "hvor": "tilsyn-aeldretilsynet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "tilsyn-aeldretilsynet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "tilsyn-aeldretilsynet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/om-aeldretilsynet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-aldersvenligt-danmark.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-aldersvenligt-danmark.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-aldersvenligt-danmark.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-aeldretilsynsloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "247508",
+   "DocumentTitle": "Lov om ældretilsyn",
+   "Year": "2024",
+   "DiesSigni": "2024-12-30",
+   "Status": "Valid",
+   "Number": "1653",
+   "PopularTitle": "Ældretilsynsloven",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-aeldretilsynsloven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "247508",
+   "DocumentTitle": "Lov om ældretilsyn",
+   "Year": "2024",
+   "DiesSigni": "2024-12-30",
+   "Status": "Valid",
+   "Number": "1653",
+   "PopularTitle": "Ældretilsynsloven",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-aeldretilsynsloven.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "247508",
+   "DocumentTitle": "Lov om ældretilsyn",
+   "Year": "2024",
+   "DiesSigni": "2024-12-30",
+   "Status": "Valid",
+   "Number": "1653",
+   "PopularTitle": "Ældretilsynsloven",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-aeldretilsynsloven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "247508",
+   "DocumentTitle": "Lov om ældretilsyn",
+   "Year": "2024",
+   "DiesSigni": "2024-12-30",
+   "Status": "Valid",
+   "Number": "1653",
+   "PopularTitle": "Ældretilsynsloven",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1653",
+   "lovtidende": "LOV nr. 1653 af 30/12/2024"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-aeldretilsyn.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-aeldretilsyn.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249392",
+   "DocumentTitle": "Bekendtgørelse om ældretilsyn",
+   "Year": "2025",
+   "DiesSigni": "2025-04-28",
+   "Status": "Valid",
+   "Number": "416",
+   "PopularTitle": "Ældretilsynsbekendtgørelsen",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-aeldretilsyn.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249392",
+   "DocumentTitle": "Bekendtgørelse om ældretilsyn",
+   "Year": "2025",
+   "DiesSigni": "2025-04-28",
+   "Status": "Valid",
+   "Number": "416",
+   "PopularTitle": "Ældretilsynsbekendtgørelsen",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-aeldretilsyn.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249392",
+   "DocumentTitle": "Bekendtgørelse om ældretilsyn",
+   "Year": "2025",
+   "DiesSigni": "2025-04-28",
+   "Status": "Valid",
+   "Number": "416",
+   "PopularTitle": "Ældretilsynsbekendtgørelsen",
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/416",
+   "lovtidende": "BEK nr. 416 af 28/04/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|tilsyn-aeldretilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: siderne viser ministeriets arbejdsområde, ikke at tilsynet, som tre kommuner varetager, hører under ministeriet. Sat til sandsynlig."
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|raad-aldersvenligt-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-aeldretilsynsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  }
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-aeldretilsyn",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Børne-, Ældre- og Boligministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-aeldretilsynsloven|hjemmel_for|tilsyn-aeldretilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-aeldretilsynsloven|hjemmel_for|bek-aeldretilsyn",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-aeldretilsyn|hjemmel_for|tilsyn-aeldretilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-ab18",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abr18",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abt18",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

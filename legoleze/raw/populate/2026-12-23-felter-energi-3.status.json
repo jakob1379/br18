@@ -1,0 +1,100 @@
+[
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samle-node for mange private firmaer uden fælles side; BEK 549 § 23 nævner kun Energistyrelsens register."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet firmanummersystem fundet i BEK 549, HB2023 eller websøgning; energimærkningsnummeret (§ 9) gælder mærket, ikke firmaet."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu med paragraffer og citater; HB2023-henvisningen udeladt."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Renoveringspas fjernet (kun forslag); klageafgørelse tilføjet; 'blandet' var faglig viden uden kilde."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samle-node for private operatører; fstyr.dk/erhverv/afir/idro-registrering lister dem kun enkeltvis."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Præciseret med format og eksempel fra Færdselsstyrelsens IDRO-side."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu citeret fra AFI-loven; LBK-nummer og paragraffer tilføjet."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: private operatører udsteder ingen dokumenter i retskæden; hverken LBK 1043 eller fstyr.dk viser nogen."
+ },
+ {
+  "node": "sty-faerdselsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Vejledningers bindende virkning sat til ukendt (intet citat); køreuddannelseseksemplet erstattet af BEK 990/2025."
+ },
+ {
+  "node": "tf-energinet-forskrifter",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "energinet.dk/regler/el/nettilslutning/ lister forskrifterne (kun el), men sidens tekst er JavaScript og kan ikke citeres."
+ },
+ {
+  "node": "tf-energinet-forskrifter",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forældet: BEK 1206/2025 er afløst af BEK 895/2026; sekundære kilder og gamle eksempler fjernet."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "ens.dk-siden dækker kun energimærkning, ikke varmeforsyning, VE og energieffektivitet; ingen samlet vejledningsside fundet."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode uden fælles nummersystem; lovgivningssiden viser ingen numre, og gamle nyhedsbrevslinks er døde."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode for administrative vejledninger; ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning angiver intet hjemmelsgrundlag for dem."
+ }
+]

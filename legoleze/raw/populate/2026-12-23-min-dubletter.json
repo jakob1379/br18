@@ -1,0 +1,702 @@
+[
+ {
+  "id": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ankestyrelsens-beskaeftigelsesudvalg",
+  "handling": "droppet",
+  "af": null,
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "noden naevn-ankestyrelsens-beskaeftigelsesudvalg er taget ud; sty-ankestyrelsen har sin egen ressortkant"
+ },
+ {
+  "id": "kant lov-retssikkerhedsloven-social|hjemmel_for|naevn-ankestyrelsens-beskaeftigelsesudvalg",
+  "handling": "droppet",
+  "af": "lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "kant naevn-ankestyrelsens-beskaeftigelsesudvalg|klageinstans|kommune-alle",
+  "handling": "droppet",
+  "af": "sty-ankestyrelsen|klageinstans|kommune-alle",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "sty-ankestyrelsen|klageinstans|kommune-alle findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "kant naevn-ankestyrelsens-beskaeftigelsesudvalg|klageinstans|sty-star",
+  "handling": "droppet",
+  "af": "sty-ankestyrelsen|klageinstans|sty-star",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "sty-ankestyrelsen|klageinstans|sty-star findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "kant naevn-ankestyrelsens-beskaeftigelsesudvalg|klageinstans|org-seniorpensionsenheden",
+  "handling": "droppet",
+  "af": "sty-ankestyrelsen|klageinstans|org-seniorpensionsenheden",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "sty-ankestyrelsen|klageinstans|org-seniorpensionsenheden findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "kant naevn-ankestyrelsens-beskaeftigelsesudvalg|klageinstans|fond-loenmodtagernes-feriemidler",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-ankestyrelsen|klageinstans|fond-loenmodtagernes-feriemidler",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "naevn-ankestyrelsens-beskaeftigelsesudvalg er ikke en egen node; kanten peger på sty-ankestyrelsen"
+ },
+ {
+  "id": "naevn-ankestyrelsens-beskaeftigelsesudvalg",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-ankestyrelsen",
+  "batch": "beskaeftigelse-og-ligestilling",
+  "grund": "udvalg i Ankestyrelsen; registry'et fører allerede udvalgets klageveje på sty-ankestyrelsen (sty-star og org-seniorpensionsenheden)"
+ },
+ {
+  "id": "kant min-skat-og-vaekst|ressortansvar|naevn-finanstilsynets-bestyrelse",
+  "handling": "droppet",
+  "af": null,
+  "batch": "skat-og-vaekst",
+  "grund": "noden naevn-finanstilsynets-bestyrelse er taget ud; sty-finanstilsynet har sin egen ressortkant"
+ },
+ {
+  "id": "kant lov-finansiel-virksomhed|hjemmel_for|naevn-finanstilsynets-bestyrelse",
+  "handling": "droppet",
+  "af": "lov-finansiel-virksomhed|hjemmel_for|sty-finanstilsynet",
+  "batch": "skat-og-vaekst",
+  "grund": "lov-finansiel-virksomhed|hjemmel_for|sty-finanstilsynet findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "kant naevn-finanstilsynets-bestyrelse|udsteder|bek-finanstilsynets-bestyrelse-forretningsorden",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-finanstilsynet|udsteder|bek-finanstilsynets-bestyrelse-forretningsorden",
+  "batch": "skat-og-vaekst",
+  "grund": "naevn-finanstilsynets-bestyrelse er ikke en egen node; kanten peger på sty-finanstilsynet"
+ },
+ {
+  "id": "kant naevn-finanstilsynets-bestyrelse|udsteder|kilde-finanstilsynet-tilsynsreaktioner",
+  "handling": "droppet",
+  "af": "sty-finanstilsynet|udsteder|kilde-finanstilsynet-tilsynsreaktioner",
+  "batch": "skat-og-vaekst",
+  "grund": "sty-finanstilsynet|udsteder|kilde-finanstilsynet-tilsynsreaktioner findes allerede verificeret i registry'et"
+ },
+ {
+  "id": "naevn-finanstilsynets-bestyrelse",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-finanstilsynet",
+  "batch": "skat-og-vaekst",
+  "grund": "bestyrelsen er Finanstilsynets øverste ledelse; dens afgørelser er Finanstilsynets, og hjemlen, § 345, står på kanten til sty-finanstilsynet"
+ },
+ {
+  "id": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-cpr-administrationen",
+  "handling": "droppet",
+  "af": null,
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "grund": "noden sty-cpr-administrationen er taget ud; ministeriet har sin egen ressortkant"
+ },
+ {
+  "id": "kant lov-cpr-loven|hjemmel_for|sty-cpr-administrationen",
+  "handling": "droppet",
+  "af": null,
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "grund": "noden er taget ud; ressortkanten fra ministeriet til lov-cpr-loven står"
+ },
+ {
+  "id": "kant sty-cpr-administrationen|klageinstans|kommune-alle",
+  "handling": "peger-paa-eksisterende",
+  "af": "min-forskning-uddannelse-og-digitalisering|klageinstans|kommune-alle",
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "grund": "sty-cpr-administrationen er ikke en egen node; kanten peger på min-forskning-uddannelse-og-digitalisering"
+ },
+ {
+  "id": "kant sty-cpr-administrationen|udsteder|kilde-cpr-orienteringsbreve",
+  "handling": "peger-paa-eksisterende",
+  "af": "min-forskning-uddannelse-og-digitalisering|udsteder|kilde-cpr-orienteringsbreve",
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "grund": "sty-cpr-administrationen er ikke en egen node; kanten peger på min-forskning-uddannelse-og-digitalisering"
+ },
+ {
+  "id": "sty-cpr-administrationen",
+  "handling": "peger-paa-eksisterende",
+  "af": "min-forskning-uddannelse-og-digitalisering",
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "grund": "kontor i ministeriets departement; loven lægger kompetencen hos ministeriet"
+ },
+ {
+  "id": "kant min-udlaendinge-og-integration|ressortansvar|sty-cde",
+  "handling": "droppet",
+  "af": null,
+  "batch": "udlaendinge-og-integration",
+  "grund": "noden sty-cde er taget ud; sty-udlaendingestyrelsen har sin egen ressortkant"
+ },
+ {
+  "id": "kant min-udlaendinge-og-integration|ressortansvar|sty-maerk",
+  "handling": "droppet",
+  "af": null,
+  "batch": "udlaendinge-og-integration",
+  "grund": "noden sty-maerk er taget ud; sty-siri har sin egen ressortkant"
+ },
+ {
+  "id": "kant sty-cde|udsteder|kilde-cde-landerapporter",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-udlaendingestyrelsen|udsteder|kilde-cde-landerapporter",
+  "batch": "udlaendinge-og-integration",
+  "grund": "sty-cde er ikke en egen node; kanten peger på sty-udlaendingestyrelsen"
+ },
+ {
+  "id": "kant sty-cde|udsteder|kilde-cde-forbudsliste",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-udlaendingestyrelsen|udsteder|kilde-cde-forbudsliste",
+  "batch": "udlaendinge-og-integration",
+  "grund": "sty-cde er ikke en egen node; kanten peger på sty-udlaendingestyrelsen"
+ },
+ {
+  "id": "sty-cde",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-udlaendingestyrelsen",
+  "batch": "udlaendinge-og-integration",
+  "grund": "center i Udlændingestyrelsen uden egen lovbestemt kompetence"
+ },
+ {
+  "id": "kant sty-maerk|udsteder|kilde-maerk-publikationer",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-siri|udsteder|kilde-maerk-publikationer",
+  "batch": "udlaendinge-og-integration",
+  "grund": "sty-maerk er ikke en egen node; kanten peger på sty-siri"
+ },
+ {
+  "id": "sty-maerk",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-siri",
+  "batch": "udlaendinge-og-integration",
+  "grund": "center i SIRI uden egen lovbestemt kompetence"
+ },
+ {
+  "id": "kant min-undervisning|ressortansvar|naevn-nationale-klageinstans-mod-mobning",
+  "handling": "droppet",
+  "af": null,
+  "batch": "undervisning",
+  "grund": "noden naevn-nationale-klageinstans-mod-mobning er taget ud; sty-stuk har sin egen ressortkant"
+ },
+ {
+  "id": "kant naevn-nationale-klageinstans-mod-mobning|klageinstans|kommune-alle",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-stuk|klageinstans|kommune-alle",
+  "batch": "undervisning",
+  "grund": "naevn-nationale-klageinstans-mod-mobning er ikke en egen node; kanten peger på sty-stuk"
+ },
+ {
+  "id": "kant lov-undervisningsmiljoeloven|hjemmel_for|naevn-nationale-klageinstans-mod-mobning",
+  "handling": "peger-paa-eksisterende",
+  "af": "lov-undervisningsmiljoeloven|hjemmel_for|sty-stuk",
+  "batch": "undervisning",
+  "grund": "naevn-nationale-klageinstans-mod-mobning er ikke en egen node; kanten peger på sty-stuk"
+ },
+ {
+  "id": "kant bek-klager-over-mobning|hjemmel_for|naevn-nationale-klageinstans-mod-mobning",
+  "handling": "peger-paa-eksisterende",
+  "af": "bek-klager-over-mobning|hjemmel_for|sty-stuk",
+  "batch": "undervisning",
+  "grund": "naevn-nationale-klageinstans-mod-mobning er ikke en egen node; kanten peger på sty-stuk"
+ },
+ {
+  "id": "naevn-nationale-klageinstans-mod-mobning",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-stuk",
+  "batch": "undervisning",
+  "grund": "funktion i Styrelsen for Undervisning og Kvalitet, ikke et kollegialt nævn"
+ },
+ {
+  "id": "lov-retsplejelov-groenland",
+  "handling": "beholdt-fra",
+  "af": "lov-retsplejeloven-for-groenland",
+  "batch": "justits",
+  "grund": "samme lov (LBK nr. 1007 af 27/06/2025) fra batchen domstole"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|lov-retsplejelov-groenland",
+  "handling": "droppet",
+  "af": "min-justits|ressortansvar|lov-retsplejeloven-for-groenland",
+  "batch": "justits",
+  "grund": "samme kant som min-justits|ressortansvar|lov-retsplejeloven-for-groenland fra batchen domstole, som beholdes"
+ },
+ {
+  "id": "kant lov-retsplejelov-groenland|hjemmel_for|raad-groenlands-retsvaesen",
+  "handling": "peger-paa-eksisterende",
+  "af": "lov-retsplejeloven-for-groenland|hjemmel_for|raad-groenlands-retsvaesen",
+  "batch": "justits",
+  "grund": "lov-retsplejelov-groenland er ikke en egen node; kanten peger på lov-retsplejeloven-for-groenland"
+ },
+ {
+  "id": "kant lov-retsplejelov-groenland|hjemmel_for|raad-groenlandske-kriminalpraeventive-raad",
+  "handling": "peger-paa-eksisterende",
+  "af": "lov-retsplejeloven-for-groenland|hjemmel_for|raad-groenlandske-kriminalpraeventive-raad",
+  "batch": "justits",
+  "grund": "lov-retsplejelov-groenland er ikke en egen node; kanten peger på lov-retsplejeloven-for-groenland"
+ },
+ {
+  "id": "sty-pet",
+  "handling": "beholdt-fra",
+  "af": "sty-politiets-efterretningstjeneste",
+  "batch": "justits",
+  "grund": "samme tjeneste fra batchen uafhaengige, med flere belagte dokumenttyper"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|sty-pet",
+  "handling": "droppet",
+  "af": "min-justits|ressortansvar|sty-politiets-efterretningstjeneste",
+  "batch": "justits",
+  "grund": "samme kant som min-justits|ressortansvar|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes"
+ },
+ {
+  "id": "kant lov-pet-loven|hjemmel_for|sty-pet",
+  "handling": "droppet",
+  "af": "lov-pet-loven|hjemmel_for|sty-politiets-efterretningstjeneste",
+  "batch": "justits",
+  "grund": "samme kant som lov-pet-loven|hjemmel_for|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes"
+ },
+ {
+  "id": "kant tilsyn-efterretningstjenesterne|tilsyn|sty-pet",
+  "handling": "droppet",
+  "af": "tilsyn-efterretningstjenesterne|tilsyn|sty-politiets-efterretningstjeneste",
+  "batch": "justits",
+  "grund": "samme kant som tilsyn-efterretningstjenesterne|tilsyn|sty-politiets-efterretningstjeneste fra batchen uafhaengige, som beholdes"
+ },
+ {
+  "id": "lov-videnskabsetisk-komiteloven",
+  "handling": "beholdt-fra",
+  "af": "lov-komiteloven",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme lov (LBK nr. 1268 af 28/11/2024) fra batchen kommuner-regioner"
+ },
+ {
+  "id": "kant min-sundhed-og-kirke|ressortansvar|lov-videnskabsetisk-komiteloven",
+  "handling": "droppet",
+  "af": "min-sundhed-og-kirke|ressortansvar|lov-komiteloven",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme kant som min-sundhed-og-kirke|ressortansvar|lov-komiteloven fra batchen kommuner-regioner, som beholdes"
+ },
+ {
+  "id": "kant lov-videnskabsetisk-komiteloven|hjemmel_for|naevn-national-videnskabsetisk-komite",
+  "handling": "droppet",
+  "af": "lov-komiteloven|hjemmel_for|naevn-national-videnskabsetisk-komite",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme kant som lov-komiteloven|hjemmel_for|naevn-national-videnskabsetisk-komite fra batchen kommuner-regioner, som beholdes"
+ },
+ {
+  "id": "kant lov-videnskabsetisk-komiteloven|hjemmel_for|naevn-regionale-videnskabsetiske-komiteer",
+  "handling": "droppet",
+  "af": "lov-komiteloven|hjemmel_for|naevn-regionale-videnskabsetiske-komiteer",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme kant som lov-komiteloven|hjemmel_for|naevn-regionale-videnskabsetiske-komiteer fra batchen kommuner-regioner, som beholdes"
+ },
+ {
+  "id": "kilde-imr-afgoerelsesdatabase",
+  "handling": "beholdt-fra",
+  "af": "kilde-imr-afgoerelsesdatabasen",
+  "batch": "uafhaengige",
+  "grund": "samme database fra batchen udenrigs, med flere belagte felter"
+ },
+ {
+  "id": "kant org-institut-for-menneskerettigheder|udsteder|kilde-imr-afgoerelsesdatabase",
+  "handling": "droppet",
+  "af": "org-institut-for-menneskerettigheder|udsteder|kilde-imr-afgoerelsesdatabasen",
+  "batch": "uafhaengige",
+  "grund": "samme kant som org-institut-for-menneskerettigheder|udsteder|kilde-imr-afgoerelsesdatabasen fra batchen udenrigs, som beholdes"
+ },
+ {
+  "id": "naevn-videnskabelig-uredelighed",
+  "handling": "beholdt-fra",
+  "af": "naevn-videnskabelig-uredelighed",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-videnskabelig-uredelighed",
+  "handling": "beholdt-fra",
+  "af": "lov-videnskabelig-uredelighed",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "kilde-nvu-afgoerelser",
+  "handling": "beholdt-fra",
+  "af": "kilde-nvu-afgoerelser",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "sty-danmarks-statistik",
+  "handling": "beholdt-fra",
+  "af": "sty-danmarks-statistik",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-danmarks-statistik",
+  "handling": "beholdt-fra",
+  "af": "lov-danmarks-statistik",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-pet-loven",
+  "handling": "beholdt-fra",
+  "af": "lov-pet-loven",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen justits beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-fe-loven",
+  "handling": "beholdt-fra",
+  "af": "lov-fe-loven",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "sty-forsvarets-efterretningstjeneste",
+  "handling": "beholdt-fra",
+  "af": "sty-forsvarets-efterretningstjeneste",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "kilde-tet-redegoerelser",
+  "handling": "beholdt-fra",
+  "af": "kilde-tet-redegoerelser",
+  "batch": "justits",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "kilde-tet-redegoerelser",
+  "handling": "beholdt-fra",
+  "af": "kilde-tet-redegoerelser",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "tilsyn-efterretningstjenesterne",
+  "batch": "justits",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "tilsyn-efterretningstjenesterne",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "naevn-bibeskaeftigelsesnaevnet",
+  "handling": "beholdt-fra",
+  "af": "naevn-bibeskaeftigelsesnaevnet",
+  "batch": "justits",
+  "grund": "samme node fra batchen domstole beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-kommunal-og-regionalvalgloven",
+  "handling": "beholdt-fra",
+  "af": "lov-kommunal-og-regionalvalgloven",
+  "batch": "kommuner-regioner",
+  "grund": "samme node fra batchen oekonomi-og-indenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-folkeoplysningsloven",
+  "handling": "beholdt-fra",
+  "af": "lov-folkeoplysningsloven",
+  "batch": "kultur",
+  "grund": "samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-retsplejeloven-for-faeroeerne",
+  "handling": "beholdt-fra",
+  "af": "lov-retsplejeloven-for-faeroeerne",
+  "batch": "statsministeriet",
+  "grund": "samme node fra batchen domstole beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-retsplejeloven-for-groenland",
+  "handling": "beholdt-fra",
+  "af": "lov-retsplejeloven-for-groenland",
+  "batch": "statsministeriet",
+  "grund": "samme node fra batchen domstole beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "naevn-national-videnskabsetisk-komite",
+  "handling": "beholdt-fra",
+  "af": "naevn-national-videnskabsetisk-komite",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "naevn-regionale-videnskabsetiske-komiteer",
+  "handling": "beholdt-fra",
+  "af": "naevn-regionale-videnskabsetiske-komiteer",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-aeldreloven",
+  "handling": "beholdt-fra",
+  "af": "lov-aeldreloven",
+  "batch": "boern-aeldre-og-bolig",
+  "grund": "samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "raad-aeldreraad",
+  "handling": "beholdt-fra",
+  "af": "raad-aeldreraad",
+  "batch": "boern-aeldre-og-bolig",
+  "grund": "samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "org-institut-for-menneskerettigheder",
+  "handling": "beholdt-fra",
+  "af": "org-institut-for-menneskerettigheder",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "lov-institut-for-menneskerettigheder",
+  "handling": "beholdt-fra",
+  "af": "lov-institut-for-menneskerettigheder",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "kilde-imr-hoeringssvar",
+  "handling": "beholdt-fra",
+  "af": "kilde-imr-hoeringssvar",
+  "batch": "uafhaengige",
+  "grund": "samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt"
+ },
+ {
+  "id": "naevn-bibeskaeftigelsesnaevnet.url",
+  "handling": "beholdt-fra",
+  "af": "naevn-bibeskaeftigelsesnaevnet",
+  "batch": "justits",
+  "grund": "feltet er flyttet til noden fra batchen domstole med citater og dom (baerer)"
+ },
+ {
+  "id": "lov-fe-loven.identifikatorer",
+  "handling": "beholdt-fra",
+  "af": "lov-fe-loven",
+  "batch": "uafhaengige",
+  "grund": "feltet er flyttet til noden fra batchen forsvar med citater og dom (baerer)"
+ },
+ {
+  "id": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-aeldreloven",
+  "handling": "beholdt-fra",
+  "af": "min-boern-aeldre-og-bolig|ressortansvar|lov-aeldreloven",
+  "batch": "boern-aeldre-og-bolig",
+  "grund": "samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant lov-aeldreloven|hjemmel_for|raad-aeldreraad",
+  "handling": "beholdt-fra",
+  "af": "lov-aeldreloven|hjemmel_for|raad-aeldreraad",
+  "batch": "boern-aeldre-og-bolig",
+  "grund": "samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|naevn-bibeskaeftigelsesnaevnet",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|naevn-bibeskaeftigelsesnaevnet",
+  "batch": "justits",
+  "grund": "samme kant fra batchen domstole beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant lov-retsplejeloven|hjemmel_for|naevn-bibeskaeftigelsesnaevnet",
+  "handling": "beholdt-fra",
+  "af": "lov-retsplejeloven|hjemmel_for|naevn-bibeskaeftigelsesnaevnet",
+  "batch": "justits",
+  "grund": "samme kant fra batchen domstole beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|lov-retsplejeloven-for-groenland",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|lov-retsplejeloven-for-groenland",
+  "batch": "statsministeriet",
+  "grund": "samme kant fra batchen domstole beholdes (dom delvist mod delvist)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|lov-retsplejeloven-for-faeroeerne",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|lov-retsplejeloven-for-faeroeerne",
+  "batch": "statsministeriet",
+  "grund": "samme kant fra batchen domstole beholdes (dom delvist mod delvist)"
+ },
+ {
+  "id": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-videnskabelig-uredelighed",
+  "handling": "beholdt-fra",
+  "af": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-videnskabelig-uredelighed",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod delvist)"
+ },
+ {
+  "id": "kant lov-videnskabelig-uredelighed|hjemmel_for|naevn-videnskabelig-uredelighed",
+  "handling": "beholdt-fra",
+  "af": "lov-videnskabelig-uredelighed|hjemmel_for|naevn-videnskabelig-uredelighed",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-videnskabelig-uredelighed",
+  "handling": "beholdt-fra",
+  "af": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-videnskabelig-uredelighed",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom delvist mod delvist)"
+ },
+ {
+  "id": "kant naevn-videnskabelig-uredelighed|udsteder|kilde-nvu-afgoerelser",
+  "handling": "beholdt-fra",
+  "af": "naevn-videnskabelig-uredelighed|udsteder|kilde-nvu-afgoerelser",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-danmarks-statistik",
+  "handling": "beholdt-fra",
+  "af": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-danmarks-statistik",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod delvist)"
+ },
+ {
+  "id": "kant lov-danmarks-statistik|hjemmel_for|sty-danmarks-statistik",
+  "handling": "beholdt-fra",
+  "af": "lov-danmarks-statistik|hjemmel_for|sty-danmarks-statistik",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-danmarks-statistik",
+  "handling": "beholdt-fra",
+  "af": "min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-danmarks-statistik",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-forsvar|ressortansvar|lov-fe-loven",
+  "handling": "beholdt-fra",
+  "af": "min-forsvar|ressortansvar|lov-fe-loven",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom delvist mod delvist)"
+ },
+ {
+  "id": "kant min-forsvar|ressortansvar|sty-forsvarets-efterretningstjeneste",
+  "handling": "beholdt-fra",
+  "af": "min-forsvar|ressortansvar|sty-forsvarets-efterretningstjeneste",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant lov-fe-loven|hjemmel_for|sty-forsvarets-efterretningstjeneste",
+  "handling": "beholdt-fra",
+  "af": "lov-fe-loven|hjemmel_for|sty-forsvarets-efterretningstjeneste",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|tilsyn-efterretningstjenesterne",
+  "batch": "justits",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|tilsyn-efterretningstjenesterne",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod delvist)"
+ },
+ {
+  "id": "kant lov-fe-loven|hjemmel_for|tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "lov-fe-loven|hjemmel_for|tilsyn-efterretningstjenesterne",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant tilsyn-efterretningstjenesterne|tilsyn|sty-forsvarets-efterretningstjeneste",
+  "handling": "beholdt-fra",
+  "af": "tilsyn-efterretningstjenesterne|tilsyn|sty-forsvarets-efterretningstjeneste",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser",
+  "handling": "beholdt-fra",
+  "af": "tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser",
+  "batch": "justits",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser",
+  "handling": "beholdt-fra",
+  "af": "tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen forsvar beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|lov-pet-loven",
+  "handling": "beholdt-fra",
+  "af": "min-justits|ressortansvar|lov-pet-loven",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen justits beholdes (dom baerer mod delvist)"
+ },
+ {
+  "id": "kant lov-pet-loven|hjemmel_for|tilsyn-efterretningstjenesterne",
+  "handling": "beholdt-fra",
+  "af": "lov-pet-loven|hjemmel_for|tilsyn-efterretningstjenesterne",
+  "batch": "justits",
+  "grund": "samme kant fra batchen uafhaengige beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-oekonomi-og-indenrigs|ressortansvar|lov-kommunal-og-regionalvalgloven",
+  "handling": "beholdt-fra",
+  "af": "min-oekonomi-og-indenrigs|ressortansvar|lov-kommunal-og-regionalvalgloven",
+  "batch": "kommuner-regioner",
+  "grund": "samme kant fra batchen oekonomi-og-indenrigs beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-sundhed-og-kirke|ressortansvar|naevn-national-videnskabsetisk-komite",
+  "handling": "beholdt-fra",
+  "af": "min-sundhed-og-kirke|ressortansvar|naevn-national-videnskabsetisk-komite",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant naevn-national-videnskabsetisk-komite|klageinstans|naevn-regionale-videnskabsetiske-komiteer",
+  "handling": "beholdt-fra",
+  "af": "naevn-national-videnskabsetisk-komite|klageinstans|naevn-regionale-videnskabsetiske-komiteer",
+  "batch": "sundhed-og-kirke",
+  "grund": "samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-kultur|ressortansvar|lov-folkeoplysningsloven",
+  "handling": "beholdt-fra",
+  "af": "min-kultur|ressortansvar|lov-folkeoplysningsloven",
+  "batch": "kultur",
+  "grund": "samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant min-udenrigs|ressortansvar|lov-institut-for-menneskerettigheder",
+  "handling": "beholdt-fra",
+  "af": "min-udenrigs|ressortansvar|lov-institut-for-menneskerettigheder",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen udenrigs beholdes (dom delvist mod delvist)"
+ },
+ {
+  "id": "kant lov-institut-for-menneskerettigheder|hjemmel_for|org-institut-for-menneskerettigheder",
+  "handling": "beholdt-fra",
+  "af": "lov-institut-for-menneskerettigheder|hjemmel_for|org-institut-for-menneskerettigheder",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen udenrigs beholdes (dom baerer mod baerer)"
+ },
+ {
+  "id": "kant org-institut-for-menneskerettigheder|udsteder|kilde-imr-hoeringssvar",
+  "handling": "beholdt-fra",
+  "af": "org-institut-for-menneskerettigheder|udsteder|kilde-imr-hoeringssvar",
+  "batch": "uafhaengige",
+  "grund": "samme kant fra batchen udenrigs beholdes (dom baerer mod baerer)"
+ }
+]

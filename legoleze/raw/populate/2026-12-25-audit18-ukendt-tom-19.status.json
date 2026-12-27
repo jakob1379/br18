@@ -1,0 +1,595 @@
+[
+ {
+  "id": "a18-0683",
+  "hvor": "kilde-afgoerelsesdatabasen.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke adgangsformen.",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+    "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen."
+   }
+  ]
+ },
+ {
+  "id": "a18-0684",
+  "hvor": "kilde-afgoerelsesdatabasen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke vilkår for genbrug."
+ },
+ {
+  "id": "a18-0685",
+  "hvor": "kilde-afgoerelsesdatabasen.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "afgoerelsesdatabasen.dk kræver script og må ikke hentes. Skatteankestyrelsens og info.skat.dk's sider nævner databasen, men ikke hvor ofte der opdateres."
+ },
+ {
+  "id": "a18-1313",
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: oversigt som tekst på websiden og afgørelsesbrev som PDF (ét åbnet). API eller dataudtræk er ikke undersøgt ud over sidens tekst."
+ },
+ {
+  "id": "a18-1314",
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i to afgørelsesbreve. Brevene bærer Akkrediteringsrådets adresse."
+ },
+ {
+  "id": "a18-1315",
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://akkrediteringsraadet.dk/database/",
+   "https://akkrediteringsraadet.dk/cookies/"
+  ],
+  "begrundelse": "Hverken databasesiden eller cookiesiden nævner ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2259",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: reglen, som kendelserne træffes efter. BEK 1448/2017 er vist som historisk, men ophæves først 1. januar 2027."
+ },
+ {
+  "id": "a18-2260",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: liste på siden og én PDF åbnet."
+ },
+ {
+  "id": "a18-2261",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+   "https://kum.dk/kontakt/cookies"
+  ],
+  "begrundelse": "Ingen tekst om genbrug af kum.dk's indhold på nævnssiden eller cookiesiden."
+ },
+ {
+  "id": "a18-2388",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel, der knytter arbejdsdokumenterne til en hjemmel)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/vedtaegter/"
+  ],
+  "begrundelse": "Privat forening. Vedtægterne nævner publikationer generelt, ikke arbejdsdokumenterne eller en lovregel om dem.",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/arbejdsdokumenter/",
+    "citat": "Danske Beredskaber vil løbende tilføje nye arbejdsdokumenter, der skal være med til at sikre en ensretning i de kommunale beredskaber."
+   }
+  ]
+ },
+ {
+  "id": "a18-2389",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/vedtaegter/"
+  ],
+  "begrundelse": "Dokumenterne står med titel og nogle med versionsnummer, ikke med et nummersystem."
+ },
+ {
+  "id": "a18-2390",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug af arbejdsdokumenterne)",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/privatlivspolitik/"
+  ],
+  "begrundelse": "Kravet om kildehenvisning på siden gælder ressourcedatabasen, ikke arbejdsdokumenterne. Privatlivspolitikken har intet om genbrug.",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/arbejdsdokumenter/",
+    "citat": "Brug af data fra ressourcedatabasen skal ske med kildehenvisning til Danske Beredskaber."
+   }
+  ]
+ },
+ {
+  "id": "a18-1705",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at meddelelserne udsendes eller offentliggøres)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://via.ritzau.dk/pressemeddelelse/15309638/dataetisk-rad-det-skal-vaere-klart-hvem-der-har-ansvaret-nar-kommunerne-bruger-ai-pa-socialomradet?publisherId=13562145&lang=da",
+   "https://ritzau.com/forretningsbetingelser/"
+  ],
+  "begrundelse": "Nyhedsrummet beskriver rådets formål, men nævner ingen regel."
+ },
+ {
+  "id": "a18-1706",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://via.ritzau.dk/pressemeddelelse/15309638/dataetisk-rad-det-skal-vaere-klart-hvem-der-har-ansvaret-nar-kommunerne-bruger-ai-pa-socialomradet?publisherId=13562145&lang=da"
+  ],
+  "begrundelse": "Meddelelserne har kun løbenummer i adressen; sidernes tekst beskriver ingen nummerering."
+ },
+ {
+  "id": "a18-1707",
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+   "https://ritzau.com/forretningsbetingelser/"
+  ],
+  "begrundelse": "Sidefoden siger kun, at Ritzau ikke er ansvarlig for indholdet; forretningsbetingelserne giver ingen læser ret til genbrug.",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "citat": "Pressemeddelelser er videreformidlet af Ritzau på vegne af tredjepart. Ritzau er derfor ikke ansvarlig for indholdet."
+   }
+  ]
+ },
+ {
+  "id": "a18-2408",
+  "hvor": "kilde-digst-frekvenstilladelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: reglen, som tilladelserne udstedes efter. Styrelsens side nævner ikke paragrafferne."
+ },
+ {
+  "id": "a18-2410",
+  "hvor": "kilde-digst-frekvenstilladelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/om-os/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på siden eller på styrelsens 'Om os'."
+ },
+ {
+  "id": "a18-2411",
+  "hvor": "kilde-digst-frekvenstilladelser.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte siden opdateres)",
+  "soegt": [
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://digst.dk/tele/frekvenser/"
+  ],
+  "begrundelse": "Kun enkelte bilag er mærket med opdateringsdato; intet om sidens opdatering."
+ },
+ {
+  "id": "a18-1808",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at AES offentliggør resuméer af sagerne)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.retsinformation.dk/eli/lta/2025/1376",
+   "https://www.retsinformation.dk/eli/lta/2026/667"
+  ],
+  "begrundelse": "Loven lader ministeren fastsætte regler om offentliggørelse af udvalgets indstillinger, men forretningsordenen (BEK 1376/2025) har ingen regel om resuméer, og AES' side nævner ingen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+    "citat": "Beskæftigelsesministeren fastsætter udvalgets forretningsorden, herunder regler om udvalgets indstillinger og offentliggørelse heraf."
+   },
+   {
+    "url": "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+    "citat": "Efter hvert møde offentliggør AES et antal sager for at vise, hvordan praksis er."
+   }
+  ]
+ },
+ {
+  "id": "a18-1809",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget"
+  ],
+  "begrundelse": "Resuméerne har titler og mødedato; numrene er kun rækkefølge inden for et emne."
+ },
+ {
+  "id": "a18-1810",
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+   "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på de to sider."
+ },
+ {
+  "id": "a18-1046",
+  "hvor": "kilde-familieretshuset-lovsamling.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at lovsamlingen føres)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/lovsamling/proevelse-af-aegteskabsbetingelser/",
+   "https://familieretshuset.dk/om-familieretshuset/"
+  ],
+  "begrundelse": "Siderne beskriver samlingens indhold og husets opgaver, ingen regel om lovsamlingen."
+ },
+ {
+  "id": "a18-1047",
+  "hvor": "kilde-familieretshuset-lovsamling.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: forskrifternes officielle numre, ikke et eget nummersystem."
+ },
+ {
+  "id": "a18-1048",
+  "hvor": "kilde-familieretshuset-lovsamling.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://familieretshuset.dk/lovsamling/",
+   "https://familieretshuset.dk/om-familieretshuset/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug; sidefoden har kun tilgængelighedserklæring."
+ },
+ {
+  "id": "a18-2412",
+  "hvor": "kilde-frekvensregistret.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at registret føres)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://www.retsinformation.dk/eli/lta/2026/119",
+   "https://www.retsinformation.dk/eli/lta/2025/1422",
+   "https://digst.dk/media/agxo2frz/vejledning_til_soegning_i_frekvensregisteret.pdf"
+  ],
+  "begrundelse": "Frekvensloven § 21 kræver kun, at visse oplysninger om overdragelse offentliggøres; ingen regel, der er fundet, nævner Frekvensregistret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+    "citat": "Disse oplysninger offentliggøres af Digitaliseringsstyrelsen."
+   }
+  ]
+ },
+ {
+  "id": "a18-2413",
+  "hvor": "kilde-frekvensregistret.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/media/agxo2frz/vejledning_til_soegning_i_frekvensregisteret.pdf"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på søgesiden eller i vejledningen."
+ },
+ {
+  "id": "a18-2414",
+  "hvor": "kilde-frekvensregistret.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte registret opdateres)",
+  "soegt": [
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/"
+  ],
+  "begrundelse": "Hverken søgesiden eller styrelsens side om tilladelser siger noget om opdatering."
+ },
+ {
+  "id": "a18-2583",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at afgørelserne offentliggøres)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Nyheden omtaler to afgørelser, men ingen regel om offentliggørelse."
+ },
+ {
+  "id": "a18-2584",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.url",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (adresse for en samlet side med afgørelserne)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Kun enkelte nyhedssider; søgning på skim.dk viser ingen samlet oversigt. Et tidligere nyhedslink på km.dk er dødt."
+ },
+ {
+  "id": "a18-2585",
+  "hvor": "kilde-kirkeministeriets-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Hverken nyheden eller 'Om hjemmesiden' nævner genbrug."
+ },
+ {
+  "id": "a18-1578",
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i funktionsbeskrivelsen, som kommunens side om Borgerrådgiveren linker til."
+ },
+ {
+  "id": "a18-1579",
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+   "https://www.kk.dk/sites/default/files/2026-05/Borgerr%C3%A5dgiverens%20Beretning%202025-a.pdf"
+  ],
+  "begrundelse": "Beretningerne betegnes med årstal; intet nummersystem."
+ },
+ {
+  "id": "a18-1580",
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+   "https://www.kk.dk/om-hjemmesiden"
+  ],
+  "begrundelse": "'Om hjemmesiden' nævner ikke ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-1539",
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at nævnet afgiver tilsynsudtalelser)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/retsgrundlag",
+   "https://www.lnaevn.dk/sites/default/files/inline-files/Bekendtg%C3%B8relse%20om%20Kommunernes%20L%C3%B8nningsn%C3%A6vn_1.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/13"
+  ],
+  "begrundelse": "Siden beskriver udtalelserne; hverken styrelseslovens § 67 eller BEK 648/2022 nævner dem. § 67 er kun nævnets eget grundlag.",
+  "belaeg": [
+   {
+    "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+    "citat": "Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår."
+   },
+   {
+    "url": "https://www.lnaevn.dk/retsgrundlag",
+    "citat": "Fundamentet for Kommunernes Lønningsnævns virksomhed findes i den kommunale styrelseslov (i § 67)."
+   }
+  ]
+ },
+ {
+  "id": "a18-1540",
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i to udtalelser fra listen."
+ },
+ {
+  "id": "a18-1541",
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.lnaevn.dk/tilsynsudtalelser",
+   "https://www.lnaevn.dk/retsgrundlag"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "id": "a18-2137",
+  "hvor": "kilde-maerk-publikationer.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at MÆRK udgiver materialerne)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/om-os/"
+  ],
+  "begrundelse": "Ingen regel nævnt."
+ },
+ {
+  "id": "a18-2138",
+  "hvor": "kilde-maerk-publikationer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/om-os/"
+  ],
+  "begrundelse": "Intet nummer på siderne."
+ },
+ {
+  "id": "a18-2139",
+  "hvor": "kilde-maerk-publikationer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nc-maerk.dk/publikationer-og-materialer/",
+   "https://nc-maerk.dk/cookies/"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på publikationssiden eller cookiesiden."
+ },
+ {
+  "id": "a18-2216",
+  "hvor": "kilde-medieraadets-filmvurderinger.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (at vurderingerne eller listen over dem står som tekst, fil eller API)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Søgesiden indlæser databasen med script. filmvurdering.medieraadet.dk afviste hentningen og er ikke brugt.",
+  "belaeg": [
+   {
+    "url": "https://www.medieraadet.dk/film/find-filmvurdering",
+    "citat": "Søg i Medierådets filmdatabase herunder."
+   }
+  ]
+ },
+ {
+  "id": "a18-2218",
+  "hvor": "kilde-medieraadets-filmvurderinger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "id": "a18-2219",
+  "hvor": "kilde-medieraadets-filmvurderinger.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte databasen opdateres)",
+  "soegt": [
+   "https://www.medieraadet.dk/film/find-filmvurdering",
+   "https://medieraadet.dk/om-medieraadet"
+  ],
+  "begrundelse": "Intet om opdatering."
+ },
+ {
+  "id": "a18-2670",
+  "hvor": "kilde-mst-stoejvejledninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at oversigten føres)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Siderne oplister vejledninger og bekendtgørelser, men nævner ingen regel om oversigten."
+ },
+ {
+  "id": "a18-2671",
+  "hvor": "kilde-mst-stoejvejledninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Ingen vilkårstekst; søgning på mst.dk gav ingen side om genbrug."
+ },
+ {
+  "id": "a18-2672",
+  "hvor": "kilde-mst-stoejvejledninger.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (hvor ofte oversigten opdateres)",
+  "soegt": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "begrundelse": "Femårsfristen på siderne gælder støjkort og handlingsplaner, ikke oversigten."
+ },
+ {
+  "id": "a18-2127",
+  "hvor": "kilde-nidc-landenotater.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at notaterne udarbejdes eller udgives)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Om-Nationalt-ID-center"
+  ],
+  "begrundelse": "Centerets side nævner lovetableringen og opgaver, men ikke en regel om de landespecifikke notater.",
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+    "citat": "Centeret blev etableret ved lov den 1. januar 2018 med støtte fra et enstemmigt Folketing."
+   }
+  ]
+ },
+ {
+  "id": "a18-2129",
+  "hvor": "kilde-nidc-landenotater.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Om-Nationalt-ID-center"
+  ],
+  "begrundelse": "Notaterne står med titel og dato; intet nummer."
+ },
+ {
+  "id": "a18-2130",
+  "hvor": "kilde-nidc-landenotater.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+   "https://nidc.dk/da/Cookies"
+  ],
+  "begrundelse": "Ingen tekst om genbrug.",
+  "belaeg": [
+   {
+    "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "citat": "Bemærk at visning af landespecifikke notater kræver login."
+   }
+  ]
+ },
+ {
+  "id": "a18-0782",
+  "hvor": "kilde-nyidanmark.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (regel om, at indholdet offentliggøres på portalen)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark",
+   "https://www.nyidanmark.dk/da/Lovstof"
+  ],
+  "begrundelse": "Ingen regel om portalen som samlet kilde."
+ },
+ {
+  "id": "a18-0783",
+  "hvor": "kilde-nyidanmark.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nummersystem)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Intet nummersystem for portalens sider eller nyheder."
+ },
+ {
+  "id": "a18-0784",
+  "hvor": "kilde-nyidanmark.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Ingen tekst om genbrug."
+ },
+ {
+  "id": "a18-2136",
+  "hvor": "kilde-us-sanktionsliste-forkyndere.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug)",
+  "soegt": [
+   "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+   "https://www.nyidanmark.dk/da/Om-nyidanmark"
+  ],
+  "begrundelse": "Ingen tekst om genbrug på listen eller på 'Om nyidanmark'."
+ }
+]

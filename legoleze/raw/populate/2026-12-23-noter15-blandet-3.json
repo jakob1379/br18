@@ -1,0 +1,98 @@
+{
+ "omraade": "blandet",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-danskelove",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (privat, gratis opslagsværk; ifølge vilkårssiden ejet og drevet af en privatperson, CVR 21095575)",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/vilkår",
+     "citat": "Ejendomsret Danske Love ejes og drives Christian Schmidt"
+    },
+    {
+     "url": "https://danskelove.dk/vilkår",
+     "citat": "København Ø, CVR 21095575"
+    },
+    {
+     "url": "https://danskelove.dk/vilkår",
+     "citat": "Danske Love er et gratis opslagsværk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-parallelsamfundslister",
+   "felt": "opdatering",
+   "frekvens": "årligt pr. 1. december (almenboligloven § 61 a)",
+   "versionshistorik": "Listerne over parallelsamfund og over omdannelsesområder pr. 1. december 2026 er udgivet; der er fire omdannelsesområder mod fem på listen året før.",
+   "belaeg": [
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+     "citat": "Efter almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december de områder, der opfylder betingelserne for at være et omdannelsesområde."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316525054181918/liste-over-omdannelsesomraader-2026.pdf",
+     "citat": "På listen pr. 1. december 2026 er der fire omdannelsesområder, sammenlignet med fem områder på sidste års liste."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+     "citat": "Liste over parallelsamfund pr. 1. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-indsatsprogrammer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningen nr. 10254 af 18/12/2025 ligger på Retsinformation som tekst og som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Denne vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter understøtter den praktiske gennemførelse af indsatsprogrammerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254/pdf",
+     "citat": "Denne vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter understøtter den praktiske gennemførelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Praksissamlingen er HTML-sider ordnet efter emner; årsberetningerne er PDF. Efter retningslinjerne offentliggøres bøder på 20.000 kr. eller derover, ikke frifindende afgørelser eller salærsager, og afgørelsen slettes 12 måneder efter offentliggørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/",
+     "citat": "Emner i praksissamlingen 1. Advokatnævnets kompetence 2. Advokatnævnets sanktions- og reaktionsmuligheder"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/gqcjbh4m/advokatnaevnets-arsberetning-2025.pdf",
+     "citat": "ADVOKATNÆVNETS VIRKSOMHED 2025 7 Indkomne sager 7 Sager behandlet 8 Afsagte kendelser"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Advokatnævnet offentliggør bøder på 20.000 kr. eller derover."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Nævnet offentliggør ikke frifindende afgørelser eller afgørelser i salærsager."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Afgørelsen slettes 12 måneder efter, at den er blevet offentliggjort."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m121: opdatering på kilde-dnfe-kendelser (og søsterportalerne) kan kun sænkes i hånden. vejl-indsatsprogrammer.identifikatorer og opdatering har stadig mst.dk-kilden til 2025-udgaven. Fletningen: vejl-indsatsprogrammer.url er taget ud; blandet-4 leverer samme adresse med de samme citater."
+}

@@ -1,0 +1,761 @@
+[
+ {
+  "id": "a18-0011",
+  "hvor": "bek-brs-ophaevelse-2021.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Retsinformation anfører ingen lovgivning for ophævelsesbekendtgørelsen, kun de to ophævede bekendtgørelser; den har ingen indledning.",
+  "mangler": "At BEK 2340/2021 er udstedt med hjemmel i beredskabsloven",
+  "grunde": [
+   "Intet belæg vist for, at BEK 2340/2021 er udstedt med hjemmel i beredskabsloven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2808",
+  "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 590 findes kun som metadata. Beredskabsstyrelsens meddelelse 001/CFO gengiver anvendelsen, men er ikke stedet i BEK 590; det var også set før.",
+  "mangler": "Selve stedet i BEK 590/2003, der nævner BEK 478/2003",
+  "grunde": [
+   "Intet belæg vist; stedet i BEK 590/2003, der nævner BEK 478/2003, mangler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0066",
+  "hvor": "eu-acer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun appelnævnets sagsnumre; agenturet har ingen fundet CVR- eller tilsvarende nummer.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0068",
+  "hvor": "eu-dec-2000-367.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen læsbar side viser CELEX 32000D0367 eller ELI-stien.",
+  "mangler": "CELEX 32000D0367 og ELI-stien /eli/dec/2000/367 som tekst på en side",
+  "grunde": [
+   "Intet belæg vist; CELEX 32000D0367 og ELI-stien er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0070",
+  "hvor": "eu-dir-1989-656.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: berigtigelsen i L 59/1991, slutsiden 28 og den konsoliderede udgave 20.11.2019, som ikke ses. ELI skrevet som på Rådets side.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0071",
+  "hvor": "eu-dir-1992-57.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ELI-stien ses ikke som tekst på nogen side.",
+  "mangler": "ELI-stien /eli/dir/1992/57/oj",
+  "grunde": [
+   "Intet belæg vist; ELI-stien og de øvrige identifikatorer er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0072",
+  "hvor": "eu-dir-1994-33.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ELI-adressen og den konsoliderede udgave ses ikke som tekst.",
+  "mangler": "ELI-adressen /eli/dir/1994/33/oj/eng og den konsoliderede udgave 01994L0033-20190726",
+  "grunde": [
+   "Intet belæg vist; ELI-adressen og den konsoliderede udgave er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0075",
+  "hvor": "eu-dir-2009-147.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: at genbrug er gratis, som ingen læst side siger om EUR-Lex.",
+  "grunde": [
+   "Vilkåret er kun vist på en anden EU-sides spørgsmål/svar, ikke i EUR-Lex' egne vilkår. At genbrug er gratis, en kernedel af det gamle udsagn, er taget ud, uden at nogen side modsiger det."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0076",
+  "hvor": "eu-dir-2010-31.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ELI-adressen på /oj ses ikke; EUR-Lex svarede med botværn. Kun den konsoliderede ELI for 24/12/2018 ses.",
+  "mangler": "ELI-adressen http://data.europa.eu/eli/dir/2010/31/oj og ikrafttrædelsen 8/7/2010",
+  "grunde": [
+   "Intet belæg vist; ELI-adressen på /oj og ikrafttrædelsen 8/7/2010 er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0077",
+  "hvor": "eu-dir-2012-18.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: slutsiden 37 og det konsoliderede CELEX-nummer, som ikke ses.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0078",
+  "hvor": "eu-dir-2012-27.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ELI-stien ses ikke som tekst på nogen side.",
+  "mangler": "ELI-stien eli/dir/2012/27/oj, udgaven af 01/01/2021 og slutsiden 56",
+  "grunde": [
+   "Intet belæg vist; ELI-stien, udgaven af 01/01/2021 og slutsiden er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0080",
+  "hvor": "eu-dir-2024-1785.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: kildehenvisningerne OJ:L_202401785 og EUR-Lex-resumé.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0081",
+  "hvor": "eu-dir-2024-3019.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CELEX-nummeret ses kun hos Lexaris. EU-Tidendes tekst viser ELI, ikke CELEX.",
+  "mangler": "CELEX 32024L3019 på en officiel side eller en anden uafhængig side",
+  "grunde": [
+   "Intet belæg vist; CELEX 32024L3019 er ikke set på en officiel eller uafhængig side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0083",
+  "hvor": "eu-dom-c-588-21-p.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "ECLI står på Rådets side uden forstavelsen ECLI: og fuldt ud hos ILPLab.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0088",
+  "hvor": "eu-publikationskontoret.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Taget ud: logosamtykket. Kildeangivelse og forvanskning står nu som mulige vilkår efter afgørelsens art. 6, ikke som EUR-Lex' egne; EUR-Lex' meddelelse kan ikke læses.",
+  "grunde": [
+   "Intet citat knytter genbrug af EUR-Lex-dokumenter til afgørelse 2011/833/EU eller CC BY-afgørelsen; Kommissionens juridiske meddelelse gælder dens eget websted."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0090",
+  "hvor": "eu-reg-2012-1025.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "ELI skrevet som data.europa.eu-adressen, som står på siden. Konsoliderede udgaver skrevet med dato; kun CELEX for 2023-udgaven ses.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0091",
+  "hvor": "eu-reg-2025-656.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CELEX-nummeret ses nu på EUR-Lex, men ELI-adressen ses ikke som tekst.",
+  "mangler": "ELI-adressen http://data.europa.eu/eli/reg_del/2025/656/oj og berigtigelsens dato 10/3/2026",
+  "grunde": [
+   "Intet belæg vist; ELI-adressen og berigtigelsens dato er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0120",
+  "hvor": "kilde-curia.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun sagsnummeret, set på to af Domstolens pressemeddelelser; ECLI nævnes ikke på de læste curia-sider.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0134",
+  "hvor": "kilde-eu-tidende.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: de tidligere daglige numre og de tre trykte udgaver, som ikke ses. Sætningen om trykte udgaver erstattet af det, CheckLex siger.",
+  "grunde": [
+   "Frekvensordet »Løbende« står på ingen af siderne; de siger kun, at hver retsakt udgives enkeltvis. Sætningen om den trykte udgave udelader også, at retsvirkningen kun gælder, indtil den elektroniske udgave er tilgængelig."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0135",
+  "hvor": "kilde-eurlex.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: udgivelsesdagene, visningen med fed og markeringen siden marts 2024, som ikke ses.",
+  "grunde": [
+   "At konsolideringen ajourføres straks, bygger på en side, der beskriver forholdene i foråret 2009 (»currently under way (spring 2009)«), ikke i dag. Den udtagne oplysning om endnu ikke indarbejdede ændringer pegede den anden vej."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0148",
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Journalnummerets form er vist; dokumentadressens form ses kun i linkadresser.",
+  "mangler": "Adresseformen afg.forsyningstilsynet.dk/h/<portal-uuid>/<dokument-id> som tekst",
+  "grunde": [
+   "Intet belæg vist; hverken journalnummerets eller dokumentadressens form er dokumenteret her."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0152",
+  "hvor": "kilde-fredningsregister.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: tallet ca. 5.000, som ikke ses. 'MST's rapport' rettet til en rapport udarbejdet til Miljøstyrelsen.",
+  "tredje_citat": "I Rådgiversliste er der taget udgangspunkt i de enkelte fredningers registreringsnumre.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0155",
+  "hvor": "kilde-ft-oda.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ft.dk nægter værktøjet, og ingen anden læst side viser dokumenterne som HTML.",
+  "mangler": "HTML-adgang til Folketingets dokumenter",
+  "grunde": [
+   "Intet belæg vist for HTML- eller PDF-adgang og adresseformerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0641",
+  "hvor": "kilde-jurabibliotek.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: forkortelsen LSV, som kun står i en links titel. Belægget er sitets egne sider om dets egne adresser.",
+  "grunde": [
+   "LSV er et led i nummerformen og er taget ud, uden at siden modsiger det; dens egne links bruger »LSV 184«. Ændringslov nr. 722 har desuden dato og nummer i adressen, ikke titel eller populærnavn."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0165",
+  "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Et system-uuid som identifikator ses ikke som tekst.",
+  "mangler": "system-uuid som identifikator for punkter i kommunale dagsordener",
+  "grunde": [
+   "Intet belæg vist for mødedato, punktnummer og system-uuid som identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2890",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|kilde-parallelsamfundslister",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsen står kun som kilde til tallene; listerne offentliggøres af boligministeren.",
+  "mangler": "At Social- og Boligstyrelsen udsteder eller offentliggør listerne",
+  "grunde": [
+   "Intet belæg vist for, at Social- og Boligstyrelsen udsteder eller offentliggør listerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0187",
+  "hvor": "kilde-statstidende.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siderne eller BEK 349/2014 nævner et REST-API; § 5 nævner kun et interface til indrykning.",
+  "mangler": "Værdien API (REST-API til indsendelse og hentning efter godkendelse fra Civilstyrelsen)",
+  "grunde": [
+   "Intet belæg vist; især REST-API til indsendelse og hentning er udokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0190",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ISSN og forkortelsen Uges Retsv ses ikke på nogen læst side.",
+  "mangler": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\"",
+  "grunde": [
+   "Intet belæg vist; ISSN, forkortelsen Uges Retsv og citationsformen er ikke dokumenteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0193",
+  "hvor": "kommune-alle.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Det manglende punkt, at vandløbsregulativet er bindende, ses i vandløbslovens §§ 12 og 85.",
+  "grunde": [
+   "Spildevands-, affalds-, støjhandlings-, risikostyrings-, dimensioneringsplan m.fl. vises ikke; heller ikke byggetilladelse, zonetilladelse eller affaldsgebyr."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2848",
+  "hvor": "kant min-erhverv|ressortansvar|lov-erhvervsankenaevnsloven",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Retsinformations ministeriefelt i dag er Erhvervsministeriet; anden kilde er nævnssekretariatet under ministeriet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0246",
+  "hvor": "naevn-energiklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden scripts, og ingen anden side viser afgørelserne eller en liste over dem som tekst.",
+  "mangler": "Værdien HTML",
+  "grunde": [
+   "Intet belæg vist for HTML- og PDF-adgang til afgørelserne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0263",
+  "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden scripts, og ingen anden side viser en liste over kendelserne som tekst.",
+  "mangler": "Værdien HTML: kendelser eller en liste over dem som tekst",
+  "grunde": [
+   "Intet belæg vist for HTML- og PDF-adgang til kendelserne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0282",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "baseline: ministerium min-erhverv (navn, type og status uændret); hæv mærket",
+  "begrundelse": "Ministeriet ved nedlæggelsen var Erhvervsministeriet, ikke Miljøministeriet: ressortansvaret blev overført ved kgl. resolution af 8. juni 2016.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/420",
+    "citat": "Ressortansvaret for Natur- og Miljøklagenævnet blev overført fra Miljø- og Fødevareministeriet til Erhvervs- og Vækstministeriet ved kongelig resolution af 8. juni 2016, jf. bekendtgørelse nr. 754 af 16. juni 2016."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1777",
+    "citat": "Betegnelsen Erhvervs- og Vækstministeriet ændres til Erhvervsministeriet."
+   },
+   {
+    "url": "https://naevneneshus.dk/media/yjbbb5rp/aarsrapport-2017-naevnenes-hus.pdf",
+    "citat": "Natur- og Miljøklagenævnet blev nedlagt d. 31. januar 2017."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/483",
+    "citat": "§ 1. Natur- og Miljøklagenævnet er klagemyndighed for administrative afgørelser inden for natur- og miljøområdet"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0351",
+  "hvor": "org-kl.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR og adresse ses hos KL; LEI kun på én ikke-officiel side.",
+  "mangler": "LEI 549300JPSS751SZPFP41 på en anden uafhængig side",
+  "grunde": [
+   "Intet belæg vist; LEI-nummeret er ikke bekræftet, og CVR og adresse er ikke gengivet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0360",
+  "hvor": "org-molio.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: startdato, binavne og produktionsenhed i Middelfart, som ikke ses.",
+  "tredje_citat": "Lyskær 1, 2730 Herlev Molio: 7012 0600 Kurser: 7012 0900 molio@molio.dk CVR 63035017",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0378",
+  "hvor": "org-statsforvaltningen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen læst side kalder Statsforvaltningen en styrelse.",
+  "mangler": "Typen styrelse",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/647",
+    "citat": "§ 1. Statsforvaltningen varetager den regionale statslige forvaltning."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun Statsforvaltningens opgave; typen styrelse, ministeriet og at den er nedlagt vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0391",
+  "hvor": "plan-indsatsplan-grundvand.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: at den enkelte plan ingen national identifikator har, en negativ oplysning uden belæg.",
+  "grunde": [
+   "Aarhus' plan hedder »Indsatsplan StorAarhus«, ikke »Indsatsplan for Storaarhus«, og august 2023 står kun i filnavnet. At planen ingen national identifikator har, feltets kerne, er taget ud uden modsigelse."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0398",
+  "hvor": "plan-kyst-sommerhusomraader-2025.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: adgangsværdier (ELI, PDF) for et dokument på retsinformation.dk udfyldes af en regel i registeret.",
+  "grunde": [
+   "Intet at bedømme; adgangsværdierne udfyldes af en regel i registeret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0408",
+  "hvor": "plan-risikobaseret-dimensionering.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'RBD 2025' og 'RBD 2021' for Beredskab Øst står kun i filnavne; erstattet af et andet eksempel, der står i tekst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0415",
+  "hvor": "plan-vandforsyningsplan.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: Herlevs udkast til plan 2025-2035, som ikke ses. Samsøs plan er nu vist.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0433",
+  "hvor": "reg-forskrifter-bygge-anlaeg.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er Næstveds eget regulativ; ingen fælles side for de kommunale forskrifter er fundet.",
+  "mangler": "En adresse, der er dokumenttypens egen og ikke én kommunes eksempel",
+  "grunde": [
+   "Intet belæg vist; adressen er ét kommunalt regulativ, ikke dokumenttypens egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0469",
+  "hvor": "sty-ankestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Principmeddelelsernes numre er vist; løbenumrene 338 og 342 står kun i filnavne.",
+  "mangler": "Løbenummeret på tilsynsudtalelser",
+  "grunde": [
+   "Intet belæg vist; nummerformen for principmeddelelser og løbenumre på tilsynsudtalelser er ikke gengivet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0476",
+  "hvor": "sty-bolig-og-planstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: 'ikke-relevant', som ikke er en adgangsværdi, og noten om årsrapporternes placering. admin.plst.dk kunne ikke hentes.",
+  "grunde": [
+   "»Styrelsens vejledninger« i flertal hviler på én vejledning om vindmøller. Årsrapporternes placering, notens konkrete indhold om PDF, er taget ud, fordi siden ikke kunne hentes, ikke fordi den modsiges."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0490",
+  "hvor": "sty-civilstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: oprettelsen ved ressortomlægningen i 2004, som ikke ses på en officiel side.",
+  "grunde": [
+   "Oprettelsen som ny styrelse under Justitsministeriet i 2004 er kernen i styrelsens hjemmel og er taget ud, uden at nogen side modsiger den. Tilbage står mest en liste over opgaver."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2885",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: samarbejdsaftalen fra 2021 og at ministerierne selv opretter regelposterne; dokumenterne kan ikke hentes.",
+  "tredje_citat": "den daglige drift og udvikling af Virk er placeret i Erhvervsstyrelsen",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0510",
+  "hvor": "sty-klimadatastyrelsen.tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "sty-klimadatastyrelsen",
+    "felt": "tidligere_navne",
+    "navn": "Styrelsen for Dataforsyning og Infrastruktur (SDFI)",
+    "periode": "2022-06 – 2024-08-15",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+      "citat": "pr. den 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering, pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur og pr. 15. august 2024 Klimadatastyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+      "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur"
+     }
+    ]
+   }
+  ]
+ }
+]

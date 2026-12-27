@@ -1,0 +1,442 @@
+[
+ {
+  "id": "a18-2809",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 11, nr. 2, nævner kun sagsområdet. Samme paragraf nævner andre love ved navn, men ikke almenboligloven.",
+  "mangler": "At bekendtgørelsen henviser til lov om almene boliger, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen nævner kun sagsområdet almene boliger. En henvisning til almenboligloven ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2810",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 11, nr. 2, nævner kun sagsområdet byfornyelse, ikke loven.",
+  "mangler": "At bekendtgørelsen henviser til byfornyelsesloven, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen nævner kun sagsområdet byfornyelse. En henvisning til byfornyelsesloven ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0056",
+  "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "25 af TEKNIQs sider og vedtægterne er gennemsøgt. Branchevejledning står kun som link til BFA's egne vejledninger, og intet siger, om noget er bindende.",
+  "mangler": "At TEKNIQ udgiver branchevejledninger, og at de er vejledende, ses ikke",
+  "grunde": [
+   "Intet belæg for, at TEKNIQ udgiver branchevejledninger, eller at de er vejledende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0073",
+  "hvor": "eu-dir-2000-60.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0074",
+  "hvor": "eu-dir-2000-60.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2816",
+  "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Resolutionen og BEK 1005/2024 nævner kun sagsområdet miljøregulering af husdyrbrug, ikke loven.",
+  "mangler": "At resolutionen henviser til husdyrbrugloven, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+    "citat": "miljøregulering af husdyrbrug, sager ved rørende arealforvaltning"
+   }
+  ],
+  "grunde": [
+   "Resolutionen nævner kun miljøregulering af husdyrbrug. En henvisning til husdyrbrugloven ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0183",
+  "hvor": "kilde-sik-dk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er et fravær, og ingen side siger noget om sitets hjemmel.",
+  "mangler": "At sik.dk ikke havde nogen selvstændig hjemmel, står ingen steder",
+  "grunde": [
+   "Intet belæg. Ingen tekst siger, at sitet ingen selvstændig hjemmel havde, og lukningsdatoen er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0184",
+  "hvor": "kilde-sik-dk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sitet er lukket. pp.sik.dk/about-us kunne ikke hentes, og ingen side hos Erhvervsstyrelsen beskriver de gamle adresser.",
+  "mangler": "Underdomænet pp.sik.dk, adresser som /node/<id> og filstien /sites/default/files ses ikke",
+  "grunde": [
+   "Intet belæg for underdomænet pp.sik.dk, /node/-adresser eller filstien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0215",
+  "hvor": "min-indenrigs-og-bolig.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlæggelsen er vist. Resolutionen af 21/1/2021 er kun vist for planlovens flytning og for Bolig- og Planstyrelsen, ikke for ministeriets oprettelse. Ingen bekendtgørelse om resolutionen findes på Retsinformation.",
+  "mangler": "Ministeriets oprettelse ved kongelig resolution af 21. januar 2021 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+    "citat": "Det hidtidige Indenrigs- og Boligministerium nedlægges, og de til dette ministerium hørende forretninger overføres til Sundhedsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202312L00062",
+    "citat": "Planloven, sommerhusloven og kolonihaveloven blev ved kongelig resolution af 21. januar 2021 overført til Indenrigs- og Boligministeriet"
+   }
+  ],
+  "grunde": [
+   "Nedlæggelsen er vist, men ikke at ministeriet blev oprettet ved kgl. res. 21/1/2021; kun planlovens overførsel dertil."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0318",
+  "hvor": "org-build-aau.tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun at SBi hørte under Aalborg Universitet og 1/1/2020 blev lagt sammen til BUILD er vist. Start, ministerium, fusionen i 2007 og flytningen i 2012 står ikke på universitetets sider.",
+  "mangler": "SBi's år 1947-2006 som sektorforskningsinstitut under Økonomi- og Erhvervsministeriet og fusionen med AAU 1/1/2007 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202112L00023",
+    "citat": "SBi/AAU (Statens Byggeforskningsinstitut under Aalborg Universitet)"
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG), og dertil fik vi overdraget forskningsenheden Kraks Fond Byforskning."
+   }
+  ],
+  "grunde": [
+   "Start 1947, sektorforskningsinstitut under Økonomi- og Erhvervsministeriet, fusionen 1/1/2007 og flytningen 2012 ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0319",
+  "hvor": "org-build-aau.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun at instituttet er en del af Aalborg Universitet, og at SBi hørte under universitetet og 1/1/2020 blev lagt sammen til BUILD, er vist.",
+  "mangler": "SBi's grundlæggelse i 1947, tilknytningen til Økonomi- og Erhvervsministeriet og fusionen med AAU 1/1/2007 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202112L00023",
+    "citat": "SBi/AAU (Statens Byggeforskningsinstitut under Aalborg Universitet)"
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG), og dertil fik vi overdraget forskningsenheden Kraks Fond Byforskning."
+   }
+  ],
+  "grunde": [
+   "Grundlæggelsen 1947, tilknytningen til Økonomi- og Erhvervsministeriet og fusionen med AAU 1/1/2007 ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0379",
+  "hvor": "org-tekniq.tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket; ny periode: organisationens navn indtil 2019, hvor TEKNIQ og Arbejdsgiverne blev slået sammen til TEKNIQ Arbejdsgiverne – Industri & Installation (medlemmernes ja offentliggjort 28/3/2019); navnet er i dag et binavn",
+  "begrundelse": "Fusionen i 2019 holder. Rettet: navnet gik ikke ud af brug, men er i dag et binavn; datoen for medlemmernes ja er tilføjet.",
+  "grunde": [
+   "Binavnet tilhører TEKNIQ Arbejdsgiverne (»Foreningen«), som stadig findes ved siden af TEKNIQ. Noden er TEKNIQ, erhvervsorganisationen oprettet i 2024. »Navnet er i dag et binavn« er derfor sagt om den forkerte organisation."
+  ],
+  "tredje_citat": "Arbejdsgiverorganisationen TEKNIQ Arbejdsgiverne eksisterer stadig men skifter også farver sammen med TEKNIQ, der er navnet på den erhvervsorganisation, der blev etableret som følge af en urafstemning blandt medlemmerne",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0380",
+  "hvor": "org-tekniq.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "25 af TEKNIQs sider og vedtægterne er gennemsøgt. Branchevejledning står kun som link til BFA's egne vejledninger, og intet siger, om noget er bindende.",
+  "mangler": "At TEKNIQ udgiver branchevejledninger, og at de er vejledende, ses ikke",
+  "grunde": [
+   "Intet belæg for, at TEKNIQ udgiver branchevejledninger, eller at de er vejledende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0444",
+  "hvor": "std-ds-418.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun udgaverne 2026 og 2011 er vist. Webshoppens side har ingen synlig tekst, og varenummeret står kun i en linkadresse.",
+  "mangler": "Varenummer M379300, udgivelsesdatoen 14/4/2026, udvalg S-181, sidetal og rettelsesblad Ret.1 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+    "citat": "Revideret i 2026 (tidligere udgave fra 2011)"
+   }
+  ],
+  "grunde": [
+   "Udgaverne 2026 og 2011 samt udvalget S-181 er vist. Varenumre, udgivelsesdato, sidetal og rettelsesblad ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0448",
+  "hvor": "std-ds-432.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens sider har ingen synlig tekst. På DS' øvrige sider står varenummeret kun i en linkadresse.",
+  "mangler": "Varenumrene M336306, M363520, M387100 og M231067 og tilbagetrækningen af 2009-, 2000- og 1994-udgaverne ses ikke",
+  "grunde": [
+   "Intet belæg for udgaver, varenumre, tillæg eller tilbagetrækninger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0451",
+  "hvor": "std-ds-439.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens side har ingen synlig tekst. På DS' side om vand står varenummeret kun i en linkadresse.",
+  "mangler": "Varenumrene M377847 og M231064, udgivelsesdatoen 12/12/2024 og rettelsesblad Ret.1:2025 ses ikke",
+  "grunde": [
+   "Intet belæg for udgaver, varenumre, udgivelsesdato eller rettelsesblad."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0454",
+  "hvor": "std-ds-469.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun udgaven DS 469:2013 og udvalget S-316 er vist. Webshoppens side har ingen synlig tekst.",
+  "mangler": "Varenummer M253996, at udgaven erstatter DS 469:1991, og tilbagetrækningen af Till. 2:2007 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/udvalg/kategorier/byggeri-og-anlaeg/varme_og-koelesystemer-i-bygninger",
+    "citat": "Udvalget fokuserer på et konsistent norm- og standardsæt for alle typer varmesystemer i bygninger med DS 469:2013 som den styrende norm"
+   }
+  ],
+  "grunde": [
+   "DS 469:2013 og udvalget S-316 er vist. Varenummer, erstatningen af 1991-udgaven og tilbagetrækningen af tillæg 2 ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2860",
+  "hvor": "kant min-miljoe|ressortansvar|sty-planstyrelsen",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: oprettelsen ved planreformen og Landsplanafdelingens placering i departementet, som ingen side viser. Årene er rettet fra ca. 1975/77–1992 til 1975–1992.",
+  "tredje_citat": "Miljøministeriet gennem årene | Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0607",
+  "hvor": "vejl-brs-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Et fravær. Siderne siger kun, at vejledningerne uddyber bestemte bekendtgørelser.",
+  "mangler": "At vejledningerne ingen selvstændig hjemmel har, står ingen steder",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2016/vejledning-til-tekniske-forskrifter-for-gasser/",
+    "citat": "Beredskabsstyrelsen har udgivet denne vejledning til forståelse og uddybelse af visse bestemmelser i bekendtgørelse 1444 af 15. december 2010"
+   }
+  ],
+  "grunde": [
+   "Vejledningen uddyber en bekendtgørelse, men ingen tekst siger, at der ingen selvstændig hjemmel er."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0625",
+  "hvor": "vejl-nationale-interesser.tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "tredje_citat": "afsnit 3.3 i ’Oversigt over nationale interesser i kommuneplanlægning’, 2018",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "vejl-nationale-interesser",
+    "felt": "tidligere_navne",
+    "navn": "Oversigt over statslige interesser i kommuneplanlægningen",
+    "periode": "til og med 2017-udgaven (planloven brugte 'statslige interesser' før moderniseringen i 2017; derefter 'nationale interesser')",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9320",
+      "citat": "Hvert fjerde år offentliggør erhvervsministeren en oversigt over statslige interesser i kommuneplanlægningen. 1 Oversigt over statslige interesser i kommuneplanlægningen 2017”, december 2015"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1529",
+      "citat": "Erhvervs- og vækstministeren offentliggør hvert fjerde år en oversigt over statslige interesser i kommuneplanlægningen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/668",
+      "citat": "I § 2 a, 1. pkt., ændres »statslige« til: »nationale«"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/287",
+      "citat": "Erhvervsministeren offentliggør hvert fjerde år en oversigt over nationale interesser i kommuneplanlægningen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0011",
+  "hvor": "bek-brs-ophaevelse-2021.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen går fra titel til § 1 uden indledning, Retsinformation anfører ingen lov, og vejledningen om brandsyn nævner kun ophævelsen.",
+  "mangler": "At BEK 2340/2021 er udstedt med hjemmel i beredskabsloven, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "§ 1. Følgende bekendtgørelser ophæves:"
+   }
+  ],
+  "grunde": [
+   "Hverken citat eller kontekst nævner beredskabsloven eller anden hjemmel."
+  ],
+  "handling": "uaendret"
+ }
+]

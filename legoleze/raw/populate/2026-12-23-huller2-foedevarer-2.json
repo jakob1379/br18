@@ -1,0 +1,353 @@
+{
+ "omraade": "foedevarer",
+ "noder": [
+  {
+   "id": "naevn-plantenyhedsnaevnet",
+   "navn": "Plantenyhedsnævnet",
+   "type": "nævn",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "domaener": [
+    "foedevarer"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om plantenyheder (LBK 1131/2020) § 22, stk. 1: ministeren nedsætter Plantenyhedsnævnet til at administrere lovens kapitel 2 og 3. Lov om planter og plantesundhed m.v. (LBK 1050/2023) § 5, stk. 2: ministeren kan fastsætte regler om, at afgørelser om optagelse på sortsliste og om certificering af planteformeringsmateriale træffes af nævnet. BEK 1013/2020 §§ 1-3 fastsætter nævnets opgaver.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1131",
+      "citat": "nedsætter et nævn, Plantenyhedsnævnet, til at administrere bestemmelserne i lovens kapitel 2 og 3"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+      "citat": "afgørelser om godkendelse af sorter af landbrugsplanter og havebrugsplanter med henblik på optagelse på sortsliste og afgørelser om certificering af planteformeringsmateriale træffes af Plantenyhedsnævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1013",
+      "citat": "Plantenyhedsnævnet administrerer, i overensstemmelse med lov om plantenyheder, bestemmelser i lovens kapitel 2 og 3 om anmeldelse og godkendelse af sorter til optagelse i Plantenyhedsregistret"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1013",
+      "citat": "§ 2. Plantenyhedsnævnet træffer afgørelse efter kapitel 2 og 5 i den til enhver tid gældende bekendtgørelse om en officiel fortegnelse over godkendte sorter"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1013",
+      "citat": "§ 3. Plantenyhedsnævnet træffer afgørelse om certificering af planteformeringsmateriale"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "om sortsliste, plantenyhedsbeskyttelse og certificering af planteformeringsmateriale"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://tystofte.dk/om-tystoftefonden/plantenyhedsnaevnet/",
+      "citat": "Plantenyhedsnævnet varetager afgørelseskompetencerne vedr Sortslisteoptagelse Plantenyhedsbeskyttelse Certificering af planteformeringsmateriale"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://tystofte.dk/om-tystoftefonden/plantenyhedsnaevnet/",
+    "belaeg": [
+     {
+      "url": "https://tystofte.dk/om-tystoftefonden/plantenyhedsnaevnet/",
+      "citat": "Plantenyhedsnævnet varetager afgørelseskompetencerne vedr Sortslisteoptagelse Plantenyhedsbeskyttelse Certificering af planteformeringsmateriale"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Plantenyhedsnævnets afgørelse af [dato]",
+    "Meddelelser fra Plantenyhedsnævnet"
+   ],
+   "note": "Nævnet er i brug i de gældende regler: BEK nr. 1194 af 7/12/2026 om den nationale sortsliste (i kraft 15/12/2026) er udstedt af Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV) under Ministeriet for Natur og Dyrevelfærd og lægger anmeldelserne hos nævnet (§ 3). Sekretariatet er TystofteFonden, som også driver nævnets side. BEK 1013/2020 § 4 siger stadig, at Landbrugsstyrelsen udnævner medlemmerne; planteområdet ligger i dag hos SGAV. Afgørelser efter plantenyhedslovens kapitel 2 og 3 kan ikke indbringes for anden administrativ myndighed (lovens § 23)."
+  },
+  {
+   "id": "naevn-jordkoebsnaevn",
+   "navn": "Jordkøbsnævnene",
+   "type": "nævn",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "ukendt",
+   "domaener": [
+    "foedevarer"
+   ],
+   "hjemmel": {
+    "tekst": "Jordfordelingsloven (LBK 1051/2023) § 25, stk. 3: et jordkøbsnævn kan oprettes af en eller flere kommunalbestyrelser til at varetage opgaver efter ministerens bemyndigelse. BEK 1220/2007 § 4: et jordkøbsnævn er en selvstændig offentlig forvaltningsmyndighed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Et jordkøbsnævn kan oprettes af en kommunalbestyrelse eller flere kommunalbestyrelser i fællesskab til at varetage opgaver efter ministerens bemyndigelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+      "citat": "Et jordkøbsnævn er en selvstændig offentlig forvaltningsmyndighed, som ikke er undergivet kommunalbestyrelsens instruktioner"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "om køb og salg af landbrugsejendomme og -arealer"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+      "citat": "Jordkøbsnævnet træffer afgørelse ved stemmeflerhed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+      "citat": "Jordkøbsnævnet behandler sager om køb og salg af landbrugsejendomme og -arealer, som ønskes erhvervet eller afhændet"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Jordkøbsnævnet i [kommune] Kommune"
+   ],
+   "note": "Fællesnode for de kommunalt oprettede nævn. BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg Kommuner; kommunernes sider om råd og nævn viser ingen jordkøbsnævn 23/12/2026, så det er ikke afklaret, om noget nævn er i funktion. Klagevejen er ikke afklaret: BEK 1220/2007 § 25 peger på det nedlagte Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, på ministeren og § 27 a på Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat."
+  },
+  {
+   "id": "lov-hold-af-dyr",
+   "navn": "Lov om hold af dyr",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "foedevarer"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/62",
+      "citat": "Herved bekendtgøres lov om hold af dyr, jf. lovbekendtgørelse nr. 9 af 6. januar 2022, med de ændringer, der følger af § 1 i lov nr. 1547 af 12. december 2023"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/62",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/62",
+      "citat": "Herved bekendtgøres lov om hold af dyr, jf. lovbekendtgørelse nr. 9 af 6. januar 2022, med de ændringer, der følger af § 1 i lov nr. 1547 af 12. december 2023"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/62",
+    "lovtidende": "LBK nr. 62 af 19/01/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/62",
+      "citat": "Herved bekendtgøres lov om hold af dyr, jf. lovbekendtgørelse nr. 9 af 6. januar 2022, med de ændringer, der følger af § 1 i lov nr. 1547 af 12. december 2023"
+     }
+    ]
+   },
+   "note": "Rammelov om hold, registrering og mærkning af dyr og om bekæmpelse af husdyrsygdomme. Retsinformations ministeriefelt på lovbekendtgørelsen er fra før 3/6/2026; nye bekendtgørelser efter loven (fx BEK 967/2026) står under Erhvervsministeriet."
+  },
+  {
+   "id": "eu-reg-2002-178",
+   "navn": "Forordning (EF) nr. 178/2002 (fødevareforordningen)",
+   "type": "eu-forordning",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "foedevarer"
+   ],
+   "hjemmel": {
+    "tekst": "Traktatgrundlag: EF-traktatens artikel 37, 95, 133 og artikel 152, stk. 4, litra b (EU-retsakt; ingen dansk hjemmel)",
+    "belaeg": [
+     {
+      "url": "https://www.legislation.gov.uk/eur/2002/178",
+      "citat": "Having regard to the Treaty establishing the European Community, and in particular Articles 37, 95, 133 and Article 152(4)(b) thereof"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "forordning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.legislation.gov.uk/eur/2002/178",
+      "citat": "Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law"
+     }
+    ]
+   },
+   "note": "Generelle principper og krav i fødevarelovgivningen; opretter Den Europæiske Fødevaresikkerhedsautoritet (EFSA). Kommissionens side om forordningen linker til https://eur-lex.europa.eu/eli/reg/2002/178/oj, men EUR-Lex svarede med en tom side 23/12/2026, så feltet url er ikke belagt."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "naevn-plantenyhedsnaevnet",
+   "beskrivelse": "Planteområdet er overdraget til Ministeriet for Natur og Dyrevelfærd (Styrelsen for Grøn Arealomlægning og Vandmiljø), og ministeriets bekendtgørelse om den nationale sortsliste (BEK 1194/2026) lægger anmeldelserne hos nævnet (§ 3).",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1194",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om registrering af sorter af planteformeringsmateriale på den nationale sortsliste"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1194",
+     "citat": "til registrering på den nationale sortsliste skal indgives til Plantenyhedsnævnet, på et skema, der fås hos det af nævnet udpegede sekretariat, TystofteFonden"
+    }
+   ]
+  },
+  {
+   "from": "naevn-miljoe-og-foedevareklagenaevnet",
+   "type": "klageinstans",
+   "to": "naevn-plantenyhedsnaevnet",
+   "beskrivelse": "Lov om planter og plantesundhed m.v. § 23, stk. 1: afgørelser efter loven, herunder nævnets om sortsliste og certificering, kan påklages til Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat. Gælder ikke nævnets afgørelser efter plantenyhedslovens kapitel 2 og 3 (dens § 23).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+     "citat": "§ 23. Afgørelser truffet i henhold til denne lov eller regler fastsat i medfør heraf"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+     "citat": "kan, hvis ikke andet er fastsat i regler udstedt i medfør af § 21, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+     "citat": "med henblik på optagelse på sortsliste og afgørelser om certificering af planteformeringsmateriale træffes af Plantenyhedsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1131",
+     "citat": "Plantenyhedsnævnets afgørelser efter kapitel 2 og 3 kan ikke indbringes for anden administrativ myndighed"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "naevn-jordkoebsnaevn",
+   "beskrivelse": "Nævnene virker efter bemyndigelse fra ministeren for fødevarer, landbrug og fiskeri. Ministeriet for Fødevarer, Landbrug og Fiskeri er nedlagt, og dets forretninger er med visse undtagelser overført til Ministeriet for Grøn Trepart, nu Ministeriet for Natur og Dyrevelfærd (BEK 514/2026 §§ 2-3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+     "citat": "og som er bemyndiget af ministeren for fødevarer, landbrug og fiskeri til at udøve beføjelser efter jordfordelingsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "naevn-jordkoebsnaevn",
+   "beskrivelse": "Jordfordelingsloven § 25, stk. 4: kommunen fører tilsyn med jordkøbsnævn og godkender jordkøbsnævnets regnskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+     "citat": "Kommunen henholdsvis kommunerne varetager tilsynet med jordkøbsnævn og godkender jordkøbsnævnets regnskab"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1220",
+     "citat": "Kommunalbestyrelsen fører tilsyn med, at jordkøbsnævnet overholder betingelserne i den meddelte bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-hold-af-dyr",
+   "beskrivelse": "Hovedparten af veterinærområdet er videreført i Erhvervsministeriet, og BEK 967/2026 efter loven er udstedt under Erhvervsministeriet. Retsinformations ministeriefelt på lovbekendtgørelsen viser det nu nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeri.",
+   "belaeg": [
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+     "citat": "Hovedparten af fødevare- og veterinærområdet videreføres i Erhvervsministeriet som Fødevarestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/967",
+     "citat": "Erhvervsministeriet Fødevarestyrelsen Bekendtgørelse om biosikringsforanstaltninger mod aviær influenza"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/967",
+     "citat": "i lov om hold af dyr, jf. lovbekendtgørelse nr. 62 af 19. januar 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/62",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri Fødevarestyrelsen Bekendtgørelse af lov om hold af dyr"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    }
+   ]
+  },
+  {
+   "from": "lov-hold-af-dyr",
+   "type": "hjemmel_for",
+   "to": "sty-foedevarestyrelsen",
+   "beskrivelse": "Lovens § 66, stk. 1, forudsætter, at ministeren kan henlægge sine beføjelser til en myndighed under ministeriet; BEK 1721/2020 § 7, nr. 1, lægger beføjelserne efter loven hos direktøren for Fødevarestyrelsen, medmindre andet er fastsat.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/62",
+     "citat": "§ 66. Henlægger ministeren for fødevarer, landbrug og fiskeri sine beføjelser efter loven til en myndighed under ministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+     "citat": "udøves af direktøren for Fødevarestyrelsen, medmindre andet er fastsat i §§ 9-10"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+     "citat": "1) Lov om hold af dyr. 2) Lov om dyrlæger. 3) Lov om fødevarer."
+    }
+   ]
+  },
+  {
+   "from": "lov-foedevareloven",
+   "type": "henviser_til",
+   "to": "eu-reg-2002-178",
+   "beskrivelse": "Fødevarelovens § 2, stk. 2: definitionerne i forordningens artikel 2 og 3 gælder inden for lovens område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/32",
+     "citat": "Inden for denne lovs område gælder definitionerne i artikel 2 og 3 i Europa-Parlamentets og Rådets forordning (EF) nr. 178/2002 af 28. januar 2002"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-det-veterinaere-sundhedsraad",
+   "beskrivelse": "Det Veterinære Sundhedsråd og rådets sekretariat er overdraget fra Fødevarestyrelsen til Justitsministeriet i forlængelse af regeringsdannelsen i juni 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "En række enheder er overdraget fra Fødevarestyrelsen til andre ministerier i forlængelse af regeringsdannelsen i juni 2026"
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Det Veterinære Sundhedsråd og Sekretariatet for Det Veterinære Sundhedsråd er overdraget til Justitsministeriet"
+    },
+    {
+     "url": "https://dvt.ddd.dk/bladarkiv/2026/nr-4/det-veterinaere-myndighedslandskab/",
+     "citat": "på begæring af en offentlig myndighed eller af parter i en straffesag. Justitsministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Plantesundhedsloven (LBK 1050/2023), plantenyhedsloven (LBK 1131/2020) og jordfordelingsloven (LBK 1051/2023) har ingen noder, så hjemlen står kun i hjemmel-feltet på de nye nævn. Fødevarestyrelsens kontaktside siger nu, at planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd ved SGAV; det besvarer en del af hullet 'Placering af SFLF's landbrugsopgaver efter 6/7/2026' (batch foedevarer-1) og gør sidste del af noten på sty-foedevarestyrelsen forældet. Justitsministeriet meddeler 9/12/2026, at Dyrevelfærdskontrollen bliver en selvstændig styrelse; direktøren tiltræder 1/1/2027 (justitsministeriet.dk). EUR-Lex svarede med HTTP 202 og tom side. WebSearch-kvoten var opbrugt ved første kald.\nOrkestrator 2026-12-23: rettelse sty-foedevarestyrelsen.tidligere_navne[Landbrugs- og Fiskeristyrelsen] fjernet: Anden kontrollant: Viser sammenlægning til en anden styrelse, ikke at navnet er Fødevarestyrelsens; landbrugs- og fiskeriopgaver videreføres ikke der.\nOrkestrator 2026-12-23: rettelse sty-foedevarestyrelsen.tidligere_navne[Fiskeristyrelsen] fjernet: Anden kontrollant: Omdøbningen vedrører en anden styrelse; fiskeriområdet gik til Miljøministeriet, så navnet er ikke vist som Fødevarestyrelsens."
+}

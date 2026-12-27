@@ -1,0 +1,163 @@
+[
+ {
+  "node": "sty-faerdselsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, privatlivspolitik, cookies, tilgængelighedserklæring, om-styrelsen, sitemap og søgning har ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-faerdselsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ad hoc' var uden kilde; nu daterede nyheder og årsfilter."
+ },
+ {
+  "node": "kilde-ft-oda",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "www.ft.dk svarer HTTP 403, også på vilkårs-PDF'en; oda.ft.dk nævner kun, at der er vilkår, ikke indholdet."
+ },
+ {
+  "node": "kilde-ft-oda",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "www.ft.dk svarer HTTP 403; oda.ft.dk's forside siger intet om opdatering. Nuværende kilde er github.com, som ikke hentes."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; gaeldst.dk har websider og pdf-publikationer."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: privatlivspolitik, cookies, sitemap og søgning har ingen genbrugsvilkår. 'ikke relevant (instans)' er ukildet."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; siden siger flere publikationer hvert år."
+ },
+ {
+  "node": "bv-videncentret-selektiv-nedrivning",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: PDF'en har ingen rettigheds- eller vilkårstekst; gi.dk har ingen vilkårsside; søgning gav intet."
+ },
+ {
+  "node": "bv-videncentret-selektiv-nedrivning",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fjernet 'ad hoc' og DI-oplysning om lancering i juni 2026; kun det PDF'en viser."
+ },
+ {
+  "node": "fond-grundejernes-investeringsfond",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, om-gi, sikkerhed-og-compliance, persondata, byggeteknisk opslagsværk og søgning har ingen genbrugsvilkår; sitemap.xml findes ikke."
+ },
+ {
+  "node": "fond-grundejernes-investeringsfond",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt' og vedtægtsdato; nu nyhedsdatoer og årsfilter."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "ELI fjernet: generel Retsinformation-antagelse. Vejledningen ligger på gst.dk som HTML og PDF."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gst.dk's vilkår dækker søkort og matrikeldata, ikke vejledningstekst (data-og-kort, priser-og-vilkaar, cookies, vejledningssiden)."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forkert: der findes en opdateret version pr. 7/7/2025 til BEK 601/2025."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forkert: kendelser offentliggøres på landinspektoernaevnet.dk tilbage til 1999."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: landinspektoernaevnet.dk (forside, om, kendelser, cookies, sitemap) har ingen genbrugsvilkår. Nuværende tekst 'ikke fundet offentliggjort' er forkert."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Regelhistorik erstattet af kendelsesdatoer fra nævnets egen liste."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "sty-geodatastyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "bulk tilføjet; lovguiden-kilder erstattet af gst.dk."
+ },
+ {
+  "node": "sty-geodatastyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Matriklen er bekræftet frie data på gst.dk; søkort har ophavsret."
+ },
+ {
+  "node": "sty-geodatastyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Versionshistorik var 'ukendt'; frekvens nu kildebelagt."
+ }
+]

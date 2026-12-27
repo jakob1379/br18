@@ -1,0 +1,581 @@
+{
+ "batch": "20",
+ "plan": [
+  {
+   "id": "a17-0098",
+   "hvor": "bek-byggesagsgebyr.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Registrets adresse peger på BEK 1164/2026, hvis § 6 først træder i kraft 1/1/2027; BEK 1455/2025 gælder i dag."
+  },
+  {
+   "id": "a17-0117",
+   "hvor": "bek-certificering.tidligere_navne[BEK nr. 674 af 2019 (tidligere version)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode",
+   "begrundelse": "BEK 674/2019 trådte i kraft 5/7/2019, ikke 1/7/2019.",
+   "tredje_grund": "BEK 674/2019 viser ikrafttræden 5/7/2019; registrets 1/7/2019 er underskriftsdatoen. BEK 776/2020 § 43 ophæver den 1/7/2020.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 5. juli 2019."
+  },
+  {
+   "id": "a17-0118",
+   "hvor": "bek-certificering.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde en søgebemærkning om dateringen; § 12 i BEK 519/2023 manglede, og udsteder er Social- og Boligstyrelsen.",
+   "tredje_grund": "Gammel tekst bar en søgenote om dateringen, manglede § 12 og anførte ministeriet som medudsteder; underskriverfeltet viser Social- og Boligstyrelsen.",
+   "tredje_citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 15. maj 2023"
+  },
+  {
+   "id": "a17-0119",
+   "hvor": "bek-certificering.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2644",
+   "hvor": "kant vejl-br18-brandvejledninger|henviser_til|bek-certificering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen nævner kun certificeringsvejledningen, som ikke er brandvejledningen; henvisningen fra brandvejledningen står i dens kapitel 1.",
+   "tredje_grund": "Gammel beskrivelse nævner kun certificeringsvejledningen, ikke brandvejledningens henvisning. Henvisningen står i kapitel 1, som ny tekst siger.",
+   "tredje_citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet angiver tre niveauer af kompetencer"
+  },
+  {
+   "id": "a17-2691",
+   "hvor": "kant bek-certificering|hjemmel_for|org-certificeringsorganer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2700",
+   "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-certificering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde en søgebemærkning om dateringen af BEK 519/2023.",
+   "tredje_grund": "Relationen holder, men gammel tekst bar en søgenote ('ifølge andre Retsinformation-uddrag'). BEK 1693 skriver 15. maj; BEK 519's metadata 16. maj.",
+   "tredje_citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 15. maj 2023"
+  },
+  {
+   "id": "a17-2779",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-certificering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3383",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-certificering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Udsteder er Social- og Boligstyrelsen, ikke ministeriet; henvisningen til en udskrift er en arbejdsbemærkning.",
+   "tredje_grund": "BEK 1693/2023 er underskrevet i styrelsens navn; ministeriet står kun i ressortfeltet. 'Retsinformation-udskrift' er en arbejdsnote.",
+   "tredje_citat": "Lise Aaen Kobberholm Søren H. Thomsen Social- og Boligstyrelsen"
+  },
+  {
+   "id": "a17-0128",
+   "hvor": "bek-danak-byggevarer.tidligere_navne[Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer for byggevarer (BEK nr. 1420 af 2017, Trafik-, Bygge- og Boligstyrelsen, efter forordning 305/2011)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "periode",
+   "begrundelse": "BEK 1420/2017 trådte i kraft 1/1/2018; 4/12/2017 er underskriftsdatoen.",
+   "tredje_grund": "BEK 1420/2017 trådte i kraft 1/1/2018; registrets 4/12/2017 er underskriftsdatoen.",
+   "tredje_citat": "Bekendtgørelsen træder i kraft den 1. januar 2018."
+  },
+  {
+   "id": "a17-0129",
+   "hvor": "bek-danak-byggevarer.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Indledningen nævner § 31, stk. 1 og 3; teksten sagde, at paragrafferne ikke var set.",
+   "tredje_grund": "Gammel tekst sagde 'konkrete §§ ikke set'; indledningen til BEK 1744/2025 nævner dem.",
+   "tredje_citat": "I medfør af § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt., i byggeloven"
+  },
+  {
+   "id": "a17-0130",
+   "hvor": "bek-danak-byggevarer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0131",
+   "hvor": "bek-danak-byggevarer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2692",
+   "hvor": "kant bek-danak-byggevarer|hjemmel_for|fond-danak",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2701",
+   "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-danak-byggevarer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2780",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-danak-byggevarer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Paragrafferne står i indledningen; beskrivelsen sagde, at de ikke var set.",
+   "tredje_grund": "Gammel tekst sagde 'konkrete §§ ikke set'; indledningen til BEK 1744/2025 nævner dem.",
+   "tredje_citat": "I medfør af § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt., i byggeloven"
+  },
+  {
+   "id": "a17-2962",
+   "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2011-305",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2963",
+   "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2024-3110",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0150",
+   "hvor": "bek-drikkevand-byggevarer.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den oprindelige indledning er nu læst og har flere bestemmelser; søgebemærkningerne er fjernet.",
+   "tredje_grund": "Gammel tekst sagde, at 2016-indledningen ikke var set og gættede samme bestemmelser. Den har også § 28, stk. 2, og § 31 D, stk. 1.",
+   "tredje_citat": "I medfør af § 28, stk. 2, § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven"
+  },
+  {
+   "id": "a17-0151",
+   "hvor": "bek-drikkevand-byggevarer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0273",
+   "hvor": "bek-ladestandere.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "§ 30, stk. 2, manglede, og § 4 D gælder ladestandere, ikke bygningsautomatik.",
+   "tredje_grund": "Gammel tekst manglede § 30, stk. 2, og lagde bygningsautomatik under § 4 D; lov 1590/2019 lægger den i § 4 E.",
+   "tredje_citat": "I medfør af § 4 D og § 30, stk. 2, i byggeloven"
+  },
+  {
+   "id": "a17-0274",
+   "hvor": "bek-ladestandere.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0275",
+   "hvor": "bek-ladestandere.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2975",
+   "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2018-844",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0367",
+   "hvor": "bek-sbst-opgaver.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0368",
+   "hvor": "bek-sbst-opgaver.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2702",
+   "hvor": "kant bek-sbst-opgaver|hjemmel_for|sty-social-og-boligstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2727",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|bek-sbst-opgaver",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2772",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|bek-sbst-opgaver",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2784",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-sbst-opgaver",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0380",
+   "hvor": "bek-skorstensfejer.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Paragrafferne er bekræftet i indledningen; bemærkningerne om søgeuddrag og vejledningen er fjernet.",
+   "tredje_grund": "Paragrafferne holder, men gammel tekst bar søgenoter ('Ifølge søgeuddrag', 'vejledningen nævner kun § 15').",
+   "tredje_citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven"
+  },
+  {
+   "id": "a17-0381",
+   "hvor": "bek-skorstensfejer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0382",
+   "hvor": "bek-skorstensfejer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0384",
+   "hvor": "bek-skorstensfejer.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ordet sjældent har intet belæg; bemærkningerne om registerets kilde og usete udgaver er fjernet.",
+   "tredje_grund": "'Sjældent' har intet belæg, og BEK 1245/2023 handler ikke om 'anerkendelse og etablering af skorstensfejere' som gammel tekst sagde. Søgenoter fjernet.",
+   "tredje_citat": "I § 23, stk. 1, 3. pkt., ændres »ejendomsskatter« til: »ejendomsbidrag«."
+  },
+  {
+   "id": "a17-2703",
+   "hvor": "kant bek-skorstensfejer|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2704",
+   "hvor": "kant bek-skorstensfejer|hjemmel_for|org-skorstensfejere",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljen om myndighedsdelegation har intet citat."
+  },
+  {
+   "id": "a17-2785",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-skorstensfejer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Alle paragraffer står i indledningen; bemærkningerne om søgeuddrag er fjernet.",
+   "tredje_grund": "Gammel tekst sagde, at kun § 15 var bekræftet; indledningen viser alle fem.",
+   "tredje_citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven"
+  },
+  {
+   "id": "a17-1058",
+   "hvor": "kilde-byg-og-miljoe.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1302",
+   "hvor": "lov-byggeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1303",
+   "hvor": "lov-byggeloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1304",
+   "hvor": "lov-byggeloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2781",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-drikkevand-byggevarer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Den oprindelige indledning er nu læst; beskrivelsen sagde, at den ikke var set.",
+   "tredje_grund": "Gammel tekst sagde, at 2016-indledningen ikke var set. Den er på siden. Ændringen BEK 887/2026 rører ikke indledningen.",
+   "tredje_citat": "I medfør af § 28, stk. 2, § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven"
+  },
+  {
+   "id": "a17-2783",
+   "hvor": "kant lov-byggeloven|hjemmel_for|bek-ladestandere",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 30, stk. 2, manglede, og § 4 D gælder ladestandere, ikke bygningsautomatik.",
+   "tredje_grund": "Gammel tekst manglede § 30, stk. 2, og lagde bygningsautomatik under § 4 D; lov 1590/2019 lægger den i § 4 E.",
+   "tredje_citat": "I medfør af § 4 D og § 30, stk. 2, i byggeloven"
+  },
+  {
+   "id": "a17-2786",
+   "hvor": "kant lov-byggeloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2788",
+   "hvor": "kant lov-byggeloven|hjemmel_for|reg-byggesagsgebyr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2989",
+   "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2018-844",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "L 13 og fremsættelsestalen er ikke kontrolleret (folketingstidende.dk afviste hentningen); retsakten og fristen er vist."
+  },
+  {
+   "id": "a17-1855",
+   "hvor": "org-certificeringsorganer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1907",
+   "hvor": "org-nfa.tidligere_navne[Arbejdsmiljøinstituttet (AMI)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1908",
+   "hvor": "org-nfa.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "8. oktober 2025 er bestyrelsesformandens dato; ministeren underskrev 3. november 2025.",
+   "tredje_grund": "PDF'ens layout viser ministerens dato 3/11/2025; 8/10/2025 er bestyrelsesformandens.",
+   "tredje_citat": "Dato: 3. november 2025 Beskæftigelsesministeren"
+  },
+  {
+   "id": "a17-1909",
+   "hvor": "org-nfa.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Vejledende var uden belæg for publikationer, rapporter og årsrapport; en rapportserie registreret i forskningsportalen ses ikke, men lektørbedømte rapporter gør.",
+   "tredje_grund": "Ingen åbnet side kalder publikationer, rapporter eller årsrapport vejledende, og ingen viser en rapportserie i forskningsportalen.",
+   "tredje_citat": "NFA publicerede 181 videnskabelige artikler og 11 lektørbedømte rapporter i 2025."
+  },
+  {
+   "id": "a17-1910",
+   "hvor": "org-nfa.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1911",
+   "hvor": "org-nfa.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Projektsøgningen findes ikke (404); bemærkningen om ikke set API eller RSS og påstanden om det gamle domæne er fjernet.",
+   "tredje_grund": "Værdierne HTML og PDF er uændrede. Ingen cachet side viser projektsøgning eller arbejdsmiljoforskning.dk; 'ikke set API' er søgenote. 404 er ikke efterprøvet.",
+   "tredje_citat": "Data er tilgængelige på Danmarks Statistiks forskerservice"
+  },
+  {
+   "id": "a17-1912",
+   "hvor": "org-nfa.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Feltet havde ingen værdi.",
+   "tredje_grund": "Registrets felt havde ingen værdi; siden viser begge numre.",
+   "tredje_citat": "CVR: 15 41 37 00 EAN: 5798000399518"
+  },
+  {
+   "id": "a17-1913",
+   "hvor": "org-nfa.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Søgebemærkninger fjernet; ophavsretten til NOSQ-2002 ligger hos Nordisk Ministerråd.",
+   "tredje_grund": "Gammel tekst bar søgenoter ('ikke set', 'ikke fundet') og navngav ikke ophavsretshaveren.",
+   "tredje_citat": "NOSQ-2002 er udviklet med støtte fra Nordisk Ministerråd, som har copyright til det (to versioner)."
+  },
+  {
+   "id": "a17-1914",
+   "hvor": "org-nfa.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Antallet er næsten 200 publikationer, ikke ca. 200 artikler; 'løbende' har intet belæg.",
+   "tredje_grund": "Siden siger publikationer, ikke artikler (årsrapporten: 181 artikler i 2025), og intet om 'løbende' opdatering af sitet.",
+   "tredje_citat": "Vi har næsten 200 videnskabelige publikationer årligt"
+  },
+  {
+   "id": "a17-3050",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-nfa",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Ministeriet hedder i dag Beskæftigelses- og Ligestillingsministeriet.",
+   "tredje_grund": "Gammel tekst har det tidligere ministernavn; siden (opdateret 07-08-2026) viser det nuværende.",
+   "tredje_citat": "NFA er en uafhængig sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet (BM)"
+  },
+  {
+   "id": "a17-2028",
+   "hvor": "reg-byggesagsgebyr.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2029",
+   "hvor": "reg-byggesagsgebyr.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2030",
+   "hvor": "reg-byggesagsgebyr.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen er den centrale vejledningsside om gebyr, ikke en enkelt kommunes takstblad."
+  },
+  {
+   "id": "a17-2031",
+   "hvor": "reg-byggesagsgebyr.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2032",
+   "hvor": "reg-byggesagsgebyr.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplerne Thisted (404), Hørsholm (ingen adresse) og Herlev (kun udvalgsbilag) er ikke vist; Horsens' og Frederikshavns titler var forkerte.",
+   "tredje_grund": "Horsens' titel er denne, og 'Takster 2026' står ikke i Frederikshavns tekst ('Takstoversigt'). Dog viser Herlevs PDF 'Gebyrvedtægt ... pr. 1. januar 2023'; det eksempel holdt.",
+   "tredje_citat": "Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n1) WebSearch: the shared turn budget was already used up. My 3 calls returned \"not performed\", and I did not work around it. Later batches get no search.\n2) a17-1912: the claim has no value (only id and felt). I delivered CVR and EAN numbers as 'rettet'. Filter out empty claims like this before more batches run.\n3) a17-2030: the url is a central guidance page on bygningsreglementet.dk, not a document of the municipal fee schedule. Kept as holder, noted.\n4) Node bek-byggesagsgebyr points to BEK 1164/2026, whose § 6 takes effect 1/1/2027. BEK 1455/2025 applies today, although Retsinformation shows it as Historic. The node address needs fixing by hand.\n5) The preamble of BEK 1693/2023 dates BEK 519/2023 to 15 May, while Retsinformation data says 16 May. Amendments taking effect 1/1/2027 are not delivered as current law.\n6) Blocked or missing, so not used: folketingstidende.dk 403 (L 13 speech in a17-2989 not checked), nfa.elsevierpure.com 403, and 404 for the Thisted fee document, a KL chimney-sweep PDF and the NFA project search.\nLeast sure:\n- a17-2989: holder, though the L 13 and speech detail has no quote.\n- a17-2704: holder, though 'ingen myndighedsdelegation' has no quote.\n- a17-1909: 'vejledende' for the tools rests on wording that they can be used.\n- a17-1911: rewritten access note.\n- a17-0384: the frequency value is now a description of the amendment history.\nCorrections marked 'haand' in the status file (edge texts and former names) must be applied by a person.",
+  "judge": "All 61 are baerer (38 holder, 23 rettet). The finder lowered nothing, so no undersoegt fields apply. No unnecessary corrections.\n\nThe closest calls were all judged baerer because the unshown element is a side detail. A stricter third reader could disagree on these:\n- bek-skorstensfejer -> org-skorstensfejere: no text says \"ingen myndighedsdelegation\".\n- lov-byggeloven -> eu-dir-2018-844: \"L 13\" and the fremsaettelsestale are not shown.\n- bek-skorstensfejer.opdatering: nothing proves that BEK 1245/2023 is the latest amendment.\n- bek-danak-byggevarer.tidligere_navne: the issuer of BEK 1420/2017 is cut off in the context.\n- reg-byggesagsgebyr.hjemmel: it says \"ministeriel bekendtgoerelse\", but BEK 1455/2025 is signed by Social- og Boligstyrelsen.\n- reg-byggesagsgebyr.url: the quote is only a link or heading text on the national guidance page, not a municipal fee document.\n- bek-danak-byggevarer.url: the /pdf address itself was never fetched; only the same ELI page without /pdf was.\n\nTime limit on these values: the findings file notes that several bekendtgoerelser are amended or replaced from 2027-01-01, one week after the audit date. BEK 1455/2025 is one of them, so these values need a re-check then.",
+  "third": "There are no real lowerings in this batch: all 23 entries read are finder \"rettet\" with judge \"baerer\". All 23 changes stand. baerer/delvist/baerer_ikke (61/0/0) are the judge's verdicts for the whole batch, unchanged by this read. Caveats: (1) a17-2032: the finder dropped the Herlev example as \"kun udvalgsbilag\", but the cached Herlev PDF does show \"Gebyrvedtægt ... pr. 1. januar 2023\". That part of the old value was true; the change stands because the Horsens and Frederikshavn titles were wrong. (2) a17-1911: the finder's 404 for the NFA project search was not checked, as there is no cached copy. The HTML/PDF values are unchanged. (3) a17-2700 and a17-0380: the old substance was true, and the change only removes search notes (plus adds LBK/§ detail). (4) Not today's law, but coming on 1/1/2027: BEK 1255/2026 amends the title and § 1 of BEK 1693/2023, and BEK 1197/2026 amends BEK 1007/2016. The integrator should revisit these nodes then. Not checked: the 38 \"holder\" claims, which were outside this step."
+ }
+}

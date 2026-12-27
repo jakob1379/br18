@@ -1,0 +1,377 @@
+[
+ {
+  "id": "a17-0070",
+  "hvor": "bek-brandsyn.tidligere_navne[Bekendtgørelse om brandsyn, BEK nr. 1000 af 29/06/2016]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0071",
+  "hvor": "bek-brandsyn.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Ændringsbekendtgørelsen er udstedt 27/11/2025, altså før den gældende lovbekendtgørelse af 19/12/2025, og siden viser ingen indledning for den. Sætningen om gældende lov er erstattet."
+ },
+ {
+  "id": "a17-0072",
+  "hvor": "bek-brandsyn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt en arbejdsbemærkning om klagebestemmelser. Bekendtgørelsens tekst har ingen forekomst af klage."
+ },
+ {
+  "id": "a17-0073",
+  "hvor": "bek-brandsyn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0075",
+  "hvor": "bek-brandsyn.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensordet ad hoc står ingen steder. Ændringen omskriver henvisningen fra bygningsreglementet til byggeloven; den flytter ikke områderne. Stavefejl rettet, og det er § 3, stk. 1."
+ },
+ {
+  "id": "a17-2516",
+  "hvor": "kant bek-brandsyn|henviser_til|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2652",
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-brandsyn",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde arbejdsbemærkningen (sandsynlig).",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2689",
+  "hvor": "kant bek-brandsyn|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2761",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brandsyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3159",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brandsyn",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til Lovguiden er en arbejdsbemærkning og ikke belæg. Resten står ved magt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0076",
+  "hvor": "bek-brs-henlaeggelse.tidligere_navne[Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang, BEK nr. 1557 af 11/12/2009]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0077",
+  "hvor": "bek-brs-henlaeggelse.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0078",
+  "hvor": "bek-brs-henlaeggelse.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0079",
+  "hvor": "bek-brs-henlaeggelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2762",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1278",
+  "hvor": "lov-beredskabsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1279",
+  "hvor": "lov-beredskabsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1280",
+  "hvor": "lov-beredskabsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2765",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2766",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|kommune-redningsberedskaber",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3160",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-beredskabsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1703",
+  "hvor": "min-samfundssikkerhed-og-beredskab.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1704",
+  "hvor": "min-samfundssikkerhed-og-beredskab.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1705",
+  "hvor": "min-samfundssikkerhed-og-beredskab.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1706",
+  "hvor": "min-samfundssikkerhed-og-beredskab.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1707",
+  "hvor": "min-samfundssikkerhed-og-beredskab.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1708",
+  "hvor": "min-samfundssikkerhed-og-beredskab.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://mssb.dk/ministeriet/",
+    "citat": "Ministeriet for Samfundssikkerhed og Beredskab (MSSB) har i et tæt samarbejde med de ansvarlige sektorer ansvaret for at forebygge, modstå og håndtere større ulykker, kriser, katastrofer og andre hændelser, der udfordrer samfundets grundlæggende funktioner."
+   },
+   {
+    "url": "https://mssb.dk/",
+    "citat": "Ministeren for samfundssikkerhed og beredskab Lisbeth Bech-Nielsen tiltrådte som minister for samfundssikkerhed og beredskab den 3. juni 2026."
+   }
+  ]
+ },
+ {
+  "id": "a17-2130",
+  "hvor": "sty-beredskabsstyrelsen.tidligere_navne[Civilforsvarsstyrelsen]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden havde ca. og en arbejdsbemærkning om, at datoen ikke var set. Styrelsen oplyser selv datoen 1/1/1993.",
+  "haand": "periode"
+ },
+ {
+  "id": "a17-2131",
+  "hvor": "sty-beredskabsstyrelsen.tidligere_navne[Statens Brandinspektion]",
+  "udfald": "holder",
+  "begrundelse": "Sidedetalje uden belæg fra en officiel kilde: direktøren Gunnar Haurum sad 1972-1992 (registret henviser til lex.dk)."
+ },
+ {
+  "id": "a17-2132",
+  "hvor": "sty-beredskabsstyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2133",
+  "hvor": "sty-beredskabsstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Meddelelse nr. 24 handler om brandsyn efter driftsmæssige forhold pr. 1/1/2021 og er historisk, ikke om opretholdelse af forskrifter. Arbejdsbemærkninger (ikke fundet, ikke efterprøvet) fjernet."
+ },
+ {
+  "id": "a17-2135",
+  "hvor": "sty-beredskabsstyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen Intet API er set er fjernet."
+ },
+ {
+  "id": "a17-2136",
+  "hvor": "sty-beredskabsstyrelsen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2137",
+  "hvor": "sty-beredskabsstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+    "citat": "Beredskabsstyrelsen er en styrelse under Ministeriet for Samfundssikkerhed og Beredskab."
+   },
+   {
+    "url": "https://mssb.dk/ministeriet/",
+    "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+   }
+  ]
+ },
+ {
+  "id": "a17-2767",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|sty-beredskabsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde en arbejdsbemærkning om en udskrift af 16/6/2026.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3100",
+  "hvor": "kant min-forsvar|ressortansvar|sty-beredskabsstyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde en arbejdsbemærkning i skarp parentes. Forløbet 2004 til 29/8/2024 står ved magt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3161",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-beredskabsstyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10/2026 står ikke på siderne; de viser forholdet, som det er i dag."
+ },
+ {
+  "id": "a17-3192",
+  "hvor": "kant sty-beredskabsstyrelsen|tilsyn|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3193",
+  "hvor": "kant sty-beredskabsstyrelsen|tilsyn|kommune-redningsberedskaber",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3332",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-brandsyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3339",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|vejl-brs-vejledninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2248",
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2249",
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "SFOS står ikke i teksten, kun i filnavnet på Justitsministeriets mål- og resultatplan 2024 (justitsministeriet.dk), som blev åbnet."
+ },
+ {
+  "id": "a17-3162",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-styrelsen-for-forsyningssikkerhed",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2250",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.tidligere_navne[Styrelsen for Forsyningssikkerhed (forgænger; nedlagt, forsyningssikkerhedsopgaverne indgik i SAMSIK)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2251",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2252",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3163",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|sty-styrelsen-for-samfundssikkerhed",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen om Aktstykke 193 er ikke kontrolleret: folketingstidende.dk svarede HTTP 403."
+ },
+ {
+  "id": "a17-2286",
+  "hvor": "tf-gasser.tidligere_navne[Bekendtgørelse nr. 160 af 26. april 1985 om F-gas (Flaskegas) med tekniske forskrifter af 15. juni 1985 for F-gas]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2287",
+  "hvor": "tf-gasser.tidligere_navne[Bekendtgørelse nr. 305 af 30. september 1944 om opbevaring af transportable beholdere med sammentrykkede, fordråbede eller under tryk opløste luftarter]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2288",
+  "hvor": "tf-gasser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "§ 1 i BEK 1424/2010 er ikke delegationen; den var § 1 i BEK 1557/2009 (nu BEK 1913/2015), og 1424 handler om undtagelse fra Lovtidende. Gældende indledning er fra BEK 1421/2017. Arbejdsbemærkningen om BEK 918/2025 er fjernet."
+ },
+ {
+  "id": "a17-2289",
+  "hvor": "tf-gasser.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2290",
+  "hvor": "tf-gasser.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2291",
+  "hvor": "tf-gasser.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: adgang (ELI, PDF) for dokumenter på retsinformation.dk; hentningen giver XML og kan ikke vise PDF-adgang."
+ },
+ {
+  "id": "a17-2292",
+  "hvor": "tf-gasser.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2293",
+  "hvor": "tf-gasser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensordet ad hoc står ingen steder."
+ },
+ {
+  "id": "a17-2770",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-gasser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3165",
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|tf-gasser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3338",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-gasser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2350",
+  "hvor": "vejl-brs-vejledninger.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2351",
+  "hvor": "vejl-brs-vejledninger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen API eller RSS er ikke set er fjernet."
+ },
+ {
+  "id": "a17-2352",
+  "hvor": "vejl-brs-vejledninger.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2653",
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-eksplosionsfarlige-omraader",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2654",
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|bek-risikobaseret-dimensionering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2655",
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|tf-brandfarlige-vaesker",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2656",
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|tf-gasser",
+  "udfald": "rettet",
+  "begrundelse": "Meddelelse nr. 13/2015 er markeret historisk på styrelsens oversigt.",
+  "haand": "beskrivelse"
+ }
+]

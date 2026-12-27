@@ -1,0 +1,35 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [
+  {"from": "naevn-landsskatteretten", "type": "klageinstans", "to": "sty-gaeldsstyrelsen",
+   "beskrivelse": "Lov om inddrivelse af gæld til det offentlige § 17, stk. 1: klager over restanceinddrivelsesmyndighedens afgørelser om inddrivelse kan indbringes for Landsskatteretten; klagen indgives skriftligt til restanceinddrivelsesmyndigheden senest 3 måneder efter afgørelsen. Restanceinddrivelsesmyndighed er skatte- og vækstministeren eller den, ministeren bemyndiger (§ 2, stk. 1); Gældsstyrelsen varetager inddrivelsen i praksis.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/940", "citat": "kan indbringes for Landsskatteretten, medmindre andet er bestemt i lovgivningen eller regler udstedt i medfør heraf. Klagen skal indgives skriftligt til restanceinddrivelsesmyndigheden og skal være modtaget senest 3 måneder efter modtagelsen af den afgørelse, der klages over."}]}
+ ],
+ "rettelser": [
+  {"id": "kilde-afgoerelsesdatabasen", "felt": "dokumenttyper",
+   "liste": [{"type": "afgørelse (Landsskatterettens afgørelser om ligning, moms, told og afgifter)", "bindende": "bindende", "note": "retningsgivende afgørelser offentliggøres på skat.dk, ikke her"}],
+   "belaeg": [{"url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser", "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen."}]},
+  {"id": "naevn-skatteankenaevn", "felt": "dokumenttyper",
+   "liste": [{"type": "afgørelse", "bindende": "bindende", "note": "kun afgørelser af almen interesse offentliggøres, anonymiseret; offentliggørelsen sker gennem Skatteankestyrelsen"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/2372", "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn"}]},
+  {"id": "naevn-vurderingsankenaevn", "felt": "dokumenttyper",
+   "liste": [{"type": "afgørelse", "bindende": "bindende", "note": "kun afgørelser af almen interesse offentliggøres, anonymiseret; offentliggørelsen sker gennem Skatteankestyrelsen"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/2372", "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn"}]},
+  {"id": "naevn-motorankenaevn", "felt": "dokumenttyper",
+   "liste": [{"type": "afgørelse", "bindende": "bindende", "note": "kun afgørelser af almen interesse offentliggøres, anonymiseret; offentliggørelsen sker gennem Skatteankestyrelsen"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2021/2372", "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn"}]},
+  {"id": "sty-spillemyndigheden", "felt": "dokumenttyper",
+   "liste": [{"type": "afgørelse (bødevedtagelser, hvidvaskafgørelser m.v.)", "bindende": "bindende"},
+             {"type": "vejledning", "bindende": "ukendt", "note": "afsnit J.A Spil i Den juridiske vejledning på info.skat.dk (version 2026-2); Spillemyndighedens eget lovsamlings-sted /love-og-bekendtgoerelser indlæser data med JavaScript"}],
+   "belaeg": [{"url": "https://www.spillemyndigheden.dk/afgoerelser-og-domme", "citat": "Spillemyndigheden offentliggør bødevedtagelser, fældende domme og delvis fældende domme for overtrædelse af spillelovgivningen."},
+              {"url": "https://info.skat.dk/data.aspx?oid=71002", "citat": "Spil 2026-2 Fold indholdsfortegnelsen ud J.A.1 Spillemyndigheden"}]},
+  {"id": "tilsyn-it-tilsynet", "felt": "url", "vaerdi": "https://www.itti.dk/",
+   "belaeg": [{"url": "https://www.itti.dk/", "citat": "It-tilsynet fører tilsyn med Skatteforvaltningens it-område og yder it-faglig, strategisk og teknisk rådgivning."}]},
+  {"id": "tilsyn-it-tilsynet", "felt": "dokumenttyper",
+   "liste": [{"type": "årlig redegørelse til skatteministeren", "bindende": "vejledende", "note": "offentliggøres efter forelæggelse for et udvalg i Folketinget"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2020/2187", "citat": "Tilsynet afgiver en årlig redegørelse om sin virksomhed til skatteministeren. Redegørelsen offentliggøres."}]}
+ ],
+ "huller": [],
+ "noter": "Registry: kilde-juridisk-vejledning.note og sty-spillemyndigheden.note siger, at Spillemyndighedens vejledning om spil ikke er en del af Den juridiske vejledning; Spillemyndighedens egen side linker til info.skat.dk oid=71002, afsnit J.A Spil (version 2026-2), som er en del af Den juridiske vejledning. Retsinformations XML/PDF for BEK 1035/2005 har kun metadata. itti.dk/Publikationer ikke gennemgået. Toldloven (LBK 29/2022) har kun klage over pålæg efter § 28, stk. 2 til Landsskatteretten eller skatteankeforvaltningen; ingen samlet klageregel fundet. Edge lov-inddrivelsesloven mangler som node."
+}

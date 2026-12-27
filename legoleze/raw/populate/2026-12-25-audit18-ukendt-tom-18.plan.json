@@ -1,0 +1,842 @@
+[
+ {
+  "id": "a18-1565",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden og den åbnede oversigt nævner ingen lov eller paragraf.",
+  "mangler": "Bestemmelsen, der er grundlag for Odense Bevillingsnævns behandling og offentliggørelse af sagsoversigterne.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1566",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Sagsnummeret er det samme på begge åbnede oversigter og nummererer altså sagen, ikke det enkelte møde.",
+  "tredje_citat": "Oversigt over behandlede sager 14. december 2026 Oversigt over behandlede sager den 26. oktober 2026",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1567",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden Om hjemmesiden har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Kommunens egne vilkår for genbrug af oversigterne.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1920",
+  "hvor": "kilde-oeav.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Regnskabsbekendtgørelsen nævner ikke ØAV. Siden om regnskabsregler angiver kun hjemmel for bogføringsreglerne.",
+  "mangler": "En bestemmelse, der er grundlag for selve vejledningen (ØAV); vist er kun grundlaget for bogføringsreglerne.",
+  "belaeg": [
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+    "citat": "Bogføringsreglerne i staten er hjemlet i henholdsvis statsregnskabsloven og bekendtgørelse om statens regnskabsvæsen mv."
+   },
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+    "citat": "Økonomisk Administrativ Vejledning ØAV er en samling af alle Finansministeriets bevillings- og regnskabsregler samt Statens kontoplan."
+   }
+  ],
+  "grunde": [
+   "Citaterne viser kun hjemmel for statens bogføringsregler, ikke for ØAV som vejledning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1921",
+  "hvor": "kilde-oeav.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningerne står med titel og udgivelsesmåned, uden numre.",
+  "mangler": "Et nummersystem for dokumenterne i ØAV.",
+  "grunde": [
+   "Intet belæg om et nummersystem i ØAV."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1922",
+  "hvor": "kilde-oeav.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på de åbnede sider.",
+  "mangler": "Vilkår for genbrug af indholdet på oes.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2600",
+  "hvor": "kilde-pandektesbyg.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Grundlaget er Voldgiftsnævnets egne procesregler om offentliggørelse, ikke en lov om Pandektes; reglerne gælder AB-18-sager; regelsættet for AB-92 har en anden regel om offentliggørelse.",
+  "grunde": [
+   "Intet siger, at § 43, stk. 2, er grundlag for samlingen hos Pandektes. Reglen gælder kun sager efter AB-18-regelsættet og kræver blot, at ingen part modsætter sig; Pandektes kræver parternes tilsagn. Koblingen er læserens slutning."
+  ],
+  "tredje_citat": "Voldgiftsretten kan, med mindre en part modsætter sig dette, foranledige, at afsagte kendelser eller tilkendegivelser offentliggøres i fagblade uden angivelse af navne.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2603",
+  "hvor": "kilde-pandektesbyg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af siderne viser sagsnumre eller beskriver en nummerering.",
+  "mangler": "Et nummersystem for kendelserne hos Pandektes.",
+  "grunde": [
+   "Intet belæg om et nummersystem for kendelserne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2604",
+  "hvor": "kilde-pandektesbyg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pandektes skriver kun om hele databasen, at den opdateres dagligt; intet om nævnets kendelser.",
+  "mangler": "Hvor ofte Voldgiftsnævnets kendelser lægges ind hos Pandektes.",
+  "belaeg": [
+   {
+    "url": "https://pandektes.com/da/product/legal-database",
+    "citat": "Over 6 million verdicts and the laws behind them, connected to each other, kept up to date and traced to the original source."
+   }
+  ],
+  "grunde": [
+   "Citatet om daglig opdatering gælder hele Pandektes' database, ikke Voldgiftsnævnets kendelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2772",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2773",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Numrene står på listen over afgørelser, som selskaber ikke efterlever; selve listen over udvalgte afgørelser vises ikke uden script.",
+  "grunde": [
+   "Numrene er fra listen over afgørelser, som selskaber ikke efterlever, ikke fra de udvalgte afgørelser, som kilden er. At de udvalgte afgørelser bærer sagsnummer, er ikke vist."
+  ],
+  "tredje_citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2774",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsrapporten siger kun, at udvalgte afgørelser offentliggøres; ingen frekvens eller datoer for listen.",
+  "mangler": "Hvor ofte de udvalgte afgørelser opdateres, eller datoer på dem.",
+  "belaeg": [
+   {
+    "url": "https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2025.pdf",
+    "citat": "Udvalgte afgørelser fra Parkeringsklagenævnet offentliggøres i anonymiseret form på hjemmesiden."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun, at udvalgte afgørelser offentliggøres; hverken frekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1527",
+  "hvor": "kilde-partinavneregistret.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "den samlede fortegnelse over alle godkendte partinavne og opstillingsberettigede partier, hvis navne er beskyttede i forhold til nye partier",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1528",
+  "hvor": "kilde-partinavneregistret.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Oversigterne har kun linjenumre og datoer; ingen blivende numre for navnene.",
+  "mangler": "Et nummersystem for partinavnene i fortegnelsen.",
+  "grunde": [
+   "Intet belæg om et nummersystem for partinavnene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1529",
+  "hvor": "kilde-partinavneregistret.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på valg.im.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1929",
+  "hvor": "kilde-pav.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden Om PAV beskriver indholdet, men nævner ingen lov eller paragraf.",
+  "mangler": "En bestemmelse, der er grundlag for vejledningen PAV.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+   }
+  ],
+  "grunde": [
+   "Citatet beskriver PAV's indhold, men nævner intet retsgrundlag."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1930",
+  "hvor": "kilde-pav.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1931",
+  "hvor": "kilde-pav.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fri adgang siger ikke noget om genbrug.",
+  "mangler": "Vilkår for genbrug af PAV; siden oplyser kun, at adgangen er fri.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV er frit tilgængelig på internettet, og det er således ikke nødvendigt at tegne abonnement. Adgang til teksten kræver ikke password."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun fri adgang, ikke vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1365",
+  "hvor": "kilde-praekvalifikation-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1366",
+  "hvor": "kilde-praekvalifikation-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Kun én rundes oversigt (forår 2026) er vist; at oversigterne for øvrige ansøgningsrunder nummereres på samme måde, er ikke vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1367",
+  "hvor": "kilde-praekvalifikation-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1731",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Statsministeriets vejledning 9001/2023 beskriver praksis, ikke hjemmel, og skriver, at oversættelserne fra 2023 ligger på nalunaarutit.gl. Det bør en person se på.",
+  "mangler": "En bestemmelse, der er grundlag for den grønlandske version af retsforskrifterne.",
+  "belaeg": [
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Rigsombudsmandens oversættelser til grønlandsk af dansk lovgivning, der gælder for Grønland, lægges løbende på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl)."
+   }
+  ],
+  "grunde": [
+   "Citatet beskriver praksis for oversættelser, ikke en bestemmelse der er grundlag."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1733",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1734",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsombudsmanden.gl.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2162",
+  "hvor": "kilde-reu-moeder.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bestemmelsen nedsætter rådet; en særskilt regel om at offentliggøre dagsordener og referater er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2163",
+  "hvor": "kilde-reu-moeder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2164",
+  "hvor": "kilde-reu-moeder.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på uvm.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2204",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Grundlaget er arkivlovens regel om bevaring og kassation; selve oversigten har ingen egen bestemmelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2205",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsarkivet.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2206",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet: kun datoerne på de opførte bestemmelser. Siden oplyser ingen opdateringsfrekvens.",
+  "grunde": [
+   "Datoerne er udstedelsesdatoer på de opførte bekendtgørelser, ikke oplysninger om oversigtens opdatering eller versioner. Frekvensen er fortsat ukendt; feltets kerne er ikke vist."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1297",
+  "hvor": "kilde-rigsretten-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1298",
+  "hvor": "kilde-rigsretten-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelserne betegnes med type, dato og sagens navn; intet sagsnummer set.",
+  "mangler": "Et nummersystem for Rigsrettens afgørelser.",
+  "grunde": [
+   "Intet belæg om et nummersystem for afgørelserne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1299",
+  "hvor": "kilde-rigsretten-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af afgørelserne på rigsretten.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1956",
+  "hvor": "kilde-statens-it-raad-statusrapporter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1957",
+  "hvor": "kilde-statens-it-raad-statusrapporter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1958",
+  "hvor": "kilde-statens-it-raad-statusrapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af rapporterne.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2238",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bestemmelsen giver grundlaget for tildelingerne; en særskilt regel om at offentliggøre listen er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2239",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen viser modtager, projekt, pulje og beløb uden sags- eller journalnummer; loven og bekendtgørelsen nævner ingen nummerering.",
+  "mangler": "Et nummersystem for tildelingerne.",
+  "grunde": [
+   "Intet belæg om et nummersystem for tildelingerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2240",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på kunst.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1239",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1240",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2771",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0725",
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0733",
+  "hvor": "kilde-stpk-klageafgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bestemmelsen giver grundlaget for afgørelserne; en særskilt regel om at offentliggøre dem er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0734",
+  "hvor": "kilde-stpk-klageafgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0736",
+  "hvor": "kilde-stpk-publikationer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for nævnenes årsberetninger; for styrelsens årsrapporter og praksissammenfatningerne er ingen bestemmelse angivet.",
+  "tredje_citat": "Årsberetning fra Sundhedsvæsenets Disciplinærnævn 2025",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0737",
+  "hvor": "kilde-stpk-publikationer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationerne betegnes med udgiver og år; intet ISBN eller andet nummer i de åbnede beretninger.",
+  "mangler": "Et nummersystem for publikationerne.",
+  "grunde": [
+   "Intet belæg om et nummersystem for publikationerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0738",
+  "hvor": "kilde-stpk-publikationer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret eller genbrug på cookie- og databeskyttelsessiderne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af indholdet på stpk.dk.",
+  "grunde": [
+   "Værdien «ikke undersøgt» bæres ikke; intet belæg vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0710",
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken nævnets side eller årsberetningen for 2025 viser sags-, journal- eller CVR-nummer for nævnet; sidefodens numre er styrelsens.",
+  "mangler": "Et nummer for nævnet eller dets afgørelser.",
+  "grunde": [
+   "Intet belæg om numre for nævnet eller dets afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0717",
+  "hvor": "naevn-det-psykiatriske-patientklagenaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siden eller årsberetningen for 2025 viser sags-, journal- eller CVR-nummer for nævnet; sidefodens numre er styrelsens.",
+  "mangler": "Et nummer for nævnet eller dets afgørelser.",
+  "grunde": [
+   "Intet belæg om numre for nævnet eller dets afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0697",
+  "hvor": "sty-styrelsen-for-patientklager.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ }
+]

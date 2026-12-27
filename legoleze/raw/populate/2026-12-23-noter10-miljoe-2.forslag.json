@@ -1,0 +1,52 @@
+[
+ {
+  "note": "n274",
+  "element": "sty-kystdirektoratet|tilsyn|kommune-alle",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Kommuner i udpegede risikoområder for oversvømmelse fra havet og fjorde skal vedtage risikostyringsplaner",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+    "citat": "Kommunalbestyrelsen påser overholdelsen af denne lov og af de regler, der er udstedt efter loven, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+    "citat": "Miljøministeren påser overholdelsen af reglerne i § 3, for så vidt angår kystbeskyttelsesforanstaltninger, der udføres med staten som bygherre, og §§ 16 a og 16 b."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "forelægges sagen Kystdirektoratet, der træffer afgørelse om nødvendige ændringer."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "§ 18 a, stk. 2, § 19, stk. 2-6, §§ 19 a-19 c"
+   }
+  ],
+  "begrundelse": "Kommunalbestyrelsen er selv tilsynsmyndighed; statens tilsyn (delegeret til KDI) omfatter kun statslige projekter og §§ 16 a-b. BEK 894 giver KDI indsendelse og uenighedsafgørelse, intet tilsyn."
+ },
+ {
+  "note": "n274",
+  "element": "sty-kystdirektoratet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "klitfredningsbekendtgørelsen BEK 1061/2018 citeres i 2025-afgørelser.",
+  "til": "klitfredningsbekendtgørelsen BEK 1061/2018 citeres i 2025-afgørelser. Efter BEK 894/2016 sender kommunerne deres risikostyringsplaner til Kystdirektoratet, der afgør uenighed mellem kommunalbestyrelser om ændringer i et planforslag; det er ikke et tilsyn med kommunerne.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "forelægges sagen Kystdirektoratet, der træffer afgørelse om nødvendige ændringer."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+   }
+  ],
+  "begrundelse": "Bevarer relationen, når den forkert typede kant fjernes."
+ }
+]

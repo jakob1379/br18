@@ -1,0 +1,149 @@
+[
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Offentliggjorte resuméer af nævnets afgørelser bærer en kode."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet holder; nu belagt med ordlyd."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Resumé og baggrundsmateriale var sat til vejledende uden belæg; nu ukendt. Årlig beretning tilføjet."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet nummersystem vist på udln.dk, resuméside (vau202579), forretningsorden eller årsberetning 2025; resuméer har kun adressekoder."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet holder; nu belagt med ordlyd."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Resumé og årsberetning var sat til vejledende uden belæg; nu ukendt. Koordinationsudvalgets beslutningsreferat tilføjet."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tolkningen af kodens led og påstanden om slugs var ubelagt og er udeladt."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. Forretningsordenens § 26."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet nummersystem vist på praksissiderne eller resuméerne vau202579 og vau202518; kun adressekoder."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. Forretningsordenens § 30."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken hjemst.dk (forside, om os, publikationer) eller hjemrejseloven viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet holder; nu belagt med ordlyd."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Årsrapport, mål- og resultatplan og nyhedsbrev tilføjet; bindende for afgørelser ikke udtrykkeligt belagt, nu ukendt."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken siri.dk (forside, om os, publikationer) eller udlændingeloven § 46 viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kompetencen står i § 46, stk. 2; § 46 a er klagereglen."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Publikationer tilføjet; vejledning stod som vejledende uden belæg."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken us.dk (forside, om os, opgaver, publikationer) eller udlændingeloven § 46 viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu bygget på kompetencereglen i § 46, stk. 1, med klagereglerne."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tematiske landerapporter tilføjet; statistik stod som vejledende uden belæg."
+ }
+]

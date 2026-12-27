@@ -1,0 +1,473 @@
+[
+ {
+  "id": "a18-2227",
+  "hvor": "kilde-dfi-stoettetildelinger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken oversigten, presserummet, 'Om Filminstituttet', DFI-Bogen eller Filmdatabasens side har vilkår for genbrug. Siden 'Om websitet' findes ikke længere.",
+  "mangler": "Vilkår for genbrug af støttetildelingerne.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug af støttetildelingerne er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1253",
+  "hvor": "kilde-dkpto-tidender.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Privatlivspolitikken siger kun, at data gives videre til private databaseudbydere, ikke på hvilke vilkår. 14 tidender fra 1999-2012 er åbnet; ingen har en tekst om eftertryk eller ophavsret.",
+  "mangler": "Vilkår for genbrug af tidenderne.",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/privatlivspolitik",
+    "citat": "Brugere af vores elektroniske database(r), der indeholder de sager og rettigheder vi skal holde tilgængeligt for offentligheden, herunder private leverandører af databaser over IP-rettigheder."
+   }
+  ],
+  "grunde": [
+   "Citatet fra privatlivspolitikken handler om videregivelse af oplysninger, ikke om vilkår for genbrug af tidenderne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1990",
+  "hvor": "kilde-dpa-dokumenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelserne om producentansvar pålægger kun DPA at offentliggøre register, gebyrsatser og tildelinger, ikke vejledninger, procedurer og årsrapporter. Vedtægter og samarbejdsaftale er scannede og kan ikke læses.",
+  "mangler": "En regel om, at vejledninger, procedurer eller årsrapporter skal udgives eller ligge i dokumentsamlingen.",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/wp-content/uploads/2026/06/dpa-aarsrapport-2025.pdf",
+    "citat": "Miljøministeriet har delegeret en række opgaver til DPA, herunder generel vejledning om producentansvarets regler"
+   }
+  ],
+  "grunde": [
+   "Delegationen af vejledningsopgaven er vist, men ingen regel om udgivelse af dokumenterne eller at hjemlen ikke er undersøgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1991",
+  "hvor": "kilde-dpa-dokumenter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Otte af samlingens dokumenter er åbnet; de har titel, måned og år, men hverken dokumentnummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for dokumenterne.",
+  "grunde": [
+   "Intet belæg; intet nummersystem for dokumenterne er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1992",
+  "hvor": "kilde-dpa-dokumenter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken otte dokumenter i samlingen, kontaktsiden, statistiksiden eller politikkerne har vilkår for genbrug eller en ophavsretstekst.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1993",
+  "hvor": "kilde-dpa-dokumenter.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Årsrapportens takt står på dokumentsiden, opdateringsmåneden på dokumenternes forside. For de øvrige dokumenter er ingen takt fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1400",
+  "hvor": "kilde-fe-produkter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "FE's sider om særlige vilkår, arbejdsform og ofte stillede spørgsmål nævner FE-loven og den årlige risikovurdering, men ingen regel om, at FE skal udgive den.",
+  "mangler": "En regel om, at FE skal udgive vurderingerne eller beretningen.",
+  "belaeg": [
+   {
+    "url": "https://www.fe-ddis.dk/da/om-os/sarlige-vilkar/",
+    "citat": "FE er reguleret af lov om Forsvarets Efterretningstjeneste, der bl.a. fastsætter rammerne for tjenestens tilvejebringelse"
+   }
+  ],
+  "grunde": [
+   "Citatet nævner FE-loven om tjenestens virke og personoplysninger, intet om udgivelse af vurderinger eller beretninger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1402",
+  "hvor": "kilde-fe-produkter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "De to risikovurderinger, der kan læses som PDF (2025 på engelsk, 2026 på grønlandsk), og siderne om beretning og Indblik har hverken nummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for FE's vurderinger og beretninger.",
+  "grunde": [
+   "Intet belæg; intet nummersystem er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1403",
+  "hvor": "kilde-fe-produkter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken kontaktsiden, pressefotosiden, de ofte stillede spørgsmål eller publikationen for 2025 har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af FE's publikationer.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2666",
+  "hvor": "kilde-mst-delegationsbreve.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten nævner tre af bekendtgørelsens mange hjemler og to af brevenes; en samlet regel om offentliggørelse af brevene er ikke fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2667",
+  "hvor": "kilde-mst-delegationsbreve.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. 16 breve er åbnet, et er uden læsbar tekst; 12 af de øvrige 15 bærer journalnummer, tre gør ikke.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2668",
+  "hvor": "kilde-mst-delegationsbreve.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken brevene, publikationssiden, 'Om Miljøstyrelsen', siden om aktindsigt eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1861",
+  "hvor": "kilde-praksisportalen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Erstatnings- og taksationsbekendtgørelsen, nedlukningsbekendtgørelsen og minkloven har ingen regel om offentliggørelse af afgørelserne. Minksekretariatet og Trafikstyrelsen omtaler portalen uden at nævne en regel.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres på Praksisportalen.",
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Overerstatnings- og taksationskommissionens afgørelser offentliggøres løbende på Trafikstyrelsens praksisportal: praksisportalen.trafikstyrelsen.dk"
+   }
+  ],
+  "grunde": [
+   "Offentliggørelse på portalen er vist, men ingen regel, der kræver den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1863",
+  "hvor": "kilde-praksisportalen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden JavaScript. Trafikstyrelsens, Taksationssekretariatets og Minksekretariatets sider siger, at afgørelserne er frit tilgængelige, men ikke i hvilket format.",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.taksationssekretariatet.dk/",
+    "citat": "har du fri adgang til dem på ”Praksisportalen”"
+   }
+  ],
+  "grunde": [
+   "Fri adgang til kendelserne er vist, men formatet er ikke; intet siger, at adgangen er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1864",
+  "hvor": "kilde-praksisportalen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Numrene står på Minksekretariatets side om kommissionens afgørelser, ikke læst på selve portalen, som kræver JavaScript. Kendelser om ekspropriation er ikke dækket.",
+  "tredje_citat": "Hvis du ønsker at læse de fulde afgørelser i klagesagerne fra Overerstatnings- og taksationskommissionen, vil de løbende blive offentliggjort på https://praksisportalen.trafikstyrelsen.dk/",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1865",
+  "hvor": "kilde-praksisportalen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken Minksekretariatets side om portalen, Taksationssekretariatets forside eller Trafikstyrelsens nyhed har vilkår for genbrug; portalen selv er tom uden JavaScript.",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2069",
+  "hvor": "kilde-skovraadet-udtalelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Numrene gælder referaterne; de udtalelser, der kan læses, har ingen. J.nr. 2022-1346 står på to referater, så nummeret er sagens.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2070",
+  "hvor": "kilde-skovraadet-udtalelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken kontaktsiden, dokumenterne eller sekretariatets styrelse (sgav.dk) har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af udtalelser og referater.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2343",
+  "hvor": "kilde-star-arvid.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "STAR's årsstatistik nævner offentliggørelsen som en opgave uden at nævne en regel. Loven om arbejdsløshedsforsikring og de øvrige gennemsøgte gældende forskrifter nævner ikke ARVID.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres i ARVID.",
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+    "citat": "Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelse i ARVID er vist som CKA's opgave, men ingen regel, der kræver den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2345",
+  "hvor": "kilde-star-arvid.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ARVID kræver JavaScript. Årsstatistikken og STAR's sider om klager nævner ingen sagsnumre.",
+  "mangler": "Et nummersystem for afgørelserne i ARVID.",
+  "grunde": [
+   "Intet belæg; intet nummersystem er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2346",
+  "hvor": "kilde-star-arvid.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken informationspligten, privatlivspolitikken, 'Om star.dk' eller oversigten over styrelsens hjemmesider har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af ARVID.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2347",
+  "hvor": "kilde-star-arvid.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, at nye sager omtales i ARVID-Nyt, men ikke hvor ofte eller for hvilken periode; årsstatistikken siger det heller ikke.",
+  "mangler": "Hvor ofte ARVID opdateres, eller hvilken periode databasen dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID."
+   }
+  ],
+  "grunde": [
+   "ARVID-Nyt om nye sager er nævnt, men hverken opdateringstakt eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2072",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenens § 2 giver udvalget en rådgivende opgave, men nævner hverken udtalelser, rapporter eller offentliggørelse. De syv dokumenter på siden nævner heller ikke en regel, de er udarbejdet efter.",
+  "mangler": "En regel om udvalgets udtalelser og rapporter eller deres offentliggørelse.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg"
+   }
+  ],
+  "grunde": [
+   "Udvalgets rådgivende opgave er vist, men intet om udtalelser, rapporter eller deres offentliggørelse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2073",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Alle syv dokumenter på siden er åbnet; ingen har nummer, journalnummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for udtalelser og rapporter.",
+  "grunde": [
+   "Intet belæg; intet nummersystem er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2074",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken de syv dokumenter, natud.dk's sider eller Fødevarestyrelsens side om data, design og web har vilkår for genbrug af dokumenterne.",
+  "mangler": "Vilkår for genbrug af udtalelser og rapporter.",
+  "grunde": [
+   "Intet belæg; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2075",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om arbejdsopgaver 2024-2027 nævner kun én udtalelse i 2024 og ingen takt; dokumenterne har kun egne datoer.",
+  "mangler": "Hvor ofte udtalelser og rapporter udgives, eller hvilken periode siden dækker.",
+  "grunde": [
+   "Intet belæg; hverken udgivelsestakt eller dækket periode er vist."
+  ],
+  "handling": "uaendret"
+ }
+]

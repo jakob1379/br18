@@ -1,0 +1,79 @@
+[
+ {
+  "note": "m178",
+  "element": "sty-slots-og-kulturstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": " url-feltet peger nu på en SLKS-HTML-side (guiden 'Lokalplaner og kulturarv') i stedet for et referat fra Det Særlige Bygningssyn.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/",
+    "citat": "Vi arbejder for at bevare, udvikle og formidle kunst og kultur til glæde for alle i samfundet"
+   }
+  ],
+  "begrundelse": "url er styrelsens forside, ikke guiden; sætningen er forældet."
+ },
+ {
+  "note": "m180",
+  "element": "raad-det-saerlige-bygningssyn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Rådgivende organ med vetolignende indflydelse ved fredning og nedrivning (§ 23). Afgav indstillinger i 2026. | Vetovirkning: ministeren kan ikke frede eller tillade nedrivning mod rådets indstilling; klage i disse sager er begrænset til sagsbehandlingsfejl. Afgav indstillinger i 2026 (baseline).",
+  "til": "Rådgivende udvalg for kulturministeren og styrelsen. En bygning kan kun fredes, og en frednings omfang kun ændres, når Bygningssynet afgiver indstilling herom (bygningsfredningslovens § 23, stk. 1); styrelsen kan ikke frede uden en positiv indstilling. Ansøgninger om nedrivning af en fredet bygning skal forelægges til udtalelse (§ 23, stk. 2). Rådssiden viser referater fra møder i 2026.",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+    "citat": "Det Særlige Bygningssyn er kulturministerens, og derigennem styrelsens, rådgivende udvalg i spørgsmål om bygningsfredning og -bevaring."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/219",
+    "citat": "En bygning kan kun fredes, og omfanget af en fredning kan kun ændres, såfremt Bygningssynet afgiver indstilling herom."
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+    "citat": "kan styrelsen ikke frede en bygning eller et selvstændigt landskabsarkitektonisk værk uden Det Særlige Bygningssyns positive indstilling."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/219",
+    "citat": "Kulturministeren skal forelægge alle ansøgninger om nedrivning af en fredet bygning for Det Særlige Bygningssyn til udtalelse, jf. § 11."
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+    "citat": "møde den 22. oktober 2026"
+   }
+  ],
+  "begrundelse": "Flettet. Udeladt: veto mod nedrivning (§ 23, stk. 2 kræver kun udtalelse) og klagebegrænsning til sagsbehandlingsfejl (ikke fundet)."
+ },
+ {
+  "note": "m008",
+  "element": "naevn-landinspektoernaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Status pr. 2026 ikke set direkte.",
+  "til": "Nævnets side nævner tre medlemmer: landsdommer Christian Hesthaven (formand), landinspektør Pia Dahl Højgaard og praktiserende landinspektør Jakob Lambrethsen. Kendelse nr. 642 af 10/3/2026 er dog underskrevet af Højgaard, Lambrethsen og Jon Esben Hvam.",
+  "belaeg": [
+   {
+    "url": "https://landinspektoernaevnet.dk/om-landinspektoernaevnet",
+    "citat": "Landinspektørnævnet har følgende 3 medlemmer: Landsdommer Christian Hesthaven, Vestre Landsret, Viborg (formand)."
+   },
+   {
+    "url": "https://landinspektoernaevnet.dk/om-landinspektoernaevnet",
+    "citat": "Direktør, landinspektør Pia Dahl Højgaard, Geodatastyrelsen, Nørresundby."
+   },
+   {
+    "url": "https://landinspektoernaevnet.dk/om-landinspektoernaevnet",
+    "citat": "Praktiserende landinspektør Jakob Lambrethsen, Landinspektørfirmaet LIFA A/S Landinspektører, Kolding."
+   },
+   {
+    "url": "https://landinspektoernaevnet.dk/kendelser",
+    "citat": "642 Landinspektørs manglende ret til at færdes på en ejendom 10-03-2026"
+   },
+   {
+    "url": "https://landinspektoernaevnet.dk/Media/639099533814708552/642.pdf",
+    "citat": "Pia Dahl Højgaard 2 3 Jon Esben Hvam Jakob Lambrethsen"
+   }
+  ],
+  "begrundelse": "Status er nu set på nævnets eget site."
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "emne": "sik.dk og Erhvervsankenævnets kendelser: ingen API og ustabile URL'er",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-sik-dk.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbent: et dokumenteret API eller et samlet udtræk af Erhvervsankenævnets kendelser. Nævnets afgørelsesportal er ean.naevneneshus.dk; dens sitemap.xml opregner 1.170 afgørelsessider under /afgoerelse/, men siderne viser kun tekst med JavaScript, og hverken portalen eller nævnets side på naevneneshus.dk nævner et API (23/12/2026). Afgøres ved en skriftlig oplysning fra Nævnenes Hus. sik.dk-delen er afklaret: gamle links fører videre til erhvervsstyrelsen.dk, registrene har CSV-fil og webservice, og de sidste vejledninger offentliggøres løbende uden angiven slutdato.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "https://erhvervsstyrelsen.dk/sikdk-er-lukket",
+   "https://erhvervsstyrelsen.dk/registre",
+   "https://ean.naevneneshus.dk/sitemap.xml",
+   "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/"
+  ],
+  "begrundelse": "Kilderne genåbnet; portalens sitemap.xml læst, og portalens sider prøvet (kun en tom JavaScript-skal). Websøgning var opbrugt for hele kørslen. Ingen dokumentation af et API fundet."
+ },
+ {
+  "emne": "Autorisationsregimet: autorisationsloven, søsterbekendtgørelser og asbestautorisation",
+  "udfald": "lukket",
+  "paastande": [
+   "org-kls-kontrolinstanser.hjemmel",
+   "org-kls-kontrolinstanser.dokumenttyper",
+   "org-kls-kontrolinstanser.url",
+   "org-kls-kontrolinstanser.adgang",
+   "org-kls-kontrolinstanser.identifikatorer",
+   "bek-kls.hjemmel",
+   "bek-kls.url",
+   "bek-kls.identifikatorer",
+   "kant bek-kontrolinstanser-kls|hjemmel_for|org-kls-kontrolinstanser",
+   "kant sty-erhvervsstyrelsen|tilsyn|org-kls-kontrolinstanser",
+   "kant min-erhverv|ressortansvar|bek-kls",
+   "kant lov-autorisationsloven|hjemmel_for|bek-kls",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kls"
+  ],
+  "daekket_af": [
+   "lov-arbejdsmiljoeloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "lov-elsikkerhedsloven"
+  ],
+  "ny_beskrivelse": "Alle tre spørgsmål er besvaret 23/12/2026. Kontrolinstanserne: Erhvervsstyrelsens oversigt navngiver 11 (org-kls-kontrolinstanser). Asbest: arbejdsmiljølovens § 49 e nævner stadig Sikkerhedsstyrelsen, men BEK 1002/2026 § 6 (i kraft 1/1/2027) nævner Erhvervsstyrelsen. Lov 637/2024 § 3 ændrer kun elsikkerhedslovens §§ 19, 25, 26 og 34 og rører ikke autorisation. Åbent er kun, at hjemlen for KLS-kontrolinstanserne og ressorten for bek-kls er sandsynlige.",
+  "kilder": [
+   "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+   "https://www.retsinformation.dk/eli/lta/2024/724",
+   "https://www.retsinformation.dk/eli/lta/2024/725",
+   "https://www.retsinformation.dk/eli/lta/2026/442",
+   "https://www.retsinformation.dk/eli/lta/2026/1002",
+   "https://www.retsinformation.dk/eli/lta/2024/637",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "De nævnte retsakter, Erhvervsstyrelsens oversigt og siden om fusionen er læst. Søsterbekendtgørelsen BEK 725/2024 manglede og er tilføjet; to svar ligger som noteforslag."
+ },
+ {
+  "emne": "BR18: paragrafgrænser for kap. 21 og afløbskapitlet",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Besvaret, men uden påstandsform: bygningsreglementet.dk viser 'Afløb (§ 69 - § 81)' for kap. 4 og 'Vand (§ 403 - § 419)' for kap. 21 (genbekræftet 23/12/2026). Grænserne står nu i noten på bek-br18.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav"
+  ],
+  "begrundelse": "Siden genåbnet og begge intervaller genfundet ordret. Svaret hører til i noten på bek-br18; intet mere at søge."
+ },
+ {
+  "emne": "El- og gasunderbekendtgørelser: gældende status og gaspakken 2025",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-delautorisation.identifikatorer",
+   "rettelse bek-gasanlaeg.url",
+   "rettelse bek-gasanlaeg.identifikatorer",
+   "rettelse bek-roerledninger-gas.url",
+   "rettelse bek-roerledninger-gas.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Besvaret 23/12/2026: den fjerde bekendtgørelse i høringen 70607 var ændringen af delautorisationsbekendtgørelsen, udstedt som BEK 1576/2025; ingen særskilt brintbekendtgørelse. For gasanlæg og rørledninger gælder BEK 1702 og 1703/2025 til og med 31/12/2026; BEK 1251 og 1252/2026 træder i kraft 1/1/2027. Åbent er kun de påstande, kontrollen ikke bekræftede.",
+  "kilder": [
+   "https://hoeringsportalen.dk/Hearing/Details/70607",
+   "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej",
+   "https://www.retsinformation.dk/eli/lta/2025/1576",
+   "https://www.retsinformation.dk/eli/lta/2025/1702",
+   "https://www.retsinformation.dk/eli/lta/2025/1703",
+   "https://www.retsinformation.dk/eli/lta/2026/1251",
+   "https://www.retsinformation.dk/eli/lta/2026/1252"
+  ],
+  "begrundelse": "Høringen på Høringsportalen, Erhvervsstyrelsens gasvejledning og ikrafttrædelsesbestemmelserne er læst. De øvrige bekendtgørelser er kontrolleret som gældende af ajour 22/12/2026."
+ },
+ {
+  "emne": "EU-ændringsretsakter 2026 til LVD og GAR",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse eu-dir-2014-35.identifikatorer"
+  ],
+  "daekket_af": [
+   "eu-reg-2016-426"
+  ],
+  "ny_beskrivelse": "Besvaret via Retsinformation 23/12/2026: LVD er ændret ved direktiv (EU) 2024/2749 (fodnoten i BEK 487/2026), GAR ved forordning (EU) 2024/2748 (BEK 485/2026). EUR-Lex svarer med en botkontrol (HTTP 202), så anvendelsesdatoen og den konsoliderede tekst kan ikke citeres derfra.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/487",
+   "https://www.retsinformation.dk/eli/lta/2026/485",
+   "https://www.retsinformation.dk/eli/lta/2021/2516"
+  ],
+  "begrundelse": "EUR-Lex prøvet på fire adresser og med WebFetch: tomt svar. De danske gennemførelsesbekendtgørelser navngiver begge ændringsretsakter ordret. GAR-ændringen stod allerede på eu-reg-2016-426."
+ },
+ {
+  "emne": "Gasmateriel: hjemmel og gældende status efter LOV 1637/2025",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-gasmateriel|implementerer_EU|eu-reg-2016-426",
+   "lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2018/239",
+   "https://www.retsinformation.dk/eli/lta/2026/485"
+  ],
+  "begrundelse": "BEK 239/2018 § 2 siger selv, at den gennemfører forordning 2016/426, jf. §§ 39-45; kanten er verificeret i registry'et. Hjemmel og hjemmelskant er genbelagt i fundet."
+ }
+]

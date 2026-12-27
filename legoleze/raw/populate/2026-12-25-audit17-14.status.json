@@ -1,0 +1,386 @@
+[
+ {
+  "id": "a17-0239",
+  "hvor": "bek-indtaegtsrammer-el.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0240",
+  "hvor": "bek-indtaegtsrammer-el.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2693",
+  "hvor": "kant bek-indtaegtsrammer-el|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "holder",
+  "begrundelse": "Kernen (tilsynet fastsætter og justerer rammen) ses. At justeringsgrundene er udtømmende, ses hverken i bekendtgørelsen eller loven; en søgning på tilsynets og nævnets sider gav heller ikke ordlyden."
+ },
+ {
+  "id": "a17-3345",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-indtaegtsrammer-el",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0438",
+  "hvor": "bek-varme-prisregulering-indberetning.tidligere_navne[Bekendtgørelse om anmeldelse af tariffer, omkostningsfordelinger og andre betingelser for levering af fjernvarme samt varmeproduktionsomkostninger til brug for fastsættelse af prisloft m.v.]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0439",
+  "hvor": "bek-varme-prisregulering-indberetning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0442",
+  "hvor": "bek-varme-prisregulering-indberetning.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Ændringsbekendtgørelsen blev offentliggjort i Lovtidende 26/06/2025, ikke 27/06/2025."
+ },
+ {
+  "id": "a17-2536",
+  "hvor": "kant bek-varme-prisregulering-indberetning|henviser_til|tilsyn-forsyningstilsynet",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+    "citat": "Carsten Smidt Henriette Bytoft Flügge Forsyningstilsynet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+    "citat": "j.nr. 25/00797 Klima-, Energi- og Forsyningsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+    "citat": "I medfør af § 21, stk. 1, § 22, stk. 1-3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 1647 af 30. december 2024 og lov nr. 738 af 20. juni 2025, fastsættes"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/852",
+    "citat": "Bekendtgørelse om anmeldelse af oplysninger til brug for tilsyn med varmeforsyningslovens prisregulering, fastsættelse af prisloft m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/951",
+    "citat": "Anmeldelse efter § 3, skal ske i Forsyningstilsynets online anmeldelsessystem."
+   }
+  ]
+ },
+ {
+  "id": "a17-0805",
+  "hvor": "eu-dir-2019-944.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0806",
+  "hvor": "eu-dir-2019-944.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0807",
+  "hvor": "eu-dir-2019-944.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0809",
+  "hvor": "eu-dir-2019-944.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0810",
+  "hvor": "eu-dir-2019-944.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1339",
+  "hvor": "lov-elforsyningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1340",
+  "hvor": "lov-elforsyningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1341",
+  "hvor": "lov-elforsyningsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1343",
+  "hvor": "lov-elforsyningsloven.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2801",
+  "hvor": "kant lov-elforsyningsloven|hjemmel_for|bek-indtaegtsrammer-el",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2803",
+  "hvor": "kant lov-elforsyningsloven|hjemmel_for|tf-energinet-forskrifter",
+  "udfald": "rettet",
+  "begrundelse": "§ 28, stk. 3, handler i dag om en platform til deling af energi; forskrifterne står i § 28, stk. 1, nr. 12, 13 og 21.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen. Eksemplet Forskrift H1 er udeladt, da det ikke er slået efter."
+ },
+ {
+  "id": "a17-2804",
+  "hvor": "kant lov-elforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2994",
+  "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2018-2001",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2995",
+  "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2019-944",
+  "udfald": "holder",
+  "begrundelse": "Lovforslagsnummeret L 67 (2020-21) og vedtagelsesdatoen ses ikke; loven fra samlingen er LOV nr. 2196 af 29/12/2020. Kernen ses."
+ },
+ {
+  "id": "a17-3114",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-elforsyningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1368",
+  "hvor": "lov-forsyningstilsynsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1369",
+  "hvor": "lov-forsyningstilsynsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1370",
+  "hvor": "lov-forsyningstilsynsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2819",
+  "hvor": "kant lov-forsyningstilsynsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "Uafhængigheden står i § 2, stk. 2, ikke § 1; § 3 nævner siden 2024 forsyningsområder og ikke længere de enkelte love. Bemærkningen om LBK er en arbejdsnote.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3116",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-forsyningstilsynsloven",
+  "udfald": "rettet",
+  "begrundelse": "Parentesen om området og ordet verificeret er en arbejdsnote.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-1563",
+  "hvor": "lov-varmeforsyningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1564",
+  "hvor": "lov-varmeforsyningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1567",
+  "hvor": "lov-varmeforsyningsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siden viser ændringslove og årstal, men siger ikke hyppige ændringer."
+ },
+ {
+  "id": "a17-2946",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|bek-varme-prisregulering-indberetning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2947",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Adgangen til at pålægge ny tilslutningspligt blev ophævet fra 1/1/2019; §§ 10-13 er ophævet.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-2948",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|plan-varmeplanlaegning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2949",
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "§ 3 er lov om Forsyningstilsynets § 3; varmeforsyningslovens § 3 handler om kommunal varmeplanlægning.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3017",
+  "hvor": "kant lov-varmeforsyningsloven|implementerer_EU|eu-dir-2018-2001",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3018",
+  "hvor": "kant lov-varmeforsyningsloven|implementerer_EU|eu-dir-2023-1791",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1568",
+  "hvor": "lov-ve-loven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1569",
+  "hvor": "lov-ve-loven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1571",
+  "hvor": "lov-ve-loven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger hyppige ændringer."
+ },
+ {
+  "id": "a17-2951",
+  "hvor": "kant lov-ve-loven|hjemmel_for|naevn-energiklagenaevnet",
+  "udfald": "rettet",
+  "begrundelse": "§ 66, stk. 4, om formandsafgørelser blev ophævet 1/7/2025; § 66, stk. 3, er stadig gældende, ikke en ældre affattelse. Bemyndigelsen af 10/6/2024 er ikke slået efter.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-2952",
+  "hvor": "kant lov-ve-loven|hjemmel_for|org-energinet",
+  "udfald": "holder",
+  "begrundelse": "Lovforslagsnummeret L 7 ses ikke. Stykkerne omskrives fra 1/1/2027 ved LOV nr. 1298 af 15/12/2026; i dag gælder beskrivelsen."
+ },
+ {
+  "id": "a17-2953",
+  "hvor": "kant lov-ve-loven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "VE-loven § 3 handler om lovens geografiske område, og lov om Forsyningstilsynets § 3 nævner ikke længere VE-loven; opgaverne følger af VE-lovens §§ 61 og 62.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3122",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ve-loven",
+  "udfald": "rettet",
+  "begrundelse": "Parentesen om området og ordet verificeret er en arbejdsnote.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-2221",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (planområdet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2222",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Erhvervsstyrelsen (planområdet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2223",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[By- og Landskabsstyrelsen (planområdet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2224",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2225",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+   },
+   {
+    "url": "https://www.bltm.dk/ministeriet",
+    "citat": "Kommissarius ved Statens Ekspropriationer på Øerne Plan- og Landdistriktsstyrelsen Trafikstyrelsen Vejdirektoratet"
+   },
+   {
+    "url": "https://www.plst.dk/",
+    "citat": "Forside - Plan og Landdistriktsstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a17-3085",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|sty-plan-og-landdistriktsstyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Overførslen skete ved kongelig resolution 3/6/2026. Datoen 28/10/2026 i beskrivelsen ses ikke og er en opgørelsesdato; kernen ses."
+ },
+ {
+  "id": "a17-3205",
+  "hvor": "kant sty-plan-og-landdistriktsstyrelsen|tilsyn|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Et lovforslag ophæver intet: det er lov nr. 203/2025, og kun lokalplaner i kystnærhedszonen. Tallet 25 af 424, koordineringsrollen og intet retligt tilsyn ses ikke (ft.dk og folketingstidende.dk svarede 403) og er udeladt.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3368",
+  "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|kilde-plandata",
+  "udfald": "rettet",
+  "begrundelse": "Plandata-bekendtgørelsen blev afløst i 2025 (BEK 508), ikke revideret i 2024.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3370",
+  "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|vejl-planloven-vejledninger",
+  "udfald": "holder",
+  "begrundelse": "At By- og Landskabsstyrelsen også står som afsender af ældre vejledninger, er ikke slået efter; kernen ses."
+ },
+ {
+  "id": "a17-2274",
+  "hvor": "tf-brandfarlige-vaesker.tidligere_navne[Bekendtgørelse om brandfarlige væsker (BEK nr. 17 af 04/01/2010) med tekniske forskrifter]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2275",
+  "hvor": "tf-brandfarlige-vaesker.tidligere_navne[Bekendtgørelse nr. 28 af 4. januar 2010 om tekniske forskrifter for brandfarlige væsker]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2276",
+  "hvor": "tf-brandfarlige-vaesker.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2277",
+  "hvor": "tf-brandfarlige-vaesker.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Noten er et sammendrag; § 3 nævner også transport i rørledninger og aftapning."
+ },
+ {
+  "id": "a17-2278",
+  "hvor": "tf-brandfarlige-vaesker.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2279",
+  "hvor": "tf-brandfarlige-vaesker.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: adgangsformer (ELI, PDF) for dokumenter på retsinformation.dk udfyldes efter fast regel og kontrolleres ikke her."
+ },
+ {
+  "id": "a17-2280",
+  "hvor": "tf-brandfarlige-vaesker.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2281",
+  "hvor": "tf-brandfarlige-vaesker.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om konsolideret visning er en arbejdsnote, og ingen side siger ad hoc."
+ },
+ {
+  "id": "a17-2769",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-brandfarlige-vaesker",
+  "udfald": "rettet",
+  "begrundelse": "Paragrafferne står i indledningen; bemærkningen om paragraf ikke set er en arbejdsnote.",
+  "haand": "Ret kantens beskrivelse til teksten i fundfilen."
+ },
+ {
+  "id": "a17-3337",
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-brandfarlige-vaesker",
+  "udfald": "holder"
+ }
+]

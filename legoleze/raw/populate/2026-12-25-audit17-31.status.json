@@ -1,0 +1,492 @@
+[
+ {
+  "id": "a17-0175",
+  "hvor": "bek-elmateriel.tidligere_navne[BEK nr 1093 af 01/06/2021 (historisk)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0176",
+  "hvor": "bek-elmateriel.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 487/2026 (i kraft 30/5/2026) har affattet indledningen på ny: §§ 32 og 37, stk. 6, i lov 799/2020 er afløst af § 26, stk. 2, og § 37, stk. 3, i LBK 22/2026. Arbejdsnoten om Lovguiden fjernet."
+ },
+ {
+  "id": "a17-0177",
+  "hvor": "bek-elmateriel.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0178",
+  "hvor": "bek-elmateriel.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen giver PDF-udskrift af den oprindelige tekst; den viser ændringen BEK 487/2026 som senere ændring."
+ },
+ {
+  "id": "a17-2912",
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-elmateriel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen er affattet på ny ved BEK 487/2026; §§ 32 og 37, stk. 6, gælder ikke længere. Arbejdsnoter fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0179",
+  "hvor": "bek-energieffektivisering-offentlige.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0180",
+  "hvor": "bek-energieffektivisering-offentlige.url",
+  "udfald": "holder",
+  "begrundelse": "PDF-adressen er prøvet som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-2968",
+  "hvor": "kant bek-energieffektivisering-offentlige|implementerer_EU|eu-dir-2023-1791",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0514",
+  "hvor": "eu-dec-2000-367.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0515",
+  "hvor": "eu-dec-2000-367.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0516",
+  "hvor": "eu-dec-2000-367.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er beslutningens."
+ },
+ {
+  "id": "a17-0518",
+  "hvor": "eu-dec-2000-367.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf",
+    "citat": "6.6.2000 EN Official Journal of the European Communities L 133/27"
+   },
+   {
+    "url": "https://buildwise.be/media/y3mmjq3y/2003-629-ce_en.pdf",
+    "citat": "30.8.2003 EN Official Journal of the European Union L 218/51"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/eudn/2011/232/annex",
+    "citat": "Commission Decision of 11 April 2011 amending Decision 2000/367/EC establishing a classification system for resistance-to-fire performance for construction products"
+   }
+  ],
+  "mangler": "CELEX 32000D0367, ELI-stien, den konsoliderede CELEX, berigtigelsen og EUT L 97 af 12/4/2011",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.legislation.gov.uk/eudn/2000/367/introduction",
+   "https://www.legislation.gov.uk/eudn/2000/367?view=plain",
+   "https://www.buildwise.be/media/mvfhntxr/2000-367-ce_en.pdf",
+   "https://buildwise.be/media/y3mmjq3y/2003-629-ce_en.pdf",
+   "https://www.legislation.gov.uk/eudn/2011/232/annex"
+  ],
+  "begrundelse": "Kun EUT L 133, ændringen 2003 og ændringsafgørelsen 2011 ses. CELEX og ELI står ikke i synlig tekst; EUR-Lex har svaret med robotværn. Værdien indeholder desuden arbejdsnoten \"set for den konsoliderede udgave\"."
+ },
+ {
+  "id": "a17-0519",
+  "hvor": "eu-dec-2000-367.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ophævelsen står kun hos én ikke-officiel kilde (lawplayer.com, art. 2 i 2024/1681); ingen anden uafhængig kilde nået."
+ },
+ {
+  "id": "a17-2543",
+  "hvor": "kant eu-dec-2000-367|henviser_til|std-en-13501",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0580",
+  "hvor": "eu-dir-2000-60.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Sidedetalje uden citat: at art. 175 EF svarer til art. 192, stk. 1, TEUF."
+ },
+ {
+  "id": "a17-0581",
+  "hvor": "eu-dir-2000-60.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0582",
+  "hvor": "eu-dir-2000-60.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets."
+ },
+ {
+  "id": "a17-0585",
+  "hvor": "eu-dir-2000-60.licens",
+  "udfald": "holder",
+  "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+ },
+ {
+  "id": "a17-0586",
+  "hvor": "eu-dir-2000-60.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Den konsoliderede udgave af 10/05/2026 er ikke set på EUR-Lex; datoen svarer til ikrafttræden af ændringsdirektiv 2026/805. Udgaven af 20/11/2014 ses hos vLex."
+ },
+ {
+  "id": "a17-0713",
+  "hvor": "eu-dir-2012-18.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0714",
+  "hvor": "eu-dir-2012-18.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0715",
+  "hvor": "eu-dir-2012-18.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets."
+ },
+ {
+  "id": "a17-0717",
+  "hvor": "eu-dir-2012-18.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Bekendtgørelse af lov om miljøbeskyttelse 2026 2026-09-11 2026-09-30 2026-12-19 Valid 842 Miljøbeskyttelsesloven Lovtidende A 2026-09-30 31991L0676 31992L0043 31994L0062 31999L0031 32000L0053 32000L0060 32002L0096 32003L0108 32004L0035 32006L0021 32006L0123 32008L0098 32009L0128 32009L0147 32010L0075 32012L0018"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF, EU-Tidende 2012, nr. L 197, side 1"
+   },
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195",
+    "citat": "The new Directive will replace, by 1 June 2015, the current Seveso II Directive"
+   }
+  ],
+  "mangler": "ELI-adressen og den konsoliderede CELEX 02012L0018-20120724 (samt slutsiden 37)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://umwelt-online.de/recht/eu/12/12_0018.htm",
+   "https://www.legislation.gov.uk/eudr/2012/18",
+   "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195",
+   "http://data.europa.eu/eli/dir/2012/18/oj"
+  ],
+  "begrundelse": "CELEX, EUT L 197 og afløsningen af 96/82 ses; ELI og konsolideret CELEX står ikke på nogen læsbar side."
+ },
+ {
+  "id": "a17-0718",
+  "hvor": "eu-dir-2012-18.licens",
+  "udfald": "holder",
+  "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+ },
+ {
+  "id": "a17-0719",
+  "hvor": "eu-dir-2012-27.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0720",
+  "hvor": "eu-dir-2012-27.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0721",
+  "hvor": "eu-dir-2012-27.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets."
+ },
+ {
+  "id": "a17-0723",
+  "hvor": "eu-dir-2012-27.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "citat": "32005L0036 32010L0031 32023L2413 32012L0027 31999R2018"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/eudr/2012/27/introduction",
+    "citat": "Directive 2012/27/EU of the European Parliament and of the Council of 25 October 2012 on energy efficiency, amending Directives 2009/125/EC and 2010/30/EU and repealing Directives 2004/8/EC and 2006/32/EC"
+   },
+   {
+    "url": "https://www.citepa.org/wp-content/uploads/veille/CITEPA_UE_ENERGIE_EE_Directive_2012_27_UE_251012.pdf",
+    "citat": "25 octobre 2012 L 315 du 14 novembre 2012"
+   },
+   {
+    "url": "https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector",
+    "citat": "The previous Energy Efficiency Directive (Directive 2012/27/EU) has been repealed with effect from 12 October 2025."
+   }
+  ],
+  "mangler": "ELI-adressen og de konsoliderede udgaver (12/06/2019, 01/01/2020, 26/10/2020, 01/01/2021) samt slutsiden 56",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2024/1031",
+   "https://www.legislation.gov.uk/eudr/2012/27/introduction",
+   "https://www.citepa.org/wp-content/uploads/veille/CITEPA_UE_ENERGIE_EE_Directive_2012_27_UE_251012.pdf"
+  ],
+  "begrundelse": "CELEX, EUT L 315, ændringer og ophævelse ses; ELI og konsoliderede udgaver står ikke på nogen læsbar side. Værdien indeholder arbejdsnoten \"set i EUR-Lex-URL\"."
+ },
+ {
+  "id": "a17-0724",
+  "hvor": "eu-dir-2012-27.licens",
+  "udfald": "holder",
+  "begrundelse": "Gratis-delen ses i Kommissionens genbrugsafgørelse 2011/833; EUR-Lex' egen vilkårsside kan ikke hentes."
+ },
+ {
+  "id": "a17-0725",
+  "hvor": "eu-dir-2012-27.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0754",
+  "hvor": "eu-dir-2014-35.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0755",
+  "hvor": "eu-dir-2014-35.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0756",
+  "hvor": "eu-dir-2014-35.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets."
+ },
+ {
+  "id": "a17-0758",
+  "hvor": "eu-dir-2014-35.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger \"sjælden\"; erstattet af de datoer, der ses. Den konsoliderede udgave 02014L0035-20260530 kan ikke ses (EUR-Lex), og \"seneste set\" er en arbejdsnote."
+ },
+ {
+  "id": "a17-2546",
+  "hvor": "kant eu-dir-2014-35|henviser_til|std-harmoniserede-standarder",
+  "udfald": "holder",
+  "begrundelse": "Sidedetalje uden citat: at standarderne primært udarbejdes af CENELEC (anmodningen gik til CEN, Cenelec og ETSI)."
+ },
+ {
+  "id": "a17-2967",
+  "hvor": "kant bek-elmateriel|implementerer_EU|eu-dir-2014-35",
+  "udfald": "rettet",
+  "begrundelse": "Titelfodnoten siger udtrykkeligt, at bekendtgørelsen gennemfører direktivet; forbeholdet om en faglig slutning er forkert.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0816",
+  "hvor": "eu-dir-2023-1791.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Traktathjemlen (art. 194, stk. 2) ses ikke på nogen anden nået kilde."
+ },
+ {
+  "id": "a17-0817",
+  "hvor": "eu-dir-2023-1791.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0818",
+  "hvor": "eu-dir-2023-1791.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at den franske adresse er direktivets."
+ },
+ {
+  "id": "a17-0820",
+  "hvor": "eu-dir-2023-1791.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+    "citat": "Valid 1193 Lovtidende A 2025-10-07 32023L1791 32018L2001"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+    "citat": "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency and amending Regulation (EU) 2023/955 ( OJ L 231, 20.9.2023, p. 1 )"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Member States had to notify their transposition measures by 11 October 2025, except for some specific provisions which had specific deadlines."
+   },
+   {
+    "url": "https://gesetze.legal/eu/rl_2023_1791_eu/38",
+    "citat": "Die Richtlinie (EU) 2012/27/EU, in der durch die in Anhang XVI Teil A aufgeführten Rechtsakte geänderten Fassung, wird unbeschadet der Verpflichtungen der Mitgliedstaaten hinsichtlich der in Anhang XVI Teil B genannten Fristen für die Umsetzung der dort genannten Richtlinien in nationales Recht mit Wirkung vom 12. Oktober 2025 aufgehoben."
+   },
+   {
+    "url": "https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector",
+    "citat": "The previous Energy Efficiency Directive (Directive 2012/27/EU) has been repealed with effect from 12 October 2025."
+   }
+  ],
+  "mangler": "ELI-adressen i den angivne form (?locale=fr)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/1193",
+   "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+   "https://www.lexisnexis.co.uk/legal/guidance/eu-energy-efficiency-directive-issues-for-the-energy-sector",
+   "https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vm6ne55irzzn"
+  ],
+  "begrundelse": "CELEX og datoer ses; ELI-adressen gør ikke. EU Monitor er nedlagt, så sætningen \"EU Monitor angiver 11/10/2025\" bør udgå."
+ },
+ {
+  "id": "a17-2548",
+  "hvor": "kant eu-dir-2023-1791|henviser_til|eu-dir-2012-27",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om EU Monitors dato er en arbejdsnote, og EU Monitor kan ikke længere ses.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0844",
+  "hvor": "eu-dir-2024-1785.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. europarl.europa.eu gav også tom side; traktathjemlen ses ikke på nogen anden nået kilde."
+ },
+ {
+  "id": "a17-0845",
+  "hvor": "eu-dir-2024-1785.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0846",
+  "hvor": "eu-dir-2024-1785.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen anden side på eur-lex.europa.eu viser, at adressen er direktivets."
+ },
+ {
+  "id": "a17-0848",
+  "hvor": "eu-dir-2024-1785.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+    "citat": "Valid 721 Lovtidende A 2026-08-31 32024L1785"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+    "citat": "og Rådets direktiv 1999/31/EF om deponering af affald, EU-Tidende, L af 15. juli 2024."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+    "citat": "Europa-Parlamentets og Rådets direktiv 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald (IE-ændringsdirektivet)."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+    "citat": "skal være gennemført senest den 1. juli 2026."
+   }
+  ],
+  "mangler": "ELI-adressen (samt det nye navn i parentesen og OJ-nummeret 2024/1785)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://hoeringsportalen.dk/Hearing/Details/70909",
+   "https://www.retsinformation.dk/eli/lta/2026/721"
+  ],
+  "haand": "Fjern sætningen om COM(2025) 986 (et forslag, ikke gældende ret) og arbejdsnoten \"(set som ...)\".",
+  "begrundelse": "CELEX, datoer og ændrede direktiver ses; ELI står ikke på nogen læsbar side."
+ },
+ {
+  "id": "a17-0849",
+  "hvor": "eu-dir-2024-1785.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2554",
+  "hvor": "kant eu-dir-2024-1785|henviser_til|eu-dir-2010-75",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0855",
+  "hvor": "eu-dir-2024-3019.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om verserende annullationssøgsmål er fjernet: ingen nået kilde viser det, og den henviste note omtaler intet søgsmål. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-0856",
+  "hvor": "eu-dir-2024-3019.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0857",
+  "hvor": "eu-dir-2024-3019.url",
+  "udfald": "holder",
+  "begrundelse": "Selve /oj/eng-adressen har kun en tom kopi; direktivets EUT-side på samme domæne viser titlen og ELI."
+ },
+ {
+  "id": "a17-0859",
+  "hvor": "eu-dir-2024-3019.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "DIRECTIVE (EU) 2024/3019 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 November 2024 concerning urban wastewater treatment (recast)"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "Directive 91/271/EEC, as amended by the acts listed in Part A of Annex VII to this Directive, is repealed with effect from 1 August 2027"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "necessary to comply with Articles 2 to 11 and 14 to 26 and Annexes I, III, V and VI by 31 July 2027."
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "This Directive shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union ."
+   }
+  ],
+  "mangler": "CELEX 32024L3019 på en officiel kilde eller to uafhængige (kun lexaris.de viser nummeret)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+   "https://www.lexaris.de/de/library/tableofcontents/7088535",
+   "https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vmjpsg06o1yj"
+  ],
+  "begrundelse": "Titel, datoer, omarbejdning, art. 32 og art. 33 ses; CELEX-nummeret kun hos en enkelt ikke-officiel kilde. Ikrafttræden 1/1/2025 følger af udgivelsen 12/12/2024."
+ },
+ {
+  "id": "a17-0860",
+  "hvor": "eu-dir-2024-3019.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Den forventede danske gennemførelse hviler kun på et udkast til afgrænsningsnotat og er fjernet; \"ad hoc\" siger ingen kilde."
+ },
+ {
+  "id": "a17-2555",
+  "hvor": "kant eu-dir-2024-3019|henviser_til|eu-dir-1991-271",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0982",
+  "hvor": "eu-reg-2024-1681.tidligere_navne[Kommissionens beslutning 2000/367/EF]",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. At forordningen afløser beslutning 2000/367/EF står kun hos én ikke-officiel kilde (lawplayer.com, art. 2)."
+ },
+ {
+  "id": "a17-0983",
+  "hvor": "eu-reg-2024-1681.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0984",
+  "hvor": "eu-reg-2024-1681.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0985",
+  "hvor": "eu-reg-2024-1681.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ingen side på eur-lex.europa.eu viser, at adressen er forordningens."
+ },
+ {
+  "id": "a17-0987",
+  "hvor": "eu-reg-2024-1681.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. CELEX, EUT-dato og forholdet til 2026/557 ses ikke på nogen officiel eller to uafhængige kilder; kun titel og dato 6/3/2024 (lawplayer.com, dinmedia.de)."
+ },
+ {
+  "id": "a17-2566",
+  "hvor": "kant eu-reg-2024-1681|henviser_til|eu-dec-2000-367",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex svarer med robotværn (tom side), og siden ligger ikke i kopi. Ophævelsen i art. 2 står kun hos én ikke-officiel kilde (lawplayer.com)."
+ },
+ {
+  "id": "a17-2714",
+  "hvor": "kant eu-reg-2011-305|hjemmel_for|eu-reg-2024-1681",
+  "udfald": "holder"
+ }
+]

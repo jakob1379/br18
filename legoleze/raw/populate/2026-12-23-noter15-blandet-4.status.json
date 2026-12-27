@@ -1,0 +1,72 @@
+[
+ {
+  "id": "m263",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-danskelove.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Citatet er rettet til 'kan kan benyttes' efter vilkårssiden; robots.txt kunne nu ses. Fjern nøglen kilde_note på kilde-danskelove.licens: forældet; ordlyden er nu læst direkte."
+ },
+ {
+  "id": "m223",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "https://www.eu.dk/ og https://domstol.dk/ svarede HTTP 403 den 23/12/2026; ikke omgået. Kræver adgang til siderne, fx manuel kontrol i browser."
+ },
+ {
+  "id": "m160",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Retsinformation viser VEJ 9880 som Valid; søgeresultat-forbeholdet er forældet."
+ },
+ {
+  "id": "m139",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-indsatsprogrammer.url",
+   "rettelse vejl-indsatsprogrammer.identifikatorer",
+   "rettelse vejl-indsatsprogrammer.opdatering",
+   "rettelse vejl-indsatsprogrammer.adgang",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-indsatsprogrammer",
+   "kant vejl-indsatsprogrammer|henviser_til|bek-indsatsprogrammer",
+   "kant vejl-indsatsprogrammer|henviser_til|bek-miljoemaal"
+  ],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "VEJ 10254 erstatter vejledningen fra 2024, som nodens udgave konsoliderede. Udgiver er SGAV."
+ },
+ {
+  "id": "m021",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Civilstyrelsens side beskriver rådets afgivelser og sammensætning."
+ },
+ {
+  "id": "m211",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.url"
+  ],
+  "forslag": [],
+  "begrundelse": "shw.dk er rådets websted; forsiden og vilkårssiden viser det."
+ },
+ {
+  "id": "m294",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "BEK 248/2026 § 25 gør den nævnte undtagelse; bekendtgørelsen er Valid."
+ }
+]

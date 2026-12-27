@@ -1,0 +1,589 @@
+{
+ "batch": "38",
+ "plan": [
+  {
+   "id": "a17-0293",
+   "hvor": "bek-miljoeaktiviteter.tidligere_navne[BEK nr. 467 af 2016 om miljøregulering af visse aktiviteter (tidligere version)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "tidligere navn: periode",
+   "begrundelse": "Bekendtgørelsen trådte i kraft 1/7/2016 (§ 25); 23/05/2016 er underskriftsdatoen.",
+   "tredje_grund": "Rettelsen står. 23/05/2016 er underskriftsdatoen; ikrafttræden er 1/7/2016, og BEK 844/2017 § 25 ophæver den pr. 1/8/2017.",
+   "tredje_citat": "§ 25. Bekendtgørelsen træder i kraft den 1. juli 2016."
+  },
+  {
+   "id": "a17-0294",
+   "hvor": "bek-miljoeaktiviteter.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0295",
+   "hvor": "bek-miljoeaktiviteter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0296",
+   "hvor": "bek-miljoeaktiviteter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2865",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-miljoeaktiviteter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0988",
+   "hvor": "eu-reg-2024-1781.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0989",
+   "hvor": "eu-reg-2024-1781.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0990",
+   "hvor": "eu-reg-2024-1781.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0992",
+   "hvor": "eu-reg-2024-1781.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "ELI-nummeret var sidens adresse; EUR-Lex angiver ELI som http://data.europa.eu/eli/reg/2024/1781/oj.",
+   "tredje_grund": "Rettelsen står. EUR-Lex angiver ELI uden sprogled på data.europa.eu; den gamle værdi var sidens adresse.",
+   "tredje_citat": "PE/106/2023/REV/1 OJ L, 2024/1781, 28.6.2024, ELI: http://data.europa.eu/eli/reg/2024/1781/oj"
+  },
+  {
+   "id": "a17-2567",
+   "hvor": "kant eu-reg-2024-1781|henviser_til|eu-dir-2009-125",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Overgangsordningen har to frister (31/12/2026 og 31/12/2030), og 2030-fristen gælder kun tekniske ændringer. Arbejdsbemærkning om sekundær gengivelse fjernet.",
+   "tredje_grund": "Rettelsen står. Art. 79 giver to frister (31/12/2026 og 31/12/2030, sidstnævnte kun ved tekniske problemer); den gamle tekst manglede 2026-fristen, sagde 'indtil disse erstattes' og bar en arbejdsbemærkning.",
+   "tredje_citat": "(i) until 31 December 2026, as regards photovoltaic panels, space and combination heaters, water heaters, solid fuel local space heaters"
+  },
+  {
+   "id": "a17-0993",
+   "hvor": "eu-reg-2024-1991.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0994",
+   "hvor": "eu-reg-2024-1991.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0995",
+   "hvor": "eu-reg-2024-1991.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0997",
+   "hvor": "eu-reg-2024-1991.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkning om søgeresultat fjernet; rettelsessiden viser selv, at berigtigelsen gælder den danske udgave.",
+   "tredje_grund": "Rettelsen står. Berigtigelsessiden viser selv den danske udgave (DA), så arbejdsbemærkningen om et søgeresultat skal ud.",
+   "tredje_citat": "OJ L, 2026/90129, 4.3.2026, ELI: http://data.europa.eu/eli/reg/2024/1991/corrigendum/2026-03-04/oj (DA)"
+  },
+  {
+   "id": "a17-2568",
+   "hvor": "kant eu-reg-2024-1991|henviser_til|eu-dir-1992-43",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1137",
+   "hvor": "kilde-ft-oda.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1138",
+   "hvor": "kilde-ft-oda.dokumenttyper",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "ft.dk svarer 403. Ingen anden læsbar officiel side viser kildens dokumenttyper og deres bindende virkning (Folketingets forretningsorden nævner dem ikke som bindende eller vejledende).",
+   "dommer_grund": "Intet at bedømme: ingen læsbar kilde viser dokumenttyperne eller deres bindende virkning.",
+   "tredje_grund": "Ikke båret: ft.dk er ikke læst, og ingen gemt officiel side siger, at lovforslag, forhandlinger, udvalgsbilag eller ministersvar er vejledende. Udfaldet er 'kunne ikke kontrolleres', ikke modbevist.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1139",
+   "hvor": "kilde-ft-oda.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "www.ft.dk svarer 403; vist på Folketingets eget underdomæne oda.ft.dk (kopi af 23/12)."
+  },
+  {
+   "id": "a17-1140",
+   "hvor": "kilde-ft-oda.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Noten begynder med arbejdsordene 'URL-mønstre set:'; bør skrives om.",
+   "mangler": "HTML-adgang til dokumenterne",
+   "begrundelse": "PDF ses (link til Folketingets betænkning i Miljøstyrelsens tillæg). HTML kunne ikke ses, da ft.dk svarer 403.",
+   "dommer_grund": "PDF ses via ripdf-linket; notens URL-mønstre (forhandling.htm, almdel-bilag) og HTML-adgang til dokumenterne vises ikke.",
+   "tredje_grund": "Sænkningen står: kun PDF er vist. Ingen læsbar ft.dk-side viser dokumenter som HTML; oda.ft.dk viser kun vilkår. Andre myndigheder linker til ft.dk-adresser på .htm (fx dors.dk), men et link viser ikke indholdet.",
+   "tredje_citat": "https://www.ft.dk/ripdf/samling/20161/lovforslag/l121/20161_l121_betaenkning.pdf"
+  },
+  {
+   "id": "a17-1141",
+   "hvor": "kilde-ft-oda.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetalje uden citat: eksemplet 20251 på samlingsnummer."
+  },
+  {
+   "id": "a17-1143",
+   "hvor": "kilde-hoeringsportalen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1144",
+   "hvor": "kilde-hoeringsportalen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2454",
+   "hvor": "kilde-jurabibliotek.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2455",
+   "hvor": "kilde-jurabibliotek.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ændringslove er love og dermed bindende, ikke vejledende forarbejder. Ingen kilde siger, om cirkulærer, forarbejder og litteratur er bindende eller vejledende.",
+   "tredje_grund": "Rettelsen står. Ingen af siderne siger bindende eller vejledende om cirkulærer, forarbejder eller litteratur (søgt efter 'vejledende', 'bindende', 'blandet'); ændringslove er love og bindende efter type.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2456",
+   "hvor": "kilde-jurabibliotek.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2457",
+   "hvor": "kilde-jurabibliotek.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Forkortelsen LSV ses ikke på nogen af siderne.",
+   "tredje_grund": "LSV står på den citerede side som linktitel i sagsforløbet (adressen ender på -lsv-184-draft). Citatværktøjet fjerner attributter og finder den derfor ikke. Behold den gamle værdi med LSF/LSV.",
+   "tredje_citat": "Lovforslaget som vedtaget nr. 2024/1 LSV 184 af 28. maj 2025"
+  },
+  {
+   "id": "a17-2458",
+   "hvor": "kilde-jurabibliotek.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Vilkårene forbyder enhver maskinel tilgang; der står ikke 'uden aftale'.",
+   "tredje_grund": "Rettelsen står. Forbuddet i pkt. 7 har ingen undtagelse 'uden aftale'; vilkårenes generelle forrang for skriftlige aftaler siger ikke, at maskinel tilgang kan aftales.",
+   "tredje_citat": "Enhver maskinel tilgang til Jurabiblioteks, E-bøgers eller Printprodukters indhold er forbudt."
+  },
+  {
+   "id": "a17-1527",
+   "hvor": "lov-regionsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1528",
+   "hvor": "lov-regionsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1529",
+   "hvor": "lov-regionsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2917",
+   "hvor": "kant lov-regionsloven|hjemmel_for|region-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten var en arbejdsbemærkning uden paragraffer; § 3, stk. 1, og § 5 er sat ind.",
+   "tredje_grund": "Rettelsen står. Den gamle tekst var en arbejdsbemærkning ('faglig viden; paragraffer ikke efterprøvet') uden paragraffer; § 3, stk. 1, og § 5 siger det nye.",
+   "tredje_citat": "§ 5. Regionsrådet kan ikke varetage andre opgaver end de opgaver, der følger af lovgivningen."
+  },
+  {
+   "id": "a17-2918",
+   "hvor": "kant lov-regionsloven|hjemmel_for|sty-ankestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Henvisningen til Lovguiden er erstattet af overgangslovens § 176 selv.",
+   "tredje_grund": "Rettelsen står. Indholdet var rigtigt, men tilskrevet Lovguiden, som aldrig er belæg; § 176 i overgangsloven siger det selv.",
+   "tredje_citat": "§ 176. Regionslovens §§ 30 og 31 finder anvendelse for Region Nordjylland, Region Midtjylland, Region Syddanmark, Region Sjælland og Region Hovedstaden i perioden fra den 1. juli 2025 til den 31. december 2026."
+  },
+  {
+   "id": "a17-1863",
+   "hvor": "org-danske-regioner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljer uden citat: 'Ingen myndighedskompetence' og 'strukturreformen'. Vedtægterne fra 2006 gælder fra 1/1/2007. Overenskomster indgås formelt af Regionernes Lønnings- og Takstnævn, som Danske Regioner er sekretariat for."
+  },
+  {
+   "id": "a17-1864",
+   "hvor": "org-danske-regioner.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at høringssvar er vejledende.",
+   "tredje_grund": "Rettelsen står. Hverken høringssvarsoversigten eller det læste høringssvar kalder høringssvar vejledende; 'vejledende' kræver eget citat.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1865",
+   "hvor": "org-danske-regioner.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1866",
+   "hvor": "org-danske-regioner.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningerne 'Kun metadata' og 'Ingen API eller RSS fundet' fjernet; adgangsformerne er uændrede.",
+   "tredje_grund": "Rettelsen står for arbejdsbemærkningerne. Bemærk: 'publikationer' er også fjernet uden begrundelse. Den gemte publikationsoversigt linker til undersider, ikke til PDF under /media/, så leddet er ikke vist.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1867",
+   "hvor": "org-danske-regioner.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1896",
+   "hvor": "org-kombit.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "KL ejer KOMBIT gennem KL2019 A/S; bestyrelsen har også medarbejdervalgte medlemmer. 'Non-profit', 'øverste myndighed' og 'ikke en del af den offentlige forvaltning' er udeladt, da ingen læsbar kilde viser det (ft.dk svarer 403). Proff-bemærkningen fjernet.",
+   "tredje_grund": "Rettelsen står (mellemled, medarbejdervalgte; 'ikke del af forvaltningen' ses ikke). Men 'non-profit' og 'bestyrelsen udpeges af KL og er øverste myndighed' står i KOMBITs vilkår (2019): https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilk%C3%A5r%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf . Bør genindsættes.",
+   "tredje_citat": "KL2019 A/S ejer 100% af Kombit A/S KL ejer 100% af KL2019 A/S"
+  },
+  {
+   "id": "a17-1897",
+   "hvor": "org-kombit.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'Vejledende' bygger på, at dokumenterne selv hedder vejledninger."
+  },
+  {
+   "id": "a17-1898",
+   "hvor": "org-kombit.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1899",
+   "hvor": "org-kombit.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3291",
+   "hvor": "kant org-kombit|udsteder|kilde-byg-og-miljoe",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1915",
+   "hvor": "org-statsforvaltningen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidedetaljer uden officielt citat: startdatoen 1/1/2007, '§ 1' i lov 542/2005 og hovedkontoret i Aabenraa. Retsinformation viser kun metadata for lov 542/2005."
+  },
+  {
+   "id": "a17-1916",
+   "hvor": "org-statsforvaltningen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Ingen kilde siger, at byggeklageafgørelser er bindende; 'endelig' er ikke nok.",
+   "dommer_grund": "Vejledende virkning for tilsynsudtalelser bygger på ast.dk om Ankestyrelsens nuværende tilsyn; intet viser, at Statsforvaltningens udtalelser var vejledende.",
+   "tredje_grund": "Rettelsen står: byggeklageafgørelser ses intet sted som bindende. Dommerens delvist afvises: VEJ nr. 10464 af 07/04/2016 (vejledning om kommunale fællesskaber, gemt kopi) siger, at Statsforvaltningens udtalelser er vejledende. Den nye værdi bæres.",
+   "tredje_citat": "Statsforvaltningen kan således: 1) afgive vejledende udtalelser"
+  },
+  {
+   "id": "a17-1917",
+   "hvor": "org-statsforvaltningen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1918",
+   "hvor": "org-statsforvaltningen.baseline",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Ministerium (min-oekonomi-og-indenrigs) og type (styrelse)",
+   "begrundelse": "Navn og nedlæggelse ses. Hverken typen styrelse eller Økonomi- og Indenrigsministeriet som ressort står på en læsbar officiel side.",
+   "dommer_grund": "Navn og nedlæggelse ses; hverken typen styrelse eller Økonomi- og Indenrigsministeriet som ressort vises.",
+   "tredje_grund": "Sænkningen står, og ministeriet er modsagt: BEK 1777/2016 § 4 undtager Statsforvaltningen fra overførslen til Økonomi- og Indenrigsministeriet; den blev i det, der efter § 5 blev Børne- og Socialministeriet. Typen 'styrelse' ses ikke.",
+   "tredje_citat": "men bortset fra Statsforvaltningen"
+  },
+  {
+   "id": "a17-3158",
+   "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|org-statsforvaltningen",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "haand": "Overvej at fjerne den gamle kant: et nutidigt ressortansvar for en nedlagt instans giver ikke mening.",
+   "begrundelse": "Ingen side viser et ressortministerium pr. 28/10/2026 for en instans, der blev nedlagt 1/4/2019. Kun efterfølgeren Familieretshuset har et ressort i dag (Socialministeriet).",
+   "dommer_grund": "Intet citat nævner Økonomi- og Indenrigsministeriet eller noget ressortforhold for Statsforvaltningen.",
+   "tredje_grund": "Sænkningen står, og kanten er forkert: BEK 1777/2016 holdt Statsforvaltningen uden for Økonomi- og Indenrigsministeriet (den fulgte det tidligere Social- og Indenrigsministerium, nu Børne- og Socialministeriet). Fjern kanten.",
+   "tredje_citat": "herunder Ankestyrelsen, Danmarks Statistik samt Det Nationale Institut for Kommuners og Regioners Analyse og Forskning, men bortset fra Statsforvaltningen"
+  },
+  {
+   "id": "a17-2327",
+   "hvor": "vejl-at-bygherrens-pligter.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2328",
+   "hvor": "vejl-at-bygherrens-pligter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2331",
+   "hvor": "vejl-at-bygherrens-pligter.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2640",
+   "hvor": "kant vejl-at-bygherrens-pligter|henviser_til|bek-bygherrens-pligter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3330",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|vejl-at-bygherrens-pligter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2390",
+   "hvor": "vejl-lokalplaner-og-kulturarv.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2391",
+   "hvor": "vejl-lokalplaner-og-kulturarv.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2392",
+   "hvor": "vejl-lokalplaner-og-kulturarv.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2665",
+   "hvor": "kant vejl-lokalplaner-og-kulturarv|henviser_til|lov-planloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "'udledt af guidens emne' var en arbejdsbemærkning; guidens første kapitel nævner selv planloven.",
+   "tredje_grund": "Rettelsen står. Den gamle tekst var 'udledt af guidens emne'; guiden nævner selv planloven. Ordet 'redskab' står ikke på siden, men er uden betydning for henvisningen.",
+   "tredje_citat": "Planloven fastlægger, at kommunerne skal tage vare på kulturarven."
+  },
+  {
+   "id": "a17-3379",
+   "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|vejl-lokalplaner-og-kulturarv",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2410",
+   "hvor": "vejl-mst-vejledninger.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "ELI vist ved, at VEJ 10010 åbnes på sin ELI-adresse; HTML ved publikationslisten på mst.dk."
+  },
+  {
+   "id": "a17-2411",
+   "hvor": "vejl-mst-vejledninger.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Nyere vejledninger har fortløbende numre (nr. 56, nr. 83), ikke N/ÅÅÅÅ, og ISBN begynder ikke altid med 978-87-7038. Eksemplet nr. 4/2007 er udeladt, da det ikke kunne ses.",
+   "tredje_grund": "Rettelsen står: nyere numre er ikke N/ÅÅÅÅ, og ISBN begynder ikke altid 978-87-7038. Men eksemplet nr. 4/2007 'Støj fra veje' er rigtigt ('Vejledning fra Miljøstyrelsen nr. 4/2007', https://albertslund.dk/media/qhhduqfw/stoejhandlingsplan-for-albertslund-kommune-2024-2029.pdf) og kan beholdes.",
+   "tredje_citat": "Vejledning, nr. 83 Januar 2026 Udgiver: Miljøstyrelsen"
+  },
+  {
+   "id": "a17-2412",
+   "hvor": "vejl-mst-vejledninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, hvor ofte der udgives; frekvensen er sat til ukendt med de viste datoer. 'Ingen samlet versionsoversigt fundet' fjernet.",
+   "tredje_grund": "Rettelsen står. Ingen side siger 'ad hoc' eller at ældre vejledninger ofte suppleres frem for at erstattes; eksemplet viser også en afløsning. Frekvens 'ukendt' med datoer er korrekt.",
+   "tredje_citat": "Denne vejledning afløser dermed ”Vejledning nr. 56, der blev udgivet i februar"
+  },
+  {
+   "id": "a17-2671",
+   "hvor": "kant vejl-mst-vejledninger|henviser_til|bek-miljoeaktiviteter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3362",
+   "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-mst-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "FIX BEFORE MORE BATCHES:\n1. WebSearch is unusable: the 200-call budget for the turn, shared by all agents, is used up. My 2 calls were refused and I did not work around it. The brief promises 40 per batch, so later finders only have addresses from the batch, the data and fetched pages.\n2. www.ft.dk, eu.dk and admin.ombudsmanden.dk answer HTTP 403. Claims that rest only on them cannot be checked.\n3. A ressortansvar edge for an abolished body (a17-3158, \"pr. 28/10/2026 – instansen er nedlagt\") cannot be shown by any page. It needs a rule: drop the edge or check it as history. I gave baerer-ikke.\n4. Ruling 1 does not cover a source node whose access list mixes its own site with Retsinformation's ELI (a17-2410).\n\nLEAST SURE:\n- a17-2410: holder. ELI rests on VEJ 10010 opening at its ELI address; a strict reading gives delvist.\n- a17-1137, a17-1139: holder from a cached copy of oda.ft.dk dated 23/12, fetched by an earlier agent. ft.dk itself was blocked, and the url claim is for www.ft.dk.\n- a17-1896: rettet. I removed \"non-profit\", \"KL udpeger bestyrelsen ... øverste myndighed\" and \"ikke en del af den offentlige forvaltning\" because no readable source shows them. The last may well be true (the cited ft.dk answers are blocked); read it before apply.\n- a17-1897: \"vejledende\" rests only on the documents being called \"Vejledning\".\n- a17-1864, a17-1916, a17-2455: binding marks set to \"ukendt\" under the brief's rule that binding or guiding needs its own quote.\n- a17-1863, a17-1915: holder with side details that have no quote (named in begrundelse).\n- a17-2568: holder, although \"definitioner af naturtypers integritet\" is a loose paraphrase of art. 3.\n- a17-1140 (delvist, HTML not shown) and a17-1918 (delvist, ministry and type not shown).\n\nHAND FOLLOW-UPS: haand is set for the former-name period (a17-0293), the edge texts (a17-2567, 2665, 2917, 2918), the note on kilde-ft-oda.adgang, and the dead ressort edge.\n\nNOT DONE: I did not check git status (git-lfs is missing outside the dev shell). I wrote only the three output files and scratch files; the fetch tool also filled its cache in tmp/legoleze-citatkontrol.",
+  "judge": "62 verdicts, same order as the review file; undersoegt \"nej\": 0; no claim lowered wrongly. By finder outcome: holder 42 baerer; rettet 15 baerer, 1 delvist; delvist 2 delvist; baerer-ikke 1 baerer-ikke; kunne-ikke-kontrolleres 1 baerer-ikke (nothing to judge, not a lowering).\n\nMost serious:\n1. a17-1916 (org-statsforvaltningen.dokumenttyper, rettet) -> delvist: \"vejledende\" for Statsforvaltningen's tilsynsudtalelser rests only on ast.dk describing Ankestyrelsen's supervision today.\n2. a17-3158 (ressortansvar for a body closed 1/4/2019): no evidence at all; consider removing the edge.\n3. a17-1918: type \"styrelse\" and ministry not shown.\n4. a17-1140: URL patterns in the note are not shown, and the note starts with working text (\"URL-mønstre set:\").\n\nJudgment calls passed as baerer that a stricter reader could lower: a17-1915 (the start date 1/1/2007 and head office in Aabenraa appear in no quote or context), a17-1139 (www.ft.dk carried only by oda.ft.dk and the ft.dk e-mail address), a17-1863 and a17-1896 (\"Ingen myndighedskompetence\" has no text), a17-1897 (\"vejledende\" rests on the title \"Vejledning\").",
+  "third": "Counts: baerer/delvist/baerer_ikke are all 62 claims after my reading (judge had 57/3/2); 20 claims were re-read, 19 opretholdt, 1 genoprettet. Nothing was fetched and only dom2.json was written.\n\nAct on these:\n1. a17-2457 genoprettet: the cited jurabibliotek page has \"LSV 184\" in a link title. The quote tool strips attributes, so it will not find it. Keep the old value with LSF/LSV.\n2. a17-1918 and a17-3158: the ministry is wrong, not only unproven. BEK 1777/2016 § 4 keeps Statsforvaltningen out of the Økonomi- og Indenrigsministeriet transfer. Remove the edge and fix the node's ministry (Børne- og Socialministeriet from 28/11/2016).\n3. a17-1916 is marked opretholdt because the finder's correction stands, but the judge's delvist is wrong (VEJ 10464/2016 calls the statements vejledende; no verified address for it). Do not lower this claim on the strength of dom.json.\n4. a17-1896: the correction stands, but restore \"non-profit\" and \"board appointed by KL\". Source is KOMBIT's 2019 terms on dok.kombit.dk.\n5. a17-2411: example nr. 4/2007 is true (Albertslund noise plan) and can stay. a17-1866: the finder also dropped \"publikationer\" without saying why.\n\nLimit: for items 2-5 I used cached pages that are not named in batch 38, found by searching the shared cache. The finder's evidence does not contain them, so check them before they go into the registry."
+ }
+}

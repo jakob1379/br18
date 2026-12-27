@@ -1,0 +1,429 @@
+[
+ {
+  "id": "a17-0466",
+  "hvor": "bv-roercenter-anvisninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0467",
+  "hvor": "bv-roercenter-anvisninger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten sagde, at RC 027 ligger på bygningsreglementet.dk, og at de øvrige må tilkøbes. Teknologisk Institut giver RC 027 og mange andre gratis; kun nogle fås kun på papir mod betaling."
+ },
+ {
+  "id": "a17-0468",
+  "hvor": "bv-roercenter-anvisninger.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen '2012-udgave' for RC 017 er ikke vist; siderne viser 2. udgave, maj 2019. Numrene 005, 006, 021 og 026 står i Molios produktblad."
+ },
+ {
+  "id": "a17-0469",
+  "hvor": "bv-roercenter-anvisninger.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt en arbejdsnote om åben licens og sagde, at kun enkelte, styrelsesfinansierede anvisninger er frie og resten kommercielle. Teknologisk Instituts liste giver mange anvisninger gratis."
+ },
+ {
+  "id": "a17-0470",
+  "hvor": "bv-roercenter-anvisninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen fast frekvens, revideres efter behov' står ingen steder. 2012-udgaven og 'supplement til RC 017 og RC 027' er heller ikke vist."
+ },
+ {
+  "id": "a17-0472",
+  "hvor": "bv-sbi-anvisninger.url",
+  "udfald": "rettet",
+  "begrundelse": "Adressen var side 7 i en bladret liste; siden angiver selv https://www.anvisninger.dk/oversigt som sin kanoniske adresse."
+ },
+ {
+  "id": "a17-0473",
+  "hvor": "bv-sbi-anvisninger.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0474",
+  "hvor": "bv-sbi-anvisninger.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen 'Akademisk Forlag' for SBi 281 er ikke vist; anvisninger.dk nævner BUILD som udgiver."
+ },
+ {
+  "id": "a17-0487",
+  "hvor": "dom-byretterne.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Byretspræsidenten fremgår af retsplejelovens § 10."
+ },
+ {
+  "id": "a17-0488",
+  "hvor": "dom-byretterne.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0489",
+  "hvor": "dom-byretterne.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "domstol.dk svarede 403 på siden; der findes ingen lokal kopi, og ingen anden officiel side viser adressens indhold."
+ },
+ {
+  "id": "a17-0490",
+  "hvor": "dom-byretterne.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Domsdatabasen har også ældre afgørelser, ikke kun fra 2022, og kun dommernavne ved de overordnede retter bevares. Sidedetaljen om UfR er ikke vist."
+ },
+ {
+  "id": "a17-0492",
+  "hvor": "dom-byretterne.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten begyndte med en arbejdsnote om, at ingen åben licens var set."
+ },
+ {
+  "id": "a17-0493",
+  "hvor": "dom-byretterne.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Dækningen begynder ikke ved lanceringen i 2022; databasen har også ældre afgørelser. 'Statiske afgørelser' er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-3403",
+  "hvor": "kant dom-byretterne|domstolsproevelse|sty-familieretshuset",
+  "udfald": "rettet",
+  "begrundelse": "§ 40 undtager siden 1. januar 2026 også erklæringer (lov nr. 1642 af 16/12/2025) og desuden bl.a. aktindsigt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0497",
+  "hvor": "dom-hoejesteret.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "At der ikke kan anlægges sag direkte ved Højesteret, hviler på § 224 (1. instans er byretten)."
+ },
+ {
+  "id": "a17-0498",
+  "hvor": "dom-hoejesteret.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet bevisoptagelse er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-0499",
+  "hvor": "dom-hoejesteret.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "hoejesteret.dk svarede 403; der findes ingen lokal kopi."
+ },
+ {
+  "id": "a17-0500",
+  "hvor": "dom-hoejesteret.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Domsdatabasen har også ældre afgørelser, ikke kun fra 2022. Sidedetaljerne om hoejesteret.dk og UfR kunne ikke efterses (403)."
+ },
+ {
+  "id": "a17-0501",
+  "hvor": "dom-hoejesteret.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten begyndte med en arbejdsnote om, at ingen åben licens var set."
+ },
+ {
+  "id": "a17-0502",
+  "hvor": "dom-hoejesteret.opdatering",
+  "udfald": "holder",
+  "begrundelse": "'Statiske afgørelser' er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-3020",
+  "hvor": "kant dom-hoejesteret|klageinstans|dom-landsretterne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0503",
+  "hvor": "dom-landsretterne.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Østre Landsret har ikke sager fra Grønland; Grønland har sin egen landsret."
+ },
+ {
+  "id": "a17-0504",
+  "hvor": "dom-landsretterne.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Eksemplet kære i boligretssager er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-0505",
+  "hvor": "dom-landsretterne.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "domstol.dk svarede 403; der findes ingen lokal kopi."
+ },
+ {
+  "id": "a17-0506",
+  "hvor": "dom-landsretterne.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Databasen rummer også domme afsagt før lanceringen. Sidedetaljerne om PDF på domstol.dk og UfR kunne ikke efterses (403)."
+ },
+ {
+  "id": "a17-0507",
+  "hvor": "dom-landsretterne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplet BS-11396/2022-OLR fra domstol.dk kunne ikke efterses (403), og 'som set' var en arbejdsnote. Formatet er vist med eksempler fra Skatteforvaltningens appelliste."
+ },
+ {
+  "id": "a17-0509",
+  "hvor": "dom-landsretterne.opdatering",
+  "udfald": "holder",
+  "begrundelse": "'Afgørelserne er statiske' er en sidedetalje uden citat."
+ },
+ {
+  "id": "a17-3022",
+  "hvor": "kant dom-landsretterne|klageinstans|dom-byretterne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1080",
+  "hvor": "kilde-domsdatabasen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1081",
+  "hvor": "kilde-domsdatabasen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten 'faglig viden' var en arbejdsnote, og dom-noten beskrev udvalget ved åbningen; nu vises det nuværende udvalg."
+ },
+ {
+  "id": "a17-2919",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-byretterne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2920",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-domstolene",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen indeholdt arbejdsnoten 'faglig viden'.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2921",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-hoejesteret",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2922",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-landsretterne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2923",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|naevn-procesbevillingsnaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2924",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|sty-rigsadvokaten",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1657",
+  "hvor": "min-justits.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1658",
+  "hvor": "min-justits.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "'Lovforslag/lov' stod samlet som bindende, men et lovforslag er ikke gældende ret. Lov og lovforslag er delt i to typer."
+ },
+ {
+  "id": "a17-1659",
+  "hvor": "min-justits.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1660",
+  "hvor": "min-justits.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten sluttede med arbejdsbemærkningen 'Ingen API eller RSS set'."
+ },
+ {
+  "id": "a17-1661",
+  "hvor": "min-justits.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1662",
+  "hvor": "min-justits.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten indeholdt arbejdsnoter ('set i', 'ikke undersøgt') og en ikke efterprøvet slutning om øvrigt indhold."
+ },
+ {
+  "id": "a17-1663",
+  "hvor": "min-justits.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Flere gange om måneden' har intet citat, 'senest set' var en arbejdsnote, og fraværet af versionshistorik kan ikke vises."
+ },
+ {
+  "id": "a17-1664",
+  "hvor": "min-justits.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/",
+    "citat": "Danmarks justitsminister er Nicolai Wammen, folketingsmedlem for Socialdemokratiet i Østjyllands Storkreds."
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2025/02/Bilag-1-Maal-og-resultatplan-2025-RA-paategnet.pdf",
+    "citat": "Justitsministeriet består af departementet og en række underliggende myndigheder, herunder anklagemyndigheden. Justitsministeren er øverste chef og ansvarlig for ministerområdet."
+   }
+  ]
+ },
+ {
+  "id": "a17-1851",
+  "hvor": "org-build-aau.tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+  "udfald": "delvist",
+  "begrundelse": "Navnet BUILD kom ved fusionen med Institut for Byggeri og Anlæg 1/1/2020, ikke 'senest 2019'. Året 1947, fusionen med AAU 1/1/2007 og flytningen 2012 er ikke vist på officiel side; websøgning var ikke til rådighed.",
+  "belaeg": [
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG)"
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "har fået navnet Institut for Byggeri, By og Miljø – i daglig tale BUILD."
+   }
+  ],
+  "mangler": "Perioden 1947–2006, fusionen med Aalborg Universitet 1/1/2007 og flytningen til Sydhavnen 2012",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+   "https://www.build.aau.dk/om-build",
+   "https://www.build.aau.dk/"
+  ],
+  "haand": "Ret perioden: navnet BUILD gælder fra 1. januar 2020, ikke 'i brug senest 2019'."
+ },
+ {
+  "id": "a17-1852",
+  "hvor": "org-build-aau.hjemmel",
+  "udfald": "delvist",
+  "begrundelse": "Siderne viser instituttet ved Aalborg Universitet og navnet BUILD fra 2020, men ikke grundlæggelsen 1947, sektorforskningsstatus under ministeriet eller fusionen 2007. Websøgning var ikke til rådighed.",
+  "belaeg": [
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Den 1. januar 2020 fusionerede SBi med Institut for Byggeri og Anlæg (BYG)"
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "har fået navnet Institut for Byggeri, By og Miljø – i daglig tale BUILD."
+   }
+  ],
+  "mangler": "Grundlæggelsen 1947, sektorforskningsinstitut under Økonomi- og Erhvervsministeriet og fusionen 1/1/2007",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+   "https://www.build.aau.dk/om-build",
+   "https://www.build.aau.dk/"
+  ]
+ },
+ {
+  "id": "a17-1853",
+  "hvor": "org-build-aau.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1854",
+  "hvor": "org-build-aau.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3284",
+  "hvor": "kant org-build-aau|udsteder|bv-sbi-anvisninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1900",
+  "hvor": "org-molio.tidligere_navne[Byggecentrum (Byggecentrum Erhvervsdrivende Fond)]",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Sammenlægningen af Byggecentrum og bips kunne ikke findes: orbit.dtu.dk gav 403, de anførte PDF'er 404, og Molios sider og årsrapport 2025 nævner den ikke. Websøgning var ikke til rådighed."
+ },
+ {
+  "id": "a17-1901",
+  "hvor": "org-molio.tidligere_navne[bips (Foreningen bips / Bips Erhvervsdrivende Fond)]",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Sammenlægningen af Byggecentrum og bips kunne ikke findes: orbit.dtu.dk gav 403, de anførte PDF'er 404, og Molios sider og årsrapport 2025 nævner den ikke. Websøgning var ikke til rådighed."
+ },
+ {
+  "id": "a17-1902",
+  "hvor": "org-molio.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1903",
+  "hvor": "org-molio.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "CCS-klassifikation af Prisdata og 'fra BR18' er sidedetaljer uden citat; 'vejledende' hviler på Molios licensvilkår."
+ },
+ {
+  "id": "a17-1904",
+  "hvor": "org-molio.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Login sker nu med Microsoft-login eller e-mail og engangskode, ikke brugernavn/kodeord. Locklizard for tillægsabonnementer er ikke vist."
+ },
+ {
+  "id": "a17-1905",
+  "hvor": "org-molio.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Årsrapporten viser fondens navn, CVR-nummer og adresse, men ikke startdato, binavne eller P-nummer; CVR-kilden gav 404 og companydata 403.",
+  "belaeg": [
+   {
+    "url": "https://molio.dk/media/2rwpnmtw/årsrapport-2025.pdf",
+    "citat": "CVR-nr.: 63 03 50 17"
+   },
+   {
+    "url": "https://molio.dk/media/2rwpnmtw/årsrapport-2025.pdf",
+    "citat": "Fonden MOLIO Erhvervsdrivende Fond Lyskær 1 2 2730 Herlev"
+   }
+  ],
+  "mangler": "Startdato 16.10.1999, binavne og produktionsenhedens P-nr. 1003151925",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://molio.dk/media/2rwpnmtw/årsrapport-2025.pdf",
+   "https://molio.dk/",
+   "https://companydata.dk (403)"
+  ]
+ },
+ {
+  "id": "a17-1906",
+  "hvor": "org-molio.licens",
+  "udfald": "rettet",
+  "begrundelse": "Locklizard-beskyttelse af tillægsabonnementer i Byggedata er ikke vist; vilkårene hedder nu licensvilkår og salgsbetingelser."
+ },
+ {
+  "id": "a17-3292",
+  "hvor": "kant org-molio|udsteder|bv-sbi-anvisninger",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2226",
+  "hvor": "sty-rigsadvokaten.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser, at meddelelsen er 'vejledende udadtil', at klageafgørelser er bindende (kun at de ikke kan påklages), eller at vejledninger og Vidensbasen er vejledende."
+ },
+ {
+  "id": "a17-2227",
+  "hvor": "sty-rigsadvokaten.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2228",
+  "hvor": "sty-rigsadvokaten.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten sluttede med arbejdsbemærkningen 'Ingen API set'. ELI-adgangen på Retsinformation følger registrets regel og er ikke selvstændigt efterprøvet."
+ },
+ {
+  "id": "a17-2229",
+  "hvor": "sty-rigsadvokaten.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "CVR-nummeret står på anklagemyndigheden.dk; teksten sagde 'ikke set'."
+ },
+ {
+  "id": "a17-3108",
+  "hvor": "kant min-justits|ressortansvar|sty-rigsadvokaten",
+  "udfald": "rettet",
+  "begrundelse": "'Øverste forvaltningschef' står ikke i § 98 (overordnet og tilsyn). Udnævnelsen af ny rigsadvokat 1/6/2026 er ikke vist; ministeriets side nævner kun, hvem der er rigsadvokat.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3371",
+  "hvor": "kant sty-rigsadvokaten|udsteder|cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+  "udfald": "holder"
+ }
+]

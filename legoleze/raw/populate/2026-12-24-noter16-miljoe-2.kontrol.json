@@ -1,0 +1,21 @@
+[
+ {
+  "hvor": "rettelse vejl-mst-vejledninger.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden som sandsynlig efter gennemgangen: den gamle adresse var én PDF fra 2017."
+ }
+]

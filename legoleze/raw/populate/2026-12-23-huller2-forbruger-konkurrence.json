@@ -1,0 +1,858 @@
+{
+ "omraade": "forbruger-konkurrence",
+ "noder": [
+  {
+   "id": "org-ankenaevn-for-biler",
+   "navn": "Ankenævn for biler",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat ankenævn, oprettet af Forbrugerrådet Tænk og den organiserede bilbranche og godkendt af erhvervsministeren (ordningen i forbrugerklagelovens § 6, stk. 1).",
+    "belaeg": [
+     {
+      "url": "https://www.bilklage.dk/Forside",
+      "citat": "Oprettet af Forbrugerrådet Tænk og den organiserede bilbranche. Godkendt af Erhvervsministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Ankenævnet er et internetbaseret ankenævn for bilejere, som behandler forbrugerklager i forbindelse med køb af en bil"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.bilklage.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.bilklage.dk/Forside",
+      "citat": "Ankenævn for biler behandler forbrugerklager vedrørende køb og reparation af nye og brugte biler samt relaterede ydelser"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Udvalgte afgørelser efter emne; afgørelser, der ikke er efterlevet, åbnes fra udhængsskabet.",
+    "belaeg": [
+     {
+      "url": "https://www.bilklage.dk/Udvalgteafgoerelser",
+      "citat": "Afgørelserne er opdelt i fire hovedkategorier med underpunkter. Klik på et af emnerne for at vælge."
+     },
+     {
+      "url": "https://www.bilklage.dk/Udhaengsskab",
+      "citat": "Klik på klagenummeret for at se afgørelsen."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Klager har et klagenummer, fx 30446.",
+    "belaeg": [
+     {
+      "url": "https://www.bilklage.dk/Udhaengsskab",
+      "citat": "18.12.2026 Reparation - Tilbagebetaling 30446"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Ankenævn for biler"
+   ],
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 3,
+    "begrundelse": "Bilkøb ligger uden for byggeri og bolig."
+   },
+   "note": "Klager over bilkøb og værkstedsreparationer. Udvalgte afgørelser ligger efter emne; udhængsskabet viser virksomheder, der ikke efterlever nævnets afgørelser, med link til afgørelsen."
+  },
+  {
+   "id": "org-ankenaevnet-for-feriehusudlejning",
+   "navn": "Ankenævnet for Feriehusudlejning",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat tvistløsningsorgan, godkendt af erhvervsministeren (ordningen i forbrugerklagelovens § 6, stk. 1); behandler forbrugerklager over leje af ferieboliger.",
+    "belaeg": [
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Ankenævnet for Feriehusudlejning Ankenævnet behandler forbrugerklager vedrørende leje af ferieboliger beliggende i Danmark og det øvrige EU."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Ankenævnet for Feriehusudlejning Ankenævnet behandler forbrugerklager vedrørende leje af ferieboliger beliggende i Danmark og det øvrige EU."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Ankenævnet for Feriehusudlejning"
+   ],
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 3,
+    "begrundelse": "Tvister om leje af feriebolig grænser op til lejeret, men få sager."
+   },
+   "note": "Nævnets hjemmeside er efter Nævnenes Hus' liste www.ankenaevnferiehus.dk; den svarede ikke den 23/12/2026, så adresse, afgørelser og vedtægter er ikke efterprøvet (se huller)."
+  },
+  {
+   "id": "org-ankenaevnet-for-hotel-restaurant-og-turisme",
+   "navn": "Ankenævnet for Hotel, Restaurant og Turisme",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat ankenævn, oprettet af HORESTA og Forbrugerrådet Tænk (vedtægternes § 1) og godkendt efter forbrugerklagelovens § 6.",
+    "belaeg": [
+     {
+      "url": "https://hrt-ankenaevn.dk/ankenaevnets-vedtaegter/",
+      "citat": "staurant og Turisterhvervet, HORESTA, og Forbrugerrådet TÆNK."
+     },
+     {
+      "url": "https://hrt-ankenaevn.dk/om-ankenaevnet/",
+      "citat": "i henhold til § 6 i lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Ankenævnet for hotel, restaurant og turisme Ankenævnet behandler klager fra grupper af forbrugere over tjenesteydelser"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://hrt-ankenaevn.dk/",
+    "belaeg": [
+     {
+      "url": "https://hrt-ankenaevn.dk/",
+      "citat": "Har du modtaget en tjenesteydelse, der ikke levede op til dine forventninger og til det du har betalt, har du mulighed for at klage til Ankenævnet."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Afgørelser fra og med 2012, ordnet efter emne; de enkelte afgørelser er PDF-filer.",
+    "belaeg": [
+     {
+      "url": "https://hrt-ankenaevn.dk/afgorelser/",
+      "citat": "Her kan du læse Ankenævnets afgørelser fra og med 2012."
+     },
+     {
+      "url": "https://hrt-ankenaevn.dk/wp-content/uploads/2025/11/2025-0121-Fejl-og-mangler.pdf",
+      "citat": "Ankenævnets Journal nr. 2025-0121"
+     },
+     {
+      "url": "https://hrt-ankenaevn.dk/fejl-og-mangler/",
+      "citat": "Afgørelser om Fejl og mangler Selskabsarrangementer 2026"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Afgørelser har et journalnummer, fx 2025-0121.",
+    "belaeg": [
+     {
+      "url": "https://hrt-ankenaevn.dk/wp-content/uploads/2025/11/2025-0121-Fejl-og-mangler.pdf",
+      "citat": "Ankenævnets Journal nr. 2025-0121"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Ankenævnet for [Hh]otel, [Rr]estaurant og [Tt]urisme"
+   ],
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 2,
+    "begrundelse": "Hotel og restaurant ligger uden for byggeri og bolig."
+   },
+   "note": "Nævnets egen side skriver, at Konkurrence- og Forbrugerstyrelsen har godkendt det; Nævnenes Hus' liste siger erhvervsministeren. Beløbsgrænsen er 250.000 kr. i nævnets vedtægter (§ 2), men 150.000 kr. på Nævnenes Hus' liste."
+  },
+  {
+   "id": "org-ankenaevnet-for-tekniske-installationer",
+   "navn": "Ankenævnet for Tekniske Installationer",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat ankenævn, stiftet i 2006 af Forbrugerrådet Tænk, Parcelhusejernes Landsforening og TEKNIQ og godkendt af Erhvervsministeriet (ordningen i forbrugerklagelovens § 6, stk. 1).",
+    "belaeg": [
+     {
+      "url": "https://el-vvs-anke.dk/om-ankenaevnet/",
+      "citat": "Ankenævnet blev stiftet i 2006 af Forbrugerrådet tænk, Parcelhusejernes Landsforening og erhvervsorganisationen TEKNIQ"
+     },
+     {
+      "url": "https://el-vvs-anke.dk/om-ankenaevnet/",
+      "citat": "Ankenævnet for Tekniske Installationer er godkendt af Erhvervsministeriet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Ankenævnet for Tekniske Installationer Ankenævnet behandler klager fra forbrugere over el og vvs arbejder."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://el-vvs-anke.dk/",
+    "belaeg": [
+     {
+      "url": "https://el-vvs-anke.dk/",
+      "citat": "Velkommen til Ankenævnet for Tekniske Installationer Vi kan hjælpe dig, hvis du har fået udført el- VVS eller bygningssmedearbejde"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Eksempler på udvalgte afgørelser fra 2018 til 2022 og om el-eftersyn.",
+    "belaeg": [
+     {
+      "url": "https://el-vvs-anke.dk/udvalgte-afgoerelser/",
+      "citat": "Klik nedenfor for at se eksempler på udvalgte afgørelser: 2022 2021 2020 2019 2018 El-eftersyn"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Ankenævnet for Tekniske Installationer",
+    "Ankenævn for Tekniske Installationer"
+   ],
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 3,
+    "begrundelse": "Tvister om el- og vvs-arbejde i boliger og om elinstallationsrapporter; kun udvalgte afgørelser er lagt ud."
+   },
+   "note": "Forbrugerklagevej for el-, vvs- og bygningssmedearbejde og for elinstallationsrapporter udarbejdet af en autoriseret elinstallatørvirksomhed som led i huseftersynsordningen; håndværkerarbejde i øvrigt hører under Byggeriets Ankenævn (org-byggeriets-ankenaevn)."
+  },
+  {
+   "id": "org-klagenaevnet-for-ejendomsformidling",
+   "navn": "Klagenævnet for Ejendomsformidling",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat klagenævn, godkendt af erhvervsministeren til at behandle klager fra forbrugere over ejendomsmæglere (ordningen i forbrugerklagelovens § 6, stk. 1). Vedtægterne er godkendt fra og med 24. september 2025 til og med 31. januar 2028.",
+    "belaeg": [
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/om-naevnet/om-os",
+      "citat": "Klagenævnet for Ejendomsformidling er et privat klagenævn, som er godkendt af Erhvervsministeren til at behandle klager fra forbrugere over ejendomsmæglere."
+     },
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/om-naevnet/vedtaegter",
+      "citat": "vedtægter for Klagenævnet for Ejendomsformidling er godkendt af erhvervsministeren fra og med 24. september 2025 til og med 31. januar 2028."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Klagenævnet for Ejendomsformidling Klagenævnet for Ejendomsformidling behandler klager fra forbrugere over ejendomsmæglere."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.ejendomsmaeglernaevnet.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/om-naevnet/om-os",
+      "citat": "Klagenævnet for Ejendomsformidling er et privat klagenævn, som er godkendt af Erhvervsministeren til at behandle klager fra forbrugere over ejendomsmæglere."
+     },
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/",
+      "citat": "Klagenævnet for Ejendomsformidling er et uvildigt nævn"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Listen over erhvervsdrivende, der ikke har efterlevet nævnets afgørelser, står som tekst med journalnummer.",
+    "belaeg": [
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/erhvervsdrivende-som-ikke-har-efterlevet-naevnets-kendelser",
+      "citat": "Nedenfor findes en liste over de erhvervsdrivende, som ikke har efterlevet afgørelser fra Klagenævnet for Ejendomsformidling."
+     },
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/erhvervsdrivende-som-ikke-har-efterlevet-naevnets-kendelser",
+      "citat": "(j. nr. 2025-0061 , tilføjet 14. januar 2026)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Sager har et journalnummer, fx 2025-0061.",
+    "belaeg": [
+     {
+      "url": "https://www.ejendomsmaeglernaevnet.dk/erhvervsdrivende-som-ikke-har-efterlevet-naevnets-kendelser",
+      "citat": "(j. nr. 2025-0061 , tilføjet 14. januar 2026)"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Klagenævnet for Ejendomsformidling"
+   ],
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 4,
+    "begrundelse": "Praksis om ejendomsmægleres ansvar ved bolighandel; afgørelserne hentes med script."
+   },
+   "note": "Efter vedtægternes § 2, stk. 3, kan en sag også angå god ejendomsmæglerskik. Ikke det samme som Disciplinærnævnet for Ejendomsmæglere. Siden Nævnets afgørelser udfyldes med script og har ingen tekst i den hentede HTML."
+  },
+  {
+   "id": "org-pakkerejse-ankenaevnet",
+   "navn": "Pakkerejse-Ankenævnet",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat klagenævn, godkendt af Erhvervsministeriet efter forbrugerklagelovens § 6; oprettet af Forbrugerrådet Tænk og brancheforeningen REJS.",
+    "belaeg": [
+     {
+      "url": "https://pakkerejseankenaevnet.dk/om-os/vedtaegter/",
+      "citat": "Erhvervsministeriet har i henhold til § 6 i lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven – lov nr. 524 af 29. april 2015) godkendt Pakkerejse-Ankenævnet."
+     },
+     {
+      "url": "https://pakkerejseankenaevnet.dk/om-os/",
+      "citat": "Ankenævnet er oprettet af Forbrugerrådet Tænk og brancheforeningen REJS"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Pakkerejse-Ankenævnet Pakkerejse-Ankenævnet behandler klager vedrørende rejser"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://pakkerejseankenaevnet.dk/",
+    "belaeg": [
+     {
+      "url": "https://pakkerejseankenaevnet.dk/om-os/",
+      "citat": "Pakkerejse-Ankenævnet er et privat klagenævn, godkendt af Erhvervsministeriet, som behandler klager på dansk fra forbrugere vedrørende pakkerejser."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Søgbart arkiv med udvalgte afgørelser; kendelsen hentes som PDF.",
+    "belaeg": [
+     {
+      "url": "https://pakkerejseankenaevnet.dk/kendelser/",
+      "citat": "Søg i udvalgte afgørelser Arkivet indeholder afgørelser inden for nogle af de mest almindelige sagstyper og principielle problemstillinger."
+     },
+     {
+      "url": "https://pakkerejseankenaevnet.dk/kendelser/",
+      "citat": "Klik på download for at hente kendelsen i PDF"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Kendelser har et sagsnummer, fx 25-238 (kendelse af 29. december 2025).",
+    "belaeg": [
+     {
+      "url": "https://pakkerejseankenaevnet.dk/wp-content/uploads/sites/4/2026/10/25-238.pdf",
+      "citat": "KENDELSE i sag nr. 25-238 afsagt den 29. december 2025"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Pakkerejse-Ankenævnet"
+   ],
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 2,
+    "begrundelse": "Pakkerejser ligger uden for byggeri og bolig."
+   },
+   "note": "Rejsegarantifonden finansierer nævnet og stiller sekretariat til rådighed."
+  },
+  {
+   "id": "org-parkeringsklagenaevnet",
+   "navn": "Parkeringsklagenævnet",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "forbruger-konkurrence"
+   ],
+   "hjemmel": {
+    "tekst": "Privat klagenævn, oprettet i henhold til færdselslovens § 122 d og godkendt af erhvervsministeren (ordningen i forbrugerklagelovens § 6, stk. 1).",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/om-parkeringsklagenaevnet/vedtaegter/",
+      "citat": "Forbrugerrådet Tænk og Forenede Danske Motorejere (FDM) i henhold til færdselslovens § 122 d."
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Parkeringsklagenævnet Parkeringsklagenævnet behandler klager over kontrolafgifter pålagt af private"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (ankenævnskendelse)",
+      "bindende": "blandet",
+      "note": "forbrugerklagelovens §§ 32 og 34: den erhvervsdrivende kan inden 30 dage fra forkyndelsen meddele ikke at ville være bundet; ellers kan afgørelsen tvangsfuldbyrdes"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+      "citat": "Forbrugerklagenævnets eller et godkendt privat tvistløsningsorgans afgørelse i klagesagen kan tvangsfuldbyrdes i forhold til den erhvervsdrivende efter udløbet af fristerne i §§ 32 og 33"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+     },
+     {
+      "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+      "citat": "Parkeringsklagenævnet Parkeringsklagenævnet behandler klager over kontrolafgifter pålagt af private"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.parkeringsklagenaevnet.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/",
+      "citat": "Parkeringsklagenævnet behandler ankesager over kontrolafgifter, udstedt den 1. juli 2018 eller senere, af private parkeringsselskaber."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Udvalgte afgørelser på nævnets hjemmeside.",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet. Klik på en afgørelse for at se den her."
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Copyright © 2026 Parkeringsklagenævnet | Alle rettigheder forbeholdes",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Copyright © 2026 Parkeringsklagenævnet | Alle rettigheder forbeholdes"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Parkeringsklagenævnet"
+   ],
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 3,
+    "begrundelse": "Kontrolafgifter på private parkeringsområder, også ved boliger; kun udvalgte afgørelser er lagt ud."
+   },
+   "note": "Klagen skal først til parkeringsselskabet. En kontrolafgift på offentligt tilgængeligt privat område kan kun pålægges, når parkeringsselskabet er tilmeldt klagenævnet (færdselslovens § 122 c, stk. 2)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevn-for-biler",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Ankenævn for biler står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Ankenævnet er et internetbaseret ankenævn for bilejere, som behandler forbrugerklager i forbindelse med køb af en bil"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevnet-for-feriehusudlejning",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Ankenævnet for Feriehusudlejning står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Ankenævnet for Feriehusudlejning Ankenævnet behandler forbrugerklager vedrørende leje af ferieboliger beliggende i Danmark og det øvrige EU."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevnet-for-hotel-restaurant-og-turisme",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Ankenævnet for Hotel, Restaurant og Turisme står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Ankenævnet for hotel, restaurant og turisme Ankenævnet behandler klager fra grupper af forbrugere over tjenesteydelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevnet-for-tekniske-installationer",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Ankenævnet for Tekniske Installationer står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Ankenævnet for Tekniske Installationer Ankenævnet behandler klager fra forbrugere over el og vvs arbejder."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-klagenaevnet-for-ejendomsformidling",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Klagenævnet for Ejendomsformidling står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Klagenævnet for Ejendomsformidling Klagenævnet for Ejendomsformidling behandler klager fra forbrugere over ejendomsmæglere."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-pakkerejse-ankenaevnet",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Pakkerejse-Ankenævnet står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Pakkerejse-Ankenævnet Pakkerejse-Ankenævnet behandler klager vedrørende rejser"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-parkeringsklagenaevnet",
+   "beskrivelse": "§ 6, stk. 1, giver adgang til at godkende private tvistløsningsorganer; Parkeringsklagenævnet står på Nævnenes Hus' liste over tvistløsningsorganer, som er godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Parkeringsklagenævnet Parkeringsklagenævnet behandler klager over kontrolafgifter pålagt af private"
+    }
+   ]
+  },
+  {
+   "from": "lov-faerdselsloven",
+   "type": "hjemmel_for",
+   "to": "org-parkeringsklagenaevnet",
+   "beskrivelse": "§ 122 d, stk. 1: branchen opretter et klagenævn til klager over kontrolafgifter pålagt af private; Parkeringsklagenævnet er oprettet i henhold til bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/118",
+     "citat": "Til behandling af klager over kontrolafgifter pålagt af private for overtrædelse af vilkårene for brug af offentligt tilgængelige private parkeringsområder opretter branchen på området et klagenævn."
+    },
+    {
+     "url": "https://www.parkeringsklagenaevnet.dk/da/om-parkeringsklagenaevnet/vedtaegter/",
+     "citat": "Forbrugerrådet Tænk og Forenede Danske Motorejere (FDM) i henhold til færdselslovens § 122 d."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-koebeloven",
+   "beskrivelse": "Købeloven hører til Formueretskontoret i Justitsministeriets departement.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/civil-og-internationalafdeling/",
+     "citat": "Blandt de områder, der hører til i Formueretskontoret er: forbrugerområdet (bl.a. forbrugeraftaleloven, købeloven, pakkerejseloven og huseftersynsordningen)"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/civil-og-internationalafdeling/",
+     "citat": "Civil og Fuldbyrdelsesafdelingen Departementet Civil og Fuldbyrdelsesafdelingen Formueretskontoret"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-godkendte-private-ankenaevn-liste",
+   "felt": "opdatering",
+   "frekvens": "Siden er senest ændret 9. september 2026 ifølge hjemmesidens sitemap.",
+   "versionshistorik": "Et tvistløsningsorgan registreres på den officielle liste, når det godkendes; en godkendelse gives for en 3-årig periode (BEK 1151/2015 § 3).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/sitemap.xml",
+     "citat": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/ 2026-09-09T09:26:49+00:00"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1151",
+     "citat": "En godkendelse indebærer, at tvistløsningsorganet registreres på den officielle liste over alternative tvistløsningsorganer omfattet af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1151",
+     "citat": "En godkendelse gives for en 3 årig periode, men kan tidsbegrænses og tilbagekaldes"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Ankenævnet for Feriehusudlejning: hjemmeside, vedtægter og afgørelser",
+   "type": "uklart",
+   "beskrivelse": "Nævnenes Hus' liste angiver www.ankenaevnferiehus.dk, men serveren svarede ikke 2026-12-23 (Bash og WebFetch). Adresse, vedtægter, offentliggørelse af afgørelser og nummersystem er derfor ikke efterprøvet; prøv adressen igen.",
+   "noder": [
+    "org-ankenaevnet-for-feriehusudlejning"
+   ],
+   "kilder": [
+    "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/"
+   ]
+  }
+ ],
+ "noter": "Parkeringsklagenævnet er også nævnt i et hul i transport-batchen; opretter den agent samme nævn, skal kun én node flettes. Noten på org-godkendte-private-ankenaevn kan nu få id'er på alle 14 godkendte nævn. Noten på lov-forbrugeraftaleloven siger stadig, at ressortet ikke er bekræftet på en 2026-side; det er det nu (se forslag), og kanten er allerede verificeret i registry'et. kilde-fkn-afgoerelser.url og .dokumenttyper citerer fkn.naevneneshus.dk/api/sitesettings, en JSON-rute fra sidens script, som runde 14 ikke må bruge. Byggeriets Ankenævns robots.txt udelukker *.pdf, men org-byggeriets-ankenaevn citerer PDF-filer derfra; der er ikke hentet PDF'er i denne runde. Justitsministeriets side om Civil og Fuldbyrdelsesafdelingen har stadig 'civil-og-internationalafdeling' i adressen."
+}

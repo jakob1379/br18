@@ -1,0 +1,46 @@
+{"omraade":"miljoe","noder":[],"kanter":[],"rettelser":[
+{"id":"reg-forskrifter-bygge-anlaeg","felt":"identifikatorer",
+ "andet":"De lokale dokumenter kendes på kommune, titel og vedtagelsesdato, fx Næstved Kommunes 'Regulativ for bygge-, anlægs- og nedrivningsaktiviteter', vedtaget 07.05.2018, og Ringkøbing-Skjern Kommunes 'Forskrift for støv-, støj- eller vibrationsfrembringende, midlertidige aktiviteter', vedtaget 24. juni 2014.",
+ "belaeg":[
+ {"url":"https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf","citat":"Regulativ for bygge-, anlægs- og nedrivningsaktiviteter Vedrørende støj og støv"},
+ {"url":"https://www.naestved.dk/media/ji5hhohq/naestved-kommune-regulativ-for-bygge-anlaegs-og-nedrivningsaktiviteter.pdf","citat":"Vedtaget af Teknisk Udvalg på vegne af kommunalbestyrelsen i Næstved Kommune den 07.05.2018."},
+ {"url":"https://www.rksk.dk/Files/Files/Borger/Bolig-byggeri-flytning/Forskrift_midlertidig_aktivitet_24_juni_2014.pdf","citat":"Forskrift for støv-, støj– eller vibrationsfrembringende, midlertidige aktiviteter Kapitel 1: Gyldighedsområde og definitioner §1 Forskriften gælder i Ringkøbing-Skjern Kommune."},
+ {"url":"https://www.rksk.dk/Files/Files/Borger/Bolig-byggeri-flytning/Forskrift_midlertidig_aktivitet_24_juni_2014.pdf","citat":"Forskriften er vedtaget af Ringkøbing-Skjern Kommunes Byråd den 24. juni 2014"}
+]},
+{"id":"sty-groen-arealomlaegning-og-vandmiljoe","felt":"identifikatorer",
+ "andet":"CVR 20814616; EAN 5798000893016.",
+ "belaeg":[{"url":"https://sgav.dk/","citat":"Styrelsen for Grøn Arealomlægning og Vandmiljø Nyropsgade 30 1780 København V Tlf.: +45 33 95 80 00 E-mail: mail@sgav.dk EAN: 5798000893016 CVR: 20814616"}]},
+{"id":"sty-naturstyrelsen","felt":"identifikatorer",
+ "andet":"CVR 33157274; EAN 5798009883186.",
+ "belaeg":[{"url":"https://naturstyrelsen.dk/om-naturstyrelsen","citat":"Adresse Naturstyrelsen Gjøddinggård, Førstballevej 2 7183 Randbøl EAN: 5798009883186 CVR: 33157274"}]},
+{"id":"sty-naturstyrelsen","felt":"dokumenttyper",
+ "liste":[
+ {"type":"tilladelse til aktiviteter på styrelsens arealer","bindende":"ukendt"},
+ {"type":"Natura 2000-plejeplan for styrelsens arealer","bindende":"ukendt"},
+ {"type":"projektbeskrivelse og forvaltningsplan for naturnationalpark","bindende":"ukendt"},
+ {"type":"høringsnotat","bindende":"ukendt"},
+ {"type":"mål- og resultatplan og årsrapport","bindende":"ukendt"}
+ ],
+ "belaeg":[
+ {"url":"https://naturstyrelsen.dk/regler-og-tilladelser/aktiviteter-og-tilladelser-paa-naturstyrelsens-arealer","citat":"Du skal søge tilladelse hos Naturstyrelsen til aktiviteter, hvor lovgivningen kræver, at du har ejerens tilladelse."},
+ {"url":"https://naturstyrelsen.dk/media/hcddoztw/generelt_hoeringsnotat_plejeplaner.pdf","citat":"Naturstyrelsen har udarbejdet forslag til Natura 2000-plejeplaner for styrelsens arealer i de enkelte Natura 2000-områder."},
+ {"url":"https://naturstyrelsen.dk/media/usrcjh0k/projektbeskrivelse-og-forvaltningsplan-for-naturnationalpark-ulvshale.pdf","citat":"Dette dokument udgør Naturstyrelsens faglige udkast til projektbeskrivelse og forvaltningsplan for Naturnationalpark Ulvshale"},
+ {"url":"https://naturstyrelsen.dk/media/hcddoztw/generelt_hoeringsnotat_plejeplaner.pdf","citat":"Naturstyrelsens generelle høringsnotat vedrørende Natura 2000-plejeplaner"},
+ {"url":"https://naturstyrelsen.dk/om-naturstyrelsen/strategi-maal-og-resultater","citat":"Mål- og resultatplan Hvert år indgår Naturstyrelsen en mål- og resultatplan med Miljøministeriets Departement. Læs mål- og resultatplanerne her Årsrapporter"}
+ ]},
+{"id":"vejl-mst-vejledninger","felt":"hjemmel",
+ "tekst":"Eksempel fra samlingen: Vejledning om regulering af visse midlertidige aktiviteter vedrører § 2 i miljøaktivitetsbekendtgørelsen (BEK nr. 844 af 23/06/2017), som er udstedt med hjemmel i miljøbeskyttelsesloven.",
+ "belaeg":[
+ {"url":"https://mst.dk/media/adwitffx/vejledning_om_regulering_af_visse_midlertidige_aktiviteter_2017.pdf","citat":"Formålet med vejledningen er at bidrage til, at kommunerne får et ensartet grundlag for at vurdere og sagsbehandle midlertidige aktiviteter efter § 2 i bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)."},
+ {"url":"https://mst.dk/media/adwitffx/vejledning_om_regulering_af_visse_midlertidige_aktiviteter_2017.pdf","citat":"Miljøaktivitetsbekendtgørelsen er udstedt med hjemmel i miljøbeskyttelsesloven, og bekendtgørelsen er senest revideret ved bekendtgørelse nr. 844 af 23. juni 2017"}
+ ]},
+{"id":"vejl-stoej-transformationsomraader","felt":"hjemmel",
+ "tekst":"Tillægget har ophæng i planlovsændringer fra 2017 (lov nr. 668 af 8. juni 2017) og 2024 (lov nr. 1790 af 28. december 2023); ifølge bemærkningerne til planloven suppleres anvisningerne som følge af stk. 3 (§ 15 a) i et tillæg til Miljøstyrelsens støjvejledning.",
+ "belaeg":[
+ {"url":"https://www.retsinformation.dk/eli/retsinfo/2025/10010","citat":"har ophæng i planlovsændringer fra 2017"},
+ {"url":"https://www.retsinformation.dk/eli/retsinfo/2025/10010","citat":"Lov nr. 668 af 8. juni 2017 om ændring af lov om planlægning, lov om naturbeskyttelse og lov om aktindsigt i miljøoplysninger."},
+ {"url":"https://www.retsinformation.dk/eli/retsinfo/2025/10010","citat":"Lov nr. 1790 af 28. december 2023 om ændring af lov om planlægning og forskellige andre love."},
+ {"url":"https://www.retsinformation.dk/eli/retsinfo/2025/10010","citat":"fremgår det af bemærkningerne til planloven, at der som følge af stk. 3 vil ske en supplering af anvisningerne i et tillæg til Miljøstyrelsens vejledning om støj fra virksomheder"},
+ {"url":"https://www.retsinformation.dk/eli/retsinfo/2025/10010","citat":"Den nye bestemmelse § 15 a, stk. 3 i planloven giver derfor mulighed for, at de vejledende grænseværdier"}
+ ]}
+],"huller":[],"noter":""}

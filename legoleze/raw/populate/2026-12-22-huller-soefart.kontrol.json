@@ -1,0 +1,210 @@
+[
+ {
+  "hvor": "sty-skibsregistrator.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/390",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.tidligere_navne[Søfartens Arbejdsmiljøråd]",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.tidligere_navne[Handelsflådens Velfærdsråd]",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "213828",
+   "DocumentTitle": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "Year": "2020",
+   "DiesSigni": "2020-04-01",
+   "Status": "Valid",
+   "Number": "389",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "213828",
+   "DocumentTitle": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "Year": "2020",
+   "DiesSigni": "2020-04-01",
+   "Status": "Valid",
+   "Number": "389",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "213828",
+   "DocumentTitle": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "Year": "2020",
+   "DiesSigni": "2020-04-01",
+   "Status": "Valid",
+   "Number": "389",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "213828",
+   "DocumentTitle": "Bekendtgørelse af lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd",
+   "Year": "2020",
+   "DiesSigni": "2020-04-01",
+   "Status": "Valid",
+   "Number": "389",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2020/389",
+   "lovtidende": "LBK nr. 389 af 01/04/2020"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-dis-loven|hjemmel_for|sty-skibsregistrator",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/390",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|sty-skibsregistrator",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad|hjemmel_for|org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-skibstilsynsraadet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dmaib-rapporter.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmaib.dk/media/7918/sagafjord-grundstoedning-5-september-2020.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dmaib-rapporter.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

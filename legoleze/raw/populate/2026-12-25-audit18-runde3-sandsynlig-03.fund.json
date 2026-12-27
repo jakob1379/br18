@@ -1,0 +1,164 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-03",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Ombudsmandslovens § 7, stk. 1: Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning. Forsyningstilsynet er en offentlig myndighed, der er omfattet af offentlighedslovens regler for den offentlige forvaltning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/informationspligt",
+     "citat": "Forsyningstilsynet er som offentlig myndighed forpligtet til at udøve en aktiv informationspligt, der følger af offentlighedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/145",
+     "citat": "Loven finder anvendelse på al virksomhed, der udøves af myndigheder inden for den offentlige forvaltning."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "klageinstans",
+   "to": "raad-akkrediteringsraadet",
+   "beskrivelse": "Akkrediteringslovens § 28, stk. 2: parterne kan klage over retlige spørgsmål til ministeren senest 14 dage efter, at afgørelsen er meddelt; ministerens afgørelse kan ikke indbringes for anden administrativ myndighed. Efter Akkrediteringsrådets klagevejledning fra oktober 2026 sendes klagen til Forsknings-, Uddannelses- og Digitaliseringsministeriet. BEK nr. 341 af 25/02/2026 § 10 delegerer med en række undtagelser ministerens beføjelser efter loven til Uddannelses- og Forskningsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://akkrediteringsraadet.dk/wp-content/filer/Klagevejledning2026.pdf",
+     "citat": "Klager over retlige spørgsmål ved Akkrediteringsrådets afgørelse kan indbringes for forsknings-, uddannelses- og digitaliseringsministeren af parterne, jf. akkrediteringslovens § 28, stk. 2."
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/wp-content/filer/Klagevejledning2026.pdf",
+     "citat": "Klagen sendes til Forsknings, Uddannelses- og Digitaliseringsministeriet på emailadressen klage@ufm.dk."
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/wp-content/filer/Klagevejledning2026.pdf",
+     "citat": "Oktober 2026 Vejledningen er udarbejdet med afsæt i Vejledning om institutionsakkreditering 2.0"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/730",
+     "citat": "Klager over retlige spørgsmål ved Akkrediteringsrådets afgørelse kan af parterne indbringes for ministeren, senest 14 dage efter at afgørelsen er meddelt parten. Ministerens afgørelser i disse sager kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/341",
+     "citat": "Beføjelser, der er tillagt uddannelses- og forskningsministeren i lov om akkreditering af videregående uddannelsesinstitutioner, delegeres til Uddannelses- og Forskningsstyrelsen, jf. dog stk. 2."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "vejl-brs-vejledninger",
+   "felt": "licens",
+   "tekst": "Vejledningen om beredskab for pandemisk influenza (2008) tillader citat og eftertryk ved angivelse af kilde. Hæftet \"Samarbejde på indsatssteder – sporbevaring\" (2. udgave, 2004) tillader eftertryk og citat med kildeangivelse.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+     "citat": "© Beredskabsstyrelsen 2008 ISBN 978-87-91590-10-8 B 2147 - CSB Vejledningen kan downloades på www.brs.dk Citat og eftertryk tilladt ved angivelse af kilde."
+    },
+    {
+     "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+     "citat": "pandemisk influenza En vejledning til aktører uden for sundhedssektoren med ansvar for kritiske samfundsfunktioner Udgivet af: Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+     "citat": "Eftertryk og citat tilladt med kildeangivelse Samarbejde på indsatssteder – sporbevaring"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+     "citat": "Udgivet af: Beredskabsstyrelsen, Datavej 16, 3460 Birkerød Redaktion: Knud Knudsen, Forsikring & Pension 2. reviderede udgave maj 2004"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "licens",
+   "tekst": "Landbrugsstyrelsens vejledning om konditionalitet 2024 for miljøområdet (august 2024) og vejledning om sanktionssystemet for konditionalitet (april 2024) er mærket \"© Landbrugsstyrelsen\".",
+   "belaeg": [
+    {
+     "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+     "citat": "Denne vejledning er udarbejdet af Landbrugsstyrelsen Foto: Intet © Landbrugsstyrelsen"
+    },
+    {
+     "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+     "citat": "Vejledning om konditionalitet 2024 Miljøområdet August 2024"
+    },
+    {
+     "url": "https://www.lbst.dk/Media/638499831703864314/4_Ny_-_Vejledning_om_sanktionssystemet_for_konditionalitet.pdf",
+     "citat": "Vejledning om sanktionssystemet for konditionalitet April 2024 Vejledning om konditionalitets sanktionssystem Denne vejledning er udarbejdet af Landbrugsstyrelsen i 2024 © Landbrugsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Efter hjemmesidens egen oplysning holdes oplysningerne på lbst.dk opdaterede, så de er aktuelle og retvisende.",
+   "versionshistorik": "Landbrugsstyrelsens opgaver er overgået til Styrelsen for Grøn Arealomlægning og Vandmiljø og Landbrugs- og Fiskeristyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.lbst.dk/om-os/databehandling-web-og-design/om-lbstdk",
+     "citat": "Oplysningerne holdes opdaterede, så de er aktuelle og retvisende."
+    },
+    {
+     "url": "https://lbst.dk/",
+     "citat": "Landbrugsstyrelsens opgaver er overgået til: Styrelsen for Grøn Arealomlægning og Vandmiljø Landbrugs- og Fiskeristyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Skov- og Naturstyrelsen (landsplanområdet)",
+   "periode": "nævnt 2005 – 2007; planloven administreret af By- og Landskabsstyrelsen fra 10/10/2007",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/Media/637906178919694312/978-87-7279-779-3_0.pdf",
+     "citat": "Fingerplan 2007 – Landsplandirektiv for hovedstadsområdets planlægning Udgivet af Miljøministeriet Redaktion: Skov- og Naturstyrelsen, Landsplanområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2005/9608",
+     "citat": "Vejledning om lokalplanlægning for husbåde til helårsbeboelse 2005 2005-09-06"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2005/9608",
+     "citat": "Bekendtgørelse af lov om planlægning Nej Skov- og Naturstyrelsen Miljømin., Skov- og Naturstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1128",
+     "citat": "By- og Landskabsstyrelsen varetager administrationen af lov om naturbeskyttelse, lov om råstoffer, lov om sommerhuse og campering m.v., lov om planlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1128",
+     "citat": "Bekendtgørelsen træder i kraft den 10. oktober 2007."
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Landsplanafdelingen (Miljøministeriets departement)",
+   "periode": "nævnt 1993 – 2002",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Henvendelse angående publikationen Miljøministeriet Departementet Landsplanafdelingen"
+    },
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Vejledning om landzoneadministration. Planlovens §§ 34-38 Vejledning af 16. oktober 2002"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1993/40",
+     "citat": "1993 1993-03-18 1997-09-25 2026-11-10 Valid 40 Retsinformation 2007-07-17 A20240057229 2024-05-29 Bekendtgørelse af lov om planlægning Nej Ingen By-, Land- og Transportministeriet Landsplanafdelingen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "De to tidligere navne på Plan- og Landdistriktsstyrelsen skal hæves i hånden. Klagekanten: hullet om departement eller styrelse er ikke lukket af fundet; vejledningen siger ministeriet, og bekendtgørelsens undtagelser nævner ikke § 28."
+}

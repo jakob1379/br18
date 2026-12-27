@@ -1,0 +1,112 @@
+[
+ {
+  "emne": "'Planklagebekendtgørelse' og klagefrist i plansager",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-planklage-udnyttelse-klagefrist.hjemmel",
+   "bek-planklage-udnyttelse-klagefrist.url",
+   "bek-planklage-udnyttelse-klagefrist.identifikatorer",
+   "kant min-erhverv|ressortansvar|bek-planklage-udnyttelse-klagefrist",
+   "kant lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist",
+   "kant bek-pkn-forretningsorden|henviser_til|bek-planklage-udnyttelse-klagefrist"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/130",
+   "https://www.retsinformation.dk/eli/lta/2024/20",
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.kk.dk/politik/politikker-og-indsatser/bolig-byggeri-og-byliv/lokalplaner-i-koebenhavn/klagevejledning-vedroerende-lokalplaner"
+  ],
+  "begrundelse": "Planklagebekendtgørelsen er BEK 130/2017, ophævet 15/1/2024 ved BEK 20/2024 § 10, stk. 2. Fristen står nu i planlovens § 60. Læst: lov, tekst, katalog, kk.dk."
+ },
+ {
+  "emne": "FBB-lukning og GeoFA som afløser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-fbb.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "KL's notat rev. 3/6/2026 siger, at SLKS nedlægger FBB ultimo 2026 og overdrager SAVE-data til kommunerne. SLKS' egne FBB-sider svarer 404 (22/12/2026), og ingen SLKS-meddelelse om lukningen er fundet. GeoFA-databasens adgang og licens er ikke fundet (søgt 22/12/2026, ingen offentlig vilkårsside). Tinglyste bevaringsdeklarationer er ikke undersøgt.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.kl.dk/media/wzip4sgg/ny-database-for-bevaringsvaerdige-bygninger-i-geofa.pdf"
+  ],
+  "begrundelse": "Lukning ultimo 2026 belagt hos KL, ikke hos SLKS. GeoFA-vilkår og deklarationer uafklaret efter to websøgninger og SLKS-sider."
+ },
+ {
+  "emne": "Fælleskommunale redningsberedskaber (§ 60-selskaber)",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "kommune-redningsberedskaber",
+   "lov-beredskabsloven|hjemmel_for|kommune-redningsberedskaber",
+   "lov-kommunestyrelsesloven|hjemmel_for|kommune-redningsberedskaber",
+   "kommune-alle|delegation|kommune-redningsberedskaber",
+   "kommune-alle|udsteder|plan-risikobaseret-dimensionering"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741"
+  ],
+  "begrundelse": "Fælleskommunale beredskaber er modelleret som node med hjemmel (beredskabslovens § 10, stk. 3: kommunestyrelseslovens § 60). Beredskabslovens tekst læst."
+ },
+ {
+  "emne": "Ophavsretslovens § 9: myndighedsvejledninger og kommunale bilag",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gældende LBK er bekræftet 22/12/2026: LBK nr. 1093 af 20/08/2023, status Valid hos Retsinformation, og kataloget har ingen nyere LBK. § 9, stk. 1 og 2 er læst. Ingen officiel kilde afgør, om myndighedsvejledninger, kommunale planer og konsulentbilag er 'lignende offentlige aktstykker'; en websøgning gav kun lovteksten. Det er en juridisk fortolkning, som kræver forarbejder eller litteratur.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093"
+  ],
+  "begrundelse": "LBK 1093/2023 bekræftet gældende. Fortolkningsspørgsmålet kan ikke afgøres af en officiel kilde fundet i søgning og lov-tekst."
+ },
+ {
+  "emne": "Oversvømmelsesrisiko: lov, bekendtgørelser, ressort og direktivgennemførelse",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+   "bek-oversvoemmelse-dk-tyskland.hjemmel",
+   "bek-oversvoemmelse-dk-tyskland.url",
+   "bek-oversvoemmelse-dk-tyskland.identifikatorer",
+   "kant min-miljoe|ressortansvar|bek-oversvoemmelse-dk-tyskland",
+   "kant lov-oversvoemmelsesloven|hjemmel_for|bek-oversvoemmelse-dk-tyskland",
+   "kant bek-oversvoemmelse-dk-tyskland|implementerer_EU|eu-dir-2007-60"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/72",
+   "https://www.retsinformation.dk/eli/lta/2010/1042",
+   "https://www.retsinformation.dk/eli/lta/2020/269"
+  ],
+  "begrundelse": "LBK 72/2024 hører under Miljøministeriet hos Retsinformation. Udfyldende bekendtgørelse er BEK 1042/2010. implementerer_EU og noddeling fandtes allerede. Læst: lov, tekst, katalog."
+ },
+ {
+  "emne": "Regionsloven og øvrige nyoprettede kommunale retsakt-noder: nummer og ELI",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-affaldsaktoer.url",
+   "rettelse bek-spildevand.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.retsinformation.dk/eli/lta/2025/1446"
+  ],
+  "begrundelse": "Regionsloven (LBK 1031/2025) og øvrige numre/ELI står allerede i registry. Manglende url på de to bekendtgørelser leveret. Kataloget har ingen LBK for PKN- og MFKN-loven."
+ },
+ {
+  "emne": "Beredskabsstyrelsens tilsyn med det kommunale redningsberedskab",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-beredskabsstyrelsen|tilsyn|kommune-alle",
+   "sty-beredskabsstyrelsen|tilsyn|kommune-redningsberedskaber"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://www.brs.dk/da/arbejdsopgaver/forebyggelse-af-ulykker-og-katastrofer/tilsyn-og-raadgivning/"
+  ],
+  "begrundelse": "Kanten findes igen (verificeret). Beredskabslovens § 4, stk. 2: ministeren fører tilsyn og kan bemyndige BRS; BRS beskriver tilsynsopgaver."
+ }
+]

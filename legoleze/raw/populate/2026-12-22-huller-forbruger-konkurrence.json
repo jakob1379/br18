@@ -1,0 +1,63 @@
+{
+ "omraade": "forbruger-konkurrence",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-koebeloven",
+   "beskrivelse": "Lov nr. 723 af 1/9/2026 (efter regeringsskiftet) er udstedt af Justitsministeriet og ændrer købeloven (LBK nr. 1853 af 24/9/2021); Retsinformations ministeriefelt for købeloven er Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/723",
+     "citat": "I købeloven, jf. lovbekendtgørelse nr. 1853 af 24. september 2021, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/723",
+     "citat": "Justitsmin., j.nr. 2026-01403 Justitsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1853",
+     "citat": "Bekendtgørelse af lov om køb"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "org-ankenaevnet-for-forsikring",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Søgeside med fritekstsøgning og filtre; hver kendelse er en HTML-side. Nævnet oplyser, at databasen rummer mere end 45.000 afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://ankeforsikring.dk/kendelser",
+     "citat": "Fritekstsøgning: Du kan søge på kendelsesnummer, emneord, selskab, forsikringstype og resumé."
+    },
+    {
+     "url": "https://www.ankeforsikring.dk/",
+     "citat": "Vi har mere end 45.000 afgørelser i vores database."
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-forsikring",
+   "felt": "identifikatorer",
+   "andet": "Kendelser nummereres med sagsnummer, fx sag nr. 101759 (kendelse af 19/2/2025); ældre kendelser henvises til med numre som 86.900.",
+   "belaeg": [
+    {
+     "url": "https://ankeforsikring.dk/adm-ankenaevnet/Sider/viewdoc.aspx?CN=101759",
+     "citat": "Den 19. februar 2025 blev i sag nr. 101759"
+    },
+    {
+     "url": "https://ankeforsikring.dk/adm-ankenaevnet/Sider/viewdoc.aspx?CN=101759",
+     "citat": "Der henvises til tidligere kendelser 86.900 samt 81.211."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Byggeriets Ankenævn: forsiden og menuen viser ingen kendelsesdatabase; ikke fundet. Ingen af de besøgte sider har vilkår for genbrug. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant dom-soe-og-handelsretten|domstolsproevelse|ombud-forbrugerombudsmanden (baerer-ikke: § 225, stk. 2, nr. 3, er værneting, ikke prøvelse af ombudsmandens afgørelser)."
+}

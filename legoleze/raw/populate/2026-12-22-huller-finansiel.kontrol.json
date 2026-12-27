@@ -1,0 +1,245 @@
+[
+ {
+  "hvor": "org-danmarks-nationalbank.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.nationalbanken.dk/da/om-os/hvad-siger-loven",
+    "status": "ok",
+    "andel": 0.96
+   }
+  ]
+ },
+ {
+  "hvor": "org-danmarks-nationalbank.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.nationalbanken.dk/en/frequently-asked-questions/questions-about-us",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "41648",
+   "DocumentTitle": "Lov om Danmarks Nationalbank (* 1) ",
+   "Year": "1936",
+   "DiesSigni": "1936-04-07",
+   "Status": "Valid",
+   "Number": "116",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "41648",
+   "DocumentTitle": "Lov om Danmarks Nationalbank (* 1) ",
+   "Year": "1936",
+   "DiesSigni": "1936-04-07",
+   "Status": "Valid",
+   "Number": "116",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "41648",
+   "DocumentTitle": "Lov om Danmarks Nationalbank (* 1) ",
+   "Year": "1936",
+   "DiesSigni": "1936-04-07",
+   "Status": "Valid",
+   "Number": "116",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-danmarks-nationalbank.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "41648",
+   "DocumentTitle": "Lov om Danmarks Nationalbank (* 1) ",
+   "Year": "1936",
+   "DiesSigni": "1936-04-07",
+   "Status": "Valid",
+   "Number": "116",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/1936/116",
+   "lovtidende": "LOV nr. 116 af 07/04/1936"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1936/116",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-danmarks-nationalbank|hjemmel_for|org-danmarks-nationalbank",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.nationalbanken.dk/da/om-os/hvad-siger-loven",
+    "status": "ok",
+    "andel": 0.96
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-forbrugerklageloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant lov-restrukturering-og-afvikling|hjemmel_for|org-finansiel-stabilitet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse org-finansiel-stabilitet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-lovsamling.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-lovsamling.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,269 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-familieretshuset",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporter og rapporter om det familieretlige system ligger som PDF; nyheder som HTML-sider.",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+     "citat": "Du kan se Familieretshusets årsrapporter her."
+    },
+    {
+     "url": "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+     "citat": "Rapporten for 2025 (PDF)."
+    },
+    {
+     "url": "https://familieretshuset.dk/nyheder/",
+     "citat": "Ved årsskiftet ændres en række bidragssatser og gebyrtakster for det kommende år."
+    }
+   ]
+  },
+  {
+   "id": "sty-familieretshuset",
+   "felt": "opdatering",
+   "frekvens": "årsrapport hvert år",
+   "versionshistorik": "årsrapporter fra 2007; før 2019 er de fra Statsforvaltningen",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+     "citat": "Familieretshuset udarbejder hvert år en årsrapport."
+    },
+    {
+     "url": "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+     "citat": "2007 - årsrapport fra Statsforvaltningerne"
+    },
+    {
+     "url": "https://familieretshuset.dk/om-familieretshuset/aarsrapporter/",
+     "citat": "Årsrapporter fra før 2019 er fra Statsforvaltningen, som blev nedlagt per 31. marts 2019"
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelser kan søges på hjemmesiden (over 14.000 siden 1988); årsberetninger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/aktuel-info/",
+     "citat": "Indsigelse mod at hæfte for op til 8.000 kr. af korttransaktion, der blev godkendt med MitID."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Via hjemmesiden er der adgang til at søge i de over 14.000 afgørelser, som Ankenævnet har truffet siden 1988."
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "licens",
+   "tekst": "»© 2026 Det finansielle ankenævn. Alle rettigheder forbeholdes.«",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/",
+     "citat": "Det finansielle ankenævn. Alle rettigheder forbeholdes."
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "over 14.000 afgørelser siden 1988",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/nyhedsbrev/",
+     "citat": "Ved tilmelding til nyhedsbrevet vil du løbende modtage oplysning om nye afgørelser fra Ankenævnet."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Via hjemmesiden er der adgang til at søge i de over 14.000 afgørelser, som Ankenævnet har truffet siden 1988."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "over 14.000 afgørelser siden 1988; årsberetninger for pengeinstitutter 1988-2018, realkredit 1992-2018 og investeringsfonde 2002-2018, fra 2019 samlet",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/nyhedsbrev/",
+     "citat": "Ved tilmelding til nyhedsbrevet vil du løbende modtage oplysning om nye afgørelser fra Ankenævnet."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Via hjemmesiden er der adgang til at søge i de over 14.000 afgørelser, som Ankenævnet har truffet siden 1988."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Årsberetninger i tiden 1988-2018 for pengeinstitutter, i tiden 1992-2018 for realkreditinstitutter og i tiden 2002-2018 for investeringsfonde kan findes på hjemmesiden."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Årsberetninger fra 2019 omhandlende pengeinstitutter, realkreditinstitutter og investeringsfonde er nu samlet i årsberetninger under Det finansielle ankenævn."
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigten over afgørelser (klageemne og ledetekst) er en HTML-side; selve afgørelserne hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/afgoerelser-fra-ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Her finder du alle afgørelser fra Ankenævnet for Fondsmæglerselskaber."
+    },
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/afgoerelser-fra-ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Spørgsmål om rentegodtgørelse i forbindelse med salg af Difko-anparter."
+    },
+    {
+     "url": "https://fanke.dk/media/i5enyngf/3432025.pdf",
+     "citat": "Klage over sekretariatets afvisning af at behandle en klage over et aktieselskab, der er registreret som investeringsrådgiver hos Finanstilsynet."
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "licens",
+   "tekst": "»© 2026 Ankenævnet for Fondsmæglerselskaber. Alle rettigheder forbeholdes.«",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Ankenævnet for Fondsmæglerselskaber. Alle rettigheder forbeholdes."
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "opdatering",
+   "frekvens": "seneste afgørelser på listen: 22. januar 2026 og 12. februar 2025",
+   "versionshistorik": "samtlige afgørelser fra 2004, hvor nævnet blev oprettet, og frem",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "samtlige afgørelser fra Ankenævnet fra 2004, hvor Ankenævnet blev oprettet, og frem til i dag."
+    },
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/afgoerelser-fra-ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Afgørelse pr. 22. januar 2026"
+    },
+    {
+     "url": "https://www.fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/afgoerelser-fra-ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Afgørelse pr. 12. februar 2025"
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-lovsamling",
+   "felt": "opdatering",
+   "frekvens": "løbende; lovsamlingens forside: »Senest opdateret 05-01-2026«",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden",
+     "citat": "Indholdet på Finanstilsynets hjemmeside opdateres løbende"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+     "citat": "Senest opdateret 05-01-2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Samlet arkiv på siden »Inspektionsredegørelser og afgørelser«; de enkelte reaktioner er HTML-sider.",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser",
+     "citat": "Her finder du et samlet arkiv med Finanstilsynets inspektionsredegørelser og tilsynsreaktioner."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/dec/paatale-til-widex-dk-as-vedroerende-ulovlig-forsikringsvirksomhed",
+     "citat": "Widex DK A/S modtager en påtale for at have udøvet forsikringsvirksomhed uden tilladelse."
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "opdatering",
+   "frekvens": "løbende; fx afgørelse af 9. december 2026",
+   "versionshistorik": "sitemap har sider i arkivet under år 1984 og frem",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden",
+     "citat": "Indholdet på Finanstilsynets hjemmeside opdateres løbende"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/dec/paatale-til-widex-dk-as-vedroerende-ulovlig-forsikringsvirksomhed",
+     "citat": "Finanstilsynet har den 9. december 2026 truffet afgørelse om, at Widex DK A/S"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/sitemap.xml",
+     "citat": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/1984/sep/lbs-mv-53-a-stk-1-id938"
+    }
+   ]
+  },
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Inspektionsredegørelser og tilsynsreaktioner i et samlet arkiv med HTML-sider; nogle afgørelser findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser",
+     "citat": "Her finder du et samlet arkiv med Finanstilsynets inspektionsredegørelser og tilsynsreaktioner."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/dec/paatale-til-widex-dk-as-vedroerende-ulovlig-forsikringsvirksomhed",
+     "citat": "Widex DK A/S modtager en påtale for at have udøvet forsikringsvirksomhed uden tilladelse."
+    },
+    {
+     "url": "https://cdn.finanstilsynet.dk/finanstilsynet/media/12407/PbudDanskeBank_041023.pdf",
+     "citat": "Påbud for overtrædelse af kreditaftalelovens § 7 c, stk. 1, jf. § 43, stk. 1, i lov om finansiel virksomhed"
+    }
+   ]
+  },
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "arkivet over redegørelser og reaktioner har sider i sitemap under år 1984 og frem",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden",
+     "citat": "Indholdet på Finanstilsynets hjemmeside opdateres løbende"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/sitemap.xml",
+     "citat": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/1984/sep/lbs-mv-53-a-stk-1-id938"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Tilsynsreaktioner: hvidvasklovens § 55, stk. 2 (LBK 433/2026) siger, at offentliggjorte reaktioner forbliver på Finanstilsynets hjemmeside i mindst 5 år; udeladt af versionshistorik, fordi citatet ikke er fra kildens egen side. Den gamle påstand om fjernede reaktioner/pdf-arkiv har intet belæg.\nFjernet ved fletningen (trin 2): kilde-fln-aarsrapporter.licens; dommen er delvist: citaterne er fra Hjemrejsestyrelsens og departementets rapporter, ikke Flygtningenævnets."
+}

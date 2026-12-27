@@ -1,0 +1,101 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-huslejenaevn-dk",
+   "beskrivelse": "Social- og Boligstyrelsen har udviklet og driver webstedet huslejenaevn.dk.",
+   "belaeg": [
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+     "citat": "Webstedet huslejenaevn.dk er udviklet og drevet af Social- og Boligstyrelsen."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-almen-udlejning",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/977",
+   "lovtidende": "BEK nr. 977 af 21/08/2024 (i kraft 1/9/2024), ændret ved BEK nr. 848 af 18/06/2025 (i kraft 1/7/2025)",
+   "andet": "BEK nr. 977 ophævede BEK nr. 1360 af 28/11/2018 (§ 43, stk. 2). BEK nr. 848/2025 ændrer bl.a. § 15, stk. 1, så den henviser til § 47 i ældreloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/977",
+     "citat": "§ 43. Bekendtgørelsen træder i kraft den 1. september 2024. Stk. 2. Bekendtgørelse nr. 1360 af 28. november 2018 om udlejning af almene boliger m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/848",
+     "citat": "I bekendtgørelse nr. 977 af 21. august 2024 om udlejning af almene boliger m.v. foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/848",
+     "citat": "I § 15, stk. 1, ændres »§ 192 i lov om social service« til: »§ 47 i ældreloven«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/848",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2025."
+    }
+   ]
+  },
+  {
+   "id": "bek-almen-drift",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "lovtidende": "BEK nr. 1642 af 07/12/2023 (i kraft 1/1/2024), ændret ved BEK nr. 934 af 26/06/2025 (i kraft 1/7/2025)",
+   "andet": "BEK nr. 1642 ophævede BEK nr. 70 af 26/01/2018 (§ 133, stk. 2). BL modtog den 25/3/2025 et udkast til bekendtgørelse om ændring af driftsbekendtgørelsen i høring. BEK nr. 734/2026 er en bekendtgørelse om bidrag til forbedringsarbejder ved fortætning med nye almene boliger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "§ 133. Bekendtgørelsen træder i kraft den 1. januar 2024. Stk. 2. Bekendtgørelse nr. 70 af 26. januar 2018 om drift af almene boliger m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/934",
+     "citat": "I bekendtgørelse nr. 1642 af 7. december 2023 om drift af almene boliger m.v. foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/934",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. juli 2025."
+    },
+    {
+     "url": "https://bl.dk/media/y1qhp0wy/20250423-hoeringssvar-hoering-over-udkast-til-bekendtgoerelse-om-aendring-af-bekendtgoerelse-om-drift-af-almene-boliger-mv.pdf",
+     "citat": "BL – Danmarks Almene Boliger har den 25. marts 2025 modtaget høring over udkast til bekendtgørelse om ændring af bekendtgørelse om drift af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/734",
+     "citat": "Bekendtgørelse om bidrag til forbedringsarbejder ved fortætning med nye almene boliger"
+    }
+   ]
+  },
+  {
+   "id": "naevn-tilstandsrapporter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "Nævnet kan ved klager over en tilstandsrapport tilkende klageren en erstatning (§ 20, stk. 2). Afgørelserne kan ikke indbringes for anden administrativ myndighed (§ 22). Loven træder i kraft 1/1/2027."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klagenævnet for Tilstandsrapporter kan ved klager over en tilstandsrapport tilkende klageren en erstatning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Afgørelser truffet af Klagenævnet for Tilstandsrapporter kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 29. Loven træder i kraft den 1. januar 2027."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ingen nye noder. Kanten lov-almenboligloven|henviser_til|eu-dec-2012-21 (sandsynlig) bygger på forarbejder; de nyeste forarbejder (L 18 af 25/6/2026 og L 86 af 5/11/2026) bygger i stedet på afgørelse (EU) 2025/2630. Der er ikke leveret en tilsvarende kant til eu-dec-2025-2630, fordi lovteksten ikke henviser til afgørelsen. Noten på naevn-tilstandsrapporter om, hvem der behandler klager over rapporter fra før 1/7/2028, strider mod LOV 1273/2026 § 30, stk. 3 (se forslag). Afsnittet uafklarede_konflikter om Social- og Boligstyrelsen og om parallelsamfund kan ajourføres efter forslagene."
+}

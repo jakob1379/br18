@@ -1,0 +1,101 @@
+[
+ {
+  "emne": "Endelighed af Klagenævnet for Specialundervisnings afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Ingen officiel tekst, der kunne åbnes, siger, om nævnets afgørelser er endelige administrativt eller kan indbringes for domstolene. Gennemsøgt 2026-12-22 og 2026-12-23 uden træf: folkeskoleloven (LBK 870/2026) § 51-51 c, BEK 998/2014, BEK 693/2014, STU-loven (LBK 983/2026) § 12, lov om specialundervisning for voksne (LBK 118/2025) § 7 a, lovforslag L 108 (2004-05), L 196 (2006-07), L 152 (2011-12) og L 213 (2012-13), nævnets sider på ast.dk og årsrapport 2024 og 2025. Årsrapport 2025 siger kun, at afgørelsen er bindende for kommunen, og at kommunen ikke er part. § 51, stk. 2, afskærer klage til højere myndighed over kommunalbestyrelsens afgørelser, ikke over nævnets. Afgøres kun af folketingssvaret BUU spm. 459/461 (samling 2019-20; ft.dk svarede 403 den 2026-12-22) eller af et svar fra nævnets sekretariat.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/870",
+   "https://www.retsinformation.dk/eli/lta/2014/998",
+   "https://www.retsinformation.dk/eli/lta/2014/693",
+   "https://www.retsinformation.dk/eli/lta/2026/983",
+   "https://www.retsinformation.dk/eli/lta/2025/118",
+   "https://www.retsinformation.dk/eli/ft/200422L00108",
+   "https://www.retsinformation.dk/eli/ft/201112L00152",
+   "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+   "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/spoergsmaal-og-svar-til-foraeldre",
+   "https://www.ast.dk/for-myndigheder/publikationer/2026/feb/klagenaevnet-for-specialundervisnings-aarsrapport-2025"
+  ],
+  "begrundelse": "Love, bekendtgørelser og forarbejder søgt med populate.py tekst; nævnets undersider og årsrapport 2025 læst. Websøgning var ikke mulig (kvoten opbrugt)."
+ },
+ {
+  "emne": "Bemyndigelse af STUK til tilsyn og afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-stuk.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Bemyndigelsen (BEK 1210/2025 § 1, stk. 1) er på plads, og tilsynsberetningen for 2025 viser, at STUK giver påbud og træffer afgørelser i tilsyn med frie grundskoler og gymnasier. Åbent er kun en samling af afgørelserne: stukuvm.dk's sitemap (540 adresser, 2026-12-23) og tilsynssiderne viser ingen. Fundet er kun enkelte nyheder om afgørelser fra 2018-2019 (DIA Privatskole, Al Quds Skole, Selam Privatskole) uden selve afgørelsen som fil. Øvrige afgørelser omtales uden skolens navn i beretningen; de kan kun fås ved aktindsigt, eller hvis STUK opretter en samling.",
+  "kilder": [
+   "https://stukuvm.dk/tilsyn/",
+   "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+   "https://stukuvm.dk/tilsyn/vaerd-at-vide-om-stuk-s-tilsyn/",
+   "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+   "https://stukuvm.dk/om-styrelsen/aktuelt/2018/september/180926-afgoerelse-vedroerende-dia-privatskole/",
+   "https://stukuvm.dk/om-styrelsen/aktuelt/2019/januar/190129-afgoerelse-vedroerende-selam-privatskole/",
+   "https://stukuvm.dk/om-styrelsen/aktuelt/2019/januar/190111-afgoerelse-vedroerende-al-quds-skole/",
+   "https://www.retsinformation.dk/eli/lta/2026/700",
+   "https://www.retsinformation.dk/eli/lta/2026/624"
+  ],
+  "begrundelse": "Sitemap, tilsynssider, tilsynsberetning 2025 og nyheder om enkeltsager læst; friskolelovens og gymnasielovens påbudsregler slået op. Ingen samling fundet."
+ },
+ {
+  "emne": "Licens og vilkår for K-meddelelser og STUK-tilsynsberetninger",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Der er ingen vilkårstekst at citere: Siden 'Om hjemmesiden' på stukuvm.dk handler kun om formål, tilgængelighed, persondata og cookies, og siderne om ministeriets hjemmesider på uvm.dk nævner ikke ophavsret eller genbrug. På ast.dk giver sitemappet ingen side om vilkår eller ophavsret. Tilsynsberetning 2025, tilsynsplan 2026, K-meddelelse nr. 49 og nævnets årsrapport 2025 har heller ingen bemærkning om gengivelse (kontrolleret 2026-12-23). Afgøres kun af et svar fra Ankestyrelsen og STUK, eller af en beslutning om, at registry'ets regel om ophavsretslovens § 9 også skal bruges på disse dokumenter.",
+  "kilder": [
+   "https://stukuvm.dk/om-styrelsen/hjemmesiden/om-hjemmesiden/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+   "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+   "https://www.ast.dk/om-ankestyrelsen",
+   "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet"
+  ],
+  "begrundelse": "Begge sitemaps gennemsøgt, hjemmesidesiderne læst og fire PDF'er søgt for ophavsret, eftertryk og kildeangivelse. Siden findes ikke."
+ },
+ {
+  "emne": "Kvalifikationsnævnet (BEK 447/2007)",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-kvalifikationsnaevnet.hjemmel",
+   "bek-kvalifikationsnaevnet.dokumenttyper",
+   "bek-kvalifikationsnaevnet.url",
+   "bek-kvalifikationsnaevnet.identifikatorer",
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|bek-kvalifikationsnaevnet",
+   "kant lov-vurdering-af-udenlandske-uddannelseskvalifikationer|hjemmel_for|bek-kvalifikationsnaevnet",
+   "kant bek-kvalifikationsnaevnet|hjemmel_for|naevn-kvalifikationsnaevnet"
+  ],
+  "daekket_af": [
+   "naevn-kvalifikationsnaevnet",
+   "lov-vurdering-af-udenlandske-uddannelseskvalifikationer",
+   "lov-vurdering-af-udenlandske-uddannelseskvalifikationer|hjemmel_for|naevn-kvalifikationsnaevnet",
+   "naevn-kvalifikationsnaevnet|klageinstans|org-universiteterne"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2014/579",
+   "https://www.retsinformation.dk/eli/lta/2007/447",
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/",
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/"
+  ],
+  "begrundelse": "Opgave og hjemmel står i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk; nævn og lov findes nu i registry'et, og bekendtgørelsen er leveret som node.",
+  "ny_beskrivelse": "Nævnet, loven og BEK 447/2007 er noder. Bekendtgørelsens tekst er tom på Retsinformation (kun metadata), så dens hjemmel og dokumenttyper er kun sandsynlige; opgaven er læst i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk. Åbent: bekendtgørelsens egen ordlyd og en nutidig kilde til nævnets ressort (2026-12-23)."
+ },
+ {
+  "emne": "Frie grundskolers tilsyn: tilsynsførende og statens tilsyn",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fakta er på plads: lov-friskoleloven|hjemmel_for|sty-stuk og lov-gymnasieloven|hjemmel_for|sty-stuk bærer statens tilsyn, og noten på lov-friskoleloven beskriver de certificerede tilsynsførende (§§ 9-9 d). Åbent er alene et valg: om registry'et skal have samlenoder for frie grundskoler og gymnasier (som org-universiteterne og kommune-alle), så tilsynskanterne kan oprettes.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/700",
+   "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf"
+  ],
+  "begrundelse": "Konvention: om skolerne skal være en samlenode, er et valg for registry'et, ikke et faktum, en kilde kan afgøre."
+ }
+]

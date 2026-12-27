@@ -1,0 +1,90 @@
+[
+ {
+  "hvor": "raad-socialt-udsatte.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "raad-socialt-udsatte.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "raad-socialt-udsatte.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.identifikatorer",
+  "dom": "delvist",
+  "grund": "ELI bæres af URL'en; LBK-nummer og 01/07/2026 står kun som metadata, og Lovtidende-datoen er 2026-07-10."
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|raad-socialt-udsatte",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|fond-den-sociale-investeringsfond",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|lov-den-sociale-investeringsfond",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-den-sociale-investeringsfond|hjemmel_for|fond-den-sociale-investeringsfond",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-social|tilsyn|fond-den-sociale-investeringsfond",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|lov-socialtilsynsloven",
+  "dom": "delvist",
+  "grund": "Lovforslaget er fremsat af socialministeren; ressort for socialtilsynsloven vises ikke direkte, kun for socialområdet generelt."
+ }
+]

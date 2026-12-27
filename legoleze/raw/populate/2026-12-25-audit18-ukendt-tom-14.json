@@ -1,0 +1,409 @@
+{
+ "omraade": "audit18-ukendt-tom-14",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-pandektes",
+   "felt": "url",
+   "vaerdi": "https://pandektes.com/",
+   "belaeg": [
+    {
+     "url": "https://pandektes.com/terms-of-service",
+     "citat": "Pandektes ApS Langebrogade 3F, 3 1411 København K VAT DK 43620002"
+    },
+    {
+     "url": "https://pandektes.com/",
+     "citat": "Join 500+ organizations using Pandektes."
+    }
+   ]
+  },
+  {
+   "id": "org-pandektes",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "betalingsmur"
+   ],
+   "note": "Brug af platformen kræver aftale og licensbetaling; studerende kan bruge produkterne gratis. Virksomheden tilbyder også adgang via et API.",
+   "belaeg": [
+    {
+     "url": "https://pandektes.com/terms-of-service",
+     "citat": "Upon entering into the Agreement and paying the Licensing Fee, the Licensee acquires a non-transferable and non-exclusive right to use the Product in accordance with the Agreement."
+    },
+    {
+     "url": "https://pandektes.com/terms-of-service",
+     "citat": "Agreements with Students regarding the free use of Pandektes ApS products is exclusively governed by these Terms of Service."
+    },
+    {
+     "url": "https://pandektes.com/",
+     "citat": "You can bring Pandektes’ legal data and research capabilities directly into your own products and workflows through our API."
+    }
+   ]
+  },
+  {
+   "id": "org-pandektes",
+   "felt": "opdatering",
+   "frekvens": "Nye juridiske data tilføjes dagligt (virksomhedens egen oplysning).",
+   "versionshistorik": "Hver bestemmelse føres i versioner med datoer.",
+   "belaeg": [
+    {
+     "url": "https://pandektes.com/",
+     "citat": "New legal data is added daily, keeping your research up to date."
+    },
+    {
+     "url": "https://pandektes.com/product/legal-database",
+     "citat": "Every version of each provision, with its dates."
+    }
+   ]
+  },
+  {
+   "id": "org-raadet-for-sikker-trafik",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Faktaark, analyser og undersøgelser er listet på hjemmesiden og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/",
+     "citat": "Herunder kan du se et udvalg af vores faktaark, analyser og undersøgelser. Cykelhjelm Cykelhjelmsrapport 2025 Cykelhjelmsrapport 2024"
+    },
+    {
+     "url": "https://sikkertrafik.dk/media/efilmv0s/selerapport-2024.pdf",
+     "citat": "Rådet for Sikker Trafik Januar 2026 Selerapport Brug af sikkerhedssele 2024"
+    }
+   ]
+  },
+  {
+   "id": "org-raadet-for-sikker-trafik",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 24198030; EAN-nr. 5790002194238",
+   "belaeg": [
+    {
+     "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+     "citat": "Rådet for Sikker Trafik Lersø Parkallé 111 2100 København Ø info@sikkertrafik.dk Tlf. 39 16 39 39 CVR 24198030 EAN 5790002194238"
+    }
+   ]
+  },
+  {
+   "id": "org-rigsarkivet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Vejledninger til samlingerne kan læses på hjemmesiden.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsarkivet.dk/vejledning/rigsarkivets-vejledninger-a-z/",
+     "citat": "Rigsarkivets vejledninger A-Z Se her en samlet oversigt over alle vejledninger. Vejledninger A-K Adoptionssager – Kom godt i gang!"
+    }
+   ]
+  },
+  {
+   "id": "org-rigsarkivet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 60208212; EAN-nr. 5798000794382",
+   "belaeg": [
+    {
+     "url": "https://www.rigsarkivet.dk/om-os/",
+     "citat": "Rigsarkivet Kalvebod Brygge 34 1560 København V CVR-nr. 60208212 EAN-nr. 5798000794382"
+    }
+   ]
+  },
+  {
+   "id": "org-team-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udgivelserne er listet på hjemmesiden; bl.a. årsberetningen kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.teamdanmark.dk/presse/udgivelser",
+     "citat": "Evaluering af netværk i Team Danmarks forskningsprogram Evaluering af Team Danmarks seks forskningsnetværk, som blev etableret i 2020"
+    },
+    {
+     "url": "https://www.teamdanmark.dk/media/sknmgfoj/aarsberetning-2025-final.pdf",
+     "citat": "ÅRSBERETNING 2025 VI STÅR BAG DE DANSKE ATLETER"
+    }
+   ]
+  },
+  {
+   "id": "org-team-danmark",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 79 16 27 28",
+   "belaeg": [
+    {
+     "url": "https://www.teamdanmark.dk/media/515fjnu0/privatlivspolitik-modtagere-af-nyhedsmail-oktober-2026.pdf",
+     "citat": "Team Danmark CVR-nummer 79 16 27 28 Idrættens Hus Brøndby Stadion 20 2605 Brøndby"
+    }
+   ]
+  },
+  {
+   "id": "org-team-danmark",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Udgivelsesoversigten kan filtreres på årene 2013-2026.",
+   "belaeg": [
+    {
+     "url": "https://www.teamdanmark.dk/presse/udgivelser",
+     "citat": "Udgivelser Filtrer efter: Se alle 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013"
+    }
+   ]
+  },
+  {
+   "id": "org-tv2-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rapporter og selskabsmeddelelser er listet på koncernens hjemmeside; bl.a. halvårsrapporten kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://tv2danmark.dk/organisation/rapporter-og-selskabsmeddelelser/",
+     "citat": "28. oktober 2026 Kvartalsrapport 3. kvartal 2026 Åbn dokument → Pressemeddelelse → 26. august 2026 Halvårsrapport 2026 Åbn dokument →"
+    },
+    {
+     "url": "https://tv2danmark.dk/media/dlkfyhj4/tv_2_halvaarsrapport_260826_-_.pdf",
+     "citat": "TV 2 Danmark A/S Odense, den 26. august 2026 HALVÅRSRAPPORT FOR 1. HALVÅR 2026"
+    }
+   ]
+  },
+  {
+   "id": "org-tv2-danmark",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 10 41 34 94",
+   "belaeg": [
+    {
+     "url": "https://tv2danmark.dk/",
+     "citat": "TV 2 Danmark A/S Rugårdsvej 25 5000 Odense C Telefon: +45 65 91 91 91 CVR: 10 41 34 94"
+    }
+   ]
+  },
+  {
+   "id": "org-tv2-danmark",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Oversigten over rapporter og selskabsmeddelelser kan filtreres på årene 2020-2026.",
+   "belaeg": [
+    {
+     "url": "https://tv2danmark.dk/organisation/rapporter-og-selskabsmeddelelser/",
+     "citat": "Rapporter og selskabsmeddelelser Filter efter år: Vælg år: Alle år 2026 2025 2024 2023 2022 2021 2020"
+    }
+   ]
+  },
+  {
+   "id": "org-vive",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 23 15 51 17; EAN-nr. 5798000354845",
+   "belaeg": [
+    {
+     "url": "https://www.vive.dk/da/om-vive/",
+     "citat": "Mail: vive@vive.dk EAN: 5798000354845 CVR: 23 15 51 17"
+    }
+   ]
+  },
+  {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigt over afgørelser om institutionsakkreditering på hjemmesiden; afgørelsesbreve og rapporter kan hentes fra afgørelsesbasen; årsberetninger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://akkrediteringsraadet.dk/database/status-institutionsakkrediteringer/",
+     "citat": "Status over institutionsakkrediteringer I oversigten nedenfor vises for hver videregående uddannelsesinstitution Akkrediteringsrådets seneste afgørelse"
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/database/",
+     "citat": "Ud for hver enkelt institution eller uddannelse, der vises i søgeresultatet, vil du kunne downloade Akkrediteringsrådets afgørelsesbrev og den tilhørende akkrediteringsrapport."
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/wp-content/filer/Aarsberetning_2025_endelig.pdf",
+     "citat": "Akkrediteringsrådet Årsberetning 2025 Akkrediteringsrådets Årsberetning 2025 © Akkrediteringsrådet 2026"
+    }
+   ]
+  },
+  {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "identifikatorer",
+   "andet": "Rådets hjemmeside angiver EAN-nr. 5798000433212 og CVR-nr. 34042012; det er Uddannelses- og Forskningsstyrelsens numre.",
+   "belaeg": [
+    {
+     "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+     "citat": "council@ufm.dk 72 31 78 00 EAN: 5798000433212 CVR: 34042012"
+    },
+    {
+     "url": "https://ufsn.dk/om-os/om-styrelsen/kontakt/",
+     "citat": "Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsen skal sendes til: EAN-nummer: 5798000433212 (Styrelsens almindelige drift)"
+    },
+    {
+     "url": "https://ufsn.dk/om-os/om-styrelsen/kontakt/",
+     "citat": "CVR-nummer: 34042012 Elektroniske fakturaer til Uddannelses- og Forskningsstyrelsens It"
+    }
+   ]
+  },
+  {
+   "id": "raad-akkrediteringsraadet",
+   "felt": "opdatering",
+   "frekvens": "Oversigten over institutionsakkrediteringer opdateres, når rådet træffer nye afgørelser; årsberetningen udgives hvert år.",
+   "versionshistorik": "Årsberetninger fra 2010/2011 til 2025 kan hentes på rådets hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://akkrediteringsraadet.dk/database/status-institutionsakkrediteringer/",
+     "citat": "Oversigten er opdelt efter institutionstype og opdateres, når Akkrediteringsrådet træffer nye afgørelser"
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+     "citat": "Rådet udgiver hvert år en beretning om rådets aktiviteter i det forgangne år."
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+     "citat": "Akkrediteringsrådets årsberetning 2012 (pdf) Akkrediteringsrådet årsberetning 2010/2011 (pdf)"
+    },
+    {
+     "url": "https://akkrediteringsraadet.dk/raadet-og-dets-arbejde/",
+     "citat": "Akkrediteringsrådets årsberetninger kan downloades her: Akkrediteringsrådets årsberetning 2025 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "raad-aldersvenligt-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Videnspapirer er listet på rådets side og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://aldersvenligt.dk/raadet/",
+     "citat": "Som led i rådets arbejde er der udarbejdet en række videnspapirer, der samler centrale nøgletal og viden på udvalgte områder."
+    },
+    {
+     "url": "https://aldersvenligt.dk/raadet/",
+     "citat": "Du finder videnspapirerne her: Alderisme Arbejdsmarkedet Boligforhold Den demografiske udvikling"
+    },
+    {
+     "url": "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf",
+     "citat": "Enhed Rådet for et aldersvenligt Danmark Dato 22-11-2025 Alderisme"
+    }
+   ]
+  },
+  {
+   "id": "raad-arbejdsmiljoeraadet",
+   "felt": "url",
+   "vaerdi": "https://www.amr.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.amr.dk/",
+     "citat": "Historisk hjemmeside Arbejdsmiljørådet er nedlagt Regeringen har nedlagt Arbejdsmiljørådet."
+    },
+    {
+     "url": "https://www.amr.dk/om-arbejdsmiljoeraadet",
+     "citat": "Arbejdsmiljørådet Landskronagade 33 2100 København Ø Telefon: 72 20 85 17 E-mail: post@amr.dk"
+    }
+   ]
+  },
+  {
+   "id": "raad-arbejdsmiljoeraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Den historiske hjemmeside har sider om rådets arbejde og henviser til mødereferater og årsberetninger; bl.a. årsberetningen 2020 er en PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.amr.dk/om-arbejdsmiljoeraadet",
+     "citat": "Arbejdsmiljørådet afholder fire ordinære møder om året. Læs mere om møderne og se mødereferaterne Årsberetninger Arbejdsmiljørådet udarbejder hvert år en årsberetning."
+    },
+    {
+     "url": "https://amr.dk/media/18594/aarsberetning-2020.pdf",
+     "citat": "Arbejdsmiljørådets årsberetning 2020 Udgivet af Arbejdsmiljørådet 2021"
+    }
+   ]
+  },
+  {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Dagsordener, referater og bilag fra møderne er listet pr. år på hjemmesiden og kan bl.a. hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+     "citat": "Her finder du materiale fra møderne i Danmarks Erhvervsfremmebestyrelse."
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+     "citat": "Referat fra skriftlig procedure den 30. november-8. december 2026 (pdf) Bilag 1.1 - Cover - Lokale og tværgående turismeprojekter 2026 (pdf)"
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-02/Bilag-11.1---Cover---Ny-forretningsorden-a.pdf",
+     "citat": "Punkt 11 Cover – Ny forretningsorden Formål Bestyrelsen skal godkende en justeret forretningsorden"
+    }
+   ]
+  },
+  {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "felt": "opdatering",
+   "frekvens": "Mødematerialet offentliggøres løbende.",
+   "versionshistorik": "Mødemateriale fra december 2018 og frem.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+     "citat": "Her finder du dagsordener, referater og bilag fra bestyrelsens møder i 2026. Materialet offentliggøres løbende."
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+     "citat": "Dagsordener, referater og bilag fra bestyrelsens møder i 2019 Bestyrelsesmøde i 2018 Dagsorden, referat og bilag fra bestyrelsens møde i december 2018"
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-tegnsprogsraad",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Forretningsordenen kan hentes som PDF fra rådets side.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+     "citat": "Forretningsorden Forretningsordenen for Dansk Tegnsprogsråd findes her"
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+     "citat": "Forretningsorden for Dansk Tegnsprogsråd § 1 Formålet med Dansk Tegnsprogsråd"
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-tegnsprogsraad",
+   "felt": "opdatering",
+   "frekvens": "Ifølge forretningsordenen offentliggøres mødereferater efter godkendelse på det følgende møde; rådet mødes 2-4 gange om året.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+     "citat": "Den formelle godkendelse af referatet sker på det efterfølgende rådsmøde. Herefter offentliggøres referatet på dsn.dk/tegnsprog."
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf",
+     "citat": "Møder i Dansk Tegnsprogsråd • Rådet mødes 2-4 gange om året."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Teksten om Dansk Tegnsprogsråd siger nu, at reglen står i forretningsordenen."
+}

@@ -1,0 +1,121 @@
+[
+ {
+  "hvor": "rettelse kilde-statstidende.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ownr.dk/statstidende",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-videreanvendelsesloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1764",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-build-aau.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/ovrige-bestemmelser/28/brv/sbi_anvisning/sbi_anvisninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.akademisk.dk/sites/akademisk.dk/public/downloads/SBi_anvisning_271_till%C3%A6g_2025_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-molio.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://molio.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-tekniq.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/om-tekniq/kontakt-og-sikker-mail/privatlivspolitik/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lei.bloomberg.com/leis/view/549300GNK5FY4SJFRK18",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lei.bloomberg.com/leis/view/549300GNK5FY4SJFRK18",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eulerpool.com/cs/podniky/DK/TEKNIQ%20Arbejdsgiverne%20-%20Industri%20&%20Installation,Glostrup,26349842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-teknologisk-institut.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.teknologisk.dk/_/media/97345%5FGuide%20til%20CE%2Dm%E6rkning.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.teknologisk.dk/_/media/34676%5FCertificeringsordninger%20%28DK%29.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

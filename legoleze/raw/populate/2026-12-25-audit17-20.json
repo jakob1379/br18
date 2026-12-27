@@ -1,0 +1,1174 @@
+{
+ "omraade": "audit17-20",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-br18-brandvejledninger",
+   "type": "henviser_til",
+   "to": "bek-certificering",
+   "beskrivelse": "Kapitel 1 i brandvejledningen (Generelt om sikkerhed ved brand) henviser til bekendtgørelsen om certificeringsordninger. Vejledningen om certificering af statikere og brandrådgivere (version 22/01/2024) er i overensstemmelse med BEK nr. 1693 af 12/12/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "Bygningsreglementets vejledning til kapitel 5 - Brand Kapitel 1: Generelt om sikkerhed ved brand"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet angiver tre niveauer af kompetencer, som en certificeret brandrådgiver kan blive certificeret til."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+     "citat": "Vejledningen er opdateret, således at denne vejledning er i overensstemmelse med bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, bek. nr. 1693 af 12. december 2023."
+    }
+   ]
+  },
+  {
+   "from": "bek-certificering",
+   "type": "hjemmel_for",
+   "to": "org-certificeringsorganer",
+   "beskrivelse": "Certificeringsordningen administreres af akkrediterede certificeringsorganer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Personer, der tilknyttes, medvirker eller inddrages i byggearbejder som certificerede statikere eller brandrådgivere i medfør af bekendtgørelse om bygningsreglement 2018 skal være certificeret af et akkrediteret certificeringsorgan i henhold til denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024"
+    }
+   ]
+  },
+  {
+   "from": "bek-sbst-opgaver",
+   "type": "hjemmel_for",
+   "to": "bek-certificering",
+   "beskrivelse": "BEK 1693/2023 er udstedt i medfør af byggelovens §§ 15 B og 30, stk. 2, efter bemyndigelse i § 12 i BEK nr. 519/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "I medfør af § 15 B og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 15. maj 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2023 2023-05-16 2023-05-17 2026-09-26 Valid 519"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-certificering",
+   "beskrivelse": "BEK 1693/2023 er fastsat i medfør af byggelovens §§ 15 B og 30, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "I medfør af § 15 B og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 15. maj 2023"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-certificering",
+   "beskrivelse": "BEK 1693/2023 er udstedt af Social- og Boligstyrelsen; 2017- og 2020-versionerne (BEK 1616/2017 og BEK 776/2020) af Trafik-, Bygge- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Nej Lise Aaen Kobberholm Søren H. Thomsen Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet 2023 2023-12-12 2023-12-19 2026-12-12 Valid 1693"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1616",
+     "citat": "Bekendtgørelse om certificeringsordning for dokumentation af tekniske forhold i bygningsreglementet 2017 2017-12-13 2017-12-22 2023-04-29 Historic 1616"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/776",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet 2020 2020-06-02 2020-06-04 2023-04-29 Historic 776"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1616",
+     "citat": "Nej Carsten Falk Hansen Christian Vesterager Trafik-, Bygge- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/776",
+     "citat": "Nej Carsten Falk Hansen Rikke Kure Wendel Trafik-, Bygge- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "bek-danak-byggevarer",
+   "type": "hjemmel_for",
+   "to": "fond-danak",
+   "beskrivelse": "§ 2, stk. 2: vurdering, notifikation og overvågning af notificerede organer for byggevarer er delegeret til DANAK; ansøgninger om notifikation sendes til DANAK (§ 2, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "vurdering, notifikation og overvågning af notificerede organer, varetages af DANAK. Stk. 3. Ansøgning om notifikation sendes til DANAK."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "for de opgaver, som Social- og Boligstyrelsen delegerer til DANAK"
+    }
+   ]
+  },
+  {
+   "from": "bek-sbst-opgaver",
+   "type": "hjemmel_for",
+   "to": "bek-danak-byggevarer",
+   "beskrivelse": "BEK 1744/2025 er udstedt med bemyndigelse i BEK nr. 519 af 16/05/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "I medfør af § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt., i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-danak-byggevarer",
+   "beskrivelse": "BEK 1744/2025 er udstedt i medfør af byggelovens § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "I medfør af § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt., i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  },
+  {
+   "from": "bek-danak-byggevarer",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "Gælder også DANAK's opgaver vedr. notificerede organer efter forordning 305/2011 (§ 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "§ 1. Bekendtgørelsen finder anvendelse på DANAK Den Danske Akkrediteringsfond (herefter benævnt DANAK) for de opgaver, som Social- og Boligstyrelsen delegerer til DANAK i henhold til Europa-Parlamentets og Rådets forordning (EU) nr. 305/2011 af 9."
+    }
+   ]
+  },
+  {
+   "from": "bek-danak-byggevarer",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2024-3110",
+   "beskrivelse": "Supplerer forordningens regler om bemyndigende myndighed (art. 43, stk. 1), notificerede organer og tekniske vurderingsorganer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "§ 1. Bekendtgørelsen finder anvendelse på DANAK Den Danske Akkrediteringsfond (herefter benævnt DANAK) for de opgaver, som Social- og Boligstyrelsen delegerer til DANAK i henhold til Europa-Parlamentets og Rådets forordning (EU) nr. 305/2011 af 9. marts 2011 om fastlæggelse af harmoniserede betingelser for markedsføring af byggevarer og om ophævelse af Rådets direktiv 89/106/EØF (herefter benævnt 305/2011-forordningen) og i henhold til Europa-Parlamentets og Rådets forordning nr. 2024/3110 af 27."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Social- og Boligstyrelsen er bemyndigende myndighed i Danmark, jf. 2024/3110-forordningen artikel 43, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "§ 6. Social- og Boligstyrelsen kan udpege tekniske vurderingsorganer i Danmark, jf. 2024/3110-forordningen artikel 39."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "vurdering, notifikation og overvågning af notificerede organer, varetages af DANAK."
+    }
+   ]
+  },
+  {
+   "from": "bek-ladestandere",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-844",
+   "beskrivelse": "Vejledningen om ladestandere oplyser, at bekendtgørelsen gennemfører revisionen af bygningsdirektivet, direktiv 2018/844/EU (implementeringsfrist 10/3/2020).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/534luuaa/vejledning-om-laderstander.pdf",
+     "citat": "Bekendtgørelsen er udstedt med hjemmel i byggelovens § 4 D, der trådte i kraft den 1. januar 2020 og implementerer en revision af bygningsdirektivet."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/534luuaa/vejledning-om-laderstander.pdf",
+     "citat": "Der var frist for at implementere Bygningsdirektivet den 10. marts 2020."
+    }
+   ]
+  },
+  {
+   "from": "bek-sbst-opgaver",
+   "type": "hjemmel_for",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "Fastsætter SBST's opgaver og beføjelser: administration og regulering af de i kap. 2 (bolig) og kap. 6 (byggeri) delegerede områder samt klageadgang; SBST skal inddrage ministeren i sager af væsentlig betydning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 1. Social- og Boligstyrelsen varetager administration og regulering på de i kapitel 2 delegerede dele af boligområdet og de i kapitel 6 delegerede dele af byggeområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 15. Medmindre andet følger af stk. 2, kan Social- og Boligstyrelsens afgørelser påklages til social- og boligministeren."
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-sbst-opgaver",
+   "beskrivelse": "BEK 519/2023, 'Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet', er udstedt bl.a. i medfør af almenboliglovens § 184 a, sammen med andre bolig- og byggelove",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "I medfør af § 184 a i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1877 af 27. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2023 2023-05-16 2023-05-17 2026-09-26 Valid 519"
+    }
+   ]
+  },
+  {
+   "from": "lov-boligforholdsloven",
+   "type": "hjemmel_for",
+   "to": "bek-sbst-opgaver",
+   "beskrivelse": "BEK 519/2023 henviser bl.a. til § 101 i lov nr. 342 af 22/3/2022 om boligforhold.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 101 i lov nr. 342 af 22. marts 2022 om boligforhold"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2023 2023-05-16 2023-05-17 2026-09-26 Valid 519"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-sbst-opgaver",
+   "beskrivelse": "BEK 519/2023 delegerer en række beføjelser efter byggeloven til SBST.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 12. Social- og boligministerens beføjelser i henhold til § 2, stk. 4, § 3, § 4 A,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "i byggeloven, udøves af Social- og Boligstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "bek-skorstensfejer",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunen skal tilbyde lovpligtig skorstensfejning (§ 1, stk. 1) og kan opkræve gebyr (§ 23, stk. 1)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kommunalbestyrelsen skal sørge for, at lovpligtigt skorstensfejerarbejde tilbydes kommunens borgere."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kommunalbestyrelsen kan beslutte, at husejerne skal betale gebyr for lovpligtigt skorstensfejerarbejde."
+    }
+   ]
+  },
+  {
+   "from": "bek-skorstensfejer",
+   "type": "hjemmel_for",
+   "to": "org-skorstensfejere",
+   "beskrivelse": "§ 1, stk. 1: kommunen skal tilbyde det lovpligtige skorstensfejerarbejde. Ejeren kan bruge kommunens eller en anden skorstensfejer; der er ingen eneret og ingen myndighedsdelegation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kommunalbestyrelsen skal sørge for, at lovpligtigt skorstensfejerarbejde tilbydes kommunens borgere."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/cmibkzl2/vejledning-om-skorstensfejerordningen.pdf",
+     "citat": "Borgerne har frit valg i forhold til, hvilken skorstensfejer de vil benytte. Der er ikke efter bekendtgørelsen krav om, at kommunens borgere skal anvende den skorstensfejer, som kommunen tilbyder"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-skorstensfejer",
+   "beskrivelse": "BEK 541/2017 er udstedt med hjemmel i byggelovens § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2, og § 30 C.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, fastsættes efter bemyndigelse i henhold til § 31 D, stk. 1"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-drikkevand-byggevarer",
+   "beskrivelse": "BEK 1007/2016 har efter ændringen ved BEK 656/2023 hjemmel i byggelovens § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, jf. § 12 i BEK 519/2023. Den oprindelige bekendtgørelse fra 2016 nævnte desuden byggelovens § 28, stk. 2, og § 31 D, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/656",
+     "citat": "Indledningen affattes således: I medfør af § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/656",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2023."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+     "citat": "I medfør af § 28, stk. 2, § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 389 af 2. maj 2012 og lov nr. 640 af 12. juni 2013, § 1, stk. 3, i forvaltningsloven, jf. lovbekendtgørelse nr. 433 af 22. april 2014, og § 5, stk. 3, i lov nr. 606 af 12. juni 2013 om offentlighed i forvaltningen og efter forhandling med justitsministeren fastsættes efter bemyndigelse i henhold til byggelovens § 31 D, stk. 1"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-ladestandere",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggelovens § 4 D og § 30, stk. 2; § 4 D om ladestandere blev indsat ved lov nr. 1590 af 27/12/2019.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "I medfør af § 4 D og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 1590 af 27. december 2019"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1590",
+     "citat": "Efter § 4 C indsættes: § 4 D. Boligministeren kan fastsætte regler om, at der i forbindelse med nybyggeri og ved bestående bygninger, jf. stk. 2, skal etableres ladestandere til elektriske køretøjer og foretages forberedelse til etablering af sådanne ladestandere."
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen er bygningsmyndighed og træffer afgørelser efter byggeloven og BR18",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "§ 16 C. Kommunalbestyrelsen er bygningsmyndighed."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/u4efqpft/gebyr.pdf",
+     "citat": "Der kan alene opkræves byggesagsgebyr i de sager, hvor der træffes en afgørelse med hjemmel i byggeloven eller i bygningsreglementet."
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "reg-byggesagsgebyr",
+   "beskrivelse": "Byggelovens § 28: kommunalbestyrelsen kan opkræve gebyr for byggesagsbehandling efter tidsforbrug eller som et mindre fast gebyr",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Opkræver en kommunalbestyrelse gebyrer for behandlingen af ansøgninger i henhold til denne lov, kan kommunalbestyrelsen opgøre gebyrerne efter tidsforbrug eller opkræve et mindre, fast gebyr."
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-844",
+   "beskrivelse": "Bemyndigelsen om ladestandere og bygningsautomatik blev indført ved L 13 (2019-20), som ifølge fremsættelsestalen byggede på den tidligere revision af bygningsdirektivet (krav fra 10/3/2020).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1590",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1590",
+     "citat": "Bemyndigelse til fastsættelse af regler om ladestandere og bygningsautomatiserings- og kontrolsystemer"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/534luuaa/vejledning-om-laderstander.pdf",
+     "citat": "Der var frist for at implementere Bygningsdirektivet den 10. marts 2020."
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "org-nfa",
+   "beskrivelse": "NFA er en sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet; vedtægten er fastsat af beskæftigelsesministeren.",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "NFA er en uafhængig sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet (BM)"
+    },
+    {
+     "url": "https://nfa.dk/media/ie2njfe5/nfas-vedtaegter-8-oktober-2025.pdf",
+     "citat": "I henhold til§ 3, stk. 2, i bekendtgørelse nr. 581 af 1. juni 2014 af Lov om sektorforskningsinstitutioner fastsætter beskæftigelsesministeren denne vedtægt for Det Nationale Forskningscenter for Arbejdsmiljø."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-byggesagsgebyr",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen I medfør af § 25 F, stk. 4, og § 28, stk. 2 og 7, i byggeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1455 af 1. december 2025 om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-certificering",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 674 af 2019 (tidligere version)",
+   "periode": "5/7/2019 – 30/6/2020 (BEK nr. 674 af 1/7/2019; afløst af BEK nr. 776 af 2/6/2020, der blev afløst af BEK nr. 1304 af 17/6/2021; BEK 1304/2021 blev ophævet ved BEK 1693/2023 pr. 1/1/2024; certificeringer efter 674/2019, 776/2020 og 1304/2021 kan opretholdes, jf. § 44, stk. 2, i BEK 1693/2023)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/674",
+     "citat": "Bekendtgørelsen træder i kraft den 5. juli 2019."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/776",
+     "citat": "Bekendtgørelse nr. 674 af 1. juli 2019 om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet ophæves den 1. juli 2020."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1304",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2021. Stk. 2. Bekendtgørelse nr. 776 af 2. juni 2020 om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2024. Stk. 2. Bekendtgørelse nr. 1304 af 17. juni 2021 om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Stk. 2. For brandrådgivere og statikere, der er certificeret i henhold til bekendtgørelse nr. 674 af 1. juli 2019, nr. 776 af 2. juni 2020 eller nr. 1304 af 17. juni 2021 om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, kan certificeringen opretholdes under forudsætning af, at betingelserne i denne bekendtgørelse for suspendering, jf."
+    }
+   ]
+  },
+  {
+   "id": "bek-certificering",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 15 B og § 30, stk. 2 (LBK nr. 1178 af 23/09/2016 med senere ændringer), jf. bemyndigelsen i § 12 i BEK nr. 519/2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet. Udstedt af Social- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "I medfør af § 15 B og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 15. maj 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Nej Lise Aaen Kobberholm Søren H. Thomsen Social- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "bek-certificering",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet 2023 2023-12-12 2023-12-19 2026-12-12 Valid 1693"
+    }
+   ]
+  },
+  {
+   "id": "bek-danak-byggevarer",
+   "felt": "tidligere_navne",
+   "navn": "Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer for byggevarer (BEK nr. 1420 af 2017, Trafik-, Bygge- og Boligstyrelsen, efter forordning 305/2011)",
+   "periode": "1/1/2018 – 7/1/2026 (BEK nr. 1420 af 4/12/2017 om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer; ophævet ved BEK 1744/2025, i kraft 8/1/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1420",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Bekendtgørelsen træder i kraft den 8. januar 2026. Stk. 2. Bekendtgørelse nr. 1420 af 4. december 2017 om DANAK´s opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1420",
+     "citat": "Bekendtgørelse om DANAK´s opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer og tekniske vurderingsorganer 2017 2017-12-04 2017-12-07 2025-12-24 Historic 1420"
+    }
+   ]
+  },
+  {
+   "id": "bek-danak-byggevarer",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt. (LBK nr. 1178 af 23/09/2016), jf. bemyndigelsen i § 12 i BEK nr. 519 af 16/05/2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "I medfør af § 31, stk. 1, 1. og 2. pkt., og stk. 3, 1. og 2. pkt., i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  },
+  {
+   "id": "bek-danak-byggevarer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Bekendtgørelse om DANAK´s opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer 2025 2025-12-18 2025-12-23 2025-12-24 Valid 1744"
+    }
+   ]
+  },
+  {
+   "id": "bek-danak-byggevarer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1744/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1744",
+     "citat": "Bekendtgørelse om DANAK´s opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer 2025 2025-12-18 2025-12-23 2025-12-24 Valid 1744"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand-byggevarer",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1 (LBK nr. 1178 af 23/09/2016 som ændret ved lov nr. 734 af 08/06/2018), jf. bemyndigelsen i § 12 i BEK nr. 519/2023 om Social- og Boligstyrelsens opgaver og beføjelser. Indledningen er affattet således ved BEK nr. 656 af 31/05/2023. Den oprindelige bekendtgørelse fra 2016 nævnte også byggelovens § 28, stk. 2, forvaltningslovens § 1, stk. 3, offentlighedslovens § 5, stk. 3, og bemyndigelsen i byggelovens § 31 D, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/656",
+     "citat": "Indledningen affattes således: I medfør af § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/656",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2023."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/656",
+     "citat": "2023 2023-05-31 2023-06-01 2023-06-02 Valid 656"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+     "citat": "I medfør af § 28, stk. 2, § 30, stk. 2, § 31, stk. 1, og § 31 A, stk. 1, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 389 af 2. maj 2012 og lov nr. 640 af 12. juni 2013, § 1, stk. 3, i forvaltningsloven, jf. lovbekendtgørelse nr. 433 af 22. april 2014, og § 5, stk. 3, i lov nr. 606 af 12. juni 2013 om offentlighed i forvaltningen og efter forhandling med justitsministeren fastsættes efter bemyndigelse i henhold til byggelovens § 31 D, stk. 1"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand-byggevarer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "GDV-godkendelse (afgørelse om godkendelse af byggevare til drikkevand)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+     "citat": "§ 3. For at byggevarer omfattet af § 1, stk. 1, må markedsføres eller sælges, skal det kunne dokumenteres, at byggevaren som helhed eller de vandberørte delkomponenter, som byggevaren består af: 1) er godkendt af godkendelsessekretariatet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+     "citat": "Bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand 2016 2016-06-29 2016-06-30 2026-12-08 Valid 1007"
+    }
+   ]
+  },
+  {
+   "id": "bek-ladestandere",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 4 D og § 30, stk. 2 (LBK nr. 1178 af 23/09/2016 som ændret ved lov nr. 1590 af 27/12/2019). § 4 D om ladestandere blev indsat ved lov nr. 1590 af 27/12/2019. Bekendtgørelsen gennemfører dele af revisionen af bygningsdirektivet, direktiv 2018/844/EU (implementeringsfrist 10/3/2020)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "I medfør af § 4 D og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 1590 af 27. december 2019"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1590",
+     "citat": "Efter § 4 C indsættes: § 4 D. Boligministeren kan fastsætte regler om, at der i forbindelse med nybyggeri og ved bestående bygninger, jf. stk. 2, skal etableres ladestandere til elektriske køretøjer og foretages forberedelse til etablering af sådanne ladestandere."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/534luuaa/vejledning-om-laderstander.pdf",
+     "citat": "Der var frist for at implementere Bygningsdirektivet den 10. marts 2020."
+    }
+   ]
+  },
+  {
+   "id": "bek-ladestandere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelse om forberedelse til og etablering af ladestandere i forbindelse med bygninger (ladestanderbekendtgørelsen) 2020 2020-03-05 2020-03-06 2023-04-29 Valid 181"
+    }
+   ]
+  },
+  {
+   "id": "bek-ladestandere",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/181",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelse om forberedelse til og etablering af ladestandere i forbindelse med bygninger (ladestanderbekendtgørelsen) 2020 2020-03-05 2020-03-06 2023-04-29 Valid 181"
+    }
+   ]
+  },
+  {
+   "id": "bek-sbst-opgaver",
+   "felt": "hjemmel",
+   "tekst": "§ 184 a i lov om almene boliger m.v., tekstanmærkning nr. 103, 104 og 106 til finanslovens § 15 for 2023 samt en række bolig- og byggelove, herunder byggeloven. Udstedt af daværende Social-, Bolig- og Ældreministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "I medfør af § 184 a i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1877 af 27. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 31 D i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, samt tekstanmærkning nr. 103, 104 og 106 til § 15 på finansloven for finansåret 2023 fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Social-, Bolig- og Ældreministeriet Social-, Bolig- og Ældremin., j.nr. 2023-2047 Social- og Boligministeriet Bekendtgørelse om Social- og Boligstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "bek-sbst-opgaver",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (delegations- og klageadgangsbekendtgørelse)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2023 2023-05-16 2023-05-17 2026-09-26 Valid 519"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 1. Social- og Boligstyrelsen varetager administration og regulering på de i kapitel 2 delegerede dele af boligområdet og de i kapitel 6 delegerede dele af byggeområdet."
+    }
+   ]
+  },
+  {
+   "id": "bek-skorstensfejer",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2, og § 30 C (LBK nr. 1178 af 23/09/2016). Strakspåbud om, at et aftrækssystem ikke må benyttes, udstedes efter byggelovens § 18. Ikke udstedt efter beredskabsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, fastsættes efter bemyndigelse i henhold til § 31 D, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Udgør fortsat brug af aftrækssystemet overvejende fare for brand, kan kommunalbestyrelsen i medfør af byggelovens § 18 udstede strakspåbud om, at ejeren eller brugeren ikke må benytte aftrækssystemet."
+    }
+   ]
+  },
+  {
+   "id": "bek-skorstensfejer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Bekendtgørelse om brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg (skorstensfejerbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "id": "bek-skorstensfejer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/541",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Bekendtgørelse om brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg (skorstensfejerbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "id": "bek-skorstensfejer",
+   "felt": "opdatering",
+   "frekvens": "ved ændringsbekendtgørelse; senest ændret ved BEK nr. 1245 af 17/10/2023",
+   "versionshistorik": "BEK nr. 541 af 22/05/2017, i kraft 1/7/2017, ændret ved BEK nr. 1245 af 17/10/2023, i kraft 1/1/2024 (Trafik-, Bygge- og Boligstyrelsen ændret til Social- og Boligstyrelsen og § 23 om gebyr ændret)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1245",
+     "citat": "2023 2023-10-17 2023-10-20 2023-10-21 Valid 1245"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1245",
+     "citat": "I bekendtgørelse nr. 541 af 22. maj 2017 om brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg (skorstensfejerbekendtgørelsen) foretages følgende ændringer: 1. Overalt i bekendtgørelsen ændres »Trafik-, Bygge- og Boligstyrelsen« til: »Social- og Boligstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1245",
+     "citat": "2. I § 23, stk. 1, 3. pkt., ændres »ejendomsskatter« til: »ejendomsbidrag«. 3. § 23, stk. 2 , ophæves. § 2 Bekendtgørelsen træder i kraft den 1. januar 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2017."
+    }
+   ]
+  },
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "ansøgning (byggetilladelse, miljøsager)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse (byggetilladelse, sendes til ansøger)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/hjaelp-til-din-byggeansoegning/byg-og-miljoe-bom-ofte-stillede-spoergsmaal",
+     "citat": "Byg og Miljø er en digital platform, der gør det muligt at indsende ansøgninger om byggetilladelser og miljøgodkendelser til kommunerne."
+    },
+    {
+     "url": "https://www.aabenraa.dk/media/4ekpya0x/vejledning-til-brug-af-byg-og-miljoe.pdf",
+     "citat": "Ud for Opdateret status fra myndigheden (A) er angivet, at ”Sagen er afgjort”. Under Bilag (B) er byggetilladelse og faktura vedhæftet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "§ 16. Arbejder, der er omfattet af § 2, må ikke påbegyndes uden byggetilladelse."
+    }
+   ]
+  },
+  {
+   "id": "lov-byggeloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Bekendtgørelse af byggeloven 2016 2016-09-23 2016-09-27 2026-12-17 Valid 1178"
+    }
+   ]
+  },
+  {
+   "id": "lov-byggeloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Bekendtgørelse af byggeloven 2016 2016-09-23 2016-09-27 2026-12-17 Valid 1178"
+    }
+   ]
+  },
+  {
+   "id": "lov-byggeloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Bekendtgørelse af byggeloven 2016 2016-09-23 2016-09-27 2026-12-17 Valid 1178"
+    }
+   ]
+  },
+  {
+   "id": "org-certificeringsorganer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "Certificeringsorganet afgør, om en person kan certificeres som brandrådgiver (brandklasse 2–4) eller statiker (konstruktionsklasse 2–4), samt om recertificering og fratagelse."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/5vtbspzc/qa.pdf",
+     "citat": "Afgørelse af, hvorvidt det er muligt at certificere en person på et givet tidspunkt, træffes således af certificeringsorganet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Personer, der tilknyttes, medvirker eller inddrages i byggearbejder som certificerede statikere eller brandrådgivere i medfør af bekendtgørelse om bygningsreglement 2018 skal være certificeret af et akkrediteret certificeringsorgan i henhold til denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "1) dokumentere eller kontrollere overholdelse af krav til statiske forhold i kapitel 15 i bygningsreglement 2018 af byggeri i konstruktionsklasse 2-4 eller byggeri der ikke kan indplaceres i en konstruktionsklasse, jf. kapitel 26 i bygningsreglement 2018 (certificeret statiker), eller 2) dokumentere eller kontrollere overholdelse af krav til brandforhold i kapitel 5 i bygningsreglement 2018 af byggeri i brandklasse 2-4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "En person, der er certificeret efter reglerne i denne bekendtgørelse, kan suspenderes eller fratages sin certificering, hvis betingelserne for certificering ikke længere er til stede."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "skal den certificerede afstå fra både at markedsføre sig og at virke som certificeret statiker eller brandrådgiver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "§ 5. Ansøger skal fremsende ansøgning om certificering eller recertificering til certificeringsorganets bedømmelse."
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "tidligere_navne",
+   "navn": "Arbejdsmiljøinstituttet (AMI)",
+   "periode": "1977–2007",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/september/fra-giftigt-bly-til-kunstig-intelligens-det-nationale-forskningscenter-for-arbejdsmiljoe-fylder-80-aar",
+     "citat": "1977 : Arbejdsmiljøinstituttet (AMI) 2007 : Det Nationale Forskningscenter for Arbejdsmiljø (NFA)"
+    },
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/september/fra-giftigt-bly-til-kunstig-intelligens-det-nationale-forskningscenter-for-arbejdsmiljoe-fylder-80-aar",
+     "citat": "I 2007 skiftede instituttet navn til Det Nationale Forskningscenter for Arbejdsmiljø (NFA)."
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "hjemmel",
+   "tekst": "§ 3, stk. 2, i lov om sektorforskningsinstitutioner (LBK nr. 581 af 01/06/2014); vedtægten er fastsat af beskæftigelsesministeren (underskrevet 3. november 2025, i kraft 7. oktober 2025)",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/media/ie2njfe5/nfas-vedtaegter-8-oktober-2025.pdf",
+     "citat": "I henhold til§ 3, stk. 2, i bekendtgørelse nr. 581 af 1. juni 2014 af Lov om sektorforskningsinstitutioner fastsætter beskæftigelsesministeren denne vedtægt for Det Nationale Forskningscenter for Arbejdsmiljø."
+    },
+    {
+     "url": "https://nfa.dk/media/ie2njfe5/nfas-vedtaegter-8-oktober-2025.pdf",
+     "citat": "Vedtægten træder i kraft den 7 . oktober 2025."
+    },
+    {
+     "url": "https://nfa.dk/media/ie2njfe5/nfas-vedtaegter-8-oktober-2025.pdf",
+     "citat": "Dato: 3. november 2025 Beskæftigelsesministeren"
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "videnskabelige publikationer (næsten 200 om året)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "lektørbedømte forskningsrapporter",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "værktøjer og spørgeskemaer (fx AH, COPSOQ-II, DPQ)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "årsrapport og mål- og resultatplan",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "Vi har næsten 200 videnskabelige publikationer årligt"
+    },
+    {
+     "url": "https://nfa.dk/media/14lmooum/nfas-aarsrapport-2025.pdf",
+     "citat": "NFA publicerede 181 videnskabelige artikler og 11 lektørbedømte rapporter i 2025."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/andre-vaerktoejer",
+     "citat": "Værktøjerne kan anvendes i det praktiske arbejdsmiljøarbejde på arbejdspladser og virksomheder."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/arbejdsmiljoe-og-helbred-i-danmark-ah",
+     "citat": "Du er velkommen til at downloade spørgeskemaet og anvende det som det er, så længe du krediterer Det Nationale forskningscenter for Arbejdsmiljø (NFA)."
+    },
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/juni/lettere-at-finde-og-bruge-nfa-s-spoergeskemaer-om-psykisk-arbejdsmiljoe-og-trivsel",
+     "citat": "NFA har udviklet to spørgeskemaer, som arbejdspladser og konsulenter frit kan bruge til at kortlægge det psykiske arbejdsmiljø og trivslen på en arbejdsplads."
+    },
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/juni/lettere-at-finde-og-bruge-nfa-s-spoergeskemaer-om-psykisk-arbejdsmiljoe-og-trivsel",
+     "citat": "Nogle kender det også som ”Dansk Psykosocialt Spørgeskema, DPQ”."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/copenhagen-psychosocial-questionnaire-copsoq-ii/copsoq-ii-mellemlang-udgave/",
+     "citat": "COPSOQ-II - mellemlang udgave Det mellemlange spørgeskema om psykisk arbejdsmiljø er udviklet til brug for arbejdsmiljøprofessionelle, konsulenter, HR-afdelinger, organisationer m.v."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/copenhagen-psychosocial-questionnaire-copsoq-ii/copsoq-ii-mellemlang-udgave/",
+     "citat": "Spørgeskemaet kan anvendes af alle interesserede."
+    },
+    {
+     "url": "https://nfa.dk/om-nfa/resultater",
+     "citat": "Hvert år indgår Beskæftigelses- og Ligestillingsministeriet og NFA en Mål- og resultatplan, og NFA udgiver en årsberetning og en årsrapport"
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "url",
+   "vaerdi": "https://nfa.dk/om-nfa/hvem-er-nfa",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "NFA er en uafhængig sektorforskningsinstitution under Beskæftigelses- og Ligestillingsministeriet (BM)"
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "nfa.dk har HTML-sider (om NFA, nyheder, værktøjer og spørgeskemaer) og PDF-dokumenter. Siden om NFA's forskningsdata beskriver adgangen til data og linker til publikationer i forskningsportalen nfa.elsevierpure.com.",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "Læs ’Vedtægt for Det Nationale Forskningscenter for Arbejdsmiljø’ (pdf)"
+    },
+    {
+     "url": "https://nfa.dk/arbejdsmiljoedata/arbejdsmiljoe-i-tal/nfas-forskningsdata",
+     "citat": "https://nfa.elsevierpure.com/da/publications/design-of-a-tailored-and-integrated-violence-prevention-program-i"
+    },
+    {
+     "url": "https://nfa.dk/arbejdsmiljoedata/arbejdsmiljoe-i-tal/nfas-forskningsdata",
+     "citat": "Data er tilgængelige på Danmarks Statistiks forskerservice, hvor den kan indgås en aftale om adgang til data. Data findes ikke på NFA."
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "identifikatorer",
+   "andet": "CVR-nummer 15 41 37 00, EAN-nummer 5798000399518",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "M: nfa@nfa.dk CVR: 15 41 37 00 EAN: 5798000399518"
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "licens",
+   "tekst": "Spørgeskemaerne har hver deres vilkår: AH må hentes og bruges, som det er, mod kreditering af NFA. Arbejdspladser og konsulenter kan frit bruge DPQ-skemaet om psykisk arbejdsmiljø og trivsel. COPSOQ-II (mellemlang udgave) kan anvendes af alle interesserede. NOSQ-2002 kan frit benyttes, men Nordisk Ministerråd har copyright til det, og sprogversionerne må ikke anvendes kommercielt.",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/arbejdsmiljoe-og-helbred-i-danmark-ah",
+     "citat": "Du er velkommen til at downloade spørgeskemaet og anvende det som det er, så længe du krediterer Det Nationale forskningscenter for Arbejdsmiljø (NFA)."
+    },
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/juni/lettere-at-finde-og-bruge-nfa-s-spoergeskemaer-om-psykisk-arbejdsmiljoe-og-trivsel",
+     "citat": "NFA har udviklet to spørgeskemaer, som arbejdspladser og konsulenter frit kan bruge til at kortlægge det psykiske arbejdsmiljø og trivslen på en arbejdsplads."
+    },
+    {
+     "url": "https://nfa.dk/nyt/nyheder/2026/juni/lettere-at-finde-og-bruge-nfa-s-spoergeskemaer-om-psykisk-arbejdsmiljoe-og-trivsel",
+     "citat": "Nogle kender det også som ”Dansk Psykosocialt Spørgeskema, DPQ”."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/copenhagen-psychosocial-questionnaire-copsoq-ii/copsoq-ii-mellemlang-udgave/",
+     "citat": "COPSOQ-II - mellemlang udgave Det mellemlange spørgeskema om psykisk arbejdsmiljø er udviklet til brug for arbejdsmiljøprofessionelle, konsulenter, HR-afdelinger, organisationer m.v."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/copenhagen-psychosocial-questionnaire-copsoq-ii/copsoq-ii-mellemlang-udgave/",
+     "citat": "Spørgeskemaet kan anvendes af alle interesserede."
+    },
+    {
+     "url": "https://nfa.dk/vaerktoejer/spoergeskemaer/nordisk-spoergeskema-for-arbejdsbetingede-hudlidelser-nosq-2002",
+     "citat": "NOSQ-2002 er udviklet med støtte fra Nordisk Ministerråd, som har copyright til det (to versioner). Det kan frit benyttes. Bemærk dog, at nuværende og fremtidige sprogversioner af NOSQ-2002 spørgeskemaet ikke må anvendes kommercielt."
+    }
+   ]
+  },
+  {
+   "id": "org-nfa",
+   "felt": "opdatering",
+   "frekvens": "næsten 200 videnskabelige publikationer om året; årsrapport og mål- og resultatplan hvert år",
+   "versionshistorik": "årsrapporter fra 2013 til 2025 og årsberetninger ligger på nfa.dk",
+   "belaeg": [
+    {
+     "url": "https://nfa.dk/om-nfa/hvem-er-nfa",
+     "citat": "Vi har næsten 200 videnskabelige publikationer årligt"
+    },
+    {
+     "url": "https://nfa.dk/om-nfa/resultater",
+     "citat": "Hvert år indgår Beskæftigelses- og Ligestillingsministeriet og NFA en Mål- og resultatplan, og NFA udgiver en årsberetning og en årsrapport"
+    },
+    {
+     "url": "https://nfa.dk/om-nfa/resultater/aarsrapporter",
+     "citat": "Hvert år udgiver NFA en årsrapport, som giver et samlet billede af NFA's økonomi og faglige resultater."
+    },
+    {
+     "url": "https://nfa.dk/om-nfa/resultater/aarsrapporter",
+     "citat": "Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Årsrapport 2019 Årsrapport 2018 Årsrapport 2017 Årsrapport 2016 Årsrapport 2015 Årsrapport 2014 Årsrapport 2013"
+    }
+   ]
+  },
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 28 og BR18 § 39: kommunalbestyrelsen beslutter, hvilke sagstyper der er gebyrbelagt, og gebyret opkræves efter tidsforbrug eller som et mindre fast gebyr. Timeprisen fastsættes af kommunalbestyrelsen (BR18 § 39, stk. 4), er ens for alle tidsafregnede sagstyper og må ikke overstige omkostningerne. Loftet for faste gebyrer fastsættes særskilt i en bekendtgørelse fra Social- og Boligstyrelsen (BEK nr. 1455 af 01/12/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Opkræver en kommunalbestyrelse gebyrer for behandlingen af ansøgninger i henhold til denne lov, kan kommunalbestyrelsen opgøre gebyrerne efter tidsforbrug eller opkræve et mindre, fast gebyr."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/39/",
+     "citat": "Stk. 3. Kommunalbestyrelsen kan beslutte, at der alene skal opkræves gebyr for visse sagstyper."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/39/",
+     "citat": "Stk. 4. Opkræves gebyret efter tidsforbrug, fastsætter kommunalbestyrelsen selv sin timepris. Kommunalbestyrelsen skal opkræve samme timepris i de sagstyper, hvor der opkræves gebyr efter tidsforbrug."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/u4efqpft/gebyr.pdf",
+     "citat": "Her er det afgørende, at gebyrindtægterne ikke må overstige de samlede omkostninger, som kommunen har haft i forbindelse med at behandle tilladelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "Kommunalbestyrelser, der opkræver et fast gebyr for behandlingen af ansøgninger i henhold til byggeloven, kan maksimalt opkræve gebyr efter satsen i denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1455",
+     "citat": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen 2025 2025-12-01"
+    }
+   ]
+  },
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "gebyrinstruks/takstblad",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Takstblad for byggesagsbehandling i Rebild Kommune 2024 Inkl. instruks for opgørelse af sagsbehandlingstid"
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Der kan ikke gives dispensation eller på anden måde ske undtagelse fra nærværende instruks."
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "tinglyst ejer skal betale det pålagte gebyr, selv om der er indsendt en klage"
+    }
+   ]
+  },
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "url",
+   "vaerdi": "https://bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr",
+     "citat": "Vejledning om gebyr for kommunernes sagsbehandling på byggeområdet"
+    }
+   ]
+  },
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kommunale websites",
+   "belaeg": [
+    {
+     "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+     "citat": "Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026"
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Takstblad for byggesagsbehandling i Rebild Kommune 2024 Inkl. instruks for opgørelse af sagsbehandlingstid"
+    }
+   ]
+  },
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "identifikatorer",
+   "andet": "Typiske titler er 'Takstblad for byggesagsbehandling [år]', 'Betalingsvedtægt for byggesagsbehandling' og 'gebyrvedtægt'; gebyrerne kan også stå i kommunens samlede takstoversigt for budgetåret. Eksempler: Horsens' 'Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026' (timepris 790 kr.), Syddjurs' 'Takstblad til Budget 2026', Frederikshavns takstoversigt for budget 2026 (timepris 750 kr.), 'Takstblad for byggesagsbehandling i Rebild Kommune 2024' og 'Gebyrvedtægt for opkrævning af byggesagsgebyrer i Herlev Kommune for 2023'.",
+   "belaeg": [
+    {
+     "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+     "citat": "Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026"
+    },
+    {
+     "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+     "citat": "Timeprisen for byggesagsbehandling er kr. 790,00."
+    },
+    {
+     "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+     "citat": "vedtagne gebyrvedtægter."
+    },
+    {
+     "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+     "citat": "Takstblad til Budget 2026 Hvis ikke andet er angivet er taksterne uden moms."
+    },
+    {
+     "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+     "citat": "BYGGESAGSGEBYRER Takst kr"
+    },
+    {
+     "url": "https://frederikshavn.dk/media/thdh3wtt/takster-2026.pdf",
+     "citat": "Takstoversigten viser taksterne i budget 2025 og de nye takster i budget 2026"
+    },
+    {
+     "url": "https://frederikshavn.dk/media/thdh3wtt/takster-2026.pdf",
+     "citat": "Byggesagsbehandling Timepris for byggesagsbehandling (ekskl. forhåndsdialog, behandling ved klageinstanser og facade- og udhængsskilte) 700,00 750,00"
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Takstblad for byggesagsbehandling i Rebild Kommune 2024 Inkl. instruks for opgørelse af sagsbehandlingstid"
+    },
+    {
+     "url": "https://admin.herlev.dk/media/10765/gebyrvedtaegt_pr._1._januar_2023.pdf",
+     "citat": "Gebyrvedtægt for opkrævning af byggesagsgebyrer i Herlev Kommune for 2023 pr. 1. januar 2023"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Flere af bekendtgørelserne ændres eller afløses pr. 1/1/2027; værdierne her beskriver retten før den dato. Eksemplet fra Herlev er sat tilbage med belæg. Loftet over faste byggesagsgebyrer er beskrevet som fastsat af Social- og Boligstyrelsen, der har udstedt bekendtgørelsen."
+}

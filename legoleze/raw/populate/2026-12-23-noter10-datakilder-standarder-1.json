@@ -1,0 +1,219 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [
+  {
+   "id": "bek-jordforureningsdata",
+   "navn": "Bekendtgørelse om indberetning og registrering af jordforureningsdata",
+   "type": "bekendtgørelse",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om forurenet jord § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4 og 6-7 (bekendtgørelsens indledning).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+      "citat": "I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord, jf. lovbekendtgørelse nr. 1427 af 4. december 2009"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+      "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "lovtidende": "BEK nr. 658 af 18/06/2014",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+      "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata"
+     }
+    ]
+   },
+   "note": "Fastsætter regler om kommunalbestyrelsens registreringer og regionsrådets indberetninger af jordforureningsdata, bl.a. til DKjord."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-jordforureningsdata",
+   "beskrivelse": "Bekendtgørelsen hører under Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata"
+    }
+   ]
+  },
+  {
+   "from": "lov-jordforureningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-jordforureningsdata",
+   "beskrivelse": "Udstedt i medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4 og 6-7, i lov om forurenet jord.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord, jf. lovbekendtgørelse nr. 1427 af 4. december 2009"
+    }
+   ]
+  },
+  {
+   "from": "bek-jordforureningsdata",
+   "type": "henviser_til",
+   "to": "kilde-dk-jord",
+   "beskrivelse": "§ 2 definerer DKjord som den fælles offentlige database på jordforureningsområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "4) DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://www.plst.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/",
+     "citat": "Plan- og Landdistriktsstyrelsen håndterer udpegningen af energiparker i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "url",
+   "vaerdi": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "Datafordeleren er udsprunget af en fællesoffentlig digitaliseringsstrategi, implementeret via Grunddataprogrammet og drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "lovgivningsoversigt",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "nyhedsbrev",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "datasæt/statistik",
+     "bindende": "ukendt",
+     "note": "data, ikke retsakt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Energistyrelsens retningslinjer for energikonsulenter fremgår af 'Håndbog for energikonsulenter'"
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Samtidig er der suppleret med vejledninger, værktøjer, en FAQ"
+    },
+    {
+     "url": "https://nyhedsbrev.ens.dk/archive/1281215/",
+     "citat": "Energimærkning af bygninger - Høring over bekendtgørelse om gebyrer"
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik",
+     "citat": "Derfor udarbejder Energistyrelsen statistik, nøgledata, fremskrivninger, analyser og teknologikataloger."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Find den digitale Håndbog for Energikonsulenter på HBemo.dk"
+    },
+    {
+     "url": "https://ens.dk/media/435/download",
+     "citat": "I ”Håndbog for Energikonsulenter”, som er regelgrundlaget for energimærkning, måles kvaliteten i forhold til"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "opdatering",
+   "frekvens": "Løbende",
+   "versionshistorik": "Håndbøger versioneres med årstal",
+   "belaeg": [
+    {
+     "url": "https://www.hbemo.dk/nyhedsbrev",
+     "citat": "Vi sender løbende nyhedsbreve ud med information om energimærkningsordningen."
+    },
+    {
+     "url": "https://www.hbemo.dk/nyhedsbrev",
+     "citat": "Tidligere håndbøger HB2021 HB2019 HB2016"
+    }
+   ]
+  },
+  {
+   "id": "org-teknologisk-institut",
+   "felt": "hjemmel",
+   "tekst": "Selvejende virksomhed med et almennyttigt formål og et af de syv GTS-institutter (godkendt teknologisk service). Lov om teknologi og innovation (LBK nr. 160 af 13/02/2025) § 5, stk. 1: godkendelse gives efter ansøgning af ministeren (lovens ordlyd: uddannelses- og forskningsministeren). Uddannelses- og Forskningsministeriet har siden kgl. resolution i juni 2026 heddet Forsknings-, Uddannelses- og Digitaliseringsministeriet. Nærmere regler i bekendtgørelse nr. 1775 af 30/11/2020. Instituttet har resultatkontrakter med ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://gts-net.dk/institutter/teknologisk-institut/",
+     "citat": "Teknologisk Institut er en selvejende virksomhed med et almennyttigt formål"
+    },
+    {
+     "url": "https://ufsn.dk/forskning-og-innovation/forsknings-og-testfaciliteter/godkendt-teknologisk-service/",
+     "citat": "DHI – Institut for Vand og Miljø FORCE Technology Teknologisk Institut"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/160",
+     "citat": "Uddannelses- og forskningsministeren kan efter ansøgning godkende almennyttige selvejende institutioner eller almennyttige aktieselskaber som godkendte teknologiske serviceinstitutter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/160",
+     "citat": "Bekendtgørelse af lov om teknologi og innovation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Betegnelsen for Uddannelses- og Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026"
+    },
+    {
+     "url": "https://ufsn.dk/forskning-og-innovation/forsknings-og-testfaciliteter/godkendt-teknologisk-service/",
+     "citat": "Bekendtgørelse nr. 1775 af 30. november 2020 om godkendt teknologisk service"
+    },
+    {
+     "url": "https://www.teknologisk.dk/om",
+     "citat": "Teknologisk Institut har igen gjort sig fortjent til tildeling af Resultat­kontrakter fra Forsknings- og Uddannelses­ministeriet"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Integrator: slet sætningen 'url er adgangsvejledningen (PDF), ikke forsiden.' i kilde-datafordeleren.adgang.note efter url-rettelsen. bek-ens-opgaver angiver BEK 1439/2026 (i kraft 1/1/2027) som gældende."
+}

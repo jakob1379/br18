@@ -1,0 +1,128 @@
+[
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; forordningens slutbestemmelse viser bindende virkning."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen holder; belagt med om os-siden."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; Analyse-publikationer er nummererede."
+ },
+ {
+  "node": "org-danmarks-nationalbank",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; typer fra publikationssiderne."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: meddelelser på fs.dk/nyheder/meddelelser er unummererede; intet nummersystem vist på om os eller klagevejledning."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Garantiafgørelsers bindende virkning var ubelagt (nu ukendt); delårsrapport tilføjet."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; sagsnumre på afgørelsessiden."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu med lovnummer og belæg; sekretariatsdetalje udeladt."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; typer fra årsberetningen."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; sagsnumre i årsberetningen."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Lovnummer tilføjet; stiftere, ministernavn og vedtægtsdatoer udeladt."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Afgørelser var vejledende; de kan tvangsfuldbyrdes, medmindre virksomheden afviser at være bundet (blandet)."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; møder er nummererede."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt; formandskab og adressater udeladt."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Pressemeddelelse tilføjet; ellers belagt på rådets egne sider."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; journalnummer på afgørelser."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til §§ 344-345; henvisninger til andre hovedlove udeladt."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Reaktioner opdelt; ubelagte bindende-værdier sat til ukendt; regler tilføjet."
+ }
+]

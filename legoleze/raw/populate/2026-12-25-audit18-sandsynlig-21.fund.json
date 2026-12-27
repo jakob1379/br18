@@ -1,0 +1,678 @@
+{
+ "omraade": "audit18-sandsynlig-21",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kilde-skm-databasen",
+   "type": "henviser_til",
+   "to": "kilde-juridisk-vejledning",
+   "beskrivelse": "Når afgørelser, domme, styresignaler, kendelser og SKM-meddelelser offentliggøres, indsættes der også link til de relevante afsnit i Den juridiske vejledning.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80436",
+     "citat": "Afgørelser, domme, styresignaler, kendelser, SKM-meddelelser mv., der offentliggøres efter ajourføringsdatoen den 1. juli 2026, og som har betydning for told- og skatteforvaltningen, vil løbende blive offentliggjort på skat.dk."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80436",
+     "citat": "I forbindelse med offentliggørelsen af de ovennævnte afgørelser mv. indsættes også link til relevante afsnit i Den juridiske vejledning."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Afgørelser, domme, styresignaler, kendelser, SKM-meddelelser mv. Abonner som RSS"
+    }
+   ]
+  },
+  {
+   "from": "lov-erhvervslejeloven",
+   "type": "henviser_til",
+   "to": "lov-lejeloven",
+   "beskrivelse": "Erhvervslejeloven, der gælder for lokaler, der udelukkende er udlejet til andet end beboelse, henviser til lov om leje, bl.a. til § 146.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+     "citat": "Bekendtgørelse af lov om leje af erhvervslokaler m.v. (erhvervslejelov)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+     "citat": "§ 1. Loven gælder for leje, herunder fremleje, af lokaler, der udelukkende er udlejet til andet end beboelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+     "citat": "Har en udlejer gennemført arbejder efter § 146 i lov om leje, kan udlejeren forlange en lejeforhøjelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-fondsloven",
+   "type": "hjemmel_for",
+   "to": "sty-civilstyrelsen",
+   "beskrivelse": "§ 36 lægger fondsmyndigheden hos justitsministeren; Civilstyrelsen er fondsmyndighed for alle ikke-erhvervsdrivende fonde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2020",
+     "citat": "§ 36. Fondsmyndighed efter denne lov udøves af justitsministeren."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+     "citat": "Civilstyrelsen er fondsmyndighed for alle ikke-erhvervsdrivende fonde. Civilstyrelsen fører som fondsmyndighed tilsynet med, at fondsloven overholdes."
+    }
+   ]
+  },
+  {
+   "from": "lov-lodsloven",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "Lodslovens § 24 er hjemlen for tilsynet med lodsning, lodser og lodserier. Paragraffen nævner stadig Søfartsstyrelsen, men lodsområdet er overgået til Beredskabsstyrelsen, som i dag er myndighed på området.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+     "citat": "§ 24. Søfartsstyrelsen fører tilsyn med lodsning, lodser og lodserier."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+     "citat": "Bemærk at sejladssikkerhed, farvandsafmærkning, nautisk information, AIS-systemet, lodsområdet og rutesystemer i danske og grønlandske farvande er overgået til Beredskabsstyrelsen (Sikre Farvande)."
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/regelgrundlag-lodsomradet/",
+     "citat": "Love og bekendtgørelser Bekendtgørelse af lodslov nr. 346 Bekendtgørelse om udstedelse af lodscertifikat og lodsfritagelsesbevis nr. 1824"
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "VE-loven gennemfører dele af VE-direktivet (RED II): lovens fodnote nævner direktiv (EU) 2023/2413 om ændring af direktiv (EU) 2018/2001, og lov nr. 1676 af 30. december 2024, der bl.a. ændrer VE-loven, gennemfører dele af direktiv (EU) 2018/2001.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2005/36/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2413 af 18. oktober 2023 om ændring af direktiv (EU) 2018/2001, forordning (EU) 2018/1999 og direktiv 98/70/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+     "citat": "Lov om ændring af lov om bæredygtige biobrændstoffer og om reduktion af drivhusgasser (biobrændstofloven), lov om fremme af vedvarende energi, lov om gasforsyning og lov om elforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+     "citat": "§ 2 I lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1031 af 6. september 2024"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-edpb",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retningslinjer",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "bindende afgørelse (art. 65)",
+     "bindende": "bindende",
+     "note": "i tvister mellem tilsynsmyndigheder"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+     "citat": "provides general guidance (including guidelines, recommendations and best practices) to clarify and promote a common understanding of EU data protection laws;"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+     "citat": "adopts binding decisions addressed to the national Supervisory Authorities (SAs) to settle disputes when they enforce the GDPR."
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "Artikel 65 Tvistbilæggelse ved Databeskyttelsesrådet 1. Med henblik på at sikre korrekt og konsekvent anvendelse af denne forordning i hvert enkelt tilfælde vedtager Databeskyttelsesrådet en bindende afgørelse i følgende tilfælde:"
+    }
+   ]
+  },
+  {
+   "id": "kilde-danva-publikationer",
+   "felt": "licens",
+   "tekst": "Sidefoden har ophavsretsmærket \"© 2026 | DANVA Dansk Vand- og Spildevandsforening\".",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/publikationer/",
+     "citat": "Læs mere om DANVAs behandling af personoplysninger i DANVAS privatlivspolitik her . © 2026 | DANVA Dansk Vand- og Spildevandsforening"
+    }
+   ]
+  },
+  {
+   "id": "kilde-det-veterinaere-sundhedsraads-sagsarkiv",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sagsarkivet har søgning på sagstype, dyreart og journalår; årsberetningerne står på en liste og er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv",
+     "citat": "Her kan du finde alle sager. Vælg sagstype i menuen eller lav en søgning."
+    },
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv",
+     "citat": "Dyreart Blandede besætninger Får og geder Heste Hunde og katte Kvæg Pelsdyr Svin Andre dyr Journalår Journalår 2026"
+    },
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv/aarsberetninger",
+     "citat": "Årsberetningerne fra 1999 og fremefter er alle pdf-filer, der kan søges i ved brug af \"CTRL+F\"."
+    },
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv/aarsberetninger",
+     "citat": "Årsberetning 2013 Årsberetning 2012 Årsberetning 2010-2011 Årsberetning 2009 Årsberetning 2008"
+    }
+   ]
+  },
+  {
+   "id": "kilde-digst-frekvenstilladelser",
+   "felt": "identifikatorer",
+   "andet": "Tilladelserne har et tilladelsesnummer, fx H101693 (TDC NET A/S, 26. april 2019).",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+     "citat": "I TDC NET A/S’ tilladelse H101693 af 26. april 2019 foretages som følge af"
+    },
+    {
+     "url": "https://digst.dk/media/3zyfhy3h/hi3g-denmark-aps-700-900-mhz-tilladelse-h101692.pdf",
+     "citat": "Tilladelse H101692 til anvendelse af frekvenser i frekvensbåndene 703,0713,0 MHz og 758,0-768,0 MHz samt 900,0-910,0 MHz og 945"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dors-rapporter",
+   "felt": "identifikatorer",
+   "andet": "Rapporten fra efteråret 2026 har ISBN 978-87-93948-23-5 og ISSN 0419-9480.",
+   "belaeg": [
+    {
+     "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+     "citat": "DANSK ØKONOMI EFTERÅR 2026 AKTUEL ØKONOMISK POLITIK KONJUNKTUR OFFENTLIGE FINANSER STRESS, ARBEJDSUDBUD OG OFFENTLIGE FINANSER RAPPORT FRA FORMANDSKABET"
+    },
+    {
+     "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+     "citat": "Tryk: Pris: Oplag: ISBN: ISSN: Stibo Complete 200 kr. inkl. moms 630 978-87-93948-23-5 0419-9480"
+    }
+   ]
+  },
+  {
+   "id": "kilde-edpb-retningslinjer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retningslinjer",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "anbefalinger",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+     "citat": "provides general guidance (including guidelines, recommendations and best practices) to clarify and promote a common understanding of EU data protection laws;"
+    }
+   ]
+  },
+  {
+   "id": "kilde-findsmiley",
+   "felt": "identifikatorer",
+   "andet": "Smileydatafilen (XML) opregner virksomhederne med et nummer og en adresse på formen findsmiley.dk/<nummer>, fx nummer 19677 med adressen https://findsmiley.dk/19677.",
+   "belaeg": [
+    {
+     "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+     "citat": "19677 35954716 1003224783 Slagtere og slagterafdelinger DD.47.22.00 Specialforretning - Slagter m.v. Detail føtex 1303 Køkken Østergade 43 9700 Brønderslev 1 12/15/2026 2 10/13/2026 1 06/27/2025 1 05/16/2024 https://findsmiley.dk/19677"
+    },
+    {
+     "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+     "citat": "19692 27763227 1010598822 Hospitals- og institutionskøkkener DD.56.29.00 Serveringsvirksomhed - Institutionskøkkener m.v. Detail Ranum Efterskole Hoved køkken Seminarievej 23 9681 Ranum 1 09/15/2025 1 11/25/2024 1 06/20/2024 1 03/20/2024 https://findsmiley.dk/19692"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "hjemmel",
+   "tekst": "Rapporten udgives årligt i henhold til Flygtningenævnets bevilling på finanslovens § 14.41.02.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed i henhold til nævnets bevilling på Finansloven § 14.41.02 ."
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/aarsrapport-2024/",
+     "citat": "Desuden indeholder årsrapporten bevillingsafregning og driftsregnskab for nævnet i forhold til forudsætningerne på finansloven for 2024 samt regnskabsmæssige forklaringer."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-beretninger",
+   "felt": "identifikatorer",
+   "andet": "Beretninger nummereres løbende (34. beretning 2025) og har ISBN-nummer, fx 978-87-91763-38-0 for den trykte udgave.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+     "citat": "34. beretning 2025 33. beretning 2024 32. beretning 2023 31. Beretning 2022 30. beretning 2021"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+     "citat": "ISBN-nummer 978-87-91763-38-0 Elektronisk ISBN-nummer 978-87-91763-37-3"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/33_beretning_2024/",
+     "citat": "ISBN-nummer 978-87-91763-11-3 Elektronisk ISBN-nummer 978-87-91763-36-6"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fordelingssekretariatet-servicenyt",
+   "felt": "opdatering",
+   "frekvens": "11 gange årligt",
+   "versionshistorik": "arkivsiden viser numre fra januar 2025 til december 2026",
+   "belaeg": [
+    {
+     "url": "https://fskr.dk/",
+     "citat": "ServiceNyt er Fordelingssekretariatets nyhedsbrev der udkommer 11 gange årligt."
+    },
+    {
+     "url": "https://fskr.dk/servicenyt",
+     "citat": "Servicenyt April 2025 0,10 MB pdf Servicenyt August 2025 1,09 MB pdf Servicenyt December 2025 0,91 MB pdf Servicenyt Februar 2025 0,18 MB pdf Servicenyt Januar 2025 0,37 MB pdf"
+    },
+    {
+     "url": "https://fskr.dk/servicenyt",
+     "citat": "ServiceNyt november 2026 0,32 MB pdf ServiceNyt december 2026 0,32 MB pdf"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forsyningstilsynet-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "elforsyningsloven straffer den, der undlader at efterkomme påbud efter loven"
+    },
+    {
+     "type": "tilkendegivelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning og udmelding",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "analyse og årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as",
+     "citat": "Forsyningstilsynet har efter en målrettet tilsynsindsats truffet i alt tre afgørelser over for elleverandøren Energidrift A/S. Den seneste er truffet i dag og påbyder, at selskabet bl.a. skal tilbagebetale beløb, som er opkrævet uberettiget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "undlader at efterkomme påbud eller forbud efter loven, herunder påbud om at berigtige et ulovligt forhold"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "Vejledning og indberetning Vejledninger Indberetning og anmeldelse Udmeldinger Høringer"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/analyser-og-markedsrapporter",
+     "citat": "Forsyningstilsynets analyseserie sætter fokus på faglige og regulatoriske emner indenfor eller på tværs af forsyningssektorerne."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/om-os/beretninger-og-regnskaber/aarsrapporter-og-beretninger",
+     "citat": "Vi udgiver hvert år: Årsrapport med vores økonomiske nøgletal Årsberetning med status for væsentlige dele af vores opgavevaretagelse Hent årsberetning Vælg årstal 2025 2024 2023 2022 2021 2020 2019 2018 2"
+    }
+   ]
+  },
+  {
+   "id": "kilde-hoeringsportalen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udkast til lovforslag/bekendtgørelser",
+     "bindende": "ukendt",
+     "note": "fx udkast til bekendtgørelse om energimærkning af bygninger (høringsfrist 15/1/2026)"
+    },
+    {
+     "type": "høringssvar",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/",
+     "citat": "Målet med Høringsportalen er at give offentligheden én digital indgang til lovforslag, udkast til bekendtgørelser mv. samt høringssvar, så der skabes mere åbenhed i lovgivningsprocessen."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+     "citat": "Energistyrelsen sender hermed vedlagte udkast til bekendtgørelse om energimærkning af bygninger i høring."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+     "citat": "Energistyrelsen skal venligst anmode om at modtage eventuelle høringssvar senest den 15. januar 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mad",
+   "felt": "identifikatorer",
+   "andet": "MAD + årstal + punktum + nummer, fx MAD2026.143.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/artikler/mad2026.143",
+     "citat": "MAD2026.143 Karnov Group"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/14-partshoering-af-naboer-i-byggesager",
+     "citat": "024 Overblikkets afsnit 3 om naboers partsstatus er opdateret med ny retspraksis fra Østre Landsret (MAD 2023.209). I afsnit 4 henvises til nyhed af 13. december 2023 om part"
+    }
+   ]
+  },
+  {
+   "id": "kilde-medicintilskudsnaevnet-referater",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Referaterne står som en liste med links til filer; referatet fra møde nr. 575 er en PDF-fil.",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/tilskud/medicintilskudsnaevnet/referater/",
+     "citat": "Godkendte referater af Medicintilskudsnævnets møder fremgår nedenfor."
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/tilskud/medicintilskudsnaevnet/referater/~/media/720FC06C0C8544E0ADC125326A730D34.ashx",
+     "citat": "Referat af Medicintilskudsnævnets møde nr. 575 Tid og sted: Mødet fandt sted i Lægemiddelstyrelsen, mandag den 26. oktober 2026. I mødet deltog: N"
+    }
+   ]
+  },
+  {
+   "id": "kilde-medieraadets-filmvurderinger",
+   "felt": "identifikatorer",
+   "andet": "Afgørelsen skal angive filmens vurderingsnummer (BEK nr. 978 af 18/06/2020 § 10).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+     "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold 2020 2020-06-18 2020-06-27 2020-09-16 Valid 978"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+     "citat": "§ 10. Medierådet for Børn og Unge giver anmelderen skriftlig besked om afgørelsen. Afgørelsen skal angive: 1) Medierådets afgørelse, jf. filmlovens § 20, stk. 2. 2) Filmens vurderingsnummer."
+    }
+   ]
+  },
+  {
+   "id": "kilde-medst-domme-og-kendelser",
+   "felt": "identifikatorer",
+   "andet": "Kendelser fra faglig voldgift bærer voldgiftssagens nummer, fx FV2024-1016.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/media/jxyllozy/fv2024-1016.pdf",
+     "citat": "Kendelse afsagt den 5. maj 2026 i Faglig Voldgift FV2024-1016"
+    },
+    {
+     "url": "https://medst.dk/media/1s2fzwzn/faglig-voldgift-2023-915.pdf",
+     "citat": "Faglig voldgiftssag nr. FV 2023-915"
+    },
+    {
+     "url": "https://medst.dk/media/grtfq5bh/faglig-voldgift-djoef-anonymiseret.pdf",
+     "citat": "Faglig voldgiftssag nr. FV 2022-516"
+    }
+   ]
+  },
+  {
+   "id": "kilde-nidc-landenotater",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "landespecifikt notat om ID-dokumenter og civilregistrering",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+     "citat": "Pakistan - Fødselsregistrering og relaterede civile dokumenter 22-09-2026 Nærværende notat omhandler fødselsregistrering og udstedelsen af relaterede civile dokumenter"
+    },
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+     "citat": "Afghanistan - Troværdighedsvurdering af afghanske dokumenter 02-12-2026 Notatet belyser nogle af de væsentligste udfordringer ved afghanske dokumenter, herunder forhold af betydning for konkrete troværdighedsvurderinger af identitetsdokumenter, civile dokumenter og uddannelsesdokumenter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-udgivelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Udgivelsesside med link til hver årgang.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Find den seneste og tidligere årsberetninger her på siden. 2025 Tidligere årsberetninger 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Find den seneste og tidligere årsrapporter her på siden. 2025 Årsrapport 2025 Tidligere årsrapporter 2024 2023"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pressenaevnet-kendelser",
+   "felt": "url",
+   "vaerdi": "https://www.pressenaevnet.dk/kategori/kendelser/",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+     "citat": "Forside · Kendelser Kendelser Sagsnummer: 2025-14912 POV International får kritik for debatindlæg om forelæggelsespligt 22/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-star-cka-aarsstatistik",
+   "felt": "identifikatorer",
+   "andet": "Udgaven om 2025 hedder Årsstatistik for CKA 2025.",
+   "belaeg": [
+    {
+     "url": "https://star.dk/om-styrelsen/publikationer/2026/11/aarsstatistik-for-cka-2025",
+     "citat": "Årsstatistik for CKA 2025 23-11-2026 Udarbejdet af Center for Klager om Arbejdsløshedsforsikring"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "afgørelser offentliggjort fx 21/12/2026",
+   "versionshistorik": "der findes afgørelser fra 1999, fx 99F007, offentliggjort 20/12/1999. Afgørelser, der skal offentliggøres med sundhedspersonens navn, er offentliggjort i to år.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+     "citat": "Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/99f007/",
+     "citat": "Sagsnummer: 99F007 Offentliggørelsesdato: mandag den 20. december 1999"
+    },
+    {
+     "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+     "citat": "Offentliggørelsen sker på Styrelsen for Patientklagers hjemmeside www.stpk.dk og på www.sundhed.dk. Afgørelserne er offentliggjort i to år."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "opdatering",
+   "frekvens": "afgørelser offentliggjort fx 21/12/2026 og 17/12/2026",
+   "versionshistorik": "der findes afgørelser fra 2014, fx 12PU001, offentliggjort 15/01/2014",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+     "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp121/",
+     "citat": "Sagsnummer: 26SFP121 Offentliggørelsesdato: torsdag den 17. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/12pu001/",
+     "citat": "Sagsnummer: 12PU001 Offentliggørelsesdato: onsdag den 15. januar 2014"
+    }
+   ]
+  },
+  {
+   "id": "kilde-vive-udgivelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Søgbar liste; udgivelserne hentes som PDF fra udgivelsens side.",
+   "belaeg": [
+    {
+     "url": "https://www.vive.dk/da/udgivelser/",
+     "citat": "Du kan fritekstsøge og afgrænse mængden af udgivelser på listen ved at vælge udgivelsestype, vidensområde og forfatter."
+    },
+    {
+     "url": "https://www.vive.dk/da/udgivelser/brugertilfredshed-i-hjemmeplejen-og-paa-plejehjem-kx082o5z/",
+     "citat": "Download udgivelsen + tilhørende materialer Rapport_Brugertilfredshed i hjemmeplejen og på plejehjem"
+    },
+    {
+     "url": "https://www.vive.dk/media/pure/kx082o5z/32318334",
+     "citat": "© VIVE og forfatterne, 2026 e-ISBN: 978-87-7582-657-5"
+    }
+   ]
+  },
+  {
+   "id": "lov-kontinentalsokkelloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om kontinentalsoklen",
+   "periode": "indtil lov nr. 1401 af 05/12/2017",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1401",
+     "citat": "Lov om ændring af lov om kontinentalsoklen (Tilladelse til visse rørledningsanlæg på søterritoriet) 2017 2017-12-05"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1401",
+     "citat": "I lov om kontinentalsoklen, jf. lovbekendtgørelse nr. 1101 af 18. november 2005, som ændret ved § 2 i lov nr. 548 af 6. juni 2007, § 3 i lov nr. 1400 af 27. december 2008 og § 6 i lov nr. 427 af 18. maj 2016, foretages følgende ændringer: 1. Lovens titel affattes således: Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "opdatering",
+   "frekvens": "løbende; fx pressemeddelelse dateret 11-12-2026",
+   "versionshistorik": "nyhedsarkiv med årene 2016-2017 og 2019-2026; publikationer fra 2004",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/nyheder",
+     "citat": "Ministeriet arbejder derfor for, at hjemmesiden løbende indeholder aktuel, let tilgængelig og pålidelig information."
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/boligminister-vil-goere-op-med-komplekse-regler-paa-byggeomraadet",
+     "citat": "Boligminister vil gøre op med komplekse regler på byggeområdet 11-12-2026 Nyhed Pressemeddelelse"
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv",
+     "citat": "Nyhedsarkiv 2026 2025 2024 2023 2022 2021 2020 2019 2017 2016"
+    },
+    {
+     "url": "https://baebm.dk/publikationer",
+     "citat": "Publikationer 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2006 2005 2004"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "opdatering",
+   "frekvens": "ingen (nedlagt)",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier."
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Hjemmesiden vil i overgangsperioden ikke blive opdateret."
+    }
+   ]
+  },
+  {
+   "id": "min-indenrigs-og-bolig",
+   "felt": "opdatering",
+   "frekvens": "ingen (nedlagt)",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1040",
+     "citat": "Ved kongelig resolution af 15. december 2022 blev Indenrigs- og Boligministeriet nedlagt"
+    }
+   ]
+  },
+  {
+   "id": "min-miljoe",
+   "felt": "opdatering",
+   "frekvens": "Pressemeddelelser er dateret bl.a. 17. december 2026 og 14. december 2026.",
+   "versionshistorik": "Pressemeddelelsernes årsfilter går fra 2019 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/miljoeministeren-fremsaetter-lovforslag-om-sproejteforbud",
+     "citat": "Forslaget behandles i det nye år, hvor arbejdet frem mod en politisk aftale og en kompensationsmodel fortsætter. 17. december 2026"
+    },
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/3-nye-naturomraader-i-spil-til-at-blive-naturnationalparker",
+     "citat": "Hannenov Skov indgår nu i forhandlingerne om de seks nye naturnationalparker. 14. december 2026"
+    },
+    {
+     "url": "https://mim.dk/nyheder",
+     "citat": "Årstal Alle 2026 2025 2024 2023 2022 2021 2020 2019"
+    }
+   ]
+  },
+  {
+   "id": "naevn-abortnaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/om-os/naevn/",
+     "citat": "Styrelsen for Patientklager sekretariatsbetjener en række nævn. Klik nedenfor for at læse mere om det enkelte nævn og nævnets klageprocedurer."
+    },
+    {
+     "url": "https://www.stpk.dk/om-os/naevn/",
+     "citat": "Abort, fosterreduktion og sterilisation Læs om reglerne for anmodninger til Abortnævnet om abort efter udgangen af 18. graviditetsuge, fosterreduktion eller sterilisation."
+    },
+    {
+     "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+     "citat": "Sagerne behandles i Abortnævnet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

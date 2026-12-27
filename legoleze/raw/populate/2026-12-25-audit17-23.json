@@ -1,0 +1,1131 @@
+{
+ "omraade": "audit17-23",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-jordflytning",
+   "beskrivelse": "BEK nr. 1452 af 07/12/2015 ophæves 1/1/2027 af BEK nr. 1040 af 24/11/2026, men gælder fortsat for jordflytninger anmeldt før den dag (§ 19, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "Maria Reumert Gjerding Jakob Møller Nielsen Miljøministeriet Miljømin.,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "finder fortsat anvendelse for jordflytninger, der er anmeldt før den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Miljø- og Fødevareministeriet Miljø- og Fødevaremin."
+    }
+   ]
+  },
+  {
+   "from": "org-danmarks-miljoeportal",
+   "type": "udsteder",
+   "to": "kilde-dk-jord",
+   "beskrivelse": "DKjord er den fælles offentlige database og det centrale register for jordforureningsoplysninger under Danmarks Miljøportal (2014-bekendtgørelsen); regionerne indberetter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Danmarks Miljøportal: Et samarbejde mellem kommuner, regioner og Miljøministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "§ 3. Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    }
+   ]
+  },
+  {
+   "from": "kilde-retsinformation",
+   "type": "henviser_til",
+   "to": "kilde-folketingstidende",
+   "beskrivelse": "Retsinformation viser Folketingets dokumenter med eget ELI under eli/ft, bl.a. lovforslag (<samling><ciffer>L<nr>) og skriftlige fremsættelser (<samling>XX<løbenr.>). Også betænkninger og beretninger har eget ELI (fx 20252BB00012 og 20252SS00001).",
+   "belaeg": [
+    {
+     "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
+     "citat": "På retsinformation.dk er alle love og andre regler, der er udstedt af ministerier og centrale statslige styrelser, Folketingets dokumenter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "202522L00018 DT000004 256670 Forslag til Lov om ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252BB00012",
+     "citat": "20252BB00012 AX032333 256488 Betænkning og indstilling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "20252SS00001 AX032478 258051 Beretning om tilsynets virksomhed"
+    }
+   ]
+  },
+  {
+   "from": "lov-jordforureningsloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen er myndighed efter loven. Den giver bl.a. tilladelse efter § 8 til bygge- og anlægsarbejde og ændret anvendelse (fx bolig, børneinstitution) på forureningskortlagte grunde, og den modtager anmeldelse af jordflytning og udsteder påbud.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "skal ejer eller bruger ansøge kommunalbestyrelsen om tilladelse, før den pågældende ændrer anvendelsen af det kortlagte areal til ét af de i § 6, stk. 2, nævnte formål."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "skal ejer eller bruger ansøge kommunalbestyrelsen om tilladelse før påbegyndelsen af et bygge- og anlægsarbejde på arealet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Kommunalbestyrelsen fastlægger de arealer, der anvendes til bolig, børneinstitution eller offentlig legeplads."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Opgravning og flytning af forurenet jord og jord fra en kortlagt ejendom, en kortlagt del af en ejendom eller et areal, som anvendes til offentlig vej, samt fra en ejendom, som er omfattet af områdeklassificeringen efter § 50 a, skal af vedkommende anmeldes til kommunalbestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "§ 39. Kommunalbestyrelsen træffer afgørelse om påbud efter dette kapitel vedrørende forureninger, der stammer fra ejendomme eller anlæg i kommunen"
+    }
+   ]
+  },
+  {
+   "from": "lov-jordforureningsloven",
+   "type": "hjemmel_for",
+   "to": "plan-jordforurening-indsatsplaner",
+   "beskrivelse": "Jordforureningsloven § 18, stk. 1, og § 19: regionsrådets oversigt over den offentlige indsats (indsatsplan for jordforurening), der revideres en gang om året og angiver prioritering og økonomisk oversigt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats. Oversigten skal revideres en gang om året."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Oversigten skal angive en prioritering af indsatsen, og den skal indeholde en økonomisk oversigt."
+    },
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+     "citat": "Denne indsatsplan viser, hvor Region Nordjylland i 2026 vil udføre udvidede undersøgelser og afværge, i henhold til jordforureningslovens § 18."
+    }
+   ]
+  },
+  {
+   "from": "lov-jordforureningsloven",
+   "type": "hjemmel_for",
+   "to": "region-alle",
+   "beskrivelse": "§ 3: regionsrådet kortlægger forurenede arealer (V1/V2)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "§ 3. Regionsrådet foretager i samarbejde med kommunalbestyrelsen kortlægning, eventuelt gennem tekniske undersøgelser, af forurenede arealer, jf. § 4 og § 5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "§ 4. Et areal betegnes som kortlagt på vidensniveau 1, hvis der er tilvejebragt en faktisk viden om aktiviteter på arealet eller aktiviteter på andre arealer, der kan have været kilde til jordforurening på arealet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "§ 5. Et areal betegnes som kortlagt på vidensniveau 2, hvis der er tilvejebragt et dokumentationsgrundlag"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-jordforureningsloven",
+   "beskrivelse": "Miljøministeriet har ressorten. Miljøminister Maria Reumert Gjerding genfremsatte i okt. 2026 (pressemeddelelse 8/10/2026) lovforslaget om skærpede straffe efter miljøbeskyttelsesloven og jordforureningsloven med planlagt ikrafttræden 1/1/2027. Forgængeren (L 137, 2025-26) bortfaldt ved udskrivelsen af valget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Miljøministeriet Miljømin., j.nr. 2026-5562"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Bekendtgørelse af lov om forurenet jord 2026 2026-10-19 2026-11-05 2026-11-25 Valid 964 Jordforureningsloven"
+    },
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/oktober/regeringen-vil-straffe-miljoekriminalitet-haardere",
+     "citat": "I forlængelse heraf fremsatte den tidligere regering et lovforslag om at skærpe strafniveauet for overtrædelser af miljøbeskyttelsesloven og jordforureningsloven, men lovforslaget bortfaldt pga. valgudskrivelsen. Det er det lovforslag, som regeringen nu genfremsætter."
+    }
+   ]
+  },
+  {
+   "from": "lov-raastofloven",
+   "type": "hjemmel_for",
+   "to": "plan-raastofplan",
+   "beskrivelse": "§ 5 a: regionsrådets råstofplan, der skal omfatte mindst 12 år. Regionsrådet gennemgår den hvert fjerde år for at vurdere, om der er behov for justeringer eller revision (§ 6 a, stk. 7).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 5 a. Regionsrådet udarbejder en plan for indvinding af og forsyning med råstoffer. Råstofplanen udarbejdes på grundlag af kortlægningen og skal omfatte en periode på mindst 12 år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Regionsrådet gennemgår råstofplanen hvert fjerde år for at vurdere, om der er behov for justeringer eller revision. Til brug for vurderingen udarbejdes en redegørelse, som udsendes i offentlig høring i mindst 8 uger."
+    }
+   ]
+  },
+  {
+   "from": "lov-raastofloven",
+   "type": "hjemmel_for",
+   "to": "region-alle",
+   "beskrivelse": "Regionsrådet er myndighed for råstofindvinding på land og råstofplan; afgørelser kan påklages til MFKN (§ 13, § 16)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Erhvervsmæssig indvinding af råstoffer og etablering af anlæg på indvindingsstedet til brug for indvindingen må kun ske efter tilladelse fra regionsrådet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 5 a. Regionsrådet udarbejder en plan for indvinding af og forsyning med råstoffer. Råstofplanen udarbejdes på grundlag af kortlægningen og skal omfatte en periode på mindst 12 år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 13. Regionsrådets afgørelser efter loven eller regler fastsat i medfør af loven kan, for så vidt angår forekomster på landjorden, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 16. Klagefristen er 4 uger fra den dag, afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "plan-kyst-udviklingsomraader-2025",
+   "beskrivelse": "Udstedt i medfør af planlovens § 3, stk. 1, og § 5 b, stk. 2 (jf. LBK nr. 572 af 29/05/2024)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-kirke",
+   "type": "udsteder",
+   "to": "plan-kyst-udviklingsomraader-2025",
+   "beskrivelse": "BEK 1153 af 29/09/2025 blev udstedt af By-, Land- og Kirkeministeriet (ministeren for byer og landdistrikter). Ministeriet blev nedlagt ved kgl. res. 3/6/2026, og dets forretninger gik til By-, Land- og Transportministeriet bortset fra folkekirken og trossamfundene, der gik til Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://via.ritzau.dk/nyhedsrum/13561618/by--land-og-kirkeministeriet",
+     "citat": "Morten Dahlin (V) har siden den 23. november 2023 været minister for byer og landdistrikter"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Ressortansvar for tilsynet med regionerne fra 3/6/2026 (indenrigsområdet). Ankestyrelsen fører tilsynet (regionsloven § 30), og reglerne i kommunestyrelseslovens kapitel VI og VII gælder tilsvarende (regionsloven § 31). Indenrigsministeren kan af egen drift tage Ankestyrelsens afgørelser op til behandling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigs-området"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Økonomiministeriet omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§ 30. Tilsynet med regionerne varetages af Ankestyrelsen. § 31. Lov om kommunernes styrelse kapitel VI og VII om tilsynet med kommunerne finder i øvrigt tilsvarende anvendelse for Ankestyrelsens tilsyn med regionerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Indenrigs- og sundhedsministeren kan af egen drift tage Ankestyrelsens afgørelser om anvendelse eller undladelse af anvendelse af de foranstaltninger, der er nævnt i §§ 50 a-50 d, samt om samtykke eller godkendelse efter denne lov eller bestemmelser fastsat i medfør af denne lov op til behandling"
+    },
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Kommuner og regioners styrelse"
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "kilde-dk-jord",
+   "beskrivelse": "Regionerne leverer kortlægningsafgørelserne og jordforureningsattester",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "§ 3. Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Man bør tillige danne en attest fra Region Syddanmark hjemmeside ”Søg en forurenet grund” da der her findes oplysninger om lokaliteter, der er under sagsbehandling i forbindelse med kortlægning."
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "kilde-kommunale-dagsordener",
+   "beskrivelse": "Regionale dagsordener (fx edagsorden.regionh.dk)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "Lov om kommunernes styrelse § 8, stk. 2-7, om indkaldelse til og afholdelse af kommunalbestyrelsens møder m.v. og § 8 a om elektronisk formidling af materiale finder tilsvarende anvendelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-8817/enclosures/3.pdf",
+     "citat": "Lars Gaardhøj Regionsrådsformand, Region Hovedstaden"
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "kilde-miljoeportal",
+   "beskrivelse": "Regionerne indberetter kortlagte arealer til DKjord",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "§ 3. Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "plan-jordforurening-indsatsplaner",
+   "beskrivelse": "Regionale indsatsplaner (fx Region Nordjylland)",
+   "belaeg": [
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+     "citat": "Denne indsatsplan viser, hvor Region Nordjylland i 2026 vil udføre udvidede undersøgelser og afværge, i henhold til jordforureningslovens § 18."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats. Oversigten skal revideres en gang om året."
+    }
+   ]
+  },
+  {
+   "from": "region-alle",
+   "type": "udsteder",
+   "to": "plan-raastofplan",
+   "beskrivelse": "Regionsrådet vedtager råstofplanen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 5 a. Regionsrådet udarbejder en plan for indvinding af og forsyning med råstoffer. Råstofplanen udarbejdes på grundlag af kortlægningen og skal omfatte en periode på mindst 12 år."
+    },
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-9454/enclosures/4.pdf",
+     "citat": "Regionsrådet traf på deres møde den 16. april 2024 beslutning om, at råstofplanen skulle revideres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "En råstofplan kan ikke vedtages endeligt, hvis miljøministeren"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-civilstyrelsen",
+   "beskrivelse": "Civilstyrelsen er en del af Justitsministeriet. Mål- og resultatplanen for 2024 er udgivet på justitsministeriet.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+     "citat": "Justitsministeriet består af departementet og en række underliggende myndigheder, herunder Civilstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-civilstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-retsinformation",
+   "beskrivelse": "Driver, udvikler og koordinerer Retsinformation (netstedet retsinformation.dk) og udgiver høst-API-vejledningen.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+     "citat": "Civilstyrelsens nuværende kontrakt om drift, vedligehold og videreudvikling af Lex Dania produktion, retsinformation.dk, lovtidende.dk og statstidende.dk udløber i 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice"
+    }
+   ]
+  },
+  {
+   "from": "vejl-fob-myndighedsguiden",
+   "type": "henviser_til",
+   "to": "lov-forvaltningsloven",
+   "beskrivelse": "Guiden dækker forvaltningsretlige emner som vejledningspligt, begrundelse og sagsbehandlingstid.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/9-partshoering",
+     "citat": "Formålet med forvaltningslovens § 19 om partshøring er at sikre"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/10-begrundelse",
+     "citat": "Myndighedernes afgørelser skal begrundes, medmindre borgeren fuldt ud får medhold. Det følger af forvaltningsloven."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
+     "citat": "hvilke krav der er til sagsbehandlingstid, og hvornår en borger skal underrettes om status i sin sag"
+    }
+   ]
+  },
+  {
+   "from": "vejl-fob-myndighedsguiden",
+   "type": "henviser_til",
+   "to": "lov-offentlighedsloven",
+   "beskrivelse": "Guiden dækker aktindsigt.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/23-afgraensning-og-indledende-sagsbehandling-af-en-aktindsigtsanmodning",
+     "citat": "når den modtager en anmodning om aktindsigt efter offentlighedsloven"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/20-undtagelse-af-oplysninger-om-erhvervsmaessige-forhold-fra-aktindsigt",
+     "citat": "Offentlighedslovens udgangspunkt er, at alle har ret til aktindsigt"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "udsteder",
+   "to": "vejl-fob-myndighedsguiden",
+   "beskrivelse": "Ombudsmanden udgiver Myndighedsguiden på ombudsmanden.dk (åbnet 30/10/2017).",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
+     "citat": "Myndighedsguiden på ombudsmandens hjemmeside indeholder en række overblik om forvaltningsretlige spørgsmål"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
+     "citat": "Myndighedsguiden blev lanceret i efteråret 2017 som et nyt redskab til myndighederne."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-jordflytning",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1479 af 2007 (tidligere version)",
+   "periode": "1/1/2008 – 30/12/2015 (afløst af BEK nr. 1452 af 07/12/2015, i kraft 31/12/2015)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1479",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2008, jf. dog stk. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Bekendtgørelsen træder i kraft den 31. december 2015. Stk. 2. Bekendtgørelse nr. 1479 af 12. december 2007 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-jordflytning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Bekendtgørelse om anmeldelse og dokumentation i forbindelse med flytning af jord I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord"
+    }
+   ]
+  },
+  {
+   "id": "bek-jordflytning",
+   "felt": "opdatering",
+   "frekvens": "ny bekendtgørelse i kraft 1/1/2027 (BEK nr. 1040 af 24/11/2026)",
+   "versionshistorik": "BEK nr. 1479 af 2007 → BEK nr. 1452 af 07/12/2015 (i kraft 31/12/2015, ophæves 1/1/2027) → BEK nr. 1040 af 24/11/2026 (i kraft 1/1/2027).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Bekendtgørelsen træder i kraft den 31. december 2015. Stk. 2. Bekendtgørelse nr. 1479 af 12. december 2007 om anmeldelse og dokumentation i forbindelse med flytning af jord ophæves."
+    }
+   ]
+  },
+  {
+   "id": "kilde-folketingstidende",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovforslag med almindelige og specielle bemærkninger",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "betænkning/beretning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "ministersvar på udvalgsspørgsmål",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "fremsættelsestale",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "forhandlinger (behandlinger i salen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Bemærkninger til lovforslaget Almindelige bemærkninger Indholdsfortegnelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Bemærkninger til lovforslagets enkelte bestemmelser Til § 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252BB00012",
+     "citat": "Betænkning og indstilling vedrørende den af Statsrevisorerne afgivne betænkning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Beretning om tilsynets virksomhed i folketingsåret 2025-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Et udvalg kan anmode en minister om at besvare spørgsmål stillet af udvalget. Spørgsmål stilles skriftligt, og udvalget kan anmode om skriftligt svar"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Herved tillader jeg mig for Folketinget at fremsætte:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Der udarbejdes referat af Folketingets forhandlinger, som offentliggøres på en af Folketingets hjemmesider"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsinformation",
+   "felt": "hjemmel",
+   "tekst": "Drives af Civilstyrelsen, som EU's Publikationskontor angiver som ansvarlig organisation; adgangen er gratis.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+     "citat": "Retsinformation (Legal information) http://www.retsinformation.dk Organisation responsible Civilstyrelsen (see point 1.4) Content Primary and secondary legislation, established by ministries and other state bodies, acts of parliament, bills of parliament and other parliamentary documents. Access Free of charge"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsinformation",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    },
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "cirkulære",
+     "bindende": "blandet",
+     "note": "Bindende for de myndigheder, cirkulæret er rettet til."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
+     "citat": "Hovedlov er en lov vedtaget af Folketinget og stadfæstet af regenten."
+    },
+    {
+     "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
+     "citat": "Lovbekendtgørelse er en konsolideret udgave af en hovedlov med senere ændringer."
+    },
+    {
+     "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
+     "citat": "Bekendtgørelser udstedes af en minister eller anden administrativ offentlig myndighed, og er gældende for enhver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Et cirkulære er kun bindende for de myndigheder, som cirkulæret retter sig til."
+    },
+    {
+     "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
+     "citat": "På retsinformation.dk er alle love og andre regler, der er udstedt af ministerier og centrale statslige styrelser"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsinformation",
+   "felt": "url",
+   "vaerdi": "https://retsinformation.dk",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsinformation",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/<år>/<nr> (Lovtidende A-nummer); /eli/retsinfo/<år>/<nr> (vejledninger o.l.); /eli/ft/<samling+id> (Folketingstidende); /eli/accn/<accessionsnr.>",
+   "lovtidende": "LOV/LBK/BEK nr. <nr> af <dato> (svarer til <år>/<nr> i eli/lta)",
+   "andet": "Internt dokument-id (fx 256544 i /api/pdf/256544), accessionsnummer (fx B20260064005)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Bekendtgørelse om affald 2026 2026-09-22 2026-09-25 2026-10-01 Valid 810"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10226",
+     "citat": "Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper 2019 2019-12-19 2019-12-21 2026-06-23 Valid 10226"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/accn/B20260064005",
+     "citat": "B B20260064005 DO000010 256913 Bekendtgørelse om tilskud"
+    },
+    {
+     "url": "https://api.retsinformation.dk/swagger/v1/swagger.json",
+     "citat": "Eli Accn URL. Se den danske Eli implementering: https://www.retsinformation.dk/eli/about />\", \"nullable\": true, \"example\": \"https://www.retsinformation.dk/eli/accn/C20210900609/xml"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "BEK nr 514 af 08/06/2026 (Gældende)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retsinformation",
+   "felt": "opdatering",
+   "frekvens": "dagligt/løbende",
+   "versionshistorik": "Status Gældende/Historisk pr. dokument",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Begge services kan benyttes til dagligt at holde sig ajour med nye og ændrede dokumenter på retsinformation.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/175829",
+     "citat": "BEK nr 1452 af 07/12/2015 (Historisk)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "BEK nr 514 af 08/06/2026 (Gældende)"
+    }
+   ]
+  },
+  {
+   "id": "lov-jordforureningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Bekendtgørelse af lov om forurenet jord 2026 2026-10-19 2026-11-05 2026-11-25 Valid 964 Jordforureningsloven"
+    }
+   ]
+  },
+  {
+   "id": "lov-jordforureningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Bekendtgørelse af lov om forurenet jord 2026 2026-10-19 2026-11-05 2026-11-25 Valid 964 Jordforureningsloven"
+    }
+   ]
+  },
+  {
+   "id": "lov-raastofloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Bekendtgørelse af lov om råstoffer 2024 2024-11-20 2024-11-27 2026-11-24 Valid 1230 Råstofloven"
+    }
+   ]
+  },
+  {
+   "id": "lov-raastofloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Bekendtgørelse af lov om råstoffer 2024 2024-11-20 2024-11-27 2026-11-24 Valid 1230 Råstofloven"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "hjemmel",
+   "tekst": "Nedlagt ved kgl. res. 3/6/2026 (BEK 514/2026)",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier. Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "BEK nr 514 af 08/06/2026 (Gældende)"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "landsplandirektiv (udstedt som bekendtgørelse efter planloven, fx landsplandirektiv 2025 for udviklingsområder i kystnærhedszonen, i kraft 2/10/2025)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelsen træder i kraft den 2. oktober 2025."
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "url",
+   "vaerdi": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "By-, Land- og Kirkeministeriet bliver opdelt"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier. Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-udviklingsomraader-2025",
+   "felt": "hjemmel",
+   "tekst": "Udstedt i medfør af planlovens § 3, stk. 1, og § 5 b, stk. 2, jf. LBK nr. 572 af 29/05/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-udviklingsomraader-2025",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (landsplandirektiv)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-udviklingsomraader-2025",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1153/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "plan-kyst-udviklingsomraader-2025",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1153/pdf",
+   "lovtidende": "BEK nr. 1153 af 29/09/2025",
+   "andet": "Tredje landsplandirektiv for udviklingsområder i kystnærhedszonen efter 2019 og 2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 I medfør af § 3, stk. 1, og § 5 b, stk. 2, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
+     "citat": "Bekendtgørelse om landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 2025 2025-09-29 2025-09-30 2026-11-10 Valid 1153"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/968",
+     "citat": "Bekendtgørelse om landsplandirektiv 2019 for udviklingsområder i kystnærhedszonen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1917",
+     "citat": "Bekendtgørelse om landsplandirektiv 2021 for udviklingsområder i kystnærhedszonen"
+    }
+   ]
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "hjemmel",
+   "tekst": "Råstofloven § 5 a: regionsrådet udarbejder på grundlag af kortlægningen en plan for indvinding af og forsyning med råstoffer, der skal omfatte mindst 12 år. Regionsrådet gennemgår planen hvert fjerde år og udarbejder til brug herfor en redegørelse, som sendes i offentlig høring (§ 6 a, stk. 7). Afgørelsen efter § 5 a kan for så vidt angår retlige spørgsmål påklages til Miljø- og Fødevareklagenævnet (§ 13, stk. 1) af de klageberettigede efter § 15 inden 4 uger (§ 16, stk. 1). Klagen indgives ved digital selvbetjening (§ 16, stk. 2), og søgsmål skal anlægges inden 6 måneder (§ 43).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 5 a. Regionsrådet udarbejder en plan for indvinding af og forsyning med råstoffer. Råstofplanen udarbejdes på grundlag af kortlægningen og skal omfatte en periode på mindst 12 år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Råstofplanen udarbejdes på grundlag af kortlægningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Regionsrådet gennemgår råstofplanen hvert fjerde år for at vurdere, om der er behov for justeringer eller revision. Til brug for vurderingen udarbejdes en redegørelse, som udsendes i offentlig høring i mindst 8 uger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Regionsrådets afgørelse efter § 5 a kan, for så vidt angår retlige spørgsmål, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "§ 15. Klageberettiget er 1) adressaten for afgørelsen, 2) offentlige myndigheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "enhver med individuel væsentlig interesse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Klagefristen er 4 uger fra den dag, afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Klage til Miljø- og Fødevareklagenævnet indgives skriftligt til den myndighed, der har truffet afgørelsen, ved anvendelse af digital selvbetjening"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Søgsmål til prøvelse af afgørelser efter loven eller de regler, der fastsættes i medfør af loven, skal være anlagt inden 6 måneder efter, at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Råstofplaner, forslag og miljørapporter offentliggøres som PDF på regionernes websites og dagsordenssystemer (fx edagsorden.regionh.dk og dagsordener-referater.regionsyddanmark.dk).",
+   "belaeg": [
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-9454/enclosures/4.pdf",
+     "citat": "Herefter udarbejdede Region Hovedstaden først \"Afgrænsningsnotat for miljørapport for forslag til Råstofplan 2025\" og sidenhen \"Forslag til Råstofplan 2025"
+    },
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-9454/enclosures/4.pdf",
+     "citat": "Regionsrådet skal hvert fjerde år gennemgå råstofplanen for at vurdere, om der er behov for justering eller revision, jf. råstoflovens § 6a, stk. 7."
+    }
+   ]
+  },
+  {
+   "id": "region-alle",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Regionerne offentliggør kortlægningsoplysninger (V1/V2) på egne hjemmesider og via Danmarks Miljøportal, hvor DKjord er den fælles offentlige database for jordforurening. Grunde under sagsbehandling vises først efter kortlægningsafgørelsen. Dagsordener og bilag ligger som HTML/PDF (fx edagsorden.regionh.dk), indsatsplaner og indberetninger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+     "citat": "Indsatsplan 2027 for jordforureningsområdet Regionen har udarbejdet"
+    },
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+     "citat": "Denne indsatsplan viser, hvor Region Nordjylland i 2026 vil udføre udvidede undersøgelser og afværge, i henhold til jordforureningslovens § 18."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "§ 3. Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    }
+   ]
+  },
+  {
+   "id": "region-alle",
+   "felt": "opdatering",
+   "frekvens": "Regionsrådets oversigt over den offentlige indsats (indsatsplan) revideres en gang om året (jordforureningsloven § 18). Der afgives en årlig indberetning til miljøministeren om aktiviteter, udgifter og planlagt indsats.",
+   "versionshistorik": "Årlige indsatsplaner og indberetninger, fx Region Hovedstadens 'Indberetning af jordforurening 2022' og indsatsplan for jordforurening 2026 (endelig version marts 2026). Bornholms Regionskommune har tilsvarende plan for 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats. Oversigten skal revideres en gang om året."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet afgiver en årlig indberetning til ministeren om gennemførte aktiviteter efter loven, afholdte udgifter og om den planlagte indsats"
+    },
+    {
+     "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+     "citat": "Hvert år udarbejder Region Nordjylland en indberetning til Miljøstyrelsen."
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/bornholmsregionskommune/Media/638996720612979087/jordforurening_indsats-paa-forurenede-grunde-i-2026-og-kommende-aar.pdf",
+     "citat": "Jordforurening - Indsatsplan 2026 Bornholms Regionskommune"
+    },
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+     "citat": "Denne indsatsplan viser, hvor Region Nordjylland i 2026 vil udføre udvidede undersøgelser og afværge, i henhold til jordforureningslovens § 18."
+    }
+   ]
+  },
+  {
+   "id": "sty-civilstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "civilstyrelsen.dk har HTML-sider for sagsområder og nyheder samt PDF-dokumenter (mål- og resultatplaner, årsrapporter) under /Media/. Retsinformation og Lovtidende er særskilte kilder.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Her finder du vores årsrapporter og mål- og resultatplaner"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/Media/639070920759457301/Civilstyrelsens%20ml-%20og%20resultatplan%202024.pdf",
+     "citat": "Justitsministeriet består af departementet og en række underliggende myndigheder, herunder Civilstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-civilstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Domæne civilstyrelsen.dk (www.civilstyrelsen.dk). CVR-nr. 11570119.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "CVR: 11570119 EAN: 5798000065994 EAN: Erstatningsnævnet: 5798000065963 civilstyrelsen@civilstyrelsen.dk"
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål"
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "url",
+   "vaerdi": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål"
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Myndighedsguiden består af overblik, der vises som tekst på websider på ombudsmanden.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/10-begrundelse",
+     "citat": "Myndighedernes afgørelser skal begrundes, medmindre borgeren fuldt ud får medhold."
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "opdatering",
+   "frekvens": "Løbende, normalt to gange om året",
+   "versionshistorik": "Lanceret i efteråret 2017 og siden udvidet med flere overblik, nu opdelt i 'Generel forvaltningsret' og 'Specifikke sagsområder'.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
+     "citat": "Overblikkene i Myndighedsguiden bliver løbende opdateret – normalt to gange om året"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
+     "citat": "Myndighedsguiden blev lanceret i efteråret 2017 som et nyt redskab til myndighederne."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "De eksisterende overblik vil imidlertid løbende blive opdateret i takt med ny relevant lovgivning og praksis, ligesom der løbende vil blive produceret nye overblik."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "Overblik om generel forvaltningsret Overblik om specifikke sagsområder"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Ifølge Danmarks Miljøportal er DKjord forbundet med andre systemer via webservices, så brugere kan integrere DKjord-data i egne systemer. Offentligt opslag sker via Miljøportalen/Danmarks Arealinformation, og kortlægninger vises først efter afgørelse. Jordforureningsattester (PDF) udstedes pr. matrikel. Kommunale ArcGIS REST-tjenester videreformidler V1/V2-lag (fx Vejen), og mindst ét tredjeparts-API henter data fra DKjord hver nat.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "Webservices giver adgang til Miljøportalens databaser, som fx DKjord, PULS, Rottereden og Arealeditering."
+    },
+    {
+     "url": "https://help.danskadresseapi.dk/h/danskadresseapi/api-kode/api-kode-jordforurening?lang=en",
+     "citat": "Data comes from Danmarks Miljøportal (DKjord) and is refreshed nightly."
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Danmarks Miljøportal Din indgang til data om miljøet i Danmark"
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Disse lokaliteter kan først findes på Danmarks Miljøportal når der er truffet afgørelse om"
+    },
+    {
+     "url": "https://gisservice.vejen.dk/arcgis/rest/services/Zpub/zpub_sql7_basis_jordforurening/MapServer/layers",
+     "citat": "DK-Jord indeholder oplysninger om hvilke arealer"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "tidligere_navne",
+   "navn": "Kirkeministeriet",
+   "periode": "2014–2023. Betegnelsen Kirkeministeriet er brugt siden en kgl. res. i 2014 (før: Ministeriet for Ligestilling og Kirke). Ministeriet overtog plan og landdistrikter ved kgl. res. 15/12/2022. Navneskiftet til By-, Land- og Kirkeministeriet skete ved ministerrokaden 23/11/2023, hvor Morten Dahlin blev minister for byer og landdistrikter og kirkeminister.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/554",
+     "citat": "§ 1. Betegnelsen for Ministeriet for Ligestilling og Kirke ændres til Kirkeministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "samt lov om planlægning (planloven), samt sager vedrørende landdistrikter, herunder LAG-ordningen (lokale aktionsgrupper), regional- og landdistriktspolitisk redegørelse samt det koordinerende ansvar for landdistriktspolitikken, overføres til Kirkeministeriet."
+    },
+    {
+     "url": "https://via.ritzau.dk/nyhedsrum/13561618/by--land-og-kirkeministeriet",
+     "citat": "Morten Dahlin (V) har siden den 23. november 2023 været minister for byer og landdistrikter, kirkeminister og minister for nordisk samarbejde."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Sætningen om filformater er udeladt af kanten til Folketingstidende, fordi HTML og PDF ikke er vist. Ministeriets rolle i tilsynet med regionerne er beskrevet efter lovteksten; ordene overordnet tilsynsmyndighed er udeladt. Civilstyrelsens oprettelsesdato er udeladt, fordi den ikke er vist på en officiel side. Adressen admin.civilstyrelsen.dk er udeladt af Civilstyrelsens felter, fordi den ikke er vist. Datoen 30/10/2017 og antallet af overblik er udeladt af Myndighedsguidens historik, fordi de ikke er vist hos ombudsmanden. Høringsperioden for landsplandirektivet om udviklingsområder er udeladt, fordi den ikke er vist. Belæg for udstederen af BEK 1452/2015 er tilføjet. Feltet om adgang til DKjord er sat ind igen med belæg for webservices og den natlige hentning; Vejle-eksemplet og søgebemærkningen er udeladt. Kirkeministeriet er sat ind igen som tidligere navn med belæg for navneskiftet i 2014; datoen 1/12/2023 og søgebemærkningen er udeladt. Den oprindelige tekst om jordforureningsloven er sat tilbage med ministeriets egen pressemeddelelse som belæg. Myndighedsguidens identifikatorer er taget ud, fordi mærket sættes ned i hånden."
+}

@@ -1,0 +1,83 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-ministerialtidende",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "cirkulære (historisk)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning (historisk)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "skrivelser m.v. af mere generel oplysende karakter (historisk)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "Det drejede sig for det første om cirkulærer, dvs. bindende regler, der regulerer en eller flere myndigheders adfærd."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "For det andet drejede det sig om vejledninger, dvs. vejledende oplysninger om, hvordan myndighederne skal anvende bestemte love eller bekendtgørelser."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "Endelig kunne man i Ministerialtidende finde skrivelser m.v. af mere generel oplysende karakter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-mfkn-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen. Nævnenes Hus har desuden samlede oversigter over tidligere afgørelser: fredningsafgørelser og principielle afgørelser fra Naturklagenævnet, Natur- og Miljøklagenævnet og Overfredningsnævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Nævnet offentliggør løbende nævnets afgørelser og redegør herunder særskilt for nævnets principielle afgørelser."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Oversigt over fredningsafgørelser Oversigt over Naturklagenævnets principielle afgørelser Oversigt over Natur- og miljøklagenævets principielle afgørelser Overfredningsnævnets principielle afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "sty-miljoestyrelsen",
+   "felt": "url",
+   "vaerdi": "https://mst.dk/",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/",
+     "citat": "Velkommen til Miljøstyrelsen Vi er myndighed på miljø, fiskeri, kyst- og havnaturområdet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "url",
+   "vaerdi": "https://mst.dk/",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/",
+     "citat": "Velkommen til Miljøstyrelsen Vi er myndighed på miljø, fiskeri, kyst- og havnaturområdet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Fjernet før fletning: sty-miljoestyrelsen.hjemmel: leveret af to batches; datakilder-standarder-2 beholdt (dom: baerer)."
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "emne": "Egne web-steder for børne- og ungeudvalg, socialtilsyn og Det Socialfaglige Nævn",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Børne- og ungeudvalget er kommunalt: hver kommunalbestyrelse nedsætter sit eget (retssikkerhedslovens § 18, læst 2026-12-23), så der er ikke ét fælles websted at angive. Socialtilsynenes fem websteder og Det Socialfaglige Nævns side er fundet. Åbent er kun et valg af konvention: om url på en samlenode for kommunale udvalg skal være \"ikke relevant\" eller en side, der beskriver ordningen.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/680",
+   "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp"
+  ],
+  "begrundelse": "Konvention: url for et udvalg, som hver kommune nedsætter for sig. Lovteksten (§§ 18-20) og Tilbudsportalens supportside læst; WebSearch var opbrugt."
+ },
+ {
+  "emne": "Klageadgang over Det Socialfaglige Nævns afgørelser",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse naevn-socialfaglige-naevn-magtanvendelse.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/641",
+   "https://www.retsinformation.dk/eli/lta/2026/680",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+   "https://www.retsinformation.dk/eli/lta/2024/1413",
+   "https://familieretshuset.dk/emner/det-socialfaglige-naevn/klageadgang/"
+  ],
+  "begrundelse": "Servicelovens § 134, stk. 1, og retssikkerhedslovens § 50, stk. 4, giver tilsammen klagevej og endelighed. § 135 (domstolsprøvelse) nævner ikke § 131 b.",
+  "ny_beskrivelse": "Klage over nævnets afgørelser går til Ankestyrelsen inden 4 uger efter servicelovens § 134, stk. 1, og efter retssikkerhedslovens § 50, stk. 4, kan Ankestyrelsens afgørelser ikke indbringes for anden administrativ myndighed. Servicelovens § 135 om domstolsprøvelse nævner ikke § 131 b. Åbent er kun, at endeligheden ikke er belagt som påstand på nævnet (2026-12-23)."
+ },
+ {
+  "emne": "Tilbudsportalens identifikatorer, opdatering, licens og API",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-tilbudsportalen.identifikatorer",
+   "rettelse kilde-tilbudsportalen.adgang",
+   "rettelse kilde-tilbudsportalen.licens"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+   "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+   "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf"
+  ],
+  "begrundelse": "Portalens supportside beskriver tilbuds-id og linker til vejledning om system-til-system-adgang og til licensaftalen. Opdatering var allerede belagt."
+ },
+ {
+  "emne": "Nedlagte sociale nævn, beskæftigelsesankenævn og Den Sociale Ankestyrelse",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]",
+   "rettelse sty-ankestyrelsen.tidligere_navne[De sociale nævn (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsen)]",
+   "rettelse sty-ankestyrelsen.tidligere_navne[Beskæftigelsesankenævnene (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsens Beskæftigelsesudvalg)]"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Belagt 2026-12-23: lov nr. 493 af 21/05/2013 § 25 (i kraft 1. juli 2013) og § 26 (verserende sager færdigbehandles af Ankestyrelsen og dens Beskæftigelsesudvalg); Ankestyrelsen blev oprettet i 1973 som Den Sociale Ankestyrelse (ast.dk). Åbent: den præcise dato for navneskiftet til Ankestyrelsen (titler i Lovtidende peger på mellem 24/03/2004 og 05/01/2005) og startdatoerne for de sociale nævn og beskæftigelsesankenævnene. Retsinformations XML for lov nr. 453/1997 og 191/2004 har kun metadata, ikke lovteksten; svaret kræver lovenes tekst, fx i en scannet Lovtidende eller Folketingstidende.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2013/493",
+   "https://www.ast.dk/om-ankestyrelsen/hvad-laver-ankestyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2012/930",
+   "https://www.retsinformation.dk/eli/lta/2004/191",
+   "https://www.retsinformation.dk/eli/lta/2005/9",
+   "https://www.retsinformation.dk/eli/lta/1997/453"
+  ],
+  "begrundelse": "Lov 493/2013, LBK 930/2012, ast.dk og katalogets titler 1985-2009 gennemgået. Startdatoer og skiftedato er ikke fundet i et dokument med tekst; WebSearch var opbrugt."
+ },
+ {
+  "emne": "Social- og Boligstyrelsens sociale opgaver (VISO, rolle over for socialtilsynene) i registry-noden",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-serviceloven|hjemmel_for|sty-social-og-boligstyrelsen",
+   "kant lov-barnets-lov|hjemmel_for|sty-social-og-boligstyrelsen",
+   "kant min-social|delegation|sty-social-og-boligstyrelsen",
+   "rettelse sty-social-og-boligstyrelsen.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "De sociale opgaver er leveret 2026-12-23 som hjemmel og kanter (servicelovens §§ 13 og 14, barnets lov §§ 160 og 165, BEK nr. 520 af 09/06/2026). Rollen over for socialtilsynene er afklaret: auditfunktionen ophørte ved lov nr. 1689 af 30/12/2024, og LBK nr. 242/2026 nævner kun styrelsen i § 21 om kommunikation. Åbent: feltet dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen, VISO-ydelser). En rettelse erstatter hele listen og kræver et citat for, at styrelsens vejledninger, spørgsmål og svar og høringsudkast er vejledende; et sådant er ikke fundet.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/641",
+   "https://www.retsinformation.dk/eli/lta/2026/642",
+   "https://www.retsinformation.dk/eli/lta/2026/520",
+   "https://www.retsinformation.dk/eli/lta/2023/519",
+   "https://www.retsinformation.dk/eli/lta/2024/1689",
+   "https://www.retsinformation.dk/eli/lta/2026/242",
+   "https://www.sbst.dk/om-os/organisation/viso-og-handicap"
+  ],
+  "begrundelse": "Lovtekst, delegationsbekendtgørelse og sbst.dk læst. Hjemmel og kanter leveret; dokumenttyper kan ikke rettes uden at svække de verificerede poster, se noteforslag."
+ },
+ {
+  "emne": "Principmeddelelsernes vilkår, opdatering og RSS",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-ast-principmeddelelser.opdatering",
+   "rettelse kilde-ast-principmeddelelser.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Principdatabasen på ast.dk viser antal pr. år og filter for gældende og historisk, og nye principmeddelelser kan fås som nyhedsbrev pr. mail (leveret 2026-12-23). Åbent: vilkår for genbrug og RSS. Ankestyrelsens sider om principmeddelelser, cookies, persondata, presse og nyhedsbreve viste ingen brugsvilkår, ophavsretstekst, RSS-link eller API; kun et svar fra Ankestyrelsen eller en ny side kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.ast.dk/for-myndigheder/principmeddelelser",
+   "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "https://www.ast.dk/tilmeld-dig-nyhedsbrev",
+   "https://www.ast.dk/tilsyn/nyhedsbreve",
+   "https://www.ast.dk/cookies",
+   "https://www.ast.dk/om-ankestyrelsen/persondatapolitik",
+   "https://www.ast.dk/presse"
+  ],
+  "begrundelse": "Siderne læst ad webstedets egne links, og kildekoden på tre af dem søgt for RSS. Opdatering og adgang leveret; vilkår og RSS er ikke fundet."
+ }
+]

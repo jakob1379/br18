@@ -1,0 +1,663 @@
+[
+ {
+  "id": "a18-2978",
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "felt": "kant:domstolsproevelse",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sætningen om, at loven ikke nævner en bestemt ret, er en arbejdsbemærkning og er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3136",
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet",
+  "felt": "kant:domstolsproevelse",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0856",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0857",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0858",
+  "hvor": "kilde-jernbanenaevnet-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om scriptindlæsning er en arbejdsbemærkning og er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2594",
+  "hvor": "kilde-kfe.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2596",
+  "hvor": "kilde-kfe.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2597",
+  "hvor": "kilde-kfe.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0958",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0959",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Formatet ÅÅ-NNNNN passer ikke; løbenummeret kan have seks cifre (23-101424).",
+  "tredje_citat": "J.nr.25-97001",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0961",
+  "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2601",
+  "hvor": "kilde-pandektesbyg.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2602",
+  "hvor": "kilde-pandektesbyg.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2587",
+  "hvor": "kilde-tbb.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2589",
+  "hvor": "kilde-tbb.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2590",
+  "hvor": "kilde-tbb.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2351",
+  "hvor": "kilde-tilsynsindblikket.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden omtaler søgning i afgørelser, men viser ikke formatet.",
+  "mangler": "En side, der viser afgørelserne eller listen over dem som tekst",
+  "belaeg": [
+   {
+    "url": "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se",
+    "citat": "Her kan man fremsøge afgørelser og sortere efter branche, geografi og arbejdsmiljøproblem."
+   }
+  ],
+  "grunde": [
+   "Værdien HTML vises ikke; siden beskriver søgning, sortering og eksport til Excel, men ikke formatet afgørelserne vises i."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1035",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket; periode: – 31/12/2021 (omdøbt til Ankenævnet vedrørende Oplæringsvirksomheder pr. 1/1/2022 ved lov nr. 2152 af 27/11/2021)",
+  "begrundelse": "Omdøbningsdatoen var ukendt; lov nr. 2152 af 27/11/2021 omdøbte pr. 1/1/2022.",
+  "grunde": [
+   "Lov nr. 2152/2021 nævner ikke nævnet; den udskifter kun ordet »Praktikvirksomheder« i loven. Intet citat siger, at nævnet er omdøbt, eller hvornår; omdøbning og dato er læserens egen slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1036",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende eller årsberetningen vejledende; bindende sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1037",
+  "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten om formatet er rettet til det, kilderne viser: løbenummer og år.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2143",
+  "hvor": "naevn-faglige-udvalg-erhvervsuddannelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0844",
+  "hvor": "naevn-jernbanenaevnet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0845",
+  "hvor": "naevn-jernbanenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0846",
+  "hvor": "naevn-jernbanenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om scriptindlæsning er en arbejdsbemærkning og er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0951",
+  "hvor": "naevn-ligebehandlingsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0953",
+  "hvor": "naevn-ligebehandlingsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Frekvens og versionshistorik er rettet til det, siderne viser om afgørelser og nyhedsbreve.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0271",
+  "hvor": "naevn-miljoeklagenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger ordret, at afgørelserne er bindende; kun afgørelser er vist, bindende sat til ukendt.",
+  "tredje_citat": "Miljøklagenævnet er klagemyndighed for administrative afgørelser i det omfang, det fastsættes i lovgivningen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0273",
+  "hvor": "naevn-miljoeklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "De anførte kilder er ft.dk (afvist site) og en download; ingen anden officiel side om nævnets offentliggørelse blev fundet.",
+  "grunde": [
+   "Ingen belæg; ft.dk afviser adgang, og ingen anden officiel side om offentliggørelsen er fundet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0275",
+  "hvor": "naevn-miljoeklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side med nævnets vilkår; ophavsretsloven § 9 alene bærer ikke konklusionen.",
+  "mangler": "Nævnets egne vilkår for genbrug af afgørelserne",
+  "grunde": [
+   "Intet belæg for, at afgørelserne er ophavsretsfrie efter § 9; kun en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0283",
+  "hvor": "naevn-naturklagenaevnet.tidligere_navne[Overfredningsnævnet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser Overfredningsnævnet, men ikke at Naturklagenævnet afløste det.",
+  "mangler": "At Naturklagenævnet afløste Overfredningsnævnet pr. 1/7/1992",
+  "belaeg": [
+   {
+    "url": "https://jura.ku.dk/jurabog/pdf/offentlige-udredninger/Naturfredningsloven_almindelig_fremstilling_og_kommentarer_1973.pdf",
+    "citat": "D e lokale fredningsnævn og overfredningsnævnet institueredes allerede ved Lov 17"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "§ 104. De hidtidige fredningsnævn og Overfredningsnævnet opretholdes i indtil et år efter denne lovs ikrafttræden til at færdigbehandle verserende sager efter de hidtil gældende regler."
+   }
+  ],
+  "grunde": [
+   "Citaterne viser ikke, at Naturklagenævnet afløste Overfredningsnævnet, eller datoen 1/7/1992."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0284",
+  "hvor": "naevn-naturklagenaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Listen er begrænset til det, kilderne viser; bindende virkning er ikke dokumenteret.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0286",
+  "hvor": "naevn-naturklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdien er rettet til det, kilderne viser: PDF og NKO.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0954",
+  "hvor": "naevn-tvistighedsnaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt og noten rettet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2612",
+  "hvor": "org-djoef.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Tidsskrift er ikke vist; kun udgivelsen KfE med kendelser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3180",
+  "hvor": "kant org-djoef|udsteder|kilde-kfe",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3179",
+  "hvor": "kant org-karnov-group|udsteder|kilde-tbb",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2606",
+  "hvor": "org-pandektes.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2609",
+  "hvor": "org-pandektes.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3181",
+  "hvor": "kant org-pandektes|udsteder|kilde-pandektesbyg",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2155",
+  "hvor": "raad-grundlaeggende-erhvervsrettede-uddannelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0466",
+  "hvor": "std-en-13501.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0468",
+  "hvor": "std-en-13501.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "EN 13501:2002, uregelmæssig revision og revisionsforslagenes status (kun set hos en forhandler) har ingen officiel kilde og er fjernet.",
+  "tredje_citat": "Dieses Dokument ersetzt DIN EN 13501-1:2010-01 .",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3022",
+  "hvor": "kant std-en-13501|henviser_til|eu-reg-2016-364",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2879",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-elevatorer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Beskrivelsen var en arbejdsbemærkning; udstedelsen og navneændringen i teksten er skrevet klart.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2881",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-anvendelse",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3137",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-tilsynsindblikket",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0841",
+  "hvor": "sty-banedanmark.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Undtagelsen for S-banen i § 16, stk. 1, manglede, og hjemmelen for BEK 855/2023 er præciseret.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0842",
+  "hvor": "sty-banedanmark.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; bindende sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0843",
+  "hvor": "sty-banedanmark.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Pressemeddelelser er ikke vist og er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0848",
+  "hvor": "sty-havarikommissionen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bindende virkning er ikke dokumenteret; bindende sat til ukendt.",
+  "handling": "loeft"
+ }
+]

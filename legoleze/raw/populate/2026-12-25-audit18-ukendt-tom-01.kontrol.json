@@ -1,0 +1,380 @@
+[
+ {
+  "hvor": "rettelse org-veterancentret.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-veterancentret.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.veterancentret.dk/da/viden/publikationer/forskningspublikationer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-veterancentret.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.veterancentret.dk/globalassets/fmn/dokumenter/strategi/veteraner/-veteranevaluering-delrapport-1-beskaeftigelse-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-veterancentret.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.veterancentret.dk/da/kontakt/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-etablissement-og-terraenkommandoen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-etablissement-og-terraenkommandoen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.forsvaret.dk/globalassets/etk/dokumenter/publikationer/klimaregnskaber/2024/-forsvarsministeriets-klimaregnskab_2024-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-etablissement-og-terraenkommandoen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/kontakt/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-etablissement-og-terraenkommandoen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/klimaregnskaber/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-forsvarsministeriets-regnskabsstyrelse.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-forsvarsministeriets-regnskabsstyrelse.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.regnskabsstyrelsen.dk/globalassets/frs/dokumenter/2026/-frs-mal--og-resultatplan-2026-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-forsvarsministeriets-regnskabsstyrelse.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-mellemkirkelige-raad.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.interchurch.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-mellemkirkelige-raad.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/forretningsorden",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-mellemkirkelige-raad.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/forretningsorden",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/_Resources/Persistent/b/9/5/c/b95cab32e1e3335b8d886d57b2d5ab0298d16789/Protokol%20-%20MKR%202026-4%20-%209.%20dec.%202026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-mellemkirkelige-raad.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.interchurch.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-mellemkirkelige-raad.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/raadets-moeder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygherrevejledning-2019.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygherrevejledning-2019.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-bygherrevejledning-2019.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-groedeskaering.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-kystbeskyttelsesmetoder.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-kystbeskyttelsesmetoder.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-kystbeskyttelsessager-manual.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-kystbeskyttelsessager-manual.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

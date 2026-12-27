@@ -1,0 +1,69 @@
+[
+ {
+  "hvor": "kant vejl-indsatsprogrammer|henviser_til|bek-miljoemaal",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-jagtloven|implementerer_EU|eu-dir-2009-147",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/639",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-havmiljoeloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/miljoe/natur-og-biodiversitet/naturen-i-havet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-miljoeskadeloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/om-ministeriet/organisering",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

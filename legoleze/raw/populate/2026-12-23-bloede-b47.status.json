@@ -1,0 +1,156 @@
+[
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet HTML fra lbf.dk; gammel note byggede på ft.dk og kk.dk og sagde intet om lbf.dk's egne sider."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: lbf.dk's puljeside, årsberetningsside og privatlivsvilkår har ingen tekst om genbrug eller ophavsret."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst var lovhistorik uden citater. Erstattet af årsberetninger 2022-2025 og tilsagnsperioden 2022-2031."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "eu.dk svarede 403 på forside, robots.txt og sitemap.xml; ikke omgået. Websøgning fandt ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "eu.dk svarede 403 på forside, robots.txt og sitemap.xml; ikke omgået. Websøgning fandt ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen samlet side for kommunale dagsordener. Esbjerg-dagsorden og websøgning gav ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen samlet side; Esbjerg-dagsorden og websøgning fastslår ingen mødehyppighed for kommunerne under ét."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien PDF står; nu belagt med citater fra årsberetning 2025 og en dom."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: stpk.dk's forside, afgørelsesside, om os, cookiepolitik og sitemap viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'løbende' var ikke belagt; erstattet af det, årsberetningen og dommene viser, herunder dom fra 2018."
+ },
+ {
+  "node": "kommune-alle",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: 98 kommunale websteder uden fælles side; websøgning fandt ingen samlet oplysning om opdatering."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side for beredskaberne; websøgning gav kun enkelte kommunale dagsordener uden vilkår eller hyppighed."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side for beredskaberne; websøgning gav kun enkelte kommunale dagsordener uden vilkår eller hyppighed."
+ }
+]

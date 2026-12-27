@@ -1,0 +1,63 @@
+[
+ {
+  "note": "n178",
+  "element": "eu-reg-2016-364|henviser_til|std-en-13501",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "EN 13501-1 (klassifikation på grundlag af prøvningsresultater for reaktion ved brand) har et informativt anneks om anvendelsen af delegeret forordning 2016/364.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+    "citat": "the performance of the product in relation to its reaction to fire shall be classified in accordance with the classification system set out in the Annex."
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364",
+    "citat": "Table 1 Classes of reaction to fire performance for construction products excluding floorings, linear pipe thermal insulation products, and electric cables Class Test method(s) Classification criteria Additional classification A1 EN ISO 1182"
+   }
+  ],
+  "begrundelse": "Forordningen klassificerer efter eget bilag; fuldtekstsøgning på EUR-Lex og legislation.gov.uk giver 0 træf på '13501'. Kantens beskrivelse gælder standardens henvisning, som allerede findes omvendt."
+ },
+ {
+  "note": "n426",
+  "element": "org-certificeringsorganer",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ifølge rettelsesbladet fra april 2024 skal certificerede brandrådgivere recertificeres hvert 10. år (søgeuddrag).",
+  "til": "Certificerede brandrådgivere skal recertificeres hvert 10. år (BEK nr. 1693 af 12/12/2023 §§ 34 og 35 som ændret ved BEK nr. 286 af 18/03/2024, i kraft 1/4/2024).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/286",
+    "citat": "I § 31, stk. 1, 1. pkt., § 32, stk. 1, 1. pkt., § 34, stk. 1, 1. pkt., og § 35, stk. 1, 1. pkt. ændres »femte« til: »tiende«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/286",
+    "citat": "Bekendtgørelsen træder i kraft den 1. april 2024."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "Brandrådgivere, der er certificeret til brandklasse 2-4, skal hvert femte år recertificeres."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "Brandrådgivere, der er certificeret til at udføre tredjepartskontrol, skal hvert femte år recertificeres."
+   }
+  ],
+  "begrundelse": "Ændringsbekendtgørelsen erstatter 'femte' med 'tiende' i §§ 34-35; søgeuddraget kan udgå."
+ },
+ {
+  "note": "n427",
+  "element": "kommune-redningsberedskaber",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Antal og fuld navneliste er ikke efterprøvet.",
+  "til": "Pr. 1. januar 2026 var der 32 redningsberedskaber; den fulde navneliste er ikke efterprøvet.",
+  "belaeg": [
+   {
+    "url": "https://mssb.dk/media/ojxnv0cz/rapport-ekspertpanel-for-beredskabsomraadet.pdf",
+    "citat": "Per 1. januar 2026 er der 32 redningsberedskaber"
+   }
+  ],
+  "begrundelse": "Antallet er belagt; kun navnelisten mangler."
+ }
+]

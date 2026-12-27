@@ -1,0 +1,449 @@
+[
+ {
+  "id": "a17-1072",
+  "hvor": "kilde-datafordeleren.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1073",
+  "hvor": "kilde-datafordeleren.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten havde et internt kildenavn og lod de ældre REST-tjenester have kørt parallelt; alle ikke-moderniserede tjenester, herunder REST, lukker 15/1-2027."
+ },
+ {
+  "id": "a17-1250",
+  "hvor": "lov-adresseloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet bemærkningen om, at der ikke er fundet en lovbekendtgørelse."
+ },
+ {
+  "id": "a17-1251",
+  "hvor": "lov-adresseloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1252",
+  "hvor": "lov-adresseloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2721",
+  "hvor": "kant lov-adresseloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3111",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-adresseloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1550",
+  "hvor": "lov-undergrundsloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Rørført transport af CO2 udgik af kap. 6 a ved lov nr. 612 af 2024 (i kraft 1/7-2024)."
+ },
+ {
+  "id": "a17-1551",
+  "hvor": "lov-undergrundsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1552",
+  "hvor": "lov-undergrundsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2930",
+  "hvor": "kant lov-undergrundsloven|hjemmel_for|sty-energistyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Ordet rettighedsmyndighed står ikke; styrelsen udøver ministerens beføjelser efter loven (BEK 244/2026 § 4)."
+ },
+ {
+  "id": "a17-3015",
+  "hvor": "kant lov-undergrundsloven|implementerer_EU|eu-dir-2009-31",
+  "udfald": "rettet",
+  "begrundelse": "Rørført transport er udgået af kap. 6 a, og CCS-bekendtgørelsen er nu BEK 845/2024 (1425/2016 ophævet). Oplysningen om L 141 (2010/11) kunne ikke efterses og er udeladt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3120",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-undergrundsloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en dateret gyldighedsbemærkning, et udkast til udvalget og en forventning om fremtiden.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1665",
+  "hvor": "min-klima-energi-og-forsyning.tidligere_navne[Energi-, Forsynings- og Klimaministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1666",
+  "hvor": "min-klima-energi-og-forsyning.tidligere_navne[Klima-, Energi- og Bygningsministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1667",
+  "hvor": "min-klima-energi-og-forsyning.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Overførslen gælder sager vedrørende affald uden undtagelse; bygge- og anlægsaffald nævnes ikke særskilt."
+ },
+ {
+  "id": "a17-1668",
+  "hvor": "min-klima-energi-og-forsyning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1669",
+  "hvor": "min-klima-energi-og-forsyning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1670",
+  "hvor": "min-klima-energi-og-forsyning.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1671",
+  "hvor": "min-klima-energi-og-forsyning.licens",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet bemærkningen om, at særskilte vilkår for webindhold ikke er fundet."
+ },
+ {
+  "id": "a17-1672",
+  "hvor": "min-klima-energi-og-forsyning.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/kontakt",
+    "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/jun/samira-nawa-er-ny-klima-energi-og-forsyningsminister",
+    "citat": "Publiceret 03-06-2026 KEFM Danmark har fået en ny regering, og statsministeren har udpeget Samira Nawa som ny klima, energi- og forsyningsminister."
+   }
+  ]
+ },
+ {
+  "id": "a17-3115",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-energinetloven",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en kontrolbemærkning om et ressortområde.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3117",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-gasforsyningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3119",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-udstykningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3123",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-energinet",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+ },
+ {
+  "id": "a17-3125",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-energistyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+ },
+ {
+  "id": "a17-3126",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-geodatastyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+ },
+ {
+  "id": "a17-3127",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-klimadatastyrelsen",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+ },
+ {
+  "id": "a17-3129",
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-forsyningstilsynet",
+  "udfald": "holder",
+  "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+ },
+ {
+  "id": "a17-1880",
+  "hvor": "org-energinet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet bemærkningen om, at der ikke er fundet en nyere lovbekendtgørelse."
+ },
+ {
+  "id": "a17-1881",
+  "hvor": "org-energinet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1882",
+  "hvor": "org-energinet.adgang",
+  "udfald": "delvist",
+  "begrundelse": "Kun PDF er vist. Energinets HTML-sider viser tekst først med script.",
+  "mangler": "HTML-dokumenter som læsbar tekst",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.energinet.dk/Om-os/",
+   "https://www.energinet.dk/data-om-energi/",
+   "https://www.energinet.dk/media/mmmnzv4j/nc-rfg-nationale-krav-for-nettilslutning-af-produktionsanlaeg-v-6-17-04-2026.pdf"
+  ],
+  "haand": "Noten bør ikke nævne det interne id kilde-energidataservice",
+  "belaeg": [
+   {
+    "url": "https://www.energinet.dk/media/mmmnzv4j/nc-rfg-nationale-krav-for-nettilslutning-af-produktionsanlaeg-v-6-17-04-2026.pdf",
+    "citat": "NC RFG - NATIONALE KRAV FOR NETTILSLUTNING AF PRODUKTIONSANLÆG – VERSION 6 GÆLDENDE FRA 17. APRIL 2026"
+   }
+  ]
+ },
+ {
+  "id": "a17-1883",
+  "hvor": "org-energinet.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "CVR-nummeret er vist. Vedtægterne med dato og dokumentnummer kunne ikke hentes (404).",
+  "mangler": "Vedtægter af 24. november 2023 (dok. 13/90360-227)",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://energinet.dk:443/media/ggwimcvs/forretningsorden-for-bestyrelsen-i-energinet.pdf",
+   "https://www.energinet.dk/media/i0wlqbuy/vedtaegter-for-energinet.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://energinet.dk:443/media/ggwimcvs/forretningsorden-for-bestyrelsen-i-energinet.pdf",
+    "citat": "(CVR-nr. 28 98 06 71)"
+   },
+   {
+    "url": "https://www.energinet.dk/media/mmmnzv4j/nc-rfg-nationale-krav-for-nettilslutning-af-produktionsanlaeg-v-6-17-04-2026.pdf",
+    "citat": "info@energinet.dk CVR-nr. 28 98 06 71"
+   }
+  ]
+ },
+ {
+  "id": "a17-1884",
+  "hvor": "org-energinet.licens",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet bemærkningen om, at der ikke er set en licens for andet indhold. Datoen 11/3-2024 er ikke vist."
+ },
+ {
+  "id": "a17-1885",
+  "hvor": "org-energinet.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.energinet.dk/Om-os/",
+    "citat": "Om Energinet Gå til indhold"
+   },
+   {
+    "url": "https://www.kefm.dk/kontakt",
+    "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+   },
+   {
+    "url": "https://www.energinet.dk/media/mmmnzv4j/nc-rfg-nationale-krav-for-nettilslutning-af-produktionsanlaeg-v-6-17-04-2026.pdf",
+    "citat": "info@energinet.dk CVR-nr. 28 98 06 71"
+   }
+  ]
+ },
+ {
+  "id": "a17-3289",
+  "hvor": "kant org-energinet|udsteder|tf-energinet-forskrifter",
+  "udfald": "holder",
+  "begrundelse": "At netvirksomhederne administrerer forskrifterne, står i en udgave mærket historisk (TF 3.2.3)."
+ },
+ {
+  "id": "a17-2152",
+  "hvor": "sty-dataforsyning-og-infrastruktur.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsbemærkninger om søgt oprettelseslov og om to datoer for navneskiftet. Månederne juni 2022 og august 2024 er ikke vist."
+ },
+ {
+  "id": "a17-2153",
+  "hvor": "sty-dataforsyning-og-infrastruktur.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at styrelsens afgørelser er bindende; sat til ukendt."
+ },
+ {
+  "id": "a17-2154",
+  "hvor": "sty-dataforsyning-og-infrastruktur.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2160",
+  "hvor": "sty-energistyrelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Styrelsen er nedsat efter en lov, ikke administrativt oprettet. Affald: styrelsen afgør, om noget er affald. Interne ELI-stier er fjernet, og den afløste bekendtgørelse er 840/2025."
+ },
+ {
+  "id": "a17-2161",
+  "hvor": "sty-energistyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side viser, at vejledning/håndbog samlet er 'blandet'; sat til ukendt."
+ },
+ {
+  "id": "a17-2162",
+  "hvor": "sty-energistyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet bemærkningen om, at j.nr.-formatet ikke er efterprøvet, og indsat to eksempler fra bekendtgørelser."
+ },
+ {
+  "id": "a17-2163",
+  "hvor": "sty-energistyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "citat": "§ 1. Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://ens.dk/media/5843/download",
+    "citat": "CVR 59 77 87 14 EAN nummer: 5798000020009"
+   }
+  ]
+ },
+ {
+  "id": "a17-3044",
+  "hvor": "kant sty-energistyrelsen|klageinstans|org-energimaerkningsfirmaer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3346",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-systemansvar",
+  "udfald": "rettet",
+  "begrundelse": "Systemansvarsbekendtgørelsen (BEK 895/2026) er underskrevet på ministerens vegne i ministeriet; styrelsen står kun med journalnummer.",
+  "haand": "fjern den gamle kant",
+  "ny_hvor": [
+   "kant min-klima-energi-og-forsyning|udsteder|bek-systemansvar"
+  ]
+ },
+ {
+  "id": "a17-3347",
+  "hvor": "kant sty-energistyrelsen|udsteder|kilde-ens-dk",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2170",
+  "hvor": "sty-geodatastyrelsen.tidligere_navne[Kort- og Matrikelstyrelsen]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2171",
+  "hvor": "sty-geodatastyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side viser, at datasættet matriklen er 'blandet'; sat til ukendt."
+ },
+ {
+  "id": "a17-2172",
+  "hvor": "sty-geodatastyrelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2173",
+  "hvor": "sty-geodatastyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "§ 1. Geodatastyrelsen er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://gst.dk/",
+    "citat": "Geodatastyrelsen Vi sikrer let tilgængelig og troværdig data om havet og fast ejendom."
+   }
+  ]
+ },
+ {
+  "id": "a17-2504",
+  "hvor": "kant min-klima-energi-og-forsyning|delegation|sty-geodatastyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3354",
+  "hvor": "kant sty-geodatastyrelsen|udsteder|kilde-datafordeleren",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2178",
+  "hvor": "sty-klimadatastyrelsen.tidligere_navne[Styrelsen for Dataforsyning og Effektivisering (SDFE)]",
+  "udfald": "holder",
+  "begrundelse": "Slutmåneden juni 2022 er ikke vist; ministeriets nyhed nævner ikke mellemnavnet SDFI."
+ },
+ {
+  "id": "a17-2179",
+  "hvor": "sty-klimadatastyrelsen.tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+  "udfald": "delvist",
+  "begrundelse": "Navnet og overgangen til Klimadatastyrelsen er vist, men ingen af periodens to datoer.",
+  "mangler": "Perioden juni 2022 til 15. august 2024",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+   "https://www.dmi.dk/nyheder/2026/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+   "https://www.retsinformation.dk/eli/lta/2023/856",
+   "https://www.retsinformation.dk/eli/lta/2025/485"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+    "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur"
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Styrelsen blev oprettet den 1. januar 2016 som Styrelsen for Dataforsyning og Effektivisering og skiftede navn til Klimadatastyrelsen i 2024."
+   }
+  ]
+ },
+ {
+  "id": "a17-2180",
+  "hvor": "sty-klimadatastyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2182",
+  "hvor": "sty-klimadatastyrelsen.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2183",
+  "hvor": "sty-klimadatastyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Klimadatastyrelsen har i dag ca. 250 ansatte og er ansvarlig for grunddata og driver systemet bag Danmarks Adresseregister og Datafordeleren"
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+   }
+  ]
+ },
+ {
+  "id": "a17-3356",
+  "hvor": "kant sty-klimadatastyrelsen|udsteder|kilde-datafordeleren",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2282",
+  "hvor": "tf-energinet-forskrifter.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side viser, at høringsbreve og høringsnotater er vejledende; sat til ukendt."
+ },
+ {
+  "id": "a17-2284",
+  "hvor": "tf-energinet-forskrifter.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2285",
+  "hvor": "tf-energinet-forskrifter.opdatering",
+  "udfald": "holder"
+ }
+]

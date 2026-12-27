@@ -1,0 +1,76 @@
+[
+ {
+  "id": "m093",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Webshoppens sidedata viser DS 469:2013/Till.1:2026 (M401429, Udgivet 28/9/2026), men kun i script; kontrolværktøjet kan ikke læse det. Tilføj i hånden i identifikatorer."
+ },
+ {
+  "id": "m335",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-el-og-gasteknisk-sikkerhed.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Adgang rettet. Ingen rådsside fundet, heller ikke i erhvervsstyrelsen.dk's sitemap. url kan ikke ændres via værktøjet; sæt raad-el-og-gasteknisk-sikkerhed.url til 'ikke fundet' i hånden."
+ },
+ {
+  "id": "m216",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bv-tekniq-vejledninger.url",
+   "rettelse bv-tekniq-vejledninger.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "/brancheviden/ viderestiller nu (curl 23/12) til /din-virksomhed/. Kanten org-tekniq|udsteder har stadig en /brancheviden/-kilde, som virker via viderestillingen."
+ },
+ {
+  "id": "m326",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-el-og-gasteknisk-sikkerhed.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Rådets adgang rettet; url som i m335. Styrelsen og kilde-sik-dk er allerede flyttet. Øvrige sik.dk-kilder er ikke gennemgået enkeltvis."
+ },
+ {
+  "id": "m118",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ean-afgoerelser.url",
+   "rettelse kilde-ean-afgoerelser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Portal og /afgoerelse/-adresser tilføjet. HTML ikke tilføjet: portalens sider viser ingen tekst uden script."
+ },
+ {
+  "id": "m284",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1,
+   2
+  ],
+  "begrundelse": "Høringsportalen 71438 siger, at rådet nedlægges ved ophævelsen 1/1/2027."
+ },
+ {
+  "id": "m164",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-el-og-gasteknisk-sikkerhed.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Adgang og adgang-note rettet. url (død sik.dk) bør sættes til 'ikke fundet' i hånden; ingen erstatningsside findes."
+ },
+ {
+  "id": "m297",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "BEK 797/2016 ophævede §§ 1 og 3-6 i BEK 580/2013."
+ }
+]

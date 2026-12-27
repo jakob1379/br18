@@ -1,0 +1,108 @@
+[
+ {
+  "emne": "Plantenyhedsnævnet",
+  "udfald": "lukket",
+  "paastande": [
+   "naevn-plantenyhedsnaevnet.hjemmel",
+   "naevn-plantenyhedsnaevnet.url",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-plantenyhedsnaevnet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Nævnet er nu node (naevn-plantenyhedsnaevnet) med hjemmel og egen side. Åbent er kun ressorten: Ministeriet for Natur og Dyrevelfærd er sandsynligt, fordi ingen side fra efter 3/6/2026 nævner selve nævnet (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2020/1013",
+   "https://www.retsinformation.dk/eli/lta/2026/1194",
+   "https://www.retsinformation.dk/eli/lta/2020/1131",
+   "https://www.retsinformation.dk/eli/lta/2023/1050",
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+   "https://tystofte.dk/om-tystoftefonden/plantenyhedsnaevnet/"
+  ],
+  "begrundelse": "BEK 1194/2026 og Fødevarestyrelsens kontaktside viser ressort i dag; nævnets side fundet via TystofteFonden. Websøgning ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Jordkøbsnævnene",
+  "udfald": "delvist",
+  "paastande": [
+   "naevn-jordkoebsnaevn.hjemmel",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-jordkoebsnaevn",
+   "kant kommune-alle|tilsyn|naevn-jordkoebsnaevn"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Noden naevn-jordkoebsnaevn er oprettet med ressort (BEK 514/2026 §§ 2-3) og kommunalt tilsyn. Åbent er klageinstansen i dag. BEK 1220/2007 § 25 siger stadig Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, siger ministeren, og § 27 a (fra 1/2/2017) siger Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat i loven eller regler. For nævnet taler, at BEK 513/2015 (historisk) lod Fødevareministeriets Klagecenter behandle klager over afgørelser efter jordfordelingslovens § 27, stk. 1, og at bemærkningerne til § 58 i lovforslag L 44 (2016-17) siger, at de afgørelser, der kunne påklages til klagecentret, fremover skal til Miljø- og Fødevareklagenævnet. BEK 1273/2017 (Landbrugsstyrelsens opgaver) nævner ikke jordkøbsnævn i klagereglerne (§§ 16-19). Heller ikke afklaret: om noget nævn er i funktion; BEK 987/2008 bemyndiger Tønder og Sønderborg, men kommunernes sider om råd og nævn viser intet. Kun en ændret BEK 1220, en klagevejledning eller et svar fra Styrelsen for Grøn Arealomlægning og Vandmiljø kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2007/1220",
+   "https://www.retsinformation.dk/eli/lta/2008/987",
+   "https://www.retsinformation.dk/eli/lta/2023/1051",
+   "https://www.retsinformation.dk/eli/lta/2015/513",
+   "https://www.retsinformation.dk/eli/lta/2017/1273",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/ft/201612L00044",
+   "https://www.toender.dk/demokrati-og-indflydelse/raad-naevn-og-kommissioner/",
+   "https://sonderborgkommune.dk/raad-naevn-udvalg"
+  ],
+  "begrundelse": "Lov, bekendtgørelser, delegationsregler, lovforslagets bemærkninger, klagenævnets og kommunernes sider læst. Reglerne modsiger hinanden, og ingen side afgør klagevejen. Websøgning ikke mulig."
+ },
+ {
+  "emne": "Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.",
+  "udfald": "delvist",
+  "paastande": [
+   "lov-hold-af-dyr.url",
+   "lov-hold-af-dyr.identifikatorer",
+   "kant min-erhverv|ressortansvar|lov-hold-af-dyr",
+   "kant lov-hold-af-dyr|hjemmel_for|sty-foedevarestyrelsen",
+   "kant lov-foedevareloven|henviser_til|eu-reg-2002-178"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lov om hold af dyr (LBK 62/2024) og forordning (EF) nr. 178/2002 er oprettet som noder. Åbent: forordningens url og CELEX-nummer er ikke belagt, fordi EUR-Lex svarede med en tom side (HTTP 202) 23/12/2026; Kommissionens side linker til https://eur-lex.europa.eu/eli/reg/2002/178/oj. Dyresundhedsloven (forordning (EU) 2016/429) og kontrolforordningen (EU) 2017/625, som bekendtgørelser efter loven supplerer, er ikke oprettet, da ingen node i registry'et henviser til dem.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/62",
+   "https://www.retsinformation.dk/eli/lta/2026/967",
+   "https://www.retsinformation.dk/eli/lta/2020/1721",
+   "https://www.retsinformation.dk/eli/lta/2025/32",
+   "https://www.legislation.gov.uk/eur/2002/178",
+   "https://food.ec.europa.eu/horizontal-topics/general-food-law_en"
+  ],
+  "begrundelse": "Loven og den nævnte forordning leveret med belæg. EUR-Lex kunne ikke læses, og 'm.fl.' er ikke nærmere angivet i hullet."
+ },
+ {
+  "emne": "Fusionskæden Fiskeristyrelsen → Landbrugs- og Fiskeristyrelsen → Styrelsen for Fødevarer, Landbrug og Fiskeri har ingen noder",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-foedevarestyrelsen.tidligere_navne[Landbrugs- og Fiskeristyrelsen]",
+   "rettelse sty-foedevarestyrelsen.tidligere_navne[Fiskeristyrelsen]"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kæden er set 23/12/2026: Fiskeristyrelsen blev Landbrugs- og Fiskeristyrelsen i september 2024 (lfst.dk, 29/9/2024) og blev 1/1/2026 lagt sammen med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri, som står som tidligere navn på sty-foedevarestyrelsen. De to første navne er ikke sat dér: de tilhører en anden styrelse, og fiskeriet gik i 2026 videre til Miljøstyrelsen. Åbent: hvor navnene skal stå, når ingen kanttype udtrykker efterfølgelse.",
+  "kilder": [
+   "https://www.lfst.dk/alle-nyheder/nyheder/2024/september/fiskeristyrelsen-aendrer-navn-til-landbrugs-og-fiskeristyrelsen",
+   "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+   "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen"
+  ],
+  "begrundelse": "Registry'ets form for en nedlagt instans er et tidligere navn på efterfølgeren; Styrelsen for Fødevarer, Landbrug og Fiskeri står der allerede. Omdøbningen er fundet på lfst.dk."
+ },
+ {
+  "emne": "Ressortministeriet for Det Veterinære Sundhedsråd efter ressortomlægningen 2026",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-justits|ressortansvar|raad-det-veterinaere-sundhedsraad"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ressortministeriet er Justitsministeriet: Fødevarestyrelsens kontaktside og Dansk Veterinærtidsskrift 4/2026 siger det samstemmende. Åbent er kun det formelle grundlag. BEK 514/2026 (§ 2, nr. 2, nævner kun kontrol med dyrevelfærdsloven), BEK 806/2026 og BEK 958/2026 nævner ikke rådet, BEK 1711/2015 og BEK 1712/2015 står stadig under det nedlagte Ministeriet for Fødevarer, Landbrug og Fiskeri, og Justitsministeriets side om råd, nævn og udvalg nævner ikke rådet 23/12/2026. Kun en ny ressortbekendtgørelse, en ny forretningsorden for rådet eller en side fra Justitsministeriet kan vise grundlaget.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+   "https://dvt.ddd.dk/bladarkiv/2026/nr-4/det-veterinaere-myndighedslandskab/",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2026/806",
+   "https://www.retsinformation.dk/eli/lta/2026/958",
+   "https://www.retsinformation.dk/eli/lta/2015/1711",
+   "https://www.retsinformation.dk/eli/lta/2015/1712",
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+   "https://www.detvetsund.dk/om-raadet/sekretariat"
+  ],
+  "begrundelse": "Kanten leveret igen med ordret belæg. Alle tre ressortbekendtgørelser fra juni 2026 og frem, rådets og ministeriets sider læst; intet dokument om overdragelsen. Websøgning ikke mulig."
+ }
+]

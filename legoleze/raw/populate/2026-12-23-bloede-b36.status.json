@@ -1,0 +1,142 @@
+[
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel note var generel om vejledninger og byggede bl.a. på lovguiden; nu dokumentspecifik."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst var egen retlig vurdering uden vilkår fra siden."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst var generisk; nu dokumentets egen dato og afløsning."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på om-os, cookies, nyhedsbrevsvilkår, sitemap, en beretnings-PDF eller websøgning."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på privatlivspolitik, om-rådet, forside, nyhedsabonnement, sitemap, pressemeddelelses-PDF eller websøgning."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "plan-jordforurening-indsatsplaner",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på plansiden, cookiesiden, Om Region Nordjylland, sitemap, indsatsplan-PDF 2024 eller websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-samfundssikkerhed",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på om-os, persondatapolitik, publikationer, sitemap, en publikationsside eller websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-samfundssikkerhed",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst handlede om årsrapport og etablering, ikke publikationssamlingen."
+ },
+ {
+  "node": "sty-social-og-boligstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: sbst.dk har ophavsretsvilkår."
+ },
+ {
+  "node": "sty-social-og-boligstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel historik pegede på bygningsreglementet.dk; nu sbst.dk's udgivelsesside."
+ },
+ {
+  "node": "vejl-almen-vejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fjernet egen § 9-slutning; tilføjet Retsinformations brugsret."
+ },
+ {
+  "node": "vejl-almen-vejledninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fjernet uciterede påstande om BEK-ændringer og forældelse."
+ },
+ {
+  "node": "vejl-tilsyn-almen-boligsektor",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Egen § 9-slutning erstattet af publikationens eget vilkår."
+ },
+ {
+  "node": "vejl-tilsyn-almen-boligsektor",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu citeret; uciterede påstande fjernet."
+ },
+ {
+  "node": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på sgav.dk (forside, om-styrelsen, cookies, sitemap), sgavmst.dk (om-os, cookies, sitemap) eller websøgning. Nuværende § 9-tekst er en slutning."
+ },
+ {
+  "node": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Historik var 'ikke relevant'; der er en dateret annonceringsliste."
+ }
+]

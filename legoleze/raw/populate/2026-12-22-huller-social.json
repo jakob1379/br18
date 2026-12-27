@@ -1,0 +1,208 @@
+{
+ "omraade": "social",
+ "noder": [
+  {
+   "id": "bek-tilbudsportalen",
+   "navn": "Bekendtgørelse om Tilbudsportalen",
+   "type": "bekendtgørelse",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 14, stk. 8, i lov om social service og § 21 og § 22, stk. 3, i lov om socialtilsyn",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+      "citat": "I medfør af § 14, stk. 8, i lov om social service, jf. lovbekendtgørelse nr. 1129 af 22. september 2025, og § 21 og § 22, stk. 3, i lov om socialtilsyn"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/519",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+      "citat": "Bekendtgørelse om Tilbudsportalen I medfør af § 14, stk. 8, i lov om social service, jf. lovbekendtgørelse nr. 1129 af 22. september 2025, og § 21 og § 22, stk. 3, i lov om socialtilsyn"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/519",
+    "lovtidende": "BEK nr. 519 af 09/06/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+      "citat": "Bekendtgørelse om Tilbudsportalen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "org-dukh",
+   "navn": "Den Uvildige Konsulentordning på Handicapområdet (DUKH)",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Servicelovens § 15: en uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+      "citat": "En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dukh.dk/",
+    "belaeg": [
+     {
+      "url": "https://dukh.dk",
+      "citat": "DUKH - Den Uvildige Konsulentordning på Handicapområdet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "guides og praksisnyt",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://dukh.dk",
+      "citat": "Viden Film om sagsforløb og regler Webinarer Guides og Praksisnyt Om DUKH"
+     }
+    ]
+   },
+   "note": "Rådgivningsordning efter servicelovens § 15; organisationsform og tilskudsgiver er ikke belagt her."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "tilsyn",
+   "to": "tilsyn-socialtilsynene",
+   "beskrivelse": "Social- og Boligstyrelsen skriver i sin rapport om socialtilsynenes virksomhed 2023, at tilsynet med lovligheden af socialtilsynenes opgavevaretagelse varetages af det kommunale tilsyn hos Ankestyrelsen; Social- og Boligstyrelsen har ikke beføjelser over for socialtilsynene.",
+   "belaeg": [
+    {
+     "url": "https://sbst.dk/Media/638657228082848871/Social-%20og%20Boligstyrelsens%20rapport%20om%20socialtilsynenes%20virksomhed%202023%20T.pdf",
+     "citat": "Social- og Boligstyrelsen har ikke beføjelser i forhold til socialtilsynene og skal ikke føre tilsyn med lovligheden af socialtilsynenes opgavevaretagelse. Denne opgave varetages af det kommunale tilsyn, der er placeret hos Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "naevn-socialfaglige-naevn-magtanvendelse",
+   "beskrivelse": "Servicelovens § 134, stk. 1: afgørelser truffet af Det Socialfaglige Nævn efter § 131 b kan indbringes for Ankestyrelsen inden 4 uger efter, at klageren har fået meddelelse om afgørelsen. Familieretshusets side om nævnet siger det samme.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "afgørelser truffet af Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap efter § 131 b kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen"
+    },
+    {
+     "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+     "citat": "Der kan klages over en afgørelse fra Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap. Klagen skal sendes til Ankestyrelsen inden fire uger fra modtagelsen af afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "bek-tilbudsportalen",
+   "beskrivelse": "Bekendtgørelsen hører under Socialministeriet (Retsinformations ministerfelt).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "Bekendtgørelse om Tilbudsportalen"
+    }
+   ]
+  },
+  {
+   "from": "lov-serviceloven",
+   "type": "hjemmel_for",
+   "to": "bek-tilbudsportalen",
+   "beskrivelse": "§ 14, stk. 8: socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen, herunder om kommuners og regioners pligt til at give oplysninger til Tilbudsportalen"
+    }
+   ]
+  },
+  {
+   "from": "lov-socialtilsynsloven",
+   "type": "hjemmel_for",
+   "to": "bek-tilbudsportalen",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 21 og § 22, stk. 3, i lov om socialtilsyn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "og § 21 og § 22, stk. 3, i lov om socialtilsyn, jf. lovbekendtgørelse nr. 242 af 30. januar 2026, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-serviceloven",
+   "type": "hjemmel_for",
+   "to": "org-dukh",
+   "beskrivelse": "§ 15 pålægger en uvildig konsulentordning at yde gratis rådgivning og vejledning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-socialfaglige-naevn-magtanvendelse",
+   "felt": "url",
+   "vaerdi": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/",
+     "citat": "Den 1. januar 2025 bliver Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap (Nævnet) oprettet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "hjemmel",
+   "tekst": "Servicelovens § 14, stk. 8: socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen; BEK nr. 519 af 09/06/2026 er udstedt i medfør af § 14, stk. 8.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen, herunder om kommuners og regioners pligt til at give oplysninger til Tilbudsportalen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "I medfør af § 14, stk. 8, i lov om social service, jf. lovbekendtgørelse nr. 1129 af 22. september 2025, og § 21 og § 22, stk. 3, i lov om socialtilsyn"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tilbudsportalen",
+   "felt": "opdatering",
+   "frekvens": "Ændringer i oplysninger om eksisterende tilbud indberettes minimum én gang årligt; ændringer i tilbudstype, målgruppe, antal pladser, ydelser og adresse skal indberettes straks.",
+   "versionshistorik": "Tilbudsportalen skal indeholde dato for seneste opdatering af oplysninger om tilbuddet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "skal minimum én gang årligt indberette ændringer af oplysninger på Tilbudsportalen om allerede eksisterende tilbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "Ændringer i oplysninger om et tilbuds tilbudstype, målgruppe, antal pladser, ydelser og adresse/fysiske rammer skal indberettes straks til Tilbudsportalen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/519",
+     "citat": "Tilbudsportalen skal indeholde dato for seneste opdatering af oplysninger om tilbuddet"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ankestyrelsens url i registry (sty-ankestyrelsen) er en nyhedsartikel, ikke forsiden. kilde-tilbudsportalen: noten nævner BEK 1560/2025, der er historisk; gældende er BEK 519/2026. tilsyn-socialtilsynene.hjemmel nævner BEK 1559/2025; ikke kontrolleret om den er afløst."
+}

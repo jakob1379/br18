@@ -1,0 +1,897 @@
+[
+ {
+  "id": "a18-2964",
+  "hvor": "kant bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0017",
+  "hvor": "bek-driftsmaessige-forskrifter.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0979",
+  "hvor": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Bemyndigelsen er ikke længere § 25, stk. 5: LOV 1669/2024 § 7 indsatte et nyt stk. 3 i § 25 fra 1/1/2025, så den nu er stk. 6.",
+  "grunde": [
+   "BEK 6/2020 har affattet indledningen på ny: hjemlen er nu § 25, stk. 5, i lov nr. 426/2017. Værdien angiver stadig § 22, stk. 5, og bygger på § 40, stk. 3; det er forældet, og BEK 6/2020 mangler."
+  ],
+  "tredje_citat": "I bekendtgørelse nr. 1249 af 25. november 2014 om regler for Forbrugerombudsmandens virksomhed foretages følgende ændringer: 1. Indledningen affattes således: I medfør af § 25, stk. 5, i lov nr. 426 af 3. maj 2017 om markedsføring fastsættes:",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-3135",
+  "hvor": "kant bek-forretningsorden-epidemikommissionen|hjemmel_for|raad-epidemikommissionen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen regulerer møder, indstilling og sekretariat, men hverken opretter Epidemikommissionen eller giver den dens opgave; det gør epidemiloven.",
+  "mangler": "En bestemmelse i forretningsordenen, der opretter Epidemikommissionen eller giver den dens opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1295",
+    "citat": "I medfør af § 7, stk. 5, i epidemiloven, lov nr. 285 af 27. februar 2021, fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1295",
+    "citat": "§ 6. Epidemikommissionen yder så vidt muligt rådgivning og afgiver indstilling i enighed."
+   }
+  ],
+  "grunde": [
+   "Indledningen (§ 7, stk. 5, i epidemiloven) og § 6 om kommissionens rådgivning og indstilling dækker hele påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3134",
+  "hvor": "kant bek-forretningsorden-medicintilskudsnaevnet|hjemmel_for|naevn-medicintilskudsnaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2796",
+  "hvor": "bek-friplejeboligleverandoerer-certificering.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2936",
+  "hvor": "kant bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen fastsætter kun gebyrer for navngivne godkendte nævn efter deres vedtægter; den opretter, godkender eller giver dem ikke deres opgave.",
+  "mangler": "En bestemmelse i BEK 928/2025, der opretter eller godkender de private ankenævn eller giver dem deres opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/928",
+    "citat": "I medfør af § 6, stk. 3, i lov nr. 524 af 29. april 2015 om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven) fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/928",
+    "citat": "§ 1. De i medfør af vedtægterne for Ankenævnet for hotel, restaurant og turisme i § 25 fastsatte gebyrer udgør 3.000 kr., hvis forbrugeren får medhold, jf. stk. 3, nr. 1,"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen fastsætter kun gebyrer; ingen tekst viser, at den opretter de private ankenævn eller giver dem deres opgave."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0024",
+  "hvor": "bek-godkendelse.tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "bek-godkendelse.tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)]"
+  ],
+  "haand": "hæv mærket; fjern det gamle tidligere navn, som det nye erstatter",
+  "begrundelse": "Listen manglede BEK 1083/2023, der gjaldt frem til 2024, som perioden angiver.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-godkendelse",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)",
+    "periode": "2012 – 2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+      "citat": "bekendtgørelse nr. 1454 af 20. december 2012 om godkendelse af listevirksomhed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/api/pdf/190149",
+      "citat": "BEK nr 725 af 06/06/2017 (Historisk) Bekendtgørelse om godkendelse af listevirksomhed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/api/pdf/223906",
+      "citat": "BEK nr 1394 af 21/06/2021 (Historisk) Bekendtgørelse om godkendelse af listevirksomhed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+      "citat": "Stk. 2. Bekendtgørelse nr. 1083 af 9. august 2023 om godkendelse af listevirksomhed ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1027",
+      "citat": "Bekendtgørelse om godkendelse af listevirksomhed 2024 2024-09-02 2024-09-11 2026-11-24 Valid 1027"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-3217",
+  "hvor": "kant bek-klage-over-a-kassernes-afgoerelser|hjemmel_for|vejl-klage-over-a-kassernes-afgoerelser",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "haand": "Overvej kanten henviser_til fra vejledningen til bekendtgørelsen i stedet; citatet viser den.",
+  "begrundelse": "Vejledningen siger, at den beskriver reglerne i BEK 471/2016, men ikke at bekendtgørelsen er dens hjemmel.",
+  "mangler": "Ord i vejledningen eller bekendtgørelsen, der gør BEK 471/2016 til hjemmel for VEJ 10078/2018.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/10078",
+    "citat": "I bekendtgørelse nr. 471 af 25. maj 2016 om klage over a-kassernes afgørelser er der fastsat regler om klage over a-kassernes afgørelser. I denne vejledning beskrives bekendtgørelsens regler."
+   }
+  ],
+  "grunde": [
+   "Vejledningens egne ord: 'I denne vejledning beskrives bekendtgørelsens regler' om BEK 471/2016; påstanden tager selv forbehold for præamblen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3218",
+  "hvor": "kant lov-plantesundhedsloven|hjemmel_for|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "En person bør vurdere, om videreførelsen efter § 26, stk. 4, skal bære kanten med en ny beskrivelse.",
+  "begrundelse": "Indledningen nævner ikke plantesundhedsloven, kun bl.a. lov om planteskadegørere og lov om frø, kartofler og planter; § 26, stk. 4, holder regler fra dem i kraft, men gør ikke loven til hjemmel.",
+  "mangler": "En indledning eller bestemmelse, der gør plantesundhedsloven til hjemmel for BEK 1273/2017.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1273",
+    "citat": "§ 12 i lov om planteskadegørere, jf. lovbekendtgørelse nr. 14 af 4. januar 2017"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+    "citat": "Stk. 3. Lov om planteskadegørere, jf. lovbekendtgørelse nr. 14 af 4. januar 2017, ophæves den 1. januar 2022."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1050",
+    "citat": "Stk. 4. Regler fastsat i medfør af de love, der er nævnt i stk. 2 og 3, og § 10, stk. 2 og 3, i lov om drift af landbrugsj"
+   }
+  ],
+  "grunde": [
+   "Indledningen og § 26 i plantesundhedsloven viser videreførte regler, men ikke at loven er hjemmel for BEK 1273/2017."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3023",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-midlertidige-arrangementer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata viser underskrivere og styrelsens navn; ingen underskriftslinje viser, at bekendtgørelsen er udstedt i styrelsens navn.",
+  "mangler": "Underskriftslinjen 'Social- og Boligstyrelsen, den 2. december 2026' eller en officiel side, der siger, at styrelsen har udstedt BEK 1320/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "citat": "Lise Aaen Kobberholm Berit Ipsen Hansen Social- og Boligstyrelsen Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2025- 9697"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "citat": "§ 233. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  ],
+  "grunde": [
+   "Metadata: underskrivere efterfulgt af 'Social- og Boligstyrelsen' (underskriftssted) samt styrelsen i dokumenthovedet; § 233 viser ikrafttræden 1/1/2027."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2876",
+  "hvor": "kant min-miljoe|udsteder|bek-miljoeaktiviteter",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "Ret beskrivelsen: underskrevet i Miljø- og Fødevareministeriet; Retsinformation fører den i dag under Miljøministeriet.",
+  "begrundelse": "Beskrivelsen siger Miljø- og Ligestillingsministeriet, men Retsinformation viser Miljø- og Fødevareministeriet som underskriftssted og Miljøministeriet som ressort.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+    "citat": "Esben Lunde Larsen Claus Torp Miljø- og Fødevareministeriet Miljø- og Fødevaremin.,\\nMiljøstyrelsen, j.nr. MST-1240-00710 Miljøministeriet Miljøstyrelsen"
+   }
+  ],
+  "grunde": [
+   "Beskrivelsen siger Miljø- og Ligestillingsministeriet, men Retsinformations ministeriefelt for BEK 844/2017 viser Miljøministeriet."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-2877",
+  "hvor": "kant min-miljoe|udsteder|bek-miljoetilsyn",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "haand": "Efter reglen om tidligere navne kan en person lade Miljøministeriet stå som udsteder og nævne underskriftsnavnet i beskrivelsen.",
+  "begrundelse": "Underskriften er Miljø- og Fødevareministeriet, ikke Miljøministeriet; at udstederen er miljøministeren, står ikke.",
+  "mangler": "At BEK 1536/2019 er udstedt af miljøministeren eller Miljøministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/209905",
+    "citat": "Miljø- og Fødevareministeriet, den 9. december 2019 Lea Wermelin"
+   }
+  ],
+  "grunde": [
+   "Underskriften 'Miljø- og Fødevareministeriet, den 9. december 2019 Lea Wermelin'; tidligere ministerienavn føres på efterfølgeren."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1223",
+  "hvor": "bek-naturgenopretningsplan.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2469",
+  "hvor": "bek-nettilslutning-elproduktion.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2374",
+  "hvor": "bek-offentliggoerelse-iso-45001.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0038",
+  "hvor": "bek-plandata.tidligere_navne[BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-plandata",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024",
+    "periode": "2018 – ca. 2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+      "citat": "Bekendtgørelse om det digitale planregister Plandata.dk 2018 2018-09-24 2018-09-28 2026-11-10 Historic 1191 Lovtidende A"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+      "citat": "B20240043105 2024-04-24 Bekendtgørelse om ændring af bekendtgørelse om det digitale planregister Plandata.dk"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1191",
+      "citat": "§ 1. Erhvervsstyrelsen fører Plandata.dk, som er Erhvervsministeriets offentligt tilgængelige register"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+      "citat": "§ 6. Bekendtgørelsen træder i kraft den 19. juni 2025. Stk. 2. Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2742",
+  "hvor": "bek-retslaegeraadets-forretningsorden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2371",
+  "hvor": "bek-sikkerhedsskiltning.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3155",
+  "hvor": "kant min-erhverv|udsteder|bek-sikkerhedsstyrelsen-henlaeggelse",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Underskriftslinjen vises ikke; kun metadata med underskrivere, ministerium og journalnummer.",
+  "mangler": "En underskriftslinje eller officiel side, der viser, at Erhvervsministeriet har udstedt BEK 1310/2021.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+    "citat": "Simon Kollerup Lone Saaby Erhvervsministeriet Erhvervsmin., \\n Sikkerhedsstyrelsen, j.nr. EMN-00-02-000016"
+   }
+  ],
+  "grunde": [
+   "Metadata: underskrivere efterfulgt af 'Erhvervsministeriet' samt ministeriefeltet Erhvervsministeriet viser, i hvis navn bekendtgørelsen er udstedt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2370",
+  "hvor": "bek-simple-trykbeholdere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2372",
+  "hvor": "bek-stoej-arbejdet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0043",
+  "hvor": "bek-stoejkortlaegning.tidligere_navne[BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "bek-stoejkortlaegning.tidligere_navne[BEK nr. 1596 af 13/12/2018, BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)]"
+  ],
+  "haand": "hæv mærket; fjern det gamle tidligere navn, som det nye erstatter",
+  "begrundelse": "Listen manglede BEK 1596/2018, der gjaldt fra 2018 til 2021 og afløste BEK 1065/2017.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-stoejkortlaegning",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1596 af 13/12/2018, BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)",
+    "periode": "2011 – 2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf",
+      "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2011 2011-12-21 2011-12-23 2026-11-24 Historic 1309"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/1065",
+      "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2017 2017-09-12 2017-09-14 2026-11-24 Historic 1065"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1596",
+      "citat": "Stk. 2. Bekendtgørelse nr. 1065 af 12. september 2017 om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1596",
+      "citat": "Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner 2018 2018-12-13 2018-12-20 2026-11-24 Historic 1596"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+      "citat": "§ 34. Bekendtgørelsen træder i kraft den 1. december 2021. Stk. 2. Bekendtgørelse nr. 1596 af 13. december 2018 om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-3150",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-tovbaner",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Underskriftslinjen vises ikke; kun metadata med underskrivere, styrelsesnavn og journalnummer.",
+  "mangler": "En underskriftslinje eller officiel side, der viser, at Sikkerhedsstyrelsen har udstedt BEK 2517/2021.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+    "citat": "Lone Saaby Jonas Fanøe Hensel Sikkerhedsstyrelsen Erhvervsmin., \\nSikkerhedsstyrelsen, j.nr. EMN-00-02-000044"
+   }
+  ],
+  "grunde": [
+   "Metadata: underskrivere efterfulgt af 'Sikkerhedsstyrelsen' (underskriftssted) og styrelsens journalnummer viser, i hvis navn BEK 2517/2021 er udstedt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0045",
+  "hvor": "bek-trykbaerende-udstyr.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3133",
+  "hvor": "kant bek-valgnaevnet-forretningsorden|hjemmel_for|naevn-valgnaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1175",
+  "hvor": "bek-ve-tilladelsesproces.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1275",
+  "hvor": "dom-kredsretterne-i-groenland.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "§ 55 er affattet med et tillæg, der endnu ikke er sat i kraft (LOV 414/2023 § 2, nr. 4); opregningen af sagstyper er den samme før og efter.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2692",
+  "hvor": "eu-dir-2006-118.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2624",
+  "hvor": "eu-dir-2014-24.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2628",
+  "hvor": "eu-dir-2014-25.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1891",
+  "hvor": "fond-nordsoefonden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2133",
+  "hvor": "kilde-cde-forbudsliste.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0730",
+  "hvor": "kilde-stpk-erstatningsdomme.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3225",
+  "hvor": "kant lov-almenboligloven|henviser_til|eu-dec-2025-2630",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "En person bør afgøre, om en henvisning i forarbejder kan bære en henviser_til-kant fra loven.",
+  "begrundelse": "Sætningen står kun i bemærkningerne til lovforslag, ikke i almenboligloven, som ikke nævner 2025/2630.",
+  "mangler": "Et sted i almenboligloven (ikke i forarbejder), der nævner afgørelse (EU) 2025/2630.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+    "citat": "Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI"
+   }
+  ],
+  "grunde": [
+   "Citaterne står i bemærkningerne til lovforslag L 18 og L 86; at selve almenboligloven henviser til afgørelsen, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2900",
+  "hvor": "kant lov-arbejdsloeshedsforsikring|hjemmel_for|org-a-kasser",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2904",
+  "hvor": "kant lov-arbejdsskadesikring|hjemmel_for|org-arbejdsmarkedets-erhvervssikring",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0199",
+  "hvor": "lov-autorisationsloven.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: forslagsnummeret L 35 og arbejdsbemærkningen om en mulig ændring i 2024; Retsinformation fører ingen senere ændringslove til LBK 30/2019.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2966",
+  "hvor": "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|tilsyn-biskopperne",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3083",
+  "hvor": "kant lov-det-etiske-raad|hjemmel_for|raad-det-etiske-raad",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Lovens tekst kan ikke læses (kun metadata); ændringsloven viser kun sekretariatsbistanden, ikke at loven opretter rådet eller giver det opgaver.",
+  "mangler": "Bestemmelsen i lov om Det Etiske Råd, der nedsætter rådet eller fastlægger dets opgaver.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "citat": "Lov om Det Etiske Råd 2004 2004-06-09 2004-06-09 2026-11-28 Valid 440"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+    "citat": "§ 10. Ministeriet for Sundhed og Forebyggelse stiller den fornødne sekretariatsbistand til rådighed for Det Etiske Råd."
+   }
+  ],
+  "grunde": [
+   "Ingen lovtekst nedsætter rådet eller giver det opgaver; kun titlen og § 10 om sekretariatsbistand."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2960",
+  "hvor": "kant lov-digital-post|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2956",
+  "hvor": "kant lov-ejendomsformidling|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant; den rette hjemmel er lov nr. 1532 af 21/12/2010 om beskikkede bygningssagkyndige m.v.",
+  "begrundelse": "Indledningen giver som hjemmel § 14 i lov om beskikkede bygningssagkyndige og en henlæggelsesbekendtgørelse, ikke lov om formidling af fast ejendom.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+    "citat": "I medfør af § 14 i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. og i henhold til bekendtgørelse nr. 1633 af 21. december 2010 om henlæggelse af visse beføjelser på boligområdet til Erhvervs- og Byggestyrelsen samt om afskæring af klageadgang fastsættes:"
+   }
+  ],
+  "grunde": [
+   "Indledningen angiver hjemlen som lov om beskikkede bygningssagkyndige § 14 og en henlæggelsesbekendtgørelse, ikke lov om formidling af fast ejendom."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0200",
+  "hvor": "lov-energimaerkningsloven.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2838",
+  "hvor": "kant lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "En person bør afgøre, om kanten skal fjernes til fordel for en implementerer_EU-kant til 2009/73/EF.",
+  "begrundelse": "Lovens fodnote nævner 2009/72/EF og 2009/73/EF, ikke 2024/1788; LOV 1300/2026 ændrer gasforsyningsloven, ikke lov om Forsyningstilsynet.",
+  "mangler": "En fodnote eller bestemmelse i lov om Forsyningstilsynet, der nævner direktiv (EU) 2024/1788.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/690",
+    "citat": "og dele af Europa-Parlamentets og Rådets direktiv 2009/73/EF af 13. juli 2009 om fælles regler for det indre marked for naturgas og om ophævelse af direktiv 2003/55/EF"
+   }
+  ],
+  "grunde": [
+   "Fodnoten nævner kun 2009/72/EF og 2009/73/EF; at lov om Forsyningstilsynet gennemfører direktiv 2024/1788, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3019",
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-tilstandsrapporter",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Loven træder først i kraft 1/1/2027 og er ikke hjemmel for BEK 1587/2020, hvis indledning nævner andre love.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1587",
+    "citat": "I medfør af § 2 a, stk. 2, og § 4, stk. 2, i lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v., jf. lovbekendtgørelse nr. 1123 af 22. september 2015, og § 1, stk. 2, i lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 29. Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "grunde": [
+   "Loven træder først i kraft 1/1/2027, og BEK 1587/2020's indledning nævner andre love som hjemmel."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0204",
+  "hvor": "lov-planklagenaevnsloven.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2925",
+  "hvor": "kant lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3000",
+  "hvor": "kant lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1072",
+  "hvor": "naevn-advokatnaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen kilde siger, at afgørelser eller kendelser er bindende; begge er rettet til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0709",
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ }
+]

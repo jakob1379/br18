@@ -1,0 +1,99 @@
+[
+ {
+  "emne": "Slots- og Kulturstyrelsens fredningsafgørelser: spredte PDF'er",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "kilde-slks-fredningsafgoerelser",
+   "sty-slots-og-kulturstyrelsen|udsteder|kilde-slks-fredningsafgoerelser"
+  ],
+  "ny_beskrivelse": "Der er et samlet indeks for nyere sager: siden på kilde-slks-fredningsafgoerelser.url er en liste over alle nyere beslutninger, ordnet efter kommune, med link til PDF'erne. Et indeks over ældre afgørelser er ikke set.",
+  "kilder": [],
+  "begrundelse": "Registry'et har indekssiden (verificeret i runden felter-plan-kultur-kommunalt). slks.dk ikke hentet i dag: vilkårene begrænser kopiering. Websøgning ikke mulig (budget opbrugt)."
+ },
+ {
+  "emne": "Plandata.dk: API-endpoints, driftsansvar og licens",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-plandata.adgang",
+   "rettelse kilde-plandata.identifikatorer"
+  ],
+  "daekket_af": [
+   "lov-planloven|hjemmel_for|kilde-plandata",
+   "sty-plan-og-landdistriktsstyrelsen|udsteder|kilde-plandata"
+  ],
+  "kilder": [
+   "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+   "https://geoserver.plandata.dk/geoserver/wfs?servicename=wfs&request=getcapabilities&service=wfs",
+   "https://www.plandata.dk/tredjeparter/vejledning-til-rest-api/indberetning-via-rest-api",
+   "https://www.plandata.dk/teknisk-information/datamodeller/lokalplaner",
+   "https://www.plandata.dk/find-og-se-planer-i-plandatadk/kortplandatadk",
+   "https://www.plandata.dk/find-og-se-planer-i-plandatadk/soegelisten"
+  ],
+  "begrundelse": "plandata.dk's egne sider viser WFS, REST API, download og planid-format. Licens, driftsansvar og § 54 b stod allerede i registry'et."
+ },
+ {
+  "emne": "BBR-ajourføringsbekendtgørelsen: gældende version",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-bbr-ajourfoering.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gældende version er BEK 1010/2012 med tre ændringer. Udkastet til ny ajourføringsbekendtgørelse har ikke ført til en ny bekendtgørelse: Retsinformation viser 23/12/2026 BEK 1010/2012 som gældende uden afløser.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2012/1010"
+  ],
+  "begrundelse": "Retsinformations egen dokumenttekst viser Valid, nummer og de tre ændringer og kan citeres. Kataloget har ingen nyere ajourføringsbekendtgørelse, så udkastet er ikke udstedt der."
+ },
+ {
+  "emne": "Ekspropriation efter planloven: taksation og ny ekspropriationsproceslov",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse naevn-taksationsmyndighederne.url",
+   "rettelse naevn-taksationsmyndighederne.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "23/12/2026: L 104 (FT 2025-26) bortfaldt ved valget 24/3/2026 og blev genfremsat som L 17 (2026-27, Retsinformation ft/202612L00017), som er vedtaget 15/12/2026; efter forslagets § 46 i kraft 1/1/2028. Følgelovforslaget L 18 er også vedtaget og ændrer planlovens §§ 46, 47 og 50. Sekretariatet er fundet (Taksationssekretariatet i Trafikstyrelsen, for overtaksationskommissionerne). Åbent: lovnummer og endelig tekst af de to love; Retsinformation fører endnu ingen ændring eller ophævelse på LBK 386/2023, og L 17 er kun læst som fremsat. Afgøres af kundgørelsen i Lovtidende A.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/ft/202612L00017",
+   "https://www.retsinformation.dk/eli/ft/202612L00018",
+   "https://www.taksationssekretariatet.dk/",
+   "https://www.taksationssekretariatet.dk/om-os/ekspropriations-og-taksationskommissionerne-1-instans",
+   "https://www.taksationssekretariatet.dk/om-os/taksations-og-overtaksationskommissionerne-2-instans",
+   "https://www.retsinformation.dk/eli/lta/2024/435",
+   "https://www.retsinformation.dk/eli/lta/2023/386"
+  ],
+  "begrundelse": "Katalogets FT-del gav L 17/L 18; Retsinformation viser vedtagelsen. Sekretariatet fundet via trafikstyrelsen.dk. Kundgjort lov ikke fundet via lov-kommandoen på LBK 386 og 435."
+ },
+ {
+  "emne": "Fingerplan: BEK-nummer og revision 2025-26",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse plan-fingerplan-2019.opdatering"
+  ],
+  "daekket_af": [
+   "plan-fingerplan-2019"
+  ],
+  "kilder": [
+   "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+   "https://www.plst.dk/landsplanlaegning/fingerplanen"
+  ],
+  "begrundelse": "PLST's side om ændring af fingerplanen giver status: mindre ændring besluttet, høring ventet i starten af 2027, nyt plangrundlag derefter. BEK-nummeret stod i noden."
+ },
+ {
+  "emne": "L 116 (FT 2024-25): ikrafttræden og lovnummer",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "min-by-land-og-transport|tilsyn|kommune-alle"
+  ],
+  "ny_beskrivelse": "L 116 (FT 2024-25) er LOV nr. 203 af 25/02/2025, i kraft 1/3/2025; Retsinformations FT-dokument for L 116 viser lovnummer 203.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/ft/20241XX00473",
+   "https://www.retsinformation.dk/eli/ft/202413L00116",
+   "https://www.retsinformation.dk/eli/lta/2025/203"
+  ],
+  "begrundelse": "Kanten angiver allerede LOV 203/2025 (L 116), i kraft 1/3/2025. Forbindelsen er nu bekræftet i Retsinformations FT-dokumenter; noteforslag på lov-planloven retter 'formentlig'."
+ }
+]

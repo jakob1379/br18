@@ -1,0 +1,213 @@
+[
+ {
+  "id": "a17-2929",
+  "hvor": "kant lov-undergrundsloven|hjemmel_for|bek-co2-forskningslagring",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0162",
+  "hvor": "bek-elanlaeg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2522",
+  "hvor": "kant bek-elinstallationer|henviser_til|std-ds-hd-60364",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0238",
+  "hvor": "bek-indsatsprogrammer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0255",
+  "hvor": "bek-klagenaevn-sagsbehandlingslofter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2878",
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|bek-miljoevurdering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2695",
+  "hvor": "kant bek-oversvoemmelsesrisiko|hjemmel_for|plan-risikostyringsplaner",
+  "udfald": "rettet",
+  "begrundelse": "Planen sendes til Kystdirektoratet efter § 9, stk. 4, ikke § 6, stk. 4; § 6 har ikke noget stk. 4.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0347",
+  "hvor": "bek-psykisk-arbejdsmiljoe.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0362",
+  "hvor": "bek-risikobaseret-dimensionering.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0369",
+  "hvor": "bek-sbst-opgaver.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0375",
+  "hvor": "bek-sideaktiviteter-almene.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0377",
+  "hvor": "bek-sideaktiviteter-almene.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2462",
+  "hvor": "bek-skatteforvaltningens-opgaver.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0398",
+  "hvor": "bek-systemansvar.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0440",
+  "hvor": "bek-varme-prisregulering-indberetning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0471",
+  "hvor": "bv-sbi-anvisninger.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0508",
+  "hvor": "dom-landsretterne.licens",
+  "udfald": "holder",
+  "begrundelse": "Sidste sætning om UfR/Karnov er en bivinkel, som lovteksten ikke siger ordret; den følger kun af, at § 9, stk. 1, gælder offentlige aktstykker."
+ },
+ {
+  "id": "a17-1082",
+  "hvor": "kilde-domsdatabasen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1150",
+  "hvor": "kilde-kgl-res-2024-08-29.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Offentliggørelsesdatoen er 30/08/2024 (Retsinformations kundgørelsesdato), ikke 31/08/2024. Arbejdsbemærkningen 'set som ...' er fjernet fra eli."
+ },
+ {
+  "id": "a17-1227",
+  "hvor": "kilde-tris.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Koblingen mellem notifikationsnummer og side-id var sat op som fast mønster med kun ét eksempel. Nu står det som et enkelt eksempel."
+ },
+ {
+  "id": "a17-2990",
+  "hvor": "kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2003-87",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1347",
+  "hvor": "lov-elsikkerhedsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2485",
+  "hvor": "lov-finansiel-virksomhed.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1437",
+  "hvor": "lov-landinspektoerloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1450",
+  "hvor": "lov-lovtidendeloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2619",
+  "hvor": "kant lov-miljoeskadeloven|henviser_til|lov-miljoebeskyttelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2490",
+  "hvor": "lov-restrukturering-og-afvikling.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1592",
+  "hvor": "min-boern-aeldre-og-bolig.tidligere_navne[Ældreministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1980",
+  "hvor": "plan-stoejhandlingsplaner.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2020",
+  "hvor": "raad-konkurrenceraadet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3223",
+  "hvor": "kant fond-landsbyggefonden|udsteder|reg-lbf-regulativer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten henviste til det gældende regulativ med et internt id (reg-lbf-renoveringsstoette), som læsere ikke kan bruge.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2123",
+  "hvor": "sty-ankestyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen åbnet side siger, at der opdateres løbende. Eksemplet om, at 16-21 er historisk, kunne ikke ses og er udeladt."
+ },
+ {
+  "id": "a17-2181",
+  "hvor": "sty-klimadatastyrelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3143",
+  "hvor": "kant min-miljoe|ressortansvar|sty-kystdirektoratet",
+  "udfald": "rettet",
+  "begrundelse": "Teksten byggede på lex.dk og indeholdt en arbejdsbemærkning. Den manglede, at direktoratet siden september 2026 er fuldt integreret i Miljøstyrelsen.",
+  "haand": "beskrivelse. Node sty-kystdirektoratet: fuldt integreret i Miljøstyrelsen siden september 2026 og optræder ikke længere under eget navn; status og navn bør vurderes."
+ },
+ {
+  "id": "a17-3363",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-bke-afgoerelser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2268",
+  "hvor": "tf-braendbare-faste-stoffer.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "PDF-udgaven kan ikke åbnes: cachens kopi af /pdf-adressen er XML, og ingen åbnet officiel side linker til PDF'en. ELI-adressen virker (kopien er hentet derfra)."
+ },
+ {
+  "id": "a17-2382",
+  "hvor": "vejl-indsatsprogrammer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2402",
+  "hvor": "vejl-miljoeoplysningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2675",
+  "hvor": "kant vejl-planloven-vejledninger|henviser_til|lov-planloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3387",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-satsvejledning-leje-almen",
+  "udfald": "holder"
+ }
+]

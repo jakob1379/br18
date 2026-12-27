@@ -1,0 +1,93 @@
+[
+ {
+  "node": "kilde-domsdatabasen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ophavsretslig slutning fjernet; sidens egne API-vilkår sat ind. Ingen genbrugsvilkår for hjemmesiden set på forside, FAQ, persondata, cookies, kontakt."
+ },
+ {
+  "node": "dom-boligretten",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bygger nu på Domsdatabasen; påstand om PDF-offentliggørelse og ankeændringer udeladt, da domstol.dk svarer 403."
+ },
+ {
+  "node": "dom-domstolene",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Faglig slutning om § 9 og UfR uden kilde erstattet af Domsdatabasens vilkår. domstol.dk svarer 403."
+ },
+ {
+  "node": "dom-domstolene",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Versionshistorik var 'ikke relevant'; Domsdatabasen går tilbage til januar 2022."
+ },
+ {
+  "node": "sty-domstolsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarer 403 med botcheck (forside og robots.txt); ikke omgået."
+ },
+ {
+  "node": "sty-domstolsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarer 403 med botcheck; ikke omgået."
+ },
+ {
+  "node": "kilde-ds-webshop",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "AI-vilkår manglede: licenskrav, kun lukket miljø, intet tekst- og datamining-grundlag. Læsesal og § 9 udeladt."
+ },
+ {
+  "node": "kilde-ds-webshop",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Løbende' har intet citat; frekvens er ikke angivet. Årstals- og annekseksempler udeladt."
+ },
+ {
+  "node": "std-dansk-standard",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Løbende' har intet citat; viser versionsbesked og katalogets oplysning om tilbagetrukne standarder."
+ },
+ {
+  "node": "std-ds-en-1717",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Betalingsmur bekræftet; forhåndsvisning og institutionsadgang (sekundære kilder) udeladt."
+ },
+ {
+  "node": "std-ds-en-1717",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Temasiden viser ingen udgavehistorik. Videre hentning på ds.dk stoppet efter AI-vilkårene, så VVS-pakken m.fl. er ikke åbnet."
+ },
+ {
+  "node": "std-ds-hd-60364",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ugentlig listeopdatering tilføjet; reglen om udgave efter projekteringstidspunkt (BEK 1082/2016) udeladt."
+ },
+ {
+  "node": "std-ds-418",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Webshopsiden fyldes af script uden udgavehistorik i sidens tekst. Videre hentning på ds.dk stoppet efter AI-vilkårene; nyhedssiden ikke åbnet."
+ }
+]

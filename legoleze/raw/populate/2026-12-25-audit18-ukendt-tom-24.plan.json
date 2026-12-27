@@ -1,0 +1,851 @@
+[
+ {
+  "id": "a18-0832",
+  "hvor": "kilde-aes-love-og-praksis.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne nævner ingen hjemmel. Søgningen viste kun en regel om offentliggørelse af sanktioner og domme, som ikke angår kilden.",
+  "mangler": "En regel, der siger, at AES skal offentliggøre lovstof, vejledninger og praksis",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0834",
+  "hvor": "kilde-aes-love-og-praksis.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1214",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun nævnets nedsættelse er vist; nævnets bekendtgørelse omtaler ingen beretning.",
+  "mangler": "En regel om, at Ankenævnet vedrørende Oplæringsvirksomheder afgiver eller offentliggør en årsberetning",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "citat": "Ankenævnet vedrørende Oplæringsvirksomheder er nedsat af erhvervsministeren, jf. § 47, stk. 2, i lov om erhvervsuddannelser."
+   }
+  ],
+  "grunde": [
+   "Citatet viser nævnets nedsættelse, ingen regel om årsberetningen; værdien er fortsat uundersøgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1215",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1387",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Beretningen nævner ingen hjemmel for udgivelsen. Den militære retsplejelov kunne kun læses som metadata.",
+  "mangler": "En regel om, at Auditørkorpset skal udgive en årsberetning",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1388",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2245",
+  "hvor": "kilde-autoriserede-stednavne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet på udvalgets egen side, som ikke giver bekendtgørelsens nummer; linket til Retsinformation kunne ikke læses.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2246",
+  "hvor": "kilde-autoriserede-stednavne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Excel-listen har navn, lokalitetstype og koder for sogn, kommune og region, men ingen kolonne med et nummer for selve navnet; filen kan ikke citeres.",
+  "mangler": "En identifikator for de enkelte autoriserede stednavne",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2134",
+  "hvor": "kilde-cde-forbudsliste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen har kun løbende rækkenumre i tabellen og datoer for optagelse.",
+  "mangler": "Et nummersystem for forbudslisten eller dens poster",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2135",
+  "hvor": "kilde-cde-forbudsliste.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2131",
+  "hvor": "kilde-cde-landerapporter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siderne eller den åbnede rapport nævner en hjemmel.",
+  "mangler": "En regel, der siger, at landerapporterne udarbejdes eller offentliggøres",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2132",
+  "hvor": "kilde-cde-landerapporter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rapporterne vises med titel og dato; der er ikke set et rapportnummer, ISBN eller ISSN.",
+  "mangler": "Et nummersystem for landerapporterne",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2391",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. BEK nr. 1255 af 02/12/2026 ændrer bekendtgørelsen fra 1. januar 2027.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2392",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1334",
+  "hvor": "kilde-cpr-orienteringsbreve.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne knytter ingen lov eller bekendtgørelse til orienteringsbrevene.",
+  "mangler": "En regel, der siger, at CPR-kontoret udsender eller offentliggør orienteringsbreve til kommunerne",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1335",
+  "hvor": "kilde-cpr-orienteringsbreve.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2655",
+  "hvor": "kilde-danva-publikationer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "DANVA er en forening; siderne nævner ingen hjemmel for publikationerne.",
+  "mangler": "En regel eller vedtægt, hvorefter DANVAs publikationer udgives",
+  "grunde": [
+   "Intet belæg. Vedtægterne er hverken åbnet eller søgt; privatlivspolitikken kan ikke bære en hjemmel for publikationerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2657",
+  "hvor": "kilde-danva-publikationer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden har hverken frekvensord eller oplysning om periode.",
+  "mangler": "Ord om, hvornår publikationssiden opdateres, eller hvilken periode den dækker",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1248",
+  "hvor": "kilde-dkpto-pvsonline.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens sider viser, at den giver adgangen, men nævner ingen hjemmel. Patentbekendtgørelsen fra 2021 nævner ikke PVSonline.",
+  "mangler": "En regel, der siger, at sagsoplysningerne skal offentliggøres i PVSonline",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design."
+   }
+  ],
+  "grunde": [
+   "Citatet viser, at styrelsen giver adgang, men ingen regel eller hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1249",
+  "hvor": "kilde-dkpto-pvsonline.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i styrelsens søgevejledning.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1546",
+  "hvor": "kilde-dors-rapporter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Loven bruger ordet redegørelse; rådets side kalder dem formandskabets rapporter.",
+  "tredje_citat": "Hvert år publicerer De Økonomiske Råds formandskab tre rapporter. To for Det Økonomiske Råd og én for Det Miljøøkonomiske Råd.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1548",
+  "hvor": "kilde-dors-rapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1914",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet i forretningsordenen på bestyrelsens eget websted.",
+  "grunde": [
+   "Paragraffen § 7 vises hverken i citat eller kontekst; kun stk. 8 og hjemlen i lovens § 10, stk. 4, ses."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1915",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1203",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen kræver kun en årsberetning på Civilstyrelsens hjemmeside, ikke resuméer.",
+  "mangler": "En regel, der siger, at Erstatningsnævnet offentliggør resuméer af konkrete afgørelser",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/773",
+    "citat": "Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside."
+   }
+  ],
+  "grunde": [
+   "Citatet kræver offentliggørelse af årsberetningen, ikke af resuméer af konkrete afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1204",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0749",
+  "hvor": "kilde-finanstilsynet-lovsamling.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Lovsamlingssiden nævner ingen hjemmel, og søgningen gav ingen regel om samlingen.",
+  "mangler": "En regel, der siger, at Finanstilsynet fører eller offentliggør en lovsamling",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0750",
+  "hvor": "kilde-finanstilsynet-lovsamling.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1181",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne linker til lovgivning og vejledninger, men nævner ingen regel om at offentliggøre dem.",
+  "mangler": "En regel, der siger, at Fødevarestyrelsen offentliggør lovstof og vejledninger på sit websted",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1182",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1413",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for masteruddannelsen. Reglerne for akademiets øvrige studieordninger er ikke undersøgt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1414",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1385",
+  "hvor": "kilde-generalauditoermeddelelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne nævner ingen hjemmel for meddelelserne. Den militære retsplejelov kunne kun læses som metadata.",
+  "mangler": "En regel om generalauditørmeddelelser",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1386",
+  "hvor": "kilde-generalauditoermeddelelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1726",
+  "hvor": "kilde-groenlandsk-lovregister.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Registret viser udgiveren, men hverken siden eller de søgte steder i forordet nævner en hjemmel for registret.",
+  "mangler": "En regel, der siger, at Rigsombudsmanden fører eller udgiver Grønlandsk Lovregister",
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+    "citat": "Grønlandsk Lovregister 2026 Opdateret pr. 1. juli 2026 Rigsombudsmanden i Grønland"
+   }
+  ],
+  "grunde": [
+   "Citatet viser udgiveren, men ingen regel om, at registret føres eller udgives."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1727",
+  "hvor": "kilde-groenlandsk-lovregister.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0677",
+  "hvor": "kilde-juridisk-vejledning.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningens indledning angiver cirkulærestatus, men ingen hjemmel for udgivelsen.",
+  "mangler": "En regel, der siger, at Skatteforvaltningen skal udgive Den juridiske vejledning",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?chk=219882&oid=80434",
+    "citat": "Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus."
+   }
+  ],
+  "grunde": [
+   "Citatet viser cirkulærestatus, men ingen regel om udgivelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0678",
+  "hvor": "kilde-juridisk-vejledning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1857",
+  "hvor": "kilde-kommissarius-jylland-protokoller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1858",
+  "hvor": "kilde-kommissarius-jylland-protokoller.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen har kun datoer for de enkelte protokoller.",
+  "mangler": "Ord om, hvornår protokollerne lægges ud, eller hvilken periode arkivet dækker",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1859",
+  "hvor": "kilde-komoe-protokoller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1860",
+  "hvor": "kilde-komoe-protokoller.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Intet fast dokument- eller journalnummer er set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2631",
+  "hvor": "kilde-kulturarvskortet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet for de arkæologiske fundsteder. Hjemlen for registreringen af fredede bygninger er ikke fundet og er ikke med.",
+  "grunde": [
+   "Intet citat siger, at Kulturarvskortet er det centrale register efter § 39, eller at Slots- og Kulturstyrelsen fører det for kulturministeren. Koblingen mellem reglen og kilden er læserens egen slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2634",
+  "hvor": "kilde-kulturarvskortet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fredningsnummer nævnes kun for det afløste Fund og Fortidsminder. Intet er fundet om numre i Kulturarvskortet; kortets forside kunne ikke læses.",
+  "mangler": "Et nummersystem for posterne i Kulturarvskortet",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/faq-fund-og-fortidsminder/",
+    "citat": "Hvis lokaliteten er beskyttet (har fredningsnummer) eller er oprettet før d. 1. maj 2006, skal du anmode om opdateringen via vores henvendelsesblanket."
+   }
+  ],
+  "grunde": [
+   "Fredningsnummeret omtales for Fund og Fortidsminder, ikke som nummersystem i Kulturarvskortet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1320",
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1321",
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1932",
+  "hvor": "kilde-medst-cirkulaerer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden beskriver indholdet uden hjemmel, og søgningen gav ingen regel om samlingen.",
+  "mangler": "En regel, der siger, at styrelsen offentliggør cirkulærer og aftaler i denne samling",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1933",
+  "hvor": "kilde-medst-cirkulaerer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1934",
+  "hvor": "kilde-medst-domme-og-kendelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne nævner ingen hjemmel for samlingen.",
+  "mangler": "En regel, der siger, at styrelsen offentliggør domme og kendelser",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1936",
+  "hvor": "kilde-medst-domme-og-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg; værdien er ikke vist."
+  ],
+  "handling": "uaendret"
+ }
+]

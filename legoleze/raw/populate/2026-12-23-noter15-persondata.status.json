@@ -1,0 +1,54 @@
+[
+ {
+  "id": "m276",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Bekendtgørelsen er udstedt efter teleloven; domænet digitalisering-tele foreslås tilføjet."
+ },
+ {
+  "id": "m081",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Cellar leverer dansk XHTML og PDF; noten om kun engelsk udgave rettes."
+ },
+ {
+  "id": "m074",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-edpb-retningslinjer.url",
+   "rettelse kilde-edpb-retningslinjer.identifikatorer",
+   "rettelse kilde-edpb-retningslinjer.dokumenttyper",
+   "kant eu-edpb|udsteder|kilde-edpb-retningslinjer"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel adresse videresender til høringer. documents_en er ny url. \"Vejledende\" hviler på \"general guidance\"; ingen kilde siger ordret ikke-bindende."
+ },
+ {
+  "id": "m075",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-edpb-oss-register.url",
+   "rettelse kilde-edpb-oss-register.dokumenttyper",
+   "rettelse kilde-edpb-oss-register.adgang",
+   "rettelse kilde-edpb-oss-register.identifikatorer",
+   "kant eu-edpb|udsteder|kilde-edpb-oss-register"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel adresse videresender til registers-siden; url og kilder skiftes."
+ },
+ {
+  "id": "m076",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Registersidens forbehold nævner DE (tre delstater), LT og NL."
+ }
+]

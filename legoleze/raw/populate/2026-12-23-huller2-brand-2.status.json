@@ -1,0 +1,106 @@
+[
+ {
+  "emne": "Seveso III: risikobekendtgørelser, udstedere og risikomyndigheder",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-risiko|hjemmel_for|sty-beredskabsstyrelsen",
+   "kant sty-beredskabsstyrelsen|tilsyn|bek-risiko",
+   "kant bek-risiko|hjemmel_for|kommune-alle",
+   "kant bek-risiko|hjemmel_for|sty-politikredsene",
+   "kant bek-risiko|henviser_til|lov-beredskabsloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "BEK 372/2016 er læst i sin helhed. BRS' rolle står i § 4, nr. 19, litra f, § 6 og § 20. Eksterne beredskabsplaner står i § 15, ikke i en særskilt bekendtgørelse; kataloget viser ingen anden."
+ },
+ {
+  "emne": "Skorstensfejerordningen: udsteder, hjemmel og klagevej",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-skorstensfejer|hjemmel_for|sty-social-og-boligstyrelsen",
+   "kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/541",
+   "https://www.retsinformation.dk/eli/lta/2023/1245",
+   "https://www.bygningsreglementet.dk/media/cmibkzl2/vejledning-om-skorstensfejerordningen.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/519"
+  ],
+  "begrundelse": "Anerkendelsen er læst i BEK 541/2017 og 1245/2023. Distrikter nævnes ikke i BEK 541/2017; eneste ændring siden er BEK 1245/2023, som ikke rører § 1. Tilrettelæggelsen er givet som notatforslag.",
+  "ny_beskrivelse": "Hjemlen er byggelovens § 15 m.fl. (præamblen), og Social- og Boligstyrelsens anerkendelse af skorstensfejere er belagt i bekendtgørelsen som ændret ved BEK 1245/2023. BEK 541/2017 nævner ikke distrikter; kommunalbestyrelsen tilrettelægger selv arbejdet (§ 1, stk. 2), og BEK 1245/2023, den eneste ændring, rører ikke § 1. Åbent: udstederen af BEK 541/2017 er Trafik-, Bygge- og Boligstyrelsen, som ikke er lagt som kant, og Retsinformation fører stadig Social- og Boligministeriet som ressort (2026-12-23)."
+ },
+ {
+  "emne": "Styrelsen for Samfundssikkerhed: opgaver",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-beredskabsloven|hjemmel_for|sty-styrelsen-for-samfundssikkerhed"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://samsik.dk/om-os/",
+   "https://www.retsinformation.dk/eli/lta/2025/1741"
+  ],
+  "begrundelse": "Styrelsens lovbestemte opgave er fundet i LBK 1741/2025. Dens egen opgavebeskrivelse er givet som notatforslag; resten står verificeret i nodens hjemmel."
+ },
+ {
+  "emne": "Tekniske forskrifter for brandfarlige væsker, gasser og oplag",
+  "udfald": "delvist",
+  "paastande": [
+   "kant vejl-brs-vejledninger|henviser_til|tf-braendbare-faste-stoffer",
+   "kant tf-braendbare-faste-stoffer|henviser_til|bek-eksplosionsfarlige-omraader",
+   "kant tf-brandfarlige-vaesker|henviser_til|bek-eksplosionsfarlige-omraader",
+   "kant tf-gasser|henviser_til|bek-eksplosionsfarlige-omraader"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+   "https://www.retsinformation.dk/eli/lta/2020/1070",
+   "https://www.retsinformation.dk/eli/lta/2016/1639",
+   "https://www.retsinformation.dk/eli/lta/2010/1444",
+   "https://www.brs.dk/link/8b147f608bd74337a5e78c7a9cf66118.aspx",
+   "https://erhvervsstyrelsen.dk/vejledning-gasinstallationsklasser-og-indendoers-gasapparater",
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://erhvervsstyrelsen.dk/vejledning-gasreglementet-regler-gasinstallationer-udfoert-foer-2019",
+   "https://www.retsinformation.dk/eli/lta/2022/703"
+  ],
+  "begrundelse": "Forskrifterne, BRS' vejledninger, gassikkerhedsloven og Erhvervsstyrelsens vejledninger er læst. Affald og zoneklassificering er belagt som kanter. Snitfladen til gas passer ikke i en påstandsform og er givet som notatforslag.",
+  "ny_beskrivelse": "Afklaret 2026-12-23: oplag af brændbart affald er omfattet af BEK 1070/2020 (BRS' vejledning fra 2020 nævner det udtrykkeligt); zoneklassificering følger bekendtgørelsen om klassifikation af eksplosionsfarlige områder, som alle tre tekniske forskrifter henviser til. BEK 703/2022 er læst: § 1 ophæver bl.a. BEK 514/1981 (Gasreglementet) og afsnit B-20, B-40 og B-41 fra 1/7/2022. Tilbage står kun snitfladen til gassikkerhedsreglerne, som ikke passer i en påstandsform (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19). Den foreslåede sætning til tf-gasser blev afvist som for bred: undtagelsen gælder kun anlæg fra det angivne punkt, ikke forskrifterne om oplag.",
+  "ny_type": "andet"
+ },
+ {
+  "emne": "Beredskabsstyrelsens forgængere og ressorthistorik før 2004",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-justits|ressortansvar|sty-statens-brandinspektion",
+   "rettelse sty-statens-brandinspektion.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/1987/929",
+   "https://www.retsinformation.dk/eli/lta/1970/481",
+   "https://www.retsinformation.dk/eli/lta/1994/27",
+   "https://lex.dk/Beredskabsstyrelsen",
+   "https://lex.dk/brandv%C3%A6sen"
+  ],
+  "begrundelse": "Nyt: Statens Brandinspektion hørte under Justitsministeriet, ikke Indenrigsministeriet. Resten kræver et valg om historiske ministerienoder. Folketingstidendes PDF'er svarer 403; Retsinformations XML for ældre bekendtgørelser har kun metadata.",
+  "ny_beskrivelse": "Afklaret 2026-12-23: Statens Brandinspektion hørte under Justitsministeriet frem til 1992 (BEK 929/1987 og lex.dk) og er ført som kant. Civilforsvaret hørte under Indenrigsministeriet 1938-1992, og Beredskabsstyrelsen gjorde det 1992-2004 (lex.dk). Åbent er kun et valg af konvention: om registeret skal have en node for det historiske Indenrigsministerium, så de to ressortforhold kan føres som kanter. Datoen for selve sammenlægningen er ikke fundet; Folketingstidendes PDF'er for L 132 (1992/93) svarer 403.",
+  "ny_type": "andet"
+ },
+ {
+  "emne": "Brandsynsbekendtgørelsen: gældende nummer, ELI og udsteder",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/2341",
+   "https://www.retsinformation.dk/eli/lta/2025/1435"
+  ],
+  "begrundelse": "Kun notefakta mangler; de er læst i BEK 2341/2021 § 6 og givet som notatforslag. Den hidtidige beskrivelse udelod, at bilag 2-objekter og fredede bygninger revurderes hvert femte år.",
+  "ny_beskrivelse": "Nummer, ELI og udsteder står verificeret på bek-brandsyn. Brandsynsterminerne passer ikke i en påstandsform og står nu i nodens note: kommunen fastsætter individuelle terminer for objekter i bilag 1 og 2 (§ 6, stk. 1 og 2), som revurderes mindst hvert tredje år for bilag 1, hvert femte år for fredede bygninger og hvert femte år for bilag 2 (§ 6, stk. 4).",
+  "ny_type": "andet"
+ }
+]

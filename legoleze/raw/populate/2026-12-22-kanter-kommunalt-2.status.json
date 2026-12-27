@@ -1,0 +1,59 @@
+[
+ {
+  "kant": "sty-kystdirektoratet|tilsyn|kommune-alle",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 894/2016 giver modtagelse af planer og afgørelse ved uenighed mellem kommuner, intet tilsyn; intet modsiger dog direkte. Kræver delegations- eller tilsynsbestemmelse."
+ },
+ {
+  "kant": "kommune-alle|udsteder|reg-vandloebsregulativer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Vandløbslovens §§ 7 og 12."
+ },
+ {
+  "kant": "sty-energistyrelsen|udsteder|bek-affaldsaktoer",
+  "udfald": "forkert",
+  "rigtig": "min-klima-energi-og-forsyning|udsteder|bek-affaldsaktoer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "citat": "Nej Lars Aagaard Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+   }
+  ],
+  "begrundelse": "Underskrevet af ministeren i departementets navn; Energistyrelsen står kun ved journalnummeret."
+ },
+ {
+  "kant": "sty-miljoestyrelsen|udsteder|bek-spildevand",
+  "udfald": "forkert",
+  "rigtig": "min-miljoe|udsteder|bek-spildevand",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "Nej Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., j.nr. 2025-4144"
+   }
+  ],
+  "begrundelse": "Udstedt og journaliseret i ministeriet, ikke i Miljøstyrelsen."
+ },
+ {
+  "kant": "sty-plan-og-landdistriktsstyrelsen|udsteder|bek-plandata",
+  "udfald": "forkert",
+  "rigtig": "min-by-land-og-transport|udsteder|bek-plandata",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Nej Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+   }
+  ],
+  "begrundelse": "Underskrevet af ministeren; styrelsen fører registret Plandata.dk (§ 1), men udsteder ikke bekendtgørelsen."
+ },
+ {
+  "kant": "sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "FBB's egen side kalder det styrelsens register."
+ }
+]

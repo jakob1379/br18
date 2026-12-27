@@ -1,0 +1,135 @@
+[
+ {
+  "node": "fond-landsbyggefonden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: lbf.dk forside, privatlivsvilkår, regulativ-PDF'er, sitemap og websøgning viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "fond-landsbyggefonden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ad hoc/rammeperioder og vejledningsdatoer havde ikke citat; nu datoer, satser og årsberetninger fra lbf.dk."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: regler-og-satser, privatlivsvilkår, regulativ-PDF'er og websøgning uden vilkår for genbrug."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Renoveringsregulativet november 2023 er dødt link, og ny-aftale-begrundelsen var uden belæg på siden."
+ },
+ {
+  "node": "fond-loenmodtagernes-feriemidler",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "fond-loenmodtagernes-feriemidler",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ld.dk fondsside, rapporter, politikker, privatlivspolitik, sitemap og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "fond-loenmodtagernes-feriemidler",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-procesbevillingsnaevnet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk svarer 403 med bot-tjek; procesbevillingsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-procesbevillingsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk bot-tjek og nævnets site svarer ikke. lex.dk's genbrugsvilkår gælder kun leksikonartiklen, ikke nævnets dokumenter."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "min-natur-og-dyrevelfaerd",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier; lex.dk-kilde erstattet af ministeriets eget site mndv.dk."
+ },
+ {
+  "node": "min-natur-og-dyrevelfaerd",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Løbende' og 'ikke relevant' uden citat; nu arkivtal og år 2024-2026."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "miljoeportal.dk og support.miljoeportal.dk viser bot-tjek (403); arealdata er tom scriptside."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med BEK 658/2014 §§ 3; ubelagt daglig spejling i tredjepartstjenester udgået."
+ },
+ {
+  "node": "kilde-miljoeportal",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt med BEK 658/2014; dækker kun jordforureningsdata."
+ },
+ {
+  "node": "org-danmarks-miljoeportal",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "miljoeportal.dk viser bot-tjek (403), så vilkårssiden kan ikke læses."
+ },
+ {
+  "node": "org-danmarks-miljoeportal",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Daglig opdatering af kommunale kopier udgået; belagt med BEK 658/2014, kun jordforureningsdata."
+ }
+]

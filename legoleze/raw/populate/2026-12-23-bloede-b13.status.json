@@ -1,0 +1,107 @@
+[
+ {
+  "node": "kilde-energidataservice",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tidligere kilder var tredjepartssider; day-ahead-tidspunkt og udfasningsdatoer udeladt uden citat."
+ },
+ {
+  "node": "org-energinet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "energinet.dk/robots.txt forbyder ClaudeBot og anthropic-ai; hentning stoppet. Forside /Om-os/, robots og sitemap set."
+ },
+ {
+  "node": "kilde-ens-dk",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Datapolitikken har egne vilkår; den gamle § 9-henvisning var forkert som sitets licens."
+ },
+ {
+  "node": "kilde-ens-dk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Frekvens angivet med datoer; kilderne var hbemo og lovguiden."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: dokumenterne ligger på kommunale sites uden fælles vilkår. Så ens.dk-vejledningssiden og datapolitikken (dækker kun ens.dk); søgt på nettet."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken ens.dk-siden om kollektiv varmeforsyning eller websøgning angiver frekvens for godkendelser eller varmeplaner."
+ },
+ {
+  "node": "sty-energistyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier, nu med citater; udsagn om manglende API udeladt."
+ },
+ {
+  "node": "sty-energistyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede webvilkår; datapolitikken på ens.dk har dem."
+ },
+ {
+  "node": "sty-energistyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Versionshistorik var 'ikke relevant'; der er et pressearkiv."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Sagde uafklaret; ens.dk tillader kopiering med kildeangivelse, uden ændringer."
+ },
+ {
+  "node": "reg-affaldsregulativer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nstar.ens.dk (vejledning, kommunestatus, søgning) har ingen vilkårs- eller ophavsretstekst; websøgning gav intet."
+ },
+ {
+  "node": "kilde-autorisationsregister",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: registersiden, export-info, om-hjemmesiden, privatlivspolitik og sitemap har ingen genbrugsvilkår; websøgning gav kun NemHandel-vilkår."
+ },
+ {
+  "node": "kilde-autorisationsregister",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; registersiden viser opdateringstidspunkt."
+ },
+ {
+  "node": "kilde-sik-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: erhvervsstyrelsen.dk's om-hjemmesiden, privatlivspolitik og sitemap har ingen ophavsretstekst for indholdet."
+ },
+ {
+  "node": "kilde-sik-dk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu citeret fra erhvervsstyrelsen.dk; fusionsdato udeladt."
+ }
+]

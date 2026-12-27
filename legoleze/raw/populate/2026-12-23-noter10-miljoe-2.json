@@ -1,0 +1,168 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "huller": [],
+ "noter": [],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Retsinformation fører miljøvurderingsloven (LBK nr. 4 af 3. januar 2023) og BEK nr. 1171 af 2. december 2026 om ændring af lovens bilag 2, udstedt i medfør af lovens § 44, stk. 4 (i kraft 1. januar 2027), under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "I medfør af § 44, stk. 4, i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "url",
+   "vaerdi": "https://mst.dk/erhverv/kyster-og-klimatilpasning/hav-og-anlaeg/anlaeg-og-aktiviteter-paa-soeterritoriet",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/kyster-og-klimatilpasning/hav-og-anlaeg/anlaeg-og-aktiviteter-paa-soeterritoriet",
+     "citat": "Etablering af anlæg eller udførelse af aktiviteter på søterritoriet kræver tilladelse fra Kystdirektoratet, jf. kystbeskyttelsesloven."
+    }
+   ]
+  },
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (tilladelser/dispensationer efter kystbeskyttelsesloven og naturbeskyttelseslovens strandbeskyttelses- og klitfredningsregler, fx § 65 b)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2025-14108-dispensation-til-overdaekke-til-elektroniske-skydeskiver",
+     "citat": "Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk.1"
+    },
+    {
+     "url": "https://mst.dk/erhverv/kyster-og-klimatilpasning/hav-og-anlaeg/anlaeg-og-aktiviteter-paa-soeterritoriet",
+     "citat": "Etablering af anlæg eller udførelse af aktiviteter på søterritoriet kræver tilladelse fra Kystdirektoratet, jf. kystbeskyttelsesloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Inddrage arealer under klitfredning, jf. lovens § 9, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Tilsynsmyndigheden påser, at påbud og forbud efter denne lov efterkommes, og at vilkår, der er fastsat i tilladelser, overholdes."
+    },
+    {
+     "url": "https://mst.dk/media/5ahll5e4/2025-14108-afgoerelse.pdf",
+     "citat": "Dispensationen må ikke udnyttes før klagefristen er udløbet."
+    }
+   ]
+  },
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelser offentliggøres på mst.dk under Offentliggørelser; selve afgørelsen ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2025-14108-dispensation-til-overdaekke-til-elektroniske-skydeskiver",
+     "citat": "Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk.1"
+    },
+    {
+     "url": "https://mst.dk/media/5ahll5e4/2025-14108-afgoerelse.pdf",
+     "citat": "Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk.1"
+    }
+   ]
+  },
+  {
+   "id": "plan-jordforurening-indsatsplaner",
+   "felt": "url",
+   "vaerdi": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+   "belaeg": [
+    {
+     "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+     "citat": "Indsatsplan 2027 for jordforureningsområdet Regionen har udarbejdet \"Forslag til Indsatsplan for jordforurening 2027\""
+    }
+   ]
+  },
+  {
+   "id": "plan-jordforurening-indsatsplaner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats. Oversigten skal revideres en gang om året."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Oversigten medfører ingen rettigheder eller pligter for ejere."
+    },
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2024_tilgaengelig.pdf",
+     "citat": "Ifølge jordforureningsloven medfører oversigten ingen rettigheder eller pligter for ejere."
+    }
+   ]
+  },
+  {
+   "id": "plan-jordforurening-indsatsplaner",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "belaeg": [
+    {
+     "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+     "citat": "Indsatsplan 2027 for jordforureningsområdet Regionen har udarbejdet"
+    },
+    {
+     "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2024_tilgaengelig.pdf",
+     "citat": "Af denne indsatsplan fremgår Region Nordjyllands årlige prioritering af hvilke ejendomme"
+    }
+   ]
+  },
+  {
+   "id": "plan-jordforurening-indsatsplaner",
+   "felt": "opdatering",
+   "frekvens": "årligt (revideres en gang om året, jf. jordforureningslovens § 18)",
+   "versionshistorik": "Region Nordjylland har indsatsplaner for tidligere år liggende på rn.dk (tilbage til 2002).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Oversigten skal revideres en gang om året."
+    },
+    {
+     "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer/Indsatsplan-2027",
+     "citat": "Indsatsplan for jordforurening 2002"
+    }
+   ]
+  },
+  {
+   "id": "bek-miljoeaktiviteter",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelseslovens § 7, stk. 1, nr. 10, § 7 b, § 16, stk. 1 og 3, § 18, stk. 1, § 89 b, § 92 og § 110, stk. 3, jf. indledningen til BEK nr. 844 af 23/06/2017.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+     "citat": "I medfør af § 7, stk. 1, nr. 10, § 7 b, § 16, stk. 1 og 3, § 18, stk. 1, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1189 af 27. september 2016"
+    }
+   ]
+  }
+ ]
+}

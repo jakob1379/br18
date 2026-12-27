@@ -1,0 +1,81 @@
+[
+ {
+  "id": "m056",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-beboerklagenaevn.opdatering",
+   "rettelse naevn-beboerklagenaevn.adgang"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Versionshistorik handler nu om dokumenterne; beskikkelsesperioden flyttet til note. adgang.note sagde 'ingen central officiel offentliggørelse'; Huslejenævn.dk modsiger det."
+ },
+ {
+  "id": "m046",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-huslejenaevn.adgang",
+   "rettelse naevn-huslejenaevn.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Bygger nu på ministerbreve, Københavns og Frederiksberg Kommuner. Reformen står allerede i noten. sm.dk-aftalens PDF svarer 404, så 1/1-2027/eksigibilitet er ikke føjet til."
+ },
+ {
+  "id": "m266",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-landsbyggefonden.dokumenttyper"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Ny PDF bekræftet. Død kilde skal væk fra dokumenttyper.kilder, hvis den overlever. bindende sat til ukendt: intet citat siger bindende/vejledende."
+ },
+ {
+  "id": "m135",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-byfornyelsesnaevnet.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "PDF-afgørelse åbnet på byf.naevneneshus.dk. HTML ikke angivet, da portalsiderne er script-skaller."
+ },
+ {
+  "id": "m148",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-landsbyggefonden.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Ny årsberetningsadresse. Fjern https://lbf.dk/om-lbf/aarsberetninger/ fra adgang.kilder, hvis den overlever."
+ },
+ {
+  "id": "m052",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-udbetaling-danmark.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Årsrapport 2015-2025 tilføjet. bindende sat til ukendt for begge, da intet citat siger det; integrator kan beholde 'bindende' for afgørelse."
+ },
+ {
+  "id": "m098",
+  "udfald": "staar",
+  "paastande": [
+   "rettelse kilde-huslejenaevn-dk.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Kun dokumenttyper kan belægges uden API-ruten. huslejenaevn.dk er script-skal (kun titel), så url, adgang (inkl. API) og identifikatorer kan ikke efterprøves; API-værdien bør ikke stå verificeret."
+ },
+ {
+  "id": "m187",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-almen-vejledninger.identifikatorer",
+   "rettelse vejl-almen-vejledninger.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel tilsyns-PDF giver 404; ny bruges. VEJ 9225, 9706, 9593 er Valid på Retsinformation. Fjern sbst.dk/Media/638282160381250827-adressen fra dokumenttyper.kilder, hvis den overlever."
+ }
+]

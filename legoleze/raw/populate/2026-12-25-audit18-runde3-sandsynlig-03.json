@@ -1,0 +1,72 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-03",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Ombudsmandslovens § 7, stk. 1: Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning. Forsyningstilsynet er en offentlig myndighed, der er omfattet af offentlighedslovens regler for den offentlige forvaltning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/informationspligt",
+     "citat": "Forsyningstilsynet er som offentlig myndighed forpligtet til at udøve en aktiv informationspligt, der følger af offentlighedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/145",
+     "citat": "Loven finder anvendelse på al virksomhed, der udøves af myndigheder inden for den offentlige forvaltning."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "vejl-brs-vejledninger",
+   "felt": "licens",
+   "tekst": "Vejledningen om beredskab for pandemisk influenza (2008) tillader citat og eftertryk ved angivelse af kilde. Hæftet \"Samarbejde på indsatssteder – sporbevaring\" (2. udgave, 2004) tillader eftertryk og citat med kildeangivelse.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+     "citat": "© Beredskabsstyrelsen 2008 ISBN 978-87-91590-10-8 B 2147 - CSB Vejledningen kan downloades på www.brs.dk Citat og eftertryk tilladt ved angivelse af kilde."
+    },
+    {
+     "url": "https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx",
+     "citat": "pandemisk influenza En vejledning til aktører uden for sundhedssektoren med ansvar for kritiske samfundsfunktioner Udgivet af: Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+     "citat": "Eftertryk og citat tilladt med kildeangivelse Samarbejde på indsatssteder – sporbevaring"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf",
+     "citat": "Udgivet af: Beredskabsstyrelsen, Datavej 16, 3460 Birkerød Redaktion: Knud Knudsen, Forsikring & Pension 2. reviderede udgave maj 2004"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "licens",
+   "tekst": "Landbrugsstyrelsens vejledning om konditionalitet 2024 for miljøområdet (august 2024) og vejledning om sanktionssystemet for konditionalitet (april 2024) er mærket \"© Landbrugsstyrelsen\".",
+   "belaeg": [
+    {
+     "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+     "citat": "Denne vejledning er udarbejdet af Landbrugsstyrelsen Foto: Intet © Landbrugsstyrelsen"
+    },
+    {
+     "url": "https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf",
+     "citat": "Vejledning om konditionalitet 2024 Miljøområdet August 2024"
+    },
+    {
+     "url": "https://www.lbst.dk/Media/638499831703864314/4_Ny_-_Vejledning_om_sanktionssystemet_for_konditionalitet.pdf",
+     "citat": "Vejledning om sanktionssystemet for konditionalitet April 2024 Vejledning om konditionalitets sanktionssystem Denne vejledning er udarbejdet af Landbrugsstyrelsen i 2024 © Landbrugsstyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "De to tidligere navne på Plan- og Landdistriktsstyrelsen skal hæves i hånden. Klagekanten: hullet om departement eller styrelse er ikke lukket af fundet; vejledningen siger ministeriet, og bekendtgørelsens undtagelser nævner ikke § 28."
+}

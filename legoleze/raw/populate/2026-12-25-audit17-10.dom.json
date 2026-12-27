@@ -1,0 +1,302 @@
+[
+ {
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|lov-byggeloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-miljoebeskyttelsesloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-naturbeskyttelsesloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mfkn-afgoerelser|henviser_til|lov-vandloebsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mrf|henviser_til|kilde-mfkn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mrf|henviser_til|kilde-pkn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-mrf|henviser_til|lov-byggeloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-byggeloven|hjemmel_for|naevn-byggeklageenheden",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-naevneneshus-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-mfkn-loven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-groen-arealomlaegning-og-vandmiljoe",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-kystdirektoratet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|udsteder|kilde-mfkn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|naevn-natur-og-miljoeklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-bke-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mfkn-afgoerelser.tidligere_navne[Natur- og Miljøklagenævnets afgørelser]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mfkn-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mfkn-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mrf.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mrf.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mrf.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mrf.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mrf.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.tidligere_navne[Statsforvaltningen (byggeklagefunktionen; forgænger med eget opslag i registeret: org-statsforvaltningen)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.tidligere_navne[Byggeklageenheden i Statsforvaltningen]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.tidligere_navne[Statsforvaltningen (behandlede klager efter byggeloven)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.opdatering",
+  "dom": "delvist",
+  "grund": "Versionshistorik \"ingen\" er et fravær, som intet citat viser; begrundelsen siger det selv. Kun afgørelsesdatoerne er belagt."
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.tidligere_navne[Natur- og Miljøklagenævnet (miljø- og natursagerne; eget opslag i registeret: naevn-natur-og-miljoeklagenaevnet)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.tidligere_navne[Klagecenter for Fødevarer, Landbrug og Fiskeri (fødevare-, landbrugs- og fiskerisagerne; eget opslag i registeret: naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoe-og-foedevareklagenaevnet.opdatering",
+  "dom": "delvist",
+  "grund": "\"Ikke versioneret\" er et fravær uden tekst, og citatet om løbende offentliggørelse viser ikke, hvilket nævn bekendtgørelsen gælder."
+ },
+ {
+  "hvor": "rettelse naevn-miljoeklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-miljoeklagenaevnet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet og Miljøklagenævnet]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Miljøklagenævnet]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-naturklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-naturklagenaevnet.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-naturklagenaevnet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-groen-arealomlaegning-og-vandmiljoe.hjemmel",
+  "dom": "delvist",
+  "grund": "Administrativ oprettelse, året 2024 og koblingen til ministeriets etablering vises ikke; kun at dele af to styrelser blev til SGAV."
+ },
+ {
+  "hvor": "rettelse sty-groen-arealomlaegning-og-vandmiljoe.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-groen-arealomlaegning-og-vandmiljoe.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.baseline",
+  "dom": "delvist",
+  "grund": "Ministeriet er ikke det sidste: filens egen årsrapport viser Miljø- og Fødevareministeriet i 2016 og overførsel til Erhvervsministeriet 1/1/2017."
+ },
+ {
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.baseline",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

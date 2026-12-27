@@ -1,0 +1,120 @@
+{
+ "omraade": "social",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "dom-byretterne",
+   "type": "domstolsproevelse",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Barnets lov § 147, stk. 1: Ankestyrelsens afgørelser efter § 146 og § 151, stk. 3, kan inden 4 uger efter meddelelsen kræves forelagt for retten; byretten behandler sagen med sagkyndige retsmedlemmer (§ 148).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Ankestyrelsens afgørelser efter § 146 og § 151, stk. 3, kan ved henvendelse til Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen, kræves forelagt for retten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Byretten tiltrædes i sager, jf. § 147, stk. 1, under hovedforhandlingen af et retsmedlem, der er sagkyndig i børneforsorg"
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Servicelovens § 135, stk. 1: inden 4 uger efter meddelelsen om Ankestyrelsens afgørelse kan klageren kræve afgørelser om optagelse i botilbud uden samtykke (§§ 131 og 131 a) og om frihedsberøvende fastholdelse (§ 133, stk. 2, 2. pkt.) forelagt retten efter retsplejelovens kapitel 43 a.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Ved henvendelse til Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om Ankestyrelsens afgørelse, kan klageren kræve følgende afgørelser forelagt retten efter reglerne i retsplejelovens kapitel 43 a: 1) Afgørelse efter §§ 131 eller 131 a om optagelse i botilbud uden samtykke"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "Afgørelse efter § 133, stk. 2, 2. pkt., om fastholdelse m.v. efter § 124 d, stk. 2, når fastholdelsen m.v. udgør frihedsberøvelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-barnets-lov",
+   "type": "hjemmel_for",
+   "to": "naevn-boerne-og-ungeudvalg",
+   "beskrivelse": "Barnets lov § 142, stk. 1: børne- og ungeudvalget træffer i et møde afgørelse bl.a. om anbringelse uden for hjemmet efter §§ 47 eller 49; § 47 gælder anbringelse uden samtykke.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Børne- og ungeudvalget træffer i et møde afgørelse efter følgende bestemmelser: 1) Gennemførelse af en undersøgelse efter § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "4) Anbringelse uden for hjemmet efter §§ 47 eller 49."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Børne- og ungeudvalget kan uden samtykke fra forældremyndighedsindehaveren og den unge, der er fyldt 15 år, træffe afgørelse om, at barnet eller den unge anbringes uden for hjemmet"
+    }
+   ]
+  },
+  {
+   "from": "lov-serviceloven",
+   "type": "hjemmel_for",
+   "to": "org-dukh",
+   "beskrivelse": "Servicelovens § 15: en uvildig konsulentordning yder gratis rådgivning og vejledning; DUKH er etableret med udgangspunkt i bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau."
+    },
+    {
+     "url": "https://www.dukh.dk/Om-DUKH/Hvem-er-DUKH",
+     "citat": "Den Uvildige Konsulentordning på Handicapområdet (DUKH) er etableret i 2002 med udgangspunkt i servicelovens § 15"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-socialtilsynsloven",
+   "beskrivelse": "Lov om socialtilsyn vedrører tilbud efter serviceloven og barnets lov og hører under Socialministeriets socialområde.",
+   "belaeg": [
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation/",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet. Heri indgår bl.a. ansvaret for kommunernes indsatser over for børn, unge og voksne, der er socialt udsatte eller har psykisk eller fysisk nedsat funktionsevne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/242",
+     "citat": "Formålet med denne lov er at bidrage til at sikre, at borgerne ydes en indsats, der er i overensstemmelse med formålet med offentlige og private tilbud efter lov om social service, barnets lov"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-voksenansvarsloven",
+   "beskrivelse": "Voksenansvarsloven om magtanvendelse over for anbragte børn og unge hører under Socialministeriets socialområde.",
+   "belaeg": [
+    {
+     "url": "https://www.sm.dk/ministeriet/organisation/",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet. Heri indgår bl.a. ansvaret for kommunernes indsatser over for børn, unge og voksne, der er socialt udsatte eller har psykisk eller fysisk nedsat funktionsevne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1006",
+     "citat": "Formålet med loven er at fastsætte rammer for plejefamilier og personales adgang til som led i varetagelsen af den daglige omsorg at anvende magt og foretage andre indgreb i anbragte børn og unge"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-tilbudsportalen",
+   "beskrivelse": "Social- og Boligstyrelsen har det faglige ansvar for Tilbudsportalen og træffer bl.a. beslutninger om drift og udvikling; Erhvervsstyrelsen varetager den tekniske drift.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/tvaergaende-omrader/tilbudsportalen",
+     "citat": "Social- og Boligstyrelsen har det faglige ansvar for Tilbudsportalen. Styrelsen træffer blandt andet beslutninger om drift/udvikling samt varetager kontakten til portalens interessenter. Erhvervsstyrelsen varetager den tekniske drift og udvikling af Tilbudsportalen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Alle 7 kanter hævet; ingen forkerte. WebSearch var opbrugt (0 gennemførte søgninger). Set, men ikke leveret: barnets lov § 163 nævner samme uvildige konsulentordning (kant lov-barnets-lov hjemmel_for org-dukh mangler muligvis)."
+}

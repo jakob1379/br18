@@ -1,0 +1,359 @@
+{
+ "batch": "P2",
+ "plan": [
+  {
+   "id": "a17-2929",
+   "hvor": "kant lov-undergrundsloven|hjemmel_for|bek-co2-forskningslagring",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0162",
+   "hvor": "bek-elanlaeg.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2522",
+   "hvor": "kant bek-elinstallationer|henviser_til|std-ds-hd-60364",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0238",
+   "hvor": "bek-indsatsprogrammer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0255",
+   "hvor": "bek-klagenaevn-sagsbehandlingslofter.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2878",
+   "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|bek-miljoevurdering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2695",
+   "hvor": "kant bek-oversvoemmelsesrisiko|hjemmel_for|plan-risikostyringsplaner",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Planen sendes til Kystdirektoratet efter § 9, stk. 4, ikke § 6, stk. 4; § 6 har ikke noget stk. 4.",
+   "tredje_grund": "Sætningen står i § 9, ikke i § 6. § 6 har intet stk. 4, så den gamle henvisning (§ 6, stk. 4) er forkert.",
+   "tredje_citat": "Stk. 4. Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+  },
+  {
+   "id": "a17-0347",
+   "hvor": "bek-psykisk-arbejdsmiljoe.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0362",
+   "hvor": "bek-risikobaseret-dimensionering.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0369",
+   "hvor": "bek-sbst-opgaver.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0375",
+   "hvor": "bek-sideaktiviteter-almene.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0377",
+   "hvor": "bek-sideaktiviteter-almene.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2462",
+   "hvor": "bek-skatteforvaltningens-opgaver.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0398",
+   "hvor": "bek-systemansvar.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0440",
+   "hvor": "bek-varme-prisregulering-indberetning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0471",
+   "hvor": "bv-sbi-anvisninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0508",
+   "hvor": "dom-landsretterne.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sidste sætning om UfR/Karnov er en bivinkel, som lovteksten ikke siger ordret; den følger kun af, at § 9, stk. 1, gælder offentlige aktstykker."
+  },
+  {
+   "id": "a17-1082",
+   "hvor": "kilde-domsdatabasen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1150",
+   "hvor": "kilde-kgl-res-2024-08-29.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Offentliggørelsesdatoen er 30/08/2024 (Retsinformations kundgørelsesdato), ikke 31/08/2024. Arbejdsbemærkningen 'set som ...' er fjernet fra eli.",
+   "tredje_grund": "Retsinformations metadata viser offentliggørelse 30/08/2024, ikke 31/08/2024. 'set som ...' er en arbejdsbemærkning.",
+   "tredje_citat": "2024 2024-08-29 2024-08-30 2024-08-30 Valid 1005 Lovtidende A 2024-08-30"
+  },
+  {
+   "id": "a17-1227",
+   "hvor": "kilde-tris.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Koblingen mellem notifikationsnummer og side-id var sat op som fast mønster med kun ét eksempel. Nu står det som et enkelt eksempel.",
+   "tredje_grund": "Løbenummeret har her tre cifre, så det gamle mønster ÅÅÅÅ/NNNN/DK holder ikke. Koblingen til side-id er kun vist med eksemplet 2025/0520/DK og 27262.",
+   "tredje_citat": "Notifikationsnr. 2010/737/DK"
+  },
+  {
+   "id": "a17-2990",
+   "hvor": "kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2003-87",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "dommer_grund": "Uddraget viser kun lovens anvendelsesområde med henvisning til kvotedirektivet; intet viser, at loven gennemfører direktivet.",
+   "tredje_grund": "Lovens fodnote siger udtrykkeligt, at loven gennemfører direktivet; dommeren så kun § 1.",
+   "tredje_citat": "Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2003/87/EF af 13. oktober 2003 om et system for handel med kvoter for drivhusgasemissioner i Unionen"
+  },
+  {
+   "id": "a17-1347",
+   "hvor": "lov-elsikkerhedsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2485",
+   "hvor": "lov-finansiel-virksomhed.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1437",
+   "hvor": "lov-landinspektoerloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1450",
+   "hvor": "lov-lovtidendeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2619",
+   "hvor": "kant lov-miljoeskadeloven|henviser_til|lov-miljoebeskyttelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2490",
+   "hvor": "lov-restrukturering-og-afvikling.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1592",
+   "hvor": "min-boern-aeldre-og-bolig.tidligere_navne[Ældreministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1980",
+   "hvor": "plan-stoejhandlingsplaner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2020",
+   "hvor": "raad-konkurrenceraadet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3223",
+   "hvor": "kant fond-landsbyggefonden|udsteder|reg-lbf-regulativer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten henviste til det gældende regulativ med et internt id (reg-lbf-renoveringsstoette), som læsere ikke kan bruge.",
+   "tredje_grund": "Siden viser intet internt id 'reg-lbf-renoveringsstoette'. Den nye tekst siger det samme i ord; sidens data lister regulativet (november 2023) blandt regulativerne, ikke de historiske.",
+   "tredje_citat": "Regulativet træder i kraft den 1. december 2023."
+  },
+  {
+   "id": "a17-2123",
+   "hvor": "sty-ankestyrelsen.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen åbnet side siger, at der opdateres løbende. Eksemplet om, at 16-21 er historisk, kunne ikke ses og er udeladt.",
+   "tredje_grund": "Ingen af de cachede sider siger, at principmeddelelser opdateres løbende, eller at 16-21 er historisk. Citatet viser kun, at meddelelser bliver historiske.",
+   "tredje_citat": "Principmeddelelsen er en sammenskrivning af følgende tidligere principmeddelelse, som herefter ikke længere gælder (historisk)."
+  },
+  {
+   "id": "a17-2181",
+   "hvor": "sty-klimadatastyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3143",
+   "hvor": "kant min-miljoe|ressortansvar|sty-kystdirektoratet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse. Node sty-kystdirektoratet: fuldt integreret i Miljøstyrelsen siden september 2026 og optræder ikke længere under eget navn; status og navn bør vurderes.",
+   "begrundelse": "Teksten byggede på lex.dk og indeholdt en arbejdsbemærkning. Den manglede, at direktoratet siden september 2026 er fuldt integreret i Miljøstyrelsen.",
+   "tredje_grund": "Den gamle tekst hvilede på lex.dk, som ikke er belæg, og manglede integrationen i september 2026. BEK 966 af 30/10/2026 viser Miljøstyrelsen under Miljøministeriet. Siden siger 'del af styrelsens fælles identitet', lidt snævrere end 'del af styrelsen'.",
+   "tredje_citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet."
+  },
+  {
+   "id": "a17-3363",
+   "hvor": "kant sty-naevnenes-hus|udsteder|kilde-bke-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2268",
+   "hvor": "tf-braendbare-faste-stoffer.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "PDF-udgaven kan ikke åbnes: cachens kopi af /pdf-adressen er XML, og ingen åbnet officiel side linker til PDF'en. ELI-adressen virker (kopien er hentet derfra).",
+   "dommer_grund": "Intet belæg for PDF-adgang; kopien af /pdf-adressen var XML, og ingen åbnet side linker til PDF'en.",
+   "tredje_grund": "Kopien af /pdf-adressen er XML uden ordet PDF, og ingen cachet side linker til en PDF af BEK 1070/2020. PDF-adgang er ikke vist; kun ELI.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2382",
+   "hvor": "vejl-indsatsprogrammer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2402",
+   "hvor": "vejl-miljoeoplysningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2675",
+   "hvor": "kant vejl-planloven-vejledninger|henviser_til|lov-planloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3387",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-satsvejledning-leje-almen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": null,
+  "judge": null,
+  "third": null
+ }
+}

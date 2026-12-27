@@ -1,0 +1,139 @@
+[
+ {
+  "hvor": "bek-landinspektoernaevnet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-landinspektoernaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "245743",
+   "DocumentTitle": "Bekendtgørelse om Landinspektørnævnet",
+   "Year": "2024",
+   "DiesSigni": "2024-11-04",
+   "Status": "Valid",
+   "Number": "1138",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-landinspektoernaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "245743",
+   "DocumentTitle": "Bekendtgørelse om Landinspektørnævnet",
+   "Year": "2024",
+   "DiesSigni": "2024-11-04",
+   "Status": "Valid",
+   "Number": "1138",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-landinspektoernaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "245743",
+   "DocumentTitle": "Bekendtgørelse om Landinspektørnævnet",
+   "Year": "2024",
+   "DiesSigni": "2024-11-04",
+   "Status": "Valid",
+   "Number": "1138",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1138",
+   "lovtidende": "BEK nr. 1138 af 04/11/2024"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-landinspektoernaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-landinspektoerloven|hjemmel_for|bek-landinspektoernaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-landinspektoernaevnet|hjemmel_for|naevn-landinspektoernaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-datafordeleren.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://datafordeler.dk/vejledning/brugervilkaar/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/vejledning/brugervilkaar/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-udstykningsloven.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/53",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

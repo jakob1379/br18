@@ -1,0 +1,45 @@
+{
+ "omraade": "audit18-runde2-sandsynlig-01",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "lov-det-etiske-raad",
+   "beskrivelse": "Retsakten hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+     "citat": "Indenrigs- og Sundhedsmin., j.nr. 2003-16630-2 Sundheds- og Kirkeministeriet Indenrigs- og Sundhedsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 8. Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "raad-det-etiske-raad",
+   "beskrivelse": "Rådet er nedsat af sundhedsministeren og beskrevet på Sundheds- og Kirkeministeriets side; sundhedsministeren er i dag minister i Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+     "citat": "Indenrigs- og sundhedsminister Sophie Løhde har udnævnt Christine Nellemann som ny formand for Det Etiske Råd."
+    },
+    {
+     "url": "https://www.skim.dk/",
+     "citat": "Sundhedsminister og kirkeminister Ida Auken (S) tiltrådte som sundhedsminister og kirkeminister den 3. juni 2026."
+    },
+    {
+     "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+     "citat": "Det Etiske Råd er et uafhængigt råd nedsat af sundhedsministeren. Rådet rådgiver Folketinget, ministre og offentlige myndigheder om etiske spørgsmål inden for rådets virksomhedsområde."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Citaterne fra finanslovforslaget for 2027 er taget ud, fordi et forslag ikke er belæg; for rådet er de erstattet af et citat fra ministeriets egen side."
+}

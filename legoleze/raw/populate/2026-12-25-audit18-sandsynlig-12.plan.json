@@ -1,0 +1,832 @@
+[
+ {
+  "id": "a18-2935",
+  "hvor": "kant bek-forbrugerklager-naevnenes-hus|hjemmel_for|naevn-forbrugerklagenaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2811",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-lejeloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "Kanten henviser_til er forkert efter sin egen beskrivelse: fjern den gamle kant.",
+  "begrundelse": "Bekendtgørelsen overfører sagsområdet »privat udlejning«, men nævner ikke lejeloven.",
+  "mangler": "Et sted i BEK 514/2026, der nævner lejeloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger"
+   }
+  ],
+  "grunde": [
+   "Intet citat viser en henvisning til lejeloven; kun sagsområdet »privat udlejning« nævnes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0084",
+  "hvor": "eu-echa.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ECHA's sider (echa.europa.eu og chem.echa.europa.eu) afviste hentning; ingen anden officiel kilde nået.",
+  "grunde": [
+   "Intet belæg; ECHA’s sider afviste hentning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0086",
+  "hvor": "eu-echa.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ECHA's sider (echa.europa.eu og chem.echa.europa.eu) afviste hentning; ingen anden officiel kilde nået.",
+  "grunde": [
+   "Intet belæg; ECHA’s sider afviste hentning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0087",
+  "hvor": "eu-echa.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ECHA's sider (echa.europa.eu og chem.echa.europa.eu) afviste hentning; ingen anden officiel kilde nået.",
+  "grunde": [
+   "Intet belæg; ECHA’s sider afviste hentning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0637",
+  "hvor": "kilde-danskelove.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "danskelove.dk er sekundær kilde og tæller aldrig som belæg; ingen officiel side beskriver tjenesten.",
+  "grunde": [
+   "Intet belæg; kun sekundærkilden danskelove.dk beskriver tjenesten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0638",
+  "hvor": "kilde-danskelove.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "danskelove.dk er sekundær kilde og tæller aldrig som belæg; ingen officiel side beskriver tjenesten.",
+  "grunde": [
+   "Intet belæg; kun sekundærkilden danskelove.dk beskriver tjenesten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0639",
+  "hvor": "kilde-danskelove.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "danskelove.dk er sekundær kilde og tæller aldrig som belæg; ingen officiel side beskriver tjenesten.",
+  "grunde": [
+   "Intet belæg; kun sekundærkilden danskelove.dk beskriver tjenesten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0122",
+  "hvor": "kilde-dk-jord.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0123",
+  "hvor": "kilde-dk-jord.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "datavejviser.dk angiver CC0 for distributionerne i sidens indlejrede data, ikke i synlig tekst; bør ses efter af et menneske.",
+  "begrundelse": "»Ingen restriktioner« står på geodata-info.dk, men det websted tæller ikke alene, og der er ikke fundet et andet, der viser samme tekst.",
+  "mangler": "DKjord-vilkår på en primær side (miljoeportal.dk) eller en anden uafhængig side.",
+  "belaeg": [
+   {
+    "url": "https://geodata-info.dk/srv/api/records/3b8d9d7b-b840-4e14-82a2-190a67fda4bd",
+    "citat": "Tema på Danmarks Arealinformation Ingen restriktioner MapInfo, Shape, GML"
+   }
+  ],
+  "grunde": [
+   "Kun posten for V1 er vist; intet citat viser »Ingen restriktioner« for V2-temaet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0124",
+  "hvor": "kilde-dk-jord.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ordet »Løbende« taget ud; det står ikke i bekendtgørelsen, som kun angiver »umiddelbart efter« og »straks«.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1171",
+  "hvor": "kilde-dkbb-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF er vist. Afgørelsessiderne giver kun overskriften »Afgørelsesportal« uden script, så HTML er ikke vist.",
+  "mangler": "HTML: en side, der viser en afgørelse eller en liste over afgørelser som tekst.",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/media/documents/kendelse_8127.pdf",
+    "citat": "Oversigt over klagepunkter: 1. Stråtaget er utæt."
+   }
+  ],
+  "grunde": [
+   "PDF er vist, men ingen HTML-side med en afgørelse, og sitemap-oplysningen er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1172",
+  "hvor": "kilde-dkbb-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1174",
+  "hvor": "kilde-dkbb-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ordet »løbende« taget ud; portalen angiver kun hyppigheden af underretningen til abonnenter.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0881",
+  "hvor": "kilde-dmaib-rapporter.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Arkivet går nu til 2026, ikke 2025. PDF tilføjet: rapporterne foreligger også som PDF.",
+  "grunde": [
+   "»Hver rapport har en side med sammendrag og PDF« er en ny, almindelig påstand. Belægget viser én rapportside og én PDF; ingen tekst siger, at det gælder alle rapporter siden 2010."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0882",
+  "hvor": "kilde-dmaib-rapporter.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "KAMBUR-rapporten er udgivet 2025, ikke 2024 (2024 er forliset). Andet eksempel tilføjet. Rapporten om SISSE (2013) har ikke vilkårsteksten.",
+  "grunde": [
+   "»Vilkårene står i rapporten selv« er stillet op som almindelig regel ud fra to nyere rapporter. Begrundelsen oplyser selv, at SISSE-rapporten (2013) ikke har vilkårene; det forbehold mangler i teksten."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0883",
+  "hvor": "kilde-dmaib-rapporter.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ordet »løbende« står ikke på siden; erstattet af det, siden angiver om tidspunktet for offentliggørelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0136",
+  "hvor": "kilde-eurlex-nim.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Arbejdsnoten om den egne afprøvning og tallet 9.907 taget ud; Cellar-forbindelsen er skrevet ud. EUR-Lex' egne sider kunne ikke hentes.",
+  "grunde": [
+   "At oplysningerne i dag ligger i Cellar og kan søges med SPARQL, er en slutning. Rådsnotatet fra 2015 siger kun, at Cellar er tilpasset en testfase; Cellar-siden nævner ikke nationale gennemførelsesforanstaltninger."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0137",
+  "hvor": "kilde-eurlex-nim.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "EUR-Lex' genbrugsside kunne ikke hentes. Afgørelse 2011/833/EU gælder Kommissionens dokumenter og siger ikke noget om EUR-Lex-data.",
+  "mangler": "EUR-Lex' egne vilkår: at data må genbruges gratis med forbehold for ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright",
+    "citat": "If you would like to reuse specific content available on the websites EUR-Lex , European Data , EU Tenders or CORDIS , please consult their respective copyright notices"
+   }
+  ],
+  "grunde": [
+   "Siden henviser kun til EUR-Lex’ egne ophavsretsvilkår; gratis genbrug og afgørelse 2011/833/EU er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0138",
+  "hvor": "kilde-eurlex-nim.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen hentet side siger, hvornår oplysningerne ajourføres. EUR-Lex' oversigtsside afviste hentning.",
+  "mangler": "Hvornår EUR-Lex ajourfører de nationale gennemførelsesforanstaltninger.",
+  "grunde": [
+   "Intet belæg for, hvornår oplysningerne ajourføres."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0986",
+  "hvor": "kilde-fkn-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0987",
+  "hvor": "kilde-fkn-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelsessiderne giver kun overskriften »Afgørelsesportal« uden script, så HTML er ikke vist.",
+  "mangler": "HTML: en side, der viser en afgørelse eller en liste over afgørelser som tekst.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+    "citat": "Før 1. januar 2027 er det som udgangspunkt alene principielle afgørelser der er offentliggjort."
+   }
+  ],
+  "grunde": [
+   "Kun forbeholdet om principielle afgørelser er vist; HTML-adgang og sitemap er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0989",
+  "hvor": "kilde-fkn-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 23 giver pligt til elektronisk offentliggørelse, men ingen hyppighed.",
+  "mangler": "Ordet »løbende« eller en anden hyppighed for offentliggørelse af afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+    "citat": "herunder nævnets afgørelser, jf. § 40 i forbrugerklageloven. Offentliggørelsen sker elektronisk"
+   }
+  ],
+  "grunde": [
+   "Pligten til elektronisk offentliggørelse er vist, men »løbende« eller anden hyppighed står ingen steder."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2493",
+  "hvor": "kilde-kom-traktatbrudsregister.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden har et søgeværktøj og grafer, men ingen sager eller sagsliste som tekst; det linkede register er en tom skal uden script.",
+  "mangler": "HTML: en side, der viser sagerne eller en liste over dem som tekst.",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "citat": "Search the database of infringement cases by decision, status, type, number, Member State, policy area or title."
+   }
+  ],
+  "grunde": [
+   "Citatet »Search the database of infringement cases by decision, status, type, number, Member State, policy area or title« på registrets webside bærer HTML-adgang og noten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2494",
+  "hvor": "kilde-kom-traktatbrudsregister.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "CC BY 4.0-vilkåret gælder »this website« (commission.europa.eu); intet viser, at registrets »Legal notice« på ec.europa.eu fører til den meddelelse."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2495",
+  "hvor": "kilde-kom-traktatbrudsregister.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om, at en fast frekvens ikke er angivet, taget ud; den er en iagttagelse, som ingen side udtaler.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0169",
+  "hvor": "kilde-lovguiden.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lovguiden.dk hentes aldrig; ingen officiel side om tjenesten er nået.",
+  "grunde": [
+   "Intet belæg; lovguiden.dk hentes aldrig."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0171",
+  "hvor": "kilde-lovguiden.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lovguiden.dk hentes aldrig; ingen officiel side om tjenesten er nået.",
+  "grunde": [
+   "Intet belæg; lovguiden.dk hentes aldrig."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2817",
+  "hvor": "kant kilde-lovguiden|henviser_til|kilde-retsinformation",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lovguiden.dk hentes aldrig; ingen officiel side om tjenesten er nået.",
+  "grunde": [
+   "Intet belæg; lovguiden.dk hentes aldrig."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0173",
+  "hvor": "kilde-ministerialtidende.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0174",
+  "hvor": "kilde-ministerialtidende.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "»Elektronisk« udgivelse er vist, men ministerialtidende.dk er en tom skal uden script, så HTML er ikke vist. ELI ses kun som adresse på Retsinformation.",
+  "mangler": "HTML: en side, der viser dokumenter fra Ministerialtidende eller en liste over dem som tekst.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+    "citat": "Fra den 1. januar 2008 og frem til nedlæggelsen den 1. januar 2013 blev Ministerialtidende udgivet elektronisk på hjemmesiden www.ministerialtidende.dk ."
+   }
+  ],
+  "grunde": [
+   "Elektronisk udgivelse på hjemmesiden er vist, men hverken HTML-format eller ELI-adresse fremgår af citatet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0175",
+  "hvor": "kilde-ministerialtidende.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0176",
+  "hvor": "kilde-mst-dk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "Siden siger, at miljøtilsynet er reguleret af loven. Ingen tekst siger, at dokumenterne på mst.dk udstedes eller offentliggøres efter den; det er hjemlen for det omtalte område, ikke for kilden."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0177",
+  "hvor": "kilde-mst-dk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0178",
+  "hvor": "kilde-mst-dk.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Den seneste publikation er dateret 18. december 2026, ikke 14. december.",
+  "tredje_citat": "Miljøprojekt, nr. 2322 15. december 2026",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2746",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kun én udgavebetegnelse er set, så den almindelige regel om år og nummer er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2748",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3209",
+  "hvor": "kant kilde-spillemyndigheden-juridisk-vejledning|henviser_til|lov-spilleloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1300",
+  "hvor": "kilde-tinglysningssystemet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "§ 1, stk. 1, har fået et 2. punktum ved BEK 1641/2021, som den tidligere tekst ikke nævnte.",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. august 2021.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1301",
+  "hvor": "kilde-tinglysningssystemet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1302",
+  "hvor": "kilde-tinglysningssystemet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "Notens »BEK 763/2009 er læst i sin oprindelige ordlyd« er en arbejdsbemærkning; BEK 670/2013 har fjernet betalingen i § 35, stk. 2. domstol.dk har en HTTP API-beskrivelse, som ikke må hentes her.",
+  "begrundelse": "Adgang via Tinglysningsrettens internetportal og systemopkobling står i bekendtgørelsen, men ingen side hos tinglysning.dk viser HTML-indhold eller tilbyder et API.",
+  "mangler": "HTML eller API vist på tinglysningssystemets egne sider.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/670",
+    "citat": "I § 35, stk. 2, udgår »mod betaling af de i retsafgiftsloven fastsatte afgifter«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+    "citat": "eller ved brug af en systemopkobling godkendt af retten."
+   }
+  ],
+  "grunde": [
+   "Citaterne om anmeldelse og gebyr viser hverken offentlig adgang, krav om digital signatur eller summariske opslag."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2841",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-271",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "Fjern den gamle kant: bek-spildevand implementerer_EU eu-dir-1991-271 står allerede som verificeret.",
+  "begrundelse": "Lovens fodnote om gennemførte direktiver nævner ikke 91/271/EØF.",
+  "mangler": "Et sted i miljøbeskyttelsesloven, der nævner direktiv 91/271/EØF.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+   }
+  ],
+  "grunde": [
+   "Intet citat nævner direktiv 91/271/EØF."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2842",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2002-49",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "Fjern den gamle kant: bek-stoejkortlaegning implementerer_EU eu-dir-2002-49 står allerede som verificeret.",
+  "begrundelse": "Lovens fodnote nævner ikke 2002/49/EF; § 14 a giver kun hjemmel. Direktivet gennemføres af støjbekendtgørelsen.",
+  "mangler": "Et sted i miljøbeskyttelsesloven, der nævner direktiv 2002/49/EF.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+   }
+  ],
+  "grunde": [
+   "Intet citat nævner direktiv 2002/49/EF."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3182",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0224",
+  "hvor": "min-natur-og-dyrevelfaerd.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "Ministeriet er ikke vist som udsteder. Bekendtgørelse 580 og vejledningen er underskrevet i Styrelsen for Grøn Arealomlægning og Vandmiljø, og lovbekendtgørelse 927 i Miljøministeriet."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0225",
+  "hvor": "min-natur-og-dyrevelfaerd.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0226",
+  "hvor": "min-natur-og-dyrevelfaerd.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0970",
+  "hvor": "naevn-forbrugerklagenaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0547",
+  "hvor": "sty-miljoestyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "»Seneste« taget ud: ingen side viser, at det er de nyeste vejledninger. Arbejdsnoten om øvrige samlinger taget ud.",
+  "grunde": [
+   "»Seneste« var kernen og er taget ud, uden at siden modsiger det. Tilbage står datoer på to enkelte vejledninger, som ikke siger noget om, hvornår eller hvor ofte der opdateres."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-3185",
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-miljoestyrelsen",
+  "felt": "kant:delegation",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter 2024 2024-12-09 2024-12-18 2026-06-23 Valid 1608",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0659",
+  "hvor": "sty-spillemyndigheden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0624",
+  "hvor": "vejl-mst-vejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ }
+]

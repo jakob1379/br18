@@ -1,0 +1,46 @@
+{
+  "omraade": "plan",
+  "noder": [
+    {
+      "id": "bek-landinspektoernaevnet",
+      "navn": "Bekendtgørelse om Landinspektørnævnet (BEK nr. 1138 af 04/11/2024)",
+      "type": "bekendtgørelse",
+      "ministerium": "min-klima-energi-og-forsyning",
+      "status": "aktiv",
+      "domaener": ["plan"],
+      "hjemmel": {"tekst": "Landinspektørlovens § 13, stk. 1: bekendtgørelsen er fastsat efter bemyndigelse i loven om landinspektørvirksomhed.",
+        "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "I medfør af § 13, stk. 1, i lov om landinspektørvirksomhed, jf. lovbekendtgørelse nr. 680 af 17. juni 2013, fastsættes efter bemyndigelse"}]},
+      "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1138",
+        "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "Bekendtgørelse om Landinspektørnævnet I medfør af § 13, stk. 1"}]},
+      "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2024/1138", "lovtidende": "BEK nr. 1138 af 04/11/2024",
+        "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "Bekendtgørelse om Landinspektørnævnet I medfør af § 13, stk. 1"}]},
+      "note": "Retsinformation viser bekendtgørelsen som gældende pr. 22/12/2026 og som knyttet til landinspektørloven (LBK 680/2013); den ophævede BEK 704/2013. Nævnets tre medlemmer udpeges af klima-, energi- og forsyningsministeren."
+    }
+  ],
+  "kanter": [
+    {"from": "min-klima-energi-og-forsyning", "type": "ressortansvar", "to": "bek-landinspektoernaevnet",
+     "beskrivelse": "Bekendtgørelsen om Landinspektørnævnet hører under Klima-, Energi- og Forsyningsministeriet; ministeren udpeger nævnets medlemmer (§ 2).",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "Nævnets 3 medlemmer udpeges af klima-, energi- og forsyningsministeren efter indstilling fra"}]},
+    {"from": "lov-landinspektoerloven", "type": "hjemmel_for", "to": "bek-landinspektoernaevnet",
+     "beskrivelse": "Landinspektørlovens § 13, stk. 1 er hjemmel for bekendtgørelsen om Landinspektørnævnet.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "I medfør af § 13, stk. 1, i lov om landinspektørvirksomhed, jf. lovbekendtgørelse nr. 680 af 17. juni 2013, fastsættes efter bemyndigelse"}]},
+    {"from": "bek-landinspektoernaevnet", "type": "hjemmel_for", "to": "naevn-landinspektoernaevnet",
+     "beskrivelse": "BEK 1138/2024 § 1 fastlægger nævnets kompetence i disciplinærsager mod landinspektører, jf. landinspektørlovens § 9 a, stk. 1.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1138", "citat": "Landinspektørnævnet behandler sager om, hvorvidt en praktiserende landinspektør eller en landinspektørassistent med beskikkelse ved udøvelsen af sin virksomhed har tilsidesat de pligter"}]}
+  ],
+  "rettelser": [
+    {"id": "kilde-datafordeleren", "felt": "licens",
+     "tekst": "Frie grunddata på Datafordeleren er underlagt CC BY 4.0, og brugeren skal kreditere det dataansvarlige register. Data med særlige vilkår kræver, at anvenderen anmoder registermyndigheden om adgang og følger de vilkår, registermyndigheden fastsætter. Brugervilkår pr. register ligger på datafordeler.dk.",
+     "belaeg": [
+       {"url": "https://datafordeler.dk/vejledning/brugervilkaar/", "citat": "Som bruger af frie grunddata er du underlagt CC BY 4.0 licens."},
+       {"url": "https://datafordeler.dk/vejledning/brugervilkaar/", "citat": "Du skal kreditere det dataanvarlige register på et passende sted."},
+       {"url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf", "citat": "Godkendt adgang til data med særlige vilkår kræver, at anvender anmoder om adgang hos registermyndigheden."}]},
+    {"id": "lov-udstykningsloven", "felt": "identifikatorer",
+     "eli": "https://www.retsinformation.dk/eli/lta/2024/53",
+     "lovtidende": "LBK nr. 53 af 17/01/2024 (forgænger LBK 769/2018)",
+     "andet": "Titel på Retsinformation: 'Bekendtgørelse af lov om udstykning og anden registrering i matriklen m.v.' (med 'm.v.'). Der findes ingen særskilt matrikellov.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/53", "citat": "Herved bekendtgøres lov om udstykning og anden registrering i matriklen m.v., jf. lovbekendtgørelse nr. 769 af 7. juni 2018"}]}
+  ],
+  "huller": [],
+  "noter": "Se status-filen. L 104 (ekspropriationsprocesloven): Retsinformation har kun forslaget (LSF 104); ingen vedtaget lov i kataloget til 11/11/2026; ft.dk var utilgængelig (403). Eksisterende kant min-klima-energi-og-forsyning|ressortansvar|naevn-landinspektoernaevnet er stadig sandsynlig."
+}

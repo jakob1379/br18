@@ -1,0 +1,653 @@
+{
+ "omraade": "audit18-soegt-02",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-erhvervsankenaevnsloven",
+   "beskrivelse": "Erhvervsankenævnet betjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Erhvervsministeriet Nævnenes Hus Bekendtgørelse af lov om Erhvervsankenæv"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf",
+     "citat": "Nævnenes Hus er en styrelse under Erhvervsministeriet, der har hjemsted i Viborg."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf",
+     "citat": "Disciplinærnævnet for Ejendomsmæglere Energiklagenævnet Erhvervsankenævnet Forbrugerklagenævnet"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/mu5da0eq/naevnenes-hus_-maal-og-resultatplan-2025.pdf",
+     "citat": "Nævnenes Hus sekretariatsbetjener 19 uafhængige klage- og ankeinstanser"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-virk-nye-regler",
+   "beskrivelse": "Erhvervsstyrelsen er dataansvarlig for Virk, som er et af styrelsens websteder, og 'Nye regler' er en del af Virk.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/om-hjemmesiden",
+     "citat": "Erhvervsstyrelsens hjemmesider og sociale medier Erhvervsstyrelsen har flere digitale indgange. Du finder os både Virk og Virksomhedsguiden"
+    },
+    {
+     "url": "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+     "citat": "Erhvervsstyrelsen er dataansvarlig for behandlingen af dine personoplysninger på Virk."
+    },
+    {
+     "url": "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+     "citat": "Om Virk Introduktion Mit Virk Digital post Nye regler Privatlivspolitik"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-acer",
+   "felt": "identifikatorer",
+   "andet": "Appelnævnets (Board of Appeal) afgørelser bærer sagsnumre, fx A-002-2024 og A-003-2019_R_R.",
+   "belaeg": [
+    {
+     "url": "https://acer.europa.eu/the-agency/organisation-and-bodies/board-of-appeal/boa-decisions",
+     "citat": "Board of Appeal BoA Members BoA Meetings BoA Decisions"
+    },
+    {
+     "url": "https://acer.europa.eu/the-agency/organisation-and-bodies/board-of-appeal/boa-decisions",
+     "citat": "Case A-003-2019_R_R - BNetzA v ACER Published: 23 March 2026 Case A-002-2024 - RWE v ACER"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-1989-656",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/1989/656/oj",
+   "celex": "31989L0656",
+   "andet": "Rådets direktiv af 30.11.1989; EF-Tidende L 393 af 30.12.1989, s. 18. Ændret ved direktiv 2007/30/EF; bilag I, II og III ændret ved Kommissionens direktiv (EU) 2019/1832.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/PE-54-2026-REV-1/en/pdf",
+     "citat": "Council Directive 89/656/EEC of 30 November 1989 on the minimum health and safety requirements for the use by workers of personal protective equipment at the workplace (third individual directive within the meaning of Article 16(1) of Directive 89/391/EEC) (OJ L 393, 30.12.1989, p. 18, ELI: http://data.europa.eu/eli/dir/1989/656/oj)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "om minimumsforskrifter for sikkerhed og sundhed i forbindelse med arbejdstagernes brug af personlige værnemidler under arbejdet, EF-Tidende 1989, nr. L 393, side 18, som ændret ved Europa-Parlamentets og Rådets direktiv 2007/30/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "Kommissionens direktiv (EU) 2019/1832 af 24. oktober 2019 om ændring af bilag I, II og III til Rådets direktiv 89/656/EØF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "Lovtidende A 2026-06-29 31989L0656"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2009-147",
+   "felt": "licens",
+   "tekst": "Tekster fra EUR-Lex må i almindelighed genbruges til kommercielle og ikke-kommercielle formål med forbehold for EUR-Lex' juridiske meddelelse og særlige vilkår for det enkelte materiale. Kun EU-Tidende er autentisk og har retsvirkning.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "https://european-union.europa.eu/legal-notice_en",
+     "citat": "Only the Official Journal of the European Union (the printed edition or, since 1 July 2013, the electronic edition on the EUR-Lex website) is authentic and produces legal effects."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2012-18",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/dir/2012/18/oj",
+   "celex": "32012L0018",
+   "andet": "EUT L 197 af 24.7.2012, s. 1. Ændrer og ophæver 96/82/EF (Seveso II) med virkning fra 1/6/2015.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+     "citat": "Directive 2012/18/EU of the European Parliament and of the Council of 4 July 2012 on the control of major-accident hazards involving dangerous substances, amending and subsequently repealing Council Directive 96/82/EC ( OJ L 197, 24.7.2012, p. 1 , ELI: http://data.europa.eu/eli/dir/2012/18/oj )."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "32009L0128 32009L0147 32010L0075 32012L0018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF, EU-Tidende 2012, nr. L 197, side 1"
+    },
+    {
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195",
+     "citat": "The new Directive will replace, by 1 June 2015, the current Seveso II Directive"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1785",
+   "felt": "identifikatorer",
+   "eli": "eli/dir/2024/1785/oj",
+   "celex": "32024L1785",
+   "andet": "EUT L-serien 2024/1785 af 15.7.2024, vedtaget 24/4/2024. Ændrer direktiv 2010/75/EU (nu om industri- og husdyremissioner) og 1999/31/EF (deponering). Gennemførelsesfrist 1/7/2026.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/2024-08-04/eng",
+     "citat": "Council Directive 1999/31/EC on the landfill of waste (OJ L, 2024/1785, 15.7.2024, ELI: http://data.europa.eu/eli/dir/2024/1785/oj)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2010/75/2024-08-04/eng",
+     "citat": "Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial and livestock rearing emissions (integrated pollution prevention and control) (Recast)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+     "citat": "Lovtidende A 2026-08-31 32024L1785"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2024/1785 af 24. april 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2010/75/EU om industrielle emissioner (integreret forebyggelse og bekæmpelse af forurening) og Rådets direktiv 1999/31/EF om deponering af affald (IE-ændringsdirektivet)."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70909",
+     "citat": "skal være gennemført senest den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "id": "eu-dom-c-588-21-p",
+   "felt": "identifikatorer",
+   "celex": "62021CJ0588",
+   "andet": "ECLI:EU:C:2024:201; sag C-588/21 P; dom afsagt af Store Afdeling 5/3/2024; meddelelse i EUT C/2024/2900 (CELEX 62021CA0588); generaladvokatens forslag CELEX 62021CC0588; Domstolens pressemeddelelse nr. 41/24. Dommen ophævede Rettens dom i T-185/19 og annullerede Kommissionens afgørelse C(2019) 639 final af 22/1/2019.",
+   "belaeg": [
+    {
+     "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+     "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024, Public.Resource.Org, Inc. and Right to Know CLG v European Commission, Case C-588/21 P, https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-14141-2026-INIT/da/pdf",
+     "citat": "dom af 5. marts 2024, Public.Resource.Org og Right to Know mod Kommissionen, C588/21 P, EU:C:2024:201."
+    },
+    {
+     "url": "https://ilplab.nl/wp-content/uploads/sites/2/2025/12/251219-ILPLab-copyright-standards.pdf",
+     "citat": "PublicResourceOrg v European Commission [2024] CJEU ECLI:EU:C:2024:201"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024 – Public.Resource.Org Inc., Right to Know CLG v European Commission and Others (Case C-588/21 P)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "1. Sets aside the judgment of the General Court of the European Union of 14 July 2021, Public.Resource.Org and Right to Know v Commission (T-185/19, EU:T:2021:445);"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "2. Annuls Commission Decision C(2019) 639 final of 22 January 2019;"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+     "citat": "Official Journal of the European Union EN C series C/2024/2900 6.5.2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CA0588",
+     "citat": "Document 62021CA0588"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+     "citat": "62021CC0588 OPINION OF ADVOCATE GENERAL MEDINA delivered on 22 June 2023"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "PRESS RELEASE No 41/24 Luxembourg, 5 March 2024 Judgment of the Court in Case C-588/21 P"
+    }
+   ]
+  },
+  {
+   "id": "eu-publikationskontoret",
+   "felt": "licens",
+   "tekst": "Juridiske dokumenter fra EUR-Lex må i almindelighed genbruges til kommercielle og ikke-kommercielle formål med forbehold for EUR-Lex' juridiske meddelelse og særlige vilkår for det enkelte materiale. Genbruget hviler på Kommissionens genbrugspolitik (afgørelse 2011/833/EU; Creative Commons indført som åben licens ved C(2019) 1655). Afgørelsen giver mulighed for vilkår om, at kilden angives, og at indholdet ikke forvanskes. Indhold, som EU ikke ejer, kan kræve rettighedshaverens tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en",
+     "citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice and any document-specific conditions that apply to the particular material."
+    },
+    {
+     "url": "https://commission.europa.eu/legal-notice_en",
+     "citat": "The Commission's reuse policy is implemented by the Commission Decision of 12 December 2011 on the reuse of Commission documents"
+    },
+    {
+     "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+     "citat": "Creative Commons Attribution 4.0 International Public License (CC BY 4.0) is adopted as an open licence for the Commission’s reuse policy under Article 6 of Decision 2011/833/EU."
+    },
+    {
+     "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+     "citat": "C(2019) 1655 final COMMISSION DECISION of 22.2.2019 adopting Creative Commons as an open licence"
+    },
+    {
+     "url": "http://data.europa.eu/eli/dec/2011/833/oj",
+     "citat": "may include the following: (a) the obligation for the reuser to acknowledge the source of the documents; (b) the obligation not to distort the original meaning or message of the documents;"
+    },
+    {
+     "url": "https://commission.europa.eu/legal-notice_en",
+     "citat": "To use or reproduce content that is not owned by the EU, you may need to seek permission directly from the rightholders."
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2012-1025",
+   "felt": "identifikatorer",
+   "eli": "http://data.europa.eu/eli/reg/2012/1025/oj",
+   "celex": "32012R1025",
+   "andet": "Forordning af 25/10/2012; EUT L 316 af 14.11.2012, s. 12-33; anvendt fra 1/1/2013. Konsoliderede udgaver af 7/10/2015, 9/7/2023 (CELEX 02012R1025-20230709) og 13/12/2024.",
+   "belaeg": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16470-2026-INIT/en/pdf",
+     "citat": "Decision No 1673/2006/EC of the European Parliament and of the Council (OJ L 316, 14.11.2012, p. 12, ELI: http://data.europa.eu/eli/reg/2012/1025/oj)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32015L1535",
+     "citat": "Modifies 32012R1025 Addition article 26 point (c)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "L 316/12 EN Official Journal of the European Union 14.11.2012 REGULATION (EU) No 1025/2012 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 25 October 2012"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "Decision 87/95/EEC L 316/33 This Regulation Article 4 Article 8"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+     "citat": "It shall apply from 1 January 2013."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R1025-20230709",
+     "citat": "EUR-Lex - 02012R1025-20230709 - EN - EUR-Lex"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R1025-20230709",
+     "citat": "Access current version (13/12/2024) 13/12/2024 All consolidated versions Hide consolidated versions 13/12/2024 09/07/2023 07/10/2015 Legal act"
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "identifikatorer",
+   "andet": "Sagerne betegnes med sagsnummer, fx C-588/21 P og C-449/25.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Brugerne kan ved hjælp af den opdaterede søgemaskine finde alt fra domme, forslag til afgørelse og kendelser til processkrifter, sagsresuméer og pressemeddelelser."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+     "citat": "PRESS RELEASE No 41/24 Luxembourg, 5 March 2024 Judgment of the Court in Case C-588/21 P"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+     "citat": "Forslag til afgørelse fra generaladvokat ved Domstolen Laila Medina i sag C-449/25"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eu-tidende",
+   "felt": "opdatering",
+   "frekvens": "Løbende: siden 1/10/2023 offentliggøres hver retsakt enkeltvis (act-by-act) som sin egen autentiske EU-Tidende.",
+   "versionshistorik": "Den autentiske elektroniske udgave kan kontrolleres med CheckLex, som viser, at den ikke er ændret siden underskriften/seglet. Siden forordning 2024/741 (14/3/2024) har en trykt udgave retsvirkning, når den udgives ved en uforudset og ekstraordinær forstyrrelse af IT-systemerne.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/development/development_2023-02.html",
+     "citat": "On 1 October 2023, the Official Journal of the European Union (the Official Journal) switched to act-by-act publication."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/development/development_2023-02.html",
+     "citat": "each act is published individually as an authentic Official Journal in PDF format."
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "kan du være sikker på, at den er autentisk og ikke er blevet ændret siden datoen for underskriften/seglet."
+    },
+    {
+     "url": "https://checklex.publications.europa.eu/",
+     "citat": "Siden forordning 2024/741 trådte i kraft den 14. marts 2024, har den trykte udgave af EU-Tidende, som offentliggøres i forbindelse med en uforudset og ekstraordinær forstyrrelse af IT-systemerne, haft retsvirkning"
+    }
+   ]
+  },
+  {
+   "id": "kilde-eurlex",
+   "felt": "opdatering",
+   "frekvens": "dagligt",
+   "versionshistorik": "Konsoliderede udgaver med dato; konsolideringen ajourføres straks efter offentliggørelsen af en ændringsretsakt. EU-Tidende er tilgængelig fra første nummer (december 1952).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EUR-Lex findes på alle EU's 24 officielle sprog og opdateres dagligt."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/content/welcome/about.html?locale=da",
+     "citat": "EUR-Lex giver dig adgang til alle udgaver af Den Europæiske Unions Tidende (EUT) helt tilbage fra det første nummer fra december 1952."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+     "citat": "Access current version (08/01/2026) 08/01/2026 All consolidated versions"
+    },
+    {
+     "url": "https://op.europa.eu/en/web/forum/eu-oj",
+     "citat": "Updating of the texts is carried out immediately after the publication of an amending act"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fredningsregister",
+   "felt": "identifikatorer",
+   "andet": "Fredninger identificeres ved registreringsnummer. En rapport til Miljøstyrelsen fra 2018 opgjorde 1.720 fredninger som unikke registreringsnumre, vurderet med henblik på indberetning til CDDA.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+     "citat": "Det samlede antal fredninger opgjort som unikke registreringsnumre blev på i alt på 1720 fredninger."
+    },
+    {
+     "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+     "citat": "med henblik på at sikre korrekt indrapportering til CDDA/EIONET1 og dermed til WDPA (World Database on Protected Areas)"
+    },
+    {
+     "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+     "citat": "indberettet i 2009-2010 og vurdering i dette projekt, 2018."
+    },
+    {
+     "url": "https://mst.dk/media/cbvluexk/2018-rapport-om-rubricering-af-danske-fredninger-i-iucn-kategorier.pdf",
+     "citat": "Rubricering af danske fredninger i IUCN-kategorier Til Miljøstyrelsen: Rapport om rubricering af danske fredninger i IUCN-kategorier"
+    }
+   ]
+  },
+  {
+   "id": "kilde-jurabibliotek",
+   "felt": "identifikatorer",
+   "andet": "Adressen bruger lovens populærnavn eller titel (æ→ae, ø→oe, å→aa); Lovtidende-nr. og dato i headeren; lovforslag som <samling> LSF <nr> af <dato>.",
+   "belaeg": [
+    {
+     "url": "https://jurabibliotek.ai/strafberegningsbekendtgoerelsen",
+     "citat": "Strafberegningsbekendtgørelsen Bekendtgørelse om beregning af straffetiden m.v.. Bekendtgørelse nr. 271 af 11. februar 2026"
+    },
+    {
+     "url": "https://jurabibliotek.ai/cirkulaere-om-vaaben-og-ammunition-mv/paragraf/8",
+     "citat": "Cirkulære om våben og ammunition m.v.. Cirkulære nr. 10066 af 29. oktober 2025"
+    },
+    {
+     "url": "https://jurabibliotek.dk/forarbejder/lovforslag-som-fremsat-1991-01-30-19902-lsf-103",
+     "citat": "Lovforslag som fremsat nr. 1990/2 LSF 103 af 30. januar 1991"
+    },
+    {
+     "url": "https://jurabibliotek.dk/forarbejder/aendringslov-2025-06-20-722",
+     "citat": "Indhold Sagsforløb 2024/1 LSF 184 Skriftlig fremsættelse af lovforslag"
+    }
+   ]
+  },
+  {
+   "id": "kommune-alle",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "plan (kommuneplan, lokalplan, spildevandsplan, affaldsplan, vandforsyningsplan, indsatsplan, risikostyringsplan, støjhandlingsplan, dimensioneringsplan)",
+     "bindende": "blandet"
+    },
+    {
+     "type": "regulativ (affaldsregulativ, vandløbsregulativ)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "afgørelse (byggetilladelse, miljøgodkendelse, påbud, dispensation, zonetilladelse)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "tilsynsrapport (miljøtilsyn, offentliggjort på DMA)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "dagsorden/referat (beslutningsprotokol)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "gebyrinstruks/takstblad (byggesagsgebyr, affaldsgebyr)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf",
+     "citat": "Illustrationerne i lokalplanens redegørelsesdel er alene af vejledende karakter. Lokalplanbestemmelserne er bindende."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Overtrædelse af regulativet straffes efter affaldsaktørbekendtgørelsen med bøde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "§ 7. Kommunalbestyrelsen er vandløbsmyndighed for de vandløb m.v., der er omfattet af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "§ 12. For offentligt vandløb udarbejder vandløbsmyndigheden et regulativ"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "§§ 38, 47, 48 og 69, bestemmelser i regulativer, jf. § 12,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "§ 85. Medmindre højere straf er forskyldt efter den øvrige lovgivning, straffes med bøde den, der:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "undlader at efterkomme forbud eller påbud efter loven"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "De seneste tilsynsrapporter for virksomheder/landbrug er offentligt tilgængelige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Der kan ikke gives dispensation eller på anden måde ske undtagelse fra nærværende instruks."
+    }
+   ]
+  },
+  {
+   "id": "org-molio",
+   "felt": "identifikatorer",
+   "andet": "MOLIO Erhvervsdrivende Fond, CVR 63035017, Lyskær 1, 2. sal, 2730 Herlev.",
+   "belaeg": [
+    {
+     "url": "https://molio.dk/media/2rwpnmtw/årsrapport-2025.pdf",
+     "citat": "CVR-nr.: 63 03 50 17"
+    },
+    {
+     "url": "https://molio.dk/media/2rwpnmtw/årsrapport-2025.pdf",
+     "citat": "Fonden MOLIO Erhvervsdrivende Fond Lyskær 1 2 2730 Herlev"
+    }
+   ]
+  },
+  {
+   "id": "plan-indsatsplan-grundvand",
+   "felt": "identifikatorer",
+   "andet": "Planerne navngives kommunalt, fx 'Indsatsplan for grundvandsbeskyttelse 2023-2026' (Gladsaxe) og 'Indsatsplan for Storaarhus' (aug. 2023). Regelgrundlag: BEK nr. 1106 af 22/10/2024 om indsatsplaner (i kraft 1/11/2024; ophævede BEK nr. 912 af 27/06/2016), ændret ved BEK nr. 231 af 25/02/2025 (i kraft 1/3/2025). Hertil Miljøstyrelsens vejledning nr. 27/2018 om indsatsplaner.",
+   "belaeg": [
+    {
+     "url": "https://gladsaxe.dk/p/BMF-Filer/Hoeringsportal/Indsatsplan-for-grundvandsbeskyttelse_-2023-2026_-07032023-a.pdf",
+     "citat": "Gladsaxe Kommunes INDSATSPLAN FOR GRUNDVANDSBESKYTTELSE 2023-2026"
+    },
+    {
+     "url": "https://www.aarhus.dk/media/szqmamdd/indsatsplan-for-storaarhus_august-2023.pdf",
+     "citat": "INDSATSPLAN STORAARHUS En plan for beskyttelse af drikkevandet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Bekendtgørelse om indsatsplaner 2024 2024-10-22"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Bekendtgørelsen træder i kraft den 1. november 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Bekendtgørelse nr. 912 af den 27. juni 2016 om indsatsplaner ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/231",
+     "citat": "I bekendtgørelse nr. 1106 af 22. oktober 2024 om indsatsplaner foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/231",
+     "citat": "Bekendtgørelsen træder i kraft den 1. marts 2025."
+    },
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "Vejledning om indsatsplaner Vejledning nr. 27 Februar 2018 Udgiver: Miljøstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "identifikatorer",
+   "andet": "Plannavne fx 'RBD25' (Frederiksborg Brand & Redning) og 'RBD 2025+' (Hovedstadens Beredskab).",
+   "belaeg": [
+    {
+     "url": "https://www.frederikssund.dk/Dagsordener/Byraadet(2024)/18-12-2024/Dagsorden(ID4453)/Bilag/Punkt_214_Bilag_3_FBBR_RBD25_hoveddokument.pdf",
+     "citat": "RBD25 PLAN FOR RISIKOBASERET DIMENSIONERING"
+    },
+    {
+     "url": "https://www.frederikssund.dk/Dagsordener/Byraadet(2024)/18-12-2024/Dagsorden(ID4453)/Bilag/Punkt_214_Bilag_3_FBBR_RBD25_hoveddokument.pdf",
+     "citat": "Dette planforslag indeholder det beredskabsfaglige grundlag for dimensioneringen af Frederiksborg Brand & Redning."
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-30042025/referat/punkt-10",
+     "citat": "Med etablering af Hovedstadens Beredskab (HBR) er opgaven med at udarbejde en RBD for det samlede beredskabsområde overdraget til HBR"
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-30042025/referat/punkt-10",
+     "citat": "RBD 2025+ fastlægger niveauet for beredskabets opgavevaretagelse"
+    }
+   ]
+  },
+  {
+   "id": "plan-vandforsyningsplan",
+   "felt": "identifikatorer",
+   "andet": "'Vandforsyningsplan [periode]' og 'Tillæg nr. X til vandforsyningsplan [periode]'. Eksempler: 'Vandforsyningsplan 2025-2037' (Langeland, afløser 2011-2023), 'Vandforsyningsplan 2024-2034' (Norddjurs), 'Vandforsyningsplan 2024' (Samsø) og 'Tillæg 2 til vandforsyningsplan 2015-27' (Hillerød).",
+   "belaeg": [
+    {
+     "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+     "citat": "LANGELAND KOMMUNE Vandforsyningsplan 2025-2037"
+    },
+    {
+     "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+     "citat": "Planen erstatter den tidligere Vandforsyningsplan 2011—2023 for Langeland Kommune"
+    },
+    {
+     "url": "https://norddjurs.cowiplan.dk/media/3455/vandforsyningsplan-2024-2034.pdf",
+     "citat": "Vandforsyningsplan 2024 - 2034"
+    },
+    {
+     "url": "https://samsoe.dk/p/Regulativer%20Teknik%20og%20Miljoe/Vandforsyningsplan-2024_WT.pdf",
+     "citat": "Samsø Kommune Vandforsyningsplan 2024 Udgiver: Samsø Kommune Udgivelsesår: 2024"
+    },
+    {
+     "url": "https://www.hillerod.dk/media/oxbfjtgn/tillaeg-2-til-vandforsyningsplan-2015-27.pdf",
+     "citat": "Tillæg 2 til Vandforsyningsplan 2015-2027 er den 28.august 2019 vedtaget"
+    }
+   ]
+  },
+  {
+   "id": "sty-bolig-og-planstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Styrelsens vejledninger kan læses som PDF hos Retsinformation. Regler om styrelsens opgaver, fx BEK nr. 945 af 2022, står på Retsinformation som historiske.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "Vejledningen er udgivet af Bolig- og Planstyrelsen med bidrag fra relevante myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+     "citat": "Bekendtgørelse om Bolig- og Planstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2022 2022-06-21 2022-06-22 2026-09-26 Historic 945"
+    }
+   ]
+  },
+  {
+   "id": "sty-civilstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Styrelse under Justitsministeriet. Justitsministeren forestår drift af Lovtidende i elektronisk form (lovtidendeloven § 1 a); styrelsen udgiver Lovtidende og Statstidende og driver Retsinformation. Den er fondsmyndighed for alle ikke-erhvervsdrivende fonde, behandler sager om fri proces, er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter og sekretariatsbetjener Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet. Arvesager efter arvelovens §§ 52, 92 og 95 blev overført til styrelsen fra 1/1/2019, fra 15/11/2026 også efter arveloven som sat i kraft for Grønland.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1098",
+     "citat": "§ 1 a. Justitsministeren forestår drift af Lovtidende i elektronisk form."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+     "citat": "Civilstyrelsen er fondsmyndighed for alle ikke-erhvervsdrivende fonde."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Vores kerneopgaver er navnlig juridisk sagsbehandling af f.eks. sager om fonde, fri proces, advokatbeskikkelser og udlændinges erhvervelse af fast ejendom."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+     "citat": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Det er også en kerneopgave for os at yde sekretariatsbetjening til Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+     "citat": "har tidligere og frem til den 31. december 2018 været behandlet i Justitsministeriets departement, idet behandlingen af sagerne ved cirkulære nr. 10068 af 14. december 2018 blev overført til Civilstyrelsen fra den 1. januar 2019."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+     "citat": "Justitsministeriet træffer efter arvelovens §§ 52, 92 og 95 afgørelse i en række konkrete sager om arv og testamente."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+     "citat": "således at Civilstyrelsen fra den 15. november 2026 varetager følgende opgaver på arveområdet efter henholdsvis den danske arvelov og arveloven, som sat i kraft for Grønland"
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Styrelsen for Dataforsyning og Infrastruktur (SDFI)",
+   "periode": "2022-06 – 2024-08-15",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+     "citat": "pr. den 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering, pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur og pr. 15. august 2024 Klimadatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

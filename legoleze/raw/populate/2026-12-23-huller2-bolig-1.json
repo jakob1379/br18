@@ -1,0 +1,126 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "sty-sundhedsstyrelsen",
+   "beskrivelse": "Friplejeboligloven § 96, stk. 1: Sundhedsstyrelsens afgørelser efter kapitel 11 om tilbagekaldelse af certifikation kan indbringes for Ankestyrelsen, i det omfang de vedrører leverandøren som serviceleverandør. Afslag på certifikation kan indbringes for Ankestyrelsen efter BEK 580/2025 § 25.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Styrelsens afgørelser og klager over sagsbehandlingen i forbindelse hermed kan indbringes for Ankestyrelsen, i det omfang afgørelsen vedrører forhold hos leverandøren i egenskab af serviceleverandør."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "En certifikation kan tilbagekaldes af Sundhedsstyrelsen, hvis friplejeboligleverandøren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+     "citat": "Klage over afslag på certifikation meddelt af Sundhedsstyrelsen kan indbringes for Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "sty-sundhedsstyrelsen",
+   "beskrivelse": "Friplejeboligloven §§ 97 og 98: friplejeboligleverandøren kan inden 4 uger efter afgørelsens dato kræve en afgørelse om tilbagekaldelse af certifikation forelagt domstolene. Sundhedsstyrelsen eller Ankestyrelsen anlægger sagen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Friplejeboligleverandøren kan inden 4 uger efter afgørelsens dato kræve afgørelsen forelagt domstolene, når afgørelsen vedrører 1) tilbagekaldelse af certifikation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+     "citat": "Sundhedsstyrelsen eller Ankestyrelsen anlægger sag"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-erhvervslejeloven",
+   "beskrivelse": "Erhvervsministeriets styrelse, Erhvervsstyrelsen, vejleder om erhvervslejeloven på boligejer.dk (siden er opdateret 24. august 2026) og udøver ministerens beføjelser efter loven (BEK 1084/2016 § 1, nr. 3).",
+   "belaeg": [
+    {
+     "url": "https://boligejer.dk/regler-erhvervsleje",
+     "citat": "Opdateret 24. august 2026 Erhvervslejeloven trådte i kraft den 1. januar 2000."
+    },
+    {
+     "url": "https://boligejer.dk/regler-erhvervsleje",
+     "citat": "Boligejer.dk er forankret i Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+     "citat": "Hvor erhvervs- og vækstministeren i henhold til nedenstående lovgivning og i medfør af heraf fastsatte retsforskrifter tillægges administrative beføjelser, udøver Erhvervsstyrelsen disse beføjelser samt modtager underretning om materiale: 1) Lov om andelsboligforeninger og andre boligfællesskaber. 2) Lov om ejerlejligheder. 3) Lov om leje af erhvervslokaler m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+     "citat": "Bekendtgørelse af lov om leje af erhvervslokaler m.v."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "fond-landsbyggefonden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Regulativer, vejledninger og satser findes på siden Regler og satser på lbf.dk, og årsberetningerne har en egen side. Det Almene Datavarehus giver data som dashboards, pdf-rapporter, Excel-filer og datapakker i CSV-format samt via API. API'et kræver en API-nøgle, og en bruger kan kun hente egne filer.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Her kan du finde regulativer, vejledninger og gældende satser."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Herunder finder du Landsbyggefondens årsberetninger."
+    },
+    {
+     "url": "https://lbf.dk/selvbetjeninger/det-almene-datavarehus",
+     "citat": "hvor der udstilles dynamiske dashboards og standardrapporter, som gør det muligt at lave ad hoc analyser på tværs af datakilder og få overblik over de store datamængder, som er tilgængelig i Landsbyggefonden og hente disse ud i pdf-rapporter og Excel-filer."
+    },
+    {
+     "url": "https://lbf.dk/selvbetjeninger/det-almene-datavarehus",
+     "citat": "Derudover sker det i form af import eller abonnement af datapakker i CSV-format samt API-integration af data"
+    },
+    {
+     "url": "https://lbf.dk/media/0bonnqbv/lbf-egnedataud-api.pdf",
+     "citat": "Der etableres brugeridentifikation og adgangskontrol via API-nøgler. En bruger tillades kun at hente egne filer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-domsdatabasen",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Databasen har offentliggjort afgørelser siden januar 2022. Den 8. juli 2026 lå der ca. 8.415 afgørelser i den. Domme fra Højesteret, landsretterne og Sø- og Handelsretten prioriteres, og fra byretterne indgår et mindre udvalg.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter, det vil sige domme fra Højesteret, landsretterne og Sø- og Handelsretten."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Det betyder, at Domsdatabasen også vil indeholde et mindre udvalg af afgørelser fra byretterne."
+    },
+    {
+     "url": "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+     "citat": "Domsdatabasen har offentliggjort afgørelser siden januar 2022. Den 8. juli 2026 lå der ca. 8.415 afgørelser i Domsdatabasen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se status- og forslagsfilen. Tilsynsvejledningen fra SBST (kilde på vejl-almen-vejledninger.dokumenttyper) svarer 404 den 2026-12-23. Folketinget vedtog 17/12/2026 en ændring af almenboligloven med ikrafttræden 1/1/2027 (LBF Orienterer 1018); den er ikke leveret, fordi den ikke er i kraft. Rettelsen af fond-landsbyggefonden.adgang udelader den gamle omtale af www1.lbf.dk/projekter, som svarede 502 to gange. Rettelsen af kilde-domsdatabasen.adgang udelader, at der ikke kan søges på partsnavne.\nOrkestrator 2026-12-23: kant org-udbetaling-danmark|klageinstans|fond-landsbyggefonden fjernet: Anden kontrollant: Citatet siger ikke, at klagen gælder Landsbyggefondens afgørelser; fonden kan kun efter aftale overtage administrationen.\nOrkestrator 2026-12-23: rettelse kilde-domsdatabasen.adgang fjernet: registry'ets værdi efter runde 11 og 15 har RSS med og er bedre belagt"
+}

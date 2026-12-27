@@ -1,0 +1,874 @@
+[
+ {
+  "id": "a18-1510",
+  "hvor": "kilde-danida-transparency.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. To projektdokumenter, som Danida Transparency linker til, bærer hvert sit aktnummer. Referaterne har ikke noget nummer.",
+  "tredje_citat": "Approved 16.12.2025: Phase Three of the Enhanced Integrated Framework (EIF)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1511",
+  "hvor": "kilde-danida-transparency.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken kildens sider, privatlivspolitikken eller cookiepolitikken siger noget om genbrug eller ophavsret.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1518",
+  "hvor": "kilde-faelles-erhvervsfremstoed-retningslinjer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udgaverne kendes på måned og år; intet nummer eller journalnummer ses.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/2u5niu1w/retningslinjer-og-betingelser-faelles-erhvervsfremstoed-2027.pdf",
+    "citat": "Retningslinjer og betingelser for tilskud til gennemførelse af fælles erhvervsfremstød i udlandet og delegationsbesøg til Danmark 2027"
+   }
+  ],
+  "grunde": [
+   "Kun titlen med udgivelsesmåned er vist; intet identifikationsnummer eller udsagn om, at der intet er."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1519",
+  "hvor": "kilde-faelles-erhvervsfremstoed-retningslinjer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug på siden, i retningslinjerne eller i ministeriets privatlivs- og cookiepolitik.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1460",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Retningslinjerne nævner udvalgets afgørelser, men ingen offentliggørelse af dem eller af andre dokumenter fra udvalget.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/2u5niu1w/retningslinjer-og-betingelser-faelles-erhvervsfremstoed-2027.pdf",
+    "citat": "Klage over afgørelser truffet af TC i forbindelse med ordningen for fælles erhvervsfremstød kan indbringes for Bevillingsudvalget (c/o TC)."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om klageadgang; adgangsform for udvalgets dokumenter er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1461",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer, CVR eller EAN for udvalget ses.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/2u5niu1w/retningslinjer-og-betingelser-faelles-erhvervsfremstoed-2027.pdf",
+    "citat": "Klage over afgørelser truffet af TC i forbindelse med ordningen for fælles erhvervsfremstød kan indbringes for Bevillingsudvalget (c/o TC)."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om klageadgang og viser ingen identifikator for udvalget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1463",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet om, hvor ofte udvalget udgiver eller opdaterer noget.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/2u5niu1w/retningslinjer-og-betingelser-faelles-erhvervsfremstoed-2027.pdf",
+    "citat": "Klage over afgørelser truffet af TC i forbindelse med ordningen for fælles erhvervsfremstød kan indbringes for Bevillingsudvalget (c/o TC)."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om klageadgang og viser hverken frekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1487",
+  "hvor": "raad-eksternt-fagligt-panel.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bindende virkning er ikke angivet. Mødematerialet er ministeriets bevillingsdokumenter og er ikke medtaget som panelets dokumenttype.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1488",
+  "hvor": "raad-eksternt-fagligt-panel.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Mødesiden og referatet er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1489",
+  "hvor": "raad-eksternt-fagligt-panel.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Referaterne betegnes kun med mødedatoen; intet nummer eller journalnummer ses.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/50bbfvij/minutes-from-meeting-in-the-external-panel-on-22-oktober.pdf",
+    "citat": "Minutes from meeting in the External Panel on 22 October 2026"
+   }
+  ],
+  "grunde": [
+   "Referatets titel med mødedato viser intet nummer og siger ikke, at der intet er."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1491",
+  "hvor": "raad-eksternt-fagligt-panel.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Versionshistorik er ikke angivet på siden og er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1503",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet i udvalgets forretningsorden. Ingen lov eller bekendtgørelse, der nævner udvalget ved navn, er fundet.",
+  "grunde": [
+   "Ingen af bestemmelserne opretter udvalget eller giver det dets opgave: § 7 giver ministeren adgang til tilskud, og § 5 omtaler fondens godkendelse af uddelingsproceduren, ikke udvalget. Forretningsordenen henviser blot til dem."
+  ],
+  "tredje_citat": "Fonden skal godkende uddelingsproceduren og foretage en forskningsfaglig vurdering af indkomne ansøgninger for de enkelte ministres uddeling af statslige forskningsbevillinger",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1504",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets side linker kun til forretningsorden og habilitetsregler; vurderinger og referater ses ikke offentliggjort.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf",
+    "citat": "The minutes of Committee meetings are drawn up by DFC and LÆRING."
+   }
+  ],
+  "grunde": [
+   "Citatet om, hvem der skriver referater, viser ingen offentliggørelse eller format."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1505",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer eller journalnummer for udvalget eller dets dokumenter ses.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf",
+    "citat": "The minutes of Committee meetings are drawn up by DFC and LÆRING."
+   }
+  ],
+  "grunde": [
+   "Citatet om referater viser ingen identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1507",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet om, hvor ofte udvalgets dokumenter udgives eller opdateres.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf",
+    "citat": "The minutes of Committee meetings are drawn up by DFC and LÆRING."
+   }
+  ],
+  "grunde": [
+   "Citatet om udarbejdelse af referater viser ingen udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1761",
+  "hvor": "raad-granskningsudvalget.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Granskningsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1762",
+  "hvor": "raad-granskningsudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Granskningsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1763",
+  "hvor": "raad-granskningsudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Granskningsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1765",
+  "hvor": "raad-granskningsudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Granskningsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1679",
+  "hvor": "raad-groenlands-retsvaesen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun én publikation er opført; om den binder, er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1680",
+  "hvor": "raad-groenlands-retsvaesen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-filen er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1681",
+  "hvor": "raad-groenlands-retsvaesen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer for rådet eller dets publikationer; CVR og EAN på siden er Justitsministeriets.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1683",
+  "hvor": "raad-groenlands-retsvaesen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden har kun udgivelsesdatoen for en enkelt rapport; forretningsordenen har ingen pligt til beretning.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1684",
+  "hvor": "raad-groenlandske-kriminalpraeventive-raad.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Om dokumenterne binder, er ikke angivet.",
+  "tredje_citat": "I 2025 har PiSiu lanceret ny strategi gældende for perioden 2025-2028.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1685",
+  "hvor": "raad-groenlandske-kriminalpraeventive-raad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Årsberetningen for 2025 er åbnet som PDF.",
+  "tredje_citat": "PiSiu Strategi 2025-2028.pdf",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1686",
+  "hvor": "raad-groenlandske-kriminalpraeventive-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer for rådet; CVR og EAN på ministeriets side er ministeriets, og journalnummeret på forretningsordenen er ministeriets.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1688",
+  "hvor": "raad-groenlandske-kriminalpraeventive-raad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i forretningsordenen (BEK 1178/2008, gældende). Versionshistorik er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1621",
+  "hvor": "raad-grundlisteudvalg.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgene er kommunale; ingen fælles side eller fælles oplysning er fundet, kun de enkelte kommuners sider.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for en url eller for, at der ingen findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1622",
+  "hvor": "raad-grundlisteudvalg.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgene er kommunale; ingen fælles side eller fælles oplysning er fundet, kun de enkelte kommuners sider.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for adgangsform."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1623",
+  "hvor": "raad-grundlisteudvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgene er kommunale; ingen fælles side eller fælles oplysning er fundet, kun de enkelte kommuners sider.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1625",
+  "hvor": "raad-grundlisteudvalg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgene er kommunale; ingen fælles side eller fælles oplysning er fundet, kun de enkelte kommuners sider.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1774",
+  "hvor": "raad-indfoedsretsudvalget.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Indfødsretsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1775",
+  "hvor": "raad-indfoedsretsudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Indfødsretsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1776",
+  "hvor": "raad-indfoedsretsudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Indfødsretsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1778",
+  "hvor": "raad-indfoedsretsudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egne sider ligger hos Folketinget (ft.dk), som afviser værktøjet og ikke er forsøgt. En søgning uden ft.dk fandt ingen anden officiel side for Indfødsretsudvalget.",
+  "grunde": [
+   "Intet at bedømme; ingen kilde er læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1101",
+  "hvor": "raad-kirkegaardsbestyrelser.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kirkegårdsbestyrelserne er lokale; ingen fælles side eller fælles oplysning er fundet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for en url eller for, at der ingen findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1102",
+  "hvor": "raad-kirkegaardsbestyrelser.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kirkegårdsbestyrelserne er lokale; ingen fælles side eller fælles oplysning er fundet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for adgangsform."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1103",
+  "hvor": "raad-kirkegaardsbestyrelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kirkegårdsbestyrelserne er lokale; ingen fælles side eller fælles oplysning er fundet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1105",
+  "hvor": "raad-kirkegaardsbestyrelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kirkegårdsbestyrelserne er lokale; ingen fælles side eller fælles oplysning er fundet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2037",
+  "hvor": "raad-kosmetikraadet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Miljøstyrelsens side beskriver rådet og udpegningen, men nævner ingen lov eller paragraf.",
+  "mangler": "Bestemmelsen, der opretter rådet eller giver det opgaven",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+    "citat": "Rådets medlemmer udpeges af Miljøministeren efter indstilling fra Miljøstyrelsen, og de udpeges for en 4-årig periode."
+   }
+  ],
+  "grunde": [
+   "Citatet om udpegning af medlemmer nævner ingen lov, paragraf eller anden hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2039",
+  "hvor": "raad-kosmetikraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser medlemmer, men ingen dokumenter fra rådet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for adgangsform."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2040",
+  "hvor": "raad-kosmetikraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer for rådet; CVR på siden er Miljøstyrelsens.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2042",
+  "hvor": "raad-kosmetikraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet om, hvor ofte rådet udgiver eller opdaterer noget.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1492",
+  "hvor": "raad-partnerskab-for-global-udvikling.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Om referaterne binder, er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1493",
+  "hvor": "raad-partnerskab-for-global-udvikling.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Referater skal offentliggøres, men intet referat er fundet; partnerskabets engelske side har ingen dokumenter endnu.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/en/danida/about-danida/danida-transparency/partnership-for-global-development-pgu/",
+    "citat": "More information to come"
+   },
+   {
+    "url": "https://um.dk/media/otqdd5kl/forretningsorden-for-pgu.pdf",
+    "citat": "Referater fra møder i PGU samt evt. øvrigt relevant mødemateriale vil være offentligt tilgængelige."
+   }
+  ],
+  "grunde": [
+   "Referater vil være offentligt tilgængelige, men intet format eller adgangsværdi er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1494",
+  "hvor": "raad-partnerskab-for-global-udvikling.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet nummer eller journalnummer for partnerskabet eller dets dokumenter ses.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1496",
+  "hvor": "raad-partnerskab-for-global-udvikling.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun mødehyppigheden er angivet, ikke hvornår referater udgives.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://um.dk/media/otqdd5kl/forretningsorden-for-pgu.pdf",
+    "citat": "PGU afholder som udgangspunkt to møder om året med udenrigsministeren."
+   }
+  ],
+  "grunde": [
+   "Kun mødehyppigheden er vist, ikke hvor ofte dokumenter udgives, eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1454",
+  "hvor": "sty-eksportraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. En markedsrapport og retningslinjernes PDF er åbnet.",
+  "tredje_citat": "Programmet for fælles erhvervsfremstød administreres af Trade Council (TC) som en del af Udenrigsministeriet",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1455",
+  "hvor": "sty-eksportraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-numrene er Udenrigsministeriets; intet eget nummer for Eksportrådet ses.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser en værdi eller siger, at der ingen identifikatorer findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1457",
+  "hvor": "sty-eksportraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rapporter og nyheder har udgivelsesår eller datoer, men intet siger, hvor ofte de opdateres.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for udgivelsesfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ }
+]

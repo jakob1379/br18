@@ -1,0 +1,1016 @@
+{
+ "omraade": "miljoe",
+ "noder": [
+  {
+   "id": "kilde-danva-publikationer",
+   "navn": "DANVA Publikationer (vejledninger, analyser og rapporter)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "branchevejledning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "rapport og analyse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Vejledning nr. 113: Branchevejledning for betalingsvedtægter for spildevandsselskaber"
+     },
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Her kan du læse alle vejledninger og rapporter."
+     },
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Her kan du finde analyser af forhold, relevant for vandselskaber."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.danva.dk/publikationer/",
+    "belaeg": [
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Her kan du hente publikationer, udarbejdet af DANVA."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Samlet publikationsside.",
+    "belaeg": [
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Her kan du hente publikationer, udarbejdet af DANVA."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Branchens egne vejledninger; kun metadata, så længe genbrugsvilkår ikke er kendt."
+   },
+   "identifikatorer": {
+    "andet": "Vejledninger er nummereret, fx vejledning nr. 106 (Regulativ for almene vandforsyninger) og nr. 113 (branchevejledning for betalingsvedtægter for spildevandsselskaber).",
+    "belaeg": [
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Vejledning nr. 106 Regulativ for almene vandforsyninger"
+     },
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "Vejledning nr. 113: Branchevejledning for betalingsvedtægter for spildevandsselskaber"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Sidefoden har kun ophavsretsmærket \"© 2026 | DANVA Dansk Vand- og Spildevandsforening\".",
+    "belaeg": [
+     {
+      "url": "https://www.danva.dk/publikationer/",
+      "citat": "© 2026 | DANVA Dansk Vand- og Spildevandsforening"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "DANVA vejledning nr. [N]"
+   ]
+  },
+  {
+   "id": "kilde-dansk-fjernvarme-vejledninger",
+   "navn": "Dansk Fjernvarmes vejledninger (medlemssider)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "branchevejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+      "citat": "Dansk Fjernvarme / Viden & Værktøjer / Vejledninger / Om Dansk Fjernvarmes vejledninger"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+    "belaeg": [
+     {
+      "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+      "citat": "Dansk Fjernvarme / Viden & Værktøjer / Vejledninger / Om Dansk Fjernvarmes vejledninger"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "betalingsmur"
+    ],
+    "note": "Medlemslogin: de låste sider er for ansatte og bestyrelsesmedlemmer i varmeselskaber, der er medlem af Dansk Fjernvarme.",
+    "belaeg": [
+     {
+      "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+      "citat": "Hvis du er ansat i et varmeselskab, der er medlem hos Dansk Fjernvarme, har du endvidere adgang til de låste medlemssider."
+     },
+     {
+      "url": "https://danskfjernvarme.dk/personligt-login",
+      "citat": "Det personlige login giver desuden adgang til en masse indhold under Viden & Værktøjer, hvis du er medlem af Dansk Fjernvarme dvs. ansat eller bestyrelsesmedlem hos et varmeselskab, der er medlem."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 5,
+    "begrundelse": "Indholdet ligger bag medlemslogin; kun henvisninger bør indgå."
+   },
+   "note": "Åbne analyser og udgivelser ligger på https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser."
+  },
+  {
+   "id": "kilde-mst-bref",
+   "navn": "Miljøstyrelsens liste over BREF-dokumenter og BAT-konklusioner",
+   "type": "dokumentkilde",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "BAT-konklusioner",
+      "bindende": "bindende"
+     },
+     {
+      "type": "BAT-referencedokument (BREF)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "For alle nedenstående brancher er der offentliggjort bindende BAT-konklusioner, samt udgivet det samlede BAT reference dokument."
+     },
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref",
+      "citat": "Det er kun BAT-konklusionerne, der er bindende."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "Der findes i dag en række BREF-dokumenter. BREF-dokumenterne revideres løbende for at tage hensyn til udviklingen i BAT."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Webside med en liste over brancher.",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "For alle nedenstående brancher er der offentliggjort bindende BAT-konklusioner, samt udgivet det samlede BAT reference dokument."
+     },
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "Du kan læse mere under de enkelte brancher."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Dansk indgang til BAT-kravene for listevirksomheder; selve BREF-dokumenterne udgives på engelsk."
+   },
+   "identifikatorer": {
+    "andet": "Dokumenterne omtales med branche, engelsk forkortelse og år, fx \"Affaldsbehandling (WT, Waste Treatment, 2018)\".",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "Affaldsbehandling (WT, Waste Treatment, 2018)"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "BREF-dokumenterne revideres løbende; en revision varer typisk 3 år.",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "Der findes i dag en række BREF-dokumenter. BREF-dokumenterne revideres løbende for at tage hensyn til udviklingen i BAT."
+     },
+     {
+      "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+      "citat": "En revision varer typisk 3 år."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-mst-delegationsbreve",
+   "navn": "Miljøstyrelsens delegationsbreve og delegationsbekendtgørelse",
+   "type": "dokumentkilde",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "delegationsbrev",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+      "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+      "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Webside med links til brevene som pdf.",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+      "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+     },
+     {
+      "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+      "citat": "Se delegationsbrevet af beføjelse til at afgive udtalelse i fravigelsessager efter kysthabitatbekendtgørelsen (pdf - åbner nyt vindue)."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Viser delegationer, der endnu ikke står i delegationsbekendtgørelsen."
+   }
+  },
+  {
+   "id": "kilde-mst-stoejvejledninger",
+   "navn": "Miljøstyrelsens oversigt over støjvejledninger og støjbekendtgørelser",
+   "type": "dokumentkilde",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning og bekendtgørelse om støj",
+      "bindende": "blandet"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Her findes vejledninger, love og bekendtgørelser om støj for en række forskellige støjtyper."
+     },
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "For en række støjtyper er der udgivet vejledninger eller bekendtgørelser, som blandt andet indeholder Miljøstyrelsens vejledende eller bindende støjgrænser for de pågældende former for støj."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Her findes vejledninger, love og bekendtgørelser om støj for en række forskellige støjtyper."
+     },
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Oversigt over Miljøstyrelsens vejledninger og bekendtgørelser"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Webside med en samlet oversigt.",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Oversigt over Miljøstyrelsens vejledninger og bekendtgørelser"
+     },
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Her findes vejledninger, love og bekendtgørelser om støj for en række forskellige støjtyper."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 2,
+    "begrundelse": "Samlet indgang til støjvejledningerne."
+   },
+   "identifikatorer": {
+    "andet": "Vejledningerne omtales med titel og nummer/år, fx \"Vejledning om støj fra vindmøller (Vejledning nr. 84/2026)\" og \"Vejledning om støjsvag varelevering (32/2019)\".",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Vejledning om støj fra vindmøller (Vejledning nr. 84/2026)"
+     },
+     {
+      "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+      "citat": "Vejledning om støjsvag varelevering (32/2019)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "vejl-stoej-beregning-virksomheder",
+   "navn": "Vejledning om beregning af ekstern støj fra virksomheder (1993)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+      "citat": "Vejledning om beregning af ekstern støj fra virksomheder 1993 1993-10-31"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+      "citat": "Vejledning om beregning af ekstern støj fra virksomheder 1993 1993-10-31"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+    "lovtidende": "VEJ nr. 60283 af 31/10/1993",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+      "citat": "Vejledning om beregning af ekstern støj fra virksomheder 1993 1993-10-31"
+     }
+    ]
+   },
+   "note": "Retsinformation har kun metadata; teksten ligger som pdf via kilde-mst-stoejvejledninger."
+  },
+  {
+   "id": "vejl-stoej-jernbaner",
+   "navn": "Vejledning om støj og vibrationer fra jernbaner (1997)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+      "citat": "Vejledning om Støj og vibrationer fra jernbaner 1997 1997-01-01"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+      "citat": "Vejledning om Støj og vibrationer fra jernbaner 1997 1997-01-01"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+    "lovtidende": "VEJ nr. 60186 af 01/01/1997",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+      "citat": "Vejledning om Støj og vibrationer fra jernbaner 1997 1997-01-01"
+     }
+    ]
+   },
+   "note": "Miljøstyrelsens oversigt har også »Togstøj tillæg juli 2007«."
+  },
+  {
+   "id": "vejl-stoej-virksomheder-1984",
+   "navn": "Ekstern støj fra virksomheder (Miljøstyrelsens vejledning nr. 5/1984)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+      "citat": "Ekstern støj fra virksomheder 1984 1984-11-01"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+      "citat": "Ekstern støj fra virksomheder 1984 1984-11-01"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+    "lovtidende": "VEJ nr. 14018 af 01/11/1984",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+      "citat": "Ekstern støj fra virksomheder 1984 1984-11-01"
+     }
+    ]
+   },
+   "note": "Retsinformations ministeriefelt er forældet (Ministeriet for Fødevarer, Landbrug og Fiskeri). Tillægget om transformationsområder er vejl-stoej-transformationsomraader.",
+   "krydsref_moenstre": [
+    "Miljøstyrelsens vejledning nr. 5/1984"
+   ]
+  },
+  {
+   "id": "vejl-stoej-vindmoeller",
+   "navn": "Vejledning om støj fra vindmøller (vejledning nr. 84/2026)",
+   "type": "vejledning",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+      "citat": "Vejledning om støj fra vindmøller 2026 2026-01-21"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+      "citat": "Vejledning om støj fra vindmøller 2026 2026-01-21"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+    "lovtidende": "VEJ nr. 9144 af 21/01/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+      "citat": "Vejledning om støj fra vindmøller 2026 2026-01-21"
+     }
+    ]
+   },
+   "note": "Vejleder om BEK 995/2024 om støj fra vindmøller, som ikke har en node.",
+   "krydsref_moenstre": [
+    "vejledning nr. 84/2026"
+   ],
+   "opdatering": {
+    "versionshistorik": "Erstatter vejledning nr. 51 fra 2021.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+      "citat": "Nærværende vejledning erstatter dermed vejledning nr. 51 fra 2021, som udgår."
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-affald-import-eksport",
+   "beskrivelse": "Retsinformation fører Energistyrelsen som myndighed for bekendtgørelsen under Klima-, Energi- og Forsyningsministeriet. Som følge af ressortomlægningen har Energistyrelsen overtaget ansvaret for miljøreguleringen af affaldsområdet, herunder import og eksport af affald, og Miljøstyrelsens Center for cirkulær økonomi overflyttes til Energistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr"
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+     "citat": "Som følge af ressortomlægningen har Energistyrelsen også overtaget ansvaret for miljøreguleringen af affaldsområdet. Det omfatter blandt andet regler om håndtering, klassificering, forebyggelse, producentansvar samt import og eksport af affald."
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+     "citat": "Ressortomlægningen betyder, at Miljøstyrelsens Center for cirkulær økonomi overflyttes til Energistyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-affald",
+   "beskrivelse": "Retsinformation fører Energistyrelsen som myndighed for affaldsbekendtgørelsen under Klima-, Energi- og Forsyningsministeriet. Energistyrelsen har overtaget ansvaret for miljøreguleringen af affaldsområdet, bl.a. regler om håndtering og klassificering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om affald"
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+     "citat": "Som følge af ressortomlægningen har Energistyrelsen også overtaget ansvaret for miljøreguleringen af affaldsområdet. Det omfatter blandt andet regler om håndtering, klassificering"
+    }
+   ]
+  },
+  {
+   "from": "org-teknologisk-institut",
+   "type": "udsteder",
+   "to": "bv-roercenter-anvisninger",
+   "beskrivelse": "Rørcentret på Teknologisk Institut udgiver Rørcenter-anvisningerne, som kan bestilles hos Rørcentret.",
+   "belaeg": [
+    {
+     "url": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+     "citat": "Rørcentret har gennem tiden arbejdet med en lang række afløbstekniske emner. En stor del af dette arbejde er udmundet i forskellige rapporter"
+    },
+    {
+     "url": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+     "citat": "Følgende Rørcenter-anvisninger og rapporter kan bestilles hos: Rørcentret , Teknologisk Institut, Gregersensvej, DK-2630 Taastrup"
+    }
+   ]
+  },
+  {
+   "from": "org-danva",
+   "type": "udsteder",
+   "to": "kilde-danva-publikationer",
+   "beskrivelse": "DANVA har udarbejdet publikationerne på siden.",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/publikationer/",
+     "citat": "Her kan du hente publikationer, udarbejdet af DANVA."
+    }
+   ]
+  },
+  {
+   "from": "org-dansk-fjernvarme",
+   "type": "udsteder",
+   "to": "kilde-dansk-fjernvarme-vejledninger",
+   "beskrivelse": "Dansk Fjernvarme udgiver vejledningerne på sit eget website; de låste medlemssider er for ansatte i medlemsselskaber.",
+   "belaeg": [
+    {
+     "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+     "citat": "Dansk Fjernvarme / Viden & Værktøjer / Vejledninger / Om Dansk Fjernvarmes vejledninger"
+    },
+    {
+     "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+     "citat": "Hvis du er ansat i et varmeselskab, der er medlem hos Dansk Fjernvarme, har du endvidere adgang til de låste medlemssider."
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-mst-bref",
+   "beskrivelse": "Miljøstyrelsen driver listen på mst.dk.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+     "citat": "Der findes i dag en række BREF-dokumenter. BREF-dokumenterne revideres løbende for at tage hensyn til udviklingen i BAT."
+    },
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+     "citat": "Kontakt miljøstyrelsen ved interesse for deltagelse i et partnerskab for et BREF-dokument under revision."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-bref",
+   "type": "henviser_til",
+   "to": "eu-dir-2010-75",
+   "beskrivelse": "Listen har en særskilt gruppe af BAT-konklusioner og BREF-dokumenter udarbejdet under IE-direktivet.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+     "citat": "BAT-konklusioner og BAT reference dokumenter (BREF'er) udarbejdet under IE direktivet (fra 2011)"
+    },
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref",
+     "citat": "BREF-dokumenterne er – jf. direktivet for industrielle emissioner"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-mst-delegationsbreve",
+   "beskrivelse": "Miljøstyrelsen driver siden med delegationsbekendtgørelsen og delegationsbrevene.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+     "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-delegationsbreve",
+   "type": "henviser_til",
+   "to": "bek-delegation-miljoestyrelsen",
+   "beskrivelse": "Siden henviser til bekendtgørelsen om delegation af opgaver og beføjelser til Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+     "citat": "Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen Bekendtgørelsen omhandler delegation af visse af miljøministerens opgaver og beføjelser til Miljøstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoevurdering",
+   "type": "hjemmel_for",
+   "to": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "beskrivelse": "Miljøvurderingsbekendtgørelsens § 3, stk. 1: Styrelsen for Grøn Arealomlægning og Vandmiljø varetager kommunalbestyrelsens opgaver og beføjelser efter loven for bl.a. projekter, hvor staten eller Energinet er bygherre.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "§ 3. Styrelsen for Grøn Arealomlægning og Vandmiljø varetager kommunalbestyrelsens opgaver og beføjelser efter loven for følgende projekter omfattet af loven: 1) Projekter hvor staten, jf. § 2, nr. 3, er bygherre, jf. dog stk. 5. 2) Projekter, hvor Energinet er bygherre."
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoevurdering",
+   "type": "hjemmel_for",
+   "to": "sty-kystdirektoratet",
+   "beskrivelse": "Miljøvurderingsbekendtgørelsens § 3, stk. 5: Kystdirektoratet varetager kommunalbestyrelsens opgaver og beføjelser efter loven for projekter, hvor direktoratet er kompetent myndighed efter § 3, stk. 5, i lov om kystbeskyttelse m.v.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Stk. 5. Kystdirektoratet varetager kommunalbestyrelsens opgaver og beføjelser efter loven for projekter omfattet af loven, hvor Kystdirektoratet er kompetent myndighed efter § 3, stk. 5, i lov om kystbeskyttelse m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "delegation",
+   "to": "sty-kystdirektoratet",
+   "beskrivelse": "BEK 269/2020 § 20: Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler, bl.a. inden for kystbeskyttelse. Miljøvurderingsbekendtgørelsen (BEK 1608/2024) § 2, nr. 1: Kystdirektoratet har fået delegeret miljø- og ligestillingsministerens kompetence til at træffe afgørelse efter miljøvurderingslovens §§ 21 og 25 for projekter på havet. Miljø- og Ligestillingsministeriet hedder nu Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "§ 20. Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler efter de i bekendtgørelsens § 21, § 23 og §§ 25-26 nævnte love på de i § 19 nævnte områder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Kystdirektoratet rådgiver miljøministeren og varetager myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse samt klitfredning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "VVM-myndigheden omfatter ligeledes Styrelsen for Grøn Arealomlægning og Vandmiljø, Kystdirektoratet, og Energistyrelsen, som har fået delegeret henholdsvis ministeren for grøn treparts, miljø- og ligestillingsministerens og klima-, energi- og forsyningsministerens kompetence til at træffe afgørelse efter lovens §§ 21 og 25 for projekter på havet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-mst-stoejvejledninger",
+   "beskrivelse": "Miljøstyrelsen driver oversigten over sine vejledninger og bekendtgørelser om støj på mst.dk.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Oversigt over Miljøstyrelsens vejledninger og bekendtgørelser"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "For en række støjtyper er der udgivet vejledninger eller bekendtgørelser, som blandt andet indeholder Miljøstyrelsens vejledende eller bindende støjgrænser for de pågældende former for støj."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "bek-stoejkortlaegning",
+   "beskrivelse": "Siden omtaler bekendtgørelsen om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Bekendtgørelse om kortlægning af støj Støjdirektivet med efterfølgende ændringer er implementeret i bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "bek-miljoeaktiviteter",
+   "beskrivelse": "Oversigten har vejledningen om regulering af visse aktiviteter til bygge- og anlægsarbejder efter miljøaktivitetsbekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Vejledning om regulering af visse aktiviteter Til vurdering og sagsbehandling af bygge- og anlægsarbejder jf. Miljøaktivitetsbekendtgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-transformationsomraader",
+   "beskrivelse": "Oversigten har vejledningen om støj fra virksomheder i transformationsområder (tillæg oktober 2025).",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Vejledning om støj fra virksomheder i transformationsområder, tillæg oktober 2025"
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-beregning-virksomheder",
+   "beskrivelse": "Oversigten har vejledningen om beregning af støj fra virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Vejledning: Beregning af støj fra virksomheder"
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-jernbaner",
+   "beskrivelse": "Oversigten har Støj og vibrationer fra jernbaner (1997).",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Støj og vibrationer fra jernbaner (1997)"
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-virksomheder-1984",
+   "beskrivelse": "Oversigten har støjvejledningen om støj fra virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Støjvejledningen, støj fra virksomheder"
+    }
+   ]
+  },
+  {
+   "from": "kilde-mst-stoejvejledninger",
+   "type": "henviser_til",
+   "to": "vejl-stoej-vindmoeller",
+   "beskrivelse": "Oversigten har vejledningen om støj fra vindmøller (vejledning nr. 84/2026).",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Vejledning om støj fra vindmøller (Vejledning nr. 84/2026)"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-stoej-beregning-virksomheder",
+   "beskrivelse": "Retsinformation fører Miljøstyrelsen som myndighed for vejledningen, og den står i oversigten over Miljøstyrelsens vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+     "citat": "Miljøministeriet Miljøstyrelsen"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Vejledning: Beregning af støj fra virksomheder"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Oversigt over Miljøstyrelsens vejledninger og bekendtgørelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-stoej-jernbaner",
+   "beskrivelse": "Retsinformation fører Miljøstyrelsen som myndighed for vejledningen, og den står i oversigten over Miljøstyrelsens vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+     "citat": "Miljøministeriet Miljøstyrelsen"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Støj og vibrationer fra jernbaner (1997)"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+     "citat": "Oversigt over Miljøstyrelsens vejledninger og bekendtgørelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-stoej-virksomheder-1984",
+   "beskrivelse": "Vejledning nr. 5/1984 »Ekstern støj fra virksomheder« er en vejledning fra Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "Tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder"
+    },
+    {
+     "url": "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+     "citat": "De vejledende grænseværdier for støj fra virksomheder m.v. er omtalt i Miljøstyrelsens vejledning nr. 5 / 1984"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-stoej-vindmoeller",
+   "beskrivelse": "Retsinformation fører Miljøstyrelsen som myndighed for vejledningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+     "citat": "Miljøministeriet Miljøstyrelsen Vejledning om støj fra vindmøller"
+    }
+   ]
+  },
+  {
+   "from": "vejl-stoej-transformationsomraader",
+   "type": "henviser_til",
+   "to": "vejl-stoej-virksomheder-1984",
+   "beskrivelse": "Vejledningen er et tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "Vejledning om støj fra virksomheder i transformationsområder - Tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "vejl-stoej-vindmoeller",
+   "beskrivelse": "Vejledningen står under Miljøministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+     "citat": "Miljøministeriet Miljøstyrelsen Vejledning om støj fra vindmøller"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "vejl-stoej-beregning-virksomheder",
+   "beskrivelse": "Vejledningen står under Miljøministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+     "citat": "Miljøministeriet Miljøstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "vejl-stoej-jernbaner",
+   "beskrivelse": "Vejledningen står under Miljøministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+     "citat": "Miljøministeriet Miljøstyrelsen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-dec-2012-21",
+   "felt": "url",
+   "vaerdi": "http://publications.europa.eu/resource/celex/32012D0021",
+   "belaeg": [
+    {
+     "url": "http://publications.europa.eu/resource/celex/32012D0021",
+     "citat": "2012/21/EU: Kommissionens afgørelse af 20. december 2011 om anvendelse af bestemmelserne i artikel 106, stk. 2, i traktaten om Den Europæiske Unions funktionsmåde på statsstøtte i form af kompensation for offentlig tjeneste"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2011-1227",
+   "felt": "identifikatorer",
+   "celex": "32011R1227",
+   "eli": "http://data.europa.eu/eli/reg/2011/1227/oj",
+   "belaeg": [
+    {
+     "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+SELECT+DISTINCT+%3Fcelex+%3Feli+%3Ftitel+WHERE+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+%3B+cdm%3Aresource_legal_eli+%3Feli+.+FILTER%28STR%28%3Fcelex%29%3D%2232011R1227%22%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FDAN%3E+%3B+cdm%3Aexpression_title+%3Ftitel+%7D&format=text%2Fcsv",
+     "citat": "32011R1227\",\"http://data.europa.eu/eli/reg/2011/1227/oj\",\"Europa-Parlamentets og Rådets forordning (EU) nr. 1227/2011 af 25. oktober 2011 om integritet og gennemsigtighed på engrosenergimarkederne"
+    }
+   ]
+  },
+  {
+   "id": "bv-roercenter-anvisninger",
+   "felt": "url",
+   "vaerdi": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+   "belaeg": [
+    {
+     "url": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+     "citat": "Rørcentret har gennem tiden arbejdet med en lang række afløbstekniske emner."
+    },
+    {
+     "url": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+     "citat": "Følgende Rørcenter-anvisninger og rapporter kan bestilles hos: Rørcentret , Teknologisk Institut"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Feltet licens mangler derfor på fire af de nye dokumentkilder, og opdateringstakten er kun belagt for BREF-listen (2026-12-23).",
+   "noder": [
+    "kilde-danva-publikationer",
+    "kilde-dansk-fjernvarme-vejledninger",
+    "kilde-mst-bref",
+    "kilde-mst-delegationsbreve",
+    "kilde-mst-stoejvejledninger"
+   ],
+   "kilder": [
+    "https://www.danva.dk/publikationer/",
+    "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+    "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+    "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej"
+   ]
+  }
+ ],
+ "noter": "WebSearch var opbrugt (fælles loft på 200 kald), så intet er søgt på nettet. EUR-Lex svarer med botkontrol; EU-retsakterne er i stedet slået op i Cellar (publications.europa.eu), som er et dokumenteret API. Den konsoliderede ELI på eu-reg-2011-1227 (2024-05-07) erstattes af grund-ELI'en. BEK 995/2024 om støj fra vindmøller findes ikke som node. Ser forkert ud: vejl-mst-vejledninger.url peger på én pdf fra 2017 og ikke en samling; kilde-mst-dk.url og sty-miljoestyrelsen.url er organisationsdiagrammet; bek-selektiv-nedrivning.url og bek-drikkevand.url er api/pdf-adresser, selv om ELI er kendt; noterne på bek-affaldsaktoer (»kun set hos Lovguiden«), bek-affald og bek-selektiv-nedrivning (snitfladen til Miljøstyrelsen uafklaret) er overhalet. mst.dk omtaler BEK 2092/2021 med nummeret 1596 af 13/12/2018, men linker til 2021/2092.\nOrkestrator 2026-12-23: kant sty-energistyrelsen|udsteder|bek-affaldsaktoer fjernet: Anden kontrollant: Myndighedsfeltet og journalnummerlinjen viser ikke underskrift i Energistyrelsens navn; underskriverne tyder på udstedelse i ministerens navn.\nOrkestrator 2026-12-23: kant vejl-bygge-anlaegsaffald-2019|henviser_til|bek-affald fjernet: Anden kontrollant: Vejledningen henviser til BEK 1759/2018, en tidligere affaldsbekendtgørelse, ikke den bekendtgørelse kanten peger på."
+}

@@ -1,0 +1,134 @@
+{
+ "omraade": "blandet",
+ "noder": [
+  {
+   "id": "lov-vejafgift",
+   "navn": "Lov om vejafgift",
+   "type": "lov",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+      "citat": "Herved bekendtgøres lov nr. 763 af 13. juni 2023 om vejafgift"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+      "citat": "Herved bekendtgøres lov nr. 763 af 13. juni 2023 om vejafgift"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "lovtidende": "LBK nr. 647 af 28/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+      "citat": "Herved bekendtgøres lov nr. 763 af 13. juni 2023 om vejafgift med de ændringer, der følger af § 1 i lov nr. 1489 af 10. december 2024"
+     }
+    ]
+   },
+   "note": "Lovbekendtgørelse LBK nr. 647/2025. Klage efter § 11 går til transportministeren, hvis beføjelse udøves af Vejdirektoratet. Folketinget har vedtaget L 40 (2026-27), som udvider anvendelsesområdet til køretøjer mellem 3,5 og 12 ton."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "lov-vejafgift",
+   "beskrivelse": "Skatte- og vækstministeren fremsatte den 7/10/2026 lovforslaget om ændring af lov om vejafgift.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00040",
+     "citat": "Fremsat den 7. oktober 2026 af skatte- og vækstministeren (Jakob Engel-Schmidt) Forslag til Lov om ændring af lov om vejafgift"
+    }
+   ]
+  },
+  {
+   "from": "lov-vejafgift",
+   "type": "hjemmel_for",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "§ 6: Sund & Bælt Holding A/S opkræver på vegne af staten vejafgifter efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Sund & Bælt Holding A/S opkræver på vegne af staten gennem salg af rutebilletter, jf. § 8, vejafgifter efter denne lov"
+    }
+   ]
+  },
+  {
+   "from": "sty-vejdirektoratet",
+   "type": "klageinstans",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "LBK 647/2025 § 11, stk. 1: afgørelser om opkrævning og ansættelse af vejafgift kan påklages til transportministeren, hvis beføjelse efter § 11, stk. 1 og 3, og § 12 udøves af Vejdirektoratet (BEK 845/2025 § 13, der ophæves 1/1/2027 ved BEK 1181/2026). Klagen indgives til selskabet (§ 12).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Afgørelse om opkrævning og ansættelse af afgift efter denne lov eller regler, der er fastsat med hjemmel i loven, kan påklages til transportministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Klage til transportministeren indgives skriftligt til Sund & Bælt Holding A/S."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Transportministerens beføjelser i medfør af § 11, stk. 1 og 3, og § 12 i lov om vejafgift, udøves af Vejdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "delegation",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "BEK nr. 45 af 17/01/2023 § 1: selskabet (eller et datterselskab) udøver Vejdirektoratets beføjelser efter vejlovens kapitel 2 a i forbindelse med bl.a. udvidelse af Øresundsmotorvejen og en østlig ringvej.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+     "citat": "Sund & Bælt Holding A/S, eller et datterselskab til Sund & Bælt Holding A/S, bemyndiges til at udøve de beføjelser, som Vejdirektoratet er tillagt efter kapitel 2 a i lov om offentlige vej m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+     "citat": "2) Udvidelse af Øresundsmotorvejen. 3) En Østlig Ringvej."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "lov-masteloven",
+   "beskrivelse": "Teleinfrastrukturloven (LOV nr. 1274 af 15/12/2026) under Forsknings-, Uddannelses- og Digitaliseringsministeriet ophæver masteloven, når den træder i kraft 1/1/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Loven træder i kraft den 1. januar 2027. Stk. 2. Følgende love ophæves: 1) Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-dfa-afgoerelser",
+   "felt": "licens",
+   "tekst": "Siderne på fanke.dk bærer forbeholdet '© 2026 Det finansielle ankenævn. Alle rettigheder forbeholdes.'",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+     "citat": "© 2026 Det finansielle ankenævn. Alle rettigheder forbeholdes."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 427/2023 (delegation efter jernbaneloven kap. 6 a til Sund & Bælt) er gældende i kataloget og mangler også som kant; ikke undersøgt."
+}

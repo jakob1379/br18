@@ -1,0 +1,881 @@
+[
+ {
+  "id": "a18-1421",
+  "hvor": "org-veterancentret.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Loven giver centret en opgave; en bestemmelse, der opretter centret, er ikke fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1422",
+  "hvor": "org-veterancentret.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun typer med belæg; videnskabelige artikler og undervisningsmateriale står kun i menuen og er udeladt. Ingen 'bindende'-oplysning.",
+  "tredje_citat": "Veterancenterets afgørelser efter denne lov kan indbringes for Forsvarsministeriet",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1423",
+  "hvor": "org-veterancentret.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1424",
+  "hvor": "org-veterancentret.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. CVR-nummeret er det samme som Regnskabsstyrelsens.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1426",
+  "hvor": "org-veterancentret.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har kun sidst-opdateret-datoer og datoer på enkelte udgivelser.",
+  "mangler": "Hvor ofte centrets udgivelser opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet citat; hverken opdateringshyppighed eller dækket periode er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2301",
+  "hvor": "raad-det-mellemkirkelige-raad.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2302",
+  "hvor": "raad-det-mellemkirkelige-raad.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2303",
+  "hvor": "raad-det-mellemkirkelige-raad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2304",
+  "hvor": "raad-det-mellemkirkelige-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2306",
+  "hvor": "raad-det-mellemkirkelige-raad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1779",
+  "hvor": "raad-epidemiudvalget.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Beretninger efter forretningsordenens almindelige regel (§ 8, stk. 6) er udeladt, da reglen ikke nævner udvalget.",
+  "grunde": [
+   "Epidemiloven § 9 siger kun, at udvalget kan udtale sig imod regler. Intet viser, at det udsender en udtalelse som dokument, og kun en udtalelse imod binder; \"bindende\" for hele typen er læserens egen slutning."
+  ],
+  "tredje_citat": "Vedkommende minister kan fastsætte en rimelig frist for, hvornår udvalget senest skal tilkendegive, om udvalget udtaler sig imod reglerne.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1780",
+  "hvor": "raad-epidemiudvalget.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien.",
+  "grunde": [
+   "Intet belæg; udvalgets side på ft.dk kunne ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1781",
+  "hvor": "raad-epidemiudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien.",
+  "grunde": [
+   "Intet belæg; udvalgets side på ft.dk kunne ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1782",
+  "hvor": "raad-epidemiudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien.",
+  "grunde": [
+   "Intet belæg; udvalgets side på ft.dk kunne ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1784",
+  "hvor": "raad-epidemiudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien.",
+  "grunde": [
+   "Intet belæg; udvalgets side på ft.dk kunne ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2021",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen dokumenter fra udvalget er fundet offentliggjort.",
+  "mangler": "Hvordan udvalgets egne dokumenter (anbefalinger, referater) kan tilgås.",
+  "grunde": [
+   "Intet citat om, hvordan udvalgets dokumenter kan tilgås."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2022",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siden eller bekendtgørelsen har nogen.",
+  "mangler": "Et nummersystem eller en identifikator for udvalget.",
+  "grunde": [
+   "Intet citat om nummersystem eller identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2024",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen siger kun, at udvalget mødes to gange årligt med fonden, ikke at noget offentliggøres.",
+  "mangler": "Hvor ofte udvalget offentliggør noget.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+    "citat": "Det rådgivende udvalg skal mødes med Havnaturfonden to gange årligt for at drøfte Havnaturfondens aktiviteter."
+   }
+  ],
+  "grunde": [
+   "Citatet oplyser kun mødehyppighed med fonden, ikke noget om offentliggørelse eller versioner."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2025",
+  "hvor": "raad-kemikalieforum.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden nævner kun et initiativ i Kemikalieindsatsen; forretningsordenen (docx, læst lokalt, kan ikke kontrolleres) nævner ingen bestemmelse.",
+  "mangler": "En bestemmelse (lov eller bekendtgørelse), der opretter Kemikalieforum.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Etablering af et Kemikalieforum, bestående af myndigheder, industri, grønne organisationer, forbrugerorganisationer, forskningsinstitutioner, arbejdstagerorganisationer og andre relevante interessenter, var et af initiativerne i Kemikalieindsatsen 2014-2017"
+   }
+  ],
+  "grunde": [
+   "Citatet viser oprindelsen i Kemikalieindsatsen, men ingen bestemmelse, der opretter forummet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2026",
+  "hvor": "raad-kemikalieforum.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun forretningsordenen er lagt frem; den er ikke et udtryk for, hvad forummet udsender.",
+  "mangler": "Hvilke dokumenter forummet udsender, fx anbefalinger eller referater.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Læs forretningsorden for Kemikalieforum her"
+   }
+  ],
+  "grunde": [
+   "Kun en forretningsorden er vist; intet om, hvad forummet selv udsender, og den tomme liste er ikke belagt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2028",
+  "hvor": "raad-kemikalieforum.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun forretningsordenen som Word-fil; formatet findes ikke blandt værdierne.",
+  "mangler": "Hvordan forummets dokumenter kan tilgås.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om formålet, ikke om adgang til dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2029",
+  "hvor": "raad-kemikalieforum.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen set.",
+  "mangler": "Et nummersystem eller en identifikator for forummet.",
+  "grunde": [
+   "Intet citat om nummersystem eller identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2031",
+  "hvor": "raad-kemikalieforum.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet om offentliggørelse; forretningsordenen nævner kun møder, og møderne er ikke offentlige.",
+  "mangler": "Hvor ofte forummet offentliggør noget.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om formålet, ikke om opdatering eller versioner."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2033",
+  "hvor": "raad-miljoeskadeudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun ministeriets kommissorium er fundet; udvalget har ikke offentliggjort noget, der er fundet.",
+  "mangler": "Hvordan udvalgets egne dokumenter kan tilgås.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Miljøministeren nedsatte i december 2024 miljøskadeudvalget."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om nedsættelsen, ikke om adgang til udvalgets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2034",
+  "hvor": "raad-miljoeskadeudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen set.",
+  "mangler": "Et nummersystem eller en identifikator for udvalget.",
+  "grunde": [
+   "Intet citat om nummersystem eller identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2036",
+  "hvor": "raad-miljoeskadeudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun fristen for arbejdet er oplyst.",
+  "mangler": "Hvor ofte udvalget offentliggør noget.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Udvalget skulle så vidt muligt afslutte arbejdet ved udgangen af 2025, men er forlænget til den 30. juni 2027."
+   }
+  ],
+  "grunde": [
+   "Citatet oplyser fristen for arbejdet, ikke offentliggørelse eller versioner."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1415",
+  "hvor": "sty-etablissement-og-terraenkommandoen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fundet bekendtgørelse giver kun kommandoen en opgave i ét anlægsprojekt (ammunitionsfabrik i Elling); det er ikke kommandoens hjemmel.",
+  "mangler": "En bestemmelse, der opretter Etablissement- og Terrænkommandoen eller giver den dens opgaver generelt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1276",
+    "citat": "Forsvarsministerens beføjelser, der er overtaget efter stk. 1, varetages af Etablissement- og Terrænkommandoen under Forsvarskommandoen."
+   }
+  ],
+  "grunde": [
+   "Citatet giver kun kommandoen en opgave i ét anlægsprojekt; ingen bestemmelse opretter den eller giver opgaver generelt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1416",
+  "hvor": "sty-etablissement-og-terraenkommandoen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Typerne på kommandoens publikationsside; bestemmelser o.l. er ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1417",
+  "hvor": "sty-etablissement-og-terraenkommandoen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1418",
+  "hvor": "sty-etablissement-og-terraenkommandoen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1420",
+  "hvor": "sty-etablissement-og-terraenkommandoen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Frekvensen gælder kun klimaregnskaberne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1437",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken styrelsens sider eller søgningen viser en lov eller bekendtgørelse.",
+  "mangler": "En bestemmelse, der opretter Forsvarsministeriets Regnskabsstyrelse eller giver den opgaver.",
+  "grunde": [
+   "Intet citat; ingen bestemmelse, der opretter styrelsen eller giver den opgaver."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1438",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun den ene type, styrelsens side lægger frem.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1439",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun PDF; siderne selv viser ikke dokumenter som tekst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1440",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1442",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun sidst-opdateret-datoer på sider og en plan for et enkelt år.",
+  "mangler": "Hvor ofte styrelsens udgivelser opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet citat om opdateringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2401",
+  "hvor": "vejl-bygherrevejledning-2019.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Cirkulæret fra 1983 om byggestyrelsens bygherrevejledning nævner ikke 2019-udgaven; hverken PDF eller sider angiver en hjemmel.",
+  "mangler": "Bestemmelsen, som Bygherrevejledning 2019 er udgivet efter.",
+  "grunde": [
+   "Intet citat om en hjemmel for 2019-udgaven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2402",
+  "hvor": "vejl-bygherrevejledning-2019.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2403",
+  "hvor": "vejl-bygherrevejledning-2019.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2404",
+  "hvor": "vejl-bygherrevejledning-2019.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ophavsrets- eller genbrugsvilkår set.",
+  "mangler": "Vilkår for genbrug af vejledningen.",
+  "grunde": [
+   "Intet citat om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2405",
+  "hvor": "vejl-bygherrevejledning-2019.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen oplysning om frekvens.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2704",
+  "hvor": "vejl-groedeskaering.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken vejledningen, vandløbsloven eller styrelsens side angiver en hjemmel.",
+  "mangler": "Bestemmelsen, som vejledningen er udgivet efter.",
+  "grunde": [
+   "Intet citat om en hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2705",
+  "hvor": "vejl-groedeskaering.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2706",
+  "hvor": "vejl-groedeskaering.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår i PDF'en eller på siden; andre rapporters \"Må citeres\" gælder ikke denne.",
+  "mangler": "Vilkår for genbrug af vejledningen.",
+  "grunde": [
+   "Intet citat om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2707",
+  "hvor": "vejl-groedeskaering.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun udgivelsesdatoen 7. december 2017.",
+  "mangler": "Ord om, at vejledningen opdateres, eller hvilken periode den dækker.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering",
+    "citat": "Grødeskæringsvejledningen blev udgivet den 7. december 2017"
+   }
+  ],
+  "grunde": [
+   "Udgivelsesdatoen 7. december 2017 er vist og kunne stå som versionshistorik; hyppighed er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2712",
+  "hvor": "vejl-kystbeskyttelsesmetoder.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen omtaler lovændringen i 2018, men ingen bestemmelse, den er udgivet efter.",
+  "mangler": "Bestemmelsen, som vejledningen er udgivet efter.",
+  "grunde": [
+   "Intet citat om en hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2713",
+  "hvor": "vejl-kystbeskyttelsesmetoder.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2714",
+  "hvor": "vejl-kystbeskyttelsesmetoder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen set.",
+  "mangler": "Et nummer (ISBN, vejledningsnummer) for vejledningen.",
+  "grunde": [
+   "Intet citat om nummer eller identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2715",
+  "hvor": "vejl-kystbeskyttelsesmetoder.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2716",
+  "hvor": "vejl-kystbeskyttelsessager-manual.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Manualen kalder sig vejledende, men angiver ingen hjemmel.",
+  "mangler": "Bestemmelsen, som manualen er udgivet efter.",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+    "citat": "Denne vejledende manual er udarbejdet for at understøtte kommunerne i sagsbehandlingen af kystbeskyttelsessager."
+   }
+  ],
+  "grunde": [
+   "Citatet viser, at manualen er vejledende, men ingen bestemmelse, den er udgivet efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2717",
+  "hvor": "vejl-kystbeskyttelsessager-manual.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2718",
+  "hvor": "vejl-kystbeskyttelsessager-manual.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun et afsnitsnummer \"3.1\" på forsiden, ikke et forklaret system.",
+  "mangler": "Et nummersystem for manualen.",
+  "grunde": [
+   "Intet citat om et nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2719",
+  "hvor": "vejl-kystbeskyttelsessager-manual.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår set.",
+  "mangler": "Vilkår for genbrug af manualen.",
+  "grunde": [
+   "Intet citat om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2720",
+  "hvor": "vejl-kystbeskyttelsessager-manual.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ }
+]

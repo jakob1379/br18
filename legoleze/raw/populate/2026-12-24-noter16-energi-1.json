@@ -1,0 +1,31 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Forsyningstilsynet henviser til siden Regler for elmarkedet på Energinets hjemmeside for de gældende markedsforskrifter. Energinets anmeldte udkast til Forskrift D1 (generel revision 2026) findes som PDF hos Forsyningstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+     "citat": "De gældende markedsforskrifter kan læses på Energinets hjemmeside: Regler for elmarkedet (energinet.dk)"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+     "citat": "Energinets metodeanmeldelse består af følgende dokumenter: Metodeanmeldelse Forskrift I – generel revision Forskrift C1 – generel revision Forskrift D1- generel revision"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/Media/639198900706060888/Forskrift%20D1%20-%20Generel%20revision%202026%20-%20tc.pdf",
+     "citat": "FORSKRIFT D1 AFREGNINGSMÅLING Dok. 20/02089-73"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p091: energinet.dk er ikke hentet (robots.txt afviser ClaudeBot). /regler/el/nettilslutning/ er ikke efterprøvet; hullet nævner den allerede. Rettelsen erstatter adgang.kilder: de gamle energinet-PDF'er står stadig under identifikatorer."
+}

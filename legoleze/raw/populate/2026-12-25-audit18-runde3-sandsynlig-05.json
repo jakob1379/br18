@@ -1,0 +1,58 @@
+{
+ "omraade": "audit18-runde3-sandsynlig-05",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+   "belaeg": [
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Overblik over nye og ophævede AT-vejledninger – find gældende regler Arbejdstilsynet udkom i december 2025 med nye AT-vejledninger"
+    },
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Arbejdstilsynet havde tidligere ca. 180 vejledninger, som nu er reduceret til 25."
+    },
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Følgende vejledninger fastholdes indtil videre i nuværende form"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afgørelsesportalen fkn.naevneneshus.dk viser de nyeste afgørelser på forsiden, og hver afgørelse har sin egen side under /afgoerelse/ (opført i sitemap.xml). Før 1. januar 2027 er som udgangspunkt alene principielle afgørelser offentliggjort.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "For at man hurtigt kan danne sig et overblik over de nyeste afgørelser, kan man på forsiden af afgørelsesportalerne se hele titlen på en afgørelse"
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "For at sikre dig nemme og optimerede prints af sider på afgørelsesportalen, har vi tilføjet en Print-knap på afgørelsessiderne."
+    },
+    {
+     "url": "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+     "citat": "Forbrugerklagenævnet https://fkn.naevneneshus.dk"
+    },
+    {
+     "url": "https://fkn.naevneneshus.dk/sitemap.xml",
+     "citat": "https://fkn.naevneneshus.dk/afgoerelse/25f0d1b4-38c6-47e4-8766-471b79d05216"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Før 1. januar 2027 er det som udgangspunkt alene principielle afgørelser der er offentliggjort."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

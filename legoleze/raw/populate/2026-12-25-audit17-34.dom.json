@@ -1,0 +1,304 @@
+[
+ {
+  "hvor": "kant bek-plandata|hjemmel_for|kilde-plandata",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|bek-plandata",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-stoejkortlaegning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-stoejkortlaegning|implementerer_EU|eu-dir-2002-49",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-udledning-forurenende-stoffer|henviser_til|bek-miljoemaal",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-udledning-forurenende-stoffer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-mst-dk",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-havstrategiloven|implementerer_EU|eu-dir-2008-56",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant org-karnov-group|udsteder|kilde-ugeskrift-for-retsvaesen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant plan-lokalplan|henviser_til|plan-kommuneplan",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-stoejkortlaegning|hjemmel_for|plan-stoejhandlingsplaner",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-stoejhandlingsplaner",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-plandata.tidligere_navne[Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-plandata.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-plandata.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-plandata.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-stoejkortlaegning.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-udledning-forurenende-stoffer.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2002-49.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-56.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mst-dk.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-plandata.tidligere_navne[PlansystemDK]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-plandata.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-plandata.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-plandata.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-plandata.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ugeskrift-for-retsvaesen.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-havstrategiloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-havstrategiloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-karnov-group.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-karnov-group.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-karnov-group.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-karnov-group.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-karnov-group.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-lokalplan.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-fredningsregister.identifikatorer",
+  "dom": "delvist",
+  "grund": "Tallet ca. 5.000 fredninger ses intet sted. Rapporten viser desuden kun 1.720 fredninger vurderet med henblik på CDDA-indberetning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-ugeskrift-for-retsvaesen.identifikatorer",
+  "dom": "delvist",
+  "grund": "ISSN 0108-2353 og forkortelsen \"Uges Retsv\" ses intet sted; kun citationsformen og sidetallenes overensstemmelse med trykt udgave er vist.",
+  "undersoegt": "ja"
+ }
+]

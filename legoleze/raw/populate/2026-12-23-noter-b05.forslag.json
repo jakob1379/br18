@@ -1,0 +1,116 @@
+[
+ {
+  "note": "n094",
+  "element": "naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Efter elsikkerhedsloven og gassikkerhedsloven er klageadgangen udelukket eller begrænset (gasloven § 24 a: ingen indbringelse for anden administrativ myndighed; L 14 (2025-26) spm. 1).",
+  "til": "Efter elsikkerhedsloven og gassikkerhedsloven er klageadgangen udelukket eller begrænset (gassikkerhedsloven, LBK nr. 257 af 09/02/2026, § 30, stk. 1: Erhvervsstyrelsens afgørelser efter loven eller regler udstedt i medfør heraf kan ikke indbringes for anden administrativ myndighed; L 14 (2025-26) spm. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "§ 30. Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf kan ikke indbringes for anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Herved bekendtgøres lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas"
+   }
+  ],
+  "begrundelse": "Gassikkerhedslovens gældende klagebestemmelse er § 30. Den øvrige del af sætningen er ikke efterprøvet."
+ },
+ {
+  "note": "n273",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-affaldsaktoer",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Miljøbeskyttelseslovens affaldskapitel, bl.a. § 45, stk. 2 og 5, og § 48, stk. 4 og 8, set i Lovtidende-udgaven af bekendtgørelsen med samme titel.",
+  "til": "Miljøbeskyttelseslovens affaldskapitel, bl.a. § 45, stk. 2 og 5, og § 48, stk. 4 og 8, jf. indledningen til BEK nr. 1743 af 30/12/2024.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "citat": "I medfør af § 7 b, § 44, stk. 1 og 4, § 45, stk. 2 og 5, § 45 h, stk. 2, § 46 a, § 46 b, § 48, stk. 4 og 8, § 48 a, stk. 4"
+   },
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/243658",
+    "citat": "28. maj 2024. Nr. 539. Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "citat": "Bekendtgørelse nr. 539 af 28. maj 2024 om affaldsregulativer, -gebyrer og -aktører m.v. ophæves."
+   }
+  ],
+  "begrundelse": "Fjern også kilden https://www.lovtidende.dk/api/pdf/243658 fra kanten: den er den ophævede BEK 539/2024."
+ },
+ {
+  "note": "n236",
+  "element": "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Gaspakken (forventet ikrafttræden 5/8/2026) giver Forsyningstilsynet nye opgaver, fx cost-benefit-analyse af brintaktiviteter.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "§ 1 I lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025, som ændret ved § 2 i lov nr. 466 af 18. maj 2011"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "§ 2 I lov nr. 466 af 18. maj 2011 om ændring af lov om elforsyning, lov om naturgasforsyning, lov om varmeforsyning, lov om Energinet.dk og lov om fremme af vedvarende energi"
+   }
+  ],
+  "begrundelse": "LOV 1300/2026 gennemfører gaspakken ved kun at ændre gasforsyningsloven og LOV 466/2011, ikke lov om Forsyningstilsynet."
+ },
+ {
+  "note": "n222",
+  "element": "bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "En direkte henvisning i 1179-teksten er ikke set.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "træffer kommunalbestyrelsen samtidig med projektgodkendelsen beslutning om, at de omhandlede opvarmningssystemer ikke må etableres"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "I medfør af § 2 a, § 14, stk. 2 og 3, § 14 a, § 15, § 26 a, nr. 1, og § 34, stk. 2, i lov om varmeforsyning"
+   }
+  ],
+  "begrundelse": "Søgning på 'projekt' i BEK 1179 giver kun 'projektgodkendelsen'; projektbekendtgørelsen nævnes ikke."
+ },
+ {
+  "note": "n097",
+  "element": "bek-tilslutning-varme",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "2025-10-02 2025-10-03 2026-05-20 Valid 1179 Tilslutningsbekendtgørelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "§ 14. Bekendtgørelsen træder i kraft den 11. oktober 2025."
+   }
+  ],
+  "begrundelse": "Retsinformation markerer BEK 1179/2025 som gældende (Valid)."
+ },
+ {
+  "note": "n221",
+  "element": "bek-tilslutning-varme",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (tilslutningsbekendtgørelsen)",
+  "til": "Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer (tilslutningsbekendtgørelsen)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer I medfør af § 2 a"
+   }
+  ],
+  "begrundelse": "Titlen på den gældende BEK 1179/2025."
+ }
+]

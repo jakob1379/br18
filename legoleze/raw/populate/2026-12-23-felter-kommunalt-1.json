@@ -1,0 +1,303 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://www.bygogmiljoe.dk/",
+     "citat": "Henter Byg og Miljø…"
+    }
+   ],
+   "vaerdi": "https://www.bygogmiljoe.dk/"
+  },
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/saadan-behandler-vi-din-byggeansoegning",
+     "citat": "Når du søger om byggetilladelse, starter vi med at registrere din ansøgning og give den et sagsnummer. Vi tjekker, at grundoplysningerne er opgivet korrekt i Byg og Miljø"
+    }
+   ],
+   "andet": "Kommunen registrerer ansøgningen og giver den et sagsnummer (eksempel: Københavns Kommune)."
+  },
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Bekendtgørelse af byggeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Ansøgning om byggetilladelse og om dispensation fra denne lov og regler fastsat i medfør heraf samt anmeldelse af et byggearbejde skal indgives til kommunalbestyrelsen ved anvendelse af den digitale løsning, som kommunen stiller til rådighed (digital selvbetjening)."
+    }
+   ],
+   "tekst": "Byggeloven (LBK nr. 1178 af 23/09/2016) § 16, stk. 3: ansøgning om byggetilladelse og dispensation samt anmeldelse af byggearbejde skal indgives til kommunalbestyrelsen via den digitale løsning, kommunen stiller til rådighed (digital selvbetjening)."
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Lokalitetsnavn Lokalitetsnummer Vognmand 550-81158"
+    }
+   ],
+   "andet": "Kortlagte lokaliteter har et lokalitetsnummer, fx 550-81158 på en jordforureningsattest fra Danmarks Miljøportal."
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger under Danmarks Miljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    }
+   ],
+   "tekst": "BEK nr. 658 af 18/06/2014 om indberetning og registrering af jordforureningsdata: § 2 definerer DKjord som den fælles offentlige database og det centrale autoritative register for jordforureningsoplysninger; § 3: regionsrådet indberetter kortlagte arealer til DKjord."
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord."
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Forureningsniveauet på et jordstykke opdeles i V1 og V2."
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "01/06-2026 14:04 Forureningsattester Danmarks Miljøportal"
+    }
+   ],
+   "liste": [
+    {
+     "type": "data om kortlagte arealer (V1, V2)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "jordforureningsattest",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "plan-affaldsplan",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Milj%C3%B8screening%20affaldsplan%202025-3036.pdf",
+     "citat": "Sønderborg Kommune træffer hermed afgørelse efter miljøvurderingslovens § 10 om at kommunens Affaldsplan 2025-2036"
+    }
+   ],
+   "andet": "Planerne navngives kommunalt efter planperiode, fx 'Affaldsplan 2025-2036' (Sønderborg Kommune)."
+  },
+  {
+   "id": "plan-affaldsplan",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Kommunalbestyrelsen udarbejder og vedtager en 12-årig kommunal plan for håndtering af affald."
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "plan-indsatsplan-grundvand",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "En anbefaling i indsatsplanen beskriver, hvilke indsatser der bør gennemføres, såfremt det er muligt, men er ikke bindende for kommunalbestyrelsen."
+    },
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "Anbefalinger bør holdes på et minimum, og i stedet bør der angives bindende retningslinjer for kommunens administration."
+    },
+    {
+     "url": "https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf",
+     "citat": "Vejledningens anvisninger er ikke bindende eller udtømmende."
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Kan indeholde både bindende retningslinjer for kommunens administration og ikke-bindende anbefalinger"
+    },
+    {
+     "type": "vejledning (Miljøstyrelsens vejledning om indsatsplaner)",
+     "bindende": "vejledende"
+    }
+   ]
+  },
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://klimatilpasning.dk/kommuner-og-forsyning/sektorer/planlaegning",
+     "citat": "Klimatilpasning i kommunernes planlægning Planloven giver kommunerne mulighed for at tilpasse lokalområdet til konsekvenserne af klimaforandringer."
+    }
+   ],
+   "vaerdi": "https://klimatilpasning.dk/kommuner-og-forsyning/sektorer/planlaegning"
+  },
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Bekendtgørelse af lov om planlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "udpegning af områder, der kan blive udsat for oversvømmelse eller erosion, og for etablering af afværgeforanstaltninger til sikring mod oversvømmelse eller erosion ved planlægning af byudvikling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "skal der optages bestemmelser om sikring af afværgeforanstaltninger. Der skal desuden optages bestemmelser om, hvorvidt afværgeforanstaltninger skal etableres før ibrugtagning"
+    }
+   ],
+   "tekst": "Planloven (LBK nr. 572 af 29/05/2024) § 11 a, stk. 1, nr. 18: kommuneplanen skal have retningslinjer for udpegning af områder, der kan blive udsat for oversvømmelse eller erosion, og for afværgeforanstaltninger; § 15: lokalplaner skal da have bestemmelser om sikring af afværgeforanstaltninger."
+  },
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://klimatilpasning.dk/kommuner-og-forsyning/sektorer/planlaegning",
+     "citat": "Kommuneplaner skal indeholde retningslinjer for etablering af afværgeforanstaltninger til sikring mod oversvømmelse og/eller erosion."
+    },
+    {
+     "url": "https://www.plst.dk/Media/637905387496454349/vejledning_kommuneplan08.pdf",
+     "citat": "Kommuneplanen er ikke direkte bindende for borgerne, dvs. at fx grundejere ikke er umiddelbart forpligtede til at overholde planen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen skal virke for kommuneplanens gennemførelse, herunder ved udøvelse af beføjelser i medfør af lovgivningen"
+    },
+    {
+     "url": "https://www.planinfo.dk/publikationer-og-vejledninger/2022/apr/vejledning-i-klimatilpasning-i-planlaegningen",
+     "citat": "Vejledningen vejleder om planlovens regler fra 2018, der stiller krav om udpegning af områder, der er truet af oversvømmelse og erosion"
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan (kommuneplanretningslinjer)",
+     "bindende": "blandet",
+     "note": "Binder kommunalbestyrelsen, ikke borgerne direkte"
+    },
+    {
+     "type": "vejledning (planlægning for forebyggelse af oversvømmelse og erosion, 2022)",
+     "bindende": "vejledende"
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/Media/637905387496454349/vejledning_kommuneplan08.pdf",
+     "citat": "Kommuneplanen er ikke direkte bindende for borgerne, dvs. at fx grundejere ikke er umiddelbart forpligtede til at overholde planen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen skal virke for kommuneplanens gennemførelse, herunder ved udøvelse af beføjelser i medfør af lovgivningen"
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "blandet",
+     "note": "Kommunalbestyrelsen skal virke for planen (planlovens § 12, stk. 1); ikke direkte bindende for borgerne"
+    }
+   ]
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-9446/enclosures/6.pdf",
+     "citat": "stiller ændringsforslag til Beslutningssag: Forslag til Råstofplan 2025:"
+    }
+   ],
+   "andet": "Planerne navngives efter år, fx 'Forslag til Råstofplan 2025' (Region Hovedstaden)."
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Regionsrådet udarbejder en plan for indvinding af og forsyning med råstoffer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1230",
+     "citat": "Kommunalbestyrelserne er bundet af råstofplanen i deres planlægning og administration."
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "bindende",
+     "note": "Bindende for kommunalbestyrelsernes planlægning og administration (råstoflovens § 5 a, stk. 4)"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "url",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/vidensoversigt/det_kommunale_redningsberedskabs_dimensionering_planlaegning/",
+     "citat": "Det kommunale redningsberedskabs dimensionering og planlægning, herunder møde- og alarmeringsplaner"
+    }
+   ],
+   "vaerdi": "https://www.brs.dk/da/redningsberedskab-myndighed/vidensoversigt/det_kommunale_redningsberedskabs_dimensionering_planlaegning/"
+  },
+  {
+   "id": "plan-risikobaseret-dimensionering",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Kommunalbestyrelsen skal udarbejde en plan for det kommunale redningsberedskab, der skal beskrive de elementer m.v., der er nævnt i § 2."
+    }
+   ],
+   "liste": [
+    {
+     "type": "plan",
+     "bindende": "ukendt"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Byggeloven ændres ved lov nr. 1284 af 15/12/2026 (i kraft 1/1/2027), som ikke rører § 16."
+}

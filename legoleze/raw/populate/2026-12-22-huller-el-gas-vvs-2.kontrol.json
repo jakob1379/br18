@@ -1,0 +1,389 @@
+[
+ {
+  "hvor": "bek-delegation-danak-drikkevand.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1062",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-delegation-danak-drikkevand.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251327",
+   "DocumentTitle": "Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1062",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-delegation-danak-drikkevand.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251327",
+   "DocumentTitle": "Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1062",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-delegation-danak-drikkevand.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251327",
+   "DocumentTitle": "Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1062",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1062",
+   "lovtidende": "BEK nr. 1062 af 27/08/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-bemyndigede-organer-drikkevand.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1063",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-bemyndigede-organer-drikkevand.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251328",
+   "DocumentTitle": "Bekendtgørelse om bemyndigede organer, der udfører tredjepartskontrol med produkter i kontakt med drikkevand, og om de myndighedsopgaver, som DANAK Den Danske Akkrediteringsfond varetager i forbindelse hermed",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1063",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-bemyndigede-organer-drikkevand.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251328",
+   "DocumentTitle": "Bekendtgørelse om bemyndigede organer, der udfører tredjepartskontrol med produkter i kontakt med drikkevand, og om de myndighedsopgaver, som DANAK Den Danske Akkrediteringsfond varetager i forbindelse hermed",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1063",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-bemyndigede-organer-drikkevand.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "251328",
+   "DocumentTitle": "Bekendtgørelse om bemyndigede organer, der udfører tredjepartskontrol med produkter i kontakt med drikkevand, og om de myndighedsopgaver, som DANAK Den Danske Akkrediteringsfond varetager i forbindelse hermed",
+   "Year": "2025",
+   "DiesSigni": "2025-08-27",
+   "Status": "Valid",
+   "Number": "1063",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1063",
+   "lovtidende": "BEK nr. 1063 af 27/08/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|bek-delegation-danak-drikkevand",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1062",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Miljøministeriet"
+  }
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|bek-bemyndigede-organer-drikkevand",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1063",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Miljøministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-delegation-danak-drikkevand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1062",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-bemyndigede-organer-drikkevand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1063",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-miljoe|delegation|fond-danak",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1062",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1062",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-erhvervsankenaevnet|klageinstans|sty-sikkerhedsstyrelsen",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-br18|henviser_til|std-ds-469",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|bek-olietanke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|bek-olietanke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-olietanke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-jordforureningsloven|hjemmel_for|bek-olietanke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|lov-vandforsyningsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|delegation|sty-sikkerhedsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse bek-drikkevand-byggevarer.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1007",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-arbejdstilsynet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dansk-fjernvarme.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://danskfjernvarme.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-lovtidende.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-olietanke.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

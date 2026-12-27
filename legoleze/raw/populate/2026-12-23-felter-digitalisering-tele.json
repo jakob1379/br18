@@ -1,0 +1,250 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har journalnummer på formen ÅÅ/NNNNN, fx 26/02382.",
+   "belaeg": [
+    {
+     "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+     "citat": "\"jnr\":[\"26/02382\"],\"title\":\"Klage fra TDC Holding A/S over Konkurrence- og Forbrugerstyrelsens afgørelse af 5. februar 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Teleloven (LBK nr. 681 af 16/06/2025) § 72, stk. 1: Teleklagenævnet offentliggør afgørelser efter § 33, stk. 2, og §§ 35 a, 38-41 og 47 d.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Bekendtgørelse af lov om elektroniske kommunikationsnet og -tjenester 2025 2025-06-16 2025-06-19 2026-12-16 Valid 681 Teleloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 72. Erhvervsstyrelsen og Teleklagenævnet offentliggør afgørelser, som træffes i henhold til § 33, stk. 2, og §§ 35 a, 38-41 og 47 d i denne lov."
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "Offentliggøres i fuld længde; endelig administrativ afgørelse."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/383",
+     "citat": "Teleklagenævnet træffer endelig administrativ afgørelse i sager, som ved lov eller regler udstedt i medfør heraf er henlagt til nævnet."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2022-2555",
+   "felt": "identifikatorer",
+   "celex": "32022L2555",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "Document 32022L2555 Help Print Text"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2022/2555 af 14. december 2022 om foranstaltninger til sikring af et højt fælles cybersikkerhedsniveau i hele Unionen"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2022-2555",
+   "felt": "hjemmel",
+   "tekst": "Traktaten om Den Europæiske Unions funktionsmåde, artikel 114.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "under henvisning til traktaten om Den Europæiske Unions funktionsmåde, særlig artikel 114,"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2022-2555",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende",
+     "note": "Rettet til medlemsstaterne, som skal gennemføre det."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "Medlemsstaterne vedtager og offentliggør senest den 17. oktober 2024 de love og bestemmelser, der er nødvendige for at efterkomme dette direktiv."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+     "citat": "Dette direktiv er rettet til medlemsstaterne."
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets afgørelser har journalnummer på formen ÅÅ/NNNNN, fx 26/02382.",
+   "belaeg": [
+    {
+     "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+     "citat": "\"jnr\":[\"26/02382\"],\"title\":\"Klage fra TDC Holding A/S over Konkurrence- og Forbrugerstyrelsens afgørelse af 5. februar 2026"
+    },
+    {
+     "url": "https://tele.naevneneshus.dk/api/publication/6cd75820-2fe6-46f7-bf84-ca7a824c547f",
+     "citat": "\"is_principle_ruling\":null,\"authority\":\"Teleklagenævnet\""
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleankenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte afgørelser har et nummer i parentes efter titlen, fx (26-32).",
+   "belaeg": [
+    {
+     "url": "https://teleanke.dk/afgorelser/",
+     "citat": "Mobilabonnement – medfølgende abonnement – abonnementsrabat – oplysningspligt (26-32)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleankenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "blandet",
+     "note": "Tilsluttede udbydere er bundet, medmindre de inden 30 dage skriftligt meddeler, at de ikke vil være det."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://teleanke.dk/afgorelser/",
+     "citat": "Her finder du en oversigt over samtlige offentliggjorte afgørelser fra Teleankenævnet."
+    },
+    {
+     "url": "https://teleanke.dk/wp-content/uploads/2025/03/TA-vedtaegter-feb.-2025.pdf",
+     "citat": "De tilsluttede udbydere er bundet af ankenævnets afgørelse og giver afkald på at anfægte rigtigheden af en afgørelse fra ankenævnet, medmindre udbyderen inden 30 dage efter kendelsens afsendelse skriftligt har meddelt ankenævnet"
+    }
+   ]
+  },
+  {
+   "id": "org-teleudbydere",
+   "felt": "hjemmel",
+   "tekst": "Teleloven (LBK nr. 681 af 16/06/2025) § 20: Digitaliseringsstyrelsen fører tilsyn med bl.a. § 10, stk. 1 og 2; § 10 pålægger udbydere af elektroniske kommunikationsnet eller -tjenester til slutbrugere pligter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Bekendtgørelse af lov om elektroniske kommunikationsnet og -tjenester 2025 2025-06-16 2025-06-19 2026-12-16 Valid 681 Teleloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 20. Digitaliseringsstyrelsen fører tilsyn med overholdelse af reglerne i §§ 3-6, § 10, stk. 1 og 2, og §§ 11 og 14-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 10. Udbydere af elektroniske kommunikationsnet eller -tjenester til slutbrugere skal uden udgift for staten sikre"
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Styrelsens afgørelser har journalnummer på formen ÅÅÅÅ-NNNNN, fx J. nr. 2025-19900.",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/media/jhahuo2q/hi3g-afslutning-af-tilsyn-vedr-filtrering-af-sms-beskeder-wcag.pdf",
+     "citat": "27. april 2026 KDRT/SISMIK J. nr. 2025-19900 Digitaliseringsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Teleloven (LBK nr. 681/2025) § 20: tilsyn på teleområdet. Frekvensloven (LBK nr. 119/2026) § 41: tilsyn. MitID-loven (LBK nr. 333/2025) § 3: stiller MitID-løsningen til rådighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Bekendtgørelse af lov om elektroniske kommunikationsnet og -tjenester 2025 2025-06-16 2025-06-19 2026-12-16 Valid 681 Teleloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 20. Digitaliseringsstyrelsen fører tilsyn med overholdelse af reglerne i §§ 3-6, § 10, stk. 1 og 2, og §§ 11 og 14-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+     "citat": "Bekendtgørelse af lov om radiofrekvenser 2026 2026-01-21 2026-01-23 2026-11-25 Valid 119"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/119",
+     "citat": "§ 41. Digitaliseringsstyrelsen fører tilsyn med overholdelse af loven og af regler og vilkår, der er fastsat i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/333",
+     "citat": "Bekendtgørelse af lov om MitID og NemLog-in 2025 2025-03-19 2025-04-01 2026-12-02 Valid 333"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/333",
+     "citat": "§ 3. Digitaliseringsstyrelsen stiller MitID-løsningen til rådighed for offentlige myndigheder, offentligretlige organer og juridiske enheder."
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "Bl.a. påbud; kan påklages til Teleklagenævnet."
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Fx vejledningen til slutbrugerbekendtgørelsen."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://digst.dk/tele/telefoni-og-internet/information-til-borgere-og-slutkunder/roaming-telefoni-og-udlandet/brug-af-mobilen-inden-for-eu/tilsyn-med-international-roaming/",
+     "citat": "Styrelsen kan meddele påbud om overholdelse af forordningens bestemmelser og pålægge tvangsbøder. Styrelsens afgørelser kan påklages til Teleklagenævnet."
+    },
+    {
+     "url": "https://digst.dk/media/r2chpp0w/slutbrugerbekendtgoerelsen-vejledning_nov_2025.pdf",
+     "citat": "Denne vejledning til slutbrugerbekendtgørelsen indeholder Digitaliseringsstyrelsens fortolkning af bekendtgørelsens bestemmelser."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Klageadgang over Digitaliseringsstyrelsens afgørelser mangler som kant",
+   "type": "andet",
+   "beskrivelse": "Styrelsens afgørelser angiver, at de kan påklages til Teleklagenævnet; registry'et har ikke set klageinstansen.",
+   "noder": [
+    "sty-digitaliseringsstyrelsen",
+    "naevn-teleklagenaevnet"
+   ],
+   "kilder": [
+    "https://digst.dk/media/jhahuo2q/hi3g-afslutning-af-tilsyn-vedr-filtrering-af-sms-beskeder-wcag.pdf"
+   ]
+  }
+ ],
+ "noter": "Teleklagenævnets afgørelse 26/02382 siger, at Erhvervsstyrelsens teleopgaver nu ligger hos Konkurrence- og Forbrugerstyrelsen (ressortomlægning); tjek teleloven-kanter og noderne. BEK 620/2025 ændres af BEK 1465/2026 fra 1/1/2027 (kun §§ 2 og 4)."
+}

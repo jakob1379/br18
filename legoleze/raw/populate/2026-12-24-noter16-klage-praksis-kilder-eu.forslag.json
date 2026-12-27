@@ -1,0 +1,36 @@
+[
+ {
+  "note": "p307",
+  "element": "min-erhverv|ressortansvar|lov-tilbudsloven",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Konkurrence- og Forbrugerstyrelsen administrerer den og har forberedt ophævelsesforslaget, som erhvervsministeren fremsatte 18/2/2026 (L 113, henvist til Erhvervsudvalget).",
+  "til": "Ophævelsen er vedtaget: § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027, jf. § 4, stk. 3.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "citat": "§ 3 Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "citat": "§ 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027."
+   }
+  ],
+  "begrundelse": "Loven er vedtaget; kanten omtaler kun forslaget."
+ },
+ {
+  "note": "p374",
+  "element": "cirk-retsinformation-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "En hjemmelsbestemmelse er ikke fundet.",
+  "til": "En hjemmelsbestemmelse er ikke fundet. Retsinformations XML for eli/mt/1988/85 indeholder kun metadata, ikke cirkulærets tekst, og /pdf-adressen svarede 404 (set 24/12/2026); browservisningen er ikke set.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/mt/1988/85",
+    "citat": "Justitsmin. I. afd. j.nr. 1987-010-11. Justitsministeriet"
+   }
+  ],
+  "begrundelse": "Den arvede adgangsregel lover HTML/PDF/XML; XML har kun et Meta-element."
+ }
+]

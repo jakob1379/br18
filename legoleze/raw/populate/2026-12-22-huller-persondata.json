@@ -1,0 +1,96 @@
+{
+ "omraade": "persondata",
+ "noder": [
+  {
+   "id": "bek-cookiebekendtgoerelsen",
+   "navn": "Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr (cookiebekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "domaener": [
+    "persondata"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 9 og § 81, stk. 2, i lov nr. 169 af 3. marts 2011 om elektroniske kommunikationsnet og -tjenester.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+      "citat": "I medfør af § 9 og § 81, stk. 2, i lov nr. 169 af 3. marts 2011 om elektroniske kommunikationsnet og -tjenester fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2011/1148",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+      "citat": "Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2011/1148",
+    "lovtidende": "BEK nr. 1148 af 09/12/2011",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+      "citat": "Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr"
+     }
+    ]
+   },
+   "note": "Cookiebekendtgørelsen. Tilsynet ligger hos Digitaliseringsstyrelsen (tidligere Erhvervsstyrelsen, jf. Retsinformations vejledning VEJ 10189/2019)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-teleloven",
+   "type": "hjemmel_for",
+   "to": "bek-cookiebekendtgoerelsen",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 9 og § 81, stk. 2, i lov om elektroniske kommunikationsnet og -tjenester.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+     "citat": "I medfør af § 9 og § 81, stk. 2, i lov nr. 169 af 3. marts 2011 om elektroniske kommunikationsnet og -tjenester fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "sty-digitaliseringsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-cookiebekendtgoerelsen",
+   "beskrivelse": "Digitaliseringsstyrelsens tilsyn behandler henvendelser om overtrædelse af cookiereglerne.",
+   "belaeg": [
+    {
+     "url": "https://www.borger.dk/internet-og-sikkerhed/klag-over-overtraedelse-af-cookiereglerne",
+     "citat": "Du kan henvende dig til Digitaliseringsstyrelsens tilsyn, hvis du oplever, at cookiereglerne bliver overtrådt."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-edpb-oss-register",
+   "felt": "licens",
+   "tekst": "Genbrug af oplysninger på EDPB's websted er tilladt til kommercielle og ikke-kommercielle formål, når kilden angives, og dokumenternes oprindelige betydning ikke fordrejes.",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/copyright_en",
+     "citat": "The reuse of any information of this website is authorized for commercial and non-commercial purposes, under the following conditions: The re-user is obliged to acknowledge the source of the document; The original meaning or the message of the documents should not be distorted"
+    }
+   ]
+  },
+  {
+   "id": "kilde-edpb-retningslinjer",
+   "felt": "licens",
+   "tekst": "Genbrug af oplysninger på EDPB's websted er tilladt til kommercielle og ikke-kommercielle formål, når kilden angives, og dokumenternes oprindelige betydning ikke fordrejes.",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/copyright_en",
+     "citat": "The reuse of any information of this website is authorized for commercial and non-commercial purposes, under the following conditions: The re-user is obliged to acknowledge the source of the document; The original meaning or the message of the documents should not be distorted"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Cookievejledningen VEJ 10189/2019 (Retsinformation) siger stadig 'Det er Erhvervsstyrelsen, der fører tilsyn med cookiereglerne'; tilsynet er flyttet til Digitaliseringsstyrelsen (borger.dk). Overflytningen pr. 15/12/2022 er kun set i en websøgning, ikke citeret. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant min-forskning-uddannelse-og-digitalisering|ressortansvar|bek-cookiebekendtgoerelsen (baerer-ikke: ministeriefeltet viser Erhvervs- og Vækstministeriet)."
+}

@@ -1,0 +1,469 @@
+[
+ {
+  "id": "a18-0430",
+  "hvor": "raad-klimaraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke rådets rapporter fra 2018, 2020, 2022 og 2026 har en kolofon med vilkår for citat, genbrug eller ophavsret.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg for vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0723",
+  "hvor": "raad-laegemiddelnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-nummeret på siderne er Lægemiddelstyrelsens. Et nummer for nævnet selv er ikke fundet.",
+  "mangler": "værdien (nævnets eget nummer)",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/",
+    "citat": "Kontakt Lægemiddelstyrelsen 44 88 95 95 (kl. 9 - 15) Følg os CVR-nr. 37 05 24 85"
+   }
+  ],
+  "grunde": [
+   "Citatet viser Lægemiddelstyrelsens CVR-nummer, ikke et nummer for nævnet; kun én side er åbnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0436",
+  "hvor": "reg-lbf-regulativer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke fondens sider om formål og arbejdsplads, den engelske side, en temastatistik, en publikation eller notatet om datagrundlag har vilkår.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2382",
+  "hvor": "reg-lbf-renoveringsstoette.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke fondens øvrige sider og publikationer har vilkår for genbrug eller ophavsret, der kunne gælde regulativet.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0506",
+  "hvor": "sty-faerdselsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fire sider mere har kun ophavsretsmærket i sidefoden. Det er samme fund som før og siger ikke, hvad materialet må bruges til.",
+  "mangler": "vilkår for genbrug",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/om-styrelsen",
+    "citat": "Regler og love Publikationer Nyheder © Færdselsstyrelsen 2026"
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretsmærke i sidefoden; vilkår for genbrug er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0949",
+  "hvor": "sty-forligsinstitutionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke siderne om institutionen, organisationen og tidligere forhandlinger angiver et CVR- eller EAN-nummer.",
+  "mangler": "værdien (institutionens eget CVR- eller EAN-nummer)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0916",
+  "hvor": "sty-politikredsene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af politikredse; politiets fælles forside viser intet nummer for dem.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; kun politi.dk's forside er åbnet, og ingen konkret manglende del er nævnt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0580",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke styrelsens vejledning om risikovurdering, trusselsvurderingen for 2026, årsrapporten for 2025 eller pjecen om totalberedskab har vilkår i kolofonen.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0792",
+  "hvor": "tilsyn-socialtilsynene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fem socialtilsyn; den fælles side viser intet nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; kun én fælles side er åbnet, og ingen konkret manglende del er nævnt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0611",
+  "hvor": "vejl-ens-energivejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for de vejledninger, der ligger på Retsinformation. For vejledninger, der kun ligger på ens.dk, er der ikke fundet noget nummersystem.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1162",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke siderne om publikationer, om styrelsen, privatliv og kontakt har vilkår for genbrug eller ophavsret.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0632",
+  "hvor": "vejl-sik-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningerne på erhvervsstyrelsen.dk har titel, men intet nummer. Sikkerhedsstyrelsens gældende vejledninger på Retsinformation (nr. 9464 og 9466-9469 fra 2018) handler om måleinstrumenter og ligger uden for nodens område.",
+  "mangler": "værdien (et nummersystem for vejledninger om el, gas, VVS, kloak, asbest og autorisation)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2375",
+  "hvor": "kilde-christiania-aftaler.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Et lovforslag kalder 2011-aftalen en udmøntning af christianialoven, men nævner ingen hjemmel. Loven er ophævet, og tillægsaftalen fra 2022 nævner ingen lov. Aftale 1, 3 og 5 kan ikke læses som tekst.",
+  "mangler": "En bestemmelse, som aftalerne mellem staten og Christiania er indgået efter; christianialovens og bekendtgørelse nr. 522/2004's paragraffer mangler på Retsinformation, som kun viser metadata.",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+    "citat": "Staten og Christiania indgik den 22. juni 2011 en aftale om udmøntning af christianialoven."
+   }
+  ],
+  "grunde": [
+   "Citatet kalder 2011-aftalen en udmøntning af christianialoven, men viser ingen bestemmelse, aftalerne er indgået efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0121",
+  "hvor": "kilde-curia.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet på Domstolens side om at følge en sag. Hvilken periode databasen dækker, er ikke fundet.",
+  "tredje_citat": "Generelt kan alle offentligt tilgængelige oplysninger om en sag findes i databasen over retspraksis på Domstolens websted",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0908",
+  "hvor": "kilde-datatilsynet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke undersiderne om afgørelser, tilsyn, retsinformationssystemer og presse har tekst om ophavsret eller genbrug.",
+  "mangler": "værdien (vilkår for genbrug af afgørelserne)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2545",
+  "hvor": "kilde-det-veterinaere-sundhedsraads-sagsarkiv.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for årsberetningerne: kun angivelsen af ophavsret, ikke vilkår for genbrug. For sagsarkivets enkelte sager er der ingen tekst om ophavsret.",
+  "tredje_citat": "Det Veterinære Sundhedsråd Årsberetning 2010/2011 Denne årsberetning er udarbejdet af Det Veterinære Sundhedsråd. Ansvarshavende for redaktionen: Lissi V. Karlsen og Anna Ulrikke Møller Forside tegning: Poul Hyttel © Ministeriet for Fødevarer, Landbrug og Fiskeri",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1344",
+  "hvor": "kilde-dff-bevillinger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Fonden siger, at bevillinger offentliggøres i projektgalleriet, men uden at nævne en regel. Siden nævner kun loven som grundlag for behandling af personoplysninger i almindelighed. Vilkårene for bevillinger omtaler ikke offentliggørelsen.",
+  "mangler": "En regel om, at Danmarks Frie Forskningsfond offentliggør oversigten over støttet forskning.",
+  "belaeg": [
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "eventuelle nøgletal for bevillingen og bevillingens størrelse blive offentliggjort til brug for et samlet overblik over danske forskningsresultater og fremgå af DFF’s projektgalleri."
+   },
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "Retsgrundlag for behandling af dine personoplysninger i henhold til national ret er de bestemmelser, som fremgår af lov nr. 384 af 26. april 2017"
+   }
+  ],
+  "grunde": [
+   "Viser offentliggørelse i projektgalleriet og loven bag behandling af personoplysninger, men ingen regel om at offentliggøre oversigten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1173",
+  "hvor": "kilde-dkbb-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1025",
+  "hvor": "kilde-dnfe-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0748",
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke tilsynets sider om offentliggørelse og typer af tilsynsreaktioner, inspektioner, rapporter og organisation har tekst om ophavsret eller genbrug.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0988",
+  "hvor": "kilde-fkn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1213",
+  "hvor": "kilde-fln-aarsrapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet. Vilkårene står i de rapporter, som fln.dk selv viser som Flygtningenævnets årsrapporter. Regnskabet for 2016 har kun et ophavsretsmærke; rapporterne for 2003, 2004 og 2011 har ingen vilkår. Øvrige år er ikke læst.",
+  "grunde": [
+   "Ikke vist, at Hjemrejsestyrelsens pdf'er er nævnets årsrapporter 2021-2024; 2024-siden omtaler nævnets egen årsrapport, og intet forbinder den med den citerede pdf."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0781",
+  "hvor": "kilde-fln-baggrundsmateriale.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Beretningen for 2025 beskriver adgangen til baggrundsmaterialet, men ikke ophavsret eller vilkår for genbrug; det gør nævnets øvrige sider heller ikke.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Hovedparten af Flygtningenævnets baggrundsmateriale er tilgængeligt via nævnets hjemmeside, og materialet er i løbet af året løbende blevet opdateret."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om adgang til baggrundsmaterialet, ikke om ophavsret eller genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1211",
+  "hvor": "kilde-fln-beretninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet, men kun angivelsen af ophavsret i fire ældre beretninger. Vilkår for genbrug er ikke fundet; beretningerne for 2005 og 2025 har ingen angivelse. Øvrige år er ikke læst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0780",
+  "hvor": "kilde-fln-praksis.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Beretningen for 2025 siger, at præmisserne i afgørelserne offentliggøres anonymiseret, men intet om ophavsret eller genbrug; det gør nævnets øvrige sider heller ikke.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Præmisserne i alle nævnets afgørelser offentliggøres i anonymiseret form på Flygtningenævnets hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Citatet handler om offentliggørelse af præmisser, ikke om ophavsret eller genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0984",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Heller ikke to vejledninger på engelsk, årsberetningerne for 2014 og 2024 eller Forbrugerjura 2008 har vilkår. To andre vejledninger kunne ikke læses, fordi filerne blev hentet ufuldstændigt.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "grunde": [
+   "Intet belæg vist for værdien."
+  ],
+  "handling": "uaendret"
+ }
+]

@@ -1,0 +1,99 @@
+{
+ "omraade": "retspleje",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://www.xn--advokatnvnet-edb.dk/afgorelser/",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/afgorelser/",
+     "citat": "Afgørelser | Advokatnævnet"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+     "citat": "Offentliggørelse sker her på hjemmesiden under afsnittet Afgørelser mod navngivne advokater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens § 147 c, stk. 11: Advokatnævnet kan offentliggøre afgørelsen. § 145 a: Nævnets årlige beretning offentliggøres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatrådet og Justitsministeriet. Nævnet kan offentliggøre afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatnævnet afgiver en årlig beretning om sin virksomhed til justitsministeren. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "kilde-indsamlingsnaevnets-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har et sagsnummer, fx »Indsamlingsnævnets afgørelse i sag nr. 26-730-00034« på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9647",
+     "citat": "Indsamlingsnævnets afgørelse i sag nr. 26-730-00034"
+    }
+   ]
+  },
+  {
+   "id": "dom-soe-og-handelsretten",
+   "felt": "hjemmel",
+   "tekst": "Retsplejeloven § 1 (almindelig domstol), § 14, stk. 1 (sæde i København) og § 15, stk. 1 (1. instans for retssager efter §§ 225 og 227).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "De almindelige domstole er Højesteret, landsretterne og byretterne samt Sø- og Handelsretten og Tinglysningsretten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Sø- og Handelsretten, der har sit sæde i København, består af en præsident"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Sø- og Handelsrettens domsmyndighed omfatter behandling og påkendelse i 1. instans af retssager i det omfang, som følger af §§ 225 og 227."
+    }
+   ]
+  },
+  {
+   "id": "dom-tinglysningsretten",
+   "felt": "hjemmel",
+   "tekst": "Retsplejeloven § 1 (almindelig domstol), § 18, stk. 1 (sæde i Hobro) og § 18, stk. 4 (tinglysningen for hele landet samt sager om ejendomsdom og mortifikation).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "De almindelige domstole er Højesteret, landsretterne og byretterne samt Sø- og Handelsretten og Tinglysningsretten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Tinglysningsretten, der har sit sæde i Hobro, består af en præsident og 1 anden dommer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Tinglysningsretten varetager tinglysningen for hele landet. Tinglysningsretten behandler endvidere sager om ejendomsdom efter forudgående offentlig indkaldelse og sager om mortifikation"
+    }
+   ]
+  },
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens § 144: Advokatsamfundet opretter et Advokatnævn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatsamfundet opretter et Advokatnævn. Advokatnævnet består af en formand og 2 næstformænd"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LBK 1298/2025 er historisk fra 16/12/2026; gældende retsplejelov er LBK 1330 af 15/12/2026. domstol.dk svarer 403 på automatiske hentninger, så domstolenes url og sagsnummersystem er ikke belagt."
+}

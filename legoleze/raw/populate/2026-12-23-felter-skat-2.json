@@ -1,0 +1,188 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-vurderingsankenaevn",
+   "felt": "url",
+   "vaerdi": "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/ankenaevn/vurderingsankenaevn",
+     "citat": "Vurderingsankenævnene er lokale nævn, hvor halvdelen af medlemmerne er udnævnt efter kommunalbestyrelsernes indstillinger."
+    }
+   ]
+  },
+  {
+   "id": "naevn-vurderingsankenaevn",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte afgørelser af almen interesse fra vurderingsankenævn beholder journalnummeret ved anonymiseringen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes"
+    }
+   ]
+  },
+  {
+   "id": "raad-skatteraadet",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer med endelsen SR og et sagsnummer, fx SKM2026.629.SR, sagsnummer 26-3375564.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468090&vid=0",
+     "citat": "SKM-nummer SKM2026.629.SR Myndighed Skatterådet Ansvarlig styrelse Skattestyrelsen Sagsnummer 26-3375564"
+    }
+   ]
+  },
+  {
+   "id": "sty-administrations-og-servicestyrelsen",
+   "felt": "url",
+   "vaerdi": "https://adst.dk/",
+   "belaeg": [
+    {
+     "url": "https://adst.dk/",
+     "citat": "Administrations- og Servicestyrelsen er en styrelse under Skatte- og Vækstministeriet."
+    }
+   ]
+  },
+  {
+   "id": "sty-gaeldsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://gaeldst.dk/",
+   "belaeg": [
+    {
+     "url": "https://gaeldst.dk/om-styrelsen/vores-opgave",
+     "citat": "Gældsstyrelsen er en del af Skatteforvaltningen"
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://motorst.dk/",
+   "belaeg": [
+    {
+     "url": "https://motorst.dk/om-styrelsen",
+     "citat": "Motorstyrelsen er en del af Skatteforvaltningen"
+    }
+   ]
+  },
+  {
+   "id": "sty-gaeldsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer med endelsen GÆLDST og et sagsnummer, fx SKM2026.548.GÆLDST, sagsnummer 26-3838517.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2467852&vid=0",
+     "citat": "SKM-nummer SKM2026.548.GÆLDST Myndighed Skatteforvaltningen Ansvarlig styrelse Gældsstyrelsen Sagsnummer 26-3838517 Dokument type SKM-meddelelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-gaeldsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "SKM-meddelelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2467852&vid=0",
+     "citat": "SKM-nummer SKM2026.548.GÆLDST Myndighed Skatteforvaltningen Ansvarlig styrelse Gældsstyrelsen Sagsnummer 26-3838517 Dokument type SKM-meddelelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer med endelsen MOTORST og et sagsnummer, fx SKM2026.620.MOTORST, sagsnummer 25-1612270.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+     "citat": "SKM-nummer SKM2026.620.MOTORST Myndighed Skatteforvaltningen Ansvarlig styrelse Motorstyrelsen Sagsnummer 25-1612270 Dokument type Styresignal"
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "styresignal",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+     "citat": "SKM-nummer SKM2026.620.MOTORST Myndighed Skatteforvaltningen Ansvarlig styrelse Motorstyrelsen Sagsnummer 25-1612270 Dokument type Styresignal"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteankestyrelsen",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer med endelsen SANST og et sagsnummer, fx SKM2020.17.SANST, sagsnummer 18-0002556.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2293191&vid=0",
+     "citat": "SKM-nummer SKM2020.17.SANST Myndighed Skatteankestyrelsen Ansvarlig styrelse Skattestyrelsen Sagsnummer 18-0002556"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteforvaltningen",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer med endelse for den ansvarlige styrelse og et sagsnummer, fx SKM2026.548.GÆLDST (Myndighed Skatteforvaltningen), sagsnummer 26-3838517.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2467852&vid=0",
+     "citat": "SKM-nummer SKM2026.548.GÆLDST Myndighed Skatteforvaltningen Ansvarlig styrelse Gældsstyrelsen Sagsnummer 26-3838517 Dokument type SKM-meddelelse"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+     "citat": "SKM-nummer SKM2026.620.MOTORST Myndighed Skatteforvaltningen Ansvarlig styrelse Motorstyrelsen Sagsnummer 25-1612270 Dokument type Styresignal"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteforvaltningen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "Den juridiske vejledning",
+     "bindende": "ukendt",
+     "note": "har cirkulærestatus"
+    },
+    {
+     "type": "styresignal",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "SKM-meddelelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80433",
+     "citat": "Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+     "citat": "SKM-nummer SKM2026.620.MOTORST Myndighed Skatteforvaltningen Ansvarlig styrelse Motorstyrelsen Sagsnummer 25-1612270 Dokument type Styresignal"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2467852&vid=0",
+     "citat": "SKM-nummer SKM2026.548.GÆLDST Myndighed Skatteforvaltningen Ansvarlig styrelse Gældsstyrelsen Sagsnummer 26-3838517 Dokument type SKM-meddelelse"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Motorstyrelsens forside/sidefod linker til 'Bindende svar om registreringsafgift'; dokumenttypen bindende svar er ikke medtaget, da kun linkteksten belægger den. WebSearch-budgettet var opbrugt."
+}

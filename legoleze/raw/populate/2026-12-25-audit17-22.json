@@ -1,0 +1,997 @@
+{
+ "omraade": "audit17-22",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-husdyrbrugloven",
+   "type": "hjemmel_for",
+   "to": "bek-husdyrgodkendelse",
+   "beskrivelse": "Husdyrgodkendelsesbekendtgørelsen (BEK nr. 1089 af 16/10/2024) er udstedt i medfør af husdyrbrugloven (LBK 520/2019 med ændringer), bl.a. §§ 69 a, 75, 78, 92 og 111. Den udfylder ansøgnings- og miljøkonsekvensrapportkravene til godkendelser og tilladelser efter §§ 16 a og 16 b.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "I medfør af § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk. 1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, § 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 520 af 1. maj 2019"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "§ 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "§ 3. En ansøgning om godkendelse eller tilladelse til etablering, udvidelse eller ændring af et husdyrbrug efter §§ 16 a eller 16 b i husdyrbrugloven, herunder en eventuel miljøkonsekvensrapport, skal indgives til kommunalbestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoemaal",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2000-60",
+   "beskrivelse": "BEK 1668/2025 indeholder bestemmelser, der gennemfører dele af vandrammedirektivet 2000/60/EF (sammen med ændringsdirektiv 2014/101/EU). Bekendtgørelsen fastlægger miljømål for overfladevand og grundvand.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2008/105/EF af 16. december 2008"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF af 23. oktober 2000 om fastlæggelse af en ramme for Fællesskabets vandpolitiske foranstaltninger, EU-Tidende 2000, nr. L 327, s. 1, som senest ændret ved Kommissionens direktiv 2014/101/EU"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-miljoemaal",
+   "beskrivelse": "Implementeringen af vandrammedirektivet blev overført fra Miljøministeriet til Ministeriet for Grøn Trepart i 2024. BEK 1668/2025 er udstedt af SGAV for Grøn Trepart, og ministeriet blev omdøbt til Ministeriet for Natur og Dyrevelfærd ved kgl. resolution af 3/6/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "sager vedrørende implementering af vandrammedirektivet samt sager vedrørende miljøregulering af husdyrbrug"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø Ministeriet for Grøn Trepart, \\nStyrelsen for Grøn Arealomlægning og Vandmiljø, j.nr. 2025-28200"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "from": "lov-husdyrbrugloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen meddeler godkendelse/tilladelse til husdyrbrug (§§ 16 a, 16 b, 16 c)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "§ 16 a. Husdyrbrug med en ammoniakemission på mere end 3.500 kg NH 3 -N pr. år må ikke etableres uden kommunalbestyrelsens forudgående godkendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "§ 16 b. Husdyrbrug, der ikke er omfattet af godkendelsespligten efter § 16 a, må ikke etableres uden kommunalbestyrelsens forudgående tilladelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "§ 16 c. Er et husdyrbrug, der er omfattet af godkendelses- eller tilladelsespligten efter §§ 16 a eller 16 b, forureningsmæssigt og teknisk eller driftsmæssigt forbundet med et andet husdyrbrug, skal husdyrbrugene godkendes eller tillades samlet"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-husdyrbrugloven",
+   "beskrivelse": "Husdyrbrugs miljøregulering overført fra Miljøministeriet til Grøn Trepart 2024; ministeriet videreført som Natur og Dyrevelfærd 2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "1) fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje, sager vedrørende skove, sager vedrørende implementering af vandrammedirektivet samt sager vedrørende miljøregulering af husdyrbrug"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 2. Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1304",
+     "citat": "Ministeriet for Natur og Dyrevelfærd,\\nStyrelsen for Grøn Arealomlægning og Vandmiljø, j.nr."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "sty-by-og-landskabsstyrelsen",
+   "beskrivelse": "Historisk: By- og Landskabsstyrelsen var under Miljøministeriet fra 1/10/2007 til 31/12/2010. Pr. 1/1/2011 blev den sammenlagt med Skov- og Naturstyrelsen til Naturstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9076",
+     "citat": "(fra 1. oktober 2007 By- og Landskabsstyrelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1128",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og Miljøministeriets miljøcentre 2007 2007-09-26 2007-10-03 2026-11-10 Historic 1128 Lovtidende A 2007-10-03"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2011. Stk. 2. Følgende bekendtgørelser ophæves: 1) bekendtgørelse nr. 781 af 24. juni 2010 om henlæggelse af opgaver og beføjelser til Skov- og Naturstyrelsen, og 2) bekendtgørelse nr. 837 af 28. juni 2010 om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/59",
+     "citat": "Skov- og Naturstyrelsen (fra 1. januar 2011 Naturstyrelsen)"
+    }
+   ]
+  },
+  {
+   "from": "sty-by-og-landskabsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-planloven-vejledninger",
+   "beskrivelse": "Afsender af Vejledning om lokalplanlægning (2009)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledningen findes foruden på www.retsinfo.dk også på www.blst.dk i en printvenlig pdf-udgave."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "sty-landbrugsstyrelsen",
+   "beskrivelse": "Historisk og indirekte. Ved kgl. res. af 29/8/2024 blev størstedelen af Landbrugsstyrelsens sagsområder overført til Ministeriet for Grøn Trepart, og opgaverne gik til Styrelsen for Grøn Arealomlægning og Vandmiljø (navnet ændret i bl.a. BEK 1086/2024, i kraft 17/10/2024) og til Landbrugs- og Fiskeristyrelsen. Ministeriet for Grøn Trepart blev omdøbt til Ministeriet for Natur og Dyrevelfærd 3/6/2026. Landbrugsstyrelsen findes ikke længere under dette navn; Landbrugs- og Fiskeristyrelsen blev 1/1/2026 lagt sammen med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "udvikling af grønne teknologier og bioøkonomi samt Landbrugsstyrelsen bortset fra følgende områder: sager vedrørende deltagelse i landbrugs- og fiskerisamarbejdet i EU og internationalt, sager"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1086",
+     "citat": "1. Overalt i bekendtgørelsen ændres »Landbrugsstyrelsen« til: »Styrelsen for Grøn Arealomlægning og Vandmiljø«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1086",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 17. oktober 2024."
+    },
+    {
+     "url": "https://lbst.dk/",
+     "citat": "Landbrugsstyrelsens opgaver er overgået til: Styrelsen for Grøn Arealomlægning og Vandmiljø Landbrugs- og Fiskeristyrelsen"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+     "citat": "Fødevarestyrelsen og Landbrugs- og Fiskeristyrelsen er fra 1. januar 2026 én samlet styrelse med navnet: Styrelsen for Fødevarer, Landbrug og Fiskeri."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "sty-naturstyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+     "citat": "Naturstyrelsen er en styrelse i Ministeriet for Natur og Dyrevelfærd, der tager vare på statslige naturområder og skaber ny natur over hele landet."
+    }
+   ]
+  },
+  {
+   "from": "vejl-landzoneadministration",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "Vejledning til planlovens §§ 34-38 (landzone)",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Denne vejledning omhandler planlovens §§ 34-38 og er en revision af ”Vejledning om landzoneadministration” som ministeriet offentliggjorde den 25. oktober 2001."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "vejl-landzoneadministration",
+   "beskrivelse": "Landzonevejledningen er udgivet 16/10/2002 af Miljøministeriet, Landsplanafdelingen (historisk udgiver; filen hostes i dag af Plan- og Landdistriktsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Udarbejdet af Miljøminsteriet Landsplanafdelingen 5. kontor ISBN 87-601-9712-9 Foto Jan"
+    },
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Henvendelse angående publikationen Miljøministeriet Departementet Landsplanafdelingen"
+    },
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Vejledning af 16. oktober 2002 Kan også købes i boghandlen eller bestilles hos Danmark.dk."
+    }
+   ]
+  },
+  {
+   "from": "vejl-lokalplanlaegning",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "Vejledning om lokalplaners indhold, vedtagelse, retsvirkninger, dispensation og klage",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledningen indeholder en gennemgang af lokalplaners indhold, tilvejebringelse og retsvirkninger, herunder om lokalplanret og -pligt, dispensationsmuligheder mv., samt om hvad der skal redegøres"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "10. KLAGE – PLANLOVENS KAP. 14"
+    }
+   ]
+  },
+  {
+   "from": "vejl-lokalplanlaegning",
+   "type": "henviser_til",
+   "to": "plan-lokalplan",
+   "beskrivelse": "Vejledningen omhandler lokalplaner som instrument",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledningen indeholder en gennemgang af lokalplaners indhold, tilvejebringelse og retsvirkninger, herunder om lokalplanret og -pligt, dispensationsmuligheder mv., samt om hvad der skal redegøres"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "vejl-lokalplanlaegning",
+   "beskrivelse": "Udgivet af Miljøministeriet i september 2009, da planloven hørte under Miljøministeriet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "kræves dog en forhandling med Miljøministeriet, By- og Landskabsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-planloven-vejledninger",
+   "beskrivelse": "Afsender af Vejledning om landzoneadministration – planlovens §§ 34-38 (VEJ nr. 10076 af 05/06/2018; Erhvervsstyrelsens udgave juli 2018, j.nr. 2018-1177)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Erhvervsmin.,\\nErhvervsstyrelsen, j.nr. 2018-1177"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Erhvervsstyrelsen Vejledning om landzoneadministration Planlovens §§ 34-38"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "1.0.0 17/7 2018 1.0.1 22/10 2018"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-husdyrgodkendelse",
+   "felt": "hjemmel",
+   "tekst": "Husdyrbrugloven (lov om husdyrbrug og anvendelse af gødning m.v.) § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk. 1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, § 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111, jf. LBK nr. 520 af 1/5/2019 med senere ændringer (nu konsolideret som LBK nr. 1065 af 21/8/2025); desuden miljøbeskyttelseslovens § 78 b, stk. 2 og 3, og jordforureningslovens § 38 k, stk. 4 og 5, og § 38 m, stk. 3. §§ 16 a og 16 b er de materielle godkendelses- og tilladelsesbestemmelser, som bekendtgørelsen udfylder, ikke hjemmelsbestemmelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "I medfør af § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk. 1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, § 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 520 af 1. maj 2019"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "§ 78 b, stk. 2 og 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024, og § 38 k, stk. 4 og 5, og § 38 m, stk. 3,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "§ 4. En ansøgning om godkendelse eller tilladelse efter §§ 16 a eller 16 b i husdyrbrugloven skal indeholde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "Herved bekendtgøres lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 520 af 1. maj 2019 med de ændringer"
+    }
+   ]
+  },
+  {
+   "id": "bek-husdyrgodkendelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug 2024 2024-10-16 2024-10-17 2026-12-19 Valid 1089"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1089",
+     "citat": "Bekendtgørelsen fastsætter regler om godkendelser, tilladelser og anmeldelser"
+    }
+   ]
+  },
+  {
+   "id": "bek-miljoemaal",
+   "felt": "hjemmel",
+   "tekst": "§ 8 i lov om vandplanlægning (LBK nr. 126 af 26/01/2017)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "I medfør af § 8 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-miljoemaal",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand 2025 2025-12-08 2025-12-17 2026-06-23 Valid 1668 Lovtidende A 2025-12-17 32000L0060 32006L0118 32008L0105"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "I medfør af § 8 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "id": "bek-miljoemaal",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1668/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand 2025 2025-12-08 2025-12-17 2026-06-23 Valid 1668 Lovtidende A 2025-12-17 32000L0060 32006L0118 32008L0105"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "hjemmel",
+   "tekst": "Grundloven § 14",
+   "belaeg": [
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "§ 14. Kongen udnævner og afskediger statsministeren og de øvrige ministre. Han bestemmer deres antal og forretningernes fordeling imellem dem."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kongelig resolution",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse (kundgørelse i Lovtidende A)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene 2024 2024-08-29 2024-08-30 2024-08-30 Valid 1005 Lovtidende A 2024-08-30"
+    },
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "Kongens underskrift under de lovgivningen og regeringen vedkommende beslutninger giver disse gyldighed, når den er ledsaget af en eller flere ministres underskrift."
+    }
+   ]
+  },
+  {
+   "id": "kilde-kgl-res-2024-08-29",
+   "felt": "url",
+   "vaerdi": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+     "citat": "Amalienborg, den 29. august 2024"
+    },
+    {
+     "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+     "citat": "at bestemme at der oprettes et Ministerium for Grøn Trepart, så ledes at der til dette ministerium overføres føl gende sagsområder"
+    }
+   ]
+  },
+  {
+   "id": "lov-husdyrbrugloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov; LBK nr. 1065 af 21/08/2025 (Lovtidende A, udgivet 29/08/2025), der konsoliderer LBK nr. 520 af 01/05/2019 med senere ændringer, bl.a. lov nr. 176 af 2024 (bemyndigelse om teknologier og § 16 c om samlet godkendelse/tilladelse).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "2025 2025-08-21 2025-08-29 2026-12-16 Valid 1065 Husdyrbrugloven Lovtidende A 2025-08-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "Herved bekendtgøres lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 520 af 1. maj 2019 med de ændringer, der følger af § 2 i lov nr. 2192 af 29. december 2020, § 6 i lov nr. 126 af 30. januar 2021, lov nr. 415 af 5. april 2022, § 37, nr. 1 og 5, i lov nr. 1590 af 28. december 2022, § 37 i lov nr. 407 af 25. april 2023, lov nr. 419 af 25. april 2023, lov nr. 176 af 27. februar 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/176",
+     "citat": "1. § 16 c affattes således: § 16 c. Er et husdyrbrug, der er omfattet af godkendelses- eller tilladelsespligten efter §§ 16 a eller 16 b, forureningsmæssigt og teknisk eller driftsmæssigt forbundet med et andet husdyrbrug, skal"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/176",
+     "citat": "§ 34 b. Miljøministeren kan fastsætte regler om teknologier til husdyrproduktion, som har en dokumenteret miljøeffekt."
+    }
+   ]
+  },
+  {
+   "id": "lov-husdyrbrugloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "Bekendtgørelse af lov om husdyrbrug og anvendelse af gødning m.v. 2025 2025-08-21 2025-08-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "Herved bekendtgøres lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 520 af 1. maj 2019 med de ændringer"
+    }
+   ]
+  },
+  {
+   "id": "lov-husdyrbrugloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1065/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "Bekendtgørelse af lov om husdyrbrug og anvendelse af gødning m.v. 2025 2025-08-21 2025-08-29"
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "hjemmel",
+   "tekst": "Kgl. res. af 29/8/2024; omdøbt ved kgl. res. af 3/6/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 2. Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx Bekendtgørelse om gebyrordning for erstatningsnatur i fremskyndelsesområder, Lovtidende A 2025 nr. 500 (20/5/2025), udstedt af Ministeriet for Grøn Trepart i medfør af VE-lovens § 3, stk. 11, og § 73, stk. 1"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "fx Vejledning om tilskud til erstatningsudgifter i forbindelse med vandløbsrestaurering (VEJ nr. 9195 af 13/01/2026)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/500",
+     "citat": "Ministeriet for Grøn Trepart, j.nr. 2025 – 2123"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/500",
+     "citat": "I medfør af § 3, stk. 11, og § 73, stk. 1, i lov om fremme af vedvarende energi"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9195",
+     "citat": "Ministeriet for Grøn Trepart\\nStyrelsen for Grøn Arealomlægning og Vandmiljø, j.nr. 2021-10457"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov eller et over-/underordnelsesforhold af den myndighed, der er ansvarlig for det pågældende område."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9195",
+     "citat": "Vejledning om tilskud til erstatningsudgifter i forbindelse med vandløbsrestaurering (Erstatningsvejledningen) 2026 2026-01-13 2026-02-07 2026-06-23 Valid 9195"
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker udstedt under navnet er ikke ophavsretligt beskyttede (ophavsretslovens § 9, stk. 1). Selvstændige værker i dem er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Stk. 2. Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "opdatering",
+   "frekvens": "ingen nye udgivelser under navnet efter omdøbningen 3/6/2026; efterfølgeren Ministeriet for Natur og Dyrevelfærd udsteder nye retsakter (fx BEK nr. 580 af 24/06/2026)",
+   "versionshistorik": "retsakter udstedt 2024-2026 under navnet findes på Retsinformation, hvor underskrift og journalnummer viser det oprindelige navn, mens ministeriefeltet viser Ministeriet for Natur og Dyrevelfærd",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/580",
+     "citat": "Ministeriet for Natur og Dyrevelfærd,\\nStyrelsen for Grøn Arealomlægning og Vandmiljø, j.nr. 2026-13590"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/500",
+     "citat": "Ministeriet for Grøn Trepart, j.nr. 2025 – 2123 Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/580",
+     "citat": "Bekendtgørelse om konditionalitet og social konditionalitet for 2026 2026 2026-06-24 2026-06-25 2026-07-28 Valid 580"
+    }
+   ]
+  },
+  {
+   "id": "sty-by-og-landskabsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning (bl.a. VEJ nr. 9922 af 28/09/2009 om lokalplanlægning, fortsat markeret som gældende på Retsinformation)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Valid 9922 Retsinformation 2009-11-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov eller et over-/underordnelsesforhold af den myndighed, der er ansvarlig for det pågældende område."
+    }
+   ]
+  },
+  {
+   "id": "sty-by-og-landskabsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ingen (nedlagt 31/12/2010)",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2011. Stk. 2. Følgende bekendtgørelser ophæves: 1) bekendtgørelse nr. 781 af 24. juni 2010 om henlæggelse af opgaver og beføjelser til Skov- og Naturstyrelsen, og 2) bekendtgørelse nr. 837 af 28. juni 2010 om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/59",
+     "citat": "Skov- og Naturstyrelsen (fra 1. januar 2011 Naturstyrelsen)"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "NaturErhvervstyrelsen",
+   "periode": "–2017",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/945",
+     "citat": "Overalt i bekendtgørelsen ændres »NaturErhvervstyrelsen« til: »Landbrugs- og Fiskeristyrelsen« og »NaturErhvervstyrelsens« ændres til: »Landbrugs- og Fiskeristyrelsens«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1338",
+     "citat": "»NaturErhvervstyrelsen« til: »Landbrugsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Landbrugs- og Fiskeristyrelsen (2017-udgaven, LFST)",
+   "periode": "2017 (senest 2017-12-08)",
+   "belaeg": [
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet"
+    },
+    {
+     "url": "https://lbst.dk/Media/638581845564180922/Referat_af_moedet_den_8._december_2017_-_godkendt.pdf",
+     "citat": "Referat af mødet i Landdistriktsudvalget den 8. december 2017 Følgende medlemmer deltog: Jacob Nielsen, Landbrugsstyrelsen, (formand)"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://lbst.dk/",
+   "belaeg": [
+    {
+     "url": "https://lbst.dk/",
+     "citat": "Om lbst.dk Her på vores hjemmeside kan du finde information om Landbrugsstyrelsens arbejde med bl.a. tilskud, regulering"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "lbst.dk står tilbage som arkiv med HTML-sider og PDF-dokumenter (lbst.dk/Media/...). Ifølge siden er opgaverne overgået til sgav.dk og lfst.dk.",
+   "belaeg": [
+    {
+     "url": "https://lbst.dk/",
+     "citat": "Landbrugsstyrelsens opgaver er overgået til: Styrelsen for Grøn Arealomlægning og Vandmiljø Landbrugs- og Fiskeristyrelsen"
+    },
+    {
+     "url": "https://lbst.dk/alle-nyheder/nyheder/2025/jun/nyheder-bliver-fremover-udgivet-paa-sgavdk",
+     "citat": "Store dele af den tidligere Landbrugsstyrelse er overgået til Styrelsen for Grøn Arealomlægning og Vandmiljø, og nu vil der ikke længere blive udgivet nyheder på lbst.dk"
+    },
+    {
+     "url": "https://lbst.dk/Media/638581845564180922/Referat_af_moedet_den_8._december_2017_-_godkendt.pdf",
+     "citat": "Referat af mødet i Landdistriktsudvalget den 8. december 2017 Følgende medlemmer deltog: Jacob Nielsen, Landbrugsstyrelsen, (formand)"
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Skov- og Naturstyrelsen",
+   "periode": "nævnt fra december 1986 – 2010-12-31",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2011. Stk. 2. Følgende bekendtgørelser ophæves: 1) bekendtgørelse nr. 781 af 24. juni 2010 om henlæggelse af opgaver og beføjelser til Skov- og Naturstyrelsen, og 2) bekendtgørelse nr. 837 af 28. juni 2010 om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/59",
+     "citat": "Skov- og Naturstyrelsen (fra 1. januar 2011 Naturstyrelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1986/844",
+     "citat": "Skov- og Naturstyrelsen 1986 1986-12-11 1997-09-25 2026-11-24 Historic 844"
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "By- og Landskabsstyrelsen (delvis forgænger)",
+   "periode": "2007-10-01 – 2010-12-31",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9076",
+     "citat": "(fra 1. oktober 2007 By- og Landskabsstyrelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2011. Stk. 2. Følgende bekendtgørelser ophæves: 1) bekendtgørelse nr. 781 af 24. juni 2010 om henlæggelse af opgaver og beføjelser til Skov- og Naturstyrelsen, og 2) bekendtgørelse nr. 837 af 28. juni 2010 om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og"
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://naturstyrelsen.dk/om-naturstyrelsen",
+   "belaeg": [
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+     "citat": "Naturstyrelsen er en styrelse i Ministeriet for Natur og Dyrevelfærd, der tager vare på statslige naturområder og skaber ny natur over hele landet."
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Webindhold som HTML på naturstyrelsen.dk; planer, høringsmateriale, referater og rapporter som PDF under naturstyrelsen.dk/media/.",
+   "belaeg": [
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+     "citat": "Naturstyrelsen er en styrelse i Ministeriet for Natur og Dyrevelfærd, der tager vare på statslige naturområder og skaber ny natur over hele landet."
+    },
+    {
+     "url": "https://naturstyrelsen.dk/media/hugap1mf/maal-og-resultatplan-for-naturstyrelsen-2026.pdf",
+     "citat": "Naturstyrelsen udfører desuden opgaver, der har ophæng til Miljø- og Ligestillingsministeriet ressort jf. den kongelige resolution af den 29. august 2024 om ændringer i ministeriets sammensætning."
+    },
+    {
+     "url": "https://naturstyrelsen.dk/media/hcddoztw/generelt_hoeringsnotat_plejeplaner.pdf",
+     "citat": "plejeplaner Naturstyrelsen har udarbejdet forslag til Natura 2000-plejeplaner for styrelsens arealer i de enkelte Natura 2000-områder. Forslag til Natura 2000-plejeplanerne har været i offentlig høring fra den"
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "hjemmel",
+   "tekst": "Vejledning til planlovens landzonebestemmelser (§§ 34-38)",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Denne vejledning omhandler planlovens §§ 34-38 og er en revision af ”Vejledning om landzoneadministration” som ministeriet offentliggjorde den 25. oktober 2001."
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "LANDSPLANAFDELINGEN Vejledning om landzoneadministration Planlovens §§ 34-38"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov eller et over-/underordnelsesforhold af den myndighed, der er ansvarlig for det pågældende område."
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "url",
+   "vaerdi": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Denne vejledning omhandler planlovens §§ 34-38 og er en revision af ”Vejledning om landzoneadministration” som ministeriet offentliggjorde den 25. oktober 2001."
+    },
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Vejledning af 16. oktober 2002 Kan også købes i boghandlen eller bestilles hos Danmark.dk."
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "identifikatorer",
+   "andet": "ISBN 87-601-9712-9 (Miljøministeriet, Landsplanafdelingen, 16/10/2002). Afløst af VEJ nr. 10076 af 05/06/2018",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "ISBN 87-601-9712-9 Foto Jan Kofod Winther Oktober 2002"
+    },
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Vejledning af 16. oktober 2002 Kan også købes i boghandlen eller bestilles hos Danmark.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "er en revision af ”Vejledning om landzoneadministration. Planlovens §§ 34-38” fra 2002."
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "licens",
+   "tekst": "Publikationen må citeres med kildeangivelse, jf. kolofonen",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Publikationen kan citeres med kildeangivelse"
+    }
+   ]
+  },
+  {
+   "id": "vejl-landzoneadministration",
+   "felt": "opdatering",
+   "frekvens": "ingen: afsluttet udgave",
+   "versionshistorik": "Revision af 'Vejledning om landzoneadministration' af 25/10/2001. Afløst af Erhvervsstyrelsens VEJ nr. 10076 af 05/06/2018, som blev revideret i november 2019 efter lov nr. 1714 og 1715 af december 2018",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf",
+     "citat": "Denne vejledning omhandler planlovens §§ 34-38 og er en revision af ”Vejledning om landzoneadministration” som ministeriet offentliggjorde den 25. oktober 2001."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "er en revision af ”Vejledning om landzoneadministration. Planlovens §§ 34-38” fra 2002."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "1.0.2 november 2019 Opdatering som følge af lov nr. 1714 af 27/12/2018 og lov nr. 1715 af 27/12/2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Vejledning om landzoneadministration Planlovens §§ 34-38 2019 2018-06-05 2019-11-28 2026-11-10 Valid 10076"
+    }
+   ]
+  },
+  {
+   "id": "vejl-lokalplanlaegning",
+   "felt": "hjemmel",
+   "tekst": "Vejledning til planlovens kapitel 5-6 (lokalplaner)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "§ 13, stk. 1: ‘Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kapitel 5 Lokalplanlægning § 13. Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kapitel 6 Planers tilvejebringelse og ophævelse"
+    }
+   ]
+  },
+  {
+   "id": "vejl-lokalplanlaegning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov eller et over-/underordnelsesforhold af den myndighed, der er ansvarlig for det pågældende område."
+    }
+   ]
+  },
+  {
+   "id": "vejl-lokalplanlaegning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2009/9922/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    }
+   ]
+  },
+  {
+   "id": "vejl-planloven-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning om landzoneadministration – planlovens §§ 34-38 (VEJ nr. 10076 af 05/06/2018; revision af 2002-vejledningen efter planlovsmoderniseringen, i kraft 15/6/2017)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "vejledning om lokalplanlægning (2009, By- og Landskabsstyrelsen)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "vejledning om klima og bæredygtighed i planlægning (PLST)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Folketinget har vedtaget en modernisering af planloven den 1. juni 2017 1) Lovforslag L 121 fremsat 25/01/2017, lovbekendtgørelse nr. 287 af 16/04/2018. , der trådte i kraft den 15. juni 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Vejledningen omhandler planlovens §§ 34-38 og er en revision af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26 Nej Troels Lund Poulsen By- og Landskabsstyrelsen Miljømin.,\\nBy- og Landskabsstyrelsen, j.nr. BLS-100-00001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/10038",
+     "citat": "Vejledning om klima og bæredygtighed i planlægning 2024 2024-12-06 2024-12-10 2026-11-10 Valid 10038"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov eller et over-/underordnelsesforhold af den myndighed, der er ansvarlig for det pågældende område."
+    }
+   ]
+  },
+  {
+   "id": "vejl-planloven-vejledninger",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2019/10076/pdf",
+   "andet": "VEJ nr. 10076 af 05/06/2018 (Vejledning om landzoneadministration), markeret 'Gældende' på Retsinformation; retsinfo-ELI'en bærer årstallet 2019, selv om vejledningen er dateret 2018.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Vejledning om landzoneadministration Planlovens §§ 34-38 2019 2018-06-05 2019-11-28 2026-11-10 Valid 10076"
+    }
+   ]
+  },
+  {
+   "id": "vejl-planloven-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "ingen fast frekvens angivet. Ældre vejledninger (2009, 2018) står fortsat som gældende, mens Plan- og Landdistriktsstyrelsen har udsendt nye temavejledninger i 2024 og 2025.",
+   "versionshistorik": "VEJ nr. 9922 af 28/09/2009 om lokalplanlægning (erstattede lokalplanafsnittene i Vejledning om Planloven 1996 og kap. 1–5 i Lokalplanvejledning 1989; gældende). VEJ nr. 10076 af 05/06/2018 om landzoneadministration (revision af 2002-vejledningen; gældende). VEJ nr. 10038 af 06/12/2024 om planlovsændringerne om klima, grøn omstilling og natur (PLST; gældende). VEJ nr. 10198 af 04/12/2025 om lovlige hensyn ved planlægning for VE (PLST; gældende).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+     "citat": "Vejledning om landzoneadministration Planlovens §§ 34-38 2019 2018-06-05 2019-11-28 2026-11-10 Valid 10076"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/10038",
+     "citat": "Vejledning om klima og bæredygtighed i planlægning 2024 2024-12-06 2024-12-10 2026-11-10 Valid 10038"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10198",
+     "citat": "Vejledning om lovlige hensyn ved planlægning for VE 2025 2025-12-04 2025-12-05 2026-11-10 Valid 10198"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+     "citat": "Vejledningen erstatter alle de afsnit, der handler om lokalplanlægning i Vejledning om Planloven, som blev udsendt af Miljø og Energiministeriet i 1996 samt kap. 1-5 i Lokalplanvejledning 1989 (genoptrykt i 1996)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/10038",
+     "citat": "Plan- og Landdistriktsstyrelsen By-, Land- og Kirkemin.,\\nPlan- og Landdistriktsstyrelsen,"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Belæg for dato og nummer på BEK 580/2026 er tilføjet. Eksemplet på en vejledning fra Ministeriet for Grøn Trepart er skiftet ud med en, der er vist på Retsinformation. Sætningen om Høringsportalen er udeladt af Naturstyrelsens adgangsfelt, fordi den ikke er vist. Perioderne for NaturErhvervstyrelsen, Landbrugs- og Fiskeristyrelsen (2017) og Skov- og Naturstyrelsen er skåret ned til det, kilderne viser. Hjemlen for By- og Landskabsstyrelsen og for Naturstyrelsen og opdateringen af vejledningen om lokalplanlægning er taget ud, fordi mærket sættes ned i hånden. Et halvt ord er skåret af slutningen af 18 citater."
+}

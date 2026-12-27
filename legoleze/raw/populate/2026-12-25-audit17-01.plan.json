@@ -1,0 +1,603 @@
+{
+ "batch": "01",
+ "plan": [
+  {
+   "id": "a17-1154",
+   "hvor": "kilde-kommunale-dagsordener.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "§ 20, stk. 7, gælder kun udvalgenes sagsliste. At offentliggørelsen kan ske alene på hjemmesiden, ses ikke; fremsættelsestalen kunne ikke hentes (403).",
+   "tredje_grund": "Hverken lov nr. 1515/2009 eller LBK 13/2026 siger, at offentliggørelsen kan ske alene på kommunens hjemmeside; fremsættelsestalen til L 34 findes ikke i kopi. § 20, stk. 7, omfatter kun sagslisten.",
+   "tredje_citat": "I § 8, stk. 6, og § 20, stk. 7, ændres »være fremlagt et eller flere steder i kommunen« til: »offentliggøres«."
+  },
+  {
+   "id": "a17-1155",
+   "hvor": "kilde-kommunale-dagsordener.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1156",
+   "hvor": "kilde-kommunale-dagsordener.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Mønstrene for dagsordener.<kommune>.dk og fraværet af en national samling er sidedetaljer uden citat (siderne svarede 302)."
+  },
+  {
+   "id": "a17-1157",
+   "hvor": "kilde-kommunale-dagsordener.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "system-uuid som identifikator",
+   "begrundelse": "Mødedato og punktnummer ses på kk.dk; system-uuid ses ikke, da dagsordenssystemernes sider svarede 302.",
+   "dommer_grund": "System-uuid som identifikator vises ikke; kun mødedato og punktnummer er belagt.",
+   "tredje_grund": "Ingen side nævner et system-uuid som identifikator. Randers-siderne har ingen kopi. UUID'er ses kun i vedhæftningers adresser i kk.dk's HTML, ikke i sidens tekst; 'sandsynlig' er rimeligt.",
+   "tredje_citat": "Mødedato: 13.06.2001, kl. 16:00"
+  },
+  {
+   "id": "a17-1239",
+   "hvor": "kommune-alle.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Adgangen til at pålægge ny tilslutningspligt er ophævet ved lov nr. 1712 af 2018; teksten nævnte tilslutningspligt som gældende opgave.",
+   "tredje_grund": "Ny tilslutningspligt kan ikke pålægges, så rettelsen står. Den nye tekst udelader dog, at tilslutningspligt besluttet før 1/1-2019 stadig findes (§§ 14 a og 14 c); det bør integratoren overveje at nævne.",
+   "tredje_citat": "Lov nr. 1712 af 27. december 2018 (Ophævelse af adgangen til at pålægge ny tilslutningspligt"
+  },
+  {
+   "id": "a17-1240",
+   "hvor": "kommune-alle.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Intet citat siger, at tilsynsrapporter er vejledende; bindende sat til ukendt.",
+   "dommer_grund": "Vandløbsregulativ (angivet som bindende) og støjhandlingsplan vises intet sted i belægget.",
+   "tredje_grund": "Intet sted siges tilsynsrapporter at være vejledende. Dommerens delvist gælder parenteseksempler: støjhandlingsplan ses (Albertslunds afgrænsningsnotat: »Albertslund Kommunes støjhandlingsplan 2024«); vandløbsregulativ udstedt af kommunen og bindende ses ikke. Sidedetalje; typerne bærer.",
+   "tredje_citat": "De seneste tilsynsrapporter for virksomheder/landbrug er offentligt tilgængelige"
+  },
+  {
+   "id": "a17-1241",
+   "hvor": "kommune-alle.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Antallet af kommunale domæner er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-1242",
+   "hvor": "kommune-alle.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "DAGI bruger en 4-cifret kode, ikke den 3-cifrede.",
+   "tredje_grund": "DAGI angiver kommunekoden som 4-cifret (Christiansø 0411), så 'også i DAGI' med 3 cifre holder ikke. Det er samme CPR-kode med foranstillet nul.",
+   "tredje_citat": "4-cifret CPR-kode jf"
+  },
+  {
+   "id": "a17-1243",
+   "hvor": "kommune-alle.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Selvstændige bidrag må ikke kun gengives i forbindelse med aktstykket; videre udnyttelse afhænger af de øvrige regler.",
+   "tredje_grund": "Loven siger ikke 'kun i forbindelse med aktstykket'; videre udnyttelse afhænger af øvrige regler.",
+   "tredje_citat": "Sådanne værker må dog gengives i forbindelse med aktstykket. Retten til videre udnyttelse afhænger af de i øvrigt gældende regler."
+  },
+  {
+   "id": "a17-2499",
+   "hvor": "kant kommune-alle|delegation|kommune-redningsberedskaber",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til Indenrigsministeriets svar fra 2024 er en sidedetalje uden citat; reglen ses af det citerede."
+  },
+  {
+   "id": "a17-3170",
+   "hvor": "kant kommune-alle|tilsyn|org-almene-boligorganisationer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3172",
+   "hvor": "kant min-oekonomi-og-indenrigs|tilsyn|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten henviste til en ministeriel skrivelse fra 2025; skrivelsen er fra 2018. Henvisningen er fjernet og ressortskiftet 3/6/2026 gengivet.",
+   "tredje_grund": "Den citerede ministerielle skrivelse er fra 2018, ikke 2025. Resten af indholdet er bevaret i den nye tekst og belagt i LBK 13/2026 §§ 47 og 53 og BEK 514/2026.",
+   "tredje_citat": "UDT nr 10237 af 20/08/2018"
+  },
+  {
+   "id": "a17-3175",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3224",
+   "hvor": "kant kommune-alle|udsteder|kilde-dma",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3225",
+   "hvor": "kant kommune-alle|udsteder|kilde-kommunale-dagsordener",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3226",
+   "hvor": "kant kommune-alle|udsteder|kilde-plandata",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3227",
+   "hvor": "kant kommune-alle|udsteder|plan-affaldsplan",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "dommer_grund": "Kun Sønderborgs miljøscreening forud for vedtagelsen omtaler planen; hverken en vedtaget plan eller en regel viser, at kommunerne udsteder affaldsplaner.",
+   "tredje_grund": "Miljøbeskyttelsesloven (LBK 842/2026, allerede i samlingens kopier) siger, at kommunalbestyrelsen udarbejder affaldsplanen; Sønderborg omtaler »kommunens Affaldsplan 2025-2036«. Citatet bør føjes til belægget.",
+   "tredje_citat": "§ 47. Kommunalbestyrelsen udarbejder en plan for håndteringen af affald i kommunen"
+  },
+  {
+   "id": "a17-3228",
+   "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Loven siger vedtager, gennemfører og lægger retningslinjerne til grund; ordet håndhæver bruges ikke."
+  },
+  {
+   "id": "a17-3229",
+   "hvor": "kant kommune-alle|udsteder|plan-klimatilpasning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3230",
+   "hvor": "kant kommune-alle|udsteder|plan-kommuneplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3231",
+   "hvor": "kant kommune-alle|udsteder|plan-lokalplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3232",
+   "hvor": "kant kommune-alle|udsteder|plan-risikobaseret-dimensionering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3233",
+   "hvor": "kant kommune-alle|udsteder|plan-risikostyringsplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplerne Randers og Greve er sidedetaljer uden citat; Randers-dagsordenen svarede 302."
+  },
+  {
+   "id": "a17-3234",
+   "hvor": "kant kommune-alle|udsteder|plan-spildevandsplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3236",
+   "hvor": "kant kommune-alle|udsteder|plan-vandforsyningsplan",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Herlev-eksemplet var et udkast, og planens senere vedtagelse kunne ikke kontrolleres (302). Eksemplet er udeladt.",
+   "tredje_grund": "Ingen af kilderne viser en vandforsyningsplan 2025-2035 fra Herlev, hverken udkast eller vedtaget. Kanten og de øvrige eksempler bærer.",
+   "tredje_citat": "Planen er endelig godkendt: den 15 september 2025"
+  },
+  {
+   "id": "a17-3237",
+   "hvor": "kant kommune-alle|udsteder|plan-varmeplanlaegning",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Projektbekendtgørelsens kapitel 2 handler kun om planlægningen; godkendelsen står i kapitel 3 og 4.",
+   "tredje_grund": "Kapitel 2 handler om planlægningen; godkendelsen står i kapitel 3 og 4.",
+   "tredje_citat": "Kapitel 3 Kommunalbestyrelsens godkendelse af projekter for kollektive varmeforsyningsanlæg"
+  },
+  {
+   "id": "a17-3238",
+   "hvor": "kant kommune-alle|udsteder|reg-affaldsregulativer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3239",
+   "hvor": "kant kommune-alle|udsteder|reg-byggesagsgebyr",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Instruksen er udarbejdet af forvaltningen; vedtagelsen i kommunalbestyrelsen ses ikke særskilt."
+  },
+  {
+   "id": "a17-1244",
+   "hvor": "kommune-redningsberedskaber.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1245",
+   "hvor": "kommune-redningsberedskaber.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At der ingen fælles API findes, er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-3176",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|tilsyn|kommune-redningsberedskaber",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Tilsynet står i § 4, stk. 2, ikke i § 3.",
+   "tredje_grund": "Citatet er § 4, stk. 2. § 3 handler om indsættelse af Beredskabsstyrelsen i udlandet m.v.",
+   "tredje_citat": "Stk. 2. Ministeren for samfundssikkerhed og beredskab fører tilsyn med det kommunale redningsberedskab."
+  },
+  {
+   "id": "a17-1419",
+   "hvor": "lov-kommunestyrelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1420",
+   "hvor": "lov-kommunestyrelsesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1421",
+   "hvor": "lov-kommunestyrelsesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1423",
+   "hvor": "lov-kommunestyrelsesloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Delen om lovforslag i høring og planlagt ikrafttræden bygger kun på et udkast og er fjernet; frekvensordet ad hoc er erstattet af de viste datoer.",
+   "tredje_grund": "Kun 'ad hoc' falder: intet frekvensord ses. MEN sletningen af høringssætningen er forkert: Høringsportalen (officiel, publiceret 14-09-2026, Økonomi- og Indenrigsministeriet) viser høring, frist 12/10-2026 og ikrafttræden 01-07-2027. Sætningen bør tilbage i versionshistorik.",
+   "tredje_citat": "Høringsfrist 12-10-2026 Arkiveringsdato 12-12-2026 Ikrafttrædelsesdato 01-07-2027"
+  },
+  {
+   "id": "a17-2843",
+   "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kilde-kommunale-dagsordener",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "§ 20, stk. 7, gælder kun sagslisten for udvalgenes møder.",
+   "tredje_grund": "§ 20, stk. 7, omfatter kun sagslisten for udvalgsmøder, ikke beslutningsprotokollen.",
+   "tredje_citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på udvalgenes møder, skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+  },
+  {
+   "id": "a17-2844",
+   "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2845",
+   "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|kommune-redningsberedskaber",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3157",
+   "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|lov-kommunestyrelsesloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten brugte interne koder og ikke ministeriernes navne.",
+   "tredje_grund": "Ændringen erstatter interne koder med ministeriernes navne; indholdet er det samme og belagt. Startdatoen 21/1/2021 står ikke i citaterne (sidedetalje).",
+   "tredje_citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+  },
+  {
+   "id": "a17-1511",
+   "hvor": "lov-planloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1512",
+   "hvor": "lov-planloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1513",
+   "hvor": "lov-planloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2621",
+   "hvor": "kant lov-planloven|henviser_til|lov-vejloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt en arbejdsnote om, at ordlyden ikke var set.",
+   "tredje_grund": "Arbejdsnoten er rettelig fjernet; § 47, stk. 3, er nu set ordret. § 50-delen er uændret.",
+   "tredje_citat": "Ved ekspropriationens gennemførelse finder bestemmelserne i lov om offentlige veje §§ 99 - 102 tilsvarende anvendelse."
+  },
+  {
+   "id": "a17-2901",
+   "hvor": "kant lov-planloven|hjemmel_for|kilde-plandata",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2905",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-klimatilpasning",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Delen om PlanAssist og lovforslag L 22 gælder ikke i dag og er fjernet.",
+   "tredje_grund": "L 22 og fremsættelsen 7/10-2026 ses kun hos PlanAssist (privat side, ingen anden uafhængig kilde); Plan- og Landdistriktsstyrelsen nævner ikke L 22.",
+   "tredje_citat": "Den 1. januar 2027 træder nye regler i kraft om kommunernes fysiske planlægning i områder, der kan blive udsat for oversvømmelse eller erosion."
+  },
+  {
+   "id": "a17-2906",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-kommuneplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2909",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-lokalplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3080",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|lov-planloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten brugte interne koder og ikke ministeriernes navne.",
+   "tredje_grund": "Kun interne koder er skiftet ud med navne; dagens ressort bærer. Sidedetaljer uden belæg: Erhvervsministeriet 2015-2021, og stm.dk viser kun, at statsministeren 'vil indstille' Dehnhardt.",
+   "tredje_citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+  },
+  {
+   "id": "a17-1553",
+   "hvor": "lov-vandforsyningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1554",
+   "hvor": "lov-vandforsyningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2932",
+   "hvor": "kant lov-vandforsyningsloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2933",
+   "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-indsatsplan-grundvand",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Regionsrådets mægling er ophævet pr. 1/1/2026 (lov nr. 1761 af 2025); ved uenighed afgør miljøministeren.",
+   "tredje_grund": "Lov nr. 1761/2025 § 4 ophæver § 13 b, stk. 4 og 5 (mægling ved regionsrådet), fra 1/1-2026. LBK 1149/2024 viser den gamle ordlyd.",
+   "tredje_citat": "Såfremt der ikke kan opnås enighed blandt de berørte kommunalbestyrelser om den nærmere udformning af indsatsplanen for kommunen, skal kommunalbestyrelserne forelægge sagen for miljøministeren, som herefter træffer afgørelse."
+  },
+  {
+   "id": "a17-2934",
+   "hvor": "kant lov-vandforsyningsloven|hjemmel_for|plan-vandforsyningsplan",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3016",
+   "hvor": "kant lov-vandforsyningsloven|implementerer_EU|eu-dir-2020-2184",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3140",
+   "hvor": "kant min-miljoe|ressortansvar|lov-vandforsyningsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten indeholdt arbejdsnoter.",
+   "tredje_grund": "Arbejdsnoterne er rettelig fjernet. MEN den nye tekst udvider § 1 b: den gælder regler til opfyldelse af EU-forpligtelser, ikke regler generelt. Teksten bør sige det (ministeren har desuden hjemler andre steder, fx § 52 a, stk. 4).",
+   "tredje_citat": "For forpligtelser, der vedrører den del af lovens område, der er omfattet af klima-, energi- og forsyningsministerens kompetence, er det dog klima-, energi- og forsyningsministeren, der kan fastsætte regler."
+  },
+  {
+   "id": "a17-1940",
+   "hvor": "plan-indsatsplan-grundvand.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Konfliktreglen står i § 13 a, stk. 2, ikke § 13, stk. 2; regionsrådets mægling er ophævet, ministeren afgør; arbejdsnoter fjernet.",
+   "tredje_grund": "Reglen står i § 13 a, stk. 2, ikke § 13, stk. 2 (som handler om kortlægning). Regionsrådets mægling er ophævet ved lov nr. 1761/2025.",
+   "tredje_citat": "En indsatsplan efter stk. 1 må ikke stride mod regler fastsat i medfør af lov om vandplanlægning, vandforsyningsplanen eller indsatsplaner vedtaget efter § 13."
+  },
+  {
+   "id": "a17-1941",
+   "hvor": "plan-indsatsplan-grundvand.identifikatorer",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "At der ingen national identifikator findes, er en negativ sidedetalje uden citat.",
+   "dommer_grund": "Fraværet af en national identifikator er kernen, men intet citat siger det; kun kommunale plannavne er vist.",
+   "tredje_grund": "Ingen tekst siger, at den enkelte plan ikke har en national identifikator; et fravær som første led er ikke belagt. Planerne indberettes nationalt, så fraværet kan ikke forudsættes. Navne og regelgrundlag bærer.",
+   "tredje_citat": "§ 10. Indberetning af oplysninger efter § 9, nr. 1 og 2, skal foretages digitalt til Miljøstyrelsen via Danmarks Arealinformation"
+  },
+  {
+   "id": "a17-2628",
+   "hvor": "kant plan-indsatsplan-grundvand|henviser_til|plan-vandforsyningsplan",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Konfliktreglen står i § 13 a, stk. 2, og gælder frivillige planer; den står ikke i § 13, stk. 2.",
+   "tredje_grund": "Konfliktreglen står i § 13 a, stk. 2, og gælder frivillige planer, ikke § 13, stk. 2. § 14 a-delen holder.",
+   "tredje_citat": "§ 13 a. En kommunalbestyrelse kan vedtage en indsatsplan for et område, hvis udpegningen efter § 11 a, stk. 1, nr. 5, er utilstrækkelig"
+  },
+  {
+   "id": "a17-1942",
+   "hvor": "plan-kommuneplan.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1943",
+   "hvor": "plan-kommuneplan.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "PDF er ikke altid et krav: kommuneplaner og tillæg kan indberettes udelukkende digitalt uden pdf-fil.",
+   "tredje_grund": "Pdf er ikke altid en del af indberetningen; noten manglede undtagelsen. Værdierne HTML, PDF, API er uændrede.",
+   "tredje_citat": "De i § 2, stk. 1, nr. 2, nævnte planer kan uanset stk. 1, 2. pkt., indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4."
+  },
+  {
+   "id": "a17-1944",
+   "hvor": "plan-kommuneplan.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Vardes 'Tillæg 5' er et tillæg til spildevandsplanen, ikke til kommuneplanen.",
+   "tredje_grund": "Vardes 'Tillæg 5' er til spildevandsplanen; filnavnet vildleder.",
+   "tredje_citat": "Byrådet har endelig godkendt tillæg 5 til Spildevandsplan på mødet den 2. november 2021."
+  },
+  {
+   "id": "a17-1945",
+   "hvor": "plan-kommuneplan.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Registrering af aflysninger af kommuneplantillæg er en sidedetalje uden eget citat."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches run:\n1. LBK 1149/2024 (vandforsyningsloven), as cached, still shows regionsråd mediation in § 13 b, stk. 4-5. LOV 1761/2025 § 4 replaced it from 1/1/2026. Other batches that cite this act need to check later amendments.\n2. ft.dk, folketingstidende.dk and eu.dk answered 403. dagsordener.randers/stevns/middelfart/herlev/frederikshavn answered 302. Several cited PDFs answer 404 (brk.dk, aalborg.dk, blivhoert.kk.dk), and the Albertslund draft PDF has no text.\n3. A source address with spaces fails check with \"belaeg uden gyldig url\". Write spaces as %20.\n4. The XML for grundloven on Retsinformation holds only metadata. regeringen.dk/grundloven/ works.\n\nLeast sure:\n- a17-3228 is holder, although the act says \"gennemfører\", not \"håndhæver\".\n- a17-3239 is holder, although the instruks was prepared by the forvaltningen and adoption by kommunalbestyrelsen is not shown.\n- a17-3236 drops the Herlev draft example. Whether the plan was later adopted could not be read.\n- a17-1157 is delvist: the system-uuid is not shown.\n\nNot quoted (side details that stayed in corrected texts):\n- the period start dates in a17-3157 and a17-3080\n- the Erhvervsministeriet 2015-2021 period and the 27/10/2026 date in a17-3080\n- the date 04/03/2026 in a17-1944 (it comes from the PDF file name)\n- \"Mange kommuner\" in a17-1943\n\nWebSearch calls: about 25 of 40.",
+  "judge": "Per outcome (holder/rettet/delvist): baerer 38/20/0, delvist 2/1/1. undersoegt \"nej\": 0. Claims lowered wrongly by the finder: none.\n\nDelvist: (1) kommune-alle udsteder plan-affaldsplan: only Soenderborg's pre-adoption environmental screening. This is my most debatable call. (2) kommune-alle.dokumenttyper: vandloebsregulativ (marked binding) and stoejhandlingsplan appear nowhere. (3) plan-indsatsplan-grundvand.identifikatorer: \"no national identifier\" has no text saying so. (4) kilde-kommunale-dagsordener.identifikatorer: system-uuid not shown, finder's lowering upheld.\n\nPassed as baerer on the core, but with unsupported side statements that should be cleaned up:\n- kilde-kommunale-dagsordener.adgang: the /pdf/GetDagsorden/<uuid> \"shared system\" pattern is shown nowhere (the finder's own fetch of it returned 302, yet marked holder); \"no national collection\" also unshown.\n- kommune-alle delegation to redningsberedskaber: \"Indenrigsministeriets svar fra 2024\" attribution and year not shown.\n- min-samfundssikkerhed tilsyn kommune-alle: the history about forsvarsministeren (LBK 660/2009, 314/2017) has no evidence at all.\n- lov-vandforsyningsloven hjemmel_for kommune-alle: \"tilsyn med vandkvalitet\" not quoted.\n- lov-vandforsyningsloven implementerer_EU: \"L 102\", \"ny § 9 a\" and \"the rest via drikkevandsbekendtgoerelsen\" not shown.\n- min-miljoe ressortansvar: overstates § 1 b, which gives the energy minister rule power only for EU obligations.\n- plan-kommuneplan.identifikatorer: the date 04/03/2026 is not shown (the quoted note is dated 16/2/2026).\n- min-oekonomi ressortansvar kommunestyrelsesloven: \"BEK 514/2026\" not shown.",
+  "third": "Counts: baerer/delvist/baerer_ikke are my final view of all 62 claims (the judge had 58/4/0). The 24 third-read entries are 23 opretholdt and 1 genoprettet (a17-3227: LBK 842/2026 § 47 states that the municipal council draws up the waste plan; add that quote to the evidence). a17-1240 is opretholdt for the finder's change, but I do not uphold the judge's delvist on it. The two claims still delvist are a17-1157 and a17-1941.\n\nFix before integrating, because 'opretholdt' does not mean the new text is good as it stands:\n(1) a17-1423: the finder deleted a true sentence. The official Høringsportalen page shows the hearing, deadline 12/10-2026 and planned start 1/7-2027. Put it back in versionshistorik; only 'ad hoc' should go.\n(2) a17-3140: the new text overstates vandforsyningsloven § 1 b, which covers only rules that implement EU obligations.\n(3) a17-1239: the new text is correct but drops that connection duties decided before 1/1-2019 still exist (§§ 14 a, 14 c).\n\nNot checked: nothing was fetched. The Randers agenda pages and the L 34 introductory speech have no cached copy. git status fails in the main worktree because git-lfs is not available in the sandbox; I wrote only the dom2 file in the repo."
+ }
+}

@@ -1,0 +1,89 @@
+[
+ {
+  "emne": "Præcis dato for Trafik-, Bygge- og Boligstyrelsens skifte til Trafikstyrelsen (ca. 2021)",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-trafik-bygge-og-boligstyrelsen.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Årsagen er belagt: efter kgl. resolution af 21/1/2021 gik bygge- og boligområdet til Bolig- og Planstyrelsen, og resten af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen (årsrapport 2021). Styrelsens egne nyheder bruger det gamle navn 8/2/2021 og det nye 23/3/2021. BEK 1138/2021 retter navnet i en bekendtgørelse fra 1/7/2021. En præcis dato er ikke fundet på styrelsens side eller Retsinformation 2026-12-23; CVR-registrets navnehistorik for CVR-nr. 27186386 eller en meddelelse fra styrelsen ville afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+   "https://www.trafikstyrelsen.dk/nyheder/2021/feb/paabud-om-supplerende-sikkerhedsforanstaltninger-ved-transport-af-trailere-paa-lommevogne",
+   "https://www.trafikstyrelsen.dk/nyheder/2021/mar/forlaengelse-af-gyldighedsperioden-af-sikkerhedsraadgiverbeviser-farligt-gods",
+   "https://www.retsinformation.dk/eli/lta/2021/1138"
+  ],
+  "begrundelse": "Læste årsrapport 2021, styrelsens nyheder februar-marts 2021 og BEK 1138/2021. Ingen af dem giver datoen. Websøgning var ikke mulig."
+ },
+ {
+  "emne": "Licens/genbrugsvilkår for BL/BJ, Jernbanenævnets og Ankenævnets afgørelser; nummersystem og opdatering for Jernbanenævnets og Ankenævnets afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kun licensen er åben; nummersystem og opdatering er belagt på noderne. Der er ingen vilkårs- eller ophavsretstekst på trafikstyrelsen.dk (forside, lovliste, en BL-side), jernbanenaevnet.dk (forside, publikationsliste, Om hjemmesiden, årsberetning 2025) eller abtm.dk (forside, Om os, afgørelser, privatlivspolitik, vedtægter 2025), set 2026-12-23. Kun offentliggjorte vilkår eller et svar fra Trafikstyrelsen, Jernbanenævnet og ankenævnet kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.trafikstyrelsen.dk/lovlisteside",
+   "https://www.jernbanenaevnet.dk/om-hjemmesiden",
+   "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+   "https://www.abtm.dk/om-os",
+   "https://www.abtm.dk/afgorelser"
+  ],
+  "begrundelse": "Læste sidernes forside, om-sider, lister og vedtægter. Ingen af de tre steder offentliggør genbrugsvilkår. Websøgning var ikke mulig."
+ },
+ {
+  "emne": "Havarikommissionens hjemmel i luftfartsloven og dokumentkilde (Sagsnr. ÅÅÅÅ-NNN på havarikommissionen.dk/undersoegelsesresultater)",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-havarikommissionen",
+   "kilde-havarikommissionen-undersoegelsesresultater",
+   "lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+   "sty-havarikommissionen|udsteder|kilde-havarikommissionen-undersoegelsesresultater"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/570",
+   "https://www.retsinformation.dk/eli/lta/2023/1091"
+  ],
+  "begrundelse": "Hjemmel, dokumentkilde, sagsnumre og licens (eftertryk med kildeangivelse) står allerede på noderne. Hjemmelsfeltet og de to hjemmelskanter er leveret igen med paragrafcitater."
+ },
+ {
+  "emne": "Klagevej i alkolås-bekendtgørelsen (BEK 1523/2022), køreprøvebekendtgørelsen (BEK 617/2026 er markeret historisk) og chaufførkvalifikationsbekendtgørelsen (BEK 412/2025)",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-chauffoerkvalifikation.hjemmel",
+   "bek-chauffoerkvalifikation.dokumenttyper",
+   "bek-chauffoerkvalifikation.url",
+   "bek-chauffoerkvalifikation.identifikatorer",
+   "org-chauffoeruddannelsescentre.hjemmel",
+   "org-chauffoeruddannelsescentre.dokumenttyper",
+   "kant min-by-land-og-transport|ressortansvar|bek-chauffoerkvalifikation",
+   "kant sty-faerdselsstyrelsen|udsteder|bek-chauffoerkvalifikation",
+   "kant lov-godskoerselsloven|hjemmel_for|bek-chauffoerkvalifikation",
+   "kant lov-buskoerselsloven|hjemmel_for|bek-chauffoerkvalifikation",
+   "kant bek-chauffoerkvalifikation|hjemmel_for|org-chauffoeruddannelsescentre",
+   "kant sty-faerdselsstyrelsen|tilsyn|org-chauffoeruddannelsescentre",
+   "kant sty-faerdselsstyrelsen|klageinstans|org-chauffoeruddannelsescentre"
+  ],
+  "daekket_af": [
+   "sty-trafikstyrelsen|klageinstans|sty-faerdselsstyrelsen"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/412"
+  ],
+  "begrundelse": "Alkolås og køreprøve dækkes af den eksisterende klagekant. BEK 412/2025 § 59 er nu leveret med en samlenode for uddannelsescentrene. Bekendtgørelsen er gældende."
+ },
+ {
+  "emne": "Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK 1182/2026 træder i kraft 1. januar 2027 og ophæver BEK 169/2026; ajourføringen kan først ske da. Nye numre: RID § 18, BJ § 19, BL § 20; klage § 21 (jernbane), § 22 (Cityring, ny), § 23 (luftfart), § 24 (færdsel), § 25 (trafikselskaber), § 26 (post), § 27 (havne), § 28 (Metroselskabet og By & Havn) og § 29 (veje). § 1 siger By-, Land- og Transportministeriet. I dag gælder BEK 169/2026 med RID § 17, BJ § 18 og BL § 19, men nodens url peger allerede på BEK 1182/2026.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "https://www.retsinformation.dk/eli/lta/2026/169"
+  ],
+  "begrundelse": "Venter på datoen 1. januar 2027. Begge bekendtgørelser er læst, og de nye paragrafnumre står i beskrivelsen og i to noteforslag."
+ }
+]

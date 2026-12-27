@@ -1,0 +1,31 @@
+[
+ {
+  "hvor": "kant kilde-tris|henviser_til|bek-byggevarer-cpr2011",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.adgang",
+  "dom": "delvist",
+  "grund": "Webservices og OCES-certifikat bekræftes, men to tilslutningsmåder nævnes uden beskrivelse; API som eneste adgang er uklart."
+ },
+ {
+  "hvor": "rettelse kilde-bygningsreglementet-dk.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

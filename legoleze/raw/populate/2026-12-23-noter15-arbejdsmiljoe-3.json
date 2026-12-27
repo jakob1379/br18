@@ -1,0 +1,62 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "huller": [],
+ "rettelser": [
+  {
+   "id": "kilde-ast-amkn",
+   "felt": "url",
+   "vaerdi": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+     "citat": "Nævnets nyhedsbreve indeholder et resumé af de afgørelser, nævnet træffer. Årsberetninger Årsberetning 2025 Årsberetning 2024"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-amkn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyhedsbrevene 2022-2026 har egne HTML-sider under /naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve; årsberetning 2025 findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-3-2026",
+     "citat": "Nyhedsbrevet indeholder fire afgørelser, som Arbejdsmiljøklagenævnet traf på sit møde den 23. juni 2026."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Nyhedsbreve 2022 Nyhedsbrev 1/2022 Nyhedsbrev 2/2022 Nyhedsbrev 3/2022"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Titel Arbejdsmiljøklagenævnet Undertitel Årsberetning 2025 August 2026 Ankestyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-arbejdstilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "at.dk har HTML-sider og PDF-filer. Der er ikke fundet nogen API.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/",
+     "citat": "Sikre og sunde arbejdsliv for alle"
+    },
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Mål- og resultatplanen er gældende fra 1. januar 2026 til og med 31. december 2026."
+    }
+   ]
+  }
+ ],
+ "noter": ""
+}

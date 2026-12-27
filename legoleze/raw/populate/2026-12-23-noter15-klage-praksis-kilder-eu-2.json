@@ -1,0 +1,55 @@
+{
+ "omraade": "klage-praksis-kilder-eu",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-konkurrenceloven",
+   "type": "hjemmel_for",
+   "to": "naevn-konkurrenceankenaevnet",
+   "beskrivelse": "Konkurrencelovens § 19, stk. 1, lader afgørelser efter de dér nævnte bestemmelser påklage til Konkurrenceankenævnet, og § 21, stk. 1, fastsætter nævnets sammensætning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "§ 16 a, stk. 3 og 4, kan påklages til Konkurrenceankenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "Konkurrenceankenævnet består af en formand, der skal være højesteretsdommer, og fire andre medlemmer"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "cirk-retsinformation-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "En hjemmelsbestemmelse er ikke fundet. Civilstyrelsen henviser til cirkulæret for de nærmere regler om indlæggelse og ajourføring af afgørelser i Retsinformation og om anonymisering af afgørelser med personoplysninger.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/konkrete-afgoerelser-i-retsinformation",
+     "citat": "De nærmere regler om indlæggelse og ajourføring af afgørelser i Retsinformation findes i: Cirkulære nr. 85 af 8. juli 1988 om indlæggelse af afgørelser i Retsinformation"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/konkrete-afgoerelser-i-retsinformation",
+     "citat": "og reglerne i cirkulære nr. 85 af 8. juli 1988 om indlæggelse af afgørelser i Retsinformation. Anonymisering består bl.a. i at undlade at angive personnavne"
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Myndighedsguiden består af overblik, der vises som tekst på websider på ombudsmanden.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+     "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål, som erfaringsmæssigt giver anledning til problemer."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m149: procesbevillingsnaevnet.dk (http) videresender til domstol.dk/procesbevillingsnaevnet, som svarede 403."
+}

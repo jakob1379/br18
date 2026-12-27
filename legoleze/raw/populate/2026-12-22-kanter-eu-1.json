@@ -1,0 +1,92 @@
+{
+ "omraade": "eu",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "eu-reg-2011-305",
+   "beskrivelse": "BR18 § 459 henviser til harmoniserede standarder under byggevareforordningen, dvs. forordning (EU) nr. 305/2011.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "som endnu ikke er blevet omfattet af en harmoniseret standard under byggevareforordningen eller en europæisk teknisk vurdering"
+    },
+    {
+     "url": "https://www.sbst.dk/byggeri/byggevarer/byggevareforordningen",
+     "citat": "Byggevareforordningen (EU no. 305/2011) - som sætter rammen for markedsføring af byggevarer på det indre marked"
+    }
+   ]
+  },
+  {
+   "from": "eu-dir-2024-1788",
+   "type": "henviser_til",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Direktiv (EU) 2024/1788 ændrer direktiv (EU) 2023/1791 (og ophæver direktiv 2009/73/EF), jf. direktivets titel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1459",
+     "citat": "direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint, om ændring af direktiv (EU) 2023/1791 og om ophævelse af direktiv 2009/73/EF"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2005-36",
+   "beskrivelse": "Autorisationslovens § 12 giver hjemmel til regler om emner, der er nødvendige for at opfylde Danmarks forpligtelser efter direktiv 2005/36/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "emner, som er nødvendige for at opfylde Danmarks EU-retlige forpligtelser på de områder, der er omfattet af autorisationskrav i medfør af denne lov og regler fastsat i medfør af denne lov i henhold til Europa-Parlamentets og Rådets direktiv 2005/36/EF"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "Gassikkerhedslovens § 31, stk. 3, bemyndiger erhvervsministeren til at fastsætte regler om bødestraf for overtrædelse af forordning (EU) 2016/426.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1991-271",
+   "beskrivelse": "Spildevandsbekendtgørelsen (BEK 1446/2025), udstedt i medfør af miljøbeskyttelsesloven, gennemfører dele af direktiv 91/271/EØF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/271/EØF af 21. maj 1991 om rensning af byspildevand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "I medfør af § 7, stk. 1, nr. 1-3, 5 og 8-9, § 7 a, stk. 1, § 16, § 18, stk. 1, § 19, stk. 4 og 5, § 27, stk. 3, § 29, § 32, stk. 5, § 67, § 73, stk. 1 og 3, § 79 b, stk. 1, nr. 3, 4, 6 og 13, § 79 c, stk. 2, § 80, stk. 1 og 2, § 83, stk. 3, § 88, stk. 1, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2002-49",
+   "beskrivelse": "Støjbekendtgørelsen (BEK 2092/2021), udstedt i medfør af miljøbeskyttelseslovens § 14 a, gennemfører direktiv 2002/49/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2002/49/EF af 25. juni 2002 om vurdering og styring af ekstern støj"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+     "citat": "I medfør af § 14 a i lov om miljøbeskyttelse"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Byspildevandsdirektivet 91/271 er omarbejdet ved direktiv (EU) 2024/3019 (ophævelsesdato ikke efterprøvet her). BEK 239/2018 om gasmateriel henviser til § 5, stk. 4, i den gamle gassikkerhedslov; gældende LBK 257/2026 synes ikke at have bestemmelsen, så bek-ens hjemmel bør efterprøves. bek-br18 har hjemmelstekst og url til den oprindelige BEK 1399/2019, som har mange senere ændringer (senest BEK 1228/2026)."
+}

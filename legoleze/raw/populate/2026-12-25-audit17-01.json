@@ -1,0 +1,1298 @@
+{
+ "omraade": "audit17-01",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kommune-alle",
+   "type": "delegation",
+   "to": "kommune-redningsberedskaber",
+   "beskrivelse": "Kommunalbestyrelserne kan samordne redningsberedskabet med en fælles beredskabskommission (beredskabslovens § 10). Kompetencen overføres i en vedtægt efter kommunestyrelseslovens § 60, som godkendes af Ankestyrelsen (undtagen § 60 a-fællesskaber). Skal fællesskabet optræde på en kommunes vegne, skal selve kompetencen overføres efter § 60. Vedtagelsen af planen for risikobaseret dimensionering kan delegeres til den fælles beredskabskommission (BEK 1211/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "To eller flere kommunalbestyrelser kan samordne deres redningsberedskab."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Kommuner, der samordner deres redningsberedskab, skal nedsætte en fælles beredskabskommission til at varetage de opgaver vedrørende redningsberedskabet, som kommunalbestyrelserne henlægger til denne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Samordning af kommuners redningsberedskab er omfattet af § 60 i lov om kommunernes styrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Aftaler om samarbejde mellem kommuner, som vil medføre indskrænkning i de enkelte deltagende kommunalbestyrelsers beføjelser efter denne lov, kræver, medmindre andet særligt er hjemlet i lovgivningen, godkendelse fra Ankestyrelsen, jf. dog § 60 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/199770",
+     "citat": "Hvis et kommunalt fællesskab skal optræde på en kommunes vegne, må det ske ved en overførsel af selve kompetencen i overensstemmelse med kommunestyrelseslovens § 60."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "I et samordnet redningsberedskab kan de deltagende kommunalbestyrelser efter beredskabslovens § 14, stk. 2, henlægge kompetencen til at godkende planen til den fælles beredskabskommission"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "org-almene-boligorganisationer",
+   "beskrivelse": "Almenboligloven § 164 (LBK 207/2026) og driftsbekendtgørelsen kap. 21: tilsyn, påbud, forretningsfører og styringsdialog",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Kommunalbestyrelsen fører tilsyn med de almene boligorganisationer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Kommunalbestyrelsen kan meddele de påbud, som skønnes nødvendige for at sikre en forsvarlig drift"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Tilsyn med boligorganisationen og den selvejende institution føres af kommunalbestyrelsen i den kommune"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Ministerens eget tilsyn efter kommunestyrelseslovens kapitel VII (§§ 52-56, bl.a. § 53 om ministerens behandling af lovlighedsspørgsmål); det løbende tilsyn føres af Ankestyrelsen (§ 47). Indenrigsområdet blev 3/6/2026 overført fra Indenrigs- og Sundhedsministeriet til Økonomi- og Indenrigsministeriet; lovteksten nævner derfor stadig indenrigs- og sundhedsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Indenrigs- og sundhedsministeren kan af egen drift tage spørgsmål om lovligheden af kommunale dispositioner eller undladelser, som Ankestyrelsen har udtalt sig om efter § 50, op til behandling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigs"
+    },
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Kommuner og regioners styrelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "BEK nr 514 af 08/06/2026"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Beredskabslovens § 4, stk. 2: ministeren for samfundssikkerhed og beredskab fører tilsyn med det kommunale redningsberedskab og kan fastsætte nærmere regler. Bestemmelsen gav tidligere forsvarsministeren denne rolle (LBK 660/2009 og 314/2017).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Ministeren for samfundssikkerhed og beredskab fører tilsyn med det kommunale redningsberedskab."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/314",
+     "citat": "Forsvarsministeren fører tilsyn med det kommunale redningsberedskab"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/660",
+     "citat": "Forsvarsministeren fører tilsyn med det kommunale redningsberedskab"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "kilde-dma",
+   "beskrivelse": "Kommuner offentliggør tilsynsrapporter og godkendelser i DMA",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "De seneste tilsynsrapporter for virksomheder/landbrug er offentligt tilgængelige"
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøgodkendelser, revurderinger og miljøtilsyn offentliggøres på Miljøstyrelsens hjemmeside Digital Miljø Administration (DMA)."
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+     "citat": "Miljøtilsynene omfatter de virksomheder og husdyrbrug i Ringkøbing-Skjern Kommune"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "kilde-kommunale-dagsordener",
+   "beskrivelse": "Kommunerne offentliggør dagsordener og referater (HTML/PDF)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+     "citat": "Referat for Teknik- og Miljøudvalget møde d. 10.06.2024, 15:00"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "kilde-plandata",
+   "beskrivelse": "Indberetter planer; retter fejl inden 10 arbejdsdage (BEK 508/2025 § 5)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Kommunalbestyrelsen skal indberette de i § 2, stk. 1, nr. 1-9, nævnte planer, afgørelser og beslutninger m.v. digitalt i Plandata.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Kommunalbestyrelsen skal korrigere oplysningerne senest 10 arbejdsdage efter, at kommunalbestyrelsen har afgivet udtalelse efter stk. 1 eller i øvrigt er blevet bekendt med, at oplysningerne ikke er registreret korrekt."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-affaldsplan",
+   "beskrivelse": "Affaldsplan 2025-2036",
+   "belaeg": [
+    {
+     "url": "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Milj%C3%B8screening%20affaldsplan%202025-3036.pdf",
+     "citat": "Sønderborg Kommune træffer hermed afgørelse efter miljøvurderingslovens § 10 om at kommunens Affaldsplan 2025-2036 ikke kan forventes at have væsentlig indvirkning på miljøet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "§ 47. Kommunalbestyrelsen udarbejder en plan for håndteringen af affald i kommunen"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-indsatsplan-grundvand",
+   "beskrivelse": "Kommunen, som indsatsområdet hører til, udarbejder og håndhæver planen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "For hvert af de udpegede indsatsområder, jf. § 11 a, stk. 1, nr. 5, skal kommunalbestyrelsen vedtage en indsatsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen gennemfører indsatsplaner, som den har vedtaget efter § 13 og § 13 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen lægger ved afgørelse af sager de retningslinjer til grund, der er givet i en indsatsplan vedtaget efter § 13."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-klimatilpasning",
+   "beskrivelse": "Udpegning af fareområder i kommuneplanen (nye regler fra 1/1/2027)",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+     "citat": "Den 1. januar 2027 træder nye regler i kraft om kommunernes fysiske planlægning i områder, der kan blive udsat for oversvømmelse eller erosion."
+    },
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+     "citat": "Udpegning af fareområder i kommuneplanen i praksis"
+    },
+    {
+     "url": "https://klimatilpasning.dk/kommuner-og-forsyning/sektorer/planlaegning",
+     "citat": "Kommuneplaner skal indeholde udpegninger af områder, der kan blive udsat for oversvømmelse og erosion."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-kommuneplan",
+   "beskrivelse": "Kommunalbestyrelsen vedtager kommuneplan og tillæg (fx digital Kommuneplan 2024)",
+   "belaeg": [
+    {
+     "url": "https://kp24.kk.dk/",
+     "citat": "Københavns Kommuneplan 2024 blev vedtaget den 12. december 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "For hver kommune skal der foreligge en kommuneplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe forslag til ændringer af kommuneplanen, der ikke er truffet beslutning om i en strategi"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-lokalplan",
+   "beskrivelse": "Kommunalbestyrelsen vedtager lokalplaner og indberetter dem til Plandata",
+   "belaeg": [
+    {
+     "url": "https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf",
+     "citat": "Indtil lokalplanforslaget er endeligt vedtaget af Kommunalbestyrelsen, gælder der midlertidige retsvirkninger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Kommunalbestyrelsen skal indberette de i § 2, stk. 1, nr. 1-9, nævnte planer, afgørelser og beslutninger m.v. digitalt i Plandata.dk."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-risikobaseret-dimensionering",
+   "beskrivelse": "Vedtages af kommunalbestyrelsen eller den fælles beredskabskommission",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+     "citat": "Planen for det kommunale redningsberedskab skal efter vedtagelse i kommunalbestyrelsen eller den fælles beredskabskommission"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-risikostyringsplaner",
+   "beskrivelse": "Kommuner i risikoområder (fx Randers, Greve)",
+   "belaeg": [
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027",
+     "citat": "Plantrin 3: Udarbejdelse af risikostyringsplaner for de udpegede risikoområder (2026-2027). Udføres af de udpegede kommuner."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-spildevandsplan",
+   "beskrivelse": "Kommunalbestyrelsen vedtager spildevandsplan og tillæg",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Kommunalbestyrelsen udarbejder en plan for bortskaffelse af spildevand i kommunen"
+    },
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "Når spildevandsplanen er vedtaget af kommunalbestyrelsen, offentliggøres den endelige plan"
+    },
+    {
+     "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+     "citat": "enten ved en generel revision af den eksisterende spildevandsplan eller tillæg til den eksisterende spildevandsplan"
+    },
+    {
+     "url": "https://vardekommune.dk/wp-content/uploads/2022/02/Tillaeg-5-Kommuneplan-Endelig-godkendt-den-2.-november-2021.pdf",
+     "citat": "Byrådet har endelig godkendt tillæg 5 til Spildevandsplan på mødet den 2. november 2021."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-vandforsyningsplan",
+   "beskrivelse": "Kommunalbestyrelsen vedtager vandforsyningsplanen. Eksempler: Langeland 2025-2037, Norddjurs 2024-2034 og Samsø 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen udarbejder planer for, hvorledes vandforsyningen skal tilrettelægges"
+    },
+    {
+     "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+     "citat": "Planen er endelig godkendt: den 15 september 2025"
+    },
+    {
+     "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+     "citat": "Forslag til Vandforsyningsplan 2025-2037"
+    },
+    {
+     "url": "https://norddjurs.cowiplan.dk/media/3455/vandforsyningsplan-2024-2034.pdf",
+     "citat": "Vandforsyningsplan 2024 - 2034"
+    },
+    {
+     "url": "https://samsoe.dk/p/Regulativer%20Teknik%20og%20Miljoe/Vandforsyningsplan-2024_WT.pdf",
+     "citat": "Samsø Kommune Vandforsyningsplan 2024"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "plan-varmeplanlaegning",
+   "beskrivelse": "Kommunalbestyrelserne er varmeplan- og godkendelsesmyndighed (projektbekendtgørelsen, BEK 1091/2025, kap. 2-4); Energistyrelsen kan i særlige tilfælde selv træffe afgørelse om projektgodkendelse. Eksempler: Skanderborg (januar 2026) og Faxe (2024).",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/media/2257/download",
+     "citat": "Kommunerne er varmeplan- og godkendelsesmyndighed i Danmark."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Kapitel 2 Den kommunale varmeplanlægning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Kapitel 3 Kommunalbestyrelsens godkendelse af projekter for kollektive varmeforsyningsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Energistyrelsen kan i særlige tilfælde beslutte, at afgørelse om projektgodkendelse træffes af Energistyrelsen i stedet for af kommunalbestyrelsen."
+    },
+    {
+     "url": "https://www.skanderborg.dk/Files/Files/hoeringer-afgoerelser-tilladelser/2026/01-januar/Endelig%20godkendelse%20af%20varmeprojekt%20storre%20kedel%20Inge%20Lehmanns%20Vej.pdf",
+     "citat": "Endelig godkendelse af Projektforslag (varmeprojekt) for Større elkedel på Inge Lehmanns Vej i Hørning Dato 9. januar 2026"
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/2024-12/Projektgodkendelse%20Faxe%20Syd.pdf",
+     "citat": "Dato: 5. december 2024"
+    },
+    {
+     "url": "https://www.faxekommune.dk/sites/default/files/2024-12/Projektgodkendelse%20Faxe%20Syd.pdf",
+     "citat": "Hermed meddeles godkendelse af projektforslag for Faxe Syd."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "reg-affaldsregulativer",
+   "beskrivelse": "Regulativer for husholdnings- og erhvervsaffald samt gebyrblad",
+   "belaeg": [
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Således vedtaget af kommunalbestyrelsen den 27-04-2026."
+    },
+    {
+     "url": "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+     "citat": "Kommunalbestyrelsen vedtager efter affaldsaktørbekendtgørelsen én gang årligt et gebyrblad"
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-07/REGULATIV%20FOR%20ERHVERVSAFFALD%2001-07-2026.pdf",
+     "citat": "Således vedtaget af kommunalbestyrelsen den 18-06-2026."
+    },
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-07/REGULATIV%20FOR%20ERHVERVSAFFALD%2001-07-2026.pdf",
+     "citat": "Regulativ for Erhvervsaffald for København kommune"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "udsteder",
+   "to": "reg-byggesagsgebyr",
+   "beskrivelse": "Kommunalbestyrelsen fastsætter timepris og gebyrinstruks",
+   "belaeg": [
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Kommunen skal fastsætte sin timepris under hensyntagen til de almindelige regler for gebyropkrævning"
+    },
+    {
+     "url": "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf",
+     "citat": "Til brug for opkrævningen har forvaltningen udarbejdet nærværende instruks"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Opkræver en kommunalbestyrelse gebyrer for behandlingen af ansøgninger i henhold til denne lov, kan kommunalbestyrelsen opgøre gebyrerne efter tidsforbrug eller opkræve et mindre, fast gebyr."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "tilsyn",
+   "to": "kommune-redningsberedskaber",
+   "beskrivelse": "Beredskabsloven § 4, stk. 2 (LBK 1741/2025): ministeren for samfundssikkerhed og beredskab fører tilsyn med det kommunale redningsberedskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Ministeren for samfundssikkerhed og beredskab fører tilsyn med det kommunale redningsberedskab."
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "kilde-kommunale-dagsordener",
+   "beskrivelse": "§ 8, stk. 7: offentliggørelse af sagsliste og beslutningsprotokol for kommunalbestyrelsens møder; § 20, stk. 7: offentliggørelse af sagslisten for udvalgenes møder",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på udvalgenes møder, skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Grundlaget for kommunalbestyrelsens styrelse, mødeoffentlighed (§ 8, stk. 7) og tilsynet (kap. VI).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Kommunernes anliggender styres af kommunalbestyrelser, der vælges efter reglerne i lov om kommunale og regionale valg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "kommune-redningsberedskaber",
+   "beskrivelse": "Kommunestyrelseslovens § 60: samordning af kommuners redningsberedskab er et kommunalt fællesskab, hvis vedtægt godkendes af Ankestyrelsen (§ 60 a undtager små fællesskaber fra 1/7/2018).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Samordning af kommuners redningsberedskab er omfattet af § 60 i lov om kommunernes styrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Aftaler om samarbejde mellem kommuner, som vil medføre indskrænkning i de enkelte deltagende kommunalbestyrelsers beføjelser efter denne lov, kræver, medmindre andet særligt er hjemlet i lovgivningen, godkendelse fra Ankestyrelsen, jf. dog § 60 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/144",
+     "citat": "Loven træder i kraft den 1. juli 2018"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-kommunestyrelsesloven",
+   "beskrivelse": "Indenrigsområdet, herunder kommunernes styrelse, blev 3/6/2026 overført til Økonomi- og Indenrigsministeriet (kgl. res. 3/6/2026, BEK 514/2026). Tidligere ressort: Indenrigs- og Boligministeriet (21/1/2021–15/12/2022) og derefter Indenrigs- og Sundhedsministeriet (15/12/2022–3/6/2026), som nu hedder Sundheds- og Kirkeministeriet. LBK 13/2026 nævner derfor stadig indenrigs- og sundhedsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigs"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "Det hidtidige Indenrigs- og Boligministerium nedlægges, og de til dette ministerium hørende forretninger overføres til Sundhedsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "Betegnelsen for Sundhedsministeriet ændres til Indenrigs- og Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Kommuner og regioners styrelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "BEK nr 514 af 08/06/2026"
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "henviser_til",
+   "to": "lov-vejloven",
+   "beskrivelse": "§ 50 (kap. 11): taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og tilbageførsel efter § 46. De afgør også berettigelsen af krav efter §§ 47 A, 48 og 49. Efter § 47, stk. 3, finder vejlovens §§ 99-102 tilsvarende anvendelse ved ekspropriationens gennemførelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og for tilbageførsel efter § 46. Disse myndigheder afgør endvidere spørgsmål om berettigelsen af krav efter §§ 47 A, 48 og 49."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Ved ekspropriationens gennemførelse finder bestemmelserne i lov om offentlige veje §§ 99 - 102 tilsvarende anvendelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "kilde-plandata",
+   "beskrivelse": "§ 54 b, stk. 1: det digitale planregister",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Ministeren for byer og landdistrikter opretter et landsdækkende digitalt register, der skal indeholde oplysninger om planer, der er tilvejebragt efter denne lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plan- og Landdistriktsstyrelsen fører Plandata.dk"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "plan-klimatilpasning",
+   "beskrivelse": "Gældende planlovsregler om forebyggelse af skader ved oversvømmelse eller erosion i kommuneplanlægningen, indført ved L 86 (2017-18). Den 1. januar 2027 træder ifølge Plan- og Landdistriktsstyrelsen nye regler i kraft om kommunernes fysiske planlægning i områder, der kan blive udsat for oversvømmelse eller erosion; de gælder ikke før.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "udpegning af områder, der kan blive udsat for oversvømmelse eller erosion, og for etablering af afværgeforanstaltninger til sikring mod oversvømmelse eller erosion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201712L00086",
+     "citat": "Forslag til Lov om ændring af lov om planlægning (Forebyggelse af skader ved oversvømmelse eller erosion og mulighed for at etablere kystbeskyttelsesanlæg uden tilvejebringelse af en lokalplan)"
+    },
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+     "citat": "Den 1. januar 2027 træder nye regler i kraft om kommunernes fysiske planlægning i områder, der kan blive udsat for oversvømmelse eller erosion."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "plan-kommuneplan",
+   "beskrivelse": "Planloven kap. 4 'Kommuneplanlægning' (§ 11 ff.), planstrategien efter § 23 a og tilvejebringelsen efter kap. 6 (§ 22 ff.)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "For hver kommune skal der foreligge en kommuneplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen skal inden udgangen af den første halvdel af den kommunale valgperiode offentliggøre en strategi for kommuneplanlægningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe forslag til ændringer af kommuneplanen, der ikke er truffet beslutning om i en strategi"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "plan-lokalplan",
+   "beskrivelse": "Planloven kap. 5; foreløbige retsvirkninger § 17, dispensation § 19",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan dispensere fra bestemmelser i en lokalplan"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-planloven",
+   "beskrivelse": "Planområdet blev 3/6/2026 overført fra det nedlagte By-, Land- og Kirkeministerium til By-, Land- og Transportministeriet. Før da lå det i By-, Land- og Kirkeministeriet (15/12/2022–3/6/2026), i Indenrigs- og Boligministeriet (2021–2022) og i Erhvervsministeriet (fra 2015). Ministerskifte i oktober 2026: Karina Lorentzen Dehnhardt afløste Signe Munk; ressortet er uændret.",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "lov om planlægning (planloven), samt sager vedrørende landdistrikter"
+    },
+    {
+     "url": "https://stm.dk/presse/pressemeddelelser/2026/aendringer-i-regeringen/",
+     "citat": "Statsministeren vil derfor indstille til Hans Majestæt Kongen, at medlem af Folketinget Karina Lorentzen Dehnhardt udnævnes til by-, land- og transportminister."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "ressortomlægning i 2015, hvor lov om planlægning blev overført til Erhvervs- og Vækstministeriet, nu Erhvervsministeriet"
+    },
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "By-, land- og transportminister Karina Lorentzen Dehnhardt"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Indvindingstilladelser, vandforsyningsplaner, indsatsplaner og tilsyn med vandkvalitet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen meddeler tilladelse til vandindvinding"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen udarbejder planer for, hvorledes vandforsyningen skal tilrettelægges"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "For hvert af de udpegede indsatsområder, jf. § 11 a, stk. 1, nr. 5, skal kommunalbestyrelsen vedtage en indsatsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "§ 60. Kommunalbestyrelsen fører tilsyn med kvaliteten af vandet i vandforsyningssystemer"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "plan-indsatsplan-grundvand",
+   "beskrivelse": "§§ 13-13 c: § 13 giver pligt til indsatsplan for de udpegede indsatsområder, og efter § 13 b kræver vedtagelse enighed mellem de berørte kommuner; kan de ikke blive enige, forelægger de sagen for miljøministeren, som træffer afgørelse (§ 13 b, stk. 4, som ændret ved lov nr. 1761 af 29/12/2025). De nærmere regler står i BEK nr. 1106/2024 om indsatsplaner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "For hvert af de udpegede indsatsområder, jf. § 11 a, stk. 1, nr. 5, skal kommunalbestyrelsen vedtage en indsatsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Forslaget kan herefter først vedtages, når der er opnået enighed mellem parterne om de nødvendige ændringer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1761",
+     "citat": "Såfremt der ikke kan opnås enighed blandt de berørte kommunalbestyrelser om den nærmere udformning af indsatsplanen for kommunen, skal kommunalbestyrelserne forelægge sagen for miljøministeren, som herefter træffer afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1761",
+     "citat": "Loven træder i kraft den 1. januar 2026, jf. dog stk. 2 og 3."
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "plan-vandforsyningsplan",
+   "beskrivelse": "§§ 14 og 14 a (LBK nr. 1149 af 28/10/2024) samt bekendtgørelse om vandforsyningsplanlægning (BEK 831/2016)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Kommunalbestyrelsen udarbejder planer for, hvorledes vandforsyningen skal tilrettelægges"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "En vandforsyningsplan må ikke stride mod regler udstedt i medfør af lov om vandplanlægning, kommuneplanlægning, forudsætninger fastsat efter § 16, stk. 2, eller en indsatsplan efter § 13."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/831",
+     "citat": "Bekendtgørelse om vandforsyningsplanlægning"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2020-2184",
+   "beskrivelse": "Vandforsyningsloven blev ændret ved lov nr. 412 af april 2024 (L 102, 2023-24, fremsat 6/2/2024 af miljøministeren), der gennemfører dele af drikkevandsdirektivet (EU) 2020/2184. Det gælder bl.a. den risikobaserede tilgang og hygiejnekrav til materialer i kontakt med drikkevand, og der blev indsat en ny § 9 a om indberetning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020 om kvaliteten af drikkevand (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/412",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2020/2184 af 16. december 2020 om kvaliteten af drikkevand (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202312L00102",
+     "citat": "Fremsat den 6. februar 2024 af miljøministeren (Magnus Heunicke)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/412",
+     "citat": "§ 9 a. Miljøministeren kan fastsætte regler om, at andre offentlige myndigheder og institutioner, vandforsyninger og laboratorier skal indberette oplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/412",
+     "citat": "herunder risikobaseret tilgang til vandsikkerhed, minimumskrav til hygiejne for materialer, der kommer i kontakt med drikkevand"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-vandforsyningsloven",
+   "beskrivelse": "Drikkevand og grundvandsbeskyttelse ligger under Miljøministeriet. Kompetencen er delt med Klima-, Energi- og Forsyningsministeriet: for EU-forpligtelser, der vedrører den del af vandforsyningslovens område, som hører under klima-, energi- og forsyningsministeren, er det denne minister, der kan fastsætte regler (§ 1 b).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/625",
+     "citat": "Bekendtgørelse om udpegning af drikkevandsressourcer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "For forpligtelser, der vedrører den del af lovens område, der er omfattet af klima-, energi- og forsyningsministerens kompetence, er det dog klima-, energi- og forsyningsministeren, der kan fastsætte regler."
+    }
+   ]
+  },
+  {
+   "from": "plan-indsatsplan-grundvand",
+   "type": "henviser_til",
+   "to": "plan-vandforsyningsplan",
+   "beskrivelse": "En frivillig indsatsplan efter vandforsyningslovens § 13 a må ikke stride mod regler fastsat i medfør af lov om vandplanlægning, vandforsyningsplanen eller indsatsplaner vedtaget efter § 13 (§ 13 a, stk. 2). Omvendt må vandforsyningsplanen ikke stride mod en indsatsplan efter § 13 (§ 14 a).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "En indsatsplan efter stk. 1 må ikke stride mod regler fastsat i medfør af lov om vandplanlægning, vandforsyningsplanen eller indsatsplaner vedtaget efter § 13."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "En vandforsyningsplan må ikke stride mod regler udstedt i medfør af lov om vandplanlægning, kommuneplanlægning, forudsætninger fastsat efter § 16, stk. 2, eller en indsatsplan efter § 13."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-kommunale-dagsordener",
+   "felt": "hjemmel",
+   "tekst": "Kommunestyrelseslovens § 8, stk. 7 (sagsliste og udskrift af beslutningsprotokollen for kommunalbestyrelsens møder offentliggøres så vidt muligt under hensyn til tavshedspligt) og § 20, stk. 7 (sagslisten for udvalgenes møder). Lov nr. 1515 af 27/12/2009 ændrede kravet om fremlæggelse et eller flere steder i kommunen til et krav om offentliggørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på kommunalbestyrelsens møde, samt en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Stk. 7. En fortegnelse over de sager, der vil komme til behandling på udvalgenes møder, skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1515",
+     "citat": "I § 8, stk. 6, og § 20, stk. 7, ændres »være fremlagt et eller flere steder i kommunen« til: »offentliggøres«."
+    }
+   ]
+  },
+  {
+   "id": "kilde-kommunale-dagsordener",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dagsorden",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "referat/beslutningsprotokol",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "bilag (planforslag, høringsnotater, regulativudkast)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+     "citat": "Referat for Teknik- og Miljøudvalget møde d. 10.06.2024, 15:00"
+    },
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+     "citat": "Bilag 2 Forslag til lokalplan Aldersrogade Øst"
+    },
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Teknik-%20og%20Milj%C3%B8udvalget/m%C3%B8de-10062024/referat",
+     "citat": "Bilag 2 Forslag til Regulativ for erhvervsaffald - med ændringsmarkeringer Bilag 3 Høringsliste og høringssvar Bilag 4 Høringsnotat"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "en dagsorden og det fornødne materiale"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kommunale-dagsordener",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Eksempler på adresser: edagsorden.regionh.dk/cms/HtmlPublication-<nr>/enclosures/<n>.pdf (Region Hovedstaden), <kommune>.dk/Dagsordener/<Udvalg>(<år>)/<dato>/Dagsorden(ID<n>)/Bilag/… (Frederikssund) og kk.dk/dagsordener-og-referater/<udvalg>/møde-<ddmmåååå>/referat/punkt-<n> (HTML, København).",
+   "belaeg": [
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-8817/enclosures/3.pdf",
+     "citat": "Anbefaling om ændring af råstofloven i forbindelse med sundhedsstrukturreformen"
+    },
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-13062001/referat/punkt-31",
+     "citat": "BESLUTNINGSPROTOKOL fra ordinært møde onsdag den 13. juni 2001"
+    },
+    {
+     "url": "https://www.frederikssund.dk/Dagsordener/Byraadet(2024)/18-12-2024/Dagsorden(ID4453)/Bilag/Punkt_214_Bilag_3_FBBR_RBD25_hoveddokument.pdf",
+     "citat": "RBD25 PLAN FOR RISIKOBASERET DIMENSIONERING"
+    }
+   ]
+  },
+  {
+   "id": "kommune-alle",
+   "felt": "hjemmel",
+   "tekst": "Grundloven § 82: »Kommunernes ret til under statens tilsyn selvstændigt at styre deres anliggender ordnes ved lov.« Den almindelige styrelseslov er kommunestyrelsesloven (LBK nr. 13 af 05/01/2026). Sektorlovene tillægger kommunalbestyrelsen myndighedsopgaver, fx planloven, byggeloven, miljøbeskyttelsesloven, beredskabsloven og varmeforsyningsloven (LBK nr. 465 af 07/05/2026; varmeplanlægning og projektgodkendelse efter projektbekendtgørelsen). Adgangen til at pålægge ny tilslutningspligt blev ophævet ved lov nr. 1712 af 27. december 2018; tilslutningspligt, som kommunalbestyrelsen har besluttet inden den 1. januar 2019, er fortsat reguleret i varmeforsyningsloven (§ 14 a).",
+   "belaeg": [
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "§ 82. Kommunernes ret til under statens tilsyn selvstændigt at styre deres anliggender ordnes ved lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Herved bekendtgøres lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 69 af 23. januar 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Kommunalbestyrelsen er bygningsmyndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Kommunalbestyrelsen fører generelt tilsyn med, at loven og de regler, der er fastsat med hjemmel i loven, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Det kommunale redningsberedskab hører under kommunalbestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Kommunalbestyrelsen godkender projekter for etablering af nye kollektive varmeforsyningsanlæg eller udførelsen af større ændringer i eksisterende anlæg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Lov nr. 1712 af 27. december 2018 (Ophævelse af adgangen til at pålægge ny tilslutningspligt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "fastsætte regler om tilslutningspligt, herunder om dispensation, når tilslutningspligten er besluttet af kommunalbestyrelsen inden den 1. januar 2019"
+    }
+   ]
+  },
+  {
+   "id": "kommune-alle",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelserne ligger spredt som PDF-dagsordensbilag på 98 kommunale domæner. Godkendte varmeprojekter skal registreres i Plandata.dk (jf. ændringen af projektbekendtgørelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.svendborg.dk/media/kq5ev1ff/godkendelse-af-projektforslag.pdf",
+     "citat": "Godkendelse af projektforslag Annullering af projektforslag for fjernvarmeforsyning af Lundeborg."
+    },
+    {
+     "url": "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-13062001/referat/punkt-31",
+     "citat": "BESLUTNINGSPROTOKOL fra ordinært møde onsdag den 13. juni 2001"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Indberetningen skal ske digitalt på adressen http://plandata.dk"
+    }
+   ]
+  },
+  {
+   "id": "kommune-alle",
+   "felt": "identifikatorer",
+   "andet": "Kommunekode: 3-cifret kode for hver af de 98 kommuner. Koden registreres som del af bopælsadressen i CPR og anvendes af Danmarks Statistik og i DAGI (med fire cifre) og Plandata. Christiansø har særkoden 411 uden at være en kommune. eHealth-værdisættene bruger kodesystemet danmarksadresser.dk/kommunekode som autoritativ liste.",
+   "belaeg": [
+    {
+     "url": "https://www.dst.dk/da/Statistik/dokumentation/Times/Bilstoette/KOM",
+     "citat": "Kommunekoden er en del af folkeregisteradressen i CPR."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/dokumentation/Times/Bilstoette/KOM",
+     "citat": "Med kommunalreformen pr. 1. jan. 2007 blev de 271 kommuner slået sammen til 98 nye storkommuner."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/dokumentation/Times/hjemmesygepleje/kom",
+     "citat": "Personer på Christiansø er registreret med kommunekode 411. Øen ejes af forsvarsministeriet og er ikke en egentlig kommune."
+    },
+    {
+     "url": "https://sdfe.dk/media/2919047/dagi_objektspecifikation_20_public.pdf",
+     "citat": "4-cifret CPR-kode jf"
+    },
+    {
+     "url": "https://docs.ehealth.sundhed.dk/v1.0.0/ig/ValueSet-municipality-codes.html",
+     "citat": "Include all codes defined in http://danmarksadresser.dk/kommunekode"
+    }
+   ]
+  },
+  {
+   "id": "kommune-alle",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1: love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Det omfatter kommunale afgørelser, regulativer og vedtagne planer. Efter stk. 2 kan selvstændige bidrag i aktstykkerne (fx konsulentrapporter, kort og fotos i lokalplaner) dog være beskyttet; de må gengives i forbindelse med aktstykket, og retten til videre udnyttelse afhænger af de i øvrigt gældende regler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Sådanne værker må dog gengives i forbindelse med aktstykket. Retten til videre udnyttelse afhænger af de i øvrigt gældende regler."
+    }
+   ]
+  },
+  {
+   "id": "kommune-redningsberedskaber",
+   "felt": "hjemmel",
+   "tekst": "Beredskabslovens § 10: to eller flere kommunalbestyrelser kan samordne redningsberedskabet og skal nedsætte en fælles beredskabskommission til de opgaver, der henlægges til den. Samordningen er omfattet af kommunestyrelseslovens § 60, og vedtægten skal godkendes af Ankestyrelsen (før 2017/2019 Statsforvaltningen), medmindre fællesskabet er omfattet af § 60 a om små fællesskaber (fra 1/7/2018). Fællesskabet kan kun løse opgaver for medlemskommunerne, hvis kompetencen er overført i vedtægten efter § 60.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "To eller flere kommunalbestyrelser kan samordne deres redningsberedskab."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Kommuner, der samordner deres redningsberedskab, skal nedsætte en fælles beredskabskommission til at varetage de opgaver vedrørende redningsberedskabet, som kommunalbestyrelserne henlægger til denne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Samordning af kommuners redningsberedskab er omfattet af § 60 i lov om kommunernes styrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Aftaler om samarbejde mellem kommuner, som vil medføre indskrænkning i de enkelte deltagende kommunalbestyrelsers beføjelser efter denne lov, kræver, medmindre andet særligt er hjemlet i lovgivningen, godkendelse fra Ankestyrelsen, jf. dog § 60 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Aftaler om kommunale fællesskaber, jf. § 60, stk. 1, der opfylder kriterierne i revisorlovens § 1 a, stk. 1, nr. 4, kræver ikke godkendelse fra Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/144",
+     "citat": "Loven træder i kraft den 1. juli 2018"
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Beredskabskommissionen/m%C3%B8de-27012015/referat/punkt-1",
+     "citat": "De nærmere vilkår for samordningen skal fastsættes i en aftale eller vedtægt og denne skal godkendes af Statsforvaltningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/199770",
+     "citat": "Hvis et kommunalt fællesskab skal optræde på en kommunes vegne, må det ske ved en overførsel af selve kompetencen i overensstemmelse med kommunestyrelseslovens § 60."
+    }
+   ]
+  },
+  {
+   "id": "kommune-redningsberedskaber",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Planer og vedtægter offentliggøres typisk som PDF-bilag i kommunernes dagsordensystemer (fx FBBR i Frederikssund Byråd) og ikke kun på selskabernes egne websites. Ingen fælles API.",
+   "belaeg": [
+    {
+     "url": "https://www.frederikssund.dk/Dagsordener/Byraadet(2024)/18-12-2024/Dagsorden(ID4453)/Bilag/Punkt_214_Bilag_3_FBBR_RBD25_hoveddokument.pdf",
+     "citat": "RBD25 PLAN FOR RISIKOBASERET DIMENSIONERING"
+    },
+    {
+     "url": "https://www.kk.dk/index%2Ephp/dagsordener-og-referater/Beredskabskommissionen/m%C3%B8de-27012015/referat/punkt-1",
+     "citat": "De nærmere vilkår for samordningen skal fastsættes i en aftale eller vedtægt og denne skal godkendes af Statsforvaltningen."
+    }
+   ]
+  },
+  {
+   "id": "lov-kommunestyrelsesloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Herved bekendtgøres lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 69 af 23. januar 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-kommunestyrelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Herved bekendtgøres lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 69 af 23. januar 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-kommunestyrelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/13",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Herved bekendtgøres lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 69 af 23. januar 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-kommunestyrelsesloven",
+   "felt": "opdatering",
+   "frekvens": "LBK 13 af 05/01/2026 afløste LBK 69 af 23/01/2024.",
+   "versionshistorik": "LBK 13/2026 nævner stadig indenrigs- og sundhedsministeren, fordi den er fra før ressortomlægningen 3/6/2026. Et udkast til lovforslag om et mere ensartet og håndfast tilsyn med kommuner og regioner var i høring til 12/10/2026 med planlagt ikrafttræden 1/7/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Herved bekendtgøres lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 69 af 23. januar 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Kapitel VII Indenrigs- og sundhedsministerens tilsyn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "fra Indenrigs- og Sundhedsministeriet: ressortansvaret for sager vedrørende indenrigs"
+    },
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Kommuner og regioners styrelse"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71479",
+     "citat": "Høringsfrist 12-10-2026 Arkiveringsdato 12-12-2026 Ikrafttrædelsesdato 01-07-2027"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71479",
+     "citat": "Der er udarbejdet et udkast til lovforslag om ændring af lov om kommunernes styrelse og regionsloven som følge af Aftale om et mere ensartet og håndfast tilsyn med kommuner og regioner"
+    }
+   ]
+  },
+  {
+   "id": "lov-planloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Herved bekendtgøres lov om planlægning, jf. lovbekendtgørelse nr. 223 af 1. marts 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-planloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Herved bekendtgøres lov om planlægning, jf. lovbekendtgørelse nr. 223 af 1. marts 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-planloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/572",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Herved bekendtgøres lov om planlægning, jf. lovbekendtgørelse nr. 223 af 1. marts 2024"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandforsyningsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Herved bekendtgøres lov om vandforsyning m.v., jf. lovbekendtgørelse nr. 602 af 10. maj 2022"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandforsyningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Herved bekendtgøres lov om vandforsyning m.v., jf. lovbekendtgørelse nr. 602 af 10. maj 2022"
+    }
+   ]
+  },
+  {
+   "id": "plan-indsatsplan-grundvand",
+   "felt": "hjemmel",
+   "tekst": "Vandforsyningslovens §§ 13-13 c (LBK nr. 1149 af 28/10/2024). Kommunalbestyrelsen skal vedtage indsatsplaner for de indsatsområder, som er udpeget efter § 11 a (drikkevandsressourcebekendtgørelsen). Efter § 13 a kan kommunalbestyrelsen vedtage en indsatsplan for andre områder; en sådan plan må ikke stride mod regler fastsat efter lov om vandplanlægning, vandforsyningsplanen eller indsatsplaner vedtaget efter § 13 (§ 13 a, stk. 2). § 13 b: Et forslag kan først vedtages, når de berørte kommunalbestyrelser er enige, og en indsigelse skal være begrundet. Opnås der ikke enighed, forelægger kommunalbestyrelserne sagen for miljøministeren, som træffer afgørelse (lov nr. 1761 af 29/12/2025). De nærmere regler står i BEK nr. 1106 af 22/10/2024 om indsatsplaner, bl.a. om mindst 12 ugers offentlig høring (§ 5, stk. 3); den er ændret ved BEK nr. 231 af 25/02/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "For hvert af de udpegede indsatsområder, jf. § 11 a, stk. 1, nr. 5, skal kommunalbestyrelsen vedtage en indsatsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "En indsatsplan efter stk. 1 må ikke stride mod regler fastsat i medfør af lov om vandplanlægning, vandforsyningsplanen eller indsatsplaner vedtaget efter § 13."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Forslaget kan herefter først vedtages, når der er opnået enighed mellem parterne om de nødvendige ændringer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "En indsigelse efter stk. 2 skal være begrundet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1761",
+     "citat": "Såfremt der ikke kan opnås enighed blandt de berørte kommunalbestyrelser om den nærmere udformning af indsatsplanen for kommunen, skal kommunalbestyrelserne forelægge sagen for miljøministeren, som herefter træffer afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1761",
+     "citat": "Loven træder i kraft den 1. januar 2026, jf. dog stk. 2 og 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Kommunalbestyrelsen skal fastsætte en frist på mindst 12 uger for fremsættelse af indsigelser m.v. mod forslag til indsatsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/231",
+     "citat": "I bekendtgørelse nr. 1106 af 22. oktober 2024 om indsatsplaner foretages følgende ændring"
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "url",
+   "vaerdi": "https://www.plandata.dk",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk",
+     "citat": "Velkommen til Plandata.dk Tryk her for at finde planer Kommuneplaner Lokalplaner"
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Indberettes til Plandata med geodata og en samlet pdf-fil; kommuneplaner og kommuneplantillæg kan dog indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4. Plandata har webservices (WFS) og REST API. Mange kommuner har en digital kommuneplan på et eget subdomæne (fx kp24.kk.dk).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "De i § 2, stk. 1, nr. 2, nævnte planer kan uanset stk. 1, 2. pkt., indberettes udelukkende digitalt uden pdf-fil via datamodellen PlanDK4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Offentliggjorte forslag til og de endeligt vedtagne kommuneplaner"
+    },
+    {
+     "url": "https://kp24.kk.dk/",
+     "citat": "Københavns Kommuneplan 2024 blev vedtaget den 12. december 2024"
+    },
+    {
+     "url": "https://www.plandata.dk",
+     "citat": "Introduktion til webservices WFS WMS WMTS"
+    },
+    {
+     "url": "https://www.plandata.dk",
+     "citat": "Vejledning til REST API"
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "identifikatorer",
+   "andet": "Plan-id i Plandata. Navngivning fx 'Kommuneplan 2024', 'Forslag til Kommuneplan 2026-2038' (Albertslund) og 'Kommuneplantillæg nr. X'.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/teknisk-information/datamodeller/kommuneplaner",
+     "citat": "Planid for planen. Genereres af systemet."
+    },
+    {
+     "url": "https://kp24.kk.dk/",
+     "citat": "Københavns Kommuneplan 2024 blev vedtaget den 12. december 2024"
+    },
+    {
+     "url": "https://albertslund.dk/media/v14ol1ms/afgraensningsnotat-af-forslag-til-kommuneplan-2026-2038.pdf",
+     "citat": "Forslag til Kommuneplan 2026 – 2038"
+    },
+    {
+     "url": "https://www.toender.dk/media/4axooghl/010725_lp184-510_kpt-151-510-skaerbaekcentret_06-05-2025.pdf",
+     "citat": "kommuneplantillæg nr. 151-510"
+    },
+    {
+     "url": "https://vardekommune.dk/wp-content/uploads/2022/02/Tillaeg-5-Kommuneplan-Endelig-godkendt-den-2.-november-2021.pdf",
+     "citat": "Byrådet har endelig godkendt tillæg 5 til Spildevandsplan på mødet den 2. november 2021."
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "opdatering",
+   "frekvens": "Planstrategien skal offentliggøres inden udgangen af første halvdel af hver kommunale valgperiode, dvs. hvert 4. år (§ 23 a). Den indeholder beslutning om hel revision, delvis revision (temarevision) eller genvedtagelse af kommuneplanen. Derudover vedtages løbende kommuneplantillæg (§ 23 c).",
+   "versionshistorik": "Tillæg og aflysninger registreres i Plandata.dk. Navngivning fx 'Kommuneplan 2024' og 'Forslag til Kommuneplan 2026-2038'.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen skal inden udgangen af den første halvdel af den kommunale valgperiode offentliggøre en strategi for kommuneplanlægningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "at kommuneplanen skal revideres i sin helhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "genvedtages for en ny 4-års-periode"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsen kan tilvejebringe forslag til ændringer af kommuneplanen, der ikke er truffet beslutning om i en strategi"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Offentliggjorte forslag til og de endeligt vedtagne kommuneplaner"
+    },
+    {
+     "url": "https://kp24.kk.dk/",
+     "citat": "Københavns Kommuneplan 2024 blev vedtaget den 12. december 2024"
+    },
+    {
+     "url": "https://albertslund.dk/media/v14ol1ms/afgraensningsnotat-af-forslag-til-kommuneplan-2026-2038.pdf",
+     "citat": "Forslag til Kommuneplan 2026 – 2038"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Fundet om indsatsplanens identifikatorer er taget ud, fordi fraværet af en national identifikator ikke er vist; mærket sænkes i stedet. Rettelsen af kommunernes dokumenttyper er taget ud og indføres i hånden med lavere mærke, fordi et bindende vandløbsregulativ ikke er vist. Miljøbeskyttelseslovens § 47 er føjet til belægget for, at kommunerne udsteder affaldsplaner. Sætningen om lovforslaget i høring er sat tilbage i kommunestyrelseslovens versionshistorik med belæg fra Høringsportalen. Teksten om ressortet for vandforsyningsloven er begrænset til regler, der opfylder EU-forpligtelser, som § 1 b siger. Teksten om kommunernes hjemmel nævner nu også tilslutningspligt, der er besluttet inden 2019. Datoen for Albertslunds forslag til kommuneplan er udeladt, fordi den ikke står på siden. Bekendtgørelsens nummer og datoen for Indenrigs- og Boligministeriet er føjet til belægget for ressortskiftet på indenrigsområdet. Belæg for planlovens ressort fra 2015 og for den nuværende minister er tilføjet, og den præcise dato for ministerskiftet er udeladt. Noten om adgang til kommunale dagsordener nævner nu kun de adresser, der er åbnet, og ikke længere fraværet af en national samling. Teksten om overførsel af kompetence til fælles beredskaber følger nu ordlyden på siden og nævner ikke et ministersvar, der ikke kunne læses. Belæg for forsvarsministerens tidligere tilsyn og for kommunernes tilsyn med vandkvalitet er tilføjet. Belæg for fremsættelsen, § 9 a og hygiejnekravene i vandforsyningsloven er tilføjet, og sætningen om drikkevandsbekendtgørelsen er udeladt, fordi den ikke er vist."
+}

@@ -1,0 +1,334 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-udln-aarsberetninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Listeside på udln.dk over årsberetningerne; beretningen for 2025 er en PDF.",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025. Udlændingenævnets årsberetning 2024."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "hermed foreligger nævnets 13. beretning. Beretningen indeholder som i de seneste år en række artikler"
+    }
+   ]
+  },
+  {
+   "id": "kilde-udln-aarsberetninger",
+   "felt": "opdatering",
+   "frekvens": "årlig",
+   "versionshistorik": "årsberetninger 2013-2025",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Udlændingenævnets formandskab skal afgive en årlig beretning om nævnets virksomhed"
+    },
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025. Udlændingenævnets årsberetning 2024."
+    },
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2015. Udlændingenævnets årsberetning 2014. Udlændingenævnets årsberetning 2013."
+    }
+   ]
+  },
+  {
+   "id": "kilde-udln-praksis",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Praksissider på udln.dk ordnet efter emne, med tekst i HTML (fx om klagefrist).",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/da/prakis/afvisning-af-indgivelse-af-ansoegning-eller-klage/afvisning-af-indgivelse-af-klage/klagefrist/",
+     "citat": "En klage skal indgives til Udlændingenævnet senest 8 uger efter modtagelsen af afgørelsen fra førsteinstansen."
+    },
+    {
+     "url": "https://udln.dk/da/prakis/",
+     "citat": "Administrativ udvisning og afvisning ved indrejse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-udln-praksis",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Hjemmesiden bliver løbende opdateret med resuméer af udvalgte afgørelser, der belyser nævnets praksis."
+    }
+   ]
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Praksis som HTML-sider på udln.dk/da/prakis/; årsberetningen for 2025 som PDF.",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/da/prakis/afvisning-af-indgivelse-af-ansoegning-eller-klage/afvisning-af-indgivelse-af-klage/klagefrist/",
+     "citat": "En klage skal indgives til Udlændingenævnet senest 8 uger efter modtagelsen af afgørelsen fra førsteinstansen."
+    },
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025. Udlændingenævnets årsberetning 2024."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "hermed foreligger nævnets 13. beretning. Beretningen indeholder som i de seneste år en række artikler"
+    }
+   ]
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "opdatering",
+   "frekvens": "løbende (resuméer af udvalgte afgørelser)",
+   "versionshistorik": "årsberetninger 2013-2025",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Hjemmesiden bliver løbende opdateret med resuméer af udvalgte afgørelser, der belyser nævnets praksis."
+    },
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2025. Udlændingenævnets årsberetning 2024."
+    },
+    {
+     "url": "https://udln.dk/da/aarsberetninger/",
+     "citat": "Udlændingenævnets årsberetning 2015. Udlændingenævnets årsberetning 2014. Udlændingenævnets årsberetning 2013."
+    }
+   ]
+  },
+  {
+   "id": "sty-uddannelses-og-forskningsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder på ufsn.dk/aktuelt/nyheder/ og publikationer med PDF på ufsn.dk/publikationer/.",
+   "belaeg": [
+    {
+     "url": "https://ufsn.dk/aktuelt/nyheder/",
+     "citat": "Ny rapport om demokrati og medborgerskab i Europas skoler Publiceret 18. december 2026"
+    },
+    {
+     "url": "https://ufsn.dk/publikationer/2026/juli/beretning-for-2025-om-vurdering-og-anerkendelse-af-udenlandske-uddannelseskvalifikationer-mv/",
+     "citat": "Hent publikation (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "sty-uddannelses-og-forskningsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder 18. december 2026 og 02. november 2026",
+   "versionshistorik": "årsvalg i arkiverne: publikationer 2019-2026, nyheder 2020-2026",
+   "belaeg": [
+    {
+     "url": "https://ufsn.dk/aktuelt/nyheder/",
+     "citat": "Ny rapport om demokrati og medborgerskab i Europas skoler Publiceret 18. december 2026"
+    },
+    {
+     "url": "https://ufsn.dk/aktuelt/nyheder/",
+     "citat": "Fire ph.d.-pladser ved European University Institute i Firenze Publiceret 02. november 2026"
+    },
+    {
+     "url": "https://ufsn.dk/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019"
+    },
+    {
+     "url": "https://ufsn.dk/aktuelt/nyheder/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020"
+    }
+   ]
+  },
+  {
+   "id": "sty-udviklings-og-forenklingsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "seneste årsrapport er for 2025",
+   "versionshistorik": "årsrapporter 2019-2025",
+   "belaeg": [
+    {
+     "url": "https://ufst.dk/om-styrelsen/vores-opgaver/arsrapport",
+     "citat": "Udviklings- og Forenklingsstyrelsens årsrapport 2025"
+    },
+    {
+     "url": "https://ufst.dk/om-styrelsen/vores-opgaver/arsrapport",
+     "citat": "Udviklings- og Forenklingsstyrelsens årsrapport 2020 Udviklings- og Forenklingsstyrelsens årsrapport 2019"
+    }
+   ]
+  },
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder på uim.dk/nyhedsarkiv/; publikationer, fx som PDF, på uim.dk/publikationer/.",
+   "belaeg": [
+    {
+     "url": "https://uim.dk/nyhedsarkiv/",
+     "citat": "Omkring 120 statsborgerskabsansøgere skal bestå en ny danskprøve med et nyt prøvesæt Publiceret 18.12.2026"
+    },
+    {
+     "url": "https://uim.dk/media/b2ljnjlm/international-migration-denmark-2026.pdf",
+     "citat": "The publication can be downloaded free of charge at uim.dk and integrationsbarometer.dk"
+    }
+   ]
+  },
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "licens",
+   "tekst": "Ministeriets publikation International Migration – Denmark 2026: \"All rights belong to the Ministry of Immigration and Integration\"; \"Publications by the Ministry of Immigration and Integration can be freely quoted with clear source reference\".",
+   "belaeg": [
+    {
+     "url": "https://uim.dk/media/b2ljnjlm/international-migration-denmark-2026.pdf",
+     "citat": "All rights belong to the Ministry of Immigration and Integration"
+    },
+    {
+     "url": "https://uim.dk/media/b2ljnjlm/international-migration-denmark-2026.pdf",
+     "citat": "Publications by the Ministry of Immigration and Integration can be freely quoted with clear source reference"
+    }
+   ]
+  },
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder 18.12.2026 og 17.12.2026",
+   "versionshistorik": "publikationsarkiv med årsvalg 2001-2026",
+   "belaeg": [
+    {
+     "url": "https://uim.dk/nyhedsarkiv/",
+     "citat": "Omkring 120 statsborgerskabsansøgere skal bestå en ny danskprøve med et nyt prøvesæt Publiceret 18.12.2026"
+    },
+    {
+     "url": "https://uim.dk/nyhedsarkiv/",
+     "citat": "Udrejsecenter rykker tættere på: Folketinget førstebehandler historisk lovforslag Publiceret 17.12.2026"
+    },
+    {
+     "url": "https://uim.dk/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001"
+    }
+   ]
+  },
+  {
+   "id": "min-udenrigs",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Rejsevejledninger som HTML-sider pr. land på um.dk.",
+   "belaeg": [
+    {
+     "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/norge/",
+     "citat": "Vi anbefaler, at du holder dig opdateret om den aktuelle sikkerhedssituation via lokale myndigheder, nyhedsmedierne og dit rejsebureau."
+    }
+   ]
+  },
+  {
+   "id": "min-udenrigs",
+   "felt": "opdatering",
+   "frekvens": "rejsevejledningen for Norge opdateret 25.11.2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/norge/",
+     "citat": "Rejsevejledning opdateret: 25.11.2026 Kl. 13.37"
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder på us.dk/nyheder/; publikationer på us.dk/publikationer/, fx landerapport som PDF.",
+   "belaeg": [
+    {
+     "url": "https://us.dk/nyheder/",
+     "citat": "Ny rapport om uddannelsessystemet i Tyrkiet Publiceret 30.11.2026"
+    },
+    {
+     "url": "https://us.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+     "citat": "This report is a joint product of the national country of origin information (COI) units of Austria, Denmark, Germany, Greece and the Netherlands."
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "licens",
+   "tekst": "Fælles landerapport om Rwanda (december 2026) udgivet på us.dk: \"All rights reserved to the participating authorities. The report may be quoted with clear source reference.\"",
+   "belaeg": [
+    {
+     "url": "https://us.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+     "citat": "All rights reserved to the participating authorities. The report may be quoted with clear source reference."
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "seneste publikation 09.12.2026, seneste nyheder 30.11.2026 og 23.11.2026",
+   "versionshistorik": "publikationsarkiv med årsvalg 1997-2026",
+   "belaeg": [
+    {
+     "url": "https://us.dk/nyheder/",
+     "citat": "Ny rapport om uddannelsessystemet i Tyrkiet Publiceret 30.11.2026"
+    },
+    {
+     "url": "https://us.dk/nyheder/",
+     "citat": "Udlændingestyrelsen samler Borgerservice på færre lokationer Publiceret 23.11.2026"
+    },
+    {
+     "url": "https://us.dk/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997"
+    },
+    {
+     "url": "https://us.dk/publikationer/",
+     "citat": "Rwanda - situation for non-Rwandan nationals Publiceret 09.12.2026"
+    }
+   ]
+  },
+  {
+   "id": "min-undervisning",
+   "felt": "opdatering",
+   "frekvens": "seneste publikationer 08.12.2026 og 25.11.2026",
+   "versionshistorik": "publikationsarkiv med årsvalg 2006 og 2015-2026",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/aktuelt/publikationer/",
+     "citat": "Det digitale skole-hjem-samarbejde Publiceret 08.12.2026"
+    },
+    {
+     "url": "https://uvm.dk/aktuelt/publikationer/",
+     "citat": "Publiceret 25.11.2026"
+    },
+    {
+     "url": "https://uvm.dk/aktuelt/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2006"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Flere licensfund gælder kun en enkelt publikation eller RSS-nyheder; der er ikke fundet generelle vilkårssider.\nFjernet ved fletningen (trin 2): min-undervisning.licens; dommen er baerer-ikke: citatet beskriver RSS-feeds og er ikke et vilkår.\nFjernet ved fletningen (trin 2): sty-udviklings-og-forenklingsstyrelsen.adgang; dommen er delvist: PDF-belægget er Skatteforvaltningens årsrapport, ikke styrelsens egen."
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "p143",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-eurlex-nim.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Cellars SPARQL-endpoint svarer (9907 danske poster); adgang.note omskrevet."
+ },
+ {
+  "id": "p182",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-spildevand.identifikatorer"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Forbehold om manglende ELI fjernet fra identifikatorer.andet og noten; url bærer BEK 1446."
+ },
+ {
+  "id": "p220",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-spildevand.identifikatorer"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Samme rettelse som p182."
+ },
+ {
+  "id": "p230",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-vandplanlaegningsloven.identifikatorer"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "LBK 126/2017 er gældende ifølge Retsinformation; LOV 759/2026 § 60 ændrer den. Forbeholdet fjernet."
+ },
+ {
+  "id": "p231",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse eu-dir-2009-147.identifikatorer",
+   "rettelse eu-dir-2000-60.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "CELEX bekræftet i Cellars SPARQL-endpoint sammen med ELI; EUR-Lex-siderne gav ingen tekst."
+ },
+ {
+  "id": "p277",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Noten opdateret: husdyrdelen delvist gennemført ved BEK 721/2026, industridelen ikke (opslag 23/12/2026)."
+ }
+]

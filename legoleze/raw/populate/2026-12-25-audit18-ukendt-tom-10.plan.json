@@ -1,0 +1,876 @@
+[
+ {
+  "id": "a18-1464",
+  "hvor": "fond-impact-fund-denmark.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun de to typer i publikationsoversigtens filter; compliance-dokumenter (politikker, vedtægter) er ikke taget med.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1465",
+  "hvor": "fond-impact-fund-denmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2025 er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1466",
+  "hvor": "fond-impact-fund-denmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1468",
+  "hvor": "fond-impact-fund-denmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1959",
+  "hvor": "sty-statens-administration.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2025 er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1960",
+  "hvor": "sty-statens-administration.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1962",
+  "hvor": "sty-statens-administration.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1963",
+  "hvor": "sty-statens-it.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2024 er åbnet; filen for 2025 gav ingen tekst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1964",
+  "hvor": "sty-statens-it.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1966",
+  "hvor": "sty-statens-it.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0919",
+  "hvor": "sty-statsadvokaterne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Værdien bygger på tematilsynene; statsadvokaternes egne afgørelser er ikke set offentliggjort. PDF-filen om psykisk vold er åbnet.",
+  "tredje_citat": "Voldtægt Læs opsamlingen på tematilsyn om voldtægt Læs mere : Voldtægt Digitale sexkrænkelser Læs opsamlingen på tematilsyn om digitale sexkrænkelser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0920",
+  "hvor": "sty-statsadvokaterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidens EAN og CVR står i Rigsadvokatens adresseblok; ingen numre er vist for statsadvokaterne.",
+  "mangler": "Statsadvokaternes egne numre eller nummersystem",
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/kontakt/",
+    "citat": "Anklagemyndigheden Rigsadvokaten Frederiksholms Kanal 16, 1220 København K Telefon: 72 68 90 00 EAN: 5798000081826 CVR: 17 14 36 11"
+   }
+  ],
+  "grunde": [
+   "EAN og CVR står i Rigsadvokatens adresseblok; ingen numre eller nummersystem vises for statsadvokaterne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0922",
+  "hvor": "sty-statsadvokaterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Frekvensen gælder kun opsamlingerne på tematilsyn. Ingen versionshistorik set.",
+  "grunde": [
+   "Tilsynsplanen siger, at statsadvokaterne \"som udgangspunkt\" udarbejder en særskilt opsamling. Værdien siger \"på hvert\" tilsyn uden forbeholdet og lover dermed mere, end siden gør."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1357",
+  "hvor": "sty-studievalg-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1358",
+  "hvor": "sty-studievalg-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1360",
+  "hvor": "sty-studievalg-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0689",
+  "hvor": "sty-sundhedsstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "grunde": [
+   "Intet belæg; sst.dk svarede HTTP 429."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0690",
+  "hvor": "sty-sundhedsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "grunde": [
+   "Intet belæg; sst.dk svarede HTTP 429."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0692",
+  "hvor": "sty-sundhedsstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "grunde": [
+   "Intet belæg; sst.dk svarede HTTP 429."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1626",
+  "hvor": "tilsyn-aeldretilsynet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Tilbagemeldingerne lægges på plejeoversigten, men formatet fremgår ikke, og oversigtens adresse er ikke fundet.",
+  "mangler": "Formatet (HTML, PDF eller API) for tilsynets tilbagemeldinger",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "citat": "Ældretilsynet lægger tilbagemeldingen på plejeoversigten."
+   }
+  ],
+  "grunde": [
+   "Tilbagemeldingen lægges på plejeoversigten, men formatet fremgår ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1627",
+  "hvor": "tilsyn-aeldretilsynet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kontaktsiden giver kun adresser, telefoner og mail for de tre tilsyn.",
+  "mangler": "Numre eller nummersystem for Ældretilsynet",
+  "grunde": [
+   "Intet belæg for numre eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1629",
+  "hvor": "tilsyn-aeldretilsynet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet om, hvor ofte tilbagemeldinger eller andet offentliggøres.",
+  "mangler": "Opdateringsfrekvens eller periode for offentliggjorte dokumenter",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "citat": "Ældretilsynet lægger tilbagemeldingen på plejeoversigten."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelse på plejeoversigten vises, men hverken hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1107",
+  "hvor": "tilsyn-biskopperne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Adgangsformen til biskoppernes dokumenter",
+  "grunde": [
+   "Intet belæg for adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1108",
+  "hvor": "tilsyn-biskopperne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for biskopperne",
+  "grunde": [
+   "Intet belæg for numre eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1110",
+  "hvor": "tilsyn-biskopperne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Opdateringsfrekvens for offentliggjorte dokumenter fra biskopperne",
+  "grunde": [
+   "Intet belæg for opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1393",
+  "hvor": "tilsyn-efterretningstjenesterne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-filen med PET-redegørelsen for 2025 er åbnet.",
+  "tredje_citat": "Ønsker du at tilgå TET’s arkiv over publikationer, pressemeddelelser, jobs mv., skal du klikke her.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1394",
+  "hvor": "tilsyn-efterretningstjenesterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "CVR-nr. 11883729 står på Virk som Datatilsynets nummer; TET betjenes af en sekretariatsenhed dér. Værdien angiver det som TET’s eget uden at sige det. EAN-nummeret er vist."
+  ],
+  "tredje_citat": "TET bistås af en sekretariatsenhed i Datatilsynet",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1396",
+  "hvor": "tilsyn-efterretningstjenesterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1117",
+  "hvor": "tilsyn-provstiudvalgene.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Protokollen skal offentliggøres, men hverken bekendtgørelsen eller ministeriets side siger i hvilket format.",
+  "mangler": "Formatet for provstiudvalgenes offentliggjorte protokoller",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/435",
+    "citat": "Provstiudvalgets beslutningsprotokol samt eventuelt bilagsmateriale skal med de begrænsninger, der følger af regler om tavshedspligt, offentliggøres."
+   }
+  ],
+  "grunde": [
+   "Protokollen skal offentliggøres, men formatet fremgår ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1118",
+  "hvor": "tilsyn-provstiudvalgene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen numre for udvalgene; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for provstiudvalgene",
+  "grunde": [
+   "Intet belæg for numre eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1120",
+  "hvor": "tilsyn-provstiudvalgene.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen kræver offentliggørelse, men nævner ingen frist eller hyppighed.",
+  "mangler": "Hvor ofte protokollerne offentliggøres",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/435",
+    "citat": "Provstiudvalgets beslutningsprotokol samt eventuelt bilagsmateriale skal med de begrænsninger, der følger af regler om tavshedspligt, offentliggøres."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelsespligten vises, men hverken hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1111",
+  "hvor": "tilsyn-stiftsoevrighederne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Adgangsformen til stiftsøvrighedernes dokumenter",
+  "grunde": [
+   "Intet belæg for adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1112",
+  "hvor": "tilsyn-stiftsoevrighederne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for stiftsøvrighederne",
+  "grunde": [
+   "Intet belæg for numre eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1114",
+  "hvor": "tilsyn-stiftsoevrighederne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Opdateringsfrekvens for offentliggjorte dokumenter fra stiftsøvrighederne",
+  "grunde": [
+   "Intet belæg for opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2701",
+  "hvor": "vejl-fredningsbestemmelser-2004.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen nævner den lov, den handler om, men ingen bestemmelse, den er udstedt efter.",
+  "mangler": "Bestemmelsen, vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+    "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004"
+   }
+  ],
+  "grunde": [
+   "Titlen nævner lovbekendtgørelsen, vejledningen handler om, men ingen bestemmelse, den er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2702",
+  "hvor": "vejl-fredningsbestemmelser-2004.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken PDF-filen, styrelsens forside eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Intet belæg for vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2703",
+  "hvor": "vejl-fredningsbestemmelser-2004.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen frekvens nævnt. Tallet 5 i citatet er et sidetal i PDF-teksten.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2140",
+  "hvor": "vejl-klager-over-mobning.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden har intet nummer, og der er ikke fundet en udgave med VEJ-nummer.",
+  "mangler": "Nummer eller anden identifikator for vejledningen",
+  "grunde": [
+   "Intet belæg for nummer eller anden identifikator."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2141",
+  "hvor": "vejl-klager-over-mobning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken vejledningssiden eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Intet belæg for vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2142",
+  "hvor": "vejl-klager-over-mobning.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser hverken dato eller oplysning om opdatering.",
+  "mangler": "Opdateringsfrekvens eller dato for vejledningen",
+  "grunde": [
+   "Intet belæg for opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2479",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "belaeg": [
+   {
+    "url": "https://bmguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2480",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "grunde": [
+   "Intet belæg for nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2481",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2486",
+  "hvor": "vejl-pvs-guidelines-design.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "belaeg": [
+   {
+    "url": "https://deguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2488",
+  "hvor": "vejl-pvs-guidelines-design.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "grunde": [
+   "Intet belæg for nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2489",
+  "hvor": "vejl-pvs-guidelines-design.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2476",
+  "hvor": "vejl-pvs-guidelines-patenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "belaeg": [
+   {
+    "url": "https://paguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2477",
+  "hvor": "vejl-pvs-guidelines-patenter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "grunde": [
+   "Intet belæg for nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2478",
+  "hvor": "vejl-pvs-guidelines-patenter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2482",
+  "hvor": "vejl-pvs-guidelines-varemaerker.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "belaeg": [
+   {
+    "url": "https://vmguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Siden nævner de regler, retningslinjerne fortolker, men ikke hvilken bestemmelse de udstedes efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2484",
+  "hvor": "vejl-pvs-guidelines-varemaerker.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "grunde": [
+   "Intet belæg for nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2485",
+  "hvor": "vejl-pvs-guidelines-varemaerker.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "grunde": [
+   "Kun retningslinjernes side og en død dkpto-adresse (404) er prøvet; intet andet officielt kildested er læst eller søgt."
+  ],
+  "handling": "uaendret"
+ }
+]

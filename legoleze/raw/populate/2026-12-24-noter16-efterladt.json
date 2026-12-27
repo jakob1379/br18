@@ -1,0 +1,26 @@
+[
+ {
+  "node": "bek-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "identifikatorer",
+  "noegle": "eli",
+  "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/259",
+  "handling": "beholdt",
+  "grund": "Adressen på bekendtgørelsen selv; citatet nævner samme nummer og dato."
+ },
+ {
+  "node": "bek-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "identifikatorer",
+  "noegle": "lovtidende",
+  "vaerdi": "BEK nr. 259 af 20/03/2007 (ikke længere gældende – ordningen er afløst)",
+  "handling": "beholdt",
+  "grund": "Citatet fra BEK nr. 59/2013 nævner nr. 259 af 20/03/2007 og ophævelsen."
+ },
+ {
+  "node": "bek-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "identifikatorer",
+  "noegle": "katalog_note",
+  "vaerdi": "Retsinformation markerer BEK nr. 259 af 20/03/2007 som historisk (2013-01-28). Senere ændringer ifølge Retsinformations søgeeksport (2026-11-12): BEK nr 1426 af 27/12/2008, BEK nr 59 af 15/01/2013. BEK nr 59 af 15/01/2013 om brug af autoriserede rådgivningsvirksomheder på arbejdsmiljøområdet fører nr. 259 under 'Ændrer i/ophæver' (læst 2026-11-12) og er selv historisk (2021-03-08).",
+  "handling": "beholdt",
+  "grund": "Ophævelsen ved BEK nr. 59/2013 står i citatet; resten er læst af Retsinformations egne oplysninger."
+ }
+]

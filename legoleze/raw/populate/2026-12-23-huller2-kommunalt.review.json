@@ -1,0 +1,757 @@
+[
+ {
+  "hvor": "kilde-kulturarvskortet.dokumenttyper",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder) (dokumentkilde, ministerium min-kultur): dokumenttyper = {\"liste\": [{\"type\": \"register over fredede bygninger, arkæologiske fundsteder og beskyttede fortidsminder\", \"bindende\": \"ukendt\"}]}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "citat": "Kulturarvskortet er et samlet register for de ca. 7500 fredede bygninger samt de arkæologiske fundsteder og ca. 35.000 beskyttede fortidsminder i Danmark.",
+    "genfundet": true,
+    "kontekst": " Slots- og Kulturstyrelsen og de arkæologisk ansvarlige museer får med Kulturarvskortet en mere tidssvarende løsning med bedre data, og kortet gør det lettere at stille data til rådighed for andre digitale løsninger eller formidlingstilbud. Gå på opdagelse i Kulturarvskortet her Om Kulturarvskortet Kulturarvskortet er et samlet register for de ca. 7500 fredede bygninger samt de arkæologiske fundsteder og ca. 35.000 beskyttede fortidsminder i Danmark. Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden og registrerer oplysninger om fredede bygninger. Slots- og Kulturstyrelsen registrerer herudover de arkæologiske fundsteder og beskyttede fortidsminder i samarbejde med museerne med arkæologisk ansvar. Kulturarvskor"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.url",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder) (dokumentkilde, ministerium min-kultur): url = {\"vaerdi\": \"https://kulturarv.slks.dk/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.adgang",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder) (dokumentkilde, ministerium min-kultur): adgang = {\"vaerdier\": [\"HTML\", \"API\"], \"note\": \"Alle kan søge i registrene. Kortdata om fredede bygninger og om fund og fortidsminder kan hentes via WMS og WFS.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "citat": "Der er offentlig adgang til at søge i alle registrene.",
+    "genfundet": true,
+    "kontekst": "ven i landskabet og på landets museer. Museernes Samlinger, der udgør et register over de statslige og statsanerkendte museers samlinger, og Kulturarvskortet, der indeholder register for Fund og Fortidsminder (FF) og register for Fredede Bygninger (FB). Registrene ajourføres af museer og styrelsen. Der er offentlig adgang til at søge i alle registrene. De nationale registre over kulturarven er: Museernes Samlinger Kulturarvskortet Til udviklere Der er flere måder at få fat i Slots- og Kulturstyrelsens data. Læs mere om webservices Læs om rettigheder til data Det er dit eget ansvar, at du overholder ophavsretslovens bestemmelser. Nyt kulturarvsko"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+    "citat": "Databasen \"Fredede Bygninger\" udstiller en række webservices. Det er muligt at hente kortdata via WMS og WFS.",
+    "genfundet": true,
+    "kontekst": "ingsbygninger Dragør gamle by og havn Frederiksstad med Amalienborg Kulturarvsdatabaser Webservices Rettigheder til data Fund og Fortidsminder på kulturarvskortet Vejledning til Fund og Fortidsminder Register over fredede bygninger Ofte stillede spørgsmål Til udviklere Webservices Fredede bygninger Databasen \"Fredede Bygninger\" udstiller en række webservices. Det er muligt at hente kortdata via WMS og WFS. WMS og WFS Web Map Service - WMS-kapabiliteter Web Feature Service – WFS kapabiliteter Fund og Fortidsminder Databasen \"Fund og fortidsminder\" udstiller ligeledes en række webservices. Det er muligt at hente kortdata via WMS og WFS. WMS og WFS Web Map Service - WMS-kapabiliteter Web Feature Servic"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+    "citat": "Databasen \"Fund og fortidsminder\" udstiller ligeledes en række webservices. Det er muligt at hente kortdata via WMS og WFS.",
+    "genfundet": true,
+    "kontekst": "de bygninger Ofte stillede spørgsmål Til udviklere Webservices Fredede bygninger Databasen \"Fredede Bygninger\" udstiller en række webservices. Det er muligt at hente kortdata via WMS og WFS. WMS og WFS Web Map Service - WMS-kapabiliteter Web Feature Service – WFS kapabiliteter Fund og Fortidsminder Databasen \"Fund og fortidsminder\" udstiller ligeledes en række webservices. Det er muligt at hente kortdata via WMS og WFS. WMS og WFS Web Map Service - WMS-kapabiliteter Web Feature Service – WFS kapabiliteter Opdateret 18. november 2026 Dokument om webservices Læs mere om Kulturarvskortets webservices Slots- og Kulturstyrelsen Slots- og Kulturstyrelsen Hammerichsgade 14 1611 København V 33 95 42 00 post@ remove-this."
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.licens",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder) (dokumentkilde, ministerium min-kultur): licens = {\"tekst\": \"Al dokumentation, herunder fotos, er udgivet under Creative Commons Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International. Tjenesten er gratis og kan anvendes uden Slots- og Kulturstyrelsens godkendelse.\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "citat": "Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes.",
+    "genfundet": true,
+    "kontekst": "og Fortidsminder Museernes Samlinger Kulturarvskortet, der både giver adgang til Fredede Bygninger og Fund og Fortidsmnder, er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse. Informationen på webstedet produceres af Slots- og Kulturstyrelsen og arkæologiske museer. Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes. Hvis du er i tvivl om, hvorvidt du må anvende tjenesten til et bestemt formål, så kontakt Slots- og Kulturstyrelsen. Museernes samlinger : Museerne er ansvarlige for billeder og data, der vises i Museernes Samlinger. For at sikre at du har ret til at anvende billeder og data fra Museernes Samlinge"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+    "citat": "er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse",
+    "genfundet": true,
+    "kontekst": "gister over fredede bygninger Ofte stillede spørgsmål Til udviklere Rettigheder til data Følgende gælder for de tre nationale registre over kulturarven: Fredede Bygninger Fund og Fortidsminder Museernes Samlinger Kulturarvskortet, der både giver adgang til Fredede Bygninger og Fund og Fortidsmnder, er en gratis tjeneste, som kan anvendes uden Slots- og Kulturstyrelsens godkendelse. Informationen på webstedet produceres af Slots- og Kulturstyrelsen og arkæologiske museer. Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International og kan derfor frit benyttes. Hvis du er i tvivl om, hvorvidt d"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.opdatering",
+  "paastand": "Kulturarvskortet (fredede bygninger, fund og fortidsminder) (dokumentkilde, ministerium min-kultur): opdatering = {\"frekvens\": \"Registrene ajourføres af museer og styrelsen.\", \"versionshistorik\": \"Har erstattet databaserne Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB).\"}",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "citat": "Registrene ajourføres af museer og styrelsen.",
+    "genfundet": true,
+    "kontekst": "sen fører tre nationale registre over kulturarven i landskabet og på landets museer. Museernes Samlinger, der udgør et register over de statslige og statsanerkendte museers samlinger, og Kulturarvskortet, der indeholder register for Fund og Fortidsminder (FF) og register for Fredede Bygninger (FB). Registrene ajourføres af museer og styrelsen. Der er offentlig adgang til at søge i alle registrene. De nationale registre over kulturarven er: Museernes Samlinger Kulturarvskortet Til udviklere Der er flere måder at få fat i Slots- og Kulturstyrelsens data. Læs mere om webservices Læs om rettigheder til data Det er dit eget ansvar, at du ove"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "citat": "Kulturarvskortet har erstattet de tidligere databaser Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB).",
+    "genfundet": true,
+    "kontekst": "e nationale registre over kulturarven er: Museernes Samlinger Kulturarvskortet Til udviklere Der er flere måder at få fat i Slots- og Kulturstyrelsens data. Læs mere om webservices Læs om rettigheder til data Det er dit eget ansvar, at du overholder ophavsretslovens bestemmelser. Nyt kulturarvskort Kulturarvskortet har erstattet de tidligere databaser Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB). Opdateret 16. november 2026 Slots- og Kulturstyrelsen Slots- og Kulturstyrelsen Hammerichsgade 14 1611 København V 33 95 42 00 post@ remove-this. slks.dk CVR-nr.: 34 07 21 91 Pressekontakt Ledige stillinger Fakturering og bankoplysninger Om slks.dk Cookiepolitik Persondatapolitik Tilgængelighedse"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-geofa.dokumenttyper",
+  "paastand": "GeoFA (Geografiske Fagdata i GeoDanmark) (dokumentkilde, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"datasæt (fællesoffentlige geografiske fagdata)\", \"bindende\": \"ukendt\"}]}",
+  "belaeg": [
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/191398876/Geografiske+Fagdata+i+GeoDanmark+GeoFA",
+    "citat": "Geografiske Fagdata i GeoDanmark (GeoFA) er en database, som drives af GeoDanmark, og som indeholder fællesoffentlige fagdata",
+    "genfundet": true,
+    "kontekst": "ted Drejer den apr. 30, 2026 Læsetid: 2 minutter I vejledningsuniverset kan du finde: GeoFA-dokumentation GeoFA vejledninger Samarbejde om GeoFA-data Kontakt Korte intro-videoer til GeoFA Udsendte nyhedsmails Information om siden: Sidst revideret: 12. januar 2026 Ansvarlig: Line Hvingel, lihv@kl.dk Geografiske Fagdata i GeoDanmark (GeoFA) er en database, som drives af GeoDanmark, og som indeholder fællesoffentlige fagdata af interesse på tværs af administrative, geografiske inddelinger (f.eks. kommunegrænser), på tværs af myndighedsniveauer (styrelser, regioner og kommuner) og i visse tilfælde også data fra foreninger og andre eksterne dataejere (f.eks. ladeoperatører). GeoFA-databasen rummer fag-data, der ikke natu"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-geofa.url",
+  "paastand": "GeoFA (Geografiske Fagdata i GeoDanmark) (dokumentkilde, ministerium ingen): url = {\"vaerdi\": \"https://www.geodanmark.dk/home/vejledninger/geofa/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.geodanmark.dk/home/vejledninger/geofa/",
+    "citat": "Velkommen til GeoFA. Du finder en generel introduktion til GeoFA i vores vejledningsunivers på Confluence",
+    "genfundet": true,
+    "kontekst": "otalajourføring Udpeget ajourføring Status på produktionen Foreningsdokumenter Vedtægter Forretningsmodel Årsrapport Budget Medlemsbidrag Dokumentarkiv Kontakt Søg Søg LUk Forside / Vejledninger til systemer og data / Geografiske Fagdata i GeoDanmark (GeoFA) Geografiske Fagdata i GeoDanmark (GeoFA) Velkommen til GeoFA. Du finder en generel introduktion til GeoFA i vores vejledningsunivers på Confluence her: Geografiske Fagdata i GeoDanmark (GeoFA) Alle GeoFA-vejledninger findes under GeoFA vejledninger (confluence.sdfi.dk) GeoFA-specifikationen findes under GeoFA-specifikation (.html) (confluence.sdfi.dk) Hent GeoFA Klik her, hvis du vil hente data – og vide mere om de forskellige download-muligh"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-geofa.adgang",
+  "paastand": "GeoFA (Geografiske Fagdata i GeoDanmark) (dokumentkilde, ministerium ingen): adgang = {\"vaerdier\": [\"HTML\", \"API\", \"bulk\"], \"note\": \"Data kan ses uden oprettelse som bruger. Et SQL-api returnerer udtræk, og færdige links downloader data som csv-fil. Kun data registreret som synligt for alle kan ses gennem den offentlige adgang.\"}",
+  "belaeg": [
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/195625855/V%C3%A6rkt%C3%B8jskassen+Visning+og+download+af+GeoFA-data",
+    "citat": "GeoFA er en åben database. Dvs, du kan se data uden at være oprettet som bruger.",
+    "genfundet": true,
+    "kontekst": "ejledninger Jira-links V e dhæftninger (0) Sidehistorik Sideinformation Løste kommentarer Vis i hierarki Se kilde Eksportér til PDF Eksportér til Word Metadata History Værktøjskassen: Visning og download af GeoFA-data Oprettet af Line Hvingel , senest opdateret den sep. 24, 2026 Læsetid: 1 minutter GeoFA er en åben database. Dvs, du kan se data uden at være oprettet som bruger. Hvis du gerne vil se data uden at hente data ind i et GIS-system, kan du vælge en af følgende adgange - du kan se data i et online webkort eller du kan downloade data ved hjælpe af links. Information om siden: Sidst revideret: juni 2025 Ansvarlig: Line Hvingel, lihv@kl.dk Visning af data i GeoFA-w"
+   },
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/195625855/V%C3%A6rkt%C3%B8jskassen+Visning+og+download+af+GeoFA-data",
+    "citat": "du kan se data i et online webkort eller du kan downloade data ved hjælpe af links",
+    "genfundet": true,
+    "kontekst": "isning og download af GeoFA-data Oprettet af Line Hvingel , senest opdateret den sep. 24, 2026 Læsetid: 1 minutter GeoFA er en åben database. Dvs, du kan se data uden at være oprettet som bruger. Hvis du gerne vil se data uden at hente data ind i et GIS-system, kan du vælge en af følgende adgange - du kan se data i et online webkort eller du kan downloade data ved hjælpe af links. Information om siden: Sidst revideret: juni 2025 Ansvarlig: Line Hvingel, lihv@kl.dk Visning af data i GeoFA-webkortet Undersøg data via download af fil (Excel, GeoJSON, mm.) Vilkår for anvendelse af data : Data kan tilgås via GeoDanmarks hjemmeside og kan benyttes frit af alle under Creative Comm"
+   },
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/169739171/Unders%C3%B8g+data+via+download+af+fil+Excel+GeoJSON+mm.",
+    "citat": "GeoFA har et såkaldt SQL-api interface. Det tillader, at man sætter forespørgsler op, som returnerer data i en ønsket form.",
+    "genfundet": true,
+    "kontekst": ") Sidehistorik Sideinformation Løste kommentarer Vis i hierarki Se kilde Eksportér til PDF Eksportér til Word Metadata History Undersøg data via download af fil (Excel, GeoJSON, mm.) Oprettet af Sofia Forsberg Houlind , senest opdateret af Sigurd Vedsted Drejer den sep. 25, 2025 Læsetid: 1 minutter GeoFA har et såkaldt SQL-api interface. Det tillader, at man sætter forespørgsler op, som returnerer data i en ønsket form. Herunder har vi sat en række links op, som du kan bruge som en let adgang til data, hvis du ønsker en downloadet version, som du kan kigge på/undersøge. Links er opsat så de downloader som .csv-fil, som du kan åbne i excel. Hvis du ønsker andre udtræk af data eller andre fil-formater, så indeholde"
+   },
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/169739171/Unders%C3%B8g+data+via+download+af+fil+Excel+GeoJSON+mm.",
+    "citat": "Links er opsat så de downloader som .csv-fil, som du kan åbne i excel.",
+    "genfundet": true,
+    "kontekst": "25 Læsetid: 1 minutter GeoFA har et såkaldt SQL-api interface. Det tillader, at man sætter forespørgsler op, som returnerer data i en ønsket form. Herunder har vi sat en række links op, som du kan bruge som en let adgang til data, hvis du ønsker en downloadet version, som du kan kigge på/undersøge. Links er opsat så de downloader som .csv-fil, som du kan åbne i excel. Hvis du ønsker andre udtræk af data eller andre fil-formater, så indeholder guiden hjælp til, hvordan du selv kan opsætte en forespørgsel. Er du app-udvikler? Så klik her for at blive videresendt til GitHub, hvor der findes en mere avanceret API-guide Hvis du har tekniske udfordringer kan du skriv"
+   },
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/191398876/Geografiske+Fagdata+i+GeoDanmark+GeoFA",
+    "citat": "Det er kun data, der er registreret som ”synligt for alle”, der kan ses gennem den offentlige adgang",
+    "genfundet": true,
+    "kontekst": "oFA, vil ikke alle datasæt være komplette, hverken geografisk eller indholdsmæssigt. Der er udarbejdet datadeklarationer, der beskriver datakvalitet (og fuldstændighed) for udvalgte GeoFA-temaer. Disse fremgår som del af GeoFA-specifikation . Data i GeoFA er kodet ift. synlighed for offentligheden. Det er kun data, der er registreret som ”synligt for alle”, der kan ses gennem den offentlige adgang (det er langt størstedelen af data, der har denne kodning), men der kan være enkelte data, som af særlige hensyn kun kan ses af myndighederne. Du kan undersøge i omfanget (fuldstændigheden) af data-indholdet i GeoFA visuelt gennem GeoFA-webkortet . Se evt. denne korte video-guide . GeoFA er optaget"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-geofa.licens",
+  "paastand": "GeoFA (Geografiske Fagdata i GeoDanmark) (dokumentkilde, ministerium ingen): licens = {\"tekst\": \"CC BY 4.0: data må frit hentes, deles og tilpasses, når GeoDanmark krediteres.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/",
+    "citat": "CC BY 4.0 licens gælder for GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark",
+    "genfundet": true,
+    "kontekst": "ation af data Administrativ ajourføring Totalajourføring Udpeget ajourføring Status på produktionen Foreningsdokumenter Vedtægter Forretningsmodel Årsrapport Budget Medlemsbidrag Dokumentarkiv Kontakt Søg Søg LUk Forside / Vejledninger til systemer og data / Vilkår for anvendelse af GeoDanmark data CC BY 4.0 licens gælder for GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark Som bruger af GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark er du underlagt CC BY 4.0 licens. Det betyder, at du ved din brug af data skal overholde vilkårene i CC BY 4.0 licensen. Licensen kan findes på forskellige sprog, herunder dansk og engelsk. Du finder beskrivelse af licensen h"
+   },
+   {
+    "url": "https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/",
+    "citat": "Som bruger kan du i henhold til licensen frit hente, dele og tilpasse GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark. Du skal kreditere GeoDanmark på et passende sted",
+    "genfundet": true,
+    "kontekst": "mark grunddata og de Geografiske fagdata i GeoDanmark er du underlagt CC BY 4.0 licens. Det betyder, at du ved din brug af data skal overholde vilkårene i CC BY 4.0 licensen. Licensen kan findes på forskellige sprog, herunder dansk og engelsk. Du finder beskrivelse af licensen her: CC BY 4.0 licens Som bruger kan du i henhold til licensen frit hente, dele og tilpasse GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark. Du skal kreditere GeoDanmark på et passende sted: Du krediterer GeoDanmark ved at skrive “@geodanmark” , hvor du skal linke til denne side. Vilkår for brug af GeoDanmark grunddata og de Geografiske fagdata i GeoDanmark er udarbejdet med udgangspunkt i generelle vilkår for anvendelse af frie geografiske data i Klimadatastyrelsen. De generelle vilk"
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-geofa.opdatering",
+  "paastand": "GeoFA (Geografiske Fagdata i GeoDanmark) (dokumentkilde, ministerium ingen): opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"Databasen udvides, og specifikationen ændres ofte.\"}",
+  "belaeg": [
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/191398876/Geografiske+Fagdata+i+GeoDanmark+GeoFA",
+    "citat": "GeoFA ændres løbende på baggrund af forvaltningsbehov, så databasen udvides, og specifikationen ændres ofte.",
+    "genfundet": true,
+    "kontekst": "abasen rummer fag-data, der ikke naturligt bor i andre fællesoffentlige databaser, f.eks. friluftsdata (rekreative stier og ruter, shelters, bålpladser, badestrande og andre faciliteter), skoledistrikter offentlige ladefaciliteter og mange andre data! Se det samlede indhold her: GeoFA-specifikation GeoFA ændres løbende på baggrund af forvaltningsbehov, så databasen udvides, og specifikationen ændres ofte. Det er gratis for tredjeparter at hente og anvende data lokalt. GeoFA har den styrke, at den sikrer en standardisering af forvaltningsdata på tværs af kommunegrænser og dermed mulighed for landsdækkende anvendelse af data. Ved at have en fælles national datamodel vil det f.eks. også være lettere a"
+   }
+  ]
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.hjemmel",
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) (lov, ministerium min-klima-energi-og-forsyning): hjemmel = {\"tekst\": \"ikke relevant\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "citat": "Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023",
+    "genfundet": true,
+    "kontekst": "elsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-Tidende 2023, nr. L 231, side 1. Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, med de ændringer, der følger af § 27 i lov nr. 468 af 14. maj 2025 og § 2 i lov nr. 736 af 20. juni 2025. § 1. Ved fjernkøling forstås distribution af termisk energi i form af afkølede væsker fra centrale eller decentrale produktionssteder gennem et net til flere bygninger eller anlæg til anvendel"
+   }
+  ]
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.url",
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) (lov, ministerium min-klima-energi-og-forsyning): url = {\"vaerdi\": \"https://www.retsinformation.dk/eli/lta/2026/428\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "citat": "Bekendtgørelse af lov om fjernkøling",
+    "genfundet": true,
+    "kontekst": "LBK H#LOKDOK03 A A20260042829 DB001265 252296 Bekendtgørelse af lov om fjernkøling 2026 2026-04-16 2026-04-17 2026-12-19 Valid 428 Fjernkølingsloven Lovtidende A 2026-04-17 32018L2001 32023L1791 Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-10937 Klima-, Energi- og Forsyningsminister"
+   }
+  ]
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.identifikatorer",
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) (lov, ministerium min-klima-energi-og-forsyning): identifikatorer = {\"eli\": \"https://www.retsinformation.dk/eli/lta/2026/428\", \"lovtidende\": \"LBK nr. 428 af 16/04/2026\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "citat": "Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023",
+    "genfundet": true,
+    "kontekst": "elsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-Tidende 2023, nr. L 231, side 1. Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, med de ændringer, der følger af § 27 i lov nr. 468 af 14. maj 2025 og § 2 i lov nr. 736 af 20. juni 2025. § 1. Ved fjernkøling forstås distribution af termisk energi i form af afkølede væsker fra centrale eller decentrale produktionssteder gennem et net til flere bygninger eller anlæg til anvendel"
+   }
+  ]
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.hjemmel",
+  "paastand": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen) (bekendtgørelse, ministerium min-klima-energi-og-forsyning): hjemmel = {\"tekst\": \"Udstedt i medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "citat": "I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling",
+    "genfundet": true,
+    "kontekst": "me af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-tidende 2023, L 231, side 1. I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser: Kapitel 1 Anvendelsesområde og definitioner § 1. Bekendtgørelse"
+   }
+  ]
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.url",
+  "paastand": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen) (bekendtgørelse, ministerium min-klima-energi-og-forsyning): url = {\"vaerdi\": \"https://www.retsinformation.dk/eli/lta/2025/1090\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "citat": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20250109005 DB001214 251442 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg 2025 2025-09-08 2025-09-10 2026-09-19 Valid 1090 Kølebekendtgørelsen Lovtidende A 2025-09-10 32023L1791 32018L2001 A20260042829 2026-04-16 Bekendtgørelse af lov om fjernkøling Kølebekendtgørelsen Nej Peter Christian Baggesgaard Hansen Lisbet Ølgaard Energistyrelsen Klima-, Energi- og Forsyningsmin."
+   }
+  ]
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.identifikatorer",
+  "paastand": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen) (bekendtgørelse, ministerium min-klima-energi-og-forsyning): identifikatorer = {\"eli\": \"https://www.retsinformation.dk/eli/lta/2025/1090\", \"lovtidende\": \"BEK nr. 1090 af 08/09/2025\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg.",
+    "genfundet": true,
+    "kontekst": "egnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af fjernkølingsprojekter 5. Fremme af effektiv fjernkøling 6. Brændselskrav for eksisterende og nye fjernkølingsanlæg 7. Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1. Indledning I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg. Populærtitlen for bekendtgørelsen er kølebekendtgørelsen. 1.1 Formål med vejledningen Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen. Vejledningen indeholder Energistyrelsens forståelse af reglerne i bekendtgørelsen, og uddy"
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.url",
+  "paastand": "Vejledning om godkendelse af projekter for fjernkølingsanlæg (vejledning, ministerium min-klima-energi-og-forsyning): url = {\"vaerdi\": \"https://www.retsinformation.dk/eli/retsinfo/2026/10056\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20261005660 DB001387 257645 Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyn"
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.identifikatorer",
+  "paastand": "Vejledning om godkendelse af projekter for fjernkølingsanlæg (vejledning, ministerium min-klima-energi-og-forsyning): identifikatorer = {\"eli\": \"https://www.retsinformation.dk/eli/retsinfo/2026/10056\", \"lovtidende\": \"VEJ nr. 10056 af 18/09/2026\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20261005660 DB001387 257645 Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyn"
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+    "citat": "I medfør af § 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet fastsættes",
+    "genfundet": true,
+    "kontekst": ".,\\nErhvervsstyrelsen, j.nr. 2016-9975 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love I medfør af § 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet fastsættes: Udnyttelse af tilladelser § 1. En tilladelse, der er meddelt efter følgende bestemmelser, må ikke udnyttes før klagefristens udløb: 1) § 35, stk. 1, i lov om planlægning. 2) §§ 2 og 8 eller afgørelser truffet efter bemyndigelse i medfør af § 2, stk. 2, i lov om sommerhuse og campering. 3) § 4 i lo"
+   }
+  ],
+  "paastand": "lov-planklagenaevnsloven —hjemmel_for→ bek-planklage-udnyttelse-klagefrist: Bekendtgørelsen er udstedt i medfør af § 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet."
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "FBB er Slots- og Kulturstyrelsens register over",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots- og Kulturstyrelsens registrering og sagsbehandling. FBB indeholder oplysninger om landets ca. 7100 fredede bygnin"
+   },
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "citat": "Kulturarvskortet afløser de hidtidige systemer Fredede og Bevaringsværdige Bygninger (FBB) og Fund og Fortidsminder (FF).",
+    "genfundet": true,
+    "kontekst": "der i Danmark. Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden og registrerer oplysninger om fredede bygninger. Slots- og Kulturstyrelsen registrerer herudover de arkæologiske fundsteder og beskyttede fortidsminder i samarbejde med museerne med arkæologisk ansvar. Kulturarvskortet afløser de hidtidige systemer Fredede og Bevaringsværdige Bygninger (FBB) og Fund og Fortidsminder (FF). Opdateret 18. november 2026 Slots- og Kulturstyrelsen Slots- og Kulturstyrelsen Hammerichsgade 14 1611 København V 33 95 42 00 post@ remove-this. slks.dk CVR-nr.: 34 07 21 91 Pressekontakt Ledige stillinger Fakturering og bankoplysninger Om slks.dk Cookiepolitik Persondatapolitik Tilgængelighedse"
+   }
+  ],
+  "paastand": "sty-slots-og-kulturstyrelsen —udsteder→ kilde-fbb: FBB er Slots- og Kulturstyrelsens register. Kulturarvskortet har afløst det."
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-kulturarvskortet",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+    "citat": "Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden og registrerer oplysninger om fredede bygninger.",
+    "genfundet": true,
+    "kontekst": "ere at stille data til rådighed for andre digitale løsninger eller formidlingstilbud. Gå på opdagelse i Kulturarvskortet her Om Kulturarvskortet Kulturarvskortet er et samlet register for de ca. 7500 fredede bygninger samt de arkæologiske fundsteder og ca. 35.000 beskyttede fortidsminder i Danmark. Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden og registrerer oplysninger om fredede bygninger. Slots- og Kulturstyrelsen registrerer herudover de arkæologiske fundsteder og beskyttede fortidsminder i samarbejde med museerne med arkæologisk ansvar. Kulturarvskortet afløser de hidtidige systemer Fredede og Bevaringsværdige Bygninger (FBB) og Fund og Fortidsminder (FF). Opdateret 18. november "
+   }
+  ],
+  "paastand": "sty-slots-og-kulturstyrelsen —udsteder→ Kulturarvskortet (fredede bygninger, fund og fortidsminder): Slots- og Kulturstyrelsen stiller Kulturarvskortet til rådighed for offentligheden."
+ },
+ {
+  "hvor": "kant kilde-fbb|henviser_til|kilde-kulturarvskortet",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots"
+   }
+  ],
+  "paastand": "kilde-fbb —henviser_til→ Kulturarvskortet (fredede bygninger, fund og fortidsminder): FBB-siden vedligeholdes ikke længere og henviser til Kulturarvskortet for fredede bygninger."
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|kilde-geofa",
+  "belaeg": [
+   {
+    "url": "https://confluence.kds.dk/spaces/GS/pages/191398876/Geografiske+Fagdata+i+GeoDanmark+GeoFA",
+    "citat": "Geografiske Fagdata i GeoDanmark (GeoFA) er en database, som drives af GeoDanmark, og som indeholder fællesoffentlige fagdata",
+    "genfundet": true,
+    "kontekst": "ted Drejer den apr. 30, 2026 Læsetid: 2 minutter I vejledningsuniverset kan du finde: GeoFA-dokumentation GeoFA vejledninger Samarbejde om GeoFA-data Kontakt Korte intro-videoer til GeoFA Udsendte nyhedsmails Information om siden: Sidst revideret: 12. januar 2026 Ansvarlig: Line Hvingel, lihv@kl.dk Geografiske Fagdata i GeoDanmark (GeoFA) er en database, som drives af GeoDanmark, og som indeholder fællesoffentlige fagdata af interesse på tværs af administrative, geografiske inddelinger (f.eks. kommunegrænser), på tværs af myndighedsniveauer (styrelser, regioner og kommuner) og i visse tilfælde også data fra foreninger og andre eksterne dataejere (f.eks. ladeoperatører). GeoFA-databasen rummer fag-data, der ikke natu"
+   },
+   {
+    "url": "https://www.geodanmark.dk/om-geodanmark/",
+    "citat": "GeoDanmark er et samarbejde mellem Klimadatastyrelsen og de 98 kommuner",
+    "genfundet": true,
+    "kontekst": "ogram Kommende møder Kurser og workshops Specifikation af data Administrativ ajourføring Totalajourføring Udpeget ajourføring Status på produktionen Foreningsdokumenter Vedtægter Forretningsmodel Årsrapport Budget Medlemsbidrag Dokumentarkiv Kontakt Søg Søg LUk Forside / Om GeoDanmark Om GeoDanmark GeoDanmark er et samarbejde mellem Klimadatastyrelsen og de 98 kommuner om at vedligeholde en kortlægning af by og landskab, som er præcis og aktuel. Denne viden indhenter vi ved at fotografere landet fra luften, og ved at kommunale medarbejdere opdaterer vores data, når der sker ændringer i deres kommune. Du kan læse mere om den årlige overflyvning og de løbende indbe"
+   }
+  ],
+  "paastand": "kommune-alle —udsteder→ GeoFA (Geografiske Fagdata i GeoDanmark): GeoFA drives af GeoDanmark, som er et samarbejde mellem Klimadatastyrelsen og de 98 kommuner."
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+    "citat": "Miljøministeriet Kystdirektoratet Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer",
+    "genfundet": true,
+    "kontekst": "f lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer 2024 2024-01-18 2024-01-25 2026-11-24 Valid 72 Oversvømmelsesloven Lovtidende A 2024-01-25 32007L0060 31992L0043 31979L0409 Nej P.M.V.\\n Christian Vindahl Vind Jens Brandt Sørensen Miljøministeriet Miljømin., j.nr. 23/07569 Miljøministeriet Kystdirektoratet Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2007/60/EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelse, EU-Tidende 2007 nr. L 288, s. 27, dele af Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt v"
+   },
+   {
+    "url": "https://mim.dk/miljoe/klimatilpasning/klimatilpasning",
+    "citat": "Miljøministeriet har det overordnede ansvar for klimatilpasning og koordinerer den nationale indsats.",
+    "genfundet": true,
+    "kontekst": "sprojekter. Som det fremgår af firkløverregeringens regeringsgrundlag vil der arbejdes på at indgå en aftale med afsæt i udspillet til Klimatilpasningsplan 2. Læs klimatilpasningsplan 2 her En tværgående indsats Ansvaret for klimatilpasning går ofte på tværs af en række lovgivninger og myndigheder. Miljøministeriet har det overordnede ansvar for klimatilpasning og koordinerer den nationale indsats. Derudover koordinerer og samarbejder Miljøministeriet også med andre EU-lande på klimatilpasningsområdet. Kommunerne har ansvaret for at planlægge og give tilladelser til forskellige klimatilpasningsindsatser. Grundejerne har som udgangspunkt ansvaret for at tilpasse deres egen ejendom til klimaæn"
+   },
+   {
+    "url": "https://oversvommelse.kyst.dk/om-direktivet",
+    "citat": "Oversvømmelsesdirektivet er implementeret i den danske oversvømmelseslov",
+    "genfundet": true,
+    "kontekst": "mponenter fungerer optimalt. Forside Om direktivet Om oversvømmelsesdirektivet og lovgivningen Proces for direktivet Proces for direktivet Revurdering af risikoområder Revurdering af risikoområder Kortlægning af fare og risiko for oversvømmelse Læs mere Udarbejdelse af risikostyringsplaner Læs mere Oversvømmelsesdirektivet er implementeret i den danske oversvømmelseslov Formålet med oversvømmelsesloven er at fastlægge retningslinjer for vurdering og styring af oversvømmelsesrisikoen og derved mindske de negative konsekvenser for menneskers sundhed, miljø, kulturarv og økonomisk aktivitet. Loven sigter mod oversvømmelser, der har karakter af nationale katastrofer m"
+   },
+   {
+    "url": "https://oversvommelse.kyst.dk/om-direktivet/proces-for-direktivet",
+    "citat": "National vurdering af risikoen for oversvømmelse fra hav og vandløb samt udpegning af områder, hvor der er en potentiel væsentlig risiko for oversvømmelse eller hvor en sådan må anses for sandsynlig. Udføres af Miljøstyrelsen.",
+    "genfundet": true,
+    "kontekst": "ektivet Proces for direktivet Proces for direktivet Direktivet bliver gennemført i 6-årige planperioder. Første planperiode blev gennemført i 2010-2015, anden planperiode i 2016-2021. Nuværende og tredje planperiode løber over perioden 2022-2027. Hver planperiode består af tre plantrin: Plantrin 1: National vurdering af risikoen for oversvømmelse fra hav og vandløb samt udpegning af områder, hvor der er en potentiel væsentlig risiko for oversvømmelse eller hvor en sådan må anses for sandsynlig. Udføres af Miljøstyrelsen. Plantrin 2: Udarbejdelse af kort over faren for oversvømmelse og kort over oversvømmelsesrisikoen i de udpegede risikoområder. Udføres af Miljøstyrelsen. Plantrin 3: Udarbejdelse af risikostyringsplaner for de udpegede risikoområder. Udføres af de udpegede kommuner. I første planperiode blev de tr"
+   },
+   {
+    "url": "https://mim.dk/om-ministeriet",
+    "citat": "Departementet og Miljøstyrelsen hører under Miljøministeriet.",
+    "genfundet": true,
+    "kontekst": " Luk søgning Søg Søg Din browser understøtter ikke JavaScript hvilket kræves for, at alle denne hjemmesides komponenter fungerer optimalt. Forside Om ministeriet Om Miljøministeriet Naturbevaring, miljøhensyn og grøn omstilling af samfundet - er nogle af Miljøministeriets kerneopgaver. Organisering Departementet og Miljøstyrelsen hører under Miljøministeriet. Organisering Ministeren På denne side kan du læse om miljøminister Maria Reumert Gjerding (SF) samt finde link til ministerens udgifter. Miljøministeren Din browser understøtter ikke JavaScript hvilket kræves for dette komponent. Læs om ministeriets ansvarsområder Vores opgaver Find kontaktinforma"
+   }
+  ],
+  "paastand": "min-miljoe —ressortansvar→ lov-oversvoemmelsesloven: Miljøministeriet har det overordnede ansvar for klimatilpasning, og Miljøstyrelsen, der hører under Miljøministeriet, udfører den nationale vurdering af oversvømmelsesrisikoen. Retsinformation fører loven under Miljøministeriet."
+ },
+ {
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Miljøministeriet Kystdirektoratet Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet",
+    "genfundet": true,
+    "kontekst": " søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894 Lovtidende A 2016-06-30 32007L0060 A20250024529 2025-02-28 Bekendtgørelse af lov om kystbeskyttelse m.v. Nej Esben Lunde Larsen Hans Erik Cutoi-Toft Miljø- og Fødevareministeriet Miljø- og Fødevaremin.,\\nKystdirektoratet, j.nr. 15/01261 Miljøministeriet Kystdirektoratet Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 1) Bekendtgørelsen indeholder bestemmelser der gennemfører dele af Det Europæiske Fællesskabs rådsdirektiv 2007/60EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelser, EU-Tidende 2007 nr. L 288, s. 27. I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. "
+   }
+  ],
+  "paastand": "min-miljoe —udsteder→ bek-oversvoemmelsesrisiko: Retsinformation fører bekendtgørelsen under Miljøministeriet, Kystdirektoratet."
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Bekendtgørelse om Energistyrelsens opgaver og beføjelser",
+    "genfundet": true,
+    "kontekst": "e Energimærkning Energirelaterede produkter fjernvarme Gasforsyning gasforsyningsloven Metan metanforordning metanforordningen Olierøret Undergrundsloven varmeforsyning Nej P.M.V.\\nAstrid Rathe Nanna Alberti Klima-, Energi- og Forsyningsministeriet Klima-, Energi- og Forsyningsmin., j.nr. 2026-5755 Klima-, Energi- og Forsyningsministeriet Bekendtgørelse om Energistyrelsens opgaver og beføjelser I medfør af § 3, stk. 3, i lov om energipolitiske foranstaltninger, jf. lovbekendtgørelse nr. 263 af 27. april 1989, § 37 i lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023, § 68, stk. 1, nr. 1, og § 70 i lov om fremme af vedvarende energi, jf. lovbekend"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "§ 8 d, stk. 1, i lov om fjernkøling, jf. lovbekendtgørelse nr. 428 af 16. april 2026",
+    "genfundet": true,
+    "kontekst": ". 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026, § 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025, § 24 b, stk. 1, og § 26 a, nr. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026, § 8 d, stk. 1, i lov om fjernkøling, jf. lovbekendtgørelse nr. 428 af 16. april 2026, § 20, stk. 1 og 2, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter, § 21, stk. 5, i olieberedskabslov, lov nr. 354 af 24. april 2012, § 9, stk. 1 og 2, i lov om reduktion af drivhusgasser fra transportsektoren m.v., jf. lovbekendtgørelse nr. 438 af 16. april 2026, § 19 og § 20, stk. 4, nr. 2, "
+   }
+  ],
+  "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Lov om fjernkøling (fjernkølingsloven): Ministeriets bekendtgørelse om Energistyrelsens opgaver og beføjelser (BEK nr. 1439 af 08/12/2026) er udstedt bl.a. efter § 8 d, stk. 1, i lov om fjernkøling."
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-koelebekendtgoerelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+    "genfundet": true,
+    "kontekst": "10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-18364 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning om godkendelse af projekter for fjernkølingsanlæg Indholdsfortegnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af fjernkølingsprojekter 5. Fremme af effektiv fjernkøling 6. Brændselskrav for eksisterende og nye fjernkølingsanlæg 7. Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg.",
+    "genfundet": true,
+    "kontekst": "egnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af fjernkølingsprojekter 5. Fremme af effektiv fjernkøling 6. Brændselskrav for eksisterende og nye fjernkølingsanlæg 7. Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1. Indledning I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg. Populærtitlen for bekendtgørelsen er kølebekendtgørelsen. 1.1 Formål med vejledningen Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen. Vejledningen indeholder Energistyrelsens forståelse af reglerne i bekendtgørelsen, og uddy"
+   }
+  ],
+  "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen): Retsinformation fører ministeriets og Energistyrelsens vejledning til bekendtgørelsen (VEJ nr. 10056 af 18/09/2026) under Klima-, Energi- og Forsyningsministeriet."
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)",
+    "genfundet": true,
+    "kontekst": "istyrelsen Bekendtgørelse af lov om fjernkøling 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-Tidende 2023, nr. L 231, side 1. Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, med de ændringer, der følger af § 27 i lov nr. 468 af 14. maj 2025 og § 2 i lov nr. 736 af 20. juni 2025. § 1. Ved fjernkøling forstås distribution af termisk energi i form "
+   }
+  ],
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) —implementerer_EU→ eu-dir-2023-1791: Loven gennemfører dele af energieffektivitetsdirektivet (EU) 2023/1791."
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|hjemmel_for|bek-koelebekendtgoerelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "citat": "I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling",
+    "genfundet": true,
+    "kontekst": "me af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-tidende 2023, L 231, side 1. I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser: Kapitel 1 Anvendelsesområde og definitioner § 1. Bekendtgørelse"
+   }
+  ],
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) —hjemmel_for→ Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen): Bekendtgørelsen er udstedt i medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling."
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|hjemmel_for|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "citat": "Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udarbejde en plan for køleforsyningen i kommunen.",
+    "genfundet": true,
+    "kontekst": "i 2019 er betegnelsen Energi-, Forsynings- og Klimaministeriet ændret til Klima-, Energi- og Forsyningsministeriet. kan fastsætte regler eller træffe bestemmelser med henblik på at gennemføre eller anvende EU-regler om forhold, der er omfattet af denne lov. Kommunale planer for køleforsyning § 1 b. Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udarbejde en plan for køleforsyningen i kommunen. Stk. 2. Klima-, energi- og forsyningsministeren kan fastsætte regler om planer, jf. stk. 1, herunder regler om indhold, interessentinddragelse, påbud og andre gennemførelsesforanstaltninger. Stk. 3. Klima-, energi- og forsyningsministeren kan fastsætte regler om, at nærmere angivne forudsætninger ",
+    "paragraf": "§ 1 b"
+   }
+  ],
+  "paastand": "Lov om fjernkøling (fjernkølingsloven) —hjemmel_for→ kommune-alle: § 1 b: kommunalbestyrelsen udarbejder en plan for køleforsyningen i kommunen i samarbejde med forsyningsselskaber og andre berørte parter."
+ },
+ {
+  "hvor": "kant bek-koelebekendtgoerelsen|implementerer_EU|eu-dir-2023-1791",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet",
+    "genfundet": true,
+    "kontekst": "else af projekter for fjernkølingsanlæg 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/2001/EU af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning), EU-tidende 2023, L 231, side 1. I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigels"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Udmøntningen af dele af artikel 25 og 26 er implementeret i kølebekendtgørelsen.",
+    "genfundet": true,
+    "kontekst": " 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/995 (omarbejdning), herefter EED. I henhold til dele af artikel 25 og 26 skal medlemsstaterne sikre, at der bliver udarbejdet lokale fjernkølingsplaner og fjernvarme- og fjernkølingssystemer bliver mere energieffektive. Udmøntningen af dele af artikel 25 og 26 er implementeret i kølebekendtgørelsen. Bekendtgørelsen omhandler kommunalbestyrelsens planlægning for køleforsyning i kommunen efter § 1 b i fjernkølingsloven, kommunalbestyrelsens godkendelse af fjernkølingsanlæg efter § 5, stk. 2, i fjernkølingsloven og Energistyrelsens godkendelse af projekter for fjernkølingsanlæg efter § 5, stk. 1"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Det følger af EED, at der skal udarbejdes lokale planer for køleforsyning. Det er implementeret i fjernkølingslovens § 1 b og kølebekendtgørelsens §§ 3 og 4, hvoraf det fremgår, at kommuner med over 45.000 indbyggere skal udarbejde en plan for køleforsyning i kommunen.",
+    "genfundet": true,
+    "kontekst": "av om, at der ved salg af kølingen skal ske en regnskabsmæssig adskillelse imellem ydelserne. Vekslere, rør eller andre typer anlæg, som er nødvendige for at udnytte fjernkølingsleverancen, skal godkendes efter fjernkølingsloven på linje med alle andre fjernkølingsanlæg. 3. Kommunal køleplanlægning Det følger af EED, at der skal udarbejdes lokale planer for køleforsyning. Det er implementeret i fjernkølingslovens § 1 b og kølebekendtgørelsens §§ 3 og 4, hvoraf det fremgår, at kommuner med over 45.000 indbyggere skal udarbejde en plan for køleforsyning i kommunen. Der stilles en række processuelle krav til kommunen i forbindelse med kommunens udarbejdelse af planer for køleforsyning, men der stilles ikke krav ift. selve indholdet af planen. Kommunens plan for køleforsyning kan omfatte al køleforsyning, herunder individuel køling, fjernkøling og proceskøling"
+   }
+  ],
+  "paastand": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen) —implementerer_EU→ eu-dir-2023-1791: Bekendtgørelsen gennemfører dele af artikel 25 og 26 i energieffektivitetsdirektivet, herunder kravet om lokale planer for køleforsyning (§§ 3 og 4)."
+ },
+ {
+  "hvor": "kant bek-koelebekendtgoerelsen|hjemmel_for|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "citat": "§ 3. Kommunalbestyrelsen udarbejder en plan for køleforsyningen i kommunen, hvis kommunen har et samlet indbyggertal på over 45.000, jf. § 1 b, stk. 1, i lov om fjernkøling.",
+    "genfundet": true,
+    "kontekst": "ger behovet for opvarmning eller køling, og som ellers ville kunne imødekommes på markedets betingelser gennem andre energiproduktionsprocesser end kraftvarmeproduktion. 10) Overskudsvarme: Som defineret i den til en hver tid gældende lov om varmeforsyning. Kapitel 2 Den kommunale køleplanlægning § 3. Kommunalbestyrelsen udarbejder en plan for køleforsyningen i kommunen, hvis kommunen har et samlet indbyggertal på over 45.000, jf. § 1 b, stk. 1, i lov om fjernkøling. Stk. 2. Planen for køleforsyningen i kommunen udarbejdes i samarbejde med forsyningsselskaber og andre berørte parter. Kommunen påser, at øvrige relevante offentlige og private interessenter inddrages. Stk. 3. Planen for køleforsyningen i kommunen kan gennemføres i fællesskab af en gruppe af flere",
+    "paragraf": "§ 3"
+   }
+  ],
+  "paastand": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen) —hjemmel_for→ kommune-alle: § 3: kommunalbestyrelsen udarbejder en plan for køleforsyningen, hvis kommunen har over 45.000 indbyggere."
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-koelebekendtgoerelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg.",
+    "genfundet": true,
+    "kontekst": "egnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af fjernkølingsprojekter 5. Fremme af effektiv fjernkøling 6. Brændselskrav for eksisterende og nye fjernkølingsanlæg 7. Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1. Indledning I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg. Populærtitlen for bekendtgørelsen er kølebekendtgørelsen. 1.1 Formål med vejledningen Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen. Vejledningen indeholder Energistyrelsens forståelse af reglerne i bekendtgørelsen, og uddy"
+   }
+  ],
+  "paastand": "sty-energistyrelsen —udsteder→ Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen): Energistyrelsen udstedte bekendtgørelse nr. 1090 af 8. september 2025."
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|vejl-koelebekendtgoerelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning om godkendelse af projekter for fjernkølingsanlæg",
+    "genfundet": true,
+    "kontekst": "10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-18364 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning om godkendelse af projekter for fjernkølingsanlæg Indholdsfortegnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af fjernkølingsprojekter 5. Fremme af effektiv fjernkøling 6. Brændselskrav for eksisterende og nye fjernkølingsanlæg 7. Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen.",
+    "genfundet": true,
+    "kontekst": ". Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1. Indledning I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg. Populærtitlen for bekendtgørelsen er kølebekendtgørelsen. 1.1 Formål med vejledningen Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen. Vejledningen indeholder Energistyrelsens forståelse af reglerne i bekendtgørelsen, og uddyber nogle af de spørgsmål, som reguleringen har givet anledning til. Formålet er, at fjernkølingsvirksomheder og kommuner kan anvende vejledningen til forståelse af reglerne for fjernkølingsprojekter og for p"
+   }
+  ],
+  "paastand": "sty-energistyrelsen —udsteder→ Vejledning om godkendelse af projekter for fjernkølingsanlæg: Energistyrelsen vejleder som regeludstedende myndighed om kølebekendtgørelsen."
+ },
+ {
+  "hvor": "kant vejl-koelebekendtgoerelsen|henviser_til|bek-koelebekendtgoerelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen.",
+    "genfundet": true,
+    "kontekst": ". Projektbehandling 8. Dataindberetning 9. Dispensation, klage og straf 1. Indledning I 2025 udstedte Energistyrelsen bekendtgørelse nr. 1090 af 8. september 2025 om godkendelse af projekter for fjernkølingsanlæg. Populærtitlen for bekendtgørelsen er kølebekendtgørelsen. 1.1 Formål med vejledningen Energistyrelsen kan som regeludstedende myndighed vejlede om fortolkning og anvendelse af reglerne i kølebekendtgørelsen. Vejledningen indeholder Energistyrelsens forståelse af reglerne i bekendtgørelsen, og uddyber nogle af de spørgsmål, som reguleringen har givet anledning til. Formålet er, at fjernkølingsvirksomheder og kommuner kan anvende vejledningen til forståelse af reglerne for fjernkølingsprojekter og for p"
+   }
+  ],
+  "paastand": "Vejledning om godkendelse af projekter for fjernkølingsanlæg —henviser_til→ Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen): Vejledningen handler om fortolkning og anvendelse af kølebekendtgørelsen."
+ },
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "citat": "§ 15. For hver kolonne 3-virksomhed udarbejder politiet og kommunalbestyrelsen en ekstern beredskabsplan med de oplysninger, som er angivet i bilag 5, del 2.",
+    "genfundet": true,
+    "kontekst": "l offentligheden, herunder andre nærliggende virksomheder, som ikke er risikovirksomheder. Stk. 3. Myndighedernes anvendelse af stk. 2 finder sted med de begrænsninger, der følger af offentlighedsloven, forvaltningsloven og lov om aktindsigt i miljøoplysninger. Kapitel 7 Eksterne beredskabsplaner § 15. For hver kolonne 3-virksomhed udarbejder politiet og kommunalbestyrelsen en ekstern beredskabsplan med de oplysninger, som er angivet i bilag 5, del 2. Den eksterne beredskabsplan har til formål at beskytte menneskers sundhed, miljøet og ejendomme i tilfælde af større uheld, samt at begrænse og genoprette skader som følge af sådanne uheld. Politiet har ansvar for de dele af planen, der vedrører koordinering af den samlede indsats, herunder i forn",
+    "paragraf": "§ 15"
+   }
+  ],
+  "paastand": "bek-risiko —hjemmel_for→ kommune-alle: § 15: politiet og kommunalbestyrelsen udarbejder en ekstern beredskabsplan for hver kolonne 3-virksomhed."
+ },
+ {
+  "hvor": "kant bek-risiko|henviser_til|lov-beredskabsloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "citat": "§ 6. Risikovirksomheder, der er omfattet af beredskabslovens kapitel 7, og som opbevarer, anvender eller fremstiller brandfarlige eller eksplosive stoffer",
+    "genfundet": true,
+    "kontekst": " viden eller nye oplysninger om virksomheden eller dens omgivelser, som medfører, at virksomheden må antages at udgøre en øget risiko for større uheld i forhold til, hvad der tidligere har været vurderet. Kapitel 3 Generelle retningslinjer om risikovirksomheder, der er omfattet af beredskabsloven § 6. Risikovirksomheder, der er omfattet af beredskabslovens kapitel 7, og som opbevarer, anvender eller fremstiller brandfarlige eller eksplosive stoffer og andre stoffer, der i forbindelse med brand kan medføre en risiko for personer, ejendom eller miljøet, i mængder, der er større end eller lig med de mængder, der er angivet i bilag 1, skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen med henblik på at forebygge eller form",
+    "paragraf": "§ 6"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "citat": "skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen",
+    "genfundet": true,
+    "kontekst": "af beredskabslovens kapitel 7, og som opbevarer, anvender eller fremstiller brandfarlige eller eksplosive stoffer og andre stoffer, der i forbindelse med brand kan medføre en risiko for personer, ejendom eller miljøet, i mængder, der er større end eller lig med de mængder, der er angivet i bilag 1, skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen med henblik på at forebygge eller formindske brandfare, og for at sikre forsvarlige rednings- og slukningsmuligheder i tilfælde af brand, jf. dog stk. 5. Stk. 2. Beredskabsstyrelsen fastsætter vilkår for kommunalbestyrelsens godkendelse, jf. stk. 1, af kolonne 3-virksomheder i følgende tilfælde: 1)",
+    "paragraf": "§ 6"
+   }
+  ],
+  "paastand": "bek-risiko —henviser_til→ lov-beredskabsloven: § 6: risikovirksomheder omfattet af beredskabslovens kapitel 7 skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen."
+ },
+ {
+  "hvor": "kant lov-almenlejeloven|hjemmel_for|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov.",
+    "genfundet": true,
+    "kontekst": "ve udlejeren oplysning om den fremtidige adresse. Overskridelser, der forhøjer lejerens samlede andel af den anslåede udgift med mere end 10 pct., er lejeren uvedkommende. § 95. Boligministeren kan fastsætte nærmere regler om de i §§ 93 og 94 nævnte forhold. Kapitel 17 Beboerklagenævn og boligret § 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn. Stk. 2. I kommuner, hvor der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 97. Et beboerklagenævn skal bestå af en fo",
+    "paragraf": "§ 96"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer.",
+    "genfundet": true,
+    "kontekst": "n til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn. Stk. 2. I kommuner, hvor der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer-, bolig- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendo",
+    "paragraf": "§ 97"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen.",
+    "genfundet": true,
+    "kontekst": " beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer-, bolig- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendomshandler. Stk. 3. De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen. De to medlemmer skal være sagkyndige med hensyn til almene boligforhold. Stk. 4. Findes der ikke større lejerforeninger i kommunen, eller afgiver disse ikke inden en af kommunalbestyrelsen fastsat frist indstilling om medlem til nævnet som nævnt i stk. 3, foretager kommunalbestyrelsen valg af et s",
+    "paragraf": "§ 97"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 99. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette.",
+    "genfundet": true,
+    "kontekst": "3, i lov om leje finder tilsvarende anvendelse. Stk. 3. Nævnsmedlem eller suppleant er pligtig at møde i nævnet efter behørig indkaldelse. Udeblivelse, uden at lovligt forfald oplyses, straffes med bøde. Stk. 4. Bestemmelserne i retsplejelovens § 60, stk. 1, og § 61 finder tilsvarende anvendelse. § 99. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette. Kommunen afholder udgifter, som nævnets virksomhed medfører, herunder til kontorhold m. v., og formandens og medlemmernes udlæg i anledning af hvervet. Kommunalbestyrelsen kan tillægge formanden, øvrige nævnsmedlemmer, den socialt sagkyndige, deres suppleanter samt mediatorer efter § 105, stk. 1, ",
+    "paragraf": "§ 99"
+   }
+  ],
+  "paastand": "lov-almenlejeloven —hjemmel_for→ kommune-alle: Kommunalbestyrelsen udpeger beboerklagenævnets to medlemmer ud over formanden (§ 97) og stiller lokaler og medhjælp til rådighed for nævnet (§ 99)."
+ },
+ {
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|kommune-alle",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "§ 78. I alle kommuner nedsættes et eller flere huslejenævn til afgørelse af tvister efter lov om leje.",
+    "genfundet": true,
+    "kontekst": "ekendtgørelse nr. 316 af 24. april 1996, den tidligere gældende lov om boligbyggeri, jf. lovbekendtgørelse nr. 722 af 1. august 1996, eller lov om almene boliger m.v. Dette kapitel gælder endvidere ikke for ustøttede private plejeboliger, jf. § 1, stk. 5, i lov om leje. Nedsættelse af huslejenævn § 78. I alle kommuner nedsættes et eller flere huslejenævn til afgørelse af tvister efter lov om leje. Flere kommuner kan i fællesskab etablere fælleskommunale huslejenævn. Stk. 2. I kommuner, hvori der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 79. Et huslejenævn skal bestå af 1 formand og",
+    "paragraf": "§ 78"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "§ 79. Et huslejenævn skal bestå af 1 formand og 2 andre medlemmer.",
+    "genfundet": true,
+    "kontekst": "vn til afgørelse af tvister efter lov om leje. Flere kommuner kan i fællesskab etablere fælleskommunale huslejenævn. Stk. 2. I kommuner, hvori der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 79. Et huslejenævn skal bestå af 1 formand og 2 andre medlemmer. Stk. 2. Formanden beskikkes af Indenrigs- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendomshandle",
+    "paragraf": "§ 79"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "De 2 andre medlemmer vælges af kommunalbestyrelsen efter indstilling af henholdsvis de større udlejerforeninger og de større lejerforeninger i kommunen.",
+    "genfundet": true,
+    "kontekst": "ormanden beskikkes af Indenrigs- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendomshandler. Stk. 3. De 2 andre medlemmer vælges af kommunalbestyrelsen efter indstilling af henholdsvis de større udlejerforeninger og de større lejerforeninger i kommunen. De skal begge være bekendt med huslejeforhold. Etablerer flere kommuner efter § 78, stk. 1, et fælleskommunalt huslejenævn, foretages indstilling efter 1. pkt. af de større udlejerforeninger og de større lejerforeninger i de omfattede kommuner. Stk. 4. Findes der ikke større udlejerforeninger elle",
+    "paragraf": "§ 79"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "§ 81. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette.",
+    "genfundet": true,
+    "kontekst": "kan begære sig fritaget for at blive beskikket. Stk. 3. Nævnsmedlemmet eller suppleanten er pligtige at møde i nævnet efter behørig indkaldelse. Udeblivelse, uden at lovligt forfald oplyses, straffes med bøde. Stk. 4. Reglerne i retsplejelovens § 60, stk. 1, og § 61 finder tilsvarende anvendelse. § 81. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette. Kommunen afholder udgifter, som nævnets virksomhed medfører, herunder til kontorhold m.v., og formandens og medlemmernes udlæg i anledning af hvervet. Kommunalbestyrelsen kan tillægge formanden, øvrige nævnsmedlemmer, den socialt sagkyndige, deres suppleanter og mediatorer, jf. § 86, stk. 1, 2. pk",
+    "paragraf": "§ 81"
+   }
+  ],
+  "paastand": "lov-boligforholdsloven —hjemmel_for→ kommune-alle: Kommunalbestyrelsen vælger huslejenævnets to medlemmer ud over formanden (§ 79) og stiller lokaler og medhjælp til rådighed for nævnet (§ 81)."
+ },
+ {
+  "hvor": "rettelse kilde-fbb.opdatering",
+  "paastand": "kilde-fbb: opdatering = {\"frekvens\": \"Siden vedligeholdes ikke længere.\", \"versionshistorik\": \"Kulturarvskortet har erstattet databasen.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "Denne side vedligeholdes ikke længere.",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor all"
+   },
+   {
+    "url": "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+    "citat": "Kulturarvskortet har erstattet de tidligere databaser Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB).",
+    "genfundet": true,
+    "kontekst": "e nationale registre over kulturarven er: Museernes Samlinger Kulturarvskortet Til udviklere Der er flere måder at få fat i Slots- og Kulturstyrelsens data. Læs mere om webservices Læs om rettigheder til data Det er dit eget ansvar, at du overholder ophavsretslovens bestemmelser. Nyt kulturarvskort Kulturarvskortet har erstattet de tidligere databaser Fund og Fortidsminder (FF) og Fredede og Bevaringsværdige Bygninger (FBB). Opdateret 16. november 2026 Slots- og Kulturstyrelsen Slots- og Kulturstyrelsen Hammerichsgade 14 1611 København V 33 95 42 00 post@ remove-this. slks.dk CVR-nr.: 34 07 21 91 Pressekontakt Ledige stillinger Fakturering og bankoplysninger Om slks.dk Cookiepolitik Persondatapolitik Tilgængelighedse"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fbb.adgang",
+  "paastand": "kilde-fbb: adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Hjemmesiden har en offentlig del, hvor alle kan søge oplysninger, og en ikke-offentlig del til kommunernes og Slots- og Kulturstyrelsens registrering og sagsbehandling. Siden vedligeholdes ikke længere og henviser til Kulturarvskortet for fredede bygninger.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots- og Kulturstyrelsens registrering og sagsbehandling.",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots- og Kulturstyrelsens registrering og sagsbehandling. FBB indeholder oplysninger om landets ca. 7100 fredede bygninger og om de ca. 355.000 bygninger, hvis bevaringsværdi er blevet vurderet. Desuden indeholder FBB basisoplysninger om landets flere end 4 mio. bygninger. Disse informationer stammer fra Bygnings- og Boligregister (BBR) , hvorfra de opda"
+   },
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "citat": "Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/",
+    "genfundet": true,
+    "kontekst": "Om FBB Denne side vedligeholdes ikke længere. Du finder Fredede Bygninger på Kulturarvskortet på siden https://kulturarv.slks.dk/ Forside Om FBB FAQ Fredningsliste Bevaringsværdier Log ind Om FBB FBB er Slots- og Kulturstyrelsens register over F redede og B evaringsværdige B ygninger i Danmark. Hjemmesiden består af en offentlig del, hvor alle kan søge oplysninger, samt en ikke-offentlig del til brug for kommunernes og Slots"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.url",
+  "paastand": "kommune-redningsberedskaber: url = {\"vaerdi\": \"https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/find-dit-brandvasen/\"}",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/find-dit-brandvasen/",
+    "citat": "Du kan klikke på kortet og komme direkte til brandvæsenets hjemmeside.",
+    "genfundet": true,
+    "kontekst": "r En meningsfuld arbejdsplads Uddannelser og kurser Bliv værnepligtig Bliv frivillig Sådan bliver du brandmand Gradstegn i Beredskabsstyrelsen Medaljer og hæderstegn Søg Søg BRS Borger Om redningsberedskabet i Danmark Redningsberedskabet i Danmark Det kommunale redningsberedskab Find dit brandvæsen Du kan klikke på kortet og komme direkte til brandvæsenets hjemmeside. Læs hele artiklen Find dit brandvæsen Find dit brandvæsen i PDF-udgave Dokument Sidst opdateret 8. juli, 2025 - Kl. 09.07 Del på Facebook Del på X Når du deler indhold på sociale medier forlader du hjemmesiden og er dermed ikke længere omfattet af vores privatlivspolitik. Relateret Det kommunale r"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.identifikatorer",
+  "paastand": "kommune-redningsberedskaber: identifikatorer = {\"andet\": \"Pr. 1. januar 2026 var der 32 redningsberedskaber. Beredskabsstyrelsens kort, gældende fra den 8. juli 2025, nævner bl.a. Nordjyllands Beredskab, Nordvestjyllands Brandvæsen, Beredskab Fyn, Lolland-Falster Brandvæsen, Midt- og Sydsjællands Brand & Redning, Vestsjællands Brandvæsen, Hovedstadens Beredskab, Nordsjællands Brandvæsen, Frederiksborg Brand & Redning, Beredskab Øst og Bornholms Brandvæsen.\"}",
+  "belaeg": [
+   {
+    "url": "https://mssb.dk/media/ojxnv0cz/rapport-ekspertpanel-for-beredskabsomraadet.pdf",
+    "citat": "Per 1. januar 2026 er der 32 redningsberedskaber",
+    "genfundet": true,
+    "kontekst": "lede. Den generelle samfundsudvikling øger dertil kompleksiteten i eksisterende opgaver, herunder i redningsindsatser og forebyggende myndighedsopgaver. Det betyder, at der fremadrettet stilles højere krav til de lokale redningsberedskabers planlægning, kompetencer og kapaciteter generelt. Figur 5: Per 1. januar 2026 er der 32 redningsberedskaber Den nuværende struktur med mange lokale redningsberedskaber, der varierer i størrelse, kapaciteter og kompetencer, kan blive en hæmsko for styrkelsen af redningsberedskabet. Det gælder særligt mindre redningsberedskaber, hvor der ikke altid er tilstrækkelig kapacitet til ledelse, forebyggende myndi"
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "citat": "Nordjyllands Beredskab Nordvestjyllands Brandvæsen",
+    "genfundet": true,
+    "kontekst": "Nordjyllands Beredskab Nordvestjyllands Brandvæsen GRIBSKOV HELSINGØR HALSNÆS FREDENSBORG Midtjysk Brand & Redning HILLERØD HØRSHOLM ALLERØD RUDERSDAL FREDERIKSSUND Beredskab & Sikkerhed EGEDAL Brand & Redning MidtVest LEJRE ROSKILDE FURESØ LYNGBY-TAARBÆK BALLERUP HERLEV GLADSAXE GENTOFTE ALBERTSLUND GLOSTRUP RØDOVRE KØBENHAVN HØJETAASTRUP ISHØJ TÅ"
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "citat": "Trekantområdets Brandvæsen Brand & Redning Sønderjylland Beredskab Sønderborg Beredskab Fyn Lolland-Falster Brandvæsen Midt- og Sydsjællands Brand & Redning Vestsjællands Brandvæsen Brand & Redning Solrød Beredskab 4K Helsingør Kommunes Beredskab Hovedstadens Beredskab Slagelse Brand og Redning Lejre Brandvæsen",
+    "genfundet": true,
+    "kontekst": " LEJRE ROSKILDE FURESØ LYNGBY-TAARBÆK BALLERUP HERLEV GLADSAXE GENTOFTE ALBERTSLUND GLOSTRUP RØDOVRE KØBENHAVN HØJETAASTRUP ISHØJ TÅRNBY DRAGØR GREVE SOLRØD Østjyllands Brandvæsen FREDERIKSBERG HVIDOVRE BRØNDBY VALLENSBÆK KØGE Sydøstjyllands Brandvæsen STEVNS Sydvestjysk Brandvæsen Vejle Brandvæsen Trekantområdets Brandvæsen Brand & Redning Sønderjylland Beredskab Sønderborg Beredskab Fyn Lolland-Falster Brandvæsen Midt- og Sydsjællands Brand & Redning Vestsjællands Brandvæsen Brand & Redning Solrød Beredskab 4K Helsingør Kommunes Beredskab Hovedstadens Beredskab Slagelse Brand og Redning Lejre Brandvæsen Brand & Redning Køge Roskilde Brandvæsen Nordsjællands Brandvæsen Tårnby Brandvæsen Sorø Kommunes Beredskab Gribskov Beredskab Brand & Redning Stevns Frederiksborg Brand & Redning Beredskab Øst Bornholms Brandvæsen Gældende fra den 8. juli 2025"
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+    "citat": "Brand & Redning Køge Roskilde Brandvæsen Nordsjællands Brandvæsen Tårnby Brandvæsen Sorø Kommunes Beredskab Gribskov Beredskab Brand & Redning Stevns Frederiksborg Brand & Redning Beredskab Øst Bornholms Brandvæsen Gældende fra den 8. juli 2025",
+    "genfundet": true,
+    "kontekst": "ts Brandvæsen Brand & Redning Sønderjylland Beredskab Sønderborg Beredskab Fyn Lolland-Falster Brandvæsen Midt- og Sydsjællands Brand & Redning Vestsjællands Brandvæsen Brand & Redning Solrød Beredskab 4K Helsingør Kommunes Beredskab Hovedstadens Beredskab Slagelse Brand og Redning Lejre Brandvæsen Brand & Redning Køge Roskilde Brandvæsen Nordsjællands Brandvæsen Tårnby Brandvæsen Sorø Kommunes Beredskab Gribskov Beredskab Brand & Redning Stevns Frederiksborg Brand & Redning Beredskab Øst Bornholms Brandvæsen Gældende fra den 8. juli 2025"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-beboerklagenaevn.hjemmel",
+  "paastand": "naevn-beboerklagenaevn: hjemmel = {\"tekst\": \"Almenlejeloven (LBK nr. 928 af 04/09/2019) § 96: i kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter loven. Nævnet består af en formand og to andre medlemmer, som kommunalbestyrelsen udpeger efter indstilling fra de almene boligorganisationer og de større lejerforeninger (§ 97). Kommunalbestyrelsen stiller lokaler og medhjælp til rådighed (§ 99).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov.",
+    "genfundet": true,
+    "kontekst": "ve udlejeren oplysning om den fremtidige adresse. Overskridelser, der forhøjer lejerens samlede andel af den anslåede udgift med mere end 10 pct., er lejeren uvedkommende. § 95. Boligministeren kan fastsætte nærmere regler om de i §§ 93 og 94 nævnte forhold. Kapitel 17 Beboerklagenævn og boligret § 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn. Stk. 2. I kommuner, hvor der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 97. Et beboerklagenævn skal bestå af en fo",
+    "paragraf": "§ 96"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer.",
+    "genfundet": true,
+    "kontekst": "n til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn. Stk. 2. I kommuner, hvor der er nedsat mere end ét nævn, påhviler det nævnene ved indbyrdes samarbejde at tilrettelægge deres behandling af sagerne efter ensartede retningslinjer. § 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer-, bolig- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendo",
+    "paragraf": "§ 97"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen.",
+    "genfundet": true,
+    "kontekst": " beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen. Formanden må ikke have særlig tilknytning til grundejer-, bolig- eller lejerorganisationer eller være erhvervsmæssigt interesseret i ejendomshandler. Stk. 3. De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen. De to medlemmer skal være sagkyndige med hensyn til almene boligforhold. Stk. 4. Findes der ikke større lejerforeninger i kommunen, eller afgiver disse ikke inden en af kommunalbestyrelsen fastsat frist indstilling om medlem til nævnet som nævnt i stk. 3, foretager kommunalbestyrelsen valg af et s",
+    "paragraf": "§ 97"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 99. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette.",
+    "genfundet": true,
+    "kontekst": "3, i lov om leje finder tilsvarende anvendelse. Stk. 3. Nævnsmedlem eller suppleant er pligtig at møde i nævnet efter behørig indkaldelse. Udeblivelse, uden at lovligt forfald oplyses, straffes med bøde. Stk. 4. Bestemmelserne i retsplejelovens § 60, stk. 1, og § 61 finder tilsvarende anvendelse. § 99. Kommunalbestyrelsen skal stille de fornødne lokaler til rådighed for nævnet og sørge for den nødvendige medhjælp til dette. Kommunen afholder udgifter, som nævnets virksomhed medfører, herunder til kontorhold m. v., og formandens og medlemmernes udlæg i anledning af hvervet. Kommunalbestyrelsen kan tillægge formanden, øvrige nævnsmedlemmer, den socialt sagkyndige, deres suppleanter samt mediatorer efter § 105, stk. 1, ",
+    "paragraf": "§ 99"
+   }
+  ]
+ }
+]

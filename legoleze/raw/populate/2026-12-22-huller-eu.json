@@ -1,0 +1,174 @@
+{
+ "omraade": "eu",
+ "noder": [
+  {
+   "id": "bek-ve-tilladelsesproces",
+   "navn": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE (VE-tilladelsesprocesbekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Elforsyningslovens § 11 a, § 3, stk. 4, 5 og 7, og § 29 a i lov om fremme af vedvarende energi og § 18 e i lov om anvendelse af Danmarks undergrund.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+      "citat": "I medfør af § 11 a i lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, § 3, stk. 4, 5, og stk. 7, og § 29 a i lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1031 af 6. september 2024, og § 18 e i lov om anvendelse af Danmarks undergrund"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+      "citat": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/487",
+    "lovtidende": "BEK nr. 487 af 15/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+      "citat": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+      "citat": "Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE"
+     }
+    ]
+   },
+   "note": "Danmarks gennemførelse af RED III's accelerationsområder: kapitel 8 (§§ 22-24) lader klima-, energi- og forsyningsministeren (ved bekendtgørelse) eller kommunalbestyrelsen (i en plan) udpege 'områder til fremskyndelse af vedvarende energi' på land. Ændret ved BEK 646/2025.",
+   "domaener": [
+    "eu",
+    "energi"
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-gasforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1788",
+   "beskrivelse": "Lov om ændring af lov om gasforsyning (Gennemførelse af EU's brint- og gasmarkedspakke) gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint"
+    }
+   ]
+  },
+  {
+   "from": "bek-planlov-habitat",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2009-147",
+   "beskrivelse": "Bekendtgørelsens fodnote 1: den gennemfører dele af fuglebeskyttelsesdirektivet 2009/147/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "bek-planlov-habitat",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-ve-tilladelsesproces",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE"
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "hjemmel_for",
+   "to": "bek-ve-tilladelsesproces",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af bl.a. § 3, stk. 4, 5 og 7, og § 29 a i VE-loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "§ 3, stk. 4, 5, og stk. 7, og § 29 a i lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1031 af 6. september 2024"
+    }
+   ]
+  },
+  {
+   "from": "bek-ve-tilladelsesproces",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-2413",
+   "beskrivelse": "Bekendtgørelsens fodnote: den gennemfører dele af RED III (direktiv 2023/2413/EU); kapitel 8 omfatter udpegning af områder til fremskyndelse af VE.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2023/2413/EU af 18. oktober 2023 om ændring af direktiv (EU) 2018/2001, forordning (EU) 2018/1999 og direktiv 98/70/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/487",
+     "citat": "Kommunalbestyrelsen eller klima-, energi- og forsyningsministeren kan vedtage eller udstede en eller flere planer, jf. §§ 23 og 24, hvori der udpeges områder til fremskyndelse af vedvarende energi på land"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-gasforsyningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1286",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Herved bekendtgøres lov om gasforsyning, jf. lovbekendtgørelse nr. 1100 af 16. august 2023"
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1098",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "hjemmel",
+   "tekst": "Miljømålslovens § 36, stk. 1 og 2, og skovlovens § 46, stk. 4 (jf. bl.a. naturbeskyttelsesloven, råstofloven og jagtloven)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "I medfør af § 36, stk. 1 og 2, i lov om miljømål m.v. for internationale naturbeskyttelsesområder (Miljømålsloven), jf. lovbekendtgørelse nr. 692 af 26. maj 2023, § 46, stk. 4, i lov om skove, jf. lovbekendtgørelse nr. 690 af 26. maj 2023"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Rettelsen af bek-habitat.hjemmel bruger feltet tekst som ved nye noder. bek-planlov-habitat har status ukendt og navnet 'præcis titel ikke set': Retsinformation viser 22/12/2026 BEK 1383/2016 som gældende (By-, Land- og Transportministeriet) med titlen 'Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter', og lister 31992L0043 og 32009L0147 som gennemførte direktiver; ajour bør rette status. Kanten lov-planloven->hjemmel_for->bek-habitat findes ikke; den eksisterende lov-planloven->bek-planlov-habitat er allerede verificeret. Gasforsyningsloven er ændret ved LOV nr. 1300 af 15/12/2026 (ELI https://www.retsinformation.dk/eli/lta/2026/1300), ikke i registret som node; implementerer_EU-kanten lov-forsyningstilsynsloven->eu-dir-2024-1788 er stadig sandsynlig. Kommissionens side energy.ec.europa.eu (25/9/2026) nævner Danmark blandt de 26 medlemsstater, der fik åbningsskrivelse om direktiv 2024/1788; INFR(2025)2050 er åbningsskrivelse til Danmark (7/5/2025) om RED III's tilladelsesregler (art. om fremskyndelse). Miljøbeskyttelsesloven: ingen vedtaget lov om IE-direktivet 2024/1785 fundet; kanten lov-miljoebeskyttelsesloven->eu-dir-2024-1785 står uændret. Jordovervågningsdirektivet er direktiv (EU) 2025/2360 af 12/11/2025, offentliggjort 26/11/2025 (mission-soil-platform.ec.europa.eu), ikke oprettet som node, fordi ingen kant kunne belægges. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant eu-kommissionen|udsteder|kilde-eu-traktatbrudsregister (delvist: belægget viser en henvisning til registret, ikke udstederen); node kilde-eu-traktatbrudsregister (har ingen kanter tilbage; adressen var http://ec.europa.eu/atwork/applying-eu-law/infringements-proceedings/infringement_decisions/?lang_code=en); nyt hul ['Traktatbrudsregistret: licens, opdatering og dokumenttyper'] (samme emne som hullet »Kommissionens traktatbrudsregister (INFR)«)."
+}

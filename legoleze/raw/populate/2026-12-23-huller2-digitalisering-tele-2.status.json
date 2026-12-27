@@ -1,0 +1,88 @@
+[
+ {
+  "emne": "Styrelsen for Samfundssikkerhed: tilsyn og håndhævelse over teleudbydere (lov 435/2025)",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/435",
+   "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/936"
+  ],
+  "ny_beskrivelse": "Lov nr. 435/2025 § 18 (påbud) og § 21 (frist, suspension og ledelsesforbud over for væsentlige teleudbydere) er læst og citeret i en rettelse til styrelsesnodens hjemmel (2026-12-23). Åbent er kun, om rettelsen er verificeret.",
+  "begrundelse": "Lovens kapitel 7 læst med tekst-kommandoen; § 18 og § 21 citeret i rettelsen af hjemmel. Den eksisterende tilsynskant er verificeret og kan ikke genleveres."
+ },
+ {
+  "emne": "Frekvens-, radioudstyrs- og MitID-afgørelser: klageinstans og dokumentkilde",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-digitaliseringsstyrelsen|klageinstans|kommune-alle",
+   "kant min-forskning-uddannelse-og-digitalisering|klageinstans|sty-digitaliseringsstyrelsen",
+   "kant lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+   "kant sty-digitaliseringsstyrelsen|udsteder|kilde-digst-frekvenstilladelser",
+   "kant sty-digitaliseringsstyrelsen|udsteder|kilde-frekvensregistret",
+   "kilde-digst-frekvenstilladelser.url",
+   "kilde-digst-frekvenstilladelser.dokumenttyper",
+   "kilde-digst-frekvenstilladelser.adgang",
+   "kilde-digst-frekvenstilladelser.identifikatorer",
+   "kilde-frekvensregistret.url",
+   "kilde-frekvensregistret.dokumenttyper",
+   "kilde-frekvensregistret.adgang",
+   "kilde-frekvensregistret.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Klageveje fundet 2026-12-23: radioudstyrsloven (LBK 958/2022) § 45, stk. 1: Teleklagenævnet; MitID (BEK 1778/2021 § 10 og BEK 1256/2022 § 7): Digitaliseringsstyrelsen, og fastholder styrelsen en afgørelse fra sin egen support, sendes klagen videre til ministeriet; Digital Post (BEK 2017/2021 § 10, stk. 3): kommunens afslag på fritagelse kan ikke indbringes for anden administrativ myndighed. Frekvenstilladelser ligger på digst.dk og i Frekvensregistret. Åbent: ingen offentlig samling af styrelsens MitID-klageafgørelser eller afgørelser efter radioudstyrsloven er set på digst.dk's MitID- og radioudstyrssider, og klageinstansen for styrelsens afgørelser efter BEK 2017/2021 § 5 (hvem der er offentlig afsender) er ikke angivet i bekendtgørelsen eller loven. Det kan kun afgøres ved en side eller et svar fra styrelsen.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/958",
+   "https://www.retsinformation.dk/eli/lta/2026/119",
+   "https://www.retsinformation.dk/eli/lta/2021/1778",
+   "https://www.retsinformation.dk/eli/lta/2022/1256",
+   "https://www.retsinformation.dk/eli/lta/2021/2017",
+   "https://www.retsinformation.dk/eli/lta/2025/333",
+   "https://www.retsinformation.dk/eli/lta/2021/686",
+   "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+   "https://digst.dk/om-os/organisation/",
+   "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+   "https://frekvensregistret.dk/Search/Search.aspx",
+   "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+   "https://digst.dk/tele/radioudstyr-og-apparater/regler-paa-omraadet/",
+   "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/"
+  ],
+  "begrundelse": "Lovene og MitID- og Digital Post-bekendtgørelserne læst for klageregler; digst.dk's sider om MitID, frekvenser, radioudstyr og tilsyn læst. WebSearch var opbrugt. Kun dokumentkilde for MitID og radioudstyr samt BEK 2017 § 5 mangler."
+ },
+ {
+  "emne": "Teleudbydere: url og dokumenttyper",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/681"
+  ],
+  "ny_beskrivelse": "Noden er en samlebetegnelse for en gruppe virksomheder, så den har ingen egen side og ingen egne dokumenttyper; der er intet at finde. Åbent er kun konventionen: url står som 'ikke fundet', mens andre gruppenoder (org-ladepunktsoperatoerer, org-energiforsyningsvirksomheder, org-energimaerkningsfirmaer) har 'ikke relevant'. Sættes url til 'ikke relevant' her, kan hullet fjernes.",
+  "ny_type": "ikke-fundet",
+  "begrundelse": "Konvention: gruppenode uden egen side. Registry'et bruger 'ikke relevant' på tilsvarende gruppenoder. Ingen søgning udført."
+ },
+ {
+  "emne": "Styrelsen for Samfundssikkerheds rolle efter NIS 2-loven",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-nis2|hjemmel_for|sty-styrelsen-for-samfundssikkerhed",
+   "kant sty-sundhedsdatastyrelsen|tilsyn|sty-styrelsen-for-samfundssikkerhed"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653",
+   "https://samsik.dk/wp-content/uploads/2026/10/61026_OFFENTLIGE-FORVALTNINGS-ENHEDER-UNDER-DEN-CENTRALE-FORVALTNING.pdf",
+   "https://samsik.dk/nis2/nis-2-vejledninger/",
+   "https://samsik.dk/tilsyn/nis2-tilsyn/",
+   "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf"
+  ],
+  "ny_beskrivelse": "Indholdet af NIS 2-lovens § 20 er leveret som kanter (2026-12-23). Styrelsen kalder sig koordinerende myndighed i sin vejledning fra oktober 2026. Regler efter § 20, stk. 3, er ikke fundet: Retsinformation fører kun BEK 620/2025 (udstedt efter § 20, stk. 1 og 2, og § 31) og BEK 653/2025 (efter § 11, stk. 8, og § 32, stk. 3) til loven. Åbent er kun, om de to kanter er verificeret.",
+  "begrundelse": "§ 20 og begge bekendtgørelser til loven læst; styrelsens NIS 2-sider og vejledninger læst. Den koordinerende rolle står i styrelsens vejledning, ikke i regler efter stk. 3."
+ }
+]

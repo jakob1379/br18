@@ -1,0 +1,232 @@
+{
+ "omraade": "sundhed",
+ "noder": [
+  {
+   "id": "kilde-stpk-abortnaevnet-resumeer",
+   "navn": "Resuméer af afgørelser fra Abortnævnet (stpk.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "hjemmel": {
+    "tekst": "BEK nr. 552 af 26/05/2025 § 20, stk. 2: afgørelser af principiel betydning, der er egnede som vejledning om Abortnævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+      "citat": "Afgørelser, der er af principiel betydning og egnede som vejledning om Abortnævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "resumé af afgørelse",
+      "bindende": "ukendt",
+      "note": "udvalgte resuméer"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+      "citat": "Udvalgte resuméer af afgørelser fra Abortnævnet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+      "citat": "Udvalgte resuméer af afgørelser fra Abortnævnet"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Én side pr. resumé; siderne står også i webstedets sitemap.xml.",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+      "citat": "Sagsnummer: 26AB312 Offentliggørelsesdato: mandag den 21. december 2026"
+     },
+     {
+      "url": "https://www.stpk.dk/sitemap.xml",
+      "citat": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Hvert resumé har et sagsnummer, fx 26AB312 og 25AB01.",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+      "citat": "Sagsnummer: 26AB312 Offentliggørelsesdato: mandag den 21. december 2026"
+     },
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/25ab01/",
+      "citat": "Sagsnummer: 25AB01 Offentliggørelsesdato: tirsdag den 16. september 2025"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "bl.a. sag 25AB01, offentliggjort 16/9/2025, og sag 26AB312, offentliggjort 21/12/2026",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+      "citat": "Vi offentliggør løbende resuméer af alle Abortnævnets afgørelser, hvis de kan anonymiseres."
+     },
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/25ab01/",
+      "citat": "Sagsnummer: 25AB01 Offentliggørelsesdato: tirsdag den 16. september 2025"
+     },
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+      "citat": "Sagsnummer: 26AB312 Offentliggørelsesdato: mandag den 21. december 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Resuméer af abortsager; uden betydning for bygge- og forvaltningsretten i øvrigt."
+   },
+   "note": "Oversigten viste ingen resultater ved hentning 2026-12-23, men resuméerne kan åbnes enkeltvis."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-abortnaevnet",
+   "type": "udsteder",
+   "to": "kilde-stpk-abortnaevnet-resumeer",
+   "beskrivelse": "Abortnævnet offentliggør resuméer af sine afgørelser på Styrelsen for Patientklagers hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+     "citat": "Vi offentliggør løbende resuméer af alle Abortnævnets afgørelser, hvis de kan anonymiseres."
+    },
+    {
+     "url": "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+     "citat": "Sagerne offentliggøres på Styrelsen for Patientklagers hjemmeside."
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+     "citat": "Udvalgte resuméer af afgørelser fra Abortnævnet"
+    }
+   ]
+  },
+  {
+   "from": "naevn-abortankenaevnet",
+   "type": "udsteder",
+   "to": "kilde-stpk-abortankenaevnet-resumeer",
+   "beskrivelse": "Abortankenævnets afgørelser af principiel betydning offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside (BEK nr. 553/2025 § 18, stk. 2), hvor udvalgte resuméer vises.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+     "citat": "Afgørelser, der er af principiel betydning og egnede som vejledning om Abortankenævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside."
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+     "citat": "Se udvalgte resuméer af afgørelser fra Abortankenævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "sty-sundhedsdatastyrelsen",
+   "beskrivelse": "Sundhedsdatastyrelsen hører under sundhedsministeriet (i dag Sundheds- og Kirkeministeriet) og er blandt de institutioner i koncernen, som der årligt aftales mål- og resultatplan med.",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/sundhed/digitalisering-og-data/digitale-samarbejdsparter-og-projekter",
+     "citat": "Sundhedsdatastyrelsen under Sundhedsministeriet har til opgave at skabe sammenhængende sundhedsdata og digitale løsninger til gavn for patienter og klinikere."
+    },
+    {
+     "url": "https://www.skim.dk/sundhed/digitalisering-og-data/digitale-samarbejdsparter-og-projekter",
+     "citat": "Sundheds- og Kirkeministeriet Genveje Ministerområdet og opgavevaretagelse"
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/aarsrapporter",
+     "citat": "Her følger links til årsrapporter, mål- og resultatplan for koncernen"
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/aarsrapporter",
+     "citat": "Mål- og resultatplan aftales årligt med de enkelt institutioner. Find link til årsrapporter og mål- og resultater herunder: Link til: Link til: Sundhedsstyrelsen Årsrapporter Mål- og resultater Styrelsen for Patientsikkerhed Årsrapporter Mål- og resultater Sundhedsdatastyrelsen Årsrapporter Mål- og resultater"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-abortnaevnet",
+   "beskrivelse": "Sundhedsministeren opretter nævnet og beskikker dets formand og næstformænd (sundhedslovens §§ 97 og 97 a); ministeren er i dag sundheds- og kirkeministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren opretter Abortnævnet, der træffer afgørelse i sager om anmodning om tilladelse til abort og fosterreduktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren beskikker Abortnævnets formand og næstformænd"
+    },
+    {
+     "url": "https://www.skim.dk/",
+     "citat": "Ida Auken (S) tiltrådte som sundhedsminister og kirkeminister den 3. juni 2026"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-abortankenaevnet",
+   "beskrivelse": "Sundhedsministeren opretter nævnet (sundhedslovens § 98); ministeren er i dag sundheds- og kirkeministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren opretter Abortankenævnet, der træffer afgørelse i sager, som er indbragt efter § 97, stk. 3."
+    },
+    {
+     "url": "https://www.skim.dk/",
+     "citat": "Ida Auken (S) tiltrådte som sundhedsminister og kirkeminister den 3. juni 2026"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-abortnaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+     "citat": "Abortnævnet afgør anmodninger om abort, fosterreduktion og sterilisation."
+    },
+    {
+     "url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+     "citat": "Sagerne behandles i Abortnævnet."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug af Abortnævnets resuméer på stpk.dk",
+   "type": "uklart",
+   "beskrivelse": "Hverken oversigten over Abortnævnets resuméer eller de resuméer, der er åbnet (26AB312, 26AB97 og 25AB01), har tekst om ophavsret eller genbrug (set 2026-12-23), og webstedets sitemap har ingen side om vilkår. Kan lægges sammen med hullet om nummersystem og bulkadgang for stpk.dk-afgørelser.",
+   "noder": [
+    "kilde-stpk-abortnaevnet-resumeer"
+   ],
+   "kilder": [
+    "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+    "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+    "https://www.stpk.dk/sitemap.xml"
+   ]
+  }
+ ],
+ "noter": "WebSearch var ikke til rådighed (den fælles kvote var brugt). sty-sundhedsdatastyrelsen: noten siger 'Ingen hjemmel fundet', og hjemmel er 'ikke undersøgt', men sundhedslovens § 220 a (LBK 896/2026) er bestemmelsen; styrelsens egen privatlivspolitik henviser til den. § 220 a ophæves først, når ministeren sætter § 1, nr. 18, i lov 1760/2025 i kraft. Se forslaget til noten. Hullets sætning om, at sundhedsdatastyrelsen.dk/om-os ikke nævner et ministerium, er forkert: siden siger 'en del af Indenrigs- og Sundhedsministeriet' (det gamle navn). naevn-abortnaevnet.opdatering kunne være 'løbende' (årsberetning 2025, afsnit 4.1); ikke rettet, da hullet ikke spørger om det. stpk.dk/sitemap.xml lister de enkelte afgørelser for alle nævn (optalt 2026-12-23: 392 fra Abortnævnet og ca. 3.900 fra Disciplinærnævnet inkl. oversigten) og kan bruges til hullet om bulkadgang for stpk.dk-afgørelser."
+}

@@ -1,0 +1,599 @@
+{
+ "batch": "35",
+ "plan": [
+  {
+   "id": "a17-0258",
+   "hvor": "bek-klagenaevnet-for-udbud.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0259",
+   "hvor": "bek-klagenaevnet-for-udbud.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0260",
+   "hvor": "bek-klagenaevnet-for-udbud.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0461",
+   "hvor": "bv-dbi-vejledninger.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at retningslinjerne eller rettelserne er vejledende. Bemærkningen om praktisk bindende virkning ses heller ikke, men modsiges ikke.",
+   "tredje_grund": "Ingen af DBI-siderne kalder retningslinjerne eller rettelserne vejledende eller bindende. \"Ukendt\" står.",
+   "tredje_citat": "Det gør vi bl.a. ved at udgive faglige publikationer som håndbøger, retningslinjer og vejledninger"
+  },
+  {
+   "id": "a17-0462",
+   "hvor": "bv-dbi-vejledninger.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0463",
+   "hvor": "bv-dbi-vejledninger.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "DBI Retningslinje 027 og 234 har pris og er ikke gratis. Medlemmer kan kun hente nogle retningslinjer gratis.",
+   "tredje_grund": "027 har pris (citatet), og 234 koster DKK 554/616; ingen af dem står som gratis. Medlemmers gratis hentning står kun ved nogle retningslinjer.",
+   "tredje_citat": "DKK 549,00 (medlem) DKK 659,00 (ikke medlem)"
+  },
+  {
+   "id": "a17-0464",
+   "hvor": "bv-dbi-vejledninger.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Molio-produktkoderne dbvr<nr>",
+   "begrundelse": "Retningslinjenummer og udgave med måned og år ses. Molio-produktkoder ses ikke på DBI's oversigt eller på Molios to produktsider.",
+   "dommer_grund": "Molio-produktkoderne dbvr<nr> vises ikke i nogen af kilderne.",
+   "tredje_grund": "Nummer og udgave ses. Skemaet dbvr<nr> ses hverken på DBI-oversigten eller Molio-produktsiden; kun ét filnavn i en registeradresse (dbvr0254_1), som ikke er åbnet.",
+   "tredje_citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+  },
+  {
+   "id": "a17-0465",
+   "hvor": "bv-dbi-vejledninger.opdatering",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Udgaverne fra 2009 og klausulen, der blev fjernet i 2011 efter tilsagn til Konkurrencerådet",
+   "begrundelse": "Løbende revision, nummererede udgaver, rettelser og 2021-udgaverne ses. 2009-udgaverne og den fjernede klausul fra 2011 ses ikke; styrelsens engelske side kunne ikke hentes.",
+   "dommer_grund": "2009-udgaverne af 001/002 og klausulen fjernet i 2011 efter tilsagn til Konkurrencerådet vises intet sted.",
+   "tredje_grund": "2021-udgaverne ses. 2009-udgaverne af 001/002 og klausulen fjernet i 2011 ses ikke på nogen læsbar kilde; 003 (2009) nævner kun en titelrettelse for 001/002.",
+   "tredje_citat": "Opdaterede versioner af DBI retningslinjer: 001, 002, 027"
+  },
+  {
+   "id": "a17-3287",
+   "hvor": "kant org-dbi|udsteder|bv-dbi-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0655",
+   "hvor": "eu-dir-2007-66.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0656",
+   "hvor": "eu-dir-2007-66.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0657",
+   "hvor": "eu-dir-2007-66.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0659",
+   "hvor": "eu-dir-2007-66.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1018",
+   "hvor": "fond-byggeskadefonden-bygningsfornyelse.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Kapitlet var 7 ved ophævelsen (LBK 144/2020). Kapitel 10 var nummeret i LBK 260/2003.",
+   "tredje_grund": "I loven med den angivne titel (LBK 144/2020) er fonden kapitel 7; kapitel 10 er Byfornyelsesnævn. Kapitel 10 var nummeret i LBK 260/2003.",
+   "tredje_citat": "Kapitel 7 Byggeskadefonden vedrørende bygningsfornyelse"
+  },
+  {
+   "id": "a17-1019",
+   "hvor": "fond-byggeskadefonden-bygningsfornyelse.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1020",
+   "hvor": "fond-byggeskadefonden-bygningsfornyelse.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1021",
+   "hvor": "fond-byggeskadefonden-bygningsfornyelse.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1022",
+   "hvor": "fond-byggeskadefonden-bygningsfornyelse.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3064",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden-bygningsfornyelse",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Fonden er nedlagt; ministeriet har området byfornyelse og almene boliger efter resolutionen i juni 2026. Datoen 28/10/2026 i teksten ses ikke."
+  },
+  {
+   "id": "a17-1053",
+   "hvor": "kilde-brs-dk.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1054",
+   "hvor": "kilde-brs-dk.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Statistikbanken er udfaset og afløst af IDUN. Intet viser, at udtalelser, statistik og datasæt er vejledende.",
+   "tredje_grund": "Statistikbanken findes ikke længere, og ingen side siger, at udtalelser, statistik eller datasæt er vejledende.",
+   "tredje_citat": "Statistikbanken er blevet udfaset og erstattet af IDUN."
+  },
+  {
+   "id": "a17-1055",
+   "hvor": "kilde-brs-dk.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1056",
+   "hvor": "kilde-brs-dk.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1057",
+   "hvor": "kilde-brs-dk.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Redningsberedskabet i tal' ses for 2016-2025, ikke siden 2011, og Statistikbanken er udfaset.",
+   "tredje_grund": "\"Redningsberedskabet i tal\" går fra 2016; 2010-2015 hedder \"Redningsberedskabets Statistik\". Statistikbanken er udfaset, så \"opdateres løbende\" gælder ikke.",
+   "tredje_citat": "Årsstatistikker Redningsberedskabet i tal 2016-2025"
+  },
+  {
+   "id": "a17-3335",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|kilde-brs-dk",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1170",
+   "hvor": "kilde-miljoeportal.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at datasættene generelt er vejledende; kun registreringen af § 3-naturtyper siges at være det, og DKjord kaldes det autoritative register.",
+   "tredje_grund": "Kun registreringen af § 3-naturtyper kaldes vejledende. Intet siger det om datasættene generelt.",
+   "tredje_citat": "De beskyttede naturtyper er vejledende registreret i Danmarks Miljøportal."
+  },
+  {
+   "id": "a17-1171",
+   "hvor": "kilde-miljoeportal.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Adressen ligger på miljoeportal.dk, som svarer 403. Intet andet officielt sted kan belægge selve adressen.",
+   "dommer_grund": "Intet belæg: miljoeportal.dk svarer 403, så adressen er ikke kontrolleret.",
+   "tredje_grund": "miljoeportal.dk svarer 403, og ingen kopi findes; intet viser, at siden findes eller er portalens. Ikke modbevist: en ikke-kontrolleret adresse, ikke en sænkning på indhold.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1172",
+   "hvor": "kilde-miljoeportal.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Endpoints er angivet på portalens hjælpeside, så arbejdsnoten var forkert. WMTS, omdøbningen af QGIS-pluginet og februarnyheden ses ikke. Selve pluginet ses kun på QGIS' pluginside.",
+   "tredje_grund": "Endpoints er angivet, så \"ikke angivet\" er forkert; maj-omdøbningen og februarnyheden ses ikke. WMTS står dog på QGIS-pluginsiden (forfatter Danmarks Miljøportal, ikke et officielt site).",
+   "tredje_citat": "Jord RESTservice Bruges til regioners læseadgang samt redigering i DKJord"
+  },
+  {
+   "id": "a17-1173",
+   "hvor": "kilde-miljoeportal.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Datakatalogets sider på arealdata.miljoeportal.dk er tomme uden scripts, og hjælpecentret viser ikke URN-formen.",
+   "dommer_grund": "Intet belæg: URN-formen vises ikke, og datakatalogets sider er tomme uden scripts.",
+   "tredje_grund": "URN-formen ses ikke i nogen læsbar tekst: datasætsiden er tom uden scripts. Adressen selv i registeret er ikke belæg.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1174",
+   "hvor": "kilde-miljoeportal.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ulæste vilkår er fjernet. At alle data er frit tilgængelige og tallet på over 150 dataleverandører ses ikke.",
+   "tredje_grund": "Siden siger \"de fleste\", ikke \"alle\". Tallet over 150 dataleverandører ses ikke (siden nævner over 500 datasæt).",
+   "tredje_citat": "De fleste data er offentligt tilgængelige og parterne bag Miljøportalen"
+  },
+  {
+   "id": "a17-2598",
+   "hvor": "kant kilde-miljoeportal|henviser_til|lov-naturbeskyttelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til fredninger ses ikke på de åbnede sider."
+  },
+  {
+   "id": "a17-1411",
+   "hvor": "lov-klagenaevn-for-udbud-loven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1412",
+   "hvor": "lov-klagenaevn-for-udbud-loven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2614",
+   "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-tilbudsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2840",
+   "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|naevn-klagenaevnet-for-udbud",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2999",
+   "hvor": "kant lov-klagenaevn-for-udbud-loven|implementerer_EU|eu-dir-2007-66",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3092",
+   "hvor": "kant min-erhverv|ressortansvar|lov-klagenaevn-for-udbud-loven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1542",
+   "hvor": "lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud i bygge- og anlægssektoren]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Fjern det tidligere navn 'Lov om indhentning af tilbud i bygge- og anlægssektoren' på lov-tilbudsloven; det er lovens nuværende navn.",
+   "ny_hvor": [
+    "lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter]"
+   ],
+   "begrundelse": "Titelskiftet var vendt om: navnet i posten er lovens nuværende. Det tidligere navn er det om offentlige og offentligt støttede kontrakter.",
+   "tredje_grund": "Titelskiftet 1/1/2016 gik til dette navn, så den gamle periode er forkert. Bemærk: navnet var også 2005-lovens oprindelige titel, før lov 572/2007 (jf. LBK 1410/2007).",
+   "tredje_citat": "Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+  },
+  {
+   "id": "a17-1543",
+   "hvor": "lov-tilbudsloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Titelskiftet 1/1/2016 gik til 'i bygge- og anlægssektoren', ikke til titlen om offentlige og offentligt støttede kontrakter.",
+   "tredje_grund": "Titlen om offentlige og offentligt støttede kontrakter var den gamle; 1/1/2016 blev den ændret til \"i bygge- og anlægssektoren\". Rettelsen står.",
+   "tredje_citat": "§ 198. I lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter, jf. lovbekendtgørelse nr. 1410 af 7. december 2007"
+  },
+  {
+   "id": "a17-1544",
+   "hvor": "lov-tilbudsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1545",
+   "hvor": "lov-tilbudsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1789",
+   "hvor": "naevn-klagenaevnet-for-udbud.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at årsberetningen er vejledende. At kendelser er bindende, fremgår af, at det straffes ikke at efterkomme et påbud.",
+   "tredje_grund": "Hverken årsberetningen eller lov 448/2025 siger, at årsberetningen er vejledende. \"Ukendt\" står.",
+   "tredje_citat": "Klagenævnet for Udbud Årsberetning 2025"
+  },
+  {
+   "id": "a17-1790",
+   "hvor": "naevn-klagenaevnet-for-udbud.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Forsiden er tom uden scripts; en kendelse på samme domæne viser, at det er nævnets."
+  },
+  {
+   "id": "a17-1791",
+   "hvor": "naevn-klagenaevnet-for-udbud.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Ny note: 'Kendelserne ligger som PDF under /media/documents/ på klfu.naevneneshus.dk. Årsberetningerne (2024 og 2025) ligger på naevneneshus.dk.'",
+   "mangler": "Værdien HTML: forsidens liste over kendelser",
+   "begrundelse": "PDF ses. HTML på forsiden kan ikke læses, og teksten rummede søgenoter.",
+   "dommer_grund": "Forsidens liste over seneste kendelser, værdien HTML og datoen 22/9/2026 er ikke vist; kun PDF og årsberetninger.",
+   "tredje_grund": "PDF er vist. HTML er ikke: forsiden er en tom skal, og citatet siger intet om format eller en liste; datoen 22/9/2026 ses ikke.",
+   "tredje_citat": "Klagenævnets kendelser offentliggøres i øvrigt løbende på klagenævnets hjemmeside"
+  },
+  {
+   "id": "a17-1792",
+   "hvor": "naevn-klagenaevnet-for-udbud.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Frekvensen rummede en søgenote om nyeste sete kendelse.",
+   "tredje_grund": "\"Nyeste kendelse set 22/9/2026\" er en søgenote, og datoen ses ikke. Rettelsen står. (\"årligt\" står heller ikke ordret; kun udgaverne 2024 og 2025.)",
+   "tredje_citat": "Klagenævnets kendelser offentliggøres i øvrigt løbende på klagenævnets hjemmeside"
+  },
+  {
+   "id": "a17-1856",
+   "hvor": "org-danmarks-miljoeportal.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at datasættene generelt er vejledende; kun registreringen af § 3-naturtyper siges at være det, og DKjord kaldes det autoritative register.",
+   "tredje_grund": "Kun registreringen af § 3-naturtyper kaldes vejledende. Intet siger det om DKjord eller Arealinformation generelt.",
+   "tredje_citat": "De beskyttede naturtyper er vejledende registreret i Danmarks Miljøportal."
+  },
+  {
+   "id": "a17-1857",
+   "hvor": "org-danmarks-miljoeportal.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Forsiden svarer selv 403; adressen ses i hjælpecentrets sidefod."
+  },
+  {
+   "id": "a17-1858",
+   "hvor": "org-danmarks-miljoeportal.adgang",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "begrundelse": "Ikke set: dkjord-7 som downloadkilde, CC0-licens, CSV/JSON for VanDa, URL-skiftet, rollekravet og kravet fra 1/5/2027.",
+   "dommer_grund": "CC0 1.0-licensen, dkjord-7 som downloadkilde, ændret Arealeditering-adresse og kravet fra 1/5-2027 vises intet sted.",
+   "tredje_grund": "Værdierne HTML og API holder, men noten ikke: CC0 1.0, dkjord-7 som download og kravet 1/5-2027 ses ikke. Sidens Arealediting-link går til arealeditering-api.miljoeportal.dk, ikke adressen i noten. Noten bør trimmes.",
+   "tredje_citat": "Service kan anvendes til at hente metadata for datasæt og datasamlinger der ligger i Miljøportalens Datakatalog"
+  },
+  {
+   "id": "a17-1859",
+   "hvor": "org-danmarks-miljoeportal.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3286",
+   "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-miljoeportal",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1868",
+   "hvor": "org-danva.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1869",
+   "hvor": "org-danva.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at vejledninger, statistik eller fagblad er vejledende.",
+   "tredje_grund": "Ingen DANVA-side siger, at vejledninger, statistik eller fagblad er vejledende.",
+   "tredje_citat": "VAND I TAL 2025 DANMARK STATISTIK & BENCHMARKING"
+  },
+  {
+   "id": "a17-1870",
+   "hvor": "org-danva.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1871",
+   "hvor": "org-danva.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1872",
+   "hvor": "org-danva.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1873",
+   "hvor": "org-danva.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger 'løbende' eller 'årligt'; rettet til de viste udgaver og datoer.",
+   "tredje_grund": "Ingen side siger, at nyheder opdateres løbende, eller at \"Vand i tal\" udgives årligt; kun udgaver og datoer ses.",
+   "tredje_citat": "Vand i tal 2024 med data fra 2023."
+  },
+  {
+   "id": "a17-1874",
+   "hvor": "org-dbi.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Udskillelsen i 2013 ses ikke, og teksten rummede en arbejdsnote om sekundær kilde.",
+   "tredje_grund": "Datterselskabet ses, udskillelsen i 2013 ses ikke, og \"sekundær kilde\" er en arbejdsnote.",
+   "tredje_citat": "DBI Certification, our subsidiary, certifies both people"
+  },
+  {
+   "id": "a17-1875",
+   "hvor": "org-dbi.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet viser, at retningslinjer og rettelser er vejledende. Døgnservice ses ikke; visiteringssiden viser kun telefontid på hverdage.",
+   "tredje_grund": "Intet kalder retningslinjer eller rettelser vejledende, og døgnservice ses ikke; siden viser telefontid på hverdage.",
+   "tredje_citat": "Servicecenter, som er tilgængeligt på telefon alle hverdage kl. 8.00-15.00."
+  },
+  {
+   "id": "a17-1876",
+   "hvor": "org-dbi.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1877",
+   "hvor": "org-dbi.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Medlemmer kan kun hente nogle retningslinjer gratis. Bemærkningen om, at kun metadata registreres, er en arbejdsnote.",
+   "tredje_grund": "Medlemmer betaler for flere retningslinjer; gratis hentning står kun ved nogle. \"Kun metadata registreres\" er en arbejdsnote.",
+   "tredje_citat": "DKK 299,00 (medlem) DKK 334,00 (ikke medlem)"
+  },
+  {
+   "id": "a17-1878",
+   "hvor": "org-dbi.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1879",
+   "hvor": "org-dbi.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "WebSearch: the shared turn budget was already used up, so 0 searches ran. Second sources came only from addresses in the batch or linked from fetched pages. No claim is waiting for Retsinformation.\n\nNot reachable, not bypassed: miljoeportal.dk, eu.dk, ft.dk and folketingstidende.dk answered 403. en.kfst.dk has an expired certificate. The klfu front page and arealdata.miljoeportal.dk are empty without scripts. I used support.miljoeportal.dk, a separate host, after the main miljoeportal.dk answered 403; decide if that is acceptable.\n\nTool limits: the quote tool cannot read .docx (2023 brandsyn overview). The copy of LOV 572/2007 holds only metadata. In review.json the 'paragraf' column is wrong for amending acts (for example '§ 14 a' for a quote from § 198, '§ 193 b' for § 3); the brief should warn verifiers.\n\nData findings for the orchestrator:\n1. a17-1542/1543 had the tilbudsloven title change backwards. 1542 needs the manual removal of the old former name (see haand and ny_hvor).\n2. Beredskabsstyrelsen's Statistikbank has been replaced by IDUN, which may affect claims in other batches.\n3. The edge text of a17-3064 contains 'pr. 28/10/2026', which looks like a research date and not a fact. I kept it as holder and noted it.\n4. A help article says the Arealdata data portal requires login. No claim in this batch records that.\n5. Pending changes not applied: BEK 1116/2026 (1/1/2027) and LOV 1290/2026 (mostly 1/7/2027).\n\nBrief: the rule that 'vejledende' needs its own quote pushes many document types from private and agency sources to 'ukendt'. Confirm this is intended before more batches run.\n\nLeast sure: \n- a17-1789: 'kendelse bindende' rests on the penalty for ignoring an order (§ 21), not on the word 'bindende'.\n- a17-1858: holder with several unverified side details in the note.\n- a17-1873: strict reading of the frequency-word rule.\n- a17-1879: 'løbende' is only weakly supported.\n- a17-1172: the QGIS plugin mention has no quote from an official site.\n- a17-0461: kept the unshown remark about de facto binding effect.\n\nI changed no registry file and ran no apply.",
+  "judge": "Per finder outcome: holder 39 = 38 baerer, 1 delvist; rettet 18 = 18 baerer; delvist 3 = 3 delvist; kunne-ikke-kontrolleres 2 = 2 baerer-ikke. undersoegt nej: 0. No claim was lowered wrongly in my view, and no correction was unnecessary enough to flag.\nMost serious:\n(1) org-danmarks-miljoeportal.adgang is marked holder, but the note states a CC0 1.0 licence, dkjord-7 as a download source, a changed Arealeditering URL and a requirement from 1/5-2027. None of these is in the evidence.\n(2) bv-dbi-vejledninger.opdatering asserts a 2011 competition-authority commitment and 2009 editions with no evidence at all. identifikatorer asserts Molio codes dbvr<nr>, also unshown.\nJudgement calls a third reader could flip:\n- Both ressortansvar claims resting on eli/lta/2026/514 (the edge and the baseline for Byggeskadefonden vedr. Bygningsfornyelse) passed, although the evidence never shows that order's date is 2026-06-03 or later. The edge text says \"pr. 28/10/2026\", a date shown nowhere.\n- Notes passed despite unshown side details: the QGIS plugin in kilde-miljoeportal.adgang, \"praktisk bindende virkning\" in bv-dbi-vejledninger.dokumenttyper, \"Afdeling C\" in the fund's hjemmel, and fredninger and beskyttelseslinjer on the miljoeportal edge.\n- naevn-klagenaevnet-for-udbud.adgang: the HTML value could be argued from the annual report, which says rulings are published on the board's website.",
+  "third": "All 24 lowered or changed claims are upheld (18 rettet, 3 delvist, 2 kunne-ikke-kontrolleres, 1 holder/delvist). baerer/delvist/baerer_ikke are the judge's verdicts over all 62, unchanged. The 2 baerer-ikke (a17-1171 url, 1173 identifikatorer) mean unreadable, not disproved.\n\nFor the integrator:\n(1) a17-1858 is the closest call. The values HTML and API hold, so trim the note rather than downgrade the values. CC0 1.0, dkjord-7 and the 1/5-2027 requirement are shown nowhere. A link in the support page markup points to arealeditering-api.miljoeportal.dk, not the note's arealeditering.miljoeportal.dk/api. The finder marked it holder while listing these as unseen.\n(2) a17-1172: the finder said WMTS is not shown, but the QGIS plugin page (author Danmarks Miljoportal, not an official site) says WMS, WFS or WMTS. The new note's QGIS plugin mention has no quote in the review file.\n(3) a17-1542: the removed name was also the 2005 act's original title, until act 572/2007. The old period was still wrong, so the removal stands, but the history could record 2005-2007.\n(4) a17-1792: the word \"aarligt\" has no verbatim quote.\n\nProcess: nothing was fetched. While searching I also grepped the whole shared cache and saw snippets from a few pages not named in batch 35. None is used as a quote or as ground for a verdict. All non-empty quotes in dom2.json were machine-checked against the cached text."
+ }
+}

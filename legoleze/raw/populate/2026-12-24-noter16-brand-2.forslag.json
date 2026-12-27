@@ -1,0 +1,59 @@
+[
+ {
+  "note": "p019",
+  "element": "bek-driftsmaessige-forskrifter",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om der fandtes en særskilt driftsmæssig forskrift for campingpladser, er ikke efterprøvet.",
+  "til": "For campingpladser står brandværnskravene i campingreglementets kapitel 5 (§ 16). For campingområder, der ikke var omfattet af campingreglementet, gjaldt BEK nr. 1382 af 15/12/2014, som blev ophævet 1/7/2016 (bek-brand-telte-campingomraader).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/319",
+    "citat": "Kapitel 5 Brandværnsforanstaltninger § 16. Den indbyrdes afstand mellem hytter skal være mindst fem meter."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1382",
+    "citat": "Hermed offentliggøres i bilag 1 driftsmæssige forskrifter for forsamlingstelte, salgsområder og campingområder, der ikke er omfattet af campingreglementet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/568",
+    "citat": "Bekendtgørelse nr. 1382 af 15. december 2014 om brandværnsforanstaltninger for forsamlingstelte, salgsområder og campingområder, der ikke er omfattet af campingreglementet, ophæves. § 2. Bekendtgørelsen træder i kraft den 1. juli 2016."
+   }
+  ],
+  "begrundelse": "Spørgsmålet er afklaret: campingreglementet § 16 og den ophævede BEK 1382/2014."
+ },
+ {
+  "note": "p048",
+  "element": "lov-fyrvaerkeriloven|hjemmel_for|bek-fyrvaerkeri",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Fyrværkeribekendtgørelsen (BEK 1798/2021) er udstedt i medfør af fyrværkerilovens § 1, stk. 3 og 5, § 2, stk. 5, og § 2 b, stk. 1 og 2. Loven er nu konsolideret i LBK 23 af 08/01/2026.",
+  "til": "Fyrværkeribekendtgørelsen (BEK 1798/2021) er udstedt i medfør af fyrværkerilovens § 1, stk. 3 og 5, § 2, stk. 5, § 2 b, stk. 1 og 2, § 3, nr. 1-7 og 9-13, § 3 a, stk. 3 og 4, § 5, § 7, stk. 2, og § 11. Loven er nu konsolideret i LBK 23 af 08/01/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1798",
+    "citat": "I medfør af § 1, stk. 3 og 5, § 2, stk. 5, § 2 b, stk. 1 og 2, § 3, nr. 1-7 og nr. 9-13, § 3 a, stk. 3 og 4, § 5, § 7, stk. 2, og § 11 i lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 2 af 3. januar 2019, som ændret ved lov nr. 799 af 9. juni 2020, fastsættes efter bemyndigelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "citat": "Herved bekendtgøres lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 2 af 3. januar 2019, med de ændringer, der følger af § 44 i lov nr. 799 af 9. juni 2020"
+   }
+  ],
+  "begrundelse": "Indledningen nævner flere hjemmelsbestemmelser end kanten."
+ },
+ {
+  "note": "p335",
+  "element": "lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Slutning ud fra udstederen (Indenrigs- og Sundhedsministeriet som beredskabsressort i 2003). Hjemmelsparagraffen er ikke set.",
+  "til": "Retsinformation fører beredskabsloven (LBK af 19/12/2025) som lovgivning, BEK 590/2003 vedrører. Hjemmelsparagraffen i bekendtgørelsens indledning er ikke set, da Retsinformations XML kun har metadata.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2003/590",
+    "citat": "A20250174129 2025-12-19 Bekendtgørelse af beredskabsloven"
+   }
+  ],
+  "begrundelse": "Kanten bygger på Retsinformations henvisning, ikke på en slutning fra udstederen. Indledningen kunne ikke læses."
+ }
+]

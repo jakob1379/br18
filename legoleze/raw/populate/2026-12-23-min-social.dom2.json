@@ -1,0 +1,15 @@
+[
+ {"hvor": "raad-socialt-udsatte.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "raad-socialt-udsatte.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "raad-socialt-udsatte.url", "dom": "baerer", "grund": ""},
+ {"hvor": "fond-den-sociale-investeringsfond.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "fond-den-sociale-investeringsfond.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "fond-den-sociale-investeringsfond.url", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-den-sociale-investeringsfond.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-den-sociale-investeringsfond.url", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|ressortansvar|raad-socialt-udsatte", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|ressortansvar|fond-den-sociale-investeringsfond", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|ressortansvar|lov-den-sociale-investeringsfond", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-den-sociale-investeringsfond|hjemmel_for|fond-den-sociale-investeringsfond", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-social|tilsyn|fond-den-sociale-investeringsfond", "dom": "baerer", "grund": ""}
+]

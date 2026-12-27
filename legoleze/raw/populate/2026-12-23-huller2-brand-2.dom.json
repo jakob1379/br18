@@ -1,0 +1,83 @@
+[
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|sty-beredskabsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-beredskabsstyrelsen|tilsyn|bek-risiko",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|sty-politikredsene",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|henviser_til|lov-beredskabsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|sty-social-og-boligstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer",
+  "dom": "delvist",
+  "grund": "Belæg dækker ændringsbekendtgørelse 1245/2023; grundbekendtgørelse 541/2017 er ifølge belæg udstedt af Trafik-, Bygge- og Boligstyrelsen."
+ },
+ {
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|sty-styrelsen-for-samfundssikkerhed",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant vejl-brs-vejledninger|henviser_til|tf-braendbare-faste-stoffer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant tf-braendbare-faste-stoffer|henviser_til|bek-eksplosionsfarlige-omraader",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant tf-brandfarlige-vaesker|henviser_til|bek-eksplosionsfarlige-omraader",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|sty-statens-brandinspektion",
+  "dom": "delvist",
+  "grund": "Belægget bekræfter kun historisk ressort (til 1992); ressortansvar i dag kan ikke udledes."
+ },
+ {
+  "hvor": "kant tf-gasser|henviser_til|bek-eksplosionsfarlige-omraader",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-statens-brandinspektion.hjemmel",
+  "dom": "delvist",
+  "grund": "Brandlov-hjemmel fremgår kun af metadatalisten, ikke som angivet hjemmel; merger og historisk status er belagt."
+ }
+]

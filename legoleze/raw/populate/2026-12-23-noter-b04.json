@@ -1,0 +1,182 @@
+{
+ "omraade": "byggeri",
+ "noder": [
+  {
+   "id": "bek-midlertidige-arrangementer",
+   "navn": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner",
+   "type": "bekendtgørelse",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Byggelovens § 2, stk. 4, § 3, § 5, § 6, stk. 1, litra a, d og j, § 7, stk. 1, § 8, stk. 1, nr. 3-4, og stk. 2, § 16 C, stk. 10, § 18, stk. 5, § 21, stk. 1, § 28, stk. 7, og § 30, stk. 2, jf. LBK nr. 1178 af 23/09/2016.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+      "citat": "I medfør af § 2, stk. 4, § 3, § 5, § 6, stk. 1, litra a, d, og j, § 7, stk. 1, § 8, stk. 1, nr. 3-4 og 2, § 16 C, stk. 10, § 18, stk. 5, § 21, stk. 1, § 28, stk. 7 og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1320",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+      "citat": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"
+     }
+    ]
+   },
+   "note": "BEK nr. 1320 af 02/12/2026; træder i kraft 1/1/2027 (§ 233)."
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "navn": "DMI, Kort og Grunddata",
+   "type": "styrelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "datakilder-standarder",
+    "plan"
+   ],
+   "hjemmel": {
+    "tekst": "Oprettet 1/12/2026 ved sammenlægning af DMI og Klimadatastyrelsen efter beslutning i Klima-, Energi- og Forsyningsministeriet. BEK nr. 1459 af 18/12/2026 om henlæggelse af beføjelser og opgaver til styrelsen træder i kraft 1/1/2027.",
+    "belaeg": [
+     {
+      "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+      "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+     },
+     {
+      "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+      "citat": "Sammenlægningen træder i kraft den 1. december 2026, og den nye styrelse DMI, Kort og Grunddata vil have over 600 medarbejdere."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+      "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til DMI, Kort og Grunddata"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+      "citat": "§ 9. Bekendtgørelsen træder i kraft 1. januar 2027."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+      "citat": "2026 2026-12-18 2026-12-18 2026-12-19 Valid 1459"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.dmikg.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.dmikg.dk/",
+      "citat": "DMI og Klimadatastyrelsen er nu DMI, Kort og Grunddata"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "DMI, Kort og Grunddata",
+    "DMIKG"
+   ],
+   "note": "Dannet 1/12/2026 af DMI og Klimadatastyrelsen (sty-klimadatastyrelsen). Matrikelmyndighed er fortsat sty-geodatastyrelsen."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-midlertidige-arrangementer",
+   "beskrivelse": "Bekendtgørelsen hører under Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "Børne-, Ældre- og Boligministeriet Social- og Boligstyrelsen Bekendtgørelse om bygningsreglement for midlertidige arrangementer"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-midlertidige-arrangementer",
+   "beskrivelse": "Udstedt i medfør af bl.a. byggelovens § 2, stk. 4, §§ 3 og 5 og § 16 C, stk. 10.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "I medfør af § 2, stk. 4, § 3, § 5, § 6, stk. 1, litra a, d, og j, § 7, stk. 1, § 8, stk. 1, nr. 3-4 og 2, § 16 C, stk. 10, § 18, stk. 5, § 21, stk. 1, § 28, stk. 7 og § 30, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-midlertidige-arrangementer",
+   "beskrivelse": "Underskrevet i Social- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Hansen Social- og Boligstyrelsen Børne-, Ældre- og Boligmin."
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "bek-midlertidige-arrangementer",
+   "beskrivelse": "BR18 § 4, som ændret ved BEK 1228/2026 (i kraft 1/1/2027), nævner midlertidige arrangementer og konstruktioner omfattet af bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Midlertidige arrangementer og konstruktioner som er omfattet af bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "§ 2 Stk. 1. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "2. I § 4 indsættes som nr. 11:"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "sty-dmi-kort-og-grunddata",
+   "beskrivelse": "Styrelse under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "DMI, Kort og Grunddata er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15320526/ny-styrelse-slar-dorene-op-velkommen-til-dmi-kort-og-grunddata?lang=da",
+     "citat": "Dermed samles en række centrale fagligheder og data om vejr, klima, geodata, grunddata og ejendomme i én organisation under Klima-, Energi og Forsyningsministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-br18",
+   "felt": "identifikatorer",
+   "lovtidende": "BEK nr. 1399 af 12/12/2019. Senest ændret ved BEK nr. 1228 af 03/12/2026 (i kraft 1/1/2027)",
+   "andet": "Ændringsbekendtgørelse fra 2026: BEK nr. 1228 af 03/12/2026, der træder i kraft 1/1/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18), som senest ændret ved bekendtgørelse nr. 1485 af 1. december 2025, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18) 2026 2026-12-03 2026-12-09 2026-12-10 Valid 1228"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "§ 2 Stk. 1. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": [
+  "sty-klimadatastyrelsens øvrige kanter og kilde-noders noter peger stadig på Klimadatastyrelsen; de bør gennemgås efter sammenlægningen.",
+  "BEK 1320/2026 og BEK 1459/2026 træder først i kraft 1/1/2027; noder/kanter er mærket med datoen."
+ ]
+}

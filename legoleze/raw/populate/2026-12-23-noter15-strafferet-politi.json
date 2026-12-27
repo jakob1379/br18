@@ -1,0 +1,115 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i adfærdsklagesag",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed (retsplejelovens § 1019 m)"
+    },
+    {
+     "type": "årsberetning og årsrapport",
+     "bindende": "ukendt",
+     "note": "udgives hvert år og ligger på myndighedens hjemmeside"
+    },
+    {
+     "type": "referat af udvalgte sager",
+     "bindende": "ukendt",
+     "note": "offentliggøres løbende på hjemmesiden; sager, som myndigheden har undersøgt eller efterforsket"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Politiklagemyndigheden træffer afgørelse i klagesagen. Afgørelsen kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Politiklagemyndigheden udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Politiklagemyndigheden udgiver hvert år en årsrapport."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Politiklagemyndigheden offentliggør løbende referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-bevismiddeltilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilsynsrapport (tematisk tilsyn)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt",
+     "note": "udgives hvert år"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "udgives hvert år sammen med Politiklagemyndigheden"
+    },
+    {
+     "type": "statistik over orienteringssager",
+     "bindende": "ukendt",
+     "note": "verserende sager; opdateres hvert kvartal"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/",
+     "citat": "Bevismiddeltilsynet har afsluttet det tematiske tilsyn med behandlingen af DNA-beviset"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/",
+     "citat": "Tilsynsrapport om politiets og anklagemyndighedens behandling af DNA-beviset"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsberetninger/",
+     "citat": "Bevismiddeltilsynet udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsrapporter/",
+     "citat": "Bevismiddeltilsynet udgiver sammen med Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) hvert år en årsrapport."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/orienteringssager/konkrete-sager/",
+     "citat": "På denne side kan du finde statistik om verserende orienteringssager. Statistikken opdateres hvert kvartal."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "ELI",
+    "PDF"
+   ],
+   "note": "Afsnittene udkommer som cirkulærer på Retsinformation, hvor de også kan hentes som PDF (fx https://www.retsinformation.dk/eli/retsinfo/2024/9804/pdf), og samles i Vidensbasen (kilde-vidensbasen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9478",
+     "citat": "Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste 1. Overblik og tjekliste"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9804/pdf",
+     "citat": "Rigsadvokatmeddelelsen, afsnittet: Videregivelse af oplysninger i sager mod advokater mv. til Advokatrådet"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "ungdomskriminalitetsnaevnet.dk svarede ikke (502 via proxy, timeout via WebFetch), domstol.dk gav 403."
+}

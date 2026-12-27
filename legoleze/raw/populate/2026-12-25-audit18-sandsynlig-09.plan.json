@@ -1,0 +1,798 @@
+[
+ {
+  "id": "a18-1296",
+  "hvor": "bek-bibeskaeftigelsesnaevnet-forretningsorden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsens hjemmel er ikke læst: Retsinformation viser kun metadata for BEK 138/2007. § 47 f viser ikke, hvad forretningsordenen er udstedt efter.",
+  "mangler": "Et officielt sted, der siger, at BEK nr. 138/2007 er fastsat efter retsplejelovens § 47 f (ingen præambel).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 47 f. Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "grunde": [
+   "§ 47 f vises, men ingen præambel eller anden tekst knytter BEK 138/2007 til bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3032",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|bek-bibeskaeftigelsesnaevnet-forretningsorden",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsens hjemmel er ikke læst: Retsinformation viser kun metadata for BEK 138/2007. § 47 f viser ikke, hvad forretningsordenen er udstedt efter.",
+  "mangler": "Et officielt sted, der siger, at BEK nr. 138/2007 er fastsat efter retsplejelovens § 47 f (ingen præambel).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 47 f. Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "grunde": [
+   "Hjemmelsforholdet er ikke vist: ingen præambel eller tekst nævner retsplejeloven som grundlag for BEK 138/2007."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2743",
+  "hvor": "bek-dommerudnaevnelsesraadets-forretningsorden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 589/1999 har kun metadata på Retsinformation, og ændringsbekendtgørelsen 191/2023 har ingen præambel. § 43 c nævner ikke bekendtgørelsen.",
+  "mangler": "Et officielt sted, der siger, at BEK nr. 589/1999 er fastsat efter retsplejelovens § 43 c.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 43 c. Dommerudnævnelsesrådet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "grunde": [
+   "§ 43 c vises, men ingen præambel eller anden tekst knytter BEK 589/1999 til bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2744",
+  "hvor": "bek-dommerudnaevnelsesraadets-forretningsorden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3206",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|bek-dommerudnaevnelsesraadets-forretningsorden",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 589/1999 har kun metadata på Retsinformation, og ændringsbekendtgørelsen 191/2023 har ingen præambel. § 43 c nævner ikke bekendtgørelsen.",
+  "mangler": "Et officielt sted, der siger, at BEK nr. 589/1999 er fastsat efter retsplejelovens § 43 c.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 43 c. Dommerudnævnelsesrådet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "grunde": [
+   "Hjemmelsforholdet er ikke vist: ingen præambel eller tekst nævner retsplejeloven som grundlag for BEK 589/1999."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2913",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-b",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2914",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-e",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2915",
+  "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-f",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0890",
+  "hvor": "bek-skibstilsynsraadet-forretningsorden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 883/1996 har kun metadata på Retsinformation; der er ingen præambel. Lovens § 26, stk. 3, viser bemyndigelsen i dag, ikke bekendtgørelsens hjemmel.",
+  "mangler": "Et officielt sted, der siger, at BEK nr. 883/1996 er fastsat efter § 26, stk. 3, i lov om sikkerhed til søs.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+    "citat": "Erhvervsministeren fastsætter rådets forretningsorden."
+   }
+  ],
+  "grunde": [
+   "Lovens bemyndigelse i dag vises, men intet viser, at BEK 883/1996 er udstedt efter § 26, stk. 3."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0062",
+  "hvor": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afsnittet om arbejdsmiljø nævner ikke retsplejeloven. § 99, stk. 2, viser Rigsadvokatens kompetence, ikke at netop dette cirkulære er udstedt efter den.",
+  "mangler": "En tekst, der knytter afsnittet om arbejdsmiljø til retsplejelovens § 99, stk. 2.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Rigsadvokaten er de øvrige offentlige anklagere overordnet og fører tilsyn med disse. Rigsadvokaten kan fastsætte bestemmelser og meddele pålæg efter regler svarende til § 98, stk. 2 og stk. 3, 1. pkt."
+   }
+  ],
+  "grunde": [
+   "§ 99, stk. 2, vises, men ingen tekst knytter afsnittet om arbejdsmiljø til bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0107",
+  "hvor": "kilde-ast-principmeddelelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0108",
+  "hvor": "kilde-ast-principmeddelelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 9 nævner ikke dette materiale, og der er ikke fundet vilkår fra Ankestyrelsen. At materialet er et offentligt aktstykke, er en slutning.",
+  "mangler": "Ankestyrelsens egne vilkår for genbrug eller en officiel tekst, der siger, at materialet er omfattet af § 9, stk. 1.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's ordlyd er vist; intet viser licensen for principmeddelelser, og at de er omfattet, er en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0109",
+  "hvor": "kilde-ast-tilsynsudtalelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 9 nævner ikke dette materiale, og der er ikke fundet vilkår fra Ankestyrelsen. At materialet er et offentligt aktstykke, er en slutning.",
+  "mangler": "Ankestyrelsens egne vilkår for genbrug eller en officiel tekst, der siger, at materialet er omfattet af § 9, stk. 1.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's ordlyd er vist; intet viser licensen for tilsynsudtalelser, og at de er omfattet, er en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3226",
+  "hvor": "kant kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0886",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0887",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er kun serie B. Der er ikke fundet en officiel side for Meddelelser fra Søfartsstyrelsen som samlet kilde.",
+  "mangler": "Et officielt sted, der viser adressen som stedet for kilden som helhed (serie A, B, E og F).",
+  "grunde": [
+   "Adressen er kun serie B (jf. andre poster i filen); intet viser den som side for hele kilden A, B, E og F."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0888",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: retsinformation-adgang (ELI, HTML) på et dokument på retsinformation.dk afgøres af en regel i registeret, ikke af en hentet kopi.",
+  "grunde": [
+   "Intet belæg; adgang afgøres af en regel i registeret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0889",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1185",
+  "hvor": "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet sted siger, at kendelserne generelt er bindende; § 48 siger, at nogle afgørelser ikke binder radio- og tv-foretagender. Bindende er ændret til ukendt.",
+  "tredje_citat": "Loven træder i kraft den 1. juli 2024.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1186",
+  "hvor": "kilde-ophavsretslicensnaevnets-kendelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0937",
+  "hvor": "kilde-rigsadvokatmeddelelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst siger, at samlingen udstedes efter § 99, stk. 2. Vidensbasen nævner § 99 om Rigsadvokatens generelle bestemmelser uden at nævne meddelelsen.",
+  "mangler": "En officiel tekst, der siger, at Rigsadvokatmeddelelsen fastsættes efter retsplejelovens § 99, stk. 2.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Rigsadvokaten er de øvrige offentlige anklagere overordnet og fører tilsyn med disse. Rigsadvokaten kan fastsætte bestemmelser og meddele pålæg efter regler svarende til § 98, stk. 2 og stk. 3, 1. pkt."
+   },
+   {
+    "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+    "citat": "Rigsadvokatmeddelelsen er de samlede centrale retningslinjer for anklagemyndigheden sagsbehandling."
+   },
+   {
+    "url": "https://vidensbasen.anklagemyndigheden.dk/api/portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/1f2d4659-6a60-4d8a-ab82-cf377d4f08b6",
+    "citat": "Rigsadvokaten har som øverste anklagemyndighed det overordnede ansvar for legaliteten og kvaliteten i straffesagsbehandlingen og kan fastsætte generelle bestemmelser og give konkrete pålæg om behandlingen af straffesager, jf. retsplejelovens § 99."
+   }
+  ],
+  "grunde": [
+   "§ 99 og meddelelsens karakter vises, men ingen tekst siger, at Rigsadvokatmeddelelsen fastsættes efter § 99, stk. 2."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0938",
+  "hvor": "kilde-rigsadvokatmeddelelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0939",
+  "hvor": "kilde-rigsadvokatmeddelelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: retsinformation-adgang (PDF, HTML, ELI) på dokumenter på retsinformation.dk afgøres af en regel i registeret; hentet kopi er XML.",
+  "grunde": [
+   "Intet belæg; adgang afgøres af en regel i registeret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0940",
+  "hvor": "kilde-rigsadvokatmeddelelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "»Hvert afsnit er et CIR1H-cirkulære« er kun vist for eksempler; samlingen har status af cirkulære. Formuleringen er indsnævret til det viste.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0936",
+  "hvor": "kilde-vidensbasen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "»Løbende« er kun vist for Rigsadvokatmeddelelsen, ikke for hele Vidensbasen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0206",
+  "hvor": "lov-retsplejeloven.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0207",
+  "hvor": "lov-retsplejeloven.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3165",
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|sty-civilstyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0785",
+  "hvor": "naevn-boerne-og-ungeudvalg.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0786",
+  "hvor": "naevn-boerne-og-ungeudvalg.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ingen tekst siger, at udvalgets afgørelser er bindende. Bindende er ændret til ukendt for afgørelser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0810",
+  "hvor": "org-seniorpensionsenheden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0811",
+  "hvor": "org-seniorpensionsenheden.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Værdien PDF vises ikke: hverken adresser, citater eller sidetekst siger, at årsrapporterne på atp.dk er PDF-filer."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0814",
+  "hvor": "org-seniorpensionsenheden.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0426",
+  "hvor": "raad-det-saerlige-bygningssyn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0470",
+  "hvor": "sty-ankestyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 9 nævner ikke Ankestyrelsen, og der er ikke fundet vilkår på ast.dk. Værdien er en slutning.",
+  "mangler": "Ankestyrelsens egne vilkår for genbrug.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's ordlyd er vist; intet om Ankestyrelsens materiale eller vilkår, og værdien er en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3093",
+  "hvor": "kant sty-ankestyrelsen|klageinstans|fond-loenmodtagernes-feriemidler",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Klagen indgives til fonden inden 4 uger fra den dag, afgørelsen er meddelt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0527",
+  "hvor": "sty-kulturarvsstyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en side på lex.dk, som ikke kan bruges som belæg. Der er ikke fundet en egen officiel side for den nedlagte styrelse.",
+  "mangler": "En officiel side for Kulturarvsstyrelsen eller en officiel henvisning til adressen.",
+  "grunde": [
+   "Intet belæg for, at lex.dk-siden er Kulturarvsstyrelsens egen eller officielt henvist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0528",
+  "hvor": "sty-kulturarvsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ophævelsen var kun belagt med et lovforslag; BEK 1748/2024 § 9 har ophævet BEK 1442 pr. 1. januar 2025.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0529",
+  "hvor": "sty-kulturarvsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten havde en arbejdsbemærkning om, at § 9 gælder styrelsens afgørelser som en slutning. Den er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0530",
+  "hvor": "sty-kulturstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet sted siger, at afgørelserne er bindende. Bindende er ændret til ukendt for afgørelser om bygningsfredning.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0531",
+  "hvor": "sty-kulturstyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en side på lex.dk, som ikke kan bruges som belæg. Der er ikke fundet en egen officiel side for den nedlagte styrelse.",
+  "mangler": "En officiel side for Kulturstyrelsen eller en officiel henvisning til adressen.",
+  "grunde": [
+   "Intet belæg for, at lex.dk-siden er Kulturstyrelsens egen eller officielt henvist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0533",
+  "hvor": "sty-kulturstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten havde en arbejdsbemærkning om, at § 9 gælder styrelsens afgørelser som en slutning. Den er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0914",
+  "hvor": "sty-politikredsene.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Justitsministeren kan fastsætte regler om, at politidirektørernes afgørelser om nærmere angivne spørgsmål ikke kan påklages til rigspolitichefen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0915",
+  "hvor": "sty-politikredsene.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om, hvad der vises først i en browser, er en arbejdsnote og ikke belagt. Den er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2927",
+  "hvor": "kant sty-rigsadvokaten|udsteder|kilde-vidensbasen",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen officiel tekst siger, at Rigsadvokaten udgiver eller driver Vidensbasen. At basen indeholder Rigsadvokatens retningslinjer, viser ikke, hvem der udgiver den.",
+  "mangler": "En officiel tekst, der siger, at Rigsadvokaten udgiver eller har ansvaret for Vidensbasen.",
+  "belaeg": [
+   {
+    "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+    "citat": "I Vidensbasen finder du Rigsadvokatmeddelelsen, der er det samlede dokument for Rigsadvokatens retningslinjer til anklagemyndigheden."
+   }
+  ],
+  "grunde": [
+   "Basen indeholder Rigsadvokatens retningslinjer, men intet viser, at Rigsadvokaten udgiver eller driver den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0594",
+  "hvor": "tf-energinet-forskrifter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "Gasdelen: § 36 a nævner hverken Energinet eller forskrifter, og § 30 a handler om betaling for tilsyn. At Energinets gasforskrifter har hjemmel i § 36 a, er læserens egen slutning. Eldelen (§ 8) er vist."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0595",
+  "hvor": "tf-energinet-forskrifter.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "energinet.dk/robots.txt afviser ClaudeBot med Disallow: /, så siden er ikke åbnet. Forsyningstilsynets henvisning viser ikke selve adressen.",
+  "belaeg": [
+   {
+    "url": "https://forsyningstilsynet.dk/vejledning-og-indberetning/hoeringer/2026/jul/hoering-over-energinets-metodeanmeldelse-vedroerende-generel-revision-af-forskrifter-2026",
+    "citat": "De gældende markedsforskrifter kan læses på Energinets hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Siden er ikke åbnet (robots.txt), og Forsyningstilsynets henvisning viser ikke adressen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0596",
+  "hvor": "tf-energinet-forskrifter.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "As a condition of accessing this website, you agree to abide by the following # content signals",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0618",
+  "hvor": "vejl-indsatsprogrammer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 9 nævner ikke vejledninger, så værdien er stadig en slutning. Styrelsens PDF-udgave har desuden mærket »Copyright ©« uden vilkår.",
+  "mangler": "Vilkår for genbrug af vejledningen eller en officiel tekst, der siger, at den er omfattet af § 9, stk. 1.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   },
+   {
+    "url": "https://sgavmst.dk/media/djjnbstw/vejledning-til-bekendtgoerelse-om-indsatsprogrammer-for-vandomraadedistrikter.pdf",
+    "citat": "Publikationen kan downloades på www.sgav.dk Copyright ©"
+   }
+  ],
+  "grunde": [
+   "§ 9 nævner ikke vejledninger, og PDF'en er mærket Copyright; at vejledningen er fri, er en slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3029",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|vejl-indsatsprogrammer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ }
+]

@@ -1,0 +1,373 @@
+[
+ {
+  "hvor": "rettelse org-det-forberedende-digital-sundhed-danmark.dokumenttyper",
+  "paastand": "org-det-forberedende-digital-sundhed-danmark: dokumenttyper = {\"liste\": [{\"type\": \"skabelon til fortegnelse over aktiver, passiver, rettigheder, pligter og ansatte, der overføres til Digital Sundhed Danmark\", \"bindende\": \"ukendt\", \"note\": \"BEK nr. 591 af 25/06/2026 § 7, stk. 2, og § 8, stk. 2\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+    "citat": "Det Forberedende Digital Sundhed Danmark sender den 1. september 2026 en skabelon til den fortegnelse, der er nævnt i stk. 3.",
+    "genfundet": true,
+    "kontekst": "satte § 7. Sundhedsdatastyrelsen, sundhed.dk og MedCom skal afgive de oplysninger, som Det Forberedende Digital Sundhed Danmark eller Sundheds- og Kirkeministeriet måtte forlange i forbindelse med overførslen af aktiver, passiver, rettigheder, pligter og ansatte til Digital Sundhed Danmark. Stk. 2. Det Forberedende Digital Sundhed Danmark sender den 1. september 2026 en skabelon til den fortegnelse, der er nævnt i stk. 3. Stk. 3. Sundhedsdatastyrelsen, sundhed.dk og MedCom skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over institutionens aktiver, passiver, rettigheder, pligter og ansatte, herunder en værdiansættelse og principperne herfor af de aktiv",
+    "paragraf": "§ 7 / § 8"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+    "citat": "Sundhedsdatastyrelsen, sundhed.dk og MedCom skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over institutionens aktiver, passiver, rettigheder, pligter og ansatte",
+    "genfundet": true,
+    "kontekst": "Sundheds- og Kirkeministeriet måtte forlange i forbindelse med overførslen af aktiver, passiver, rettigheder, pligter og ansatte til Digital Sundhed Danmark. Stk. 2. Det Forberedende Digital Sundhed Danmark sender den 1. september 2026 en skabelon til den fortegnelse, der er nævnt i stk. 3. Stk. 3. Sundhedsdatastyrelsen, sundhed.dk og MedCom skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over institutionens aktiver, passiver, rettigheder, pligter og ansatte, herunder en værdiansættelse og principperne herfor af de aktiver og passiver, der skal overføres efter §§ 1-3. Fortegnelsen skal så vidt muligt udfærdiges ved brug af den i stk. 2 nævnte skabelon. Stk. 4. Den i stk. 3 nævnte fortegnelse sendes tillige til Sundheds- og Kirkeministeriet den 15. okto",
+    "paragraf": "§ 7"
+   }
+  ],
+  "id": "a18-1242",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-det-forberedende-digital-sundhed-danmark",
+   "felt": "dokumenttyper",
+   "liste": []
+  },
+  "begrundelse": "Værdi fundet. Kun den ene type, som bekendtgørelsen nævner, at organisationen selv sender ud. Intet siger, om den er bindende. Andre typer er ikke fundet."
+ },
+ {
+  "hvor": "rettelse org-energinet.opdatering",
+  "paastand": "org-energinet: opdatering = {\"frekvens\": \"Den langsigtede udviklingsplan udarbejdes hvert andet år (BEK nr. 895 af 09/10/2026 § 13, stk. 5). For datasæt på Energi Data Service står opdateringsfrekvensen på det enkelte datasæts side.\", \"versionshistorik\": \"Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås på energinet.dk (BEK nr. 895 af 09/10/2026 § 62, stk. 3).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Den langsigtede udviklingsplan skal udarbejdes hvert andet år og første gang i 2022.",
+    "genfundet": true,
+    "kontekst": "e udviklingsplan skal udarbejdes på grundlag af Energistyrelsens analyseforudsætninger evt. suppleret med følsomhedsberegninger som følge af mellemliggende, større ændringer i analyseforudsætningerne eller grundlaget herfor, f.eks. ændringer i produktion, forbrug, brændsels- eller elpriser. Stk. 5. Den langsigtede udviklingsplan skal udarbejdes hvert andet år og første gang i 2022. § 14. Den langsigtede udviklingsplan skal på baggrund af analyseforudsætninger og eventuelle følsomhedsberegninger identificere og dokumentere udviklingsbehovet i eltransmissionsnettet. Stk. 2. Den langsigtede udviklingsplan skal som minimum indeholde følgende oplysninger: 1) En beskrivelse af de ",
+    "paragraf": "§ 13"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Energinet skal udarbejde en langsigtet udviklingsplan, som skal give et samlet overblik over den planlagte netudbygning på kort sigt",
+    "genfundet": true,
+    "kontekst": "erheden, skal Energinet indberette disse foranstaltninger til Energistyrelsen og Forsyningstilsynet. Energinet skal i forbindelse med indberetningen angive hvilke udbedrende foranstaltninger, Energinet agter at træffe for at forebygge uhensigtsmæssige begrænsninger. Kapitel 6 Planlægning m.v. § 13. Energinet skal udarbejde en langsigtet udviklingsplan, som skal give et samlet overblik over den planlagte netudbygning på kort sigt og det langsigtede behov for udviklingen af eltransmissionsnettet for en 20-årig periode. Stk. 2. Planen efter stk. 1 skal medtage forhold for tilstødende infrastrukturtyper mv. Stk. 3. Planlægningen vedrørende elforsyningsnettet over 100 kV og alle udlandsforbindelser, skal foregå efter fastlagte ",
+    "paragraf": "§ 13"
+   },
+   {
+    "url": "https://energidataservice.dk/guides/api-guides",
+    "citat": "Update frequency details are listed on the dataset pages.",
+    "genfundet": true,
+    "kontekst": "of thumb: 1 request per Update Frequency using a dynamic timestamp with startOffset (3x Update Frequency). e.g.: For datasets updated every 5 minutes: 1 request every 5 minutes with parameters start=now&startOffset=-PT15M https://api.energidataservice.dk/dataset/CO2Emis?start=now&startOffset=-PT15M Update frequency details are listed on the dataset pages. Dynamic timestamps Request URLs can be optimized using dynamic timestamps. Details are explained in the section Parameters . What happens if a rate limit is exceeded? If you exceed the allowed number of requests for a dataset, the API will respond with: HTTP 429 - \"Rate limit is exceeded. Try agai"
+   },
+   {
+    "url": "https://energidataservice.dk/about",
+    "citat": "Energi Data Service is developed and run by Energinet",
+    "genfundet": true,
+    "kontekst": "nsumption and production data. Whether you are a consumer, entrepreneur, research scientist or business, Energi Data Service makes data available that allow you to broaden your understanding of the Danish energy system and develop new services to benefit society in general and the green transition. Energi Data Service is developed and run by Energinet . Energinet owns the Danish electricity and gas grids and continuously develops these to incorporate more sustainable energy, maintain the security of supply and guarantee equal market access to the grids. On Energi Data Service you can: Find the right data through search and Groups in the menu and"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter.",
+    "genfundet": true,
+    "kontekst": "pitel 16 Offentliggørelse af Energinets forskrifter § 62. Energinets forskrifter efter §§ 8 og 9 kundgøres ikke i Lovtidende men på www.energinet.dk. Stk. 2. Høring over forslag til Energinets forskrifter og forslag til ændringer af Energinets forskrifter offentliggøres på www.energinet.dk. Stk. 3. Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter. Stk. 4. Når Energinets forskrifter er kundgjorte, påhviler det Energinet at drage omsorg for opbevaring af de kundgjorte forskrifter i overensstemmelse med arkivloven. Kapitel 17 Klage og ikrafttræden § 63. Afgørelser truffet af Energistyrelsen i medfør af § 61, stk. 2, i denne bekendtgørelse kan ",
+    "paragraf": "§ 62"
+   }
+  ],
+  "id": "a18-0348",
+  "udfald": "rettet",
+  "foer": {
+   "id": "org-energinet",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "\"løbende\" står ingen steder og er taget ud. Sat ind: udviklingsplanens toårige frekvens, henvisningen til datasættenes egne sider og adgangen til tidligere ændringer af forskrifterne. energinet.dk er ikke åbnet."
+ },
+ {
+  "hvor": "rettelse sty-trafikstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "paastand": "sty-trafikstyrelsen: tidligere_navne = {\"navn\": \"Trafik- og Byggestyrelsen\", \"periode\": \"juli 2015–december 2016\"}",
+  "belaeg": [
+   {
+    "url": "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+    "citat": "10. juli 2015 Torben Arent Med den nye regering er der sket ændringer i ministeriernes opgaver, og det får bl.a. konsekvens for Trafikstyrelsen. Trafikstyrelsen har ændret navn til Trafik- og Byggestyrelsen.",
+    "genfundet": true,
+    "kontekst": "Trafikstyrelsen får nyt navn | FDM Spring til hovedindhold Menu Udforsk Medlemsfordele Kontakt Log ind Search Bliv medlem Forside Udforsk Arkiv Trafikstyrelsen får nyt navn Arkiv Trafikstyrelsen får nyt navn Arkiv 10. juli 2015 Torben Arent Med den nye regering er der sket ændringer i ministeriernes opgaver, og det får bl.a. konsekvens for Trafikstyrelsen. Trafikstyrelsen har ændret navn til Trafik- og Byggestyrelsen. Det nye navn skyldes, at Transportministeriet er ændret til Transport- og Bygningsministeriet, og derfor lægges de mere administrative funktioner under ministeriet også sammen. Styrelsen overtager sager om byggeri, herunder byggeloven og bygningsreglementet, som hidtil har ligget hos Energistyrels"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+    "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«",
+    "genfundet": true,
+    "kontekst": "e for almindelig færdsel foretages følgende ændringer: 1. Indledningen affattes således: I medfør af § 62, stk. 4, § 113, stk. 1, og § 117, stk. 1, i jernbaneloven, lov nr. 686 af 27. maj 2015, og efter forhandling med justitsministeren, fastsættes efter bemyndigelse i henhold til § 112, stk. 1: 2. Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«, og »Trafikstyrelsens« ændres til: »Trafik- og Byggestyrelsens«. 3. I § 5, stk. 2, ændres »§ 21 l, stk. 4, i lov om jernbane« til: »§ 74 i jernbaneloven«. 4. I § 16, stk. 1, ændres »§ 21 i, stk. 1, i lov om jernbane« til: »§ 70, stk. 1 og 2 i jernbaneloven«. 5. I § 16, stk. 2, ændres »§ 21 l, stk."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1492",
+    "citat": "2016 2016-12-02 2016-12-07 2023-04-29 Valid 1492 Lovtidende A 2016-12-07 Nej Carsten Falk Hansen Lars Colding Laustrup Trafik- og Byggestyrelsen",
+    "genfundet": true,
+    "kontekst": "BEK Æ#LOKDOK05 B B20160149205 CX000017 185344 Bekendtgørelse om ændring af bekendtgørelse om byggeskadeforsikring 2016 2016-12-02 2016-12-07 2023-04-29 Valid 1492 Lovtidende A 2016-12-07 Nej Carsten Falk Hansen Lars Colding Laustrup Trafik- og Byggestyrelsen Transport-, Bygnings- og Boligmin.,\\nTrafik- og Byggestyrelsen, j.nr. TS00108-00040 Social- og Boligministeriet Bekendtgørelse om ændring af bekendtgørelse om byggeskadeforsikring § 1 I bekendtgørelse nr. 1292 af 24. oktober 2007 om byggeskadeforsikring, som ændret ved bekendtgørelse nr. 1072 af 7."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+    "citat": "Carsten Falk Hansen Stefan Søsted Trafik-, Bygge- og Boligstyrelsen",
+    "genfundet": true,
+    "kontekst": " 2016-12-15 2016-12-16 2026-06-23 Historic 1595 Detailforskrifter 2017 Lovtidende A 2016-12-16 2024-05-29 A20230016829 2023-02-14 Bekendtgørelse af færdselsloven B20170073105 2017-06-12 Bekendtgørelse om ændring af bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr DfK 2017 Nej Carsten Falk Hansen Stefan Søsted Trafik-, Bygge- og Boligstyrelsen Transport-, Bygnings- og Boligmin.\\nTrafik-, Bygge- og Boligstyrelsen, j.nr. TS2060100-00045 By-, Land- og Transportministeriet Bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr I medfør af § 68, stk. 1, og § 118, stk. 8, 1. pkt., i færdselsloven, jf. lovbekendtgørelse nr. 138"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+    "citat": "Bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr 2016 2016-12-15",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20160159505 CX000043 185636 Bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr 2016 2016-12-15 2016-12-16 2026-06-23 Historic 1595 Detailforskrifter 2017 Lovtidende A 2016-12-16 2024-05-29 A20230016829 2023-02-14 Bekendtgørelse af færdselsloven B20170073105 2017-06-12 Bekendtgørelse om ændring af bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr DfK 2017 Nej Carsten Fal"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1635",
+    "citat": "I bekendtgørelse nr. 1244 af 10. november 2015 om Trafik- og Byggestyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik- og Byggestyrelsens forskrifter foretages følgende ændringer: 1. Bekendtgørelsens titel affattes således: Bekendtgørelse om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser",
+    "genfundet": true,
+    "kontekst": "rt-, Bygnings- og Boligministeriet Transport-, Bygnings- og Boligmin., j.nr. 2016-262 By-, Land- og Transportministeriet Bekendtgørelse om ændring af bekendtgørelse om Trafik- og Byggestyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik- og Byggestyrelsens forskrifter § 1 I bekendtgørelse nr. 1244 af 10. november 2015 om Trafik- og Byggestyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik- og Byggestyrelsens forskrifter foretages følgende ændringer: 1. Bekendtgørelsens titel affattes således: Bekendtgørelse om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter 2. Indledningen affattes således: I medfør af § 99, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven, lov nr. 686 af 27. maj 2015, § 17, stk. 1 og 5, i lov nr. 552 af 6. juni 2007 om en Cityring, § 152, § 152 a, "
+   },
+   {
+    "url": "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14",
+    "citat": "CVR number 27186386 has been given a new registered name as of 14 December 2016. The company is now called Trafik-, Bygge- og Boligstyrelsen and was previously registered as Trafik- og Byggestyrelsen",
+    "genfundet": true,
+    "kontekst": "n CVR on 14/12/2016: Trafik-, Bygge- og Boligstyrelsen · DanskCVRAPI Skip to content DanskCVR API Find companies Products Solutions Developers Explore Pricing Sign in Start free Trafikstyrelsen News Name change in CVR on 14/12/2016: Trafik-, Bygge- og Boligstyrelsen 14 December 2016 Trafikstyrelsen CVR number 27186386 has been given a new registered name as of 14 December 2016. The company is now called Trafik-, Bygge- og Boligstyrelsen and was previously registered as Trafik- og Byggestyrelsen Danish Transport and Construction Agency in the Danish Central Business Register. The company name is the first public expression of a company's identity. When a Statslig administrativ enhed changes its name, it is the Danish Business Authority's registration that is legally decisive — not the bran"
+   }
+  ],
+  "id": "a18-0836",
+  "udfald": "rettet",
+  "foer": {
+   "id": "sty-trafikstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik- og Byggestyrelsen",
+   "periode": "juli 2015–ca. dec. 2016"
+  },
+  "begrundelse": "\"ca.\" er taget ud: styrelsen underskriver 2/12/2016 med det gamle navn og 15/12/2016 med det nye, og CVR-navnet skiftede 14/12/2016."
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.url",
+  "paastand": "Det Forberedende Digital Sundhed Danmark: {\"id\": \"org-det-forberedende-digital-sundhed-danmark\", \"felt\": \"url\", \"vaerdi\": \"ikke fundet\"}",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark.",
+    "genfundet": true,
+    "kontekst": "på ministerområdet. Digital Sundhed Danmark etableres fra 1. januar 2027 og vil være ejet af kommuner, regioner og staten i fællesskab. Det betyder, at sundhed.dk, Sundhedsdatastyrelsen og MedCom ophører som selvstændige organisationer pr. 31. december 2026. Det forberedende Digital Sundhed Danmark 1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark. Formålet er at forberede overgangen til Digital Sundhed Danmark og sikre at organisationerne agerer som en samlet organisation allerede fra 2026. Det forberedende Digital Sundhed Danmark styres af en samlet ledelse, som består af: Thomas Fredenslund, direktør i Sundhedsdatastyrelsen og konstituere"
+   },
+   {
+    "url": "https://www.digitalsundheddanmark.dk/om-dsd/",
+    "citat": "Vi er en national, offentlig organisation, der er ejet af staten, regionerne og kommunerne.",
+    "genfundet": true,
+    "kontekst": "Om Digital Sundhed Danmark Om Digital Sundhed Danmark Digital Sundhed Danmark arbejder for at skabe et mere nært, lige og sammenhængende sundhedsvæsen gennem fælles digitale løsninger og bedre brug af sundhedsdata. Vi er en national, offentlig organisation, der er ejet af staten, regionerne og kommunerne. Vores opgave Podcast Hør om Digital Sundhed Danmark Hvilken rolle skal Digital Sundhed Danmark spille i fremtidens sundhedsvæsen? Det fortæller konstitueret direktør Thomas Fredenslund og programdirektør Klaus Larsen om i podcasten Politisk Stuegang. Hør blandt andet om ambitionerne for digitalise"
+   }
+  ],
+  "id": "a18-1243",
+  "udfald": "ikke-fundet",
+  "mangler": "Et websted, der viser sig som Det Forberedende Digital Sundhed Danmarks eget",
+  "soegt": [
+   "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/job/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/nyheder-og-presse/nyheder-fra-digital-sundhed-danmark/",
+   "https://www.retsinformation.dk/eli/lta/2025/1758",
+   "https://www.retsinformation.dk/eli/lta/2026/591",
+   "https://www.retsinformation.dk/eli/lta/2026/1261"
+  ],
+  "begrundelse": "Sundhedsdatastyrelsens side om organisationen henviser til digitalsundheddanmark.dk som Digital Sundhed Danmarks hjemmeside. Webstedet nævner ikke selv den forberedende organisation på de læste sider."
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.adgang",
+  "paastand": "Det Forberedende Digital Sundhed Danmark: {\"id\": \"org-det-forberedende-digital-sundhed-danmark\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark.",
+    "genfundet": true,
+    "kontekst": "på ministerområdet. Digital Sundhed Danmark etableres fra 1. januar 2027 og vil være ejet af kommuner, regioner og staten i fællesskab. Det betyder, at sundhed.dk, Sundhedsdatastyrelsen og MedCom ophører som selvstændige organisationer pr. 31. december 2026. Det forberedende Digital Sundhed Danmark 1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark. Formålet er at forberede overgangen til Digital Sundhed Danmark og sikre at organisationerne agerer som en samlet organisation allerede fra 2026. Det forberedende Digital Sundhed Danmark styres af en samlet ledelse, som består af: Thomas Fredenslund, direktør i Sundhedsdatastyrelsen og konstituere"
+   }
+  ],
+  "id": "a18-1244",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien",
+  "soegt": [
+   "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/job/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/nyheder-og-presse/nyheder-fra-digital-sundhed-danmark/",
+   "https://www.retsinformation.dk/eli/lta/2025/1758",
+   "https://www.retsinformation.dk/eli/lta/2026/591",
+   "https://www.retsinformation.dk/eli/lta/2026/1261"
+  ],
+  "begrundelse": "Organisationen har ikke et vist eget websted, og ingen side viser dokumenter fra den; loven og bekendtgørelserne siger intet om, at den offentliggør noget."
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.identifikatorer",
+  "paastand": "Det Forberedende Digital Sundhed Danmark: {\"id\": \"org-det-forberedende-digital-sundhed-danmark\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark.",
+    "genfundet": true,
+    "kontekst": "på ministerområdet. Digital Sundhed Danmark etableres fra 1. januar 2027 og vil være ejet af kommuner, regioner og staten i fællesskab. Det betyder, at sundhed.dk, Sundhedsdatastyrelsen og MedCom ophører som selvstændige organisationer pr. 31. december 2026. Det forberedende Digital Sundhed Danmark 1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark. Formålet er at forberede overgangen til Digital Sundhed Danmark og sikre at organisationerne agerer som en samlet organisation allerede fra 2026. Det forberedende Digital Sundhed Danmark styres af en samlet ledelse, som består af: Thomas Fredenslund, direktør i Sundhedsdatastyrelsen og konstituere"
+   }
+  ],
+  "id": "a18-1245",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien",
+  "soegt": [
+   "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/job/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/nyheder-og-presse/nyheder-fra-digital-sundhed-danmark/",
+   "https://www.retsinformation.dk/eli/lta/2025/1758",
+   "https://www.retsinformation.dk/eli/lta/2026/591",
+   "https://www.retsinformation.dk/eli/lta/2026/1261"
+  ],
+  "begrundelse": "Hverken loven, bekendtgørelserne eller siderne oplyser et CVR- eller EAN-nummer for organisationen."
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.opdatering",
+  "paastand": "Det Forberedende Digital Sundhed Danmark: {\"id\": \"org-det-forberedende-digital-sundhed-danmark\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark.",
+    "genfundet": true,
+    "kontekst": "på ministerområdet. Digital Sundhed Danmark etableres fra 1. januar 2027 og vil være ejet af kommuner, regioner og staten i fællesskab. Det betyder, at sundhed.dk, Sundhedsdatastyrelsen og MedCom ophører som selvstændige organisationer pr. 31. december 2026. Det forberedende Digital Sundhed Danmark 1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark. Formålet er at forberede overgangen til Digital Sundhed Danmark og sikre at organisationerne agerer som en samlet organisation allerede fra 2026. Det forberedende Digital Sundhed Danmark styres af en samlet ledelse, som består af: Thomas Fredenslund, direktør i Sundhedsdatastyrelsen og konstituere"
+   }
+  ],
+  "id": "a18-1247",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien",
+  "soegt": [
+   "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+   "https://www.digitalsundheddanmark.dk/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/job/",
+   "https://www.digitalsundheddanmark.dk/om-dsd/nyheder-og-presse/nyheder-fra-digital-sundhed-danmark/",
+   "https://www.retsinformation.dk/eli/lta/2025/1758",
+   "https://www.retsinformation.dk/eli/lta/2026/591",
+   "https://www.retsinformation.dk/eli/lta/2026/1261"
+  ],
+  "begrundelse": "Ingen side siger noget om opdatering af organisationens dokumenter. Sundhedsdatastyrelsens websted oplyser kun, at det selv ikke længere opdateres."
+ },
+ {
+  "hvor": "raad-regionale-beskaeftigelsesraad.adgang",
+  "paastand": "De regionale beskæftigelsesråd: {\"id\": \"raad-regionale-beskaeftigelsesraad\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+    "citat": "Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026",
+    "genfundet": true,
+    "kontekst": "ejdsgiverforening (DA), Kommunernes Landsforening (KL), Akademikerne (AC) og Danske Regioner. Rådenes første funktionsperiode regnes fra den 1. juni 2026 og herefter fra den 1. juni året efter det kommunale og regionale valgår. Medlemmer i de 5 råd Vi har samlet en liste over medlemmer i hvert råd: Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026 Kontakt Presse Digital Post Whistleblowerordning Ledige stillinger Følg os på LinkedIn Om styrelsen Organisation og strategi Styrelsens forskellige hjemmesider Privatlivspolitik Cookies på star.dk Ændre samtykke til cookies Blanketter Publikationer Tilgængelighedserklæring English Styrelsen for Arb"
+   }
+  ],
+  "id": "a18-1817",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad/det-regionale-beskaeftigelsesraad-for-hovedstaden",
+   "https://www.retsinformation.dk/eli/lta/2025/220"
+  ],
+  "begrundelse": "Reglen om grupper afgør udfaldet. STAR har dog en fælles side for rådene med lister og dokumenter som tekst; anses den for rådenes egen side, viser citatet HTML."
+ },
+ {
+  "hvor": "raad-regionale-beskaeftigelsesraad.identifikatorer",
+  "paastand": "De regionale beskæftigelsesråd: {\"id\": \"raad-regionale-beskaeftigelsesraad\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1818",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad/det-regionale-beskaeftigelsesraad-for-hovedstaden",
+   "https://www.retsinformation.dk/eli/lta/2025/220"
+  ],
+  "begrundelse": "Bekendtgørelsen og STARs sider om rådene viser intet nummer for rådene. CVR-nummeret på siderne er STARs eget."
+ },
+ {
+  "hvor": "raad-regionale-beskaeftigelsesraad.opdatering",
+  "paastand": "De regionale beskæftigelsesråd: {\"id\": \"raad-regionale-beskaeftigelsesraad\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+    "citat": "Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026",
+    "genfundet": true,
+    "kontekst": "ejdsgiverforening (DA), Kommunernes Landsforening (KL), Akademikerne (AC) og Danske Regioner. Rådenes første funktionsperiode regnes fra den 1. juni 2026 og herefter fra den 1. juni året efter det kommunale og regionale valgår. Medlemmer i de 5 råd Vi har samlet en liste over medlemmer i hvert råd: Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026 Kontakt Presse Digital Post Whistleblowerordning Ledige stillinger Følg os på LinkedIn Om styrelsen Organisation og strategi Styrelsens forskellige hjemmesider Privatlivspolitik Cookies på star.dk Ændre samtykke til cookies Blanketter Publikationer Tilgængelighedserklæring English Styrelsen for Arb"
+   }
+  ],
+  "id": "a18-1820",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+   "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad/det-regionale-beskaeftigelsesraad-for-hovedstaden",
+   "https://www.retsinformation.dk/eli/lta/2025/220"
+  ],
+  "begrundelse": "Reglen om grupper afgør udfaldet. STARs fælles side om rådene viser en dato for seneste opdatering, men ingen frekvens."
+ },
+ {
+  "hvor": "sty-vejdirektoratet.adgang",
+  "paastand": "Vejdirektoratet: {\"id\": \"sty-vejdirektoratet\", \"felt\": \"adgang\", \"vaerdier\": [\"HTML\", \"PDF\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024",
+    "genfundet": true,
+    "kontekst": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024 ISBN (NET) 978-87-7595-096-6 Copyright Vejdirektoratet Indhold 1. Påtegning af det samlede regnskab 5 2. Beretning 6 2.1 Præsentation af Vejdirektoratet 6 2.2 Ledelsesberetning 8 2.3 Kerneopgaver og ressourcer 12 2.4 Målrapportering 12 2.5 Forventninger til det kommende år 17 3. Regnskab 19 3.1 Anv"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Vejdirektoratet offentliggør på internettet lokale bekendtgørelser udstedt med hjemmel i færdselslovens § 92 c",
+    "genfundet": true,
+    "kontekst": "tet kan meddele dispensation fra forskrifter fastsat i medfør af færdselslovens § 40. § 9. Vejdirektoratet forbereder sager om tvister i medfør af § 92 c, stk. 1, § 96, stk. 2, og § 100, stk. 2, i færdselsloven til transportministerens afgørelse, dog ikke hvor Vejdirektoratet er part i sagen. § 10. Vejdirektoratet offentliggør på internettet lokale bekendtgørelser udstedt med hjemmel i færdselslovens § 92 c, stk. 4, 2. eller 3. pkt., jf. § 92 c, stk. 5. § 11. Vejdirektoratet forbereder sager om tidsmæssigt begrænsede forsøg med færdselsregulerende foranstaltninger efter færdselslovens § 92 d, stk. 1. Stk. 2. Anmodning om tilladelse i henhold til stk. 1, indgives til Vejdirektoratet, der, efter høring ",
+    "paragraf": "§ 10"
+   }
+  ],
+  "id": "a18-0586",
+  "udfald": "ikke-fundet",
+  "mangler": "HTML: dokumenttekst eller dokumentliste som læsbar tekst på Vejdirektoratets sider",
+  "soegt": [
+   "https://www.vejdirektoratet.dk/",
+   "https://www.vejdirektoratet.dk/sektion/om-os",
+   "https://www.vejdirektoratet.dk/viden-og-data/infrastruktur/veje",
+   "https://www.vejdirektoratet.dk/api/drupal/kls-download/7deda18a-2a71-4ecd-9cfa-44b9c1f85e96",
+   "https://www.retsinformation.dk/eli/lta/2025/845"
+  ],
+  "begrundelse": "PDF er vist. Forsiden og de øvrige sider giver kun titel som læsbar tekst, fordi indholdet indlæses med script. Bekendtgørelsens § 10 siger \"på internettet\", ikke hvilket format."
+ },
+ {
+  "hvor": "sty-arbejdstilsynet.tidligere_navne[Direktoratet for Arbejdstilsynet]",
+  "paastand": "Arbejdstilsynet: {\"id\": \"sty-arbejdstilsynet\", \"felt\": \"tidligere_navne\", \"navn\": \"Direktoratet for Arbejdstilsynet\", \"periode\": \"ukendt (ældre betegnelse; præcis periode ikke fundet)\"}",
+  "belaeg": [
+   {
+    "url": "https://digidata.rigsarkivet.dk/aflevering/10118",
+    "citat": "Arbejdstilsynets Retsliste (1994-2003) Skabt af ? Direktoratet for Arbejdstilsynet (1994-2003)",
+    "genfundet": true,
+    "kontekst": "for hjælp? Skriv til data@sa.dk og få hjælp til at: finde det, du søger forstå det, du har fundet Søgning » Arbejdstilsynets Retsliste Serie 3580667 Arbejdstilsynets retsliste Fra samme serie Arbejdstilsynets Retsliste (2003 - 2006) Arbejdstilsynets Retsliste (1994 - 2003) Aflevering 10118 Register Arbejdstilsynets Retsliste (1994-2003) Skabt af ? Direktoratet for Arbejdstilsynet (1994-2003) Formål ? Der findes ingen beskrivelse. Indhold ? Der findes ingen beskrivelse. Tabeller ? RETSLIST TILSUSAG TIDLINSU AFGOERSU VERSAGSU EMNESAG KREDS Dokumentation ? SYSTEMBESKRIVELSE, ADMINISTRATIV BESKRIVELSE OG FILDOKUMENTATION REGISTERFORSKRIFT DOKUMENTATION AF MS-ACCESS DATABASE AFLEVERINGSBES"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1989/3436",
+    "citat": "Direktoratet for arbejdstilsynet jn.nr. 89-0113-134",
+    "genfundet": true,
+    "kontekst": "Afgørelse X X19890343601 CA006718 38783 Klage over kredsens behandling af anonym henvendelse 1989 1989-06-14 1997-09-24 2026-06-23 Valid 3436 Retsinformation 2001-11-30 A19950018429 1995-03-22 Bekendtgørelse af lov om arbejdsmiljø Nej Direktoratet for arbejdstilsynet jn.nr. 89-0113-134 Beskæftigelses- og Ligestillingsministeriet Direktoratet for Arbejdstilsynet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1998/1069",
+    "citat": "Bekendtgørelse om lægers og tandlægers pligt til at anmelde arbejdsbetingede lidelser og pludselige løfteskader til Arbejdstilsynet og Arbejdsskadestyrelsen",
+    "genfundet": true,
+    "kontekst": "Bekendtgørelse B B19980106905 AO000178 18451 Bekendtgørelse om lægers og tandlægers pligt til at anmelde arbejdsbetingede lidelser og pludselige løfteskader til Arbejdstilsynet og Arbejdsskadestyrelsen 1998 1998-12-17 1999-01-05 2026-06-23 Historic 1069 Lovtidende A 2006-01-19 2003-01-23 A19990078429 1999-10-11 Bekendtgørelse af lov om arbejdsmiljø A20000094329 2000-10-16 Bekendtgørelse af lov om sikring mod følger af arbejdsskade Nej Karen Jespersen Ole Pontoppidan Socialministeriet Socialmin.,\\"
+   }
+  ],
+  "id": "a18-0471",
+  "udfald": "ikke-fundet",
+  "mangler": "Et udsagn om, at Direktoratet for Arbejdstilsynet er et tidligere navn for Arbejdstilsynet, og hvornår navnet ophørte",
+  "soegt": [
+   "https://at.dk/om-os/om-organisationen/",
+   "https://at.dk/om-os/arbejdstilsynet-som-myndighed/",
+   "https://digidata.rigsarkivet.dk/aflevering/10118",
+   "https://www.retsinformation.dk/eli/lta/1985/646",
+   "https://www.retsinformation.dk/eli/lta/1995/184",
+   "https://www.retsinformation.dk/eli/lta/1998/497",
+   "https://www.retsinformation.dk/eli/lta/1999/784",
+   "https://www.retsinformation.dk/eli/lta/1998/1069",
+   "https://www.retsinformation.dk/eli/lta/2007/254",
+   "https://www.retsinformation.dk/eli/lta/2010/1072",
+   "https://www.retsinformation.dk/eli/retsinfo/1979/3061",
+   "https://www.retsinformation.dk/eli/retsinfo/1964/3010"
+  ],
+  "begrundelse": "Navnet er brugt som udsteder i 1989 og som arkivskaber 1994-2003, men intet udsagn om navneskift. De ældre arbejdsmiljølove på Retsinformation har kun metadata. Navnet kan også have betegnet den centrale del."
+ }
+]

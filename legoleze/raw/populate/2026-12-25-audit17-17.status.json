@@ -1,0 +1,344 @@
+[
+ {
+  "id": "a17-0099",
+  "hvor": "bek-byggevarer-cpr2011.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2690",
+  "hvor": "kant bek-byggevarer-cpr2011|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2960",
+  "hvor": "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2011-305",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0321",
+  "hvor": "bek-personlige-vaernemidler-indretning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0525",
+  "hvor": "eu-dec-2012-21.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0526",
+  "hvor": "eu-dec-2012-21.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0527",
+  "hvor": "eu-dec-2012-21.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Et internt id stod i parentes i teksten. Oplysningerne i øvrigt holder."
+ },
+ {
+  "id": "a17-0528",
+  "hvor": "eu-dec-2012-21.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0529",
+  "hvor": "eu-dec-2025-2630.tidligere_navne[Kommissionens afgørelse 2012/21/EU (afløst; eu-dec-2012-21)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet rummede et internt id, og perioden sluttede 2025-12; ophævelsen virker først fra 8/1 2026.",
+  "ny_hvor": [
+   "eu-dec-2025-2630.tidligere_navne[Kommissionens afgørelse 2012/21/EU]"
+  ],
+  "haand": "Fjern det gamle tidligere navn 'Kommissionens afgørelse 2012/21/EU (afløst; eu-dec-2012-21)' på eu-dec-2025-2630."
+ },
+ {
+  "id": "a17-0530",
+  "hvor": "eu-dec-2025-2630.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Den afskaffede rapportering var ikke halvårlig: 2012/21/EU krævede en rapport hvert andet år."
+ },
+ {
+  "id": "a17-0531",
+  "hvor": "eu-dec-2025-2630.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0532",
+  "hvor": "eu-dec-2025-2630.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde arbejdsbemærkninger og en sluttet ikrafttrædelsesdato; EUR-Lex angiver ikrafttræden 8/1/2026."
+ },
+ {
+  "id": "a17-0533",
+  "hvor": "eu-dec-2025-2630.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3215",
+  "hvor": "kant eu-kommissionen|udsteder|eu-dec-2025-2630",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0775",
+  "hvor": "eu-dir-2014-94.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0776",
+  "hvor": "eu-dir-2014-94.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0777",
+  "hvor": "eu-dir-2014-94.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0779",
+  "hvor": "eu-dir-2014-94.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "ELI-feltet havde en arbejdsbemærkning; EUR-Lex angiver ELI-adressen direkte."
+ },
+ {
+  "id": "a17-0780",
+  "hvor": "eu-dir-2014-94.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0781",
+  "hvor": "eu-dir-2014-94.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0782",
+  "hvor": "eu-dir-2015-1535.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0783",
+  "hvor": "eu-dir-2015-1535.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0784",
+  "hvor": "eu-dir-2015-1535.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0786",
+  "hvor": "eu-dir-2015-1535.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0787",
+  "hvor": "eu-dir-2015-1535.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2709",
+  "hvor": "kant eu-dir-2015-1535|hjemmel_for|kilde-tris",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0788",
+  "hvor": "eu-dir-2018-2001.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0789",
+  "hvor": "eu-dir-2018-2001.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0790",
+  "hvor": "eu-dir-2018-2001.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0792",
+  "hvor": "eu-dir-2018-2001.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkninger om kilder og usete konsolideringer; EUR-Lex angiver 16/07/2024 som gældende konsolidering."
+ },
+ {
+  "id": "a17-0793",
+  "hvor": "eu-dir-2018-2001.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0794",
+  "hvor": "eu-dir-2018-2001.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Versionshistorikken henviste til arbejdskilder (resumé, FAOLEX-kopi); ændringsakterne står i den konsoliderede tekst."
+ },
+ {
+  "id": "a17-0878",
+  "hvor": "eu-kommissionen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "SGEI-henvisningen pegede på den ophævede 2012/21/EU, og art. 290–291 havde en arbejdsbemærkning; begge artikler er nu belagt."
+ },
+ {
+  "id": "a17-0879",
+  "hvor": "eu-kommissionen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplet 2012/21/EU er ophævet 8/1 2026 og afløst af (EU) 2025/2630."
+ },
+ {
+  "id": "a17-0880",
+  "hvor": "eu-kommissionen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0881",
+  "hvor": "eu-kommissionen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0882",
+  "hvor": "eu-kommissionen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Dokumentnummeret har ikke altid formen C/ÅÅÅÅ/nnnn: 2012/21/EU har C(2011) 9380."
+ },
+ {
+  "id": "a17-0883",
+  "hvor": "eu-kommissionen.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0884",
+  "hvor": "eu-kommissionen.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Juni og juli belægges af et fagmedie; det er eksempler."
+ },
+ {
+  "id": "a17-3214",
+  "hvor": "kant eu-kommissionen|udsteder|eu-dec-2012-21",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3217",
+  "hvor": "kant eu-kommissionen|udsteder|kilde-tris",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen var en arbejdsbemærkning ('DG GROW ikke set'); DG'et fremgår af notifikationen.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3218",
+  "hvor": "kant eu-kommissionen|udsteder|std-harmoniserede-standarder",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkning 'faglig viden' fjernet. Selve standarderne udarbejdes af CEN, CENELEC og ETSI; Kommissionen offentliggør kun henvisningerne.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0934",
+  "hvor": "eu-reg-2016-425.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0935",
+  "hvor": "eu-reg-2016-425.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0936",
+  "hvor": "eu-reg-2016-425.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0937",
+  "hvor": "eu-reg-2016-425.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0973",
+  "hvor": "eu-reg-2023-1804.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0974",
+  "hvor": "eu-reg-2023-1804.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0975",
+  "hvor": "eu-reg-2023-1804.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0977",
+  "hvor": "eu-reg-2023-1804.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Seneste konsoliderede version er 8/1 2026, ikke 14/4 2025; delegeret forordning 2025/656 manglede."
+ },
+ {
+  "id": "a17-2564",
+  "hvor": "kant eu-reg-2023-1804|henviser_til|eu-dir-2014-94",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1223",
+  "hvor": "kilde-tris.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1224",
+  "hvor": "kilde-tris.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1225",
+  "hvor": "kilde-tris.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1226",
+  "hvor": "kilde-tris.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Udkast og udskrifter leveres som PDF, ikke kun HTML; noten havde arbejdsbemærkninger om adressemønstre. PDF-adresserne er åbnet."
+ },
+ {
+  "id": "a17-2051",
+  "hvor": "std-cenelec.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2052",
+  "hvor": "std-cenelec.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2053",
+  "hvor": "std-cenelec.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2054",
+  "hvor": "std-cenelec.adgang",
+  "udfald": "rettet",
+  "begrundelse": "'Omfatter kun fire standarder' er ikke belagt i dag: FAQ åbner for gratis læseadgang til flere efter anmodning. 'Rimeligt gebyr' står ikke."
+ },
+ {
+  "id": "a17-2055",
+  "hvor": "std-cenelec.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Parentesen om HD 384 byggede efter egen oplysning på en sekundærkilde og er udeladt."
+ },
+ {
+  "id": "a17-2056",
+  "hvor": "std-cenelec.licens",
+  "udfald": "holder",
+  "begrundelse": "Guide 10 nævner ikke distributører og licenstagere i selve anvendelsesområdet; de bindes ved aftale."
+ },
+ {
+  "id": "a17-2057",
+  "hvor": "std-cenelec.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplet 'afløste udgaven fra 2007' bæres ikke: den finske standardorganisations side angiver HD 60364-6:2015 som den afløste udgave."
+ },
+ {
+  "id": "a17-3302",
+  "hvor": "kant std-cenelec|udsteder|std-harmoniserede-standarder",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen 'faglig viden' fjernet; forholdet er nu belagt.",
+  "haand": "beskrivelse"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "a17-0054",
+  "hvor": "bek-badevand.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0055",
+  "hvor": "bek-badevand.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0056",
+  "hvor": "bek-badevand.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen er prøvet som dokumentets adresse på ELI-siden; kopien viser XML-udgaven."
+ },
+ {
+  "id": "a17-2861",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-badevand",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0159",
+  "hvor": "bek-eksplosionsfarlige-omraader.dokumenttyper",
+  "udfald": "delvist",
+  "begrundelse": "Type, zoner, virkeområde og godkendelseskrav ses i Beredskabsstyrelsens vejledning. Undtagelserne står ikke dér; bekendtgørelsens egen tekst findes kun som PDF, som ikke kan hentes.",
+  "mangler": "Undtagelsen for fremstilling og håndtering af eksplosivstoffer og udvinding af mineraler ses ikke",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+   "https://www.brs.dk/da/virksomhed-institution/brandfarlige-virksomheder-og-oplag/eksplosionsfarlige-omrader-atex/",
+   "https://www.inside.dtu.dk/-/media/dtu-inside-2025/arbejdsmiljoe/fysisk-arbejdsmiljoe/laboratorier-og-vaerksteder/atex/zoneklassifikationsrapport_dtu_ny.pdf",
+   "https://www.retsinformation.dk/eli/lta/2003/590",
+   "https://at.dk/faa-viden/arbejde-med-kemi-og-biologi/arbejde-i-eksplosionsfarlig-atmosfaere-atex/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+    "citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt for disse virksomheder til at foretage identifikation og afmærkning af eksplosionsfarlige områder."
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+    "citat": "De eksplosionsfarlige områder skal klassificeres i zoner på grundlag af hyppigheden og varigheden af forekomsten af eksplosiv atmosfære."
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+    "citat": "Bekendtgørelsen indeholder definitionen af de 6 zoner, som eksplosionsfarlige områder inddeles i."
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+    "citat": "der derfor alene er krav om kommunalbestyrelsens (redningsberedskabets) godkendelse af klassifikationsplaner såfremt den aktuelle aktivitet/lokalitet i øvrigt er omfattet af lovgivningen om brandfarlige virksomheder"
+   }
+  ]
+ },
+ {
+  "id": "a17-2521",
+  "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "udfald": "delvist",
+  "begrundelse": "DTU's rapport og Beredskabsstyrelsens vejledning viser sammenhængen i virkeområdet. BEK 590's tekst findes kun som PDF, som ikke kan hentes.",
+  "mangler": "Selve henvisningen i BEK 590/2003 til BEK 478/2003 ses ikke i bekendtgørelsens tekst",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.inside.dtu.dk/-/media/dtu-inside-2025/arbejdsmiljoe/fysisk-arbejdsmiljoe/laboratorier-og-vaerksteder/atex/zoneklassifikationsrapport_dtu_ny.pdf",
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+   "https://www.retsinformation.dk/eli/lta/2003/590"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.inside.dtu.dk/-/media/dtu-inside-2025/arbejdsmiljoe/fysisk-arbejdsmiljoe/laboratorier-og-vaerksteder/atex/zoneklassifikationsrapport_dtu_ny.pdf",
+    "citat": "Virksomheder der er omfattet af arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære skal, jf. Indenrigs- og Sundhedsministeriets bekendtgørelser nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder /ref. [1]/, udarbejde en zoneklassifikationsrapport."
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+    "citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt for disse virksomheder til at foretage identifikation og afmærkning af eksplosionsfarlige områder."
+   }
+  ]
+ },
+ {
+  "id": "a17-0160",
+  "hvor": "bek-eksplosiv-atmosfaere.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2965",
+  "hvor": "kant bek-eksplosiv-atmosfaere|implementerer_EU|eu-dir-1999-92",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde en arbejdsnote om, at en afløser ikke er fundet, og kildeangivelsen TEKNIQ. Retsinformation fører BEK 478 som gældende, ændret ved BEK 1878/2023.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0510",
+  "hvor": "eu-acer.tidligere_navne[Agentur for Samarbejde mellem Energireguleringsmyndigheder (Agency for the Cooperation of Energy Regulators), oprettet ved forordning (EF) nr. 713/2009]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0511",
+  "hvor": "eu-acer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0512",
+  "hvor": "eu-acer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0513",
+  "hvor": "eu-acer.identifikatorer",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Feltet er tomt: der står intet nummer, som en side kan vise. Hverken ACER's side eller forordning 2019/942 bærer, at agenturet ingen identifikatorer har.",
+  "forslag": "ukendt",
+  "soegt": [
+   "https://www.acer.europa.eu/2-legal-framework",
+   "http://data.europa.eu/eli/reg/2019/942/oj"
+  ]
+ },
+ {
+  "id": "a17-2712",
+  "hvor": "kant eu-reg-2011-1227|hjemmel_for|eu-acer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0520",
+  "hvor": "eu-dec-2011-833.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0521",
+  "hvor": "eu-dec-2011-833.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0522",
+  "hvor": "eu-dec-2011-833.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0524",
+  "hvor": "eu-dec-2011-833.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3213",
+  "hvor": "kant eu-kommissionen|udsteder|eu-dec-2011-833",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0571",
+  "hvor": "eu-dir-1999-92.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0572",
+  "hvor": "eu-dir-1999-92.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0573",
+  "hvor": "eu-dir-1999-92.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0575",
+  "hvor": "eu-dir-1999-92.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2544",
+  "hvor": "kant eu-dir-1999-92|henviser_til|eu-dir-2014-34",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0634",
+  "hvor": "eu-dir-2006-42.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Henvisningen til TEUF art. 114 ses ikke på siden; kernen (EF art. 95 og art. 251) står i præamblen."
+ },
+ {
+  "id": "a17-0635",
+  "hvor": "eu-dir-2006-42.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0636",
+  "hvor": "eu-dir-2006-42.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0638",
+  "hvor": "eu-dir-2006-42.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde arbejdsnoten om, at CELEX er udledt af nummeret; CELEX 32006L0042 står på siden."
+ },
+ {
+  "id": "a17-0639",
+  "hvor": "eu-dir-2006-42.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at direktivet ikke opdateres; frekvensen er rettet til de datoer, siderne viser."
+ },
+ {
+  "id": "a17-0640",
+  "hvor": "eu-dir-2006-7.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0641",
+  "hvor": "eu-dir-2006-7.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0642",
+  "hvor": "eu-dir-2006-7.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0644",
+  "hvor": "eu-dir-2006-7.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Siden viser den fulde ELI http://data.europa.eu/eli/dir/2006/7/oj; registrets korte form er en del af den."
+ },
+ {
+  "id": "a17-2958",
+  "hvor": "kant bek-badevand|implementerer_EU|eu-dir-2006-7",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0665",
+  "hvor": "eu-dir-2008-98.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Henvisningen til TEUF art. 192, stk. 1, ses ikke på siden; kernen (EF art. 175, stk. 1) står i præamblen."
+ },
+ {
+  "id": "a17-0666",
+  "hvor": "eu-dir-2008-98.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0667",
+  "hvor": "eu-dir-2008-98.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0669",
+  "hvor": "eu-dir-2008-98.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0670",
+  "hvor": "eu-dir-2008-98.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0686",
+  "hvor": "eu-dir-2009-148.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0687",
+  "hvor": "eu-dir-2009-148.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0688",
+  "hvor": "eu-dir-2009-148.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0690",
+  "hvor": "eu-dir-2009-148.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde arbejdsnoten om, at CELEX er udledt af nummeret; CELEX 32009L0148 står på siden."
+ },
+ {
+  "id": "a17-0691",
+  "hvor": "eu-dir-2009-148.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at direktivet sjældent ændres; frekvensen er rettet til den dato, siden viser."
+ },
+ {
+  "id": "a17-0701",
+  "hvor": "eu-dir-2010-75.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0702",
+  "hvor": "eu-dir-2010-75.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0703",
+  "hvor": "eu-dir-2010-75.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0705",
+  "hvor": "eu-dir-2010-75.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0706",
+  "hvor": "eu-dir-2010-75.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0906",
+  "hvor": "eu-reg-2011-1227.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0907",
+  "hvor": "eu-reg-2011-1227.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0908",
+  "hvor": "eu-reg-2011-1227.url",
+  "udfald": "rettet",
+  "begrundelse": "Adressen var ACER's oversigt over retsgrundlaget, ikke forordningens egen side. Forordningens egen adresse er ELI-adressen."
+ },
+ {
+  "id": "a17-0919",
+  "hvor": "eu-reg-2012-528.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0920",
+  "hvor": "eu-reg-2012-528.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0921",
+  "hvor": "eu-reg-2012-528.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0922",
+  "hvor": "eu-reg-2012-528.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Den gældende konsoliderede udgave er 23/11/2026, ikke 19/08/2026."
+ },
+ {
+  "id": "a17-0954",
+  "hvor": "eu-reg-2019-1021.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0955",
+  "hvor": "eu-reg-2019-1021.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0956",
+  "hvor": "eu-reg-2019-1021.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0958",
+  "hvor": "eu-reg-2019-1021.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Den gældende konsoliderede udgave er 16/12/2026, ikke 01/01/2026, og ordene om, hvilken udgave der var set, var en arbejdsnote."
+ },
+ {
+  "id": "a17-0959",
+  "hvor": "eu-reg-2019-943.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0960",
+  "hvor": "eu-reg-2019-943.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0961",
+  "hvor": "eu-reg-2019-943.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0962",
+  "hvor": "eu-reg-2019-943.identifikatorer",
+  "udfald": "holder"
+ }
+]

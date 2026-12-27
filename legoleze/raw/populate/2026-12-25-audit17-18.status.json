@@ -1,0 +1,336 @@
+[
+ {
+  "id": "a17-0235",
+  "hvor": "bek-individuel-maaling.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten var en søgenote (ressort, sagsbehandler) og manglede hjemmelsparagrafferne. Indledningen nævner byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2."
+ },
+ {
+  "id": "a17-0236",
+  "hvor": "bek-individuel-maaling.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0237",
+  "hvor": "bek-individuel-maaling.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2663",
+  "hvor": "kant vejl-individuel-maaling|henviser_til|bek-individuel-maaling",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2782",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-individuel-maaling",
+  "udfald": "rettet",
+  "begrundelse": "BEK 1291/2014 har ingen egen indledning med hjemmel i byggeloven; den er udstedt efter bemyndigelse og affatter indledningen til BEK 563/2014 på ny.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2973",
+  "hvor": "kant bek-individuel-maaling|implementerer_EU|eu-dir-2012-27",
+  "udfald": "rettet",
+  "begrundelse": "Vejledningen til bekendtgørelsen angiver kun artikel 9 som formålet; artikel 10-11 ses ikke på en officiel side. Teknologisk Instituts oplæg fra 2014 siger også artikel 9. ft.dk-kilden svarede 403.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2974",
+  "hvor": "kant bek-individuel-maaling|implementerer_EU|eu-dir-2023-1791",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0266",
+  "hvor": "bek-kontrol-risiko-stoerre-uheld.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0267",
+  "hvor": "bek-kontrol-risiko-stoerre-uheld.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3321",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-kontrol-risiko-stoerre-uheld",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0358",
+  "hvor": "bek-risiko.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0359",
+  "hvor": "bek-risiko.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2745",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2763",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2822",
+  "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2867",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2982",
+  "hvor": "kant bek-risiko|implementerer_EU|eu-dir-2012-18",
+  "udfald": "rettet",
+  "begrundelse": "BEK 370/2016 er ophævet og afløst af BEK 600/2026 den 1. juli 2026. Miljøstyrelsens notat ligger på ft.dk, der svarede 403, og henvisningen er udeladt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3135",
+  "hvor": "kant min-miljoe|ressortansvar|bek-risiko",
+  "udfald": "rettet",
+  "begrundelse": "Søgenote om udskriftsdato fjernet. Ressortet bygger nu på overførslen til miljøministeren i 2015 og navneskiftet ved den kongelige resolution af 3. juni 2026.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3265",
+  "hvor": "kant min-miljoe|udsteder|bek-risiko",
+  "udfald": "rettet",
+  "begrundelse": "Søgenote om udskrift og tidligere ministerienavn fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3357",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|bek-risiko",
+  "udfald": "rettet",
+  "begrundelse": "Miljøstyrelsen står kun med journalnummer og som myndighed; bekendtgørelsen er underskrevet for Miljø- og Fødevareministeriet, som allerede har sin egen udsteder-kant.",
+  "haand": "fjern den gamle kant",
+  "ny_hvor": [
+   "kant min-miljoe|udsteder|bek-risiko"
+  ]
+ },
+ {
+  "id": "a17-0371",
+  "hvor": "bek-selektiv-nedrivning.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0372",
+  "hvor": "bek-selektiv-nedrivning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2868",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-selektiv-nedrivning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1158",
+  "hvor": "kilde-lovguiden.dokumenttyper",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Påstanden om sidens dokumenttyper kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det."
+ },
+ {
+  "id": "a17-1159",
+  "hvor": "kilde-lovguiden.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Påstanden om sidens adresse kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det."
+ },
+ {
+  "id": "a17-1160",
+  "hvor": "kilde-lovguiden.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Påstanden om sidens adresseformer kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det."
+ },
+ {
+  "id": "a17-2593",
+  "hvor": "kant kilde-lovguiden|henviser_til|kilde-bke-afgoerelser",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Påstanden om sidens gengivelse af afgørelser kan kun ses på lovguiden.dk, som ikke må hentes. Ingen officiel kilde beskriver det."
+ },
+ {
+  "id": "a17-1467",
+  "hvor": "lov-miljoeoplysningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1468",
+  "hvor": "lov-miljoeoplysningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1469",
+  "hvor": "lov-miljoeoplysningsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2616",
+  "hvor": "kant lov-miljoeoplysningsloven|henviser_til|lov-forvaltningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3004",
+  "hvor": "kant lov-miljoeoplysningsloven|implementerer_EU|eu-dir-2003-4",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2316",
+  "hvor": "vejl-administrative-forskrifter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2317",
+  "hvor": "vejl-administrative-forskrifter.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2318",
+  "hvor": "vejl-administrative-forskrifter.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2320",
+  "hvor": "vejl-administrative-forskrifter.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2321",
+  "hvor": "vejl-administrative-forskrifter.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Intet sted står der ad hoc eller fast cyklus; kun udgavernes datoer ses. Søgenoten om udskrift er fjernet."
+ },
+ {
+  "id": "a17-2634",
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|kilde-lovtidende",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2635",
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|kilde-retsinformation",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2636",
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|lov-lovtidendeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3255",
+  "hvor": "kant min-justits|udsteder|vejl-administrative-forskrifter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2377",
+  "hvor": "vejl-individuel-maaling.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2378",
+  "hvor": "vejl-individuel-maaling.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2379",
+  "hvor": "vejl-individuel-maaling.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2381",
+  "hvor": "vejl-individuel-maaling.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3390",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-individuel-maaling",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2397",
+  "hvor": "vejl-lovkvalitet.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Ordene intern statslig står ikke på siden; resten er vist."
+ },
+ {
+  "id": "a17-2398",
+  "hvor": "vejl-lovkvalitet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2399",
+  "hvor": "vejl-lovkvalitet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2401",
+  "hvor": "vejl-lovkvalitet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger ad hoc eller ved behov; der er givet udgavernes datoer. Tilføjelsen om januar 2026 er fjernet."
+ },
+ {
+  "id": "a17-2668",
+  "hvor": "kant vejl-lovkvalitet|henviser_til|vejl-administrative-forskrifter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3257",
+  "hvor": "kant min-justits|udsteder|vejl-lovkvalitet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2403",
+  "hvor": "vejl-miljoeoplysningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2404",
+  "hvor": "vejl-miljoeoplysningsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2669",
+  "hvor": "kant vejl-miljoeoplysningsloven|henviser_til|lov-miljoeoplysningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3361",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-miljoeoplysningsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2421",
+  "hvor": "vejl-offentlighedsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2422",
+  "hvor": "vejl-offentlighedsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2423",
+  "hvor": "vejl-offentlighedsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2425",
+  "hvor": "vejl-offentlighedsloven.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "ft.dk svarede 403, så ministersvarene om en udskudt opdatering kunne ikke læses. Retsinformation viser kun, at vejledningen fra 2013 gælder."
+ },
+ {
+  "id": "a17-2674",
+  "hvor": "kant vejl-offentlighedsloven|henviser_til|lov-offentlighedsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3258",
+  "hvor": "kant min-justits|udsteder|vejl-offentlighedsloven",
+  "udfald": "holder"
+ }
+]

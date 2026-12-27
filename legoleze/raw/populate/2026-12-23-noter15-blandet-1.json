@@ -1,0 +1,100 @@
+{
+ "omraade": "blandet",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets sager har sagsnummer på formen ÅÅ/NNNNN, fx 19/02584 og 20/08027 (sådan nævnt i nævnets årsberetninger).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/y3ehayf3/teleklagenaevnets-aarsberetning-for-2023.pdf",
+     "citat": "Teleklagenævnets sag 19/02584 og 20/08027"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/pqidyuei/teleklagenaevnets-aarsberetning-for-2021.pdf",
+     "citat": "Teleklagenævnets sag 19/02584, hvor Teleklagenævnet ved afgørelse af 6. december 2019 hjemviste sagen til Erhvervsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "bl.a. om opkrævning og ansættelse af vejafgift (lov om vejafgift); klage til transportministeren, hvis beføjelse udøves af Vejdirektoratet (BEK 845/2025 § 13), indgives til selskabet"
+    },
+    {
+     "type": "årsrapport, delårsrapport, analyser og anden udgivelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Afgørelse om opkrævning og ansættelse af afgift efter denne lov eller regler, der er fastsat med hjemmel i loven, kan påklages til transportministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+     "citat": "Klage til transportministeren indgives skriftligt til Sund & Bælt Holding A/S."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Transportministerens beføjelser i medfør af § 11, stk. 1 og 3, og § 12 i lov om vejafgift, udøves af Vejdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+     "citat": "Vælg udgivelsestype Delårsrapport Bæredygtighed Trafik & anlæg Årsrapport Analyser/screeninger"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-specialundervisning",
+   "felt": "url",
+   "vaerdi": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+     "citat": "Klagenævnet for Specialundervisning behandler klager over afgørelser om specialundervisning til både børn, unge og voksne."
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-specialundervisning",
+   "felt": "identifikatorer",
+   "andet": "Praksismeddelelser (K-meddelelser) har numre, fx Meddelelse nr. 48 om specialundervisning i ungdomsskolen.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+     "citat": "Klagenævnet udgiver løbende meddelelser om praksis (K-meddelelser)."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+     "citat": "Meddelelse nr. 48 om specialundervisning i ungdomsskolen"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Genbrugsvilkår for Miljøstyrelsens vejledninger på mst.dk",
+   "type": "uklart",
+   "beskrivelse": "23/12/2026: Hverken mst.dk's sidefod (persondata, tilgængelighed, cookies, whistleblower), siden 'Designguide og publikationer' eller de to vejledningers PDF'er viste en vilkårs- eller genbrugstekst. Licensfeltet dækker kun udgaverne på Retsinformation.",
+   "noder": [
+    "vejl-naturbeskyttelse-vejledninger"
+   ],
+   "kilder": [
+    "https://mst.dk/om-miljoestyrelsen/hvad-laver-miljoestyrelsen/designguide-og-publikationer",
+    "https://www2.mst.dk/Udgiv/publikationer/2019/12/978-87-7038-139-0.pdf"
+   ]
+  }
+ ],
+ "noter": "Forbrugerklage-, CO2-, Afgørelsesdatabase- og arvelovsrettelserne ligger i forslagsfilen."
+}

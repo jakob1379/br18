@@ -1,0 +1,172 @@
+[
+ {
+  "hvor": "lov-vejafgift.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "247591",
+   "DocumentTitle": "Bekendtgørelse af lov om vejafgift",
+   "Year": "2025",
+   "DiesSigni": "2025-05-28",
+   "Status": "Valid",
+   "Number": "647",
+   "PopularTitle": "Vejafgiftsloven",
+   "Ministry": "Skatte- og Vækstministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-vejafgift.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "247591",
+   "DocumentTitle": "Bekendtgørelse af lov om vejafgift",
+   "Year": "2025",
+   "DiesSigni": "2025-05-28",
+   "Status": "Valid",
+   "Number": "647",
+   "PopularTitle": "Vejafgiftsloven",
+   "Ministry": "Skatte- og Vækstministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-vejafgift.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "247591",
+   "DocumentTitle": "Bekendtgørelse af lov om vejafgift",
+   "Year": "2025",
+   "DiesSigni": "2025-05-28",
+   "Status": "Valid",
+   "Number": "647",
+   "PopularTitle": "Vejafgiftsloven",
+   "Ministry": "Skatte- og Vækstministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-vejafgift.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "247591",
+   "DocumentTitle": "Bekendtgørelse af lov om vejafgift",
+   "Year": "2025",
+   "DiesSigni": "2025-05-28",
+   "Status": "Valid",
+   "Number": "647",
+   "PopularTitle": "Vejafgiftsloven",
+   "Ministry": "Skatte- og Vækstministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/647",
+   "lovtidende": "LBK nr. 647 af 28/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-vejafgift",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00040",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Skatte- og Vækstministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-vejafgift|hjemmel_for|org-sund-og-baelt-holding",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-vejdirektoratet|klageinstans|org-sund-og-baelt-holding",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|delegation|org-sund-og-baelt-holding",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/45",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,120 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-ens-opgaver",
+   "type": "henviser_til",
+   "to": "lov-elforsyningsloven",
+   "beskrivelse": "Indledningen til BEK 1439/2026 henviser til § 90, nr. 1, og § 92 i lov om elforsyning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 90, nr. 1, og § 92 i lov om elforsyning, jf. lovbekendtgørelse nr. 544 af 16. juni 2026"
+    }
+   ]
+  },
+  {
+   "from": "bek-ens-opgaver",
+   "type": "henviser_til",
+   "to": "lov-gasforsyningsloven",
+   "beskrivelse": "Indledningen til BEK 1439/2026 henviser til § 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 24, stk. 2, § 52, nr. 2, og § 54 i lov om gasforsyning, jf. lovbekendtgørelse nr. 1286 af 3. november 2025"
+    }
+   ]
+  },
+  {
+   "from": "bek-haandbog-energikonsulenter",
+   "type": "henviser_til",
+   "to": "std-ds-418",
+   "beskrivelse": "Håndbogen (BEK 548/2023) henviser til DS 418: U-værdier for bygningsdele registreres efter standardens metode.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "U-værdier for bygningsdele registreres efter metoden i DS 418."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Det drejer sig om DS 418, DS 439, DS 452, DS 469, DS 447, DS/EN 12464-1 og SBi-anvisning 213."
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Loven lægger kontrollen hos erhvervsministeren eller den, ministeren bemyndiger (LBK 2166/2021). Erhvervsstyrelsen er i dag kontrolmyndighed for ecodesign.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "eller den, ministeren bemyndiger hertil, fører kontrol med overholdelse af loven, regler fastsat i medfør af loven og gennemførelsesforanstaltninger."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Erhvervsstyrelsen er kontrolmyndighed for ecodesign og energimærkning."
+    }
+   ]
+  },
+  {
+   "from": "lov-energimaerkningsloven",
+   "type": "hjemmel_for",
+   "to": "org-energimaerkningsfirmaer",
+   "beskrivelse": "§ 24: ministeren kan fastsætte regler om godkendelses- og certificeringsordninger for virksomheder eller personer, der må udarbejde energimærkninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "ordninger for akkreditering eller akkrediteret certificering for 1) virksomheder eller personer, der er berettigede til at udarbejde energimærkninger i medfør af denne lov"
+    }
+   ]
+  },
+  {
+   "from": "naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Nævnet behandler klager over Erhvervsstyrelsens afgørelser om CO2-kvoteregistret (BEK 1575/2025 § 24) og om konti og transaktioner i CBAM-registeret (BEK 351/2026 § 2, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1575",
+     "citat": "Følgende afgørelser truffet af Erhvervsstyrelsen efter denne bekendtgørelse samt forordningen kan indbringes for Energiklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/351",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af Erhvervsstyrelsen om konti og transaktioner i CBAM-registeret"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Erhvervsministeriet udsteder efter 3/6/2026 bekendtgørelser efter lov om Energiklagenævnet (BEK 568/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+     "citat": "Erhvervsministeriet Bekendtgørelse om gebyr ved indbringelse af en klage for Energiklagenævnet I medfør af § 12, stk. 2, i lov nr. 468 af 14. maj 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "BEK 1439 af 8/12/2026 § 4 opregner loven blandt dem, hvor klima-, energi- og forsyningsministeren tillægges beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "15) Lov om miljøvenligt design af energirelaterede produkter."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanten naevn-energiklagenaevnet|klageinstans|sty-erhvervsstyrelsen er hævet uden ecodesign-benet: LOV 431/2025 § 23 ændrede ecodesignlovens § 14, så afgørelser efter loven ikke kan indbringes for anden administrativ myndighed; BEK 1321/2021 § 15 (klage til Energiklagenævnet) er derfor overhalet, men står fortsat som gældende. Samme § 23 giver adgang til at forlange påbud/forbud indbragt for domstolene (mulig domstolsproevelse-kant, ikke leveret). Ressortansvaret for ecodesignloven er delt: kongelig resolution af 22/6/2018 flyttede markedsovervågningen (bl.a. §§ 10-12) til erhvervsministeren (note i LBK 2166/2021)."
+}

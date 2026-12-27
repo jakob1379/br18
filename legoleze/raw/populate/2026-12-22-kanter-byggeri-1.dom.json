@@ -1,0 +1,41 @@
+[
+ {
+  "hvor": "kant bek-certificering|henviser_til|std-ds-en-iso-iec-17024",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-fob-database|henviser_til|lov-byggeloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant vejl-br18-vejledninger|henviser_til|lov-byggeloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-br18|implementerer_EU|eu-dir-2010-31",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2010-31",
+  "dom": "delvist",
+  "grund": "Gennemfører dele af 2018/844, som ændrer 2010/31; 2010/31 gennemføres ikke direkte."
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+  "dom": "delvist",
+  "grund": "Ressort for byggeloven vises i 2026/514; bekendtgørelsens egen ressort fremgår ikke direkte."
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011",
+  "dom": "delvist",
+  "grund": "Ressort for byggeloven vises i 2026/514; bekendtgørelsens egen ressort fremgår ikke direkte."
+ }
+]

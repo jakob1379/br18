@@ -1,0 +1,72 @@
+[
+ {
+  "node": "sty-geodatastyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Styrelsens eget journalnummer fra hovedet på BEK 601/2025."
+ },
+ {
+  "node": "sty-slots-og-kulturstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Eksemplet 2504825 fra byogland.dk erstattet; SLKS' egne breve skriver formen 25/12489."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen officiel side med nummer fundet: vurdst.dk (kontakt, deklarationer, klage), Retsinformation-kataloget, websøgning; ft.dk gav 403."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "BEK 804/2018 § 1 citeret. BBR-overdragelsen udeladt; den er ikke hjemmel for styrelsen."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Intet nummer set; guidens forside viser opdateringsdato."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: guidens forside (slks.dk, lokalplaner-og-kulturarv-en-guide) angiver ingen bestemmelse, den er udstedt efter."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Formodningen bekræftet for VEJ 9094/2024 på Retsinformation; mim.dk-PDF'en giver nu 404 og kunne ikke sammenlignes."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: VEJ 9094 (api/pdf/241446) har ingen indledning med hjemmel til udstedelsen."
+ },
+ {
+  "node": "vejl-nationale-interesser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Intet nummer set i PDF'en; titel og dato fra forsiden."
+ },
+ {
+  "node": "vejl-planloven-vejledninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode for flere vejledninger; VEJ 10076 (retsinfo/2019/10076) angiver ingen udstedelseshjemmel."
+ }
+]

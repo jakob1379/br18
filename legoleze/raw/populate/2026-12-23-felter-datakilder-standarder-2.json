@@ -1,0 +1,123 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-statstidende",
+   "felt": "identifikatorer",
+   "andet": "Meddelelser har et meddelelsesnummer på formen S, otte cifre, bindestreg og løbenummer, fx S20122026-9.",
+   "belaeg": [
+    {
+     "url": "https://ownr.dk/statstidende",
+     "citat": "Konkursboer, Dekret. Retten i Helsingør Meddelelsesnummer: S20122026-9 Registreringsdato: 22.12.2026"
+    }
+   ]
+  },
+  {
+   "id": "lov-videreanvendelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1764",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1764",
+     "citat": "Bekendtgørelse af lov om videreanvendelse af den offentlige sektors informationer"
+    }
+   ]
+  },
+  {
+   "id": "org-build-aau",
+   "felt": "identifikatorer",
+   "andet": "SBi-anvisninger er en nummereret serie (fx SBi-anvisning 223 og SBi-anvisning 271, 3. udgave).",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/ovrige-bestemmelser/28/brv/sbi_anvisning/sbi_anvisninger/",
+     "citat": "SBi-anvisning 223 Dokumentation af bærende konstruktioner"
+    },
+    {
+     "url": "https://www.akademisk.dk/sites/akademisk.dk/public/downloads/SBi_anvisning_271_till%C3%A6g_2025_0.pdf",
+     "citat": "Tillæg 1 til SBi-anvisning 271, 3. udgave BUILD, Aalborg Universitet"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "hjemmel",
+   "tekst": "Fællesoffentligt partnerskab mellem kommunerne, regionerne og staten; selvstændig juridisk enhed, hvis sekretariat refererer til en bestyrelse med repræsentanter for parterne.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+     "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab mellem kommunerne, regionerne og staten"
+    },
+    {
+     "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+     "citat": "Danmarks Miljøportal er en selvstændig juridisk enhed."
+    },
+    {
+     "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+     "citat": "Sekretariatet refererer til en bestyrelse, der er sammensat af repræsentanter fra kommunerne, regionerne og staten"
+    }
+   ]
+  },
+  {
+   "id": "org-molio",
+   "felt": "url",
+   "vaerdi": "https://molio.dk/",
+   "belaeg": [
+    {
+     "url": "https://molio.dk/",
+     "citat": "Molio er byggeriets fælles fundament af viden, data og digitale værktøjer"
+    }
+   ]
+  },
+  {
+   "id": "org-tekniq",
+   "felt": "identifikatorer",
+   "andet": "CVR 45093522 (TEKNIQ, Paul Bergsøes Vej 6, 2600 Glostrup). Den særskilte TEKNIQ Arbejdsgiverne - Industri & Installation (tidl. Tekniq Installatørernes Organisation) har CVR 26349842, LEI 549300GNK5FY4SJFRK18.",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/om-tekniq/kontakt-og-sikker-mail/privatlivspolitik/",
+     "citat": "Kontaktoplysninger: TEKNIQ CVR-nr. 45093522 Paul Bergsøes Vej 6 2600 Glostrup"
+    },
+    {
+     "url": "https://lei.bloomberg.com/leis/view/549300GNK5FY4SJFRK18",
+     "citat": "Entity Legal Name TEKNIQ Arbejdsgiverne - Industri & Installation Legal Name Language Code da Other Entity Names Other Entity Name 1 Name Tekniq Installatørernes Organisation Type PREVIOUS_LEGAL_NAME"
+    },
+    {
+     "url": "https://lei.bloomberg.com/leis/view/549300GNK5FY4SJFRK18",
+     "citat": "Registration Authority ID Danish Business Authority (RA000170) Registration Authority Entity ID 26349842"
+    },
+    {
+     "url": "https://eulerpool.com/cs/podniky/DK/TEKNIQ%20Arbejdsgiverne%20-%20Industri%20&%20Installation,Glostrup,26349842",
+     "citat": "TEKNIQ Arbejdsgiverne - Industri & Installation, Glostrup, Dánsko · Registrační číslo: 26349842 · LEI: 549300GNK5FY4SJFRK18"
+    }
+   ]
+  },
+  {
+   "id": "org-teknologisk-institut",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "guide (fx om CE-mærkning efter Maskinforordningen)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vilkår for certificerings-, inspektions- og godkendelsesordninger",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.teknologisk.dk/_/media/97345%5FGuide%20til%20CE%2Dm%E6rkning.pdf",
+     "citat": "kort guide til CE-mærkning i henhold til Maskinforordning (EU) 2023/1230"
+    },
+    {
+     "url": "https://www.teknologisk.dk/_/media/34676%5FCertificeringsordninger%20%28DK%29.pdf",
+     "citat": "Almindelige vilkår for certificerings-, inspektions- eller godkendelsesordninger tilknyttet Teknologisk Institut"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

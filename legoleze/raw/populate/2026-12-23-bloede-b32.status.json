@@ -1,0 +1,142 @@
+[
+ {
+  "node": "kilde-politiklagemyndigheden-udgivelser",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. Kun copyright-linje i sidefoden; ingen vilkårsside fundet (Om hjemmesiden, cookiepolitik)."
+ },
+ {
+  "node": "sty-politiklagemyndigheden",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'. RSS-feed findes kun i sidehovedet uden synligt tilbud, derfor ikke medtaget."
+ },
+ {
+  "node": "sty-politiklagemyndigheden",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'; siden har en copyright-linje og udgiver dokumenter."
+ },
+ {
+  "node": "sty-politiklagemyndigheden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'. Ny løbende referatsamling fra december 2026."
+ },
+ {
+  "node": "kilde-pressenaevnet-kendelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF mangler i nuværende værdi; en PDF er nu åbnet."
+ },
+ {
+  "node": "kilde-pressenaevnet-kendelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "naevn-pressenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "naevn-pressenaevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'; nævnet angiver citatvilkår."
+ },
+ {
+  "node": "naevn-pressenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'. Download-links findes, men filtype ikke verificeret; ingen yderligere hentning efter vilkårene."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'. Vilkårene forbyder gengivelse og permanent lagring; må ikke indgå i korpus uden tilladelse."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: certificeringssiden viser hverken frekvens, arkiv eller sidedato; kun årlig prisregulering og henvisning til BEK 1693/2023. Ingen yderligere hentning pga. vilkår."
+ },
+ {
+  "node": "org-danske-regioner",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, persondata-/cookiesider, publikations- og høringssvarssider samt én websøgning viste ingen vilkår for genbrug."
+ },
+ {
+  "node": "org-danske-regioner",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst byggede på vedtægtsversioner og paginering; erstattet af daterede poster og årsfiltre."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. Retsinformations vilkår gælder forskrifterne."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'."
+ },
+ {
+  "node": "plan-detailhandel-hovedstadsomraadet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kilder var sekundære (lovguiden, themis); nu Retsinformations egne vilkår."
+ },
+ {
+  "node": "plan-detailhandel-hovedstadsomraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ad hoc' og revisionsoplysninger var uden citater; udeladt."
+ },
+ {
+  "node": "plan-fingerplan-2019",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Var faglig slutning uden kilde."
+ },
+ {
+  "node": "plan-fingerplan-2019",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Revision ca. hvert 2.-4. år' var uden belæg. Revisionsprocessen 2025 udeladt (andre sites)."
+ }
+]

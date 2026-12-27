@@ -1,0 +1,511 @@
+[
+ {
+  "id": "a18-2604",
+  "hvor": "kilde-pandektesbyg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken vilkårene for PandektesByg eller Voldgiftsnævnets egen side om kendelserne nævner opdatering. »Updated daily« gælder Pandektes' database som helhed, og PandektesByg er et særskilt produkt.",
+  "mangler": "Hvor ofte Voldgiftsnævnets kendelser lægges ind i PandektesByg.",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "citat": "Pandektes offentliggør kendelserne på deres digitale platform for juridisk informationssøgning."
+   }
+  ],
+  "grunde": [
+   "Citatet viser, at Pandektes offentliggør kendelserne, men intet om hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2774",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i årsrapporterne for 2023 og 2024. Ingen fast frekvens og ingen versionshistorik er oplyst; årsrapporten for 2025 nævner ingen udbygning. Nøglen versionshistorik er derfor ikke leveret.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1528",
+  "hvor": "kilde-partinavneregistret.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Den webtilgængelige oversigt angiver navn, gyldig fra og gyldig til, men intet nummer.",
+  "mangler": "Et nummersystem for partinavnene i fortegnelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/kronologisk-oversigt-webtilgaengelig",
+    "citat": "Oversigt (i kronologisk rækkefølge efter godkendelses- og udløbsdato) over partinavne"
+   }
+  ],
+  "grunde": [
+   "Oversigten viser navne og datoer, men intet nummersystem, og ingen tekst siger, at der intet findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1529",
+  "hvor": "kilde-partinavneregistret.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forside, kontaktside og pressekontakt har ingen tekst om ophavsret eller genbrug; sidefoden har intet ophavsretsmærke.",
+  "mangler": "Vilkår for genbrug af indholdet på valg.im.dk.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1929",
+  "hvor": "kilde-pav.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kapitel 1 beskriver Finansministeriets kompetence i lønsager, men ingen side knytter vejledningen selv til en bestemmelse.",
+  "mangler": "En bestemmelse, der er grundlag for vejledningen PAV.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+   }
+  ],
+  "grunde": [
+   "Citatet beskriver PAV's indhold, men nævner ingen bestemmelse som grundlag for vejledningen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1931",
+  "hvor": "kilde-pav.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken PAV eller Medarbejder- og Kompetencestyrelsens egne sider har en tekst om ophavsret eller genbrug. Fri adgang er ikke vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af PAV; siden oplyser kun, at adgangen er fri.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV er frit tilgængelig på internettet, og det er således ikke nødvendigt at tegne abonnement."
+   }
+  ],
+  "grunde": [
+   "Fri adgang uden abonnement er vist, men ingen vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1367",
+  "hvor": "kilde-praekvalifikation-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om hjemmesiden, retningslinjerne for aktiv information, designsiden og ansøgningsportalen har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af afgørelserne på ufsn.dk og pkf.ufm.dk.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1734",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden og kontaktsiden har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsombudsmanden.gl.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2164",
+  "hvor": "kilde-reu-moeder.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om hjemmesiden, aktiv information og kontakt har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på uvm.dk.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2205",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Oversigten over Rigsarkivets politikker og siderne om kontakt, presse og brug af arkivalier har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsarkivet.dk.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1298",
+  "hvor": "kilde-rigsretten-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: Sagsnumrene står i den digitale Rigsretstidende på rigsretten.dk, ikke på de enkelte afgørelser.",
+  "tredje_citat": "Der har siden Rigsretten blev oprettet med Junigrundloven af 1849 været seks rigsretssager.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1299",
+  "hvor": "kilde-rigsretten-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om Rigsretten, kontaktsiden og den digitale Rigsretstidende har ingen tekst om ophavsret til eller genbrug af afgørelserne.",
+  "mangler": "Vilkår for genbrug af afgørelserne på rigsretten.dk.",
+  "grunde": [
+   "Intet belæg; ingen vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1958",
+  "hvor": "kilde-statens-it-raad-statusrapporter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Rapporternes kolofon har udgiver, ISBN og ISSN, men ingen tekst om ophavsret eller genbrug. Designsiden handler kun om logoet.",
+  "mangler": "Vilkår for genbrug af rapporterne.",
+  "belaeg": [
+   {
+    "url": "https://oes.dk/media/fznm3wlt/statusrapport-2024-webtilgaengelig.pdf",
+    "citat": "STATENS IT-RÅD STATUSRAPPORT 2024 Juni 2025 Udgivet af Økonomistyrelsen ISBN ISSN 87-7956-956-0 (web) 2794-9249"
+   }
+  ],
+  "grunde": [
+   "Kolofonen viser udgiver, ISBN og ISSN, men ingen licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2239",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen viser modtager, projekt, pulje med måned og beløb, men intet nummer.",
+  "mangler": "Et nummersystem for tildelingerne.",
+  "belaeg": [
+   {
+    "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+    "citat": "Aarhus Kommune Aarhus Kommunes Billedkunstråd Kommunale billedkunstråd - Dec 2026 Tildelt af Statens Kunstfond, . 50.000 kr."
+   }
+  ],
+  "grunde": [
+   "Listen viser modtager, pulje og beløb, men intet nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2240",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om kreditering gælder kun fondens logo og stempel. Ingen side har vilkår for genbrug af listen.",
+  "mangler": "Vilkår for genbrug af indholdet på kunst.dk.",
+  "belaeg": [
+   {
+    "url": "https://www.kunst.dk/kunststoette/kreditering",
+    "citat": "Du kan anvende vores primære logo, når du fortæller om det projekt eller initiativ, som du har modtaget støtte til."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder brug af fondens logo, ikke genbrug af listen over tildelinger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1240",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af resuméerne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun ophavsret til billeder og logoer; vilkår for genbrug af teksterne vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2771",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af resuméerne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun ophavsret til billeder og logoer; vilkår for genbrug af teksterne vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0725",
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af afgørelserne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun ophavsret til billeder og logoer; vilkår for genbrug af teksterne vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0734",
+  "hvor": "kilde-stpk-klageafgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af afgørelserne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun ophavsret til billeder og logoer; vilkår for genbrug af teksterne vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0737",
+  "hvor": "kilde-stpk-publikationer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nyere årsberetninger har en kolofon med titel, udgivelsesår og version, men intet ISBN, ISSN eller løbenummer.",
+  "mangler": "Et nummersystem (ISBN, ISSN eller løbenummer) for publikationerne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Udgivelsesår: 2026 Version: 1.0 Versionsdato: Juni 2026"
+   }
+  ],
+  "grunde": [
+   "Kolofonen viser udgivelsesår og version, men intet ISBN, ISSN eller løbenummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0738",
+  "hvor": "kilde-stpk-publikationer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden omtaler ophavsret til billeder og logoer. Hverken den eller de åbnede publikationer har vilkår for genbrug af publikationerne.",
+  "mangler": "Styrelsens egne vilkår for genbrug af publikationerne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun ophavsret til billeder og logoer; vilkår for genbrug af teksterne vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0710",
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i nævnets årsberetninger for 2023 og 2025. Siden oplyser ikke selv, hvordan nummeret er bygget op. I sager, der er endt ved domstolene, står nummeret også.",
+  "tredje_citat": "(Sagsnummer 2017-783)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0717",
+  "hvor": "naevn-det-psykiatriske-patientklagenaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i nævnets årsberetninger for 2022, 2024 og 2025. Skrivemåden skifter mellem skråstreg og bindestreg og mellem to- og firecifret årstal.",
+  "tredje_citat": "Afgørelser fra Det Psykiatriske Ankenævn Præparat og dosis DATO 24-02-2022 PPKN 21-11346 DPA 2021-13204",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1315",
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: kun ophavsretsmærket i sidefoden. Egentlige vilkår for genbrug er ikke fundet på siderne om databasen, rådet, publikationer, cookies og persondata.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2261",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: kun ophavsretsmærket i sidefoden. Egentlige vilkår for genbrug er ikke fundet på nævnets side, presse-, cookie- eller ophavsretssiden på kum.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2388",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "To dokumenter nævner regler, de bygger på (BR18 og dronereglerne), men ingen bestemmelse siger, at foreningen skal eller kan udstede dem. Datamodellen nævner ingen regel.",
+  "mangler": "En regel, som arbejdsdokumenterne samlet udgives efter.",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/wp-content/uploads/2024/09/Faelles-nationale-tilslutningsbetingelser-for-ABA-endelig-version-december-2021.pdf",
+    "citat": "Grundlaget for dette generelle dokument er, at det ved sin udarbejdelse relaterer sig til BR 18 og de bestemmelser, der er gældende her."
+   },
+   {
+    "url": "https://danskeberedskaber.dk/wp-content/uploads/2026/11/Beredskabernes-operationsmanual-ifm-statsflyvning-Version-1.1.pdf",
+    "citat": "Beredskabsloven og dronebekendtgørelsen giver redningsberedskaber mulighed for at flyve under reglerne for statsflyvning."
+   }
+  ],
+  "grunde": [
+   "Enkelte dokumenter nævner regler, de bygger på, men intet grundlag for arbejdsdokumenterne samlet er vist."
+  ],
+  "handling": "uaendret"
+ }
+]

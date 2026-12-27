@@ -1,0 +1,111 @@
+{
+ "omraade": "brand",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "vejl-brs-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "Fx 'Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn' (første udgave 30/9/2022; senest opdateret maj 2026 med et revideret EMNE 6 om uddannelseskrav), 'Vejledning om brandfarlige og brændbare væsker' (1/11/2020), 'Vejledning til tekniske forskrifter for gasser' (5/7/2016), 'Vejledning om risikobaseret dimensionering og plan for det kommunale redningsberedskab' (okt. 2025, afløser 2010-vejledningen), 'Vejledning om klassifikation af eksplosionsfarlige områder' (30/6/2003) og 'Vejledning om brandteknisk sagsbehandling af visse naturgasanlæg' (dec. 2003)."
+    },
+    {
+     "type": "meddelelse",
+     "bindende": "vejledende",
+     "note": "Nummererede meddelelser; BRS' oversigt går fra 2008 til nr. 26 om CCS-anlæg (12/6/2026), og forældede meddelelser er markeret 'HISTORISK'. Fx nr. 8 om anvendelse af permanent åben brandventilation (3/3/2011), nr. 13 om flaskeautomat med F-gas (26/6/2015), nr. 19 om lukket flaskeautomat med F-gas (31/10/2016) og nr. 24 om brandsyn for så vidt angår driftsmæssige forhold pr. 1/1/2021 (30/12/2020)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn"
+    },
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "30. september 2022 Opdateret udgave: maj 2026"
+    },
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "Brandsynsvejledningen er senest opdateret i maj 2026 med et revideret EMNE 6 om uddannelseskrav til brandsynere."
+    },
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "Denne brandsynsvejledning er primært skrevet som en hjælp til de medarbejdere ved de kommunale redningsberedskaber, som foretager brandsyn."
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2020/vejledning-om-brandfarlige-og-brandbare-vasker/",
+     "citat": "Beredskabsstyrelsen har udgivet denne vejledning til forståelse og uddybelse af visse bestemmelser i bekendtgørelse 1639 af 6. december 2016"
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2020/vejledning-om-brandfarlige-og-brandbare-vasker/",
+     "citat": "Udgivelsesdato 1. november, 2020"
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2016/vejledning-til-tekniske-forskrifter-for-gasser/",
+     "citat": "Beredskabsstyrelsen har udarbejdet en vejledning til hjælp for forståelse og tolkning af visse bestemmelser i de tekniske forskrifter for gasser."
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2016/vejledning-til-tekniske-forskrifter-for-gasser/",
+     "citat": "Udgivelsesdato 5. juli, 2016"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/faktaark/-vejledning-om-risikobaseret-dimensionering-og-plan-for-det-kommunale-redningsberedskab---oktober-2025-.pdf",
+     "citat": "Denne vejledning træder i kraft samtidig hermed og afløser Vejledning om revision af planen for det kommunale redningsberedskab (Beredskabsstyrelsen, 2010)."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/faktaark/-vejledning-om-risikobaseret-dimensionering-og-plan-for-det-kommunale-redningsberedskab---oktober-2025-.pdf",
+     "citat": "www.brs.dk Oktober 2025"
+    },
+    {
+     "url": "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+     "citat": "Vejledning om klassifikation af eksplosionsfarlige områder Beredskabsstyrelsen 30. juni 2003"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning-om-brandteknisk-sagsbehandling-af-visse-naturgasanlag-.pdf",
+     "citat": "VEJLEDNING OM BRANDTEKNISK SAGSBEHANDLING AF VISSE NATURGASANLÆG December 2003"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Beredskabsstyrelsen udsender jævnligt meddelelser og anden vejledning til de kommunale redningsberedskaber om de brandtekniske regler og -sagsbehandling samt brandsyn."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Nedenfor er opstillet en oversigt over Beredskabsstyrelsens udsendte meddelelser fra og med 2008."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Meddelelse nr. 26 om Carbon Capture and Storage-anlæg (CCS-anlæg) 12. juni 2026"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "meddelelsen markeret med ' HISTORISK'"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Meddelelse nr. 8 om anvendelse af permanent åben brandventilation i bygninger omfattet af visse tekniske forskrifter 3. marts 2011"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Meddelelse nr. 13 om flaskeautomat med F-gas 26. juni 2015"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Meddelelse nr. 19 om lukket flaskeautomat med F-gas 31. oktober 2016"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Meddelelse nr. 24 om orientering om brandsyn for så vidt angør driftsmæssige forhold pr. 1. januar 2021."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Se også denne opfølgning på meddelelse nr. 24 af 3. marts 2021. 30. december 2020"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "n178, n426, n427 er leveret som forslag."
+}

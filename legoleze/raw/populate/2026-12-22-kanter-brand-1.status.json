@@ -1,0 +1,136 @@
+[
+ {
+  "kant": "bek-br18|henviser_til|bek-skorstensfejer",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1399/2019 og alle 18 ændringsbekendtgørelser gennemsøgt: ingen omtale. Kun BR18-vejledningen til kap. 12 nævner den. Fravær modsiger ikke; xref-laws.toml er kun en navneliste."
+ },
+ {
+  "kant": "bek-br18|henviser_til|lov-beredskabsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+    "citat": "I § 4, stk. 1, indsættes som nr. 9 : 9) Indkvartering i medfør af beredskabslovens § 12, stk. 1, 2. pkt."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+    "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18)"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "bek-br18|henviser_til|std-eurocodes",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+    "citat": "§ 344, stk. 2 , affattes således: Stk. 2. Projektering og udførelse af konstruktioner skal ske i overensstemmelse med: 1) DS/EN 1990:2007 Projekteringsgrundlag for bærende konstruktioner med DS/EN 1990 DK NA."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+    "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18)"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "bek-brandsyn|henviser_til|lov-byggeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1435",
+    "citat": "om der skal foretages brandsyn af transportable konstruktioner og midlertidige camping- og salgsområder, der er omfattet af driftsmæssige krav vedrørende brand, jf. byggeloven og tilhørende bekendtgørelser."
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "bek-risiko|henviser_til|lov-beredskabsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "citat": "§ 33, stk. 1-4, og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4, i beredskabsloven"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "eu-reg-2016-364|henviser_til|std-en-13501",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Forordningens tekst (spansk EUT) nævner ikke EN 13501; EUR-Lex kunne ikke hentes. Omvendt retning (standardens anneks) kræver selve standarden (betalingsmur)."
+ },
+ {
+  "kant": "vejl-br18-brandvejledninger|henviser_til|bv-dbi-vejledninger",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+    "citat": "DBI retningslinje 232 Automatisk brandalarmanlæg, Projektering, drift, kontrol og vedligeholdelse."
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+    "citat": "Sprinklercentral projekteres efter DBI retningslinje 251/4001, Sprinkleranlæg, Projektering, installation og vedligeholdelse"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "vejl-br18-brandvejledninger|henviser_til|std-en-13501",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "citat": "Klassifikation af byggevarer og bygningsdele i relation til deres brandmodstandsevne og brandbeskyttelsesevne foretages på baggrund af: • DS/EN 13501-2 Brandteknisk klassifikation af byggevarer og bygningsdele."
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "lov-beredskabsloven|hjemmel_for|sty-politikredsene",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+    "citat": "Den samlede indsats ved større skader koordineres i øvrigt af politidirektøren. Stk. 2. I forbindelse med indsættelse af redningsberedskabet skal politidirektøren i fornødent omfang sørge for varsling, afspærring, evakuering og andre nødvendige foranstaltninger."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+    "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-skorstensfejer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+    "citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer relationen."
+ }
+]

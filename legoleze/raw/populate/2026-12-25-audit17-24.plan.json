@@ -1,0 +1,563 @@
+{
+ "batch": "24",
+ "plan": [
+  {
+   "id": "a17-0214",
+   "hvor": "bek-gasinstallationer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0215",
+   "hvor": "bek-gasinstallationer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0216",
+   "hvor": "bek-gasinstallationer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0365",
+   "hvor": "bek-roerledninger-gas.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0366",
+   "hvor": "bek-roerledninger-gas.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1033",
+   "hvor": "fond-landsbyggefonden.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Godkendelsen af vedtægterne står i § 77, ikke i § 76.",
+   "tredje_grund": "Godkendelsen af vedtægterne står i § 77, ikke i § 76. § 76 (stk. 1-3) handler om fondens formål, bestyrelsen og den daglige administration.",
+   "tredje_citat": "§ 77. Fondens vedtægter skal godkendes af social- og boligministeren."
+  },
+  {
+   "id": "a17-1034",
+   "hvor": "fond-landsbyggefonden.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3066",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-landsbyggefonden",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 i beskrivelsen ses ikke på siderne; overdragelsen gælder fra resolutionen 3/6 2026."
+  },
+  {
+   "id": "a17-1151",
+   "hvor": "kilde-kgl-res-2026-06-03.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1152",
+   "hvor": "kilde-kgl-res-2026-06-03.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1153",
+   "hvor": "kilde-kgl-res-2026-06-03.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2588",
+   "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-groen-trepart",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2589",
+   "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-klima-energi-og-forsyning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2590",
+   "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-miljoe",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2591",
+   "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-miljoe-og-ligestilling",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2592",
+   "hvor": "kant kilde-kgl-res-2026-06-03|henviser_til|min-natur-og-dyrevelfaerd",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1256",
+   "hvor": "lov-almenboligloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1258",
+   "hvor": "lov-almenboligloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2729",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|fond-blandede-byer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Det nye nummer fra 4/9 2026 er nr. 8 (seniorbofællesskaber), ikke nr. 9; det gamle nr. 8 blev omnummereret til 9.",
+   "tredje_grund": "Parentesen udpeger nr. 9 som nyt fra 4/9/2026. Det nye er nr. 8; nr. 9 er det tidligere nr. 8 (grundkøbslån), som fonden allerede udbetalte. Listen 1-3, 8 og 9 er i øvrigt rigtig.",
+   "tredje_citat": "8) 500 mio. kr. til støtte til etablering af almene familieboliger, der indrettes som seniorbofællesskaber, jf. § 118 b. Nr. 8-13 bliver herefter nr. 9-14."
+  },
+  {
+   "id": "a17-2730",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|fond-landsbyggefonden",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Godkendelsen af vedtægterne står i § 77, ikke i § 76.",
+   "tredje_grund": "Kanten henfører godkendelsen til § 76; den står i § 77.",
+   "tredje_citat": "§ 77. Fondens vedtægter skal godkendes af social- og boligministeren."
+  },
+  {
+   "id": "a17-2731",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|kilde-parallelsamfundslister",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2732",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Påbud og forretningsfører står i § 165, ikke i § 164.",
+   "tredje_grund": "Påbud og forretningsfører står i § 165. § 164 har kun tilsyn, styringsdialog, dialogmøde og årlig rapport.",
+   "tredje_citat": "§ 165. Kommunalbestyrelsen kan meddele de påbud, som skønnes nødvendige for at sikre en forsvarlig drift af den almene boligorganisation og dens afdelinger"
+  },
+  {
+   "id": "a17-3068",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-almenboligloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "L 18 og fremsættelsesdatoen 25/6 2026 er ikke set (folketingstidende.dk svarede 403); selve overdragelsen er vist."
+  },
+  {
+   "id": "a17-1260",
+   "hvor": "lov-almenlejeloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1261",
+   "hvor": "lov-almenlejeloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Loven er ændret efter LOV 1641/2025: ved LOV 263/2026 § 11 og LOV 724/2026 § 2.",
+   "tredje_grund": "'Til og med LOV 1641/2025' er forældet: LOV 724/2026 § 2 gælder fra 4/9/2026. MEN den nye note skal rettes: § 11 i LOV 263/2026 træder først i kraft 1/1/2027 (§ 14, stk. 2: '§§ 7-13 træder i kraft den 1. januar 2027').",
+   "tredje_citat": "som ændret bl.a. ved § 2 i lov nr. 888 af 21. juni 2022 og senest ved § 11 i lov nr. 263 af 11. februar 2026, foretages følgende ændring"
+  },
+  {
+   "id": "a17-1262",
+   "hvor": "lov-almenlejeloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3069",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-almenlejeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At lovforslaget var L 18, er ikke set (folketingstidende.dk svarede 403); ministeriets ressort er vist."
+  },
+  {
+   "id": "a17-1386",
+   "hvor": "lov-gassikkerhedsloven.tidligere_navne[Lov om sikkerhed ved gasanlæg, gasinstallationer og gasmateriel (LOV 61/2018)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret tidligere navn til 'Lov om sikkerhed for gasanlæg, gasinstallationer og gasmateriel (LOV 61/2018)', periode 2018–2020, og fjern det gamle. Tilføj evt. 'Lov om sikkerhed for gasanlæg og gasinstallationer', 2020–2025.",
+   "ny_hvor": [
+    "lov-gassikkerhedsloven.tidligere_navne[Lov om sikkerhed for gasanlæg, gasinstallationer og gasmateriel (LOV 61/2018)]"
+   ],
+   "begrundelse": "Titlen lyder 'for', ikke 'ved', og lov 799/2020 § 43 ændrede den fra 1/7 2020; navnet med gasmateriel gjaldt derfor 2018-2020, ikke til 2025.",
+   "tredje_grund": "Titlen i LOV 61/2018 lyder 'for', ikke 'ved', og LOV 799/2020 § 43 ændrede den fra 1/7/2020 (§ 38), så perioden 2018-2025 er forkert.",
+   "tredje_citat": "1. Lovens titel affattes således: Lov om sikkerhed for gasanlæg og gasinstallationer (gassikkerhedsloven)"
+  },
+  {
+   "id": "a17-1387",
+   "hvor": "lov-gassikkerhedsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1388",
+   "hvor": "lov-gassikkerhedsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1389",
+   "hvor": "lov-gassikkerhedsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1391",
+   "hvor": "lov-gassikkerhedsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ved lovændring' står ikke på nogen side; rettet til den dato siden viser. 'Udskrift 5/5/2026' var en arbejdsnote.",
+   "tredje_grund": "Ingen læst side siger, at loven opdateres 'ved lovændring'; siden viser kun den daterede lovbekendtgørelse. 'Udskrift 5/5/2026' var en arbejdsnote.",
+   "tredje_citat": "Herved bekendtgøres lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven) med de ændringer, der følger af § 6 i lov nr. 1533 af 18. december 2018, § 43 i lov nr. 799 af 9. juni 2020 og lov nr. 1637 af 16. december 2025."
+  },
+  {
+   "id": "a17-2827",
+   "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|bek-gasinstallationer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2828",
+   "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|bek-roerledninger-gas",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2829",
+   "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1653",
+   "hvor": "min-indenrigs-og-bolig.hjemmel",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "At ministeriet blev oprettet ved resolutionen 21/1 2021; siderne viser kun, at det fra da havde bolig- og byggeområdet og afløste Social- og Indenrigsministeriet på indenrigsområdet.",
+   "begrundelse": "Nedlæggelsen 15/12 2022 er vist. Ingen læst side siger, at ministeriet blev oprettet ved resolutionen 21/1 2021.",
+   "dommer_grund": "Intet siger, at ministeriet blev oprettet ved resolutionen 21/1 2021; kun at bolig- og byggeområdet da lå under det. Nedlæggelsen er vist.",
+   "tredje_grund": "'Nyoprettede' gælder styrelsen, ikke ministeriet. Siderne viser, at ministeriet fik boligområdet (og planloven, LSF 62) ved resolutionen, men ikke at det blev oprettet ved den. Nedlæggelsen 15/12/2022 er vist.",
+   "tredje_citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+  },
+  {
+   "id": "a17-1654",
+   "hvor": "min-indenrigs-og-bolig.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, om afgørelser/udtalelser eller FAQ er bindende eller vejledende; rettet til ukendt.",
+   "tredje_grund": "Ingen af de cachede sider (udtalelse 21.8.4, afgørelsen af 16/4 2021, valg-FAQ) siger, om afgørelser eller FAQ er bindende eller vejledende. 'ukendt' står.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1655",
+   "hvor": "min-indenrigs-og-bolig.url",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "haand": "Fjern nøglen vaerdi på min-indenrigs-og-bolig.url (ministeriet er nedlagt, og siden findes ikke længere).",
+   "begrundelse": "Adressen på im.dk viderestiller til oim.dk og giver 404; admin.im.dk kunne ikke hentes (TLS-fejl). Ingen side viser adressen som ministeriets egen.",
+   "dommer_grund": "Ingen belæg viser adressen; siden viderestiller ifølge finderen til oim.dk og giver 404.",
+   "tredje_grund": "Ingen kopi af im.dk-adressen eller admin.im.dk findes, og intet citat på im.dk viser siden som ministeriets. Finderens 404 kan ikke efterprøves uden hentning. Ministeriet er nedlagt.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1656",
+   "hvor": "min-indenrigs-og-bolig.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1929",
+   "hvor": "plan-detailhandel-hovedstadsomraadet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1930",
+   "hvor": "plan-detailhandel-hovedstadsomraadet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1931",
+   "hvor": "plan-detailhandel-hovedstadsomraadet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1932",
+   "hvor": "plan-detailhandel-hovedstadsomraadet.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: adgang til dokumenter på retsinformation.dk.",
+   "dommer_grund": "Intet belæg; finderen henviser til en regel om adgang til dokumenter på retsinformation.dk.",
+   "tredje_grund": "Intet citat eller åbnet PDF viser adgang via PDF; kun XML fra ELI-adressen er cachet. Ikke en sænkning (kunne-ikke-kontrolleres). Påstanden har ingen regel_kandidat, så 'Regel:' er forkert brugt; PDF-adressen bør åbnes.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1933",
+   "hvor": "plan-detailhandel-hovedstadsomraadet.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2627",
+   "hvor": "kant plan-fingerplan-2019|henviser_til|plan-detailhandel-hovedstadsomraadet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant vejl-fingerplan-2019|henviser_til|plan-detailhandel-hovedstadsomraadet"
+   ],
+   "begrundelse": "Selve Fingerplan 2019 (BEK 312/2019) nævner ikke detailhandel; henvisningen står i vejledningen.",
+   "tredje_grund": "Sætningen står i vejledningen. BEK 312/2019 har nul træf på detail, handel, butik eller 1488, så bekendtgørelsen henviser ikke. Kanten skal udgå fra vejledningen.",
+   "tredje_citat": "Fingerplan 2019 indeholder ikke regler vedrørende detailhandel i hovedstadsområdet. Disse regler er fortsat fastlagt i Landsplandirektivet for detailhandel i hovedstadsområdet (11. december 2018)."
+  },
+  {
+   "id": "a17-2903",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-detailhandel-hovedstadsomraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3250",
+   "hvor": "kant min-erhverv|udsteder|plan-detailhandel-hovedstadsomraadet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At planloven lå i Erhvervsministeriet indtil 21/1 2021, ses kun i et lovforslags bemærkninger, som ikke er brugt som belæg."
+  },
+  {
+   "id": "a17-1934",
+   "hvor": "plan-fingerplan-2019.tidligere_navne[Fingerplan 2017]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1935",
+   "hvor": "plan-fingerplan-2019.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1936",
+   "hvor": "plan-fingerplan-2019.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at vejledningen er vejledende; rettet til ukendt.",
+   "tredje_grund": "Vejledningen (VEJ 9281) siger intet om, at den selv er vejledende; 'vejledende' står kun om støjgrænser. For en vejledning kræver værdien et citat. 'ukendt' står.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1937",
+   "hvor": "plan-fingerplan-2019.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1938",
+   "hvor": "plan-fingerplan-2019.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: adgang til dokumenter på retsinformation.dk. Feltets note om kun at have set PDF er en arbejdsnote og bør fjernes.",
+   "dommer_grund": "Intet belæg; finderen henviser til en regel om adgang til dokumenter på retsinformation.dk.",
+   "tredje_grund": "Intet citat eller åbnet PDF; kun XML er cachet. Ikke en sænkning (kunne-ikke-kontrolleres), men ingen regel_kandidat. Noten 'kun PDF-manifestationen er set' er en arbejdsnote og passer ikke med den cachede XML; den bør fjernes.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2626",
+   "hvor": "kant plan-fingerplan-2019|henviser_til|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2904",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-fingerplan-2019",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3251",
+   "hvor": "kant min-erhverv|udsteder|plan-fingerplan-2019",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten viste det interne navn 'min-by-land-og-transport' til læseren.",
+   "tredje_grund": "Kun sproglig rettelse: det interne id 'min-by-land-og-transport' stod i læserteksten og erstattes af ministeriets navn. Indholdet er uændret.",
+   "tredje_citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+  },
+  {
+   "id": "a17-2354",
+   "hvor": "vejl-fingerplan-2019.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2355",
+   "hvor": "vejl-fingerplan-2019.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at vejledningen er vejledende; rettet til ukendt.",
+   "tredje_grund": "VEJ 9281 siger ikke, at den er vejledende; 'vejledende' forekommer kun om støjgrænser. 'ukendt' står.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2356",
+   "hvor": "vejl-fingerplan-2019.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2657",
+   "hvor": "kant vejl-fingerplan-2019|henviser_til|plan-fingerplan-2019",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3252",
+   "hvor": "kant min-erhverv|udsteder|vejl-fingerplan-2019",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Årene 2015-2020 ses ikke på siden; udgivelsen under Erhvervsministeriet i 2019 er vist."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Fix before more batches:\n1. Vejledning/FAQ 'vejledende' claims: the brief exempts only lov, lbk and bek from needing a quote, so a17-1936, a17-2355 and a17-1654 are lowered to 'ukendt' although a VEJ is very likely non-binding. Decide whether VEJ counts as vejledende by type; if so, revert these three.\n2. The batch lacks regel_kandidat on the access claims for retsinformation documents (a17-1932, a17-1938). They are marked kunne-ikke-kontrolleres with 'Regel:'.\n3. WebSearch budget for the whole turn is used up (200 shared). My one call did not run, so other finders cannot search either.\n4. retsinformation.dk/eli/lta/1953/169 returns only metadata for Grundloven; I used https://regeringen.dk/grundloven/.\n\nLeast sure:\n- a17-1653 (delvist): no page read says the ministry was 'oprettet' on 21/1 2021, though it is very likely true.\n- a17-2627: the edge is moved to vejl-fingerplan-2019, because BEK 312/2019 does not mention detailhandel.\n- a17-3250, a17-3252, a17-3066, a17-3068, a17-3069: holder with a side detail not shown (a date, years or L 18); named in begrundelse.\n- a17-1391: 'ved lovændring' replaced by a date, strictly by the frequency-word rule.\n\nNot reached: folketingstidende.dk and ft.dk answered 403. planinfo.erhvervsstyrelsen.dk and admin.im.dk failed on TLS. The im.dk address in a17-1655 ends in 404 (baerer-ikke, remove the key).\n\nOutside the batch, not changed:\n- The node name of lov-gassikkerhedsloven says 'sikkerhed ved'; the act says 'for'.\n- The former name 'Lov om sikkerhed for gasanlæg og gasinstallationer' (2020-2025) is missing.\n- From 1/1 2027, BEK 1252/2026 replaces BEK 1703/2025 (gas pipelines), and BEK 1251/2026 replaces BEK 1702/2025. BEK 1703 is already marked historic but is still in force today.\n- VEJ 9790/2022 is a later guide to Fingerplan 2019 (not read).",
+  "judge": "Per finder outcome: holder 44 baerer; rettet 12 baerer; delvist 1 delvist; baerer-ikke 1 baerer-ikke; kunne-ikke-kontrolleres 2 baerer-ikke (does not lower). undersoegt=nej: 0. No claim lowered wrongly.\n\nProblems, most serious first:\n(1) min-indenrigs-og-bolig.url has no evidence; per finder the im.dk address redirects to oim.dk and gives 404, so the value should be removed.\n(2) min-indenrigs-og-bolig.hjemmel: no page says the ministry was established by the resolution of 21/1 2021. It is a strong inference only.\n(3) Passed on the core, but with side details that the evidence does not show: L 18 presented 25/6/2026 (edges to lov-almenboligloven and lov-almenlejeloven); 'indtil 21/1/2021' (min-erhverv, detailhandel) against '2015-2020' (min-erhverv, vejl-fingerplan), which also disagree with each other; 'pr. 28/10/2026' (Landsbyggefonden, which is also not named in BEK 514 and is covered only by 'institutioner mv.' under almene boliger).\n(4) The adgang note on plan-fingerplan-2019 ('kun PDF-manifestationen er set') is a work note and should be removed.\n(5) The finder's note says BEK 1703/2025 is replaced by BEK 1252/2026 on 1 January 2027, a week from now. I did not check this.\n\nNo status file, registry or web page was opened.",
+  "third": "baerer/delvist/baerer_ikke are the judge's counts (dom.json, 60 entries), unchanged by the third reading. The 16 re-read claims all stand; 2 of them (adgang) are not real lowerings.\n\n1. Fix before integration (a17-1261, lov-almenlejeloven.dokumenttyper): the corrected note says \"senest ved LOV 263/2026 § 11 og LOV 724/2026 § 2\", but § 11 of LOV 263/2026 does not take effect until 1/1/2027 (§ 14, stk. 2: \"§§ 7-13 træder i kraft den 1. januar 2027\"). The finder stated future law as current and the judge passed it. The old value is outdated because of LOV 724/2026 § 2, so the change stands, but the new text must say when § 11 takes effect or leave it out.\n\n2. a17-1932 and a17-1938 (adgang): the finder wrote \"Regel:\", but neither claim has a regel_kandidat in the batch. Both are still unchecked; the PDF addresses need opening. The work note \"kun PDF-manifestationen ... er set\" on plan-fingerplan-2019.adgang was not removed.\n\n3. a17-2729: a borderline call. The list of numbers in the old text was right; only the parenthesis \"nr. 9 fra 4/9/2026\" misleads, since the new item is nr. 8.\n\n4. a17-1655: the finder's 404 on im.dk could not be re-checked, because nothing is cached and I fetched nothing."
+ }
+}

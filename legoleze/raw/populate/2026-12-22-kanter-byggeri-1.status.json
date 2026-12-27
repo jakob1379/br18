@@ -1,0 +1,134 @@
+[
+ {
+  "kant": "bek-certificering|henviser_til|std-ds-en-iso-iec-17024",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "kilde-fob-database|henviser_til|lov-byggeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2022/29",
+    "citat": "Efter ombudsmandens opfattelse ville det ikke være foreneligt med byggelovens klageregler at opstille en afskæringsregel, hvorefter der ikke kunne foreligge klageberettigelse"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "vejl-br18-vejledninger|henviser_til|lov-byggeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://bygningsreglementet.dk/media/mv2ek0od/vejledning-om-byggeskadeforsikring_.pdf",
+    "citat": "Reglerne findes i byggelovens kapitel 4 A og i bekendtgørelse nr. 1292 af 24. oktober 2007 om byggeskadeforsikring med senere ændringer."
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "bek-br18|implementerer_EU|eu-dir-2010-31",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "dele af Europa- Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BR18's fodnote nævner 2010/31, ikke 2024/1275; hverken BEK 1228/2026 eller søgning viser gennemførelse. Ingen kilde modsiger delvis gennemførelse. Kræver EPBD-ændringsbekendtgørelse eller ministerieudtalelse."
+ },
+ {
+  "kant": "bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1832/2025 bruger kun 2019/1020's definitioner og art. 6-justeringer; § 9 straffer 305/2011. Kræver EUR-Lex art. 14 (botværn) eller dansk kilde om supplering."
+ },
+ {
+  "kant": "bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1831/2025 bruger kun 2019/1020's definitioner; straffen gælder 2024/3110. Intet udtryk for supplering; EUR-Lex kunne ikke hentes. Kræver art. 14-sammenholdelse eller dansk kilde."
+ },
+ {
+  "kant": "bek-ladestandere|implementerer_EU|eu-dir-2010-31",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+    "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018 om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "lov-byggeloven|implementerer_EU|eu-dir-2024-1275",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Byggeloven og LOV 1284/2026 nævner intet om 2024/1275-gennemførelse; intet vedtaget lovforslag fundet. Ingen kilde modsiger delvis dækning. Kræver det fremsatte implementeringslovforslag eller ministerieudtalelse."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven"
+   }
+  ],
+  "begrundelse": "Citat fra officiel kilde bærer kanten."
+ }
+]

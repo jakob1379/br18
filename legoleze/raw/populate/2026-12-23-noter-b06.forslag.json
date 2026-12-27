@@ -1,0 +1,59 @@
+[
+ {
+  "note": "n304",
+  "element": "bek-habitat|henviser_til|lov-planloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Regulerer kommune- og lokalplaner samt landzonetilladelser efter planloven i og ved Natura 2000-områder – faglig slutning",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+    "citat": "Stk. 4. Bekendtgørelsens § 5 om råstofplanlægning og §§ 6-11 om administration præciserer, hvilke hensyn myndighederne skal tage."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "Bekendtgørelsen fastsætter regler for administrationen af planlægningen i forhold til områder, der er udpeget som internationale naturbeskyttelsesområder"
+   }
+  ],
+  "begrundelse": "Fuldtekstsøgning i BEK 1098/2023 og 1058/2025 finder ingen henvisning til planloven; planforholdene reguleres i BEK 1383/2016."
+ },
+ {
+  "note": "n246",
+  "element": "Manglende EU-retsakter i energidomænets hjemmelskæder",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Mangler stadig som noder: direktiv (EU) 2024/1711 og forordning (EU) 2024/1747 (elmarkedsreformen), forordning (EU) 2024/1789 (gasforordningen) og netreglerne (fx RfG), og ingen dansk retsakt, der implementerer dem, er set på Retsinformation pr. 2026-12-22.",
+  "til": "Direktiv (EU) 2024/1711 er node; LOV 1677/2024 gennemfører dele af det, og LOV 1298/2026, der bl.a. ændrer VE-loven og træder i kraft 1/1/2027, gennemfører også dele af det. Mangler stadig som noder: forordning (EU) 2024/1747 (elmarkedsreformen), forordning (EU) 2024/1789 (gasforordningen) og netreglerne (fx RfG), og ingen dansk retsakt, der implementerer dem, er set på Retsinformation pr. 2026-12-22.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944 for så vidt angår forbedring af udformningen af Unionens elektricitetsmarked"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944 for så vidt angår forbedring af udformningen af Unionens elektricitetsmarked"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1298",
+    "citat": "§ 4 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Danske gennemførelser af 2024/1711 findes."
+ },
+ {
+  "note": "n063",
+  "element": "National genopretningsplan (forordning 2024/1991)",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Bekendtgørelse nr. 786 af 18/06/2025 om tilvejebringelse af og klage over planen findes på Retsinformation (MNDV) og er ikke node. Passer ikke node, kant eller rettelse.",
+  "til": "Bekendtgørelse nr. 786 af 18/06/2025 om tilvejebringelse af og klage over planen er node (bek-naturgenopretningsplan).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+   }
+  ],
+  "begrundelse": "Noden leveres i findings-filen."
+ }
+]

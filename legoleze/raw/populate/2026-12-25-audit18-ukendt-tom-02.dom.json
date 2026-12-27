@@ -1,0 +1,313 @@
+[
+ {
+  "hvor": "rettelse fond-fristaden-christiania.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-paragraf-71-tilsynet.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-statsrevisorerne.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "fond-fristaden-christiania.dokumenttyper",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for, hvilke dokumenttyper fonden udsteder; den tomme liste er ikke underbygget.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "fond-fristaden-christiania.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen til fondens dokumenter.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "fond-fristaden-christiania.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for fondens identifikatorer; CVR-nummer er ikke vist på en hentet side.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "fond-fristaden-christiania.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.hjemmel",
+  "dom": "baerer-ikke",
+  "grund": "Citatet siger, at domme offentliggøres, men nævner ingen regel eller hjemmel.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.url",
+  "dom": "baerer-ikke",
+  "grund": "Citatet henviser til styrelsens hjemmeside uden adresse på en samlet side med dommene.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-stpk-erstatningsdomme.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om vilkår for genbrug af dommene.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for et nummersystem eller registernummer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om dokumenttyper; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for et nummersystem eller registernummer; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om dokumenttyper; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-teleudbydere.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-teleudbydere.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-teleudbydere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for et nummersystem eller registernummer; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "org-teleudbydere.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik; kun én kilde åbnet, ingen søgning.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Citatet handler om sammenlægningen i 1993, ikke om numre eller identifikatorer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-civilforsvarsstyrelsen.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-planstyrelsen.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-planstyrelsen.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for identifikatorer; kun en søgning er angivet, ingen åbnet side.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "sty-planstyrelsen.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Citatet handler om sammenlægningen i 1993, ikke om numre eller identifikatorer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for et nummersystem eller registernummer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om opdateringsfrekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-statsrevisorerne.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.url",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om en egen side eller adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg om adgangsformen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for et nummersystem eller registernummer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Citatet siger, at udvalget kan afgive beretning, men intet om frekvens eller versionshistorik.",
+  "undersoegt": "ja"
+ }
+]

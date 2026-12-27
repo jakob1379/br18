@@ -1,0 +1,93 @@
+[
+ {
+  "node": "bek-faste-arbejdssteder",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden (sekundær) erstattet af den officielle ELI-side."
+ },
+ {
+  "node": "bek-faste-arbejdssteder",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "ELI tilføjet; uciterede oplysninger om søsterbekendtgørelser og forgængere udeladt."
+ },
+ {
+  "node": "bek-graensevaerdier-kemiske-agenser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien var rigtig; nu citeret fra indledningen."
+ },
+ {
+  "node": "bek-graensevaerdier-kemiske-agenser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bilagsoplysning flyttet til note; citeret fra § 3 og § 4."
+ },
+ {
+  "node": "bek-kontrol-risiko-stoerre-uheld",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Paragrafferne manglede; nu fra indledningen."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Dato bekræftet; uciteret regler.at.dk-bemærkning erstattet af ophævelse af BEK 877/2024."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Paragraffen manglede; § 78 a."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uciteret smiley-note erstattet."
+ },
+ {
+  "node": "bek-ophaevelse-maskiner",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: BEK 961/2026 har ingen 'I medfør af'-indledning; teksten er kun § 1 og § 2 (eli/lta/2026/961)."
+ },
+ {
+  "node": "bek-personlige-vaernemidler",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uciteret bemærkning om nummerkollision udeladt; ELI tilføjet."
+ },
+ {
+  "node": "bek-personlige-vaernemidler",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien var rigtig; nu citeret."
+ },
+ {
+  "node": "bek-psykisk-arbejdsmiljoe",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Paragrafferne manglede; nu fra indledningen."
+ },
+ {
+  "node": "bek-tekniske-hjaelpemidler-indretning",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Præcise paragraffer i BEK 595 nu fundet; forgænger og §§ 30-34 udeladt."
+ }
+]

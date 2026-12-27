@@ -1,0 +1,120 @@
+[
+ {
+  "emne": "Godkendelse af materialer i kontakt med drikkevand (GDV og DWD art. 11)",
+  "udfald": "delvist",
+  "paastande": [
+   "eu-dec-2024-365.hjemmel",
+   "eu-dec-2024-365.identifikatorer",
+   "eu-dec-2024-367.hjemmel",
+   "eu-dec-2024-367.dokumenttyper",
+   "eu-dec-2024-367.identifikatorer",
+   "eu-dec-2024-368.hjemmel",
+   "eu-dec-2024-368.dokumenttyper",
+   "eu-dec-2024-368.identifikatorer",
+   "eu-reg-2024-369.hjemmel",
+   "eu-reg-2024-369.identifikatorer",
+   "eu-reg-2024-370.hjemmel",
+   "eu-reg-2024-370.dokumenttyper",
+   "eu-reg-2024-370.identifikatorer",
+   "kant eu-kommissionen|udsteder|eu-dec-2024-365",
+   "kant eu-dir-2020-2184|hjemmel_for|eu-dec-2024-365",
+   "kant eu-kommissionen|udsteder|eu-dec-2024-367",
+   "kant eu-dir-2020-2184|hjemmel_for|eu-dec-2024-367",
+   "kant eu-kommissionen|udsteder|eu-dec-2024-368",
+   "kant eu-dir-2020-2184|hjemmel_for|eu-dec-2024-368",
+   "kant eu-kommissionen|udsteder|eu-reg-2024-369",
+   "kant eu-dir-2020-2184|hjemmel_for|eu-reg-2024-369",
+   "kant eu-kommissionen|udsteder|eu-reg-2024-370",
+   "kant eu-dir-2020-2184|hjemmel_for|eu-reg-2024-370",
+   "kant bek-delegation-danak-drikkevand|henviser_til|eu-reg-2024-370",
+   "kant bek-bemyndigede-organer-drikkevand|henviser_til|eu-reg-2024-370"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fem af Kommissionens seks retsakter efter direktivets artikel 11 er leveret som noder 2026-12-23: gennemførelsesafgørelse (EU) 2024/365 (testmetoder), 2024/367 (positivlister) og 2024/368 (færdige materialer) samt delegeret forordning 2024/369 (procedure for positivlisterne) og 2024/370 (overensstemmelsesvurdering). Overgangen fra GDV er belagt (BEK 1197/2026 § 17; Miljø- og Ligestillingsministeriets brev af 25/11/2025; Kommissionens side: krav fra 31/12/2026, overgang til 31/12/2032) og står i noterne på bek-drikkevand-byggevarer og eu-dir-2020-2184. Åbent: delegeret forordning (EU) 2024/371 om mærkning mangler som node (artikel 11, stk. 11; udeladt på grund af grænsen på fem EU-retsakter), og url og CELEX på de fem noder mangler, fordi EUR-Lex svarede uden indhold. Kommissionens side linker til alle seks.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://danva.dk/media/11604/materialer-og-produkter-i-kontakt-med-drikkevand-udskudt-anvendelse.pdf",
+   "https://green-forum.ec.europa.eu/implementation-drinking-water-directive_en",
+   "https://environment.ec.europa.eu/topics/water/drinking-water_en",
+   "https://www.retsinformation.dk/eli/ft/202312L00102",
+   "https://www.retsinformation.dk/eli/lta/2025/1062",
+   "https://www.retsinformation.dk/eli/lta/2025/1063",
+   "https://www.retsinformation.dk/eli/lta/2026/1197"
+  ],
+  "begrundelse": "Lovforslag L 102, ministeriets brev og Kommissionens implementeringsside læst. EUR-Lex gav 202 uden tekst. WebSearch-kvoten var brugt op."
+ },
+ {
+  "emne": "Indgangs-URL'er for instanser og kilder",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-naevnenes-hus",
+   "naevn-erhvervsankenaevnet",
+   "sty-arbejdstilsynet",
+   "ombud-folketingets-ombudsmand",
+   "kilde-retsinformation",
+   "kilde-lovtidende",
+   "kilde-domsdatabasen",
+   "kilde-ft-oda",
+   "org-dansk-fjernvarme"
+  ],
+  "kilder": [],
+  "begrundelse": "Registry slået op: alle ni noder har url med sikkerhed verificeret. Ingen sider hentet."
+ },
+ {
+  "emne": "Olietankbekendtgørelsen",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-olietanke",
+   "lov-miljoebeskyttelsesloven|hjemmel_for|bek-olietanke",
+   "lov-jordforureningsloven|hjemmel_for|bek-olietanke",
+   "kommune-alle|tilsyn|bek-olietanke"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1257"
+  ],
+  "begrundelse": "Nummer, url, hjemmel med paragraffer og kommunalt tilsyn (§ 50, stk. 1) står verificeret i registry."
+ },
+ {
+  "emne": "Vejledning om elsikkerhedsloven efter lukningen af sik.dk",
+  "udfald": "delvist",
+  "paastande": [
+   "kant vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Pr. 2026-12-23 er der ingen dansk vejledning på erhvervsstyrelsen.dk, der fortolker elsikkerhedsloven: emnefiltret viser 'Elsikkerhed (0)', og sitemappet for vejledninger har ingen om el-installationer. Styrelsen skriver, at nogle vejledninger fra sik.dk endnu ikke er på siden og offentliggøres løbende. Den engelske side danishbusinessauthority.dk har to elvejledninger, men de er uofficielle oversættelser af loven og bekendtgørelserne, ikke fortolkning. Retsinformation fører kun VEJ 9578/2018 (Arbejdstilsynet, offshore) som vejledning til loven. Hullet kan lukkes, når Erhvervsstyrelsen udgiver en vejledning under emnet Elsikkerhed.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://erhvervsstyrelsen.dk/vejledninger",
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "https://danishbusinessauthority.dk/guidance",
+   "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+   "https://www.retsinformation.dk/eli/lta/2026/57"
+  ],
+  "begrundelse": "Vejledningsside, sitemap, engelsk side, lov-kommandoen på LBK 57/2026 og kataloget gennemgået. WebSearch-kvoten var brugt op."
+ },
+ {
+  "emne": "Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-miljoe|udsteder|bek-olietanke",
+   "kant min-erhverv|udsteder|bek-elinstallationer",
+   "kant min-klima-energi-og-forsyning|udsteder|bek-affald-import-eksport",
+   "kant min-klima-energi-og-forsyning|udsteder|bek-systemansvar"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Reglen er afgjort i meta (kanttyper.udsteder): for en retsakt er udstederen underskriftsstedet, ikke den administrerende myndighed. Ministeriernes udsteder-kanter til BEK 1257/2019, BEK 1082/2016, BEK 1006/2026 og BEK 895/2026 er leveret 2026-12-23; dem til BEK 810/2026 og BEK 372/2016 fandtes. Åbent: seks kanter strider mod reglen og skal fjernes, hvad ingen påstandsform kan: sty-miljoestyrelsen|udsteder|bek-olietanke, sty-sikkerhedsstyrelsen|udsteder|bek-elinstallationer, sty-energistyrelsen|udsteder|bek-affald, sty-energistyrelsen|udsteder|bek-affald-import-eksport, sty-energistyrelsen|udsteder|bek-systemansvar og sty-miljoestyrelsen|udsteder|bek-risiko. Kanten sty-miljoestyrelsen|udsteder|vejl-habitatvejledning kan blive stående: habitatvejledningen er en vejledning, som styrelsen har udgivet.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1257",
+   "https://www.retsinformation.dk/eli/lta/2016/1082",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2026/1006",
+   "https://www.retsinformation.dk/eli/lta/2026/895",
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9925"
+  ],
+  "begrundelse": "Underskriftssted læst hos Retsinformation for alle seks bekendtgørelser; fire manglende ministerie-kanter leveret. Fjernelse af kanter kræver integratoren."
+ }
+]

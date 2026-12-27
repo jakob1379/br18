@@ -1,0 +1,129 @@
+{
+ "omraade": "brand",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "lov-beredskabsloven",
+   "beskrivelse": "BR18 § 4, stk. 1, nr. 9, henviser til indkvartering efter beredskabslovens § 12, stk. 1, 2. pkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+     "citat": "I § 4, stk. 1, indsættes som nr. 9 : 9) Indkvartering i medfør af beredskabslovens § 12, stk. 1, 2. pkt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+     "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "std-eurocodes",
+   "beskrivelse": "BR18 § 344, stk. 2: projektering og udførelse af konstruktioner skal ske i overensstemmelse med Eurocode-standarderne, bl.a. DS/EN 1990 med DK NA.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+     "citat": "§ 344, stk. 2 , affattes således: Stk. 2. Projektering og udførelse af konstruktioner skal ske i overensstemmelse med: 1) DS/EN 1990:2007 Projekteringsgrundlag for bærende konstruktioner med DS/EN 1990 DK NA."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1030",
+     "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  },
+  {
+   "from": "bek-brandsyn",
+   "type": "henviser_til",
+   "to": "lov-byggeloven",
+   "beskrivelse": "Brandsynsbekendtgørelsens § 2, stk. 4 (affattet ved BEK 1435/2025), henviser til driftsmæssige brandkrav efter byggeloven og tilhørende bekendtgørelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1435",
+     "citat": "om der skal foretages brandsyn af transportable konstruktioner og midlertidige camping- og salgsområder, der er omfattet af driftsmæssige krav vedrørende brand, jf. byggeloven og tilhørende bekendtgørelser."
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "henviser_til",
+   "to": "lov-beredskabsloven",
+   "beskrivelse": "Risikobekendtgørelsens indledning henviser til beredskabslovens § 33, § 36, stk. 2, og § 70, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 33, stk. 1-4, og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4, i beredskabsloven"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-brandvejledninger",
+   "type": "henviser_til",
+   "to": "bv-dbi-vejledninger",
+   "beskrivelse": "Vejledningen til BR18 kap. 5, bilag 12 (brandtekniske installationer), henviser til DBI retningslinje 232 (ABA-anlæg) og 251/4001 (sprinkleranlæg).",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+     "citat": "DBI retningslinje 232 Automatisk brandalarmanlæg, Projektering, drift, kontrol og vedligeholdelse."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf",
+     "citat": "Sprinklercentral projekteres efter DBI retningslinje 251/4001, Sprinkleranlæg, Projektering, installation og vedligeholdelse"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-brandvejledninger",
+   "type": "henviser_til",
+   "to": "std-en-13501",
+   "beskrivelse": "Vejledningen til BR18 kap. 5 (kapitel 1): klassifikation af byggevarer og bygningsdele efter brandmodstand foretages på baggrund af bl.a. DS/EN 13501-2.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+     "citat": "Klassifikation af byggevarer og bygningsdele i relation til deres brandmodstandsevne og brandbeskyttelsesevne foretages på baggrund af: • DS/EN 13501-2 Brandteknisk klassifikation af byggevarer og bygningsdele."
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Beredskabslovens § 17: politidirektøren koordinerer den samlede indsats ved større skader og sørger i fornødent omfang for varsling, afspærring og evakuering. Politidirektøren leder politikredsen (retsplejelovens § 110, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Den samlede indsats ved større skader koordineres i øvrigt af politidirektøren. Stk. 2. I forbindelse med indsættelse af redningsberedskabet skal politidirektøren i fornødent omfang sørge for varsling, afspærring, evakuering og andre nødvendige foranstaltninger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-skorstensfejer",
+   "beskrivelse": "Skorstensfejerbekendtgørelsen er udstedt efter byggeloven, og sager om byggeloven er overført til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "I medfør af § 15, § 16 C, stk. 6, § 28, stk. 4, § 30, stk. 2 og § 30 C i byggeloven"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "bek-br18|henviser_til|bek-skorstensfejer: overvej at fjerne; BR18-teksten nævner den ikke (kun vejledningen til kap. 12). eu-reg-2016-364|henviser_til|std-en-13501: retningen ser omvendt ud; forordningen nævner ikke standarden. bek-risiko: hjemmel-noten 'beredskabsloven (§§ ikke set)' kan udfyldes: § 33, stk. 1-4 og 6, § 36, stk. 2, § 70, stk. 4 (indledningen i BEK 372/2016). Bilag 12-PDF'en er langsom og afkortes ved 45 s timeout i populate.get; den blev hentet med længere timeout til cachen. En afkortet hentning caches som ok."
+}

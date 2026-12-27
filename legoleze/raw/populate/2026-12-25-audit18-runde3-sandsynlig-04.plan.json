@@ -1,0 +1,531 @@
+[
+ {
+  "id": "a18-0108",
+  "hvor": "kilde-ast-principmeddelelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Slutningen fra ophavsretslovens § 9 og bemærkningen om, at ingen licens er set, er taget ud. I stedet står vilkårene på Retsinformation, hvor meddelelserne også ligger. ast.dk har ingen vilkår for genbrug.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0109",
+  "hvor": "kilde-ast-tilsynsudtalelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. ast.dk har ingen vilkår for genbrug, og udtalelserne er ikke fundet på Retsinformation, så Civilstyrelsens vilkår dækker dem ikke.",
+  "mangler": "Ankestyrelsens egne vilkår for genbrug af tilsynsudtalelserne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, med stk. 2 i konteksten (LBK 1093/2023) dækker værdien; anvendelsen på udtalelserne er selv markeret som faglig slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0470",
+  "hvor": "sty-ankestyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. ast.dk har ingen vilkår. Retsinformations vilkår dækker kun de dokumenter, der ligger der, ikke styrelsens øvrige materiale.",
+  "mangler": "Ankestyrelsens egne vilkår for genbrug af styrelsens materiale",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9 er vist, men intet viser, at der ikke findes vilkår for genbrug på ast.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0618",
+  "hvor": "vejl-indsatsprogrammer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Slutningen »formentlig ikke omfattet af ophavsret« er taget ud. I stedet står vilkårene på Retsinformation, som er vejledningens egen adresse. Styrelsens egen PDF-udgave bærer mærket »Copyright ©«; det er ikke skrevet ind i værdien.",
+  "grunde": [
+   "Forbeholdet om selvstændige bidrag (§ 9, stk. 2) er taget ud, selv om vilkårssiden bekræfter det. Brugsretten står derfor uden den begrænsning. Styrelsens egen PDF har mærket »Copyright ©«, som værdien heller ikke nævner."
+  ],
+  "tredje_citat": "Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0111",
+  "hvor": "kilde-bke-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Nævnenes Hus' sider om enheden, portalerne og persondata har ingen vilkår for genbrug, og afgørelserne er ikke fundet på Retsinformation.",
+  "mangler": "Nævnenes Hus' egne vilkår for genbrug af Byggeklageenhedens afgørelser",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9 er vist; intet viser begrænsningen ved persondata og anonymisering eller Lovguidens resuméers status."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0112",
+  "hvor": "kilde-bke-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnenes Hus tilbyder besked om nye afgørelser. Ingen side siger, hvor ofte de lægges op, eller at de ikke ændres bagefter.",
+  "mangler": "At afgørelserne offentliggøres løbende, og at de er statiske",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/privatlivspolitik/",
+    "citat": "Nævnenes Hus tilbyder dig at oprette abonnement på vores afgørelsesportaler, hvorefter det er muligt at modtage orienteringer om nye afgørelser eller nyheder hos det enkelte nævn."
+   }
+  ],
+  "grunde": [
+   "Abonnement på nye afgørelser viser hverken, at Byggeklageenhedens afgørelser lægges op løbende, eller at de er statiske."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0117",
+  "hvor": "kilde-bygningsreglementet-dk.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "bygningsreglementet.dk har ingen vilkår for genbrug. Dansk Standard siger, at standarder er omfattet af ophavsret, og Retsinformation, at love og regler ikke er; ingen af dem taler om portalen eller vejledningerne på den.",
+  "mangler": "Portalens egne vilkår for genbrug, herunder for vejledningerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/static/api.html",
+    "citat": "Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   },
+   {
+    "url": "https://www.ds.dk/en/help-support/copyright",
+    "citat": "There is a widespread misconception that standards are public records in line with laws and regulations that are not subject to copyright and therefore may be reproduced free of charge. This is not the case."
+   }
+  ],
+  "grunde": [
+   "§ 9 og Dansk Standards vilkår er vist, men intet viser, at BR18 er en bekendtgørelse, eller at standarderne ikke indgår i aktstykket."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0159",
+  "hvor": "kilde-huslejenaevn-dk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningerne til § 90 og delegationen i BEK 519/2023 § 9 knytter bestemmelsen til huslejenævn.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0161",
+  "hvor": "kilde-huslejenaevn-dk.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Aftalen fra 2024 er vist. Svaret om 2015 ligger på eu.dk, som afviser værktøjet, og ft.dk hentes ikke. Bemærkningerne til lov om boligforhold nævner hverken frivillig indberetning eller 15 pct.",
+  "mangler": "At indberetningen var frivillig (2015), og at ca. 15 % af afgørelserne 2014-2017 manglede",
+  "belaeg": [
+   {
+    "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+    "citat": "Social- og Boligstyrelsen har derfor i foråret 2024 indgået en aftale med Knowledge Cube og Kruso om udvikling af et nyt Huslejenævn.dk."
+   }
+  ],
+  "grunde": [
+   "Aftalen i 2024 er vist, men ikke frivillig indberetning, de cirka 15 pct. manglende afgørelser eller at det nye site er i drift."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0179",
+  "hvor": "kilde-parallelsamfundslister.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Ministeriets forside har ingen side med vilkår for genbrug, og listen selv nævner ingen.",
+  "mangler": "Ministeriets egne vilkår for genbrug af listerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, i LBK 1093/2023 dækker værdien; anvendelsen på listerne er selv markeret som faglig slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0185",
+  "hvor": "kilde-sik-dk.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Erhvervsstyrelsens sider har ingen vilkår for genbrug. At standarder er beskyttet, er vist hos Dansk Standard.",
+  "mangler": "Erhvervsstyrelsens egne vilkår for genbrug af det tidligere sik.dk",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   },
+   {
+    "url": "https://www.ds.dk/en/help-support/copyright",
+    "citat": "There is a widespread misconception that standards are public records in line with laws and regulations that are not subject to copyright and therefore may be reproduced free of charge. This is not the case."
+   }
+  ],
+  "grunde": [
+   "§ 9 og standarders ophavsret er vist, men intet viser, at sik.dk ikke har en licens, eller henvisningen til DS/HD 60364."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0236",
+  "hvor": "naevn-ankenaevn-koebenhavn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Københavns Kommunes side om hjemmesiden har ingen vilkår for genbrug.",
+  "mangler": "Kommunens eller ankenævnets egne vilkår for genbrug af afgørelserne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, i LBK 1093/2023 dækker værdien; anvendelsen på nævnsafgørelser er selv markeret som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0238",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Slutningen fra ophavsretslovens § 9 og bemærkningen om søgningen på ast.dk er taget ud. I stedet står vilkårene på Retsinformation, hvor nævnets offentliggjorte afgørelser ligger.",
+  "grunde": [
+   "Forbeholdet om selvstændige bidrag i aktstykkerne (§ 9, stk. 2) er taget ud, selv om vilkårssiden bekræfter det. Brugsretten står derfor uden den begrænsning, som den gamle værdi havde."
+  ],
+  "tredje_citat": "Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften, jf. ophavsretslovens § 9, stk. 2.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0240",
+  "hvor": "naevn-beboerklagenaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe af kommunale nævn. Værdien slutter fra ophavsretslovens § 9. borger.dk har ingen vilkår for nævnenes afgørelser.",
+  "mangler": "Noden er en gruppe uden eget websted; ingen fælles vilkår for genbrug er fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, i LBK 1093/2023 dækker værdien; anvendelsen på nævnsafgørelser er selv markeret som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0241",
+  "hvor": "naevn-beboerklagenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Frederiksberg skriver, at et udvalg af afgørelser offentliggøres på huslejenævn.dk, men ikke hvor ofte. Kommunens side om beboerklagenævnet nævner ikke offentliggørelse.",
+  "mangler": "At afgørelserne offentliggøres løbende",
+  "belaeg": [
+   {
+    "url": "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+    "citat": "På hjemmesiden www.huslejenævn.dk offentliggøres et udvalg af principielle afgørelser fra de større husleje- og beboerklagenævn"
+   },
+   {
+    "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+    "citat": "Social- og Boligstyrelsen har derfor i foråret 2024 indgået en aftale med Knowledge Cube og Kruso om udvikling af et nyt Huslejenævn.dk."
+   }
+  ],
+  "grunde": [
+   "Kun udvalgte principielle afgørelser offentliggøres ifølge Frederiksberg; frekvensen »løbende« er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0253",
+  "hvor": "naevn-huslejenaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe af kommunale nævn. Værdien slutter fra ophavsretslovens § 9. borger.dk har ingen vilkår for nævnenes afgørelser.",
+  "mangler": "Noden er en gruppe uden eget websted; ingen fælles vilkår for genbrug er fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, i LBK 1093/2023 dækker værdien; anvendelsen på nævnsafgørelser er selv markeret som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0265",
+  "hvor": "naevn-konkurrenceankenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Afgørelserne offentliggøres hos Konkurrence- og Forbrugerstyrelsen, hvis sider ingen vilkår for genbrug har. Det har Nævnenes Hus' sider heller ikke.",
+  "mangler": "Nævnets eller styrelsens egne vilkår for genbrug af kendelserne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/tidligere-afgoerelser/",
+    "citat": "Konkurrenceankenævnets afgørelser offentliggøres på Konkurrence- og Forbrugerstyrelsens hjemmeside"
+   }
+  ],
+  "grunde": [
+   "Kun lovteksten er vist; intet viser, at nævnets kendelser er omfattet af § 9, og værdien tager ikke forbehold for det."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0411",
+  "hvor": "plan-spildevandsplan.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er Miljøstyrelsens vejledning om spildevandstilladelser, ikke en spildevandsplan. Planerne ligger hos den enkelte kommune.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; intet viser, at adressen er en spildevandsplans eget websted."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0412",
+  "hvor": "plan-spildevandsplan.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Planerne udgives af den enkelte kommune og har ingen fælles vilkår.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, med stk. 2 i konteksten dækker værdien; anvendelsen på spildevandsplaner er selv markeret som faglig slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0413",
+  "hvor": "plan-stoejhandlingsplaner.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Miljøstyrelsens sider har ingen vilkår for genbrug; planerne udgives af kommuner og infrastrukturejere.",
+  "mangler": "Fælles vilkår for genbrug af støjkortlægning og støjhandlingsplaner",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Citatet om § 9, stk. 1, med stk. 2 i konteksten dækker værdien; anvendelsen på støjhandlingsplaner er selv markeret som faglig slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0431",
+  "hvor": "reg-affaldsregulativer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Registeret NSTAR har ingen vilkår for genbrug på sin vejledningsside.",
+  "mangler": "Kommunernes eller NSTAR's egne vilkår for genbrug af regulativerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9 er vist, men intet viser, at affaldsregulativer og gebyrblade er generelle, bindende kommunale forskrifter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0432",
+  "hvor": "reg-byggesagsgebyr.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter fra ophavsretslovens § 9. Takstbladene udgives af den enkelte kommune, og bygningsreglementet.dk har ingen vilkår for genbrug.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9 er vist, men intet viser, at gebyrinstrukser og takstblade er generelle kommunale forskrifter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3213",
+  "hvor": "kant sty-danmarks-faengsler|klageinstans|sty-politikredsene",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "At »politiet« er politikredsene, vises af retsplejelovens §§ 110 og 997 og BEK 1015/2022 § 16.",
+  "tredje_citat": "§ 9. Afgørelse om udståelse af forvandlingsstraf for bøde træffes af politiet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0515",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "sty-konkurrence-og-forbrugerstyrelsen",
+    "felt": "tidligere_navne",
+    "navn": "Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)",
+    "periode": "–2010",
+    "belaeg": [
+     {
+      "url": "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf",
+      "citat": "Forbrugerstyrelsen og Konkurrencestyrelsen fusionerede den 19. august 2010. Den nye styrelse hedder Konkurrence- og Forbrugerstyrelsen."
+     }
+    ]
+   }
+  ]
+ }
+]

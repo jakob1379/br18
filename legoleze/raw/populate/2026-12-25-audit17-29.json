@@ -1,0 +1,1289 @@
+{
+ "omraade": "audit17-29",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "hjemmel_for",
+   "to": "bek-co2-kvoter-henlaeggelse-erst",
+   "beskrivelse": "Henlæggelsesbekendtgørelsen er udstedt med hjemmel i lov nr. 1767/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "I medfør af § 20, stk. 3 og § 22, stk. 1, nr. 3, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Bekendtgørelse om henlæggelse af visse beføjelser i lov om CO2-kvoter til Erhvervsstyrelsen 2025 2025-12-04 2025-12-05 2025-12-06 Valid 1525"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "udsteder",
+   "to": "bek-co2-kvoter-henlaeggelse-erst",
+   "beskrivelse": "Bekendtgørelsen henlægger beføjelser fra erhvervsministeren til Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Morten Bødskov Jørgen Wissing Jensen Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Beføjelser, som efter lov om CO 2 -kvoter er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen, jf. dog stk. 2."
+    }
+   ]
+  },
+  {
+   "from": "bek-habitat",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1992-43",
+   "beskrivelse": "Habitatvejledning VEJ 9925/2020 (Retsinformation, gældende 2/10/2026): 'Bekendtgørelsen implementerer de dele af habitatdirektivet, der vedrører beskyttelse af Natura 2000-områder' og bilag IV-arter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt vilde dyr og planter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Bekendtgørelsen implementerer de dele af habitatdirektivet, der vedrører beskyttelse af Natura 2000-områder og beskyttelsen af de særligt sårbare og truede arter omfattet af habitatdirektivets bilag IV (bilag IV-arter)."
+    }
+   ]
+  },
+  {
+   "from": "bek-habitat",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2009-147",
+   "beskrivelse": "Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) gennemfører dele af fuglebeskyttelsesdirektivet, herunder områdebeskyttelsen: fuglebeskyttelsesområderne indgår i Natura 2000-netværket.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Fuglebeskyttelsesområder og habitatområder indgår i det sammenhængende europæiske, økologiske netværk, som betegnes Natura 2000."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter 2023 2023-08-21 2023-08-23 2026-10-01 Valid 1098"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-habitat",
+   "beskrivelse": "Habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023) er udstedt af Miljøministeriet. Ændringsbekendtgørelsen nr. 1058 af 22/08/2025 er udstedt af Ministeriet for Grøn Trepart, der siden 3. juni 2026 hedder Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter 2023 2023-08-21 2023-08-23 2026-10-01 Valid 1098"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Magnus Heunicke Charlotte Brøndum Miljøministeriet Miljømin., j.nr.2022-4079"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1058",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø Ministeriet for Grøn Trepart,"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "from": "lov-kystbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-oversvoemmelsesrisiko",
+   "beskrivelse": "BEK 894/2016 om oversvømmelser fra havet, fjorde og søterritoriet er udstedt efter lov om kystbeskyttelse (dengang LBK 15/2016).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. lovbekendtgørelse nr. 15 af 8. januar 2016 fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894"
+    }
+   ]
+  },
+  {
+   "from": "bek-oversvoemmelsesrisiko",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2007-60",
+   "beskrivelse": "BEK 894/2016 gennemfører oversvømmelsesdirektivet for oversvømmelser fra havet, fjorde og søterritoriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelsen indeholder bestemmelser der gennemfører dele af Det Europæiske Fællesskabs rådsdirektiv 2007/60EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894"
+    }
+   ]
+  },
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "hjemmel_for",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Energistyrelsen udøver ministerens beføjelser efter kvoteloven (lov nr. 1767 af 28/12/2023 om CO2-kvoter), bortset fra kvoteregistret, som Erhvervsstyrelsen administrerer. Styrelsen udsteder udledningstilladelser og fastsætter vilkår. Efter § 10 i BEK nr. 1453 af 01/12/2025 skal brændstofoperatører (ETS2) fra 1/1/2025 have en udledningstilladelse udstedt af Energistyrelsen; tilladelsesreglerne for brændstofoperatører findes i samme bekendtgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "9) Lov om CO 2 -kvoter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "Brændstofoperatører skal fra den 1. januar 2025 være i besiddelse af en udledningstilladelse udstedt af Energistyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "kan i en tilladelse og ved ændring heraf stille vilkår om, at brændstofoperatøren overholder nærmere angivne krav"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Erhvervsstyrelsen administrerer danske kvotekonti i det elektroniske EU-register og et elektronisk Kyotoregister."
+    }
+   ]
+  },
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Erhvervsstyrelsen udøver beføjelserne vedr. EU's CO2-kvoteregister og de danske kvotekonti.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Erhvervsstyrelsen administrerer danske kvotekonti i det elektroniske EU-register og et elektronisk Kyotoregister."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Beføjelser, som efter lov om CO 2 -kvoter er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "I medfør af § 20, stk. 3 og § 22, stk. 1, nr. 3, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-959",
+   "beskrivelse": "Lov nr. 1767/2023 (L 81, 2023/24) er en helt ny hovedlov, der gennemfører kvotedirektivet 2003/87/EF som ændret ved direktiv 2023/958 og 2023/959. Det omfatter ETS2 for brændstofoperatører (bygninger og vejtransport): omfattet fra 1/7/2024, krav om udledningstilladelse fra 1/1/2025 og returneringspligt. ETS2 blev i 2026 udskudt ét år; første returnering skal ske senest 31/5/2029 og dækker udledningerne i 2028.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2003/87/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "som ændret senest ved Europa-Parlamentets og Rådets direktiv (EU) 2023/958 af 10. maj 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Loven har virkning for brændstofoperatører fra den 1. juli 2024, jf. dog stk. 2. Stk. 2. § 4 har virkning for brændstofoperatører fra den 1. januar 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Brændstofoperatører skal i overensstemmelse med kvoteordningen hvert år senest den 31. maj i EU-registeret, jf. § 12, returnere et antal kvoter"
+    },
+    {
+     "url": "https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner",
+     "citat": "ETS2 er i 2026 blevet udskudt ét år og bliver fuldt operationelt i 2028. Brændstofoperatørernes første returnering af kvoter skal derfor ske senest 31. maj 2029 og skal dække de verificerede udledninger i 2028."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-co2-kvoteloven",
+   "beskrivelse": "L 81 (2023/24) blev fremsat af klima-, energi- og forsyningsminister Lars Aagaard. Ministeriet videreføres under regeringen Frederiksen III (minister Samira Nawa fra 3/6/2026). Erhvervsministerens beføjelser vedrørende kvoteregistret er henlagt til Erhvervsstyrelsen ved BEK nr. 1525 (dec. 2025, i kraft 1/1/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1341",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1341",
+     "citat": "§ 21, stk. 1, nr. 4, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at udnævne medlem af Folketinget Samira Nawa til klima-, energiog forsyningsminister"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Nej MARGRETHE R. Lars Aagaard Givet på Marselisborg Slot"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Beføjelser, som efter lov om CO 2 -kvoter er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen, jf. dog stk. 2."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-kontinentalsokkelloven",
+   "beskrivelse": "LBK nr. 199 af 27/02/2024 er udstedt af Klima-, Energi- og Forsyningsministeriet (Energistyrelsen), og klimaministeren meddeler tilladelser efter loven. Ministeriet videreføres under regeringen Frederiksen III (minister Samira Nawa fra 3/6/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+     "citat": "Energistyrelsen Klima-, Energi- og Forsyningsmin."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+     "citat": "kræver tilladelse meddelt af klima-, energi- og forsyningsministeren, inden nedlæggelsen påbegyndes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "Lov om ændring af lov om anvendelse af Danmarks undergrund og lov om kontinentalsoklen og visse aktiviteter på søterritoriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at udnævne medlem af Folketinget Samira Nawa til klima-, energiog forsyningsminister"
+    }
+   ]
+  },
+  {
+   "from": "lov-kystbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen meddeler tilladelser til kystbeskyttelse efter kystbeskyttelseslovens § 3, stk. 2, bortset fra foranstaltninger med staten som bygherre (fx Sønderborg Kommune 2025). Afgørelserne kan påklages til Miljø- og Fødevareklagenævnet for så vidt angår retlige spørgsmål (fx Halsskov, Slagelse, maj 2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Kommunalbestyrelsen meddeler tilladelse efter stk. 1, jf. dog stk. 5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "må der kun efter tilladelse udføres kystbeskyttelsesforanstaltninger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Afgørelser efter loven, der er truffet af kommunalbestyrelsen eller miljøministeren, eller efter bemyndigelse fra miljøministeren, jf. § 18 c, stk. 1, kan påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Tilladelse%20kystbeskyttelse%2C%20Sundgade%2064.pdf",
+     "citat": "Sønderborg Kommune meddeler tilladelse til at anlægge kystbeskytte på matrikelnummer 2063 og 712, Sønderborg i Sønderborg Kommune."
+    },
+    {
+     "url": "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Tilladelse%20kystbeskyttelse%2C%20Sundgade%2064.pdf",
+     "citat": "Tilladelsen må ikke udnyttes, før klagefristen er udløbet den 24. juli 2025."
+    },
+    {
+     "url": "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+     "citat": "Miljø- og Fødevareklagenævnet stadfæster Slagelse Kommunes afgørelse af 18. december 2025 om tilladelse til kystbeskyttelse i Halsskov"
+    }
+   ]
+  },
+  {
+   "from": "lov-kystbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-kystdirektoratet",
+   "beskrivelse": "BEK nr. 269 af 06/03/2020 § 21 henlægger en række af miljøministerens beføjelser efter kystbeskyttelsesloven til Kystdirektoratet. Direktoratet er myndighed for projekter efter lovens § 3, stk. 5, hvor staten er bygherre, og varetager for dem også kommunalbestyrelsens VVM-opgaver efter BEK nr. 1608/2024. Direktoratet udøver også ministerens beføjelser efter § 16 a om anlæg mv. på søterritoriet; § 16 er ophævet. Afgørelser, fx om fortøjningsbøjer, er offentliggjort på mst.dk (2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "§ 2, § 2 b, § 3, stk. 5, § 3 c, stk. 1, § 6 a, § 16 a, § 16 b"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "(herefter kystbeskyttelsesloven) udøves af Kystdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Miljøministeren meddeler tilladelse efter stk. 1 til kystbeskyttelsesforanstaltninger, der udføres med staten som bygherre."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "§ 16. (Ophævet) § 16 a. På søterritoriet må der til andre formål end kystbeskyttelse kun efter tilladelse fra miljøministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Kystdirektoratet varetager kommunalbestyrelsens opgaver og beføjelser efter loven for projekter omfattet af loven, hvor Kystdirektoratet er kompetent myndighed efter § 3, stk. 5, i lov om kystbeskyttelse m.v."
+    },
+    {
+     "url": "https://mst.dk/media/ntzbum1i/2025-12405-tilladelse-til-etablering-af-fortoejningsboeje-ud-for-varnaesvej-69-hostrupskov-aabenraa-kommune.pdf",
+     "citat": "Etablering af en fortøjningsbøje på søterritoriet kræver tilladelse fra Kystdirektoratet, jf. § 16 a, stk. 1, nr. 2 i kystbeskyttelsesloven"
+    },
+    {
+     "url": "https://mst.dk/media/ntzbum1i/2025-12405-tilladelse-til-etablering-af-fortoejningsboeje-ud-for-varnaesvej-69-hostrupskov-aabenraa-kommune.pdf",
+     "citat": "J.nr. 2025 - 12405 Ref. jslbj Den 10. april 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-kystbeskyttelsesloven",
+   "beskrivelse": "Kystbeskyttelse hører under Miljøministeriet, som står bag den nationale plan for kystbeskyttelse. LBK 245/2025 er udstedt af Miljø- og Ligestillingsministeriet, der den 3. juni 2026 skiftede navn til Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet"
+    },
+    {
+     "url": "https://mim.dk/",
+     "citat": "National plan for kystbeskyttelse af Danmark"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin."
+    }
+   ]
+  },
+  {
+   "from": "lov-oversvoemmelsesloven",
+   "type": "hjemmel_for",
+   "to": "plan-risikostyringsplaner",
+   "beskrivelse": "Oversvømmelsesloven, LBK nr. 72 af 18/01/2024, kap. 3: § 6 (kommunalbestyrelsen udarbejder en risikostyringsplan efter bilag 2 for hvert udpeget risikoområde) og § 7, stk. 3 (forslag til revurdering offentliggøres hvert sjette år). Gælder kun oversvømmelse fra vandløb og søer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kapitel 3 Risikostyringsplaner § 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med lovens bilag 2 for hvert af de udpegede risikoområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen offentliggør ved annoncering forslag til revurderinger af risikostyringsplaner hvert sjette år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Herved bekendtgøres lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+    }
+   ]
+  },
+  {
+   "from": "lov-oversvoemmelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2007-60",
+   "beskrivelse": "Oversvømmelsesloven gennemfører dele af oversvømmelsesdirektivet for vandløb og søer. For havet, fjorde og søterritoriet gennemføres dele af direktivet ved BEK nr. 894/2016.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2007/60/EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Herved bekendtgøres lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelsen indeholder bestemmelser der gennemfører dele af Det Europæiske Fællesskabs rådsdirektiv 2007/60EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "tf-braendbare-faste-stoffer",
+   "beskrivelse": "Hjemmel i beredskabslovens § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer 2020 2020-06-29 2020-06-30 2026-02-20 Valid 1070"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "tf-braendbare-faste-stoffer",
+   "beskrivelse": "Teknisk forskrift udstedt efter beredskabsloven. Beredskabsområdet, herunder Beredskabsstyrelsen, hører under Ministeriet for Samfundssikkerhed og Beredskab, jf. BEK nr. 1005 af 29/08/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "ressortansvaret for beredskabsområdet, herunder Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://mssb.dk/",
+     "citat": "Lisbeth Bech-Nielsen tiltrådte som minister for samfundssikkerhed og beredskab den 3. juni 2026."
+    },
+    {
+     "url": "https://mssb.dk/",
+     "citat": "Styrelser og virksomheder Styrelsen for Samfundssikkerhed Beredskabsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "udsteder",
+   "to": "tf-braendbare-faste-stoffer",
+   "beskrivelse": "BRS omtaler BEK 1070/2020 som 'Beredskabsstyrelsens bekendtgørelse nr. 1070 af 29. juni 2020 om tekniske forskrifter for brændbare faste stoffer'.",
+   "belaeg": [
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Beredskabsstyrelsens bekendtgørelse nr. 1070 af 29. juni 2020 om tekniske forskrifter for brændbare faste stoffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Flemming Klokager Susan Nissen Beredskabsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "vejl-habitatvejledning",
+   "type": "henviser_til",
+   "to": "bek-habitat",
+   "beskrivelse": "Habitatvejledningen (VEJ nr. 9925 af 11/11/2020, MST vejledning nr. 48) er vejledning til BEK nr. 1595 af 06/12/2018, den daværende habitatbekendtgørelse. Den er ikke ajourført til senere versioner. (VEJ 10226/2019 er § 3-vejledningen og er en anden vejledning.)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/218512",
+     "citat": "VEJ nr 9925 af 11/11/2020 (Gældende) Habitatvejledningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10226",
+     "citat": "Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper 2019 2019-12-19"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter 2023 2023-08-21 2023-08-23 2026-10-01 Valid 1098"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-habitatvejledning",
+   "beskrivelse": "Habitatvejledningen er udgivet af Miljøstyrelsen som vejledning nr. 48 i december 2020 (VEJ 9925/2020). Dokumentet ligger nu også på sgavmst.dk. Ministeriet for Grøn Trepart blev oprettet 29/8/2024 og omdøbt til Ministeriet for Natur og Dyrevelfærd ved kgl. resolution af 3/6/2026. MNDV blev altså ikke oprettet i 2024.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/kqyb2h5i/habitatvejledningen.pdf",
+     "citat": "Vejledning nr. 48 December 2020 Udgiver: Miljøstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Miljøstyrelsen, december 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "ved kongelig resolution af 29. august 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Der oprettes et Ministerium for Grøn Trepart"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-co2-kvoter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "Bekendtgørelse om CO2-kvoter m.v. 2025 2025-12-01 2025-12-02 2025-12-03 Valid 1453"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026, jf. dog stk. 2."
+    }
+   ]
+  },
+  {
+   "id": "bek-co2-kvoter-henlaeggelse-erst",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 1767 af 28/12/2023 om CO2-kvoter",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "I medfør af § 20, stk. 3 og § 22, stk. 1, nr. 3, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-co2-kvoter-henlaeggelse-erst",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Bekendtgørelse om henlæggelse af visse beføjelser i lov om CO2-kvoter til Erhvervsstyrelsen 2025 2025-12-04 2025-12-05 2025-12-06 Valid 1525"
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter 2023 2023-08-21 2023-08-23 2026-10-01 Valid 1098"
+    }
+   ]
+  },
+  {
+   "id": "bek-oversvoemmelsesrisiko",
+   "felt": "hjemmel",
+   "tekst": "Lov om kystbeskyttelse § 1, stk. 2, og § 18, stk. 3, jf. dagældende LBK nr. 15 af 08/01/2016. Bekendtgørelsen anvendes, når Kystdirektoratet udøver de beføjelser, som loven tillægger ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. lovbekendtgørelse nr. 15 af 8. januar 2016 fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Denne bekendtgørelse anvendes ved udøvelse af de beføjelser, som i lov om kystbeskyttelse er tillagt miljø- og fødevareministeren og som ved bekendtgørelse om Kystdirektoratets opgaver og beføjelser er overladt til Kystdirektoratet."
+    }
+   ]
+  },
+  {
+   "id": "bek-oversvoemmelsesrisiko",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894"
+    }
+   ]
+  },
+  {
+   "id": "bek-oversvoemmelsesrisiko",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/894/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet 2016 2016-06-21 2016-06-30 2026-11-24 Valid 894"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2003-87",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner",
+     "citat": "Et direktiv fastsætter et mål, som medlemslandene skal opnå. Et direktiv er bindende for medlemsstaterne, men det er op til de nationale myndigheder at bestemme, hvordan målet skal nås."
+    },
+    {
+     "url": "https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner",
+     "citat": "Europa-Parlamentets og rådets direktiv 2003/87/EF af 13. oktober 2003 om en ordning for handel med kvoter for drivhusgasemissioner i Fællesskabet"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2003-87",
+   "felt": "identifikatorer",
+   "eli": "eli/dir/2003/87/oj (https://eur-lex.europa.eu/eli/dir/2003/87/oj/eng)",
+   "celex": "32003L0087",
+   "andet": "EUT L 275 af 25.10.2003; direktiv af 13.10.2003; ændret flere gange (bl.a. 2008/101/EF, forordning 219/2009, 2023/959)",
+   "belaeg": [
+    {
+     "url": "http://publications.europa.eu/resource/cellar/ea8d6d86-226e-11f1-8c3a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUT L 275 af 25.10.2003, s. 32 , ELI: http://data.europa.eu/eli/dir/2003/87/oj"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "2026-12-19 Valid 1767 Lovtidende A 2023-12-30 32003L0087"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2003/87/EF af 13. oktober 2003 om et system for handel med kvoter for drivhusgasemissioner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1095",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2008/101/EF af 19. november 2008"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF"
+    }
+   ]
+  },
+  {
+   "id": "lov-co2-kvoteloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov; omfatter drivhusgasudledninger og aktiviteter under EU's kvotedirektiv. Klima-, energi- og forsyningsministeren afgør omfattethed. Erhvervsministerens beføjelser (kvoteregistret) er henlagt til Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Loven finder anvendelse på udledning (emission) af drivhusgasser og aktiviteter, der er omfattet af kvotedirektivet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Klima-, energi- og forsyningsministeren træffer afgørelse om, hvorvidt og fra hvornår et aktiv eller en aktivitet er omfattet af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Beføjelser, som efter lov om CO 2 -kvoter er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Erhvervsstyrelsen administrerer danske kvotekonti i det elektroniske EU-register og et elektronisk Kyotoregister."
+    }
+   ]
+  },
+  {
+   "id": "lov-co2-kvoteloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Lov om CO2-kvoter 2023 2023-12-28 2023-12-28 2026-12-19 Valid 1767"
+    }
+   ]
+  },
+  {
+   "id": "lov-co2-kvoteloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1767/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Lov om CO2-kvoter 2023 2023-12-28 2023-12-28 2026-12-19 Valid 1767"
+    }
+   ]
+  },
+  {
+   "id": "lov-kontinentalsokkelloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet",
+   "periode": "2018–2023 (fra lov nr. 1401 af 05/12/2017 til titelændringen ved lov nr. 744 af 13/06/2023; brugt i LBK nr. 1189 af 21/09/2018)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1401",
+     "citat": "Lovens titel affattes således: Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1401",
+     "citat": "Loven træder i kraft den 1. januar 2018."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1189",
+     "citat": "Bekendtgørelse af lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/744",
+     "citat": "I lovens titel ændres »rørledningsanlæg« til: »aktiviteter«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/744",
+     "citat": "Loven træder i kraft den 1. juli 2023."
+    }
+   ]
+  },
+  {
+   "id": "lov-kontinentalsokkelloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+     "citat": "Bekendtgørelse af lov om kontinentalsoklen og visse aktiviteter på søterritoriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+     "citat": "Hermed bekendtgøres lov om kontinentalsoklen og visse aktiviteter på søterritoriet"
+    }
+   ]
+  },
+  {
+   "id": "lov-kystbeskyttelsesloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Bekendtgørelse af lov om kystbeskyttelse m.v. 2025 2025-02-28 2025-03-03 2026-11-24 Valid 245"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Herved bekendtgøres lov om kystbeskyttelse m.v., jf. lovbekendtgørelse nr. 73 af 18. januar 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-kystbeskyttelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Bekendtgørelse af lov om kystbeskyttelse m.v. 2025 2025-02-28 2025-03-03 2026-11-24 Valid 245"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Herved bekendtgøres lov om kystbeskyttelse m.v., jf. lovbekendtgørelse nr. 73 af 18. januar 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-kystbeskyttelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/245/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Bekendtgørelse af lov om kystbeskyttelse m.v. 2025 2025-02-28 2025-03-03 2026-11-24 Valid 245"
+    }
+   ]
+  },
+  {
+   "id": "lov-oversvoemmelsesloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer 2024 2024-01-18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Herved bekendtgøres lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+    }
+   ]
+  },
+  {
+   "id": "lov-oversvoemmelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer 2024 2024-01-18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Herved bekendtgøres lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+    }
+   ]
+  },
+  {
+   "id": "lov-oversvoemmelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/72/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer 2024 2024-01-18"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "hjemmel",
+   "tekst": "To retsgrundlag. (1) Oversvømmelse fra havet, fjorde og søterritoriet: BEK nr. 894/2016, § 6: kommunalbestyrelsen udarbejder en risikostyringsplan efter bilag 2 for de områder, Kystdirektoratet har udpeget efter § 3. BEK'en er udstedt efter kystbeskyttelseslovens § 1, stk. 2, og § 18, stk. 3, jf. LBK nr. 15 af 08/01/2016. I den gældende LBK nr. 245/2025 bærer § 1, stk. 2, fortsat bemyndigelsen til at gennemføre EU-regler, mens § 18 nu handler om klage. BEK'ens § 11 nævner stadig Natur- og Miljøklagenævnet. (2) Oversvømmelse fra vandløb og søer: oversvømmelsesloven, LBK nr. 72/2024, kap. 3. Efter § 6 udarbejder kommunalbestyrelsen en risikostyringsplan for hvert udpeget risikoområde efter lovens bilag 2, og efter § 7, stk. 3, offentliggøres forslag til revurdering hvert sjette år.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med bekendtgørelsens bilag 2 for områder udpeget efter § 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kystdirektoratet udpeger risikoområder omfattet af denne bekendtgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. lovbekendtgørelse nr. 15 af 8. januar 2016 fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Miljøministeren fastsætter regler eller træffer bestemmelser med henblik på at gennemføre eller anvende internationale konventioner og EU-regler om forhold, der er omfattet af denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Afgørelser efter loven, der er truffet af kommunalbestyrelsen eller miljøministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "kan påklages til Natur- og Miljøklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med lovens bilag 2 for hvert af de udpegede risikoområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen offentliggør ved annoncering forslag til revurderinger af risikostyringsplaner hvert sjette år."
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "url",
+   "vaerdi": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027",
+   "belaeg": [
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027",
+     "citat": "Plantrin 3: Udarbejdelse af risikostyringsplaner for de udpegede risikoområder (2026-2027). Udføres af de udpegede kommuner."
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Kommunale websites og dagsordensbilag. Naturstyrelsen har en indrapporteringsoversigt (PDF).",
+   "belaeg": [
+    {
+     "url": "https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf",
+     "citat": "Risikostyringsplan for stormflod for Greve Kommune 2021-2027 Oversvømmelsesdirektivet Revurdering og ajourføring 2. planperiode"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/media/qy5kasv4/indrapportering-af-risikostryingsplaner-jylland-og-fyn.pdf",
+     "citat": "Staten samler de udarbejdede risikostyringsplaner på vandistriktsniveau."
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "identifikatorer",
+   "andet": "Titlerne følger ikke ét fast mønster. Eksempler: 'Risikostyringsplan for stormflod for Greve Kommune 2021-2027', 'Risikostyringsplan 2021 Dragør Kommune', 'Revurdering og ajourføring af risikostyringsplan for oversvømmelse, Juelsminde' (Hedensted Kommune) og 'Risikostyringsplan for oversvømmelse Nyborg' (risikoområde Nyborg, udpeget af Kystdirektoratet i 2018).",
+   "belaeg": [
+    {
+     "url": "https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf",
+     "citat": "Risikostyringsplan for stormflod for Greve Kommune 2021-2027"
+    },
+    {
+     "url": "https://www.dragoer.dk/media/grnhq5is/risikostyringsplan-2021-dragoer-kommune_w.pdf",
+     "citat": "Risikostyringsplan 2021 Dragør Kommune"
+    },
+    {
+     "url": "https://www.hedensted.dk/media/pxnfgd30/risikostyringsplan-2021-2027.pdf",
+     "citat": "Revurdering og ajourføring af risikostyringsplan for oversvømmelse, Juelsminde"
+    },
+    {
+     "url": "https://www.nyborg.dk/media/yvcbecy2/nyborg-risikostyringsplan-for-oversvoemmelse-endelig-44-sider-aod.pdf",
+     "citat": "Risikostyringsplan for oversvømmelse Nyborg Oversvømmelsesdirektivet Anden planperiode"
+    },
+    {
+     "url": "https://www.nyborg.dk/media/yvcbecy2/nyborg-risikostyringsplan-for-oversvoemmelse-endelig-44-sider-aod.pdf",
+     "citat": "Risikoområde Nyborg blev udpeget i 2018 af Kystdirektoratet"
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "opdatering",
+   "frekvens": "hvert 6. år (planperioder efter oversvømmelsesdirektivet; oversvømmelseslovens § 7, stk. 3)",
+   "versionshistorik": "1. planperiode 2010-2015 (planfrist 22/10/2015). 2. planperiode 2016-2021 (planfrist 22/10/2021; kommunerne kalder ofte disse planer '2021-2027'). 3. planperiode 2022-2027: plantrin 3 (risikostyringsplaner) ligger i 2026-2027, og planerne skal være vedtaget i kommunalbestyrelsen senest 22/10/2027 efter seks måneders offentlig høring; indberetning til Kommissionen 22/12/2027. Risikoområder, der blev udpeget i 2024, skal lave deres første plan: bl.a. Arresø, Grenaa, Gråsten, Himmelbjergsøerne, Horsens, Mariager Fjord, Roskilde Fjord, Rømø, Vestlige og Østlige Limfjord samt Aarhus. Områderne København-Køge Bugt og Esbjerg-Fanø blev udvidet og skal revurdere deres planer, mens områder fra 2011 og 2018 skal revurderes grundigt.",
+   "belaeg": [
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3",
+     "citat": "Arbejdet med risikostyringsplanerne skal være afsluttet og godkendt i kommunalbestyrelsen senest den 22. oktober 2027. Inden da skal risikostyringsplanen have været 6 måneder i offentlig høring."
+    },
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3",
+     "citat": "De risikoområder, som blev udpeget i 2024, skal udarbejde deres første risikostyringsplan. Dette gælder for Arresø, Grenaa, Gråsten, Himmelbjergsøerne, Horsens, Mariager Fjord, Roskilde Fjord, Rømø, Vestlige Limfjord, Østlige Limfjord og Aarhus."
+    },
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3",
+     "citat": "Risikoområder der blev udvidet i 2024 skal revurdere eksisterende risikostyringsplaner"
+    },
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3",
+     "citat": "Det gælder København-Køge Bugt og Esbjerg Fanø."
+    },
+    {
+     "url": "https://oversvommelse.kyst.dk/planperioder/planperiode-2022-2027/plantrin-3",
+     "citat": "Områder der blev udpeget i første planperiode i enten 2011 eller 2018, skal foretage en grundig revurdering af risikostyringsplanerne"
+    },
+    {
+     "url": "https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf",
+     "citat": "Første planperiode blev gennemført i 2010-2015, anden planperiode i 2016-2021."
+    },
+    {
+     "url": "https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf",
+     "citat": "indgives til EU Kommissionen den 22. december 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kommunalbestyrelsen vedtager senest den 22. oktober 2015 en endelig risikostyringsplan. Stk. 2. Senest den 22. oktober 2021 skal risikoplanen efter stk.1 revideres og ajourføres."
+    },
+    {
+     "url": "https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf",
+     "citat": "Risikostyringsplan for stormflod for Greve Kommune 2021-2027"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen offentliggør ved annoncering forslag til revurderinger af risikostyringsplaner hvert sjette år."
+    }
+   ]
+  },
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "hjemmel",
+   "tekst": "Kompetencen hviler på delegation i BEK nr. 269/2020 om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet: § 19 giver direktoratet myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse og klitfredning, § 21 henlægger en række af miljøministerens beføjelser efter kystbeskyttelsesloven til det, og § 25 opgaver efter naturbeskyttelsesloven. BEK nr. 580 af 29/05/2013 om Kystdirektoratets opgaver og beføjelser er ændret ved BEK nr. 797/2016, der bl.a. ophævede § 1 og §§ 3-6. Direktoratet overgik i 2024 fra Naturstyrelsen til Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Kystdirektoratet rådgiver miljøministeren og varetager myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse samt klitfredning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "§ 2, § 2 b, § 3, stk. 5, § 3 c, stk. 1, § 6 a, § 16 a, § 16 b"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "(herefter kystbeskyttelsesloven) udøves af Kystdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Følgende opgaver og beføjelser i henhold til lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 240 af 13. marts 2019 udøves af Kystdirektoratet:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+     "citat": "§ 1, §§ 3 - 6, § 10, stk. 2, og § 14 ophæves."
+    },
+    {
+     "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+     "citat": "Miljøstyrelsen opnåede i 2024 flere organisatoriske resultater og opgaver"
+    },
+    {
+     "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+     "citat": "Med ændringen overgik Kystdirektoratet ligeledes fra Natur- til Miljøstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "tf-braendbare-faste-stoffer",
+   "felt": "hjemmel",
+   "tekst": "Udstedt i medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven. Udsteder er Beredskabsstyrelsen (af BRS betegnet 'Beredskabsstyrelsens bekendtgørelse').",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Beredskabsstyrelsens bekendtgørelse nr. 1070 af 29. juni 2020 om tekniske forskrifter for brændbare faste stoffer"
+    }
+   ]
+  },
+  {
+   "id": "tf-braendbare-faste-stoffer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (teknisk forskrift)",
+     "bindende": "bindende",
+     "note": "Bekendtgørelse med bilag 1 'Tekniske forskrifter for brændbare faste stoffer', som indeholder forebyggende og afhjælpende sikkerhedsforanstaltninger. Omfatter visse produktionsafsnit, hvor der kan forekomme brændbart støv, lagerafsnit med brændbart støv eller selvantændelige stoffer, når oplaget er over 1.000 m³ i en bygning eller ligger i siloer (over 200 m³ i en bygning, over 600 m³ i det fri), og oplag over 1.000 m³ i det fri. Eksempler på steder med fare for støveksplosion er spånsiloer på savværker, møbelfabrikker og snedkerier samt visse træ- og halmfyringsanlæg. Bilaget er opdelt i produktionsafsnit, lagerafsnit i bygning, oplag i silo i det fri og lagerafsnit i det fri. Forskriften har afløst bekendtgørelse nr. 523/1978, 76/1981, 77/1981, 613/1982 og 614/1982 og de tekniske forskrifter af 1. februar 1990."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer 2020 2020-06-29 2020-06-30 2026-02-20 Valid 1070"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "de tekniske forskrifter indeholder bestemmelser om både forebyggende og afhjælpende sikkerhedsforanstaltninger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Denne bekendtgørelse gælder for produktionsafsnit større end 150 m 2 i bygning, hvor der kan forekomme brændbart støv"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "2) Lagerafsnit med oplag af faste brændbare stoffer, som kan selvantænde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "1) i en bygning, dog ikke en silo, hvor oplaget er større end 1.000 m 3 , 2) i en eller flere siloer med et samlet rumindhold større end 200 m 3 , der er placeret i en bygning eller 3) i en eller flere siloer med et samlet rumindhold større end 600 m 3 , der er placeret i det fri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Denne bekendtgørelse gælder endvidere for lagerafsnit med oplag større end 1.000 m 3 i det fri af brændbare faste stoffer"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Spånsiloer (savværker, møbelfabrikker, snedkerier)"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Visse typer træ- og halmfyringsanlæg (træflisanlæg, kraftværker, forbrændingsanlæg)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "3 Lagerafsnit i bygning 3.1 Generelle bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "4 Lagerafsnit med oplag i silo i det fri 4.1 Generelle bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "1) Bekendtgørelse nr. 523 af 17. oktober 1978 om træbearbejdning og træoplag. 2) Bekendtgørelse nr. 76 af 23. februar 1981 om plast. 3) Bekendtgørelse nr. 77 af 23. februar 1981 om korn- og foderstofvirksomheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "4) Bekendtgørelse nr. 613 af 3. december 1982 om visse brandfarlige virksomheder og oplag."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Lagerafsnit, jf. stk. 2, er kun omfattet af bekendtgørelsen, hvis oplaget er placeret 1) i en bygning, dog ikke en silo, hvor oplaget er større end 1.000 m 3"
+    }
+   ]
+  },
+  {
+   "id": "tf-braendbare-faste-stoffer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/1070/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer 2020 2020-06-29 2020-06-30 2026-02-20 Valid 1070"
+    }
+   ]
+  },
+  {
+   "id": "tf-braendbare-faste-stoffer",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2020/1070/pdf",
+   "lovtidende": "BEK nr. 1070 af 29/06/2020 (i kraft 1/7/2020)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer 2020 2020-06-29 2020-06-30 2026-02-20 Valid 1070"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "2026-02-20 Valid 1070 Lovtidende A 2020-06-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2020."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlig-virksomhed-og-oplag",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "teknisk forskrift",
+     "bindende": "bindende",
+     "note": "HISTORISK: samlede tekniske forskrifter af 1/2/1990 for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel samt visse brandfarlige virksomheder og oplag. Ophævet fra 1. juli 2020 ved BEK 1070/2020 om tekniske forskrifter for brændbare faste stoffer. Efter bekendtgørelsens § 11 gælder de nye regler dog som hovedregel ikke for eksisterende produktions- og lagerafsnit, der er indrettet og benyttes efter de hidtil gældende bestemmelser, medmindre der sker væsentlige ændringer."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel Visse brandfarlige virksomheder og oplag 1990 1990-02-01"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2020."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "ikke anvendelse på eksisterende produktionsafsnit og lagerafsnit, som er placeret, indrettet og benyttes i henhold til de hidtil gældende bestemmelser, jf. dog stk. 2."
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Eksisterende produktionsafsnit og lagerafsnit, som er placeret, indrettet og benyttes i henhold til de hidtil gældende bestemmelser, er kun omfattet af denne bekendtgørelse for så vidt angår ændringer af produktionsafsnit og lagerafsnit, der er væsentlige"
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlig-virksomhed-og-oplag",
+   "felt": "identifikatorer",
+   "andet": "Tekniske forskrifter af 1. februar 1990 for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag (forkortet TF-visse). Knyttet til bl.a. BEK nr. 613 af 3/12/1982 om visse brandfarlige virksomheder og oplag og BEK nr. 614 af 3/12/1982 (mel).",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel Visse brandfarlige virksomheder og oplag 1990 1990-02-01"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+     "citat": "2026-02-20 Historic 60227"
+    },
+    {
+     "url": "https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx",
+     "citat": "ofte benævnt ”TF-visse”"
+    },
+    {
+     "url": "https://brs.dk/link/41e6d19a23b5437ca8a093ff12f6064f.aspx",
+     "citat": "Bekendtgørelse nr. 614 af 3. december 1982 om brandværnsforanstaltninger ved fremstilling og oplagring af mel. Bekendtgørelse nr. 613 af 3. december 1982 om visse brandfarlige virksomheder og oplag."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlig-virksomhed-og-oplag",
+   "felt": "licens",
+   "tekst": "Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel Visse brandfarlige virksomheder og oplag 1990 1990-02-01"
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlig-virksomhed-og-oplag",
+   "felt": "opdatering",
+   "frekvens": "ingen (ophævet)",
+   "versionshistorik": "TF-visse af 1/2/1990 (knyttet til bl.a. BEK 613/1982) er ophævet/afløst ved BEK nr. 1070 af 29/06/2020 om tekniske forskrifter for brændbare faste stoffer, hvis § 10, stk. 2, nr. 4, ophæver BEK 613/1982.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "4) Bekendtgørelse nr. 613 af 3. december 1982 om visse brandfarlige virksomheder og oplag."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2020."
+    }
+   ]
+  },
+  {
+   "id": "vejl-habitatvejledning",
+   "felt": "hjemmel",
+   "tekst": "Ikke relevant: vejledning uden selvstændig hjemmel. Den beskriver og forklarer BEK nr. 1595 af 06/12/2018 (habitatbekendtgørelsen i den daværende version) og er ikke bindende, men et fortolkningsbidrag.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Vejledningens primære formål er at understøtte en ensartet og korrekt anvendelse af bekendtgørelse nr. 1595 af 6. december 2018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Vejledningen er ikke bindende, men er et bidrag til fortolkningen af habitatbekendtgørelsen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-habitatvejledning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Vejledningen er ikke bindende, men er et bidrag til fortolkningen af habitatbekendtgørelsen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-habitatvejledning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/218512",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/218512",
+     "citat": "VEJ nr 9925 af 11/11/2020 (Gældende) Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Navnet på noden bek-co2-kvoter er misvisende: BEK nr. 1453 af 01/12/2025 er en ny hovedbekendtgørelse, der ophævede BEK nr. 1386 af 02/12/2024. BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver gælder til 1/1/2027, hvor BEK nr. 1439 af 08/12/2026 afløser den. Mængdegrænserne for lagerafsnit i forskriften om brændbare faste stoffer er skrevet sammen med de lagerafsnit, de gælder for."
+}

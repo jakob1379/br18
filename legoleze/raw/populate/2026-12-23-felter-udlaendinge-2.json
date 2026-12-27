@@ -1,0 +1,404 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Flygtningenævnet stadfæster derfor Udlændingestyrelsens afgørelse. Syri/2026/41/reta"
+    }
+   ],
+   "andet": "Resuméer af nævnets afgørelser på fln.dk mærkes med en kode, fx Syri/2026/41/reta."
+  },
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Bekendtgørelse af udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 53. Flygtningenævnet består af en formand og næstformænd (formandskabet) og andre medlemmer. Flygtningenævnets medlemmer er uafhængige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 53 a. For Flygtningenævnet kan indbringes klager over afgørelser, som Udlændingestyrelsen har truffet om følgende spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 8. Nævnets afgørelser er endelige."
+    }
+   ],
+   "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 53: nævnets sammensætning og uafhængighed; § 53 a: klager over Udlændingestyrelsens afgørelser kan indbringes for Flygtningenævnet; § 56, stk. 8: nævnets afgørelser er endelige."
+  },
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 8. Nævnets afgørelser er endelige."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Sekretariatet opdaterer løbende Flygtningenævnets hjemmeside www.fln.dk med blandt andet resuméer af nævnets afgørelser, nævnets baggrundsmateriale"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Formandskabet afgiver en årlig beretning om Flygtningenævnets virksomhed. Beretningen offentliggøres."
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse i klagesag",
+     "bindende": "bindende"
+    },
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "baggrundsmateriale",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årlig beretning",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Bekendtgørelse af udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 52 a. Udlændingenævnet består af 1 formand og næstformænd (formandskabet) og andre medlemmer. Udlændingenævnets medlemmer er uafhængige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 46 a. Udlændingestyrelsens, Hjemrejsestyrelsens og Styrelsen for International Rekruttering og Integrations afgørelser efter denne lov kan påklages til Udlændingenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 8. Udlændingenævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ],
+   "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 52 a: nævnets sammensætning og uafhængighed; § 46 a: klager til Udlændingenævnet; § 52 a, stk. 8: nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 8. Udlændingenævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Sekretariatet opdaterer løbende Udlændingenævnets hjemmeside www.udln.dk med blandt andet udvalgte resuméer af nævnets afgørelser, oversigter over praksis"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Formandskabet afgiver en årlig beretning om Udlændingenævnets virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Sekretariatet udarbejder et beslutningsreferat fra møderne, der efter deltagernes godkendelse sendes til Udlændingenævnets medlemmer og offentliggøres på Udlændingenævnets hjemmeside."
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse i klagesag",
+     "bindende": "bindende"
+    },
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "oversigt over praksis",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årlig beretning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "beslutningsreferat fra koordinationsudvalget",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-praksis",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/praksis/",
+     "citat": "Flygtningenævnet stadfæster derfor Udlændingestyrelsens afgørelse. Syri/2026/41/reta"
+    }
+   ],
+   "andet": "Resuméer mærkes med en kode, fx Syri/2026/41/reta."
+  },
+  {
+   "id": "kilde-fln-praksis",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Bekendtgørelse om forretningsorden for Flygtningenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "§ 26. Sekretariatet opdaterer løbende Flygtningenævnets hjemmeside www.fln.dk med blandt andet resuméer af nævnets afgørelser"
+    }
+   ],
+   "tekst": "BEK nr. 557 af 29/05/2017 (forretningsorden for Flygtningenævnet) § 26: sekretariatet opdaterer løbende www.fln.dk med bl.a. resuméer af nævnets afgørelser."
+  },
+  {
+   "id": "kilde-fln-praksis",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Sekretariatet opdaterer løbende Flygtningenævnets hjemmeside www.fln.dk med blandt andet resuméer af nævnets afgørelser"
+    }
+   ],
+   "liste": [
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "kilde-udln-praksis",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Bekendtgørelse om forretningsorden for Udlændingenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "§ 30. Sekretariatet opdaterer løbende Udlændingenævnets hjemmeside www.udln.dk med blandt andet udvalgte resuméer af nævnets afgørelser, oversigter over praksis"
+    }
+   ],
+   "tekst": "BEK nr. 248 af 05/02/2026 (forretningsorden for Udlændingenævnet) § 30: sekretariatet opdaterer løbende www.udln.dk med bl.a. udvalgte resuméer af nævnets afgørelser og oversigter over praksis."
+  },
+  {
+   "id": "kilde-udln-praksis",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Hjemmesiden bliver løbende opdateret med resuméer af udvalgte afgørelser, der belyser nævnets praksis."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "med blandt andet udvalgte resuméer af nævnets afgørelser, oversigter over praksis"
+    }
+   ],
+   "liste": [
+    {
+     "type": "resumé af udvalgt afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "oversigt over praksis",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "sty-hjemrejsestyrelsen",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Bekendtgørelse af lov om hjemrejse for udlændinge uden lovligt ophold"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Stk. 2. Hjemrejsestyrelsen foretager kontrol med, om en udlænding er udrejst."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "§ 22. Hjemrejsestyrelsens afgørelser efter denne lov kan påklages til Udlændingenævnet, jf. dog stk. 3, stk. 4, 2. pkt., stk. 7 og stk. 8."
+    }
+   ],
+   "tekst": "Hjemrejseloven (LBK nr. 1014 af 27/08/2024) § 1, stk. 2: Hjemrejsestyrelsen kontrollerer, om en udlænding er udrejst; § 22, stk. 1: styrelsens afgørelser kan påklages til Udlændingenævnet (med undtagelser)."
+  },
+  {
+   "id": "sty-hjemrejsestyrelsen",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://hjemst.dk/om-os/",
+     "citat": "Det er Hjemrejsestyrelsen, der har ansvaret for træffe disse afgørelser."
+    },
+    {
+     "url": "https://hjemst.dk/publikationer/",
+     "citat": "Her kan du finde vores årsrapporter samt mål- og resultatplaner."
+    },
+    {
+     "url": "https://hjemst.dk/publikationer/",
+     "citat": "Repatrieringsteamet i Hjemrejsestyrelsen udgiver 3-4 årligt et dedikeret nyhedsbrev til kommunerne og KL"
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "nyhedsbrev til kommunerne",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "sty-siri",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Bekendtgørelse af udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "og §§ 9 i-9 n og 9 p, afgørelser vedrørende forlængelse, bortfald og inddragelse af opholdstilladelser meddelt efter §§ 9 a, 9 i-9 n og 9 p"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 33 b, stk. 1, nr. 4, i forbindelse med sådanne sager træffes af Styrelsen for International Rekruttering og Integration."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 46 a. Udlændingestyrelsens, Hjemrejsestyrelsens og Styrelsen for International Rekruttering og Integrations afgørelser efter denne lov kan påklages til Udlændingenævnet"
+    }
+   ],
+   "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 46, stk. 2: bl.a. afgørelser efter § 9 a og §§ 9 i-9 n og 9 p træffes af Styrelsen for International Rekruttering og Integration; § 46 a: klage til Udlændingenævnet."
+  },
+  {
+   "id": "sty-siri",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "i forbindelse med sådanne sager træffes af Styrelsen for International Rekruttering og Integration."
+    },
+    {
+     "url": "https://siri.dk/publikationer/",
+     "citat": "Her kan du finde vores årsrapport, mål- og resultatplan, kontrolresultater og lignende statistikker, analyser og evalueringer."
+    },
+    {
+     "url": "https://siri.dk/",
+     "citat": "Find lovgivning, vejledning og inspiration til implementering af reglerne om arbejdspligt i integrations- og beskæftigelsesindsatsen."
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning om integrations- og beskæftigelsesindsatsen",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistik, analyse og evaluering",
+     "bindende": "ukendt"
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Bekendtgørelse af udlændingeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 46. Afgørelser efter denne lov træffes med de undtagelser, der fremgår af stk. 2-5 og 11"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§§ 46 a-49, §§ 50-50 b, § 51, stk. 2, 2. pkt., § 56 a, stk. 1-5, § 58 i og § 58 j, jf. § 58 d, stk. 1, 2. pkt., af Udlændingestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 46 a. Udlændingestyrelsens, Hjemrejsestyrelsens og Styrelsen for International Rekruttering og Integrations afgørelser efter denne lov kan påklages til Udlændingenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 53 a. For Flygtningenævnet kan indbringes klager over afgørelser, som Udlændingestyrelsen har truffet"
+    }
+   ],
+   "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 46, stk. 1: afgørelser efter loven træffes med de nævnte undtagelser af Udlændingestyrelsen; klage til Udlændingenævnet (§ 46 a) eller Flygtningenævnet (§ 53 a)."
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "dokumenttyper",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 58 j, jf. § 58 d, stk. 1, 2. pkt., af Udlændingestyrelsen."
+    },
+    {
+     "url": "https://us.dk/publikationer/",
+     "citat": "This thematic report examines the Iranian authorities’ treatment of Iranian nationals returning from abroad."
+    },
+    {
+     "url": "https://us.dk/tal-og-statistik/",
+     "citat": "Publikationen \"Tal og fakta på udlændingeområdet\" udkommer en gang årligt."
+    }
+   ],
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tematisk landerapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistikpublikation (Tal og fakta)",
+     "bindende": "ukendt"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch utilgængelig (turens kvote var brugt). udln.dk-praksislisten hentes via /umbraco/api/DynamicListSearchApi/search (POST), som sidernes eget script bruger."
+}

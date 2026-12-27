@@ -1,0 +1,791 @@
+[
+ {
+  "id": "a18-2607",
+  "hvor": "org-pandektes.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2608",
+  "hvor": "org-pandektes.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. HTML og PDF udeladt: ikke vist, indholdet ligger bag login.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2611",
+  "hvor": "org-pandektes.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kilden er virksomhedens egen produktside.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1330",
+  "hvor": "org-professionshoejskolerne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens side viser ingen adgang til dokumenter. Professionshøjskolernes fælles videndatabase (www.ucviden.dk) afviste hentning, så adgangsformerne kunne ikke aflæses.",
+  "grunde": [
+   "Intet belæg for adgangsformerne; styrelsens side viser ingen, og videndatabasen kunne ikke hentes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1331",
+  "hvor": "org-professionshoejskolerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen har intet eget nummer på styrelsens side; videndatabasen afviste hentning.",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for professionshøjskolerne som gruppe.",
+  "grunde": [
+   "Intet belæg om numre for professionshøjskolerne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1333",
+  "hvor": "org-professionshoejskolerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen oplysning på styrelsens side; videndatabasen afviste hentning.",
+  "mangler": "Ord om, hvor ofte professionshøjskolernes dokumenter opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2785",
+  "hvor": "org-raadet-for-sikker-trafik.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2786",
+  "hvor": "org-raadet-for-sikker-trafik.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2788",
+  "hvor": "org-raadet-for-sikker-trafik.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun årstal på de enkelte rapporter; 'følger løbende med' handler om trafiksikkerheden, ikke om kilden.",
+  "mangler": "Ord om, hvor ofte analyser og faktaark opdateres, eller hvilken periode oversigten dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/",
+    "citat": "Rådet for Sikker Trafik følger løbende med i udviklingen i trafiksikkerheden i Danmark."
+   }
+  ],
+  "grunde": [
+   "Citatets 'løbende' gælder udviklingen i trafiksikkerheden, ikke opdatering af kilden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2644",
+  "hvor": "org-regionale-tv2-virksomheder.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne; virksomhedernes egne sider er ikke gennemgået.",
+  "grunde": [
+   "Noden er en gruppe af otte virksomheder uden fælles websted. Citaterne viser adgangen på Slots- og Kulturstyrelsens side, ikke virksomhedernes egen; for grupper kan feltet ikke hæves."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2645",
+  "hvor": "org-regionale-tv2-virksomheder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen af otte virksomheder har intet fælles nummer på styrelsens side.",
+  "mangler": "CVR-, EAN- eller andet nummer for de regionale TV 2-virksomheder som gruppe.",
+  "grunde": [
+   "Intet belæg om numre for de regionale TV 2-virksomheder."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2647",
+  "hvor": "org-regionale-tv2-virksomheder.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne.",
+  "grunde": [
+   "Noden er en gruppe uden fælles websted. Citaterne viser en årlig indberetningspligt og styrelsens arkiv, ikke hvornår virksomhedernes egne kilder opdateres; for grupper kan feltet ikke hæves."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2200",
+  "hvor": "org-rigsarkivet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF, API og bulk udeladt: ikke vist på de åbnede sider.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2201",
+  "hvor": "org-rigsarkivet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2203",
+  "hvor": "org-rigsarkivet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen opdateringsoplysning på siderne. Siden om Arkivalieronline kunne ikke hentes, og siden blev derefter ikke brugt mere.",
+  "mangler": "Ord om, hvor ofte Rigsarkivets samlinger eller vejledninger opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0372",
+  "hvor": "org-statsanerkendte-museer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Nummerering af museernes arkæologiske beretninger, ikke CVR-numre.",
+  "grunde": [
+   "Noden er en gruppe uden eget websted. Citatet kræver, at beretninger angiver administrative numre, men viser hverken et nummer, en nummerserie eller eksempler for museerne."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0373",
+  "hvor": "org-statsanerkendte-museer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Vilkårene gælder styrelsens kort og register, hvor museernes dokumentation ligger; museernes egne sider kan have andre.",
+  "grunde": [
+   "Vilkårene gælder Slots- og Kulturstyrelsens kulturarvskort, ikke museerne som gruppe. Samme side siger, at data i Museernes Samlinger kræver kontrol af copyright; det forbehold mangler i værdien."
+  ],
+  "tredje_citat": "For at sikre at du har ret til at anvende billeder og data fra Museernes Samlinger, bør du derfor først kontrollere den angivne copyrightkreditering, der vises på hver genstands- og værkside.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0374",
+  "hvor": "org-statsanerkendte-museer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Versionshistorik ikke vist.",
+  "grunde": [
+   "Noden er en gruppe uden eget websted. Citaterne viser museernes pligt til at aflevere beretninger og opdatere styrelsens database, ikke hvornår museernes egne kilder opdateres."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2271",
+  "hvor": "org-team-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2272",
+  "hvor": "org-team-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2274",
+  "hvor": "org-team-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2640",
+  "hvor": "org-tv2-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2641",
+  "hvor": "org-tv2-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2642",
+  "hvor": "org-tv2-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1322",
+  "hvor": "org-universiteterne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Adgangsformer til de otte universiteters dokumenter som gruppe.",
+  "grunde": [
+   "Intet belæg om universiteternes adgangsformer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1323",
+  "hvor": "org-universiteterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for universiteterne som gruppe.",
+  "grunde": [
+   "Intet belæg om numre for universiteterne."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1325",
+  "hvor": "org-universiteterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Ord om, hvor ofte universiteternes dokumenter opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1549",
+  "hvor": "org-vive.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "PDF er ikke vist: siden nævner intet format, og den hentede publikations adresse og tekst siger ikke, at den er en PDF."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1550",
+  "hvor": "org-vive.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1552",
+  "hvor": "org-vive.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun datoer på enkelte udgivelser; 'hver uge' gælder nyhedsbrevet.",
+  "mangler": "Ord om, hvor ofte udgivelsesoversigten opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1601",
+  "hvor": "raad-aeldreraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Adgangsformer til de kommunale ældreråds dokumenter som gruppe.",
+  "grunde": [
+   "Intet belæg om ældrerådenes adgangsformer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1602",
+  "hvor": "raad-aeldreraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Et nummersystem eller CVR-nummer for ældrerådene.",
+  "grunde": [
+   "Intet belæg om numre for ældrerådene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1604",
+  "hvor": "raad-aeldreraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Ord om, hvor ofte ældrerådenes dokumenter opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1309",
+  "hvor": "raad-akkrediteringsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1310",
+  "hvor": "raad-akkrediteringsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Numrene er styrelsens, ikke rådets egne; det står i værdien.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1312",
+  "hvor": "raad-akkrediteringsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1631",
+  "hvor": "raad-aldersvenligt-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1632",
+  "hvor": "raad-aldersvenligt-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidens CVR- og EAN-numre er Ældreministeriets, ikke rådets.",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets papirer.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033"
+   }
+  ],
+  "grunde": [
+   "Numrene i citatet er Ældreministeriets, ikke rådets."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1634",
+  "hvor": "raad-aldersvenligt-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger kun, at den ikke opdateres under folketingsvalget; det er en forbigående pause, ikke en opdateringspraksis.",
+  "mangler": "En hyppighed eller en dækket periode for rådets side og papirer.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun en pause under folketingsvalget; intet om hyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0422",
+  "hvor": "raad-arbejdsmiljoeraadet.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Rådet er nedlagt; siden står som historisk hjemmeside.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0423",
+  "hvor": "raad-arbejdsmiljoeraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Beskriver den historiske hjemmeside efter nedlæggelsen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0424",
+  "hvor": "raad-arbejdsmiljoeraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken om-siden, privatlivspolitikken eller årsberetningen 2020 siger noget om genbrug.",
+  "mangler": "Sidens egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2087",
+  "hvor": "raad-cybersikkerhedsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side beskriver opgaver og medlemmer, men lister ingen dokumenter fra rådet.",
+  "mangler": "Rådets egne dokumenter eller en liste over dem (tekst eller PDF).",
+  "grunde": [
+   "Intet belæg om rådets adgangsformer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2088",
+  "hvor": "raad-cybersikkerhedsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidernes CVR- og EAN-numre er Styrelsen for Samfundssikkerheds.",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets dokumenter.",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+    "citat": "Styrelsen for Samfundssikkerhed Datavej 20 3460 Birkerød Tlf. +45 4516 1666 samsik@samsik.dk CVR: 41575727"
+   }
+  ],
+  "grunde": [
+   "CVR og EAN i citatet er Styrelsen for Samfundssikkerheds, ikke rådets."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2090",
+  "hvor": "raad-cybersikkerhedsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun funktionsperioder og medlemmer; intet om opdatering af en kilde.",
+  "mangler": "Ord om, hvor ofte rådet offentliggør eller opdaterer, eller hvilken periode materialet dækker.",
+  "grunde": [
+   "Intet belæg om opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1898",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1899",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen numre på siderne.",
+  "mangler": "CVR-, EAN- eller andet nummer for bestyrelsen eller en nummerering af dens materiale.",
+  "grunde": [
+   "Intet belæg om numre for bestyrelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1901",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2255",
+  "hvor": "raad-dansk-tegnsprogsraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. HTML udeladt: ingen liste over rådets dokumenter som tekst på siden.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2256",
+  "hvor": "raad-dansk-tegnsprogsraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken rådets side eller forretningsordenen har numre.",
+  "mangler": "CVR-, EAN- eller andet nummer for rådet eller en nummerering af dets dokumenter.",
+  "grunde": [
+   "Intet belæg om numre for rådet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2258",
+  "hvor": "raad-dansk-tegnsprogsraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bygger på forretningsordenen af 24. oktober 2022, som rådets side stadig henviser til; offentliggjorte referater er ikke set.",
+  "handling": "loeft"
+ }
+]

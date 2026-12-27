@@ -1,0 +1,87 @@
+[
+ {
+  "id": "n047",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-eksplosionsfarlige-omraader.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "identifikatorer.andet omskrevet efter Beredskabsstyrelsens vejledning; henvisningerne til api/pdf/128073 og manglende ELI er væk."
+ },
+ {
+  "id": "n049",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "Retsinformation viser BEK 1913/2015 som Valid under MSSB."
+ },
+ {
+  "id": "n178",
+  "udfald": "rettet",
+  "paastande": [
+   "kant std-en-13501|henviser_til|eu-reg-2016-364"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Standardens forhåndsvisning viser anneks A om forordning 2016/364; kanten vendt."
+ },
+ {
+  "id": "n179",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-risiko.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Indledningen til BEK 372/2016 nævner paragrafferne i begge love."
+ },
+ {
+  "id": "n079",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "2019/1372 er en INSPIRE-gennemførelsesafgørelse ifølge EUR-Lex."
+ },
+ {
+  "id": "n202",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "Dommen angik legetøjsstandarder og nævner ikke byggevareforordningen; kanten bør fjernes."
+ },
+ {
+  "id": "n207",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-planklagenaevnet.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "LOV 1658/2016 står selv som gældende. LBK 400/2024 under 'Konsolideret ved' er sommerhusloven."
+ },
+ {
+  "id": "n260",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-mfkn-afgoerelser.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Nævnenes Hus angiver portalen som https://mfkn.naevneneshus.dk/."
+ },
+ {
+  "id": "n306",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5,
+   6
+  ],
+  "begrundelse": "Brevet delegerer indsigelse, ikke tilsyn. Kanten fjernes; indholdet flyttes til delegationskanten."
+ }
+]

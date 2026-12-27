@@ -1,0 +1,94 @@
+{
+ "omraade": "audit18-runde3-afventer-01",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-det-forberedende-digital-sundhed-danmark",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "skabelon til fortegnelse over aktiver, passiver, rettigheder, pligter og ansatte, der overføres til Digital Sundhed Danmark",
+     "bindende": "ukendt",
+     "note": "BEK nr. 591 af 25/06/2026 § 7, stk. 2, og § 8, stk. 2"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+     "citat": "Det Forberedende Digital Sundhed Danmark sender den 1. september 2026 en skabelon til den fortegnelse, der er nævnt i stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+     "citat": "Sundhedsdatastyrelsen, sundhed.dk og MedCom skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over institutionens aktiver, passiver, rettigheder, pligter og ansatte"
+    }
+   ]
+  },
+  {
+   "id": "org-energinet",
+   "felt": "opdatering",
+   "frekvens": "Den langsigtede udviklingsplan udarbejdes hvert andet år (BEK nr. 895 af 09/10/2026 § 13, stk. 5). For datasæt på Energi Data Service står opdateringsfrekvensen på det enkelte datasæts side.",
+   "versionshistorik": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås på energinet.dk (BEK nr. 895 af 09/10/2026 § 62, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Den langsigtede udviklingsplan skal udarbejdes hvert andet år og første gang i 2022."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Energinet skal udarbejde en langsigtet udviklingsplan, som skal give et samlet overblik over den planlagte netudbygning på kort sigt"
+    },
+    {
+     "url": "https://energidataservice.dk/guides/api-guides",
+     "citat": "Update frequency details are listed on the dataset pages."
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is developed and run by Energinet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafikstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Trafik- og Byggestyrelsen",
+   "periode": "juli 2015–december 2016",
+   "belaeg": [
+    {
+     "url": "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+     "citat": "10. juli 2015 Torben Arent Med den nye regering er der sket ændringer i ministeriernes opgaver, og det får bl.a. konsekvens for Trafikstyrelsen. Trafikstyrelsen har ændret navn til Trafik- og Byggestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+     "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1492",
+     "citat": "2016 2016-12-02 2016-12-07 2023-04-29 Valid 1492 Lovtidende A 2016-12-07 Nej Carsten Falk Hansen Lars Colding Laustrup Trafik- og Byggestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+     "citat": "Carsten Falk Hansen Stefan Søsted Trafik-, Bygge- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+     "citat": "Bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr 2016 2016-12-15"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1635",
+     "citat": "I bekendtgørelse nr. 1244 af 10. november 2015 om Trafik- og Byggestyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik- og Byggestyrelsens forskrifter foretages følgende ændringer: 1. Bekendtgørelsens titel affattes således: Bekendtgørelse om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14",
+     "citat": "CVR number 27186386 has been given a new registered name as of 14 December 2016. The company is now called Trafik-, Bygge- og Boligstyrelsen and was previously registered as Trafik- og Byggestyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

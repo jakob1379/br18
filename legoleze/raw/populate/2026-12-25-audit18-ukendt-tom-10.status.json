@@ -1,0 +1,547 @@
+[
+ {
+  "id": "a18-1464",
+  "hvor": "fond-impact-fund-denmark.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun de to typer i publikationsoversigtens filter; compliance-dokumenter (politikker, vedtægter) er ikke taget med."
+ },
+ {
+  "id": "a18-1465",
+  "hvor": "fond-impact-fund-denmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2025 er åbnet."
+ },
+ {
+  "id": "a18-1466",
+  "hvor": "fond-impact-fund-denmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1468",
+  "hvor": "fond-impact-fund-denmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1959",
+  "hvor": "sty-statens-administration.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2025 er åbnet."
+ },
+ {
+  "id": "a18-1960",
+  "hvor": "sty-statens-administration.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1962",
+  "hvor": "sty-statens-administration.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1963",
+  "hvor": "sty-statens-it.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-filen for årsrapport 2024 er åbnet; filen for 2025 gav ingen tekst."
+ },
+ {
+  "id": "a18-1964",
+  "hvor": "sty-statens-it.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1966",
+  "hvor": "sty-statens-it.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0919",
+  "hvor": "sty-statsadvokaterne.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Værdien bygger på tematilsynene; statsadvokaternes egne afgørelser er ikke set offentliggjort. PDF-filen om psykisk vold er åbnet."
+ },
+ {
+  "id": "a18-0920",
+  "hvor": "sty-statsadvokaterne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Sidens EAN og CVR står i Rigsadvokatens adresseblok; ingen numre er vist for statsadvokaterne.",
+  "belaeg": [
+   {
+    "url": "https://anklagemyndigheden.dk/kontakt/",
+    "citat": "Anklagemyndigheden Rigsadvokaten Frederiksholms Kanal 16, 1220 København K Telefon: 72 68 90 00 EAN: 5798000081826 CVR: 17 14 36 11"
+   }
+  ],
+  "mangler": "Statsadvokaternes egne numre eller nummersystem",
+  "soegt": [
+   "https://anklagemyndigheden.dk/om-os/",
+   "https://anklagemyndigheden.dk/kontakt/",
+   "https://anklagemyndigheden.dk/om-os/vores-opgaver-tilsyn-med-politiet/opsamling-paa-tematilsyn/"
+  ]
+ },
+ {
+  "id": "a18-0922",
+  "hvor": "sty-statsadvokaterne.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Frekvensen gælder kun opsamlingerne på tematilsyn. Ingen versionshistorik set."
+ },
+ {
+  "id": "a18-1357",
+  "hvor": "sty-studievalg-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1358",
+  "hvor": "sty-studievalg-danmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1360",
+  "hvor": "sty-studievalg-danmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0689",
+  "hvor": "sty-sundhedsstyrelsen.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "soegt": [
+   "https://www.sst.dk/",
+   "https://virk.dk/myndigheder/stat/SST/om"
+  ]
+ },
+ {
+  "id": "a18-0690",
+  "hvor": "sty-sundhedsstyrelsen.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "soegt": [
+   "https://www.sst.dk/",
+   "https://virk.dk/myndigheder/stat/SST/om"
+  ]
+ },
+ {
+  "id": "a18-0692",
+  "hvor": "sty-sundhedsstyrelsen.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "sst.dk svarede HTTP 429, og siden blev derfor ikke prøvet igen, heller ikke på et andet domæne. Virks myndighedsside viser ingen numre eller oplysninger om udgivelser.",
+  "soegt": [
+   "https://www.sst.dk/",
+   "https://virk.dk/myndigheder/stat/SST/om"
+  ]
+ },
+ {
+  "id": "a18-1626",
+  "hvor": "tilsyn-aeldretilsynet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Tilbagemeldingerne lægges på plejeoversigten, men formatet fremgår ikke, og oversigtens adresse er ikke fundet.",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "citat": "Ældretilsynet lægger tilbagemeldingen på plejeoversigten."
+   }
+  ],
+  "mangler": "Formatet (HTML, PDF eller API) for tilsynets tilbagemeldinger",
+  "soegt": [
+   "https://aeldretilsyn.dk/om-aeldretilsynet/",
+   "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+   "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/viden-og-dokumentation/",
+   "https://www.retsinformation.dk/eli/lta/2024/1653"
+  ]
+ },
+ {
+  "id": "a18-1627",
+  "hvor": "tilsyn-aeldretilsynet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kontaktsiden giver kun adresser, telefoner og mail for de tre tilsyn.",
+  "mangler": "Numre eller nummersystem for Ældretilsynet",
+  "soegt": [
+   "https://aeldretilsyn.dk/om-aeldretilsynet/",
+   "https://aeldretilsyn.dk/kontakt-os/",
+   "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/"
+  ]
+ },
+ {
+  "id": "a18-1629",
+  "hvor": "tilsyn-aeldretilsynet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Intet om, hvor ofte tilbagemeldinger eller andet offentliggøres.",
+  "belaeg": [
+   {
+    "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "citat": "Ældretilsynet lægger tilbagemeldingen på plejeoversigten."
+   }
+  ],
+  "mangler": "Opdateringsfrekvens eller periode for offentliggjorte dokumenter",
+  "soegt": [
+   "https://aeldretilsyn.dk/om-aeldretilsynet/",
+   "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+   "https://www.retsinformation.dk/eli/lta/2024/1653"
+  ]
+ },
+ {
+  "id": "a18-1107",
+  "hvor": "tilsyn-biskopperne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Adgangsformen til biskoppernes dokumenter",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-1108",
+  "hvor": "tilsyn-biskopperne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for biskopperne",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-1110",
+  "hvor": "tilsyn-biskopperne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Opdateringsfrekvens for offentliggjorte dokumenter fra biskopperne",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-1393",
+  "hvor": "tilsyn-efterretningstjenesterne.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-filen med PET-redegørelsen for 2025 er åbnet."
+ },
+ {
+  "id": "a18-1394",
+  "hvor": "tilsyn-efterretningstjenesterne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1396",
+  "hvor": "tilsyn-efterretningstjenesterne.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1117",
+  "hvor": "tilsyn-provstiudvalgene.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Protokollen skal offentliggøres, men hverken bekendtgørelsen eller ministeriets side siger i hvilket format.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/435",
+    "citat": "Provstiudvalgets beslutningsprotokol samt eventuelt bilagsmateriale skal med de begrænsninger, der følger af regler om tavshedspligt, offentliggøres."
+   }
+  ],
+  "mangler": "Formatet for provstiudvalgenes offentliggjorte protokoller",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+   "https://www.retsinformation.dk/eli/lta/2023/435"
+  ]
+ },
+ {
+  "id": "a18-1118",
+  "hvor": "tilsyn-provstiudvalgene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen numre for udvalgene; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for provstiudvalgene",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+   "https://www.retsinformation.dk/eli/lta/2023/435"
+  ]
+ },
+ {
+  "id": "a18-1120",
+  "hvor": "tilsyn-provstiudvalgene.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen kræver offentliggørelse, men nævner ingen frist eller hyppighed.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/435",
+    "citat": "Provstiudvalgets beslutningsprotokol samt eventuelt bilagsmateriale skal med de begrænsninger, der følger af regler om tavshedspligt, offentliggøres."
+   }
+  ],
+  "mangler": "Hvor ofte protokollerne offentliggøres",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+   "https://www.retsinformation.dk/eli/lta/2023/435"
+  ]
+ },
+ {
+  "id": "a18-1111",
+  "hvor": "tilsyn-stiftsoevrighederne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Adgangsformen til stiftsøvrighedernes dokumenter",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/stiftsoevrigheden",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-1112",
+  "hvor": "tilsyn-stiftsoevrighederne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Numre eller nummersystem for stiftsøvrighederne",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/stiftsoevrigheden",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-1114",
+  "hvor": "tilsyn-stiftsoevrighederne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets side beskriver opgaverne, ikke offentliggørelse eller numre; EAN-nummeret på siden er ministeriets.",
+  "mangler": "Opdateringsfrekvens for offentliggjorte dokumenter fra stiftsøvrighederne",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/stiftsoevrigheden",
+   "WebSearch: stiftsøvrigheden afgørelser offentliggøres stift hjemmeside biskoppen afgørelser arkiv journalnummer"
+  ]
+ },
+ {
+  "id": "a18-2701",
+  "hvor": "vejl-fredningsbestemmelser-2004.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen nævner den lov, den handler om, men ingen bestemmelse, den er udstedt efter.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+    "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004"
+   }
+  ],
+  "mangler": "Bestemmelsen, vejledningen er udstedt efter",
+  "soegt": [
+   "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+   "https://sgavmst.dk/"
+  ]
+ },
+ {
+  "id": "a18-2702",
+  "hvor": "vejl-fredningsbestemmelser-2004.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken PDF-filen, styrelsens forside eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+   "https://sgavmst.dk/",
+   "https://sgavmst.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2703",
+  "hvor": "vejl-fredningsbestemmelser-2004.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen frekvens nævnt. Tallet 5 i citatet er et sidetal i PDF-teksten."
+ },
+ {
+  "id": "a18-2140",
+  "hvor": "vejl-klager-over-mobning.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden har intet nummer, og der er ikke fundet en udgave med VEJ-nummer.",
+  "mangler": "Nummer eller anden identifikator for vejledningen",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "https://www.retsinformation.dk/eli/lta/2025/644",
+   "WebSearch: \"Vejledning om håndtering af klager over mobning eller lignende\" retsinformation VEJ"
+  ]
+ },
+ {
+  "id": "a18-2141",
+  "hvor": "vejl-klager-over-mobning.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken vejledningssiden eller cookiesiden har vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/cookies/"
+  ]
+ },
+ {
+  "id": "a18-2142",
+  "hvor": "vejl-klager-over-mobning.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser hverken dato eller oplysning om opdatering.",
+  "mangler": "Opdateringsfrekvens eller dato for vejledningen",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "WebSearch: \"Vejledning om håndtering af klager over mobning eller lignende\" retsinformation VEJ"
+  ]
+ },
+ {
+  "id": "a18-2479",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "belaeg": [
+   {
+    "url": "https://bmguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://bmguidelines.dkpto.dk/aa/ansoegningstyper.aspx"
+  ]
+ },
+ {
+  "id": "a18-2480",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://bmguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx",
+   "https://bmguidelines.dkpto.dk/aa/ansoegningstyper.aspx"
+  ]
+ },
+ {
+  "id": "a18-2481",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://www.dkpto.dk/om-os.aspx"
+  ]
+ },
+ {
+  "id": "a18-2486",
+  "hvor": "vejl-pvs-guidelines-design.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "belaeg": [
+   {
+    "url": "https://deguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://deguidelines.dkpto.dk/aa/aaa/designregistreringens-udslettelse.aspx"
+  ]
+ },
+ {
+  "id": "a18-2488",
+  "hvor": "vejl-pvs-guidelines-design.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://deguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx",
+   "https://deguidelines.dkpto.dk/aa/aaa/designregistreringens-udslettelse.aspx"
+  ]
+ },
+ {
+  "id": "a18-2489",
+  "hvor": "vejl-pvs-guidelines-design.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://www.dkpto.dk/om-os.aspx"
+  ]
+ },
+ {
+  "id": "a18-2476",
+  "hvor": "vejl-pvs-guidelines-patenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "belaeg": [
+   {
+    "url": "https://paguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://paguidelines.dkpto.dk/aa/betingelser-for-patenterbarhed/nyhed.aspx"
+  ]
+ },
+ {
+  "id": "a18-2477",
+  "hvor": "vejl-pvs-guidelines-patenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://paguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx",
+   "https://paguidelines.dkpto.dk/aa/betingelser-for-patenterbarhed/nyhed.aspx"
+  ]
+ },
+ {
+  "id": "a18-2478",
+  "hvor": "vejl-pvs-guidelines-patenter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://www.dkpto.dk/om-os.aspx"
+  ]
+ },
+ {
+  "id": "a18-2482",
+  "hvor": "vejl-pvs-guidelines-varemaerker.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger, hvilke regler artiklerne fortolker, men ikke, hvilken bestemmelse retningslinjerne udstedes efter.",
+  "belaeg": [
+   {
+    "url": "https://vmguidelines.dkpto.dk/",
+    "citat": "gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "mangler": "Bestemmelsen, retningslinjerne udstedes efter",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://vmguidelines.dkpto.dk/aa/aaa/ah/saerpraeg.aspx"
+  ]
+ },
+ {
+  "id": "a18-2484",
+  "hvor": "vejl-pvs-guidelines-varemaerker.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Artikellisten og en artikel viser ingen nummerering.",
+  "mangler": "Nummersystem for artiklerne",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://vmguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx",
+   "https://vmguidelines.dkpto.dk/aa/aaa/ah/saerpraeg.aspx"
+  ]
+ },
+ {
+  "id": "a18-2485",
+  "hvor": "vejl-pvs-guidelines-varemaerker.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår for genbrug på retningslinjernes sider; styrelsens om-os-adresse, som siden linker til, gav HTTP 404.",
+  "mangler": "Vilkår for genbrug",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://www.dkpto.dk/om-os.aspx"
+  ]
+ }
+]

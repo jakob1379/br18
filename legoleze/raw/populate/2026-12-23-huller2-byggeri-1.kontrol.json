@@ -1,0 +1,159 @@
+[
+ {
+  "hvor": "kant kilde-tris|henviser_til|bek-byggevarer-cpr2011",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/887",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/sep/nyt-lovforslag-laegger-op-til-at-udfase-byggeskadeforsikringen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/sep/nyt-lovforslag-laegger-op-til-at-udfase-byggeskadeforsikringen",
+    "status": "ok",
+    "andel": 0.64
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-bygningsreglementet-dk.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/historisk/version-18/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/historisk/version-18/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "hvor": "kilde-tbb.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-tbb.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-tbb.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kfe.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kfe.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kfe.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-pandektesbyg.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-pandektes.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-pandektes.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-pandektes.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-djoef.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-djoef.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-djoef.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-karnov-group|udsteder|kilde-tbb",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-djoef|udsteder|kilde-kfe",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-pandektes|udsteder|kilde-pandektesbyg",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-statsforvaltningen|udsteder|kilde-ast-tilsynsudtalelser",
+  "dom": "delvist",
+  "grund": "Belægget viser, at ast.dk gengiver Statsforvaltningens udtalelser; udsteder-relationen til kilden er ikke dokumenteret."
+ },
+ {
+  "hvor": "kant naevn-natur-og-miljoeklagenaevnet|udsteder|kilde-pkn-afgoerelser",
+  "dom": "delvist",
+  "grund": "Belægget viser, at NoMo-afgørelser findes på Planklagenævnets portal; udsteder-relationen til portalen er ikke dokumenteret."
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|naevn-planklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "dom": "delvist",
+  "grund": "Klage til MFKN bæres af § 78; 4-ugersfristen citeres fra § 59 a, ikke § 87 som påstanden nævner."
+ },
+ {
+  "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-elforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-kommunestyrelsesloven|hjemmel_for|sty-ankestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-byggeklageenheden|klageinstans|kommune-redningsberedskaber",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-ast-principmeddelelser.adgang",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: PDF er kun vist for en tilsynsudtalelse fra Statsforvaltningen, ikke for principmeddelelserne.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse org-statsforvaltningen.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-natur-og-miljoeklagenaevnet.adgang",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: PDF er vist, men intet citat viser afgørelserne eller listen over dem som HTML-tekst.",
+  "dom1": "baerer"
+ }
+]

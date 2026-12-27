@@ -1,0 +1,49 @@
+[
+ {
+  "id": "p018",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "DANAKs registerside viser området Certificering af personer."
+ },
+ {
+  "id": "p026",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Snæver sætning skrevet ud fra LBK 257/2026 § 1, stk. 4, og bilag 1, punkt 1.2.1 og 1.3.19."
+ },
+ {
+  "id": "p049",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "BEK 27/1994 og BEK 634/2025 står som gældende. Retsinformations XML for BEK 27/1994 har kun metadata."
+ },
+ {
+  "id": "p299",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4,
+   5
+  ],
+  "begrundelse": "BEK 634/2025 har nu node og kant; domæne og notesætning manglede."
+ },
+ {
+  "id": "p455",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-beredskabsstyrelsen.url"
+  ],
+  "forslag": [],
+  "begrundelse": "url rettet til brs.dk's om os-side, som forsiden linker til."
+ }
+]

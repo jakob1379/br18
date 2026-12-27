@@ -1,0 +1,112 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-certificering",
+   "type": "henviser_til",
+   "to": "std-ds-en-iso-iec-17024",
+   "beskrivelse": "§ 3: Akkreditering af certificeringsorganer efter bekendtgørelsen skal ske i henhold til DS/EN ISO/IEC 17024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024"
+    }
+   ]
+  },
+  {
+   "from": "kilde-fob-database",
+   "type": "henviser_til",
+   "to": "lov-byggeloven",
+   "beskrivelse": "Ombudsmandsudtalelser anvender byggeloven, fx FOU 2022-29 om byggelovens klageregler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2022/29",
+     "citat": "Efter ombudsmandens opfattelse ville det ikke være foreneligt med byggelovens klageregler at opstille en afskæringsregel, hvorefter der ikke kunne foreligge klageberettigelse"
+    }
+   ]
+  },
+  {
+   "from": "vejl-br18-vejledninger",
+   "type": "henviser_til",
+   "to": "lov-byggeloven",
+   "beskrivelse": "Vejledningen om byggeskadeforsikring angiver, at reglerne findes i byggelovens kapitel 4 A og i BEK nr. 1292 af 24/10/2007.",
+   "belaeg": [
+    {
+     "url": "https://bygningsreglementet.dk/media/mv2ek0od/vejledning-om-byggeskadeforsikring_.pdf",
+     "citat": "Reglerne findes i byggelovens kapitel 4 A og i bekendtgørelse nr. 1292 af 24. oktober 2007 om byggeskadeforsikring med senere ændringer."
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2010-31",
+   "beskrivelse": "Bekendtgørelsens fodnote: BR18 gennemfører dele af direktiv 2010/31/EU om bygningers energimæssige ydeevne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "dele af Europa- Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+    }
+   ]
+  },
+  {
+   "from": "bek-ladestandere",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2010-31",
+   "beskrivelse": "Gennemfører dele af direktiv 2018/844/EU om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018 om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggeskadeforsikring",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven, som hører under Børne-, Ældre- og Boligministeriet efter BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+     "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven, som hører under Børne-, Ældre- og Boligministeriet efter BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LOV nr. 1284 af 15/12/2026 er vedtaget (registry har L 77 som fremsat i lov-byggeloven): ophæver byggelovens kapitel 4 A fra 1/1/2027; ansøgninger før da følger gamle regler. Kanter om byggeskadeforsikring (bek, vejledning) skal efterses efter 1/1/2027. BEK 1228/2026 (BR18-ændring) og BEK 1255/2026 (certificering, ny titel) træder i kraft 1/1/2027. BEK 1320/2026 (midlertidige konstruktioner) og BEK 1164/2026 (gebyrer) er nye. BEK 10 og 11/2026 flytter byggevaretilsynet fra Sikkerhedsstyrelsen til Erhvervsstyrelsen (9/1/2026). Direktiv 2010/31 er ophævet 30/5/2026, men BR18 og ladestanderbekendtgørelsen henviser stadig til det. Overvej henviser_til i stedet for implementerer_EU for byggevarebekendtgørelserne mod 2019/1020. implementerer_EU mod 2024/1275 (bek-br18, lov-byggeloven) er faglig slutning uden belæg og bør overvejes fjernet. Nabokanten om § 23, stk. 3 (handicaporganisationer) er ikke efterprøvet og er udeladt af beskrivelsen."
+}

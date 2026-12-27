@@ -1,0 +1,346 @@
+[
+ {
+  "id": "a17-0032",
+  "hvor": "bek-arbejdets-udfoerelse.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0033",
+  "hvor": "bek-arbejdets-udfoerelse.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0034",
+  "hvor": "bek-arbejdets-udfoerelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2735",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-arbejdets-udfoerelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3315",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-arbejdets-udfoerelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0036",
+  "hvor": "bek-asbest.tidligere_navne[BEK nr. 744 af 18/06/2024 (ophævet)]",
+  "udfald": "holder",
+  "begrundelse": "Startmåneden 2024-06 er udstedelsesmåneden; ikrafttrædelsesdatoen for BEK 744 er ikke set."
+ },
+ {
+  "id": "a17-0037",
+  "hvor": "bek-asbest.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Hjemmelslisten var ufuldstændig og havde arbejdsnoter og henvisning til Lovguiden; nu hele indledningen. BEK 1328 gælder til 1/1/2027."
+ },
+ {
+  "id": "a17-0038",
+  "hvor": "bek-asbest.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0039",
+  "hvor": "bek-asbest.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2736",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-asbest",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde en forkortet hjemmelsliste med udeladelsestegn og en arbejdsnote.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2956",
+  "hvor": "kant bek-asbest|implementerer_EU|eu-dir-2009-148",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2957",
+  "hvor": "kant bek-asbest|implementerer_EU|eu-dir-2023-2668",
+  "udfald": "holder",
+  "begrundelse": "Parentesen om direktivets frist 21/12/2025 har intet citat (EUR-Lex gav tom side); ikrafttrædelsen 21/12/2025 er vist."
+ },
+ {
+  "id": "a17-3316",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-asbest",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0253",
+  "hvor": "bek-klagenaevn-sagsbehandlingslofter.tidligere_navne[BEK nr. 346 af 03/04/2025 om mål for sagsbehandlingstid i klagenævnene (tidligere version)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0254",
+  "hvor": "bek-klagenaevn-sagsbehandlingslofter.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Paragrafferne for Planklagenævnet og Energiklagenævnet manglede, og teksten havde en arbejdsnote."
+ },
+ {
+  "id": "a17-2857",
+  "hvor": "kant lov-mfkn-loven|hjemmel_for|bek-klagenaevn-sagsbehandlingslofter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3247",
+  "hvor": "kant min-erhverv|udsteder|bek-klagenaevn-sagsbehandlingslofter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0322",
+  "hvor": "bek-pkn-forretningsorden.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0324",
+  "hvor": "bek-pkn-forretningsorden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2894",
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-pkn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3248",
+  "hvor": "kant min-erhverv|udsteder|bek-pkn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0326",
+  "hvor": "bek-pkn-gebyr.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0327",
+  "hvor": "bek-pkn-gebyr.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0328",
+  "hvor": "bek-pkn-gebyr.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2895",
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-pkn-gebyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3249",
+  "hvor": "kant min-erhverv|udsteder|bek-pkn-gebyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0428",
+  "hvor": "bek-vandindvinding.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0429",
+  "hvor": "bek-vandindvinding.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0430",
+  "hvor": "bek-vandindvinding.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2931",
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-vandindvinding",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3267",
+  "hvor": "kant min-miljoe-og-ligestilling|udsteder|bek-vandindvinding",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1161",
+  "hvor": "kilde-lovtidende.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1162",
+  "hvor": "kilde-lovtidende.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1163",
+  "hvor": "kilde-lovtidende.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1164",
+  "hvor": "kilde-lovtidende.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ikke fundne genbrugsvilkår er fjernet."
+ },
+ {
+  "id": "a17-1165",
+  "hvor": "kilde-lovtidende.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Frekvensen står som alle hverdage. Lovtidende kundgør også lovbekendtgørelser, så 'ikke konsoliderede' var for bredt."
+ },
+ {
+  "id": "a17-2594",
+  "hvor": "kant kilde-lovtidende|henviser_til|kilde-retsinformation",
+  "udfald": "holder",
+  "begrundelse": "Lovtidendes egne PDF-filer nævner ikke Retsinformation; navnet står i bekendtgørelsen om Lovtidende i elektronisk form."
+ },
+ {
+  "id": "a17-1383",
+  "hvor": "lov-gasforsyningsloven.tidligere_navne[Lov om naturgasforsyning (naturgasforsyningsloven)]",
+  "udfald": "rettet",
+  "begrundelse": "Navneskiftet trådte i kraft 1/7/2021 (LOV 923, § 1, nr. 1), ikke ved LOV 1594/2022; arbejdsnoten om Lovguiden er fjernet.",
+  "haand": "periode"
+ },
+ {
+  "id": "a17-1384",
+  "hvor": "lov-gasforsyningsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1385",
+  "hvor": "lov-gasforsyningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1449",
+  "hvor": "lov-lovtidendeloven.tidligere_navne[Lov om udgivelsen af en Lovtidende og en Ministerialtidende]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1451",
+  "hvor": "lov-lovtidendeloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1452",
+  "hvor": "lov-lovtidendeloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2855",
+  "hvor": "kant lov-lovtidendeloven|hjemmel_for|kilde-lovtidende",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1507",
+  "hvor": "lov-planklagenaevnsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1508",
+  "hvor": "lov-planklagenaevnsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1510",
+  "hvor": "lov-planklagenaevnsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'ad hoc' har intet belæg; nu ændringsårene. LTA 2023/417 er en ændringslov. Arbejdsnoten om manglende lovbekendtgørelse er fjernet."
+ },
+ {
+  "id": "a17-2896",
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|naevn-planklagenaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1630",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.tidligere_navne[Uddannelses- og Forskningsministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1631",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1632",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Et lovforslag er ikke bindende; typen 'lovforslag/lov' er delt i to."
+ },
+ {
+  "id": "a17-1633",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om PDF, API og RSS er fjernet. Viderestillingen fra ufm.dk kunne ikke ses (ufm.dk afbrød forbindelsen)."
+ },
+ {
+  "id": "a17-1634",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljer uden citat: partibogstavet (M), at fudm.dk er brugt 'fra okt. 2026', og finanslovens § 19."
+ },
+ {
+  "id": "a17-1635",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoter og en vurdering af øvrigt webindhold uden belæg er fjernet."
+ },
+ {
+  "id": "a17-1636",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'løbende' og 'flere gange om måneden' har intet citat; nu sidens datoer. Seneste er 17/12, ikke 5/10."
+ },
+ {
+  "id": "a17-1637",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 5. Betegnelsen for Uddannelses- og Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Statsministeriets forestilling om udnævnelse af et nyt ministerium"
+   }
+  ]
+ },
+ {
+  "id": "a17-1689",
+  "hvor": "min-miljoe-og-ligestilling.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1690",
+  "hvor": "min-miljoe-og-ligestilling.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1691",
+  "hvor": "min-miljoe-og-ligestilling.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1692",
+  "hvor": "min-miljoe-og-ligestilling.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Feltet var tomt, selv om det var markeret verificeret."
+ },
+ {
+  "id": "a17-1693",
+  "hvor": "min-miljoe-og-ligestilling.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om øvrige webvilkår er fjernet."
+ },
+ {
+  "id": "a17-1985",
+  "hvor": "plan-vandforsyningsplan.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1986",
+  "hvor": "plan-vandforsyningsplan.adgang",
+  "udfald": "holder"
+ }
+]

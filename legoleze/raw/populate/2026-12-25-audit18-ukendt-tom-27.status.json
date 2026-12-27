@@ -1,0 +1,185 @@
+[
+ {
+  "id": "a18-0059",
+  "hvor": "bv-videncentret-selektiv-nedrivning.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Arbejdsbemærkningen erstattet. Mærkningen står på værdibyg.dk, ikke i selve PDF'en, som ikke har nogen ©- eller vilkårstekst, der blev fundet."
+ },
+ {
+  "id": "a18-0901",
+  "hvor": "eu-dir-2016-680.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Direktivets tekst viser adressaterne; bindingen følger af Kommissionens side om EU-retsakter."
+ },
+ {
+  "id": "a18-0085",
+  "hvor": "eu-echa.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien",
+  "soegt": [
+   "https://echa.europa.eu",
+   "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-chemicals-agency-echa_en",
+   "https://ted.europa.eu/en/notice/258326-2023/pdf",
+   "https://ted.europa.eu/en/notice/460319-2020/pdf"
+  ],
+  "begrundelse": "echa.europa.eu afviste hentningen. EU's profilside og to udbudsbekendtgørelser viser intet moms-, CVR- eller andet nummer."
+ },
+ {
+  "id": "a18-2397",
+  "hvor": "eu-reg-2008-765.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. EUR-Lex afviste hentningen; præamblen er citeret fra to uafhængige offentlige gengivelser (britiske legislation.gov.uk, byggeministeriet i Bremen)."
+ },
+ {
+  "id": "a18-0897",
+  "hvor": "eu-reg-2016-679.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0100",
+  "hvor": "fond-danak.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://danak.dk/",
+   "https://danak.dk/om-akkreditering",
+   "https://danak.dk/accessibility-info",
+   "https://danak.dk/mappe-3/kontaktinformation-1"
+  ],
+  "begrundelse": "Ingen vilkårstekst; kun publiceringssystemet Plones egen varemærketekst i sidefoden."
+ },
+ {
+  "id": "a18-0101",
+  "hvor": "fond-grundejernes-investeringsfond.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://gi.dk",
+   "https://gi.dk/om-gi/",
+   "https://gi.dk/om-gi/presse-og-kontakt/"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst for webstedet på de åbnede sider."
+ },
+ {
+  "id": "a18-0103",
+  "hvor": "fond-landsbyggefonden.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://lbf.dk/",
+   "https://lbf.dk/om-landsbyggefonden/om-vores-arbejdsplads",
+   "https://lbf.dk/footer/privatlivsvilkaar",
+   "https://lbf.dk/selvbetjening/regnskabsdatabasen"
+  ],
+  "begrundelse": "Ingen vilkårstekst på de sider, der kunne læses; siden om regnskabsdatabasen kunne ikke hentes."
+ },
+ {
+  "id": "a18-1228",
+  "hvor": "fond-loenmodtagernes-feriemidler.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Fondens eget CVR-, EAN- eller andet nummer.",
+  "soegt": [
+   "https://www.ld.dk/lonmodtagernes-feriemidler/om-lonmodtagernes-feriemidler/",
+   "https://www.ld.dk/kontakt/",
+   "https://www.ld.dk/om-ld-fonde/om-os/politikker/privatlivspolitik-for-medlemmer/",
+   "https://www.ld.dk/media/i3aj1xri/20762-ld-fonde-a-rsrapport-2025_final-ua.pdf",
+   "https://virk.dk/vejledning/loenmodtagernes-feriemidler/lfm-indberetning/lfm-behandling-af-personoplysninger-indberetning/"
+  ],
+  "begrundelse": "Kun den dataansvarlige LD Fondes CVR-nummer er vist; det er ikke fondens eget nummer.",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/loenmodtagernes-feriemidler/lfm-indberetning/lfm-behandling-af-personoplysninger-indberetning/",
+    "citat": "Dataansvarlig for Lønmodtagernes Feriemidler er LD Fonde, CVR-nr. 61552812."
+   }
+  ]
+ },
+ {
+  "id": "a18-0818",
+  "hvor": "fond-loenmodtagernes-garantifond.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0860",
+  "hvor": "kilde-abtm-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.abtm.dk/afgorelser",
+   "https://www.abtm.dk/om-os",
+   "https://www.abtm.dk/privatlivspolitik-cookies/"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst."
+ },
+ {
+  "id": "a18-1255",
+  "hvor": "kilde-adoptionsnaevnets-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+   "https://www.ast.dk/om-ankestyrelsen",
+   "https://www.ast.dk/cookies"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst; en søgning på ast.dk gav heller ingen."
+ },
+ {
+  "id": "a18-1095",
+  "hvor": "kilde-advokatnaevnet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.xn--advokatnvnet-edb.dk/afgorelser/",
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/persondata/",
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst."
+ },
+ {
+  "id": "a18-1013",
+  "hvor": "kilde-apv-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://apv.naevneneshus.dk/",
+   "søgning: naevneneshus.dk ophavsret genbrug vilkår for brug af afgørelser Ankenævnet for Patenter og Varemærker"
+  ],
+  "begrundelse": "Portalens forside viser kun ordet Afgørelsesportal; søgningen fandt ingen vilkårsside."
+ },
+ {
+  "id": "a18-0957",
+  "hvor": "kilde-arbejdsretten-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://arbejdsretten.dk/afgoerelser",
+   "https://arbejdsretten.dk/",
+   "https://arbejdsretten.dk/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst."
+ },
+ {
+  "id": "a18-0106",
+  "hvor": "kilde-ast-amkn.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+   "https://www.ast.dk/om-ankestyrelsen",
+   "https://www.ast.dk/cookies"
+  ],
+  "begrundelse": "Ingen vilkårs- eller ophavsretstekst; en søgning på ast.dk gav heller ingen."
+ },
+ {
+  "id": "a18-0110",
+  "hvor": "kilde-autorisationsregister.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Stedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/registre/autorisationsregister",
+   "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info"
+  ],
+  "begrundelse": "Siderne tilbyder udtræk, men angiver ingen vilkår for genbrug; en søgning på erhvervsstyrelsen.dk gav ingen."
+ }
+]

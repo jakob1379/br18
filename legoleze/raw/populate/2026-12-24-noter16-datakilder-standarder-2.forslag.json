@@ -1,0 +1,246 @@
+[
+ {
+  "note": "p089",
+  "element": "naevn-energiklagenaevnet|klageinstans|org-energinet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Klagevejen er aktuel, ikke historisk. Formandsbemyndigelsen af 19/12/2025 (VE-lovens § 66, stk. 4, jf. § 6, stk. 5 i LOV 468/2025) omfatter klager over afgørelser, som Energinet eller Energistyrelsen har truffet om pristillæg efter VE-lovens § 47. Energinet træffer altså fortsat påklagelige afgørelser efter VE-loven.",
+  "til": "LOV 1667/2017 § 13, stk. 4: de tidligere klageregler i VE-lovens § 66, stk. 2-6, gælder for Energinets afgørelser truffet før 1/1/2018, som påklages efter den dato. Den gældende § 66, stk. 1, nævner kun klima-, energi- og forsyningsministeren og Forsyningstilsynet. Formandsbemyndigelsen af 19/12/2025 omfatter sager, hvor Energinet eller Energistyrelsen har truffet afgørelse om pristillæg efter § 47.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1667",
+    "citat": "finder anvendelse på Energinets afgørelser, som er truffet før den 1. januar 2018, og som påklages efter den 1. januar 2018. Stk. 5."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "citat": "§ 66. Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler fastsat i medfør af loven."
+   },
+   {
+    "url": "https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf",
+    "citat": "Nævnsformanden kan på nævnets vegne træffe afgørelse i sager, hvor Energinet eller Energistyrelsen har truffet afgørelse vedrørende pristillæg efter § 47"
+   }
+  ],
+  "begrundelse": "Slutningen om fortsatte påklagelige Energinet-afgørelser har intet belæg; overgangsreglen dækker kun afgørelser før 2018."
+ },
+ {
+  "note": "p177",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Klagevejen for regionale kortlægningsafgørelser efter jordforureningsloven er ikke afklaret.",
+  "til": "Efter jordforureningsloven (LBK 964/2026) kan regionsrådets afgørelser efter loven påklages til nævnet, medmindre andet fremgår (§ 77, stk. 1, nr. 1); der er ingen administrativ klage over afgørelser om kortlægning (§ 16), efter kapitel 3 bortset fra ekspropriation (§ 25) og efter kapitel 4 (§ 38).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "Kommunalbestyrelsens og regionsrådets afgørelser efter loven eller regler udstedt i medfør af loven, medmindre andet fremgår af lovens øvrige bestemmelser."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "§ 16. Regionsrådets og kommunalbestyrelsens afgørelser efter bestemmelserne i dette kapitel kan ikke påklages til anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "§ 25. Regionsrådets afgørelser efter bestemmelserne i dette kapitel, bortset fra afgørelser om ekspropriation efter § 22, stk. 2 og 4, kan ikke påklages til anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "§ 38. Regionsrådets afgørelser efter dette kapitel kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "LBK 964/2026 afgør spørgsmålet."
+ },
+ {
+  "note": "p177",
+  "element": "Klage over regionale V1/V2-kortlægningsafgørelser",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Tilbage er kun, at beskrivelsen af kanten naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle skal følge det.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "citat": "§ 16. Regionsrådets og kommunalbestyrelsens afgørelser efter bestemmelserne i dette kapitel kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "Med kanten rettet er hullet lukket og kan fjernes."
+ },
+ {
+  "note": "p179",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om affaldsafgørelser truffet af Energistyrelsen efter BEK 810/2026 påklages hertil, er ikke efterprøvet.",
+  "til": "Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72), altså heller ikke hertil.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 72. Afgørelser efter denne bekendtgørelse kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "§ 72 afskærer klage."
+ },
+ {
+  "note": "p179",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-miljoestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Om affaldsafgørelser, nu under Energistyrelsen (BEK 810/2026), stadig påklages hertil, er ikke efterprøvet.",
+  "til": "Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 72. Afgørelser efter denne bekendtgørelse kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "§ 72 afskærer klage."
+ },
+ {
+  "note": "p209",
+  "element": "eu-domstolen|henviser_til|eu-dir-1992-43",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Praksis fortolker art. 6 og art. 12 (bilag IV), fx C-323/17 og C-473/19",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.02/DOC_1",
+    "citat": "Anmodningen om præjudiciel afgørelse vedrører fortolkningen af artikel 6, stk. 3, i Rådets direktiv 92/43/EØF"
+   }
+  ],
+  "begrundelse": "henviser_til går fra dokument til dokument; eu-dom-c-323-17 og eu-dom-c-473-19 har allerede kanten til direktivet."
+ },
+ {
+  "note": "p209",
+  "element": "naevn-procesbevillingsnaevnet|henviser_til|dom-hoejesteret",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Nævnet giver tredjeinstansbevilling til Højesteret (i civile sager kun ved principielle spørgsmål).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Procesbevillingsnævnet kan dog meddele tilladelse til prøvelse i 3. instans, hvis sagen er af principiel karakter."
+   }
+  ],
+  "begrundelse": "Instans til domstol er ikke henviser_til (dokument til dokument); bevillingskompetencen flyttes til nævnets note."
+ },
+ {
+  "note": "p209",
+  "element": "naevn-procesbevillingsnaevnet|henviser_til|dom-landsretterne",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Nævnet giver andeninstansbevilling til anke til landsret, hvor anke ikke er fri (fx småsager).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Procesbevillingsnævnet kan meddele tilladelse til anke af domme, der er omfattet af stk. 1, 2. pkt."
+   }
+  ],
+  "begrundelse": "Instans til domstol er ikke henviser_til (dokument til dokument); bevillingskompetencen flyttes til nævnets note."
+ },
+ {
+  "note": "p209",
+  "element": "naevn-procesbevillingsnaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Nævnets plads i domstolskæden (byret, landsret, Højesteret), fx ved domstolsprøvelse af nævnsafgørelser, er ikke lagt som kant.",
+  "til": "Nævnets plads i domstolskæden (byret, landsret, Højesteret), fx ved domstolsprøvelse af nævnsafgørelser, er ikke lagt som kant. Nævnet behandler ansøgninger om anden- og tredjeinstansbevilling (retsplejelovens § 22, stk. 1), bl.a. anke til landsret i småsager (§ 368, stk. 2) og prøvelse i 3. instans (§ 371).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 22. Procesbevillingsnævnet behandler ansøgninger om meddelelse af anden- og tredjeinstansbevilling efter regler i denne lov og anden lovgivning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Procesbevillingsnævnet kan meddele tilladelse til anke af domme, der er omfattet af stk. 1, 2. pkt."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Procesbevillingsnævnet kan dog meddele tilladelse til prøvelse i 3. instans, hvis sagen er af principiel karakter."
+   }
+  ],
+  "begrundelse": "Bevarer oplysningen fra de fjernede kanter."
+ },
+ {
+  "note": "p223",
+  "element": "org-tekniq",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "TEKNIQ Installatørernes Organisation",
+  "til": "TEKNIQ",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/media/2ufhrz3q/tekniqs-vedtaegter.pdf",
+    "citat": "Foreningens navn er TEKNIQ og i disse vedtægter kaldet Foreningen."
+   },
+   {
+    "url": "https://www.tekniq.dk/media/tvfpo453/tekniq-arbejdsgivernes-vedtaegter.pdf",
+    "citat": "Foreningens binavne er Arbejdsgiverne, Dansk Smedemesterforening, DS Håndværk & Industri, TEKNIQ Installatørernes Organisation"
+   }
+  ],
+  "begrundelse": "Vedtægternes navn er TEKNIQ; det gamle navn er nu binavn for TEKNIQ Arbejdsgiverne."
+ },
+ {
+  "note": "p383",
+  "element": "sty-miljoestyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Organisationen fra 1/6/2026 har områderne Vand og Hav, Kystdirektoratet og Klimatilpasning, Sikker Kemi samt Miljø og Produktion.",
+  "til": "Organisationsdiagrammet gældende pr. 1/12/2026 viser områderne Vand, Sikker Kemi, Miljø og Produktion, Kyster og klimatilpasning, Hav, Fiskeri og Stab.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+    "citat": "Organisationsdiagram for Miljøstyrelsen gældende pr. 1. december 2026."
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "SIKKER KEMI MILJØ OG PRODUKTION SPILDEVAND OG OVERFLADEVAND"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "VAND GRUNDVAND Jesper Hannibalsen"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "KYSTER OG KLIMATILPASNING INTERNATIONALT SAMARBEJDE OG BÆREDYGTIG UDVIKLING HAV"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "FISKERI STAB RAMMER FOR KONTROL OG SANKTIONERING"
+   }
+  ],
+  "begrundelse": "Diagrammet pr. 1/12/2026 afløser opdelingen fra 1/6/2026."
+ },
+ {
+  "note": "p383",
+  "element": "sty-miljoestyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Organisation fra 1/6/2026 (baseline): Vand og Hav, Kystdirektoratet og Klimatilpasning, Sikker Kemi, Miljø og Produktion.",
+  "til": "Områder pr. 1/12/2026: Vand, Sikker Kemi, Miljø og Produktion, Kyster og klimatilpasning, Hav, Fiskeri og Stab.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+    "citat": "Organisationsdiagram for Miljøstyrelsen gældende pr. 1. december 2026."
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "SIKKER KEMI MILJØ OG PRODUKTION SPILDEVAND OG OVERFLADEVAND"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "VAND GRUNDVAND Jesper Hannibalsen"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "KYSTER OG KLIMATILPASNING INTERNATIONALT SAMARBEJDE OG BÆREDYGTIG UDVIKLING HAV"
+   },
+   {
+    "url": "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+    "citat": "FISKERI STAB RAMMER FOR KONTROL OG SANKTIONERING"
+   }
+  ],
+  "begrundelse": "Diagrammet pr. 1/12/2026 afløser opdelingen fra 1/6/2026."
+ }
+]

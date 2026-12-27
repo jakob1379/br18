@@ -1,0 +1,188 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-sundhedsvaesenets-disciplinaernaevn",
+   "beskrivelse": "Klagelovens § 13: indenrigs- og sundhedsministeren nedsætter nævnet. Ministeriet hedder nu Sundheds- og Kirkeministeriet (BEK nr. 514 af 08/06/2026 § 8).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren nedsætter Sundhedsvæsenets Disciplinærnævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-tvangsbehandlingsnaevnet",
+   "beskrivelse": "Klagelovens § 16 a: indenrigs- og sundhedsministeren nedsætter nævnet. Ministeriet hedder nu Sundheds- og Kirkeministeriet (BEK nr. 514 af 08/06/2026 § 8).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren nedsætter Tvangsbehandlingsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "org-patienterstatningen",
+   "beskrivelse": "Klagelovens § 32, stk. 2: indenrigs- og sundhedsministeren fastsætter foreningens vedtægter. Ministeriet hedder nu Sundheds- og Kirkeministeriet (BEK nr. 514 af 08/06/2026 § 8).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren fastsætter vedtægter for foreningens styrelse og virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "opretter i fællesskab en forening ved navn Patienterstatningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "sty-laegemiddelstyrelsen",
+   "beskrivelse": "Lægemiddelstyrelsen er en del af Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/om/",
+     "citat": "Lægemiddelstyrelsen er en del af Sundheds- og Kirkeministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "sty-styrelsen-for-patientsikkerhed",
+   "beskrivelse": "Styrelsen for Patientsikkerhed er en del af Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/om-os",
+     "citat": "Styrelsen for Patientsikkerhed er en del af Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Sundhedslovens § 213, stk. 2: løbende tilsyn med udvalgte behandlingssteder, herunder kommunale (BEK nr. 1057 af 26/11/2026 § 1, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed gennemfører løbende tilsyn med udvalgte behandlingssteder nævnt i § 213 c, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1057",
+     "citat": "Private, kommunale, regionale og statslige behandlingssteder skal registrere sig i Behandlingsstedsregistret"
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Sundhedslovens § 213, stk. 2: løbende tilsyn med udvalgte behandlingssteder, herunder regionale; regionsrådet registrerer sine sygehusenheder (§ 213 c, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed gennemfører løbende tilsyn med udvalgte behandlingssteder nævnt i § 213 c, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1057",
+     "citat": "Private, kommunale, regionale og statslige behandlingssteder skal registrere sig i Behandlingsstedsregistret"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Regionsrådet skal registrere regionens sygehusenheder hos centrale sundhedsmyndigheder"
+    }
+   ]
+  },
+  {
+   "from": "naevn-sundhedsvaesenets-disciplinaernaevn",
+   "type": "udsteder",
+   "to": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "beskrivelse": "Nævnet offentliggør afgørelser i klagesager (BEK nr. 1109 af 11/09/2015 § 1); udvalgte afgørelser vises på stpk.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1109",
+     "citat": "Sundhedsvæsenets Disciplinærnævn offentliggør, jf. dog stk. 2 og 3, uden anonymisering af oplysninger om vedkommende sundhedsperson afgørelser i klagesager"
+    },
+    {
+     "url": "https://stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+     "citat": "Se udvalgte afgørelser af klager over konkrete sundhedspersoner."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientklager",
+   "type": "udsteder",
+   "to": "kilde-stpk-klageafgoerelser",
+   "beskrivelse": "Styrelsens afgørelsesside med udvalgte afgørelser af klager over sundhedsfaglige behandlinger.",
+   "belaeg": [
+    {
+     "url": "https://stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Styrelsen for Patientklager Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientklager",
+   "type": "udsteder",
+   "to": "kilde-stpk-publikationer",
+   "beskrivelse": "Styrelsen udgiver årsrapporter på publikationssiden.",
+   "belaeg": [
+    {
+     "url": "https://stpk.dk/viden/publikationer/",
+     "citat": "Find årsrapporter og andre publikationer nedenfor. Styrelsen for Patientklager Årsrapporter"
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "udsteder",
+   "to": "kilde-stps-tilsynsrapporter",
+   "beskrivelse": "Styrelsen udarbejder tilsynsrapporter efter tilsynsbesøg (sundhedslovens § 213 b) og viser dem på stps.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed udarbejder en tilsynsrapport efter tilsynsbesøg udført efter § 213, stk. 1 og 2"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/tilsynsrapporter",
+     "citat": "Find tilsynsrapporter for vores årlige tilsyn med behandlingssteder."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Domme fra erstatningsområdet på stpk.dk",
+   "type": "ikke-fundet",
+   "beskrivelse": "Den registrerede side https://www.stpk.dk/afgorelser-og-domme/domme-fra-erstatningsomradet/ findes ikke længere, og oversigten over afgørelser og domme på stpk.dk linker ingen erstatningsdomme.",
+   "noder": [
+    "kilde-stpk-erstatningsdomme"
+   ],
+   "kilder": [
+    "https://stpk.dk/afgorelser-og-domme/"
+   ]
+  }
+ ],
+ "noter": "Sundhedsloven er nu LBK nr. 896 af 05/10/2026 (LBK 275/2025 er historisk). BEK 1109/2015 nævner stadig Patientombuddet og sundhed.dk. naevn-tvangsbehandlingsnaevnet har egen side https://stpk.dk/om-os/naevn/tvangsbehandlingsnaevnet/."
+}

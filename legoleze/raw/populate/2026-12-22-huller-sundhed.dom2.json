@@ -1,0 +1,74 @@
+[
+ {
+  "hvor": "kilde-patienterstatningen-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-patienterstatningen-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-patienterstatningen-afgoerelser.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant org-patienterstatningen|udsteder|kilde-patienterstatningen-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-styrelsen-for-patientklager",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+  "dom": "delvist",
+  "grund": "Eneste belæg er en række navne i sidefoden uden overskrift; intet siger, at Sundhedsdatastyrelsen hører under ministeriet, og ingen lovtekst støtter relationen.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse sty-sundhedsstyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-styrelsen-for-patientsikkerhed.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Årsberetningen er vist, men § 21 siger kun \"Ankenævnet\" og \"nævnet\"; intet viser, at bekendtgørelse 2024/921 gælder Ankenævnet for Patienterstatningen.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse naevn-abortnaevnet.url",
+  "dom": "delvist",
+  "grund": "Siden er en emneside under \"Sundhedspersoner\" om abort og sterilisation med et afsnit om Abortnævnet; at den er nævnets egen side, fremgår ikke.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse naevn-abortankenaevnet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

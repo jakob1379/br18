@@ -1,0 +1,68 @@
+[
+ {
+  "id": "p013",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-almenboligloven|henviser_til|eu-dec-2025-2630",
+   "kant lov-almenboligloven|henviser_til|eu-dec-2012-21"
+  ],
+  "forslag": [],
+  "begrundelse": "L 18 og L 86 bygger på 2025/2630. Gammel kant omskrevet som historisk (L 108 fra 2023)."
+ },
+ {
+  "id": "p016",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "FFL 2027: CVR 26144698 er Socialstyrelsen i § 15; bolig- og byggekontoen står i § 18. Deling af styrelsen er ikke belagt; status og ministerium uændret."
+ },
+ {
+  "id": "p030",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-boligstoetteloven.identifikatorer"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "identifikatorer.andet omskrevet uden forbeholdet om ELI og uden søgeuddrags-sætningen."
+ },
+ {
+  "id": "p171",
+  "udfald": "rettet",
+  "paastande": [
+   "kant kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven",
+   "rettelse kilde-ast-principmeddelelser.hjemmel",
+   "rettelse kilde-ast-principmeddelelser.dokumenttyper",
+   "rettelse kilde-ast-principmeddelelser.identifikatorer",
+   "rettelse kilde-ast-principmeddelelser.adgang",
+   "rettelse kilde-ast-principmeddelelser.licens"
+  ],
+  "forslag": [
+   3,
+   4,
+   5
+  ],
+  "begrundelse": "Fjern krydsref_moenstre 'Ankestyrelsens udtalelse af …' (to stk.) og ingest-sætningen om kommunaltilsynet på kilde-ast-principmeddelelser."
+ },
+ {
+  "id": "p349",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   6,
+   7
+  ],
+  "begrundelse": "De tre poster dækker samme forgænger og periode; to fjernes, kilderne samles i posten 'bolig- og byggeridelen'."
+ },
+ {
+  "id": "p378",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "PDF'en svarer HTTP 404 (24/12). Fjern den fra kilde-huslejenaevn-dk.opdatering.kilder og slet sidste sætning i versionshistorik ('Den politiske aftale … 1/1/2027.'), som kun hvilede på den."
+ }
+]

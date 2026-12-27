@@ -1,0 +1,194 @@
+{
+ "omraade": "plan",
+ "noder": [
+  {
+   "id": "bek-beskikkelse-landinspektoer",
+   "navn": "Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 1, stk. 5, § 2, stk. 3, § 4, stk. 3, § 4 e og § 8, stk. 3, i lov om landinspektørvirksomhed (LBK nr. 680 af 17/06/2013, som ændret ved lov nr. 1871 af 29/12/2015).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+      "citat": "I medfør af § 1, stk. 5, § 2, stk. 3, § 4, stk. 3, § 4 e og § 8, stk. 3, i lov om landinspektørvirksomhed, jf. lovbekendtgørelse nr. 680 af 17. juni 2013, som ændret ved lov nr. 1871 af 29. december 2015"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+      "citat": "Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/63",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+      "citat": "Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/63",
+    "lovtidende": "BEK nr. 63 af 18/01/2016",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+      "citat": "Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+      "citat": "Bekendtgørelsen træder i kraft den 22. januar 2016."
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-museumsnaevnet",
+   "navn": "Museumsnævnet",
+   "type": "nævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Museumsloven (LBK nr. 1017 af 07/07/2025): § 19, stk. 1 (kulturministeren nedsætter et uafhængigt museumsnævn), § 13, stk. 1 og 3 (statsanerkendelse og tilbagekaldelse); § 19, stk. 9: afgørelserne kan ikke påklages til anden administrativ myndighed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "Kulturministeren nedsætter et uafhængigt museumsnævn bestående af 7 medlemmer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "Museumsnævnet kan statsanerkende et museum med et ansvarsområde, som bidrager til et sammenhængende og mangfoldigt museumsvæsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "Museumsnævnet kan tilbagekalde en statsanerkendelse, såfremt museet ikke opfylder de vilkår, som er nævnt i § 14."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+      "citat": "Museumsnævnets afgørelser kan ikke påklages til anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (statsanerkendelse, tilbagekaldelse, grundtilskudskategori)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://kum.dk/aktuelt/nyheder/nyt-museumsnaevn-er-paa-plads",
+      "citat": "der fremover vil have kompetence til at træffe afgørelse om blandt andet tildeling og fratagelse af statsanerkendelse, museernes indplacering i grundtilskudskategorier"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+      "citat": "Fra 1. januar 2025 er en række opgaver og kompetencer placeret hos et uafhængigt museumsnævn."
+     }
+    ]
+   },
+   "note": "Statsanerkender museer og kan tilbagekalde anerkendelsen; tilsynet med vilkårene føres af Kulturministeriet (museumslovens § 14, stk. 5). Slots- og Kulturstyrelsen er ifølge sin egen side sekretariat for nævnet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-landinspektoerloven",
+   "type": "hjemmel_for",
+   "to": "bek-beskikkelse-landinspektoer",
+   "beskrivelse": "BEK nr. 63 af 18/01/2016 er udstedt i medfør af bl.a. lovens § 1, stk. 5, § 2, stk. 3, § 4, stk. 3, § 4 e og § 8, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/63",
+     "citat": "I medfør af § 1, stk. 5, § 2, stk. 3, § 4, stk. 3, § 4 e og § 8, stk. 3, i lov om landinspektørvirksomhed, jf. lovbekendtgørelse nr. 680 af 17. juni 2013, som ændret ved lov nr. 1871 af 29. december 2015"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-museumsnaevnet",
+   "beskrivelse": "Uafhængigt nævn, som kulturministeren nedsætter og beskikker.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/",
+     "citat": "Kulturministeren har beskikket følgende personer til museumsnævnet med virkning fra 1. januar 2027"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Kulturministeren nedsætter et uafhængigt museumsnævn bestående af 7 medlemmer"
+    }
+   ]
+  },
+  {
+   "from": "lov-museumsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-museumsnaevnet",
+   "beskrivelse": "§ 19, stk. 1, opretter nævnet; § 13, stk. 1, giver det kompetencen til at statsanerkende museer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Kulturministeren nedsætter et uafhængigt museumsnævn bestående af 7 medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Museumsnævnet kan statsanerkende et museum med et ansvarsområde, som bidrager til et sammenhængende og mangfoldigt museumsvæsen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "vejl-miljoevurdering-planer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2024/9094",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9094",
+     "citat": "Vejledning til lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM) Planer og programmer"
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen (BEK nr. 1791 af 29/12/2025, i kraft 01/01/2026, ophæver BEK nr. 987/2024); § 4: styrelsen varetager opgaver og administrative beføjelser efter udstykningsloven, jf. dog stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "§ 4. Geodatastyrelsen varetager opgaver og alle administrative beføjelser, som klima-, energi- og forsyningsministeren er tillagt i lov om udstykning og anden registrering i matriklen m.v., jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen ophæves."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Adgang og dokumenttyper på vejl-miljoevurdering-planer bygger stadig på den døde mim.dk-PDF."
+}

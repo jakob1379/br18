@@ -1,0 +1,114 @@
+[
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fælles ankenævnsside erstattet af vurderingsankenævnenes egen side."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; BEK 2372/2021 § 23 viser, at journalnummeret bevares."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen bestemmelse siger ordret, at afgørelserne binder. Søgt i skatteforvaltningsloven, BEK 2289/2021, BEK 2372/2021 og ankenævnssiderne."
+ },
+ {
+  "node": "raad-skatteraadet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SKM-nummer med SR set på info.skat.dk."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu belagt fra styrelsens egen forside."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken adst.dk, /om-styrelsen/vores-opgaver eller de gennemsete info.skat.dk-sider viser dokumenter eller nummersystem. WebSearch utilgængelig."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken adst.dk, /om-styrelsen/vores-opgaver eller de gennemsete info.skat.dk-sider viser dokumenter eller nummersystem. WebSearch utilgængelig."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu belagt fra styrelsens egen side."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SKM-endelse set på info.skat.dk."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; kun den set dokumenttype, bindende ukendt. Listen er næppe udtømmende."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nu belagt fra styrelsens egen side."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SKM-endelse set på info.skat.dk."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; kun den set dokumenttype, bindende ukendt. Listen er næppe udtømmende."
+ },
+ {
+  "node": "sty-skatteankestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SKM-endelse SANST set på info.skat.dk."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; SKM-nummer med styrelsesendelse."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; vejledning, styresignal og SKM-meddelelse, bindende ukendt."
+ }
+]

@@ -1,0 +1,388 @@
+[
+ {
+  "id": "a18-0991",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af listen ses ikke",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://naevneneshus.dk/cookies/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/"
+  ],
+  "begrundelse": "Siden og dens cookie- og privatlivssider har ingen ophavsrets- eller genbrugsvilkår."
+ },
+ {
+  "id": "a18-0992",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed og versionshistorik for listen ses ikke",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://naevneneshus.dk/cookies/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://www.retsinformation.dk/eli/lta/2015/1151"
+  ],
+  "begrundelse": "Hverken siden eller bekendtgørelsen siger, hvornår listen ajourføres.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "Erhvervsministeriet skal offentliggøre en liste over tvistløsningsorganer, der opfylder kravene i Forbrugerklageloven og ATB-direktivet."
+   }
+  ]
+ },
+ {
+  "id": "a18-1478",
+  "hvor": "org-diis.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Publikationssiden er ikke åbnet (botkontrol noteret i registeret)."
+ },
+ {
+  "id": "a18-1479",
+  "hvor": "org-diis.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1481",
+  "hvor": "org-diis.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder kun årsrapporten; kilden er vedtægten fra 2014, som DIIS' side linker til."
+ },
+ {
+  "id": "a18-2613",
+  "hvor": "org-djoef.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Djøf Forlags sider er brugt for Kendelser om fast ejendom."
+ },
+ {
+  "id": "a18-2614",
+  "hvor": "org-djoef.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2616",
+  "hvor": "org-djoef.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder tidsskriftet, ikke djoef.dk."
+ },
+ {
+  "id": "a18-2247",
+  "hvor": "org-dr.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. RSS bygger på vilkårssiden; intet feed er åbnet."
+ },
+ {
+  "id": "a18-2248",
+  "hvor": "org-dr.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet (kolofonen i årsrapporten 2025)."
+ },
+ {
+  "id": "a18-2249",
+  "hvor": "org-dr.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun opdateringsstempel; ingen hyppighed."
+ },
+ {
+  "id": "a18-1871",
+  "hvor": "org-dsb.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF'en ligger på cdn.skyfish.com, som dsb.dk linker til."
+ },
+ {
+  "id": "a18-1872",
+  "hvor": "org-dsb.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1874",
+  "hvor": "org-dsb.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder kun servicekvalitetsrapporten."
+ },
+ {
+  "id": "a18-1326",
+  "hvor": "org-erhvervsakademierne.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles adgang til erhvervsakademiernes dokumenter ses ikke",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+   "WebSearch: regler om offentliggørelse af erhvervsakademiers årsrapporter på retsinformation.dk, ufsn.dk og ufm.dk (to søgninger, ingen gældende regel fundet)"
+  ],
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ]
+ },
+ {
+  "id": "a18-1327",
+  "hvor": "org-erhvervsakademierne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles nummerering eller et CVR-nummer for gruppen ses ikke",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+   "WebSearch: regler om offentliggørelse af erhvervsakademiers årsrapporter på retsinformation.dk, ufsn.dk og ufm.dk (to søgninger, ingen gældende regel fundet)"
+  ],
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ]
+ },
+ {
+  "id": "a18-1329",
+  "hvor": "org-erhvervsakademierne.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed for erhvervsakademiernes dokumenter ses ikke",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+   "WebSearch: regler om offentliggørelse af erhvervsakademiers årsrapporter på retsinformation.dk, ufsn.dk og ufm.dk (to søgninger, ingen gældende regel fundet)"
+  ],
+  "begrundelse": "Noden er syv selvstændige institutioner uden fælles side; styrelsens side lister dem kun.",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/erhvervsakademier/",
+    "citat": "Der er 7 erhvervsakademier i Danmark: Erhvervsakademi Dania (eadania.dk) Erhvervsakademi København (ek.dk)"
+   }
+  ]
+ },
+ {
+  "id": "a18-2423",
+  "hvor": "org-evida.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2424",
+  "hvor": "org-evida.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2426",
+  "hvor": "org-evida.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder udviklingsplanen."
+ },
+ {
+  "id": "a18-0742",
+  "hvor": "org-finansiel-stabilitet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0743",
+  "hvor": "org-finansiel-stabilitet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-0744",
+  "hvor": "org-finansiel-stabilitet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2308",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2309",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2311",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed eller dækket periode er ikke beskrevet",
+  "soegt": [
+   "https://www.fkuv.dk/om-fuv/strategi-aarsrapporter-og-resultataftaler",
+   "https://www.fkuv.dk/om-fuv/publikationer",
+   "https://www.fkuv.dk/aktuelt/nyhedsbrev"
+  ],
+  "begrundelse": "Siderne lister årsrapporter og publikationer med årstal, men siger intet om opdatering.",
+  "belaeg": [
+   {
+    "url": "https://www.fkuv.dk/om-fuv/strategi-aarsrapporter-og-resultataftaler",
+    "citat": "Årsrapporter og resultataftaler for Folkekirkens Uddannelses- og Videnscenter kan hentes her."
+   }
+  ]
+ },
+ {
+  "id": "a18-2149",
+  "hvor": "org-fordelingssekretariatet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2150",
+  "hvor": "org-fordelingssekretariatet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2152",
+  "hvor": "org-fordelingssekretariatet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1409",
+  "hvor": "org-forsvarsakademiet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Forskningsdatabasen er ikke medtaget."
+ },
+ {
+  "id": "a18-1410",
+  "hvor": "org-forsvarsakademiet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1412",
+  "hvor": "org-forsvarsakademiet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed eller dækket periode for akademiets dokumenter ses ikke",
+  "soegt": [
+   "https://www.fak.dk/da/om-os/",
+   "https://www.fak.dk/da/nyheder/",
+   "https://www.fak.dk/da/forskning-og-udvikling/institut-for-strategi-og-krigsstudier/"
+  ],
+  "begrundelse": "Siderne viser nyheder og henviser til en forskningsdatabase, men siger intet om opdatering."
+ },
+ {
+  "id": "a18-1978",
+  "hvor": "org-geus.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1979",
+  "hvor": "org-geus.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1981",
+  "hvor": "org-geus.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder mål- og resultatplanerne."
+ },
+ {
+  "id": "a18-0972",
+  "hvor": "org-godkendte-private-ankenaevn.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bygger på pligten i § 38; de enkelte nævns sider er ikke åbnet."
+ },
+ {
+  "id": "a18-0973",
+  "hvor": "org-godkendte-private-ankenaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles nummerering eller identifikator for de private ankenævns dokumenter ses ikke",
+  "soegt": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://www.retsinformation.dk/eli/lta/2015/1151"
+  ],
+  "begrundelse": "Hverken listen eller bekendtgørelsen nævner nummerering; de enkelte nævn er selvstændige."
+ },
+ {
+  "id": "a18-0975",
+  "hvor": "org-godkendte-private-ankenaevn.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder årsrapporten."
+ },
+ {
+  "id": "a18-1005",
+  "hvor": "org-godkendte-revisorer.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side."
+ },
+ {
+  "id": "a18-1006",
+  "hvor": "org-godkendte-revisorer.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side."
+ },
+ {
+  "id": "a18-1008",
+  "hvor": "org-godkendte-revisorer.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Noden er en kreds af personer og virksomheder uden adresse; en søgning fandt kun Erhvervsstyrelsens sider om dem, ingen egen officiel side."
+ },
+ {
+  "id": "a18-2781",
+  "hvor": "org-metroselskabet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF'en ligger på den vært, selskabets side linker til."
+ },
+ {
+  "id": "a18-2782",
+  "hvor": "org-metroselskabet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2784",
+  "hvor": "org-metroselskabet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun den dækkede periode; ingen hyppighed."
+ },
+ {
+  "id": "a18-1982",
+  "hvor": "org-miljoemaerkning-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1983",
+  "hvor": "org-miljoemaerkning-danmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1985",
+  "hvor": "org-miljoemaerkning-danmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Set på ét kriteriedokument (nybyggeri)."
+ },
+ {
+  "id": "a18-2251",
+  "hvor": "org-nationalmuseet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2252",
+  "hvor": "org-nationalmuseet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2254",
+  "hvor": "org-nationalmuseet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed eller en udtrykt dækket periode ses ikke",
+  "soegt": [
+   "https://natmus.dk/organisation/nationalmuseet-som-organisation/opgaver-maal-og-historie/aarsrapporter/",
+   "https://natmus.dk/"
+  ],
+  "begrundelse": "Årsrapportsiden lister kun rapporter med årstal; intet om opdatering.",
+  "belaeg": [
+   {
+    "url": "https://natmus.dk/organisation/nationalmuseet-som-organisation/opgaver-maal-og-historie/aarsrapporter/",
+    "citat": "Årsrapporter - Nationalmuseet Årsrapport 2025 (pdf) Årsrapport 2024 (pdf)"
+   }
+  ]
+ }
+]

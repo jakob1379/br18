@@ -1,0 +1,177 @@
+{
+ "omraade": "energi",
+ "noder": [
+  {
+   "id": "eu-dir-2024-1711",
+   "navn": "Direktiv (EU) 2024/1711 af 13. juni 2024 om forbedring af udformningen af Unionens elektricitetsmarked (ændrer (EU) 2018/2001 og (EU) 2019/944)",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "energi",
+    "eu"
+   ],
+   "identifikatorer": {
+    "celex": "32024L1711",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+      "citat": "Valid 1677 Lovtidende A 2026-11-24 32024L1711"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+      "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944 for så vidt angår forbedring af udformningen af Unionens elektricitetsmarked"
+     }
+    ]
+   },
+   "note": "EUR-Lex-siden kunne ikke læses 2026-12-23; url er derfor ikke sat."
+  },
+  {
+   "id": "bek-naturgenopretningsplan",
+   "navn": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning",
+   "type": "bekendtgørelse",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "domaener": [
+    "eu",
+    "natur-vand-kyst"
+   ],
+   "hjemmel": {
+    "tekst": "Naturbeskyttelseslovens § 71, stk. 3, og § 78, stk. 6 (LBK nr. 927 af 28/06/2024 som ændret ved lov nr. 1467 af 10/12/2024 og lov nr. 695 af 20/06/2025).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "I medfør af § 71, stk. 3, og § 78, stk. 6, i lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 927 af 28. juni 2024, som ændret ved lov nr. 1467 af 10. december 2024 og lov nr. 695 af 20. juni 2025"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "lovtidende": "BEK nr. 786 af 18/06/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "2025-06-18 2025-06-24 2026-06-23 Valid 786 Lovtidende A 2025-06-24"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+      "citat": "§ 1. Bekendtgørelsen finder anvendelse på ministeren for grøn treparts tilvejebringelse af den nationale naturgenopretningsplan i henhold til. EU-forordning 2024/1991 om naturgenopretning artikel 14-19."
+     }
+    ]
+   },
+   "note": "Teksten nævner ministeren for grøn trepart (ministeriets navn før 3/6/2026). Klage efter bekendtgørelsen går til Miljø- og Fødevareklagenævnet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1711",
+   "beskrivelse": "LOV nr. 1677 af 30/12/2024, der ændrer elforsyningsloven, gennemfører dele af direktiv (EU) 2024/1711.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944 for så vidt angår forbedring af udformningen af Unionens elektricitetsmarked"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+     "citat": "§ 1 I lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-naturgenopretningsplan",
+   "beskrivelse": "BEK 786/2025 er udstedt i medfør af § 71, stk. 3, og § 78, stk. 6.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "I medfør af § 71, stk. 3, og § 78, stk. 6, i lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 927 af 28. juni 2024, som ændret ved lov nr. 1467 af 10. december 2024 og lov nr. 695 af 20. juni 2025"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-naturgenopretningsplan",
+   "beskrivelse": "Den nationale naturgenopretningsplan, som bekendtgørelsen regulerer, hører under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15309238/danmarks-forste-naturgenopretningsplan-sendes-i-horing",
+     "citat": "Danmarks første naturgenopretningsplan sendes i høring 1.12.2026 07:00:00 CET | Ministeriet for Natur og Dyrevelfærd | Pressemeddelelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"
+    }
+   ]
+  },
+  {
+   "from": "bek-naturgenopretningsplan",
+   "type": "henviser_til",
+   "to": "eu-reg-2024-1991",
+   "beskrivelse": "§ 1: bekendtgørelsen gælder tilvejebringelsen af planen efter forordningens artikel 14-19.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+     "citat": "§ 1. Bekendtgørelsen finder anvendelse på ministeren for grøn treparts tilvejebringelse af den nationale naturgenopretningsplan i henhold til. EU-forordning 2024/1991 om naturgenopretning artikel 14-19."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-energimaerkning",
+   "felt": "hjemmel",
+   "tekst": "§ 2, stk. 4, § 3, stk. 7, § 4, stk. 1-4, § 5, stk. 3, § 7, stk. 3, § 10, stk. 2, § 12, stk. 1, § 14, § 15, § 24, stk. 1, nr. 1, § 24, stk. 2, § 24, stk. 3, nr. 4, § 24 a, § 25, stk. 1, § 28, stk. 3, § 28 a, stk. 1 og 2, § 29, stk. 4, nr. 1 og 2, § 31, stk. 2, § 32, stk. 3, og § 35, stk. 2, i lov om fremme af energibesparelser i bygninger (LBK nr. 1923 af 08/10/2021) og forvaltningslovens § 32 a (LBK nr. 433 af 22/04/2014).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "I medfør af § 2, stk. 4, § 3, stk. 7, § 4, stk. 1-4, § 5, stk. 3, § 7, stk. 3, § 10, stk. 2, § 12, stk. 1, § 14, § 15, § 24, stk. 1, nr. 1, § 24, stk. 2, § 24, stk. 3, nr. 4, § 24 a, § 25, stk. 1, § 28, stk. 3, § 28 a, stk. 1 og 2, § 29, stk. 4, nr. 1 og 2, § 31, stk. 2, § 32, stk. 3, og § 35, stk. 2, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1923 af 8. oktober 2021, og § 32 a i forvaltningsloven, jf. lovbekendtgørelse nr. 433 af 22. april 2014"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "EUR-Lex-adresse for direktiv (EU) 2024/1711",
+   "type": "ikke-fundet",
+   "beskrivelse": "EUR-Lex-siden for direktivet gav ingen tekst 2026-12-23, så noden har ingen url.",
+   "noder": [
+    "eu-dir-2024-1711"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1677"
+   ]
+  }
+ ],
+ "noter": "VE-loven: LOV 1298/2026 gennemfører dele af direktiv 2024/1711 (fodnote), men træder i kraft 1/1/2027 (§ 4, stk. 1). Lever kanten lov-ve-loven implementerer_EU eu-dir-2024-1711 derefter. LOV 1677/2024 § 2 ændrer også gasforsyningsloven; ikke undersøgt. BEK 786/2025 klageadgang til Miljø- og Fødevareklagenævnet er ikke lagt som kant. bek-planlov-habitat står med status 'ukendt' og 'præcis titel ikke set'; Retsinformation viser BEK 1383/2016 som Valid med titlen 'Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter'."
+}

@@ -1,0 +1,93 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "naevn-teleankenaevnet",
+   "beskrivelse": "Kapitel 3 i forbrugerklageloven: Teleankenævnet er et privat ankenævn, som ministeren har godkendt som alternativt tvistløsningsorgan.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Teleankenævnet behandler klager mellem slutbrugere og teleudbydere vedrørende telefonabonnementer og internetabonnementer"
+    },
+    {
+     "url": "https://teleanke.dk/om-ta/",
+     "citat": "er et privat brancheankenævn, der er godkendt som et alternativt tvistløsningsorgan (ADR-instans) af Erhvervs- og Vækstministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Erhvervsministeren nedsætter nævnet (teleloven § 68). Nævnet behandler sager, der ved lov eller regler er henlagt til det (§ 70, stk. 1). Efter § 76, stk. 1, kan Erhvervsstyrelsens afgørelser efter loven påklages til nævnet; Digitaliseringsstyrelsen og Erhvervsstyrelsen har hver kompetence efter § 76, stk. 1, inden for deres opgaveområde. Digitaliseringsstyrelsens afgørelser om helt eller delvist at afvise en ansøgning om numre kan påklages til nævnet (styrelsens vejledning til den samlede danske nummerplan, 2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Erhvervsministeren nedsætter et Teleklagenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Teleklagenævnet behandler sager, som ved lov eller regler udstedt i medfør heraf er henlagt til nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf samt sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "begge ministerier eller Digitaliseringsstyrelsen hhv. Erhvervsstyrelsen inden for deres respektive opgaveområder har kompetence i henhold til følgende bestemmelser i loven: § 66, § 67, stk. 1 og 2, § 69, stk. 1, nr. 2, § 70, stk. 2, § 72, stk. 2, § 73, stk. 1, 2 og 4, § 75 a, stk. 1 og 2, § 75 b, stk. 1, § 75 c, stk. 2, § 76, stk. 1"
+    },
+    {
+     "url": "https://digst.dk/media/4knkrjpk/nummervejledning-2025.pdf",
+     "citat": "En afgørelse fra DIGST, der ikke giver ansøgeren medhold, dvs. en afgørelse om helt eller delvist at afvise en ansøgning, kan påklages til Teleklagenævnet"
+    },
+    {
+     "url": "https://digst.dk/media/4knkrjpk/nummervejledning-2025.pdf",
+     "citat": "Vejledning til den samlede danske nummerplan Digitaliseringsstyrelsen (DIGST) 2025"
+    },
+    {
+     "url": "https://digst.dk/media/4knkrjpk/nummervejledning-2025.pdf",
+     "citat": "På baggrund af ansøgningen træffer DIGST afgørelse om, i hvilket omfang ansøgningen kan imødekommes, samt hvilke konkrete numre, nummerserier, koder og adresser, der kan tildeles."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-samfundssikkerhed",
+   "felt": "tidligere_navne",
+   "navn": "Center for Cybersikkerhed (forgænger for en del af opgaverne; Netsikkerhedstjenesten blev ikke overført)",
+   "periode": "før 29/1/2025",
+   "belaeg": [
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "SAMSIK (dengang Center for Cybersikkerhed) traf i foråret 2023 en afgørelse, der forbød TDC Net at opretholde en konkret aftale"
+    },
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "Den 29. januar 2025 blev Styrelsen for Samfundssikkerhed (herefter ”styrelsen”) etableret under Ministeriet for Samfundssikkerhed og Beredskab ved at samle en række enheder fra forskellige ministerområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene: § 1. Der oprettes Ministerium for Samfundssikkerhed og Beredskab, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "sager vedrørende cybersikkerhed og digital informationssikkerhed, herunder Center for Cybersikkerhed bortset fra Netsikkerhedstjenesten og de øvrige dele af Center for Cybersikkerhed, som varetager den operative defensive cyberindsats samt opgaver vedrørende Forsvaret"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "1) Kanten naevn-teleklagenaevnet|klageinstans|sty-digitaliseringsstyrelsen siger 'Kun frekvensloven er set angive ruten'. Det holder ikke længere: LBK 681/2025 siger i sin note, at Digitaliseringsstyrelsen har kompetence efter § 76, stk. 1, inden for sit område, og nummervejledningen 2025 (afsnit 3.6) angiver Teleklagenævnet med en frist på 4 uger. Kanten er allerede verificeret, så en ny levering ville blive afvist; beskrivelsen bør rettes af orkestratoren. 2) kilde-teleklagenaevn-afgoerelser.adgang har kun API; tilgængelighedserklæringen viser også HTML og PDF (se forslag). Feltet er ikke rettet, fordi en rettelse erstatter listen, og API-belægget ligger på en JSON-rute, som ikke må kaldes. 3) LBK nr. 836 af 07/08/2019 (lov om Center for Cybersikkerhed) er gældende under Forsvarsministeriet og har ingen node. 4) WebSearch var opbrugt for hele kørslen; ingen søgning blev udført."
+}

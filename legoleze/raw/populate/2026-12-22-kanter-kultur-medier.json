@@ -1,0 +1,153 @@
+{
+ "omraade": "kultur-medier",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-dansk-retskrivning",
+   "type": "hjemmel_for",
+   "to": "raad-dansk-sprognaevn",
+   "beskrivelse": "Sprognævnets opgave med at fastlægge den danske retskrivning og udgive retskrivningsordbogen har grundlag i retskrivningsloven.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/organisation-og-lovgivning/opgaver/",
+     "citat": "at fastlægge den danske retskrivning og redigere og udgive den officielle danske retskrivningsordbog, jf. retskrivningsloven"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-medieansvarsloven",
+   "beskrivelse": "Loven hører under Justitsministeriet: justitsministeren fastsætter Pressenævnets forretningsorden (§ 52), og en kendelse fra december 2026 efter loven står med Justitsministeriet som ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Justitsministeren fastsætter Pressenævnets forretningsorden efter forhandling med nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10423",
+     "citat": "Justitsministeriet Pressenævnet Pressenævnets kendelse i sag nr. 2026-11979"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-pressenaevnet",
+   "beskrivelse": "Pressenævnets medlemmer beskikkes af justitsministeren (§ 41), og nævnets kendelse fra december 2026 står med Justitsministeriet som ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Der oprettes et Pressenævn bestående af en formand og en næstformand og 6 andre medlemmer, der beskikkes af justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10423",
+     "citat": "Justitsministeriet Pressenævnet Pressenævnets kendelse i sag nr. 2026-11979"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-dansk-sprognaevn",
+   "beskrivelse": "Kulturministeriet fører lov om Dansk Sprognævn blandt lovgivningen på sit område.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/sprog",
+     "citat": "Retsinformation: Se al lovgivning for Kulturministeriets område Bekendtgørelse af lov om Dansk Sprognævn LBK nr 217 af 13. februar 2015"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-radio-og-fjernsynsloven",
+   "beskrivelse": "Kulturministeriet fører lov om radio- og fjernsynsvirksomhed som hovedloven på medieområdet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/lovgivning/medier",
+     "citat": "Retsinformation: Se al lovgivning for Kulturministeriets område Hovedloven på dette område er lov om radio- og fjernsynsvirksomhed."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-biblioteksafgiftsnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets oversigt over nævn; efter bekendtgørelse af 2. december 2026 yder Kulturministeriet sekretariatsbistand til nævnet.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Nævn Oversigt over nævn. Klik og læs mere om hver enkelt. Navn Status Biblioteksafgiftsnævnet Nævn Dansk Sprognævn - repræsentantskab Nævn Europa-Nævnet Nævn Medienævnet Nævn Museumsnævnet Nævn Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "Ministeren beskikker nævnets medlemmer for 4 år ad gangen. Kulturministeriet yder sekretariatsbistand til nævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-ophavsretslicensnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets oversigt over nævn, og kulturministeren nedsætter det (ophavsretslovens § 47, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Nævn Oversigt over nævn. Klik og læs mere om hver enkelt. Navn Status Biblioteksafgiftsnævnet Nævn Dansk Sprognævn - repræsentantskab Nævn Europa-Nævnet Nævn Medienævnet Nævn Museumsnævnet Nævn Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/809",
+     "citat": "Efter ophavsretslovens § 47, stk. 1, nedsætter kulturministeren for 5-årige perioder Ophavsretslicensnævnet."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-radio-og-tv-naevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets oversigt over nævn, og kulturministeren nedsætter det (radio- og fjernsynslovens § 39).",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Nævn Oversigt over nævn. Klik og læs mere om hver enkelt. Navn Status Biblioteksafgiftsnævnet Nævn Dansk Sprognævn - repræsentantskab Nævn Europa-Nævnet Nævn Medienævnet Nævn Museumsnævnet Nævn Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "Kulturministeren nedsætter et nævn, Radio- og tv-nævnet, der består af 10 medlemmer, som beskikkes af ministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-tipsungdomsnaevnet",
+   "beskrivelse": "Nævnet står på Kulturministeriets oversigt over nævn.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+     "citat": "Nævn Oversigt over nævn. Klik og læs mere om hver enkelt. Navn Status Biblioteksafgiftsnævnet Nævn Dansk Sprognævn - repræsentantskab Nævn Europa-Nævnet Nævn Medienævnet Nævn Museumsnævnet Nævn Ophavsretslicensnævnet Nævn Radio- og tv-nævnet Nævn Statens Kunstfond - repræsentantskab Nævn Tipsungdomsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1532",
+     "citat": "1 medlem, der er godkendt revisor, og 1 ungdomssagkyndigt medlem, som alle udpeges af kulturministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "raad-dansk-sprognaevn",
+   "beskrivelse": "Dansk Sprognævn er en statslig forskningsinstitution under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/organisation-og-lovgivning/opgaver/lovgrundlag/",
+     "citat": "Dansk Sprognævn er en statslig forskningsinstitution under Kulturministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "retskrivningsloven: noden har ministerium min-undervisning; Retsinformations felt siger det forældede Børne- og Undervisningsministeriet. Retsinformation giver ingen lovtekst for lov 1997/332, så § 1 er ikke citeret fra officiel kilde. Medieansvarssystemet er under reform (politisk aftale 2025, kum.dk); tjek ressort, når en ny lov er vedtaget."
+}

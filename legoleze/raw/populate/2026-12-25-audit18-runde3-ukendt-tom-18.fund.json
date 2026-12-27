@@ -1,0 +1,141 @@
+{
+ "omraade": "audit18-runde3-ukendt-tom-18",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "vejl-ens-energivejledninger",
+   "felt": "identifikatorer",
+   "andet": "Vejledninger, som Energistyrelsen har udstedt på Retsinformation, har et nummer og en ELI-adresse, fx nr. 10056 af 18/09/2026 om godkendelse af projekter for fjernkølingsanlæg (eli/retsinfo/2026/10056) og nr. 10139 af 01/10/2026 om energieffektivisering i det offentlige (eli/retsinfo/2026/10139).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+     "citat": "Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+     "citat": "Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10139",
+     "citat": "Vejledning til bekendtgørelse nr. 1193 af 2. oktober 2025 om energieffektivisering i det offentlige 2026 2026-10-01 2026-10-02 2026-10-02 Valid 10139 Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10139",
+     "citat": "Stig Uffe Pedersen David Herrmann Energistyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "opdatering",
+   "frekvens": "dagligt",
+   "versionshistorik": "Oplysningerne om en ny sag kan findes i databasen dagen efter registreringen, og der tilføjes flere oplysninger, efterhånden som sagen skrider frem.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5106/da/flg-en-retssag-offentligt-tilgaengelige-oplysninger",
+     "citat": "giver justitskontoret den et sagsnummer og indfører den i registret. Oplysningerne om sagen kan dagen efter findes i databasen over retspraksis på Domstolens websted"
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5106/da/flg-en-retssag-offentligt-tilgaengelige-oplysninger",
+     "citat": "Der tilføjes flere oplysninger, efterhånden som sagen skrider frem. Databasen opdateres dagligt."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis."
+    }
+   ]
+  },
+  {
+   "id": "kilde-det-veterinaere-sundhedsraads-sagsarkiv",
+   "felt": "licens",
+   "tekst": "Årsberetningerne angiver ophavsretten i kolofonen, fx »Copyright: Fødevarestyrelsen« (2002 og 2003), »Copyright: Det Veterinære Sundhedsråd« (2004) og »© Miljø- og Fødevareministeriet« (2013).",
+   "belaeg": [
+    {
+     "url": "https://www.detvetsund.dk/Media/638457634501534694/aarsberetning-2002.pdf",
+     "citat": "Det Veterinære Sundhedsråds årsberetning for 2002 1. udgave, 1. oplag december 2004 Copyright: Fødevarestyrelsen"
+    },
+    {
+     "url": "https://www.detvetsund.dk/Media/638457633764538009/aarsberetning-2003.pdf",
+     "citat": "Årsberetning fra Det Veterinære Sundhedsråd for året 2003 1. udgave, 1. oplag, december 2005 Copyright: Fødevarestyrelsen"
+    },
+    {
+     "url": "https://www.detvetsund.dk/Media/638457633028768378/aarsberetning-2004.pdf",
+     "citat": "Årsberetning fra Det Veterinære Sundhedsråd for året 2004 1. udgave, 1. oplag, december 2006 Copyright: Det Veterinære Sundhedsråd"
+    },
+    {
+     "url": "https://www.detvetsund.dk/Media/638457630776432744/det-veterinaere-sundhedsraads-aarsberetning-2013.pdf",
+     "citat": "Denne årsberetning er udarbejdet af Det Veterinære Sundhedsråd. Ansvarshavende for redaktionen: Lissi V. Karlsen og Mette Hvid Monin Forsidefoto: Foto venligst udlånt af Jørgen Nyberg Larsen, Sektorchef for Danske Æg. © Miljø- og Fødevareministeriet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "licens",
+   "tekst": "Årsrapporterne for 2021-2024 er Hjemrejsestyrelsens: alle rettigheder tilhører Hjemrejsestyrelsen, og dens udgivelser kan frit citeres med tydelig kildegengivelse. Rapporterne for 2019 og 2020 er Udlændinge- og Integrationsministeriets finansielle regnskaber: alle rettigheder tilhører ministeriet, og dets udgivelser kan frit citeres med tydelig kildegengivelse.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Pr. 1. august 2020, blev Flygtningenævnet organisatorisk placeret under Hjemrejsestyrelsen"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "(NB. årsrapporterne hedder i denne periode Finansielt regnskab for xxxx)"
+    },
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/aarsrapport-2024/",
+     "citat": "Flygtningenævnets årsrapport for 2024 indeholder nævnets beretning om opgaver, aktiviteter og målsætninger i 2024."
+    },
+    {
+     "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+     "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse."
+    },
+    {
+     "url": "https://fln.dk/media/3agflote/hjemst-aarsrapport-2023.pdf",
+     "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse."
+    },
+    {
+     "url": "https://fln.dk/media/ndwljyoi/aarsrapport-hjemrejsestyrelsen-2022.pdf",
+     "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse."
+    },
+    {
+     "url": "https://fln.dk/media/yzdblubf/aarsrapport-hjemrejsestyrelsen-2021.pdf",
+     "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.hjemst.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse."
+    },
+    {
+     "url": "https://fln.dk/media/g0uhoisq/finansielt-regnskab-2020-for-departementet.pdf",
+     "citat": "Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse."
+    },
+    {
+     "url": "https://fln.dk/media/3etimsqm/finansielt-regnskab-2019-for-departementet.pdf",
+     "citat": "Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fln-beretninger",
+   "felt": "licens",
+   "tekst": "Kolofonen i beretningerne for 1998, 1999, 2000 og 2001 angiver ophavsretten sådan: »Copyright: Flygtningenævnet.«",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/media/p1hnwz0m/7_beretning_1998.pdf",
+     "citat": "7. beretning 1998 Udgiver: Dansk Flygtningehjælp Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet."
+    },
+    {
+     "url": "https://fln.dk/media/ewndalzm/8_beretning_1999.pdf",
+     "citat": "8. beretning 1999 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet."
+    },
+    {
+     "url": "https://fln.dk/media/tfgjffvj/beretning2000.pdf",
+     "citat": "9. beretning 2000 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet."
+    },
+    {
+     "url": "https://fln.dk/media/tfuppp5q/beretning2001353.pdf",
+     "citat": "10. beretning 2001 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

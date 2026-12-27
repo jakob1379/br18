@@ -1,0 +1,429 @@
+{
+ "omraade": "audit18-ukendt-tom-01",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-veterancentret",
+   "felt": "hjemmel",
+   "tekst": "Lov om jobordning for veteraner (lov nr. 1714 af 27/12/2016) § 1, stk. 3, og § 4: Veterancentret bekræfter, at en veteran er omfattet af ordningen, træffer afgørelse om jobpræmie til arbejdsgiveren og udbetaler den.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+     "citat": "Arbejdsgivere kan hos Veterancenteret anmode om bekræftelse af, at en veteran er omfattet af stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+     "citat": "Arbejdsgiveren ansøger Veterancenteret om udbetaling af jobpræmie. Veterancenteret kontrollerer, at betingelserne i § 3 for ret til præmie er opfyldt, træffer afgørelse herom og udbetaler præmien."
+    }
+   ]
+  },
+  {
+   "id": "org-veterancentret",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "Afgørelser om jobpræmie efter lov om jobordning for veteraner"
+    },
+    {
+     "type": "evalueringsrapport",
+     "bindende": "ukendt",
+     "note": "Om den danske veteranindsats"
+    },
+    {
+     "type": "publikation",
+     "bindende": "ukendt",
+     "note": "Publikationer fra centrets Videncenter"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1714",
+     "citat": "Veterancenteret kontrollerer, at betingelserne i § 3 for ret til præmie er opfyldt, træffer afgørelse herom og udbetaler præmien."
+    },
+    {
+     "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+     "citat": "Forsvarets Veterancenter har gennemført en omfattende evaluering af den danske veteranindsats. Det er der kommet en dybdegående evalueringsrapport ud af."
+    },
+    {
+     "url": "https://www.veterancentret.dk/da/viden/publikationer/forskningspublikationer/",
+     "citat": "Publikationer fra Videncentret"
+    },
+    {
+     "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+     "citat": "Derudover blev der i Veterancentret oprettet et nyt Videncenter, som har til formål at forske og samle ny viden inden for veteranområdet."
+    }
+   ]
+  },
+  {
+   "id": "org-veterancentret",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Tekster og lister på veterancentret.dk; rapporter som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+     "citat": "Læs evalueringsrapporterne her: Rapport 1: Den beskæftigelsesrettede indsats for de mest udsatte veteraner Rapport 2: Rehabilitering af de mest udsatte veteraner"
+    },
+    {
+     "url": "https://www.veterancentret.dk/globalassets/fmn/dokumenter/strategi/veteraner/-veteranevaluering-delrapport-1-beskaeftigelse-.pdf",
+     "citat": "Delrapport 1:5 Den beskæftigelsesrettede indsats for de mest udsatte veteraner Evalueringen af den samlede veteranindsats Juni 2020"
+    }
+   ]
+  },
+  {
+   "id": "org-veterancentret",
+   "felt": "identifikatorer",
+   "andet": "CVR 16287180, P-nummer 1017272639, EAN 5798000201507",
+   "belaeg": [
+    {
+     "url": "https://www.veterancentret.dk/da/kontakt/",
+     "citat": "CVR: 16287180 P. nr. 1017272639 EAN: 5798000201507"
+    }
+   ]
+  },
+  {
+   "id": "sty-etablissement-og-terraenkommandoen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "klimaregnskab",
+     "bindende": "ukendt",
+     "note": "Forsvarsministeriets årlige klimaregnskaber"
+    },
+    {
+     "type": "drifts- og plejeplan",
+     "bindende": "ukendt",
+     "note": "For Forsvarets terræner"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/",
+     "citat": "Find blandt andet klimaregnskaber, drifts- og plejeplaner og mål- og resultatplaner."
+    }
+   ]
+  },
+  {
+   "id": "sty-etablissement-og-terraenkommandoen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigtssider på forsvaret.dk; dokumenterne som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+     "citat": "Her finder du Forsvarets drifts- og plejeplaner, som indeholder information om adgangsmulighederne for hvert terræn."
+    },
+    {
+     "url": "https://www.forsvaret.dk/globalassets/etk/dokumenter/publikationer/klimaregnskaber/2024/-forsvarsministeriets-klimaregnskab_2024-.pdf",
+     "citat": "Forsvarsministeriets Klimaregnskab 2024 Forord Forsvarsministeriets kerneopgave er at varetage et stigende aktivitetsniveau"
+    }
+   ]
+  },
+  {
+   "id": "sty-etablissement-og-terraenkommandoen",
+   "felt": "identifikatorer",
+   "andet": "CVR 16-28-71-80, EAN 5798000201286",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/kontakt/",
+     "citat": "CVR: 16-28-71-80 EAN: 5798000201286"
+    }
+   ]
+  },
+  {
+   "id": "sty-etablissement-og-terraenkommandoen",
+   "felt": "opdatering",
+   "frekvens": "Klimaregnskaberne laves årligt.",
+   "versionshistorik": "Drifts- og plejeplanerne har oplysninger om opdateringer og rettelser til den enkelte plan, og tidligere planer kan ses.",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/klimaregnskaber/",
+     "citat": "Forsvarsministeriets klimaregnskaber laves årligt og giver et overblik over de væsentligste kilder til energiforbrug"
+    },
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+     "citat": "Under drifts- og plejeplanerne finder du oplysninger om opdateringer og rettelser til den enkelte plan."
+    },
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/publikationer/drifts--og-plejeplaner/",
+     "citat": "Tidligere drifts- og plejeplaner Depotområde Brinkhus drifts- og plejeplan 2005-2019"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-regnskabsstyrelse",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+     "citat": "Med afsæt i mission og vision udarbejdes en ”Mål- og resultatplan” for hver styrelse."
+    },
+    {
+     "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+     "citat": "Læs Mål- og Resultatplanen for 2026 her"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-regnskabsstyrelse",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Mål- og resultatplanen ligger som PDF på regnskabsstyrelsen.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.regnskabsstyrelsen.dk/globalassets/frs/dokumenter/2026/-frs-mal--og-resultatplan-2026-.pdf",
+     "citat": "Mål- og resultatplan for Forsvarsministeriets Regnskabsstyrelse 2026 Forsvarsministeriets strategiske målbillede"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-regnskabsstyrelse",
+   "felt": "identifikatorer",
+   "andet": "CVR 16287180, EAN 5798000201439",
+   "belaeg": [
+    {
+     "url": "https://www.regnskabsstyrelsen.dk/da/om-os/",
+     "citat": "EAN: 5798000201439 CVR: 16287180"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-mellemkirkelige-raad",
+   "felt": "url",
+   "vaerdi": "https://www.interchurch.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.interchurch.dk/",
+     "citat": "Om Folkekirkens Mellemkirkelige Råd English Persondatapolitik"
+    },
+    {
+     "url": "https://www.interchurch.dk/",
+     "citat": "interchurch@interchurch.dk CVR nr.: 53092411"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-mellemkirkelige-raad",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "mødeprotokol",
+     "bindende": "ukendt",
+     "note": "Referater af rådets møder"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsregnskab",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "forretningsorden",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+     "citat": "Her kan du se referater fra Det Mellemkirkelige Råds møder fra 2008 til i dag"
+    },
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+     "citat": "Her finder du Det Mellemkirkelige Råds årsberetninger fra 2007 til i dag"
+    },
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+     "citat": "Læs om og se vores årsregnskaber her fra 2008 til i dag"
+    },
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/forretningsorden",
+     "citat": "Forretningsorden for Den danske Folkekirkes mellemkirkelige Råd, jvf. Bekendtgørelse om folkekirkens deltagelse i mellemkirkeligt arbejde"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-mellemkirkelige-raad",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider på interchurch.dk; protokoller som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/forretningsorden",
+     "citat": "Rådet har til opgave at varetage folkekirkens mellemkirkelige opgaver på landsplan, herunder tage stilling til folkekirkens medlemskab"
+    },
+    {
+     "url": "https://www.interchurch.dk/_Resources/Persistent/b/9/5/c/b95cab32e1e3335b8d886d57b2d5ab0298d16789/Protokol%20-%20MKR%202026-4%20-%209.%20dec.%202026.pdf",
+     "citat": "Protokol fra MKR 2026-4 møde i Folkekirkens Mellemkirkelige Råd"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-mellemkirkelige-raad",
+   "felt": "identifikatorer",
+   "andet": "CVR 53092411, EAN 5797200094919",
+   "belaeg": [
+    {
+     "url": "https://www.interchurch.dk/",
+     "citat": "CVR nr.: 53092411 EAN nr.: 5797200094919"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-mellemkirkelige-raad",
+   "felt": "opdatering",
+   "frekvens": "Rådet mødes fire gange om året, og protokollerne lægges på rådets side.",
+   "versionshistorik": "Protokoller fra 2008 til i dag og årsberetninger fra 2007 til i dag.",
+   "belaeg": [
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad/raadets-moeder",
+     "citat": "Rådet mødes fire gange om året. Protokoller er offentlige og kan downloades fra denne side."
+    },
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+     "citat": "Her kan du se referater fra Det Mellemkirkelige Råds møder fra 2008 til i dag"
+    },
+    {
+     "url": "https://www.interchurch.dk/om-os/om-folkekirkens-mellemkirkelige-raad",
+     "citat": "Her finder du Det Mellemkirkelige Råds årsberetninger fra 2007 til i dag"
+    }
+   ]
+  },
+  {
+   "id": "vejl-bygherrevejledning-2019",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Vejledningen ligger som PDF på bygst.dk.",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "Vejledning til offentlige bygherrer om byggeri Bygherrevejledning 2019 Forord"
+    }
+   ]
+  },
+  {
+   "id": "vejl-bygherrevejledning-2019",
+   "felt": "identifikatorer",
+   "andet": "ISBN (elektronisk) 978-87-93013-25-4",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "ISBN elektonisk: 978-87-93013-25-4"
+    }
+   ]
+  },
+  {
+   "id": "vejl-bygherrevejledning-2019",
+   "felt": "opdatering",
+   "versionshistorik": "Udgivet april 2019; erstatter Bygherrevejledning 2008.",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "Udgivet af Bygningsstyrelsen April 2019"
+    },
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "Nærværende Bygherrevejledning 2019 erstatter Bygherrevejledning 2008."
+    }
+   ]
+  },
+  {
+   "id": "vejl-groedeskaering",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Vejledningen er udgivet som PDF.",
+   "belaeg": [
+    {
+     "url": "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+     "citat": "Vejledning om grødeskæring i danske vandløb Vejledning nr. 25 December 2017"
+    }
+   ]
+  },
+  {
+   "id": "vejl-kystbeskyttelsesmetoder",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Vejledningen er udgivet som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+     "citat": "Vejledning om kystbeskyttelsesmetoder November 2018 Rev.: November 2025"
+    }
+   ]
+  },
+  {
+   "id": "vejl-kystbeskyttelsesmetoder",
+   "felt": "opdatering",
+   "frekvens": "Justeres løbende efter nyeste viden.",
+   "versionshistorik": "November 2018, revideret november 2025.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+     "citat": "Vejledningen skal ses som et levende dokument og vil blive justeret løbende i forhold til nyeste viden."
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+     "citat": "Vejledning om kystbeskyttelsesmetoder November 2018 Rev.: November 2025"
+    }
+   ]
+  },
+  {
+   "id": "vejl-kystbeskyttelsessager-manual",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Findes også som bladreudgave (ipaper).",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Manualen findes både i en version som pdf og ipaper."
+    }
+   ]
+  },
+  {
+   "id": "vejl-kystbeskyttelsessager-manual",
+   "felt": "opdatering",
+   "versionshistorik": "April 2018, opdateret juni 2021.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+     "citat": "Manual til behandling af kystbeskyttelsessager April 2018 Opdateret juni 2021"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

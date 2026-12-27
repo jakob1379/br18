@@ -1,0 +1,135 @@
+[
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Portalens API viser journalnummer (jnr) på afgørelser."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. Teleloven § 72 pålægger nævnet at offentliggøre afgørelser."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu belagt med årsberetningen og BEK 383 § 1."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "CELEX uændret, nu citeret fra EUR-Lex."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. TEUF artikel 114."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Direktiv, bindende for medlemsstaterne."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Journalnummer fra nævnets afgørelsesportal."
+ },
+ {
+  "node": "naevn-teleankenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Nummer i parentes i afgørelseslisten."
+ },
+ {
+  "node": "naevn-teleankenaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Afgørelser; binding efter vedtægternes § 21, stk. 5."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, ikke en organisation med egen side; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, uden eget nummersystem; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, der ikke udsteder dokumenter som sådan; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, ikke en organisation med egen side; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, uden eget nummersystem; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu citeret: teleloven § 10 og § 20. 'Offentlige' udeladt."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, der ikke udsteder dokumenter som sådan; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. J. nr. fra styrelsens teleafgørelse."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Cookiereglerne og Digital Post udeladt; kun citerede tilsyns- og driftsbestemmelser beholdt."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Vejledning tilføjet; afgørelser listes på digst.dk."
+ }
+]

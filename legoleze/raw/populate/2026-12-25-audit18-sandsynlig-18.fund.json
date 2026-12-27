@@ -1,0 +1,666 @@
+{
+ "omraade": "audit18-sandsynlig-18",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "udsteder",
+   "to": "kilde-cpr-orienteringsbreve",
+   "beskrivelse": "Brevene udsendes af ministeriet, hvor CPR-administrationen ligger, og offentliggøres på cpr.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.cpr.dk/lovgivning",
+     "citat": "Ministeriets orienteringsbreve til kommunerne Når der kommer ændringer i CPR-lovgivning, og hvis der skal orienteres om særlige emner, udsender ministeriet såkaldte orienteringsbreve til kommunerne."
+    },
+    {
+     "url": "https://www.cpr.dk/om-cpr-kontoret",
+     "citat": "CPR-administrationen er organisatorisk placeret i Forsknings-, Uddannelses- og Digitaliseringsministeriets departement."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "klageinstans",
+   "to": "org-rigsarkivet",
+   "beskrivelse": "Rigsarkivets afgørelser efter arkivlovens § 39 b (indsigt i egne personoplysninger) kan påklages til Kulturministeriet, jf. § 43 a; klagen sendes via Rigsarkivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "§ 43 a. Rigsarkivets afgørelser efter § 39 b kan påklages til Kulturministeriet. Stk. 2. Klagen indgives skriftligt til Rigsarkivet, der videresender klagen til Kulturministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "En person kan over for et offentligt arkiv fremsætte begæring om indsigt i egne personoplysninger i arkivalier"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1943",
+     "citat": "Kulturmin., j.nr. 20/04524 Kulturministeriet Lov om ændring af arkivloven (Ret til indsigt i egne personoplysninger)"
+    },
+    {
+     "url": "https://www.rigsarkivet.dk/om-os/organisation/",
+     "citat": "Rigsarkivet er en institution under Kulturministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "tilsyn",
+   "to": "sty-danmarks-statistik",
+   "beskrivelse": "§ 3, stk. 2: ministeriet fører tilsyn med, om den interne forvaltning følger Finansministeriets regler. Loven nævner Økonomi- og Indenrigsministeriet; Danmarks Statistik hører i dag under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/610",
+     "citat": "Stk. 2. Økonomi- og Indenrigsministeriet fører tilsyn med, om Danmarks Statistiks interne forvaltning udføres i overensstemmelse med Finansministeriets regler og retningslinjer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/610",
+     "citat": "Økonomi- og Indenrigsmin., j.nr. 2017-2524 Forsknings-, Uddannelses- og Digitaliseringsministeriet Bekendtgørelse af lov om Danmarks Statistik"
+    },
+    {
+     "url": "https://www.dst.dk/da/OmDS",
+     "citat": "Vi er en statslig institution i Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-digitaliseringsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-teleudbydere",
+   "beskrivelse": "Tilsyn med teleudbydere efter teleloven § 20.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 20. Digitaliseringsstyrelsen fører tilsyn med overholdelse af reglerne i §§ 3-6, § 10, stk. 1 og 2, og §§ 11 og 14-19 og regler og vilkår udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/681",
+     "citat": "§ 3. Digitaliseringsministeren kan fastsætte regler med henblik på at forpligte ejere af elektroniske kommunikationsnet og udbydere af elektroniske kommunikationsnet eller -tjenester til at sikre slutbrugere adgang til gratis alarmkommunikation"
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "klageinstans",
+   "to": "sty-rigsombudsmanden-paa-faeroeerne",
+   "beskrivelse": "Klage over Rigsombudsmanden på Færøernes afgørelse om tildeling af CPR-nummer (CPR-lovens § 56 a, som den er sat i kraft for Færøerne) skal ske inden 4 uger og indgives til Rigsombudsmanden. Anordningen nævner Social- og Indenrigsministeriet; CPR-området ligger i dag i Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2234",
+     "citat": "§ 56 a. Klage over en afgørelse fra Rigsombudsmanden på Færøerne efter § 3, stk. 2, kan inden 4 uger fra det tidspunkt, hvor klageren har fået meddelelse om afgørelsen, indbringes for Social- og Indenrigsministeriet. Indbringelsen sker ved, at en skriftlig klage indgives til Rigsombudsmanden på Færøerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2234",
+     "citat": "Personer med dansk indfødsret, som er bosat på Færøerne, kan ved henvendelse til Rigsombudsmanden på Færøerne få tildelt et personnummer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2234",
+     "citat": "Social- og Indenrigsmin., j.nr. 2020-7988 Forsknings-, Uddannelses- og Digitaliseringsministeriet Anordning om ikrafttræden for Færøerne"
+    },
+    {
+     "url": "https://www.cpr.dk/om-cpr-kontoret",
+     "citat": "CPR-administrationen er organisatorisk placeret i Forsknings-, Uddannelses- og Digitaliseringsministeriets departement."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-dkpto-tidender",
+   "felt": "url",
+   "vaerdi": "https://www.dkpto.dk/lovstof/tidender",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Du er her: Forside Lovstof Tidender Tidender Særtidender over §13"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Hvis du ønsker at gøre indsigelse mod et af disse kendetegn skal denne indleveres til Patent- og Varemærkestyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ds-webshop",
+   "felt": "opdatering",
+   "frekvens": "Databasen har over 27.000 standarder og håndbøger; man kan abonnere på besked om nye versioner.",
+   "versionshistorik": "Kataloget oplyser om tilbagetrukne standarder og eventuelle erstatninger.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database."
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "When you order a standard implemented in Denmark you can add a monitoring subscription, which means that you will be notified electronically when a new version of the standard becomes available."
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "The catalogue contains information about all published Danish standards and published Danish draft standards. Moreover, it contains information about withdrawn DS publications or standards as well as any replacements."
+    }
+   ]
+  },
+  {
+   "id": "org-nationalmuseet",
+   "felt": "url",
+   "vaerdi": "https://www.nationalmuseet.dk/",
+   "belaeg": [
+    {
+     "url": "https://natmus.dk/",
+     "citat": "Vi har fået nyt website. Planlæg dit besøg på www.nationalmuseet.dk"
+    },
+    {
+     "url": "https://www.nationalmuseet.dk/",
+     "citat": "Om Nationalmuseet Facebook Instagram LinkedIn Youtube X Nationalmuseets privatlivspolitk"
+    }
+   ]
+  },
+  {
+   "id": "org-pakkerejse-ankenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Kendelser har et sagsnummer, fx 25-238 (kendelse af 29. december 2025).",
+   "belaeg": [
+    {
+     "url": "https://pakkerejseankenaevnet.dk/kendelser/",
+     "citat": "Klik på sagsnummeret for at læse en længere beskrivelse"
+    },
+    {
+     "url": "https://pakkerejseankenaevnet.dk/wp-content/uploads/sites/4/2026/10/25-238.pdf",
+     "citat": "PAKKEREJSE-ANKENÆVNET KENDELSE i sag nr. 25-238 afsagt den 29. december 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-patienterstatningen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Eksempler på afsluttede sager står som HTML-sider med et søgbart arkiv; årsrapporter er PDF.",
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+     "citat": "Patienterstatningen afviste sagen, da den ikke var omfattet af lovens dækningsområde."
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+     "citat": "Her kan du finde Patienterstatningens årstal og årsrapporter."
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+     "citat": "Årsrapport 2025 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "org-soroe-akademis-skole",
+   "felt": "hjemmel",
+   "tekst": "Lov om institutioner for almengymnasiale uddannelser og almen voksenuddannelse m.v. § 59 (LBK nr. 366 af 05/03/2026): skolen er en statsinstitution under ministeriet. Styrelsen er reguleret i CIR nr. 9377 af 07/06/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/366",
+     "citat": "Bekendtgørelse af lov om institutioner for almengymnasiale uddannelser og almen voksenuddannelse m.v. 2026 2026-03-05 2026-03-06 2026-12-17 Valid 366"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/366",
+     "citat": "§ 59. Sorø Akademis Skole er en statsinstitution under Børne- og Undervisningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+     "citat": "Cirkulære om Sorø Akademis Skoles styrings- og ledelsesforhold § 1. Dette cirkulære regulerer Sorø Akademis Skoles styrings- og ledelsesforhold."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+     "citat": "Sorø Akademis Skoles styrings- og ledelsesforhold 2024 2024-06-07 2024-06-08 2024-06-08 Valid 9377"
+    }
+   ]
+  },
+  {
+   "id": "org-team-danmark",
+   "felt": "hjemmel",
+   "tekst": "Lov om eliteidræt (LBK nr. 1155 af 25/09/2013): § 1 (selvejende institution med det formål at udvikle dansk eliteidræt) og § 5 (afgørelser om støttetildeling kan ikke indbringes for anden administrativ myndighed). § 1, stk. 2, som er indsat ved lov nr. 785, pålægger Team Danmark at føre tilsyn med, at reglerne overholdes, og med arbejdet i de specialforbund, det samarbejder med.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+     "citat": "§ 1. Team Danmark er en selvejende institution, der har til formål at udvikle dansk eliteidræt på en socialt og samfundsmæssigt forsvarlig måde."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+     "citat": "§ 5. Team Danmarks afgørelser om støttetildeling kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1155",
+     "citat": "Bekendtgørelse af lov om eliteidræt 2013 2013-09-25 2013-10-05 2021-05-05 Valid 1155"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/785",
+     "citat": "2021 2021-05-04 2021-05-04 2021-05-05 Valid 785 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/785",
+     "citat": "3. I § 1 indsættes som stk. 2 og 3: Stk. 2. Team Danmark er forpligtet til at føre tilsyn med, at de regler og retningslinjer, der gælder for Team Danmark, og som Team Danmark fastsætter, bliver overholdt, og at arbejdet i de specialforbund og lignende partnere, som Team Danmark samarbejder med, foregår i overensstemmelse med Team Danmarks etiske og sociale grundlag."
+    }
+   ]
+  },
+  {
+   "id": "plan-affaldsplan",
+   "felt": "identifikatorer",
+   "andet": "Planerne navngives kommunalt efter planperiode, fx 'Affaldsplan 2025-2036' (Sønderborg Kommune).",
+   "belaeg": [
+    {
+     "url": "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Milj%C3%B8screening%20affaldsplan%202025-3036.pdf",
+     "citat": "Afgørelse om ikke at udarbejde en miljøvurdering af Affaldsplan 2025-2036 Sønderborg Kommune"
+    },
+    {
+     "url": "https://greve.dk/politik/planer-og-politikker/sektorplaner-paa-miljoeomraadet",
+     "citat": "\"Affaldsplan 2023-2034\" indeholder planen for, hvordan Greve Kommune vil prioritere indsatsen på affaldsområdet"
+    }
+   ]
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "identifikatorer",
+   "andet": "Planerne navngives efter år, fx 'Forslag til Råstofplan 2025' (Region Hovedstaden).",
+   "belaeg": [
+    {
+     "url": "https://edagsorden.regionh.dk/cms/HtmlPublication-9446/enclosures/6.pdf",
+     "citat": "punkt 2) Beslutningssag: Forslag til Råstofplan 2025"
+    },
+    {
+     "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+     "citat": "Råstofplan 2026 er den gældende råstofplan for Region Sjælland."
+    }
+   ]
+  },
+  {
+   "id": "raad-aldersvenligt-danmark",
+   "felt": "hjemmel",
+   "tekst": "Nedsat af regeringen efter kommissorium; ifølge kommissoriet udpeger ældreministeren medlemmerne.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+     "citat": "Regeringen har nedsat Rådet for et aldersvenligt Danmark"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+     "citat": "Kommissorium for Rådet for et aldersvenligt Danmark"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+     "citat": "Derfor nedsætter regeringen Rådet for et aldersvenligt Danmark"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+     "citat": "Rådets medlemmer udpeges af ældreministeren."
+    }
+   ]
+  },
+  {
+   "id": "raad-cybersikkerhedsraadet",
+   "felt": "hjemmel",
+   "tekst": "Nedsat efter politisk aftale i 2019 og videreført ved aftalen fra juni 2021. Rådet rådgiver regeringen om digital sikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+     "citat": "Cybersikkerhedsrådet rådgiver regeringen om, hvordan den digitale sikkerhed styrkes"
+    },
+    {
+     "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+     "citat": "Som led i den politiske aftale om lovforslag for Center for Cybersikkerhed besluttede parterne bag forsvarsforliget i 2019 at nedsætte et offentlig-privat Cybersikkerhedsråd. Med den politiske aftale om et styrket dansk cyberforsvar fra juni 2021 besluttede regeringen og forsvarsforligskredsen at videreføre Cybersikkerhedsrådet."
+    }
+   ]
+  },
+  {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "felt": "hjemmel",
+   "tekst": "Lov om erhvervsfremme (LBK nr. 230 af 29/02/2024) §§ 8-9: nedsættes af erhvervsministeren og igangsætter og finansierer decentrale erhvervsfremmeindsatser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "Bekendtgørelse af lov om erhvervsfremme 2024 2024-02-29 2024-03-08 2026-12-08 Valid 230"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "§ 8. Erhvervsministeren nedsætter Danmarks Erhvervsfremmebestyrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "§ 9. Danmarks Erhvervsfremmebestyrelse har til opgave at igangsætte og finansiere decentrale erhvervsfremmeindsatser"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-centrale-handicapraad",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som tekst på dch.dk; årsrapporter hentes som PDF fra siden med årsberetninger og årsrapporter.",
+   "belaeg": [
+    {
+     "url": "https://dch.dk/om-raadet/aarsberetninger-aarsrapporter",
+     "citat": "Her finder du de seneste årsberetninger og årsrapporter fra Det Centrale Handicapråd."
+    },
+    {
+     "url": "https://dch.dk/files/media/document/F%C3%A6llessekretariatet%20for%20Det%20Centrale%20Handicapr%C3%A5d%20og%20Frivilligr%C3%A5det%20%C3%85rsrapport%202024%20-%20FD.pdf",
+     "citat": "Årsrapport for 2024 Indholdsfortegnelse"
+    },
+    {
+     "url": "https://dch.dk/om-raadet",
+     "citat": "Seneste nyheder Nyhed 9. december 2026 Ny kampagne vil gøre os mere rummelige"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-nationale-integrationsraad",
+   "felt": "hjemmel",
+   "tekst": "Integrationsloven (LBK nr. 453 af 16/04/2026) § 44: ministeren nedsætter rådet, der består af 14 medlemmer (stk. 1); rådet rådgiver ministeren om spørgsmål af betydning for integrationsindsatsen og kan ikke afgive udtalelser om enkeltsager (stk. 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Bekendtgørelse af lov om integration af udlændinge i Danmark (integrationsloven) 2026 2026-04-16 2026-05-08 2026-12-19 Valid 453"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "§ 44. Udlændinge- og integrationsministeren nedsætter Det Nationale Integrationsråd, der består af 14 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Stk. 4. Det Nationale Integrationsråd rådgiver udlændinge- og integrationsministeren om spørgsmål af betydning for integrationsindsatsen i Danmark. Rådet kan ikke afgive udtalelser om enkeltsager."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-veterinaere-sundhedsraad",
+   "felt": "identifikatorer",
+   "andet": "Forretningsorden: BEK nr. 1711 af 15/12/2015 (udstedt efter dyrlægeloven § 28, stk. 3 og 4 og § 29, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1711",
+     "citat": "Bekendtgørelse om forretningsorden for Det Veterinære Sundhedsråd 2015 2015-12-15 2015-12-22 2024-01-24 Valid 1711"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1711",
+     "citat": "I medfør af § 28, stk. 3 og 4, og § 29, stk. 1, i lov om dyrlæger, jf. lovbekendtgørelse nr. 1149 af 12. september 2015, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "raad-kirkegaardsbestyrelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilladelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1813",
+     "citat": "§ 20. Der må ikke plantes træer eller buske på gravstederne uden kirkegårdsbestyrelsens tilladelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1813",
+     "citat": "kan kun jordfæstes på kirkegårde med tilladelse fra kirkegårdsbestyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "raad-strategiske-arbejdsmiljoeforskningsudvalg",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 2266/2020 § 6, stk. 1, og § 14: udvalget sikrer strategisk relevans og indstiller strategi og temaer til ministerens godkendelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "§ 6. Det Strategiske Arbejdsmiljøforskningsudvalg skal sikre, at fonden uddeler midler til forskning og udvikling, der ud fra en arbejdsmiljøstrategisk vurdering er relevant."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "§ 14. Det Strategiske Arbejdsmiljøforskningsudvalg indstiller til beskæftigelsesministerens godkendelse: 1) En rullende strategi for forskning og udvikling i arbejdsmiljø. 2) De overordnede, prioriterede forskningstemaer i strategien."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "Bekendtgørelse om Arbejdsmiljøforskningsfonden 2020 2020-12-29 2020-12-31 2026-12-08 Valid 2266"
+    }
+   ]
+  },
+  {
+   "id": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 556 af 30/05/2013, udstedt efter § 18 i lov om dyreforsøg: udvalget består af en formand og 6 andre medlemmer og rådgiver de kompetente myndigheder og dyrevelfærdsorganer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "Bekendtgørelse om forretningsorden for Udvalget for Forsøgsdyr og Alternativer 2013 2013-05-30 2013-06-01 2024-01-24 Valid 556"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "I medfør af § 18, stk. 1, nr. 8, i lov om dyreforsøg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "§ 1. Udvalget for Forsøgsdyr og Alternativer består af en formand og 6 andre medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "Stk. 2. Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer"
+    }
+   ]
+  },
+  {
+   "id": "raad-unesco-nationalkommissionen",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 1702 af 21/12/2010 § 1: kommissionen fremmer UNESCO-arbejdet i Danmark og rådgiver den danske regering i UNESCO-spørgsmål. Medlemmerne beskikkes af undervisningsministeren (§ 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1702",
+     "citat": "Bekendtgørelse om statutter for Den danske UNESCO-nationalkommission 2010 2010-12-21 2010-12-29 2021-01-08 Valid 1702"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1702",
+     "citat": "§ 1. Den danske UNESCO-nationalkommissions formål er at 1) fremme UNESCO-arbejdet i Danmark, 2) være rådgivende for den danske regering i UNESCO-spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1702",
+     "citat": "§ 3. Nationalkommissionen består af indtil 18 medlemmer, der beskikkes af undervisningsministeren"
+    }
+   ]
+  },
+  {
+   "id": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 2266/2020 § 5, stk. 2, og § 8: udvalget kan være rådgivende udvalg for Danmarks Innovationsfond; medlemmerne udpeges af beskæftigelsesministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "Stk. 2. Det Videnskabelige Arbejdsmiljøforskningsudvalg kan fungere som rådgivende udvalg for Danmarks Innovationsfond"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "§ 8. Det Videnskabelige Arbejdsmiljøforskningsudvalg består af 7 medlemmer. Beskæftigelsesministeren udpeger efter indstilling fra Danmarks Innovationsfond formanden og de øvrige 6 medlemmer i deres personlige egenskab."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2266",
+     "citat": "Bekendtgørelse om Arbejdsmiljøforskningsfonden 2020 2020-12-29 2020-12-31 2026-12-08 Valid 2266"
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "identifikatorer",
+   "andet": "Regulativerne opføres med ordet 'Regulativ', en dato og en titel, fx 'Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv.'",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over regulativer Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse Regulativ 01/01 2024 Landsbyggefondens garantiordning for afdelingsmidler"
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "opdatering",
+   "frekvens": "Databasen har over 27.000 standarder og håndbøger; man kan abonnere på besked om nye versioner.",
+   "versionshistorik": "Kataloget oplyser om tilbagetrukne standarder og eventuelle erstatninger.",
+   "belaeg": [
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "At Danish Standards you have the choice among more than 27,000 standards and handbooks in our database."
+    },
+    {
+     "url": "https://ds.dk/en/standards/buy-standards",
+     "citat": "When you order a standard implemented in Denmark you can add a monitoring subscription, which means that you will be notified electronically when a new version of the standard becomes available."
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "The catalogue contains information about all published Danish standards and published Danish draft standards. Moreover, it contains information about withdrawn DS publications or standards as well as any replacements."
+    }
+   ]
+  },
+  {
+   "id": "sty-familieretshuset",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsrapporter og rapporter om det familieretlige system ligger som PDF; nyheder som HTML-sider.",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/media/4yyfm3pk/2025_familieretshuset_aarsrapport.pdf",
+     "citat": "Årsrapporten omfatter de hovedkonti på finansloven, som Familieretshuset, CVR-nr. 29 44 57 10, er ansvarlig for"
+    },
+    {
+     "url": "https://familieretshuset.dk/media/gonhk10t/rapport-om-det-familieretlige-system-og-samarbejdet-mellem-familieretterne-og-familieretshuset_2025.pdf",
+     "citat": "Rapport om det familieretlige system og samarbejdet mellem familieretterne og Familieretshuset 2025"
+    },
+    {
+     "url": "https://familieretshuset.dk/nyheder/",
+     "citat": "Kommuner og Familieretshuset samarbejder om værgemål Publiceret 05.11.2026 Familieretshuset samarbejder med en række kommunale medarbejdere"
+    }
+   ]
+  },
+  {
+   "id": "sty-forligsinstitutionen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning om mægling",
+     "bindende": "ukendt",
+     "note": "Vejledning om tavshedspligt, udsættelse og mægling; derudover en beskrivelse af forligsmandens fremgangsmåde i forbindelse med mægling."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://forligsinstitutionen.dk/om-forligsinstitutionen",
+     "citat": "Beskrivelse af forligsmandens fremgangsmåde i forbindelse med mægling m.v. Vejledning om tavshedspligt, udsættelse og mægling"
+    }
+   ]
+  },
+  {
+   "id": "sty-hjemrejsestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "nyhedsbrev til kommunerne",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://hjemst.dk/om-os/",
+     "citat": "Det er Hjemrejsestyrelsen, der har ansvaret for træffe disse afgørelser."
+    },
+    {
+     "url": "https://hjemst.dk/publikationer/",
+     "citat": "Her kan du finde vores årsrapporter samt mål- og resultatplaner."
+    },
+    {
+     "url": "https://hjemst.dk/publikationer/",
+     "citat": "Repatrieringsteamet i Hjemrejsestyrelsen udgiver 3-4 årligt et dedikeret nyhedsbrev til kommunerne og KL"
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Nyheder er dateret, fx 26-11-2026.",
+   "versionshistorik": "Årsrapporter fra Motorstyrelsen kan hentes tilbage til 2018.",
+   "belaeg": [
+    {
+     "url": "https://motorst.dk/nyheder/presse-og-nyheder/motorstyrelsen-gennemgaar-administrativ-praksis-paa-dele-af-leasingomraadet",
+     "citat": "26-11-2026 Motorstyrelsen gennemgår administrativ praksis på dele af leasingområdet"
+    },
+    {
+     "url": "https://motorst.dk/om-styrelsen/arsrapport",
+     "citat": "Tidligere årsrapporter fra Motorstyrelsen Hent årsrapport 2024 Hent årsrapport 2023 Hent årsrapport 2022 Hent årsrapport 2021 Hent årsrapport 2020 Hent årsrapport 2019 Hent årsrapport 2018"
+    }
+   ]
+  },
+  {
+   "id": "sty-patent-og-varemaerkestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "data og dokumenter i PVSonline opdateres alle hverdage; nyheder er dateret, fx 15/12/2026 og 01/12/2026",
+   "versionshistorik": "særtidender over § 13 1998-2017 ligger som PDF på tidendesiden",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+     "citat": "Opdatering af data og dokumenter foretages på alle hverdage (mandag-fredag)."
+    },
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/december/lukkedage-i-julen-2026",
+     "citat": "Lukkedage i julen 2026 Publiceret 15-12-2026"
+    },
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/december/ny-pph-aftale-skal-give-hurtigere-behandling-af-patentansoegninger-i-indonesien",
+     "citat": "Publiceret 01-12-2026"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Du er her: Forside Lovstof Tidender Tidender Særtidender over §13 Særtidende over § 13 2017.pdf"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Særtidende over § 13 2000.pdf Særtidende over § 13 1999.pdf Særtidende over § 13 1998.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som tekst på sktst.dk, publikationer kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://sktst.dk/nyheder-og-pressemeddelelser/skatteforvaltningen-styrker-sikkerheden-med-nyt-mitid-tjek",
+     "citat": "Borgere, der kontakter Skattestyrelsens vejledning, kan fremover blive bedt om at bekræfte deres identitet med MitID"
+    },
+    {
+     "url": "https://sktst.dk/publikationer/virksomhedernes-skattebetaling-2021",
+     "citat": "Hent publikation som pdf"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

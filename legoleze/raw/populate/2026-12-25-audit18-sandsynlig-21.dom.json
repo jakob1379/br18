@@ -1,0 +1,268 @@
+[
+ {
+  "hvor": "kant kilde-skm-databasen|henviser_til|kilde-juridisk-vejledning",
+  "dom": "delvist",
+  "grund": "Unødig rettelse: retningen mod vejledningen er ikke sikker; næste sætning ('derfor') viser, at linkene står i vejledningen og peger på afgørelserne, som den gamle tekst sagde."
+ },
+ {
+  "hvor": "kant lov-erhvervslejeloven|henviser_til|lov-lejeloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-fondsloven|hjemmel_for|sty-civilstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-lodsloven|hjemmel_for|sty-beredskabsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ve-loven|implementerer_EU|eu-dir-2018-2001",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse eu-edpb.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-danva-publikationer.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-det-veterinaere-sundhedsraads-sagsarkiv.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-digst-frekvenstilladelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-dors-rapporter.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-edpb-retningslinjer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fln-beretninger.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-fordelingssekretariatet-servicenyt.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-hoeringsportalen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-mad.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-medicintilskudsnaevnet-referater.adgang",
+  "dom": "delvist",
+  "grund": "Ingen citat eller kontekst viser, at referaterne eller filen fra møde nr. 575 er PDF; adressen ender på .ashx."
+ },
+ {
+  "hvor": "rettelse kilde-medieraadets-filmvurderinger.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-medst-domme-og-kendelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-nidc-landenotater.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-politiklagemyndigheden-udgivelser.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-pressenaevnet-kendelser.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-star-cka-aarsstatistik.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-disciplinaernaevn-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-stpk-klageafgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-vive-udgivelser.adgang",
+  "dom": "delvist",
+  "grund": "Intet viser, at udgivelserne hentes som PDF; hverken siden, downloadlinkene eller filadressen nævner formatet."
+ },
+ {
+  "hvor": "rettelse lov-kontinentalsokkelloven.tidligere_navne[Lov om kontinentalsoklen]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-boern-aeldre-og-bolig.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-by-land-og-kirke.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-indenrigs-og-bolig.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse min-miljoe.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-abortnaevnet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-eu-dk.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg; eu.dk afviste hentningen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-eu-tidende.licens",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg; EUR-Lex' juridiske meddelelse kunne ikke hentes.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant kilde-eurlex|henviser_til|eu-dec-2011-833",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg; EUR-Lex afviser hentningen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-mfkn-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet citat om vilkår, ophavsret eller anonymisering på MFKN-portalen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-praksisportalen.url",
+  "dom": "baerer",
+  "grund": "Citatet fra minksekretariatet.dk: 'offentliggøres løbende på Trafikstyrelsens praksisportal: praksisportalen.trafikstyrelsen.dk'.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for, at Arbejdstilsynet driver eller udgiver regler.at.dk.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-star-arvid.adgang",
+  "dom": "delvist",
+  "grund": "Kun samlingens indhold er vist; hverken HTML, arvid.star.dk eller JavaScript-kravet fremgår.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-star-love-og-regler.adgang",
+  "dom": "baerer",
+  "grund": "'Love og regler ... kan du finde på retsinformation.dk' på STAR's egen webside viser HTML-siden som ren henvisning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-statstidende.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Ingen belæg for meddelelsesnummerets form.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-tris.licens",
+  "dom": "delvist",
+  "grund": "Kommissionens genbrugsvilkår gælder EU-ejet indhold på dens websted; intet viser, at de omfatter TRIS.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata",
+  "dom": "baerer",
+  "grund": "boligejer.dk: 'DMI, Kort og Grunddata ... Fungerer som BBR-myndighed efter at ressortansvaret for BBR-loven overgik' til KEFM pr. 1. november 2026.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2024-1275",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg nævner direktiv (EU) 2024/1275.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|lov-fiskeriloven",
+  "dom": "delvist",
+  "grund": "Miljøstyrelsens kontrol er vist, men ikke at den sker efter fiskeriloven; § 117 lægger kontrollen hos fiskeriministeren.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-hjemmevaernsloven|hjemmel_for|sty-hjemmevaernskommandoen",
+  "dom": "baerer-ikke",
+  "grund": "Udfaldet giver intet at bedømme. Bemærk: fmn.dk-citatet gengiver påstandens indhold og bør vurderes igen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "dom": "delvist",
+  "grund": "§ 7 a giver generel hjemmel vedrørende EU-forordninger; forordning 1272/2008 (CLP) og sanktioner er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "naevn-adoptionssamraadet.url",
+  "dom": "delvist",
+  "grund": "Siden er Familieretshusets vejledning, der omtaler samrådet; intet viser, at den er Adoptionssamrådets egen side.",
+  "undersoegt": "ja"
+ }
+]

@@ -1,0 +1,623 @@
+{
+ "batch": "21",
+ "plan": [
+  {
+   "id": "a17-0443",
+   "hvor": "bek-vd-opgaver.tidligere_navne[BEK nr. 1541 af 09/12/2024 om Vejdirektoratets opgaver og beføjelser (tidligere version; ændret ved BEK nr. 288 af 19/03/2025)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0444",
+   "hvor": "bek-vd-opgaver.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0445",
+   "hvor": "bek-vd-opgaver.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1253",
+   "hvor": "lov-afi-loven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1254",
+   "hvor": "lov-afi-loven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2722",
+   "hvor": "kant lov-afi-loven|hjemmel_for|sty-faerdselsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Bemyndigelsen står i § 15, stk. 1, ikke § 2, stk. 3. BEK 787 § 9 delegerer kun de nævnte stykker af §§ 12, 12 a, 15 og 18. Arbejdsbemærkningen om fstyr.dk er fjernet.",
+   "tredje_grund": "LBK 1043/2024 § 2 er definitioner og indeholder ingen bemyndigelse; den står i § 15, stk. 1. BEK 787 § 9 delegerer kun bestemte stykker af §§ 12, 12 a, 15 og 18. fstyr.dk lægger markedsovervågningen hos Konkurrence- og Forbrugerstyrelsen, så gammel tekst kan ikke stå.",
+   "tredje_citat": "§ 15. Transportministeren kan bemyndige myndigheder under Transportministeriet til at udøve ministerens beføjelser i medfør af denne lov eller forskrifter udstedt i medfør heraf."
+  },
+  {
+   "id": "a17-2986",
+   "hvor": "kant lov-afi-loven|implementerer_EU|eu-dir-2014-94",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsbemærkningen 'faglig viden' er fjernet. Loven fra 2017 er ophævet; den nuværende lov fra 2022 gennemførte også dele af direktivet. Kanten er historisk: direktivet er ophævet.",
+   "tredje_grund": "Kernen (2017-loven gennemførte direktivet) var rigtig. Ændringen fjerner kun arbejdsnoten 'faglig viden' og tilføjer, at 2022-loven (citatet) også gennemførte dele af direktivet.",
+   "tredje_citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2014/94/EU af 22. oktober 2014"
+  },
+  {
+   "id": "a17-2987",
+   "hvor": "kant lov-afi-loven|implementerer_EU|eu-reg-2023-1804",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til lovforslag L 105 er ikke efterset (ft.dk svarede 403 senere i kørslen). Loven fra 2017 er forgængeren til den nuværende lov fra 2022."
+  },
+  {
+   "id": "a17-3078",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|lov-afi-loven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsbemærkningen '(sandsynlig)' er fjernet. Ministeriet bekræftet af BEK 1136 af 02/12/2026.",
+   "tredje_grund": "Kernen var rigtig; kun forbeholdet '(sandsynlig)' fjernes. BEK 1136 af 02/12/2026 om denne lov har By-, Land- og Transportministeriet i ministeriefeltet.",
+   "tredje_citat": "§ 16, § 17 og § 18, stk. 3 og 4, i lov om infrastruktur for alternative drivmidler til transport"
+  },
+  {
+   "id": "a17-1515",
+   "hvor": "lov-privatvejsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2910",
+   "hvor": "kant lov-privatvejsloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3081",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|lov-privatvejsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Lov nr. 753/2025 er ikke den seneste ændring: lov nr. 1787/2025 § 3 (i kraft 1/1/2026) kom efter. Lov nr. 1274/2026 § 54 træder først i kraft 1/1/2027.",
+   "tredje_grund": "'Senest ændret ved lov nr. 753/2025' er forkert: lov nr. 1787/2025 § 3 ændrede loven senere (i kraft 1/1/2026).",
+   "tredje_citat": "§ 3 I lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, som ændret ved § 3 i lov nr. 753 af 20. juni 2025, foretages følgende ændring:"
+  },
+  {
+   "id": "a17-1572",
+   "hvor": "lov-vejloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1573",
+   "hvor": "lov-vejloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1574",
+   "hvor": "lov-vejloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2954",
+   "hvor": "kant lov-vejloven|hjemmel_for|naevn-taksationsmyndighederne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3082",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|lov-vejloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Signe Munk er ikke længere minister (afløst 27/10/2026); navnet er fjernet.",
+   "tredje_grund": "stm.dk 27.10.2026 viser, at Signe Munk er udtrådt, så navnet kan ikke stå. BEK 845/2025 § 3 giver kun Vejdirektoratet opregnede beføjelser ('en del af').",
+   "tredje_citat": "By-, land- og transportminister Signe Munk ønsker grundet stresssygemelding at udtræde af regeringen."
+  },
+  {
+   "id": "a17-1593",
+   "hvor": "min-boern-aeldre-og-bolig.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1594",
+   "hvor": "min-boern-aeldre-og-bolig.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1596",
+   "hvor": "min-boern-aeldre-og-bolig.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1597",
+   "hvor": "min-boern-aeldre-og-bolig.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningen om, at vilkår for øvrigt webindhold ikke er fundet, er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten om ikke fundne webvilkår er fjernet; ingen side siger det. Resten står i ophavsretslovens § 9.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1598",
+   "hvor": "min-boern-aeldre-og-bolig.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3060",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-br18",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3073",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-byggeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1604",
+   "hvor": "min-by-land-og-transport.tidligere_navne[Transportministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1605",
+   "hvor": "min-by-land-og-transport.tidligere_navne[Transport- og Boligministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1607",
+   "hvor": "min-by-land-og-transport.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "BEK 514 bruger ikke kun 'Transportministeriet': § 9 ændrer selv betegnelsen til By-, Land- og Transportministeriet.",
+   "tredje_grund": "Gammel tekst siger, at BEK 514 fortsat bruger 'Transportministeriet'; bekendtgørelsens § 9 ændrer selv betegnelsen.",
+   "tredje_citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+  },
+  {
+   "id": "a17-1608",
+   "hvor": "min-by-land-og-transport.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Indsigelsens bindende virkning fremgår af planlovens § 28: forslaget kan ikke vedtages endeligt."
+  },
+  {
+   "id": "a17-1609",
+   "hvor": "min-by-land-og-transport.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1610",
+   "hvor": "min-by-land-og-transport.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Partibetegnelsen (SF) er ikke citeret."
+  },
+  {
+   "id": "a17-1611",
+   "hvor": "min-by-land-og-transport.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningen om, at vilkår for webindhold på bltm.dk ikke er fundet, er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten om ikke fundne vilkår på bltm.dk er fjernet; ingen side siger det. Resten står i ophavsretslovens § 9.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1612",
+   "hvor": "min-by-land-og-transport.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1833",
+   "hvor": "naevn-taksationsmyndighederne.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1834",
+   "hvor": "naevn-taksationsmyndighederne.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at kendelserne er bindende; 'endelige' siger det ikke. Set: vejloven, BEK 1413, planloven og em.dk's redegørelse.",
+   "tredje_grund": "Hverken vejloven, BEK 1413, L 17 eller em.dk's redegørelse siger, at kendelserne er bindende (søgt på 'bindende' og 'bindende virkning'); 'bindende' kræver eget citat.",
+   "tredje_citat": "§ 116. Taksationskommissionernes kendelser kan indbringes for overtaksationskommissionerne."
+  },
+  {
+   "id": "a17-1835",
+   "hvor": "naevn-taksationsmyndighederne.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3042",
+   "hvor": "kant naevn-taksationsmyndighederne|klageinstans|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Overtagelsesspørgsmål står i § 50, stk. 1, ikke stk. 2. 'Ikke rekurs' modsiges af BEK 1413 § 3, hvor kommissionerne afgør klager.",
+   "tredje_grund": "Sætningen står i planlovens § 50, stk. 1, ikke stk. 2. BEK 1413 § 3 lader kommissionerne afgøre klager, så 'ikke rekurs' holder ikke.",
+   "tredje_citat": "Disse myndigheder afgør endvidere spørgsmål om berettigelsen af krav efter §§ 47 A, 48 og 49."
+  },
+  {
+   "id": "a17-3083",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|naevn-taksationsmyndighederne",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1946",
+   "hvor": "plan-kyst-sommerhusomraader-2025.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1947",
+   "hvor": "plan-kyst-sommerhusomraader-2025.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1948",
+   "hvor": "plan-kyst-sommerhusomraader-2025.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1950",
+   "hvor": "plan-kyst-sommerhusomraader-2025.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Udgivelsesdatoen er 30/09/2025, ikke 1/10/2025. Høringsperioden er ikke efterset: ft.dk svarede 403.",
+   "tredje_grund": "Retsinformations metadata viser udgivelse i Lovtidende A 30/09/2025, ikke 1/10/2025. Høringsperioden 15/5-10/7/2025 har stadig intet citat (sidedetalje).",
+   "tredje_citat": "2025 2025-09-29 2025-09-30 2026-11-10 Valid 1152 Lovtidende A 2025-09-30"
+  },
+  {
+   "id": "a17-2907",
+   "hvor": "kant lov-planloven|hjemmel_for|plan-kyst-sommerhusomraader-2025",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3243",
+   "hvor": "kant min-by-land-og-kirke|udsteder|plan-kyst-sommerhusomraader-2025",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Ikke alle forretninger gik til By-, Land- og Transportministeriet: folkekirken og trossamfund gik til Sundheds- og Kirkeministeriet.",
+   "tredje_grund": "BEK 514 § 6 undtager folkekirken og trossamfund, så 'forretningerne gik til By-, Land- og Transportministeriet' var for bredt.",
+   "tredje_citat": "dog således at ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet"
+  },
+  {
+   "id": "a17-2167",
+   "hvor": "sty-faerdselsstyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkninger om ikke fundet oprettelsesgrundlag, krak.dk og manglende 2026-erstatning er fjernet. Et oprettelsesgrundlag for styrelsen er fortsat ikke fundet.",
+   "tredje_grund": "Gammel værdi var fyldt med arbejdsnoter (ikke fundet, 'sandsynligvis', krak.dk, ingen 2026-erstatning); ingen side bærer dem. Resten står i BEK 787. Et oprettelsesgrundlag er ikke vist.",
+   "tredje_citat": "§ 13. Medmindre andet følger af §§ 14-20 i denne bekendtgørelse, kan Færdselsstyrelsens afgørelser påklages til transportministeren."
+  },
+  {
+   "id": "a17-2168",
+   "hvor": "sty-faerdselsstyrelsen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "HTML og PDF set. Sidedetaljerne om virk.dk, admin.fstyr.dk og bekendtgørelser på Retsinformation/Lovtidende er ikke citeret."
+  },
+  {
+   "id": "a17-2169",
+   "hvor": "sty-faerdselsstyrelsen.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkningen om registreringsdato ifølge krak.dk er fjernet.",
+   "tredje_grund": "CVR-nummeret står i årsrapporten; registreringsdatoen 1/10/2019 hvilede på krak.dk, der ikke tæller som kilde.",
+   "tredje_citat": "Årsrapporten omfatter de hovedkonti på finansloven, som Færdselsstyrelsen (CVR: 40850031) er ansvarlig for:"
+  },
+  {
+   "id": "a17-2502",
+   "hvor": "kant min-by-land-og-transport|delegation|sty-faerdselsstyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "'§§ 14-18' dækkede mere end BEK 787 § 9 delegerer. Arbejdsbemærkningen om manglende erstatning er fjernet.",
+   "tredje_grund": "'§§ 11, 12, 12 a og 14-18' dækker mere, end § 9 delegerer (fx ikke § 15, stk. 1, og § 18, stk. 1).",
+   "tredje_citat": "§ 9. Transportministerens beføjelser i § 11, § 12, stk. 1 og 2, § 12 a, stk. 2, § 14, § 15, stk. 2, §§ 16 og 17 og § 18, stk. 2 og 3, i lov om infrastruktur for alternative drivmidler til transport udøves af Færdselsstyrelsen."
+  },
+  {
+   "id": "a17-3084",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|sty-faerdselsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3201",
+   "hvor": "kant sty-faerdselsstyrelsen|tilsyn|eu-reg-2023-1804",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3202",
+   "hvor": "kant sty-faerdselsstyrelsen|tilsyn|org-ladepunktsoperatoerer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "ISO-kravet fra 1/1/2027 står i AFIR's bilag II. Sidedetaljen 'præcisering fra juli 2026' er ikke set på en officiel side."
+  },
+  {
+   "id": "a17-2259",
+   "hvor": "sty-vejdirektoratet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2260",
+   "hvor": "sty-vejdirektoratet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger bindende eller vejledende for afgørelserne eller vejledningerne. Instruktionen siger selv 'SKAL følges', så 'vejledende' holder ikke for instruktioner.",
+   "tredje_grund": "Ingen læsbar kilde siger bindende eller vejledende om afgørelserne eller vejledningerne (den samlede vejledning er en tom kopi); instruktionen modsiger 'vejledende'.",
+   "tredje_citat": "En instruktion beskriver præcist hvordan konkrete opgaver og aktiviteter skal udføres. Instruktioner SKAL følges"
+  },
+  {
+   "id": "a17-2261",
+   "hvor": "sty-vejdirektoratet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2262",
+   "hvor": "sty-vejdirektoratet.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "HTML: siderne på vejdirektoratet.dk indlæser indholdet med script, så ingen dokumenttekst eller dokumentliste kan citeres",
+   "begrundelse": "PDF er åbnet. De to HTML-sider giver kun titel og brødkrumme som tekst.",
+   "dommer_grund": "PDF er vist. HTML er ikke: belægget citerer kun PDF, og Vejdirektoratets HTML-sider giver ingen dokumenttekst, kun titel og brødkrumme.",
+   "tredje_grund": "HTML er ikke vist: om-os og veje-siden giver kun titel og brødkrumme, api.vejdirektoratet.dk/om-os en loginside, og vejledningens kopi er tom. Kun PDF er belagt (årsrapport og instruktion). At årsrapporten henviser til vejdirektoratet.dk, viser ikke HTML-dokumenter.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2503",
+   "hvor": "kant min-by-land-og-transport|delegation|sty-vejdirektoratet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Hjemlen omfatter også færdselsloven og jernbaneloven.",
+   "tredje_grund": "Gammel opregning af hjemlen udelod færdselsloven og jernbaneloven. BEK 845 gælder i dag, men ophæves 1/1/2027 ved BEK 1181/2026 § 40.",
+   "tredje_citat": "§ 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 1312 af 26. november 2024, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven"
+  },
+  {
+   "id": "a17-3023",
+   "hvor": "kant min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3046",
+   "hvor": "kant sty-vejdirektoratet|klageinstans|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3086",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|sty-vejdirektoratet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Listen over øvrige institutioner manglede Havarikommissionen, de to kommissarier og Visitdenmark. Henvisningen til 'Om os' er fjernet; den side har ingen læsbar tekst.",
+   "tredje_grund": "Gammel liste over øvrige institutioner udelod Havarikommissionen, de to kommissarier og Visitdenmark; 'Om os'-siden har kun titel og brødkrumme.",
+   "tredje_citat": "Institutioner Banedanmark Bygningsstyrelsen Færdselsstyrelsen Havarikommissionen Kommissarius ved Statens Ekspropriationer i Jylland Kommissarius ved Statens Ekspropriationer på Øerne Plan- og Landdistriktsstyrelsen Trafikstyrelsen Vejdirektoratet Visitdenmark"
+  },
+  {
+   "id": "a17-2431",
+   "hvor": "vejl-satsvejledning-leje-almen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2432",
+   "hvor": "vejl-satsvejledning-leje-almen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Vejledningen siger ikke selv, at den er vejledende.",
+   "tredje_grund": "VEJ 9886/2025 siger intet om at være vejledende (ingen forekomst af 'vejledende' eller 'bindende'); typen 'vejledning' er vist, virkningen kræver eget citat.",
+   "tredje_citat": "Vejledning om regulering af satser i lejelovgivningen, almenboligloven, byfornyelsesloven m.v. for 2026"
+  },
+  {
+   "id": "a17-2433",
+   "hvor": "vejl-satsvejledning-leje-almen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2435",
+   "hvor": "vejl-satsvejledning-leje-almen.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "2027-udgaven (VEJ 9959 af 08/09/2026) findes; udgaver går længere tilbage end 2009. Arbejdsbemærkningen om søgningen er fjernet.",
+   "tredje_grund": "2027-udgaven findes, og der er en udgave for 2003, så gammel tekst holder ikke. MEN ny tekst må ikke droppe 'typisk': udgaverne for 2003 og 2014 er dateret 27/8, ikke i september.",
+   "tredje_citat": "Lejelovens beløb og beløbsgrænser fastsættes pr. 1. januar 2027 til følgende beløb:"
+  },
+  {
+   "id": "a17-2676",
+   "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-almenboligloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2677",
+   "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-almenlejeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2678",
+   "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-boligforholdsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "De 586 kr. er fastsat i bekendtgørelse om beboerrepræsentation, ikke i boligforholdsloven.",
+   "tredje_grund": "VEJ 9886 sætter de 586 kr. i afsnit 3 om bekendtgørelsen om beboerrepræsentation, ikke i afsnit 2 om boligforholdsloven.",
+   "tredje_citat": "Beløbssats i bekendtgørelse om beboerrepræsentation fastsættes pr. 1. januar 2026 til følgende beløb: 1) Beløb til dækning af beboerrepræsentanternes arbejde (bekendtgørelsens § 4, stk. 4): 586 kr."
+  },
+  {
+   "id": "a17-2679",
+   "hvor": "kant vejl-satsvejledning-leje-almen|henviser_til|lov-lejeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, before more batches run:\n1. The shared WebSearch budget (200 per turn) was used up: every WebSearch call in this batch was refused, 0 got through, and no other search route was used. The brief's \"at most 40 calls\" assumes a budget that does not exist when many agents share it.\n2. vejdirektoratet.dk HTML pages render by script, so a quote check sees only the title and breadcrumb. This is why a17-2262 is delvist, and a17-2261 (holder) rests on the page title alone.\n3. ft.dk answered 403 once and was not tried again. The L 105 bill number (a17-2987) and the consultation period (a17-1950) are not quoted; both are named in begrundelse.\n4. The bindende rule forces \"ukendt\" for several document types where no official page says binding or guiding (a17-1834, a17-2260, a17-2432).\n5. The environment's primary directory is the .wt-jga623 worktree, but the brief writes to MAIN/legoleze. I followed the brief. git status in MAIN fails in the sandbox because git-lfs is missing; I used git ls-files to check my files.\n\nFor the integrator:\n- Edges with a new beskrivelse are marked haand=\"beskrivelse\" in the status file and must be changed by hand.\n- kant lov-afi-loven -> eu-dir-2014-94 is historical (the directive is repealed); consider removing it.\n- The satsvejledning node is the 2026 edition, but a 2027 edition exists (VEJ 9959 of 08/09/2026).\n- LOV 1274/2026 and BEK 1181/2026 take effect 1/1/2027; BEK 845/2025 is still in force today.\n- The paragraf field in review.json is wrong for some quotes from amending acts (for example LOV 753 and 1787 on privatvejsloven); the quotes themselves are found on their pages.\n\nNot checked: side details named in begrundelse (virk.dk and admin.fstyr.dk in a17-2168, party letters in a17-1610, \"præcisering fra juli 2026\" in a17-3202).",
+  "judge": "By finder outcome: holder 44 baerer; rettet 21 baerer; delvist 1, upheld as delvist (sty-vejdirektoratet.adgang: HTML not shown, finder did look). undersoegt \"nej\": 0. No claim lowered wrongly, no unnecessary corrections.\n\nPassed as baerer because the core is shown, but these parts have no evidence and should be removed or checked by hand:\n(1) plan-kyst-sommerhusomraader-2025.identifikatorer: the hearing period 15/5-10/7/2025 is shown nowhere, and the finder says it was not checked (ft.dk 403). This is the most serious one.\n(2) sty-faerdselsstyrelsen -tilsyn-> org-ladepunktsoperatoerer: \"præcisering fra juli 2026\" is shown nowhere; the cited consolidated EUR-Lex text is dated 2026-01-08.\n(3) sty-faerdselsstyrelsen.adgang note: virk.dk and admin.fstyr.dk/Media are not shown.\n(4) BEK 1181/2026 does not take effect until 2027-01-01 and repeals BEK 845/2025. Several claims cite 845 as current law, which is right today but will be stale in a week. Some entries also use 1181 as evidence of the ministry name.\n\nNot checked: nothing outside the findings and review files; pages were not fetched.",
+  "third": "Counts: upheld 22 = 1 lowering (a17-2262, adgang: HTML not shown) + 21 corrections; none restored. baerer/delvist/baerer_ikke are the batch's final standing over all 66 claims.\n\n1. Fix before integrating a17-2435 (vejl-satsvejledning-leje-almen.opdatering): the new text drops \"typisk\" and says every guide is issued in September. The 2003 edition is dated 27/8/2002 and the 2014 edition 27/8/2013, so write \"typisk i september\". The rest of the correction stands.\n2. BEK 845/2025 is current today but is repealed on 1/1/2027 by BEK 1181/2026 § 40, although Retsinformation already marks it Historic. a17-2503 and a17-3082 go stale in 7 days.\n3. a17-1950: the consultation period 15/5-10/7/2025 is still in the corrected text without any quote (minor detail).\n\nNot checked: nothing was fetched, so everything rests on the cached copies. The sources' current state was not re-verified, and the 44 claims marked \"holder\" were not re-read."
+ }
+}

@@ -1,0 +1,131 @@
+[
+ {
+  "note": "p014",
+  "element": "lov-almenboligloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressorten deles muligvis delvist med min-udlaendinge-og-integration (parallelsamfund, § 61 a; BEK 514/2026 § 20 ifølge baseline).",
+  "til": "Ressorten deles muligvis delvist med min-udlaendinge-og-integration (indsatsen mod parallelsamfund; BEK 514/2026 § 20).",
+  "belaeg": [
+   {
+    "url": "https://baebm.dk/arbejdsomraader/almene-boliger",
+    "citat": "Det dækker bl.a. udviklingsplanerne, som omdanner de mest udsatte boligområder, udlejningsregler og de årlige lister over ghettoområder"
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+    "citat": "I henhold til almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 20. Ressortansvaret for sager vedrørende indsatsen mod parallelsamfund, herunder ghettorepræsentanter og parallelsamfundsredegørelse, overføres fra Social- og Boligministeriet til Udlændinge- og Integrationsministeriet."
+   }
+  ],
+  "begrundelse": "§ 61 a-listen udgives af børne-, ældre- og boligministeren; usikkerheden om § 20 beholdes."
+ },
+ {
+  "note": "p031",
+  "element": "lov-almenboligloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Datoen 25/01/2026 er bekræftet (Lovguiden og L 18).",
+  "til": "Datoen 25/01/2026 er bekræftet (Lovguiden og L 18). L 86 (fremsat 5/11/2026), der bl.a. ændrer § 91, er vedtaget af Folketinget og træder efter lovforslagets § 3 i kraft 1/1/2027.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "Forslaget er vedtaget. For stemte 110"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "Fremsat den 5. november 2026 af børne-, ældre- og boligministeren (Jacob Mark)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "1. I § 91, stk. 1, nr. 1, ændres »8.080 mio. kr. i årene 2021-2026« til: »9.598 mio. kr. i årene 2021-2027«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "§ 3 Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Vedtaget, ikke i kraft ændring nævnes med ikrafttrædelsesdato; vedtagelsesdatoen er ikke belagt og udeladt."
+ },
+ {
+  "note": "p027",
+  "element": "Landsbyggefonden og SBST-vejledninger kun som PDF",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Centrale vejledninger fra Social- og Boligstyrelsen findes stadig kun som PDF på sbst.dk; tilsynsvejledningen (kilde på vejl-almen-vejledninger) svarer 404 på sbst.dk.",
+  "til": "Centrale vejledninger fra Social- og Boligstyrelsen findes stadig kun som PDF på sbst.dk.",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638701176050665317/Vejledning-om-tilsyn-med-den-almene-boligsektor-a.pdf",
+    "citat": "Udgivet 26. juni 2023 ISBN: 978-87-94445-29-0 Download eller se rapporten på www.sbst.dk."
+   }
+  ],
+  "begrundelse": "PDF'en svarer 200 den 24/12/2026 via redirect til cdn2.gopublic.dk."
+ },
+ {
+  "note": "p238",
+  "element": "naevn-beboerklagenaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Hjemlen (§§ 96-97, 105-106) bygger på Lovguidens gengivelse af LBK 928/2019 og en dagsorden fra Københavns Kommune fra maj 2026.",
+  "til": "Hjemlen (§§ 96-97, 105-106) er citeret efter LBK 928/2019 på Retsinformation.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+   }
+  ],
+  "begrundelse": "Sætningen er forkert, når hjemlen er belagt med lovteksten."
+ },
+ {
+  "note": "p351",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Ankestyrelsens principmeddelelser og tilsynsudtalelser",
+  "til": "Ankestyrelsens principmeddelelser",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+    "citat": "Ankestyrelsen udsender principielle afgørelser som principmeddelelser."
+   },
+   {
+    "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+    "citat": "Alle principmeddelelserne er offentlige og kan ses i vores principdatabase."
+   }
+  ],
+  "begrundelse": "Tilsynsudtalelser har egen node, kilde-ast-tilsynsudtalelser."
+ },
+ {
+  "note": "p351",
+  "element": "kilde-ast-principmeddelelser|henviser_til|lov-kommunestyrelsesloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Tilsynsudtalelser afgives efter kommunestyrelseslovens kapitel VI om Ankestyrelsens tilsyn",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+    "citat": "Tilsynsudtalelse om Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+   }
+  ],
+  "begrundelse": "Kanten handler om tilsynsudtalelser; flyttet til kilde-ast-tilsynsudtalelser i kanter."
+ },
+ {
+  "note": "p351",
+  "element": "sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Principmeddelelser (fx 34-23) og tilsynsudtalelser",
+  "til": "Principmeddelelser (fx 34-23)",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+    "citat": "Ankestyrelsen udsender principielle afgørelser som principmeddelelser."
+   }
+  ],
+  "begrundelse": "Tilsynsudtalelser har egen udsteder-kant til egen node."
+ }
+]

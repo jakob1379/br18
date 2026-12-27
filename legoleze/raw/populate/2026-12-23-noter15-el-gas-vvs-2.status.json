@@ -1,0 +1,69 @@
+[
+ {
+  "id": "m313",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "LBK 958/2022's titelfodnote angiver selv gennemførelsen af 2014/53/EU. Kanten er allerede verificeret, så beskrivelse og note rettes via forslag."
+ },
+ {
+  "id": "m117",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ean-afgoerelser.url",
+   "rettelse kilde-ean-afgoerelser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Årsberetning 2024 angiver portalen https://ean.naevneneshus.dk/; nævnssiden linker dertil."
+ },
+ {
+  "id": "m238",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse std-ds-en-50110.licens",
+   "rettelse std-en-13501.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "DS's AI-vilkår står på ds.dk og er tilføjet licens på begge standarder."
+ },
+ {
+  "id": "m085",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-sik-vejledninger.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "dokumenttyper.note holder (nogle sik.dk-vejledninger mangler fortsat). adgang manglede PDF. De 212 vejledninger gælder hele styrelsen; registry angiver intet antal."
+ },
+ {
+  "id": "m119",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ean-afgoerelser.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilden skiftet til LBK 1093/2023 § 9. At kendelserne er omfattet er en slutning; sikkerheden bør næppe være højere end sandsynlig, hvis kontrollanten giver delvist."
+ },
+ {
+  "id": "m131",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-erhvervsankenaevnet.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Belagt med ophavsretslovens § 9; anvendelsen på nævnets kendelser står som slutning."
+ },
+ {
+  "id": "m165",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-el-og-gasteknisk-sikkerhed.opdatering",
+   "rettelse raad-el-og-gasteknisk-sikkerhed.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Datoen 31/12/2026 er ikke set; erstattet af ny sammensætning fra 1/1/2025 og højst 2 års udpegning. Status aktiv i dag; vurderes efter 1/1-2027."
+ }
+]

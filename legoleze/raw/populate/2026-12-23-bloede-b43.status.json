@@ -1,0 +1,184 @@
+[
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Afgørelser som sider, årsrapporter som PDF."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesoversigten, en afgørelse, sitemap eller ved websøgning; kun privatlivs- og cookiepolitik og tilgængelighedserklæring."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Rapporterne findes også som PDF, ikke kun HTML."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på listen, rapportsider, Om os, Data- og privatlivspolitik, sitemap eller ved websøgning."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'løbende' havde intet citat; erstattet af seneste datoer."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, Om os, Data- og privatlivspolitik, udgivelser, sitemap eller ved websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-stuk-tilsynsberetninger",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF'erne ligger på stukuvm.dk, ikke uvm.dk; selve dokumenterne er PDF, ikke HTML."
+ },
+ {
+  "node": "kilde-stuk-tilsynsberetninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på tilsynssiderne, Om hjemmesiden, persondata-/cookiesider, sitemap eller ved websøgning."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på stukuvm.dk (Om hjemmesiden, persondata, cookies, sitemap) eller ved websøgning."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, Om hjemmesiden, sitemap eller ved websøgning; kun privatlivs-, cookie- og tilgængelighedssider."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; siden opdateres ikke længere."
+ },
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ikke 'ikke relevant': siden har vilkår for billedarkivet."
+ },
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "min-skat-og-vaekst",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Rapporter har også PDF."
+ },
+ {
+  "node": "min-skat-og-vaekst",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på Ministeriet, Retningslinjer om aktiv information, privatlivspolitik, sitemap eller ved websøgning."
+ },
+ {
+  "node": "min-skat-og-vaekst",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Historik var 'ikke relevant'; pressemeddelelser går tilbage til 2001."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på forsiden, afgørelsessider, Om-siden, cookies, handelsbetingelser (kun gebyr), sitemap eller ved websøgning."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ }
+]

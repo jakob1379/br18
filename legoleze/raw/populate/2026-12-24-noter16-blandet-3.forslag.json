@@ -1,0 +1,119 @@
+[
+ {
+  "note": "p304",
+  "element": "ressortomlaegninger",
+  "aendring": "topfelt",
+  "felt": "beskrivelse",
+  "fra": "",
+  "til": "{\"dato\": \"2026-09-02\", \"omraade\": \"Grønt Udviklings- og Demonstrationsprogram (GUDP)\", \"fra\": \"min-natur-og-dyrevelfaerd\", \"til\": \"min-erhverv\", \"retsakt\": \"Kgl. resolution af 2. september 2026; BEK nr. 806/2026\", \"kilder\": [\"https://www.retsinformation.dk/eli/lta/2026/806\"], \"sikkerhed\": \"verificeret\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/806",
+    "citat": "der ved kongelig resolution af 2. september 2026 fastsat følgende vedrørende forretningernes fordeling"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/806",
+    "citat": "Ressortansvaret for sager vedrørende Grønt Udviklings- og Demonstrationsprogram (GUDP) overføres fra Ministeriet for Natur og Dyrevelfærd til Erhvervsministeriet."
+   }
+  ],
+  "begrundelse": "Ny post i listen ressortomlaegninger; dato er resolutionens, da BEK 806 ingen virkningsdato nævner."
+ },
+ {
+  "note": "p304",
+  "element": "ressortomlaegninger",
+  "aendring": "topfelt",
+  "felt": "beskrivelse",
+  "fra": "",
+  "til": "{\"dato\": \"2026-11-01\", \"omraade\": \"Lov om bygnings- og boligregistrering (BBR-loven)\", \"fra\": \"min-skat-og-vaekst\", \"til\": \"min-klima-energi-og-forsyning\", \"retsakt\": \"Kgl. resolution af 27. oktober 2026; BEK nr. 958/2026 § 1\", \"kilder\": [\"https://www.retsinformation.dk/eli/lta/2026/958\"], \"sikkerhed\": \"verificeret\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/958",
+    "citat": "der ved kongelig resolution af 27. oktober 2026 fastsat følgende bestemmelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/958",
+    "citat": "Ressortansvaret for lov om bygnings- og boligregistrering (BBR-loven) overføres fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1. november 2026."
+   }
+  ],
+  "begrundelse": "Ny post i listen ressortomlaegninger."
+ },
+ {
+  "note": "p442",
+  "element": "sty-finanstilsynet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Finanstilsynets egen hjemmeside nævner ikke ministeriet på de sider, der er set.",
+  "til": "Finanstilsynets egen side om opgaverne kalder tilsynet en statslig styrelse under Skatte- og Vækstministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/vores-organisation/finanstilsynets-opgaver",
+    "citat": "Finanstilsynet er en statslig styrelse under Skatte- og Vækstministeriet, der fører tilsyn med den finansielle sektor."
+   }
+  ],
+  "begrundelse": "Siden nævner ministeriet."
+ },
+ {
+  "note": "p158",
+  "element": "lov-trossamfundsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ingen klagebestemmelse fundet i denne søgning, og den er ikke gennemlæst fuldt ud.",
+  "til": "LBK 338/2026 har ingen klagebestemmelse.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+    "citat": "Opfylder et anerkendt trossamfund ikke længere betingelserne for anerkendelse, eller overholder trossamfundet ikke de forpligtelser"
+   }
+  ],
+  "begrundelse": "Hele XML-teksten er søgt for klage, indbring, påklag, domstol og rekurs uden træf; citatet er fra tilbagekaldelsesbestemmelsen."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "identifikatorer er BEK nr. 1131 af 01/12/2026, som træder i kraft 1/1/2027 og da ophæver BEK nr. 1479 af 02/12/2025 (§ 13).",
+  "til": "BEK nr. 1131 af 01/12/2026 træder i kraft 1/1/2027 og ophæver da BEK nr. 1479 af 02/12/2025 (§ 13).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+   }
+  ],
+  "begrundelse": "Følger af rettelsen af identifikatorer."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "BEK nr. 1182 af 02/12/2026, som url og identifikatorer peger på, træder i kraft 1. januar 2027 og ophæver den.",
+  "til": "BEK nr. 1182 af 02/12/2026 træder i kraft 1. januar 2027 og ophæver den.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
+   }
+  ],
+  "begrundelse": "Følger af rettelsen af url og identifikatorer."
+ },
+ {
+  "note": "p300",
+  "element": "sty-skibsregistrator",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Egen hjemmeside er ikke belagt; skibsbladet (shipregister.dma.dk) gav ingen om-side.",
+  "til": "Egen hjemmeside for skibsregistrator er ikke fundet; url er Søfartsstyrelsens side om de danske skibsregistre.",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+    "citat": "Om de danske skibsregistre, Fartøjsfortegnelsen og bareboat-registrering"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "citat": "Søfartsstyrelsen fungerer som sekretariat for skibsregistrator"
+   }
+  ],
+  "begrundelse": "Url peger nu på Søfartsstyrelsens side."
+ }
+]

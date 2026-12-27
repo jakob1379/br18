@@ -1,0 +1,529 @@
+[
+ {
+  "id": "a18-1421",
+  "hvor": "org-veterancentret.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Loven giver centret en opgave; en bestemmelse, der opretter centret, er ikke fundet."
+ },
+ {
+  "id": "a18-1422",
+  "hvor": "org-veterancentret.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun typer med belæg; videnskabelige artikler og undervisningsmateriale står kun i menuen og er udeladt. Ingen 'bindende'-oplysning."
+ },
+ {
+  "id": "a18-1423",
+  "hvor": "org-veterancentret.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1424",
+  "hvor": "org-veterancentret.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. CVR-nummeret er det samme som Regnskabsstyrelsens."
+ },
+ {
+  "id": "a18-1426",
+  "hvor": "org-veterancentret.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte centrets udgivelser opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.veterancentret.dk/da/om-veterancentret/historie/",
+   "https://www.veterancentret.dk/da/viden/publikationer/",
+   "https://www.veterancentret.dk/da/viden/publikationer/forskningspublikationer/"
+  ],
+  "begrundelse": "Siderne har kun sidst-opdateret-datoer og datoer på enkelte udgivelser."
+ },
+ {
+  "id": "a18-2301",
+  "hvor": "raad-det-mellemkirkelige-raad.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2302",
+  "hvor": "raad-det-mellemkirkelige-raad.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2303",
+  "hvor": "raad-det-mellemkirkelige-raad.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2304",
+  "hvor": "raad-det-mellemkirkelige-raad.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2306",
+  "hvor": "raad-det-mellemkirkelige-raad.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1779",
+  "hvor": "raad-epidemiudvalget.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Beretninger efter forretningsordenens almindelige regel (§ 8, stk. 6) er udeladt, da reglen ikke nævner udvalget."
+ },
+ {
+  "id": "a18-1780",
+  "hvor": "raad-epidemiudvalget.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien."
+ },
+ {
+  "id": "a18-1781",
+  "hvor": "raad-epidemiudvalget.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien."
+ },
+ {
+  "id": "a18-1782",
+  "hvor": "raad-epidemiudvalget.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien."
+ },
+ {
+  "id": "a18-1784",
+  "hvor": "raad-epidemiudvalget.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egen side ligger på ft.dk, som afviser værktøjet. Forretningsordenen og epidemiloven på Retsinformation viser ikke værdien."
+ },
+ {
+  "id": "a18-2021",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvordan udvalgets egne dokumenter (anbefalinger, referater) kan tilgås.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/2025/597",
+   "WebSearch på mim.dk og mst.dk efter udvalgets anbefalinger"
+  ],
+  "begrundelse": "Ingen dokumenter fra udvalget er fundet offentliggjort."
+ },
+ {
+  "id": "a18-2022",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller en identifikator for udvalget.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/2025/597"
+  ],
+  "begrundelse": "Hverken siden eller bekendtgørelsen har nogen."
+ },
+ {
+  "id": "a18-2024",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte udvalget offentliggør noget.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/2025/597",
+   "WebSearch på mim.dk og mst.dk efter udvalgets anbefalinger"
+  ],
+  "begrundelse": "Bekendtgørelsen siger kun, at udvalget mødes to gange årligt med fonden, ikke at noget offentliggøres.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+    "citat": "Det rådgivende udvalg skal mødes med Havnaturfonden to gange årligt for at drøfte Havnaturfondens aktiviteter."
+   }
+  ]
+ },
+ {
+  "id": "a18-2025",
+  "hvor": "raad-kemikalieforum.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse (lov eller bekendtgørelse), der opretter Kemikalieforum.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx"
+  ],
+  "begrundelse": "Siden nævner kun et initiativ i Kemikalieindsatsen; forretningsordenen (docx, læst lokalt, kan ikke kontrolleres) nævner ingen bestemmelse.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Etablering af et Kemikalieforum, bestående af myndigheder, industri, grønne organisationer, forbrugerorganisationer, forskningsinstitutioner, arbejdstagerorganisationer og andre relevante interessenter, var et af initiativerne i Kemikalieindsatsen 2014-2017"
+   }
+  ]
+ },
+ {
+  "id": "a18-2026",
+  "hvor": "raad-kemikalieforum.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvilke dokumenter forummet udsender, fx anbefalinger eller referater.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx",
+   "WebSearch efter referater fra Kemikalieforum"
+  ],
+  "begrundelse": "Kun forretningsordenen er lagt frem; den er ikke et udtryk for, hvad forummet udsender.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Læs forretningsorden for Kemikalieforum her"
+   }
+  ]
+ },
+ {
+  "id": "a18-2028",
+  "hvor": "raad-kemikalieforum.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvordan forummets dokumenter kan tilgås.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx",
+   "WebSearch efter referater fra Kemikalieforum"
+  ],
+  "begrundelse": "Kun forretningsordenen som Word-fil; formatet findes ikke blandt værdierne.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+   }
+  ]
+ },
+ {
+  "id": "a18-2029",
+  "hvor": "raad-kemikalieforum.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller en identifikator for forummet.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx"
+  ],
+  "begrundelse": "Ingen set."
+ },
+ {
+  "id": "a18-2031",
+  "hvor": "raad-kemikalieforum.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte forummet offentliggør noget.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx"
+  ],
+  "begrundelse": "Intet om offentliggørelse; forretningsordenen nævner kun møder, og møderne er ikke offentlige.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+   }
+  ]
+ },
+ {
+  "id": "a18-2033",
+  "hvor": "raad-miljoeskadeudvalget.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvordan udvalgets egne dokumenter kan tilgås.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5yemahvv/kommisorium-for-udvalg-om-revision-af-miljoeskadereglerne_webtilgaengeligt-1.pdf",
+   "WebSearch på mim.dk efter delbetænkninger og anbefalinger"
+  ],
+  "begrundelse": "Kun ministeriets kommissorium er fundet; udvalget har ikke offentliggjort noget, der er fundet.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Miljøministeren nedsatte i december 2024 miljøskadeudvalget."
+   }
+  ]
+ },
+ {
+  "id": "a18-2034",
+  "hvor": "raad-miljoeskadeudvalget.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem eller en identifikator for udvalget.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5yemahvv/kommisorium-for-udvalg-om-revision-af-miljoeskadereglerne_webtilgaengeligt-1.pdf"
+  ],
+  "begrundelse": "Ingen set."
+ },
+ {
+  "id": "a18-2036",
+  "hvor": "raad-miljoeskadeudvalget.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte udvalget offentliggør noget.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/media/5yemahvv/kommisorium-for-udvalg-om-revision-af-miljoeskadereglerne_webtilgaengeligt-1.pdf"
+  ],
+  "begrundelse": "Kun fristen for arbejdet er oplyst.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "citat": "Udvalget skulle så vidt muligt afslutte arbejdet ved udgangen af 2025, men er forlænget til den 30. juni 2027."
+   }
+  ]
+ },
+ {
+  "id": "a18-1415",
+  "hvor": "sty-etablissement-og-terraenkommandoen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der opretter Etablissement- og Terrænkommandoen eller giver den dens opgaver generelt.",
+  "soegt": [
+   "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/",
+   "https://www.forsvaret.dk/da/organisation/etablissement-og-terrankommandoen/om-os/vores-opgave/",
+   "https://www.retsinformation.dk/eli/lta/2025/1276"
+  ],
+  "begrundelse": "Fundet bekendtgørelse giver kun kommandoen en opgave i ét anlægsprojekt (ammunitionsfabrik i Elling); det er ikke kommandoens hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1276",
+    "citat": "Forsvarsministerens beføjelser, der er overtaget efter stk. 1, varetages af Etablissement- og Terrænkommandoen under Forsvarskommandoen."
+   }
+  ]
+ },
+ {
+  "id": "a18-1416",
+  "hvor": "sty-etablissement-og-terraenkommandoen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Typerne på kommandoens publikationsside; bestemmelser o.l. er ikke set."
+ },
+ {
+  "id": "a18-1417",
+  "hvor": "sty-etablissement-og-terraenkommandoen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1418",
+  "hvor": "sty-etablissement-og-terraenkommandoen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1420",
+  "hvor": "sty-etablissement-og-terraenkommandoen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Frekvensen gælder kun klimaregnskaberne."
+ },
+ {
+  "id": "a18-1437",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, der opretter Forsvarsministeriets Regnskabsstyrelse eller giver den opgaver.",
+  "soegt": [
+   "https://www.regnskabsstyrelsen.dk/da/om-os/",
+   "https://www.regnskabsstyrelsen.dk/da/om-os/vores_kerneopg/",
+   "https://www.regnskabsstyrelsen.dk/globalassets/frs/dokumenter/2026/-frs-mal--og-resultatplan-2026-.pdf",
+   "WebSearch på retsinformation.dk efter bekendtgørelser, der nævner styrelsen"
+  ],
+  "begrundelse": "Hverken styrelsens sider eller søgningen viser en lov eller bekendtgørelse."
+ },
+ {
+  "id": "a18-1438",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun den ene type, styrelsens side lægger frem."
+ },
+ {
+  "id": "a18-1439",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun PDF; siderne selv viser ikke dokumenter som tekst."
+ },
+ {
+  "id": "a18-1440",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1442",
+  "hvor": "sty-forsvarsministeriets-regnskabsstyrelse.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte styrelsens udgivelser opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.regnskabsstyrelsen.dk/da/om-os/",
+   "https://www.regnskabsstyrelsen.dk/da/om-os/vores_kerneopg/",
+   "https://www.regnskabsstyrelsen.dk/globalassets/frs/dokumenter/2026/-frs-mal--og-resultatplan-2026-.pdf"
+  ],
+  "begrundelse": "Kun sidst-opdateret-datoer på sider og en plan for et enkelt år."
+ },
+ {
+  "id": "a18-2401",
+  "hvor": "vejl-bygherrevejledning-2019.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som Bygherrevejledning 2019 er udgivet efter.",
+  "soegt": [
+   "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+   "https://bygst.dk/lovstof/bygherrevejledningen/",
+   "https://bygst.dk/lovstof/oversigt-over-gaeldende-lovgivning/",
+   "https://www.retsinformation.dk/eli/mt/1983/144"
+  ],
+  "begrundelse": "Cirkulæret fra 1983 om byggestyrelsens bygherrevejledning nævner ikke 2019-udgaven; hverken PDF eller sider angiver en hjemmel."
+ },
+ {
+  "id": "a18-2402",
+  "hvor": "vejl-bygherrevejledning-2019.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2403",
+  "hvor": "vejl-bygherrevejledning-2019.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2404",
+  "hvor": "vejl-bygherrevejledning-2019.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af vejledningen.",
+  "soegt": [
+   "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+   "https://bygst.dk/lovstof/bygherrevejledningen/",
+   "https://bygst.dk/presse/om-bygstdk/brug-af-cookies-paa-bygstdk/"
+  ],
+  "begrundelse": "Ingen ophavsrets- eller genbrugsvilkår set."
+ },
+ {
+  "id": "a18-2405",
+  "hvor": "vejl-bygherrevejledning-2019.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen oplysning om frekvens."
+ },
+ {
+  "id": "a18-2704",
+  "hvor": "vejl-groedeskaering.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som vejledningen er udgivet efter.",
+  "soegt": [
+   "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+   "https://www.retsinformation.dk/eli/lta/2019/1217",
+   "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering"
+  ],
+  "begrundelse": "Hverken vejledningen, vandløbsloven eller styrelsens side angiver en hjemmel."
+ },
+ {
+  "id": "a18-2705",
+  "hvor": "vejl-groedeskaering.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2706",
+  "hvor": "vejl-groedeskaering.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af vejledningen.",
+  "soegt": [
+   "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+   "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering",
+   "WebSearch efter Miljøstyrelsens ophavsretsvilkår"
+  ],
+  "begrundelse": "Ingen vilkår i PDF'en eller på siden; andre rapporters \"Må citeres\" gælder ikke denne."
+ },
+ {
+  "id": "a18-2707",
+  "hvor": "vejl-groedeskaering.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, at vejledningen opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf",
+   "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering"
+  ],
+  "begrundelse": "Kun udgivelsesdatoen 7. december 2017.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandloeb/vejledning-om-groedeskaering",
+    "citat": "Grødeskæringsvejledningen blev udgivet den 7. december 2017"
+   }
+  ]
+ },
+ {
+  "id": "a18-2712",
+  "hvor": "vejl-kystbeskyttelsesmetoder.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som vejledningen er udgivet efter.",
+  "soegt": [
+   "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/245",
+   "https://mst.dk/publikationer/2025/november/vejledning-om-kystbeskyttelsesmetoder"
+  ],
+  "begrundelse": "Vejledningen omtaler lovændringen i 2018, men ingen bestemmelse, den er udgivet efter."
+ },
+ {
+  "id": "a18-2713",
+  "hvor": "vejl-kystbeskyttelsesmetoder.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2714",
+  "hvor": "vejl-kystbeskyttelsesmetoder.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummer (ISBN, vejledningsnummer) for vejledningen.",
+  "soegt": [
+   "https://www2.mst.dk/Udgiv/publikationer/2025/11/Vejledning_om_kystbeskyttelsesmetoder.pdf",
+   "https://mst.dk/publikationer/2025/november/vejledning-om-kystbeskyttelsesmetoder"
+  ],
+  "begrundelse": "Ingen set."
+ },
+ {
+  "id": "a18-2715",
+  "hvor": "vejl-kystbeskyttelsesmetoder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2716",
+  "hvor": "vejl-kystbeskyttelsessager-manual.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som manualen er udgivet efter.",
+  "soegt": [
+   "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/245",
+   "https://kyst.dk/klimatilpasning/kystbeskyttelse"
+  ],
+  "begrundelse": "Manualen kalder sig vejledende, men angiver ingen hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+    "citat": "Denne vejledende manual er udarbejdet for at understøtte kommunerne i sagsbehandlingen af kystbeskyttelsessager."
+   }
+  ]
+ },
+ {
+  "id": "a18-2717",
+  "hvor": "vejl-kystbeskyttelsessager-manual.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2718",
+  "hvor": "vejl-kystbeskyttelsessager-manual.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for manualen.",
+  "soegt": [
+   "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+   "https://kyst.dk/klimatilpasning/kystbeskyttelse"
+  ],
+  "begrundelse": "Kun et afsnitsnummer \"3.1\" på forsiden, ikke et forklaret system."
+ },
+ {
+  "id": "a18-2719",
+  "hvor": "vejl-kystbeskyttelsessager-manual.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af manualen.",
+  "soegt": [
+   "https://www2.mst.dk/Udgiv/publikationer/2021/06/3_1_Manual_til_sagsbehandling.pdf",
+   "https://kyst.dk/klimatilpasning/kystbeskyttelse",
+   "WebSearch efter ophavsretsvilkår på mst.dk og kyst.dk"
+  ],
+  "begrundelse": "Ingen vilkår set."
+ },
+ {
+  "id": "a18-2720",
+  "hvor": "vejl-kystbeskyttelsessager-manual.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ }
+]

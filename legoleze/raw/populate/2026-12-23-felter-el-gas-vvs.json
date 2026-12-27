@@ -1,0 +1,111 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-ean-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Lov om Erhvervsankenævnet (LBK nr. 1374 af 10/12/2013) § 1, stk. 1: nævnet er klageinstans for administrative afgørelser, i det omfang det fastsættes ved eller i henhold til lov. BEK nr. 1135 af 13/10/2017 (udstedt efter lovens §§ 3 og 7) § 3, stk. 3: formanden bestemmer, om og hvordan nævnets afgørelser offentliggøres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Erhvervsankenævnet er klageinstans for administrative afgørelser i det omfang, det fastsættes ved lov eller i henhold til lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1135",
+     "citat": "I medfør af §§ 3 og 7 i lov om Erhvervsankenævnet, jf. bekendtgørelse af lov nr. 1374 af 10. december 2013 fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1135",
+     "citat": "Formanden bestemmer om, og i bekræftende fald på hvilken måde nævnets afgørelser skal offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "lov-autorisationsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/30",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Bekendtgørelse af lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet Herved bekendtgøres lov nr. 401 af 28. april 2014"
+    }
+   ]
+  },
+  {
+   "id": "lov-autorisationsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2019/30",
+   "lovtidende": "LBK nr 30 af 11/01/2019",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Bekendtgørelse af lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet Herved bekendtgøres lov nr. 401 af 28. april 2014"
+    }
+   ]
+  },
+  {
+   "id": "lov-radioudstyrsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2022/958",
+   "lovtidende": "LBK nr 958 af 22/06/2022",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Herved bekendtgøres lov nr. 260 af 16. marts 2016 om radioudstyr og elektromagnetiske forhold med de ændringer, der følger af § 3 i lov nr. 1176 af 8. juni 2021."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-1717",
+   "felt": "url",
+   "vaerdi": "https://www.ds.dk/da/standarder-fns-verdensmaal/sikring-af-drikkevand",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/standarder-fns-verdensmaal/sikring-af-drikkevand",
+     "citat": "Sikring af drikkevand DS/EN 1717 Sikring mod forurening af drikkevand i vandinstallationer samt generelle krav til tilbagestrømssikringer – Krav og vejledning."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-1717",
+   "felt": "identifikatorer",
+   "andet": "Dansk Standards nummer: DS/EN 1717:2025+A1:2026; DS/EN 1717:2025 er markeret som tilbagetrukket.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "DS/EN 1717:2025+A1:2026 – Sikring mod forurening af drikkevand i drikkevandsinstallationer, herunder generelle krav til tilbagestrømningssikringer"
+    },
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+     "citat": "DS/EN 1717:2025 (Tilbagetrukket) – Sikring mod forurening af drikkevand i drikkevandsinstallationer"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-50110",
+   "felt": "identifikatorer",
+   "andet": "Dansk Standards nummer: DS/EN 50110-1:2023, Drift af elektriske installationer – Del 1: Generelle krav.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/fagomraader/elektroteknik-og-elinstallationer/elektriske-installationer",
+     "citat": "DS/EN 50110-1:2023 – Drift af elektriske installationer – Del 1: Generelle krav"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "url",
+   "vaerdi": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/installationsbekendtgorelsen",
+     "citat": "Med Elinstallationspakken får du online adgang til de mere end 40 standarder i DS/HD 60364-serien på dansk eller engelsk."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "std-ds-en-50110 url: DS' egen side er https://webshop.ds.dk/standard/M361285/ds-en-50110-1-2023 (linket fra ds.dk), men værktøjet læser webshoppen som tom side, så den er ikke leveret. Samme gælder https://webshop.ds.dk/standard/M376292/ds-en-1717-2025 (ophævet udgave)."
+}

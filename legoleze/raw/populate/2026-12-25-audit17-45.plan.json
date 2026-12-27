@@ -1,0 +1,536 @@
+{
+ "batch": "45",
+ "plan": [
+  {
+   "id": "a17-0066",
+   "hvor": "bek-biologiske-agenser.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2959",
+   "hvor": "kant bek-biologiske-agenser|implementerer_EU|eu-dir-2000-54",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsnoten om ikke efterprøvede ændringsdirektiver er fjernet; fodnoten nævner begge. Sætningen om Kommissionens påpegede uoverensstemmelser er udeladt: ft.dk svarede 403, og intet andet set viser den.",
+   "tredje_grund": "Fodnoten nævner 2019/1833 og 2020/739, så forbeholdet falder. Sætningen om Kommissionens påpegede uoverensstemmelser står hverken i BEK 1270/2024 eller 1342/2015; ft.dk-bilaget er ikke cachet. Den er ikke modbevist, kun uden belæg.",
+   "tredje_citat": "Kommissionens direktiv (EU) 2020/739 af 3. juni 2020 om ændring af bilag III til Europa-Parlamentets og Rådets direktiv 2000/54/EF"
+  },
+  {
+   "id": "a17-0450",
+   "hvor": "bek-vibrationer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0451",
+   "hvor": "bek-vibrationer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0566",
+   "hvor": "eu-dir-1998-24.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0567",
+   "hvor": "eu-dir-1998-24.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0568",
+   "hvor": "eu-dir-1998-24.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0570",
+   "hvor": "eu-dir-1998-24.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om, at CELEX-nummeret er set i en lawplayer-adresse, er fjernet; nummeret står på EUR-Lex.",
+   "tredje_grund": "Kun en arbejdsnote om lawplayer-adressen er fjernet. CELEX-nummeret står på EUR-Lex.",
+   "tredje_citat": "31998L0024 Council Directive 98/24/EC of 7 April 1998 on the protection of the health and safety of workers"
+  },
+  {
+   "id": "a17-0576",
+   "hvor": "eu-dir-2000-54.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0577",
+   "hvor": "eu-dir-2000-54.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0578",
+   "hvor": "eu-dir-2000-54.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0579",
+   "hvor": "eu-dir-2000-54.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 6.11.2000 står ikke som tal; den følger af ikrafttrædelse på tyvendedagen efter offentliggørelsen 17.10.2000."
+  },
+  {
+   "id": "a17-0587",
+   "hvor": "eu-dir-2001-42.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Art. 175, stk. 1, står i præamblen; henvisningen til TEUF art. 192 er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0588",
+   "hvor": "eu-dir-2001-42.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0589",
+   "hvor": "eu-dir-2001-42.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0591",
+   "hvor": "eu-dir-2001-42.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0592",
+   "hvor": "eu-dir-2002-44.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0593",
+   "hvor": "eu-dir-2002-44.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0594",
+   "hvor": "eu-dir-2002-44.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0595",
+   "hvor": "eu-dir-2002-44.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0602",
+   "hvor": "eu-dir-2003-10.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Parentesen om, hvad IEEP siger om TEUF art. 153, var en kildenote og er fjernet.",
+   "tredje_grund": "Ingen cachet side nævner art. 153 eller TEUF for direktivet, og IEEP-kilden er ikke cachet. Henvisningen er ikke modbevist; andre direktiver i batchen beholder deres TEUF-henvisning uden citat, så integratoren bør vælge ens.",
+   "tredje_citat": "Having regard to the Treaty establishing the European Community, and in particular Article 137(2) thereof,"
+  },
+  {
+   "id": "a17-0603",
+   "hvor": "eu-dir-2003-10.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0604",
+   "hvor": "eu-dir-2003-10.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0605",
+   "hvor": "eu-dir-2003-10.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0606",
+   "hvor": "eu-dir-2003-4.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0607",
+   "hvor": "eu-dir-2003-4.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0608",
+   "hvor": "eu-dir-2003-4.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0610",
+   "hvor": "eu-dir-2003-4.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0615",
+   "hvor": "eu-dir-2003-88.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Art. 137, stk. 2, står i præamblen; henvisningen til TEUF art. 153, stk. 2, er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0616",
+   "hvor": "eu-dir-2003-88.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0617",
+   "hvor": "eu-dir-2003-88.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen med /oj gav tom side; EUR-Lex' side på eli/dir/2003/88 viser den som direktivets ELI."
+  },
+  {
+   "id": "a17-0618",
+   "hvor": "eu-dir-2003-88.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0624",
+   "hvor": "eu-dir-2004-37.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0625",
+   "hvor": "eu-dir-2004-37.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0626",
+   "hvor": "eu-dir-2004-37.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0628",
+   "hvor": "eu-dir-2004-37.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0629",
+   "hvor": "eu-dir-2005-36.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0630",
+   "hvor": "eu-dir-2005-36.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0631",
+   "hvor": "eu-dir-2005-36.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0633",
+   "hvor": "eu-dir-2005-36.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Alt står på siden. Direktivet ophævede også en række andre direktiver end de tre nævnte."
+  },
+  {
+   "id": "a17-0650",
+   "hvor": "eu-dir-2007-60.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Art. 175, stk. 1, og art. 251 står i præamblen; TEUF art. 192 er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0651",
+   "hvor": "eu-dir-2007-60.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0652",
+   "hvor": "eu-dir-2007-60.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0654",
+   "hvor": "eu-dir-2007-60.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fristen er 'før 26. november 2009', ikke blot november; EU Monitor-noten og adressenoten var arbejdsnoter og er fjernet. Ikrafttrædelsesdatoen følger af tyvendedagsreglen.",
+   "tredje_grund": "Siden giver fristen som en dato, ikke kun november 2009. De øvrige ændringer fjerner arbejdsnoter.",
+   "tredje_citat": "necessary to comply with this Directive before 26 November 2009."
+  },
+  {
+   "id": "a17-0671",
+   "hvor": "eu-dir-2009-104.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Art. 137, stk. 2, og proceduren for tillæg til bilag I står på siden; TEUF art. 153 er en sidedetalje uden citat."
+  },
+  {
+   "id": "a17-0672",
+   "hvor": "eu-dir-2009-104.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0673",
+   "hvor": "eu-dir-2009-104.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0675",
+   "hvor": "eu-dir-2009-104.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0676",
+   "hvor": "eu-dir-2009-125.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0677",
+   "hvor": "eu-dir-2009-125.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0678",
+   "hvor": "eu-dir-2009-125.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0679",
+   "hvor": "eu-dir-2009-125.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fristen 31/12/2026 gælder kun de produktgrupper, art. 79 opregner, og ændringer til 2030 kun for tekniske problemer; begge begrænsninger manglede.",
+   "tredje_grund": "Art. 79 begrænser 31/12/2026 til opregnede produktgrupper og 2030 til tekniske problemer; den gamle tekst manglede begge. At vedtagne foranstaltninger forbliver i kraft, står dog i betragtning 121 og kunne være bevaret.",
+   "tredje_citat": "however only insofar as amendments are necessary to address technical issues with regard to those implementing measures"
+  },
+  {
+   "id": "a17-0680",
+   "hvor": "eu-dir-2009-147.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "EUR-Lex gav tom side (botkontrol) på begge direktivets adresser; kun legislation.gov.uk's gengivelse af præamblen blev set, og intet andet officielt sted.",
+   "dommer_grund": "Intet belæg at bedømme; EUR-Lex gav tom side ved botkontrol.",
+   "tredje_grund": "To uafhængige, cachede sider (https://legislation.gov.uk/eudr/2009/147/introduction/data.html og https://eu.vlex.com/vid/843636352) gengiver præamblen med art. 175, stk. 1, og art. 251. TEUF art. 192 er en sidedetalje uden citat. EUR-Lex selv er ikke læst.",
+   "tredje_citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof, || Acting in accordance with the procedure laid down in Article 251 of the Treaty || Visto el Tratado constitutivo de la Comunidad Europea y, en particular, su artículo 175, apartado 1,"
+  },
+  {
+   "id": "a17-0681",
+   "hvor": "eu-dir-2009-147.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0682",
+   "hvor": "eu-dir-2009-147.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botkontrol) på adressen og på data.europa.eu; selve siden er ikke set.",
+   "dommer_grund": "Intet belæg at bedømme; EUR-Lex gav tom side ved botkontrol.",
+   "tredje_grund": "Citatet står på vlex, ikke på adressens eget domæne. Ingen cachet EUR-Lex-side viser adressen eller direktivets ELI; EUR-Lex-kopien er tom. Intet tyder på, at adressen er forkert.",
+   "tredje_citat": "ELI http://data.europa.eu/eli/dir/2009/147/oj"
+  },
+  {
+   "id": "a17-0685",
+   "hvor": "eu-dir-2009-147.licens",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "At genbrug er gratis, set i EUR-Lex' egne genbrugsvilkår",
+   "begrundelse": "Genbrug med forbehold og EU-Tidendes ægthed er vist; gratis og EUR-Lex' egne genbrugsvilkår er ikke, da EUR-Lex' side gav botkontrol.",
+   "dommer_grund": "Genbrug på vilkår og EUT's autenticitet er vist, men intet sted siger, at genbruget er gratis.",
+   "tredje_grund": "Ingen af de cachede sider siger, at genbrug af EUR-Lex-data er gratis; OP's side henviser til EUR-Lex' egen meddelelse, hvis kopi er tom.",
+   "tredje_citat": "EU legal texts retrieved from EUR-Lex may generally be reused for commercial or non-commercial purposes, subject to the EUR-Lex legal notice"
+  },
+  {
+   "id": "a17-0692",
+   "hvor": "eu-dir-2009-31.hjemmel",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botkontrol) på begge adresser; art. 175, stk. 1, blev kun set i en universitetskopi af EU-Tidende.",
+   "dommer_grund": "Intet belæg at bedømme; EUR-Lex gav tom side ved botkontrol.",
+   "tredje_grund": "Kun universitetskopien viser art. 175, stk. 1. Lawplayer-siden har ingen præambel, IEEP er ikke cachet, og EUR-Lex-kopien er tom. Ét ikke-officielt sted er ikke nok; intet modsiger påstanden.",
+   "tredje_citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+  },
+  {
+   "id": "a17-0693",
+   "hvor": "eu-dir-2009-31.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0694",
+   "hvor": "eu-dir-2009-31.url",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "EUR-Lex gav tom side (botkontrol) på adressen og den konsoliderede udgave; selve siden er ikke set.",
+   "dommer_grund": "Intet belæg at bedømme; EUR-Lex gav tom side ved botkontrol.",
+   "tredje_grund": "EUR-Lex' 2008/98-side viser direktivets ELI, men ikke adressen; selve siden er ikke læst (tom kopi). Intet tyder på, at adressen er forkert.",
+   "tredje_citat": "(OJ L 140, 5.6.2009, p. 114, ELI: http://data.europa.eu/eli/dir/2009/31/oj )"
+  },
+  {
+   "id": "a17-0695",
+   "hvor": "eu-dir-2009-31.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Konsolideringsdatoen står kun hos lawplayer og slutsiden 135 kun i en universitetskopi af EU-Tidende; begge er sidedetaljer. Resten står på EUR-Lex og Retsinformation."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Rettet: a17-2959, a17-0570, a17-0602, a17-0654, a17-0679. a17-2959 also needs a manual change of the edge text (haand: beskrivelse).\n\nDelvist: a17-0685 (licence for 2009/147). \"Gratis\" and EUR-Lex's own reuse terms were not seen.\n\nKunne ikke kontrolleres: a17-0680, a17-0682, a17-0692, a17-0694 (2009/147 and 2009/31). EUR-Lex returned empty bot-check pages. No claim waits for Retsinformation.\n\nLeast sure:\n- a17-2959: I removed the sentence saying the Commission's objections led to BEK 1270/2024. The cited ft.dk page gave 403. The sentence may be true, so someone should decide whether to restore it in a lower-marked form.\n- a17-0617: the claimed address .../2003/88/oj was empty. It is confirmed from the ELI line on EUR-Lex's eli/dir/2003/88 page.\n- a17-0695: the consolidation date rests on lawplayer, and end page 135 on a university copy of the Official Journal.\n- a17-0579 and a17-0654: 6.11.2000 and 26/11/2007 are calculated from the twentieth-day rule, not quoted as dates.\n- Several \"now TEUF art. X\" remarks are held as side details without a quote.\n\nFor the orchestrator, before more batches:\n1. The WebSearch limit (200 per turn, shared by all agents) is used up. My only call was refused, so later batches will have no search.\n2. EUR-Lex worked at first, then returned empty pages after about 45 fetches. Several EUR-Lex batches in parallel will hit this. Failed empty pages are also cached and reused.\n3. ft.dk and ieep.eu returned 403.\n4. The brief does not say how to show that a directive is \"bindende\". I used TEUF art. 288 (https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288, already cached) plus the directive's own \"addressed to the Member States\" line or its title. Tell the other batches, so they do it the same way.",
+  "judge": "Verdicts by finder outcome: holder 50 baerer; rettet 5 baerer (no unnecessary corrections); delvist 1 delvist (eu-dir-2009-147.licens: \"gratis\" is shown nowhere); kunne-ikke-kontrolleres 4 baerer-ikke, all with a real obstacle (EUR-Lex bot check), so this does not lower them. undersoegt \"nej\": 0. No claim was lowered wrongly.\n\nPassed as baerer, but with unshown side details that a third reader may want:\n(1) The hjemmel texts for eu-dir-2001-42, 2003-88, 2007-60 and 2009-104 assert a TEUF equivalent (art. 192(1) or art. 153(2)) that no quote or context shows. The finder removed a similar TEUF note on 2003-10 but left these. I treated it as an extra paragraph, not the core.\n(2) eu-dir-2009-31.identifikatorer relies on third-party copies (lawplayer.com, aglaw.psu.edu) for the consolidated date 24.12.2018 and the 25.6.2011 deadline.\n(3) The entry-into-force dates for 2000/54 (6.11.2000) and 2007/60 (26.11.2007) are derived from the twentieth-day rule, not stated in the evidence.\n(4) The eu-dir-2009-104.url address was not itself opened. It was accepted because its CELEX number matches the document shown at the ELI page.",
+  "third": "baerer/delvist/baerer_ikke are the batch's 60 claims after the third read; 10 were re-read. All dom2 quotes were found by audit.py vis. Fetched nothing.\n1) Restored: eu-dir-2009-147.hjemmel (a17-0680). It rests on two non-official cached copies of the preamble (legislation.gov.uk and eu.vlex.com) under the brief's two-independent-sites rule; EUR-Lex itself was not read and TFEU art. 192 has no quote. The claim is in no findings file, so the integrator must take it from dom2.\n2) a17-0682, 0692 and 0694 stay unchecked because the EUR-Lex copies are empty; nothing contradicts them.\n3) a17-0602: the finder removed the TFEU art. 153 reference (attributed to IEEP), while other directives in the batch kept their uncited TFEU references. Upheld because no cached page shows it; the integrator should treat them all the same way.\n4) a17-2959: the sentence about the Commission's objections was dropped as unsupported (ft.dk not cached), not disproved.\n5) a17-0679: the new text drops that adopted measures stay in force until repealed, which recital 121 of Regulation 2024/1781 supports. Consider adding it back."
+ }
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "emne": "Arbejdsmiljø- og produktdirektiver uden EU-noder",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-reg-2016-424.dokumenttyper",
+   "eu-reg-2016-424.identifikatorer",
+   "eu-dir-2014-29.identifikatorer",
+   "eu-dir-1992-58.identifikatorer",
+   "bek-tovbaneanlaeg.hjemmel",
+   "bek-tovbaneanlaeg.dokumenttyper",
+   "bek-tovbaneanlaeg.url",
+   "bek-tovbaneanlaeg.identifikatorer",
+   "bek-simple-trykbeholdere.hjemmel",
+   "bek-simple-trykbeholdere.dokumenttyper",
+   "bek-simple-trykbeholdere.url",
+   "bek-simple-trykbeholdere.identifikatorer",
+   "bek-sikkerhedsskiltning.hjemmel",
+   "bek-sikkerhedsskiltning.dokumenttyper",
+   "bek-sikkerhedsskiltning.url",
+   "bek-sikkerhedsskiltning.identifikatorer",
+   "bek-stoej-arbejdet.hjemmel",
+   "bek-stoej-arbejdet.dokumenttyper",
+   "bek-stoej-arbejdet.url",
+   "bek-stoej-arbejdet.identifikatorer",
+   "kant bek-tovbaner|implementerer_EU|eu-reg-2016-424",
+   "kant lov-produktloven|hjemmel_for|bek-tovbaner",
+   "kant bek-simple-trykbeholdere|implementerer_EU|eu-dir-2014-29",
+   "kant lov-produktloven|hjemmel_for|bek-simple-trykbeholdere",
+   "kant bek-sikkerhedsskiltning|implementerer_EU|eu-dir-1992-58",
+   "kant eu-dir-1992-58|henviser_til|eu-dir-1989-391",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-sikkerhedsskiltning",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-sikkerhedsskiltning",
+   "kant bek-stoej-arbejdet|implementerer_EU|eu-dir-2003-10",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-stoej-arbejdet",
+   "kant bek-kemiske-agenser|henviser_til|eu-reg-2008-1272"
+  ],
+  "daekket_af": [
+   "eu-reg-2016-425",
+   "eu-dir-1989-654",
+   "eu-dir-1989-656",
+   "eu-dir-1998-24",
+   "eu-dir-1999-92",
+   "eu-dir-2000-54",
+   "eu-dir-2002-44",
+   "eu-dir-2003-10",
+   "eu-dir-2004-37",
+   "eu-dir-2014-30",
+   "eu-dir-2014-33",
+   "eu-dir-2014-34",
+   "eu-dir-2014-68",
+   "eu-reg-2008-1272"
+  ],
+  "ny_beskrivelse": "Direktiv 2014/29/EU, 92/58/EØF og 89/656/EØF er noder, og støj-, skilte- og trykbeholderbekendtgørelserne er oprettet med kanter til deres direktiver; kemireglernes henvisning til CLP (eu-reg-2008-1272) er lagt som kant. Åbent: forordning (EU) 2016/424 om tovbaner har ingen node, fordi tovbanebekendtgørelsen (bek-tovbaner) supplerer forordningen og ikke gennemfører den, så der mangler en kant, der kan bære noden. Dokumenttyperne på de nye bekendtgørelser er kun sandsynlige, og url for 2014/29/EU og 92/58/EØF er ikke sat, fordi EUR-Lex ikke kan læses maskinelt (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/2517",
+   "https://www.retsinformation.dk/eli/lta/2026/490",
+   "https://www.retsinformation.dk/eli/lta/2015/1304",
+   "https://www.retsinformation.dk/eli/lta/2026/492",
+   "https://www.retsinformation.dk/eli/lta/1994/518",
+   "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+   "https://www.retsinformation.dk/eli/lta/2006/63",
+   "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-stoej-i-forbindelse-med-arbejdet-sammenskrivning/",
+   "https://www.retsinformation.dk/eli/lta/2026/581"
+  ],
+  "begrundelse": "De fleste EU-noder findes allerede. De tre manglende (2016/424, 2014/29, 92/58), deres danske bekendtgørelser, støjbekendtgørelsen og CLP-henvisningen er leveret. Katalog, tekst og Arbejdstilsynets sitemap brugt."
+ },
+ {
+  "emne": "Nyt ændringsdirektiv til CMRD (vedtaget i Rådet 19/10/2026)",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-dir-2026-2450.hjemmel",
+   "eu-dir-2026-2450.identifikatorer",
+   "kant eu-dir-2026-2450|henviser_til|eu-dir-2004-37"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Direktivets nummer (EU) 2026/2450, underskrift 21/10/2026 og offentliggørelse 30/10/2026 er belagt i Europa-Parlamentets procedureoversigt 2025/0232(COD). Dansk gennemførelse er ikke fundet.",
+  "kilder": [
+   "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+   "https://data.consilium.europa.eu/doc/document/PE-54-2026-REV-1/en/pdf",
+   "https://www.europarl.europa.eu/legislative-train/theme-supporting-people-strengthening-our-societies-and-our-social-model/file-sixth-revision-of-the-cdmr-directive"
+  ],
+  "begrundelse": "Nummer og datoer er fundet i Parlamentets procedureoversigt, som kan læses uden EUR-Lex. Node og ændringskant er leveret, og ikrafttræden og frist er noteforslag."
+ },
+ {
+  "emne": "Rådgivningspåbud og autoriserede arbejdsmiljørådgivere: gældende bekendtgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "§ 77 a (med ministerens bemyndigelse i stk. 2) er belagt som regelgrundlag for rådgivningspåbud i KEN nr. 9470 af 21/03/2013. Åbent: den ordrette 'i medfør af'-opregning i BEK 259/2007. Retsinformation har kun metadata for den, ELI-adressens /pdf svarer 404, og ændringsbekendtgørelsen BEK 1426/2008 gengiver ingen hjemmel. Kun den trykte Lovtidende A 2007 eller en kopi fra Arbejdstilsynet kan afgøre det. Mellemleddene BEK 354/2021 og BEK 808/2023 om kompetencepåbud er begge historiske; om ophævede mellemled skal være noder, er et valg af konvention. Søgt 2026-12-23.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2007/259",
+   "https://www.retsinformation.dk/eli/lta/2008/1426",
+   "https://www.retsinformation.dk/eli/lta/2013/59",
+   "https://retsinformation.dk/api/pdf/152535"
+  ],
+  "begrundelse": "Læst bekendtgørelsen, ændringen, afløseren og en klagenævnsafgørelse; Arbejdstilsynets sitemap har ingen side om den. Én websøgning; en ny med andre ord blev afvist, fordi kvoten var brugt."
+ },
+ {
+  "emne": "Forvaltningsretlige love og grundloven i hjemmelskæden",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Forvaltningsloven, offentlighedsloven og grundloven er nu noder (lov-forvaltningsloven, lov-offentlighedsloven, lov-grundloven). Arbejdsmiljøloven (LBK 442/2026) nævner ingen af dem, så heller ikke en henviser_til-kant kan belægges derfra. Tilbage er kun valget, om registry'et skal have en kanttype for 'gælder for'; briefen undtager allerede den almindelige domstolsprøvelse efter grundlovens § 63 fra domstolsproevelse.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/442"
+  ],
+  "begrundelse": "Konvention: noderne findes, og kun spørgsmålet om en ny kanttype 'gælder for' er åbent. Arbejdsmiljølovens tekst er gennemsøgt for de tre love uden træf."
+ },
+ {
+  "emne": "Maskinbekendtgørelsen efter 20. januar 2027",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Sammenlignet 2026-12-23: BEK 956/2026 dækker ikke alene hele BEK 1094/2021. Videreført er forbuddet mod slagleskæreudstyr (§ 16 til § 12), udpegning af og kontrol med bemyndigede organer (§§ 17-28 til §§ 8-11, stærkt forkortet) og digital kommunikation og oplysningspligt (§§ 29-30 til §§ 13-14). De erhvervsdrivendes pligter (§§ 4-15) og maskindirektivet i bilag 1 gentages ikke; de afløses af maskinforordningen (EU) 2023/1230, og § 15 straffer overtrædelse af dens art. 10-16. Fængsel indtil 2 år (§ 31, stk. 2) og den særlige forældelsesfrist (§ 32) er ikke med i BEK 956/2026. Svaret passer ikke i en node, kant eller rettelse. Åbent: noterne på bek-maskiner og bek-maskinforordning-supplerende skal føres ajour, når BEK 956/2026 træder i kraft 20/1/2027.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/956",
+   "https://www.retsinformation.dk/eli/lta/2026/961",
+   "https://www.retsinformation.dk/eli/lta/2021/1094",
+   "https://www.retsinformation.dk/eli/lta/2026/494",
+   "https://www.retsinformation.dk/eli/lta/2023/709"
+  ],
+  "begrundelse": "Begge bekendtgørelser og 1094's to ændringer er læst paragraf for paragraf. Svaret er en faktanote uden claim-form og er skrevet som noteforslag."
+ }
+]

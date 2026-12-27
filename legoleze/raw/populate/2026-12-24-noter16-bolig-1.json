@@ -1,0 +1,104 @@
+{
+ "omraade": "bolig",
+ "noder": [
+  {
+   "id": "bek-friplejeboligleverandoerer-certificering",
+   "navn": "Bekendtgørelse om certificering af friplejeboligleverandører (BEK nr. 580 af 15/05/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 9 og § 99 i lov om friplejeboliger, jf. LBK nr. 1162 af 26/10/2017.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+      "citat": "I medfør af § 9 og § 99 i lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/580",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+      "citat": "Bekendtgørelse om certificering af friplejeboligleverandører"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/580",
+    "lovtidende": "BEK nr. 580 af 15/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+      "citat": "Bekendtgørelse om certificering af friplejeboligleverandører"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+      "citat": "Bekendtgørelse om certificering af friplejeboligleverandører"
+     }
+    ]
+   },
+   "note": "Præamblen citerer LBK 1162/2017; Retsinformation knytter bekendtgørelsen til den gældende LBK 1254/2025."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-friplejeboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-friplejeboligleverandoerer-certificering",
+   "beskrivelse": "Udstedt i medfør af § 9 og § 99 i lov om friplejeboliger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+     "citat": "I medfør af § 9 og § 99 i lov om friplejeboliger, jf. lovbekendtgørelse nr. 1162 af 26. oktober 2017"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-friplejeboligleverandoerer-certificering",
+   "beskrivelse": "Friplejeboliger hører under Børne-, Ældre- og Boligministeriet (BEK 514/2026 § 11).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+     "citat": "Bekendtgørelse om certificering af friplejeboligleverandører"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "fond-landsbyggefonden",
+   "felt": "identifikatorer",
+   "andet": "LBF; domæne lbf.dk; Studiestræde 50, 1554 København V; CVR-nr. 6247 5412",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/find-medarbejder",
+     "citat": "Email : lbf@lbf.dk Tlf. : 33 76 20 00 Studiestræde 50 1554 København V"
+    },
+    {
+     "url": "https://lbf.dk/",
+     "citat": "Studiestræde 50, 1554 København V CVR NR: 6247 5412"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanten lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn hviler stadig på Lovguiden; uden for noternes omfang. Fjernet før fletning: naevn-beboerklagenaevn.hjemmel: leveret af to batches; bolig-3 beholdt, da citaterne har paragrafnumrene med."
+}

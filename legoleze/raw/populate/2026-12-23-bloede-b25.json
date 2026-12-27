@@ -1,0 +1,217 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Nævnets side på miljomaerkning.dk linker årsberetningerne for 2025 og 2024; 2025-beretningen er en PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+     "citat": "Årsberetning 2025 Årsberetning 2024"
+    },
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Miljømærkenævnets årlige beretning omhandler nævnets godkendelser af kriterier for det nordiske miljømærke, Svanemærket"
+    }
+   ]
+  },
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "felt": "licens",
+   "tekst": "Sidefoden på nævnets side: 'Copyright 2026 © Miljømærkning Danmark'.",
+   "belaeg": [
+    {
+     "url": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+     "citat": "Copyright 2026 © Miljømærkning Danmark"
+    }
+   ]
+  },
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "felt": "opdatering",
+   "frekvens": "Årsberetning hvert år.",
+   "versionshistorik": "Nævnets side linker årsberetningerne 2025 og 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+     "citat": "Miljømærkenævnet udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+     "citat": "Årsberetning 2025 Årsberetning 2024"
+    }
+   ]
+  },
+  {
+   "id": "min-miljoe",
+   "felt": "opdatering",
+   "frekvens": "Seneste sete pressemeddelelser er dateret 17. december 2026 og 14. december 2026.",
+   "versionshistorik": "Pressemeddelelsernes årsfilter går fra 2019 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/miljoeministeren-fremsaetter-lovforslag-om-sproejteforbud",
+     "citat": "kompensationsmodel fortsætter. 17. december 2026"
+    },
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/december/3-nye-naturomraader-i-spil-til-at-blive-naturnationalparker",
+     "citat": "seks nye naturnationalparker. 14. december 2026"
+    },
+    {
+     "url": "https://mim.dk/nyheder",
+     "citat": "Årstal Alle 2026 2025 2024 2023 2022 2021 2020 2019"
+    }
+   ]
+  },
+  {
+   "id": "org-molio",
+   "felt": "opdatering",
+   "frekvens": "Prisdata ajourføres løbende og udgives hver januar. Byggedata får løbende flere dokumenter.",
+   "versionshistorik": "Byggedata viser både gældende og udgåede versioner af dokumenterne.",
+   "belaeg": [
+    {
+     "url": "https://molio.dk/media/k2ahvxbd/anlæg-brutto-introduktion.pdf",
+     "citat": "Prisbogen/-databasen ajourføres løbende, så den svarer til brugernes behov."
+    },
+    {
+     "url": "https://molio.dk/media/k2ahvxbd/anlæg-brutto-introduktion.pdf",
+     "citat": "Molio Prisdata udgives hver januar."
+    },
+    {
+     "url": "https://molio.dk/produkter/digitale-vaerktojer/byggedata/",
+     "citat": "Byggedata rummer mere end 3.000 dokumenter og der kommer løbende flere og flere til."
+    },
+    {
+     "url": "https://molio.dk/produkter/digitale-vaerktojer/byggedata/",
+     "citat": "Få nemt overblik over både gældende og udgåede versioner af dine byggefaglige dokumenter."
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder og pressemeddelelser står som tekst på motorst.dk med RSS-abonnement; årsrapporter hentes som filer, fx PDF for 2024. Listen over nyheder udfyldes med script.",
+   "belaeg": [
+    {
+     "url": "https://motorst.dk/nyheder/presse-og-nyheder/motorstyrelsen-gennemgaar-administrativ-praksis-paa-dele-af-leasingomraadet",
+     "citat": "Motorstyrelsen er aktuelt i gang med at gennemgå dele af styrelsens praksis på leasingområdet"
+    },
+    {
+     "url": "https://motorst.dk/nyheder/presse-og-nyheder",
+     "citat": "Abonner med RSS Her finder du nyheder, pressemeddelelser og servicemeddelelser fra Motorstyrelsen."
+    },
+    {
+     "url": "https://motorst.dk/om-styrelsen/arsrapport",
+     "citat": "Hent årsrapport 2024"
+    },
+    {
+     "url": "https://motorst.dk/media/etdouf1p/arsrapport-2024-motorstyrelsen.pdf",
+     "citat": "Årsrapport Marts 2025 Årsrapport 2024 Motorstyrelsen Skatteministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-motorstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Seneste sete nyhed er dateret 26-11-2026.",
+   "versionshistorik": "Årsrapporter fra Motorstyrelsen kan hentes tilbage til 2018.",
+   "belaeg": [
+    {
+     "url": "https://motorst.dk/nyheder/presse-og-nyheder/motorstyrelsen-gennemgaar-administrativ-praksis-paa-dele-af-leasingomraadet",
+     "citat": "26-11-2026 Motorstyrelsen gennemgår administrativ praksis"
+    },
+    {
+     "url": "https://motorst.dk/om-styrelsen/arsrapport",
+     "citat": "Hent årsrapport 2019 Hent årsrapport 2018"
+    }
+   ]
+  },
+  {
+   "id": "min-samfundssikkerhed-og-beredskab",
+   "felt": "opdatering",
+   "frekvens": "Seneste nyheder er publiceret 18.12.2026 og 17.12.2026.",
+   "versionshistorik": "Nyhedsarkivet har nyheder tilbage til mindst 29.08.2024.",
+   "belaeg": [
+    {
+     "url": "https://mssb.dk/nyheder/nyhedsarkiv/",
+     "citat": "Publiceret 18.12.2026"
+    },
+    {
+     "url": "https://mssb.dk/nyheder/nyhedsarkiv/",
+     "citat": "Publiceret 17.12.2026"
+    },
+    {
+     "url": "https://mssb.dk/nyheder/nyhedsarkiv/2024/august/regeringen-opretter-nyt-ministerium-for-samfundssikkerhed-og-beredskab/",
+     "citat": "29.08.2024 Regeringen opretter et nyt Ministerium for Samfundssikkerhed og Beredskab."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dma",
+   "felt": "opdatering",
+   "frekvens": "løbende (tilsynsrapport offentliggøres senest 4 måneder efter tilsynsbesøget)",
+   "versionshistorik": "DMA har stillet data til rådighed siden 1. maj 2016. Historiske dokumenter findes kun, hvis myndigheden manuelt har overført dem.",
+   "belaeg": [
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "Data i DMA-portalen opdateres løbende."
+    },
+    {
+     "url": "https://dma.mst.dk/vis-sag/download/7861349b-5fe7-4193-940a-26c7e872997d",
+     "citat": "Miljøtilsynsrapporten skal offentliggøres digitalt senest 4 måneder efter tilsynsbesøget"
+    },
+    {
+     "url": "https://mst.dk/erhverv/groen-produktion-og-affald/industri/dma-digital-miljoeadministration",
+     "citat": "har siden 1. maj 2016 samlet og stillet data til rådighed for alle"
+    },
+    {
+     "url": "https://dma.mst.dk/",
+     "citat": "Historiske miljøgodkendelser, tilsynsrapporter og tilsynsplaner vil kun være tilgængelige i det omfang godkendelses- og tilsynsmyndigheden manuelt har overført disse dokumenter til DMA."
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "licens",
+   "tekst": "Påtegning i Miljøstyrelsens publikation Affaldsstatistik 2022: 'Må citeres med kildeangivelse'.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2024/08/978-87-7038-639-5.pdf",
+     "citat": "Må citeres med kildeangivelse"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2024/08/978-87-7038-639-5.pdf",
+     "citat": "Affaldsstatistik 2022"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "opdatering",
+   "frekvens": "Seneste sete publikation er dateret 14. december 2026.",
+   "versionshistorik": "Publikationssidens årsfilter går fra 1999 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/publikationer/2026/december/vejledning-til-bekendtgoerelse-om-beregning-af-samfundsoekonomisk-hensigtsmaessighed-ved-forsyning-af-omraader-med-grundvandssaenkende-foranstaltninger",
+     "citat": "Vejledning, nr. 92 14. december 2026"
+    },
+    {
+     "url": "https://mst.dk/publikationer",
+     "citat": "Årstal Alle 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "DMA's forside linker en WFS-service og en listeservice; adgang (verificeret) siger, at intet API er fundet."
+}

@@ -1,0 +1,342 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-skatteankestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Styrelsens årsrapporter findes som PDF. Afgørelser henvises til Afgørelsesdatabasen og skat.dk.",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/klagebehandling/saadan-behandler-vi-din-klage",
+     "citat": "Få mere at vide om, hvordan vi behandler din klage, og hvordan klagesystemet træffer afgørelser"
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/media/h44fett4/arsrapport-2025.pdf",
+     "citat": "Formålet med årsrapporten er at give et retvisende billede af Skatteankestyrelsens økonomiske og faglige resultater for 2025."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+     "citat": "Du kan finde offentliggjorte afgørelser fra skatteområdet i Afgørelsesdatabasen og på skat.dk"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteankestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Hjemmesiden opdateres løbende; årsrapporter er opført pr. år.",
+   "versionshistorik": "årsrapporter 2014-2025 på siden Mål og resultater",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/footer-sider/retningslinjer-for-aktiv-information",
+     "citat": "Skatteankestyrelsen opdaterer løbende hjemmesiden for at sikre, at oplysningerne er retvisende og korrekte."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/maal-og-resultater",
+     "citat": "Årsrapporter, årsberetninger og sagsstatistikker 2025 Årsrapport 2025"
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/maal-og-resultater",
+     "citat": "2015 Årsrapport 2015 Årsberetning 2015 Sagsstatistikker 2015 2014 Årsrapport 2014"
+    }
+   ]
+  },
+  {
+   "id": "raad-skatteraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Afgørelser og bindende svar offentliggøres på info.skat.dk, som har RSS; årsberetninger 2005/2006-2025 findes som PDF på skatteforvaltningen.dk.",
+   "belaeg": [
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet",
+     "citat": "Skatterådets afgørelser Gå til de offentliggjorte afgørelser"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468090&vid=0",
+     "citat": "Skatterådet kunne ikke bekræfte, at et tobaks- og nikotinfrit produkt, bestående af tørrede og skårede urter, ikke var afgiftspligtigt efter tobaksafgiftsloven."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80859",
+     "citat": "Abonner som RSS 2026 2025 2024"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets årsberetninger i pdf-format"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets Årsberetning 2025 Skatterådets Årsberetning 2024"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets Årsberetning 2007 Skatterådets Årsberetning 2005/2006"
+    }
+   ]
+  },
+  {
+   "id": "raad-skatteraadet",
+   "felt": "opdatering",
+   "frekvens": "Årsberetning hvert år; seneste set bindende svar udgivet 22. december 2026.",
+   "versionshistorik": "årsberetninger fra 2005/2006 til 2025",
+   "belaeg": [
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådet udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468090&vid=0",
+     "citat": "Dato for udgivelse 22 dec 2026 12:03"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets årsberetninger i pdf-format"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets Årsberetning 2025 Skatterådets Årsberetning 2024"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet/skatteraadets-aarsberetninger",
+     "citat": "Skatterådets Årsberetning 2007 Skatterådets Årsberetning 2005/2006"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteforvaltningen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Den juridiske vejledning og afgørelser, styresignaler og SKM-meddelelser ligger på info.skat.dk; afgørelsesoversigten har RSS.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=124",
+     "citat": "SKM2026.634.SR Udlodning af egenkapital til medlemmer"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=124",
+     "citat": "Vis afgørelser, domme, kendelser og meddelelser mv. til \"Den juridiske vejledning 2026-2\""
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80859",
+     "citat": "Abonner som RSS 2026 2025 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-skatteforvaltningen",
+   "felt": "opdatering",
+   "frekvens": "Seneste set SKM-meddelelser er dateret 22. december 2026; Den juridiske vejledning udgives i versioner (2026-2 offentliggjort 31. juli 2026).",
+   "versionshistorik": "afgørelsesoversigten har årstal tilbage til 1999",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=124",
+     "citat": "SKM2026.634.SR Udlodning af egenkapital til medlemmer – erstatning – uden for momslovens anvendelsesområde (22. december 2026)"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=124",
+     "citat": "Version 2026-2 Dato for offentliggørelse 31 Jul 2026"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=80859",
+     "citat": "2005 2004 2003 2002 2001 2000 1999 Domme fra Højesteret"
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder og publikationer ligger på skim.dk, publikationer bl.a. som PDF; ministeriet tilbyder RSS-feeds.",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/nyheder/2026/december/nedsaettelse-af-udvalg-vedr-stiftsgraenser",
+     "citat": "Kirkeminister Ida Auken nedsætter et udvalg, der skal komme med bud på en ny stiftsstruktur."
+    },
+    {
+     "url": "https://www.skim.dk/Media/639316322004874968/pjece-om-patientrettigheder-naar-du-er-henvist-til-et-sygehus-004.pdf",
+     "citat": "PJECE OM PATIENTRETTIGHEDER, NÅR DU ER HENVIST TIL ET SYGEHUS Gældende fra oktober 2026"
+    },
+    {
+     "url": "https://www.skim.dk/ministeriet/abonner-paa-nyheder",
+     "citat": "feeds er et alternativ til abonnement via e-mail. Du kan vælge forskellige områder, at modtage feed på."
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "opdatering",
+   "frekvens": "Seneste set poster er dateret 18-12-2026 og 15-12-2026.",
+   "versionshistorik": "nyhedsarkiv med årene 2016-2026",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/nyheder/2026/december/nedsaettelse-af-udvalg-vedr-stiftsgraenser",
+     "citat": "18-12-2026 Pressemeddelelse Kirke"
+    },
+    {
+     "url": "https://www.skim.dk/publikationer-sundhed/2026/december/pjece-om-patientrettigheder-naar-du-er-henvist-til-et-sygehus",
+     "citat": "15-12-2026 Publikation Patientrettigheder"
+    },
+    {
+     "url": "https://www.skim.dk/nyheder",
+     "citat": "Vælg år 2026 (78) 2025 (170)"
+    },
+    {
+     "url": "https://www.skim.dk/nyheder",
+     "citat": "2018 (312) 2017 (299) 2016 (912)"
+    }
+   ]
+  },
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som tekst på sktst.dk, publikationer kan hentes som PDF. Oversigtssiderne udfyldes af script; sitemap.xml lister enkeltsiderne.",
+   "belaeg": [
+    {
+     "url": "https://sktst.dk/nyheder-og-pressemeddelelser/skatteforvaltningen-styrker-sikkerheden-med-nyt-mitid-tjek",
+     "citat": "Skattestyrelsen besvarer hvert år knap 2 mio. opkald fra borgere og virksomheder, som ønsker vejledning om skatter og afgifter."
+    },
+    {
+     "url": "https://sktst.dk/publikationer/virksomhedernes-skattebetaling-2021",
+     "citat": "Hent publikation som pdf"
+    },
+    {
+     "url": "https://sktst.dk/publikationer",
+     "citat": "Vælg et eller flere emner i menuen. Henter data"
+    }
+   ]
+  },
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Seneste set nyheder er dateret 17-12-2026 og 16-12-2026.",
+   "versionshistorik": "nyheder mindst tilbage til 14-04-2023",
+   "belaeg": [
+    {
+     "url": "https://sktst.dk/nyheder-og-pressemeddelelser/skatteforvaltningen-styrker-sikkerheden-med-nyt-mitid-tjek",
+     "citat": "17-12-2026 Skatteforvaltningen styrker sikkerheden med nyt MitID-tjek"
+    },
+    {
+     "url": "https://sktst.dk/nyheder-og-pressemeddelelser/nye-fradrag-har-givet-forskudsopgoerelsen-for-2027-en-flyvende-start",
+     "citat": "16-12-2026 Nye fradrag har givet forskudsopgørelsen for 2027 en flyvende start"
+    },
+    {
+     "url": "https://sktst.dk/nyheder-og-pressemeddelelser/mere-end-4-9-mia-kr-er-paa-vej-til-borgere-i-region-syddanmark",
+     "citat": "14-04-2023 Mere end 4,9 mia. kr. er på vej til borgere i Region Syddanmark"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelseslisten fra 1965 står på slks.dk og kum.dk; kendelser kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    },
+    {
+     "url": "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser",
+     "citat": "Nedenfor ses nævnets kendelser siden 1965."
+    },
+    {
+     "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Ophavsretslicensnaevnet/Ophavsretslicensnaevnets_kendelser/Kendelse_Ophavsretslicensnaevnet_sag_130__Roskilde_DampRadio_mod_Koda_.pdf",
+     "citat": "Sagen, der angår en tvist mellem Roskilde DampRadio og Koda, blev anlagt ved Roskilde DampRadios indgivelse af klage af 1. august 2024."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "felt": "licens",
+   "tekst": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    }
+   ]
+  },
+  {
+   "id": "kilde-radio-og-tv-naevnets-afgoerelser",
+   "felt": "licens",
+   "tekst": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    }
+   ]
+  },
+  {
+   "id": "kilde-radio-og-tv-naevnets-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "Reklameafgørelser for 2026 er dateret bl.a. 3. juli og 1. september; siden opdateret 18. september 2026.",
+   "versionshistorik": "reklameafgørelser pr. år 2001-2026",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier/reklamer-i-radio-tv-og-on-demand/afgoerelser-og-verserende-sager/reklameafgoerelser/afgoerelser-205-1/",
+     "citat": "Afgørelse af 3. juli Afgørelse vedr. klage over skjult reklame for GoMore Afgørelser af 1. september"
+    },
+    {
+     "url": "https://slks.dk/omraader/medier/reklamer-i-radio-tv-og-on-demand/afgoerelser-og-verserende-sager/reklameafgoerelser/afgoerelser-205-1/",
+     "citat": "Opdateret 18. september 2026"
+    },
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+     "citat": "Afgørelser 2026 Afgørelser 2025 Afgørelser 2024 Afgørelser 2023"
+    },
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+     "citat": "Afgørelser 2004 Afgørelser 2003 Afgørelser 2002 Afgørelser 2001"
+    }
+   ]
+  },
+  {
+   "id": "kilde-slks-fredningsafgoerelser",
+   "felt": "licens",
+   "tekst": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "slks.dk's Om slks.dk forbyder kopiering i digital form og kommerciel brug. Det rammer alle slks-kilder i korpus og bør afklares før ingest. Ingen juridisk vurdering af forholdet til ophavsretslovens § 9 er foretaget."
+}

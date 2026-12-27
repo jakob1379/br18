@@ -1,0 +1,104 @@
+[
+ {
+  "note": "n203",
+  "element": "kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Ingen direkte krydshenvisning er set.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://libguides.cbs.dk/blogs/newsletter/5426/domsdatabasen-a-fata-morgana-in-the-flesh",
+    "citat": "Far from all judgments and rulings are available via Domsdatabasen as of yet. This means that you still rely on classic tools for a full picture, including UfR - Ugeskrift for Retsvæsen"
+   }
+  ],
+  "begrundelse": "Kilden viser kun, at de to samlinger supplerer hinanden, ikke at den ene henviser til den anden."
+ },
+ {
+  "note": "n023",
+  "element": "org-udbetaling-danmark",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Oprettelsesloven er nu identificeret (LBK 1034/2024 på Retsinformation), men det er ikke efterprøvet, om der findes en nyere LBK fra 2025-26.",
+  "til": "Lov om Udbetaling Danmark er senest bekendtgjort som LBK nr. 975 af 05/11/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+    "citat": "Bekendtgørelse af lov om Udbetaling Danmark 2026 2026-11-05 2026-11-10"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+    "citat": "Herved bekendtgøres lov om Udbetaling Danmark, jf. lovbekendtgørelse nr. 1034 af 2. september 2024"
+   }
+  ],
+  "begrundelse": "LBK 975/2026 afløser 1034/2024."
+ },
+ {
+  "note": "n025",
+  "element": "dom-boligretten",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Anke og kære går til landsretten (dom-landsretterne).",
+  "til": "Anke og kære går til landsretten (dom-landsretterne). Forenklet proces (småsagsproces): retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026), gælder for boligretssager med en værdi på højst 50.000 kr. (øvrige byretssager 100.000 kr.).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 400. Reglerne i dette kapitel anvendes på byretssager, herunder boligretssager, om følgende krav: 1) Krav, der ikke har økonomisk værdi, eller som har en økonomisk værdi af højst 100.000 kr. For boligretssager er grænsen dog 50.000 kr."
+   }
+  ],
+  "begrundelse": "Småsagsgrænsen manglede i noten."
+ },
+ {
+  "note": "n025",
+  "element": "Boligrettens hjemmelsparagraf og småsagsgrænsen",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Grænsen passer ikke i en kant eller rettelse og bør skrives i noden dom-boligretten som note.",
+  "til": "Grænsen står i noten på dom-boligretten (retsplejeloven, LBK 1330/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 400. Reglerne i dette kapitel anvendes på byretssager, herunder boligretssager, om følgende krav: 1) Krav, der ikke har økonomisk værdi, eller som har en økonomisk værdi af højst 100.000 kr. For boligretssager er grænsen dog 50.000 kr."
+   }
+  ],
+  "begrundelse": "Gælder kun, når noteforslaget er indført."
+ },
+ {
+  "note": "n224",
+  "element": "eu-kommissionen|tilsyn|min-klima-energi-og-forsyning",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Danmarks INFR-nr. er ikke fundet, og tilknytningen til ministeriet er modellering.",
+  "til": "16/12/2026 sendte Kommissionen Danmark en begrundet udtalelse, INFR(2026)0331, for ikke fuldt ud at have gennemført EPBD 2024/1275; Danmark har to måneder til at svare, ellers kan sagen indbringes for EU-Domstolen. Tilknytningen til ministeriet er modellering.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 ), Germany ( INFR(2026)0325 ), Estonia ( INFR(2026)0338 ), Greece ( INFR(2026)0344 ), Italy ( INFR(2026)0411 ), Latvia ( INFR(2026)0433 ), Malta ( INFR(2026)0444 ), Portugal ( INFR(2026)0478 ) and Romania ( INFR(2026)0490 ) for failing to fully transpose the provisions of the Directive (EU) 2024/1275"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "the Commission has decided to issue reasoned opinions to which these Member States now have two months to respond"
+   }
+  ],
+  "begrundelse": "Begrundet udtalelse og sagsnummer er offentliggjort 16/12/2026."
+ },
+ {
+  "note": "n224",
+  "element": "eu-kommissionen|tilsyn|min-boern-aeldre-og-bolig",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Proceduren er formelt rettet mod Danmark; sagsnummer ikke fundet.",
+  "til": "Proceduren er formelt rettet mod Danmark. 16/12/2026 sendte Kommissionen Danmark en begrundet udtalelse, INFR(2026)0331, for ikke fuldt ud at have gennemført EPBD 2024/1275; Danmark har to måneder til at svare, ellers kan sagen indbringes for EU-Domstolen.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 ), Germany ( INFR(2026)0325 ), Estonia ( INFR(2026)0338 ), Greece ( INFR(2026)0344 ), Italy ( INFR(2026)0411 ), Latvia ( INFR(2026)0433 ), Malta ( INFR(2026)0444 ), Portugal ( INFR(2026)0478 ) and Romania ( INFR(2026)0490 ) for failing to fully transpose the provisions of the Directive (EU) 2024/1275"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "the Commission has decided to issue reasoned opinions to which these Member States now have two months to respond"
+   }
+  ],
+  "begrundelse": "Begrundet udtalelse og sagsnummer er offentliggjort 16/12/2026."
+ }
+]

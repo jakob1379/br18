@@ -1,0 +1,126 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "delegation",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Erhvervsministeren har ved bekendtgørelse henlagt beføjelser til Erhvervsstyrelsen, fx BEK nr. 351 af 26/02/2026 (CBAM-loven).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/351",
+     "citat": "Beføjelser, som efter lov om supplerende bestemmelser til forordning om indførelse af en kulstofgrænsetilpasningsmekanisme er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2011",
+   "type": "henviser_til",
+   "to": "bek-drikkevand-byggevarer",
+   "beskrivelse": "BEK nr. 1832/2025 § 4 (ændret ved BEK nr. 10/2026): Erhvervsstyrelsen fører tilsyn med bl.a. §§ 3-4 i bekendtgørelse nr. 1007/2016 om byggevarer i kontakt med drikkevand.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 3 i denne bekendtgørelse, og §§ 3-4 i bekendtgørelse nr. 1007 af 29. juni 2016 om markedsføring og salg af byggevarer i kontakt med drikkevand, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "henviser_til",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "§ 31, stk. 3: ministeren kan fastsætte regler om bødestraf for overtrædelse af forordning 2016/426.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "§ 9 giver Sikkerhedsstyrelsen kompetencen til at meddele autorisation; styrelsens ansvarsområder ligger nu i Erhvervsstyrelsen, som udsteder autorisationer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav."
+    }
+   ]
+  },
+  {
+   "from": "bek-gasmateriel",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "§ 2: bekendtgørelsen gennemfører forordning (EU) 2016/426, jf. §§ 39-45.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "§ 2. Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof og om ophævelse af direktiv 2009/142/EF, jf. §§ 39-45."
+    }
+   ]
+  },
+  {
+   "from": "naevn-erhvervsankenaevnet",
+   "type": "klageinstans",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Autorisationslovens § 35, stk. 2: visse afslag på autorisation og godkendelse kan indbringes for Erhvervsankenævnet inden 4 uger; Sikkerhedsstyrelsens område ligger nu i Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "godkendelse som fagligt ansvarlig, som er begrundet i de forhold, der er nævnt i § 16, stk. 1, nr. 2, kan dog indbringes for Erhvervsankenævnet, senest 4 uger efter at afslaget er meddelt den pågældende."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-drikkevand-byggevarer",
+   "beskrivelse": "Sager om byggeri, herunder byggeloven, er overført til Børne-, Ældre- og Boligministeriet (BEK nr. 514/2026), som står for ændringsbekendtgørelsen BEK nr. 1197/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1197",
+     "citat": "Børne-, Ældre- og Boligministeriet Social- og Boligstyrelsen Bekendtgørelse om ændring af bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Vejledning om elsikkerhedsloven efter lukningen af sik.dk",
+   "type": "ikke-fundet",
+   "beskrivelse": "sik.dk lukkede 18/12/2026; en gældende vejledning fra Erhvervsstyrelsen, der fortolker elsikkerhedsloven, er ikke fundet.",
+   "noder": [
+    "vejl-sik-vejledninger",
+    "lov-elsikkerhedsloven"
+   ],
+   "kilder": [
+    "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "https://erhvervsstyrelsen.dk/vejledninger"
+   ]
+  }
+ ],
+ "noter": "sik.dk lukkede 18/12/2026 (https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed): url på vejl-sik-vejledninger og sty-sikkerhedsstyrelsen er død. BEK 1197/2026 (i kraft 1/1/2027) ophæver bl.a. §§ 3 og 5 i BEK 1007/2016; der udstedes ikke nye GDV-godkendelser efter 31/12/2026, og henvisningen til §§ 3-4 i BEK 1832/2025 skal ses efter igen. BEK 1251/2026 og 1252/2026 afløser BEK 1702/2025 og 1703/2025 (gasanlæg og rørledninger) 1/1/2027. BEK 1310/2021 (henlæggelse til Sikkerhedsstyrelsen) står stadig som gældende. Ingen delegationsbekendtgørelse til Erhvervsstyrelsen på el/gas/vvs fundet. LOV 1273/2026 om autorisation på huseftersynsområdet (15/12/2026) er ny og måske ikke i registry."
+}

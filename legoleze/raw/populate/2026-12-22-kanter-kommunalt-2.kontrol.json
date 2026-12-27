@@ -1,0 +1,72 @@
+[
+ {
+  "hvor": "kant kommune-alle|udsteder|reg-vandloebsregulativer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|udsteder|bek-affaldsaktoer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Tilføjet: den administrerende styrelse, som den fjernede kant fra Energistyrelsen bar."
+ },
+ {
+  "hvor": "kant min-miljoe|udsteder|bek-spildevand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|udsteder|bek-plandata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Tilføjet: ressortfølgen efter BEK 514/2026 §§ 6 og 9 og den administrerende styrelse, som den fjernede kant fra Plan- og Landdistriktsstyrelsen bar."
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/omfbb.htm",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

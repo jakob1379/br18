@@ -1,0 +1,1198 @@
+[
+ {
+  "hvor": "kant org-dbi|udsteder|bv-dbi-vejledninger",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/files/Pdf/Retningslinjer/DBI_Retningslinie_003%202009%20%203udgave.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden-bygningsfornyelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|kilde-brs-dk",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant kilde-miljoeportal|henviser_til|lov-naturbeskyttelsesloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-tilbudsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|naevn-klagenaevnet-for-udbud",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|implementerer_EU|eu-dir-2007-66",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/492",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-klagenaevn-for-udbud-loven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant org-danmarks-miljoeportal|udsteder|kilde-miljoeportal",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/178",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/550",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/178",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-klagenaevnet-for-udbud.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/files/Pdf/tekniskeudvalg/sprinkler-%20og%20vandt%C3%A5gesystemer/Rettelser%20til%20RTL251_4001udg3.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/492",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2007-66.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-byggeskadefonden-bygningsfornyelse.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2026/brandsynsvejledning2/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2009/-2009-12-10-klageadgang-over-gebyr-for-blind-alarm-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2026/-oversigt-over-udforte-brandsyn-2025-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/idun/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/link/b7cbbd52a75d4d7cbaad41b9cb3be104.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/idun/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360012692177-Grundvand-Webservices-og-WMS-WFS-lag",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-miljoeportal.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-klagenaevn-for-udbud-loven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-klagenaevn-for-udbud-loven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.tidligere_navne[Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter]",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-tilbudsloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/xn2gnemv/aarsberetning-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danmarks-miljoeportal.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/om-danva/forening/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danva.dk/publikationer/magasinet-danskvand/danskvand-online/2024/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/om-danva/forening/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/om-danva/medlemskab/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/lovstof/vand-spildevand/vandsektorloven/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/om-danva/forening/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-danva.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/media/10653/7170083_vand-i-tal-2024-web.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/om-danva/forening/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danva.dk/media/7591/bilag-21-danva-aarsberetning-2021.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/files/Pdf/Retningslinjer/DBI_Retningslinie_003%202009%20%203udgave.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/english/research-and-innovation/framework-for-research-and-innovation/technological-services-and-knowledge-based-networks/the-danish-gts-institutes/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/english/research-and-innovation/framework-for-research-and-innovation/technological-services-and-knowledge-based-networks/the-danish-gts-institutes/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gts-net.dk/wp-content/uploads/2026/09/GTS-i-tal-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/brandundersoegelser/online-visitering/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/files/Pdf/tekniskeudvalg/sprinkler-%20og%20vandt%C3%A5gesystemer/Rettelser%20til%20RTL251_4001udg3.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/webshop/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

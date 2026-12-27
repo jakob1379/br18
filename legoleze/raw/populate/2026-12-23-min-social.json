@@ -1,0 +1,264 @@
+{
+ "omraade": "social",
+ "noder": [
+  {
+   "id": "raad-socialt-udsatte",
+   "navn": "Rådet for Socialt Udsatte",
+   "type": "råd",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "social"
+   ],
+   "hjemmel": {
+    "tekst": "Nedsat af socialministeren som uafhængigt råd, der rådgiver regeringen og Folketinget om, hvordan social udsathed kan forebygges og afhjælpes (rådets kommissorium).",
+    "belaeg": [
+     {
+      "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+      "citat": "Rådet for Socialt Udsatte er nedsat af socialministeren og har som uafhængigt råd til formål at rådgive regeringen og Folketinget om, hvordan social udsathed kan forebygges og afhjælpes."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "anbefaling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+      "citat": "komme med anbefalinger til, hvordan indsatsen for socialt udsatte mennesker kan forbedres"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://udsatte.dk/",
+    "belaeg": [
+     {
+      "url": "https://udsatte.dk/",
+      "citat": "Rådet for Socialt Udsatte arbejder for, at mennesker i social udsathed bliver hørt nationalt og lokalt"
+     }
+    ]
+   },
+   "note": "Rådgivende råd; ingen klage- eller tilsynsfunktion i kæden."
+  },
+  {
+   "id": "fond-den-sociale-investeringsfond",
+   "navn": "Den Sociale Investeringsfond",
+   "type": "fond",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "social"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om Den Sociale Investeringsfond § 1, stk. 1: fonden oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning; § 10, stk. 2: fondens afgørelser kan ikke påklages til anden administrativ myndighed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Den Sociale Investeringsfond oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Afgørelser truffet af fonden kan ikke påklages til anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "kan ikke påklages til anden administrativ myndighed"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Afgørelser truffet af fonden kan ikke påklages til anden administrativ myndighed."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dsi.dk/moed-os/",
+    "belaeg": [
+     {
+      "url": "https://dsi.dk/moed-os/",
+      "citat": "Den Sociale Investeringsfond blev oprettet ved lov i december 2018"
+     }
+    ]
+   },
+   "note": "Forkortes DSI. Ingen samling af offentliggjorte afgørelser er fundet."
+  },
+  {
+   "id": "lov-den-sociale-investeringsfond",
+   "navn": "Lov om Den Sociale Investeringsfond",
+   "type": "lov",
+   "ministerium": "min-social",
+   "status": "aktiv",
+   "domaener": [
+    "social"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Bekendtgørelse af lov om Den Sociale Investeringsfond"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Bekendtgørelse af lov om Den Sociale Investeringsfond"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "lovtidende": "LBK nr. 656 af 01/07/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+      "citat": "Herved bekendtgøres lov om Den Sociale Investeringsfond, jf. lovbekendtgørelse nr. 237 af 27. februar 2025, med de ændringer, der følger af lov nr. 1774 af 29. december 2025."
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "raad-socialt-udsatte",
+   "beskrivelse": "Uafhængigt råd under Socialministeriet med sekretariat i ministeriets regi.",
+   "belaeg": [
+    {
+     "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+     "citat": "Rådet for Socialt Udsatte er et uafhængigt råd under Socialministeriet og bistås af et sekretariat i samme ministeriums regi."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "fond-den-sociale-investeringsfond",
+   "beskrivelse": "Fonden står på ministeriets liste over tilknyttede styrelser, råd og institutioner.",
+   "belaeg": [
+    {
+     "url": "https://sm.dk/ministeriet/organisation/",
+     "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen Familieretshuset Social- og Boligstyrelsen Børnerådet Det Centrale Handicapråd Rådet for Socialt Udsatte Den Sociale Investeringsfond"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-den-sociale-investeringsfond",
+   "beskrivelse": "Loven hører under socialministeren (lovbekendtgørelse af 1. juli 2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+     "citat": "Bekendtgørelse af lov om Den Sociale Investeringsfond"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+     "citat": "Socialministeren orienterer skriftligt fonden om de fastsatte temaer."
+    }
+   ]
+  },
+  {
+   "from": "lov-den-sociale-investeringsfond",
+   "type": "hjemmel_for",
+   "to": "fond-den-sociale-investeringsfond",
+   "beskrivelse": "§ 1, stk. 1 opretter fonden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+     "citat": "Den Sociale Investeringsfond oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "tilsyn",
+   "to": "fond-den-sociale-investeringsfond",
+   "beskrivelse": "Lov om Den Sociale Investeringsfond § 15, stk. 1: socialministeren fører tilsyn med fonden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+     "citat": "Socialministeren fører tilsyn med fonden."
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation/",
+     "citat": "Socialministeriet betjener socialministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-socialtilsynsloven",
+   "beskrivelse": "Loven hører under socialministeren, der 5. november 2026 fremsatte lovforslag L 89 om ændring af lov om socialtilsyn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00089",
+     "citat": "Fremsat den 5. november 2026 af socialministeren (Monika Rubin) Forslag til Lov om ændring af lov om socialtilsyn og forskellige andre love"
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation/",
+     "citat": "Socialministeriet betjener socialministeren."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Dagens ressortministerium for voksenansvarsloven, børneloven og bidragsopkrævningsloven",
+   "type": "uklart",
+   "beskrivelse": "Ingen kilde dateret efter 3. juni 2026 er fundet, der navngiver lovene sammen med Socialministeriet; Retsinformations henvisninger for de gældende lovbekendtgørelser viser ingen dokumenter fra 2026, og sm.dk's sider nævner dem ikke.",
+   "noder": [
+    "lov-voksenansvarsloven",
+    "lov-boerneloven",
+    "lov-bidragsopkraevningsloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1006",
+    "https://www.retsinformation.dk/eli/lta/2019/772",
+    "https://www.retsinformation.dk/eli/lta/2023/1092",
+    "https://sm.dk/ministeriet/organisation/"
+   ]
+  },
+  {
+   "emne": "Dagens ressortministerium for Ankenævnet for Statens Uddannelsesstøtteordninger",
+   "type": "uklart",
+   "beskrivelse": "Hverken nævnets side på ast.dk eller Retsinformations henvisninger til ankenævnsloven giver en kilde efter 3. juni 2026, der placerer nævnet under Socialministeriet.",
+   "noder": [
+    "naevn-ankenaevnet-for-su"
+   ],
+   "kilder": [
+    "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "https://www.retsinformation.dk/eli/lta/2013/269"
+   ]
+  },
+  {
+   "emne": "Hjemmel for Rådet for Socialt Udsatte",
+   "type": "uklart",
+   "beskrivelse": "Kommissoriet siger, at rådet er nedsat af socialministeren; der er ikke fundet en lov eller bekendtgørelse, der opretter det (BEK 580/2022 om råd på det sociale område har kun kapitler om handicapråd, Det Centrale Handicapråd og Børnerådet).",
+   "noder": [
+    "raad-socialt-udsatte"
+   ],
+   "kilder": [
+    "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+    "https://www.retsinformation.dk/eli/lta/2022/580"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste (https://sm.dk/ministeriet/organisation/) har 8 organer. Ikke tilføjet: Kofoeds Skole (selvejende institution under ministerielt tilsyn, udsteder ikke regler og afgør ikke sager; https://kofoedsskole.dk/omos/). Uden for listen: Psykolognævnet er nedlagt (https://www.ast.dk/naevn/psykolognaevnet) og tilføjes ikke. De kommunale handicapråd (BEK 580/2022 kap. 1) har ingen node; de er rådgivende og behandler ikke klagesager. Rådet for Socialt Udsattes udgivelser (udsatte.dk) er ikke oprettet som dokumentkilde. Arbejdsmiljøklagenævnet, Klagenævnet for Specialundervisning findes allerede under andre ministerier."
+}

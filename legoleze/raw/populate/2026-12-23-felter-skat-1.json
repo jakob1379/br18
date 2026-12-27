@@ -1,0 +1,320 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-afgoerelsesdatabasen",
+   "felt": "hjemmel",
+   "tekst": "Forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021) § 1, stk. 2: retten offentliggør afgørelser af principiel eller almen interesse; offentliggørelsen sker bl.a. i Afgørelsesdatabasen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "2021-12-10 2021-12-13 2026-06-24 Valid 2373 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "Bekendtgørelse om forretningsorden for Landsskatteretten I medfør af § 13, stk. 4, i skatteforvaltningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "Landsskatteretten formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af principiel eller almen interesse, jf. § 17."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+     "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-afgoerelsesdatabasen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (Landsskatterettens afgørelser om ligning, moms, told og afgifter)",
+     "bindende": "bindende",
+     "note": "kan ikke indbringes for anden administrativ myndighed"
+    },
+    {
+     "type": "afgørelse fra Skatterådet",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+     "citat": "Landsskatteretten offentliggør sine afgørelser om ligning, moms, told og afgifter i Afgørelsesdatabasen."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2927",
+     "citat": "Afgørelsesdatabasen For Landskatteretten og Skatterådet (afgoerelsesdatabasen.dk)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed"
+    }
+   ]
+  },
+  {
+   "id": "kilde-skm-databasen",
+   "felt": "identifikatorer",
+   "andet": "SKM-nummer: SKM<år>.<løbenummer>.<endelse>, fx SKM2025.95.LSR (Landsskatteretten), SKM2025.505.SR (Skatterådet), SKM2024.135.SKTST, SKM2026.569.BR (byret) og SKM2025.238.ØLR (Østre Landsret).",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1898626",
+     "citat": "I SKM2025.95.LSR stadfæstede Landsskatteretten Skatterådets afgørelse"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1898626",
+     "citat": "I SKM2025.505.SR ændrede Skatterådet skatteankenævnets afgørelse"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1898626",
+     "citat": "Se SKM2024.135.SKTST om procedure for behandling af indbragte ankenævnsafgørelser"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16086",
+     "citat": "Afgørelse: SKM2026.569.BR"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16086",
+     "citat": "Afgørelse: SKM2025.238.ØLR"
+    }
+   ]
+  },
+  {
+   "id": "kilde-skm-databasen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "kendelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "bindende svar",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "styresignal",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "SKM-meddelelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Domme fra Højesteret Domme fra Østre Landsret Domme fra Vestre Landsret Domme fra byretterne Afgørelser fra Landsskatteretten"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Afgørelser og bindende svar fra Skatterådet"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Afgørelser, domme, styresignaler, kendelser, SKM-meddelelser mv."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Bindende forhåndsbesked Bindende svar Dom Forlig Kendelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-spillemyndigheden-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Spilleloven (LBK nr. 1182 af 22/09/2025) § 63 a og hvidvaskloven (LBK nr. 433 af 17/04/2026) § 68: spillemyndigheden skal offentliggøre bødevedtagelser, domme og reaktioner på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1182",
+     "citat": "2025-09-22 2025-10-06 2026-12-16 Valid 1182 Spilleloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1182",
+     "citat": "Bødevedtagelser, fældende domme og delvis fældende domme for overtrædelser af denne lov og forskrifter udstedt i medfør af denne lov til selskaber m.v. (juridiske personer) og personligt ejede virksomheder eller et resumé heraf skal offentliggøres af spillemyndigheden på spillemyndighedens hjemmeside."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+     "citat": "2026-04-17 2026-04-20 2026-12-16 Valid 433 Hvidvaskloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+     "citat": "Reaktioner givet efter § 65, stk. 1, og § 66 skal offentliggøres af spillemyndigheden på spillemyndighedens hjemmeside"
+    }
+   ]
+  },
+  {
+   "id": "kilde-spillemyndigheden-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bødevedtagelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "fældende og delvis fældende dom",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse efter hvidvaskloven",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+     "citat": "Spillemyndigheden offentliggør bødevedtagelser, fældende domme og delvis fældende domme for overtrædelse af spillelovgivningen."
+    },
+    {
+     "url": "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+     "citat": "Spillemyndigheden offentliggør alle afgørelser efter hvidvaskloven."
+    }
+   ]
+  },
+  {
+   "id": "naevn-landsskatteretten",
+   "felt": "identifikatorer",
+   "andet": "Journalnummer, som bevares ved offentliggørelse (BEK nr. 2373 af 10/12/2021 § 17); offentliggjorte afgørelser ses med SKM-nummer med endelsen LSR, fx SKM2025.95.LSR.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "2021-12-10 2021-12-13 2026-06-24 Valid 2373 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "Bekendtgørelse om forretningsorden for Landsskatteretten I medfør af § 13, stk. 4, i skatteforvaltningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2373",
+     "citat": "skal navne på fysiske eller juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1898626",
+     "citat": "I SKM2025.95.LSR stadfæstede Landsskatteretten Skatterådets afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "naevn-motorankenaevn",
+   "felt": "url",
+   "vaerdi": "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/ankenaevn/motorankenaevn",
+     "citat": "Motorankenævnene er lokale nævn med sagkyndige medlemmer."
+    }
+   ]
+  },
+  {
+   "id": "naevn-motorankenaevn",
+   "felt": "identifikatorer",
+   "andet": "Journalnummer, som bevares, når afgørelser af almen interesse offentliggøres anonymiseret (BEK nr. 2372 af 10/12/2021 § 23, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "2021-12-10 2021-12-13 2026-10-31 Valid 2372 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    }
+   ]
+  },
+  {
+   "id": "naevn-motorankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "kan ikke indbringes for anden administrativ myndighed; kun afgørelser af almen interesse offentliggøres, anonymiseret, gennem Skatteankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "2021-12-10 2021-12-13 2026-10-31 Valid 2372 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "id": "naevn-skatteankenaevn",
+   "felt": "url",
+   "vaerdi": "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/ankenaevn/skatteankenaevn",
+     "citat": "Skatteankenævnene er lokale nævn, hvor medlemmerne er udnævnt efter kommunalbestyrelsernes indstillinger."
+    }
+   ]
+  },
+  {
+   "id": "naevn-skatteankenaevn",
+   "felt": "identifikatorer",
+   "andet": "Journalnummer, som bevares, når afgørelser af almen interesse offentliggøres anonymiseret (BEK nr. 2372 af 10/12/2021 § 23, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "2021-12-10 2021-12-13 2026-10-31 Valid 2372 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    }
+   ]
+  },
+  {
+   "id": "naevn-skatteankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "kan ikke indbringes for anden administrativ myndighed; kun afgørelser af almen interesse offentliggøres, anonymiseret, gennem Skatteankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "2021-12-10 2021-12-13 2026-10-31 Valid 2372 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var opbrugt. afgoerelsesdatabasen.dk og Spillemyndighedens afgørelsesliste hentes med JavaScript og kan ikke læses."
+}

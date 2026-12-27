@@ -1,0 +1,61 @@
+[
+ {
+  "id": "m320",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-sundhedsloven.hjemmel",
+   "rettelse lov-sundhedsloven.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Fjern kilden 2025/275 på lov-sundhedsloven.hjemmel og .url (apply beholder gamle kilder ved uændret værdi). identifikatorer beholder den til katalog_note."
+ },
+ {
+  "id": "m302",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-abortnaevnet.hjemmel",
+   "rettelse naevn-abortnaevnet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "§ 108, stk. 1, og BEK 552/2025 § 1 lægger sterilisationssager til Abortnævnet."
+ },
+ {
+  "id": "m204",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-stpk-disciplinaernaevn-afgoerelser.dokumenttyper"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 1109/2015 § 1 og § 9 bekræfter. ingest.begrundelse har ingen rettelsesvej (stadig 'kun et udvalg'); fjernelsesreglen foreslås i note."
+ },
+ {
+  "id": "m196",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "stpk.dk viser årsberetninger fra 2021."
+ },
+ {
+  "id": "m197",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-abortankenaevnet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 553/2025 § 18 kræver årsberetning."
+ },
+ {
+  "id": "m307",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-sundhedsloven.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Dublet af m320. Fjern kilden https://www.retsinformation.dk/eli/lta/2025/275 på lov-sundhedsloven.hjemmel."
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "m306",
+  "udfald": "rettet",
+  "paastande": [
+   "lov-digital-sundhed-danmark.hjemmel",
+   "lov-digital-sundhed-danmark.url",
+   "lov-digital-sundhed-danmark.identifikatorer",
+   "org-digital-sundhed-danmark.hjemmel",
+   "org-digital-sundhed-danmark.dokumenttyper",
+   "org-det-forberedende-digital-sundhed-danmark.hjemmel",
+   "kant min-sundhed-og-kirke|ressortansvar|lov-digital-sundhed-danmark",
+   "kant min-sundhed-og-kirke|ressortansvar|org-digital-sundhed-danmark",
+   "kant min-sundhed-og-kirke|ressortansvar|org-det-forberedende-digital-sundhed-danmark",
+   "kant lov-digital-sundhed-danmark|hjemmel_for|org-digital-sundhed-danmark",
+   "kant lov-digital-sundhed-danmark|hjemmel_for|org-det-forberedende-digital-sundhed-danmark"
+  ],
+  "forslag": [],
+  "begrundelse": "Lov 1758/2025 og begge organer tilføjet. Digital Sundhed Danmark etableres 1/1/2027 (BEK 1261/2026)."
+ },
+ {
+  "id": "m065",
+  "udfald": "rettet",
+  "paastande": [
+   "kilde-dkpto-pvsonline.url",
+   "kilde-dkpto-pvsonline.dokumenttyper",
+   "kilde-dkpto-pvsonline.adgang",
+   "kilde-dkpto-pvsonline.licens",
+   "kilde-dkpto-pvsonline.opdatering",
+   "kilde-dkpto-tidender.url",
+   "kilde-dkpto-tidender.dokumenttyper",
+   "kilde-dkpto-tidender.adgang",
+   "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-pvsonline",
+   "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-tidender"
+  ],
+  "forslag": [],
+  "begrundelse": "To dokumentkilde-noder oprettet."
+ },
+ {
+  "id": "m330",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-kirkegaardsbestyrelser.hjemmel",
+   "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|raad-kirkegaardsbestyrelser"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Grundlaget er LBK 330/2014 § 1, stk. 4, og § 3; § 20 a giver kun et fælles udvalg."
+ },
+ {
+  "id": "m087",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse eu-acer.dokumenttyper",
+   "rettelse eu-acer.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilden skiftet til udgave 6.1. PDF'en er linket fra remit-guidance-siden."
+ },
+ {
+  "id": "m077",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse eu-dir-2008-105.dokumenttyper",
+   "rettelse eu-dir-2022-2555.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "TEUF artikel 288 siger, at direktiver er bindende med hensyn til målet."
+ },
+ {
+  "id": "m123",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-motorstyrelsen.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Afgørelser om bindende svar tilføjet; bindende efter skatteforvaltningslovens § 25."
+ },
+ {
+  "id": "m090",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-fln-aarsrapporter.dokumenttyper",
+   "rettelse kilde-fln-aarsrapporter.opdatering"
+  ],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Navn, dokumenttype, versionshistorik og udsteder-kant rettet. Civilstyrelsens 2014-PDF har ingen læsbar tekst og er ikke brugt som belæg."
+ }
+]

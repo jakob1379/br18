@@ -1,0 +1,397 @@
+[
+ {
+  "id": "a18-0006",
+  "hvor": "bek-atex-produkter.tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden sagde 'ca. 2022'; ophævelsen er 1. juli 2022.",
+  "haand": "hæv mærket (periode: 2016 – 1. juli 2022)"
+ },
+ {
+  "id": "a18-3227",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-atex-produkter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0008",
+  "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: bekendtgørelse 259/2007 har ingen præambel i kopien, og genoptrykket i KEN 9470 udelader den."
+ },
+ {
+  "id": "a18-0009",
+  "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2383",
+  "hvor": "bek-brs-tilsyn-henlaeggelse.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: bekendtgørelse 27/1994 har ingen præambel i kopien."
+ },
+ {
+  "id": "a18-3141",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-tilsyn-henlaeggelse",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: bekendtgørelse 27/1994 har ingen præambel i kopien."
+ },
+ {
+  "id": "a18-0015",
+  "hvor": "bek-byggevarer-cpr2011.tidligere_navne[BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)]",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til et høringsudkast er taget ud, og startdatoen er ikrafttrædelsen 1. juli 2021.",
+  "haand": "hæv mærket (periode som rettet i fundfilen)"
+ },
+ {
+  "id": "a18-2832",
+  "hvor": "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om et uddrag fra Lovguiden er taget ud; tilsynet er belagt med bekendtgørelsens § 4 og ændringen ved BEK 10/2026."
+ },
+ {
+  "id": "a18-2825",
+  "hvor": "kant bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2833",
+  "hvor": "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0020",
+  "hvor": "bek-eksplosionsfarlige-omraader.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: bekendtgørelse 590/2003 har ingen præambel i kopien."
+ },
+ {
+  "id": "a18-2827",
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: bekendtgørelse 590/2003 har ingen præambel i kopien."
+ },
+ {
+  "id": "a18-2824",
+  "hvor": "kant vejl-udstykningskontrol|henviser_til|bek-udstykningskontrol",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0776",
+  "hvor": "naevn-flygtningenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; kun 'endelige'. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-0774",
+  "hvor": "naevn-udlaendingenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at afgørelserne er bindende. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-2117",
+  "hvor": "sty-nationalt-id-center.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0768",
+  "hvor": "sty-siri.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0567",
+  "hvor": "sty-social-og-boligstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen Familieretshuset Social- og Boligstyrelsen"
+   },
+   {
+    "url": "https://www.sbst.dk/om-os/organisation",
+    "citat": "Social- og Boligstyrelsen er en del af Socialministeriet."
+   }
+  ],
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0706",
+  "hvor": "sty-statens-serum-institut.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "EPI-NYT-oversigten går tilbage til 2000, ikke 2010."
+ },
+ {
+  "id": "a18-0918",
+  "hvor": "sty-statsadvokaterne.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0696",
+  "hvor": "sty-styrelsen-for-patientklager.tidligere_navne[Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0693",
+  "hvor": "sty-styrelsen-for-patientsikkerhed.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten sagde, at tilsynsrapporter har egne sider med PDF; det er ikke belagt og er taget ud."
+ },
+ {
+  "id": "a18-0688",
+  "hvor": "sty-sundhedsstyrelsen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "www.sst.dk afviser værktøjet ('ukendt'), og citatet for en adresse skal stå på dens eget domæne."
+ },
+ {
+  "id": "a18-0585",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+   },
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen, som en styrelse under By,- land- og transportministeriet."
+   }
+  ],
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0766",
+  "hvor": "sty-udlaendingestyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0589",
+  "hvor": "sty-vurderingsstyrelsen.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0592",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: de tekniske forskrifter fra 1990 har ingen tekst i kopien, så den oprindelige hjemmel kan ikke læses."
+ },
+ {
+  "id": "a18-0597",
+  "hvor": "tf-gasser.tidligere_navne[F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-1136",
+  "hvor": "tilsyn-bevismiddeltilsynet.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1106",
+  "hvor": "tilsyn-biskopperne.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden er Sundheds- og Kirkeministeriets side om biskoppen, ikke biskoppernes egen. Forsiden af folkekirken.dk nævner ikke biskopper.",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+    "citat": "Biskoppen er den øverste gejstlige myndighed i stiftet."
+   }
+  ],
+  "mangler": "En side, der er biskoppernes egen.",
+  "soegt": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+   "https://www.folkekirken.dk/"
+  ]
+ },
+ {
+  "id": "a18-1745",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2985",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Dokumentet siger, at AB 18 er udfærdiget af et udvalg; styrelsen står kun med journalnummer i dokumentdata.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr. BS0601-00001"
+   }
+  ],
+  "mangler": "Et udsagn om, at Trafik-, Bygge- og Boligstyrelsen har udgivet AB 18.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9021"
+  ]
+ },
+ {
+  "id": "a18-1159",
+  "hvor": "vejl-abr18.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'ukendt' og at vejledningen erstatter og ophæver den tidligere udgave; kilden siger kun, at redaktionelle fejl er rettet."
+ },
+ {
+  "id": "a18-1160",
+  "hvor": "vejl-abt18.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'ukendt' og at vejledningen erstatter og ophæver den tidligere udgave; kilden siger kun, at redaktionelle fejl er rettet."
+ },
+ {
+  "id": "a18-3220",
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|cirk-retsinformation-pligtaflevering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2979",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Styrelsen står kun med journalnummer i dokumentdata; det viser ikke, at den har udstedt vejledningen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "citat": "Social- og Boligstyrelsen, j.nr. 2023-4034"
+   }
+  ],
+  "mangler": "Et udsagn om, at Social- og Boligstyrelsen har udstedt eller udgivet vejledningen om almen udlejning.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+   "https://www.sbst.dk/bolig/almene-boliger"
+  ]
+ },
+ {
+  "id": "a18-0606",
+  "hvor": "vejl-boligstoette-satser.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0610",
+  "hvor": "vejl-ens-energivejledninger.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden dækker kun energimærkning, ikke de øvrige emner i samlingen. Ingen anden side kunne søges frem.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Energistyrelsens retningslinjer for energikonsulenter fremgår af 'Håndbog for energikonsulenter'"
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Relevant lovgivning og retningslinjer for energimærkningsområdet."
+   }
+  ],
+  "mangler": "En side, der samler Energistyrelsens energivejledninger for alle samlingens emner.",
+  "soegt": [
+   "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+   "WebSearch afvist: søgekvoten var brugt op"
+  ]
+ },
+ {
+  "id": "a18-1161",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0612",
+  "hvor": "vejl-fob-myndighedsguiden.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "At guiden ingen hjemmel har, står ingen steder; siderne beskriver kun indholdet.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+    "citat": "Myndighedsguiden består af såkaldte overblik, der i koncentreret form vejleder om praktisk vigtige forvaltningsretlige spørgsmål, som erfaringsmæssigt giver anledning til problemer."
+   }
+  ],
+  "mangler": "Et udsagn om, hvilken bestemmelse guiden bygger på, eller at den ingen har.",
+  "soegt": [
+   "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+   "https://www.ombudsmanden.dk/om-ombudsmanden/lovgrundlag"
+  ]
+ },
+ {
+  "id": "a18-0616",
+  "hvor": "vejl-henvisning-standarder.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår om genbrug fundet på vejledningens side eller cookiesiden.",
+  "mangler": "Sitets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledning-henvisning-til-visse-internationale-standarder-i-lovgivning",
+   "https://erhvervsstyrelsen.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-0617",
+  "hvor": "vejl-individuel-maaling.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen fast frekvens angivet' er taget ud; siderne siger intet om frekvens."
+ },
+ {
+  "id": "a18-3122",
+  "hvor": "kant min-undervisning|udsteder|vejl-klager-over-mobning",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen ligger på uvm.dk uden angivet afsender, og uvm.dk rummer også styrelsernes indhold.",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+    "citat": "Uvm.dk er den samlede indgang til Undervisningsministeriet."
+   },
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+    "citat": "Uvm.dk rummer også indhold fra ministeriets styrelser, Styrelsen for It og Læring og Styrelsen for Undervisning og Kvalitet."
+   }
+  ],
+  "mangler": "Et udsagn om, at Undervisningsministeriet har udstedt eller udgivet vejledningen.",
+  "soegt": [
+   "https://uvm.dk/ministeriet/undervisningsmiljoe/vejledning-om-haandtering-af-klager-over-mobning-eller-lignende-til-den-myndighed-bestyrelse-eller-person-der-har-ansvar-for-uddannelsesstedet/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/"
+  ]
+ },
+ {
+  "id": "a18-0621",
+  "hvor": "vejl-miljoeoplysningsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen fast frekvens angivet' og 'tidligere udgaver: ukendt' er taget ud."
+ },
+ {
+  "id": "a18-0623",
+  "hvor": "vejl-miljoevurdering-planer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Ingen fast frekvens angivet' er taget ud; siderne siger intet om frekvens."
+ },
+ {
+  "id": "a18-0629",
+  "hvor": "vejl-planloven-vejledninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "At vejledningerne ingen hjemmel har eller kræver, står ingen steder; kun henvisningen til planloven ses.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/10076",
+    "citat": "Vejledningen omhandler planlovens §§ 34-38 og er en revision af"
+   }
+  ],
+  "mangler": "Et udsagn om, at vejledningerne til planloven udstedes uden lovhjemmel.",
+  "soegt": [
+   "https://www.plst.dk/publikationer-og-vejledninger",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/10076"
+  ]
+ },
+ {
+  "id": "a18-2487",
+  "hvor": "vejl-pvs-guidelines-design.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2483",
+  "hvor": "vejl-pvs-guidelines-varemaerker.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0634",
+  "hvor": "vejl-udstykningskontrol.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen kilde siger, at vejledningen er vejledende; bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-0636",
+  "hvor": "vejl-vindmoeller.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Enkeltstående' er taget ud; ingen kilde siger det."
+ }
+]

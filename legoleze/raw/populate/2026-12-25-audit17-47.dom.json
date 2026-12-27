@@ -1,0 +1,311 @@
+[
+ {
+  "hvor": "kant lov-bbr-loven|hjemmel_for|bek-bbr-ajourfoering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-planloven|hjemmel_for|bek-planlov-habitat",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-dir-2009-125",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energinetloven|hjemmel_for|org-energinet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|reg-vandloebsregulativer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-ankenaevnet-paa-energiomraadet|klageinstans|org-energiforsyningsvirksomheder",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant plan-affaldsplan|henviser_til|lov-miljoevurderingsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant vejl-miljoevurdering-planer|henviser_til|lov-miljoevurderingsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant vejl-vindmoeller|henviser_til|bek-vindmoeller",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant vejl-vindmoeller|henviser_til|lov-planloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-bbr-ajourfoering.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-bbr-ajourfoering.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-lag.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-lag.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-lag.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-planlov-habitat.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-planlov-habitat.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-tekniske-hjaelpemidler-anvendelse.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-tekniske-hjaelpemidler-anvendelse.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-tekniske-hjaelpemidler-anvendelse.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "Genoprettet ved tredje læsning: Adressen står i sidens HTML: forsyningstilsynet.dk's eget link 'Besøg afgørelsesdatabasen' har href=\"https://afg.forsyningstilsynet.dk/\". Selve databasen er en tom JavaScript-skal, men linket viser, at adressen er tilsynets egen database.",
+  "dom1": "delvist"
+ },
+ {
+  "hvor": "rettelse kilde-forsyningstilsynet-afgoerelser.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-ecodesignloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-ecodesignloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energinetloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energinetloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-grundloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-grundloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-grundloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-landdistriktsfonden.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-landdistriktsfonden.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-landdistriktsfonden.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-nationalparkloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-nationalparkloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-nationalparkloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-vandloebsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-visse-produkter.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-visse-produkter.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-visse-produkter.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-paa-energiomraadet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-paa-energiomraadet.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dansk-fjernvarme.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dansk-fjernvarme.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-dansk-fjernvarme.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-teknologisk-institut.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-teknologisk-institut.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-teknologisk-institut.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-affaldsplan.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-vandloebsregulativer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-vandloebsregulativer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse reg-vandloebsregulativer.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse std-en-13501.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse std-en-13501.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-miljoevurdering-planer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Journalnummerformen er vist, men dokumentadressens form /h/<portal-uuid>/<dokument-id> og eksempelnumrene 24/00937 og 26/02333 vises ikke.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-kort-og-matrikelstyrelsen.hjemmel",
+  "dom": "delvist",
+  "grund": "Lov og navneskifte er vist; oprettelsen 1989 ved sammenlægning af tre institutioner og årsrapportens datering til 2012 vises ikke.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "sty-kort-og-matrikelstyrelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": "Sand påstand sænket: kernen (lov nr. 1392 af 23/12/2012, virkning 1/1/2013) er vist; L 71 og folketingsår er en parentes.",
+  "undersoegt": "ja"
+ }
+]

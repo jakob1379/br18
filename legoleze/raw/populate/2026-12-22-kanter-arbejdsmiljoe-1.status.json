@@ -1,0 +1,91 @@
+[
+ {
+  "kant": "bek-graensevaerdier-kemiske-agenser|henviser_til|bek-kemiske-agenser",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 613/2026 gennemsøgt: ingen henvisning til kemiske agenser-bekendtgørelsen fundet; fravær kan ikke citeres. Kun den modsatte retning (BEK 581 § 5, stk. 3) kan belægges."
+ },
+ {
+  "kant": "kilde-lovguiden|henviser_til|kilde-retsinformation",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "lovguiden.dk svarede HTTP 429 på alle hentninger; søgeuddrag nævner Retsinformation som primærkilde, men siden kunne ikke citeres. Lovguidens om-/FAQ-side kan afgøre det."
+ },
+ {
+  "kant": "lov-302-2026-arbejdsmiljoe-faengsel|henviser_til|lov-arbejdsmiljoeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "lov-340-2025-arbejdsmiljoe-boeder|henviser_til|lov-arbejdsmiljoeloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-autoriserede-arbejdsmiljoeraadgivere",
+  "udfald": "forkert",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+    "citat": "Samtidigt ophæves følgende bekendtgørelser: 1) Bekendtgørelse nr. 259 af 20. marts 2007 om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud)."
+   }
+  ],
+  "begrundelse": "BEK 259/2007 er ophævet af BEK 59/2013 (kun tidligere påbud overgangsvis); BEK 59/2013 er selv historisk."
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-faste-arbejdssteder",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-graensevaerdier-kemiske-agenser",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-personlige-vaernemidler",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-udvinding-mineralske-materialer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ },
+ {
+  "kant": "bek-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Verbatim citat fra gældende tekst på Retsinformation."
+ }
+]

@@ -1,0 +1,161 @@
+{
+ "omraade": "forbruger-konkurrence",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "ombud-forbrugerombudsmanden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sagsresuméer findes i søgningen Find sager; vejledninger og årsberetninger kan hentes som PDF. Årsberetninger er udgivet selvstændigt 1975–1987 og igen siden 2009.",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager",
+     "citat": "Forbrugerombudsmanden offentliggør jævnligt resuméer af sager, som vi har været involveret i. I vores søgefunktion kan du finde frem til de sager"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+     "citat": "Du kan læse og downloade alle årsberetningerne nedenfor. Forbrugerombudsmandens årsberetning 2025 (pdf)"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/media/1czlccaz/spamvejledningen-2026.pdf",
+     "citat": "Spamforbuddet Vejledning 2026"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+     "citat": "I perioden fra 1975 til 1987 og igen siden 2009 er Forbrugerombudsmandens årsberetning blevet udgivet som en selvstændig publikation."
+    }
+   ]
+  },
+  {
+   "id": "ombud-forbrugerombudsmanden",
+   "felt": "opdatering",
+   "frekvens": "Resuméer af sager offentliggøres jævnligt.",
+   "versionshistorik": "Årsberetninger: selvstændig publikation 1975–1987 og igen siden 2009; 1988–2008 trykt eller indarbejdet i andre publikationer.",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager",
+     "citat": "Forbrugerombudsmanden offentliggør jævnligt resuméer af sager, som vi har været involveret i."
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+     "citat": "I perioden fra 1975 til 1987 og igen siden 2009 er Forbrugerombudsmandens årsberetning blevet udgivet som en selvstændig publikation. I perioden fra 1988 til 2008 blev Forbrugerombudsmandens årsberetning trykt eller indarbejdet"
+    }
+   ]
+  },
+  {
+   "id": "sty-forligsinstitutionen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Meddelelser og forhandlingsoversigter vises på siden; indberetninger før 2024 findes som PDF, bl.a. 2006–2008.",
+   "belaeg": [
+    {
+     "url": "https://forligsinstitutionen.dk/meddelelser",
+     "citat": "Forligsmanden har fremlagt mæglingsforslag 25. marts 2025 - Mæglingsforslag"
+    },
+    {
+     "url": "https://forligsinstitutionen.dk/tidligere-forhandlinger-mm/indberetninger-foer-2024",
+     "citat": "Her kan du se indberetninger fra Forligsinstitutionen før 2024."
+    },
+    {
+     "url": "https://forligsinstitutionen.dk/media/17372/indberetning20062008.pdf",
+     "citat": "INDBERETNING 2006 – 2008"
+    }
+   ]
+  },
+  {
+   "id": "sty-forligsinstitutionen",
+   "felt": "opdatering",
+   "frekvens": "Seneste forlig i 2026-oversigten er dateret 30. juni 2026.",
+   "versionshistorik": "Arkiv over meddelelser før 2024; indberetninger som PDF, bl.a. 2006–2008.",
+   "belaeg": [
+    {
+     "url": "https://forligsinstitutionen.dk/tidligere-forhandlinger-mm/forhandlinger-og-meddelelser-siden-2024/forhandlinger-og-meddelelser-2026",
+     "citat": "30. juni 2026 Færgerederierne - Maskinmestrenes Forening Forlig"
+    },
+    {
+     "url": "https://forligsinstitutionen.dk/tidligere-forhandlinger-mm/meddelelser-foer-2024",
+     "citat": "Arkiv over meddelelser før 2024"
+    },
+    {
+     "url": "https://forligsinstitutionen.dk/media/17372/indberetning20062008.pdf",
+     "citat": "INDBERETNING 2006 – 2008"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forsyningstilsynet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "En nyhed af 04-12-2026 omtaler tre afgørelser over for samme selskab, den seneste truffet samme dag.",
+   "versionshistorik": "Afgørelsesdatabasen åbnede 1. april 2022 og samler alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet.",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as",
+     "citat": "truffet i alt tre afgørelser over for elleverandøren Energidrift A/S. Den seneste er truffet i dag"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+    }
+   ]
+  },
+  {
+   "id": "naevn-fredningsnaevn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Annonceringer af afgørelser ligger på fredningsnaevn.dk (årsfilter 2023–2026) med kendelser som PDF. Listen kræver JavaScript.",
+   "belaeg": [
+    {
+     "url": "https://fredningsnaevn.dk/annonceringer/2026/afgoerelse-om-fredning-af-bregneroed-nord-i-furesoe-kommune",
+     "citat": "Fredningsnævnets afgørelse kan i medfør af naturbeskyttelseslovens § 43 påklages til Miljø- og Fødevareklagenævnet."
+    },
+    {
+     "url": "https://fredningsnaevn.dk/media/52hldbwm/fredningskendelsebregneroednord.pdf",
+     "citat": "Kendelse af 29. marts 2026 om fredning af Bregnerød Nord i Furesø Kommune"
+    },
+    {
+     "url": "https://fredningsnaevn.dk/annonceringer",
+     "citat": "Årstal Alle 2026 2025 2024 2023 Måned"
+    },
+    {
+     "url": "https://fredningsnaevn.dk/annonceringer",
+     "citat": "Din browser understøtter ikke JavaScript hvilket kræves for dette komponent."
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "licens",
+   "tekst": "Forbud mod genbrug: \"Finansiel Stabilitet har ophavsret (copyright) og ejendomsret til alle oplysninger på hjemmesiden, herunder varemærker og logoer. Oplysningerne må ikke gengives hverken helt eller delvist uden vores skriftlige samtykke. Oplysningerne må heller ikke kopieres, videredistribueres til andre brugere eller lægges på et eventuelt intranet eller lignende.\"",
+   "belaeg": [
+    {
+     "url": "https://fs.dk/ansvarsfraskrivelse",
+     "citat": "Finansiel Stabilitet har ophavsret (copyright) og ejendomsret til alle oplysninger på hjemmesiden, herunder varemærker og logoer. Oplysningerne må ikke gengives hverken helt eller delvist uden vores skriftlige samtykke. Oplysningerne må heller ikke kopieres, videredistribueres til andre brugere eller lægges på et eventuelt intranet eller lignende."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Vilkår for deling af indholdet i Forsyningstilsynets afgørelsesdatabase",
+   "type": "uklart",
+   "beskrivelse": "Databasens FAQ har ifølge et søgeresultat et svar om deling af indholdet, men siden udfyldes af script og er ikke læst.",
+   "noder": [
+    "kilde-forsyningstilsynet-afgoerelser"
+   ],
+   "kilder": [
+    "https://afg.forsyningstilsynet.dk/h/42c520c9-70bc-4643-93f3-3f63bb755d28/eb495069e60043a1878ab9ec39685c46?showExact=true"
+   ]
+  }
+ ],
+ "noter": "fs.dk forbyder gengivelse og kopiering: overvej at udelade fs.dk fra korpus. FAQ-siden på afg.forsyningstilsynet.dk bør læses i en browser."
+}

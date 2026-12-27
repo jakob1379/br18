@@ -1,0 +1,233 @@
+{
+ "omraade": "plan",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Planlovens § 29, stk. 1: Miljøstyrelsen fremsætter efter delegation fra miljøministeren indsigelse over for forslag til kommuneplaner, der ikke er i overensstemmelse med de nationale interesser vedrørende miljøbeskyttelse og klimabeskyttelse. LOV nr. 203 af 25/02/2025 lod i § 29, stk. 1, »En minister« træde i stedet for ministeren for byer og landdistrikter; indsigelsen er led i det statslige tilsyn med kommunernes fysiske planlægning.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+     "citat": "Fremsættelse af indsigelse over for et forslag til kommuneplan og ændringer til en kommuneplan, der ikke er i overensstemmelse med de nationale interesser vedrørende miljøbeskyttelse og klimabeskyttelse, som miljøministeren varetager, jf. § 29, stk. 1."
+    },
+    {
+     "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+     "citat": "I henhold til lov om planlægning delegeres herved nedenstående opgave og beføjelse fra miljøministeren til Miljøstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/203",
+     "citat": "I § 29, stk. 1, 1. pkt., ændres »Ministeren for byer og landdistrikter« til: »En minister«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/203",
+     "citat": "Tilpasning af det statslige tilsyn med kommunernes fysiske planlægning"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-plandata",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "bulk",
+    "HTML",
+    "PDF"
+   ],
+   "note": "WFS på Plandata.dk's geoserver (geoserver.plandata.dk/geoserver/wfs) giver planernes geometrier og attributter, bl.a. som JSON og CSV; WMS og WMTS findes også. REST API'et (indberet.plandata.dk/plandata-api, dokumenteret i Swagger) er til kommunernes indberetning og kræver login med MitID Erhverv. Uden login kan alle planer hentes i GIS-formater på kort.plandata.dk, også landsdækkende, og plandokumentet kan hentes via søgelisten. WFS-laget for lokalplaner har felterne planid og doklink (link til plandokumentet).",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+     "citat": "Med Plandata.dk's WFS-service får du adgang til plandata i form af geografiske vektorer (features) og deres attributværdier."
+    },
+    {
+     "url": "https://www.plandata.dk/webservices/oversigt-over-wfs-temaer",
+     "citat": "På denne side finder du vores oversigt over WFS-temaer på Plandata.dk's geoserver."
+    },
+    {
+     "url": "https://geoserver.plandata.dk/geoserver/wfs?servicename=wfs&request=getcapabilities&service=wfs",
+     "citat": "Plandata WFS Service This is the reference implementation of WFS 1.0.0 and WFS 1.1.0"
+    },
+    {
+     "url": "https://geoserver.plandata.dk/geoserver/wfs?servicename=wfs&request=getcapabilities&service=wfs",
+     "citat": "GML2 KML SHAPE-ZIP application/json application/vnd.google-earth.kml xml application/vnd.google-earth.kml+xml csv"
+    },
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "Få vejledning til de tre typer webservices, der kan kommunikere med og hente data fra Plandata.dk: WMS, WMTS og WFS."
+    },
+    {
+     "url": "https://www.plandata.dk/tredjeparter/vejledning-til-rest-api/indberetning-via-rest-api",
+     "citat": "PROD https://indberet.plandata.dk/plandata-api Produktionsmiljø Anvendes til indberetning af planer."
+    },
+    {
+     "url": "https://www.plandata.dk/tredjeparter/vejledning-til-rest-api/indberetning-via-rest-api",
+     "citat": "For at anvende Plandata REST API i produktionsmiljøet, skal man anvende et MitID Erhverv fra den relevante kommune"
+    },
+    {
+     "url": "https://www.plandata.dk/tredjeparter/vejledning-til-rest-api/indberetning-via-rest-api",
+     "citat": "PROD https://indberet.plandata.dk/plandata-api/swagger/"
+    },
+    {
+     "url": "https://www.plandata.dk/teknisk-information/upload-og-download-af-planer/vejledning-til-downloadfunktionen",
+     "citat": "Ønsker du som ekstern uden brugerrettigheder til indberet.plandata.dk at se og downloade offentliggjorte planer henvises til vores kortmodul eller Søgelisten"
+    },
+    {
+     "url": "https://www.plandata.dk/find-og-se-planer-i-plandatadk/kortplandatadk",
+     "citat": "Alle planer i Plandata.dk kan downloades i GIS-formater."
+    },
+    {
+     "url": "https://www.plandata.dk/find-og-se-planer-i-plandatadk/kortplandatadk",
+     "citat": "Ønskes landsdækkende udsnit zoomes ud til hele landet, inden der downloades."
+    },
+    {
+     "url": "https://www.plandata.dk/find-og-se-planer-i-plandatadk/kortplandatadk",
+     "citat": "Der er også adgang til de juridisk gældende plandokumenter i PDF-format."
+    },
+    {
+     "url": "https://www.plandata.dk/find-og-se-planer-i-plandatadk/soegelisten",
+     "citat": "Igennem søgelisten kan du både tilgå de konkrete plandokumenter via link samt downloade eller udskrive dem."
+    },
+    {
+     "url": "https://www.plandata.dk/teknisk-information/datamodeller/lokalplaner",
+     "citat": "Lokalplan – WFS Hent tabellen WFS Felttype – Upload/download og WFS Feltbeskrivelse – Plandata id id felt for objektet planid Heltal Planens unikke identifikator."
+    },
+    {
+     "url": "https://www.plandata.dk/teknisk-information/datamodeller/lokalplaner",
+     "citat": "doklink Streng(255) Link til plandokumentet. Kan ikke indberettes gennem upload distrikt Streng(50)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "identifikatorer",
+   "andet": "Planid: et heltal, som er planens unikke identifikator og genereres af Plandata.dk, første gang en plankladde gemmes. Det kan ikke ændres og følger planen i hele dens livsforløb. Desuden angives et plannummer.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/teknisk-information/datamodeller/lokalplaner",
+     "citat": "planid Heltal Planens unikke identifikator. Genereres af Plandata.dk."
+    },
+    {
+     "url": "https://www.plandata.dk/vejledning-til-lokalplanlaegning/lokalplaner",
+     "citat": "Første gang kladden gemmes, tildeles den automatisk et unikt planid"
+    },
+    {
+     "url": "https://www.plandata.dk/vejledning-til-lokalplanlaegning/lokalplaner",
+     "citat": "kan ikke ændres, og det vil følge planen i hele dens livsforløb."
+    },
+    {
+     "url": "https://www.plandata.dk/vejledning-til-lokalplanlaegning/lokalplaner",
+     "citat": "Der skal angives et ”Plannummer”, et ”Plannavn”"
+    }
+   ]
+  },
+  {
+   "id": "bek-bbr-ajourfoering",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2012/1010",
+   "lovtidende": "BEK nr. 1010 af 24/10/2012",
+   "andet": "Retsinformation fører bekendtgørelsen som gældende (Valid) og opregner tre ændringsbekendtgørelser: af 28/11/2013, 22/01/2016 og 11/11/2016.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) 2012 2012-10-24 2012-10-27 2026-06-24 Valid 1010 Lovtidende A 2012-10-27"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "2013-11-28 Bekendtgørelse om ændring af bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "2016-01-22 Bekendtgørelse om ændring af bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "2016-11-11 Bekendtgørelse om ændring af bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "url",
+   "vaerdi": "https://www.taksationssekretariatet.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.taksationssekretariatet.dk/",
+     "citat": "Taksationssekretariatet sekretariatsbetjener de 7 kommunale overtaksationskommissioner og de 3 statslige taksationskommissioner i Danmark."
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/om-os/ekspropriations-og-taksationskommissionerne-1-instans",
+     "citat": "Taksationskommissionernes opgave er at fastsætte erstatninger i forbindelse med ekspropriationer foretaget af kommuner."
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/om-os/ekspropriations-og-taksationskommissionerne-1-instans",
+     "citat": "Taksationskommissionerne er nedsat af transportministeren efter § 105 i lov om offentlige veje."
+    }
+   ]
+  },
+  {
+   "id": "naevn-taksationsmyndighederne",
+   "felt": "hjemmel",
+   "tekst": "Vejloven (LBK nr. 435 af 24/04/2024) § 105: transportministeren nedsætter taksationskommissioner til afgørelse af erstatningsspørgsmål (3 medlemmer; formanden udnævnes for 6 år). § 106: ministeren nedsætter overtaksationskommissioner (5 medlemmer) til at efterprøve taksationskommissionernes afgørelser. § 107: kommissionerne er uafhængige instanser og modtager ikke instruktioner om den enkelte sag. § 111, stk. 1: kommissionerne kan med ministerens godkendelse antage sekretærbistand. BEK nr. 1413 af 27/11/2015 §§ 1 og 2 fastsætter 15 taksationskommissioner og 7 overtaksationskommissioner. Planlovens § 50, stk. 1: taksationsmyndighederne efter vejloven fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og tilbageførsel efter § 46.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 105. Til afgørelse af erstatningsspørgsmål nedsætter transportministeren taksationskommissioner og fastsætter deres forretningsområder. Stk. 2. En taksationskommission består af 3 medlemmer. Transportministeren udnævner for en 6-årig periode 1 formand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 106. Transportministeren nedsætter overtaksationskommissioner til at efterprøve taksationskommissionernes afgørelser og fastsætter deres forretningsområder. Stk. 2. En overtaksationskommission består af 5 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 107. Taksationskommissionerne og overtaksationskommissionerne er uafhængige instanser, der ikke er undergivet instruktioner om den enkelte sags behandling og afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "§ 111. Taksations- og overtaksationskommissioner kan med transportministerens godkendelse antage sekretærbistand."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "nedsætter 15 taksationskommissioner og fastsætter hvilke kommunalbestyrelsers afgørelser, den enkelte taksationskommission skal behandle."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1413",
+     "citat": "nedsætter 7 overtaksationskommissioner og fastsætter nærmere hvilke kommunalbestyrelsers afgørelser, den enkelte overtaksationskommission skal behandle."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 50. Taksationsmyndighederne efter lov om offentlige veje fastsætter erstatning for ekspropriation efter § 47, overtagelse efter § 47 A og for tilbageførsel efter § 46."
+    }
+   ]
+  },
+  {
+   "id": "plan-fingerplan-2019",
+   "felt": "opdatering",
+   "frekvens": "Ændret ved bekendtgørelse af 25/06/2022; ministeren har besluttet at igangsætte en mindre ændring.",
+   "versionshistorik": "BEK nr. 312 af 28/03/2019, ændret ved BEK nr. 1087 af 25/06/2022. By-, land- og transportministeren har besluttet at igangsætte en mindre ændring af fingerplanen; et forslag forventes sendt i offentlig høring i starten af 2027. I 2027 vil ministeren desuden igangsætte et arbejde med hovedstadens kommuner med henblik på et nyt plangrundlag.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om hovedstadsområdets planlægning 2022 2022-06-25 2022-06-29 2026-11-10 Valid 1087 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+     "citat": "I bekendtgørelse nr. 312 af 28. marts 2019 om hovedstadsområdets planlægning foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+     "citat": "By-, land- og transportministeren har besluttet at igangsætte en mindre ændring af fingerplanen i et særligt prioriteret spor nu, og vil i 2027 igangsætte et arbejde med hovedstadens kommuner med henblik på et nyt plangrundlag for hovedstadens udvikling."
+    },
+    {
+     "url": "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+     "citat": "Det er forventningen, at et forslag til ændring af fingerplanen samt miljøvurdering, der muliggør kommunal planlægning for ovenstående anlæg, vil blive sendt i offentlig høring i starten af 2027."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var opbrugt for hele kørslen (0 søgninger gennemført). L 116 = LOV 203/2025 er nu belagt hos Retsinformation (ft/20241XX00473 og ft/202413L00116); gyldig_fra 2025-03-01 kan sættes på § 29-kanterne, men fundformatet tager ikke gyldig_fra. Ny ekspropriationsproceslov: L 17 (2026/1) er vedtaget 15/12/2026, i kraft 1/1/2028 efter forslagets § 46; opret den ikke som gældende. Følgelovforslaget L 18 er også vedtaget og ændrer planlovens §§ 46, 47 og 50. kilde-plandata.adgang: den gamle notes sætning om INSPIRE er udeladt, fordi INSPIRE-posten ikke gav tekst i dag. bbr.dk forbyder automatiseret indhentning i sine brugsvilkår; to sider var hentet, før vilkårene blev læst, og de er ikke citeret. slks.dk er ikke hentet, fordi vilkårene i registry'et begrænser kopiering. bbr.dk/om-bbr sagde i dag, at 'DMI, Kort og Grunddata' fører BBR-tilsynet efter BBR-lovens § 3, stk. 3 (ikke belagt her)."
+}

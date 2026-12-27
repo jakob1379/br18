@@ -1,0 +1,201 @@
+{
+ "omraade": "baseline",
+ "noder": [
+  {
+   "id": "bek-delegation-cer-samsik",
+   "navn": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven",
+   "type": "bekendtgørelse",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+      "citat": "I medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes:"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+      "citat": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "lovtidende": "BEK nr. 936 af 27/10/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+      "citat": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-delegation-cer-samsik",
+   "beskrivelse": "Bekendtgørelsen hører under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "delegation",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "BEK nr. 936 af 27/10/2026, i kraft 1. november 2026: styrelsen udøver ministerens beføjelser efter CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Bekendtgørelsen træder i kraft den 1. november 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-delegation-cer-samsik",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "§ 1: styrelsen udøver ministerens beføjelser efter CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "hjemmel",
+   "tekst": "Ministeriet varetager den overordnede planlægning og administration af lovgivningen på udlændinge- og integrationsområdet. Ved BEK nr. 514 af 08/06/2026 § 20 er ressortansvaret for sager vedrørende indsatsen mod parallelsamfund, herunder ghettorepræsentanter og parallelsamfundsredegørelse, overført fra Social- og Boligministeriet til ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://uim.dk/om-os/",
+     "citat": "Ministeriet varetager ministerbetjening og den overordnede planlægning og administration af lovgivningen på udlændinge- og integrationsområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ressortansvaret for sager vedrørende indsatsen mod parallelsamfund, herunder ghettorepræsentanter og parallelsamfundsredegørelse, overføres fra Social- og Boligministeriet til Udlændinge- og Integrationsministeriet."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-samfundssikkerhed",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 435 af 06/05/2025 om sikkerhed og beredskab i telesektoren: i kapitel 4 (beredskabssituationer og andre ekstraordinære situationer) kan styrelsen påbyde væsentlige teleudbydere at prioritere retablering af infrastruktur (§ 13); i kapitel 7 (tilsyn og håndhævelse) fører styrelsen tilsyn med loven (§ 17) og kan anvende håndhævelsesforanstaltninger over for væsentlige (§ 20) og vigtige teleudbydere (§ 23). Efter BEK nr. 936 af 27/10/2026, i kraft 1. november 2026, udøver styrelsen desuden ministerens beføjelser efter CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Kapitel 4 Beredskabssituationer og andre ekstraordinære situationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "I beredskabssituationer og i andre ekstraordinære situationer skal væsentlige teleudbydere efter påbud fra Styrelsen for Samfundssikkerhed prioritere retablering af nærmere angivne dele af udbyderens beskadigede infrastruktur."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Kapitel 7 Tilsyn og håndhævelse § 17. Styrelsen for Samfundssikkerhed fører tilsyn med overholdelse af denne lov og regler, der er udstedt i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Styrelsen for Samfundssikkerhed kan anvende følgende håndhævelsesforanstaltninger over for en væsentlig teleudbyder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Styrelsen for Samfundssikkerhed kan anvende følgende håndhævelsesforanstaltninger over for en vigtig teleudbyder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Bekendtgørelsen træder i kraft den 1. november 2026."
+    }
+   ]
+  },
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "url",
+   "vaerdi": "https://www.oim.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Kontakt Økonomi- og Indenrigsministeriet Ved Stranden 8 1061 København K"
+    }
+   ]
+  },
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "På www.oim.dk findes nyheder (/nyheder), tilmelding til nyhedsbreve (/nyhedsbrev), publikationsarkiver (/publikationer) med økonomiske redegørelser og indenrigspublikationer samt årsrapporter (/ministeriet/aarsrapporter) som PDF. Ingen API eller RSS er set.",
+   "belaeg": [
+    {
+     "url": "https://www.oim.dk/nyheder",
+     "citat": "Du er her: Økonomi- og Indenrigsministeriet Nyheder Nyheder"
+    },
+    {
+     "url": "https://www.oim.dk/publikationer",
+     "citat": "Publikationsarkiver Økonomiske publikationer Økonomiske redegørelser Indenrigs-publikationer"
+    },
+    {
+     "url": "https://www.oim.dk/nyhedsbrev",
+     "citat": "Følg med og abonner på Økonomi- og Indenrigsministeriets nyhedsbreve."
+    },
+    {
+     "url": "https://www.oim.dk/ministeriet/aarsrapporter",
+     "citat": "Her kan du finde årsrapporter for Økonomi- og Indenrigsministeriet og De Økonomiske Råd."
+    },
+    {
+     "url": "https://www.oim.dk/Media/639246522003584920/oem-dep-aarsrapport-2025.pdf",
+     "citat": "Årsrapport for Økonomiministeriets departement 2025"
+    }
+   ]
+  },
+  {
+   "id": "min-udenrigs",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 43271911; domæne um.dk",
+   "belaeg": [
+    {
+     "url": "https://um.dk/om-os/",
+     "citat": "UDENRIGSMINISTERIET Asiatisk Plads 2 1402 København K Danmark CVR nr. 43271911"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "CER-loven mangler som node",
+   "type": "andet",
+   "beskrivelse": "Lov nr. 433 af 06/05/2025 om kritiske enheders modstandsdygtighed er ikke i registry, så delegationen i BEK 936/2026 kan ikke knyttes til loven.",
+   "noder": [
+    "bek-delegation-cer-samsik"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/433"
+   ]
+  }
+ ],
+ "noter": "Noterunde 10, baseline."
+}

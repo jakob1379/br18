@@ -1,0 +1,539 @@
+[
+ {
+  "id": "a18-0092",
+  "hvor": "fond-blandede-byer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Landsbyggefonden kalder fonden en lovbestemt konto og viser kun puljerne under den; almenboligloven § 89 c opretter den som en bevilling uden eget organ. Intet eget websted.",
+  "mangler": "En side, der er fondens egen.",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/selvbetjeninger/grundkoebslaan",
+    "citat": "I forbindelse med etablering af den lovbestemte konto, Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+   }
+  ],
+  "grunde": [
+   "Intet siger, at fonden ikke har en egen side; uddraget viser kun, at Landsbyggefonden omtaler den som en lovbestemt konto."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0116",
+  "hvor": "kilde-byg-og-miljoe.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Løbende' står ingen steder om portalen og er erstattet af de viste udgivelser med datoer; versionshistorikken var ukendt og er fundet på portalens driftside, som KOMBITs side henviser til.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0252",
+  "hvor": "naevn-huslejenaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser med nummer er ikke set. Ministerens brev nævner to databaser på Huslejenævn.dk, men siden er en tom skal i kopien. Kommunens sagsnumre står kun på indstillinger, ikke på nævnssager.",
+  "mangler": "Noden er en gruppe uden eget websted; et nummersystem for nævnenes sager, vist med to eksempler eller en beskrivelse.",
+  "grunde": [
+   "Der vises intet belæg for kommunale journalnumre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0297",
+  "hvor": "naevn-taksationskommissionen.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets organisations- og kontaktsider nævner ikke kommissionen; kun styrelsens side giver dens adresse og e-mail, ikke et websted.",
+  "mangler": "Kommissionens eget websted.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Taksationskommissionen har følgende adresse: Taksationskommissionen Sekretariatet Lerchesgade 35 5000 Odense C E-mail: taksationskommissionen@mgtp.dk"
+   }
+  ],
+  "grunde": [
+   "Siden giver kommissionens adresse og e-mail, men intet siger, at der ikke findes et eget websted."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0300",
+  "hvor": "naevn-taksationskommissionen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken ministeriets eller styrelsens sider siger, hvor eller hvor tit kommissionens kendelser udgives, eller at de er statiske.",
+  "mangler": "At afgørelserne er statiske, eller hvor ofte der udgives.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Erstatningsspørgsmål i fredninger kan påklages til Taksationskommissionen."
+   }
+  ],
+  "grunde": [
+   "Uddraget handler om klageadgang; intet om udgivelse, hyppighed eller statiske afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0301",
+  "hvor": "naevn-taksationsmyndighederne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sekretariatets nyhed siger, at hundredvis af kendelser er frit tilgængelige på Praksisportalen, men ingen side siger i hvilket format; portalen er en tom skal i kopien. 'Ukendt' passer altså kun på formatet, ikke på selve adgangen.",
+  "mangler": "I hvilket format (HTML eller PDF) kendelserne på Praksisportalen er tilgængelige.",
+  "belaeg": [
+   {
+    "url": "https://www.taksationssekretariatet.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-taksation",
+    "citat": "Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige."
+   }
+  ],
+  "grunde": [
+   "Vejlovens § 115, stk. 6, og § 118 i noten vises ingen steder; uddraget viser kun frit tilgængelige kendelser på en portal."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0946",
+  "hvor": "org-afskedigelsesnaevnet.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen giver kun sekretariatets postadresse hos Dansk Arbejdsgiverforening. da.dk kunne ikke hentes. Arbejdsrettens sider nævner nævnet og lægger dets kendelser ud, men er rettens egne.",
+  "mangler": "Nævnets eget websted eller en side, der viser sig som nævnets.",
+  "belaeg": [
+   {
+    "url": "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+    "citat": "Nævnets sekretariat har følgende adresse: Afskedigelsesnævnets Sekretariat c/o Dansk Arbejdsgiverforening, Vester Voldgade 113"
+   }
+  ],
+  "grunde": [
+   "Forretningsordenen giver sekretariatets postadresse; intet siger, at nævnet ikke har en egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0371",
+  "hvor": "org-statsanerkendte-museer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe af museer; ingen side samler deres udtalelser eller siger, hvordan de er tilgængelige.",
+  "mangler": "Noden er en gruppe uden eget websted; en side, der siger, hvordan museernes udtalelser er tilgængelige.",
+  "belaeg": [
+   {
+    "url": "https://www.roskilde.dk/api/citi/hearings/14930/files/68e165dd-3f49-4447-85ad-361e365efc21/a03beaa1-8a90-405d-b8bd-1a87c81585aa/_25_udtalelse_ark_forunders_gelse.pdf",
+    "citat": "Museet har efter aftale gennemført den arkæologiske forundersøgelse på ovennævnte ejendom forud for opførelse af boliger."
+   }
+  ],
+  "grunde": [
+   "Ét bilag i én høring viser ikke, at udtalelserne generelt ligger spredt i kommunale høringer og planforslag."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0569",
+  "hvor": "sty-statens-brandinspektion.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Arbejdsnoten 'ikke efterprøvet' og typen 'vejledning' er taget ud: ingen vejledning fra inspektionen er fundet. Værdien er nu den type, Retsinformation viser. Intet siger, om forskrifterne var bindende.",
+  "grunde": [
+   "Den gamle værdis eneste type, vejledning, er taget ud og erstattet af en anden type, uden at nogen side modsiger, at inspektionen udgav vejledninger. Teknisk forskrift er belagt, men ændringen fjerner en kernedel."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2749",
+  "hvor": "vejl-abort-og-fosterreduktion.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen nævner ingen bestemmelse, den er udstedt efter. Sundhedslovens § 214, stk. 1, giver Sundhedsstyrelsen en almen vejledningsopgave, men hverken loven eller vejledningen knytter den til denne vejledning; koblingen ville være læserens egen slutning.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+    "citat": "Denne vejledning beskriver lovgivningen vedr. abort og fosterreduktion, jf. sundhedsloven."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "Sundhedsstyrelsen vejleder om udførelsen af sundhedsfaglige opgaver efter denne lov"
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2520",
+  "hvor": "vejl-adoption.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10084",
+    "citat": "Denne vejledning vedrører behandlingen af sager om adoption."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2500",
+  "hvor": "vejl-aegteskabssager.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/10410",
+    "citat": "Reglerne om indgåelse af ægteskab findes i lov om ægteskabs indgåelse og opløsning (herefter ægteskabsloven), jf. lovbekendtgørelse nr. 87 af 29. januar 2019"
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2508",
+  "hvor": "vejl-boerne-og-aegtefaellebidrag.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt. De bestemmelser, den nævner, giver ministeren adgang til at fastsætte regler; de nævnes ikke som hjemmel for vejledningen.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9424",
+    "citat": "Efter § 21, stk. 2, i børnebidragsloven, § 58 a, stk. 4, i ægteskabsloven og § 61, stk. 3, nr. 3, i ægtefælleloven kan social- og indenrigsministeren fastsætte regler om behandlingen af sager om børnebidrag og ægtefællebidrag, herunder om ansøgningsfrister og begyndelses- og ændringstidspunkter."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2512",
+  "hvor": "vejl-faderskab-og-medmoderskab.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9610",
+    "citat": "I denne vejledning beskrives Familieretshusets behandling af sager om faderskab og medmoderskab efter børneloven."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2536",
+  "hvor": "vejl-familieretshuset.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9404",
+    "citat": "I denne vejledning beskrives Familieretshuset, Familieretshusets tilbud til børn og familier og behandlingen af sager i Familieretshuset efter lov om Familieretshuset, jf. lovbekendtgørelse nr. 766 af 7. august 2019 med senere ændringer (Familieretshusloven)."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2496",
+  "hvor": "vejl-foraeldremyndighed-bopael-samvaer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10262",
+    "citat": "I denne vejledning uddybes bestemmelserne i forældreansvarsloven, og Familieretshusets behandling af sager efter forældreansvarsloven beskrives."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2524",
+  "hvor": "vejl-frigivelse-til-national-adoption.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10083",
+    "citat": "Denne vejledning indeholder retningslinjer for behandlingen af sager om frigivelse af børn til bortadoption i Danmark, herunder ved afgørelse om adoption uden samtykke."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2532",
+  "hvor": "vejl-navne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/10409",
+    "citat": "Navnesager behandles endvidere efter reglerne i lov om Familieretshuset (Familieretshusloven), jf. lovbekendtgørelse nr. 766 af 7. august 2019, og den dertil hørende vejledning om Familieretshuset."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2726",
+  "hvor": "vejl-personoplysninger-rocker-bandeindsats.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+    "citat": "Vejledningen vedrører offentlige myndigheders udveksling af personoplysninger som led i den koordinerede myndighedsindsats over for organiseret og alvorlig kriminalitet, herunder særligt rocker- og bandekriminalitet."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2516",
+  "hvor": "vejl-registrering-af-faderskab.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9608",
+    "citat": "Vejledningen beskriver personregisterførernes behandling af sager om registrering af faderskab og medmoderskab i forbindelse med registreringen af barnets fødsel."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2540",
+  "hvor": "vejl-samarbejde-familieretshuset-kommuner.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9254",
+    "citat": "I denne vejledning om samarbejdet mellem Familieretshuset og kommunerne i familieretlige sager uddybes reglerne i lov nr. 1702 af 27. december 2018 om Familieretshuset om samarbejdet mellem Familieretshuset som familieretlig myndighed og de kommunale sociale myndigheder i sager efter forældreansvarsloven"
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2504",
+  "hvor": "vejl-separation-og-skilsmisse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9397",
+    "citat": "I denne vejledning beskrives Familieretshusets behandling af sager om separation og skilsmisse."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2764",
+  "hvor": "vejl-tavshedspligt-over-for-paaroerende.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen nævner ingen bestemmelse, den er udstedt efter. Sundhedsloven giver Styrelsen for Patientsikkerhed en almen vejledningsopgave, men hverken loven eller vejledningen knytter den til denne vejledning; koblingen ville være læserens egen slutning.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+    "citat": "Denne vejledning har til formål at udbrede viden om og understøtte sundhedspersoners muligheder for at indgå i dialog og samarbejde med patienters pårørende uden at bryde tavshedspligten"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "Styrelsen for Patientsikkerhed vejleder om udførelsen af sundhedsfaglige opgaver inden for styrelsens område."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2528",
+  "hvor": "vejl-voksenadoption.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele vejledningen er gennemsøgt: den siger, hvad den handler om, men ikke, hvilken bestemmelse den er udstedt efter. En ordsøgning i de nævnte love fandt heller ingen bestemmelse om at udstede den.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9395",
+    "citat": "Denne vejledning vedrører behandlingen af sager om voksenadoption."
+   }
+  ],
+  "grunde": [
+   "Uddraget viser vejledningens emne, men ingen bestemmelse, den er udstedt efter, og ingen tekst om manglende hjemmel."
+  ],
+  "handling": "uaendret"
+ }
+]

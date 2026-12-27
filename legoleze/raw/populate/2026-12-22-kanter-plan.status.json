@@ -1,0 +1,143 @@
+[
+ {
+  "kant": "bek-habitat|henviser_til|lov-planloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Søgning i BEK 1098/2023 og 1058/2025 viser ingen henvisning til planloven; planforhold reguleres af BEK 1383/2016 (bek-planlov-habitat). Intet modsigende citat; bør fjernes."
+ },
+ {
+  "kant": "lov-planloven|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "LBK 572/2024 og senere ændringslove nævner ikke miljøvurderingsloven efter søgning. Henvisningen går omvendt (findes allerede). Intet modsigende citat; bør fjernes."
+ },
+ {
+  "kant": "vejl-lokalplaner-og-kulturarv|henviser_til|lov-bygningsfredningsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/2-hvad-er-kulturarv/",
+    "citat": "Find reglerne om de bevaringsværdige bygninger i bygningsfredningslovens kapitel 5."
+   }
+  ],
+  "begrundelse": "Guidens kapitel 2 henviser udtrykkeligt til bygningsfredningslovens kapitel 5."
+ },
+ {
+  "kant": "bek-bbr-finansiering-kombit|hjemmel_for|org-kombit",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/836",
+    "citat": "Kombit A/S bemyndiges til at varetage den løbende drift og udvikling af Bygnings- og Boligregistret (BBR)."
+   }
+  ],
+  "begrundelse": "§ 1 bemyndiger Kombit A/S; bekendtgørelsen er gældende."
+ },
+ {
+  "kant": "lov-museumsloven|hjemmel_for|org-statsanerkendte-museer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+    "citat": "Planmyndighederne skal inddrage vedkommende statslige eller statsanerkendte kulturhistoriske museum, når der udarbejdes en kommuneplan eller lokalplan, der berører bevaringsværdier."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+    "citat": "Fortidsmindet skal straks anmeldes til kulturministeren eller det nærmeste statslige eller statsanerkendte kulturhistoriske museum."
+   }
+  ],
+  "begrundelse": "Gældende lovtekst (LBK 1017/2025) tillægger museerne opgaver."
+ },
+ {
+  "kant": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|org-udbetaling-danmark",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/34",
+    "citat": "Udbetaling Danmarks afgørelser efter § 18, stk. 2, kan påklages til Miljø- og Fødevareklagenævnet."
+   }
+  ],
+  "begrundelse": "Klageruten står direkte i gældende lovbekendtgørelse."
+ },
+ {
+  "kant": "min-by-land-og-transport|ressortansvar|lov-kolonihaveloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.bltm.dk/by-og-land",
+    "citat": "Herudover har ministeriet ansvaret for lovgivning om blandt andet turisme, sommerhuse, campering og kolonihaver"
+   }
+  ],
+  "begrundelse": "Ministeriets egen side angiver ansvaret for kolonihavelovgivningen."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|bek-landinspektoernaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1138",
+    "citat": "Nævnets 3 medlemmer udpeges af klima-, energi- og forsyningsministeren efter indstilling fra henholdsvis Justitsministeriet, Geodatastyrelsen og Praktiserende Landinspektørers Forening."
+   }
+  ],
+  "begrundelse": "§ 2 og Retsinformations ministeriefelt peger på KEFM."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-landinspektoerloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "Geodatastyrelsen varetager opgaver og alle administrative beføjelser ifølge lov om landinspektørvirksomhed"
+   },
+   {
+    "url": "https://gst.dk/om-os",
+    "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+   }
+  ],
+  "begrundelse": "Delegationsbekendtgørelse plus Geodatastyrelsens aktuelle side."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|naevn-landinspektoernaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "Landinspektørnævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra Geodatastyrelsen."
+   },
+   {
+    "url": "https://gst.dk/om-os",
+    "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+   }
+  ],
+  "begrundelse": "Gældende BEK 1791/2025 afløser BEK 987/2024."
+ },
+ {
+  "kant": "min-kultur|ressortansvar|lov-museumsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/876",
+    "citat": "Slots- og Kulturstyrelsen varetager de opgaver og beføjelser, der efter museumslovens kapitel 6, 6 a, 7 a, 9, 11 og 12 tilkommer kulturministeren"
+   }
+  ],
+  "begrundelse": "Bekendtgørelse udstedt efter 3. juni 2026."
+ },
+ {
+  "kant": "sty-miljoestyrelsen|tilsyn|kommune-alle",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Delegationsbrevet giver kun indsigelse efter planlovens § 29, stk. 1; det er ikke tilsyn. Kræver en bestemmelse, der gør Miljøstyrelsen til tilsynsmyndighed over kommunerne."
+ }
+]

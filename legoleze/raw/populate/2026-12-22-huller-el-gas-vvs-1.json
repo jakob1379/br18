@@ -1,0 +1,435 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [
+  {
+   "id": "bek-delautorisation",
+   "navn": "Bekendtgørelse om delautorisation på el- og vvs-installationsområdet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 10, stk. 3, i lov nr. 401 af 28/4/2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+      "citat": "I medfør af § 10, stk. 3, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2014/542",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+      "citat": "Bekendtgørelse om delautorisation på el- og vvs-installationsområdet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+      "citat": "I medfør af § 10, stk. 3, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2014/542",
+    "lovtidende": "BEK nr 542 af 22/05/2014",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+      "citat": "Bekendtgørelse om delautorisation på el- og vvs-installationsområdet"
+     }
+    ]
+   },
+   "note": "Søsterbekendtgørelse til autorisationsloven."
+  },
+  {
+   "id": "bek-fagligt-ansvarlige-el-vvs-gas",
+   "navn": "Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v.",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 11, stk. 3, § 12, nr. 3, § 15, nr. 2, § 18, stk. 2, § 31 og § 32, stk. 1 og 2, i lov nr. 401 af 28/4/2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+      "citat": "I medfør af § 11, stk. 3, § 12, nr. 3, § 15, nr. 2, § 18, stk. 2, § 31 og § 32, stk. 1 og 2, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2018/1415",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+      "citat": "Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+      "citat": "I medfør af § 11, stk. 3, § 12, nr. 3, § 15, nr. 2, § 18, stk. 2, § 31 og § 32, stk. 1 og 2, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2018/1415",
+    "lovtidende": "BEK nr 1415 af 03/12/2018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+      "citat": "Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v."
+     }
+    ]
+   },
+   "note": "Søsterbekendtgørelse til autorisationsloven."
+  },
+  {
+   "id": "bek-asbestautorisation",
+   "navn": "Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af bl.a. § 49 f, § 49 g, § 49 h, § 49 j, § 49 k, § 49 m, § 49 n og § 49 p i lov om arbejdsmiljø, som ændret ved lov nr. 629 af 11/6/2024.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+      "citat": "I medfør af § 49 f, § 49 g, stk. 1 og 2, § 49 h, stk. 1 og 2, § 49 j, § 49 k, § 49 m, stk. 1 og 3, § 49 n og § 49 p, stk. 1, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 629 af 11. juni 2024, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/723",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+      "citat": "Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+      "citat": "I medfør af § 49 f, § 49 g, stk. 1 og 2, § 49 h, stk. 1 og 2, § 49 j, § 49 k, § 49 m, stk. 1 og 3, § 49 n og § 49 p, stk. 1, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 629 af 11. juni 2024, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/723",
+    "lovtidende": "BEK nr 723 af 12/06/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+      "citat": "Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"
+     }
+    ]
+   },
+   "note": "Snitflade mellem arbejdsmiljø og autorisationsregimet: hjemlen ligger i arbejdsmiljølovens kap. 8 a."
+  },
+  {
+   "id": "bek-kontrolinstanser-kls",
+   "navn": "Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer for autoriserede og godkendte virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i autorisationsloven og § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i lov om arbejdsmiljø.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "I medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019, og § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i lov om arbejdsmiljø"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/724",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "I medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019, og § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i lov om arbejdsmiljø"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/724",
+    "lovtidende": "BEK nr 724 af 12/06/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer"
+     }
+    ]
+   },
+   "note": "Dobbelt hjemmel: autorisationsloven og arbejdsmiljøloven."
+  },
+  {
+   "id": "bek-gebyr-gas",
+   "navn": "Bekendtgørelse om gebyr på gasområdet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 29, stk. 4, i gassikkerhedsloven, som ændret ved lov nr. 1637 af 16/12/2025.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+      "citat": "I medfør af § 29, stk. 4, i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), som ændret ved lov nr. 1637 af 16. december 2025, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1701",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+      "citat": "Bekendtgørelse om gebyr på gasområdet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+      "citat": "I medfør af § 29, stk. 4, i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), som ændret ved lov nr. 1637 af 16. december 2025, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1701",
+    "lovtidende": "BEK nr 1701 af 17/12/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+      "citat": "Bekendtgørelse om gebyr på gasområdet"
+     }
+    ]
+   },
+   "note": "Gebyrbekendtgørelsen i gaspakken 2025."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-delautorisation",
+   "beskrivelse": "Hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om delautorisation på el- og vvs-installationsområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fagligt-ansvarlige-el-vvs-gas",
+   "beskrivelse": "Hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-asbestautorisation",
+   "beskrivelse": "Hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-kontrolinstanser-kls",
+   "beskrivelse": "Hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-gebyr-gas",
+   "beskrivelse": "Hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om gebyr på gasområdet"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "hjemmel_for",
+   "to": "bek-delautorisation",
+   "beskrivelse": "Udstedt i medfør af § 10, stk. 3, i autorisationsloven (lov 401/2014).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/542",
+     "citat": "I medfør af § 10, stk. 3, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "hjemmel_for",
+   "to": "bek-fagligt-ansvarlige-el-vvs-gas",
+   "beskrivelse": "Udstedt i medfør af bl.a. § 11, stk. 3, § 12, nr. 3 og § 31 i autorisationsloven (lov 401/2014).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1415",
+     "citat": "I medfør af § 11, stk. 3, § 12, nr. 3, § 15, nr. 2, § 18, stk. 2, § 31 og § 32, stk. 1 og 2, i lov nr. 401 af 28. april 2014 om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "hjemmel_for",
+   "to": "bek-kontrolinstanser-kls",
+   "beskrivelse": "Udstedt i medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i autorisationsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "I medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019, og § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-asbestautorisation",
+   "beskrivelse": "Udstedt i medfør af bl.a. § 49 f, § 49 g og § 49 h i arbejdsmiljøloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/723",
+     "citat": "I medfør af § 49 f, § 49 g, stk. 1 og 2, § 49 h, stk. 1 og 2, § 49 j, § 49 k, § 49 m, stk. 1 og 3, § 49 n og § 49 p, stk. 1, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 629 af 11. juni 2024, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-kontrolinstanser-kls",
+   "beskrivelse": "Udstedt også i medfør af § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i arbejdsmiljøloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "I medfør af § 20, stk. 3, nr. 5 og 6, og § 34, stk. 1 og 2, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019, og § 49 i, stk. 3, § 49 o og § 49 p, stk. 1, i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-gebyr-gas",
+   "beskrivelse": "Udstedt i medfør af § 29, stk. 4, i gassikkerhedsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1701",
+     "citat": "I medfør af § 29, stk. 4, i lov nr. 61 af 30. januar 2018 om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), som ændret ved lov nr. 1637 af 16. december 2025, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-gasmateriel",
+   "beskrivelse": "BEK 239/2018 har efter ændringen ved BEK 485/2026 en indledning, der henviser til § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i gassikkerhedsloven (LBK 257/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28, og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas jf. lovbekendtgørelse nr. 257 af 9. februar 2026 fastsættes efter bemyndigelse"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-gasmateriel",
+   "felt": "hjemmel",
+   "tekst": "Udstedt i medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. LBK nr. 257 af 9/2/2026, som indledningen er affattet ved BEK 485/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28, og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas jf. lovbekendtgørelse nr. 257 af 9. februar 2026 fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "2. Indledningen affattes således"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 239/2018 har status Valid pr. 2026 (Retsinformation, lov-kommandoen) og er ændret ved BEK 485/2026; registryets status 'ukendt' kan rettes til aktiv. LVD er ifølge en websøgning ændret ved direktiv (EU) 2024/2749 (konsolideret 30/5/2026); ikke belagt, EUR-Lex kunne ikke hentes. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant bek-gasmateriel|implementerer_EU|eu-reg-2016-426 (delvist: § 45, stk. 2, henviser til forordningen, men gennemfører den ikke)."
+}

@@ -1,0 +1,235 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-kemiske-agenser",
+   "type": "henviser_til",
+   "to": "bek-graensevaerdier-kemiske-agenser",
+   "beskrivelse": "BEK 581/2026 § 5, stk. 3: fastsatte grænseværdier skal overholdes, jf. bekendtgørelsen om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+     "citat": "Stk. 3. Fastsatte grænseværdier skal overholdes, jf. bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-elevatorer",
+   "beskrivelse": "Elevatorbekendtgørelsen BEK 1540/2015 har efter ændringen ved BEK 491/2026 hjemmel i produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK 22/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-graensevaerdier-kemiske-agenser",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 613 af 29/06/2026 er udstedt i medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "I medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "id": "bek-graensevaerdier-kemiske-agenser",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/613",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet 2026 2026-06-29 2026-06-29 2026-12-04 Historic 613 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-graensevaerdier-kemiske-agenser",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/613",
+   "lovtidende": "BEK nr. 613 af 29/06/2026",
+   "andet": "Ophæver BEK nr. 583 af 25/06/2026. Ophæves selv 1/1/2027 af BEK nr. 1129 af 01/12/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet 2026 2026-06-29 2026-06-29 2026-12-04 Historic 613 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelse nr. 583 af 25. juni 2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 613 af 29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "2026 2026-12-01 2026-12-03 2026-12-04 Valid 1129 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-faste-arbejdssteder",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 607 af 29/06/2026 er udstedt i medfør af § 20, stk. 2, § 43, § 44 og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "I medfør af § 20, stk. 2, § 43, § 44 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "Bekendtgørelse om faste arbejdssteders indretning 2026 2026-06-29 2026-06-29 2026-06-30 Valid 607 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-personlige-vaernemidler",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 612 af 29/06/2026 er udstedt i medfør af § 35, stk. 1, § 39, stk. 2, § 43, stk. 1, § 57 og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "I medfør af § 35, stk. 1, § 39, stk. 2, § 43, stk. 1, § 57 og"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    }
+   ]
+  },
+  {
+   "id": "bek-udvinding-mineralske-materialer",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 603 af 29/06/2026 er udstedt i medfør af § 15 a, stk. 7, § 20, stk. 2, § 39, § 43, § 75, stk. 1, og § 84 i lov om arbejdsmiljø.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "I medfør af § 15 a, stk. 7, § 20, stk. 2, § 39, § 43, § 75, stk. 1, og § 84 i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "id": "bek-udvinding-mineralske-materialer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/603",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "Bekendtgørelse om arbejde med udvinding af mineralske materialer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "Bekendtgørelse om arbejde med udvinding af mineralske materialer 2026 2026-06-29 2026-06-29 2026-06-30 Valid 603 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-udvinding-mineralske-materialer",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/603",
+   "lovtidende": "BEK nr. 603 af 29/06/2026",
+   "andet": "Ophæver BEK nr. 923 af 11/11/1994.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "Bekendtgørelse om arbejde med udvinding af mineralske materialer 2026 2026-06-29 2026-06-29 2026-06-30 Valid 603 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "Bekendtgørelse nr. 923 af 11. november 1994 om arbejde med udvinding af mineralske materialer ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-skiftende-arbejdssteder",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 618 af 29/06/2026 er udstedt i medfør af § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. LBK nr. 442 af 24/04/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "I henhold til § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    }
+   ]
+  },
+  {
+   "id": "bek-skiftende-arbejdssteder",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/618",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "Bekendtgørelse om skiftende arbejdssteders indretning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "Bekendtgørelse om skiftende arbejdssteders indretning 2026 2026-06-29 2026-06-30 2026-09-15 Valid 618 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-skiftende-arbejdssteder",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/618",
+   "lovtidende": "BEK nr. 618 af 29/06/2026",
+   "andet": "I kraft 1/7/2026. Ophæver BEK nr. 290 af 05/05/1993 og BEK nr. 602 af 29/06/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "Bekendtgørelse om skiftende arbejdssteders indretning 2026 2026-06-29 2026-06-30 2026-09-15 Valid 618 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2026. Stk. 2. Følgende bekendtgørelser ophæves: 1) Bekendtgørelse nr. 290 af 5. maj 1993 om skiftende arbejdssteders indretning. 2) Bekendtgørelse nr. 602 af 29. juni 2026"
+    }
+   ]
+  },
+  {
+   "id": "bek-trykbaerende-udstyr",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2015/190",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+     "citat": "Bekendtgørelse om indretning m.v. af trykbærende udstyr"
+    }
+   ]
+  },
+  {
+   "id": "bek-elevatorer",
+   "felt": "hjemmel",
+   "tekst": "Lov om produkter og markedsovervågning (LBK nr. 22 af 08/01/2026) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, jf. indledningen som affattet ved BEK nr. 491 af 28/05/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "2026 2026-05-28 2026-05-28 2026-11-20 Valid 491 Lovtidende A"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "b01. lov-visse-produkter står som ophævet, men LBK 22/2026 § 40 (ophævelse af lov 155/2013) sættes først i kraft 1/1/2027 ved BEK 959/2026; § 41 bevarer regler udstedt efter loven. bek-trykbaerende-udstyr: populate.py lov viser nu status Valid for BEK 190/2015, mens nodens note og katalog_note siger historisk. bek-elevatorer har status ukendt, Retsinformation viser gældende. BEK 959/2026 ændrer ikke selv trykbærende- eller elevatorbekendtgørelsen."
+}

@@ -1,0 +1,184 @@
+[
+ {
+  "node": "raad-dataraadet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-hjemmesiden, Datarådets side, afgørelsessiderne og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer fra to afgørelser. Samlet historik for rådets sager vises kun via script."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om-hjemmesiden, afgørelsessiderne, nyhedsbrevssiden og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra afgørelsesarkiverne."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: persondatapolitik, tilgængelighedssiden, om-rådet og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra nyhedsliste og årsberetningsside."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: publikationer, om-rådet, cookies, nyhedssiden og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra publikationsarkivet."
+ },
+ {
+  "node": "raad-det-veterinaere-sundhedsraad",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsiden, persondata, vejledninger, nyhedsbreve og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-veterinaere-sundhedsraad",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra sagsarkiv, udtalelser og nyhedsbreve."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: om digst.dk, privatlivspolitik, cookies og sitemap.xml har ingen vilkår for sidens indhold; licenssiden under /data/ er en anbefaling til myndigheders åbne data."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra nyhedsarkivet."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ubelagt 'ikke relevant'; PVSonline kræver forudgående tilladelse til kommerciel eller usædvanlig brug. Gælder databasen, ikke øvrige sider."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra PVSonline-vilkår, nyheder og tidendeside."
+ },
+ {
+  "node": "sty-den-maritime-havarikommission",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "sty-den-maritime-havarikommission",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ubelagt 'ikke relevant'; rapporten tillader gengivelse med angivelse af titel og ophav. Kun set i én rapport."
+ },
+ {
+  "node": "sty-den-maritime-havarikommission",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra rapportarkivet."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra egne sider."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ubelagt 'ikke relevant'; frie geografiske data er under CC BY 4.0. Vilkåret gælder data, ikke sidens tekster."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udfyldt fra to nyheder fundet via sitemap.xml."
+ }
+]

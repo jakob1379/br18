@@ -1,0 +1,266 @@
+[
+ {
+  "nr": 1,
+  "hvor": "meta.kanttyper.udsteder",
+  "dom": "staar",
+  "grund": "Teksten gengiver ejerens regel. Noten på Arbejdstilsynet beskriver ingen undtagelse, så intet henviser tilbage til den fjernede sætning."
+ },
+ {
+  "nr": 2,
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald",
+  "dom": "staar",
+  "grund": "Underskriftsstedet er ministeriet; styrelsen står kun med journalnummer. § 4 og § 71, stk. 2, står på siden, og begge dele er bevaret."
+ },
+ {
+  "nr": 3,
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "dom": "staar",
+  "grund": "Underskrevet i ministeriet. § 19 ophæver BEK 602/2026, og journalnummeret passer."
+ },
+ {
+  "nr": 4,
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-elinstallationer",
+  "dom": "staar",
+  "grund": "Underskrevet i Erhvervs- og Vækstministeriet, som kun skiftede navn (BEK 1777/2016 § 10). Bekendtgørelsen er gældende. Siden på erhvervsstyrelsen.dk siger »Fra januar 2026«."
+ },
+ {
+  "nr": 5,
+  "hvor": "kant sty-miljoestyrelsen|udsteder|bek-olietanke",
+  "dom": "staar",
+  "grund": "Underskrevet i ministeriet. Alt i kanten står allerede i ministeriets kant og i noten."
+ },
+ {
+  "nr": 6,
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-boedeforelaeg-rut",
+  "dom": "staar",
+  "grund": "Underskrevet i ministeriet, § 3 og journalnummer passer. Bekendtgørelsen havde ingen anden udsteder; den nye kant dækker det."
+ },
+ {
+  "nr": 7,
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-trykbaerende-udstyr",
+  "dom": "staar",
+  "grund": "BEK 190/2015 er underskrevet i Arbejdstilsynet og er gældende. BEK 493/2026 er kun en ændringsbekendtgørelse og ændrer navnet overalt."
+ },
+ {
+  "nr": 8,
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-br18",
+  "dom": "staar",
+  "grund": "BEK 1399/2019 er underskrevet i Trafik-, Bygge- og Boligstyrelsen. »Siden delt« står ikke i planens citater, men er vist i Trafikstyrelsens årsrapport 2021: »blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen«. Tilføj den og BEK 1228/2026 som kilder til kanten."
+ },
+ {
+  "nr": 9,
+  "hvor": "kant min-miljoe|udsteder|bek-miljoeaktiviteter",
+  "dom": "staar",
+  "grund": "Underskrift og navneskift passer. Miljøstyrelsen som administrerende myndighed mangler citat i planen, men står på samme side: »Miljøstyrelsen, j.nr. MST-1240-00710 Miljøministeriet Miljøstyrelsen«. Tilføj citatet."
+ },
+ {
+  "nr": 10,
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "dom": "staar",
+  "grund": "Alle fire citater står på siderne og dækker teksten. Datoen for udstedelsen ligger i bekendtgørelsens nummerfelt."
+ },
+ {
+  "nr": 11,
+  "hvor": "kant min-miljoe-og-ligestilling|udsteder|bek-vandindvinding",
+  "dom": "staar",
+  "grund": "Underskrevet i ministeriet under det gamle navn; BEK 514/2026 § 19 ændrer kun betegnelsen til Miljøministeriet."
+ },
+ {
+  "nr": 12,
+  "hvor": "kant min-by-land-og-transport|udsteder|bek-plandata",
+  "dom": "staar",
+  "grund": "Underskrevet i By-, Land- og Kirkeministeriet, som blev nedlagt og delt (BEK 514/2026 § 6). Det er ikke et navneskift. Hele den gamle tekst er bevaret."
+ },
+ {
+  "nr": 13,
+  "hvor": "sty-arbejdstilsynet.dokumenttyper.liste[0].note",
+  "dom": "staar",
+  "grund": "Alle 19 bekendtgørelser er læst i cachen: nr. 610 og 618 er underskrevet i ministeriet, de 17 andre i Arbejdstilsynet."
+ },
+ {
+  "nr": 14,
+  "hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+  "dom": "staar",
+  "grund": "Domstolsstyrelsen forestår driften (BEK 2708/2021 § 1, stk. 2) og er dataansvarlig (§ 3). Notens tilføjelse svarer til databasens egen side og til § 2, stk. 2. Domstolsstyrelsens kant bliver stående."
+ },
+ {
+  "nr": 15,
+  "hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen",
+  "dom": "staar",
+  "grund": "Domstolsstyrelsen forestår driften (BEK 2708/2021 § 1, stk. 2) og er dataansvarlig (§ 3). Notens tilføjelse svarer til databasens egen side og til § 2, stk. 2. Domstolsstyrelsens kant bliver stående."
+ },
+ {
+  "nr": 16,
+  "hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+  "dom": "staar",
+  "grund": "Domstolsstyrelsen forestår driften (BEK 2708/2021 § 1, stk. 2) og er dataansvarlig (§ 3). Notens tilføjelse svarer til databasens egen side og til § 2, stk. 2. Domstolsstyrelsens kant bliver stående."
+ },
+ {
+  "nr": 17,
+  "hvor": "kant dom-soe-og-handelsretten|udsteder|kilde-domsdatabasen",
+  "dom": "staar",
+  "grund": "Domstolsstyrelsen forestår driften (BEK 2708/2021 § 1, stk. 2) og er dataansvarlig (§ 3). Notens tilføjelse svarer til databasens egen side og til § 2, stk. 2. Domstolsstyrelsens kant bliver stående."
+ },
+ {
+  "nr": 18,
+  "hvor": "kant dom-tjenestemandsretten|udsteder|kilde-arbejdsretten-afgoerelser",
+  "dom": "staar",
+  "grund": "Årsberetningen 2025 kalder siden Arbejdsrettens hjemmeside og nævner dommene og afgørelserne herfra. Arbejdsrettens kant bliver stående og får oplysningen."
+ },
+ {
+  "nr": 19,
+  "hvor": "kant org-faglige-voldgiftsretter|udsteder|kilde-arbejdsretten-afgoerelser",
+  "dom": "staar",
+  "grund": "Årsberetningen 2025 kalder siden Arbejdsrettens hjemmeside og nævner dommene og afgørelserne herfra. Arbejdsrettens kant bliver stående og får oplysningen."
+ },
+ {
+  "nr": 20,
+  "hvor": "kant org-afskedigelsesnaevnet|udsteder|kilde-arbejdsretten-afgoerelser",
+  "dom": "staar",
+  "grund": "Årsberetningen 2025 kalder siden Arbejdsrettens hjemmeside og nævner dommene og afgørelserne herfra. Arbejdsrettens kant bliver stående og får oplysningen. Nævnet står derefter uden kanter; dets egen note og adgangsfelt siger stadig, hvor kendelserne ligger."
+ },
+ {
+  "nr": 21,
+  "hvor": "kant sty-geodatastyrelsen|udsteder|kilde-datafordeleren",
+  "dom": "afvist",
+  "grund": "At fjerne kanten er rigtigt, men kantens sidste sætning går tabt: »Geodatastyrelsen deltager i overgangen til den nye Datafordeler«. Den er ikke med under bevar og står ikke andre steder i registeret. Desuden nævner planens citater ikke Geodatastyrelsen eller Matriklen. Ret: tilføj sætningen til noten med citatet fra styrelsens årsrapport 2025 (»har GST bidraget til overgangen til en moderniseret datafordeler«), og forlæng citatet fra datafordeler.dk, så Geodatastyrelsen er med."
+ },
+ {
+  "nr": 22,
+  "hvor": "kant sty-klimadatastyrelsen|udsteder|kilde-datafordeleren",
+  "dom": "staar",
+  "grund": "Siden siger, at Datafordeleren i dag drives af DMI, Kort og Grunddata, som har sin egen kant. Perioden står i noten, og reglen for historiske kanter passer."
+ },
+ {
+  "nr": 23,
+  "hvor": "kant region-alle|udsteder|kilde-dk-jord",
+  "dom": "afvist",
+  "grund": "At fjerne kanten er rigtigt, men den nye note siger, at regionerne »udsteder jordforureningsattester«. Intet citat viser det, BEK 658/2014 nævner ikke attester, og planen skriver selv, at det ikke er læst igen. Den attest, der ligger i cachen (Tønder, 5213558), er dannet af Danmarks Miljøportal. Ret: skriv kun, at regionerne indberetter afgørelserne om kortlægning til DKjord (§ 3), eller find et citat fra en regions egen attest."
+ },
+ {
+  "nr": 24,
+  "hvor": "kant region-alle|udsteder|kilde-miljoeportal",
+  "dom": "staar",
+  "grund": "§ 3 i BEK 658/2014 passer ordret, og Danmarks Miljøportals kant bliver stående."
+ },
+ {
+  "nr": 25,
+  "hvor": "kant kommune-alle|udsteder|kilde-plandata",
+  "dom": "staar",
+  "grund": "Styrelsen fører Plandata.dk, kommunerne indberetter. Pligt og frist står allerede i noten."
+ },
+ {
+  "nr": 26,
+  "hvor": "kant kommune-alle|udsteder|kilde-dma",
+  "dom": "afvist",
+  "grund": "At fjerne kanten er rigtigt, men kanten siger tilsynsrapporter og godkendelser, mens noten kun nævner tilsynsrapporter. At kommunerne offentliggør godkendelser i DMA, går dermed tabt. Oplysningen er rigtig: et dokument på dma.mst.dk siger »Miljøgodkendelser, revurderinger og miljøtilsyn offentliggøres på Miljøstyrelsens hjemmeside Digital Miljø Administration (DMA)«. Ret: tilføj godkendelser til noten med det citat."
+ },
+ {
+  "nr": 27,
+  "hvor": "kant naevn-ligebehandlingsnaevnet|udsteder|kilde-retsinformation",
+  "dom": "staar",
+  "grund": "Civilstyrelsen står for driften. Dokumentet 2026/9954 har typen KEN, og oplysningen flyttes til nævnets egen kilde. Tilføj 2026/9954 som kilde til den kant."
+ },
+ {
+  "nr": 28,
+  "hvor": "kant naevn-forbrugerklagenaevnet|udsteder|kilde-fkn-afgoerelser",
+  "dom": "staar",
+  "grund": "BEK 65/2019 § 23 siger, at Nævnenes Hus offentliggør afgørelserne; lovens § 21 er bevaret. Tilføj LBK 524/2015 som kilde til den kant."
+ },
+ {
+  "nr": 29,
+  "hvor": "kant naevn-bygningssagkyndige|udsteder|kilde-dkbb-afgoerelser",
+  "dom": "staar",
+  "grund": "§ 17, stk. 2, passer ordret, og portalen er nævnets. Tilføj BEK 20/2011 som kilde til kanten."
+ },
+ {
+  "nr": 30,
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-naevneneshus-afgoerelser",
+  "dom": "staar",
+  "grund": "Siden er Nævnenes Hus' samlede liste over portaler og nævner Byggeklageenheden. Enhedens egen kilde og kant bliver stående."
+ },
+ {
+  "nr": 31,
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-naevneneshus-afgoerelser",
+  "dom": "staar",
+  "grund": "Siden er Nævnenes Hus' samlede liste over portaler og nævner Energiklagenævnet. Nævnet offentliggør selv sine afgørelser (BEK 824/2025 § 10), men det er dækket af dets egen kilde og kant."
+ },
+ {
+  "nr": 33,
+  "hvor": "kant raad-epidemikommissionen|udsteder|kilde-epidemikommissionens-indstillinger",
+  "dom": "afvist",
+  "grund": "At ministeriet driver siden på skim.dk, er rigtigt, men sætningen »men offentliggør dem ikke selv« står ikke i noget citat. Siden kalder sig tværtimod Epidemikommissionens side: »Efterfølgende offentliggøres indstillingerne her på Epidemikommissionens side«. »Vedkommende minister« er heller ikke altid sundhedsministeren. Ret: stryg sætningen, og begrund kanten med, at Sundheds- og Kirkeministeriet driver skim.dk, hvor arkivet ligger."
+ },
+ {
+  "nr": 34,
+  "hvor": "huller[202]",
+  "dom": "staar",
+  "grund": "De tre omtalte kanter fjernes af nr. 2, 4 og 5, som alle står. Ministeriernes kanter er verificerede, og tallet 212 af 348 passer. Må først lukkes, når de tre er lagt ind."
+ },
+ {
+  "nr": 35,
+  "hvor": "huller[58]",
+  "dom": "staar",
+  "grund": "Kun de to sætninger om udstederen af affaldsbekendtgørelsen er fjernet, og dem afgør reglen."
+ },
+ {
+  "nr": 36,
+  "hvor": "huller[49]",
+  "dom": "staar",
+  "grund": "Arbejdstilsynet har underskrevet både BEK 1540/2015 og BEK 190/2015, og Erhvervsstyrelsen har underskrevet ændringerne fra 2026 (nr. 490, 491 og 493). Punktet nævner derefter intet uafklaret og bør lukkes eller sige, hvad der mangler om maskiner."
+ },
+ {
+  "nr": 37,
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "dom": "staar",
+  "grund": "BEK 845/2025 §§ 3 og 5 lægger klagerne hos Vejdirektoratet og gælder til 1/1/2027. Undtagelsen, hvor Vejdirektoratet er part, og den fulde prøvelse af ekspropriation (privatvejslovens § 87, stk. 1) er bevaret. Tilføj LBK 1050/2024 som kilde til den bevarede kant."
+ },
+ {
+  "nr": 38,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-politisamarbejde-eu-schengen",
+  "dom": "staar",
+  "grund": "Indledningen nævner kun persondataloven, som databeskyttelseslovens § 46, stk. 2, ophæver. Loven har ingen bestemmelse, der fører gamle forskrifter videre. Noten bevarer Retsinformations placering."
+ },
+ {
+  "nr": 39,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|vejl-personoplysninger-rocker-bandeindsats",
+  "dom": "staar",
+  "grund": "Vejledningen er fra 29/6/2017 og omtaler selv persondataloven; loven trådte først i kraft 25/5/2018. Noten bevarer Retsinformations placering."
+ },
+ {
+  "nr": 40,
+  "hvor": "kant lov-ejendomsformidling|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "dom": "staar",
+  "grund": "Indledningen nævner kun § 14 i lov 1532/2010. Loven om formidling af fast ejendom står kun i Retsinformations eget felt, og den oplysning ligger fortsat i dokumentkataloget."
+ },
+ {
+  "nr": 41,
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-tilstandsrapporter",
+  "dom": "staar",
+  "grund": "Indledningen nævner de to andre love, og lov 1273/2026 træder først i kraft 1/1/2027. Retsinformations felt ligger fortsat i dokumentkataloget."
+ },
+ {
+  "nr": 42,
+  "hvor": "kant lov-huseftersyn-autorisation|hjemmel_for|bek-bygningssagkyndige-naevn",
+  "dom": "staar",
+  "grund": "Indledningen nævner kun § 14 i lov 1532/2010, og lov 1273/2026 er ikke i kraft. § 32 passer med tilføjelsen til noten."
+ },
+ {
+  "nr": 43,
+  "hvor": "udsteder-kanter fra nævn og råd, hvis afgørelser eller dokumenter ligger på sekretariatets eller værtens side",
+  "dom": "ejer",
+  "grund": "Reglen siger »driver eller udgiver« og afgør ikke, hvem der er udsteder, når nævnet offentliggør, og en anden driver webstedet. Bemærk: tages tilføjelsen med, skal nr. 1 sige det samme, for den siger »ikke dem, hvis afgørelser den indeholder«."
+ },
+ {
+  "nr": 44,
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister",
+  "dom": "ejer",
+  "grund": "Planen foreslår ingen ændring. Citatet på sgavmst.dk handler om Danmarks Miljøportal, mens kilden er fredningsnaevn.dk, hvis drift ikke er dokumenteret. Om en udokumenteret kant skal stå eller fjernes, afgør reglen ikke."
+ },
+ {
+  "nr": 45,
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
+  "dom": "ejer",
+  "grund": "Sagligt holder forslaget: bekendtgørelsen er fra 15/6/2000, loven trådte i kraft 25/5/2018, og siden har ingen indledning. Den ligger uden for det, ejeren har godkendt."
+ }
+]

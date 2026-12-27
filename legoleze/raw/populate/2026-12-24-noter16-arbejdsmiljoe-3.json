@@ -1,0 +1,112 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "org-udbetaling-danmark",
+   "beskrivelse": "Lov om Udbetaling Danmark (LBK nr. 975 af 05/11/2026): beskæftigelsesministeren udpeger bestyrelsen (§ 17) og fører tilsyn med den (§ 19, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+     "citat": "som alle udpeges af beskæftigelsesministeren. Bestyrelsen afgør sager ved simpel stemmeflerhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+     "citat": "Beskæftigelsesministeren fører tilsyn med, at bestyrelsen for Udbetaling Danmark udfører sit hverv i overensstemmelse med lovgivningen."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-sik-dk",
+   "beskrivelse": "Erhvervsstyrelsen drev sik.dk efter fusionen 1/1/2026, til sitet lukkede 18/12/2026.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "I en overgangsperiode efter 1. januar 2026 vil vores kommunikation komme med forskellige logoer og afsendere"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "sty-arbejdstilsynet",
+   "beskrivelse": "Organisatorisk ressortansvar.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Arbejdstilsynet er en institution under Beskæftigelsesministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse af lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "kilde-at-dk",
+   "beskrivelse": "Driver at.dk",
+   "belaeg": [
+    {
+     "url": "https://at.dk/media/jgqjnrbe/at-maal-og-resultatplan-2026-t.pdf",
+     "citat": "Brugere omfatter i denne sammenhæng opkald til Arbejdstilsynets Call Center, unikke brugere på at.dk"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-autoriserede-arbejdsmiljoeraadgivere",
+   "felt": "identifikatorer",
+   "andet": "Omfattede rådgivningspåbud. Afløst af bekendtgørelse om brug af autoriserede rådgivningsvirksomheder på arbejdsmiljøområdet (BEK nr. 59 af 15/01/2013), som i 2021 blev erstattet af Bekendtgørelse om kompetencepåbud (BEK nr. 354 af 05/03/2021). Seneste kompetencepåbudsbekendtgørelse, BEK nr. 808 af 15/06/2023, er ophævet ved BEK nr. 98/2024. Autorisation af rådgivningsvirksomheder reguleres særskilt (BEK nr. 1867/2023, i kraft 1/2/2024, som ophævede BEK nr. 622 af 08/04/2021).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+     "citat": "Samtidigt ophæves følgende bekendtgørelser: 1) Bekendtgørelse nr. 259 af 20. marts 2007 om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/354",
+     "citat": "Samtidigt ophæves bekendtgørelse nr. 59 af 15. januar 2013 om brug af autoriserede rådgivningsvirksomheder på arbejdsmiljøområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/354",
+     "citat": "Arbejdstilsynet Bekendtgørelse om kompetencepåbud I medfør af § 12, § 13 c, § 21, stk. 2, § 73, § 77 a"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/808",
+     "citat": "Bekendtgørelse nr. 354 af 5. marts 2021 om kompetencepåbud ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/98",
+     "citat": "Følgende bekendtgørelser ophæves: 1) Bekendtgørelse nr. 808 af 15. juni 2023 om kompetencepåbud."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+     "citat": "Bekendtgørelsen træder i kraft den 1. februar 2024. Stk. 2. Bekendtgørelse nr. 622 af 8. april 2021 om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet ophæves."
+    }
+   ]
+  },
+  {
+   "id": "lov-arbejdsmiljoeloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/442",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanterne er allerede verificeret og afvises som 'ikke højere'; de bærer belægget for de kildeudskiftninger, statusfilen beder integratoren udføre. Form rettet: 'Organisatorisk ressortansvar (baseline pr. 2026-10-28)' er skrevet som 'Organisatorisk ressortansvar.' på relationen til sty-arbejdstilsynet."
+}

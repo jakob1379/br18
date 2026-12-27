@@ -1,0 +1,75 @@
+[
+ {
+  "id": "p044",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "begrundelse": "BEK 484/2026 er gældende og ophævede BEK 811/2022 pr. 30/5/2026. Navn, note og tre kanttekster rettet."
+ },
+ {
+  "id": "p073",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5
+  ],
+  "begrundelse": "VEJ 10135 er gældende, 10211 historisk."
+ },
+ {
+  "id": "p083",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-maskiner.hjemmel",
+   "rettelse bek-maskiner.identifikatorer"
+  ],
+  "forslag": [
+   6,
+   7
+  ],
+  "begrundelse": "BEK 494/2026 bekræftet på Retsinformation; hjemmel, forbehold og kanttekst ajourført."
+ },
+ {
+  "id": "p167",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   8
+  ],
+  "begrundelse": "Realkreditlovens § 38, stk. 2, fastsætter 4 uger. Tilføj eli/lta/2025/1541 til kantens kilder."
+ },
+ {
+  "id": "p293",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   9
+  ],
+  "begrundelse": "PDF'en giver 404 på www.ast.dk. Fjern kilden fra tilsyn-kanten i hånden."
+ },
+ {
+  "id": "p363",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-sikkerhedsstyrelsen.dokumenttyper",
+   "rettelse kilde-autorisationsregister.dokumenttyper",
+   "rettelse kilde-autorisationsregister.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Delvist: kun nævnt tekst og autorisationsregistrets sik.dk-kilder. Øvrige sik.dk-kilder viderestiller til erhvervsstyrelsen.dk og er ikke udskiftet enkeltvis."
+ },
+ {
+  "id": "p427",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-domsdatabasen.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Afgørelser fra 2020 og frem samt ældre. RSS stod der allerede."
+ }
+]

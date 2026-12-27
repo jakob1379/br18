@@ -1,0 +1,1059 @@
+{
+ "omraade": "udlaendinge-og-integration",
+ "noder": [
+  {
+   "id": "sty-nationalt-id-center",
+   "navn": "Nationalt ID-center (NIDC)",
+   "type": "styrelse",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 40 i: centeret afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder om fastlæggelse og kontrol af udlændinges identitet (stk. 1), udøver sine funktioner i fuld uafhængighed (stk. 4) og afgiver en årlig beretning, som offentliggøres (stk. 6).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "Nationalt ID-center afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder i forhold til spørgsmål om fastlæggelse og kontrol af identiteten på udlændinge"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "Nationalt ID-center udøver sine funktioner i fuld uafhængighed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "Nationalt ID-center afgiver en årlig beretning om sin virksomhed til udlændinge- og integrationsministeren. Beretningen offentliggøres"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse om ID-dokumenter til den myndighed, der behandler sagen",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "landespecifikt notat",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "dokumentguide",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "alert om misbrug af ID-dokumenter",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+      "citat": "Nationalt ID-centers skriftlige udtalelser er ikke forvaltningsretlige afgørelser, men har alene til formål at bidrage til at oplyse grundlaget for den myndighed, som har ansvaret for at træffe en evt. efterfølgende afgørelse"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides",
+      "citat": "Publikationer, som indeholder konkrete oplysninger om ID-relaterede forhold i ét eller flere lande, kan findes under fanen landespecifikke notater"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides",
+      "citat": "Nationalt ID-center udfærdiger guides om konkrete dokumenter"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides",
+      "citat": "Nationalt ID-center publicerer alerts om blandt andet misbrug af ID-dokumenter"
+     },
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+      "citat": "Nationalt ID-center udgiver årligt en beretning om centerets virksomhed til udlændinge- og integrationsministeren"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://nidc.dk/da/Om-Nationalt-ID-center",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+      "citat": "Nationalt ID-center er et uafhængigt kompetencecenter på ekspertniveau, hvis formål er at styrke sikkerheds- og kontrolindsatsen på udlændingeområdet"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Nationalt ID-centers udtalelse",
+    "NIDC",
+    "udlændingelovens § 40 i"
+   ],
+   "note": "Center i Hjemrejsestyrelsen, ikke en selvstændig styrelse; typen er den nærmeste i registry'et. Udtalelserne er ikke forvaltningsretlige afgørelser, så der er ingen klagevej over dem at registrere."
+  },
+  {
+   "id": "raad-det-nationale-integrationsraad",
+   "navn": "Det Nationale Integrationsråd (DNIR)",
+   "type": "råd",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "ukendt",
+   "tidligere_navne": [
+    {
+     "navn": "Rådet for Etniske Minoriteter",
+     "periode": "1994–31/12/2021",
+     "belaeg": [
+      {
+       "url": "https://siri.dk/dnir/om-raadet/",
+       "citat": "afløst af Indvandrerrådet, der i 1994 skiftede navn til Rådet for Etniske Minoriteter"
+      },
+      {
+       "url": "https://siri.dk/dnir/om-raadet/",
+       "citat": "Den 1. januar 2022 skiftede Rådet for Etniske Minoriteter navn til Det Nationale Integrationsråd"
+      }
+     ]
+    },
+    {
+     "navn": "Indvandrerrådet",
+     "periode": "1985–1994",
+     "belaeg": [
+      {
+       "url": "https://siri.dk/dnir/om-raadet/",
+       "citat": "Kontaktudvalget blev i 1985 afløst af Indvandrerrådet, der i 1994 skiftede navn til Rådet for Etniske Minoriteter"
+      }
+     ]
+    }
+   ],
+   "hjemmel": {
+    "tekst": "Integrationsloven (LBK nr. 453 af 16/04/2026) § 44: ministeren nedsætter rådet, der består af 14 medlemmer (stk. 1); rådet rådgiver ministeren om spørgsmål af betydning for integrationsindsatsen og kan ikke afgive udtalelser om enkeltsager (stk. 4).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+      "citat": "Udlændinge- og integrationsministeren nedsætter Det Nationale Integrationsråd, der består af 14 medlemmer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+      "citat": "Det Nationale Integrationsråd rådgiver udlændinge- og integrationsministeren om spørgsmål af betydning for integrationsindsatsen i Danmark. Rådet kan ikke afgive udtalelser om enkeltsager"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "policypapir med anbefalinger",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://siri.dk/dnir/om-raadet/",
+      "citat": "Rådet udgiver også policy papirer med anbefalinger til konkrete politikområder, og deltager i den offentlige debat"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://siri.dk/dnir",
+    "belaeg": [
+     {
+      "url": "https://siri.dk/dnir",
+      "citat": "Det Nationale Integrationsråd bidrager til integrationsindsatsen i Danmark igennem fokus på de gode historier, en vidensbaseret tilgang"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Det Nationale Integrationsråd",
+    "DNIR",
+    "Rådet for Etniske Minoriteter"
+   ],
+   "note": "Står i loven i dag, men er på vej ud: ministeriet foreslog i oktober 2025 at nedlægge rådet fra 1. juni 2026, og det siddende råds periode løb til samme dag. Ingen vedtaget ophævelse fundet, og intet nyt råd fundet udpeget. Se hullet."
+  },
+  {
+   "id": "bek-nidc-myndigheder",
+   "navn": "Bekendtgørelse om offentlige myndigheder, som Nationalt ID-center skal kunne betjene (BEK nr. 1212 af 13/10/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udlændingeloven § 40 i, stk. 7",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+      "citat": "I medfør af § 40 i, stk. 7, i udlændingeloven, jf. lovbekendtgørelse nr. 1183 af 25. september 2025, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1212",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+      "citat": "Bekendtgørelse om offentlige myndigheder, som Nationalt ID-center skal kunne betjene"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1212",
+    "lovtidende": "BEK nr. 1212 af 13/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+      "citat": "Bekendtgørelse om offentlige myndigheder, som Nationalt ID-center skal kunne betjene 2025 2025-10-13"
+     }
+    ]
+   },
+   "note": "nidc.dk henviser til 'bekendtgørelse nr. 1183 af 25. september 2025'; det nummer og den dato er lovbekendtgørelsen af udlændingeloven. Bekendtgørelsen selv er nr. 1212."
+  },
+  {
+   "id": "lov-forbudsliste-donationer",
+   "navn": "Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer",
+   "type": "lov",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+      "citat": "Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/414",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+      "citat": "Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/414",
+    "lovtidende": "LOV nr. 414 af 13/03/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+      "citat": "Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer 2021 2021-03-13"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "forbudslisten mod modtagelse af donationer",
+    "lov nr. 414 af 13. marts 2021"
+   ]
+  },
+  {
+   "id": "kilde-nidc-aarsberetninger",
+   "navn": "Nationalt ID-centers årsberetninger",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udlændingeloven § 40 i, stk. 6: centeret afgiver en årlig beretning til ministeren, og beretningen offentliggøres.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "Nationalt ID-center afgiver en årlig beretning om sin virksomhed til udlændinge- og integrationsministeren. Beretningen offentliggøres"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+      "citat": "Beretningen beskriver de aktiviteter, Nationalt ID-center har haft i forhold til de forskellige fokusområder, som centeret arbejder med"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+      "citat": "De offentliggjorte årsberetninger er tilgængelige nedenfor"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Listeside på nidc.dk; beretningen for 2025 er åbnet som PDF.",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf",
+      "citat": "Denne udgivelse er frit tilgængelig på http://nidc.dk"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Beretningerne benævnes efter år, fx 'NIDC årsberetning 2025' og 'NIDC årsberetning 2024'.",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+      "citat": "NIDC årsberetning 2025 NIDC årsberetning 2024 NIDC årsberetning 2023"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Årsberetning 2025: '© 2025 Nationalt ID-center' og 'Denne udgivelse er frit tilgængelig på http://nidc.dk'.",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf",
+      "citat": "© 2025 Nationalt ID-center Tlf.: +45 61 98 39 00"
+     },
+     {
+      "url": "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf",
+      "citat": "Denne udgivelse er frit tilgængelig på http://nidc.dk"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "årlig",
+    "versionshistorik": "beretninger for 2018 til 2025",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+      "citat": "Nationalt ID-center udgiver årligt en beretning om centerets virksomhed til udlændinge- og integrationsministeren"
+     },
+     {
+      "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+      "citat": "NIDC årsberetning 2025 NIDC årsberetning 2024 NIDC årsberetning 2023 NIDC årsberetning 2022 NIDC årsberetning 2021 NIDC årsberetning 2020 NIDC årsberetning 2019 NIDC årsberetning 2018"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Sekundært: statistik og beskrivelse af metoder; få PDF-filer."
+   }
+  },
+  {
+   "id": "kilde-nidc-landenotater",
+   "navn": "Nationalt ID-centers landespecifikke notater",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "landespecifikt notat om ID-dokumenter og civilregistrering",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides",
+      "citat": "Publikationer, som indeholder konkrete oplysninger om ID-relaterede forhold i ét eller flere lande, kan findes under fanen landespecifikke notater"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Bemærk at visning af landespecifikke notater kræver login"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "betalingsmur"
+    ],
+    "note": "Titel, dato og resumé står som tekst på siden; ifølge siden kræver visning af selve notaterne login. Det er en adgangsbegrænsning, ikke en betaling.",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Bemærk at visning af landespecifikke notater kræver login"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Det følgende notat beskriver registreringsprocessen af civile begivenheder samt opbygningen af de udstedte civile dokumenter"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "nyeste notater dateret 02-12-2026, 30-11-2026 og 28-09-2026",
+    "belaeg": [
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Afghanistan - Troværdighedsvurdering af afghanske dokumenter 02-12-2026"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Tyrkiet - Kursuscertifikater fra uformelle uddannelser 30-11-2026"
+     },
+     {
+      "url": "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+      "citat": "Pakistan - Uddannelsessystemet, akkrediteringer og verificeringer 28-09-2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 5,
+    "begrundelse": "Kræver login efter sidens egen oplysning; nogle notater er mærket kun til myndighedsbrug."
+   }
+  },
+  {
+   "id": "kilde-cde-landerapporter",
+   "navn": "CDE's udgivelser (landerapporter)",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "landerapport",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "tematisk rapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "Her finder du vores samlede arkiv med rapporter, vejledninger, podcasts og andre udgivelser"
+     },
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "This thematic report examines the procedures for issuing and verifying educational documents"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://cde.dk/udgivelser/",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "Vi udgiver løbende viden fra vores fagområder om landedokumentation og indsats mod ekstremisme"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Søgbart arkiv med en side pr. udgivelse; Rwanda-rapporten er åbnet som PDF.",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/udgivelser/2026/december/rwanda-situation-for-non-rwandan-nationals/",
+      "citat": "This report provides information on the conditions for non-Rwandan citizens in Rwanda"
+     },
+     {
+      "url": "https://cde.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+      "citat": "All rights reserved to the participating authorities. The report may be quoted with clear source reference"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Den fælles rapport om Rwanda (december 2026): 'All rights reserved to the participating authorities. The report may be quoted with clear source reference.'",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf",
+      "citat": "All rights reserved to the participating authorities. The report may be quoted with clear source reference"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "nyeste udgivelser dateret 09.12.2026 og 30.11.2026",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "Vi udgiver løbende viden fra vores fagområder om landedokumentation og indsats mod ekstremisme"
+     },
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "Rwanda - situation for non-Rwandan nationals Publiceret 09.12.2026"
+     },
+     {
+      "url": "https://cde.dk/udgivelser/",
+      "citat": "India – Verification of Educational Documents Publiceret 30.11.2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 3,
+    "begrundelse": "Baggrundsoplysninger, som bruges i behandlingen af udlændingesager; PDF-rapporter, mange på engelsk."
+   },
+   "note": "Rapporterne bruges i sagsbehandlingen i bl.a. Udlændingestyrelsen, Flygtningenævnet og Udlændingenævnet, men indeholder ifølge CDE hverken konklusioner eller anbefalinger til sagsbehandlingen. Indholdet om CDE er flyttet hertil fra us.dk 16. december 2026."
+  },
+  {
+   "id": "kilde-cde-forbudsliste",
+   "navn": "Forbudslisten mod modtagelse af donationer",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov nr. 414 af 13/03/2021 § 2, stk. 1 (ministeren træffer afgørelse om optagelse på en offentlig forbudsliste) og § 4, stk. 2 (listen kan offentliggøres med nærmere angivne oplysninger).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+      "citat": "Udlændinge- og integrationsministeren kan på baggrund af en indstilling fra Udlændingestyrelsen træffe afgørelse om, hvorvidt fysiske og juridiske personer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+      "citat": "Den offentlige forbudsliste kan offentliggøres med oplysninger om fysiske personers navn, nationalitet, opholdsland, fødselsdato, fødested og adresse og juridiske personers navn, logo, adresse og ledelse"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "offentlig liste over fysiske og juridiske personer",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+      "citat": "Forbudslisten mod modtagelse af donationer er en liste over fysiske og juridiske personer"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+      "citat": "Forbudslisten mod modtagelse af donationer er en liste over fysiske og juridiske personer"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Listen står som tabeller på siden.",
+    "belaeg": [
+     {
+      "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+      "citat": "Juridiske personer på listen Navn Adresse Ledelse Logo Dato for optagelse på listen"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "hver post har en dato for optagelse",
+    "belaeg": [
+     {
+      "url": "https://us.dk/nyheder/2026/juni/organisationen-rihs-er-fortsat-optaget-paa-forbudslisten/",
+      "citat": "Listen opdateres løbende og kan ses her"
+     },
+     {
+      "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+      "citat": "Juridiske personer på listen Navn Adresse Ledelse Logo Dato for optagelse på listen"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 1,
+    "begrundelse": "Kort liste med retsvirkning: modtagelse af donationer over beløbsgrænsen fra personer på listen er strafbar."
+   }
+  },
+  {
+   "id": "kilde-us-sanktionsliste-forkyndere",
+   "navn": "Den nationale sanktionsliste over religiøse forkyndere",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udlændingeloven § 29 c: en udlænding, der virker som religiøs forkynder, kan optages på listen (stk. 1), og listen kan offentliggøres med navn, nationalitet, fødselsdato, opholdsland og ansigtsfoto (stk. 4).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "En udlænding kan optages på en liste, hvis udlændingen virker som religiøs forkynder eller på anden måde udbreder en religion eller tro"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+      "citat": "kan offentliggøres med oplysninger om navn, nationalitet, fødselsdato og opholdsland og med ansigtsfoto"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "offentlig liste over udlændinge med indrejseforbud",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Her kan du se den nationale sanktionsliste, der indeholder navne, nationaliteter mv. over udenlandske religiøse forkyndere, som er udelukket fra at indrejse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+    "belaeg": [
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Her kan du se den nationale sanktionsliste, der indeholder navne, nationaliteter mv. over udenlandske religiøse forkyndere, som er udelukket fra at indrejse"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Her kan du se den nationale sanktionsliste, der indeholder navne, nationaliteter mv. over udenlandske religiøse forkyndere, som er udelukket fra at indrejse"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Hver post har et trecifret listenummer, fx 006, 009 og 013.",
+    "belaeg": [
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Listenummer: 006 Indrejseforbud gældende i 2 år fra: 25.04.2025"
+     },
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Listenummer: 009 Indrejseforbud gældende i 2 år fra: 15.08.2025"
+     },
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Listenummer: 013 Indrejseforbud gældende i 2 år fra: 06.03.2026"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "siden er senest opdateret 18-12-2026",
+    "versionshistorik": "hver post viser startdatoen for et indrejseforbud på 2 år",
+    "belaeg": [
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Sidst opdateret 18-12-2026 - Publiceret af: Udlændingestyrelsen"
+     },
+     {
+      "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+      "citat": "Listenummer: 006 Indrejseforbud gældende i 2 år fra: 25.04.2025"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 1,
+    "begrundelse": "Kort liste med retsvirkning (indrejseforbud)."
+   },
+   "note": "Udlændingestyrelsen afgør optagelsen. Efter udlændingelovens § 46 a, stk. 6, nr. 1, kan afgørelser efter § 29 c, stk. 1, ikke påklages; bliver en genoptaget sag afgjort med, at udlændingen fortsat står på listen, kan den afgørelse ifølge nyidanmark.dk påklages til Udlændingenævnet."
+  },
+  {
+   "id": "kilde-maerk-publikationer",
+   "navn": "MÆRKs publikationer og materialer",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "forskningsrapport",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "evaluering",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "undervisningsmateriale",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "værktøj",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://nc-maerk.dk/publikationer-og-materialer/",
+      "citat": "Find forskningsrapporter, evalueringer af indsatser, undervisningsmaterialer, værktøjer og meget mere"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://nc-maerk.dk/publikationer-og-materialer/",
+    "belaeg": [
+     {
+      "url": "https://nc-maerk.dk/publikationer-og-materialer/",
+      "citat": "Find forskningsrapporter, evalueringer af indsatser, undervisningsmaterialer, værktøjer og meget mere"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "En side pr. udgivelse; MÆRK VIDEN om religion er åbnet som PDF.",
+    "belaeg": [
+     {
+      "url": "https://nc-maerk.dk/publikationer-og-materialer/2026/maerk-viden-om-religion/",
+      "citat": "Få overblik over hvad forskningen viser om religionens rolle i æresmotiveret vold"
+     },
+     {
+      "url": "https://nc-maerk.dk/media/4ygdikbe/maerk-viden-religion.pdf",
+      "citat": "Religionens betydning for udøvelse af æresmotiveret vold"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "14 nye publikationer og materialer i 2026",
+    "versionshistorik": "udgivelserne er daterede, fx 16.11.2026",
+    "belaeg": [
+     {
+      "url": "https://nc-maerk.dk/om-os/nyheder/2026/3-aar-med-maerk/",
+      "citat": "Året bød også på 14 nye publikationer og materialer"
+     },
+     {
+      "url": "https://nc-maerk.dk/publikationer-og-materialer/2026/maerk-viden-om-religion/",
+      "citat": "Religionens betydning for udøvelse af æresmotiveret vold 16.11.2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Faglig viden og værktøjer, ikke retskilder."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "sty-nationalt-id-center",
+   "beskrivelse": "Centeret er organisatorisk en del af Hjemrejsestyrelsen, som hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+     "citat": "Nationalt ID-center er organisatorisk en del af Hjemrejsestyrelsen, som hører under Udlændinge- og Integrationsministeriet, men udøver sine funktioner i fuld uafhængighed"
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "sty-nationalt-id-center",
+   "beskrivelse": "Udlændingelovens § 40 i giver centeret opgaven og uafhængigheden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Nationalt ID-center afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder i forhold til spørgsmål om fastlæggelse og kontrol af identiteten på udlændinge"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Nationalt ID-center udøver sine funktioner i fuld uafhængighed"
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "bek-nidc-myndigheder",
+   "beskrivelse": "Udlændingelovens § 40 i, stk. 7.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+     "citat": "I medfør af § 40 i, stk. 7, i udlændingeloven, jf. lovbekendtgørelse nr. 1183 af 25. september 2025, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændinge- og integrationsministeren kan fastsætte nærmere regler om, hvilke offentlige myndigheder der er omfattet af stk. 1"
+    }
+   ]
+  },
+  {
+   "from": "bek-nidc-myndigheder",
+   "type": "hjemmel_for",
+   "to": "sty-nationalt-id-center",
+   "beskrivelse": "§ 1 fastsætter, hvilke offentlige myndigheder centeret afgiver udtalelser og yder rådgivning og bistand til.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+     "citat": "Nationalt ID-center afgiver udtalelser og yder rådgivning og bistand, jf. udlændingelovens § 40 i, stk. 1, 1. pkt., til følgende offentlige myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "bek-nidc-myndigheder",
+   "beskrivelse": "Udlændinge- og integrationsministeren fastsætter, hvilke myndigheder centeret betjener.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+     "citat": "fastsættes af udlændinge- og integrationsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændinge- og integrationsministeren kan fastsætte nærmere regler om, hvilke offentlige myndigheder der er omfattet af stk. 1"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "udsteder",
+   "to": "bek-nidc-myndigheder",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1212",
+     "citat": "Rasmus Stoklund Brit Gotthard Jensen Udlændinge- og Integrationsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-nationalt-id-center",
+   "type": "udsteder",
+   "to": "kilde-nidc-aarsberetninger",
+   "beskrivelse": "Centeret udgiver beretningen og offentliggør den på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Om-Nationalt-ID-center/Årsberetninger",
+     "citat": "Nationalt ID-center udgiver årligt en beretning om centerets virksomhed til udlændinge- og integrationsministeren"
+    }
+   ]
+  },
+  {
+   "from": "sty-nationalt-id-center",
+   "type": "udsteder",
+   "to": "kilde-nidc-landenotater",
+   "beskrivelse": "Centeret indhenter viden inden for ID-området og gør den tilgængelig i sin dokumentdatabase.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides",
+     "citat": "En af Nationalt ID-centers opgaver er at indhente relevant viden inden for ID-området"
+    },
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides",
+     "citat": "bliver gjort tilgængelige i NIDCs dokumentdatabase"
+    }
+   ]
+  },
+  {
+   "from": "sty-udlaendingestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-cde-landerapporter",
+   "beskrivelse": "Center for Dokumentation og Indsats mod Ekstremisme (CDE), et center i Udlændingestyrelsen, udgiver rapporter med oplysninger om forhold i andre lande.",
+   "belaeg": [
+    {
+     "url": "https://cde.dk/landedokumentation/landerapporter/",
+     "citat": "Her finder du CDE's rapporter med baggrundsoplysninger om konkrete forhold i lande og regioner, der er relevante for behandlingen af udlændingesager"
+    }
+   ]
+  },
+  {
+   "from": "sty-udlaendingestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-cde-forbudsliste",
+   "beskrivelse": "Center for Dokumentation og Indsats mod Ekstremisme (CDE), et center i Udlændingestyrelsen, har ansvaret for listen, som ligger på cde.dk; ministeren afgør, hvem der optages.",
+   "belaeg": [
+    {
+     "url": "https://cde.dk/om-cde/organisation/",
+     "citat": "Enheden har ansvaret for den nationale sanktionsliste og forbudslisten"
+    },
+    {
+     "url": "https://cde.dk/nyheder/2026/december/velkommen-til-cdes-nye-hjemmeside/",
+     "citat": "Det gælder også Forbudslisten mod modtagelse af donationer"
+    },
+    {
+     "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/",
+     "citat": "Herefter udarbejder CDE en indstilling til udlændinge- og integrationsministeren, der træffer den endelige afgørelse om optagelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-udlaendingestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-us-sanktionsliste-forkyndere",
+   "beskrivelse": "Udlændingestyrelsen afgør optagelse på listen og offentliggør den på nyidanmark.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+     "citat": "Sidst opdateret 18-12-2026 - Publiceret af: Udlændingestyrelsen"
+    },
+    {
+     "url": "https://cde.dk/indsats-mod-ekstremisme/den-nationale-sanktionsliste-mod-religioese-forkyndere/",
+     "citat": "Det er Udlændingestyrelsen, der træffer afgørelse om optagelse på den nationale sanktionsliste"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-forbudsliste-donationer",
+   "beskrivelse": "Udlændinge- og integrationsministeren afgør, hvem der optages på forbudslisten efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "Udlændinge- og integrationsministeren kan på baggrund af en indstilling fra Udlændingestyrelsen træffe afgørelse"
+    },
+    {
+     "url": "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/",
+     "citat": "Udlændinge- og integrationsministeren kan beslutte at optage en fysisk eller juridisk person på forbudslisten"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbudsliste-donationer",
+   "type": "hjemmel_for",
+   "to": "sty-udlaendingestyrelsen",
+   "beskrivelse": "§ 2, stk. 1: styrelsen indstiller til ministeren; § 5, stk. 1: styrelsen genoptager sagen efter anmodning fra den, der er optaget på listen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "Udlændinge- og integrationsministeren kan på baggrund af en indstilling fra Udlændingestyrelsen træffe afgørelse om, hvorvidt fysiske og juridiske personer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/414",
+     "citat": "Efter anmodning fra en fysisk eller juridisk person, som er optaget på den offentlige forbudsliste, genoptager Udlændingestyrelsen sagen"
+    }
+   ]
+  },
+  {
+   "from": "sty-siri",
+   "type": "udsteder",
+   "to": "kilde-maerk-publikationer",
+   "beskrivelse": "Nationalt Center mod Æresrelaterede Konflikter (MÆRK), et center i SIRI, udgiver publikationer og materialer på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://nc-maerk.dk/om-os/nyheder/2026/3-aar-med-maerk/",
+     "citat": "Året bød også på 14 nye publikationer og materialer"
+    },
+    {
+     "url": "https://nc-maerk.dk/publikationer-og-materialer/",
+     "citat": "Find forskningsrapporter, evalueringer af indsatser, undervisningsmaterialer, værktøjer og meget mere"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "raad-det-nationale-integrationsraad",
+   "beskrivelse": "Udlændinge- og integrationsministeren nedsætter rådet; integrationsloven hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Udlændinge- og integrationsministeren nedsætter Det Nationale Integrationsråd, der består af 14 medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1280",
+     "citat": "Udlændinge- og Integrationsministeriet I integrationsloven, jf. lovbekendtgørelse nr. 453 af 16. april 2026"
+    }
+   ]
+  },
+  {
+   "from": "lov-integrationsloven",
+   "type": "hjemmel_for",
+   "to": "raad-det-nationale-integrationsraad",
+   "beskrivelse": "Integrationslovens § 44: ministeren nedsætter rådet, som rådgiver ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Udlændinge- og integrationsministeren nedsætter Det Nationale Integrationsråd, der består af 14 medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Det Nationale Integrationsråd rådgiver udlændinge- og integrationsministeren om spørgsmål af betydning for integrationsindsatsen i Danmark. Rådet kan ikke afgive udtalelser om enkeltsager"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-hjemrejseloven",
+   "beskrivelse": "Udlændinge- og integrationsministeren har ressortansvaret for hjemrejseloven: Udlændinge- og Integrationsministeriet udstedte den 29. september 2026 en bekendtgørelse i medfør af loven, og lov nr. 767 af 8. september 2026 giver ministeren nye beføjelser efter hjemrejselovens § 8, stk. 6.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/837",
+     "citat": "I medfør af § 8, stk. 6, 2. pkt., i hjemrejseloven, jf. lovbekendtgørelse nr. 1014 af 27. august 2024, som ændret ved lov nr. 767 af 8. september 2026, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/837",
+     "citat": "Morten Bødskov Christina Fløystrup Udlændinge- og Integrationsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/767",
+     "citat": "Udlændinge- og integrationsministeren kan endvidere fastsætte regler om tidsbegrænsede ordninger om tillæg til hjemrejsestøtten"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Det Nationale Integrationsråds videre skæbne",
+   "type": "uklart",
+   "beskrivelse": "Ministeriet foreslog i oktober 2025 at nedlægge rådet fra 1. juni 2026, hvor det siddende råds periode udløb. Integrationslovens § 44 står uændret i LBK nr. 453 af 16/04/2026, og lov nr. 1280 af 15/12/2026 nævner kun lov nr. 1750 af 29/12/2025 som tidligere ændring. Der er hverken fundet en vedtaget ophævelse eller et nyt råd; lovforslagets skæbne kunne ikke læses, fordi folketingstidende.dk svarede 403.",
+   "noder": [
+    "raad-det-nationale-integrationsraad"
+   ],
+   "kilder": [
+    "https://uim.dk/nyhedsarkiv/2025/oktober/regeringen-foreslaar-at-nedlaegge-det-nationale-integrationsraad/",
+    "https://www.retsinformation.dk/eli/lta/2026/453",
+    "https://www.retsinformation.dk/eli/lta/2026/1280",
+    "https://siri.dk/dnir"
+   ]
+  },
+  {
+   "emne": "Retsgrundlaget for CDE og MÆRK",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet en lov eller bekendtgørelse, der opretter eller nævner de to centre. Regeringen annoncerede CDE i august 2022, og MÆRK åbnede som center i SIRI i 2024.",
+   "noder": [
+    "sty-udlaendingestyrelsen",
+    "sty-siri"
+   ],
+   "kilder": [
+    "https://uim.dk/nyhedsarkiv/2022/august/regeringen-opretter-nyt-center-for-dokumentation-og-indsats-mod-ekstremisme/",
+    "https://nc-maerk.dk/om-os/"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug af listerne og publikationerne",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug for forbudslisten, sanktionslisten, NIDC's landenotater eller MÆRKs publikationer på de åbnede sider.",
+   "noder": [
+    "kilde-cde-forbudsliste",
+    "kilde-us-sanktionsliste-forkyndere",
+    "kilde-nidc-landenotater",
+    "kilde-maerk-publikationer"
+   ],
+   "kilder": [
+    "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+    "https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud",
+    "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "https://nc-maerk.dk/publikationer-og-materialer/"
+   ]
+  },
+  {
+   "emne": "Nummersystem for landenotater, landerapporter, forbudsliste og MÆRKs publikationer",
+   "type": "ikke-fundet",
+   "beskrivelse": "De åbnede sider viser titel og dato, men intet dokumentnummer.",
+   "noder": [
+    "kilde-nidc-landenotater",
+    "kilde-cde-landerapporter",
+    "kilde-cde-forbudsliste",
+    "kilde-maerk-publikationer"
+   ],
+   "kilder": [
+    "https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater",
+    "https://cde.dk/udgivelser/",
+    "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+    "https://nc-maerk.dk/publikationer-og-materialer/"
+   ]
+  }
+ ],
+ "noter": "Ministeriets egen liste er https://uim.dk/arbejdsomraader/ (seks instanser: Udlændingestyrelsen, SIRI, Hjemrejsestyrelsen, Nationalt ID-center, Flygtningenævnet, Udlændingenævnet). https://uim.dk/om-os/ nævner kun de tre styrelser. Fem af de seks fandtes i registry'et; Nationalt ID-center er tilføjet. CDE, MÆRK og Det Nationale Integrationsråd står ikke på listen, men på styrelsernes og ministeriets øvrige sider. Ikke tilføjet: Ekspertgruppen for screening af statsborgerskabsansøgere (midlertidig, afslutter ventet medio marts 2027, https://uim.dk/nyhedsarkiv/2026/oktober/ekspertgruppen-for-screening-af-statsborgerskabsansoegere-bliver-forsinket/); Repræsentantskabet for Det Nationale Integrationsråd (integrationslovens § 43, vælger kun medlemmer til rådet); det uafhængige ekspertpanel efter udlændingelovens § 9 a (nedsat af Erhvervsstyrelsen; vurderingen kan efter § 48 h, stk. 2, påklages til et nyt panel, som også nedsættes af Erhvervsstyrelsen). Centrale love på området uden node, fordi ingen ny instans krævede dem: lov om dansk indfødsret (LBK nr. 1656 af 23/12/2022), repatrieringsloven (LBK nr. 1021 af 27/08/2024), danskuddannelsesloven (LBK nr. 448 af 16/04/2026) og igu-loven (LBK nr. 466 af 16/04/2026), alle efter det lokale katalog; status er ikke slået op. NIDC, CDE og MÆRK er centre i styrelser og ikke selvstændige myndigheder; de er typet 'styrelse', fordi registry'et ikke har en type for centre. Placeringen (NIDC i Hjemrejsestyrelsen, CDE i Udlændingestyrelsen, MÆRK i SIRI) står i note og belæg, da ingen kanttype dækker den. sty-udlaendingestyrelsen peger på us.dk for landerapporter; CDE's indhold er pr. 16/12/2026 flyttet til cde.dk (https://us.dk/nyheder/2026/december/cde-har-faaet-sin-egen-hjemmeside/).\n\nIntegration af runde 12 (23/12/2026): kanten min-udlaendinge-og-integration|ressortansvar|sty-cde er taget ud: noden sty-cde er taget ud; sty-udlaendingestyrelsen har sin egen ressortkant; kanten min-udlaendinge-og-integration|ressortansvar|sty-maerk er taget ud: noden sty-maerk er taget ud; sty-siri har sin egen ressortkant; kanten sty-cde|udsteder|kilde-cde-landerapporter peger nu på sty-udlaendingestyrelsen: sty-udlaendingestyrelsen|udsteder|kilde-cde-landerapporter; dommen i .dom.json er flyttet med nøglen og beskrivelsen nævner enheden ved navn; kanten sty-cde|udsteder|kilde-cde-forbudsliste peger nu på sty-udlaendingestyrelsen: sty-udlaendingestyrelsen|udsteder|kilde-cde-forbudsliste; dommen i .dom.json er flyttet med nøglen og beskrivelsen nævner enheden ved navn; noden sty-cde er taget ud: center i Udlændingestyrelsen uden egen lovbestemt kompetence; kanten sty-maerk|udsteder|kilde-maerk-publikationer peger nu på sty-siri: sty-siri|udsteder|kilde-maerk-publikationer; dommen i .dom.json er flyttet med nøglen og beskrivelsen nævner enheden ved navn; noden sty-maerk er taget ud: center i SIRI uden egen lovbestemt kompetence; hullet »Retsgrundlaget for CDE og MÆRK« peger på sty-udlaendingestyrelsen i stedet for sty-cde; hullet »Retsgrundlaget for CDE og MÆRK« peger på sty-siri i stedet for sty-maerk."
+}

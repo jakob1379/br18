@@ -1,0 +1,321 @@
+[
+ {
+  "hvor": "kant bek-at-offshore-opgaver|hjemmel_for|sty-arbejdstilsynet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-offshoresikkerhedsloven|hjemmel_for|bek-at-offshore-opgaver",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-autorisationsloven|hjemmel_for|bek-autorisation",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-autorisation",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-brs-ophaevelse-2021|henviser_til|bek-driftsmaessige-forskrifter",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-beredskabsstyrelsen|udsteder|bek-brs-ophaevelse-2021",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|hjemmel_for|bek-ekn-forretningsorden",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-erhverv|udsteder|bek-ekn-forretningsorden",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-energimaerkning-gebyrer|henviser_til|bek-energimaerkning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-energimaerkning-gebyrer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bek-vandloebsregulativer|hjemmel_for|reg-vandloebsregulativer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-vandloebsloven|hjemmel_for|bek-vandloebsregulativer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bv-bfa-branchevejledninger|henviser_til|bek-bygge-og-anlaeg",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant org-bfa-bygge-og-anlaeg|udsteder|bv-bfa-branchevejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bv-tekniq-vejledninger|henviser_til|lov-autorisationsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bv-tekniq-vejledninger|henviser_til|lov-radioudstyrsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant org-tekniq|udsteder|bv-tekniq-vejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant bv-videncentret-selektiv-nedrivning|henviser_til|bek-selektiv-nedrivning",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-autorisationsregister",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-offshoresikkerhedsloven|hjemmel_for|sty-arbejdstilsynet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-offshoresikkerhedsloven|implementerer_EU|eu-dir-2013-30",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-at-offshore-opgaver.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-at-offshore-opgaver.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-at-offshore-opgaver.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-autorisation.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-autorisation.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-autorisation.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-brs-ophaevelse-2021.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-brs-ophaevelse-2021.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-driftsmaessige-forskrifter.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-driftsmaessige-forskrifter.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-driftsmaessige-forskrifter.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ekn-forretningsorden.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ekn-forretningsorden.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-ekn-forretningsorden.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-energimaerkning-gebyrer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-energimaerkning-gebyrer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-energimaerkning-gebyrer.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-vandloebsregulativer.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-vandloebsregulativer.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-vandloebsregulativer.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-bfa-branchevejledninger.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-bfa-branchevejledninger.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-bfa-branchevejledninger.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-tekniq-vejledninger.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-videncentret-selektiv-nedrivning.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-videncentret-selektiv-nedrivning.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-videncentret-selektiv-nedrivning.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bv-videncentret-selektiv-nedrivning.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-autorisationsregister.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-autorisationsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-autorisationsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-offshoresikkerhedsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-offshoresikkerhedsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-bfa-bygge-og-anlaeg.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-bfa-bygge-og-anlaeg.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-bfa-bygge-og-anlaeg.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-bfa-bygge-og-anlaeg.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-tekniq.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "bek-brs-ophaevelse-2021.hjemmel",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg viser hjemlen for BEK 2340/2021; beredskabsloven ses kun som hjemmel for den ophævede BEK 174/2008.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Hverken typen branchevejledning eller den vejledende karakter står på TEKNIQs fagsider.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-tekniq.tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "dom": "delvist",
+  "grund": "Navnet ses i 2011, men perioden til 2019 og fusionen med Arbejdsgiverne er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-tekniq.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Hverken typen branchevejledning eller den vejledende karakter står på TEKNIQs fagsider.",
+  "undersoegt": "ja"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "note": "p011",
+  "element": "naevn-beboerklagenaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Hjemlen (§§ 96-97, 105-106) bygger på Lovguidens gengivelse af LBK 928/2019 og en dagsorden fra Københavns Kommune fra maj 2026.",
+  "til": "Hjemlen (§§ 96-97, 100-101 og 105-106) er belagt med Retsinformations tekst af LBK 928/2019.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten. Indbringelse må ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne."
+   }
+  ],
+  "begrundelse": "Noten beskriver det gamle belæg, som rettelsen erstatter."
+ },
+ {
+  "note": "p015",
+  "element": "bek-almen-drift|implementerer_EU|eu-dec-2012-21",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "§ 1, stk. 2, henviser til reglerne",
+  "til": "§ 2, stk. 2, henviser til reglerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+    "citat": "Stk. 2. De love og administrative forskrifter, der er nævnt i stk. 1, indeholder bestemmelser om overdragelse af tjenesteydelser af almindelig økonomisk interesse til virksomheder, jf. Kommissionens afgørelse af 20. december 2011"
+   }
+  ],
+  "begrundelse": "Henvisningen til afgørelsen står i § 2, stk. 2."
+ },
+ {
+  "note": "p028",
+  "element": "fond-landsbyggefonden",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressorten efter 3/6/2026 er udledt af overførslen af almene boliger (baseline: sandsynlig).",
+  "til": "Ressorten ligger hos Børne-, Ældre- og Boligministeriet, som fik almene boliger overført fra Social- og Boligministeriet (BEK 514/2026 § 11).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "begrundelse": "Ressorten er afklaret af ressortbekendtgørelsen."
+ }
+]

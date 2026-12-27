@@ -1,0 +1,179 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "fond-landsbyggefonden",
+   "felt": "opdatering",
+   "frekvens": "Nyheder på forsiden senest 18/12-2026 og 08/12-2026. En række almene satser reguleres årligt. Årsberetninger for 2022–2025.",
+   "versionshistorik": "Årsberetningssiden viser 2022–2025 (med 'Se flere'). Regler og satser har en oversigt over historiske regulativer og vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/",
+     "citat": "18-12-2026 LBF Orienterer 1018: Landsbyggefondens rammer videreføres i 2027 Læs mere 08-12-2026 Boliger for alle"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "En række almene satser bliver reguleret årligt."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Årsberetninger 2025 Årsberetning 2025 2024 Årsberetning 2024 2023 Årsberetning 2023 2022 Årsberetning 2022 Se flere"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over historiske regulativer og vejledninger Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "opdatering",
+   "frekvens": "Oversigten viser regulativer dateret 01/12 2023, 01/01 2024, 01/07 2024 og 01/10 2025.",
+   "versionshistorik": "Siden har en oversigt over historiske regulativer (bl.a. om støtte til opretning m.v.). Indbetalingsregulativet, i kraft 1. oktober 2025, ophæver regulativ af 11. september 2013.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over regulativer Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse Regulativ 01/01 2024 Landsbyggefondens garantiordning for afdelingsmidler Regulativ 01/12 2023"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over historiske regulativer og vejledninger Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+    },
+    {
+     "url": "https://lbf.dk/media/xsvhycoy/regulativ-om-indbetaling-til-landsdispositionsfonden-og-nybyggerifonden-samt-afvikling-af-grundkapitallaan.pdf",
+     "citat": "Regulativet træder i kraft 1. oktober 2025. Stk. 2. Samtidig ophæves regulativ af 11. september 2013 om indbetaling til landsdispositionsfonden og nybyggerifonden."
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-feriemidler",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "ld.dk har HTML-sider om fonden. LD Fondes rapporter ligger på rapportsiden; årsrapport 2025 er en PDF, der også dækker Lønmodtagernes Feriemidler.",
+   "belaeg": [
+    {
+     "url": "https://www.ld.dk/lonmodtagernes-feriemidler/om-lonmodtagernes-feriemidler/",
+     "citat": "Lønmodtagernes Feriemidler er en fond, der forvalter lønmodtageres opsparede feriemidler"
+    },
+    {
+     "url": "https://www.ld.dk/om-ld-fonde/rapporter/",
+     "citat": "Her kan du finde LD Fondes offentliggjorte rapporter."
+    },
+    {
+     "url": "https://www.ld.dk/media/i3aj1xri/20762-ld-fonde-a-rsrapport-2025_final-ua.pdf",
+     "citat": "Lønmodtagernes Feriemidler fik et afkast på 8,0 %."
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-feriemidler",
+   "felt": "opdatering",
+   "frekvens": "Nyheder om fonden på ld.dk (seneste set 9. december 2026). Rapportsiden viser årsrapport 2025 og halvårsrapport 2026.",
+   "versionshistorik": "Rapportsiden har LD Fondes årsrapporter for 2021–2025.",
+   "belaeg": [
+    {
+     "url": "https://www.ld.dk/nyheder/",
+     "citat": "Nyhed 9. december 2026 Lønmodtagernes Dyrtidsmidler Lønmodtagernes Feriemidler Positive afkast for året trods urolig november"
+    },
+    {
+     "url": "https://www.ld.dk/om-ld-fonde/rapporter/",
+     "citat": "Årsrapport og halvårsrapport LD Fonde Årsrapport 2025 LD Fonde Halvårsrapport 2026"
+    },
+    {
+     "url": "https://www.ld.dk/om-ld-fonde/rapporter/",
+     "citat": "Rapporter - tidligere år Årsrapporter LD Fonde Årsrapport 2024 LD Fonde Årsrapport 2023 LD Fonde Rapport om samfundsansvar 2023 LD Fonde Årsrapport 2022 LD Fonde Årsrapport 2021"
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder ligger som sider på mndv.dk; departementets regnskabsrapport for 2025 (udgivet som Ministeriet for Grøn Trepart) hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.mndv.dk/nyheder/2026/dec/danmarks-foerste-naturgenopretningsplan-sendes-i-hoering",
+     "citat": "Regeringen sender i dag et udkast til Danmarks første plan for naturgenopretning i offentlig høring."
+    },
+    {
+     "url": "https://www.mndv.dk/ministeriet/oekonomi/aarsrapporter",
+     "citat": "Læs årsrapport for Ministeriet for Grøn Trepart for 2025 (PDF-dokument)"
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsarkivet viser 43 nyheder i 2026, 33 i 2025 og 8 i 2024; fx nyhed dateret 01-12-2026.",
+   "versionshistorik": "Nyhedsarkivet kan vælges for årene 2024–2026.",
+   "belaeg": [
+    {
+     "url": "https://www.mndv.dk/nyheder",
+     "citat": "Vælg år 2026 (43) 2025 (33) 2024 (8)"
+    },
+    {
+     "url": "https://www.mndv.dk/nyheder/2026/dec/danmarks-foerste-naturgenopretningsplan-sendes-i-hoering",
+     "citat": "Danmarks første naturgenopretningsplan sendes i høring 01-12-2026 Nyhed"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "opdatering",
+   "frekvens": "Løbende: regionsrådet indberetter kortlagte arealer til DKjord umiddelbart efter, at adressaten er underrettet om afgørelsen, og justeringer straks (BEK 658/2014).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord. Oplysningerne skal indberettes umiddelbart efter, at adressaten for en af de i stk. 2 nævnte afgørelser er underrettet om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal straks indberette justeringer til DKjord."
+    }
+   ]
+  },
+  {
+   "id": "kilde-miljoeportal",
+   "felt": "opdatering",
+   "frekvens": "Jordforureningsdata: kortlagte arealer indberettes til DKjord umiddelbart efter underretning; kommunale oplysninger om bl.a. påbud og områdeklassificering ajourføres løbende i Danmarks Arealinformation (BEK 658/2014).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord. Oplysningerne skal indberettes umiddelbart efter, at adressaten for en af de i stk. 2 nævnte afgørelser er underrettet om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Kommunalbestyrelsen skal sikre, at følgende oplysninger, som omfatter en ejendom, registreres digitalt, og at registreringen løbende ajourføres i Danmarks Arealinformation"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "opdatering",
+   "frekvens": "Jordforureningsdata: kortlagte arealer indberettes til DKjord umiddelbart efter underretning; kommunale oplysninger ajourføres løbende i Danmarks Arealinformation (BEK 658/2014).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Regionsrådet skal indberette oplysninger om kortlagte arealer som nævnt i stk. 2 til DKjord. Oplysningerne skal indberettes umiddelbart efter, at adressaten for en af de i stk. 2 nævnte afgørelser er underrettet om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Kommunalbestyrelsen skal sikre, at følgende oplysninger, som omfatter en ejendom, registreres digitalt, og at registreringen løbende ajourføres i Danmarks Arealinformation"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "mgtp.dk viderestiller (301) til https://www.mndv.dk/. miljoeportal.dk, support.miljoeportal.dk og domstol.dk viser bot-tjek (403)."
+}

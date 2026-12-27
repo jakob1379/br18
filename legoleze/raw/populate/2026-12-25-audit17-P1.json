@@ -1,0 +1,670 @@
+{
+ "omraade": "audit17-P1",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-domsdatabasen",
+   "type": "henviser_til",
+   "to": "kilde-domsdatabasen",
+   "beskrivelse": "Bekendtgørelsen regulerer databasens drift, dataansvar, udvælgelse af domme, pseudonymisering og API-adgang (ansøgning, anerkendelsesværdigt formål, 5 år)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Bekendtgørelse om Domsdatabasen I medfør af § 9 a, stk. 4, i lov om Domstolsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Stk. 2. Domstolsstyrelsen forestår driften af Domsdatabasen. Prioriteringen af, hvilke domme der skal offentliggøres og i hvilken rækkefølge, foretages af Domstolsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "§ 3. Domstolsstyrelsen er dataansvarlig."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Stk. 2. Domstolsstyrelsen sikrer, at der sker pseudonymisering i overensstemmelse med persondataretlige krav"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Domstolsstyrelsen kan tildele adgang til Domsdatabasen via API (Application Programming Interface)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Stk. 2. Ansøgeren skal kunne godtgøre at have et anerkendelsesværdigt formål med adgangen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Stk. 5. En adgang tildelt efter stk. 1 gælder i 5 år"
+    }
+   ]
+  },
+  {
+   "from": "lov-klagenaevn-for-udbud-loven",
+   "type": "hjemmel_for",
+   "to": "bek-klagenaevnet-for-udbud",
+   "beskrivelse": "Klagenævnsbekendtgørelsen er udstedt i medfør af håndhævelsesloven (nu lov om Klagenævnet for Udbud).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+     "citat": "Bekendtgørelse om Klagenævnet for Udbud I medfør af § 6, stk. 1, nr. 3, og § 11, stk. 3, i lov nr. 492 af 12. maj 2010 om håndhævelse af udbudsreglerne m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+     "citat": "A20250044829 2025-05-08 Bekendtgørelse af lov om Klagenævnet for Udbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Lov nr. 1564 af 15. december 2015, udbudsloven, 6) Lovændringen vedrører lovens titel, en ændring overalt i loven"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-miljoemaal",
+   "beskrivelse": "Miljømålsbekendtgørelsen udstedt i medfør af § 8 i lov om vandplanlægning",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand 1) Bekendtgørelsen indeholder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "I medfør af § 8 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "from": "lov-gasforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Gasforsyningsloven (LBK nr. 1286 af 03/11/2025) giver Forsyningstilsynet opgaver, bl.a. tilsyn med gasleverandørernes leveringspligt, certificering af transmissionsselskaber og behandling af klager over afslag på adgang til systemet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Bekendtgørelse af lov om gasforsyning 1) Loven indeholder bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Stk. 9. Forsyningstilsynet fører tilsyn med, at gasleverandører overholder leveringspligten efter stk. 1-7."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Efter forudgående ansøgning certificerer Forsyningstilsynet transmissionsselskaber, hvis de opfylder kravene om ejermæssig adskillelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Stk. 5. Forsyningstilsynet behandler klager over afslag på anmodninger om adgang til systemet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "lov-lejeloven",
+   "beskrivelse": "Privat udlejning overført 3/6/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://baebm.dk/arbejdsomraader/byggeri-og-boliglovgivning",
+     "citat": "Kontoret for Byggeri- og Boliglovgivning varetager lovgivningen for private lejeboliger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+     "citat": "§ 1. Loven gælder for leje, herunder fremleje, af hus eller rum"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoeoplysningsloven",
+   "type": "henviser_til",
+   "to": "lov-offentlighedsloven",
+   "beskrivelse": "Aktindsigt i miljøoplysninger på offentlighedslovens betingelser, med særlige afvejningsregler",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger 1) Loven indeholder bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "§ 2. Enhver har under de betingelser og med de undtagelser, der følger af lov om offentlighed i forvaltningen og forvaltningsloven, ret til at blive gjort bekendt med miljøoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "skal vedkommende myndighed foretage en konkret afvejning af offentlighedens interesser, der varetages ved udlevering af miljøoplysningerne"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen er planmyndighed (kommune- og lokalplaner, zonetilladelser)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 11. For hver kommune skal der foreligge en kommuneplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 13. Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 35. I landzoner må der ikke uden tilladelse fra kommunalbestyrelsen foretages udstykning, opføres ny bebyggelse eller ske ændring i anvendelsen af bestående bebyggelse og ubebyggede arealer"
+    }
+   ]
+  },
+  {
+   "from": "plan-risikostyringsplaner",
+   "type": "henviser_til",
+   "to": "eu-dir-2007-60",
+   "beskrivelse": "Risikostyringsplanerne udarbejdes efter direktivets art. 7 via oversvømmelsesloven og bekendtgørelserne. Planer er ikke retsakter, og forholdet er derfor i registeret ført som en henvisning til direktivet og ikke som gennemførelse af det.",
+   "belaeg": [
+    {
+     "url": "https://greve.dk/media/1tgnlpl4/risikostyringsplan-for-stormflod-for-greve-kommune-2021-2027_final.pdf",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2007/60/EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelser (EU Oversvømmelsesdirektiv)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2007/60/EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "§ 6. Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med lovens bilag 2 for hvert af de udpegede risikoområder."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-vibrationer",
+   "beskrivelse": "Arbejdstilsynet udstedte ændringsbekendtgørelse nr. 1882 af 19/12/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om beskyttelse mod udsættelse for vibrationer i forbindelse med arbejdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+     "citat": "Sine Frederiksen Sofie Bisbjerg Arbejdstilsynet"
+    }
+   ]
+  },
+  {
+   "from": "sty-bolig-og-planstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-vindmoeller",
+   "beskrivelse": "Vejledningen angiver, at planloven og vindmøllebekendtgørelsen administreres af Bolig- og Planstyrelsen (Indenrigs- og Boligministeriet)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "Vejledning om planlægning for og tilladelse til opstilling af vindmøller"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "Vejledningen er udgivet af Bolig- og Planstyrelsen med bidrag fra relevante myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "ligger inden for Indenrigs- og Boligministerens ressort og administreres af Bolig- og Planstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-geodatastyrelsen",
+   "type": "tilsyn",
+   "to": "org-praktiserende-landinspektoerer",
+   "beskrivelse": "Udstykningslovens § 13, stk. 2 (LBK nr. 53 af 17/01/2024): Geodatastyrelsen kan afkræve en praktiserende landinspektør nærmere oplysninger om udførelsen af et matrikulært arbejde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/53",
+     "citat": "§ 13. Matrikulært arbejde må kun udføres af en landinspektør med beskikkelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/53",
+     "citat": "Stk. 2. Geodatastyrelsen kan afkræve en praktiserende landinspektør nærmere oplysninger om udførelsen af et matrikulært arbejde."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-bsf-eftersyn",
+   "felt": "hjemmel",
+   "tekst": "Almenboligloven § 160",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2137",
+     "citat": "Bekendtgørelse om eftersyn af byggerier og renoveringer under Byggeskadefonden I medfør af § 160 i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1203 af 3. august 2020"
+    }
+   ]
+  },
+  {
+   "id": "bek-co2-kvoter-henlaeggelse-erst",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1525/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "Bekendtgørelse om henlæggelse af visse beføjelser i lov om CO 2 -kvoter til Erhvervsstyrelsen I medfør af § 20, stk. 3 og § 22, stk. 1, nr. 3, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1525",
+     "citat": "§ 4. Bekendtgørelsen træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-forretningsorden-ankenaevnet-for-patienterstatningen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen I medfør af § 58 a, stk. 8 og 11"
+    }
+   ]
+  },
+  {
+   "id": "bek-forretningsorden-laegemiddelnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1214",
+     "citat": "Bekendtgørelse om forretningsorden for Lægemiddelnævnet I medfør af § 99 i lov om lægemidler, jf. lovbekendtgørelse nr. 506 af 20. april 2013, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-forretningsorden-tvangsbehandlingsnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/979",
+     "citat": "Bekendtgørelse om forretningsorden for Tvangsbehandlingsnævnet I medfør af § 16 a, stk. 3, i lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    }
+   ]
+  },
+  {
+   "id": "bek-klagenaevn-sagsbehandlingslofter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1555/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1555",
+     "citat": "Bekendtgørelse om mål for sagsbehandlingstider i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet I medfør af § 22, stk. 2, i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1555",
+     "citat": "skal behandles inden for en maksimal sagsbehandlingstid på 6 måneder fra nævnets modtagelse af klagen"
+    }
+   ]
+  },
+  {
+   "id": "bek-pkn-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Bekendtgørelse om forretningsorden for Planklagenævnet I medfør af § 9 i lov nr. 1658 af 20. december 2016 om Planklagenævnet, som ændret ved lov nr. 1790 af 28. december 2023, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-plandata",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/508/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Bekendtgørelse om det digitale planregister Plandata.dk I medfør af § 31 a, § 52, stk. 3, og § 54 b, stk. 4–8, i lov om planlægning"
+    }
+   ]
+  },
+  {
+   "id": "bek-projektbekendtgoerelsen",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1091/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg 1) Bekendtgørelsen indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "bek-raad-el-og-gasteknisk-sikkerhed",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+     "citat": "Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed I medfør af § 25 i elsikkerhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "bek-spillemyndigheden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/1121",
+     "citat": "Bekendtgørelse om spillemyndigheden I medfør af § 4 i lov nr. 848 af 1. juli 2010 om spil og § 4 i lov nr. 223 af 22. marts 2011 for Grønland om visse spil fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "dom-byretterne",
+   "felt": "identifikatorer",
+   "andet": "Sagsnr. i borgerlige sager har formatet 'BS-<løbenr.>/<år>-<retskode>', fx BS-10448/2025-KBH (Københavns Byret) og BS-59102/2023-ALB (Retten i Aalborg).",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16086",
+     "citat": "Retten i Aalborg Dato: 25-02-26 Status: Anket til VLR Afgørelse: SKM2026.423.BR Sags-nr: BS-59102/2023-ALB"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16086",
+     "citat": "Københavns Byret Dato: 13-05-26 Status: Sagen er hævet Sags-nr: BS-10448/2025-KBH"
+    }
+   ]
+  },
+  {
+   "id": "kilde-energidataservice",
+   "felt": "hjemmel",
+   "tekst": "Drives af Energinet som portal for åbne energidata",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is developed and run by Energinet ."
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is a free and open data portal. Here, anyone can get data about the Danish energy system"
+    }
+   ]
+  },
+  {
+   "id": "lov-bbr-loven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/797",
+     "citat": "Bekendtgørelse af lov om bygnings- og boligregistrering Herved bekendtgøres lov om bygnings- og boligregistrering, jf. lovbekendtgørelse nr. 1080 af 5. september 2013"
+    }
+   ]
+  },
+  {
+   "id": "lov-betalingsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1243",
+     "citat": "Bekendtgørelse af lov om betalingsregler for spildevandsforsyningsselskaber m.v. 1) Loven indeholder bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1243",
+     "citat": "Herved bekendtgøres lov om betalingsregler for spildevandsforsyningsselskaber m.v., jf. lovbekendtgørelse nr. 187 af 19. februar 2025"
+    }
+   ]
+  },
+  {
+   "id": "lov-kemikalieloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1200",
+     "citat": "Bekendtgørelse af lov om kemikalier 1) Loven indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "lov-produktloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/22/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Bekendtgørelse af lov om produkter og markedsovervågning 1) Loven indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "lov-radioudstyrsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Bekendtgørelse af lov om radioudstyr og elektromagnetiske forhold 1) Loven indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "lov-varmeforsyningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/465/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Bekendtgørelse af lov om varmeforsyning 1) Loven indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-transport",
+   "felt": "tidligere_navne",
+   "navn": "Transport-, Bygnings- og Boligministeriet",
+   "periode": "–2019-06-27",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "ved kongelig resolution af 27. juni 2019 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "§ 5. Betegnelsen for Tranport-, Bygnings- og Boligministeriet ændres til Transport- og Boligministeriet."
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Den 21. januar 2021 blev det som anført indledningsvis ved kongelig resolution vedtaget, at bolig- og byggeområdet skulle udskilles fra Transport- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "§ 9. Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-skat-og-vaekst",
+   "felt": "hjemmel",
+   "tekst": "Kongelig resolution; forretningsfordeling jf. BEK nr. 514 af 08/06/2026 om forretningernes fordeling mellem ministrene",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "Efter statsministerens indstilling er der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/256544",
+     "citat": "§ 15. Betegnelsen for Skatteministeriet ændres til Skatte- og Vækstministeriet."
+    }
+   ]
+  },
+  {
+   "id": "min-social",
+   "felt": "licens",
+   "tekst": "Ikke relevant for myndigheden som sådan. Ministeriets love, bekendtgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bekendtgørelse af lov om ophavsret 1) Loven indeholder bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "plan-spildevandsplan",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelseslovens § 32 (LBK nr. 842/2026): kommunalbestyrelsen udarbejder en spildevandsplan. Vedtagelsen kan ikke påklages til anden administrativ myndighed (§ 32, stk. 4). Indholdet reguleres af spildevandsbekendtgørelsen (BEK nr. 1446/2025), kap. 3 'Spildevandsplanen'. Regler om terrænnært grundvand i spildevandsplanen har været i kraft siden 1/7/2025. Screening og miljøvurdering af spildevandsplaner kan påklages til Miljø- og Fødevareklagenævnet (MRF 2024.144). Miljøstyrelsen forventer at dele spildevandsbekendtgørelsen op i fire bekendtgørelser med ikrafttræden 31/7/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "§ 32. Kommunalbestyrelsen udarbejder en plan for bortskaffelse af spildevand i kommunen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Stk. 4. Kommunalbestyrelsens vedtagelse af en spildevandsplan kan ikke påklages til anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Kapitel 3 Spildevandsplanen Spildevandsplanens indhold § 4. Kommunalbestyrelsens spildevandsplan skal indeholde følgende oplysninger og fornødne kortbilag"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/12/978-87-7564-074-4.pdf",
+     "citat": "Reglerne om terrænnært grundvand er trådt i kraft den 1. juli 2025 og regulerer spildevandsplanernes indhold i forhold til terrænnært grundvand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 3. Er planen eller programmet eller ændringer deri ikke udarbejdet i henhold til lov, eller giver den pågældende lov ikke mulighed for klage, kan afgørelsen efter § 10 om, at myndigheden ikke skal gennemføre en miljøvurdering af planer og programmer eller ændringer deri, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Stk. 4. Er planen eller programmet eller ændringer deri ikke udarbejdet i henhold til lov, eller giver den pågældende lov ikke mulighed for klage, kan myndighedens afgørelse, som træffes ved gennemførelsen af en miljøvurdering efter § 8, stk. 1, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.144.pdf",
+     "citat": "kan klager over screening og miljøvurdering af spildevandsplan påklages til nævnet, jf. miljøvurderingslovens § 48, stk. 3."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "med forventet ikrafttræden den 31. juli 2027. Revisionen af spildevandsbekendtgørelsen skal forventeligt munde ud i en opsplitning af den nuværende spildevandsbekendtgørelse til fire separate bekendtgørelser"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-bygherrens-pligter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/10212/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "AT-vejledning om bygherrens pligter Gældende fra den 15. december 2025 Om vejledningen Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygherrens pligter."
+    }
+   ]
+  },
+  {
+   "id": "vejl-mst-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/adwitffx/vejledning_om_regulering_af_visse_midlertidige_aktiviteter_2017.pdf",
+     "citat": "Vejledning om regulering af visse midlertidige aktiviteter"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/12/978-87-7564-074-4.pdf",
+     "citat": "Denne vejledning er alene retningsgivende, for fortolkning af lovgivningen, idet lov og bekendtgørelse har forrang ved tvivl om gældende ret. Vejledningen er derfor ikke bindende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Vejledningen er ikke bindende, men er et bidrag til fortolkningen af habitatbekendtgørelsen og de EU-regler"
+    }
+   ]
+  },
+  {
+   "id": "vejl-naturbeskyttelse-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "Ingen fast frekvens angivet. Vejledningerne er dateret 19/12/2019 (§ 3) og 03/03/2023 (bygge- og beskyttelseslinjer).",
+   "versionshistorik": "§ 3: VEJ nr. 10226 af 19/12/2019 (Miljøstyrelsens vejledning nr. 40) afløser kapitel 3 i vejledningen om naturbeskyttelsesloven fra 1993 og vejledningen om § 3-beskyttede naturtyper fra juni 2009. Bygge- og beskyttelseslinjer §§ 16-19: Miljøstyrelsens vejledning nr. 62 fra december 2022 og VEJ nr. 9159 af 03/03/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/212358",
+     "citat": "VEJ nr 10226 af 19/12/2019 (Gældende)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/212358",
+     "citat": "Denne vejledning afløser kapitel 3 i Vejledning om naturbeskyttelsesloven udgivet af Miljøministeriet, Skov- og Naturstyrelsen i 1993"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/212358",
+     "citat": "udgivet af Miljøministeriet, By- og Landskabsstyrelsen i juni 2009."
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2019/12/978-87-7038-139-0.pdf",
+     "citat": "Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper Vejledning nr. 40"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/234664",
+     "citat": "VEJ nr 9159 af 03/03/2023 (Gældende)"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2022/12/978-87-7038-462-9.pdf",
+     "citat": "Vejledning nr. 62 December 2022 Udgiver: Miljøstyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Bekendtgørelse nr. 1170 af 2024 om Rådet for El- og Gasteknisk Sikkerhed gælder til den 1. januar 2027, hvor bekendtgørelse nr. 962 af 2026 ophæver den. Titlen på bekendtgørelse nr. 1555 af 2025 er 'mål for sagsbehandlingstider', ikke 'sagsbehandlingslofter'."
+}

@@ -1,0 +1,148 @@
+[
+ {
+  "id": "a18-0028",
+  "hvor": "bek-husdyrgodkendelse.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0079",
+  "hvor": "eu-dir-2023-1791.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kun artikel 13-20 og visse bilag anvendes fra 12/10/2025 (artikel 39), ikke hovedparten. ELI-adressens ?locale=fr er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1004",
+  "hvor": "naevn-bygningssagkyndige.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans.",
+  "grunde": [
+   "Intet at bedømme: værdien hviler på en regel, og der er intet belæg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1149",
+  "hvor": "org-sund-og-baelt-holding.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. CVR og EAN står på selskabets kontaktside.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0421",
+  "hvor": "raad-arbejdsmarkedsraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side har ingen ophavsretstekst, og søgningen gav ingen vilkårsside.",
+  "mangler": "værdien: egne vilkår for genbrug af indhold på bm.dk",
+  "grunde": [
+   "Intet belæg for licensvilkårene; ingen vilkårsside er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0471",
+  "hvor": "sty-arbejdstilsynet.tidligere_navne[Direktoratet for Arbejdstilsynet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Rigsarkivet viser navnet brugt om registerets skaber, men intet navneskift. Artiklen på at.dk kunne ikke hentes.",
+  "mangler": "Et udsagn om, at Direktoratet for Arbejdstilsynet er et tidligere navn for Arbejdstilsynet (navneskift eller sammenlægning), og perioden for navnet.",
+  "belaeg": [
+   {
+    "url": "https://digidata.rigsarkivet.dk/s%C3%B8g?admdata=true&forskerdata=true&skaber=Arbejdstilsynet",
+    "citat": "Aflevering 10118 Arbejdstilsynets Retsliste (1994-2003) Skabt af: Direktoratet for Arbejdstilsynet."
+   },
+   {
+    "url": "https://digidata.rigsarkivet.dk/s%C3%B8g?admdata=true&forskerdata=true&skaber=Arbejdstilsynet",
+    "citat": "Aflevering 12759 Arbejdstilsynets Retsliste (2003-2006) Skabt af: Arbejdstilsynet."
+   }
+  ],
+  "grunde": [
+   "Rigsarkivet viser navnet som registerskaber, men intet siger, at det er Arbejdstilsynets tidligere navn (navneskift eller sammenlægning)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0472",
+  "hvor": "sty-arbejdstilsynet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: ikke-relevant.",
+  "grunde": [
+   "Intet at bedømme: værdien hviler på en regel, og der er intet belæg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0501",
+  "hvor": "sty-energistyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF-belægget er ansøgningsskemaet på ens.dk/media/7831/download, som er en PDF-fil.",
+  "grunde": [
+   "Værdien PDF vises ikke: hverken citat eller kontekst angiver filformatet på ansøgningsskemaet eller andet materiale."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0658",
+  "hvor": "sty-skatteankestyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans.",
+  "grunde": [
+   "Intet at bedømme: værdien hviler på en regel, og der er intet belæg."
+  ],
+  "handling": "uaendret"
+ }
+]

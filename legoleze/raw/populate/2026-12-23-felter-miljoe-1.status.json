@@ -1,0 +1,79 @@
+[
+ {
+  "node": "bv-videncentret-selektiv-nedrivning",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien var rigtig; nu citeret fra PDF'en og forkortet."
+ },
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til ét citeret eksempel; ældre formater og BEK-henvisning udeladt, da de ikke hører til citatet."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "ECHA's sider svarer 403, EUR-Lex gav ingen tekst, boa.echa.europa.eu er tom uden JavaScript. Ingen kontrollerbar kilde til nummerformat."
+ },
+ {
+  "node": "lov-miljoevurderingsloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument (LBK 4/2023), ELI-adressen uden /pdf, citeret fra siden."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Nævnets side hos sekretariatet Miljømærkning Danmark; før 'ikke fundet'."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken https://www.miljomaerkning.dk/miljomaerkenaevnet, årsberetningen 2025 eller BEK 1277/2021 viser et nummersystem."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; udfyldt efter BEK 1277/2021 § 10."
+ },
+ {
+  "node": "plan-jordforurening-indsatsplaner",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet viser et nummersystem; planerne betegnes ved region og år. Nodens rn.dk-PDF giver nu 404."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'; selskabets om os-side."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: https://danskretursystem.dk/om-os/ viser intet nummersystem for dokumenter, kun selskabets CVR-nr."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; afgørelser efter pantbekendtgørelsen (BEK 853/2026). Bindende virkning ikke citeret."
+ }
+]

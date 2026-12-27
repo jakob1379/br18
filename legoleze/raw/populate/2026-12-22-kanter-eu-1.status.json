@@ -1,0 +1,100 @@
+[
+ {
+  "kant": "bek-br18|henviser_til|eu-reg-2011-305",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "som endnu ikke er blevet omfattet af en harmoniseret standard under byggevareforordningen eller en europæisk teknisk vurdering"
+   },
+   {
+    "url": "https://www.sbst.dk/byggeri/byggevarer/byggevareforordningen",
+    "citat": "Byggevareforordningen (EU no. 305/2011) - som sætter rammen for markedsføring af byggevarer på det indre marked"
+   }
+  ],
+  "begrundelse": "BR18 § 459 nævner byggevareforordningen; Social- og Boligstyrelsen identificerer den som 305/2011."
+ },
+ {
+  "kant": "bek-byggevarer-cpr2024|henviser_til|eu-dir-2015-1535",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Endelig BEK 1831/2025 og ændringen BEK 11/2026 nævner ikke 2015/1535 eller notifikation i teksten. TRIS-siden om udkastet viser ikke henvisningen. Kræver Lovtidende-fodnoten."
+ },
+ {
+  "kant": "eu-dir-2024-1788|henviser_til|eu-dir-2023-1791",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1459",
+    "citat": "direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint, om ændring af direktiv (EU) 2023/1791 og om ophævelse af direktiv 2009/73/EF"
+   }
+  ],
+  "begrundelse": "Direktivets fulde titel, gengivet i fodnoten til BEK 1459/2025, viser ændringen."
+ },
+ {
+  "kant": "kilde-eurlex-nim|henviser_til|kilde-retsinformation",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "EUR-Lex' NIM-poster kunne ikke hentes (tom side). N-Lex linker til retsinformation.dk, men viser intet om NIM-poster. Kræver en hentet dansk NIM-post."
+ },
+ {
+  "kant": "lov-autorisationsloven|implementerer_EU|eu-dir-2005-36",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+    "citat": "emner, som er nødvendige for at opfylde Danmarks EU-retlige forpligtelser på de områder, der er omfattet af autorisationskrav i medfør af denne lov og regler fastsat i medfør af denne lov i henhold til Europa-Parlamentets og Rådets direktiv 2005/36/EF"
+   }
+  ],
+  "begrundelse": "Loven nævner selv direktivet i § 12 som grundlag for regler, der opfylder EU-forpligtelser."
+ },
+ {
+  "kant": "lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+   }
+  ],
+  "begrundelse": "Gældende LBK 257/2026 har fortsat strafbemyndigelse til GAR."
+ },
+ {
+  "kant": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-271",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/271/EØF af 21. maj 1991 om rensning af byspildevand"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "I medfør af § 7, stk. 1, nr. 1-3, 5 og 8-9, § 7 a, stk. 1, § 16, § 18, stk. 1, § 19, stk. 4 og 5, § 27, stk. 3, § 29, § 32, stk. 5, § 67, § 73, stk. 1 og 3, § 79 b, stk. 1, nr. 3, 4, 6 og 13, § 79 c, stk. 2, § 80, stk. 1 og 2, § 83, stk. 3, § 88, stk. 1, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse"
+   }
+  ],
+  "begrundelse": "Fodnoten viser gennemførelsen, indledningen viser hjemlen i loven. Lovens egen fodnote nævner ikke direktivet."
+ },
+ {
+  "kant": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2002-49",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2002/49/EF af 25. juni 2002 om vurdering og styring af ekstern støj"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2092",
+    "citat": "I medfør af § 14 a i lov om miljøbeskyttelse"
+   }
+  ],
+  "begrundelse": "BEK 2092/2021 er gældende, udstedt efter § 14 a, og gennemfører direktivet."
+ }
+]

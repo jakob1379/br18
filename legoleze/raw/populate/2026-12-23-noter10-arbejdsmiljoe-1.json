@@ -1,0 +1,64 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "rettelser": [
+  {
+   "id": "kilde-sik-dk",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Find det indhold, der tidligere lå hos Sikkerhedsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "bek-tekniske-hjaelpemidler-indretning",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/595",
+   "lovtidende": "BEK nr. 595 af 29/06/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/595",
+     "citat": "2026-06-29 2026-06-29 2026-09-23 Valid 595 Lovtidende A 2026-09-22"
+    }
+   ]
+  },
+  {
+   "id": "bek-skiftende-arbejdssteder",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 618 af 29/06/2026 er udstedt i medfør af § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24/04/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+     "citat": "I henhold til § 17, stk. 3, § 39, stk. 1, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes"
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "bek-faste-arbejdssteder",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "§ 60: bygningsreglementet gældende på indretningstidspunktet udgør mindstekravene til arbejdsstedets bygningsmæssige udformning og indretning; efter væsentlig ombygning gælder reglementet på ombygningstidspunktet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "Bygningsreglementet gældende på det tidspunkt, hvor et arbejdssted er indrettet, udgør de mindstekrav, der efter bekendtgørelsen stilles til arbejdsstedets bygningsmæssige udformning og indretning. Efter væsentlig ombygning udgør bygningsreglementet på ombygningstidspunktet mindstekravene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelse om bygningsreglement 2018 (BR18)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Lovguiden: søgeresultat viser, at datapolitikken (lovguiden.dk/information/datapolitik) forbyder automatiseret/systematisk brug uden skriftlig aftale; siden gav HTTP 429 og er ikke citeret. Registret har tusindvis af lovguiden.dk-henvisninger, og populate.py review henter dem; egen brug bør afklares."
+}

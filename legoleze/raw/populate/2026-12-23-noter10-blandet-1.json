@@ -1,0 +1,108 @@
+{
+ "omraade": "blandet",
+ "noder": [],
+ "rettelser": [
+  {
+   "id": "naevn-adoptionssamraadet",
+   "felt": "identifikatorer",
+   "andet": "Forretningsorden for et adoptionssamråd: BEK nr. 296 af 20/03/2019.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/296",
+     "citat": "Bekendtgørelse om forretningsordenen for et adoptionssamråd 2019 2019-03-20 2019-03-28 2026-08-04 Valid 296"
+    }
+   ]
+  },
+  {
+   "id": "bek-personlige-vaernemidler-indretning",
+   "felt": "hjemmel",
+   "tekst": "Lov om produkter og markedsovervågning (LBK nr. 22 af 08/01/2026) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4; indledningen er affattet ved BEK nr. 488 af 28/05/2026, i kraft 30/5/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "I bekendtgørelsen nr. 210 af 14. marts 2018 om indretning m.v. af personlige værnemidler foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "2026 2026-05-28 2026-05-28 2026-05-29 Valid 488 Lovtidende A 2026-05-28"
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-personlige-vaernemidler-indretning",
+   "beskrivelse": "BEK nr. 210 af 14/03/2018 har efter ændringen i BEK nr. 488 af 28/05/2026 (i kraft 30/5/2026) hjemmel i lov om produkter og markedsovervågning (LBK nr. 22 af 08/01/2026) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "I bekendtgørelsen nr. 210 af 14. marts 2018 om indretning m.v. af personlige værnemidler foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/488",
+     "citat": "2026 2026-05-28 2026-05-28 2026-05-29 Valid 488 Lovtidende A 2026-05-28"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-havstrategiloven",
+   "beskrivelse": "Havstrategiloven hører under Miljøministeriet: ministeriet udsendte 19/11/2026 tilstandsvurderingen som første del af Havstrategi III.",
+   "belaeg": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15298120/alvorlig-vurdering-havmiljoet-er-ude-hvor-det-ikke-kan-bunde?lang=da",
+     "citat": "19.11.2026 07:00:00 CET | Miljøministeriet | Pressemeddelelse"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15298120/alvorlig-vurdering-havmiljoet-er-ude-hvor-det-ikke-kan-bunde?lang=da",
+     "citat": "Det viser Miljøministeriets seneste vurdering af miljøtilstanden i de danske havområder."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15298120/alvorlig-vurdering-havmiljoet-er-ude-hvor-det-ikke-kan-bunde?lang=da",
+     "citat": "Tilstandsvurderingen udgør første del af Danmarks Havstrategi III. Alle EU-lande skal ifølge havstrategidirektivet hvert 6. år udarbejde en tilstandsvurdering"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/123",
+     "citat": "Stk. 2. Miljøministeren udarbejder havstrategier for at"
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-for-soefartsforhold",
+   "type": "klageinstans",
+   "to": "sty-den-maritime-havarikommission",
+   "beskrivelse": "Lov nr. 457 af 18/05/2011 § 11, stk. 2: rederiet kan påklage havarikommissionens afgørelser efter § 9 til Ankenævnet for Søfartsforhold. Efter § 5, stk. 6, kan kommissionens beslutninger om videregivelse af oplysninger påklages til nævnets formand.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/457",
+     "citat": "Stk. 2. Havarikommissionens afgørelser efter § 9 kan dog af vedkommende rederi påklages til Ankenævnet for Søfartsforhold."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/457",
+     "citat": "Havarikommissionens beslutninger herom kan påklages til formanden for Ankenævnet for Søfartsforhold."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "n361: BEK 604/2016 gælder til 1/1/2027; kataloget er korrekt."
+}

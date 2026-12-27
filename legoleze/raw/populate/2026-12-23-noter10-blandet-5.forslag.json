@@ -1,0 +1,78 @@
+[
+ {
+  "note": "n304",
+  "element": "bek-habitat|henviser_til|lov-planloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Regulerer kommune- og lokalplaner samt landzonetilladelser efter planloven i og ved Natura 2000-områder – faglig slutning",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+    "citat": "Reglerne, som implementer habitatdirektivet på planområdet, er fastlagt i bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "Følgende sager efter lov om planlægning er omfattet af § 4: 1) Dispensation fra bestemmelser i en lokalplan m.v., jf. § 5 u og § 19 i lov om planlægning. 2) Tilladelse til udstykning, opførelse af ny bebyggelse, eller ændring i anvendelsen af bestående bebyggelse og ubebyggede arealer efter § 35 i lov om planlægning."
+   }
+  ],
+  "begrundelse": "Planområdet, herunder lokalplandispensationer og landzonetilladelser, reguleres af BEK 1383/2016; BEK 1098/2023 og 1058/2025 nævner ikke planloven."
+ },
+ {
+  "note": "n518",
+  "element": "raad-kirkegaardsbestyrelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kirkegårdsbestyrelser er fælles organer for flere menighedsråd.",
+  "til": "Menighedsrådet sørger for vedligeholdelsen af folkekirkens kirkegårde, og i nogle af de største byer bestyres kirkegårdene af kommunalbestyrelsen. Flere menighedsråd, der samarbejder, kan nedsætte et fælles udvalg om kirkegårdsdrift (menighedsrådslovens § 20 a); kirkegårdsbestyrelsen i FOB 2025-1 var et sådant samarbejde.",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-ejendomme/kirkegaarde",
+    "citat": "Menighedsrådet sørger for, at kirkegården vedligeholdes, og at der er tilstrækkelig begravelsesplads for sognets beboere."
+   },
+   {
+    "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-ejendomme/kirkegaarde",
+    "citat": "I nogle af de største byer bestyres kirkegårdene af kommunalbestyrelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "citat": "To eller flere menighedsråd kan nedsætte et fælles ansættelsesudvalg eller et fælles udvalg om kirkegårdsdrift, når de samarbejder i henhold til §§ 42 a eller 43. Fællesudvalgene handler på menighedsrådenes vegne."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+    "citat": "Ministeriet har desuden oplyst, at X Kirkegårdsbestyrelse er et samarbejde mellem menighedsråd efter kapitel 8 i menighedsrådsloven."
+   }
+  ],
+  "begrundelse": "Kirkegårdsbestyrelse er ikke kun et fælles organ; fælles organer har hjemmel i § 20 a."
+ },
+ {
+  "note": "n099",
+  "element": "lov-co2-kvoteloven|implementerer_EU|eu-dir-2023-959",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "og returneringspligt fra 2027.",
+  "til": "og returneringspligt. ETS2 blev i 2026 udskudt ét år; første returnering skal ske senest 31/5/2029 og dækker udledningerne i 2028.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner",
+    "citat": "ETS2 er i 2026 blevet udskudt ét år og bliver fuldt operationelt i 2028. Brændstofoperatørernes første returnering af kvoter skal derfor ske senest 31. maj 2029 og skal dække de verificerede udledninger i 2028."
+   }
+  ],
+  "begrundelse": "Energistyrelsen: første returnering 2029 for udledninger i 2028. BEK 1453/2025's 2028-dato gælder kun § 26, stk. 2-4."
+ },
+ {
+  "note": "n099",
+  "element": "Dansk gennemførelse af ETS2 (direktiv 2023/959)",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: udskydelsen af ETS2 fra 2027 til 2028 er kun set i sekundære kilder (FDM, BDO); kanten nævner returneringspligt fra 2027, mens BEK 1453/2025 § 40, stk. 2, sætter § 26, stk. 2-4 i kraft 1/1/2028. Søgt 2026-12-22 på Retsinformation, Erhvervsstyrelsen og web; ingen dansk officiel side om udskydelsen og ingen EU-retsakt om den som node.",
+  "til": "Energistyrelsen oplyser, at ETS2 i 2026 blev udskudt ét år, med første returnering senest 31/5/2029 for udledningerne i 2028. Åbent: EU-retsakten om udskydelsen er ikke en node.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/globalt-samarbejde/regler-co2-kvoteordningen-og-sanktioner",
+    "citat": "ETS2 er i 2026 blevet udskudt ét år og bliver fuldt operationelt i 2028. Brændstofoperatørernes første returnering af kvoter skal derfor ske senest 31. maj 2029 og skal dække de verificerede udledninger i 2028."
+   }
+  ],
+  "begrundelse": "Der findes nu en dansk officiel side om udskydelsen."
+ }
+]

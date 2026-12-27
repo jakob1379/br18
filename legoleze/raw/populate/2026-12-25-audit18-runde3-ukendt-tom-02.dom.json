@@ -1,0 +1,151 @@
+[
+ {
+  "hvor": "rettelse org-dns-topdomaeneudbydere.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-teleudbydere.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-civilforsvarsstyrelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-planstyrelsen.identifikatorer",
+  "dom": "delvist",
+  "grund": "Intet uddrag viser, at serien kommuneplanorientering (1979, 1981) er Planstyrelsens; konteksten for 14006 og 14011 stopper før myndigheden."
+ },
+ {
+  "hvor": "rettelse tilsyn-paragraf-71-tilsynet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "dom": "delvist",
+  "grund": "Intet siger, at organerne mangler fælles numre; citatets certifikatnummer gælder det enkelte personcertifikat.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for feltet licens.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-certificeringsorganer.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet gælder ajourføring af oplysninger i en mulig database, ikke organernes udgivelser eller versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for, at der ikke findes en side.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "dom": "delvist",
+  "grund": "Citatet kræver offentlig tilgængelighed, men viser ingen adgangsform og ikke, at formen er ukendt.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for feltet identifikatorer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for feltet opdatering.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-teleudbydere.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for, at der ikke findes en side.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-teleudbydere.adgang",
+  "dom": "delvist",
+  "grund": "Citatet kræver maskinlæsbar offentliggørelse, men viser ingen adgangsform og ikke, at formen er ukendt.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-teleudbydere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for feltet identifikatorer.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-teleudbydere.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet kræver regelmæssig ajourføring uden fast frekvens og siger intet om versionshistorik. Mangler navngiver ingen konkret del.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citatet nævner forskrifter med dato; intet siger, at inspektionen ikke havde numre eller journalnumre.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "dom": "baerer-ikke",
+  "grund": "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om en webside.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "dom": "baerer-ikke",
+  "grund": "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om adgangsform.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Citatet om oprettelse af borgerrådgiverfunktioner siger intet om numre.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "dom": "delvist",
+  "grund": "Citatet viser en årlig beretning for Københavns borgerrådgiver, ikke for gruppen og intet om versionshistorik.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.adgang",
+  "dom": "delvist",
+  "grund": "Siden omtaler en oversigt over indstillinger, men viser ingen adgangsform og ikke, at den er ukendt.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citatet viser datoordning; intet siger, at indstillingerne ikke har numre.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-epidemikommissionens-indstillinger.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for feltet licens.",
+  "undersoegt": "ja"
+ }
+]

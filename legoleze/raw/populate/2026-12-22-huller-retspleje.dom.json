@@ -1,0 +1,19 @@
+[
+  {"hvor": "kilde-indsamlingsnaevnets-afgoerelser.hjemmel", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-indsamlingsnaevnets-afgoerelser.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-indsamlingsnaevnets-afgoerelser.url", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-indsamlingsnaevnets-afgoerelser.adgang", "dom": "baerer", "grund": ""},
+  {"hvor": "kant naevn-indsamlingsnaevnet|udsteder|kilde-indsamlingsnaevnets-afgoerelser", "dom": "baerer", "grund": ""},
+  {"hvor": "kant dom-domstolene|domstolsproevelse|naevn-indsamlingsnaevnet", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-advokatnaevnet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-advokatnaevnet.adgang", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse kilde-advokatnaevnet-afgoerelser.url", "dom": "delvist", "grund": "Citatet nævner afsnittet 'Afgørelser mod navngivne advokater', ikke adressen /afgorelser/."},
+  {"hvor": "rettelse kilde-advokatnaevnet-afgoerelser.adgang", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse kilde-advokatnaevnet-afgoerelser.opdatering", "dom": "delvist", "grund": "Årsberetningen udkommer årligt, men intet viser, at afgørelserne opdateres med den frekvens."},
+  {"hvor": "rettelse org-advokatsamfundet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse raad-advokatraadet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse raad-retslaegeraadet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse raad-retslaegeraadet.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-indsamlingsnaevnet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-indsamlingsnaevnet.adgang", "dom": "baerer", "grund": ""}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "note": "m323",
+  "element": "Tilsynsrådets skæbne efter 1. januar 2027",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Ingen bestemmelse, der viderefører rådet, er fundet; star.dk's side om rådet svarer ikke længere.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1656",
+    "citat": "9. Afsnit III affattes således: Afsnit III Arbejdsmarkedsrådet og de regionale beskæftigelsesråd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+    "citat": "§ 1, nr. 1, 4, 5, 7 og 9, § 2, nr. 1, 2 og 5-15"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+    "citat": "Bekendtgørelsen træder i kraft den 1. marts 2025."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024, ophæves."
+   }
+  ],
+  "begrundelse": "Luk hele hullet: rådet udgik 1/3/2025, så ophævelsen 1/1/2027 ændrer intet. LOV 1272/2026 nævner ikke Tilsynsråd."
+ },
+ {
+  "note": "m040",
+  "element": "org-afskedigelsesnaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kendelser offentliggøres anonymiseret på arbejdsretten.dk (belagt via én kendelse fra 2021 samt en søgefacet 'Afskedigelsesnævnet' på arbejdsrettens afgørelsessøgning).",
+  "til": "Ifølge Arbejdsrettens årsberetning 2025 offentliggøres afgørelser fra afskedigelsesnævn løbende på Arbejdsrettens hjemmeside.",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "citat": "afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+   }
+  ],
+  "begrundelse": "Årsberetningen siger det direkte; det svage belæg fra én kendelse og en søgefacet er overflødigt."
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "note": "m125",
+  "element": "kilde-teleklagenaevn-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Portalen tele.naevneneshus.dk er en JavaScript-side, men dens API svarer med JSON, fx /api/publication/{id}. Licensen er ikke læst, se hul.",
+  "til": "Portalen tele.naevneneshus.dk er en JavaScript-side; et dokumenteret API er ikke set. Licensen er ikke læst, se hul.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+    "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+   }
+  ],
+  "begrundelse": "JSON-ruten er udokumenteret og skal ikke stå som adgangsvej."
+ },
+ {
+  "note": "m125",
+  "element": "Afgørelsesportal: adgangsform, licens og sagsnummer",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Afgørelserne har journalnummer på formen ÅÅ/NNNNN (fx 26/02382). Portalens API svarer med JSON (/api/publication/{id}); licensen er stadig ulæst.",
+  "til": "Et nummersystem er ikke set i årsberetningen for 2025, og et dokumenteret API er ikke set; licensen er stadig ulæst.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+    "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+   }
+  ],
+  "begrundelse": "Nummerformen og API'et hvilede kun på den udokumenterede JSON-rute."
+ },
+ {
+  "note": "m331",
+  "element": "lov-kontinentalsokkelloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Den tilhørende bekendtgørelse er BEK nr 1520 af 15/12/2017 om visse rørledningsanlæg.",
+  "til": "Bekendtgørelser med hjemmel i loven er bl.a. BEK nr 1520 af 15/12/2017 om visse rørledningsanlæg og BEK nr 779 af 09/09/2026 om betaling for myndighedsbehandling i Energistyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1520",
+    "citat": "og § 5, stk. 3, i lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet, jf. lovbekendtgørelse nr. 1101 af 18. november 2005"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1520",
+    "citat": "Bekendtgørelse om visse rørledningsanlæg på søterritoriet og kontinentalsoklen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/779",
+    "citat": "§ 4 d i lov om kontinentalsoklen og visse aktiviteter på søterritoriet, jf. lovbekendtgørelse nr. 199 af 27. februar 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/779",
+    "citat": "Bekendtgørelse om betaling for myndighedsbehandling i Energistyrelsen"
+   }
+  ],
+  "begrundelse": "Der er flere gældende bekendtgørelser med hjemmel i loven, så bestemt ental er forkert."
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "note": "m276",
+  "element": "bek-cookiebekendtgoerelsen",
+  "aendring": "topfelt",
+  "felt": "domaener",
+  "fra": "['persondata']",
+  "til": "['persondata', 'digitalisering-tele']",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/1148",
+    "citat": "I medfør af § 9 og § 81, stk. 2, i lov nr. 169 af 3. marts 2011 om elektroniske kommunikationsnet og -tjenester fastsættes"
+   }
+  ],
+  "begrundelse": "Udstedt efter teleloven, der har domænet digitalisering-tele."
+ },
+ {
+  "note": "m081",
+  "element": "eu-reg-2016-679",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "forordningsteksten kan også hentes på publications.europa.eu (engelsk udgave af EU-Tidende L 119).",
+  "til": "forordningsteksten kan også hentes på publications.europa.eu (EU-Tidende L 119, også på dansk som XHTML og PDF).",
+  "belaeg": [
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+    "citat": "L_2016119DA.01000101.xml 4.5.2016 DA Den Europæiske Unions Tidende L 119/1"
+   },
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.01/DOC_1",
+    "citat": "4.5.2016 Den Europæiske Unions Tidende DA L 119/1"
+   }
+  ],
+  "begrundelse": "Cellar leverer den danske udgave som XHTML og PDF."
+ },
+ {
+  "note": "m076",
+  "element": "kilde-edpb-oss-register",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "",
+  "til": "Registret er ikke fuldstændigt: på grund af nationale regler er ingen eller kun nogle afgørelser med fra DE (Niedersachsen, Mecklenburg-Vorpommern, Nordrhein-Westfalen), LT og NL.",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "citat": "none or only some of the decisions from the following Data Protection Authorities will be available on this register : DE (Lower Saxony, Mecklenburg - Western Pomerania, North Rhine - Westphalia), LT, and NL SAs."
+   }
+  ],
+  "begrundelse": "Registersidens eget forbehold."
+ }
+]

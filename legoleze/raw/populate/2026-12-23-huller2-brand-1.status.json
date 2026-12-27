@@ -1,0 +1,113 @@
+[
+ {
+  "emne": "Kommercielle branchevejledninger (SBi/BUILD, DBI, Molio) bag betalingsmur",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bv-sbi-anvisninger",
+   "org-molio",
+   "bv-dbi-vejledninger",
+   "org-dbi",
+   "vejl-br18-brandvejledninger|henviser_til|bv-dbi-vejledninger"
+  ],
+  "kilder": [
+   "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+   "https://brandogsikring.dk/forretningsbetingelser/",
+   "https://www.bygningsreglementet.dk/media/uxep2y1h/bilag-12-ver-11-20210308-a.pdf"
+  ],
+  "begrundelse": "Adgang og priser står på noderne; BR18-kanten nævner 232 (ABA) og 251/4001 (sprinkler). Læste DBI's sider og bilag 12; licensfeltet er leveret som rettelse, øvrige henvisninger som noteforslag."
+ },
+ {
+  "emne": "brs.dk: uigennemsigtige link-URL'er og ukendt versionshistorik",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-brs-dk.adgang",
+   "rettelse vejl-brs-vejledninger.opdatering"
+  ],
+  "daekket_af": [
+   "vejl-br18-brandvejledninger",
+   "kilde-bygningsreglementet-dk"
+  ],
+  "kilder": [
+   "https://www.brs.dk/robots.txt",
+   "https://www.brs.dk/sitemap.xml",
+   "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+   "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2026/brandsynsvejledning2/",
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2026/-brandsynsvejledning-af-26.-maj-2026-.pdf"
+  ],
+  "begrundelse": "brs.dk har sitemap og en dateret udgaveoversigt; link-adresserne viderestiller til en dateret PDF. Versionshistorikken for bygningsreglementet.dk står allerede på de to noder."
+ },
+ {
+  "emne": "ATEX: dansk gennemførelse, gældende bekendtgørelser og myndighed",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse bek-eksplosiv-atmosfaere.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Åbent pr. 2026-12-23: kun hjemmelsparagraffen i indledningen til BEK 590/2003 (loven er beredskabsloven). Retsinformations XML er ren metadata, og ELI-adressen med /pdf svarer 404; Beredskabsstyrelsens ATEX-vejledning og meddelelse nr. 1 nævner ikke hjemlen. Afklaret: BEK 478/2003 fik ny indledning ved BEK 1878/2023, § 1, nr. 1 (leveret som rettelse), og er ikke afløst: den er ikke blandt Arbejdstilsynets 19 sammenskrevne bekendtgørelser pr. 1/7/2026, og at.dk henviser stadig til den. Resten afgøres kun af Lovtidende A 2003 eller af Retsinformations websidevisning læst i en browser (ikke efterprøvet).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2003/478",
+   "https://www.retsinformation.dk/eli/lta/2003/590",
+   "https://www.retsinformation.dk/eli/lta/2023/1878",
+   "https://www.retsinformation.dk/eli/retsinfo/2011/9426",
+   "https://at.dk/faa-viden/arbejde-med-kemi-og-biologi/arbejde-i-eksplosionsfarlig-atmosfaere-atex/",
+   "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+   "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+   "https://brs.dk/link/5088d524ea5b46b8b9c658ee8d2c52fa.aspx"
+  ],
+  "begrundelse": "lov og tekst på begge og på BEK 1878/2023, /pdf, KEN 9426, BRS' vejledninger, at.dk, EUR-Lex (botmur), 4 websøgninger. Indledningen til BEK 590 er ikke fundet."
+ },
+ {
+  "emne": "Beredskabsloven: ændringer 2025/2026",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-beredskabsloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://mssb.dk/ministeriet/love-og-regler/",
+   "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+   "https://stm.dk/media/fnhf1143/december-redegoerelse-2026-2027.pdf"
+  ],
+  "begrundelse": "LBK 1741/2025 uden senere ændringer. Hverken lovprogram 2026/27 eller december-redegørelsen (14/12/2026) nævner en ændring af beredskabsloven; udkast i høring februar 2026 er noteforslag. ft.dk svarer 403."
+ },
+ {
+  "emne": "Delegation MSSB → Beredskabsstyrelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-brs-tilsyn-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+   "kant bek-brs-soesikkerhed-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/1994/27",
+   "https://www.retsinformation.dk/eli/lta/2025/634",
+   "https://www.retsinformation.dk/eli/lta/2015/1913",
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://www.retsinformation.dk/eli/ft/201512L00167"
+  ],
+  "begrundelse": "Fundet i kataloget: BEK 27/1994 og BEK 634/2025, begge gældende, henlægger ministerens egne beføjelser til styrelsen. Beredskabsloven og lovforslag L 167 (2015-16) læst."
+ },
+ {
+  "emne": "Fyrværkeri: hjemmelslov, bekendtgørelser og delt ressort",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-fyrvaerkeriloven",
+   "bek-fyrvaerkeri",
+   "bek-fyrvaerkeri-krav",
+   "min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+   "min-erhverv|ressortansvar|bek-fyrvaerkeri",
+   "sty-erhvervsstyrelsen|tilsyn|lov-fyrvaerkeriloven",
+   "kommune-alle|tilsyn|lov-fyrvaerkeriloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/23",
+   "https://www.retsinformation.dk/eli/lta/2021/1798",
+   "https://www.retsinformation.dk/eli/lta/2021/1799"
+  ],
+  "begrundelse": "Hjemmelslov, numre, ELI og roller står i registry'et. Loven lægger reglerne hos erhvervsministeren; politiet får kun anmeldelser om tyveri (noteforslag). Kanten til BEK 1799 er genleveret."
+ }
+]

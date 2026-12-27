@@ -1,0 +1,580 @@
+{
+ "batch": "14",
+ "plan": [
+  {
+   "id": "a17-0239",
+   "hvor": "bek-indtaegtsrammer-el.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0240",
+   "hvor": "bek-indtaegtsrammer-el.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2693",
+   "hvor": "kant bek-indtaegtsrammer-el|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kernen (tilsynet fastsætter og justerer rammen) ses. At justeringsgrundene er udtømmende, ses hverken i bekendtgørelsen eller loven; en søgning på tilsynets og nævnets sider gav heller ikke ordlyden."
+  },
+  {
+   "id": "a17-3345",
+   "hvor": "kant sty-energistyrelsen|udsteder|bek-indtaegtsrammer-el",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0438",
+   "hvor": "bek-varme-prisregulering-indberetning.tidligere_navne[Bekendtgørelse om anmeldelse af tariffer, omkostningsfordelinger og andre betingelser for levering af fjernvarme samt varmeproduktionsomkostninger til brug for fastsættelse af prisloft m.v.]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0439",
+   "hvor": "bek-varme-prisregulering-indberetning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0442",
+   "hvor": "bek-varme-prisregulering-indberetning.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ændringsbekendtgørelsen blev offentliggjort i Lovtidende 26/06/2025, ikke 27/06/2025.",
+   "tredje_grund": "BEK 852 er udgivet 26/06/2025, ikke 27/06/2025. Resten af værdien er uændret.",
+   "tredje_citat": "Valid 852 Lovtidende A 2025-06-26"
+  },
+  {
+   "id": "a17-2536",
+   "hvor": "kant bek-varme-prisregulering-indberetning|henviser_til|tilsyn-forsyningstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0805",
+   "hvor": "eu-dir-2019-944.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0806",
+   "hvor": "eu-dir-2019-944.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0807",
+   "hvor": "eu-dir-2019-944.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0809",
+   "hvor": "eu-dir-2019-944.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0810",
+   "hvor": "eu-dir-2019-944.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1339",
+   "hvor": "lov-elforsyningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1340",
+   "hvor": "lov-elforsyningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1341",
+   "hvor": "lov-elforsyningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1343",
+   "hvor": "lov-elforsyningsloven.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2801",
+   "hvor": "kant lov-elforsyningsloven|hjemmel_for|bek-indtaegtsrammer-el",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2803",
+   "hvor": "kant lov-elforsyningsloven|hjemmel_for|tf-energinet-forskrifter",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen. Eksemplet Forskrift H1 er udeladt, da det ikke er slået efter.",
+   "begrundelse": "§ 28, stk. 3, handler i dag om en platform til deling af energi; forskrifterne står i § 28, stk. 1, nr. 12, 13 og 21.",
+   "tredje_grund": "§ 28, stk. 3, giver ikke hjemmel til forskrifter; de står i § 28, stk. 1, nr. 12, 13 og 21. § 26, stk. 3, holder.",
+   "tredje_citat": "Stk. 3. Klima-, energi- og forsyningsministeren kan pålægge Energinet at etablere og varetage driften af en platform til deling af energi."
+  },
+  {
+   "id": "a17-2804",
+   "hvor": "kant lov-elforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2994",
+   "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2018-2001",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2995",
+   "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2019-944",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovforslagsnummeret L 67 (2020-21) og vedtagelsesdatoen ses ikke; loven fra samlingen er LOV nr. 2196 af 29/12/2020. Kernen ses."
+  },
+  {
+   "id": "a17-3114",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-elforsyningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1368",
+   "hvor": "lov-forsyningstilsynsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1369",
+   "hvor": "lov-forsyningstilsynsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1370",
+   "hvor": "lov-forsyningstilsynsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2819",
+   "hvor": "kant lov-forsyningstilsynsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Uafhængigheden står i § 2, stk. 2, ikke § 1; § 3 nævner siden 2024 forsyningsområder og ikke længere de enkelte love. Bemærkningen om LBK er en arbejdsnote.",
+   "tredje_grund": "Uafhængigheden står i § 2, stk. 2, ikke § 1. § 3 opregner efter lov nr. 1557/2023 forsyningsområder, ikke de enkelte love.",
+   "tredje_citat": "Forsyningstilsynet og Forsyningstilsynets direktør og personale er uafhængigt og kan ikke modtage eller søge instruktion fra andre."
+  },
+  {
+   "id": "a17-3116",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-forsyningstilsynsloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Parentesen om området og ordet verificeret er en arbejdsnote.",
+   "tredje_grund": "Kun en arbejdsnote er fjernet; relationen er uændret. Et ressortområde med navnet 'Forsyningstilsyn' ses ikke på kefm.dk/kontakt.",
+   "tredje_citat": "Lov om Forsyningstilsynet Nej Carsten Smidt Jakob Schmidth Forsyningstilsynet Klima-, Energi- og Forsyningsmin."
+  },
+  {
+   "id": "a17-1563",
+   "hvor": "lov-varmeforsyningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1564",
+   "hvor": "lov-varmeforsyningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1567",
+   "hvor": "lov-varmeforsyningsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Siden viser ændringslove og årstal, men siger ikke hyppige ændringer.",
+   "tredje_grund": "Indledningen opregner tre ændringslove fra 2024 og seks fra 2025; det bærer 'flere ændringslove om året'. LBK 124/2024 → 465/2026 holder.",
+   "tredje_citat": "med de ændringer, der følger af § 4 i lov nr. 673 af 11. juni 2024, § 29 i lov nr. 1647 af 30. december 2024, § 1 i lov nr. 1678 af 30. december 2024, § 42 i lov nr. 258 af 6. marts 2025, § 22 i lov nr. 468 af 14. maj 2025, § 21 i lov nr. 700 af 20. juni 2025, § 3 i lov nr. 736 af 20. juni 2025, lov nr. 737 af 20. juni 2025 og lov nr. 738 af 20. juni 2025."
+  },
+  {
+   "id": "a17-2946",
+   "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|bek-varme-prisregulering-indberetning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2947",
+   "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Adgangen til at pålægge ny tilslutningspligt blev ophævet fra 1/1/2019; §§ 10-13 er ophævet.",
+   "tredje_grund": "Pålæg om ny tilslutningspligt findes ikke: §§ 10-13 er ophævet, og § 14 a gælder kun pligt besluttet før 1/1/2019.",
+   "tredje_citat": "Lov nr. 1712 af 27. december 2018 (Ophævelse af adgangen til at pålægge ny tilslutningspligt, indregning af overskud for varmepumper m.v.)"
+  },
+  {
+   "id": "a17-2948",
+   "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|plan-varmeplanlaegning",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2949",
+   "hvor": "kant lov-varmeforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "§ 3 er lov om Forsyningstilsynets § 3; varmeforsyningslovens § 3 handler om kommunal varmeplanlægning.",
+   "tredje_grund": "Varmeforsyningslovens § 3 handler om kommunal planlægning, ikke tilsynets opgaver. Lov om Forsyningstilsynet § 3 er den rigtige henvisning.",
+   "tredje_citat": "§ 3. Det påhviler kommunalbestyrelsen i samarbejde med forsyningsselskaber og andre berørte parter at udføre en planlægning for varmeforsyningen i kommunen."
+  },
+  {
+   "id": "a17-3017",
+   "hvor": "kant lov-varmeforsyningsloven|implementerer_EU|eu-dir-2018-2001",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3018",
+   "hvor": "kant lov-varmeforsyningsloven|implementerer_EU|eu-dir-2023-1791",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1568",
+   "hvor": "lov-ve-loven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1569",
+   "hvor": "lov-ve-loven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1571",
+   "hvor": "lov-ve-loven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger hyppige ændringer.",
+   "tredje_grund": "LBK fra 2024 viser ikke, at ændringerne stadig ikke er sat i kraft. 'Hyppige' er dog sandsynligt (mange senere ændringslove); kun versionshistorikken bærer opretholdelsen.",
+   "tredje_citat": "er ikke indarbejdet i denne lovbekendtgørelse, da tidspunktet for ikrafttræden af disse ændringer fastsættes af klima-, energi- og forsyningsministeren, jf. § 2, stk. 2, i lov nr. 328"
+  },
+  {
+   "id": "a17-2951",
+   "hvor": "kant lov-ve-loven|hjemmel_for|naevn-energiklagenaevnet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "§ 66, stk. 4, om formandsafgørelser blev ophævet 1/7/2025; § 66, stk. 3, er stadig gældende, ikke en ældre affattelse. Bemyndigelsen af 10/6/2024 er ikke slået efter.",
+   "tredje_grund": "§ 66, stk. 4, er ophævet, og fristen i stk. 3 er gældende, ikke 'ældre affattelse'. Bemyndigelsen af 10/6/2024 er udeladt uden at være efterprøvet.",
+   "tredje_citat": "1. § 66, stk. 4, ophæves. Stk. 5 bliver herefter stk. 4."
+  },
+  {
+   "id": "a17-2952",
+   "hvor": "kant lov-ve-loven|hjemmel_for|org-energinet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovforslagsnummeret L 7 ses ikke. Stykkerne omskrives fra 1/1/2027 ved LOV nr. 1298 af 15/12/2026; i dag gælder beskrivelsen."
+  },
+  {
+   "id": "a17-2953",
+   "hvor": "kant lov-ve-loven|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "VE-loven § 3 handler om lovens geografiske område, og lov om Forsyningstilsynets § 3 nævner ikke længere VE-loven; opgaverne følger af VE-lovens §§ 61 og 62.",
+   "tredje_grund": "VE-lovens § 3 handler om geografisk område; tilsynets opgaver følger af §§ 61 og 62.",
+   "tredje_citat": "§ 3. Loven gælder på land- og søterritoriet og i den eksklusive økonomiske zone."
+  },
+  {
+   "id": "a17-3122",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ve-loven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Parentesen om området og ordet verificeret er en arbejdsnote.",
+   "tredje_grund": "Kun en arbejdsnote er fjernet; relationen er uændret. Områdenavnet 'El- og gasforsyning og vedvarende energi (VE)' ses ikke på kefm.dk/kontakt.",
+   "tredje_citat": "Valid 1298 Lovtidende A 2026-12-15 32024L1711 Nej FREDERIK R. Samira Nawa Givet på Christiansborg Slot Klima-, Energi- og Forsyningsmin."
+  },
+  {
+   "id": "a17-2221",
+   "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Bolig- og Planstyrelsen (planområdet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2222",
+   "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Erhvervsstyrelsen (planområdet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2223",
+   "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[By- og Landskabsstyrelsen (planområdet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2224",
+   "hvor": "sty-plan-og-landdistriktsstyrelsen.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2225",
+   "hvor": "sty-plan-og-landdistriktsstyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3085",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|sty-plan-og-landdistriktsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Overførslen skete ved kongelig resolution 3/6/2026. Datoen 28/10/2026 i beskrivelsen ses ikke og er en opgørelsesdato; kernen ses."
+  },
+  {
+   "id": "a17-3205",
+   "hvor": "kant sty-plan-og-landdistriktsstyrelsen|tilsyn|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Et lovforslag ophæver intet: det er lov nr. 203/2025, og kun lokalplaner i kystnærhedszonen. Tallet 25 af 424, koordineringsrollen og intet retligt tilsyn ses ikke (ft.dk og folketingstidende.dk svarede 403) og er udeladt.",
+   "tredje_grund": "Lov 203/2025, ikke lovforslag L 116, ophævede pligten, og kun i kystnærhedszonen. '25 af 424', koordineringsrollen og 'intet retligt tilsyn' står på ingen læst side.",
+   "tredje_citat": "3. § 29, stk. 2, ophæves. Stk. 3 bliver herefter stk. 2."
+  },
+  {
+   "id": "a17-3368",
+   "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|kilde-plandata",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Plandata-bekendtgørelsen blev afløst i 2025 (BEK 508), ikke revideret i 2024.",
+   "tredje_grund": "Finderens 'ikke revideret i 2024' er forkert: BEK 431/2024 ændrede BEK 1191. Indholdet (øudviklingsplaner) er ikke læst. Afløsningen ved BEK 508/2025 kan tilføjes.",
+   "tredje_citat": "B20240043105 2024-04-24 Bekendtgørelse om ændring af bekendtgørelse om det digitale planregister Plandata.dk"
+  },
+  {
+   "id": "a17-3370",
+   "hvor": "kant sty-plan-og-landdistriktsstyrelsen|udsteder|vejl-planloven-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At By- og Landskabsstyrelsen også står som afsender af ældre vejledninger, er ikke slået efter; kernen ses."
+  },
+  {
+   "id": "a17-2274",
+   "hvor": "tf-brandfarlige-vaesker.tidligere_navne[Bekendtgørelse om brandfarlige væsker (BEK nr. 17 af 04/01/2010) med tekniske forskrifter]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2275",
+   "hvor": "tf-brandfarlige-vaesker.tidligere_navne[Bekendtgørelse nr. 28 af 4. januar 2010 om tekniske forskrifter for brandfarlige væsker]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2276",
+   "hvor": "tf-brandfarlige-vaesker.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2277",
+   "hvor": "tf-brandfarlige-vaesker.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Noten er et sammendrag; § 3 nævner også transport i rørledninger og aftapning."
+  },
+  {
+   "id": "a17-2278",
+   "hvor": "tf-brandfarlige-vaesker.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2279",
+   "hvor": "tf-brandfarlige-vaesker.adgang",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "Regel: adgangsformer (ELI, PDF) for dokumenter på retsinformation.dk udfyldes efter fast regel og kontrolleres ikke her.",
+   "dommer_grund": "Ingen belæg vist; adgangsformerne udfyldes efter fast regel og er ikke kontrolleret her.",
+   "tredje_grund": "Intet citat viser adgang som ELI og PDF. Værdien udfyldes efter fast regel; dette bør ikke i sig selv sænke mærket.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2280",
+   "hvor": "tf-brandfarlige-vaesker.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2281",
+   "hvor": "tf-brandfarlige-vaesker.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bemærkningen om konsolideret visning er en arbejdsnote, og ingen side siger ad hoc.",
+   "tredje_grund": "Ingen side siger 'ad hoc'; bemærkningen om konsolideret visning er en arbejdsnote. Ændringsrækken i den nye værdi holder.",
+   "tredje_citat": "som ændret ved bekendtgørelse nr. 715 af 29. maj 2020 og bekendtgørelse nr. 1544 af 29. oktober 2020"
+  },
+  {
+   "id": "a17-2769",
+   "hvor": "kant lov-beredskabsloven|hjemmel_for|tf-brandfarlige-vaesker",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Ret kantens beskrivelse til teksten i fundfilen.",
+   "begrundelse": "Paragrafferne står i indledningen; bemærkningen om paragraf ikke set er en arbejdsnote.",
+   "tredje_grund": "Indledningen viser paragrafferne; 'paragraf ikke set' er en arbejdsnote og forkert.",
+   "tredje_citat": "I medfør af § 33, stk. 1 og stk. 6, nr. 2, og § 70, stk. 4, i beredskabsloven"
+  },
+  {
+   "id": "a17-3337",
+   "hvor": "kant sty-beredskabsstyrelsen|udsteder|tf-brandfarlige-vaesker",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "audit.py saml 14: 63 claims, 0 errors, 0 quotes not found. Claims waiting for Retsinformation: 0. WebSearch calls used: 7; the 8th was refused because the shared 200-call limit was spent.\n\nThe one kunne-ikke-kontrolleres is a17-2279 (access value on retsinformation.dk, ruling 1).\n\nLeast sure:\n- a17-2693 (holder): that the adjustment grounds are exhaustive is not stated in the order or the law.\n- a17-2995 (holder): bill number L 67 and the adoption date were not seen.\n- a17-2951 (rettet): the 10/6/2024 chairman delegation was not checked and is left out.\n- a17-3205 (rettet): the 25-of-424 figure and the coordinating role are unverified and left out.\n- a17-2277 (holder): the note omits pipeline transport, which § 3 also lists.\n\nSites that refused:\n- ft.dk, folketingstidende.dk and admin.plst.dk answered HTTP 403, and I stopped on each.\n- A plst.dk PDF was requested in the same chained command as the admin.plst.dk request, before I saw the 403. I made no plst.dk request after noticing. The claims that relied on the plst.dk report now cite Retsinformation (ft/202312L00062).\n- planinfo.erhvervsstyrelsen.dk failed on TLS, and the sm.dk link is dead.\n\nFix before more batches:\n1. populate.py check rejects a belaeg URL containing spaces. Some plst.dk report addresses have literal spaces, and get() caches by the raw string, so encoding the URL forces a new fetch.\n2. Retsinformation text can carry a literal backslash-n, for example \"Forsyningsmin.,\\nForsyningstilsynet\". A quote starting right after it is reported as not found.\n3. A 403 on one subdomain (admin.plst.dk) does not say clearly whether the whole site is closed. RULES.md should state this.\n\nFor the integrator: the edge corrections that change a beskrivelse are marked haand in the status file. The findings noter flags the node name \"indberetning\" (BEK 852/2025 says \"anmeldelse af oplysninger\") and the VE-lov § 23 rewrite from 1 January 2027.",
+  "judge": "By finder outcome: holder 47 baerer; rettet 15 baerer; kunne-ikke-kontrolleres 1 baerer-ikke (undersoegt ja, \"Regel:\" reason). undersoegt nej: 0. The batch had no delvist or baerer-ikke from the finder, so nothing to restore or uphold.\n\nNo claim failed on its core. Side details that the evidence does not carry, not lowered:\n1. lov-ve-loven -> naevn-energiklagenaevnet presents the chair authorisation of 5/2/2025 as current. That authorisation cites VE § 66, stk. 4, which the same evidence shows was repealed 1/7/2025. Nothing shows it is still valid. Worth a check.\n2. L 67 \"vedtaget 18/12/2020\" (elforsyningsloven -> direktiv 2019/944) is not shown.\n3. The date \"pr. 28/10/2026\" (ressortansvar -> Plan- og Landdistriktsstyrelsen) is not shown.\n4. \"udtømmende\" (bek-indtaegtsrammer-el -> Forsyningstilsynet) is only implied by the closed list.\n5. The By- og Landskabsstyrelsen start date 2007-10-01 is inferred from a sentence about the miljøcentre, not the planning area.\n6. The Plan- og Landdistriktsstyrelsen tilsyn claim is carried by BEK 470 § 1, which is quoted only in the hjemmel entry for the same URL, not in its own evidence.\n7. The henviser_til entry for the varme reporting order labels the node \"indberetning ... prislofter\", while the quoted title is \"anmeldelse ... prisloft m.v.\".",
+  "third": "16 claims read (15 rettet, plus tf-brandfarlige-vaesker.adgang where the judge said baerer-ikke). baerer/delvist/baerer_ikke are the judge's verdicts over all 63 claims; I did not re-judge the other 47.\n\n1. a17-3368, the worst: the finder's reason for the correction is false. It says the Plandata order was not revised in 2024, but BEK 431 of 24/04/2024 amended BEK 1191/2018. Restored (genoprettet). The parenthetical 'øudviklingsplaner' is unverified because BEK 431's text is not cached. The new fact that BEK 508/2025 replaced 1191 is true and worth adding. The registry text and the .json finding need a manual fix, or the false correction gets applied.\n2. a17-1567 restored: the preamble of LBK 465/2026 lists nine amending acts from 2024-2025.\n3. a17-1571 upheld only because of the version history. 'Hyppige ændringer' itself is probably true. The new text still says 'LOV 1705/2016' although only § 1, nr. 11, 14, 16 and 18 are left out.\n4. adgang (a17-2279) has no quote. It is a rule-filled value and should not be lowered on that basis.\n5. a17-3205: the ft.dk and folketingstidende pages are not cached, so the removed statements (25 of 424, coordinating role, no legal supervision) are unproven, not disproven.\n6. a17-2951: the 10/6/2024 authorisation was dropped without being checked. The 5/2/2025 one rests on § 66, stk. 4, which has since been repealed, so whether it still applies is unverified.\n\nFor 3368 I read cached Retsinformation copies not named in the batch file (BEK 1191 and its reference list). Nothing was fetched and only the dom2 file was written. Not checked: whether laws 762/2026 and 1000/2026 changed elforsyningsloven § 26, § 28 or § 73 a."
+ }
+}

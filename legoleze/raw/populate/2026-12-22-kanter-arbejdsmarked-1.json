@@ -1,0 +1,156 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-loenmodtagernes-garantifond",
+   "type": "henviser_til",
+   "to": "lov-atp",
+   "beskrivelse": "§ 9, stk. 10: afgørelser om finansieringsbidrag kan indbringes for Ankenævnet for ATP, jf. ATP-lovens § 28. § 11: fonden administreres af ATP efter ATP-lovens kapitel VII.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "indbringes for Ankenævnet for Arbejdsmarkedets Tillægspension, jf. § 28 i lov om Arbejdsmarkedets Tillægspension."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Fonden administreres af Arbejdsmarkedets Tillægspension, jf. kapitel VII i lov om Arbejdsmarkedets Tillægspension."
+    }
+   ]
+  },
+  {
+   "from": "bek-tvistighedsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-tvistighedsnaevnet",
+   "beskrivelse": "Bekendtgørelsens § 1: nævnet behandler tvister mellem elever/lærlinge og oplæringsvirksomheder og træffer afgørelse. § 6: Nævnenes Hus stiller sekretariatsbistand til rådighed. § 7: forlig skal først være forsøgt i det faglige udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "Tvistighedsnævnet behandler tvistigheder mellem elever og lærlinge og oplæringsvirksomheder, jf. erhvervsuddannelseslovens § 65, stk. 1 og 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "og træffer afgørelse i sådanne sager."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "Nævnenes Hus stiller sekretariatsbistand til rådighed for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1318",
+     "citat": "Tvistigheder kan ikke indbringes for Tvistighedsnævnet, før forlig har været forsøgt tilvejebragt af det faglige udvalg"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsloeshedsforsikring",
+   "type": "hjemmel_for",
+   "to": "sty-star",
+   "beskrivelse": "§ 88, stk. 1: direktøren for STAR fører tilsyn med de anerkendte a-kasser. § 98, stk. 1: klage over a-kassernes afgørelser indbringes for direktøren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "Direktøren for Styrelsen for Arbejdsmarked og Rekruttering fører tilsyn med de anerkendte arbejdsløshedskasser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "Klage over arbejdsløshedskassernes afgørelser efter denne lov kan af den, afgørelsen vedrører, indbringes for direktøren for Styrelsen for Arbejdsmarked og Rekruttering"
+    }
+   ]
+  },
+  {
+   "from": "lov-forligsmandsloven",
+   "type": "hjemmel_for",
+   "to": "sty-forligsinstitutionen",
+   "beskrivelse": "§ 1: beskæftigelsesministeren udnævner efter indstilling af Arbejdsretten tre forligsmænd. § 2, stk. 1: deres formand er Forligsinstitutionens administrative leder. § 8, stk. 4: Forligsinstitutionen træffer afgørelse om, hvilken mæglingsmand der fungerer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1290",
+     "citat": "Efter indstilling af Arbejdsretten udnævner beskæftigelsesministeren tre forligsmænd for hele landet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1290",
+     "citat": "Forligsmændene vælger af deres midte for et år af gangen en formand, der er Forligsinstitutionens administrative leder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1290",
+     "citat": "Forligsinstitutionen træffer afgørelse af, hvilken af mæglingsmændene der skal fungere i det enkelte tilfælde"
+    }
+   ]
+  },
+  {
+   "from": "lov-ligebehandlingsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-ligebehandlingsnaevnet",
+   "beskrivelse": "§ 1: nævnet behandler klager over forskelsbehandling. § 5, stk. 1: Ankestyrelsen stiller sekretariat til rådighed. § 9, stk. 1: afgørelserne kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Ligebehandlingsnævnet behandler klager over forskelsbehandling på grund af køn, race"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Ankestyrelsen stiller sekretariat til rådighed for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+     "citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevn-atp",
+   "type": "klageinstans",
+   "to": "fond-loenmodtagernes-garantifond",
+   "beskrivelse": "LG-lovens § 9, stk. 10: afgørelser om finansieringsbidragspligt og finansieringsbidrag til Lønmodtagernes Garantifond kan inden 4 uger indbringes for Ankenævnet for ATP.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Afgørelser om finansieringsbidragspligt og finansieringsbidrag, herunder beregning og opkrævning, kan inden for en frist af 4 uger fra den dag, hvor afgørelsen er meddelt, indbringes for Ankenævnet for Arbejdsmarkedets Tillægspension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "skal betale bidrag til dækning af fondens udgifter."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "org-arbejdsmarkedets-erhvervssikring",
+   "beskrivelse": "Arbejdsskadesikringslovens § 44, stk. 1: AES' afgørelser efter § 40 kan indbringes for Ankestyrelsen. Stk. 2: klagefrist 4 uger efter modtagelsen. Stk. 3: Ankestyrelsen kan se bort fra fristen ved særlig grund.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+     "citat": "Arbejdsmarkedets Erhvervssikrings afgørelser efter § 40 kan indbringes for Ankestyrelsen af 1) tilskadekomne eller dennes efterladte"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+     "citat": "Klage efter stk. 1 skal indgives inden 4 uger efter, at klageren har modtaget afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/667",
+     "citat": "Ankestyrelsen kan se bort fra overskridelse af klagefristen, når der er særlig grund hertil."
+    }
+   ]
+  },
+  {
+   "from": "sty-star",
+   "type": "klageinstans",
+   "to": "org-a-kasser",
+   "beskrivelse": "Arbejdsløshedsforsikringslovens § 98, stk. 1: klage over a-kassens afgørelser indbringes for STAR's direktør inden 4 uger; klagen sendes til kassens hovedledelse, der vurderer sagen på ny.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "Klage over arbejdsløshedskassernes afgørelser efter denne lov kan af den, afgørelsen vedrører, indbringes for direktøren for Styrelsen for Arbejdsmarked og Rekruttering inden 4 uger efter, at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/808",
+     "citat": "Klagen sendes til kassens hovedledelse, der skal vurdere sagen på ny."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Alle 8 kanter hævet. LOV 1280 og 1281 af 15/12/2026 træder i kraft 1/1/2027 og er ikke lagt til grund."
+}

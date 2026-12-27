@@ -1,0 +1,158 @@
+[
+ {
+  "hvor": "eu-dir-2024-1711.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-naturgenopretningsplan.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-naturgenopretningsplan.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-naturgenopretningsplan.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250597",
+   "DocumentTitle": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning",
+   "Year": "2025",
+   "DiesSigni": "2025-06-18",
+   "Status": "Valid",
+   "Number": "786",
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-naturgenopretningsplan.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250597",
+   "DocumentTitle": "Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning",
+   "Year": "2025",
+   "DiesSigni": "2025-06-18",
+   "Status": "Valid",
+   "Number": "786",
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/786",
+   "lovtidende": "BEK nr. 786 af 18/06/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-elforsyningsloven|implementerer_EU|eu-dir-2024-1711",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1677",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|bek-naturgenopretningsplan",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-naturgenopretningsplan",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15309238/danmarks-forste-naturgenopretningsplan-sendes-i-horing",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  }
+ },
+ {
+  "hvor": "kant bek-naturgenopretningsplan|henviser_til|eu-reg-2024-1991",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/786",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-energimaerkning.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

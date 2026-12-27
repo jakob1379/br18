@@ -1,0 +1,57 @@
+{
+ "omraade": "sundhed",
+ "noder": [
+  {
+   "id": "kilde-patienterstatningen-afgoerelser",
+   "navn": "Patienterstatningens arkiv over tidligere afgørelser",
+   "type": "dokumentkilde",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": ["sundhed"],
+   "url": {"vaerdi": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+           "belaeg": [{"url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser", "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."}]},
+   "dokumenttyper": {"liste": [{"type": "afgørelse", "bindende": "ukendt", "note": "udvalgte tidligere afgørelser om erstatning, sorteret efter kategorier"}],
+                     "belaeg": [{"url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser", "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."}]},
+   "adgang": {"vaerdier": ["HTML"], "note": "Søgbar side på patienterstatningen.dk; ingen API fundet.",
+              "belaeg": [{"url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser", "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."}]},
+   "note": "Siden er primært henvendt til fagfolk, og arkivet kan indeholde ældre afgørelser, som ikke længere er udtryk for gældende praksis. Licens, nummersystem og opdateringsfrekvens er ikke fundet."
+  }
+ ],
+ "kanter": [
+  {"from": "org-patienterstatningen", "type": "udsteder", "to": "kilde-patienterstatningen-afgoerelser", "beskrivelse": "Patienterstatningen driver arkivet over sine tidligere afgørelser om erstatning.",
+   "belaeg": [{"url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser", "citat": "Arkiv over Patienterstatningens tidligere afgørelser om erstatning."}]},
+  {"from": "min-sundhed-og-kirke", "type": "ressortansvar", "to": "sty-sundhedsstyrelsen", "beskrivelse": "Sundhedsstyrelsen er en styrelse under sundhedsministeren (sundhedslovens § 212, stk. 1); Sundheds- og Kirkeministeriet er Retsinformations ministerium for den gældende sundhedslov, og ministeriets egen side lister styrelsen.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/896", "citat": "Sundhedsstyrelsen er en styrelse under sundhedsministeren, der bistår henholdsvis sundhedsministeren og ældreministeren med den centrale forvaltning"},
+              {"url": "https://www.skim.dk/", "citat": "Lægemiddelstyrelsen Sundhedsstyrelsen Styrelsen for Patientsikkerhed Styrelsen for Patientklager Sundhedsdatastyrelsen Statens Serum Institut"}]},
+  {"from": "min-sundhed-og-kirke", "type": "ressortansvar", "to": "sty-styrelsen-for-patientklager", "beskrivelse": "Styrelsen for Patientklager er en styrelse under sundhedsministeren (sundhedslovens § 212 b, stk. 1); Sundheds- og Kirkeministeriet er Retsinformations ministerium for den gældende sundhedslov, og ministeriets egen side lister styrelsen.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/896", "citat": "Styrelsen for Patientklager er en styrelse under sundhedsministeren, der varetager behandlingen af klager fra patienter"},
+              {"url": "https://www.skim.dk/", "citat": "Lægemiddelstyrelsen Sundhedsstyrelsen Styrelsen for Patientsikkerhed Styrelsen for Patientklager Sundhedsdatastyrelsen Statens Serum Institut"}]},
+  {"from": "min-sundhed-og-kirke", "type": "ressortansvar", "to": "sty-sundhedsdatastyrelsen", "beskrivelse": "Ministeriets egen side lister Sundhedsdatastyrelsen blandt sine styrelser.",
+   "belaeg": [{"url": "https://www.skim.dk/", "citat": "Lægemiddelstyrelsen Sundhedsstyrelsen Styrelsen for Patientsikkerhed Styrelsen for Patientklager Sundhedsdatastyrelsen Statens Serum Institut"}]}
+ ],
+ "rettelser": [
+  {"id": "sty-sundhedsstyrelsen", "felt": "dokumenttyper",
+   "liste": [{"type": "vejledning", "bindende": "ukendt", "note": "udgives på Retsinformation som VEJ"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738", "citat": "Sundheds- og Kirkeministeriet Sundhedsstyrelsen Vejledning om abort og fosterreduktion Indhold 1. Indledning"},
+              {"url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738", "citat": "VEJ#LOKDOK15 C C20250973860 DI001539 251132 Vejledning om abort og fosterreduktion 2025"}]},
+  {"id": "sty-styrelsen-for-patientsikkerhed", "felt": "dokumenttyper",
+   "liste": [{"type": "vejledning", "bindende": "ukendt", "note": "udgives på Retsinformation som VEJ"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566", "citat": "Sundheds- og Kirkeministeriet Styrelsen for Patientsikkerhed Vejledning om registrering af og underretning om offentlige og private behandlingssteder"},
+              {"url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566", "citat": "VEJ#LOKDOK15 C C20250956660 DI001466 249948 Vejledning om registrering af og underretning om offentlige og private behandlingssteder"}]},
+  {"id": "naevn-ankenaevnet-for-patienterstatningen", "felt": "dokumenttyper",
+   "liste": [{"type": "principielle afgørelser (anonymiseret, eventuelt resumeret)", "bindende": "ukendt"},
+             {"type": "årsberetning", "bindende": "ukendt"}],
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/921", "citat": "Afgørelser, der er af principiel betydning og egnet som vejledning om nævnets praksis, offentliggøres i anonymiseret og eventuelt resumeret form."},
+              {"url": "https://www.stpk.dk/viden/publikationer/", "citat": "Ankenævnet for Patienterstatningen Årsberetning for Ankenævnet for Patienterstatningen 2025"}]},
+  {"id": "naevn-abortnaevnet", "felt": "url", "vaerdi": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+   "belaeg": [{"url": "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/", "citat": "Her kan du læse, hvordan der anmodes om abort efter udgangen af 18. graviditetsuge, fosterreduktion eller sterilisation. Sagerne behandles i Abortnævnet."}]},
+  {"id": "naevn-abortankenaevnet", "felt": "url", "vaerdi": "https://www.stpk.dk/om-os/naevn/abortankenaevnet/",
+   "belaeg": [{"url": "https://www.stpk.dk/om-os/naevn/abortankenaevnet/", "citat": "Du kan klage til Abortankenævnet over en afgørelse om abort, fosterreduktion eller sterilisation."}]}
+ ],
+ "huller": [
+  {"emne": "Licens, nummersystem og opdatering for Patienterstatningens afgørelsesarkiv", "type": "uklart",
+   "beskrivelse": "Arkivsiden på patienterstatningen.dk viser ingen vilkår for genbrug, intet nummersystem for afgørelserne og ingen opdateringsfrekvens (set 2026-12-22).",
+   "noder": ["kilde-patienterstatningen-afgoerelser"], "kilder": ["https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser"]}
+ ],
+ "noter": "Retsinformation har BEK 552/2025 (forretningsorden for Abortnævnet) og BEK 553/2025 (forretningsorden for Abortankenævnet), begge gældende i kataloget; ingen bek-noder i registry. Sundhedsstyrelsen (172) og Styrelsen for Patientsikkerhed (12) har mange VEJ i retsinformation_retsinfo.jsonl. Ministeriets egen styrelsesliste kunne ikke hentes (ism.dk gav HTTP 400, sst.dk 429); skim.dk er kun en linkliste."
+}

@@ -1,0 +1,195 @@
+[
+ {
+  "emne": "Lovguiden som eneste kilde til mange numre",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-skiftende-arbejdssteder",
+   "bek-systematisk-arbejdsmiljoearbejde",
+   "bek-graensevaerdier-kemiske-agenser",
+   "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/613",
+   "https://www.retsinformation.dk/eli/lta/2018/210",
+   "https://www.retsinformation.dk/eli/lta/2020/799",
+   "https://www.retsinformation.dk/eli/lta/2026/959",
+   "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/"
+  ],
+  "begrundelse": "BEK 602 (nu 618), 608, 613 og CIR1H 9502 er noder med ELI fra Retsinformation. Fundet retter desuden tre felter og kanter på området, der kun hvilede på Lovguiden."
+ },
+ {
+  "emne": "Arbejdsmiljøklagenævnets afgørelser",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-tilsynsindblikket.hjemmel",
+   "kilde-tilsynsindblikket.dokumenttyper",
+   "kilde-tilsynsindblikket.url",
+   "kilde-tilsynsindblikket.adgang",
+   "kilde-tilsynsindblikket.identifikatorer",
+   "kilde-tilsynsindblikket.opdatering",
+   "kant sty-arbejdstilsynet|udsteder|kilde-tilsynsindblikket",
+   "kant bek-offentliggoerelse-arbejdsmiljoe|hjemmel_for|kilde-tilsynsindblikket",
+   "kant naevn-arbejdsmiljoeklagenaevnet|udsteder|kilde-retsinformation"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+   "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve/nyhedsbrev-3-2026",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9659",
+   "https://at.dk/arbejdsmiljoe-i-tal/tilsynsindblik/tilsynsindblikket-hvad-kan-du-se"
+  ],
+  "begrundelse": "Årsberetning og nyhedsbrev linker til ELI-adresser på Retsinformation (fx retsinfo/2026/9659, åbnet). Arbejdstilsynets påbud vises pr. virksomhed i Tilsynsindblikket.",
+  "ny_beskrivelse": "Arbejdsmiljøklagenævnets offentliggjorte afgørelser ligger på Retsinformation, og nævnets nyhedsbreve og årsberetning for 2025 linker til dem med ELI-adresse (fx eli/retsinfo/2026/9036). Arbejdstilsynets påbud vises pr. virksomhed i Tilsynsindblikket, som nu er node (kilde-tilsynsindblikket). Åbent: Tilsynsindblikkets adgangsform og Arbejdstilsynet som udsteder er kun sandsynlige, og en samlet, maskinlæsbar liste over nævnets afgørelser er ikke set (2026-12-23)."
+ },
+ {
+  "emne": "Bemyndigelse/delegation fra ministeren til Arbejdstilsynet",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-arbejdstilsynet.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Hjemlen er fundet 23/12/2026: arbejdsmiljølovens § 73 (LBK 442/2026) lader ministeren bemyndige direktøren for Arbejdstilsynet til at udøve ministerens beføjelser, og § 72 nævner som opgave at udstede forskrifter i henhold til bemyndigelse fra ministeren. Bekendtgørelserne (fx BEK 594 og 609/2026) er 'fastsat efter bemyndigelse' uden at nævne bemyndigelsens dato eller nummer. Åbent: selve bemyndigelsen efter § 73. Kataloget har ingen gældende bekendtgørelse med den i titlen. Nærmeste er BEK 254 af 20/03/2007 om Arbejdstilsynets organisatoriske struktur (gældende), men Retsinformation leverer kun metadata og ingen tekst. Lovtidendes trykte udgave af BEK 254/2007 eller et svar fra Arbejdstilsynet eller ministeriet kan afgøre det.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/442",
+   "https://www.retsinformation.dk/eli/lta/2026/609",
+   "https://www.retsinformation.dk/eli/lta/2026/594",
+   "https://www.retsinformation.dk/eli/lta/2007/254"
+  ],
+  "begrundelse": "Læste LBK 442/2026 for bemyndigelser, præambler, kataloget for delegation og henlæggelse, BEK 254/2007 (ingen tekst) og søgte på nettet. § 73 er hjemlen; delegationsakten er ikke fundet."
+ },
+ {
+  "emne": "Bødeniveau og fængselsstraf i arbejdsmiljøsager",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-340-2025-arbejdsmiljoe-boeder",
+   "lov-302-2026-arbejdsmiljoe-faengsel",
+   "lov-340-2025-arbejdsmiljoe-boeder|henviser_til|lov-arbejdsmiljoeloven",
+   "lov-302-2026-arbejdsmiljoe-faengsel|henviser_til|lov-arbejdsmiljoeloven",
+   "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-340-2025-arbejdsmiljoe-boeder",
+   "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-302-2026-arbejdsmiljoe-faengsel"
+  ],
+  "kilder": [],
+  "begrundelse": "Registry'et har begge love med nummer og dato, og kanten fra Rigsadvokatmeddelelsen bærer bødetallene. De to kanter, der stod som sandsynlige 22/12, er nu verificeret. Kun kontrolleret i registry'et."
+ },
+ {
+  "emne": "De 19 sammenskrevne arbejdsmiljøbekendtgørelser 1/7/2026: numre og indhold",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-adgangsveje-elevatorer.hjemmel",
+   "bek-adgangsveje-elevatorer.url",
+   "bek-adgangsveje-elevatorer.identifikatorer",
+   "bek-havarikommissionen-offshore.hjemmel",
+   "bek-havarikommissionen-offshore.url",
+   "bek-havarikommissionen-offshore.identifikatorer",
+   "bek-hjemmearbejde-arbejdsmiljoe.hjemmel",
+   "bek-hjemmearbejde-arbejdsmiljoe.url",
+   "bek-hjemmearbejde-arbejdsmiljoe.identifikatorer",
+   "bek-laegeundersoegelser-ioniserende-straaling.hjemmel",
+   "bek-laegeundersoegelser-ioniserende-straaling.url",
+   "bek-laegeundersoegelser-ioniserende-straaling.identifikatorer",
+   "bek-arbejdsrelateret-vold.hjemmel",
+   "bek-arbejdsrelateret-vold.url",
+   "bek-arbejdsrelateret-vold.identifikatorer",
+   "bek-genteknologi-arbejdsmiljoe.hjemmel",
+   "bek-genteknologi-arbejdsmiljoe.url",
+   "bek-genteknologi-arbejdsmiljoe.identifikatorer",
+   "bek-skurvogne.hjemmel",
+   "bek-skurvogne.url",
+   "bek-skurvogne.identifikatorer",
+   "bek-boedeforelaeg-rut.hjemmel",
+   "bek-boedeforelaeg-rut.url",
+   "bek-boedeforelaeg-rut.identifikatorer",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-adgangsveje-elevatorer",
+   "kant sty-arbejdstilsynet|udsteder|bek-adgangsveje-elevatorer",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-adgangsveje-elevatorer",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-havarikommissionen-offshore",
+   "kant sty-arbejdstilsynet|udsteder|bek-havarikommissionen-offshore",
+   "kant lov-offshoresikkerhedsloven|hjemmel_for|bek-havarikommissionen-offshore",
+   "kant bek-at-offshore-opgaver|hjemmel_for|bek-havarikommissionen-offshore",
+   "kant bek-havarikommissionen-offshore|implementerer_EU|eu-dir-2013-30",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-hjemmearbejde-arbejdsmiljoe",
+   "kant sty-arbejdstilsynet|udsteder|bek-hjemmearbejde-arbejdsmiljoe",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-hjemmearbejde-arbejdsmiljoe",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-laegeundersoegelser-ioniserende-straaling",
+   "kant sty-arbejdstilsynet|udsteder|bek-laegeundersoegelser-ioniserende-straaling",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-laegeundersoegelser-ioniserende-straaling",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-arbejdsrelateret-vold",
+   "kant sty-arbejdstilsynet|udsteder|bek-arbejdsrelateret-vold",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-arbejdsrelateret-vold",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-genteknologi-arbejdsmiljoe",
+   "kant sty-arbejdstilsynet|udsteder|bek-genteknologi-arbejdsmiljoe",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-genteknologi-arbejdsmiljoe",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-skurvogne",
+   "kant sty-arbejdstilsynet|udsteder|bek-skurvogne",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-skurvogne",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-boedeforelaeg-rut",
+   "kant sty-arbejdstilsynet|udsteder|bek-boedeforelaeg-rut"
+  ],
+  "daekket_af": [
+   "bek-tekniske-hjaelpemidler-indretning",
+   "bek-kontrol-risiko-stoerre-uheld",
+   "bek-udvinding-mineralske-materialer",
+   "bek-psykisk-arbejdsmiljoe",
+   "bek-faste-arbejdssteder",
+   "bek-systematisk-arbejdsmiljoearbejde",
+   "bek-arbejdets-udfoerelse",
+   "bek-offentliggoerelse-arbejdsmiljoe",
+   "bek-personlige-vaernemidler",
+   "bek-skiftende-arbejdssteder",
+   "bek-hvileperiode"
+  ],
+  "kilder": [
+   "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/",
+   "https://www.retsinformation.dk/eli/lta/2026/594",
+   "https://www.retsinformation.dk/eli/lta/2026/596",
+   "https://www.retsinformation.dk/eli/lta/2026/597",
+   "https://www.retsinformation.dk/eli/lta/2026/598",
+   "https://www.retsinformation.dk/eli/lta/2026/599",
+   "https://www.retsinformation.dk/eli/lta/2026/601",
+   "https://www.retsinformation.dk/eli/lta/2026/604",
+   "https://www.retsinformation.dk/eli/lta/2026/610"
+  ],
+  "begrundelse": "De otte manglende bekendtgørelser (594, 596-599, 601, 604, 610) er leveret som noder. De øvrige findes; 602 er afløst af 618, og 606 af BEK 1017/2026 (bek-hvileperiode)."
+ },
+ {
+  "emne": "Klagevej for Erhvervsstyrelsens markedsovervågningsafgørelser og Færdselsstyrelsens AFIR-afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "kant dom-domstolene|domstolsproevelse|sty-erhvervsstyrelsen"
+  ],
+  "daekket_af": [
+   "min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen"
+  ],
+  "ny_beskrivelse": "Alle led er besvaret 23/12/2026. Færdselsstyrelsens AFIR-afgørelser: se kanten min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen. Maskiner: BEK 1094/2021 er udstedt efter produktloven, og produktlovens § 34, stk. 1 (LBK 22/2026) udelukker klage til anden administrativ myndighed; § 36 giver i stedet krav på domstolsprøvelse af påbud og forbud (anmodning inden 4 uger). Byggevarer: BEK 1831 og 1832/2025 § 8, stk. 2, udelukker klage til social- og boligministeren (se hullet 'Klagevej for afgørelser om byggevarer'). Gas: gassikkerhedslovens § 30, stk. 1, udelukker klage. Åbent er kun, hvor det negative svar skal stå, for ingen kanttype udtrykker, at klage er udelukket. Svarene om maskiner og byggevarer står i noterne på bek-maskiner, bek-byggevarer-cpr2011, bek-byggevarer-cpr2024 og sty-erhvervsstyrelsen.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/22",
+   "https://www.retsinformation.dk/eli/lta/2021/1094",
+   "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2026/257"
+  ],
+  "begrundelse": "Læste klagebestemmelserne i produktloven, gassikkerhedsloven, BEK 1831, 1832 og 1094. Domstolsvejen er leveret som kant; at klage er udelukket, passer ikke i en påstandsform og er foreslået som noter."
+ },
+ {
+  "emne": "Overførsel af naturgasområdet fra Arbejdstilsynet",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-ressortoverfoersel-2023-174.hjemmel",
+   "bek-ressortoverfoersel-2023-174.url",
+   "bek-ressortoverfoersel-2023-174.identifikatorer",
+   "kant min-statsministeriet|ressortansvar|bek-ressortoverfoersel-2023-174",
+   "kant min-statsministeriet|udsteder|bek-ressortoverfoersel-2023-174",
+   "kant bek-ressortoverfoersel-2023-174|hjemmel_for|min-erhverv"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/174",
+   "https://www.danskindustri.dk/globalassets/medlemsforeninger/green-gas-denmark/gronne-gasdage-2023/dag1_spor3.pdf?v=251107"
+  ],
+  "begrundelse": "Retsakten er BEK 174/2023 (kgl. resolution af 10/2/2023), § 3: ressortansvaret for sikkerhed ved naturgasanlæg på land gik fra beskæftigelsesministeren til erhvervsministeren 1/3/2023.",
+  "ny_beskrivelse": "Retsakten er fundet: BEK nr. 174 af 2023 § 3 (node bek-ressortoverfoersel-2023-174) flyttede ressortansvaret for sikkerhed ved naturgasanlæg på land fra beskæftigelsesministeren til erhvervsministeren 1/3/2023. Åbent er kun, at kanten fra Statsministeriet til bekendtgørelsen (ressortansvar) er sandsynlig (2026-12-23)."
+ }
+]

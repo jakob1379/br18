@@ -1,0 +1,299 @@
+[
+ {
+  "id": "a18-1242",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun den ene type, som bekendtgørelsen nævner, at organisationen selv sender ud. Intet siger, om den er bindende. Andre typer er ikke fundet.",
+  "tredje_citat": "Region Nordjylland, Region Midtjylland og Region Syddanmark skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over: 1) De af myndighedernes aktiver, passiver, rettigheder, pligter og ansatte, der skal overføres efter §§ 4-6.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1243",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sundhedsdatastyrelsens side om organisationen henviser til digitalsundheddanmark.dk som Digital Sundhed Danmarks hjemmeside. Webstedet nævner ikke selv den forberedende organisation på de læste sider.",
+  "mangler": "Et websted, der viser sig som Det Forberedende Digital Sundhed Danmarks eget",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark."
+   },
+   {
+    "url": "https://www.digitalsundheddanmark.dk/om-dsd/",
+    "citat": "Vi er en national, offentlig organisation, der er ejet af staten, regionerne og kommunerne."
+   }
+  ],
+  "grunde": [
+   "Intet citat siger, at organisationen mangler eget websted; det viste websted tilhører Digital Sundhed Danmark."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1244",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Organisationen har ikke et vist eget websted, og ingen side viser dokumenter fra den; loven og bekendtgørelserne siger intet om, at den offentliggør noget.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark."
+   }
+  ],
+  "grunde": [
+   "Citatet handler kun om organisationens dannelse og siger intet om adgang til dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1245",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken loven, bekendtgørelserne eller siderne oplyser et CVR- eller EAN-nummer for organisationen.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark."
+   }
+  ],
+  "grunde": [
+   "Citatet nævner hverken CVR-, EAN- eller andet nummer og siger ikke, at intet findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1247",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side siger noget om opdatering af organisationens dokumenter. Sundhedsdatastyrelsens websted oplyser kun, at det selv ikke længere opdateres.",
+  "mangler": "værdien",
+  "belaeg": [
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark",
+    "citat": "1. januar 2026 blev sundhed.dk, Sundhedsdatastyrelsen, MedCom og de fælles nationale it-løsninger fra regionerne samlet i Det forberedende Digital Sundhed Danmark."
+   }
+  ],
+  "grunde": [
+   "Citatet handler kun om organisationens dannelse og siger intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0348",
+  "hvor": "org-energinet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"løbende\" står ingen steder og er taget ud. Sat ind: udviklingsplanens toårige frekvens, henvisningen til datasættenes egne sider og adgangen til tidligere ændringer af forskrifterne. energinet.dk er ikke åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1817",
+  "hvor": "raad-regionale-beskaeftigelsesraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Reglen om grupper afgør udfaldet. STAR har dog en fælles side for rådene med lister og dokumenter som tekst; anses den for rådenes egen side, viser citatet HTML.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+    "citat": "Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026"
+   }
+  ],
+  "grunde": [
+   "STARs side viser lister og dokumenter om rådene, men intet siger, at adgangsformen er ukendt eller ikke findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1818",
+  "hvor": "raad-regionale-beskaeftigelsesraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen og STARs sider om rådene viser intet nummer for rådene. CVR-nummeret på siderne er STARs eget.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Der er intet belæg; ingen tekst siger, at rådene ikke har et nummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1820",
+  "hvor": "raad-regionale-beskaeftigelsesraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Reglen om grupper afgør udfaldet. STARs fælles side om rådene viser en dato for seneste opdatering, men ingen frekvens.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/de-regionale-beskaeftigelsesraad",
+    "citat": "Oversigt over medlemmer i de 5 beskæftigelsesråd Forretningsorden for De Regionale Beskæftigelsesråd Fælles forretningsorden for de 5 beskæftigelsesråd Positivlisten for den regionale uddannelsespulje Aktuel regional positivliste Sidst opdateret: 14-12-2026"
+   }
+  ],
+  "grunde": [
+   "Siden viser kun en dato for seneste opdatering; intet om frekvens eller versionshistorik for rådene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0836",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; periode: juli 2015–december 2016",
+  "begrundelse": "\"ca.\" er taget ud: styrelsen underskriver 2/12/2016 med det gamle navn og 15/12/2016 med det nye, og CVR-navnet skiftede 14/12/2016.",
+  "tredje_citat": "2015-07-07 2015-07-09 2026-06-23 Valid 861 Lovtidende A 2015-07-09 Nej Carsten Falk Hansen Leif Funch Trafik- og Byggestyrelsen",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "sty-trafikstyrelsen",
+    "felt": "tidligere_navne",
+    "navn": "Trafik- og Byggestyrelsen",
+    "periode": "juli 2015–december 2016",
+    "belaeg": [
+     {
+      "url": "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+      "citat": "10. juli 2015 Torben Arent Med den nye regering er der sket ændringer i ministeriernes opgaver, og det får bl.a. konsekvens for Trafikstyrelsen. Trafikstyrelsen har ændret navn til Trafik- og Byggestyrelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+      "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1492",
+      "citat": "2016 2016-12-02 2016-12-07 2023-04-29 Valid 1492 Lovtidende A 2016-12-07 Nej Carsten Falk Hansen Lars Colding Laustrup Trafik- og Byggestyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+      "citat": "Carsten Falk Hansen Stefan Søsted Trafik-, Bygge- og Boligstyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+      "citat": "Bekendtgørelse om detailforskrifter for køretøjers indretning og udstyr 2016 2016-12-15"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1635",
+      "citat": "I bekendtgørelse nr. 1244 af 10. november 2015 om Trafik- og Byggestyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik- og Byggestyrelsens forskrifter foretages følgende ændringer: 1. Bekendtgørelsens titel affattes således: Bekendtgørelse om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser"
+     },
+     {
+      "url": "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14",
+      "citat": "CVR number 27186386 has been given a new registered name as of 14 December 2016. The company is now called Trafik-, Bygge- og Boligstyrelsen and was previously registered as Trafik- og Byggestyrelsen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0586",
+  "hvor": "sty-vejdirektoratet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF er vist. Forsiden og de øvrige sider giver kun titel som læsbar tekst, fordi indholdet indlæses med script. Bekendtgørelsens § 10 siger \"på internettet\", ikke hvilket format.",
+  "mangler": "HTML: dokumenttekst eller dokumentliste som læsbar tekst på Vejdirektoratets sider",
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Vejdirektoratet offentliggør på internettet lokale bekendtgørelser udstedt med hjemmel i færdselslovens § 92 c"
+   }
+  ],
+  "grunde": [
+   "PDF er vist, men HTML er ikke: bekendtgørelsens ord \"på internettet\" angiver intet format."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0471",
+  "hvor": "sty-arbejdstilsynet.tidligere_navne[Direktoratet for Arbejdstilsynet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Navnet er brugt som udsteder i 1989 og som arkivskaber 1994-2003, men intet udsagn om navneskift. De ældre arbejdsmiljølove på Retsinformation har kun metadata. Navnet kan også have betegnet den centrale del.",
+  "mangler": "Et udsagn om, at Direktoratet for Arbejdstilsynet er et tidligere navn for Arbejdstilsynet, og hvornår navnet ophørte",
+  "belaeg": [
+   {
+    "url": "https://digidata.rigsarkivet.dk/aflevering/10118",
+    "citat": "Arbejdstilsynets Retsliste (1994-2003) Skabt af ? Direktoratet for Arbejdstilsynet (1994-2003)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1989/3436",
+    "citat": "Direktoratet for arbejdstilsynet jn.nr. 89-0113-134"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1998/1069",
+    "citat": "Bekendtgørelse om lægers og tandlægers pligt til at anmelde arbejdsbetingede lidelser og pludselige løfteskader til Arbejdstilsynet og Arbejdsskadestyrelsen"
+   }
+  ],
+  "grunde": [
+   "Navnet ses brugt, men intet viser, at det er et tidligere navn for hele Arbejdstilsynet og ikke dets centrale del."
+  ],
+  "handling": "uaendret"
+ }
+]

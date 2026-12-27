@@ -1,0 +1,53 @@
+[
+ {
+  "id": "n645",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-advokatnaevnets-virksomhed.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Citerede §§ er indholdsmæssigt uændrede i LBK 1330; forkert henvisning rettet. Udestår manuelt: skift 1298-kilder til 1330. katalog_id kan ikke sættes, kataloget mangler 1330."
+ },
+ {
+  "id": "n264",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "hoejesteret.dk giver 302 til https://domstol.dk/hoejesteret, men domstol.dk svarer 403 (curl og WebFetch), så intet sidecitat. Kræver browseradgang."
+ },
+ {
+  "id": "n638",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-advokatnaevnets-virksomhed.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Samme kontrol som n645: ingen citeret paragraf ændrer registrets indhold. Kun hjemmelsteksten på advokatnævnsbekendtgørelsen var forældet. Kilde-URL'er på verificerede kanter kræver manuel udskiftning."
+ },
+ {
+  "id": "n519",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "sgavmst.dk giver adresse og e-mail. Note foreslået rettet; borger.dk's Miljøstyrelsen står som uafklaret. Intet eget URL fundet."
+ },
+ {
+  "id": "n521",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "13 nævn og side pr. nævn bekræftet; note og hul foreslået rettet."
+ },
+ {
+  "id": "n522",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Procesregler-samlet er en samling af de registrerede regelsæt: \"Regler for voldgift 2018\" og \"(VBA-voldgiftsregler 2010)\". Den afløser dem ikke."
+ }
+]

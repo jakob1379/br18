@@ -1,0 +1,147 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kilde-tris",
+   "type": "henviser_til",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "Notifikation 2025/0520/DK er udkastet til bekendtgørelsen efter byggevareforordningen fra 2011 (BEK 1832/2025), ikke til søsterbekendtgørelsen efter den reviderede forordning: udkastet undtager byggevarer, der er omfattet af søsterbekendtgørelsen, og ophæver BEK 1465/2021, præcis som BEK 1832/2025 § 1 og § 10, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "MSG 001 IND 2025 0520 DK DA 15-09-2025 DK NOTIF"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+     "citat": "Den nuværende bekendtgørelse, der har afsæt i byggevareforordningen fra 2011, beholdes og revideres med ændringer"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+     "citat": "bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+     "citat": "Bekendtgørelse nr. 1465 af 28. juni 2021 om markedsføring, salg og markedskontrol af byggevarer ophæves"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "bortset fra byggevarer som er omfattet af bekendtgørelsen om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Bekendtgørelse nr. 1465 af 28. juni 2021 om markedsføring, salg og markedskontrol af byggevarer ophæves"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven. Sager om byggeri, herunder byggeloven, er overført fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet ved BEK 514/2026 § 11.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/887",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggeskadeforsikring",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven. Sager om byggeri, herunder byggeloven, er overført fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet ved BEK 514/2026 § 11, og ministeriet sendte i september 2026 lovforslaget om udfasning af byggeskadeforsikringsordningen i høring.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+     "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven"
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/sep/nyt-lovforslag-laegger-op-til-at-udfase-byggeskadeforsikringen",
+     "citat": "Ministeriet har derfor tirsdag den 1. september sendt et lovforslag i høring, som skal udfase ordningen"
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/sep/nyt-lovforslag-laegger-op-til-at-udfase-byggeskadeforsikringen",
+     "citat": "Børne-, Ældre- og Boligministeriet Nyt lovforslag lægger op til at udfase byggeskadeforsikringen 01-09-2026"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "adgang",
+   "vaerdier": [
+    "API"
+   ],
+   "note": "Systemsnitflade (webservices), som tredjepartsleverandører kan tilslutte kommunernes ESDH- og fagsystemer til. Fagsystemet autentificerer med et OCES-certifikat, som skal være registreret på kommunen/myndigheden i Byg og Miljø.",
+   "belaeg": [
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Her findes information til tredjepartsleverandører om tilslutningen til snitflade i Byg og Miljø. Teknisk materiale Blanket vedr. tilslutning af webservices"
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Den enkelte kommunes ESDH- eller fag-system tilsluttes til Byg og Miljøs systemsnitflade"
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Fagsystemet tilgår systemsnitfladen ved at autentificere med et OCES-certifikat. Dette OCES-certifikat skal være registreret på kommunen/myndigheden i Byg og Miljø"
+    }
+   ]
+  },
+  {
+   "id": "kilde-bygningsreglementet-dk",
+   "felt": "identifikatorer",
+   "andet": "BR18-versioner betegnes med gyldighedsperiode: den gældende hedder 'BR18 (Aktuelt)', og de tidligere går fra 'BR18 (1/1-30/6 2018)' til 'BR18 (1/7-31/12 2025)', som ligger på www.bygningsreglementet.dk/historisk/version-18/. Ældre reglementer (2015, 2010, 2008, 1998 og 1961-1995) er opført under 'Tidligere Bygningsreglementer'. En vejledning kan have dato og digitalt ISBN, fx 978-87-85236-23-4 af 23-01-2025.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/historisk/version-18/",
+     "citat": "Se reglementet i en anden periode BR18 (1/7-31/12 2025) BR18 (Aktuelt) BR18 (1/7-31/12 2025) BR18 (1/1-30/6 2025)"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/historisk/version-18/",
+     "citat": "BR18 (1/7-31/12 2018) BR18 (1/1-30/6 2018) BR15 (2015-2018) Tidligere BR (1961-2010)"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/",
+     "citat": "Tidligere Bygningsreglementer 15 Bygningsreglementet 2015 Gældende indtil 30.06.2018 10 Bygningsreglementet 2010 Gældende indtil 30.06.2016 08 Bygningsreglementet 2008 Gældende indtil 31.12.2010 98 Bygningsreglementet 1998 Gældende indtil 01.02.2008 95 Tidligere Bygningsreglementer Gældende i perioden: 1961-1995"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+     "citat": "23-01-2025 Digitalt ISBN: 978-87-85236-23-4 Bygningsreglementets vejledning til kapitel 29"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanterne kilde-tris|henviser_til|bek-byggevarer-cpr2024 og bek-byggevarer-cpr2024|henviser_til|eu-dir-2015-1535 bygger på TRIS-notifikation 2025/0520/DK, som vedrører BEK 1832/2025 (bek-byggevarer-cpr2011); de bør fjernes, og noten på bek-byggevarer-cpr2024 ('uafklaret') rettes. lov-ejendomsformidling|hjemmel_for|bek-byggeskadeforsikring: præamblen i BEK 1292/2007 nævner kun byggeloven. org-kombit.note og org-kl.note kalder KL's ejerskab af KOMBIT sandsynligt/ikke efterprøvet; KOMBIT oplyser selv 100 % ejet af KL."
+}

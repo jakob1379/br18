@@ -1,0 +1,44 @@
+[
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-digitaliseringsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/om-os/organisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse sty-digitaliseringsstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/om-os/vores-ansvarsomraader/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-teleklagenaevn-afgoerelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.was.digst.dk/tele-naevneneshus-dk",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.was.digst.dk/tele-naevneneshus-dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant region-alle|udsteder|plan-jordforurening-indsatsplaner",
+  "dom": "delvist",
+  "grund": "Kun Region Nordjylland er belagt; intet belæg for at alle regioner udsteder indsatsplaner."
+ },
+ {
+  "hvor": "rettelse kilde-dma.adgang",
+  "dom": "delvist",
+  "grund": "PDF ikke belagt; WFS dækker registerdata, ikke dokumenter; noten siger selv, at API til dokumenter ikke er fundet."
+ },
+ {
+  "hvor": "rettelse plan-risikobaseret-dimensionering.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

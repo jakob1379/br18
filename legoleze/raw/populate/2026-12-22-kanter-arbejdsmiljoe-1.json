@@ -1,0 +1,136 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-302-2026-arbejdsmiljoe-faengsel",
+   "type": "henviser_til",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "Ændringslov til arbejdsmiljøloven: § 1 ændrer bl.a. § 82, stk. 1 og 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "§ 1 I lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, som ændret ved lov nr. 1624 af 16. december 2025, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "2. I § 82, stk. 1, ændres »der« til: »som«. 3. I § 82, stk. 2, ændres »når« til: »hvis«."
+    }
+   ]
+  },
+  {
+   "from": "lov-340-2025-arbejdsmiljoe-boeder",
+   "type": "henviser_til",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "Ændringslov til arbejdsmiljøloven (entreprenørstop og forhøjelse af bødeniveau): indsætter bl.a. § 77 a og ændrer § 82.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Lov om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "4. Efter § 77 indsættes: § 77 a. Arbejdstilsynet kan påbyde en entreprenør"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "6. I § 82, stk. 1, ændres »som« til: »der«."
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-faste-arbejdssteder",
+   "beskrivelse": "BEK nr. 607 af 29/06/2026 er udstedt i medfør af § 20, stk. 2, § 43, § 44 og § 84.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+     "citat": "I medfør af § 20, stk. 2, § 43, § 44 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-graensevaerdier-kemiske-agenser",
+   "beskrivelse": "BEK nr. 613 af 29/06/2026 er udstedt i medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "I medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-personlige-vaernemidler",
+   "beskrivelse": "BEK nr. 612 af 29/06/2026 er udstedt i medfør af § 35, stk. 1, § 39, stk. 2, § 43, stk. 1, § 57 og § 84.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "I medfør af § 35, stk. 1, § 39, stk. 2, § 43, stk. 1, § 57 og §"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-udvinding-mineralske-materialer",
+   "beskrivelse": "BEK nr. 603 af 29/06/2026 er udstedt i medfør af § 15 a, stk. 7, § 20, stk. 2, § 39, § 43, § 75, stk. 1, og § 84.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/603",
+     "citat": "I medfør af § 15 a, stk. 7, § 20, stk. 2, § 39, § 43, § 75, stk. 1, og § 84 i lov om arbejdsmiljø jf. lovbekendtgørelse nr. 442 af 24. april 2026"
+    }
+   ]
+  },
+  {
+   "from": "bek-graensevaerdier-kemiske-agenser",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1998-24",
+   "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bl.a. direktiver med vejledende grænseværdier udstedt til gennemførelse af direktiv 98/24/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF"
+    }
+   ]
+  },
+  {
+   "from": "bek-graensevaerdier-kemiske-agenser",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2004-37",
+   "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra bl.a. direktiv 2004/37/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2004/37/EF af 29. april 2004 om beskyttelse af arbejdstagerne mod risici for under arbejdet at være udsat for kræftfremkaldende stoffer eller mutagener"
+    }
+   ]
+  },
+  {
+   "from": "bek-kemiske-agenser",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1998-24",
+   "beskrivelse": "BEK nr. 581 af 25/06/2026 gennemfører direktiv 98/24/EF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 98/24/EF af 7. april 1998 om beskyttelse af arbejdstagernes sikkerhed og sundhed under arbejdet mod risici i forbindelse med kemiske agenser"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1129 af 01/12/2026 ophæver BEK 613/2026 pr. 1/1/2027 og har samme hjemmel; Retsinformation markerer allerede 613 historisk (3/12/2026), men den gælder til 31/12/2026. BEK 581/2026 § 5, stk. 3, henviser til grænseværdibekendtgørelsen (modsat retning af kant 1; ikke i registry)."
+}

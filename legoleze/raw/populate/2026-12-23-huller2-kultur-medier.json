@@ -1,0 +1,449 @@
+{
+ "omraade": "kultur-medier",
+ "noder": [
+  {
+   "id": "org-tv2-danmark",
+   "navn": "TV 2/DANMARK A/S",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "domaener": [
+    "kultur-medier"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om TV 2/DANMARK A/S § 1: kulturministeren bemyndiges til at stifte aktieselskabet, og staten tegner aktiekapitalen. Medieansvarslovens § 34, stk. 3: klager over god presseskik indgives til selskabet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/1154",
+      "citat": "Kulturministeren bemyndiges til at stifte et aktieselskab ved navn TV 2/DANMARK A/S, hvis aktiekapital tegnes af staten."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+      "citat": "Klager over DR’s, TV 2/DANMARK A/S’ eller de regionale TV 2-virksomheders overtrædelse af stk. 1 skal senest 12 uger efter offentliggørelsen indgives til disse."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "skriftligt svar (afgørelse) på klage over god presseskik",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://sr.tv2danmark.dk/klager/",
+      "citat": "Al klagebehandling er skriftlig og du vil modtage et skriftligt svar på din klage fra TV 2."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+      "citat": "De pågældende virksomheders afgørelse kan senest 12 uger efter, at afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://tv2danmark.dk/",
+    "belaeg": [
+     {
+      "url": "https://tv2danmark.dk/",
+      "citat": "TV 2 Danmark A/S Rugårdsvej 25 5000 Odense C"
+     },
+     {
+      "url": "https://tv2danmark.dk/organisation/",
+      "citat": "TV 2 Danmark A/S er ejet af den danske stat og hører under Kulturministeriet."
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "»Tekst, grafik, billeder, lyd og andet indhold på dette website er beskyttet efter lov om ophavsret. TV 2 Danmark A/S forbeholder sig alle rettigheder til indholdet, herunder retten til at udnytte indholdet med henblik på tekst- og datamining, jf. ophavsretslovens § 11 b og DSM-direktivets artikel 4.«",
+    "belaeg": [
+     {
+      "url": "https://tv2danmark.dk/organisation/",
+      "citat": "Tekst, grafik, billeder, lyd og andet indhold på dette website er beskyttet efter lov om ophavsret. TV 2 Danmark A/S forbeholder sig alle rettigheder til indholdet, herunder retten til at udnytte indholdet med henblik på tekst- og datamining, jf. ophavsretslovens § 11 b og DSM-direktivets artikel 4."
+     }
+    ]
+   },
+   "note": "Førsteinstans i klager over god presseskik. Klagevejledningen står hos seernes redaktør på sr.tv2danmark.dk. Vilkårene forbeholder tekst- og datamining, så siderne må ikke høstes."
+  },
+  {
+   "id": "org-regionale-tv2-virksomheder",
+   "navn": "De regionale TV 2-virksomheder",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "domaener": [
+    "kultur-medier"
+   ],
+   "hjemmel": {
+    "tekst": "Bekendtgørelse om de regionale TV 2-virksomheder § 1: selvstændige institutioner, der udøver public service-virksomhed i virksomhedens område. Radio- og fjernsynsloven § 38, stk. 2: deres afgørelser om god presseskik og om genmæle kan indbringes for Pressenævnet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1530",
+      "citat": "De regionale TV 2-virksomheder er selvstændige institutioner, der har som deres primære formål at udøve public service-virksomhed over for hele befolkningen i virksomhedens område."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "De regionale TV 2-virksomheders afgørelser i sager om god presseskik og om genmæle kan indbringes for Pressenævnet efter reglerne i medieansvarslovens kapitel 5-7."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse i sager om god presseskik og om genmæle",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+      "citat": "De regionale TV 2-virksomheders afgørelser i sager om god presseskik og om genmæle kan indbringes for Pressenævnet efter reglerne i medieansvarslovens kapitel 5-7."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+      "citat": "Der findes otte TV 2-regioner: TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD."
+     }
+    ]
+   },
+   "note": "Samlebetegnelse for otte selvstændige virksomheder (TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD). Url'en er Kulturministeriets samlede side; virksomhederne har hver sin hjemmeside."
+  },
+  {
+   "id": "org-massemedier",
+   "navn": "Massemedier omfattet af medieansvarsloven",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "kultur-medier"
+   ],
+   "hjemmel": {
+    "tekst": "Medieansvarsloven § 1 opregner de massemedier, loven gælder for. § 34, stk. 2: klager over god presseskik kan rettes til massemediet selv eller direkte til Pressenævnet, jf. dog stk. 3.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+      "citat": "Loven gælder for følgende massemedier: 1) Indenlandske periodiske skrifter"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+      "citat": "Klager over overtrædelse af stk. 1 kan rettes til det pågældende massemedie selv eller direkte til Pressenævnet, jf. dog stk. 3."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om klage over god presseskik",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+      "citat": "Massemediets afgørelse kan senest 12 uger efter, at den er kommet frem til klageren, indbringes for Pressenævnet."
+     }
+    ]
+   },
+   "note": "Samlebetegnelse for en gruppe, ikke en organisation, og derfor uden url. DR, TV 2/DANMARK A/S og de regionale TV 2-virksomheder har egne noder, fordi § 34, stk. 3, giver dem en særregel."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-pressenaevnet",
+   "type": "klageinstans",
+   "to": "org-dr",
+   "beskrivelse": "Medieansvarsloven § 34, stk. 3: klager over DR's overtrædelse af god presseskik skal først indgives til DR senest 12 uger efter offentliggørelsen; DR's afgørelse kan indbringes for Pressenævnet senest 12 uger efter, at den er kommet frem.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Klager over DR’s, TV 2/DANMARK A/S’ eller de regionale TV 2-virksomheders overtrædelse af stk. 1 skal senest 12 uger efter offentliggørelsen indgives til disse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "De pågældende virksomheders afgørelse kan senest 12 uger efter, at afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/hvordan-klager-man/",
+     "citat": "En klage over DR, TV 2 eller TV 2’s regionale stationer skal dog altid først indgives til det pågældende medie."
+    }
+   ]
+  },
+  {
+   "from": "naevn-pressenaevnet",
+   "type": "klageinstans",
+   "to": "org-tv2-danmark",
+   "beskrivelse": "Medieansvarsloven § 34, stk. 3: klager over TV 2/DANMARK A/S' overtrædelse af god presseskik skal først indgives til selskabet senest 12 uger efter offentliggørelsen; selskabets afgørelse kan indbringes for Pressenævnet senest 12 uger efter, at den er kommet frem.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Klager over DR’s, TV 2/DANMARK A/S’ eller de regionale TV 2-virksomheders overtrædelse af stk. 1 skal senest 12 uger efter offentliggørelsen indgives til disse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "De pågældende virksomheders afgørelse kan senest 12 uger efter, at afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+    },
+    {
+     "url": "https://sr.tv2danmark.dk/klager/",
+     "citat": "Hvis du ikke er tilfreds med TV 2s svar, kan det indbringes for Pressenævnet senest 12 uger efter, at du har modtaget svaret."
+    }
+   ]
+  },
+  {
+   "from": "naevn-pressenaevnet",
+   "type": "klageinstans",
+   "to": "org-regionale-tv2-virksomheder",
+   "beskrivelse": "Medieansvarsloven § 34, stk. 3: klager over de regionale TV 2-virksomheders overtrædelse af god presseskik skal først indgives til virksomheden senest 12 uger efter offentliggørelsen; virksomhedens afgørelse kan indbringes for Pressenævnet senest 12 uger efter, at den er kommet frem.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Klager over DR’s, TV 2/DANMARK A/S’ eller de regionale TV 2-virksomheders overtrædelse af stk. 1 skal senest 12 uger efter offentliggørelsen indgives til disse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "De pågældende virksomheders afgørelse kan senest 12 uger efter, at afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1530",
+     "citat": "Den regionale TV 2-virksomheds afgørelse i disse sager kan, senest 12 uger efter afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+    }
+   ]
+  },
+  {
+   "from": "naevn-pressenaevnet",
+   "type": "klageinstans",
+   "to": "org-massemedier",
+   "beskrivelse": "Medieansvarsloven § 34, stk. 2: klager over god presseskik kan rettes til massemediet selv eller direkte til Pressenævnet, jf. dog stk. 3; massemediets afgørelse kan indbringes for Pressenævnet senest 12 uger efter, at den er kommet frem til klageren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Klager over overtrædelse af stk. 1 kan rettes til det pågældende massemedie selv eller direkte til Pressenævnet, jf. dog stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Massemediets afgørelse kan senest 12 uger efter, at den er kommet frem til klageren, indbringes for Pressenævnet."
+    }
+   ]
+  },
+  {
+   "from": "lov-medieansvarsloven",
+   "type": "hjemmel_for",
+   "to": "org-massemedier",
+   "beskrivelse": "§ 1 opregner de massemedier, loven gælder for, og § 34, stk. 1, kræver, at deres indhold og handlemåde følger god presseskik.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Loven gælder for følgende massemedier: 1) Indenlandske periodiske skrifter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Massemediernes indhold og handlemåde skal være i overensstemmelse med god presseskik."
+    }
+   ]
+  },
+  {
+   "from": "lov-radio-og-fjernsynsloven",
+   "type": "hjemmel_for",
+   "to": "org-dr",
+   "beskrivelse": "§ 15: DR er en selvstændig offentlig institution.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "DR er en selvstændig offentlig institution."
+    }
+   ]
+  },
+  {
+   "from": "lov-radio-og-fjernsynsloven",
+   "type": "hjemmel_for",
+   "to": "org-tv2-danmark",
+   "beskrivelse": "§ 38 a: kulturministeren kan give TV 2/DANMARK A/S tilladelse til public service-programvirksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "Kulturministeren kan meddele tilladelse til, at TV 2/DANMARK A/S udøver public service- programvirksomhed."
+    }
+   ]
+  },
+  {
+   "from": "lov-radio-og-fjernsynsloven",
+   "type": "hjemmel_for",
+   "to": "org-regionale-tv2-virksomheder",
+   "beskrivelse": "§ 31: de regionale TV 2-virksomheder skal udøve public service-virksomhed i virksomhedens område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "De regionale TV 2-virksomheder skal udøve public service-virksomhed over for hele befolkningen i virksomhedens område"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-dr",
+   "beskrivelse": "Kulturministeriets side om public service: DR er en selvstændig offentlig institution, der bl.a. reguleres af en public service-kontrakt mellem DR og kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+     "citat": "DR er en selvstændig offentlig institution, der skal sikre et bredt udbud af programmer og tjenester til hele befolkningen"
+    },
+    {
+     "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+     "citat": "samt i DR’s public service-kontrakt, der indgås mellem DR og kulturministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/946",
+     "citat": "DR er en selvstændig offentlig institution, hvis vedtægt fastsættes af kulturministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-tv2-danmark",
+   "beskrivelse": "TV 2 Danmark A/S er ejet af den danske stat og hører under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://tv2danmark.dk/organisation/",
+     "citat": "TV 2 Danmark A/S er ejet af den danske stat og hører under Kulturministeriet."
+    },
+    {
+     "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+     "citat": "TV 2 Danmark A/S (TV 2) er et statsejet aktieselskab med public service forpligtelser."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "org-regionale-tv2-virksomheder",
+   "beskrivelse": "Kulturministeriets side om public service: de regionale TV 2-virksomheder reguleres bl.a. af public service-kontrakter mellem den enkelte virksomhed og kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+     "citat": "De regionale TV 2-virksomheder er primært reguleret i radio- og fjernsynsloven, bekendtgørelse om de regionale TV 2-virksomheder og i public service-kontrakterne, som indgås mellem de enkelte regionale TV 2-virksomheder og kulturministeren."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "raad-dansk-sprognaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retskrivningsordbog (officiel udgave)",
+     "bindende": "bindende",
+     "note": "Dansk retskrivning offentliggøres i ordbogen og skal følges af alle dele af den offentlige forvaltning, af Folketinget og myndigheder med tilknytning til Folketinget samt af domstolene (retskrivningsloven §§ 1 og 2)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2021/01/ordnede-forhold.pdf",
+     "citat": "Dansk retskrivning fastlægges af Dansk Sprognævn og offentliggøres i Dansk Sprognævns retskrivningsordbog."
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2021/01/ordnede-forhold.pdf",
+     "citat": "Dansk retskrivning skal følges af alle dele af den offentlige forvaltning, af Folketinget og myndigheder med tilknytning til Folketinget samt af domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+     "citat": "Dansk Sprognævn redigerer og udgiver den officielle danske retskrivningsordbog. Heri offentliggøres den af nævnet fastlagte retskrivning."
+    },
+    {
+     "url": "https://dsn.dk/organisation-og-lovgivning/opgaver/lovgrundlag/",
+     "citat": "retskrivningsloven (lov nr. 332 af 14.5.1997 om dansk retskrivning)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retskrivningsordbogen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retskrivningsordbog",
+     "bindende": "bindende",
+     "note": "Dansk retskrivning offentliggøres i ordbogen og skal følges af alle dele af den offentlige forvaltning, af Folketinget og myndigheder med tilknytning til Folketinget samt af domstolene (retskrivningsloven §§ 1 og 2)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2021/01/ordnede-forhold.pdf",
+     "citat": "Dansk retskrivning fastlægges af Dansk Sprognævn og offentliggøres i Dansk Sprognævns retskrivningsordbog."
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2021/01/ordnede-forhold.pdf",
+     "citat": "Dansk retskrivning skal følges af alle dele af den offentlige forvaltning, af Folketinget og myndigheder med tilknytning til Folketinget samt af domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/217",
+     "citat": "Dansk Sprognævn redigerer og udgiver den officielle danske retskrivningsordbog. Heri offentliggøres den af nævnet fastlagte retskrivning."
+    },
+    {
+     "url": "https://dsn.dk/organisation-og-lovgivning/opgaver/lovgrundlag/",
+     "citat": "retskrivningsloven (lov nr. 332 af 14.5.1997 om dansk retskrivning)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-radio-og-tv-naevnets-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigten på slks.dk ordner reklameafgørelser efter år; de enkelte afgørelser kan hentes som PDF, fx afgørelsen med Jour.nr.: 26/00120.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+     "citat": "Radio- og tv-nævnet offentliggør sine afgørelser på Slots- og Kulturstyrelsens hjemmeside."
+    },
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+     "citat": "Du kan nedenfor klikke dig ind og se, hvilke afgørelser Radio- og tv-nævnet har truffet i reklamesager i de pågældende år."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Reklamer/Afgoerelser/Afgoerelser_2026/Afgoerelse_vedr._reklame_for_vodka_paa_TV_2.pdf",
+     "citat": "1. september 2026 Jour.nr.: 26/00120 Afgørelse vedr. reklame for alkohol i tilknytning til julekalender på Tv 2"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Reklamer/Afgoerelser/Afgoerelser_2026/Afgoerelse_vedr._klage_over_reklame_for_laegemiddel__Vitadora__paa_TV_2_-_9._september_2026.pdf",
+     "citat": "9. september 2026 Jour.nr.: 25/13066 Afgørelse vedr. klage vedr. reklame for VitaDora"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "felt": "licens",
+   "tekst": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere fotos fra slks.dk, dog med undtagelse af pressebilleder, hvor fotografen og styrelsens navn fremgår af billedets titel. Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "DR's egen hjemmeside som kilde (url og klagevejledning)",
+   "type": "andet",
+   "beskrivelse": "DR's robots.txt udelukker en række navngivne AI-hentere, så DR's url og egen klagevejledning er ikke belagt fra www.dr.dk. Klagevejen selv er belagt i medieansvarsloven, radio- og fjernsynsloven og Pressenævnets vejledning. Et menneske kan slå url'en op.",
+   "noder": [
+    "org-dr"
+   ],
+   "kilder": [
+    "https://www.dr.dk/robots.txt",
+    "https://kum.dk/kulturomraader/film-og-medier/public-service"
+   ]
+  }
+ ],
+ "noter": "Batchens beskrivelser af hullerne om Ophavsretslicensnævnet og Radio- og tv-nævnet er ældre end registry'ets: vilkår (licens) er allerede fundet i en senere runde. Kulturministeriets side siger, at ministeriet ikke er klagemyndighed for public service-medierne. tv2danmark.dk og sr.tv2danmark.dk forbeholder tekst- og datamining; der er ikke hentet flere sider derfra, efter at vilkåret var læst. www.dr.dk: forsiden om DR og kontaktsiden blev hentet i samme kald som robots.txt, før dens udelukkelse var læst; intet derfra er brugt. WebSearch-loftet var brugt op for hele kørslen, så ingen websøgning blev udført. Noten på lov-dansk-retskrivning siger stadig, at § 2 kun er belagt på danskelove.dk; se noteforslaget.\nOrkestrator 2026-12-23: node org-dr fjernet: runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+}

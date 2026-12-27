@@ -1,0 +1,344 @@
+[
+ {
+  "id": "a17-0098",
+  "hvor": "bek-byggesagsgebyr.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Registrets adresse peger på BEK 1164/2026, hvis § 6 først træder i kraft 1/1/2027; BEK 1455/2025 gælder i dag."
+ },
+ {
+  "id": "a17-0117",
+  "hvor": "bek-certificering.tidligere_navne[BEK nr. 674 af 2019 (tidligere version)]",
+  "udfald": "rettet",
+  "begrundelse": "BEK 674/2019 trådte i kraft 5/7/2019, ikke 1/7/2019.",
+  "haand": "periode"
+ },
+ {
+  "id": "a17-0118",
+  "hvor": "bek-certificering.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde en søgebemærkning om dateringen; § 12 i BEK 519/2023 manglede, og udsteder er Social- og Boligstyrelsen."
+ },
+ {
+  "id": "a17-0119",
+  "hvor": "bek-certificering.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2644",
+  "hvor": "kant vejl-br18-brandvejledninger|henviser_til|bek-certificering",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen nævner kun certificeringsvejledningen, som ikke er brandvejledningen; henvisningen fra brandvejledningen står i dens kapitel 1.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2691",
+  "hvor": "kant bek-certificering|hjemmel_for|org-certificeringsorganer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2700",
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-certificering",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen havde en søgebemærkning om dateringen af BEK 519/2023.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2779",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-certificering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3383",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-certificering",
+  "udfald": "rettet",
+  "begrundelse": "Udsteder er Social- og Boligstyrelsen, ikke ministeriet; henvisningen til en udskrift er en arbejdsbemærkning.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0128",
+  "hvor": "bek-danak-byggevarer.tidligere_navne[Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer for byggevarer (BEK nr. 1420 af 2017, Trafik-, Bygge- og Boligstyrelsen, efter forordning 305/2011)]",
+  "udfald": "rettet",
+  "begrundelse": "BEK 1420/2017 trådte i kraft 1/1/2018; 4/12/2017 er underskriftsdatoen.",
+  "haand": "periode"
+ },
+ {
+  "id": "a17-0129",
+  "hvor": "bek-danak-byggevarer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner § 31, stk. 1 og 3; teksten sagde, at paragrafferne ikke var set."
+ },
+ {
+  "id": "a17-0130",
+  "hvor": "bek-danak-byggevarer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0131",
+  "hvor": "bek-danak-byggevarer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2692",
+  "hvor": "kant bek-danak-byggevarer|hjemmel_for|fond-danak",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2701",
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|bek-danak-byggevarer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2780",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-danak-byggevarer",
+  "udfald": "rettet",
+  "begrundelse": "Paragrafferne står i indledningen; beskrivelsen sagde, at de ikke var set.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2962",
+  "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2011-305",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2963",
+  "hvor": "kant bek-danak-byggevarer|implementerer_EU|eu-reg-2024-3110",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0150",
+  "hvor": "bek-drikkevand-byggevarer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Den oprindelige indledning er nu læst og har flere bestemmelser; søgebemærkningerne er fjernet."
+ },
+ {
+  "id": "a17-0151",
+  "hvor": "bek-drikkevand-byggevarer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0273",
+  "hvor": "bek-ladestandere.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "§ 30, stk. 2, manglede, og § 4 D gælder ladestandere, ikke bygningsautomatik."
+ },
+ {
+  "id": "a17-0274",
+  "hvor": "bek-ladestandere.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0275",
+  "hvor": "bek-ladestandere.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2975",
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2018-844",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0367",
+  "hvor": "bek-sbst-opgaver.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0368",
+  "hvor": "bek-sbst-opgaver.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2702",
+  "hvor": "kant bek-sbst-opgaver|hjemmel_for|sty-social-og-boligstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2727",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-sbst-opgaver",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2772",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|bek-sbst-opgaver",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2784",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-sbst-opgaver",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0380",
+  "hvor": "bek-skorstensfejer.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Paragrafferne er bekræftet i indledningen; bemærkningerne om søgeuddrag og vejledningen er fjernet."
+ },
+ {
+  "id": "a17-0381",
+  "hvor": "bek-skorstensfejer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0382",
+  "hvor": "bek-skorstensfejer.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0384",
+  "hvor": "bek-skorstensfejer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ordet sjældent har intet belæg; bemærkningerne om registerets kilde og usete udgaver er fjernet."
+ },
+ {
+  "id": "a17-2703",
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2704",
+  "hvor": "kant bek-skorstensfejer|hjemmel_for|org-skorstensfejere",
+  "udfald": "holder",
+  "begrundelse": "Sidedetaljen om myndighedsdelegation har intet citat."
+ },
+ {
+  "id": "a17-2785",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-skorstensfejer",
+  "udfald": "rettet",
+  "begrundelse": "Alle paragraffer står i indledningen; bemærkningerne om søgeuddrag er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1058",
+  "hvor": "kilde-byg-og-miljoe.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1302",
+  "hvor": "lov-byggeloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1303",
+  "hvor": "lov-byggeloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1304",
+  "hvor": "lov-byggeloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2781",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-drikkevand-byggevarer",
+  "udfald": "rettet",
+  "begrundelse": "Den oprindelige indledning er nu læst; beskrivelsen sagde, at den ikke var set.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2783",
+  "hvor": "kant lov-byggeloven|hjemmel_for|bek-ladestandere",
+  "udfald": "rettet",
+  "begrundelse": "§ 30, stk. 2, manglede, og § 4 D gælder ladestandere, ikke bygningsautomatik.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2786",
+  "hvor": "kant lov-byggeloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2788",
+  "hvor": "kant lov-byggeloven|hjemmel_for|reg-byggesagsgebyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2989",
+  "hvor": "kant lov-byggeloven|implementerer_EU|eu-dir-2018-844",
+  "udfald": "holder",
+  "begrundelse": "L 13 og fremsættelsestalen er ikke kontrolleret (folketingstidende.dk afviste hentningen); retsakten og fristen er vist."
+ },
+ {
+  "id": "a17-1855",
+  "hvor": "org-certificeringsorganer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1907",
+  "hvor": "org-nfa.tidligere_navne[Arbejdsmiljøinstituttet (AMI)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1908",
+  "hvor": "org-nfa.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "8. oktober 2025 er bestyrelsesformandens dato; ministeren underskrev 3. november 2025."
+ },
+ {
+  "id": "a17-1909",
+  "hvor": "org-nfa.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vejledende var uden belæg for publikationer, rapporter og årsrapport; en rapportserie registreret i forskningsportalen ses ikke, men lektørbedømte rapporter gør."
+ },
+ {
+  "id": "a17-1910",
+  "hvor": "org-nfa.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1911",
+  "hvor": "org-nfa.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Projektsøgningen findes ikke (404); bemærkningen om ikke set API eller RSS og påstanden om det gamle domæne er fjernet."
+ },
+ {
+  "id": "a17-1912",
+  "hvor": "org-nfa.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Feltet havde ingen værdi."
+ },
+ {
+  "id": "a17-1913",
+  "hvor": "org-nfa.licens",
+  "udfald": "rettet",
+  "begrundelse": "Søgebemærkninger fjernet; ophavsretten til NOSQ-2002 ligger hos Nordisk Ministerråd."
+ },
+ {
+  "id": "a17-1914",
+  "hvor": "org-nfa.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Antallet er næsten 200 publikationer, ikke ca. 200 artikler; 'løbende' har intet belæg."
+ },
+ {
+  "id": "a17-3050",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-nfa",
+  "udfald": "rettet",
+  "begrundelse": "Ministeriet hedder i dag Beskæftigelses- og Ligestillingsministeriet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2028",
+  "hvor": "reg-byggesagsgebyr.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2029",
+  "hvor": "reg-byggesagsgebyr.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2030",
+  "hvor": "reg-byggesagsgebyr.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen er den centrale vejledningsside om gebyr, ikke en enkelt kommunes takstblad."
+ },
+ {
+  "id": "a17-2031",
+  "hvor": "reg-byggesagsgebyr.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2032",
+  "hvor": "reg-byggesagsgebyr.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplerne Thisted (404), Hørsholm (ingen adresse) og Herlev (kun udvalgsbilag) er ikke vist; Horsens' og Frederikshavns titler var forkerte."
+ }
+]

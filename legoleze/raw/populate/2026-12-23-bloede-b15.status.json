@@ -1,0 +1,170 @@
+[
+ {
+  "node": "eu-edpb",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML, PDF og RSS set på EDPB's websted."
+ },
+ {
+  "node": "eu-edpb",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant (instans)' var forkert: webstedet har genbrugsvilkår."
+ },
+ {
+  "node": "eu-edpb",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer fra dokumentlisten."
+ },
+ {
+  "node": "kilde-edpb-oss-register",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Seneste post var forældet (10/8/2026); historik var 'ikke angivet'."
+ },
+ {
+  "node": "kilde-edpb-retningslinjer",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen er flyttet fra node-url til /documents_en; RSS tilføjet; høringsnoten erstattet."
+ },
+ {
+  "node": "kilde-edpb-retningslinjer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Datoer i stedet for ubelagt 'løbende'; historik var 'ikke angivet'."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ }
+]

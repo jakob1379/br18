@@ -1,0 +1,123 @@
+[
+  {
+    "hvor": "kant min-miljoe|ressortansvar|sty-planstyrelsen",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-2000-60.identifikatorer",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse eu-dir-2000-60.opdatering",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse org-tekniq.tidligere_navne[TEKNIQ Installatørernes Organisation]",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "rettelse vejl-nationale-interesser.tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+    "dom": "baerer",
+    "grund": ""
+  },
+  {
+    "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+    "dom": "delvist",
+    "grund": "Bekendtgørelsen nævner kun sagsområdet almene boliger. En henvisning til almenboligloven ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+    "dom": "delvist",
+    "grund": "Bekendtgørelsen nævner kun sagsområdet byfornyelse. En henvisning til byfornyelsesloven ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for, at TEKNIQ udgiver branchevejledninger, eller at de er vejledende.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+    "dom": "delvist",
+    "grund": "Resolutionen nævner kun miljøregulering af husdyrbrug. En henvisning til husdyrbrugloven ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-sik-dk.hjemmel",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg. Ingen tekst siger, at sitet ingen selvstændig hjemmel havde, og lukningsdatoen er ikke vist.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "kilde-sik-dk.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for underdomænet pp.sik.dk, /node/-adresser eller filstien.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "min-indenrigs-og-bolig.hjemmel",
+    "dom": "delvist",
+    "grund": "Nedlæggelsen er vist, men ikke at ministeriet blev oprettet ved kgl. res. 21/1/2021; kun planlovens overførsel dertil.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-build-aau.tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+    "dom": "delvist",
+    "grund": "Start 1947, sektorforskningsinstitut under Økonomi- og Erhvervsministeriet, fusionen 1/1/2007 og flytningen 2012 ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-build-aau.hjemmel",
+    "dom": "delvist",
+    "grund": "Grundlæggelsen 1947, tilknytningen til Økonomi- og Erhvervsministeriet og fusionen med AAU 1/1/2007 ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "org-tekniq.dokumenttyper",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for, at TEKNIQ udgiver branchevejledninger, eller at de er vejledende.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "std-ds-418.identifikatorer",
+    "dom": "delvist",
+    "grund": "Udgaverne 2026 og 2011 samt udvalget S-181 er vist. Varenumre, udgivelsesdato, sidetal og rettelsesblad ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "std-ds-432.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for udgaver, varenumre, tillæg eller tilbagetrækninger.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "std-ds-439.identifikatorer",
+    "dom": "baerer-ikke",
+    "grund": "Intet belæg for udgaver, varenumre, udgivelsesdato eller rettelsesblad.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "std-ds-469.identifikatorer",
+    "dom": "delvist",
+    "grund": "DS 469:2013 og udvalget S-316 er vist. Varenummer, erstatningen af 1991-udgaven og tilbagetrækningen af tillæg 2 ses ikke.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "vejl-brs-vejledninger.hjemmel",
+    "dom": "delvist",
+    "grund": "Vejledningen uddyber en bekendtgørelse, men ingen tekst siger, at der ingen selvstændig hjemmel er.",
+    "undersoegt": "ja"
+  },
+  {
+    "hvor": "bek-brs-ophaevelse-2021.hjemmel",
+    "dom": "baerer-ikke",
+    "grund": "Hverken citat eller kontekst nævner beredskabsloven eller anden hjemmel.",
+    "undersoegt": "ja"
+  }
+]

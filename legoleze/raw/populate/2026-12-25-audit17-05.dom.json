@@ -1,0 +1,331 @@
+[
+ {
+  "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-energimaerkningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-varmeforsyningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-elforsyningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-energinetloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-varmeforsyningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-ve-loven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-energiklagenaevnsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|sty-energistyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|tilsyn-forsyningstilsynet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-ekn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-naevneneshus-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-ekn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-mfkn-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-naevneneshus-afgoerelser",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-energitilsynet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|eu-reg-2011-1227",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energiforsyningsvirksomheder",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energinet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant tilsyn-forsyningstilsynet|udsteder|vejl-forsyningstilsynet-vejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant vejl-forsyningstilsynet-vejledninger|henviser_til|eu-reg-2011-1227",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-ekn-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-naevneneshus-afgoerelser.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-naevneneshus-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-naevneneshus-afgoerelser.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-naevneneshus-afgoerelser.licens",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-naevneneshus-afgoerelser.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energiklagenaevnsloven.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energiklagenaevnsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energiklagenaevnsloven.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-energiklagenaevnsloven.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-energiklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-energiklagenaevnet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-energiklagenaevnet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-energiklagenaevnet.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-energiklagenaevnet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-naevnenes-hus.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-naevnenes-hus.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-naevnenes-hus.adgang",
+  "dom": "baerer",
+  "grund": "Genoprettet ved tredje læsning: alle seks underdomæner er links på siden med afgørelsesportaler.",
+  "dom1": "delvist"
+ },
+ {
+  "hvor": "rettelse sty-naevnenes-hus.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-naevnenes-hus.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-energitilsynet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-energitilsynet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-energitilsynet.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-energitilsynet.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet (med Sekretariatet for Energitilsynet)]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.adgang",
+  "dom": "delvist",
+  "grund": "Databasens søgning, filtre, sortering, FAQ og URL-format er ikke vist; finderen skriver selv, at de ikke er efterprøvet."
+ },
+ {
+  "hvor": "rettelse tilsyn-forsyningstilsynet.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-forsyningstilsynet-vejledninger.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-forsyningstilsynet-vejledninger.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-forsyningstilsynet-vejledninger.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-forsyningstilsynet-vejledninger.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "naevn-energiklagenaevnet.adgang",
+  "dom": "delvist",
+  "grund": "HTML-visning af afgørelser, søgefunktion, filtre, antallet 2.867 og URL-mønstret /afgoerelse/<UUID> er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-energitilsynet.baseline",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "tilsyn-forsyningstilsynet.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg: FAQ'en i afgørelsesdatabasen med delingsvilkårene kunne ikke læses.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-forsyningstilsynet.opdatering",
+  "dom": "delvist",
+  "grund": "Løbende offentliggørelse af afgørelser og databasens dækning fra 1/4/2022 og 1/7/2018 er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-forsyningstilsynet.baseline",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

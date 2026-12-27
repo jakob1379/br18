@@ -1,0 +1,77 @@
+[
+ {
+  "hvor": "rettelse kilde-curia.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-eu-tidende.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/content/help/oj/series-and-subseries.html",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-klagenaevn-for-udbud-loven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-konkurrenceraadet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-forvaltningsloven.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1986/11740",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

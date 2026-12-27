@@ -1,0 +1,70 @@
+[
+ {
+  "id": "p014",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "§ 61 a-listen udgives af børne-, ældre- og boligministeren, og BÆBM angiver udviklingsplaner, udlejningsregler og lister som sine. BEK 514/2026 § 20 gælder indsatsen mod parallelsamfund."
+ },
+ {
+  "id": "p027",
+  "udfald": "rettet",
+  "udfald_ved_levering": "ikke-fejl",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "PDF'en svarer 200 i dag (redirect til cdn2.gopublic.dk): \"Udgivet 26. juni 2023\". dokumenttyper-kilden beholdes; kun hullets 404-sætning er forkert."
+ },
+ {
+  "id": "p031",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-almenboligloven.dokumenttyper"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Retsinformations metadata viser offentliggørelse 30/01/2026. L 86 er vedtaget, i kraft 1/1/2027; datoen 17/12/2026 er ikke efterprøvet."
+ },
+ {
+  "id": "p238",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-beboerklagenaevn.hjemmel",
+   "kant lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "§ 96: kommuner med almene boliger nedsætter et eller flere nævn. Ingen senere ændringslov på listen giver træf på ændring af §§ 96, 97 eller 106."
+ },
+ {
+  "id": "p351",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ast-principmeddelelser.hjemmel",
+   "rettelse kilde-ast-principmeddelelser.dokumenttyper",
+   "rettelse kilde-ast-principmeddelelser.adgang",
+   "rettelse kilde-ast-principmeddelelser.identifikatorer",
+   "kant kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven"
+  ],
+  "forslag": [
+   4,
+   5,
+   6
+  ],
+  "begrundelse": "Tilsynsudtalelser har egen node. Fjern i hånden: 'og tilsynsudtalelser' i kilde-ast-principmeddelelser.licens.tekst og krydsref-mønstrene 'Ankestyrelsens udtalelse af'."
+ },
+ {
+  "id": "p424",
+  "udfald": "rettet",
+  "paastande": [
+   "kant dom-landsretterne|klageinstans|dom-boligretten"
+  ],
+  "forslag": [],
+  "begrundelse": "Retsplejelovens § 368, stk. 1, i LBK 1330/2026 siger højst 50.000 kr."
+ }
+]

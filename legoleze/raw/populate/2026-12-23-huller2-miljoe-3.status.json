@@ -1,0 +1,186 @@
+[
+ {
+  "emne": "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-energistyrelsen|udsteder|bek-affaldsaktoer",
+   "kant sty-energistyrelsen|udsteder|bek-affald-import-eksport",
+   "kant sty-energistyrelsen|udsteder|bek-affald"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://ens.dk/forsyning-og-forbrug/ressortomlaegning-af-affaldsomraadet",
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.retsinformation.dk/eli/lta/2026/1006",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Energistyrelsens side afgør snitfladen: MST's Center for cirkulær økonomi overflyttes. Retsinformation fører ingen senere ændringer til BEK 1743/2024 og 1006/2026. Snitfladen er også notatforslag. Websøgning var opbrugt.",
+  "ny_beskrivelse": "BEK 1743/2024 (affaldsaktører) og BEK 1006/2026 (import og eksport) er gældende uden senere ændringer hos Retsinformation 23/12/2026. Snitfladen er afgjort: Miljøstyrelsens Center for cirkulær økonomi overflyttes til Energistyrelsen, som har ansvaret for miljøreguleringen af affaldsområdet (ens.dk; står i styrelsernes noter). Åbent: hvem der har udstedt bekendtgørelserne. Energistyrelsen er kun sandsynlig for affalds- og import/eksport-bekendtgørelsen, og for affaldsaktørbekendtgørelsen tyder underskrifterne på ministeren."
+ },
+ {
+  "emne": "Branchevejledninger og faglige publikationer ikke kortlagt",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-danva-publikationer.dokumenttyper",
+   "kilde-danva-publikationer.url",
+   "kilde-danva-publikationer.adgang",
+   "kilde-danva-publikationer.identifikatorer",
+   "kilde-danva-publikationer.licens",
+   "kilde-dansk-fjernvarme-vejledninger.dokumenttyper",
+   "kilde-dansk-fjernvarme-vejledninger.url",
+   "kilde-dansk-fjernvarme-vejledninger.adgang",
+   "kilde-mst-bref.dokumenttyper",
+   "kilde-mst-bref.url",
+   "kilde-mst-bref.adgang",
+   "kilde-mst-bref.identifikatorer",
+   "kilde-mst-bref.opdatering",
+   "kant org-teknologisk-institut|udsteder|bv-roercenter-anvisninger",
+   "kant org-danva|udsteder|kilde-danva-publikationer",
+   "kant org-dansk-fjernvarme|udsteder|kilde-dansk-fjernvarme-vejledninger",
+   "kant sty-miljoestyrelsen|udsteder|kilde-mst-bref",
+   "kant kilde-mst-bref|henviser_til|eu-dir-2010-75",
+   "rettelse bv-roercenter-anvisninger.url"
+  ],
+  "daekket_af": [],
+  "ny_type": "betalingsmur",
+  "ny_beskrivelse": "Leveret 2026-12-23: publikationskilder for DANVA, Dansk Fjernvarme (medlemslogin) og Miljøstyrelsens BREF/BAT-liste samt Teknologisk Institut som udgiver af Rørcenter-anvisningerne; BFA's samlede liste er allerede node bv-bfa-branchevejledninger. Åbent: støjstandarder (DS/EN ISO) er ikke kortlagt; hullet nævner ingen numre, og standardtekster købes hos Dansk Standard. Genbrugsvilkår er ikke fundet hos BFA. Det kræver en liste over de ønskede standardnumre og adgang til Dansk Standard at komme videre.",
+  "kilder": [
+   "https://bfa-ba.dk/alle-materialer/",
+   "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
+   "https://www.teknologisk.dk/vilkaar",
+   "https://www.danva.dk/publikationer/",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/udgivelser",
+   "https://danskfjernvarme.dk/personligt-login",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter"
+  ],
+  "begrundelse": "Læste organisationernes egne publikations- og vilkårssider. Støjstandarder er betalt materiale uden angivne numre. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-mst-delegationsbreve.dokumenttyper",
+   "kilde-mst-delegationsbreve.url",
+   "kilde-mst-delegationsbreve.adgang",
+   "kant sty-miljoestyrelsen|udsteder|kilde-mst-delegationsbreve",
+   "kant kilde-mst-delegationsbreve|henviser_til|bek-delegation-miljoestyrelsen",
+   "kant bek-miljoevurdering|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+   "kant bek-miljoevurdering|hjemmel_for|sty-kystdirektoratet",
+   "kant min-miljoe|delegation|sty-kystdirektoratet"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Leveret 2026-12-23: Miljøstyrelsens side med delegationsbreve som kilde og BEK 1608/2024 (miljøvurdering) som hjemmel for SGAV's og Kystdirektoratets opgaver. BEK 1514/2021 og BEK 269/2020 er stadig gældende. Åbent: en generel delegationsbekendtgørelse for SGAV og en tilpasning af BEK 269/2020 efter Kystdirektoratets flytning er ikke fundet i katalog (til 11/11/2026), i Retsinformations henvisninger fra kystbeskyttelses- og naturbeskyttelsesloven, blandt Miljøstyrelsens delegationsbreve eller i sitemaps for sgav.dk, mim.dk og naturstyrelsen.dk. Kun en ny bekendtgørelse eller et offentliggjort delegationsbrev kan lukke hullet.",
+  "kilder": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://www.retsinformation.dk/eli/lta/2024/1608",
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.sgav.dk/om-styrelsen",
+   "https://www.mndv.dk/ministeriet/organisationen"
+  ],
+  "begrundelse": "Gennemgik katalog, Retsinformations henvisninger, MST's delegationsbreve, BEK 1608/2024 og tre sitemaps. Ingen generel SGAV-bekendtgørelse eller tilpasning af BEK 269/2020 fundet. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Drikkevandsbekendtgørelsen og BEK 625/2026",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-udpegning-drikkevandsressourcer",
+   "bek-drikkevand",
+   "lov-vandforsyningsloven",
+   "bek-drikkevand|implementerer_EU|eu-dir-2020-2184",
+   "lov-vandforsyningsloven|hjemmel_for|bek-drikkevand",
+   "lov-vandforsyningsloven|hjemmel_for|bek-udpegning-drikkevandsressourcer",
+   "kommune-alle|tilsyn|lov-vandforsyningsloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/625",
+   "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "https://www.retsinformation.dk/eli/lta/2024/1149"
+  ],
+  "begrundelse": "Registeret har nu BEK 1272/2025 med ELI og direktivkant, BEK 625/2026 som egen node, LBK 1149/2024 og kommunernes tilsyn. Intet af hullets spørgsmål står tilbage."
+ },
+ {
+  "emne": "EUR-Lex-URL'er, EU-ELI og CELEX ikke verificeret",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse eu-dec-2012-21.url",
+   "rettelse eu-reg-2011-1227.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "http://publications.europa.eu/resource/celex/32012D0021",
+   "http://publications.europa.eu/resource/celex/32011R1227",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+SELECT+DISTINCT+%3Fcelex+%3Feli+%3Ftitel+WHERE+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+%3B+cdm%3Aresource_legal_eli+%3Feli+.+FILTER%28STR%28%3Fcelex%29%3D%2232011R1227%22%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FDAN%3E+%3B+cdm%3Aexpression_title+%3Ftitel+%7D&format=text%2Fcsv"
+  ],
+  "begrundelse": "EUR-Lex svarer med botkontrol, som ikke er omgået. Publikationskontorets dokumenterede API (Cellar) gav adresse til 2012/21/EU og CELEX og ELI for 1227/2011."
+ },
+ {
+  "emne": "PCB-regler",
+  "udfald": "lukket",
+  "paastande": [
+   "kant vejl-bygge-anlaegsaffald-2019|henviser_til|bek-affald"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+   "https://www.retsinformation.dk/eli/lta/2024/496",
+   "https://www.retsinformation.dk/eli/lta/2026/810"
+  ],
+  "begrundelse": "VEJ 9139/2019 afsnit 2.3 knytter 1950-1977-screeningen til PCB efter den dagældende affaldsbekendtgørelse. Nuværende miljøscreening uden periodegrænse (BEK 496/2024 § 4) er notatforslag.",
+  "ny_beskrivelse": "BEK 1144/2024 (bek-pcb) er den særskilte PCB-bekendtgørelse, og BEK 810/2026 § 66 nævner PCB-holdigt affald. VEJ 9139/2019 (vejl-bygge-anlaegsaffald-2019) knytter screeningen af bygninger fra 1950-1977 til PCB, men efter en tidligere affaldsbekendtgørelse (BEK 1759/2018); den nuværende miljøscreening ligger i BEK 496/2024 § 4. Åbent: en gældende vejledning om PCB-screening efter BEK 496/2024 er ikke fundet (2026-12-23)."
+ },
+ {
+  "emne": "Støjvejledninger og miljøaktivitetsbekendtgørelsens status",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-mst-stoejvejledninger.dokumenttyper",
+   "kilde-mst-stoejvejledninger.url",
+   "kilde-mst-stoejvejledninger.adgang",
+   "kilde-mst-stoejvejledninger.identifikatorer",
+   "vejl-stoej-beregning-virksomheder.dokumenttyper",
+   "vejl-stoej-beregning-virksomheder.url",
+   "vejl-stoej-beregning-virksomheder.identifikatorer",
+   "vejl-stoej-jernbaner.dokumenttyper",
+   "vejl-stoej-jernbaner.url",
+   "vejl-stoej-jernbaner.identifikatorer",
+   "vejl-stoej-virksomheder-1984.dokumenttyper",
+   "vejl-stoej-virksomheder-1984.url",
+   "vejl-stoej-virksomheder-1984.identifikatorer",
+   "vejl-stoej-vindmoeller.dokumenttyper",
+   "vejl-stoej-vindmoeller.url",
+   "vejl-stoej-vindmoeller.identifikatorer",
+   "vejl-stoej-vindmoeller.opdatering",
+   "kant sty-miljoestyrelsen|udsteder|kilde-mst-stoejvejledninger",
+   "kant kilde-mst-stoejvejledninger|henviser_til|bek-stoejkortlaegning",
+   "kant kilde-mst-stoejvejledninger|henviser_til|bek-miljoeaktiviteter",
+   "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-transformationsomraader",
+   "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-beregning-virksomheder",
+   "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-jernbaner",
+   "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-virksomheder-1984",
+   "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-vindmoeller",
+   "kant sty-miljoestyrelsen|udsteder|vejl-stoej-beregning-virksomheder",
+   "kant sty-miljoestyrelsen|udsteder|vejl-stoej-jernbaner",
+   "kant sty-miljoestyrelsen|udsteder|vejl-stoej-virksomheder-1984",
+   "kant sty-miljoestyrelsen|udsteder|vejl-stoej-vindmoeller",
+   "kant vejl-stoej-transformationsomraader|henviser_til|vejl-stoej-virksomheder-1984"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/stoejgraenser",
+   "https://www.retsinformation.dk/eli/retsinfo/1993/60283",
+   "https://www.retsinformation.dk/eli/retsinfo/1997/60186",
+   "https://www.retsinformation.dk/eli/retsinfo/1984/14018",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10010"
+  ],
+  "begrundelse": "Miljøstyrelsen har en samlet oversigt på mst.dk; den er nu kilde-node med kanter til fem vejledninger og to bekendtgørelser, herunder VEJ 60283/1993. Øvrige vejledninger nås via oversigten.",
+  "ny_beskrivelse": "BEK 844/2017 og BEK 2092/2021 er gældende. Miljøstyrelsens samlede oversigt over støjvejledninger er nu node (kilde-mst-stoejvejledninger) med kanter til fem vejledninger og to bekendtgørelser; øvrige vejledninger nås via oversigten. Åbent er kun, at oversigtens henvisning til vejledningerne om beregning (vejl-stoej-beregning-virksomheder) og om ekstern støj fra virksomheder (vejl-stoej-virksomheder-1984) er sandsynlig (2026-12-23)."
+ }
+]

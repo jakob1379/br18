@@ -1,0 +1,149 @@
+[
+ {
+  "node": "naevn-abortnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; offentliggjorte afgørelser har sagsnummer."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-patienterstatningen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Siden er nævnets egen og åbnet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-patienterstatningen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet: stpk.dk, sitemap, forretningsorden 921/2024 og årsberetning 2025 gennemgået; ingen offentliggjorte afgørelser med sagsnummer fundet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-patienterstatningen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kun citeret; indholdet uændret."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-tilsynsafgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; offentliggjorte afgørelser har sagsnummer."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-tilsynsafgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nævnets afgørelsesside på stpk.dk; åbnet."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; offentliggjorte afgørelser har sagsnummer."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 38 omfatter en opregnet række indgreb, ikke \"tvangsbehandling m.v.\" generelt; nedsættelsen (§ 38 a) tilføjet."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "naevn-det-psykiatriske-patientklagenaevn",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet: stpk.dk-sitemap har ingen afgørelsessider for nævnet; forretningsorden 171/2023 og psykiatriloven nævner intet."
+ },
+ {
+  "node": "naevn-det-psykiatriske-patientklagenaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; offentliggjorte afgørelser har sagsnummer."
+ },
+ {
+  "node": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Citeret; § 13 (nedsættelse) bærer nu feltet."
+ },
+ {
+  "node": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "naevn-tvangsbehandlingsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet: stpk.dk-sitemap har ingen afgørelsessider for nævnet; forretningsorden 979/2018 og klageloven nævner intet."
+ },
+ {
+  "node": "naevn-tvangsbehandlingsnaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 16 d gælder kun tvangsindlæggelse, tilbageholdelse og tilbageførsel efter anmodning, ikke alle afgørelser."
+ },
+ {
+  "node": "naevn-tvangsbehandlingsnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; EPI-NYT nummereres efter uge og år."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ikke undersøgt."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ }
+]

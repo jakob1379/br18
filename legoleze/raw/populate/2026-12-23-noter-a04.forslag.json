@@ -1,0 +1,119 @@
+[
+ {
+  "note": "n109",
+  "element": "bek-gasmateriel",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "2026-05-29 Valid 239 Lovtidende A 2018-03-24"
+   }
+  ],
+  "begrundelse": "Retsinformation viser BEK 239/2018 som Valid."
+ },
+ {
+  "note": "n109",
+  "element": "bek-gasmateriel",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Fortsatte henvisninger fra gasinstallationsbekendtgørelsen og fraværet af en ny gasmateriel-bekendtgørelse i 2025-gaspakken taler for, at BEK 239/2018 fortsat gælder, men status holdes som 'ukendt', fordi Retsinformation-status og den aktuelle hjemmel ikke er set.",
+  "til": "Gældende på Retsinformation; senest ændret ved BEK 485/2026 (i kraft 30/5/2026), som bl.a. ændrer 'Sikkerhedsstyrelsen' til 'Erhvervsstyrelsen'.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "2026-05-29 Valid 239 Lovtidende A 2018-03-24"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+   }
+  ],
+  "begrundelse": "Forbeholdet om ukendt status er forældet."
+ },
+ {
+  "note": "n227",
+  "element": "lov-effektiv-energianvendelse",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Lov om fremme af effektiv energianvendelse og drivhusgasreducerende tiltag",
+  "til": "Lov om fremme af effektiv energianvendelse og drivhusgasreduktion",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1036",
+    "citat": "Bekendtgørelse af lov om fremme af effektiv energianvendelse og drivhusgasreduktion"
+   }
+  ],
+  "begrundelse": "Officiel titel i LBK 1036/2024."
+ },
+ {
+  "note": "n210",
+  "element": "sty-sikkerhedsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Domænet sik.dk og logoet bruges stadig i en overgangsperiode.",
+  "til": "sik.dk lukkede 18/12/2026; logoer og afsendere skifter i en overgangsperiode efter 1/1/2026.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "I en overgangsperiode efter 1. januar 2026 vil vores kommunikation komme med forskellige logoer og afsendere"
+   }
+  ],
+  "begrundelse": "sik.dk er lukket."
+ },
+ {
+  "note": "n210",
+  "element": "sty-sikkerhedsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "sik.dk bruges stadig i en overgangsperiode.",
+  "til": "sik.dk lukkede 18/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "sik.dk er lukket. Gælder alle forekomster af sætningen i noten."
+ },
+ {
+  "note": "n210",
+  "element": "sty-sikkerhedsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Domænet sik.dk bruges i en overgangsperiode.",
+  "til": "Domænet sik.dk lukkede 18/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "sik.dk er lukket."
+ },
+ {
+  "note": "n216",
+  "element": "kilde-sik-dk",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "aktiv",
+  "til": "nedlagt",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "Kilden sik.dk er lukket."
+ }
+]

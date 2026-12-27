@@ -1,0 +1,797 @@
+[
+ {
+  "node": "bek-maskinforordning-supplerende",
+  "i_dag": {
+   "dokument": "BEK nr. 727 af 13/06/2024, ændret ved BEK nr. 486 af 28/05/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/727",
+   "i_kraft_til": "2027-01-19",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 956 af 03/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/956",
+   "i_kraft_fra": "2027-01-20",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "url.vaerdi",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2024/727",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.eli",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2024/727",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 956 af 03/11/2026",
+    "boer_staa": "BEK nr. 727 af 13/06/2024, ændret ved BEK nr. 486 af 28/05/2026",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.katalog_note",
+    "staar": "Tidligere registreret version BEK nr. 727 af 13/06/2024 er historisk (2026-11-03); gældende version er læst hos Retsinformation (2026-11-12).",
+    "boer_staa": "BEK nr. 727 af 13/06/2024 gælder til og med 19/1/2027, selv om Retsinformation har markeret den historisk. BEK nr. 956 af 03/11/2026 afløser den 20/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.senere_aendringer",
+    "staar": "[] (tom, fordi den hører til BEK nr. 956/2026)",
+    "boer_staa": "[{betegnelse: BEK nr 486 af 28/05/2026, eli: https://www.retsinformation.dk/eli/lta/2026/486}]",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   },
+   {
+    "felt": "katalog_id",
+    "staar": "lta-2026-956",
+    "boer_staa": "lta-2024-727",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   },
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "... i lov nr. 799 af 09/06/2020 om produkter og markedsovervågning, som senest ændret ved lov nr. 637 af 2024",
+    "boer_staa": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   },
+   {
+    "felt": "kant sty-sikkerhedsstyrelsen|udsteder: beskrivelse",
+    "staar": "BEK 727/2024 er udstedt af Sikkerhedsstyrelsen under Erhvervsministeriet (historisk). Myndigheden for ændringen BEK 486 af 28/05/2026 er ikke set; ...",
+    "boer_staa": "BEK nr. 727/2024 er udstedt af Sikkerhedsstyrelsen og gælder til og med 19/1/2027. Ved BEK nr. 486/2026 er Erhvervsstyrelsen sat ind i stedet for Sikkerhedsstyrelsen i hele bekendtgørelsen fra 30/5/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   },
+   {
+    "felt": "kant hjemmel_for|sty-erhvervsstyrelsen: beskrivelse",
+    "staar": "BEK 956/2026 § 8 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen; bekendtgørelsen træder i kraft 20/1/2027 (§ 16).",
+    "boer_staa": "§ 8 i BEK nr. 727/2024, som ændret ved BEK nr. 486/2026, lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om supplerende bestemmelser til maskinforordningen",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "lovtidende": "BEK nr. 956 af 03/11/2026",
+    "andet": "I kraft 20/1/2027 og ophæver BEK nr. 727 af 13/06/2024 (§ 16). Supplerer forordning (EU) 2023/1230 og gennemfører Kommissionens afgørelse 2012/32/EU (§ 1, stk. 2)."
+   },
+   "katalog_id": "lta-2026-956",
+   "hjemmel": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+  },
+  "kanter": [
+   {
+    "kant": "lov-produktloven|hjemmel_for|bek-maskinforordning-supplerende",
+    "afgoerelse": "beholdes",
+    "grund": "Samme paragraffer i samme lov. Kildehenvisningen er i dag BEK 956; indtil 20/1/2027 bæres kanten af BEK 486.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    "citat_i_dag": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   },
+   {
+    "kant": "bek-maskinforordning-supplerende|implementerer_EU|eu-reg-2023-1230",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 956 supplerer den samme forordning.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen fastsætter supplerende bestemmelser til Europa-Parlamentets og Rådets forordning (EU) 2023/1230 af 14. juni 2023 om maskiner"
+    }
+   },
+   {
+    "kant": "sty-sikkerhedsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+    "afgoerelse": "udgaar",
+    "grund": "Fra 20/1/2027 er den gældende bekendtgørelse udstedt i Erhvervsstyrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Erhvervsstyrelsen, j.nr. 00-02-000040"
+    }
+   },
+   {
+    "kant": "sty-erhvervsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+    "afgoerelse": "ny",
+    "grund": "Sagsnummeret på BEK 956 er Erhvervsstyrelsens.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Erhvervsstyrelsen, j.nr. 00-02-000040"
+    },
+    "fra": "2027-01-20"
+   },
+   {
+    "kant": "bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 8 i BEK 956 har samme udpegningskompetence; den gælder også i dag efter BEK 486.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "§ 8. Erhvervsstyrelsen kan udpege bemyndigede organer, jf. maskinforordningens artikel 27, stk. 1"
+    },
+    "citat_i_dag": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   },
+   {
+    "kant": "bek-maskinforordning-supplerende|implementerer_EU|eu-dec-2012-32",
+    "afgoerelse": "ny",
+    "grund": "BEK 956 gennemfører desuden en kommissionsafgørelse. Afgørelsen har ingen node i registeret; den skal oprettes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Stk. 2. Bekendtgørelsen gennemfører endvidere Europa-Kommissionens afgørelse 2012/32/EU om et krav til medlemsstaterne om at forbyde, at skæreudstyr af slagletypen til bærbare håndholdte buskryddere bringes i omsætning."
+    },
+    "fra": "2027-01-20"
+   }
+  ],
+  "aabne": [
+   "Fra 20/1/2027 skal nodens note og dokumenttypernes note skrives om: straf er § 15, ikrafttræden § 16, administrative bestemmelser §§ 13-14, og § 12 forbyder slagleskæreudstyr. 'Ikke gennemførelse' passer ikke længere, fordi § 1, stk. 2, gennemfører afgørelse 2012/32/EU.",
+   "Retsinformation markerer BEK nr. 727/2024 og 486/2026 historiske; kataloget viser lta-2024-727 som historisk. Ejeren skal tage stilling til, om registeret må pege på et dokument med den markering, og til at populate.py ajour ellers vil flytte noden til BEK 956 igen.",
+   "Underskriften på BEK nr. 956 er ikke set; udstederen er læst af sagsnummeret."
+  ]
+ },
+ {
+  "node": "lov-effektiv-energianvendelse",
+  "i_dag": {
+   "dokument": "LBK nr. 1036 af 12/09/2024, ændret ved LOV nr. 1647/2024, 468/2025 og 736/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1036",
+   "i_kraft_til": null,
+   "citat_ophaevelse": null
+  },
+  "fra_2027": {
+   "dokument": "LBK nr. 1036 af 12/09/2024 (uændret)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1036",
+   "i_kraft_fra": null,
+   "citat_ikrafttraeden": null
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-effektiv-energianvendelse",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4 i BEK 1439 har loven som nr. 14, som BEK 244.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "13) Lov om reduktion af drivhusgasser fra transportsektoren m.v. 14) Lov om fremme af effektiv energianvendelse og drivhusgasreduktion."
+    },
+    "ny_beskrivelse": "BEK nr. 1439 af 08/12/2026 § 4, nr. 14: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne."
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-ens-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen til BEK 1439 nævner loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 19 og § 20, stk. 4, nr. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 1092 afløser BEK 1138 med samme lov som hjemmel.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1092",
+     "citat": "§ 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-energieffektivisering-offentlige",
+    "afgoerelse": "beholdes",
+    "grund": "Ingen afløser set blandt de bekendtgørelser, Retsinformation fører under loven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1193",
+     "citat": "§ 21 a, § 21 b og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-kontraktrettigheder-varme-koeling",
+    "afgoerelse": "beholdes",
+    "grund": "Ingen afløser set.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "§ 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-finansielle-energirenoveringer",
+    "afgoerelse": "beholdes",
+    "grund": "Ingen afløser set.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "§ 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|hjemmel_for|bek-datacentre-energi",
+    "afgoerelse": "beholdes",
+    "grund": "Ingen afløser set.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+     "citat": "I medfør af § 14 a, § 18 a, § 20, stk. 4, nr. 1, § 21, stk. 2, og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|implementerer_EU|eu-dir-2023-1791",
+    "afgoerelse": "beholdes",
+    "grund": "Loven er ikke ændret; fodnoten i LOV 736/2025 bærer kanten.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/736",
+     "citat": "gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet"
+    }
+   },
+   {
+    "kant": "lov-effektiv-energianvendelse|implementerer_EU|eu-dir-2012-27",
+    "afgoerelse": "beholdes",
+    "grund": "Loven er ikke ændret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1036",
+     "citat": "gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet"
+    }
+   }
+  ],
+  "aabne": [
+   "Nodens note og kildelisten under opdatering nævner BEK nr. 1138/2025; fra 1/1/2027 skal det være BEK nr. 1092/2026.",
+   "Noten siger 'sandsynligvis' om hjemlen for bekendtgørelsen om energieffektivisering i det offentlige; indledningen til BEK nr. 1193/2025 viser den, så forbeholdet kan udgå nu.",
+   "BEK nr. 1337/2026 (energioplysninger) har fra 1/1/2027 bl.a. §§ 2 a, 6, 19, 21 a og 22 i loven som hjemmel. Hverken den eller den afløste BEK nr. 1168/2025 har en node, så der kan ikke oprettes en kant endnu (hullet om energioplysningsbekendtgørelsen dækker det)."
+  ]
+ },
+ {
+  "node": "sty-energistyrelsen",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026 (kilden til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026 (ny kilde til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "Delegationen fortsætter, men BEK 1439 har ikke § 5, stk. 3, der i dag undtager regler efter miljøbeskyttelsesloven. Beskrivelsens sætning om undtagelsen udgår fra 1/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen skal under udøvelsen af beføjelserne i stk. 1 inddrage Klima-, Energi- og Forsyningsministeriets departement i spørgsmål af væsentlig betydning for klima-, energi- og forsyningsområdet. § 6."
+    },
+    "citat_i_dag": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Stk. 1 gælder ikke for klima-, energi- og forsyningsministerens beføjelser til at fastsætte regler efter lov om miljøbeskyttelse."
+    }
+   },
+   {
+    "kant": "lov-kontinentalsokkelloven|hjemmel_for|sty-energistyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 2, er uændret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "2) Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet (Kontinentalsokkelloven)."
+    }
+   },
+   {
+    "kant": "lov-ve-loven|hjemmel_for|sty-energistyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 4, er uændret. Kun denne del af beskrivelsen er sammenholdt; oplysningerne om pristillæg og Energinet er ikke efterprøvet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "4) Lov om fremme af vedvarende energi. 5) Lov om elforsyning."
+    }
+   }
+  ],
+  "huller": [
+   {
+    "emne": "Klagevej for Energistyrelsens affaldsafgørelser efter 3/6/2026",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 26, og § 20 står uændret i BEK nr. 1439; kilden skal skiftes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Afgørelser, som Energistyrelsen træffer i medfør af lovene i § 4, stk. 1, nr. 4-10, 13-17, 23, 24, 26-30 og 32-34 kan ikke indbringes for klima-, energi- og forsyningsministeren."
+    }
+   }
+  ],
+  "aabne": [
+   "Nodens hjemmeltekst bygger på BEK nr. 244/2026 og skal fra 1/1/2027 henvise til BEK nr. 1439/2026. Den indgår ikke i kanterne her.",
+   "i_dag og fra_2027 gælder det dokument, kanterne har som kilde; styrelsen selv har intet skifte."
+  ]
+ },
+ {
+  "node": "lov-ecodesignloven",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026 (kilden til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026 (ny kilde til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 15, er uændret; kilden skifter fra BEK 244 til BEK 1439.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "15) Lov om miljøvenligt design af energirelaterede produkter."
+    },
+    "ny_beskrivelse": "BEK nr. 1439 af 08/12/2026 § 4, nr. 15: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne."
+   }
+  ],
+  "aabne": [
+   "i_dag og fra_2027 gælder kantens kilde. Lovens egne ændringer pr. 1/1/2027 er ikke undersøgt her."
+  ]
+ },
+ {
+  "node": "lov-energimaerkningsloven",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026 (kilden til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026 (ny kilde til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-energimaerkningsloven",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 17, er uændret; kilden skifter fra BEK 244 til BEK 1439.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "17) Lov om fremme af energibesparelser i bygninger."
+    },
+    "ny_beskrivelse": "BEK nr. 1439 af 08/12/2026 § 4, nr. 17: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne."
+   }
+  ],
+  "aabne": [
+   "i_dag og fra_2027 gælder kantens kilde. Lovens egne ændringer pr. 1/1/2027 er ikke undersøgt her."
+  ]
+ },
+ {
+  "node": "lov-fjernkoelingsloven",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026 (kilden til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026 (ny kilde til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+    "afgoerelse": "beholdes",
+    "grund": "§ 4, nr. 8, er uændret; kilden skifter fra BEK 244 til BEK 1439.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "7) Lov om varmeforsyning. 8) Lov om fjernkøling."
+    },
+    "ny_beskrivelse": "Lov om fjernkøling hører under Klima-, Energi- og Forsyningsministeriet; Energistyrelsen udøver ministerens beføjelser efter loven."
+   }
+  ],
+  "aabne": [
+   "i_dag og fra_2027 gælder kantens kilde. Lovens egne ændringer pr. 1/1/2027 er ikke undersøgt her."
+  ]
+ },
+ {
+  "node": "kommune-alle",
+  "i_dag": {
+   "dokument": "BEK nr. 244 af 03/02/2026 (kilden til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/244",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1439 af 08/12/2026 (ny kilde til kanten)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "min-by-land-og-transport|tilsyn|kommune-alle",
+    "afgoerelse": "beholdes",
+    "grund": "Indsigelsesadgangen er uændret. Tre kilder skifter 1/1/2027: Energistyrelsen BEK 1439 § 8, Trafikstyrelsen BEK 1182 § 17 (før § 16 i BEK 169), Vejdirektoratet BEK 1181 § 12 (afløser BEK 845).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen kan inden for de delegerede områder, jf. §§ 4 og 5, i henhold til planloven fremsætte indsigelse over for forslag til en kommuneplan og ændringer til en kommuneplan, jf. lovens § 29, stk. 1."
+    },
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+      "citat": "§ 17. Beføjelser, der er tillagt by-, land- og transportministeren i medfør af § 29 i lov om planlægning"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+      "citat": "§ 12. By-, land- og transportministerens beføjelser i § 19, stk. 3, § 27, stk. 2, § 29 og § 58, jf. § 59, stk. 1, i lov om planlægning"
+     }
+    ],
+    "ny_beskrivelse_aendring": "BEK nr. 244/2026 § 8 erstattes af BEK nr. 1439/2026 § 8, BEK nr. 169/2026 § 16 af BEK nr. 1182/2026 § 17 og BEK nr. 845/2025 § 12 af BEK nr. 1181/2026 § 12."
+   }
+  ],
+  "huller": [
+   {
+    "emne": "Fagministrenes § 29-indsigelse efter L 116",
+    "afgoerelse": "beholdes",
+    "grund": "Det åbne spørgsmål er det samme; bekendtgørelsesnumrene i hulteksten skal skiftes til 1439, 1182 og 1181 pr. 1/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen kan inden for de delegerede områder, jf. §§ 4 og 5, i henhold til planloven fremsætte indsigelse over for forslag til en kommuneplan og ændringer til en kommuneplan, jf. lovens § 29, stk. 1."
+    }
+   }
+  ],
+  "aabne": [
+   "i_dag og fra_2027 gælder en af kantens kilder (Energistyrelsens delegationsbekendtgørelse).",
+   "Banedanmarks bekendtgørelse (BEK nr. 855/2023 med BEK nr. 289/2025) står som gældende hos Retsinformation; der er ikke søgt efter en afløser."
+  ]
+ },
+ {
+  "node": "raad-regionale-beskaeftigelsesraad",
+  "i_dag": {
+   "dokument": "BEK nr. 220 af 25/02/2025, ændret ved BEK nr. 93/2026 og 860/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/220",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Stk. 3. Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024, ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1388 af 16/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1388",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1388",
+    "citat": "§ 13. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret (De regionale beskæftigelsesråd)",
+   "url": "uændret",
+   "identifikatorer": "noden har ingen; regelgrundlaget er fra 1/1/2027 BEK nr. 1388 af 16/12/2026",
+   "katalog_id": "noden har intet",
+   "hjemmel": "§ 159 i lov nr. 1272 af 15/12/2026 om en aktiv beskæftigelsesindsats; nærmere regler i BEK nr. 1388 af 16/12/2026"
+  },
+  "kanter": [
+   {
+    "kant": "raad-arbejdsmarkedsraadet|klageinstans|raad-regionale-beskaeftigelsesraad",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 220 afløses af BEK 1388, hvis § 6 har samme klageregel med 4 ugers frist og endelig afgørelse. Kilde og paragraf skifter fra § 8 til § 6.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1388",
+     "citat": "§ 6. Klager over de regionale beskæftigelsesråds afgørelser om undtagelse fra reglerne om definitionen af virksomhed og arbejdssted kan indbringes for Arbejdsmarkedsrådet"
+    },
+    "ny_beskrivelse": "BEK nr. 1388/2026 § 6: klager over rådenes afgørelser om undtagelse fra definitionen af virksomhed og arbejdssted kan inden 4 uger indbringes for Arbejdsmarkedsrådet, hvis afgørelse ikke kan indbringes for anden administrativ myndighed.",
+    "flere_citater": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1388",
+      "citat": "Klager skal indbringes inden 4 uger. Arbejdsmarkedsrådets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     }
+    ]
+   },
+   {
+    "kant": "min-beskaeftigelse-og-ligestilling|ressortansvar|raad-regionale-beskaeftigelsesraad",
+    "afgoerelse": "beholdes",
+    "grund": "Ministeren nedsætter fortsat rådene. Kilden BEK 220 skiftes til BEK 1388 eller lovens § 159.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+     "citat": "§ 159. Beskæftigelsesministeren nedsætter de regionale beskæftigelsesråd"
+    }
+   }
+  ],
+  "aabne": [
+   "Hverken BEK nr. 1388/2026 eller lov nr. 1272/2026 nævner en ophævelse af BEK nr. 220/2025. At den bortfalder 1/1/2027, følger af, at dens hjemmelslov ophæves, og at BEK nr. 1388 regulerer det samme fra samme dag; det er en slutning, ikke en ophævelsesbestemmelse. Retsinformation viser den stadig som gældende.",
+   "Også Arbejdsmarkedsrådets hjemmeltekst og adgangsnote samt kanten lov-1656-2024-arbejdsmarkedsraad|hjemmel_for|raad-arbejdsmarkedsraadet henviser til BEK nr. 220/2025 og skal have BEK nr. 1388/2026 fra 1/1/2027.",
+   "Nodens note og kilden til dokumenttyper skal skiftes til BEK nr. 1388/2026; rådenes opgaver står fra da i § 9.",
+   "Kanterne fra de to beskæftigelseslove behandles med lovene."
+  ]
+ },
+ {
+  "node": "bek-brugerbetaling-miljoe",
+  "i_dag": {
+   "dokument": "BEK nr. 1466 af 28/11/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1466",
+   "i_kraft_til": null,
+   "citat_ophaevelse": null
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1466 af 28/11/2025 (uændret)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1466",
+   "i_kraft_fra": "2026-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026"
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": "uændret",
+   "katalog_id": "uændret"
+  },
+  "kanter": [
+   {
+    "kant": "bek-brugerbetaling-miljoe|henviser_til|bek-godkendelse",
+    "afgoerelse": "beholdes",
+    "grund": "§ 2 henviser stadig til godkendelsesbekendtgørelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+     "citat": "Virksomheder, anlæg eller indretninger m.v., der er omfattet af bekendtgørelse om godkendelse af listevirksomhed, jf. dog stk. 2."
+    }
+   },
+   {
+    "kant": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-brugerbetaling-miljoe",
+    "afgoerelse": "beholdes",
+    "grund": "Bekendtgørelsen er uændret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+     "citat": "§ 79 c, stk. 2, § 88, stk. 1, og § 92 i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1093 af 11. oktober 2024"
+    }
+   },
+   {
+    "kant": "lov-husdyrbrugloven|hjemmel_for|bek-brugerbetaling-miljoe",
+    "afgoerelse": "beholdes",
+    "grund": "Bekendtgørelsen er uændret. Loven skifter navn 1/1/2027, men er den samme.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+     "citat": "§ 54, stk. 3, § 69, stk. 1, § 69 a, § 72, stk. 1, og § 78 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025"
+    }
+   },
+   {
+    "kant": "min-miljoe|udsteder|bek-brugerbetaling-miljoe",
+    "afgoerelse": "beholdes",
+    "grund": "Bekendtgørelsen er uændret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1466",
+     "citat": "Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin."
+    }
+   }
+  ],
+  "aabne": [
+   "Teksten kalder loven 'lov om husdyrbrug og anvendelse af gødning m.v.'. Det er lovens navn i dag. Fra 1/1/2027 hedder den 'lov om husdyrbrug m.v.' (LOV nr. 759/2026 § 58, nr. 1, i kraft efter § 57, stk. 1); der er ikke set nogen ændring af bekendtgørelsen. 'Lov om miljøgodkendelse m.v. af husdyrbrug' i teksten er bevidste henvisninger til ældre regler.",
+   "Ikke forkert, men ufuldstændigt: hjemmelteksten siger, at præamblen ikke er set. Den nævner § 73, stk. 3, § 79 b, stk. 1, nr. 17 og 18, § 79 c, stk. 2, § 88, stk. 1, og § 92 i miljøbeskyttelsesloven og § 54, stk. 3, § 69, stk. 1, § 69 a, § 72, stk. 1, og § 78 i husdyrbrugloven, og den dækker både § 16 a og § 16 b.",
+   "Om godkendelsesbekendtgørelsen selv skifter 1/1/2027, er ikke undersøgt her."
+  ],
+  "citat_lovtitel": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "citat": "1. Lovens titel affattes således: Lov om husdyrbrug m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "citat": "§ 57. Loven træder i kraft den 1. januar 2027."
+   }
+  ]
+ },
+ {
+  "node": "bek-husdyrgodkendelse",
+  "i_dag": {
+   "dokument": "BEK nr. 1089 af 16/10/2024, ændret ved BEK nr. 721/2026 og 909/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1089",
+   "i_kraft_til": null,
+   "citat_ophaevelse": null
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1089 af 16/10/2024, også ændret ved BEK nr. 1472 af 16/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1472",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "Husdyrbrugloven (... jf. LBK nr. 520 af 1/5/2019 med senere ændringer; senest konsolideret som LBK nr. 1065 af 21/8/2025), bl.a. §§ 69 a, 75, 78, 92 og 111. Den fulde paragrafliste i præamblen er ikke set. ...",
+    "boer_staa": "Husdyrbrugloven (lov om husdyrbrug og anvendelse af gødning m.v., jf. LBK nr. 1065 af 21/8/2025), § 2, stk. 3, § 3, stk. 2 og 3, § 7, stk. 2, § 9, stk. 4, § 9 a, stk. 1, § 16 c, stk. 2, § 17, § 34, § 34 a, § 35, § 40, stk. 3 og 4, § 41, stk. 2, 4 og 5, § 45, § 56 a, stk. 3 og 4, § 59 a, stk. 3 og 4, § 69, stk. 1, 2 og 4, § 69 a, 1. pkt., § 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111. Desuden § 78 b, stk. 2 og 3, i miljøbeskyttelsesloven og § 38 k, stk. 4 og 5, og § 38 m, stk. 3, i lov om forurenet jord. §§ 16 a og 16 b er de materielle godkendelses- og tilladelsesbestemmelser, som bekendtgørelsen udfylder.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+     "citat": "§ 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025"
+    }
+   },
+   {
+    "felt": "kant lov-husdyrbrugloven|hjemmel_for: beskrivelse",
+    "staar": "... er udstedt i medfør af husdyrbrugloven (LBK 520/2019 med ændringer), bl.a. §§ 69 a, 75, 78, 92 og 111. ...",
+    "boer_staa": "Husdyrgodkendelsesbekendtgørelsen (BEK nr. 1089 af 16/10/2024, indledningen affattet ved BEK nr. 721/2026) er udstedt i medfør af husdyrbrugloven, jf. LBK nr. 1065/2025, bl.a. §§ 69 a, 75, 78, 92 og 111.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+     "citat": "§ 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025"
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "uændret",
+   "url": "uændret",
+   "identifikatorer": {
+    "andet": "Ændret ved BEK nr. 721 af 19/08/2026, BEK nr. 909 af 21/10/2026 og BEK nr. 1472 af 16/12/2026 (i kraft 1/1/2027). For husdyrbrug omfattet af § 76 c, stk. 1, gælder de hidtidige regler indtil 8/10/2030, 2031 eller 2032 efter størrelse."
+   },
+   "katalog_id": "uændret (lta-2024-1089)"
+  },
+  "kanter": [
+   {
+    "kant": "lov-husdyrbrugloven|hjemmel_for|bek-husdyrgodkendelse",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 1472 affatter indledningen på ny med samme lov, ændret ved LOV 1304/2026, og tilføjer § 75 b, stk. 5, og § 91, stk. 6.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+     "citat": "§ 75, stk. 1, 1. pkt., og stk. 2, § 75 b, stk. 5, § 78, § 91, stk. 6, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025, som ændret ved lov nr. 1304 af 15. december 2026"
+    },
+    "citat_i_dag": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+     "citat": "§ 75, stk. 1, 1. pkt., og stk. 2, § 78, § 92 og § 111 i lov om husdyrbrug og anvendelse af gødning m.v., jf. lovbekendtgørelse nr. 1065 af 21. august 2025"
+    }
+   },
+   {
+    "kant": "bek-husdyrgodkendelse|implementerer_EU|eu-dir-2024-1785",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 1472 gennemfører også dele af direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+     "citat": "som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/1785 af 24. april 2024"
+    }
+   }
+  ],
+  "aabne": [
+   "Teksten kalder loven 'lov om husdyrbrug og anvendelse af gødning m.v.', også i BEK nr. 1472/2026, der træder i kraft 1/1/2027, hvor loven får navnet 'lov om husdyrbrug m.v.' (LOV nr. 759/2026 § 58, nr. 1). Intet at rette ved bekendtgørelsen; navnet på loven skifter med lovens node.",
+   "Fodnoten nævner også direktiverne 2011/92, 2009/147 og 92/43, som noden ikke har kanter til. Det gælder allerede i dag og er ikke en følge af skiftet."
+  ],
+  "citat_lovtitel": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "citat": "1. Lovens titel affattes således: Lov om husdyrbrug m.v."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+    "citat": "§ 57. Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "citat_i_dag_ikraft": {
+   "url": "https://www.retsinformation.dk/eli/lta/2026/721",
+   "citat": "Bekendtgørelsen træder i kraft den 2. september 2026."
+  }
+ }
+]

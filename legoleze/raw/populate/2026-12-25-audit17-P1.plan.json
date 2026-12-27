@@ -1,0 +1,370 @@
+{
+ "batch": "P1",
+ "plan": [
+  {
+   "id": "a17-0090",
+   "hvor": "bek-bsf-eftersyn.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0127",
+   "hvor": "bek-co2-kvoter-henlaeggelse-erst.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2519",
+   "hvor": "kant bek-domsdatabasen|henviser_til|kilde-domsdatabasen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2477",
+   "hvor": "bek-forretningsorden-ankenaevnet-for-patienterstatningen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2482",
+   "hvor": "bek-forretningsorden-laegemiddelnaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2478",
+   "hvor": "bek-forretningsorden-tvangsbehandlingsnaevnet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0256",
+   "hvor": "bek-klagenaevn-sagsbehandlingslofter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Nodens navn siger 'sagsbehandlingslofter' og 'præcis titel ikke set'; dokumentets titel er 'mål for sagsbehandlingstider'. Navnet bør rettes i hånden."
+  },
+  {
+   "id": "a17-2839",
+   "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|bek-klagenaevnet-for-udbud",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2939",
+   "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|bek-miljoemaal",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0323",
+   "hvor": "bek-pkn-forretningsorden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0333",
+   "hvor": "bek-plandata.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0344",
+   "hvor": "bek-projektbekendtgoerelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0352",
+   "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Retsinformation mærker BEK 1170/2024 historisk, men ophævelsen (BEK 962/2026) virker først 1/1/2027. Gælder i dag."
+  },
+  {
+   "id": "a17-2470",
+   "hvor": "bek-spillemyndigheden.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0491",
+   "hvor": "dom-byretterne.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "'I borgerlige sager' (BS) står ikke på siden; formatet og begge eksempler står der."
+  },
+  {
+   "id": "a17-1095",
+   "hvor": "kilde-energidataservice.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1276",
+   "hvor": "lov-bbr-loven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Den citerede kilde BEK 925/2021 er en ændringsbekendtgørelse; belægget er taget fra LBK 797/2019."
+  },
+  {
+   "id": "a17-1283",
+   "hvor": "lov-betalingsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2825",
+   "hvor": "kant lov-gasforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Den gamle tekst henviser til § 3 i gasloven; § 3 dér giver ikke Forsyningstilsynet opgaver. Listen over sektorlove står i § 3 i lov om Forsyningstilsynet (lov nr. 690 af 2018), som var den citerede kilde.",
+   "tredje_grund": "Rettelsen står. Gasforsyningslovens § 3 (LBK 1286/2025) giver ikke Forsyningstilsynet opgaver; de står bl.a. i § 7 c, § 10 c og § 18. Den gamle '(§ 3)' passer kun på § 3 i lov om Forsyningstilsynet, som teksten ikke nævner.",
+   "tredje_citat": "§ 3. Klima-, energi- og forsyningsministeren kan inden for lovens område fastsætte regler med henblik på opfyldelse af Danmarks forpligtelser i henhold til EU-retten."
+  },
+  {
+   "id": "a17-1408",
+   "hvor": "lov-kemikalieloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3075",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-lejeloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2617",
+   "hvor": "kant lov-miljoeoplysningsloven|henviser_til|lov-offentlighedsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2902",
+   "hvor": "kant lov-planloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1518",
+   "hvor": "lov-produktloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1524",
+   "hvor": "lov-radioudstyrsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1565",
+   "hvor": "lov-varmeforsyningsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1606",
+   "hvor": "min-by-land-og-transport.tidligere_navne[Transport-, Bygnings- og Boligministeriet]",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Navn og slutdato står i BEK 794/2019. Selve navneskiftet fra Transport- og Boligministeriet til Transportministeriet er ikke citeret. De citerede blkm.dk- og bltm.dk-sider viser ikke navnet.",
+   "dommer_grund": "Leddet fra Transport- og Boligministeriet til Transportministeriet er ikke vist, så navnekæden frem til By-, Land- og Transportministeriet er brudt.",
+   "tredje_grund": "Påstanden er kun navnet og dets slutdato. Samme bekendtgørelse (BEK 794/2019) daterer skiftet: 'ved kongelig resolution af 27. juni 2019'. Senere led i navnekæden er ikke en del af påstanden.",
+   "tredje_citat": "§ 5. Betegnelsen for Tranport-, Bygnings- og Boligministeriet ændres til Transport- og Boligministeriet."
+  },
+  {
+   "id": "a17-1710",
+   "hvor": "min-skat-og-vaekst.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1722",
+   "hvor": "min-social.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet to arbejdsnoter: 'set i' og sætningen om sm.dk's øvrige indhold, som var 'ikke undersøgt' og ikke har belæg.",
+   "tredje_grund": "Rettelsen står. § 9 (LBK 1093/2023) bærer den nye tekst. Den gamle havde arbejdsnoterne 'set i' og 'ikke undersøgt'; ingen gemt side viser vilkår for øvrigt indhold på sm.dk.",
+   "tredje_citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1949",
+   "hvor": "plan-kyst-sommerhusomraader-2025.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "PDF-udgaven af bekendtgørelse nr. 1152/2025 ses ikke",
+   "begrundelse": "ELI-adressen står i Retsinformations sitemap. Kopien af /pdf-adressen er dokumentets XML, og ingen PDF, filnavn eller PDF-link til bekendtgørelsen er set i de gemte sider.",
+   "dommer_grund": "PDF-adgang til bekendtgørelse nr. 1152/2025 er ikke vist; sitemappet viser kun ELI-adressen.",
+   "tredje_grund": "Sænkningen står. ELI er vist, PDF ikke: ingen gemt side har PDF-link, filnavn eller PDF af BEK 1152/2025. Kopien af /pdf-adressen er dokumentets XML.",
+   "tredje_citat": "https://retsinformation.dk/eli/lta/2025/1152"
+  },
+  {
+   "id": "a17-2631",
+   "hvor": "kant plan-risikostyringsplaner|henviser_til|eu-dir-2007-60",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Artikel 7 ses ikke på de åbnede kilder; henvisningen til direktivet og kommunernes planpligt står der."
+  },
+  {
+   "id": "a17-1976",
+   "hvor": "plan-spildevandsplan.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Planen om fire bekendtgørelser står kun i Miljøstyrelsens udkast til afgrænsningsnotat (juli 2026). Klageadgangen efter miljøvurderingsloven gælder kun retlige spørgsmål."
+  },
+  {
+   "id": "a17-1987",
+   "hvor": "plan-vandforsyningsplan.identifikatorer",
+   "finder": "delvist",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Eksemplerne 'Vandforsyningsplan 2024' (Samsø) og udkastet til Herlev Kommunes Vandforsyningsplan 2025-2035",
+   "begrundelse": "Navnemønstret og tre eksempler står på kommunernes sider. Ingen gemt side viser eksemplerne fra Samsø og Herlev.",
+   "dommer_grund": "Kernen, navnemønstret for planer og tillæg, er vist med tre kommuners planer; Samsø og Herlev er kun ekstra eksempler, som bør slettes eller eftervises.",
+   "tredje_grund": "Navnemønstrene er vist (Langeland, Norddjurs, Hillerød), men eksemplerne 'Vandforsyningsplan 2024' (Samsø) og Herlevs udkast 2025-2035 står på ingen gemt side. Slettes de to eksempler, holder resten.",
+   "tredje_citat": "Planen erstatter den tidligere Vandforsyningsplan 2011—2023 for Langeland Kommune samt Tillæg 1 til Vandforsyningsplan 2011 – 2023."
+  },
+  {
+   "id": "a17-3327",
+   "hvor": "kant sty-arbejdstilsynet|udsteder|bek-vibrationer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Underskriftsblokken viser Arbejdstilsynet som sted for underskriften."
+  },
+  {
+   "id": "a17-2141",
+   "hvor": "sty-bolig-og-planstyrelsen.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "At årsrapporterne for 2021 og 2022 ligger som PDF på admin.plst.dk og plst.dk",
+   "begrundelse": "PDF er set som styrelsens egen udgivne vejledning. Ingen af årsrapporterne ligger i de gemte sider, så noten om dem er ikke set.",
+   "dommer_grund": "Årsrapporter som PDF på admin.plst.dk og plst.dk og nedlæggelsen er ikke vist.",
+   "tredje_grund": "Sænkningen står kun for noten om årsrapporterne 2021 og 2022 som PDF på admin.plst.dk og plst.dk; ingen gemt side viser dem. Nedlæggelsen er derimod vist: Social- og Boligstyrelsens resultatplan siger, at byggedelen af 'den daværende Bolig- og Planstyrelse' blev lagt i styrelsen.",
+   "tredje_citat": "Vejledningen er udgivet af Bolig- og Planstyrelsen med bidrag fra relevante myndigheder."
+  },
+  {
+   "id": "a17-3340",
+   "hvor": "kant sty-bolig-og-planstyrelsen|udsteder|vejl-vindmoeller",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3203",
+   "hvor": "kant sty-geodatastyrelsen|tilsyn|org-praktiserende-landinspektoerer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2329",
+   "hvor": "vejl-at-bygherrens-pligter.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2408",
+   "hvor": "vejl-mst-vejledninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Intet sted i den citerede vejledning siger 'vejledende'; belægget er to andre vejledninger fra Miljøstyrelsen, der kalder sig ikke bindende."
+  },
+  {
+   "id": "a17-2420",
+   "hvor": "vejl-naturbeskyttelse-vejledninger.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siderne siger ikke 'uregelmæssig (ad hoc)'; frekvensen er erstattet af datoerne. Arbejdsnoten om manglende revision 2025-2026 er fjernet.",
+   "tredje_grund": "Rettelsen står. Siderne viser datoer (19/12/2019, 03/03/2023, MST nr. 40 og 62), men intet sted 'uregelmæssig (ad hoc)'. 'Ingen revision 2025-2026 fundet' var en arbejdsnote.",
+   "tredje_citat": "Denne vejledning afløser kapitel 3 i Vejledning om naturbeskyttelsesloven udgivet af Miljøministeriet, Skov- og Naturstyrelsen i 1993 samt Vejledning om naturbeskyttelseslovens § 3 beskyttede naturtyper udgivet af Miljøministeriet, By- og Landskabsstyrelsen i juni 2009."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": null,
+  "judge": null,
+  "third": null
+ }
+}

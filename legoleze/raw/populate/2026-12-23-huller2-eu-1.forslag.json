@@ -1,0 +1,142 @@
+[
+ {
+  "emne": "Dansk gennemførelse af gasdirektivet (EU) 2024/1788",
+  "node": "eu-dir-2024-1788",
+  "tekst": "Dansk gennemførelse: LOV nr. 1300 af 15/12/2026 om ændring af lov om gasforsyning (Gennemførelse af EU's brint- og gasmarkedspakke) gennemfører dele af direktivet og træder i kraft den 1. januar 2027, jf. § 3, stk. 1, dog fastsætter klima-, energi- og forsyningsministeren ikrafttrædelsen af § 45 b, stk. 2, jf. § 3, stk. 2.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "2026-12-15 2026-12-15 2026-12-16 Valid 1300 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "Lov om ændring af lov om gasforsyning (Gennemførelse af EU’s brint- og gasmarkedspakke)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1788 af 13. juni 2024 om fælles regler for de indre markeder for vedvarende gas, naturgas og brint"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+    "citat": "Loven træder i kraft den 1. januar 2027, jf. dog stk. 2. Stk. 2. Klima-, energi- og forsyningsministeren fastsætter tidspunktet for ikrafttrædelse af § 45 b, stk. 2, i lov om gasforsyning"
+   }
+  ]
+ },
+ {
+  "emne": "Dansk gennemførelse af gasdirektivet (EU) 2024/1788",
+  "node": "eu-dir-2024-1788",
+  "tekst": "Bekendtgørelse om tilslutning af producenter af vedvarende gas eller kulstoffattig gas til det metanbaserede gassystem gennemfører også dele af direktivet og trådte i kraft den 8. april 2025 (§ 10).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/347",
+    "citat": "Bekendtgørelse om tilslutning af producenter af vedvarende gas eller kulstoffattig gas til det metanbaserede gassystem 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2024/1788/EU af 13. juni 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/347",
+    "citat": "Bekendtgørelsen træder i kraft den 8. april 2025"
+   }
+  ]
+ },
+ {
+  "emne": "NIM-dækning og -kvalitet for Danmark",
+  "node": "kilde-eurlex-nim",
+  "tekst": "NIM-posterne kan hentes maskinelt fra Cellars SPARQL-endpoint (https://publications.europa.eu/webapi/rdf/sparql) som klassen cdm:measure_national_implementing, med bl.a. egenskaberne measure_national_implementing_date_notification, measure_national_implementing_number_official_journal og eli.",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+    "citat": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"http://publications.europa.eu/ontology/cdm#measure_national_implementing\""
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+    "citat": "http://publications.europa.eu/ontology/cdm#measure_national_implementing_date_notification\",2025-05-21"
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+    "citat": "http://publications.europa.eu/ontology/cdm#measure_national_implementing_number_official_journal\",\"nr. 1399\""
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+    "citat": "http://publications.europa.eu/ontology/cdm#eli\",\"https://www.retsinformation.dk/eli/lta/2019/1399\""
+   }
+  ]
+ },
+ {
+  "emne": "NIM-dækning og -kvalitet for Danmark",
+  "node": "kilde-eurlex-nim",
+  "tekst": "Cellar har 9.907 NIM-poster fra Danmark (opslag 23/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark_i_alt%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%7D&format=text%2Fcsv",
+    "citat": "\"poster_fra_Danmark_i_alt\" 9907"
+   }
+  ]
+ },
+ {
+  "emne": "NIM-dækning og -kvalitet for Danmark",
+  "node": "kilde-eurlex-nim",
+  "tekst": "Af posterne meddelt af Danmark i 2025 har 221 af 307 et nummer i en officiel tidende og 210 et link til Retsinformation; for 2022 har 3 af 155 et sådant link, og for 2021 ingen af 246 (opslag 23/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Faar%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark%29%20%28count%28distinct%20%3Fx%29%20as%20%3Fmed_nummer_i_officiel_tidende%29%20%28count%28distinct%20%3Fz%29%20as%20%3Fmed_link_til_retsinformation%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%3B%20cdm%3Ameasure_national_implementing_date_notification%20%3Fd%20.%20bind%28year%28%3Fd%29%20as%20%3Faar%29%20filter%28%3Faar%20%3E%202020%29%20optional%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_number_official_journal%20%3Fj%20.%20bind%28%3Fw%20as%20%3Fx%29%20%7D%20optional%20%7B%20%7B%20%3Fw%20cdm%3Aeli%20%3Fl%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_national_website_link%20%3Fl%20%7D%20filter%28contains%28str%28%3Fl%29%2C%20%22retsinformation.dk%22%29%29%20bind%28%3Fw%20as%20%3Fz%29%20%7D%20%7D%20group%20by%20%3Faar%20order%20by%20desc%28%3Faar%29&format=text%2Fcsv",
+    "citat": "\"aar\",\"poster_fra_Danmark\",\"med_nummer_i_officiel_tidende\",\"med_link_til_retsinformation\" 2026,183,125,121 2025,307,221,210"
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Faar%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark%29%20%28count%28distinct%20%3Fx%29%20as%20%3Fmed_nummer_i_officiel_tidende%29%20%28count%28distinct%20%3Fz%29%20as%20%3Fmed_link_til_retsinformation%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%3B%20cdm%3Ameasure_national_implementing_date_notification%20%3Fd%20.%20bind%28year%28%3Fd%29%20as%20%3Faar%29%20filter%28%3Faar%20%3E%202020%29%20optional%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_number_official_journal%20%3Fj%20.%20bind%28%3Fw%20as%20%3Fx%29%20%7D%20optional%20%7B%20%7B%20%3Fw%20cdm%3Aeli%20%3Fl%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_national_website_link%20%3Fl%20%7D%20filter%28contains%28str%28%3Fl%29%2C%20%22retsinformation.dk%22%29%29%20bind%28%3Fw%20as%20%3Fz%29%20%7D%20%7D%20group%20by%20%3Faar%20order%20by%20desc%28%3Faar%29&format=text%2Fcsv",
+    "citat": "2022,155,131,3 2021,246,219,0"
+   }
+  ]
+ },
+ {
+  "emne": "RED III: accelerationsområder og VE i bygninger",
+  "node": "bek-br18",
+  "tekst": "BR18 har regler om vedvarende energi i bygninger: efter § 293 skal bygningsopvarmning baseres på vedvarende energi, og efter § 298 skal der ved væsentlige ombygninger eller forandringer være en andel af vedvarende energi i den samlede energiforsyning til bygningen, når opvarmningen ikke er baseret på vedvarende energi, og det er teknisk muligt og økonomisk rentabelt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "§ 293. Bygningsopvarmning skal baseres på vedvarende energi"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "§ 298. I nybyggeri og i eksisterende bygninger, hvor bygningsopvarmningen ikke er baseret på vedvarende energi i overensstemmelse med § 293, og hvor der foretages ombygninger eller forandringer, der er væsentlige, skal der være en andel af vedvarende energi i den samlede energiforsyning til bygningen, hvis dette er teknisk muligt og økonomisk rentabelt"
+   }
+  ]
+ },
+ {
+  "emne": "RED III: accelerationsområder og VE i bygninger",
+  "node": "bek-ve-tilladelsesproces",
+  "tekst": "Udpeget efter § 23: Energizone Midtthy, for solcelleanlæg og vindmøller, ved BEK nr. 835 af 29/09/2026, i kraft den 2. oktober 2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/835",
+    "citat": "2026-09-29 2026-09-29 2026-09-30 Valid 835 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/835",
+    "citat": "Det areal i Energizone Midtthy, der fremgår af bilag 1, er et område til fremskyndelse af vedvarende energi, jf. § 23 i bekendtgørelse nr. 487 af 15. maj 2025"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/835",
+    "citat": "Området til fremskyndelse af vedvarende energi i Energizone Midtthy, jf. § 1, udpeges for solcelleanlæg og vindmøller"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/835",
+    "citat": "Bekendtgørelsen træder i kraft den 2. oktober 2026"
+   }
+  ]
+ },
+ {
+  "emne": "RED III: accelerationsområder og VE i bygninger",
+  "node": "lov-ve-loven",
+  "tekst": "§ 3, stk. 6, nr. 3, omfatter regler om udpegning af områder til fremskyndelse af vedvarende energi; loven definerer et sådant område som en lokalitet, en medlemsstat har udpeget som særlig egnet til anlæg til produktion af energi fra vedvarende energikilder (§ 5, nr. 9).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "citat": "3) Områder til fremskyndelse af vedvarende energi og fremskyndelsesområder til net- og lagringsinfrastruktur, herunder regler om udpegning heraf, om afbødende foranstaltninger og om en screeningsproces"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+    "citat": "9) Område til fremskyndelse af vedvarende energi: En bestemt lokalitet eller et bestemt område, enten land-, hav- eller indlandsvandområde, som en medlemsstat har udpeget som særlig egnet til installation af anlæg til produktion af energi fra vedvarende energikilder"
+   }
+  ]
+ }
+]

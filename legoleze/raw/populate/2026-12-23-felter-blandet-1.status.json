@@ -1,0 +1,79 @@
+[
+ {
+  "node": "bek-biologiske-agenser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden (sekundær) erstattet af Retsinformations ELI-side."
+ },
+ {
+  "node": "bek-biologiske-agenser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer, ikrafttræden og ophævelse citeret fra Retsinformation."
+ },
+ {
+  "node": "bek-biologiske-agenser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Paragraflisten bekræftet ordret i indledningen."
+ },
+ {
+  "node": "bek-hvileperiode",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kapitel 9 var upræcist; indledningen nævner §§ 4, 50, 51, 53-56 og 84 (LBK 442/2026)."
+ },
+ {
+  "node": "bek-hvileperiode",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer; 5.01.2-1 om ugentligt fridøgn nævnt ved siden af 5.01.1-1. Vejledende via at.dk."
+ },
+ {
+  "node": "bek-personlige-vaernemidler-indretning",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden erstattet af Retsinformations ELI-side."
+ },
+ {
+  "node": "bek-vibrationer",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Pegede på ændringsbekendtgørelsen 1882/2023; nu grundbekendtgørelsen 682/2005."
+ },
+ {
+  "node": "bek-andelsbolig-oplysningspligt",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indledningen citeret; lovens fulde titel skrevet ud."
+ },
+ {
+  "node": "bek-ressortoverfoersel-bolig-2026",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekendtgørelsens titel og indledning citeret."
+ },
+ {
+  "node": "kilde-parallelsamfundslister",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Retsvirkning/blandet uden citat; bindende sat til ukendt. Citeret fra 2026-listen."
+ },
+ {
+  "node": "lov-erhvervslejeloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovtidende-PDF erstattet af Retsinformations ELI-side."
+ }
+]

@@ -1,0 +1,152 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "dom-boligretten",
+   "type": "domstolsproevelse",
+   "to": "naevn-byfornyelsesnaevnet",
+   "beskrivelse": "Byfornyelsesloven § 92: parterne, herunder kommunalbestyrelsen, kan indbringe byfornyelsesnævnets afgørelse for boligretten efter reglerne i lov om leje, senest 4 uger efter underretning (stk. 2). Afgørelser efter § 49, § 74, stk. 1, § 83, stk. 1 og 2, og regler efter § 100 kan kun indbringes, når de omfatter spørgsmål om lovens forståelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Byfornyelsesnævnets afgørelse kan af parterne, herunder kommunalbestyrelsen, indbringes for boligretten efter reglerne i lov om leje."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Afgørelser efter § 49, § 74, stk. 1, og § 83, stk. 1 og 2, samt afgørelser efter bestemmelser fastsat i medfør af § 100 kan kun indbringes, hvis afgørelsen omfatter spørgsmål om forståelse af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Indbringelse skal ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "HTML"
+   ],
+   "note": "Afgørelsesregistret og Huslejeregistret er tilgængelige på webstedet, og oplysningerne i begge kan fås via API. Bulkdownload er ikke undersøgt.",
+   "belaeg": [
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/afgoerelser",
+     "citat": "Adgang til afg\\u00F8relsesregistrets oplysninger kan f\\u00E5s via API."
+    },
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/huslejer",
+     "citat": "Adgang til huslejeregistrets oplysninger kan f\\u00E5s via API."
+    },
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+     "citat": "N\\u00E6vnenes afg\\u00F8relser offentligg\\u00F8res i to databaser, som er tilg\\u00E6ngelige p\\u00E5 webstedet."
+    }
+   ]
+  },
+  {
+   "id": "lov-almenboligloven",
+   "felt": "identifikatorer",
+   "andet": "LBK nr. 207 af 25/01/2026: Social- og Boligstyrelsens j.nr. 2024-13882. Lovforslag L 18 (folketingsåret 2025-26, 2. samling), fremsat 25/6/2026, blev vedtaget 27/8/2026 og er udstedt som LOV nr. 724, der ændrer almenboligloven og lov om leje af almene boliger, bl.a. støtteordningerne i Fonden for blandede byer. LOV nr. 724 træder i kraft 4/9/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Social- og Boligstyrelsen, j.nr. 2024-13882"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202523L00018",
+     "citat": "18 2 2026-06-25 2026-08-12 2026-08-25 2026-08-27 724 Af børne-, ældre- og boligminister"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202523L00018",
+     "citat": "Vedtaget af Folketinget ved 3. behandling den 27. august 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "Lov om ændring af lov om almene boliger m.v. og lov om leje af almene boliger m.v. (Ændring af støtteordninger i fonden for blandede byer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/724",
+     "citat": "Loven træder i kraft den 4. september 2026."
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "url",
+   "vaerdi": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Her kan du finde regulativer, vejledninger og gældende satser."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over regulativer Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv."
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "regulativ",
+     "bindende": "ukendt",
+     "note": "Samlingen omfatter bl.a. regulativ 01/10 2025 (indbetaling til landsdispositionsfonden og nybyggerifonden), 01/07 2024 (midlertidig huslejenedsættelse), 01/01 2024 (garantiordning for afdelingsmidler) og 01/12 2023 (særlig driftsstøtte). Regulativet om støtte til opretning m.v. står som historisk."
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Uddyber reglerne i regulativerne, bl.a. vejledningen om støtte til opretning m.v."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse Regulativ 01/01 2024 Landsbyggefondens garantiordning for afdelingsmidler Regulativ 01/12 2023 Særlig driftsstøtte fra Landsbyggefonden"
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over historiske regulativer og vejledninger Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Landsbyggefonden har udarbejdet vejledninger for en del af fondens arbejdsområder og uddyber reglerne, der er fastsat i regulativerne."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over vejledninger Vejledning Støtte fra Landsbyggefonden til opretning m.v."
+    }
+   ]
+  },
+  {
+   "id": "naevn-huslejenaevn",
+   "felt": "hjemmel",
+   "tekst": "Lov om boligforhold (LOV nr. 342 af 22/03/2022) § 78, stk. 1: i alle kommuner nedsættes et eller flere huslejenævn til afgørelse af tvister efter lov om leje; flere kommuner kan etablere fælleskommunale huslejenævn. Afgørelserne kan indbringes for boligretten (§ 88), i Københavns Kommune bortset fra afgørelser efter lejelovens §§ 153-155 for et ankenævn (§ 89). Nævnet kan træffe afgørelse om tvungen administration (kapitel 5).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "I alle kommuner nedsættes et eller flere huslejenævn til afgørelse af tvister efter lov om leje. Flere kommuner kan i fællesskab etablere fælleskommunale huslejenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "Uden for Københavns Kommune kan huslejenævnets afgørelse af hver af parterne indbringes for boligretten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "I Københavns Kommune kan huslejenævnets afgørelser bortset fra afgørelser efter §§ 153-155 i lov om leje af hver af parterne indbringes for et ankenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "Afgørelser om tvungen administration skal meddeles indenrigs- og boligministeren. Stk. 3. Huslejenævnet skal lade afgørelsen tinglyse på ejendommen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se statusfilen."
+}
