@@ -4,7 +4,7 @@ meta:
   titel: 'Kortlægning af dansk regulering: byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand, el/gas/VVS – plus katalog over hele Lovtidende
     A'
   dato: '2026-10-28'
-  opdateret: '2026-12-25 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  opdateret: '2026-12-27 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
   formaal: Kortlægning (ikke indhentning) af myndigheder, retsakter, klage-/tilsynsveje, EU-retsakter og dokumentkilder til et krydsrefereret
     RAG-korpus (udvidelse af jakob1379/br18), så søgning kan følge hjemmelskæder lov → bekendtgørelse → vejledning → praksis.
   scope:
@@ -937,6 +937,13 @@ meta:
     er afvist af den anden læser, og 2 er ikke ført ind, den ene fordi teksten var ændret i mellemtiden, og den anden fordi citatet kun står i
     et indscannet dokument. Registry''et gik fra 3.812 til 3.811 kanter (3.710 til 3.711 verificeret og 102 til 100 sandsynlig); antallet af noder
     (1.665) og huller (365) er det samme.'
+  - 'Det, der gælder før 1. januar 2027 (2026-12-27): de sidste rettelser fra gennemgangen af skiftet pr. 1. januar 2027, som allerede er gældende
+    ret, er ført ind. En offentlig regel, som nogen kan være forpligtet af, får nu et opslag, også uden for de otte domæner. Elleve EU-retsakter
+    og lov om en Cityring er nye, fundet i titelfodnoterne og indledningerne til danske love og bekendtgørelser. EUR-Lex er ikke hentet, så adresserne
+    dér er dannet efter registrets mønster og står som sandsynlig; numre, titler og datoer er citeret fra den danske retsakt. Ingen kontrollant
+    har dømt de nye påstande. Tre tekster og kilder om bekendtgørelsen om supplerende bestemmelser til maskinforordningen viser nu den gældende
+    BEK nr. 727/2024 med dens ændring. Registry''et gik fra 1.665 til 1.677 noder og fra 3.811 til 3.830 kanter (3.711 til 3.730 verificeret og
+    100 sandsynlig som før); antallet af huller (365) er det samme.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -1078,40 +1085,37 @@ meta:
       felter, hvis ordlyd filen har den ældre udgave af) og tekst (arbejdsnoten). Læserens tekst har ikke sagsnumre, filstier, værktøjer, kørsler
       eller grafbegreber; scripts/build.py stopper på dem'
     regler:
-      feltet: 'regel på adgang, licens og opdatering er navnet på en fælles regel for dokumenter af samme type samme sted. Værdien er
-        reglens, og kilderne kan også omfatte dokumentets egen side. Et felt med en anden værdi har ikke regel. scripts/build.py stopper,
-        når et felt med regel afviger fra reglens tekst eller står på en node, reglen ikke gælder, når et felt, reglen gælder, hverken har
-        regel eller egen kilde, og når adgang strider mod reglen. Undtagelserne står i scripts/build.py med grund. Citaterne herunder er læst
-        2026-12-25'
-      retsinformation-adgang: 'lov, bekendtgørelse og cirkulære på retsinformation.dk eller lovtidende.dk: ELI, HTML og PDF. Civilstyrelsens
-        betingelser for åbne data siger, at Retsinformation "indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for
-        offentligheden", og omtaler ELI (https://www.retsinformation.dk/static/api.html). At hvert dokument har HTML og PDF, er ikke vist med
-        et citat, og for nogle ældre dokumenter har Retsinformations XML kun grundoplysninger'
-      ophavsret-9-forskrifter: 'samme dokumenter: ingen ophavsret. "Love, administrative forskrifter, retsafgørelser og lignende offentlige
-        aktstykker er ikke genstand for ophavsret" (ophavsretslovens § 9, stk. 1, https://www.retsinformation.dk/eli/lta/2023/1093)'
+      feltet: regel på adgang, licens og opdatering er navnet på en fælles regel for dokumenter af samme type samme sted. Værdien er reglens,
+        og kilderne kan også omfatte dokumentets egen side. Et felt med en anden værdi har ikke regel. scripts/build.py stopper, når et felt med
+        regel afviger fra reglens tekst eller står på en node, reglen ikke gælder, når et felt, reglen gælder, hverken har regel eller egen kilde,
+        og når adgang strider mod reglen. Undtagelserne står i scripts/build.py med grund. Citaterne herunder er læst 2026-12-25
+      retsinformation-adgang: 'lov, bekendtgørelse og cirkulære på retsinformation.dk eller lovtidende.dk: ELI, HTML og PDF. Civilstyrelsens betingelser
+        for åbne data siger, at Retsinformation "indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden", og
+        omtaler ELI (https://www.retsinformation.dk/static/api.html). At hvert dokument har HTML og PDF, er ikke vist med et citat, og for nogle
+        ældre dokumenter har Retsinformations XML kun grundoplysninger'
+      ophavsret-9-forskrifter: 'samme dokumenter: ingen ophavsret. "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker
+        er ikke genstand for ophavsret" (ophavsretslovens § 9, stk. 1, https://www.retsinformation.dk/eli/lta/2023/1093)'
       retsinformation-opdatering: 'samme dokumenter: løbende (dagligt). Civilstyrelsens to tjenester "kan benyttes til dagligt at holde sig ajour
-        med nye og ændrede dokumenter på retsinformation.dk" (https://www.retsinformation.dk/static/api.html). "Når en bekendtgørelse eller
-        kongelig anordning kundgøres i Lovtidende, indlægges den automatisk i Retsinformation" (vejledning nr. 9594 af 09/07/2021, pkt. 8.1.1,
-        https://www.retsinformation.dk/eli/retsinfo/2021/9594). Cirkulærer og love skal "som udgangspunkt indlægges i Retsinformation" (samme
-        vejledning, pkt. 8.2)'
+        med nye og ændrede dokumenter på retsinformation.dk" (https://www.retsinformation.dk/static/api.html). "Når en bekendtgørelse eller kongelig
+        anordning kundgøres i Lovtidende, indlægges den automatisk i Retsinformation" (vejledning nr. 9594 af 09/07/2021, pkt. 8.1.1, https://www.retsinformation.dk/eli/retsinfo/2021/9594).
+        Cirkulærer og love skal "som udgangspunkt indlægges i Retsinformation" (samme vejledning, pkt. 8.2)'
       retsinformation-adgang-vejledninger: 'vejledning på retsinformation.dk: ELI, HTML og PDF, med samme forbehold om HTML og PDF. "Cirkulærer
-        og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation" (samme
-        vejledning, pkt. 8.2). Reglens egen note siger, at pligten kun gælder bindende forskrifter; det siger pkt. 8.2 ikke'
-      ophavsret-9-vejledninger: 'vejledning på retsinformation.dk: et forbehold, fordi ophavsretslovens § 9 ikke nævner vejledninger.
-        Civilstyrelsens betingelser giver "gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation"
-        (https://www.retsinformation.dk/static/api.html), og det er værdien på de vejledninger, hvor licensen er læst dér'
-      retsinformation-opdatering-vejledninger: 'vejledning på retsinformation.dk: uregelmæssig. "Det vil altid bero på en vurdering i det
-        enkelte tilfælde, om der er behov for at udstede en vejledning" (vejledning nr. 9594 af 09/07/2021, pkt. 5.1). Citatet handler om, hvornår
-        en vejledning udstedes; at den også revideres uregelmæssigt, er en slutning, som citatet ikke siger'
+        og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation" (samme vejledning,
+        pkt. 8.2). Reglens egen note siger, at pligten kun gælder bindende forskrifter; det siger pkt. 8.2 ikke'
+      ophavsret-9-vejledninger: 'vejledning på retsinformation.dk: et forbehold, fordi ophavsretslovens § 9 ikke nævner vejledninger. Civilstyrelsens
+        betingelser giver "gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation" (https://www.retsinformation.dk/static/api.html),
+        og det er værdien på de vejledninger, hvor licensen er læst dér'
+      retsinformation-opdatering-vejledninger: 'vejledning på retsinformation.dk: uregelmæssig. "Det vil altid bero på en vurdering i det enkelte
+        tilfælde, om der er behov for at udstede en vejledning" (vejledning nr. 9594 af 09/07/2021, pkt. 5.1). Citatet handler om, hvornår en
+        vejledning udstedes; at den også revideres uregelmæssigt, er en slutning, som citatet ikke siger'
       eurlex-adgang: 'EU-direktiv, EU-forordning og EU-afgørelse med adresse hos EU''s Publikationskontor, dog ikke domme, som har ECLI og ikke
-        ELI: ELI, HTML og PDF. Teksterne i EU-Tidende kan ses "in PDF, TIFF and/or HTML formats" på EUR-Lex
-        (https://op.europa.eu/en/web/forum/eu-oj); ELI, HTML og PDF står på retsaktens side, fx https://eur-lex.europa.eu/eli/dec/2011/833/oj'
-      eurlex-genbrug-2011-833: 'samme EU-retsakter og domme: genbrug tilladt. "EU legal texts retrieved from EUR-Lex may generally be reused
-        for commercial or non-commercial purposes, subject to the EUR-Lex legal notice"
-        (https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en). Afgørelse
-        2011/833/EU gælder efter sin artikel 2 kun Kommissionens dokumenter'
-      eurlex-opdatering: 'samme EU-retsakter og domme: løbende (dagligt). "EUR-Lex findes på alle EU''s 24 officielle sprog og opdateres
-        dagligt" (https://eur-lex.europa.eu/content/welcome/about.html?locale=da)'
+        ELI: ELI, HTML og PDF. Teksterne i EU-Tidende kan ses "in PDF, TIFF and/or HTML formats" på EUR-Lex (https://op.europa.eu/en/web/forum/eu-oj);
+        ELI, HTML og PDF står på retsaktens side, fx https://eur-lex.europa.eu/eli/dec/2011/833/oj'
+      eurlex-genbrug-2011-833: 'samme EU-retsakter og domme: genbrug tilladt. "EU legal texts retrieved from EUR-Lex may generally be reused for
+        commercial or non-commercial purposes, subject to the EUR-Lex legal notice" (https://language-data-space.ec.europa.eu/can-official-eu-legal-texts-be-incorporated-benchmark-offered-through-lds_en).
+        Afgørelse 2011/833/EU gælder efter sin artikel 2 kun Kommissionens dokumenter'
+      eurlex-opdatering: 'samme EU-retsakter og domme: løbende (dagligt). "EUR-Lex findes på alle EU''s 24 officielle sprog og opdateres dagligt"
+        (https://eur-lex.europa.eu/content/welcome/about.html?locale=da)'
   id_konventioner:
     ministerier: min-<slug>
     styrelser/direktorater: sty-<slug>
@@ -142760,6 +142764,1179 @@ nodes:
   krydsref_moenstre:
   - 2012/32/EU
   note: Den danske maskinbekendtgørelse gennemfører afgørelsen.
+- id: eu-dir-1991-322
+  navn: Direktiv 91/322/EØF om etablering af vejledende grænseværdier til gennemførelse af direktiv 80/1107/EØF
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/1991/322/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 31991L0322
+    eli: https://eur-lex.europa.eu/eli/dir/1991/322/oj
+    andet: Kommissionens direktiv af 29/5/1991; EFT L 177 af 1991, s. 22. Senest ændret ved direktiv (EU) 2017/164.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2000-39
+  navn: Direktiv 2000/39/EF om den første liste over vejledende grænseværdier for erhvervsmæssig eksponering
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2000/39/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32000L0039
+    eli: https://eur-lex.europa.eu/eli/dir/2000/39/oj
+    andet: Kommissionens direktiv af 8/6/2000; EFT L 142 af 2000, s. 47. Senest ændret ved direktiv (EU) 2019/1831.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2006-15
+  navn: Direktiv 2006/15/EF om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2006/15/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32006L0015
+    eli: https://eur-lex.europa.eu/eli/dir/2006/15/oj
+    andet: Kommissionens direktiv af 7/2/2006; EUT L 38 af 2006, s. 36.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2009-161
+  navn: Direktiv 2009/161/EU om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2009/161/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32009L0161
+    eli: https://eur-lex.europa.eu/eli/dir/2009/161/oj
+    andet: Kommissionens direktiv af 17/12/2009; EUT L 338 af 2009, s. 87. Senest ændret ved direktiv (EU) 2017/164.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2017-164
+  navn: Direktiv (EU) 2017/164 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2017/164/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32017L0164
+    eli: https://eur-lex.europa.eu/eli/dir/2017/164/oj
+    andet: Kommissionens direktiv af 31/1/2017; EUT L 27 af 2017, s. 115.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2019-1831
+  navn: Direktiv (EU) 2019/1831 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2019/1831/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32019L1831
+    eli: https://eur-lex.europa.eu/eli/dir/2019/1831/oj
+    andet: Kommissionens direktiv af 24/10/2019; EUT L 279 af 2019, s. 31.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2024-869
+  navn: Direktiv (EU) 2024/869 om ændring af direktiv 2004/37/EF og 98/24/EF (grænseværdier for bly og diisocyanater)
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - arbejdsmiljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2024/869/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32024L0869
+    eli: https://eur-lex.europa.eu/eli/dir/2024/869/oj
+    andet: Europa-Parlamentets og Rådets direktiv af 13/3/2024; EUT L af 19/3/2024.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-reg-2024-1309
+  navn: Forordning (EU) 2024/1309 om gigabitinfrastruktur
+  type: eu-forordning
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - digitalisering-tele
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: Traktaten om Den Europæiske Unions funktionsmåde, særlig art. 114 (præamblen). Forordningen gælder umiddelbart i Danmark.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1274
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/reg/2024/1309/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1274
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32024R1309
+    eli: https://eur-lex.europa.eu/eli/reg/2024/1309/oj
+    andet: Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1274
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2025-794
+  navn: Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering
+    og due diligence
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - erhvervsret
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2025/794/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/402
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32025L0794
+    eli: https://eur-lex.europa.eu/eli/dir/2025/794/oj
+    andet: Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/402
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-2023-2864
+  navn: Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets
+    funktionsmåde
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - erhvervsret
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2023/2864/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/729
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 32023L2864
+    eli: https://eur-lex.europa.eu/eli/dir/2023/2864/oj
+    andet: Vedtaget 13/12/2023; EUT L af 20/12/2023.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/729
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: eu-dir-1991-676
+  navn: Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget
+  type: eu-direktiv
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - miljoe
+  - eu
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: https://eur-lex.europa.eu/eli/dir/1991/676/oj
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/842
+    sikkerhed: sandsynlig
+  adgang:
+    identifikatorer:
+    - CELEX
+    - ELI
+    formater:
+    - HTML
+    - PDF
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis adgang via EUR-Lex, som drives af Den Europæiske Unions Publikationskontor, på de 24 officielle EU-sprog. Ældre retsakter findes
+      kun på de sprog, der var officielle ved vedtagelsen. Hver retsakt har et sproguafhængigt CELEX-nummer bestående af sektor (1 ciffer), år
+      (4 cifre), dokumenttype (1–2 bogstaver, fx L for direktiver og D for afgørelser) og nummer (normalt 4 cifre), fx 32000L0060. Konsoliderede
+      versioner har sektor 0, fx 02000L0060. Hver retsakt har desuden en ELI på formen http://data.europa.eu/eli/{type}/{år}/{nummer}/oj, fx /eli/dec/2011/833/oj.
+      ELI er tildelt forordninger, direktiver, afgørelser og konsolideret lovgivning. Indhold kan læses og downloades i HTML og tilgængelig PDF.
+      Siden 1.7.2013 er den elektroniske udgave af EU-Tidende autentisk, nemlig PDF med elektronisk signatur/segl. HTML-udgaven og konsoliderede
+      tekster er kun til dokumentation og har ingen retsvirkning. Retsaktens side viser listen over konsoliderede versioner og en tidslinje over
+      ændringsdatoer. Portal: https://eur-lex.europa.eu'
+    kilder:
+    - https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html
+    - https://eur-lex.europa.eu/content/tools/eur-lex-celex-infographic-A3.pdf
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2016-03.html
+    - https://eur-lex.europa.eu/content/development/eur-lex-developments-2022-03.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://eur-lex.europa.eu/content/help/oj/authenticity-eOJ.html?locale=en
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/complete-help.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    sikkerhed: verificeret
+    regel: eurlex-adgang
+  identifikatorer:
+    celex: 31991L0676
+    eli: https://eur-lex.europa.eu/eli/dir/1991/676/oj
+    andet: Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/842
+    - https://www.retsinformation.dk/eli/lta/2026/759
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
+      EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
+      dokumenter (EUT L 330 af 14.12.2011, gældende). Betingelser: kilden angives, og den oprindelige betydning må ikke forvanskes. Undtaget er
+      materiale med tredjepartsrettigheder samt EUR-Lex-logoet, som kræver forudgående samtykke fra Publikationskontoret. EUR-Lex-metadata er
+      frigivet under CC0 1.0.'
+    retsgrundlag:
+    - Kommissionens afgørelse 2011/833/EU
+    - EUR-Lex Legal notice
+    kilder:
+    - https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj
+    - https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng
+    - https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information
+    - https://creativecommons.org/2019/04/02/european-commission-adopts-cc-by-and-cc0-for-sharing-information/
+    sikkerhed: verificeret
+    regel: eurlex-genbrug-2011-833
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag, med hasteudgaver også i weekender og på helligdage,
+      og siden 1.10.2023 offentliggøres hver retsakt individuelt. Publikationskontoret konsoliderer løbende forordninger, direktiver og afgørelser
+      med senere ændringer og berigtigelser. Retsakter der kun gælder i kort tid, konsolideres dog ikke. En konsolideret version dateres efter
+      ikrafttrædelsen af den seneste indarbejdede ændring. Der kan være efterslæb, og EUR-Lex markerer, når ændringer eller berigtigelser endnu
+      ikke er indarbejdet i den seneste konsoliderede version.
+    kilder:
+    - https://www.eur-lex.europa.eu/content/welcome/about.html
+    - https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=en
+    - https://eur-lex.europa.eu/content/help/eurlex-content/documents-in-eurlex.html?locale=en
+    - https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
+    - https://eur-lex.europa.eu/content/legis/avis_consolidation.html
+    - https://eur-lex.europa.eu/content/newsletter/newsletter_2024-03.html
+    - https://eur-lex.europa.eu/complete-help.html
+    sikkerhed: verificeret
+    regel: eurlex-opdatering
+  krydsref_moenstre: []
+  note: ''
+- id: lov-cityring
+  navn: Lov om en Cityring
+  type: lov
+  ministerium: min-by-land-og-transport
+  status: aktiv
+  domaener:
+  - transport
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke relevant
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1939
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: lovbekendtgørelse
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1939
+    sikkerhed: verificeret
+  url:
+    vaerdi: https://www.retsinformation.dk/eli/lta/2021/1939
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1939
+    sikkerhed: verificeret
+  adgang:
+    identifikator: ELI (fuldt implementeret 2016)
+    formater:
+    - HTML
+    - PDF
+    - XML
+    sprog:
+    - da
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis offentlig adgang via retsinformation.dk, det fælles statslige retsinformationssystem drevet af Civilstyrelsen under Justitsministeriet.
+      Indeholder både gældende og historiske dokumenter: de regler der var gældende ved systemets etablering (1985–1989) og alle senere udstedte.
+      Hvert dokument har en ELI-URI på formen https://www.retsinformation.dk/eli/{domæne}/{år}/{nummer}/{format}, fx /eli/lta/2023/1093/pdf. Desuden
+      findes en alias-URI /eli/accn/{accessionsnummer}, der viderestiller til den kanoniske URI. Love konsolideres officielt i lovbekendtgørelser.
+      Portal: https://www.retsinformation.dk'
+    kilder:
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=de
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=hu
+    - https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da
+    - https://www.cbs.dk/bibliotek/online-ressourcer/retsinformation
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    sikkerhed: verificeret
+    regel: retsinformation-adgang
+  identifikatorer:
+    eli: https://www.retsinformation.dk/eli/lta/2021/1939
+    lovtidende: LBK nr. 1939 af 30/09/2021
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1939
+    - https://www.retsinformation.dk/eli/lta/2025/560
+    sikkerhed: verificeret
+    senere_aendringer:
+    - betegnelse: LOV nr 560 af 27/05/2025 § 14
+      eli: https://www.retsinformation.dk/eli/lta/2025/560
+    aendringer_kontrolleret: '2026-12-27'
+  licens:
+    tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
+      aktstykker). Teksten kan frit gengives og genbruges. Undtagelse: værker der fremtræder som selvstændige bidrag i aktstykket (fx bilag med
+      tredjepartsværker) kan være ophavsretligt beskyttet. De må gengives i forbindelse med aktstykket, men videre udnyttelse følger de almindelige
+      regler (§ 9, stk. 2).'
+    hjemmel: Lov om ophavsret § 9
+    licens_kode: ingen ophavsret (offentligt aktstykke)
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
+    - https://www.lovguiden.dk/loven/ophavsretsloven/kapitel-1
+    - https://www.retsinformation.dk/eli/lta/2024/676/pdf
+    - https://kum.dk/ministeriet/love-og-tal/ophavsret
+    - https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8
+    sikkerhed: verificeret
+    regel: ophavsret-9-forskrifter
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: 'Retsinformation opdateres dagligt. Love og bekendtgørelser indlægges automatisk på retsinformation.dk samtidig med kundgørelsen
+      i Lovtidende (udgiver: Civilstyrelsen). Kundgørelse bestilles på hverdage med publicering den følgende dag. Cirkulærer kundgøres ikke i
+      Lovtidende, men optages i Retsinformation. Ændringer af en lov offentliggøres som selvstændige ændringslove. Den officielle konsoliderede
+      tekst ajourføres først, når der udstedes en ny lovbekendtgørelse, og indtil da gælder den seneste lovbekendtgørelse ''med senere ændringer''.
+      Datasammenskrivninger er ikke officielle.'
+    kilder:
+    - https://sprogressource.digst.govcloud.dk/dataset/retsinformation
+    - https://www.cbs.dk/bibliotek/online-ressourcer/retsinformation
+    - https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da
+    - https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8
+    - https://www.retsinformation.dk/eli/lta/2024/676/pdf
+    sikkerhed: verificeret
+    regel: retsinformation-opdatering
+  krydsref_moenstre: []
+  note: Loven giver hjemmel til at projektere, anlægge og drive Cityringen som metro. Metroselskabet I/S står for projektering, anlæg og drift
+    (§ 2).
+  katalog_id: lta-2021-1939
+  proveniens:
+  - fil: raw/populate/2026-12-27-ikraft2027-idag-anvendt.json
+    felter:
+    - katalog_id
+    - identifikatorer.senere_aendringer
 edges:
 - type: delegation
   from: kommune-alle
@@ -162816,14 +163993,18 @@ edges:
 - type: hjemmel_for
   from: lov-produktloven
   to: bek-maskinforordning-supplerende
-  beskrivelse: Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører.
+  beskrivelse: Forskriftens præambel nævner § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4 som hjemmel.
   kilder:
-  - https://www.retsinformation.dk/eli/lta/2026/956
+  - https://www.retsinformation.dk/eli/lta/2026/486
   sikkerhed: verificeret
   domaener: *id018
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-27-ikraft2027-idag-anvendt.json
+    felter:
+    - kilder
     - beskrivelse
 - type: implementerer_EU
   from: bek-miljoevurdering
@@ -167552,13 +168733,20 @@ edges:
 - type: hjemmel_for
   from: bek-maskinforordning-supplerende
   to: sty-erhvervsstyrelsen
-  beskrivelse: BEK 956/2026 § 8 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen; bekendtgørelsen træder i kraft 20/1/2027
-    (§ 16).
+  beskrivelse: § 8 i BEK nr. 727/2024, som ændret ved BEK nr. 486/2026, lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen.
   kilder:
-  - https://www.retsinformation.dk/eli/lta/2026/956
+  - https://www.retsinformation.dk/eli/lta/2024/727
+  - https://www.retsinformation.dk/eli/lta/2026/486
   sikkerhed: verificeret
   domaener:
   - arbejdsmiljoe
+  proveniens:
+  - fil: raw/populate/2026-12-27-ikraft2027-idag-anvendt.json
+    felter:
+    - beskrivelse
+  - fil: raw/populate/2026-12-27-ikraft2027-idag-anvendt.json
+    felter:
+    - kilder
 - type: hjemmel_for
   from: lov-udbetaling-danmark
   to: org-udbetaling-danmark
@@ -184435,6 +185623,182 @@ edges:
   sikkerhed: verificeret
   domaener:
   - forskning-videregaaende
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-1991-322
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 91/322/EØF om vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2000-39
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2000/39/EF, den første liste over vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2006-15
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2006/15/EF, den anden liste over vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2009-161
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2009/161/EU, den tredje liste over vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2017-164
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2017/164, den fjerde liste over vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2019-1831
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2019/1831, den femte liste over vejledende grænseværdier.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2024-869
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører direktiv 98/24/EF som senest ændret ved direktiv (EU) 2024/869 om grænseværdier for bly og
+    diisocyanater.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: implementerer_EU
+  from: bek-graensevaerdier-kemiske-agenser
+  to: eu-dir-2023-2668
+  beskrivelse: BEK nr. 613 af 29/06/2026 gennemfører direktiv 2009/148/EF om asbest som senest ændret ved direktiv (EU) 2023/2668.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/613
+  sikkerhed: verificeret
+  domaener:
+  - arbejdsmiljoe
+- type: henviser_til
+  from: eu-reg-2024-1309
+  to: eu-dir-2018-1972
+  beskrivelse: 'Art. 2: definitionerne i direktiv (EU) 2018/1972 gælder også i forordningen.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/1274
+  sikkerhed: verificeret
+  domaener:
+  - digitalisering-tele
+- type: implementerer_EU
+  from: lov-aarsregnskabsloven
+  to: eu-dir-2025-794
+  beskrivelse: Titelfodnoten til LBK nr. 402 af 23/03/2026 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/402
+  sikkerhed: verificeret
+  domaener:
+  - erhvervsret
+- type: implementerer_EU
+  from: lov-aarsregnskabsloven
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/729
+  - https://www.retsinformation.dk/eli/lta/2026/402
+  sikkerhed: verificeret
+  domaener:
+  - erhvervsret
+- type: implementerer_EU
+  from: lov-selskabsloven
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, siger, at loven gennemfører dele af direktivet. De nye regler om indsendelse
+    af oplysninger til det fælles europæiske adgangspunkt (kapitel 2 a) træder først i kraft 10/1/2030.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/729
+  - https://www.retsinformation.dk/eli/lta/2025/331
+  sikkerhed: verificeret
+  domaener:
+  - erhvervsret
+- type: implementerer_EU
+  from: lov-miljoebeskyttelsesloven
+  to: eu-dir-1991-676
+  beskrivelse: Titelfodnoten til LBK nr. 842 af 11/09/2026 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/842
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: implementerer_EU
+  from: lov-husdyrbrugloven
+  to: eu-dir-1991-676
+  beskrivelse: Titelfodnoten til LBK nr. 1065 af 21/08/2025 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1065
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: implementerer_EU
+  from: lov-vandforsyningsloven
+  to: eu-dir-1991-676
+  beskrivelse: Titelfodnoten til LBK nr. 1149 af 28/10/2024 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1149
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: ressortansvar
+  from: min-by-land-og-transport
+  to: lov-cityring
+  beskrivelse: Loven hører under by-, land- og transportministeren.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/1939
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: hjemmel_for
+  from: lov-cityring
+  to: bek-trafikstyrelsen-opgaver
+  beskrivelse: BEK nr. 169 af 27/01/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i
+    lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 21).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/169
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: hjemmel_for
+  from: lov-cityring
+  to: sty-trafikstyrelsen
+  beskrivelse: '§ 15: Trafikstyrelsen godkender bl.a. den samlede tunnelkonstruktion og de banetekniske anlæg.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/1939
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: hjemmel_for
+  from: lov-cityring
+  to: org-metroselskabet
+  beskrivelse: '§ 2: Metroselskabet I/S står for projektering, anlæg og drift af Cityringen.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/1939
+  sikkerhed: verificeret
+  domaener:
+  - transport
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur

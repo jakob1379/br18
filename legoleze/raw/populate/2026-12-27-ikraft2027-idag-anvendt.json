@@ -1,0 +1,1675 @@
+{
+ "kilde": "raw/populate/2026-12-25-ikraft2027-skifteliste.json, afsnittet i_dag",
+ "dato": "2026-12-27",
+ "oplysning": "Ét punkt pr. indeks i afsnittet. Felterne foer og efter er registerets værdi før og efter. »følgerettelse« er en rettelse, der fulgte af punktet med samme indeks. Punkterne med »allerede gjort« er sammenlignet med registeret i dag og ikke rørt.",
+ "punkter": [
+  {
+   "index": 0,
+   "element": "bek-affald-import-eksport",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 1,
+   "element": "bek-brugerbetaling-miljoe",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 2,
+   "element": "bek-bygherrens-pligter",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 3,
+   "element": "bek-bygherrens-pligter|implementerer_EU|eu-dir-1992-57",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 4,
+   "element": "bek-energisyn|implementerer_EU|eu-dir-2023-1791",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 5,
+   "element": "bek-ens-opgaver",
+   "felt": "identifikatorer.andet",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 6,
+   "element": "bek-ens-opgaver|hjemmel_for|bek-affaldsvarmeprisloft",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 7,
+   "element": "bek-ens-opgaver|hjemmel_for|bek-affaldsvarmeprisloft",
+   "felt": "kilder",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 8,
+   "element": "bek-husdyrgodkendelse",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 9,
+   "element": "bek-maskiner",
+   "felt": "identifikatorer.lovtidende",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 10,
+   "element": "bek-maskiner|implementerer_EU|eu-dec-2012-32",
+   "felt": "kant",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 11,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "hjemmel.tekst",
+   "udfald": "ikke anvendt",
+   "registeret": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 08/01/2026",
+   "grund": "Registerets værdi er hverken punktets nu eller ret_til. Den er skrevet senere og siger det samme eller mere, så punktet er ikke ført ind."
+  },
+  {
+   "index": 12,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "identifikatorer.eli",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 13,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "identifikatorer.katalog_note",
+   "udfald": "ikke anvendt",
+   "registeret": "BEK nr. 956 af 03/11/2026 afløser bekendtgørelsen fra 20/1/2027.",
+   "grund": "Registerets værdi er hverken punktets nu eller ret_til. Den er skrevet senere og siger det samme eller mere, så punktet er ikke ført ind."
+  },
+  {
+   "index": 14,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "identifikatorer.lovtidende",
+   "udfald": "ikke anvendt",
+   "registeret": "BEK nr. 727 af 13/06/2024",
+   "grund": "Registerets værdi er hverken punktets nu eller ret_til. Den er skrevet senere og siger det samme eller mere, så punktet er ikke ført ind."
+  },
+  {
+   "index": 15,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "identifikatorer.lovtidende_tidligere",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 16,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "identifikatorer.senere_aendringer",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 17,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "katalog_id",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 18,
+   "element": "bek-maskinforordning-supplerende",
+   "felt": "url.vaerdi",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 19,
+   "element": "bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
+   "felt": "beskrivelse",
+   "udfald": "anvendt",
+   "foer": "BEK 956/2026 § 8 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen; bekendtgørelsen træder i kraft 20/1/2027 (§ 16).",
+   "efter": "§ 8 i BEK nr. 727/2024, som ændret ved BEK nr. 486/2026, lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "3. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "element": "bek-trafikstyrelsen-opgaver",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 21,
+   "element": "bek-trykbaerende-udstyr",
+   "felt": "identifikatorer.katalog_note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 22,
+   "element": "bek-trykbaerende-udstyr",
+   "felt": "identifikatorer.senere_aendringer",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 23,
+   "element": "bek-trykbaerende-udstyr",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 24,
+   "element": "bek-vd-opgaver",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 25,
+   "element": "eu-dec-2012-32",
+   "felt": "node",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 26,
+   "element": "hul: Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 27,
+   "element": "lov-aktiv-beskaeftigelsesindsats",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 28,
+   "element": "lov-aktiv-beskaeftigelsesindsats|henviser_til|lov-retssikkerhedsloven-social",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 29,
+   "element": "lov-byggeloven|hjemmel_for|bek-byggesagsgebyr",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 30,
+   "element": "lov-effektiv-energianvendelse",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 31,
+   "element": "lov-effektiv-energianvendelse|implementerer_EU|eu-dir-2012-27",
+   "felt": "kant",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 32,
+   "element": "lov-gasforsyningsloven",
+   "felt": "identifikatorer.andet",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 33,
+   "element": "lov-gasforsyningsloven",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 34,
+   "element": "lov-husdyrbrugloven|hjemmel_for|bek-husdyrgodkendelse",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 35,
+   "element": "lov-lejeloven-1979",
+   "felt": "katalog_id",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 36,
+   "element": "lov-masteloven",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 37,
+   "element": "lov-masteloven|hjemmel_for|naevn-planklagenaevnet",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 38,
+   "element": "lov-organisering-beskaeftigelsesindsatsen",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 39,
+   "element": "lov-produktloven|hjemmel_for|bek-maskinforordning-supplerende",
+   "felt": "kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2026/956"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2026/486"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "element": "lov-produktloven|hjemmel_for|bek-maskinforordning-supplerende",
+   "felt": "beskrivelse",
+   "udfald": "følgerettelse",
+   "foer": "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører.",
+   "efter": "Forskriftens præambel nævner § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4 som hjemmel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   ],
+   "grund": "Den nye kilde viser indledningen, ikke Retsinformations liste over den lovgivning, forskriften vedrører. BEK nr. 956/2026 har samme bestemmelser, så teksten holder også fra 20/1/2027."
+  },
+  {
+   "index": 40,
+   "element": "lov-regionsloven",
+   "felt": "identifikatorer.andet",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 41,
+   "element": "lov-regionsloven",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 42,
+   "element": "lov-tilbudsloven",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 43,
+   "element": "lov-tilbudsloven",
+   "felt": "tidligere_navne",
+   "udfald": "ikke anvendt",
+   "registeret": [
+    {
+     "navn": "Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter",
+     "periode": "til 31/12/2015 (titlen ændret ved lov nr. 1564 af 15/12/2015, § 198, fra 1/1/2016 til 'Lov om indhentning af tilbud i bygge- og anlægssektoren', som loven også hed, da den blev vedtaget i 2005)",
+     "efterfoelger": "lov-tilbudsloven",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2007/1410",
+      "https://www.retsinformation.dk/eli/lta/2015/1564"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   ],
+   "grund": "Registerets værdi er hverken punktets nu eller ret_til. Den er skrevet senere og siger det samme eller mere, så punktet er ikke ført ind."
+  },
+  {
+   "index": 44,
+   "element": "lov-ve-loven",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 45,
+   "element": "lov-ve-loven|hjemmel_for|org-energinet",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 46,
+   "element": "lov-visse-produkter",
+   "felt": "hjemmel.tekst",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 47,
+   "element": "lov-visse-produkter",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 48,
+   "element": "min-boern-aeldre-og-bolig|ressortansvar|bek-byggesagsgebyr",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 49,
+   "element": "min-by-land-og-transport|klageinstans|sty-trafikstyrelsen",
+   "felt": "kant",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 50,
+   "element": "min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 51,
+   "element": "min-erhverv|ressortansvar|bek-trykbaerende-udstyr",
+   "felt": "kant",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 52,
+   "element": "min-skat-og-vaekst|ressortansvar|lov-skatteforvaltningsloven",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 53,
+   "element": "org-energinet",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 54,
+   "element": "sty-energistyrelsen|udsteder|bek-affaldsvarmeprisloft",
+   "felt": "kant",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 55,
+   "element": "sty-sikkerhedsstyrelsen|udsteder|bek-maskinforordning-supplerende",
+   "felt": "beskrivelse",
+   "udfald": "ikke anvendt",
+   "registeret": "BEK nr. 727 af 13/06/2024 er udstedt i Sikkerhedsstyrelsen under Erhvervsministeriet (historisk udsteder). Ændringen BEK nr. 486 af 28/05/2026 er udstedt i Erhvervsstyrelsen.",
+   "grund": "Registerets værdi er hverken punktets nu eller ret_til. Den er skrevet senere og siger det samme eller mere, så punktet er ikke ført ind."
+  },
+  {
+   "index": 56,
+   "element": "sty-star|tilsyn|kommune-alle",
+   "felt": "beskrivelse",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har den flettede værdi, der blev ført ind den 25/12/2026."
+  },
+  {
+   "index": 57,
+   "element": "sty-sundhedsdatastyrelsen",
+   "felt": "note",
+   "udfald": "allerede gjort",
+   "grund": "Registeret har punktets værdi."
+  },
+  {
+   "index": 58,
+   "element": "bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
+   "felt": "kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2026/956"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2024/727",
+    "https://www.retsinformation.dk/eli/lta/2026/486"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+     "citat": "Sikkerhedsstyrelsen kan udpege bemyndigede organer, jf. maskinforordningens artikel 27, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/486",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+     "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "element": "eu-dir-1991-322",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-1991-322",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 91/322/EØF om etablering af vejledende grænseværdier til gennemførelse af direktiv 80/1107/EØF",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/322/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "31991L0322",
+     "eli": "https://eur-lex.europa.eu/eli/dir/1991/322/oj",
+     "andet": "Kommissionens direktiv af 29/5/1991; EFT L 177 af 1991, s. 22. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier til gennemførelse af Rådets direktiv 80/1107/EØF om beskyttelse af arbejdstagere mod farerne ved at være udsat for kemiske, fysiske og biologiske agenser under arbejdet, EF-Tidende 1991, nr. L 177, side 22, som senest ændret ved Kommissionens direktiv (EU) 2017/164"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 60,
+   "element": "eu-dir-2000-39",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2000-39",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 2000/39/EF om den første liste over vejledende grænseværdier for erhvervsmæssig eksponering",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2000/39/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32000L0039",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2000/39/oj",
+     "andet": "Kommissionens direktiv af 8/6/2000; EFT L 142 af 2000, s. 47. Senest ændret ved direktiv (EU) 2019/1831.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sundhed og sikkerhed mod farerne ved at være udsat for kemiske agenser under arbejdet, EF-Tidende 2000, nr. L 142, side 47, som senest ændret ved Kommissionens direktiv (EU) 2019/1831"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 61,
+   "element": "eu-dir-2006-15",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2006-15",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 2006/15/EF om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2006/15/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32006L0015",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2006/15/oj",
+     "andet": "Kommissionens direktiv af 7/2/2006; EUT L 38 af 2006, s. 36.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2006/15/EF af 7. februar 2006 om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 91/322/EØF og 2000/39/EF, EU-Tidende 2006, nr. L 38, side 36"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 62,
+   "element": "eu-dir-2009-161",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2009-161",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 2009/161/EU om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2009/161/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32009L0161",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2009/161/oj",
+     "andet": "Kommissionens direktiv af 17/12/2009; EUT L 338 af 2009, s. 87. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2009/161/EU af 17. december 2009 om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 2000/39/EF, EU-Tidende 2009, nr. L 338, side 87, som senest ændret ved Kommissionens direktiv 2017/164/EU"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 63,
+   "element": "eu-dir-2017-164",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2017-164",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2017/164 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2017/164/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32017L0164",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2017/164/oj",
+     "andet": "Kommissionens direktiv af 31/1/2017; EUT L 27 af 2017, s. 115.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv (EU) 2017/164 af 31. januar 2017 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 91/322/EØF, 2000/39/EF og 2009/161/EU, EU-Tidende 2017, nr. L 27, side 115"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 64,
+   "element": "eu-dir-2019-1831",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2019-1831",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2019/1831 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2019/1831/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32019L1831",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2019/1831/oj",
+     "andet": "Kommissionens direktiv af 24/10/2019; EUT L 279 af 2019, s. 31.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv (EU) 2019/1831 af 24. oktober 2019 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 2000/39/EF, EU-Tidende 2019, nr. L 279, side 31"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 65,
+   "element": "eu-dir-2024-869",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2024-869",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2024/869 om ændring af direktiv 2004/37/EF og 98/24/EF (grænseværdier for bly og diisocyanater)",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "arbejdsmiljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2024/869/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32024L0869",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2024/869/oj",
+     "andet": "Europa-Parlamentets og Rådets direktiv af 13/3/2024; EUT L af 19/3/2024.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2004/37/EF og Rådets direktiv 98/24/EF for så vidt angår grænseværdierne for bly og dets uorganiske forbindelser og for diisocyanater, EU-tidende, L af 19. marts 2024"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 66,
+   "element": "eu-reg-2024-1309",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-reg-2024-1309",
+    "type": "eu-forordning",
+    "navn": "Forordning (EU) 2024/1309 om gigabitinfrastruktur",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "digitalisering-tele",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32024R1309",
+     "eli": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj",
+     "andet": "Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "hjemmel": {
+     "tekst": "Traktaten om Den Europæiske Unions funktionsmåde, særlig art. 114 (præamblen). Forordningen gælder umiddelbart i Danmark.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Som bilag 1 til loven er medtaget Europa-Parlamentets og Rådets forordning (EU) 2024/1309 af 29. april 2024 om foranstaltninger til reduktion af omkostningerne ved etablering af gigabitnet til elektronisk kommunikation, om ændring af forordning (EU) 2015/2120 og om ophævelse af direktiv 2014/61/EU (forordningen om gigabitinfrastruktur), EU-Tidende, L af 8. maj 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Den finder anvendelse fra den 12. november 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "under henvisning til traktaten om Den Europæiske Unions funktionsmåde, særlig artikel 114"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Ifølge artikel 288 i EUF-Traktaten gælder en forordning umiddelbart i hver medlemsstat."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "ELI: http://data.europa.eu/eli/reg/2024/1309/oj"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 67,
+   "element": "eu-dir-2025-25",
+   "felt": "node",
+   "udfald": "afvist",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1289",
+     "citat": "Loven gennemfører Europa-Parlamentets og Rådets direktiv (EU) 2025/25 af 19. december 2024 om ændring af direktiv 2009/102/EF og (EU) 2017/1132 for så vidt angår yderligere udvidelse og opgradering af anvendelsen af digitale værktøjer og processer inden for selskabsret, EU-Tidende, L af 10. januar 2025."
+    }
+   ],
+   "grund": "Opslaget kan ikke føres ind alene: værktøjet afviser et opslag uden en relation, og direktivets eneste relation, den til den danske lov, gælder først fra 1/1/2027. Opslaget føres ind sammen med relationen den dag."
+  },
+  {
+   "index": 68,
+   "element": "eu-dir-2026-470",
+   "felt": "node",
+   "udfald": "afvist",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1287",
+     "citat": "direktiv (EU) 2026/470 af 24. februar 2026 om ændring af direktiv 2006/43/EF, 2013/34/EU, (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår visse krav til virksomheders bæredygtighedsrapportering og visse krav til virksomheders due diligence i forbindelse med bæredygtighed, EU-Tidende, L af 26. februar 2026."
+    }
+   ],
+   "grund": "Opslaget kan ikke føres ind alene: værktøjet afviser et opslag uden en relation, og direktivets eneste relation, den til den danske lov, gælder først fra 1/1/2027. Opslaget føres ind sammen med relationen den dag."
+  },
+  {
+   "index": 69,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-1991-322",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 91/322/EØF om vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier til gennemførelse af Rådets direktiv 80/1107/EØF om beskyttelse af arbejdstagere mod farerne ved at være udsat for kemiske, fysiske og biologiske agenser under arbejdet, EF-Tidende 1991, nr. L 177, side 22, som senest ændret ved Kommissionens direktiv (EU) 2017/164"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2000-39",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2000/39/EF, den første liste over vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sundhed og sikkerhed mod farerne ved at være udsat for kemiske agenser under arbejdet, EF-Tidende 2000, nr. L 142, side 47, som senest ændret ved Kommissionens direktiv (EU) 2019/1831"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2006-15",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2006/15/EF, den anden liste over vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2006/15/EF af 7. februar 2006 om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 91/322/EØF og 2000/39/EF, EU-Tidende 2006, nr. L 38, side 36"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2009-161",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2009/161/EU, den tredje liste over vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv 2009/161/EU af 17. december 2009 om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 2000/39/EF, EU-Tidende 2009, nr. L 338, side 87, som senest ændret ved Kommissionens direktiv 2017/164/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2017-164",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2017/164, den fjerde liste over vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv (EU) 2017/164 af 31. januar 2017 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 91/322/EØF, 2000/39/EF og 2009/161/EU, EU-Tidende 2017, nr. L 27, side 115"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2019-1831",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2019/1831, den femte liste over vejledende grænseværdier.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Kommissionens direktiv (EU) 2019/1831 af 24. oktober 2019 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 2000/39/EF, EU-Tidende 2019, nr. L 279, side 31"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 75,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2024-869",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører direktiv 98/24/EF som senest ændret ved direktiv (EU) 2024/869 om grænseværdier for bly og diisocyanater.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "som senest ændret ved Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2004/37/EF og Rådets direktiv 98/24/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 76,
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "bek-graensevaerdier-kemiske-agenser",
+    "to": "eu-dir-2023-2668",
+    "beskrivelse": "BEK nr. 613 af 29/06/2026 gennemfører direktiv 2009/148/EF om asbest som senest ændret ved direktiv (EU) 2023/2668.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/613"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "arbejdsmiljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "direktiv (EU) 2023/2668 af 22. november 2023 om ændring af direktiv 2009/148/EF om beskyttelse af arbejdstagere mod farerne ved under arbejdet at være udsat for asbest, EU-tidende L af 30. november 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "element": "lov-cityring",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "lov-cityring",
+    "type": "lov",
+    "navn": "Lov om en Cityring",
+    "ministerium": "min-by-land-og-transport",
+    "status": "aktiv",
+    "domaener": [
+     "transport"
+    ],
+    "url": {
+     "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2021/1939"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "identifikatorer": {
+     "eli": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "lovtidende": "LBK nr. 1939 af 30/09/2021",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "https://www.retsinformation.dk/eli/lta/2025/560"
+     ],
+     "sikkerhed": "verificeret",
+     "senere_aendringer": [
+      {
+       "betegnelse": "LOV nr 560 af 27/05/2025 § 14",
+       "eli": "https://www.retsinformation.dk/eli/lta/2025/560"
+      }
+     ],
+     "aendringer_kontrolleret": "2026-12-27"
+    },
+    "katalog_id": "lta-2021-1939",
+    "note": "Loven giver hjemmel til at projektere, anlægge og drive Cityringen som metro. Metroselskabet I/S står for projektering, anlæg og drift (§ 2)."
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "Herved bekendtgøres lov nr. 552 af 6. juni 2007 om en Cityring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse af lov om en Cityring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "bemyndiges til at træffe dispositioner i henhold til denne lov til projektering og anlæg af en Cityring som en metro."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "§ 2. Metroselskabet I/S forestår projektering, anlæg og drift af en Cityring."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+     "citat": "§ 14 I lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021, foretages følgende ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+     "citat": "§ 21 Loven træder i kraft den 1. juli 2025."
+    }
+   ],
+   "grund": "Værktøjet har sat felterne og mærkerne; katalognummeret og ændringsloven er skrevet ind bagefter efter Retsinformations side."
+  },
+  {
+   "index": 78,
+   "element": "min-by-land-og-transport|ressortansvar|lov-cityring",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "ressortansvar",
+    "from": "min-by-land-og-transport",
+    "to": "lov-cityring",
+    "beskrivelse": "Loven hører under by-, land- og transportministeren.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2021/1939"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "transport"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse af lov om en Cityring"
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "hjemmel_for",
+    "from": "lov-cityring",
+    "to": "bek-trafikstyrelsen-opgaver",
+    "beskrivelse": "BEK nr. 169 af 27/01/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 21).",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/169"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "transport"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 17, stk. 1 og 5, i lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 5. Transportministerens beføjelse i § 15, stk. 4, i lov om Cityring udøves af Trafikstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 21. Afgørelser truffet af Trafikstyrelsen efter § 15 i lov om en Cityring eller regler fastsat i medfør heraf, jf. § 5 i denne bekendtgørelse, kan ikke påklages til transportministeren eller anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "index": 80,
+   "element": "lov-cityring|hjemmel_for|sty-trafikstyrelsen",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "hjemmel_for",
+    "from": "lov-cityring",
+    "to": "sty-trafikstyrelsen",
+    "beskrivelse": "§ 15: Trafikstyrelsen godkender bl.a. den samlede tunnelkonstruktion og de banetekniske anlæg.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2021/1939"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "transport"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "§ 15. Trafikstyrelsen godkender følgende: 1) Den samlede tunnelkonstruktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "2) De banetekniske anlæg."
+    }
+   ]
+  },
+  {
+   "index": 81,
+   "element": "lov-cityring|hjemmel_for|org-metroselskabet",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "hjemmel_for",
+    "from": "lov-cityring",
+    "to": "org-metroselskabet",
+    "beskrivelse": "§ 2: Metroselskabet I/S står for projektering, anlæg og drift af Cityringen.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2021/1939"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "transport"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "§ 2. Metroselskabet I/S forestår projektering, anlæg og drift af en Cityring."
+    }
+   ]
+  },
+  {
+   "index": 82,
+   "element": "eu-dir-1991-676",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-1991-676",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "miljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "31991L0676",
+     "eli": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+     "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842",
+      "https://www.retsinformation.dk/eli/lta/2026/759"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "og Kommissionens direktiv (EU) 2026/288 af 9. februar 2026 om ændring af Rådets direktiv 91/676/EØF for så vidt angår anvendelsen af visse gødningsmaterialer fra husdyrgødning, EU-Tidende, L af 10. februar 2026."
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 83,
+   "element": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-miljoebeskyttelsesloven",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 842 af 11/09/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/842"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "miljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ]
+  },
+  {
+   "index": 84,
+   "element": "lov-husdyrbrugloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-husdyrbrugloven",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 1065 af 21/08/2025 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2025/1065"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "miljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "og dele af Rådets direktiv 91/676/EØF af 12. december 1991, EF-Tidende 1991, nr. L 375, side 1"
+    }
+   ]
+  },
+  {
+   "index": 85,
+   "element": "lov-vandforsyningsloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-vandforsyningsloven",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 1149 af 28/10/2024 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2024/1149"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "miljoe"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ]
+  },
+  {
+   "index": 86,
+   "element": "eu-dir-2025-794",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2025-794",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32025L0794",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+     "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 87,
+   "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2025-794",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-aarsregnskabsloven",
+    "to": "eu-dir-2025-794",
+    "beskrivelse": "Titelfodnoten til LBK nr. 402 af 23/03/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "erhvervsret"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760"
+    }
+   ]
+  },
+  {
+   "index": 88,
+   "element": "eu-dir-2023-2864",
+   "felt": "node",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "id": "eu-dir-2023-2864",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "identifikatorer": {
+     "celex": "32023L2864",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+     "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ],
+     "sikkerhed": "verificeret"
+    }
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    }
+   ],
+   "grund": "Adressen hos EUR-Lex er ikke hentet. Den har derfor mærket sandsynlig og den danske retsakt som kilde."
+  },
+  {
+   "index": 89,
+   "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-aarsregnskabsloven",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729",
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "erhvervsret"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "1. I fodnoten til lovens titel indsættes efter »L af 21. december 2023,«: »Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ]
+  },
+  {
+   "index": 90,
+   "element": "lov-selskabsloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-selskabsloven",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, siger, at loven gennemfører dele af direktivet. De nye regler om indsendelse af oplysninger til det fælles europæiske adgangspunkt (kapitel 2 a) træder først i kraft 10/1/2030.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729",
+     "https://www.retsinformation.dk/eli/lta/2025/331"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "erhvervsret"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/331",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2004/25/EF af 21. april 2004 om overtagelsestilbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "2. Efter kapitel 2 indsættes: Kapitel 2 a Indsendelse og videresendelse af oplysninger med henblik på offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Stk. 4. § 5, nr. 2 og 3, træder i kraft den 10. januar 2030."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ]
+  },
+  {
+   "index": 91,
+   "element": "eu-reg-2024-1309|henviser_til|eu-dir-2018-1972",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "henviser_til",
+    "from": "eu-reg-2024-1309",
+    "to": "eu-dir-2018-1972",
+    "beskrivelse": "Art. 2: definitionerne i direktiv (EU) 2018/1972 gælder også i forordningen.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/1274"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "digitalisering-tele"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "I denne forordning finder definitionerne i direktiv (EU) 2018/1972 anvendelse"
+    }
+   ]
+  }
+ ]
+}

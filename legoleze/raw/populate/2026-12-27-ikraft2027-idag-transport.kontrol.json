@@ -1,0 +1,139 @@
+[
+ {
+  "hvor": "lov-cityring.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "225137",
+   "DocumentTitle": "Bekendtgørelse af lov om en Cityring",
+   "Year": "2021",
+   "DiesSigni": "2021-09-30",
+   "Status": "Valid",
+   "Number": "1939",
+   "Ministry": "By-, Land- og Transportministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-cityring.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "225137",
+   "DocumentTitle": "Bekendtgørelse af lov om en Cityring",
+   "Year": "2021",
+   "DiesSigni": "2021-09-30",
+   "Status": "Valid",
+   "Number": "1939",
+   "Ministry": "By-, Land- og Transportministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-cityring.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "225137",
+   "DocumentTitle": "Bekendtgørelse af lov om en Cityring",
+   "Year": "2021",
+   "DiesSigni": "2021-09-30",
+   "Status": "Valid",
+   "Number": "1939",
+   "Ministry": "By-, Land- og Transportministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-cityring.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "225137",
+   "DocumentTitle": "Bekendtgørelse af lov om en Cityring",
+   "Year": "2021",
+   "DiesSigni": "2021-09-30",
+   "Status": "Valid",
+   "Number": "1939",
+   "Ministry": "By-, Land- og Transportministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2021/1939",
+   "lovtidende": "LBK nr. 1939 af 30/09/2021"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-cityring",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "By-, Land- og Transportministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-cityring|hjemmel_for|sty-trafikstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-cityring|hjemmel_for|org-metroselskabet",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

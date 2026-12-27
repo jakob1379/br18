@@ -1740,7 +1740,7 @@
    "reviewer": [
     "holder: titel, nummer og dato står i den danske retsakt. Adressen hos EUR-Lex er ikke hentet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet. Den danske tekst viser vedtagelse og offentliggørelse, men ikke den dag, direktivet trådte i kraft. Relationen til den danske lov følger 1/1/2027. Opslaget må ikke mærkes som verificeret på den adresse."
+   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet. Den danske tekst viser vedtagelse og offentliggørelse, men ikke den dag, direktivet trådte i kraft. Relationen til den danske lov følger 1/1/2027. Opslaget må ikke mærkes som verificeret på den adresse. Ikke ført ind den 27/12/2026: relationen gælder først fra 1/1/2027, og opslaget er derfor post 837 i skift."
   },
   {
    "element": "eu-dir-2026-470",
@@ -1782,7 +1782,7 @@
    "reviewer": [
     "holder: titel, nummer og dato står i den danske retsakt. Adressen hos EUR-Lex er ikke hentet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet. Den danske tekst viser vedtagelse og offentliggørelse, men ikke den dag, direktivet trådte i kraft. Relationen til den danske lov følger 1/1/2027. Opslaget må ikke mærkes som verificeret på den adresse."
+   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet. Den danske tekst viser vedtagelse og offentliggørelse, men ikke den dag, direktivet trådte i kraft. Relationen til den danske lov følger 1/1/2027. Opslaget må ikke mærkes som verificeret på den adresse. Ikke ført ind den 27/12/2026: relationen gælder først fra 1/1/2027, og opslaget er derfor post 838 i skift."
   },
   {
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
@@ -2251,6 +2251,365 @@
    "fra": "P2",
    "reviewer": [
     "holder: ordlyden og den dag, der er sat, følger af kilden. En anden læser har læst citaterne på siden og lader posten stå."
+   ]
+  },
+  {
+   "element": "eu-dir-1991-676",
+   "felt": "node",
+   "nu": null,
+   "ret_til": {
+    "id": "eu-dir-1991-676",
+    "type": "eu-direktiv",
+    "navn": "Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "miljoe",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842"
+     ]
+    },
+    "identifikatorer": {
+     "celex": "31991L0676",
+     "eli": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+     "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842",
+      "https://www.retsinformation.dk/eli/lta/2026/759"
+     ]
+    }
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 842 af 11/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+    },
+    {
+     "kilde": "LOV nr. 759 af 08/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "og Kommissionens direktiv (EU) 2026/288 af 9. februar 2026 om ændring af Rådets direktiv 91/676/EØF for så vidt angår anvendelsen af visse gødningsmaterialer fra husdyrgødning, EU-Tidende, L af 10. februar 2026."
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ],
+   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet."
+  },
+  {
+   "element": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-miljoebeskyttelsesloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 842 af 11/09/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/842"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 842 af 11/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "kilde": "LBK nr. 842 af 11/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "lov-husdyrbrugloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-husdyrbrugloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 1065 af 21/08/2025 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2025/1065"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 1065 af 21/08/2025, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "kilde": "LBK nr. 1065 af 21/08/2025, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "og dele af Rådets direktiv 91/676/EØF af 12. december 1991, EF-Tidende 1991, nr. L 375, side 1"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "lov-vandforsyningsloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-vandforsyningsloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten til LBK nr. 1149 af 28/10/2024 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2024/1149"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 1149 af 28/10/2024, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "eu-dir-2025-794",
+   "felt": "node",
+   "nu": null,
+   "ret_til": {
+    "id": "eu-dir-2025-794",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ]
+    },
+    "identifikatorer": {
+     "celex": "32025L0794",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+     "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ]
+    }
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 402 af 23/03/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ],
+   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet."
+  },
+  {
+   "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2025-794",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-aarsregnskabsloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-2025-794",
+    "beskrivelse": "Titelfodnoten til LBK nr. 402 af 23/03/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 402 af 23/03/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "kilde": "LBK nr. 402 af 23/03/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "eu-dir-2023-2864",
+   "felt": "node",
+   "nu": null,
+   "ret_til": {
+    "id": "eu-dir-2023-2864",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ]
+    },
+    "identifikatorer": {
+     "celex": "32023L2864",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+     "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ]
+    }
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 5, nr. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ],
+   "bemaerkning": "Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret; siden er ikke hentet."
+  },
+  {
+   "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-aarsregnskabsloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729",
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 2, nr. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "1. I fodnoten til lovens titel indsættes efter »L af 21. december 2023,«: »Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "kilde": "LBK nr. 402 af 23/03/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 20, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "lov-selskabsloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-selskabsloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, siger, at loven gennemfører dele af direktivet. De nye regler om indsendelse af oplysninger til det fælles europæiske adgangspunkt (kapitel 2 a) træder først i kraft 10/1/2030.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729",
+     "https://www.retsinformation.dk/eli/lta/2025/331"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 5, nr. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "kilde": "LBK nr. 331 af 20/03/2025, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/331",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2004/25/EF af 21. april 2004 om overtagelsestilbud"
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 5, nr. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "2. Efter kapitel 2 indsættes: Kapitel 2 a Indsendelse og videresendelse af oplysninger med henblik på offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 20, stk. 4",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Stk. 4. § 5, nr. 2 og 3, træder i kraft den 10. januar 2030."
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 20, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "element": "eu-reg-2024-1309|henviser_til|eu-dir-2018-1972",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "eu-reg-2024-1309",
+    "type": "henviser_til",
+    "to": "eu-dir-2018-1972",
+    "beskrivelse": "Art. 2: definitionerne i direktiv (EU) 2018/1972 gælder også i forordningen.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/1274"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1274 af 15/12/2026, bilag 1, art. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "I denne forordning finder definitionerne i direktiv (EU) 2018/1972 anvendelse"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
    ]
   }
  ],
@@ -21276,7 +21635,7 @@
    "slags": "tekst",
    "element": "bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
    "felt": "beskrivelse",
-   "nu": "BEK 956/2026 § 8 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen; bekendtgørelsen træder i kraft 20/1/2027 (§ 16).",
+   "nu": "§ 8 i BEK nr. 727/2024, som ændret ved BEK nr. 486/2026, lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen.",
    "ret_til": "§ 8 i BEK nr. 956 af 03/11/2026 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen.",
    "belaeg": [
     {
@@ -21304,7 +21663,8 @@
    "reviewer": [
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: Gælder i dag efter BEK 486 og videre efter 956.",
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: Navn, hjemmel, ophævelse og gennemførelse af afgørelsen står på siden."
-   ]
+   ],
+   "bemaerkning": "Registeret viser siden den 27/12/2026 den gældende BEK nr. 727/2024 med ændringen i BEK nr. 486/2026. Posten skifter til BEK nr. 956/2026 på datoen."
   },
   {
    "dato": "2027-01-20",
@@ -21446,7 +21806,7 @@
    "element": "lov-produktloven|hjemmel_for|bek-maskinforordning-supplerende",
    "felt": "kilder",
    "nu": [
-    "https://www.retsinformation.dk/eli/lta/2026/956"
+    "https://www.retsinformation.dk/eli/lta/2026/486"
    ],
    "ret_til": [
     "https://www.retsinformation.dk/eli/lta/2026/956"
@@ -21467,7 +21827,7 @@
    "reviewer": [
     "holder: https://www.retsinformation.dk/eli/lta/2026/956: Navn, hjemmel, ophævelse og gennemførelse af afgørelsen står på siden."
    ],
-   "bemaerkning": "Registeret viser allerede den nye kilde, men for tidligt. Rettes den tilbage nu (se rettelserne i dag), skal den skifte igen på datoen."
+   "bemaerkning": "Registeret viser siden den 27/12/2026 den gældende BEK nr. 727/2024 med ændringen i BEK nr. 486/2026. Posten skifter til BEK nr. 956/2026 på datoen."
   },
   {
    "dato": "2027-01-20",
@@ -27373,7 +27733,8 @@
    "element": "bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
    "felt": "kilder",
    "nu": [
-    "https://www.retsinformation.dk/eli/lta/2026/956"
+    "https://www.retsinformation.dk/eli/lta/2024/727",
+    "https://www.retsinformation.dk/eli/lta/2026/486"
    ],
    "ret_til": [
     "https://www.retsinformation.dk/eli/lta/2026/956"
@@ -27394,7 +27755,7 @@
    "reviewer": [
     "holder: Skrevet om, som den anden læser har anvist: nu er registerets værdi i dag."
    ],
-   "bemaerkning": "Registeret viser allerede den nye kilde, men for tidligt. Rettes den tilbage nu (se rettelserne i dag), skal den skifte igen på datoen."
+   "bemaerkning": "Registeret viser siden den 27/12/2026 den gældende BEK nr. 727/2024 med ændringen i BEK nr. 486/2026. Posten skifter til BEK nr. 956/2026 på datoen."
   },
   {
    "dato": "2027-01-01",
@@ -27504,19 +27865,11 @@
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-1991-322",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 91/322/EØF om vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 91/322/EØF om vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 91/322/EØF om vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27538,23 +27891,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-1991-322 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 828."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2000-39",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2000/39/EF, den første liste over vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2000/39/EF, den første liste over vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2000/39/EF, den første liste over vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27576,23 +27921,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2000-39 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 829."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2006-15",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2006/15/EF, den anden liste over vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2006/15/EF, den anden liste over vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2006/15/EF, den anden liste over vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27614,23 +27951,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2006-15 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 830."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2009-161",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2009/161/EU, den tredje liste over vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv 2009/161/EU, den tredje liste over vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2009/161/EU, den tredje liste over vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27652,23 +27981,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2009-161 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 831."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2017-164",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv (EU) 2017/164, den fjerde liste over vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2017/164, den fjerde liste over vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv (EU) 2017/164, den fjerde liste over vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27690,23 +28011,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2017-164 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 832."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2019-1831",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv (EU) 2019/1831, den femte liste over vejledende grænseværdier.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører bestemmelser fra direktiv (EU) 2019/1831, den femte liste over vejledende grænseværdier.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv (EU) 2019/1831, den femte liste over vejledende grænseværdier.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27728,23 +28041,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2019-1831 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 833."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2024-869",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører direktiv 98/24/EF som senest ændret ved direktiv (EU) 2024/869 om grænseværdier for bly og diisocyanater.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører direktiv 98/24/EF som senest ændret ved direktiv (EU) 2024/869 om grænseværdier for bly og diisocyanater.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører direktiv 98/24/EF som senest ændret ved direktiv (EU) 2024/869 om grænseværdier for bly og diisocyanater.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27766,23 +28071,15 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2024-869 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 834."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "bek-graensevaerdier-kemiske-agenser",
-    "type": "implementerer_EU",
-    "to": "eu-dir-2023-2668",
-    "beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører direktiv 2009/148/EF om asbest som senest ændret ved direktiv (EU) 2023/2668.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1129"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 613 af 29/06/2026 gennemfører direktiv 2009/148/EF om asbest som senest ændret ved direktiv (EU) 2023/2668.",
+   "ret_til": "BEK nr. 1129 af 01/12/2026 gennemfører direktiv 2009/148/EF om asbest som senest ændret ved direktiv (EU) 2023/2668.",
    "belaeg": [
     {
      "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
@@ -27804,7 +28101,7 @@
    "reviewer": [
     "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget eu-dir-2023-2668 findes i registeret."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 835."
   },
   {
    "dato": "2027-01-01",
@@ -27852,7 +28149,7 @@
    "reviewer": [
     "holder: ordlyden og den dag, der er sat, følger af kilden. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Opslaget eu-dir-2026-470 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Opslaget eu-dir-2026-470 er post 838 og føres ind samme dag."
   },
   {
    "dato": "2027-01-01",
@@ -27900,7 +28197,7 @@
    "reviewer": [
     "holder: rettet; § 8, stk. 2, udskyder også § 1, nr. 5, 8 og 22. En anden læser har skrevet rettelsen."
    ],
-   "bemaerkning": "Opslaget eu-dir-2025-25 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Opslaget eu-dir-2025-25 er post 837 og føres ind samme dag."
   },
   {
    "dato": "2027-01-01",
@@ -27938,23 +28235,15 @@
    "reviewer": [
     "holder: ordlyden og den dag, der er sat, følger af kilden. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Opslaget eu-reg-2024-1309 står i i_dag og skal være ført ind først."
+   "bemaerkning": "Opslaget eu-reg-2024-1309 er ført ind den 27/12/2026."
   },
   {
    "dato": "2027-01-01",
-   "slags": "ny-kant",
+   "slags": "tekst",
    "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
-   "felt": "kant",
-   "nu": null,
-   "ret_til": {
-    "from": "lov-cityring",
-    "type": "hjemmel_for",
-    "to": "bek-trafikstyrelsen-opgaver",
-    "beskrivelse": "BEK nr. 1182 af 02/12/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 22).",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2026/1182"
-    ]
-   },
+   "felt": "beskrivelse",
+   "nu": "BEK nr. 169 af 27/01/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 21).",
+   "ret_til": "BEK nr. 1182 af 02/12/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 22).",
    "belaeg": [
     {
      "kilde": "BEK nr. 1182 af 02/12/2026, indledningen",
@@ -27981,7 +28270,7 @@
    "reviewer": [
     "holder: ordlyden og den dag, der er sat, følger af kilden. En anden læser har læst citaterne på siden og lader posten stå."
    ],
-   "bemaerkning": "Oprettes relationen allerede i dag (se rettelserne i dag), skal kun beskrivelse og kilde skifte. Relationen må ikke oprettes to gange. Opslaget lov-cityring står i i_dag og skal være ført ind først."
+   "bemaerkning": "Registeret har fået relationen den 27/12/2026. Posten ændrer derfor kun teksten på den; kilden skifter i post 836."
   },
   {
    "dato": "2027-01-01",
@@ -28717,6 +29006,438 @@
     "holder: følger af ejerens afgørelse om, at lovguiden.dk ikke er en kilde. Kun sætningen om Lovguiden er taget ud. Den anden læser har skrevet posten; den er ikke læst af en tredje."
    ],
    "bemaerkning": "Følges ad med post 260, som tager adressen ud af kilderne i samme felt."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier til gennemførelse af Rådets direktiv 80/1107/EØF om beskyttelse af arbejdstagere mod farerne ved at være udsat for kemiske, fysiske og biologiske agenser under arbejdet, EF-Tidende 1991, nr. L 177, side 22, som senest ændret ved Kommissionens direktiv (EU) 2017/164"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 798, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sundhed og sikkerhed mod farerne ved at være udsat for kemiske agenser under arbejdet, EF-Tidende 2000, nr. L 142, side 47, som senest ændret ved Kommissionens direktiv (EU) 2019/1831"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 799, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv 2006/15/EF af 7. februar 2006 om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 91/322/EØF og 2000/39/EF, EU-Tidende 2006, nr. L 38, side 36"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 800, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv 2009/161/EU af 17. december 2009 om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 2000/39/EF, EU-Tidende 2009, nr. L 338, side 87, som senest ændret ved Kommissionens direktiv 2017/164/EU"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 801, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv (EU) 2017/164 af 31. januar 2017 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 91/322/EØF, 2000/39/EF og 2009/161/EU, EU-Tidende 2017, nr. L 27, side 115"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 802, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Kommissionens direktiv (EU) 2019/1831 af 24. oktober 2019 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 2000/39/EF, EU-Tidende 2019, nr. L 279, side 31"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 803, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "som senest ændret ved Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2004/37/EF og Rådets direktiv 98/24/EF"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 804, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/613"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1129"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Kommissionens direktiv 91/322/EØF af 29. maj 1991"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "direktiv (EU) 2023/2668 af 22. november 2023 om ændring af direktiv 2009/148/EF om beskyttelse af arbejdstagere mod farerne ved under arbejdet at være udsat for asbest, EU-tidende L af 30. november 2023"
+    },
+    {
+     "kilde": "BEK nr. 1129 af 01/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titelfodnoten i BEK nr. 1129/2026 nævner direktivet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 805, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/169"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2026/1182"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1182 af 02/12/2026, indledningen",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 17, stk. 1 og 5, i lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021"
+    },
+    {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 5",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 5. By-, land- og transportministerens beføjelse i § 15, stk. 4, i lov om en Cityring udøves af Trafikstyrelsen."
+    },
+    {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 22",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 22. Afgørelser truffet af Trafikstyrelsen efter § 15 i lov om en Cityring eller regler udstedt i medfør heraf kan ikke påklages til by-, land- og transportministeren eller anden administrativ myndighed."
+    },
+    {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 30",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 30. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: ordlyden og den dag, der er sat, følger af kilden. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Delt fra post 809, da relationen blev ført ind i registeret den 27/12/2026. Føres ind sammen med den."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "ny-node",
+   "element": "eu-dir-2025-25",
+   "felt": "node",
+   "nu": null,
+   "ret_til": {
+    "id": "eu-dir-2025-25",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2025/25 om øget brug af digitale værktøjer og processer inden for selskabsret",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/25/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1289"
+     ]
+    },
+    "identifikatorer": {
+     "celex": "32025L0025",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2025/25/oj",
+     "andet": "Vedtaget 19/12/2024; EUT L af 10/1/2025. Ændrer direktiv 2009/102/EF og (EU) 2017/1132.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1289"
+     ]
+    }
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1289 af 15/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1289",
+     "citat": "Loven gennemfører Europa-Parlamentets og Rådets direktiv (EU) 2025/25 af 19. december 2024 om ændring af direktiv 2009/102/EF og (EU) 2017/1132 for så vidt angår yderligere udvidelse og opgradering af anvendelsen af digitale værktøjer og processer inden for selskabsret, EU-Tidende, L af 10. januar 2025."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titel, nummer og dato står i den danske retsakt. Adressen hos EUR-Lex er ikke hentet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Flyttet fra i_dag den 27/12/2026: et opslag uden en relation kan ikke føres ind. Føres ind sammen med post 807. Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret og er ikke hentet; den må ikke mærkes som verificeret."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "ny-node",
+   "element": "eu-dir-2026-470",
+   "felt": "node",
+   "nu": null,
+   "ret_til": {
+    "id": "eu-dir-2026-470",
+    "type": "eu-direktiv",
+    "navn": "Direktiv (EU) 2026/470 om krav til virksomheders bæredygtighedsrapportering og due diligence",
+    "ministerium": "ingen",
+    "status": "aktiv",
+    "domaener": [
+     "erhvervsret",
+     "eu"
+    ],
+    "url": {
+     "vaerdi": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1287"
+     ]
+    },
+    "identifikatorer": {
+     "celex": "32026L0470",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+     "andet": "Vedtaget 24/2/2026; EUT L af 26/2/2026. Ændrer direktiv 2006/43/EF, 2013/34/EU, (EU) 2022/2464 og (EU) 2024/1760.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1287"
+     ]
+    }
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1287 af 15/12/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1287",
+     "citat": "direktiv (EU) 2026/470 af 24. februar 2026 om ændring af direktiv 2006/43/EF, 2013/34/EU, (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår visse krav til virksomheders bæredygtighedsrapportering og visse krav til virksomheders due diligence i forbindelse med bæredygtighed, EU-Tidende, L af 26. februar 2026."
+    }
+   ],
+   "fra": "P2",
+   "reviewer": [
+    "holder: titel, nummer og dato står i den danske retsakt. Adressen hos EUR-Lex er ikke hentet. En anden læser har læst citaterne på siden og lader posten stå."
+   ],
+   "bemaerkning": "Flyttet fra i_dag den 27/12/2026: et opslag uden en relation kan ikke føres ind. Føres ind sammen med post 806. Adressen hos EUR-Lex er dannet efter samme mønster som de øvrige EU-retsakter i registeret og er ikke hentet; den må ikke mærkes som verificeret."
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "ny-kant",
+   "element": "lov-goedskningsloven|implementerer_EU|eu-dir-1991-676",
+   "felt": "kant",
+   "nu": null,
+   "ret_til": {
+    "from": "lov-goedskningsloven",
+    "type": "implementerer_EU",
+    "to": "eu-dir-1991-676",
+    "beskrivelse": "Titelfodnoten siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/759"
+    ]
+   },
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 759 af 08/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    },
+    {
+     "kilde": "LOV nr. 759 af 08/09/2026, § 57",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "§ 57. Loven træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ],
+   "bemaerkning": "Føres ind efter post 810, som opretter loven. Direktivet har allerede et opslag."
   }
  ],
  "aabne": [
@@ -30365,7 +31086,8 @@
     "holder: De nævnte står der, men listen er ikke fuldstændig: titelfodnoten nævner også (EU) 2024/869 (ændrer 98/24 og 2004/37) og (EU) 2023/2668 (ændrer 2009/148); noden har heller ingen relation til dem."
    ],
    "udfald": "afgjort af ejeren",
-   "afgoerelse": "Ejerens afgørelse den 27/12/2026: alle EU-retsakter, som spørgsmålet nævner, får et opslag og en relation til den danske regel, fordi en offentlig regel, som nogen kan være forpligtet af, hører hjemme i registeret, også uden for de otte hovedområder. De ti opslag og de otte relationer fra den gældende grænseværdibekendtgørelse føres ind nu (i_dag); relationerne fra BEK nr. 1129/2026, årsregnskabsloven, selskabsloven og teleinfrastrukturloven gælder fra 1/1/2027."
+   "afgoerelse": "Ejerens afgørelse den 27/12/2026: alle EU-retsakter, som spørgsmålet nævner, får et opslag og en relation til den danske regel, fordi en offentlig regel, som nogen kan være forpligtet af, hører hjemme i registeret, også uden for de otte hovedområder. De ti opslag og de otte relationer fra den gældende grænseværdibekendtgørelse føres ind nu (i_dag); relationerne fra BEK nr. 1129/2026, årsregnskabsloven, selskabsloven og teleinfrastrukturloven gælder fra 1/1/2027.",
+   "udfoert": "Den 27/12/2026 er otte af de ti opslag ført ind. Direktiv (EU) 2025/25 og (EU) 2026/470 har ingen relation, der gælder i dag, og føres ind 1/1/2027 sammen med relationen til den danske lov."
   },
   {
    "emne": "Love uden opslag",
@@ -31176,7 +31898,7 @@
      "https://www.retsinformation.dk/eli/lta/2026/1289"
     ]
    },
-   "dato": "2026-12-27",
+   "dato": "2027-01-01",
    "belaeg": [
     {
      "kilde": "LOV nr. 1289 af 15/12/2026, titelfodnoten",
@@ -31214,7 +31936,7 @@
      "https://www.retsinformation.dk/eli/lta/2026/1287"
     ]
    },
-   "dato": "2026-12-27",
+   "dato": "2027-01-01",
    "belaeg": [
     {
      "kilde": "LOV nr. 1287 af 15/12/2026, titelfodnoten",
@@ -31429,6 +32151,128 @@
    "fra": "P2",
    "reviewer": [
     "holder: rettet; noten har nu undtagelsen i § 1, stk. 2, og reglen i § 30, stk. 4, om virksomheder med tilladelse som forbrugslånsvirksomhed. En anden læser har skrevet rettelsen."
+   ]
+  },
+  {
+   "id": "eu-dir-1991-676",
+   "type": "eu-direktiv",
+   "navn": "Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/842"
+    ]
+   },
+   "identifikatorer": {
+    "celex": "31991L0676",
+    "eli": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+    "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/842",
+     "https://www.retsinformation.dk/eli/lta/2026/759"
+    ]
+   },
+   "dato": "2026-12-27",
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 842 af 11/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+    },
+    {
+     "kilde": "LOV nr. 759 af 08/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+     "citat": "og Kommissionens direktiv (EU) 2026/288 af 9. februar 2026 om ændring af Rådets direktiv 91/676/EØF for så vidt angår anvendelsen af visse gødningsmaterialer fra husdyrgødning, EU-Tidende, L af 10. februar 2026."
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "id": "eu-dir-2025-794",
+   "type": "eu-direktiv",
+   "navn": "Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32025L0794",
+    "eli": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+    "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/402"
+    ]
+   },
+   "dato": "2026-12-27",
+   "belaeg": [
+    {
+     "kilde": "LBK nr. 402 af 23/03/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
+   ]
+  },
+  {
+   "id": "eu-dir-2023-2864",
+   "type": "eu-direktiv",
+   "navn": "Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729"
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32023L2864",
+    "eli": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+    "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729"
+    ]
+   },
+   "dato": "2026-12-27",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, titelfodnoten",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+    },
+    {
+     "kilde": "LOV nr. 729 af 01/09/2026, § 5, nr. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    }
+   ],
+   "fra": "I3",
+   "reviewer": [
+    "ikke-kontrolleret: skrevet ved indsættelsen den 27/12/2026. Citaterne er slået op ordret på siden, men ingen anden har læst posten."
    ]
   }
  ],
@@ -32603,6 +33447,6 @@
  },
  "gennemgang": {
   "dato": "2026-12-26",
-  "note": "Poster er fjernet og kommet til, så numrene i skift er flyttet. Numrene i rettet_efter_review, flettet_med_registeret, reviewer og de ældre filer er de gamle. Tabellen fra gammelt til nyt nummer står i 2026-12-26-ikraft2027-gennemgang.json. Den 27/12/2026 er post 798-827 føjet til sidst; ingen numre er flyttet, og ændringerne står i samme fil under runde2."
+  "note": "Poster er fjernet og kommet til, så numrene i skift er flyttet. Numrene i rettet_efter_review, flettet_med_registeret, reviewer og de ældre filer er de gamle. Tabellen fra gammelt til nyt nummer står i 2026-12-26-ikraft2027-gennemgang.json. Den 27/12/2026 er post 798-827 føjet til sidst; ingen numre er flyttet, og ændringerne står i samme fil under runde2. Senere samme dag er post 828-839 føjet til sidst; ingen numre er flyttet."
  }
 }
