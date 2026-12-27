@@ -1900,5 +1900,697 @@
    "dom2": "staar",
    "grund": "Citaterne står ordret. Fodnoten nævner kun direktivet som ændring af 2004/25/EF og 2014/65/EU, hvilket beskrivelsen siger; Retsinformations henvisninger og lovens ESAP-bestemmelser bærer relationen."
   }
- ]
+ ],
+ "rettet_efter_gennemgang": {
+  "dato": "2026-12-27",
+  "oplysning": "Rettelser til de elleve nye EU-opslag, efter at en gennemgang fandt mærker og ord, som kilderne ikke bærer. Reglen: en påstand er kun verificeret, når en hentet tekst viser hver værdi i den. Værktøjet afviser at sænke mærket på et felt, der er verificeret, så værdier uden dækning er taget ud af identifikatorer, og mærket står på resten. Værktøjet kan ikke slette en nøgle; en værdi, der er taget ud, står som null. Den samme EUR-Lex-adresse står stadig i feltet url med mærket sandsynlig. »Senest ændret ved« er blevet stående på 91/322/EØF, 2000/39/EF og 2009/161/EU, fordi fodnoten til BEK nr. 613/2026 siger »som senest ændret ved«. Dommene over dokumenttyperne er skrevet af den, der lavede rettelserne; ingen anden har dømt dem.",
+  "fund": "raw/populate/2026-12-27-ikraft2027-idag-eu-rettelser.json",
+  "poster": [
+   {
+    "element": "eu-dir-1991-322",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "31991L0322",
+     "eli": "https://eur-lex.europa.eu/eli/dir/1991/322/oj",
+     "andet": "Kommissionens direktiv af 29/5/1991; EFT L 177 af 1991, s. 22. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "31991L0322",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 29/5/1991; EFT L 177 af 1991, s. 22. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier til gennemførelse af Rådets direktiv 80/1107/EØF om beskyttelse af arbejdstagere mod farerne ved at være udsat for kemiske, fysiske og biologiske agenser under arbejdet, EF-Tidende 1991, nr. L 177, side 22, som senest ændret ved Kommissionens direktiv (EU) 2017/164"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-1991-322",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 91/322/EØF af 29. maj 1991 om etablering af vejledende grænseværdier til gennemførelse af Rådets direktiv 80/1107/EØF om beskyttelse af arbejdstagere mod farerne ved at være udsat for kemiske, fysiske og biologiske agenser under arbejdet, EF-Tidende 1991, nr. L 177, side 22, som senest ændret ved Kommissionens direktiv (EU) 2017/164"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2000-39",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32000L0039",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2000/39/oj",
+     "andet": "Kommissionens direktiv af 8/6/2000; EFT L 142 af 2000, s. 47. Senest ændret ved direktiv (EU) 2019/1831.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32000L0039",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 8/6/2000; EFT L 142 af 2000, s. 47. Senest ændret ved direktiv (EU) 2019/1831.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sundhed og sikkerhed mod farerne ved at være udsat for kemiske agenser under arbejdet, EF-Tidende 2000, nr. L 142, side 47, som senest ændret ved Kommissionens direktiv (EU) 2019/1831"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2000-39",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2000/39/EF af 8. juni 2000 om etablering af den første liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sundhed og sikkerhed mod farerne ved at være udsat for kemiske agenser under arbejdet, EF-Tidende 2000, nr. L 142, side 47, som senest ændret ved Kommissionens direktiv (EU) 2019/1831"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2006-15",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32006L0015",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2006/15/oj",
+     "andet": "Kommissionens direktiv af 7/2/2006; EUT L 38 af 2006, s. 36.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32006L0015",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 7/2/2006; EUT L 38 af 2006, s. 36.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2006/15/EF af 7. februar 2006 om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 91/322/EØF og 2000/39/EF, EU-Tidende 2006, nr. L 38, side 36"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2006-15",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2006/15/EF af 7. februar 2006 om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 91/322/EØF og 2000/39/EF, EU-Tidende 2006, nr. L 38, side 36"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2009-161",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32009L0161",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2009/161/oj",
+     "andet": "Kommissionens direktiv af 17/12/2009; EUT L 338 af 2009, s. 87. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32009L0161",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 17/12/2009; EUT L 338 af 2009, s. 87. Senest ændret ved direktiv (EU) 2017/164.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2009/161/EU af 17. december 2009 om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 2000/39/EF, EU-Tidende 2009, nr. L 338, side 87, som senest ændret ved Kommissionens direktiv 2017/164/EU"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2009-161",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv 2009/161/EU af 17. december 2009 om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af direktiv 2000/39/EF, EU-Tidende 2009, nr. L 338, side 87, som senest ændret ved Kommissionens direktiv 2017/164/EU"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2017-164",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32017L0164",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2017/164/oj",
+     "andet": "Kommissionens direktiv af 31/1/2017; EUT L 27 af 2017, s. 115.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32017L0164",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 31/1/2017; EUT L 27 af 2017, s. 115.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv (EU) 2017/164 af 31. januar 2017 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 91/322/EØF, 2000/39/EF og 2009/161/EU, EU-Tidende 2017, nr. L 27, side 115"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2017-164",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv (EU) 2017/164 af 31. januar 2017 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 91/322/EØF, 2000/39/EF og 2009/161/EU, EU-Tidende 2017, nr. L 27, side 115"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2019-1831",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32019L1831",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2019/1831/oj",
+     "andet": "Kommissionens direktiv af 24/10/2019; EUT L 279 af 2019, s. 31.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32019L1831",
+     "eli": null,
+     "andet": "Kommissionens direktiv af 24/10/2019; EUT L 279 af 2019, s. 31.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv (EU) 2019/1831 af 24. oktober 2019 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 2000/39/EF, EU-Tidende 2019, nr. L 279, side 31"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "31998L0024 32000L0039 32006L0015 32009L0148 32009L0161 32017L0164 32019L1831 31991L0322 32004L0037"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2019-1831",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Kommissionens direktiv (EU) 2019/1831 af 24. oktober 2019 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering til gennemførelse af Rådets direktiv 98/24/EF og om ændring af Kommissionens direktiv 2000/39/EF, EU-Tidende 2019, nr. L 279, side 31"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2024-869",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32024L0869",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2024/869/oj",
+     "andet": "Europa-Parlamentets og Rådets direktiv af 13/3/2024; EUT L af 19/3/2024.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": null,
+     "eli": null,
+     "andet": "Europa-Parlamentets og Rådets direktiv af 13/3/2024; EUT L af 19/3/2024.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og CELEX-nummeret var dannet af direktivets nummer. Ingen hentet tekst viser dem, heller ikke BEK nr. 613, 1129, 581, 582 og 1206 af 2026 eller LBK nr. 221 af 2022, så de er taget ud.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2004/37/EF og Rådets direktiv 98/24/EF for så vidt angår grænseværdierne for bly og dets uorganiske forbindelser og for diisocyanater, EU-tidende, L af 19. marts 2024"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2024-869",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv (ændringsdirektiv)",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/613"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+      "citat": "Europa-Parlamentets og Rådets direktiv 2024/869/EU af 13. marts 2024 om ændring af Europa-Parlamentets og Rådets direktiv 2004/37/EF og Rådets direktiv 98/24/EF for så vidt angår grænseværdierne for bly og dets uorganiske forbindelser og for diisocyanater, EU-tidende, L af 19. marts 2024"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2025-794",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32025L0794",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+     "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32025L0794",
+     "eli": null,
+     "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+      "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+      "citat": "32021L2101 32022L2464 32023L2775 32025L0794"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2025-794",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv (ændringsdirektiv)",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/402"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+      "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2023-2864",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32023L2864",
+     "eli": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+     "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32023L2864",
+     "eli": null,
+     "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "32023L2864 32024L2810"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-2023-2864",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv (ændringsdirektiv)",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/729"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-1991-676",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "31991L0676",
+     "eli": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+     "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842",
+      "https://www.retsinformation.dk/eli/lta/2026/759"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "31991L0676",
+     "eli": null,
+     "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Ændret ved direktiv (EU) 2026/288.",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842",
+      "https://www.retsinformation.dk/eli/lta/2026/759"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Adressen hos EUR-Lex var dannet efter et mønster, og ingen hentet tekst viser den, så den er taget ud. CELEX-nummeret står i Retsinformations oplysninger om den danske retsakt. Ingen kilde siger »senest«; citatet viser kun, at direktiv (EU) 2026/288 ændrer direktivet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+      "citat": "og Kommissionens direktiv (EU) 2026/288 af 9. februar 2026 om ændring af Rådets direktiv 91/676/EØF for så vidt angår anvendelsen af visse gødningsmaterialer fra husdyrgødning, EU-Tidende, L af 10. februar 2026."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "31991L0676 31992L0043 31994L0062"
+     }
+    ]
+   },
+   {
+    "element": "eu-dir-1991-676",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "direktiv",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/842"
+     ],
+     "sikkerhed": "sandsynlig"
+    },
+    "grund": "Feltet manglede. Citatet viser typen. At et direktiv er bindende, følger af TEUF art. 288, som ingen hentet tekst viser her, så påstanden er sandsynlig.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+     }
+    ]
+   },
+   {
+    "element": "eu-reg-2024-1309",
+    "felt": "identifikatorer",
+    "foer": {
+     "celex": "32024R1309",
+     "eli": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj",
+     "andet": "Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "efter": {
+     "celex": "32024R1309",
+     "eli": "http://data.europa.eu/eli/reg/2024/1309/oj",
+     "andet": "Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).",
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Den tidligere adresse var dannet efter et mønster og ikke hentet. Den nye er trykt i bilag 1 til loven. CELEX-nummeret står i Retsinformations oplysninger om loven.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Som bilag 1 til loven er medtaget Europa-Parlamentets og Rådets forordning (EU) 2024/1309 af 29. april 2024 om foranstaltninger til reduktion af omkostningerne ved etablering af gigabitnet til elektronisk kommunikation, om ændring af forordning (EU) 2015/2120 og om ophævelse af direktiv 2014/61/EU (forordningen om gigabitinfrastruktur), EU-Tidende, L af 8. maj 2024."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "32018L1972 32024R1309"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "ELI: http://data.europa.eu/eli/reg/2024/1309/oj"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Artikel 19 Ikrafttræden og anvendelse 1. Denne forordning træder i kraft på tredjedagen efter offentliggørelsen i Den Europæiske Unions Tidende . 2. Den finder anvendelse fra den 12. november 2025. 3. Uanset denne artikels stk. 2 finder: a) artikel 5, stk. 6, og artikel 11, stk. 6, anvendelse fra den 11. maj 2024"
+     }
+    ]
+   },
+   {
+    "element": "eu-reg-2024-1309",
+    "felt": "dokumenttyper",
+    "foer": {
+     "liste": [],
+     "kilder": [],
+     "sikkerhed": "ukendt"
+    },
+    "efter": {
+     "liste": [
+      {
+       "type": "forordning",
+       "bindende": "bindende"
+      }
+     ],
+     "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/1274"
+     ],
+     "sikkerhed": "verificeret"
+    },
+    "grund": "Feltet manglede. Citaterne viser både typen og, at forordningen er bindende.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Som bilag 1 til loven er medtaget Europa-Parlamentets og Rådets forordning (EU) 2024/1309 af 29. april 2024 om foranstaltninger til reduktion af omkostningerne ved etablering af gigabitnet til elektronisk kommunikation, om ændring af forordning (EU) 2015/2120 og om ophævelse af direktiv 2014/61/EU (forordningen om gigabitinfrastruktur), EU-Tidende, L af 8. maj 2024."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Denne forordning er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+     }
+    ]
+   }
+  ]
+ }
 }

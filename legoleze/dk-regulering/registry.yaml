@@ -142778,9 +142778,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/1991/322/oj
     kilder:
@@ -142820,7 +142823,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 31991L0322
-    eli: https://eur-lex.europa.eu/eli/dir/1991/322/oj
+    eli: null
     andet: Kommissionens direktiv af 29/5/1991; EFT L 177 af 1991, s. 22. Senest ændret ved direktiv (EU) 2017/164.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -142875,9 +142878,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2000/39/oj
     kilder:
@@ -142917,7 +142923,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32000L0039
-    eli: https://eur-lex.europa.eu/eli/dir/2000/39/oj
+    eli: null
     andet: Kommissionens direktiv af 8/6/2000; EFT L 142 af 2000, s. 47. Senest ændret ved direktiv (EU) 2019/1831.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -142972,9 +142978,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2006/15/oj
     kilder:
@@ -143014,7 +143023,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32006L0015
-    eli: https://eur-lex.europa.eu/eli/dir/2006/15/oj
+    eli: null
     andet: Kommissionens direktiv af 7/2/2006; EUT L 38 af 2006, s. 36.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -143069,9 +143078,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2009/161/oj
     kilder:
@@ -143111,7 +143123,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32009L0161
-    eli: https://eur-lex.europa.eu/eli/dir/2009/161/oj
+    eli: null
     andet: Kommissionens direktiv af 17/12/2009; EUT L 338 af 2009, s. 87. Senest ændret ved direktiv (EU) 2017/164.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -143166,9 +143178,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2017/164/oj
     kilder:
@@ -143208,7 +143223,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32017L0164
-    eli: https://eur-lex.europa.eu/eli/dir/2017/164/oj
+    eli: null
     andet: Kommissionens direktiv af 31/1/2017; EUT L 27 af 2017, s. 115.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -143263,9 +143278,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2019/1831/oj
     kilder:
@@ -143305,7 +143323,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32019L1831
-    eli: https://eur-lex.europa.eu/eli/dir/2019/1831/oj
+    eli: null
     andet: Kommissionens direktiv af 24/10/2019; EUT L 279 af 2019, s. 31.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -143360,9 +143378,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv (ændringsdirektiv)
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/613
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2024/869/oj
     kilder:
@@ -143401,8 +143422,8 @@ nodes:
     sikkerhed: verificeret
     regel: eurlex-adgang
   identifikatorer:
-    celex: 32024L0869
-    eli: https://eur-lex.europa.eu/eli/dir/2024/869/oj
+    celex: null
+    eli: null
     andet: Europa-Parlamentets og Rådets direktiv af 13/3/2024; EUT L af 19/3/2024.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/613
@@ -143458,9 +143479,12 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2026/1274
     sikkerhed: verificeret
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: forordning
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/1274
+    sikkerhed: verificeret
   url:
     vaerdi: https://eur-lex.europa.eu/eli/reg/2024/1309/oj
     kilder:
@@ -143500,7 +143524,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32024R1309
-    eli: https://eur-lex.europa.eu/eli/reg/2024/1309/oj
+    eli: http://data.europa.eu/eli/reg/2024/1309/oj
     andet: Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1274
@@ -143556,9 +143580,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv (ændringsdirektiv)
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/402
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2025/794/oj
     kilder:
@@ -143598,7 +143625,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32025L0794
-    eli: https://eur-lex.europa.eu/eli/dir/2025/794/oj
+    eli: null
     andet: Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/402
@@ -143654,9 +143681,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv (ændringsdirektiv)
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/729
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/2023/2864/oj
     kilder:
@@ -143696,7 +143726,7 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 32023L2864
-    eli: https://eur-lex.europa.eu/eli/dir/2023/2864/oj
+    eli: null
     andet: Vedtaget 13/12/2023; EUT L af 20/12/2023.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/729
@@ -143751,9 +143781,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: direktiv
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/842
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://eur-lex.europa.eu/eli/dir/1991/676/oj
     kilder:
@@ -143793,8 +143826,8 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 31991L0676
-    eli: https://eur-lex.europa.eu/eli/dir/1991/676/oj
-    andet: Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.
+    eli: null
+    andet: Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Ændret ved direktiv (EU) 2026/288.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/842
     - https://www.retsinformation.dk/eli/lta/2026/759
