@@ -171,6 +171,7 @@ def tjek(reg: dict) -> list[str]:
 
 def skriv(sti: Path) -> dict:
     """Skriv registeret i filen ud, som det kommer ud af databasen, i samme form som populate.gem; Afvist, og intet skrevet, når noget er galt."""
+    sti = sti.resolve()
     reg = hent(sti)
     if fejl := tjek(reg):
         raise Afvist(*fejl)
@@ -547,6 +548,11 @@ def _selftest_skriv(reg: dict, galt) -> None:
         assert tekst.startswith(hoved) and not henvisninger(tekst) and forskelle(delt, hent(sti)) == []
         skriv(sti)
         assert sti.read_bytes() == foerste
+        genvej = Path(mappe) / "genvej.yaml"
+        genvej.symlink_to(sti)
+        skriv(genvej)
+        assert genvej.is_symlink() and sti.read_bytes() == foerste
+        genvej.unlink()
         # PyYAML læser U+0085 i en tekst over flere linjer tilbage som et linjeskift.
         for ord_, r in (("skal være tekst", galt("nodes", 0, note=5)), ("er blevet til", galt("nodes", 0, note="a\x85b\nc"))):
             sti.write_text(yaml.dump(r, sort_keys=False), encoding="utf-8")
