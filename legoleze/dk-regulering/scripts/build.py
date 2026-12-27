@@ -23,77 +23,36 @@ from pathlib import Path
 
 import yaml
 
+sys.path.append(str(Path(__file__).resolve().parents[2] / "pipeline"))
+
+from skema import (
+    ACCESS,
+    BINDING,
+    CERTAINTY,
+    CLAIM_FIELDS,
+    EDGE_TYPES,
+    EU_UDGIVER,
+    IKKE_LAESERTEKST,
+    INSTANCE_TYPES,
+    NO_URL,
+    NODE_TYPES,
+    NOT_FOUND,
+    PROVENIENS,
+    REGEL_ADGANG,
+    REGEL_IKKE_SAT,
+    REGEL_UNDTAGELSER,
+    REGLER,
+    RETSINFORMATION,
+    STATUS,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "registry.yaml"
 DIAGRAM_DIR = ROOT / "diagrammer"
 KATALOG_DIR = ROOT / "katalog"
 
-EDGE_TYPES = {
-    "ressortansvar",
-    "delegation",
-    "hjemmel_for",
-    "udsteder",
-    "klageinstans",
-    "domstolsproevelse",
-    "tilsyn",
-    "implementerer_EU",
-    "henviser_til",
-}
-CERTAINTY = {"verificeret", "sandsynlig", "ukendt"}
-STATUS = {"aktiv", "nedlagt", "omdøbt", "ophævet", "ukendt"}
-ACCESS = {"API", "bulk", "ELI", "RSS", "HTML", "PDF", "betalingsmur", "ukendt", "ikke-relevant"}
-BINDING = {"bindende", "vejledende", "blandet", "ukendt"}
-
-INSTANCE_TYPES = {
-    "ministerium", "styrelse", "direktorat", "nævn", "klagenævn", "tilsyn", "råd", "fond",
-    "domstol", "ombudsmand", "kommune", "region", "offentlig-virksomhed", "eu-institution",
-    "privat-organisation", "standardiseringsorgan",
-}
-DOCUMENT_TYPES = {
-    "dokumentkilde", "lov", "bekendtgørelse", "cirkulære", "vejledning", "teknisk-forskrift",
-    "plan", "regulativ", "eu-direktiv", "eu-forordning", "eu-afgørelse", "standard",
-    "branchevejledning", "praksissamling",
-}
-NODE_TYPES = INSTANCE_TYPES | DOCUMENT_TYPES
-
-# Claim fields every node carries: {..., kilder: [url], sikkerhed: ...}
-CLAIM_FIELDS = ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering")
-
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 URL_RE = re.compile(r"^https?://\S+$")
-NOT_FOUND = "ikke fundet"
-NO_URL = {NOT_FOUND, "ikke relevant"}
-RETSINFORMATION = r"https?://(?:www\.)?(?:retsinformation|lovtidende)\.dk/"
-EU_UDGIVER = r"https?://(?:eur-lex|data|publications|op)\.europa\.eu/"
-# Nodetyper, adressens begyndelse og reglen pr. felt. Reglernes ordlyd og belæg står i meta.felter.regler.
-REGLER = (
-    ({"lov", "bekendtgørelse", "cirkulære"}, RETSINFORMATION,
-     {"adgang": "retsinformation-adgang", "licens": "ophavsret-9-forskrifter", "opdatering": "retsinformation-opdatering"}),
-    ({"vejledning"}, RETSINFORMATION,
-     {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}),
-    ({"eu-direktiv", "eu-forordning", "eu-afgørelse"}, EU_UDGIVER,
-     {"adgang": "eurlex-adgang", "licens": "eurlex-genbrug-2011-833", "opdatering": "eurlex-opdatering"}),
-)
-REGEL_ADGANG = {"ELI", "HTML", "PDF"}
-# Feltet, den regel det har uden for reglens betingelse (None: reglens værdi uden regel og kilde), og grunden. Alt andet på feltet kontrolleres.
-REGEL_UNDTAGELSER = {
-    "eu-dec-2012-21.adgang": (None, "værdien er reglens, men står uden kilde og som ikke efterprøvet"),
-    "vejl-forsyningstilsynet-vejledninger.adgang": ("retsinformation-adgang-vejledninger",
-        "ikke afklaret: tilsynets eget websted, og feltets kilder viser ikke ELI; nogle vejledninger har det, fx https://www.retsinformation.dk/eli/retsinfo/2025/9890"),
-    "vejl-landzoneadministration.adgang": ("retsinformation-adgang-vejledninger",
-        "adressen er en PDF på plst.dk; Retsinformation har vejledningen som VEJ nr. 9563 af 16/10/2002, der er historisk"),
-    "vejl-nationale-interesser.licens": ("ophavsret-9-vejledninger", "ligger på cdn.plst.dk; feltets tekst gælder myndighedsvejledninger i almindelighed"),
-    "vejl-sik-vejledninger.licens": ("ophavsret-9-vejledninger", "ligger på erhvervsstyrelsen.dk; feltets tekst gælder myndighedsvejledninger i almindelighed"),
-    "vejl-udstykningskontrol.licens": ("ophavsret-9-vejledninger", "ligger hos Geodatastyrelsen; feltets tekst gælder myndighedsvejledninger i almindelighed"),
-}
-# EU-retsakter med felter mærket ukendt, fordi det ikke er afgjort, om reglens værdi skal sættes.
-REGEL_IKKE_SAT = {
-    "eu-dec-2012-32", "eu-dec-2024-365", "eu-dec-2024-367", "eu-dec-2024-368", "eu-dir-1989-665", "eu-dir-1992-13", "eu-dir-1992-58", "eu-dir-2006-118",
-    "eu-dir-2008-105", "eu-dir-2009-138", "eu-dir-2013-36", "eu-dir-2014-24", "eu-dir-2014-25", "eu-dir-2014-29", "eu-dir-2014-65", "eu-dir-2014-89", "eu-dir-2015-849",
-    "eu-dir-2016-680", "eu-dir-2018-1972", "eu-dir-2022-2555", "eu-dir-2024-1711", "eu-dom-c-323-17", "eu-dom-c-473-19", "eu-reg-2002-178", "eu-reg-2004-883",
-    "eu-reg-2008-765", "eu-reg-2009-987", "eu-reg-2013-575", "eu-reg-2016-1388", "eu-reg-2016-1447", "eu-reg-2016-631", "eu-reg-2016-679", "eu-reg-2024-1747",
-    "eu-reg-2024-1789", "eu-reg-2024-369", "eu-reg-2024-370", "eu-reg-2026-667",
-}
 DAG = r"(?:\d{4}-\d\d-\d\d|\d{1,2}/\d{1,2}/\d{4})"
 ARBEJDSNOTE = re.compile(
     r"(?i:JGA)[- ]\d+|(?:(?<![\w/.-])|(?<=legoleze/)|(?<=\./))(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi|[a-z]+_[a-z_]+)\b|\beksport\.\w|\bregistry\.yaml\b|\.(?:dom|status|kontrol|forslag|review)\.json\b|\b[Rr]unde \d{1,2}\b"
@@ -111,10 +70,6 @@ ARBEJDSNOTE = re.compile(
     r"|\b[Dd]en ene gennemgang\b|\baf gennemgangene\b|\bMetodebegrænsning\b|\bto gennemgange\b"
     r"|(?i:\bsøg på \w+\.dk\b|\bSe efter dem på\b|\ber en dataopgave\.\Z|\bslå (?:\w+ )*op igen\b|\bet menneske(?: kan (?:slå|åbne|læse)|, der åbner| læser)\b)"
     r"|(?i:\bbulk-høst|\bhøste[tr] (?:Retsinformation|Lovtidende|\d{4}-)|\bHentet her\b)")
-IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "katalog_id", "oprindelige_emner",
-                    "krydsref_moenstre", "ingest", "proveniens"}
-
-
 def load() -> dict:
     with REGISTRY.open(encoding="utf-8") as fh:
         return yaml.safe_load(fh)
@@ -265,7 +220,7 @@ def _check_proveniens(where: str, proveniens) -> list[str]:
     if not isinstance(proveniens, list):
         return [f"{where}: proveniens skal være en liste"]
     return [f"{where}: proveniens skal have fil (en sti i raw/) og kan have felter (liste) og tekst, fik {p!r}" for p in proveniens
-            if not (isinstance(p, dict) and set(p) <= {"fil", "felter", "tekst"} and str(p.get("fil")).startswith("raw/") and ".." not in str(p.get("fil"))
+            if not (isinstance(p, dict) and p.keys() <= PROVENIENS[0].felter.keys() and str(p.get("fil")).startswith("raw/") and ".." not in str(p.get("fil"))
                     and isinstance(p.get("felter", []), list) and isinstance(p.get("tekst", ""), str))]
 
 

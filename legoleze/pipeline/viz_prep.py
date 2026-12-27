@@ -2,10 +2,10 @@
 """final.json -> data/viz_data.json (compact data embedded in the HTML explorer)."""
 import json
 from pathlib import Path
+from skema import CLAIM_FIELDS as CF
 SP = Path(__file__).resolve().parent
 m = json.load(open(SP / "data" / "final.json"))
 bl = m["baseline"]
-CF = ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering")
 def c(x):
     x = dict(x); x.pop("kilde_note", None) if False else None
     return x

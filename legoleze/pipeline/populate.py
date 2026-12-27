@@ -55,61 +55,39 @@ except ModuleNotFoundError:
     yaml = None
     sys.modules["yaml"] = types.ModuleType("yaml")
 
+sys.path.append(str(Path(__file__).resolve().parent))
+
+from skema import (
+    ACCESS,
+    BINDING,
+    CERTAINTY,
+    CLAIM_FIELDS,
+    EDGE_TYPES,
+    EMPTY,
+    ENDS,
+    HUL_TYPES,
+    INSTANCE_TYPES,
+    NO_URL,
+    NODE_TYPES,
+    PAASTANDE,
+    PRIMARY,
+    PUBLIC,
+    REGLER,
+    RI_TYPES,
+    RULE_TEXT,
+    SECONDARY,
+    STATUS,
+    VALUE_KEYS,
+    fejl,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 REG = ROOT / "dk-regulering" / "registry.yaml"
 _spec = importlib.util.spec_from_file_location("build", REG.parent / "scripts" / "build.py")
 B = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(B)
 
-HUL_TYPES = {"betalingsmur", "kun-pdf", "ingen-api", "uklart", "ikke-fundet", "andet"}
-VALUE_KEYS = {
-    "hjemmel": ("tekst",), "dokumenttyper": ("liste",), "url": ("vaerdi",), "adgang": ("vaerdier", "note"),
-    "identifikatorer": ("eli", "lovtidende", "celex", "journalnr", "andet"), "licens": ("tekst",),
-    "opdatering": ("frekvens", "versionshistorik"),
-}
-EMPTY = {
-    "hjemmel": {"tekst": "ikke undersøgt"}, "dokumenttyper": {"liste": []}, "url": {"vaerdi": B.NOT_FOUND},
-    "adgang": {"vaerdier": ["ukendt"]}, "identifikatorer": {}, "licens": {"tekst": "ikke undersøgt"},
-    "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
-}
-RULE_TEXT = {
-    "retsinformation-adgang-vejledninger": {
-        "vaerdier": ["ELI", "HTML", "PDF"],
-        "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
-                "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen kan derfor være forskellig fra vejledning til vejledning.",
-        "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
-                   "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
-                   "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
-        "sikkerhed": "sandsynlig", "regel": "retsinformation-adgang-vejledninger"},
-    "ophavsret-9-vejledninger": {
-        "tekst": "Myndighedsvejledninger er ikke retligt bindende 'administrative forskrifter' (Justitsministeriets vejledning om administrative forskrifter "
-                 "behandler vejledninger særskilt). Om de er 'lignende offentlige aktstykker' efter ophavsretslovens § 9, stk. 1 og dermed fri for ophavsret, er ikke "
-                 "generelt afklaret i de fundne kilder. Status bør angives som 'sandsynligvis fri efter § 9, stk. 1 – ikke afklaret'. Selvstændige bidrag (fx "
-                 "illustrationer, fotos, eksterne forfatteres bidrag) kan under alle omstændigheder være beskyttet (§ 9, stk. 2).",
-        "hjemmel": "Lov om ophavsret § 9 (fortolkning)",
-        "kilder": ["https://www.retsinformation.dk/eli/lta/2023/1093/pdf", "https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html",
-                   "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
-        "sikkerhed": "sandsynlig", "regel": "ophavsret-9-vejledninger"},
-    "retsinformation-opdatering-vejledninger": {
-        "frekvens": "uregelmæssig (efter behov hos udstedende myndighed)",
-        "versionshistorik": "Der er ingen fast opdateringsfrekvens. Vejledninger revideres af den udstedende myndighed efter behov, typisk ved udsendelse "
-                            "af en ny vejledning. For vejledninger på Retsinformation sker optagelse ved myndighedens indberetning, og Retsinformation "
-                            "opdateres dagligt.",
-        "kilder": ["https://sprogressource.digst.govcloud.dk/dataset/retsinformation", "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
-        "sikkerhed": "sandsynlig", "regel": "retsinformation-opdatering-vejledninger"},
-}
-RI_TYPES = {"lov", "bekendtgørelse", "cirkulære", "vejledning"}
 DOC_KINDS = {"Lov": "LOV", "Lovbekendtgørelse": "LBK", "Bekendtgørelse": "BEK", "Anordning": "AND", "Cirkulære": "CIR", "Vejledning": "VEJ"}
-PUBLIC = B.INSTANCE_TYPES - {"privat-organisation", "standardiseringsorgan"}
-ENDS = {
-    "ressortansvar": ({"ministerium"}, None), "delegation": (B.INSTANCE_TYPES, B.INSTANCE_TYPES), "hjemmel_for": (B.DOCUMENT_TYPES, None),
-    "udsteder": (B.INSTANCE_TYPES, B.DOCUMENT_TYPES), "klageinstans": (B.INSTANCE_TYPES, B.INSTANCE_TYPES), "tilsyn": (B.INSTANCE_TYPES, None),
-    "domstolsproevelse": ({"domstol"}, None),
-    "implementerer_EU": (B.DOCUMENT_TYPES, B.DOCUMENT_TYPES), "henviser_til": (B.DOCUMENT_TYPES, B.DOCUMENT_TYPES),
-}
-PRIMARY = {"retsinformation.dk", "lovtidende.dk", "ft.dk", "europa.eu", "domstol.dk", "stm.dk", "regeringen.dk"}
-SECONDARY = {"lovguiden.dk", "lex.dk", "wikipedia.org", "danskelove.dk", "jurabibliotek.dk", "jurabibliotek.ai", "themis.dk"}
 FASE7 = ("Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL "
          "og ordret citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser "
          "nummer, dato, titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om "
@@ -177,14 +155,14 @@ def _claim(where: str, c: str, val, err) -> None:
     if extra:
         err(f"{where}: ukendte nøgler {sorted(extra)}")
     _belaeg(where, val.get("belaeg"), err)
-    if c == "url" and val.get("vaerdi") not in B.NO_URL and not B.URL_RE.match(str(val.get("vaerdi"))):
+    if c == "url" and val.get("vaerdi") not in NO_URL and not B.URL_RE.match(str(val.get("vaerdi"))):
         err(f"{where}.vaerdi: ikke en URL")
     for a in val.get("vaerdier", []) if c == "adgang" else []:
-        if a not in B.ACCESS:
-            err(f"{where}: ukendt værdi {a!r}; tilladt: {sorted(B.ACCESS)}")
+        if a not in ACCESS:
+            err(f"{where}: ukendt værdi {a!r}; tilladt: {sorted(ACCESS)}")
     for d in val.get("liste", []) if c == "dokumenttyper" else []:
-        if not d.get("type") or d.get("bindende") not in B.BINDING:
-            err(f"{where}: hver post skal have type og bindende i {sorted(B.BINDING)}")
+        if not d.get("type") or d.get("bindende") not in BINDING:
+            err(f"{where}: hver post skal have type og bindende i {sorted(BINDING)}")
 
 
 def check(f: dict, ids: dict, edges: set) -> list[str]:
@@ -201,18 +179,18 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         elif nid in ids or nid in new:
             err(f"{nid}: findes allerede – brug den eksisterende node i kanter, og skriv ændringsforslag i noter")
         new[nid] = n.get("type")
-        if n.get("type") not in B.NODE_TYPES:
+        if n.get("type") not in NODE_TYPES:
             err(f"{nid}: ukendt type {n.get('type')!r}")
-        if n.get("status") not in B.STATUS:
+        if n.get("status") not in STATUS:
             err(f"{nid}: ukendt status {n.get('status')!r}")
         if not n.get("navn"):
             err(f"{nid}: navn mangler")
         m = mins[nid] = n.get("ministerium")
         if m != "ingen" and ids.get(m) != "ministerium":
             err(f"{nid}: ministerium {m!r} er hverken et eksisterende ministerie-id eller 'ingen'")
-        if not any(c in n for c in B.CLAIM_FIELDS):
+        if not any(c in n for c in CLAIM_FIELDS):
             err(f"{nid}: ingen påstandsfelter")
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if c in n:
                 _claim(f"{nid}.{c}", c, n[c], err)
         for p in n.get("tidligere_navne", []):
@@ -230,8 +208,8 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
     for e in f.get("kanter", []):
         key = (e.get("from"), e.get("type"), e.get("to"))
         lab = "|".join(map(str, key))
-        if e.get("type") not in B.EDGE_TYPES:
-            err(f"kant {lab}: ukendt kanttype; tilladt: {sorted(B.EDGE_TYPES)}")
+        if e.get("type") not in EDGE_TYPES:
+            err(f"kant {lab}: ukendt kanttype; tilladt: {sorted(EDGE_TYPES)}")
         for end in ("from", "to"):
             if e.get(end) not in known:
                 err(f"kant {lab}: {end}-node findes ikke")
@@ -242,7 +220,7 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         linked.update(key)
         for end, allowed in zip(("from", "to"), ENDS.get(e.get("type"), (None, None))):
             if allowed and known.get(e.get(end)) not in allowed | {None}:
-                kind = "ministerium" if allowed == {"ministerium"} else "domstol" if allowed == {"domstol"} else "instans" if allowed == B.INSTANCE_TYPES else "dokument"
+                kind = "ministerium" if allowed == {"ministerium"} else "domstol" if allowed == {"domstol"} else "instans" if allowed == INSTANCE_TYPES else "dokument"
                 err(f"kant {lab}: {end} skal være {kind}, men {e.get(end)} er {known.get(e.get(end))}")
         if not e.get("beskrivelse"):
             err(f"kant {lab}: beskrivelse mangler")
@@ -261,8 +239,8 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
             if not r.get("navn"):
                 err(f"{where}: navn mangler")
             _belaeg(where, r.get("belaeg"), err)
-        elif r.get("felt") not in B.CLAIM_FIELDS:
-            err(f"{where}: felt skal være et af {list(B.CLAIM_FIELDS)} eller tidligere_navne")
+        elif r.get("felt") not in CLAIM_FIELDS:
+            err(f"{where}: felt skal være et af {list(CLAIM_FIELDS)} eller tidligere_navne")
         else:
             _claim(where, r["felt"], r, err)
 
@@ -536,7 +514,7 @@ def review(f: dict, pages: dict | None = None) -> list[dict]:
         head = f"{n['navn']} ({n['type']}, ministerium {n['ministerium']})"
         for p in n.get("tidligere_navne", []):
             out.append({"hvor": f"{n['id']}.tidligere_navne[{p['navn']}]", "paastand": f"{head} hed tidligere {p['navn']} ({p.get('periode')})", "belaeg": p["belaeg"]})
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if c in n:
                 val = json.dumps({k: v for k, v in n[c].items() if k != "belaeg"}, ensure_ascii=False)
                 out.append({"hvor": f"{n['id']}.{c}", "paastand": f"{head}: {c} = {val}", "belaeg": n[c]["belaeg"]})
@@ -600,7 +578,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 for p in n.get("tidligere_navne", [])
             ],
         }
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if meta and c == "identifikatorer":
                 ids = {"eli": own_url[nid], "lovtidende": betegnelse(meta)}
                 given = {k: v for k, v in n.get(c, {}).items() if k != "belaeg"}
@@ -624,7 +602,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
             elif regel := B.regel_for(out, c):
                 out[c] = rule(c, regel)
-            elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
+            elif c == "licens" and n["type"] in INSTANCE_TYPES:
                 out[c] = {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
             else:
                 out[c] = {**copy.deepcopy(EMPTY[c]), "kilder": [], "sikkerhed": "ukendt"}
@@ -894,7 +872,7 @@ def apply(paths: list[str]) -> int:
         journal = merge(f, reg, pages, primary, dom)
         merged += 1
         Path(path).with_suffix(".kontrol.json").write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
-        tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(B.CERTAINTY)}
+        tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(CERTAINTY)}
         used = {site(b["url"]) for j in journal for b in j["belaeg"]}
         print(f"\n{path}: {len(f.get('noder', []))} noder, {len(f.get('kanter', []))} kanter, {len(f.get('rettelser', []))} rettelser, {len(f.get('huller', []))} huller; påstande {tal}")
         print(*(f"  {k} {j['hvor']}: {j[k]}\n" for j in journal for k in ("afvist", "genbelagt", "konflikt", "flyttet_fra") if k in j), sep="", end="")
@@ -987,6 +965,10 @@ def huller(paths: list[str]) -> int:
 
 
 def selftest() -> None:
+    paastand = {"kilder": [], "sikkerhed": "ukendt"}
+    assert not [k for c, felter in VALUE_KEYS.items() for k in felter if k not in PAASTANDE[c].felter]
+    assert [x for c in CLAIM_FIELDS for x in fejl(PAASTANDE[c], {**EMPTY[c], **paastand}, c)] == []
+    assert [x for *_, regler in REGLER for c, r in regler.items() if r in RULE_TEXT for x in fejl(PAASTANDE[c], RULE_TEXT[r], r)] == []
     global CACHE, REG
     CACHE = Path(tempfile.mkdtemp())
 
@@ -1004,7 +986,7 @@ def selftest() -> None:
     assert ri_meta(eli)["Status"] == "Historic" and ri_meta(eli + "/pdf")["Number"] == "275" and "§ 1. Tekst" in fetch(eli)[1]
     law = {"id": "lov-x", "navn": "Sundhedsloven", "type": "lov", "ministerium": "ingen", "status": "aktiv", "url": {"vaerdi": eli, "belaeg": []},
            "identifikatorer": {"lovtidende": "LBK nr. 999 af 01/01/2020", "belaeg": []}}
-    lovregler, _, euregler = (regler for *_, regler in B.REGLER)
+    lovregler, _, euregler = (regler for *_, regler in REGLER)
     reg0 = {"nodes": [{"id": "t", "type": "lov", **{c: {"regel": r} for c, r in lovregler.items()}}], "edges": [], "huller": []}
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     got = reg0["nodes"][1]

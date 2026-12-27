@@ -40,7 +40,7 @@ SQLAlchemy 2.1 models with Alembic migrations, on SQLite, in a uv project of the
 | Tortoise, Piccolo | No | Built for async code, and nothing here is async. Not tested |
 | PostgreSQL in place of SQLite | No | A service to run and back up, for about 10 MB and one writer at a time |
 
-- **One definition in plain Python**, `pipeline/skema.py`: every field, whether it is required, its type and its allowed values. It imports no package, so `build.py` and `populate.py check` can use it and still need only PyYAML. The tables in `pipeline/model.py` are generated from it. `populate.py` and `build.py` still have their own lists beside it, and the rules are still only in `build.py`; the next step moves both.
+- **One definition in plain Python**, `pipeline/skema.py`: every field, whether it is required, its type and its allowed values. It imports no package, so `build.py` and `populate.py check` can use it and still need only PyYAML. The tables in `pipeline/model.py` are generated from it. The shared rules, their texts and exceptions, and the node types each edge type joins are there too. `build.py`, `populate.py` and the models import it. What only the catalog uses (`CAT_TYPES` and its patterns) and the pattern for working notes stay in `build.py`.
 - **One table for each claim field** (`hjemmel`, `url` and so on). The database can then require the fields of each claim.
 - **Lists inside a claim stay as JSON.** The database does not look inside JSON, so the column type checks it against the definition.
 - **The allowed values are checked by the column type and not by a constraint in the database.** A new allowed value is then one line and no migration.

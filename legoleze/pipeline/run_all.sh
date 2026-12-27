@@ -19,8 +19,8 @@ python3 -I corpus/katalog.py
 python3 write_readme.py
 python3 dk-regulering/scripts/build.py
 python3 dk-regulering/scripts/build.py --check
-python3 -I viz_prep.py
+python3 viz_prep.py
 python3 -I viz_kat.py
 python3 -I viz_build.py
 python3 -I coverage_prep.py >/dev/null
-python3 -I dash_prep.py
+python3 dash_prep.py
