@@ -36,6 +36,7 @@ import hashlib
 import html
 import http.client
 import importlib.util
+import itertools
 import json
 import os
 import re
@@ -884,14 +885,24 @@ def sitemap() -> dict:
 
 
 class Dumper(yaml.SafeDumper if yaml else object):
-    pass
+    def ignore_aliases(self, data) -> bool:
+        return True
+
+
+def udskriv(raw: str, reg: dict) -> str:
+    """Registeret som tekst, uden ankre og med kommentarlinjerne øverst i raw."""
+    Dumper.add_representer(str, lambda d, s: d.represent_scalar("tag:yaml.org,2002:str", s, style="|" if "\n" in s else None))
+    hoved = itertools.takewhile(lambda x: x.startswith("#"), raw.splitlines(True))
+    return "".join(hoved) + yaml.dump(reg, Dumper=Dumper, allow_unicode=True, sort_keys=False, width=140, default_flow_style=False)
 
 
 def gem(raw: str, reg: dict) -> None:
-    Dumper.add_representer(str, lambda d, s: d.represent_scalar("tag:yaml.org,2002:str", s, style="|" if "\n" in s else None))
     reg["meta"]["opdateret"] = f"{datetime.date.today()} (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)"
     reg["meta"]["metode"] = [m for m in reg["meta"]["metode"] if not m.startswith("Fase 7 ")] + [FASE7]
-    REG.write_text("".join(raw.splitlines(True)[:2]) + yaml.dump(reg, Dumper=Dumper, allow_unicode=True, sort_keys=False, width=140, default_flow_style=False), encoding="utf-8")
+    tekst = udskriv(raw, reg)
+    if yaml.load(tekst, Loader=yaml.CSafeLoader) != reg:
+        raise SystemExit(f"{REG.name} er ikke skrevet: teksten læses ikke tilbage som det samme register")
+    REG.write_text(tekst, encoding="utf-8")
 
 
 def apply(paths: list[str]) -> int:
@@ -1343,6 +1354,16 @@ def selftest() -> None:
         (d / "Y.kontrol.json").write_text((d / "X.kontrol.json").read_text(encoding="utf-8"), encoding="utf-8")
         assert huller([str(d / "Y.status.json")]) == 0 and any(h["emne"] == "g4" for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"])
         (d / "Y.status.json").unlink()
+        delt = ["https://x.dk/"]
+        gem("# 1\n# 2\n# 3\nmeta:\n", {"meta": {"metode": []}, "a": delt, "b": delt})
+        gemt = REG.read_text(encoding="utf-8")
+        assert gemt.startswith("# 1\n# 2\n# 3\nmeta:\n") and "&id" not in gemt and "*id" not in gemt
+        try:
+            gem("#\n", {"meta": {"metode": []}, "a": "a\x85b\nc"})
+        except SystemExit as ex:
+            assert "ikke skrevet" in str(ex) and REG.read_text(encoding="utf-8") == gemt
+        else:
+            raise AssertionError("gemt, selv om teksten læses tilbage som noget andet")
         REG.write_text(foer, encoding="utf-8")
         assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
         assert huller([str(d / "X.status.json")]) == 0
