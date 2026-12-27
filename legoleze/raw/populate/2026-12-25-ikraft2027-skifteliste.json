@@ -17069,7 +17069,8 @@
    "fra": "A4",
    "reviewer": [
     "holder: Stemmer med BEK 1182/2026.",
-    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Posten fjerner hullet, og hullet handler kun om BEK nr. 1182/2026; intet i det bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den følger nu posterne om BEK nr. 1182/2026. Ingen anden har læst ændringen."
+    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Posten fjerner hullet, og hullet handler kun om BEK nr. 1182/2026; intet i det bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den følger nu posterne om BEK nr. 1182/2026. Ingen anden har læst ændringen.",
+    "holder: 27/12/2026, den anden læser: fjernelsen hører sammen med posterne om BEK nr. 1182; i øvelsen henviser ingen relation længere til BEK nr. 169/2026, og de tre opslag har de nye paragrafnumre. Citatet er ordret."
    ],
    "bemaerkning": "Hullet kan lukkes, når posterne om BEK nr. 1182/2026 er ført ind. Posten hører til samme lovændring som dem, fordi den citerer samme bekendtgørelse, så den føres kun ind sammen med dem.",
    "flettet": "listens værdi"
@@ -17503,7 +17504,7 @@
    "element": "hul: Nye afgørelsesinstanser i dopingsager fra 1. januar 2027",
    "felt": "beskrivelse",
    "nu": "Antidoping.dk oplyser, at en ændring af lov om fremme af integritet i idrætten træder i kraft den 1. januar 2027 og indfører nye afgørelsesinstanser. Registerets opslag om Anti Doping Danmark og lov om fremme af integritet i idrætten beskriver retstilstanden før den dato og skal ses efter i januar 2027.",
-   "ret_til": "Lov nr. 1303 af 15/12/2026 har fra 1. januar 2027 ændret lov om fremme af integritet i idrætten og indført to nye afgørelsesinstanser: Dopingnævnet (§§ 9 c og 9 d) og Appelinstansen for dopingsager (§§ 9 e og 9 f). De to er endnu ikke med i registeret, og registerets opslag om Anti Doping Danmark beskriver retstilstanden før den dato. Ikke afklaret: hvilke afgørelser der kan indbringes for hvilken instans. Det fastsætter kulturministeren regler om, og en bekendtgørelse om det var ikke fundet pr. 25/12/2026.",
+   "ret_til": "Lov nr. 1303 af 15/12/2026 har fra 1. januar 2027 ændret lov om fremme af integritet i idrætten og indført to nye afgørelsesinstanser: Dopingnævnet (§§ 9 c og 9 d) og Appelinstansen for dopingsager (§§ 9 e og 9 f). De to er endnu ikke med i registeret, og registerets opslag om Anti Doping Danmark beskriver retstilstanden før den dato. Loven afgør selv en del af klagevejene: Dopingnævnet behandler klager over afgørelser, som Anti Doping Danmark har truffet på vegne af kommercielle fitnesscentre (§ 9 d, stk. 2). Afgørelser i sager, der før 1. januar 2027 var indbragt for Motionsdopingnævnet eller det dopingnævn, Danmarks Idrætsforbund havde nedsat, kan indbringes for Appelinstansen for dopingsager (ændringslovens § 2, stk. 2). Afgørelser i sager, der før den dato var indbragt for DIF's Appelinstans, kan kun indbringes for den internationale sportsdomstol, CAS (ændringslovens § 2, stk. 3). Ikke afklaret: de øvrige klageveje. Dem fastsætter kulturministeren regler om, og en bekendtgørelse om det var ikke fundet pr. 25/12/2026.",
    "belaeg": [
     {
      "kilde": "LOV nr. 1303 af 15/12/2026, § 2, stk. 1",
@@ -17516,7 +17517,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 2, stk. 2",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "Loven finder ikke anvendelse på sager, som er indbragt for Motionsdopingnævnet og det af Danmarks Idrætsforbund nedsatte Dopingnævn før lovens ikrafttræden.",
      "opslag": {
@@ -17526,7 +17527,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 1 (§ 3, nr. 2)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "indsættes efter »anmeldelse«: », afgørelse«.",
      "opslag": {
@@ -17536,7 +17537,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 d, stk. 1)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "Dopingnævnet træffer afgørelse i sager, der indbringes for nævnet, i overensstemmelse med de nationale antidopingregler.",
      "opslag": {
@@ -17546,7 +17547,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 c, stk. 1)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "Kulturministeren nedsætter Dopingnævnet.",
      "opslag": {
@@ -17556,7 +17557,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 c, stk. 7)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "Dopingnævnet er et uafhængigt nævn, der ikke er underlagt instruktionsbeføjelser fra nogen i sin sagsbehandling eller afgørelsesvirksomhed.",
      "opslag": {
@@ -17566,7 +17567,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026, § 9 e",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 e, stk. 1)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "§ 9 e. Kulturministeren nedsætter Appelinstansen for dopingsager.",
      "opslag": {
@@ -17576,7 +17577,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026, § 3, stk. 2",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 2 (§ 3, stk. 2)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "Kulturministeren fastsætter regler om Anti Doping Danmarks afgørelsesvirksomhed, herunder klageadgang til Dopingnævnet, Appelinstansen for dopingsager og den internationale sportsdomstol, CAS",
      "opslag": {
@@ -17586,7 +17587,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1303 af 15/12/2026, § 9 d",
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 d, stk. 4)",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
      "citat": "fastsætter regler om indbringelse af sager for Dopingnævnet, klageadgang over Dopingnævnets afgørelser, klageberettigede og klagefrister.",
      "opslag": {
@@ -17594,13 +17595,65 @@
       "dag": "2026-12-27",
       "noegle": "6b728f68262a"
      }
+    },
+    {
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 d, stk. 2)",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Dopingnævnet træffer afgørelse i sager om klager over afgørelser truffet af Anti Doping Danmark på vegne af kommercielle fitnesscentre i henhold til samarbejdsaftaler om antidopingindsats mellem Anti Doping Danmark og de pågældende fitnesscentre.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-27",
+      "noegle": "ac21656e1396"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 f, stk. 1)",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "§ 9 f. Appelinstansen for dopingsager træffer afgørelse i sager, der indbringes for appelinstansen, i overensstemmelse med de nationale antidopingregler.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-27",
+      "noegle": "f36c3d7ae007"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 1, nr. 3 (§ 9 f, stk. 3)",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Kulturministeren fastsætter regler om indbringelse af sager for Appelinstansen for dopingsager, klageadgang over appelinstansens afgørelser, klageberettigede og klagefrister.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-27",
+      "noegle": "6931368c0a89"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 2, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Afgørelser i disse sager kan efter lovens ikrafttræden indbringes for Appelinstansen for dopingsager efter denne lov.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-27",
+      "noegle": "e583f14870ea"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1303 af 15/12/2026, § 2, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1303",
+     "citat": "Loven finder ikke anvendelse på sager, der er indbragt for DIF’s Appelinstans før lovens ikrafttræden. Disse sager færdigbehandles af instansen. Afgørelser i disse sager kan alene indbringes for den internationale sportsdomstol, CAS (Court of Arbitration for Sport).",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-27",
+      "noegle": "493b17e989df"
+     }
     }
    ],
    "fra": "C2",
    "reviewer": [
     "holder: Overgangsreglen og § 9 d, stk. 1, holder, og nodens note og hjemmel er som gengivet i dag. Udeladt: § 2, stk. 2, lader afgørelser i de gamle sager indbringe for Appelinstansen for dopingsager, og § 2, stk. 3, sender DIF's Appelinstans' sager til CAS. (Kilde: https://www.retsinformation.dk/eli/lta/2026/1303)",
     "holder: § 9 c og § 9 c, stk. 7. Ingen node i registret. (Kilde: https://www.retsinformation.dk/eli/lta/2026/1303)",
-    "ikke-kontrolleret: 27/12/2026: posten er skrevet om fra at fjerne hullet til at ændre dets tekst, så den ikke bygger på en post, der holdes ude. Dommene ovenfor gælder den gamle form. Ingen anden har læst den nye."
+    "ikke-kontrolleret: 27/12/2026: posten er skrevet om fra at fjerne hullet til at ændre dets tekst, så den ikke bygger på en post, der holdes ude. Dommene ovenfor gælder den gamle form. Ingen anden har læst den nye.",
+    "forkert: 27/12/2026, den anden læser: »§§ 9 e og 9 f« er ikke dækket af et citat (§ 9 f mangler), og »Ikke afklaret: hvilke afgørelser ... Det fastsætter kulturministeren« udelader, at § 9 d, stk. 2, og § 2, stk. 2, allerede afgør to af klagevejene.",
+    "ikke-kontrolleret: 27/12/2026, efter den anden læsers dom: ret_til siger nu, at loven selv afgør tre af klagevejene (§ 9 d, stk. 2, og ændringslovens § 2, stk. 2 og 3), og at kulturministeren fastsætter resten; der er fem nye citater, bl.a. § 9 f, og henvisningerne ved de gamle citater nævner nu det nummer i lov nr. 1303, som indsætter bestemmelsen. Ingen anden har læst rettelsen."
    ],
    "bemaerkning": "Posten lukkede før hullet og ventede derfor på de ni poster om dopingsager. Den skriver nu kun det, der er rigtigt på dagen. Hullet må først fjernes sammen med de ni poster; det kræver en ny post, når bekendtgørelsen om klageadgang er fundet (se spørgsmålet i aabne).",
    "lovaendring": "Hullet om dopingsager fra 1/1/2027 (LOV nr. 1303 af 15/12/2026)"
@@ -17711,7 +17764,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1290 af 15/12/2026, § 1",
+     "kilde": "LOV nr. 1290 af 15/12/2026, § 4, stk. 3",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
      "citat": "§ 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027.",
      "opslag": {
@@ -17736,7 +17789,9 @@
     "holder: Ophævelsen 20/1/2027 står ordret. Bemærk: registeret beholder hjemmel_for og udsteder på mindst én anden ophævet bekendtgørelse (bek-driftsmaessige-forskrifter), og undersøgelsen beholder selv udsteder som historisk; at fjerne denne er et valg, ejeren skal tage.",
     "holder: Tilbudsloven har netop de to nævnte kanter, og klagenævnslovens hjemmeltekst nævner den.",
     "holder: Lovens/bekendtgørelsens egen ikrafttrædelsesbestemmelse for hele dokumentet.",
-    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring sammen med post 298. Ingen anden har læst ændringen."
+    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring sammen med post 298. Ingen anden har læst ændringen.",
+    "holder: 27/12/2026, den anden læser: hver sætning er rigtig i øvelsens resultat, også når de poster, der holdes ude, stadig er ude. Citaterne er ordret; én paragrafhenvisning er forkert og bør rettes.",
+    "ikke-kontrolleret: 27/12/2026, efter den anden læsers dom: kun henvisningen ved citatet fra LOV nr. 1290/2026 er rettet, fra § 1 til § 4, stk. 3. Teksten, citatet og adressen er de samme. Ingen anden har læst rettelsen."
    ],
    "bemaerkning": "Forudsætter, at skiftet 1/1/2027 er udført. Teksten nævner kun retsakter, der ophæves senere, og to indarbejdede ændringslove.",
    "flettet": "listens værdi",
@@ -17853,7 +17908,8 @@
     "holder: Navn, adresse, nummer, dato og ophævelse stemmer.",
     "holder: Kapitel 37 er §§ 215-218; § 219 ophæver begge gamle love; §§ 220-221 holder tidligere regler i kraft.",
     "holder: Navn, adresse og nummer stemmer med BEK 1181/2026. Mangler: sty-vejdirektoratets hjemmel og note nævner BEK 845/2025 (§§ 3, 5 og 12) og skal også skifte; det står ikke i punktet.",
-    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring sammen med post 297. Ingen anden har læst ændringen."
+    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring sammen med post 297. Ingen anden har læst ændringen.",
+    "holder: 27/12/2026, den anden læser: kildelistens værdi er uændret; citaterne er ordret; intet afhænger af en post, der holdes ude."
    ],
    "lovaendring": "Hullet om historiske retsakter efter skiftet 1/1/2027"
   },
@@ -18079,7 +18135,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1290 af 15/12/2026, § 1",
+     "kilde": "LOV nr. 1290 af 15/12/2026, § 4, stk. 3",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
      "citat": "§ 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027.",
      "opslag": {
@@ -18105,7 +18161,9 @@
     "holder: Kapitel 37 er §§ 215-218; § 219 ophæver begge gamle love; §§ 220-221 holder tidligere regler i kraft.",
     "holder: Tilbudsloven har netop de to nævnte kanter, og klagenævnslovens hjemmeltekst nævner den.",
     "holder: Lovens/bekendtgørelsens egen ikrafttrædelsesbestemmelse for hele dokumentet.",
-    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring. Ingen anden har læst ændringen."
+    "ikke-kontrolleret: 27/12/2026: værdierne er de samme som før. Ingen sætning i ret_til bygger på en post, der holdes ude (dopingsager eller byggeskadeforsikring), så posten venter ikke længere på alle andre; den har fået sin egen lovændring. Ingen anden har læst ændringen.",
+    "holder: 27/12/2026, den anden læser: rigtig i øvelsens resultat: de tre afløsere er i registeret, og de tre ophævede retsakter står som ophævet eller peger på afløseren. En paragrafhenvisning bør rettes.",
+    "ikke-kontrolleret: 27/12/2026, efter den anden læsers dom: kun henvisningen ved citatet fra LOV nr. 1290/2026 er rettet, fra § 1 til § 4, stk. 3. Teksten, citatet og adressen er de samme. Ingen anden har læst rettelsen."
    ],
    "bemaerkning": "Forudsætter, at posterne om BEK nr. 1181/2026, lov nr. 1274/2026 og lov nr. 1272/2026 er ført ind. Se efter det i rapporten på dagen; posten venter ikke selv på dem.",
    "flettet": "listens værdi",
@@ -39704,7 +39762,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu er lig med registeret; vedtagelsen af L 22 den 17/12 og § 5, stk. 1, er citeret ordret; kun ordene om ikrafttræden er ændret."
    ]
   },
   {
@@ -39738,7 +39797,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; vedtagelsen af L 86 og § 3 er citeret ordret."
    ]
   },
   {
@@ -39782,7 +39842,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; § 3, stk. 1-2 (1/1 og 5/1), og § 1, nr. 1, er citeret ordret."
    ]
   },
   {
@@ -39816,7 +39877,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; BEK nr. 1002 §§ 6 og 44 er ordret; »trådte i kraft« er rigtigt på dagen."
    ]
   },
   {
@@ -39850,7 +39912,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; citaterne fra L 22 er ordret."
    ]
   },
   {
@@ -39894,7 +39957,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; styrelsens udsagn er gengivet som udsagn, og om vejledningen står der stadig »ville blive offentliggjort«."
    ]
   },
   {
@@ -39928,7 +39992,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; ikrafttrædelsen er tilskrevet styrelsen og støttet af L 22 § 5 og citatet fra plst.dk."
    ]
   },
   {
@@ -39952,7 +40017,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu er lig med registeret og med ret_til i post 210; BEK nr. 1040 § 19, stk. 2, ophæver BEK nr. 1452 den 1/1."
    ],
    "bemaerkning": "nu er ret_til på post 210, som er den værdi, registeret allerede har; post 210 ændrer derfor intet, og de to poster støder ikke sammen."
   },
@@ -39987,7 +40053,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; fristen 31/12/2026 står ordret på begge sider; teksten siger intet om, hvorvidt planen er indsendt. Kun en bemærkning til ordlyden."
    ],
    "bemaerkning": "Om planen er indsendt, er ikke undersøgt; teksten siger kun, hvad fristen var."
   },
@@ -40022,7 +40089,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; teksten angiver kun fristen."
    ],
    "bemaerkning": "Om planen er indsendt, er ikke undersøgt; teksten siger kun, hvad fristen var."
   },
@@ -40057,7 +40125,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; fristen er citeret, og »ikke fundet pr. 28/10« er uændret."
    ],
    "bemaerkning": "Om planen er indsendt, er ikke undersøgt; teksten siger kun, hvad fristen var."
   },
@@ -40102,7 +40171,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; vedtagelsen, ikrafttrædelsen og varslingen af vejledningen er citeret; de åbne punkter er uændrede."
    ]
   },
   {
@@ -40111,7 +40181,7 @@
    "element": "hul: Lovfamilier følger Retsinformations tidslinje for gældende love; en ophævet lov kobles kun til sin afløser, når afløserens tekst er hentet",
    "felt": "beskrivelse",
    "nu": "Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til den gældende version (byggeloven hed 'byggelov' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.). Den dag blev Retsinformations tidslinje hentet for alle love med en gældende version (1.408 kald), og 4.435 love og lovbekendtgørelser blev samlet efter den; 3.837 historiske versioner pegede derefter på en gældende lov mod 3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke havde nogen gældende version, blev ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren. Pr. 25/12/2026 har 916 historiske love og lovbekendtgørelser uden gældende version mulige afløsere i Retsinformations lister over senere ændringer. 124 peger på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (43 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 340 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter ophæves først 1/1/2027 af lov om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026). Til da står den som gældende i dokumentfortegnelsen; først derefter følger den LBK nr. 22 af 2026. En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så den gav ingen nye bekræftede afløsere og ingen nye par at læse for oprydning; tallene var dengang 126 bekræftede, 10 oprydning og 46 afvist. Pr. 25/12/2026 er de bekræftede 124, fordi to af de gamle love, lov nr. 155 af 20/02/2013 og LBK nr. 1053 af 21/08/2025 om jordbrugets anvendelse af gødning og om næringsstofreducerende tiltag, gælder til 1/1/2027. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.",
-   "ret_til": "Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til den gældende version (byggeloven hed 'byggelov' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.). Den dag blev Retsinformations tidslinje hentet for alle love med en gældende version (1.408 kald), og 4.435 love og lovbekendtgørelser blev samlet efter den; 3.837 historiske versioner pegede derefter på en gældende lov mod 3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke havde nogen gældende version, blev ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren. Pr. 25/12/2026 har 916 historiske love og lovbekendtgørelser uden gældende version mulige afløsere i Retsinformations lister over senere ændringer. 124 peger på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (43 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 340 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter blev først ophævet 1/1/2027 af lov om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026). Den står som gældende i dokumentfortegnelsen, indtil fortegnelsen bygger på Retsinformations oplysninger fra 1/1/2027 eller senere; først derefter følger den LBK nr. 22 af 2026. En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så den gav ingen nye bekræftede afløsere og ingen nye par at læse for oprydning; tallene var dengang 126 bekræftede, 10 oprydning og 46 afvist. Pr. 25/12/2026 er de bekræftede 124, fordi to af de gamle love, lov nr. 155 af 20/02/2013 og LBK nr. 1053 af 21/08/2025 om jordbrugets anvendelse af gødning og om næringsstofreducerende tiltag, gjaldt til 1/1/2027. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.",
+   "ret_til": "Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til den gældende version (byggeloven hed 'byggelov' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.). Den dag blev Retsinformations tidslinje hentet for alle love med en gældende version (1.408 kald), og 4.435 love og lovbekendtgørelser blev samlet efter den; 3.837 historiske versioner pegede derefter på en gældende lov mod 3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke havde nogen gældende version, blev ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren. Pr. 25/12/2026 har 916 historiske love og lovbekendtgørelser uden gældende version mulige afløsere i Retsinformations lister over senere ændringer. 124 peger på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (43 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 340 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter blev først ophævet 1/1/2027 af lov om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026). Dokumentfortegnelsen viser loven som gældende, så længe den bygger på Retsinformations oplysninger fra før 1/1/2027; derefter følger loven LBK nr. 22 af 2026. En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så den gav ingen nye bekræftede afløsere og ingen nye par at læse for oprydning; tallene var dengang 126 bekræftede, 10 oprydning og 46 afvist. Pr. 25/12/2026 er de bekræftede 124, fordi to af de gamle love, lov nr. 155 af 20/02/2013 og LBK nr. 1053 af 21/08/2025 om jordbrugets anvendelse af gødning og om næringsstofreducerende tiltag, gjaldt til 1/1/2027. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.",
    "belaeg": [
     {
      "kilde": "BEK nr. 959 af 04/11/2026",
@@ -40136,7 +40206,9 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; BEK nr. 959 og LOV nr. 759 § 57 er citeret ordret; resten er uændret. En sætning bør formuleres bedre.",
+    "ikke-kontrolleret: 27/12/2026, efter den anden læsers dom: én sætning i ret_til er skrevet om, så den også er rigtig, når dokumentfortegnelsen er bygget igen efter 1/1/2027: »Dokumentfortegnelsen viser loven som gældende, så længe den bygger på Retsinformations oplysninger fra før 1/1/2027; derefter følger loven LBK nr. 22 af 2026.« Resten er den samme. Ingen anden har læst rettelsen."
    ]
   },
   {
@@ -40170,7 +40242,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; BEK nr. 962 §§ 1-2 og sætningen fra høringen er ordret; teksten stemmer med rådets opslag, som siger »nedlagt« efter skiftet."
    ]
   },
   {
@@ -40214,7 +40287,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; LOV nr. 1758 § 34, stk. 1-2, og BEK nr. 1261 § 1 er ordret."
    ],
    "bemaerkning": "Samme form som post 631. Relationens kilder mangler BEK nr. 1261/2026; den kommer til i næste post."
   },
@@ -40264,7 +40338,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; posten tilføjer den kilde, BEK nr. 1261, som teksten i post 854 henviser til."
    ],
    "bemaerkning": "Hører til post 854, som nævner BEK nr. 1261/2026 i teksten."
   },
@@ -40293,7 +40368,8 @@
    ],
    "fra": "T1",
    "reviewer": [
-    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten."
+    "ikke-kontrolleret: skrevet den 27/12/2026 efter den første øvelse på skiftet 1/1/2027. Teksten er sammenholdt med citaterne på siden; ingen anden har læst posten.",
+    "holder: 27/12/2026, den anden læser: nu passer; LOV nr. 1303 § 2, stk. 1, er ordret. Posten hører sammen med post 294 og holdes derfor ude på dagen, så længe post 294 er forkert."
    ],
    "lovaendring": "Hullet om dopingsager fra 1/1/2027 (LOV nr. 1303 af 15/12/2026)",
    "bemaerkning": "Hører til post 294, hvis nye tekst kun bygger på loven."
