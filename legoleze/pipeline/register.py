@@ -14,7 +14,6 @@ from __future__ import annotations
 import contextlib
 import copy
 import importlib.util
-import itertools
 import json
 import os
 import re
@@ -176,9 +175,7 @@ def skriv(sti: Path) -> dict:
     if fejl := tjek(reg):
         raise Afvist(*fejl)
     ud = rundtur(reg)
-    hoved = itertools.takewhile(lambda x: x.startswith("#"), sti.read_text(encoding="utf-8").splitlines(True))
-    populate.Dumper.add_representer(str, lambda d, s: d.represent_scalar("tag:yaml.org,2002:str", s, style="|" if "\n" in s else None))
-    tekst = "".join(hoved) + yaml.dump(ud, Dumper=populate.Dumper, allow_unicode=True, sort_keys=False, width=140, default_flow_style=False)
+    tekst = populate.udskriv(sti.read_text(encoding="utf-8"), ud)
     if fejl := forskelle(reg, yaml.load(tekst, Loader=Laeser)):
         raise Afvist(*fejl)
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=sti.parent, suffix=".tmp", delete=False) as fh:
@@ -550,14 +547,17 @@ def _selftest_skriv(reg: dict, galt) -> None:
         assert tekst.startswith(hoved) and not henvisninger(tekst) and forskelle(delt, hent(sti)) == []
         skriv(sti)
         assert sti.read_bytes() == foerste
-        sti.write_text(yaml.dump(galt("nodes", 0, note=5), allow_unicode=True, sort_keys=False), encoding="utf-8")
-        foer = sti.read_bytes()
-        try:
-            skriv(sti)
-        except Afvist:
-            assert sti.read_bytes() == foer and list(Path(mappe).iterdir()) == [sti]
-        else:
-            raise AssertionError("et register med fejl blev skrevet")
+        # PyYAML læser U+0085 i en tekst over flere linjer tilbage som et linjeskift.
+        for ord_, r in (("skal være tekst", galt("nodes", 0, note=5)), ("er blevet til", galt("nodes", 0, note="a\x85b\nc"))):
+            sti.write_text(yaml.dump(r, sort_keys=False), encoding="utf-8")
+            foer = sti.read_bytes()
+            try:
+                skriv(sti)
+            except Afvist as ex:
+                assert any(ord_ in x for x in ex.args), (ord_, ex.args)
+                assert sti.read_bytes() == foer and list(Path(mappe).iterdir()) == [sti]
+            else:
+                raise AssertionError(f"skrevet trods fejl: {ord_}")
 
 
 def _selftest_tabel(reg: dict, galt) -> None:
