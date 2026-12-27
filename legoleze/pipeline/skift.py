@@ -17,6 +17,7 @@ En post føres ind, når dens dag er kommet, og
 4. intet åbent spørgsmål (listens aabne) nævner dens element eller en ende af dens relation,
 5. registeret stadig har dens nu.
 Poster i samme lovændring føres ind sammen eller slet ikke; se grupper(). En post kan selv nævne sin lovændring i feltet lovaendring (tekst).
+To navne, der kun er næsten ens, afvises, og rapporten nævner en post, der er alene om sit navn.
 Har en af dem en anden dag end de andre, og nævner intet citat den dag, holdes de alle ude; se uden_dag(). Passer en godkendt post hverken med
 nu eller ret_til, eller består registeret ikke kontrollen bagefter, skrives intet, og koden er 1. Poster, der holdes ude, er ikke en fejl.
 Kræver projektet i legoleze/pyproject.toml (SQLAlchemy og Alembic).
@@ -112,6 +113,25 @@ def uden_dag(skift: list[dict]) -> set[int]:
     return {i for i, s in enumerate(skift) if (s["dato"], retsakt(s, i)) not in kendt}
 
 
+def navne(skift: list[dict]) -> list[str | None]:
+    """Hver posts lovaendring. Et navn, der ikke er ren tekst, eller som kun ved tegn eller store bogstaver skiller sig fra et andet, ville dele
+    en lovændring i to og afvises."""
+    fejl, foerste = [], {}
+    for i, s in enumerate(skift):
+        if "lovaendring" not in s:
+            continue
+        navn = s["lovaendring"]
+        if not isinstance(navn, str) or not navn or navn != navn.strip():
+            fejl.append(f"post {i}: lovaendring skal være tekst uden mellemrum først eller sidst, ikke {navn!r}")
+            continue
+        j = foerste.setdefault(P.norm(navn), i)
+        if skift[j]["lovaendring"] != navn:
+            fejl.append(f"post {j} og {i}: lovaendring er næsten ens; skriv det samme navn eller to, der er tydeligt forskellige: {skift[j]['lovaendring']!r} og {navn!r}")
+    if fejl:
+        raise R.Afvist("feltet lovaendring i skiftelisten er forkert", *fejl)
+    return [s.get("lovaendring") for s in skift]
+
+
 def grupper(skift: list[dict]) -> list[list[int]]:
     """Posterne delt i lovændringer. Poster med samme dag og samme tekst i lovaendring er én lovændring, og ingen af reglerne nedenfor
     forbinder dem med andre poster. For poster uden feltet gælder: To poster med samme dag hører sammen, når de
@@ -123,7 +143,7 @@ def grupper(skift: list[dict]) -> list[list[int]]:
     dage. Skal den føres ind »efter de andre poster«, bliver den i sin lovændring, og hele lovændringen venter på de andre poster den dag."""
     alle, usikre = {s["dato"] for s in skift}, uden_dag(skift)
     dage = [alle if i in usikre else {s["dato"]} for i, s in enumerate(skift)]
-    navngivet = [s.get("lovaendring") for s in skift]
+    navngivet = navne(skift)
     leder = list(range(len(skift)))
 
     def rod(i: int) -> int:
@@ -424,6 +444,8 @@ def rapport(trin: Trin, skift: list[dict], gruppe: list[list[int]], siden: str) 
     dage = naevnte_dage(skift)
     if anden := [f"{navn(i)}: {', '.join(sorted(dage[i]))}" for i in nye if dage[i] and d not in dage[i] and skift[i]["dato"] == d]:
         ud += ["", f"**Se efter, om dagen er rigtig: {len(anden)} poster citerer en anden af listens dage og ikke {d}**", "", *(f"- {x}" for x in anden)]
+    if alene_om := [f"{navn(i)}: {skift[i]['lovaendring']}" for i in nye if "lovaendring" in skift[i] and len(gruppe[i]) == 1]:
+        ud += ["", f"**Se efter, om navnet er stavet rigtigt: {len(alene_om)} poster er alene om deres lovaendring**", "", *(f"- {x}" for x in alene_om)]
     nye_noder = {skift[i]["element"] for i, v in trin.skrevet.items() if skift[i]["felt"] == "node" and v}
     if uden_emner := [n["id"] for n in trin.efter["nodes"] if n["id"] in nye_noder and not n["domaener"]]:
         ud += ["", f"**Nye noder uden emner, som en person skal udfylde: {len(uden_emner)}**", "", *(f"- {x}" for x in uden_emner)]
@@ -648,6 +670,16 @@ def selftest() -> None:
     l["skift"][3].update(nej)
     ude(l, a | {7, nr_sidste}, "- Hullet: 2 poster\n")
     ude(navngiv({0: "Relationen"}, **nej), {0, nr_sidste}, "- Relationen: 1 poster")
+    ude(navngiv({3: "Fælles", 8: "Fæles"}, **nej), {3, nr_sidste}, f"2 poster er alene om deres lovaendring**\n\n- post 3 {ophaevet} (status): Fælles\n- post 8 ")
+    l = navngiv({3: "Fælles", 8: "Fælles"})
+    assert "alene om" not in rapport(udfald(l), l["skift"], grupper(l["skift"]), "")
+    for navn, ord_ in (("Fælles ", "post 8: "), ("", "post 8: "), (["Fælles"], "post 8: "), (None, "post 8: "), ("Fælles.", "post 3 og 8: "), ("fælles", "post 3 og 8: ")):
+        try:
+            udfald(navngiv({3: "Fælles", 8: navn}, **nej))
+        except R.Afvist as ex:
+            assert ex.args[1].startswith(ord_), ex.args
+        else:
+            raise AssertionError(f"ikke afvist: {navn!r}")
     l = navngiv({3: "Rådet ophæves"})
     l["skift"].append(post(f"{ophaevet}|henviser_til|lov-lejeloven", "kant", {"from": ophaevet, "type": "henviser_til", "to": "lov-lejeloven", "beskrivelse": "Henviser."},
                            ri + "9004", **nej))
