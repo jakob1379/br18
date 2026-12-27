@@ -30,6 +30,7 @@ senere lovbekendtgørelse. Det samme gælder en ikrafttrædelsesforskrifts aendr
 når ÆndrerI også nævner dokumentet, og ellers sandsynlig. Et dokument, hvis SenereAendringer nævner ændringsforskriften, uden at ÆndrerI eller titlen nævner det, er også med, når forskriftens egen tekst
 bekræfter det (verificeret), eller når teksten ikke er læst og titlen ikke siger "ophævelse af" (sandsynlig). En hovedlov har de dokumenter i aendrer, dens egen tekst ændrer (verificeret), og de gældende, ÆndrerI
 nævner, når teksten ikke er læst (sandsynlig). Feltet aendrer_grundlag har metode, sikkerhed og kilder for de par, der kommer sådan med.
+Feltet kun_ophaever er de dokumenter i aendrer, forskriftens hentede tekst ophæver uden også at ændre dem (kun_ophaevet_af): ÆndrerI nævner også dem.
 
 De øvrige samlinger (ANDRE: Lovtidende B og C, Ministerialtidende, administrative forskrifter og afgørelser, Folketingets Ombudsmand og
 Folketingstidende) skrives som katalog/retsinformation_<samling>.jsonl direkte fra eksporten. Hjemmelsfeltet kobler dem til lovgivningen
@@ -1993,6 +1994,12 @@ def katalog() -> dict:
         if e.get("metode") == TITELMATCH:
             titler[e["from"]].append(e["to"])
     stats["ændrede dokumenter (aendrer)"] = dict(ret_aendrer(docs, titler, eks, ids, laes))
+    ophaevere = kun_ophaevet_af(ophaevet, ids, raa)
+    for d in docs:
+        d.pop("kun_ophaever", None)
+        if kun := [m for m in d.get("aendrer", []) if d["id"] in ophaevere.get(m, ())]:
+            d["kun_ophaever"] = kun
+    stats["heraf dokumenter, forskriften kun ophæver (kun_ophaever)"] = sum(len(d.get("kun_ophaever", [])) for d in docs)
 
     hjemmel = {i: [accession[a] for a in r.get("HjemmelVedroerer", "").split(",") if a in accession and accession[a] != i] for i, r in eks.items() if i in ids}
     versioner = collections.defaultdict(list)
@@ -2048,7 +2055,6 @@ def katalog() -> dict:
     stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
     dele, egne, delfejl = {"praeambel": {}, "noter": {}}, set(), set()
     tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
-    ophaevere = kun_ophaevet_af(ophaevet, ids, raa)
     senere_til = lambda i: senere_aendret(udstedt(i), tidslinje_for.get(i), eks.get(i, {}).get("SenereAendringer"), ids, ophaevere.get(i, frozenset()))
     udstedt_tekst = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
     for b in sorted(udstedt_tekst.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
@@ -2202,8 +2208,8 @@ def unavngivne() -> str:
     return "navn\tsætninger\tdokumenter\teksempel\n" + "".join(f"{f}\t{saetninger[f]}\t{len(dok[f])}\t{eks[f]}\n" for f in raekker)
 
 
-def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict], noder: list[dict]) -> list[dict]:
-    """Kanterne fra en hel kørsel af katalog i en midlertidig mappe: Lovtidende A i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
+def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict], noder: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Kanterne og dokumenterne i Lovtidende A fra en hel kørsel af katalog i en midlertidig mappe: Lovtidende A i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
     navne = ("L", "KAT", "EKS", "TL", "OPRYDNING", "FORAELDEDE", "modul")
     gem, reg, tmp = {n: globals()[n] for n in navne}, P.REG, Path(tempfile.mkdtemp())
     T = modul("tekst", HERE / "tekst.py")
@@ -2221,7 +2227,8 @@ def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict]
             T.sti(i).parent.mkdir(parents=True, exist_ok=True)
             T.sti(i).write_bytes(T.gzip.compress(x.encode()))
         katalog()
-        return [json.loads(x) for x in (tmp / "kanter.jsonl").open(encoding="utf-8")]
+        kanter, docs = ([json.loads(x) for x in (tmp / f"{n}.jsonl").open(encoding="utf-8")] for n in ("kanter", "retsinformation_lta"))
+        return kanter, docs
     finally:
         globals().update(gem)
         P.REG = reg
@@ -3271,8 +3278,10 @@ def selftest() -> None:
     klage = [{"id": i, "klage_tilsyn": [["§ 4", "Afgørelser efter § 3 kan påklages til Frugtnævnet."]]} for i in ("lta-2020-7", "lta-2018-691", "lta-2025-5")]
     frugtnaevn = {"id": "naevn-frugt", "navn": "Frugtnævnet", "type": "nævn", **{f: {"sikkerhed": "ukendt"} for f in P.B.CLAIM_FIELDS}}
     for dag in ("2026-12-25", "2027-01-01"):
-        fundet = {e["to"]: e.get("senere_aendret_ved") for e in proevekatalog(dag, eksport, xml, klage + [{"id": i} for i in xml], [frugtnaevn]) if e["type"] == "klageinstans"}
+        kanter, docs = proevekatalog(dag, eksport, xml, klage + [{"id": i} for i in xml], [frugtnaevn])
+        fundet = {e["to"]: e.get("senere_aendret_ved") for e in kanter if e["type"] == "klageinstans"}
         assert fundet == {"lta-2020-7": ["lta-2021-3"], "lta-2018-691": ["lta-2022-871"], "lta-2025-5": None}, (dag, fundet)
+        assert {d["id"]: (d["aendrer"], d.get("kun_ophaever")) for d in docs if "aendrer" in d} == {"lta-2021-3": (["lta-2020-7"], None), "lta-2022-871": (["lta-2018-691"], None), "lta-2026-6": (["lta-2025-5"], ["lta-2025-5"])}, (dag, docs)
     assert holdt({})[1]["lta-2020-7"] == "ingen hentet gældende forskrift ophæver dokumentet med nummer og dato: Retsinformation nævner lta-2026-99"
     for tekst_, andre_, egen_, grund in ((y, {"lta-2020-7": hd("lta-2020-7", markeret="2026-12-01")}, "", "markeret som historisk, før"), (y, {"lta-2026-99": hd("lta-2026-99", u="2026-12-16")}, "", "ingen hentet gældende"),
                                          (y, {}, "2027-01-01", "dokumentet træder først selv i kraft senere"), ({"lta-2026-99": forskrift((9, op))}, {}, "", "ophævelsens dag kan ikke læses: lta-2026-99")):

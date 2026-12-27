@@ -49,14 +49,14 @@ meta:
       for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse, paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed,
       metode} og afloeser_fra (den afløste families nyeste version), aendrer[], aendrer_grundlag[{til, metode, sikkerhed, kilder}] (kun for de
       dokumenter i aendrer, der ikke kommer fra en ændringsforskrifts ÆndrerI eller titel, altså dem, kun det ændrede dokuments SenereAendringer
-      nævner, og dem, en hovedlov ændrer), eu_referencer[], registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner
-      og titelfodnote_affattet_ved (katalog-id for den gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets
-      titelfodnote; kun på de dokumenter). Dokumenter uden for Lovtidende A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver
-      og bindestreger, når den ikke er en af katalogets), kilder[ELI-URL], status, identifikatorer{document_id, accession, sikkerhed}, datoer,
-      territorium, udstedt_af og registry_ids[] samt, for gældende dokumenter, ministerium og retsomraade, når de kan sættes fra ressortfeltet
-      eller arves fra den lovgivning, dokumentet vedrører. Folketingstidende har desuden lovforslag (år og samling plus lovforslagets nummer,
-      fælles for fremsat og vedtaget tekst, betænkninger og ændringsforslag om samme lovforslag) og, på den vedtagne tekst, lov (katalog-id for
-      den lov, den blev til)
+      nævner, og dem, en hovedlov ændrer), kun_ophaever[] (de dokumenter i aendrer, som forskriftens tekst ophæver uden også at ændre dem), eu_referencer[],
+      registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner og titelfodnote_affattet_ved (katalog-id for den
+      gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter
+      uden for Lovtidende A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver og bindestreger, når den ikke er en af katalogets),
+      kilder[ELI-URL], status, identifikatorer{document_id, accession, sikkerhed}, datoer, territorium, udstedt_af og registry_ids[] samt, for
+      gældende dokumenter, ministerium og retsomraade, når de kan sættes fra ressortfeltet eller arves fra den lovgivning, dokumentet vedrører.
+      Folketingstidende har desuden lovforslag (år og samling plus lovforslagets nummer, fælles for fremsat og vedtaget tekst, betænkninger og
+      ændringsforslag om samme lovforslag) og, på den vedtagne tekst, lov (katalog-id for den lov, den blev til)
     kanter: 'Samme kanttyper og påstandsstruktur som registry''et: henviser_til (lov/dokument/EU-retsakt nævnt i teksten; mål = citeret version
       ved nr.+dato, ellers versionen der gjaldt ved udstedelsen, med gaeldende_version ved siden af; for afgørelser, udtalelser, domme og kommentarer
       uden for Lovtidende A er det den lovgivning, Retsinformations hjemmelsfelt fører dokumentet under, metode retsinformation-eksport; fra et
