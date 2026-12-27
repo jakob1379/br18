@@ -12,7 +12,7 @@ The site in `web/` is generated from this data: a new field, type or label can s
 After a change, regenerate in this order and commit the result with the change:
 
 1. `tekst.py indeks` when `tekst.py` changed what the text index holds (offline, about a minute)
-2. `eksport.py katalog` when the registry's nodes, the readers or the catalog code changed
+2. `eksport.py katalog` when the registry's nodes, the readers or the catalog code changed (`build.py` stops when a node's `katalog_id` and the document's `registry_ids` disagree)
 3. `eval.py saml` then `eval.py maal x` when answers, corrections or catalog edges changed
 4. `bash pipeline/views.sh`
 5. `python dk-regulering/scripts/build.py --check` must print `OK`
@@ -41,6 +41,7 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - Use only addresses and API routes that already appear in the code or that a fetched page links to. When a source cannot be found, write "ikke fundet".
 - Keep the client's own User-Agent.
 - A command that fetches needs the host allowed in the sandbox (`www.retsinformation.dk`).
+- `populate.py ajour` does not look up or change a node while the change list (`SKIFTELISTE` in `populate.py`, part `skift`) has an entry for it that is not applied, that is, while the registry still holds the entry's `nu`. The node's edges, and an edge with such an entry of its own, are left alone too. The journal names them with `venter_paa_skift`.
 
 ## Claims in the registry
 

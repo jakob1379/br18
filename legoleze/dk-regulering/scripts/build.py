@@ -291,6 +291,7 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
     errors: list[str] = []
     err = errors.append
     reg_ids = {n["id"] for n in reg["nodes"]}
+    katalog_id = {n["id"]: n.get("katalog_id") for n in reg["nodes"]}
     mins = {n["id"] for n in reg["nodes"] if n["type"] == "ministerium"}
     docs = {}
     for d in kat["docs"]:
@@ -325,6 +326,8 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
         for r in d.get("registry_ids") or []:
             if r not in reg_ids:
                 err(f"katalog {i}: registry_id {r!r} findes ikke")
+            elif katalog_id[r] != i:
+                err(f"katalog {i}: registry_ids nævner {r}, hvis katalog_id er {katalog_id[r]!r}; dan kataloget igen")
         if (af := d.get("afloeser")) is not None:
             tekst, ophaevelse = (" ".join(str(af.get(k) or "").split()) for k in ("paragraf_tekst", "ophaevelse"))
             if (af.get("vaerdi") not in docs or af.get("sikkerhed") != "verificeret" or not af.get("kilder") or any(not URL_RE.match(str(k)) for k in af["kilder"])
@@ -346,6 +349,11 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
             if not (r.get("from") in reg_ids and r.get("type") in ("klageinstans", "tilsyn", "domstolsproevelse") and r.get("aendret_ved") and all(a in docs for a in r["aendret_ved"])
                     and r.get("ny_instans", r.get("from")) in reg_ids):
                 err(f"katalog {i}: foraeldede_kanter skal have en instans i registry'et, en af typerne klageinstans, tilsyn og domstolsproevelse, ændringsforskrifter i kataloget og, når den står der, en ny instans i registry'et")
+    for n, i in katalog_id.items():
+        if i and i not in docs:
+            err(f"{n}: katalog_id {i!r} findes ikke i kataloget")
+        elif i and n not in (docs[i].get("registry_ids") or []):
+            err(f"{n}: katalog_id er {i!r}, men dokumentets registry_ids nævner ikke noden; dan kataloget igen")
     eus = set()
     for e in kat["eu"]:
         if not EU_ID.match(str(e.get("id"))):
@@ -828,6 +836,11 @@ def selftest() -> None:
     for galt in (fjernet(aendret_ved=["lta-2099-1"]), fjernet(aendret_ved=[]), fjernet(ny_instans="naevn-y"), fjernet(type="hjemmel_for"), fjernet(**{"from": "naevn-y"})):
         fejl = validate_katalog(reg, galt)
         assert len(fejl) == 1 and "foraeldede_kanter" in fejl[0], (galt["docs"][0], fejl)
+    peger = lambda i, *ids: validate_katalog({"nodes": [{**reg["nodes"][0], "katalog_id": i}]}, {**kat(), "docs": [doc("lta-2016-1178"), {**doc("lta-2018-734"), "registry_ids": list(ids)}]})
+    assert peger("lta-2018-734", "naevn-x") == [] == peger(None)
+    for i, ids, antal in (("lta-2018-734", (), 1), ("lta-2016-1178", ("naevn-x",), 2), (None, ("naevn-x",), 1), ("lta-2099-1", (), 1)):
+        fejl = peger(i, *ids)
+        assert len(fejl) == antal and all("naevn-x" in f and "katalog_id" in f for f in fejl), (i, ids, fejl)
     grundlag = lambda aendrer=("lta-2018-734",), **g: {**kat(), "docs": [{**doc("lta-2016-1178"), "aendrer": list(aendrer), "aendrer_grundlag": [
         {"til": "lta-2018-734", "metode": "senere-aendringer", "sikkerhed": "sandsynlig", "kilder": ["https://www.retsinformation.dk/eli/lta/2018/734"], **g}]}, doc("lta-2018-734")]}
     assert validate_katalog(reg, grundlag()) == []
