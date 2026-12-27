@@ -2,8 +2,10 @@
 """registry.yaml gennem databasen og tilbage: registeret skal have den form, modellerne kræver, og intet må gå tabt.
 
     python3 register.py tjek [REGISTRY.yaml]  # form, reglerne i build.py og en rundtur gennem en ny database i hukommelsen; ændrer intet
+    python3 register.py diff BASE HEAD [--resume]  # én række i en Markdown-tabel pr. påstand, der er ændret mellem to versioner i git; ændrer intet
     python3 register.py selftest
 
+--resume korter tabellen af til GitHubs jobresumé og skriver, hvad der er udeladt; uden den er alt med.
 Kræver projektet i legoleze/pyproject.toml (SQLAlchemy og Alembic).
 """
 from __future__ import annotations
@@ -12,9 +14,14 @@ import contextlib
 import copy
 import importlib.util
 import json
+import os
+import re
+import subprocess
 import sys
 import tempfile
+from collections import Counter
 from pathlib import Path
+from typing import NamedTuple
 
 import model
 import skema
@@ -28,6 +35,12 @@ from sqlalchemy.orm import Session
 ROOT = Path(__file__).resolve().parents[1]
 REG = ROOT / "dk-regulering" / "registry.yaml"
 FIXTURE = ROOT / "web" / "tests" / "fixture" / "dk-regulering" / "registry.yaml"
+MANGLER = object()
+# De felter, der tilsammen er navnet på en post i en liste.
+NAVNE = {"nodes": ("id",), "edges": ("from", "type", "to"), "huller": ("emne",), "ressortomlaegninger": ("dato", "omraade"), "tidligere_navne": ("navn",)}
+ARTER = ("fjernet", "felt fjernet", "ændret", "ny")
+# GitHub afviser et jobresumé over 1 MiB. En celle i resuméet har højst LINJER linjer, og en linje viser højst TEGN tegn af en værdi.
+RESUME, LINJER, TEGN = 900_000, 12, 300
 _spec = importlib.util.spec_from_file_location("build", REG.parent / "scripts" / "build.py")
 B = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(B)
@@ -153,6 +166,244 @@ def tjek(reg: dict) -> list[str]:
     return fejl + B.validate(reg)
 
 
+class Raekke(NamedTuple):
+    """En ændret påstand: sektionen, postens navn (None uden for listerne), feltet (None, når posten selv er påstanden) og påstanden før og efter."""
+
+    sektion: str
+    post: tuple | None
+    felt: str | tuple | None
+    foer: object
+    efter: object
+
+    @property
+    def art(self) -> str:
+        if self.efter is MANGLER:
+            return "fjernet"
+        if self.foer is MANGLER:
+            return "ny"
+        return "felt fjernet" if _mister_felt(self.foer, self.efter) else "ændret"
+
+
+def _json(vaerdi) -> str:
+    return json.dumps(vaerdi, ensure_ascii=False, sort_keys=True, default=str)
+
+
+def _ens(a, b) -> bool:
+    return a is b or (a is not MANGLER and b is not MANGLER and _json(a) == _json(b))
+
+
+def _mister_felt(foer, efter) -> bool:
+    return isinstance(foer, dict) and isinstance(efter, dict) and any(k not in efter or _mister_felt(v, efter[k]) for k, v in foer.items())
+
+
+def _navngivet(liste: str, poster) -> dict:
+    """Posterne efter navn; poster med samme navn får hvert sit nummer."""
+    ud, antal = {}, Counter()
+    for nr, post in enumerate(poster or ()):
+        navn = tuple(post.get(k) for k in NAVNE[liste]) if isinstance(post, dict) else (None,)
+        if not all(isinstance(x, str) for x in navn):
+            raise Afvist(f"{liste}[{nr}]: posten kan ikke kendes uden {' og '.join(NAVNE[liste])} som tekst")
+        antal[navn] += 1
+        ud[*navn, antal[navn]] = post
+    return ud
+
+
+def paastande(reg: dict) -> dict:
+    """Registeret delt i påstande efter sektion, post og felt. Rækkefølgen af poster og felter er ikke med."""
+    ud = {}
+    for sektion, indhold in reg.items():
+        if sektion == "meta":
+            ud |= {(sektion, None, felt): v for felt, v in indhold.items()}
+        elif sektion not in NAVNE:
+            ud[sektion, None, None] = indhold
+        elif sektion != "nodes":
+            ud |= {(sektion, navn, None): post for navn, post in _navngivet(sektion, indhold).items()}
+        else:
+            for navn, post in _navngivet(sektion, indhold).items():
+                ud |= {(sektion, navn, felt): v for felt, v in post.items() if felt not in ("id", "tidligere_navne")}
+                ud |= {(sektion, navn, ("tidligere_navne", *n)): v for n, v in _navngivet("tidligere_navne", post.get("tidligere_navne")).items()}
+    return ud
+
+
+def raekker(foer: dict, efter: dict) -> list[Raekke]:
+    """Én række for hver påstand, der ikke er den samme i de to registre; det fjernede står først."""
+    a, b = paastande(foer), paastande(efter)
+    ud = [Raekke(*n, a.get(n, MANGLER), b.get(n, MANGLER)) for n in {**a, **b} if not _ens(a.get(n, MANGLER), b.get(n, MANGLER))]
+    return sorted(ud, key=lambda r: ARTER.index(r.art))
+
+
+def anvend(reg: dict, aendringer: list[Raekke]) -> dict:
+    """Registeret med rækkernes ændringer; en ny post står til sidst i sin liste."""
+    dele = paastande(reg)
+    for r in aendringer:
+        dele[r[:3]] = r.efter
+    ud = {}
+    for (sektion, post, felt), v in dele.items():
+        if v is MANGLER:
+            continue
+        if post is None:
+            ud.update({sektion: v} if felt is None else {sektion: {**ud.get(sektion, {}), felt: v}})
+        elif felt is None:
+            ud.setdefault(sektion, {})[post] = v
+        else:
+            node = ud.setdefault(sektion, {}).setdefault(post, {"id": post[0], "tidligere_navne": []})
+            if isinstance(felt, tuple):
+                node["tidligere_navne"].append(v)
+            else:
+                node[felt] = v
+    return {k: list(v.values()) if k in NAVNE else v for k, v in ud.items()}
+
+
+def _uden_orden(reg: dict) -> str:
+    lister = {k: sorted(_json({**p, "tidligere_navne": sorted(map(_json, p.get("tidligere_navne") or ()))}) for p in reg.get(k) or ()) for k in model.SEKTIONER}
+    return _json({**reg, **lister})
+
+
+def _afvig(foer, efter, sti: str = ""):
+    """Hvert sted i en påstand, der er ændret: stien, værdien før og værdien efter. Af en liste er kun de ændrede led med."""
+    if _ens(foer, efter):
+        return
+    sider = [x for x in (foer, efter) if x is not MANGLER]
+    if all(isinstance(x, dict) for x in sider):
+        for k in dict.fromkeys(k for x in sider for k in x):
+            yield from _afvig(*(MANGLER if x is MANGLER else x.get(k, MANGLER) for x in (foer, efter)), f"{sti}.{k}" if sti else str(k))
+        return
+    if all(isinstance(x, list) for x in sider):
+        vaek, nye = [] if foer is MANGLER else list(foer), []
+        for x in [] if efter is MANGLER else efter:
+            if x in vaek:
+                vaek.remove(x)
+            else:
+                nye.append(x)
+        if vaek or nye:
+            if len(vaek) != len(nye):
+                vaek, nye = vaek + [MANGLER] * len(nye), [MANGLER] * len(vaek) + nye
+            yield from ((sti, x, y) for x, y in zip(vaek, nye, strict=True))
+            return
+    yield sti, foer, efter
+
+
+def _md(tekst: str) -> str:
+    """Teksten som ren tekst i en celle; en hel adresse bliver et link, og usynlige tegn vises med deres kode."""
+    if re.fullmatch(r"https?://[^\s<>|`\\]+", tekst) and tekst.isprintable():
+        return f"<{tekst}>"
+    tekst = "".join(c if c.isprintable() else repr(c)[1:-1] for c in tekst)
+    return re.sub(r"([\\`*_\[\]<>|~&$]|:(?=//))", r"\\\1", tekst).replace("  ", "&nbsp; ")
+
+
+def _vis(vaerdi, anden, resume: bool) -> str:
+    """Værdien som tekst. I resuméet er en lang værdi kortet af til stedet omkring den første forskel fra den anden."""
+    a, b = ("" if x is MANGLER else x if isinstance(x, str) else json.dumps(x, ensure_ascii=False, default=str) for x in (vaerdi, anden))
+    if not resume or len(a) <= TEGN:
+        return _md(a)
+    start = max(0, len(os.path.commonprefix([a, b])) - 60)
+    rest = a[start + TEGN:]
+    hale = f" … [{len(rest)} tegn mere{', som er ens' if b.endswith(rest) else ', også med ændringer' if b else ''}]" if rest else ""
+    return _md(("… " if start else "") + a[start:start + TEGN].strip() + hale)
+
+
+def _celle(linjer: list[str], resume: bool) -> str:
+    if resume and len(linjer) > LINJER:
+        linjer = [*linjer[:LINJER], f"… og {len(linjer) - LINJER} linjer mere"]
+    return "<br>".join(linjer)
+
+
+def _kilder(foer: dict, efter: dict, kendt: bool, resume: bool) -> list[str]:
+    a, b = (x if isinstance(x, list) else [x] for x in (foer.get("kilder", []), efter.get("kilder", [])))
+    if not kendt:
+        return [_vis(k, MANGLER, resume) for k in a + b]
+    orden = ["samme kilder i en anden rækkefølge eller et andet antal:"] if a != b and set(map(_json, a)) == set(map(_json, b)) else []
+    return [*orden, *(f"fjernet: {_vis(k, MANGLER, resume)}" for k in a if k not in b), *(f"ny: {_vis(k, MANGLER, resume)}" for k in b if k not in a),
+            *(_vis(k, MANGLER, resume) for k in b if k in a)]
+
+
+def _raekke(r: Raekke, navne: dict, resume: bool) -> str:
+    kendt = r.art not in ("ny", "fjernet")
+    foer, efter, kilder, sikkerhed = r.foer, r.efter, [], ""
+    if all(x is MANGLER or isinstance(x, dict) for x in (foer, efter)):
+        foer, efter = ({} if x is MANGLER else x for x in (foer, efter))
+        kilder = _kilder(foer, efter, kendt, resume)
+        maerker = [_vis(x.get("sikkerhed", "") or "intet", MANGLER, resume) for x in (foer, efter)]
+        sikkerhed = " → ".join(dict.fromkeys(maerker)) if kendt else maerker[r.foer is MANGLER]
+        sikkerhed = "" if sikkerhed == "intet" else sikkerhed
+        skjult = {"kilder", "sikkerhed", *(NAVNE[r.sektion] if r.post and r.felt is None else ())}
+        foer, efter = ({k: v for k, v in x.items() if k not in skjult} for x in (foer, efter))
+    afvig = sorted(_afvig(foer, efter), key=lambda x: x[2] is not MANGLER)
+    sider = [[(f"**{_vis(sti, MANGLER, resume)}:** " if sti else "") + _vis(x[side], x[1 - side], resume) for sti, *x in afvig if x[side] is not MANGLER]
+             for side in (0, 1)]
+    if kendt and not afvig:
+        sider = [["uændret"], ["uændret"]]
+
+    match r.sektion, r.post:
+        case sektion, None:
+            post, felt = sektion, r.felt or ""
+        case "nodes", (id_, _):
+            post, felt = f"{navne.get(id_)} ({id_})", r.felt if isinstance(r.felt, str) else r.felt[0]
+        case "edges", (fra, type_, til, _):
+            post, felt = f"{fra} → {til}", type_
+        case sektion, (*navn, _):
+            post, felt = " ".join(navn), sektion
+    celler = [r.art, _vis(post, MANGLER, resume), _vis(felt, MANGLER, resume), *(_celle(x, resume) for x in (*sider, kilder)), sikkerhed]
+    return f"| {' | '.join(x or '–' for x in celler)} |\n"
+
+
+def tabel(foer: dict, efter: dict, resume: bool = False) -> str:
+    """Tabellen over de ændrede påstande i Markdown; Afvist, når rækkerne ikke fører fra det ene register til det andet."""
+    alle = raekker(foer, efter)
+    if _uden_orden(anvend(foer, alle)) != _uden_orden(efter):
+        raise Afvist("tabellen dækker ikke alle ændringer mellem de to versioner")
+    if not alle:
+        return "### Ændrede påstande i registeret\n\nIngen påstand er ændret. Rækkefølgen af poster og felter er ikke sammenlignet.\n"
+
+    def optalt(liste: list[Raekke]) -> str:
+        antal = Counter(r.art for r in liste)
+        return ", ".join(f"{antal[art]} {art}" for art in ARTER if antal[art])
+
+    navne = {n["id"]: n.get("navn") for reg in (foer, efter) for n in reg.get("nodes") or ()}
+    linjer, plads = [], RESUME
+    for r in alle:
+        linje = _raekke(r, navne, resume)
+        plads -= len(linje.encode())
+        if resume and plads < 0:
+            break
+        linjer.append(linje)
+    ud = f"### Ændrede påstande i registeret\n\n{len(alle)} rækker: {optalt(alle)}. Rækkefølgen af poster og felter er ikke sammenlignet.\n\n"
+    if resume:
+        ud += "Lange værdier er kortet af. Alt står i tabellen fra `register.py diff BASE HEAD` i et checkout.\n\n"
+    if udeladt := alle[len(linjer):]:
+        ud += f"**Tabellen er ikke hel: {len(udeladt)} af {len(alle)} rækker er udeladt ({optalt(udeladt)}), fordi GitHub ikke viser et større resumé.**\n\n"
+    return ud + "| Ændring | Post | Felt | Før | Efter | Kilder | Sikkerhed |\n|---|---|---|---|---|---|---|\n" + "".join(linjer)
+
+
+def fra_git(version: str) -> dict | None:
+    """Registeret i en version i git, læst som build.py læser det; None, når versionen ikke har filen."""
+    def git(*args: str) -> str:
+        svar = subprocess.run(["git", "-C", str(REG.parent), *args], capture_output=True, encoding="utf-8", check=False)
+        if svar.returncode:
+            raise Afvist(f"{version}: {svar.stderr.strip()}")
+        return svar.stdout
+
+    commit = git("rev-parse", "--verify", "--end-of-options", f"{version}^{{commit}}").strip()
+    if not git("ls-tree", "--name-only", commit, "--", REG.name):
+        return None
+    try:
+        reg = yaml.load(git("show", f"{commit}:./{REG.name}"), Loader=yaml.CSafeLoader)
+    except yaml.YAMLError as ex:
+        raise Afvist(f"{version}: {ex}") from ex
+    if not isinstance(reg, dict) or not isinstance(reg.get("meta"), dict):
+        raise Afvist(f"{version}: {REG.name} er ikke et register")
+    return reg
+
+
+def diff(base: str, head: str, resume: bool) -> str:
+    foer, efter = fra_git(base), fra_git(head)
+    if efter is None:
+        raise Afvist(f"{head}: {REG.name} findes ikke")
+    if foer is None:
+        return f"### Ændrede påstande i registeret\n\n{REG.name} findes ikke i {base}, så hele registeret er nyt, og der er ingen tabel.\n"
+    return tabel(foer, efter, resume)
+
+
 def _objekter(vaerdi, sti: tuple = ()):
     if isinstance(vaerdi, dict):
         yield sti, vaerdi
@@ -250,7 +501,68 @@ def selftest() -> None:
             assert "feltet 'navn' to gange" in str(ex), ex
         else:
             raise AssertionError("et felt, der står to gange, blev læst uden fejl")
+    _selftest_tabel(reg, galt)
     print("selftest ok")
+
+
+def _selftest_tabel(reg: dict, galt) -> None:
+    def linjer(efter: dict, foer: dict = reg, resume: bool = True) -> list[list[str]]:
+        tekst = tabel(foer, efter, resume)
+        ud = [re.split(r"(?<!\\) ?\| ?", x)[1:-1] for x in tekst.splitlines() if x.startswith("| ")][1:]
+        assert all(len(x) == 7 for x in ud), ud
+        return ud
+
+    node, kant = reg["nodes"][0], reg["edges"][0]
+    assert "Ingen påstand er ændret" in tabel(reg, {**copy.deepcopy(reg), "nodes": [dict(reversed(n.items())) for n in reversed(reg["nodes"])]})
+
+    tre = galt("nodes", 0, note="en ny note", katalog_id=None, status="ukendt")
+    foer = galt("nodes", 0, katalog_id="lta-2026-1")
+    foer["nodes"][0].pop("note", None)
+    ud = linjer(tre, foer)
+    assert [(x[0], x[2], x[3], x[4]) for x in ud] == [
+        ("fjernet", "katalog\\_id", "lta-2026-1", "–"), ("ændret", "status", node["status"], "ukendt"), ("ny", "note", "–", "en ny note")], ud
+    assert all(node["id"] in x[1] for x in ud)
+
+    mistet = galt("nodes", 0, status="ukendt")
+    del mistet["nodes"][0]["opdatering"]["versionshistorik"]
+    ud = linjer(mistet)
+    assert [(x[0], x[2]) for x in ud] == [("felt fjernet", "opdatering"), ("ændret", "status")] and ud[0][3].startswith("**versionshistorik:**"), ud
+
+    ud = linjer(galt("edges", 0, kilder=["https://x.dk/ny_side"], sikkerhed="ukendt"))
+    assert len(ud) == 1 and ud[0][1:5] == [f"{kant['from']} → {kant['to']}", kant["type"].replace("_", "\\_"), "uændret", "uændret"], ud
+    assert "ny: <https://x.dk/ny_side>" in ud[0][5] and f"fjernet: <{kant['kilder'][0]}>" in ud[0][5] and ud[0][6] == f"{kant['sikkerhed']} → ukendt", ud
+    assert len(kant["kilder"]) > 1
+    [x] = linjer(galt("edges", 0, kilder=kant["kilder"][::-1]))
+    assert x[3:5] == ["uændret", "uændret"] and x[5].startswith("samme kilder i en anden rækkefølge") and "ny:" not in x[5], x
+    assert [x[0] for x in linjer({**reg, "edges": reg["edges"][1:]})] == ["fjernet"]
+    navn = {"navn": "Et ældre navn", "periode": "2001", "kilder": [], "sikkerhed": "ukendt"}
+    ud = linjer(galt("nodes", 0, tidligere_navne=[navn, *node["tidligere_navne"]]))
+    assert [(x[0], x[2], x[6]) for x in ud] == [("ny", "tidligere\\_navne", "ukendt")] and "Et ældre navn" in ud[0][4], ud
+
+    farlig = "a | b\n<img src=x> *c* `d`\u200b"
+    [x] = linjer(galt("nodes", 0, note=farlig))
+    assert x[4] == r"a \| b\\n\<img src=x\> \*c\* \`d\`\\u200b", x[4]
+    lang = "ord " * 300
+    par = galt("nodes", 0, note=lang + "før" + lang), galt("nodes", 0, note=lang + "nu" + lang + "slut")
+    [x] = linjer(par[1], par[0])
+    assert "før" in x[3] and "nu" in x[4] and "tegn mere, også med ændringer" in x[4] and len(x[4]) < TEGN + 100, x
+    [x] = linjer(par[1], par[0], resume=False)
+    assert x[4].endswith("slut") and "tegn mere" not in x[4]
+
+    mange = {**reg, "huller": [{**reg["huller"][0], "emne": f"emne {nr}", "beskrivelse": "æ" * 1000} for nr in range(3000)]}
+    kort, hel = tabel(reg, mange, resume=True), tabel(reg, mange)
+    vist = len(linjer(mange))
+    i_alt = len(linjer(mange, resume=False))
+    assert len(kort.encode()) < 2**20 and vist < i_alt == 3000 + len(reg["huller"]) and len(hel) > len(kort)
+    assert f"{i_alt - vist} af {i_alt} rækker er udeladt ({i_alt - vist} ny)" in kort and "udeladt" not in hel
+
+    for version, ord_ in (("findes-ikke", "findes-ikke"), ("--help", "--help")):
+        try:
+            fra_git(version)
+        except Afvist as ex:
+            assert ord_ in str(ex), ex
+        else:
+            raise AssertionError(f"versionen {version} blev læst")
 
 
 def main() -> int:
@@ -267,6 +579,12 @@ def main() -> int:
                 print(f"{len(fejl)} fejl", *fejl, sep="\n  - ", file=sys.stderr)
                 return 1
             print(f"OK: {len(reg['nodes'])} noder, {len(reg['edges'])} kanter og {len(reg['huller'])} huller er de samme efter en tur gennem databasen")
+        case ["diff", base, head, *resume] if resume in ([], ["--resume"]):
+            try:
+                print(diff(base, head, bool(resume)), end="")
+            except Afvist as ex:
+                print(ex, file=sys.stderr)
+                return 1
         case _:
             sys.exit(__doc__)
     return 0

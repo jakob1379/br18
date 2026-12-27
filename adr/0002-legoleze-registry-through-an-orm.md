@@ -2,7 +2,7 @@
 
 Date: 2026-12-27. Status: accepted.
 
-This record covers the whole direction. The first part is in place: the models, the first migration and the check in CI. The guarded write, the table of changed claims, `ikraft` and the worker follow in their own pull requests.
+This record covers the whole direction. The first parts are in place: the models, the first migration, the check in CI and the table of changed claims. The guarded write, `ikraft` and the worker follow in their own pull requests.
 
 ## Context
 
@@ -65,7 +65,7 @@ Measured on 2026-12-27:
 
 ## Changes to the data
 
-- **The YAML diff stays the thing a reviewer reads.** A write keeps the order of the fields, so only changed values move. A table of changed claims (element, field, before, after, sources, certainty) is added beside it, because a hunk in the diff seldom shows which node it belongs to.
+- **The YAML diff stays the thing a reviewer reads.** A write keeps the order of the fields, so only changed values move. A table of changed claims (element, field, before, after, sources, certainty) is added beside it, because a hunk in the diff seldom shows which node it belongs to. `pipeline/register.py diff BASE HEAD` prints it, and CI puts it in the job summary of every pull request.
 - **Hand edits stay allowed.** CI runs the same check on them.
 - **The file is written out in full once.** It has 168 YAML anchors that 357 other places point to, and an edit at one anchor silently changes all of them. That rewrite changes no value and gets its own pull request.
 
