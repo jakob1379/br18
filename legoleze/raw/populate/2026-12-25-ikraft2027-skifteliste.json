@@ -6169,7 +6169,7 @@
    "ret_til": "Byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4, og § 25 F, stk. 4 og 5 (ophævet fra 1/1/2027; gælder fortsat for ansøgninger indgivet inden da).",
    "belaeg": [
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026, § 2",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 1, nr. 4",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Kapitel 4 A ophæves",
      "opslag": {
@@ -6179,7 +6179,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 2, stk. 2",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Loven finder ikke anvendelse på ansøgninger om byggetilladelse indgivet inden den 1. januar 2027. For sådanne ansøgninger finder de hidtil gældende regler anvendelse.",
      "opslag": {
@@ -6193,7 +6193,8 @@
    "reviewer": [
     "holder: Ophævelsen og overgangsreglen bærer den foreslåede hjemmelstekst.",
     "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer.",
-    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme."
+    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme.",
+    "holder: Rettet 27/12/2026: henvisningen ved de to citater er rettet efter lovens egen tekst: ophævelsen af kapitel 4 A står i § 1, nr. 4, og overgangsreglen i § 2, stk. 2. § 2 er ikrafttrædelsen. Citater og adresser er de samme."
    ],
    "lovaendring": "Ophævelsen af byggelovens kapitel 4 A, for så vidt angår byggeskadeforsikringsbekendtgørelsen (LOV nr. 1284 af 15/12/2026, § 1, nr. 4)"
   },
@@ -18910,7 +18911,7 @@
    "ret_til": "Udstedt i medfør af byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4, og § 25 F, stk. 4 og 5. Kapitel 4 A er ophævet fra 1/1/2027 (LOV 1284/2026); reglerne gælder fortsat for ansøgninger om byggetilladelse indgivet inden da.",
    "belaeg": [
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026, § 2",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 1, nr. 4",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Kapitel 4 A ophæves",
      "opslag": {
@@ -18920,7 +18921,7 @@
      }
     },
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 2, stk. 2",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Loven finder ikke anvendelse på ansøgninger om byggetilladelse indgivet inden den 1. januar 2027. For sådanne ansøgninger finder de hidtil gældende regler anvendelse.",
      "opslag": {
@@ -18933,7 +18934,8 @@
    "fra": "C3",
    "reviewer": [
     "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer.",
-    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme."
+    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme.",
+    "holder: Rettet 27/12/2026: henvisningen ved de to citater er rettet efter lovens egen tekst: ophævelsen af kapitel 4 A står i § 1, nr. 4, og overgangsreglen i § 2, stk. 2. § 2 er ikrafttrædelsen. Citater og adresser er de samme."
    ],
    "lovaendring": "Ophævelsen af byggelovens kapitel 4 A, for så vidt angår byggeskadeforsikringsbekendtgørelsen (LOV nr. 1284 af 15/12/2026, § 1, nr. 4)"
   },
@@ -35841,6 +35843,9 @@
     "navn": "Lov om en aktiv beskæftigelsesindsats (lov nr. 1272 af 15/12/2026)",
     "ministerium": "min-beskaeftigelse-og-ligestilling",
     "status": "aktiv",
+    "domaener": [
+     "arbejdsmarked"
+    ],
     "url": {
      "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1272",
      "kilder": [
@@ -35939,7 +35944,8 @@
    "fra": "Q",
    "reviewer": [
     "ikke-kontrolleret: Kommer fra afgørelsen af et åbent spørgsmål og er ikke gennemgået af en anden læser.",
-    "holder: En anden læser har efterprøvet posten sammen med afgørelsen af spørgsmålet."
+    "holder: En anden læser har efterprøvet posten sammen med afgørelsen af spørgsmålet.",
+    "holder: Rettet 27/12/2026: emner (arbejdsmarked) er tilføjet, fordi opslaget ellers ville blive ført ind uden: de to love, den afløser, lov om en aktiv beskæftigelsesindsats og lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., har begge kun det emne. Emner er et valg om placering, ikke en påstand om retten."
    ]
   },
   {
@@ -39704,12 +39710,12 @@
    "hvad_afgoer_det": "Den ophævende bekendtgørelse eller opslag hos Retsinformation efter 1/1/2027.",
    "belaeg": [
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026, § 2",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 1, nr. 4",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Kapitel 4 A ophæves"
     },
     {
-     "kilde": "LOV nr. 1284 af 15/12/2026",
+     "kilde": "LOV nr. 1284 af 15/12/2026, § 2, stk. 2",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
      "citat": "Loven finder ikke anvendelse på ansøgninger om byggetilladelse indgivet inden den 1. januar 2027. For sådanne ansøgninger finder de hidtil gældende regler anvendelse."
     }
@@ -39717,7 +39723,8 @@
    "fra": "C3",
    "reviewer": [
     "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer.",
-    "holder: Ærligt forbehold; registerets hul siger det samme."
+    "holder: Ærligt forbehold; registerets hul siger det samme.",
+    "holder: Rettet 27/12/2026: henvisningen ved de to citater er rettet efter lovens egen tekst: ophævelsen af kapitel 4 A står i § 1, nr. 4, og overgangsreglen i § 2, stk. 2. § 2 er ikrafttrædelsen. Citater og adresser er de samme."
    ],
    "udfald": "uafklaret",
    "laesning": "Ophævelsen af kapitel 4 A i byggeloven er vedtaget, og Social- og Boligstyrelsen skriver, at bekendtgørelsen ophæves 1/1/2027. Der mangler den ophævende bekendtgørelse: Retsinformation viser 26/12/2026 BEK nr. 1292/2007 som gældende uden dato for ophævelse og uden en ophævende forskrift, og de nyeste bekendtgørelser efter byggeloven (BEK 1320/2026 og BEK 1164/2026) ophæver den ikke. BEK 1164/2026 fastsætter endda et gebyr for byggeskadeforsikring fra 1/1/2027. Findes den ophævende bekendtgørelse, gælder beslutning 1: noden bliver stående med status ophævet, relationerne fjernes, og noten siger, at reglerne fortsat gælder for ansøgninger indgivet før 1/1/2027. Slå BEK nr. 1292/2007 op igen fra 1/1/2027."
