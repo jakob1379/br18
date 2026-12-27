@@ -12,11 +12,12 @@
 En post føres ind, når dens dag er kommet, og
 1. den ikke er ført ind før (registeret har dens ret_til, eller en journal nævner den),
 2. dens seneste dom i reviewer er »holder«,
-3. hvert af dens citater er genfundet af citater. Et citat uden opslag tæller ikke som genfundet. Med --laeser er læserens »holder« nok for et citat uden
+3. hvert af dens citater er genfundet ordret af citater. Et citat uden opslag tæller ikke som genfundet. Med --laeser er læserens »holder« nok for et citat uden
    opslag; et citat, der er slået op og ikke fundet, holder altid posten ude,
 4. intet åbent spørgsmål (listens aabne) nævner dens element eller en ende af dens relation,
 5. registeret stadig har dens nu.
-Poster i samme lovændring føres ind sammen eller slet ikke; se grupper(). Passer en godkendt post hverken med nu eller ret_til, eller består registeret
+Poster i samme lovændring føres ind sammen eller slet ikke; se grupper(). Har en af dem en anden dag end de andre, og nævner intet citat den dag, holdes de
+alle ude; se uden_dag(). Passer en godkendt post hverken med nu eller ret_til, eller består registeret
 ikke kontrollen bagefter, skrives intet, og koden er 1. Poster, der holdes ude, er ikke en fejl.
 Kræver projektet i legoleze/pyproject.toml (SQLAlchemy og Alembic).
 """
@@ -40,8 +41,10 @@ import register as R
 from skema import CLAIM_FIELDS, EMPTY, PRIMARY
 
 HOLDT = {"dom": "ikke godkendt af den seneste læser", "citat": "et citat er ikke slået op eller ikke genfundet", "spoergsmaal": "rører et åbent spørgsmål",
+         "dato": "lovændringens poster har ikke samme dag",
          "journal": "står som ført ind i en journal, men registeret har den gamle værdi", "passer-ikke": "registeret har hverken nu eller ret_til",
          "venter": "venter på en anden post"}
+MAANEDER = ("januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december")
 SIDST = "efter de andre poster"
 HENVISNING = re.compile(r"\bpost (\d+)(?:-(\d+))?(?: og (\d+))?")
 
@@ -77,7 +80,7 @@ def citater(kun_cache: bool, i_dag: str) -> int:
         for b in post["belaeg"]:
             if b["url"] in sider:
                 status, tekst = sider[b["url"]]
-                fundet = status == "ok" and P.quoted(b["citat"], tekst) >= P.OK
+                fundet = status == "ok" and P.quoted(b["citat"], tekst) == 1
                 b["opslag"] = {"genfundet": fundet, "dag": i_dag, "noegle": noegle(b)}
                 if not fundet:
                     mangler.append(f"  ikke genfundet: post {nr} {post['element']} {post['felt']}: {b['url']}: {b['citat'][:100]}")
@@ -91,11 +94,32 @@ def citater(kun_cache: bool, i_dag: str) -> int:
 
 # ---------------------------------------------------------------- hvad der føres ind
 
+def retsakt(s: dict, i: int) -> str | int:
+    """Den retsakt, posten citerer først; en post uden citat står for sig selv."""
+    return adresse(s["belaeg"][0]["url"]) if s["belaeg"] else i
+
+
+def naevnte_dage(skift: list[dict]) -> list[set[str]]:
+    """For hver post de af listens dage, dens citater nævner."""
+    skrevet = {d: f" {int(d[8:])} {MAANEDER[int(d[5:7]) - 1]} {d[:4]} " for d in {s["dato"] for s in skift}}
+    return [{d for b in s["belaeg"] for d, ord_ in skrevet.items() if ord_ in f" {P.norm(b['citat'])} "} for s in skift]
+
+
+def uden_dag(skift: list[dict]) -> set[int]:
+    """Posterne, hvis dag kan være skrevet forkert: hverken deres egne citater eller citaterne i de andre poster med samme dag og retsakt nævner
+    den. En post, der er sat til en anden af retsaktens rigtige dage, er ikke med; den nævner rapporten, når dens citater viser det."""
+    kendt = {(s["dato"], retsakt(s, i)) for i, (s, dage) in enumerate(zip(skift, naevnte_dage(skift), strict=True)) if s["dato"] in dage}
+    return {i for i, s in enumerate(skift) if (s["dato"], retsakt(s, i)) not in kendt}
+
+
 def grupper(skift: list[dict]) -> list[list[int]]:
     """Posterne delt i lovændringer; listen nævner ikke selv, hvilken en post hører til. To poster med samme dag hører sammen, når de
     citerer den samme retsakt først, har samme element, eller den enes bemaerkning henviser til den anden (»post 503«), og en relation hører
     sammen med den post, der opretter en af dens ender eller ændrer dens status. En post, hvis bemaerkning siger, at den føres ind
-    »efter de andre poster«, og de andre poster på dens element er en gruppe for sig (se afhaengigheder)."""
+    »efter de andre poster«, og de andre poster på dens element er en gruppe for sig (se afhaengigheder). En post, hvis dag kan være
+    skrevet forkert (uden_dag), hører sammen med de samme poster på alle listens dage, så en forkert dag ikke deler en lovændring."""
+    alle, usikre = {s["dato"] for s in skift}, uden_dag(skift)
+    dage = [alle if i in usikre else {s["dato"]} for i, s in enumerate(skift)]
     leder = list(range(len(skift)))
 
     def rod(i: int) -> int:
@@ -103,20 +127,20 @@ def grupper(skift: list[dict]) -> list[list[int]]:
             i = leder[i]
         return i
 
-    sidst = {(s["dato"], s["element"]) for s in skift if SIDST in s.get("bemaerkning", "")}
-    skifter = {(s["dato"], s["element"]) for s in skift if s["felt"] in ("node", "status")}
+    sidst = {(d, s["element"]) for i, s in enumerate(skift) if SIDST in s.get("bemaerkning", "") for d in dage[i]}
+    skifter = {(d, s["element"]) for i, s in enumerate(skift) if s["felt"] in ("node", "status") for d in dage[i]}
     foerste: dict[tuple, int] = {}
     for i, s in enumerate(skift):
-        dato, element = s["dato"], s["element"]
-        noegler = [(dato, element)]
-        if (dato, element) not in sidst:
-            noegler.append((dato, "retsakt", adresse(s["belaeg"][0]["url"]) if s["belaeg"] else i))
+        element = s["element"]
+        noegler = [(d, element) for d in dage[i]]
+        if (s["dato"], element) not in sidst:
+            noegler += [(d, "retsakt", retsakt(s, i)) for d in dage[i]]
             for a, b, c in HENVISNING.findall(s.get("bemaerkning", "")):
                 for j in (*range(int(a), int(b or a) + 1), *([int(c)] if c else [])):
-                    if j < len(skift) and skift[j]["dato"] == dato and (dato, skift[j]["element"]) not in sidst:
+                    if j < len(skift) and dage[i] & dage[j] and (skift[j]["dato"], skift[j]["element"]) not in sidst:
                         leder[rod(i)] = rod(j)
         if s["felt"] == "kant":
-            noegler += [(dato, ende) for ende in element.split("|")[::2] if (dato, ende) in skifter]
+            noegler += [(d, ende) for d in dage[i] for ende in element.split("|")[::2] if (d, ende) in skifter]
         for k in noegler:
             leder[rod(i)] = rod(foerste.setdefault(k, i))
     ud = defaultdict(list)
@@ -167,6 +191,7 @@ def afgoer(reg: dict, liste: dict, dag: str, foerte: set[int], laeser: bool, gru
     """Posterne, hvis dag er kommet: dem, der ikke skal gøres noget ved, dem, der kan føres ind, dem, der holdes ude ({post: {art: grund}}),
     og de godkendte, som ikke kan føres ind, fordi registeret hverken har nu eller ret_til (de står også i holdt)."""
     skift, poster = liste["skift"], P.steder(reg)
+    usikre = uden_dag(skift)
     faerdige, holdt, uvis, venter = set(), {}, [], []
     for i, s in enumerate(skift):
         if s["dato"] > dag:
@@ -177,13 +202,17 @@ def afgoer(reg: dict, liste: dict, dag: str, foerte: set[int], laeser: bool, gru
             continue
         venter.append(i)
         holdt[i] = egne_grunde(s, liste["aabne"], laeser)
+        if len(dage := Counter(skift[j]["dato"] for j in gruppe[i])) > 1:
+            tvivl = [j for j in gruppe[i] if j in usikre]
+            tvivl = [j for j in tvivl if skift[j]["dato"] != dage.most_common(1)[0][0]] or tvivl
+            holdt[i]["dato"] = f"{HOLDT['dato']}, og citaterne bekræfter ikke dagen for {', '.join(f'post {j} ({skift[j]['dato']})' for j in tvivl)}"
         if not er_nu:
             uvis.append(i)
             holdt[i]["passer-ikke"] = HOLDT["passer-ikke"]
         elif i in foerte:
             holdt[i]["journal"] = HOLDT["journal"]
     kraever = {i: afhaengigheder(i, skift, gruppe) - faerdige for i in venter}
-    fejl = [i for i in uvis if "dom" not in holdt[i] and all(skift[j]["dato"] == skift[i]["dato"] for j in kraever[i])]
+    fejl = [i for i in uvis if "dom" not in holdt[i] and all(skift[j]["dato"] == skift[i]["dato"] for j in kraever[i] - set(gruppe[i]))]
     aarsag = {i: {i} for i in venter if holdt[i]}
     koe = list(aarsag)
     while koe:
@@ -247,6 +276,24 @@ def sat(post, sti: list[str], vaerdi):
     return ny
 
 
+def nedsatte(skift: list[dict], klar: list[int]) -> set[tuple]:
+    """Mærkerne (element og sti) på de påstande, posterne ændrer, uden at alle deres citater er genfundet; de kan ikke længere være
+    verificeret. Et mærke, listen selv giver, er ikke med."""
+    ud, givet = set(), set()
+    for s in (skift[i] for i in klar):
+        sti, element = tuple(P.led(s["felt"])), s["element"]
+        kant = "|" in element and not element.startswith("hul: ")
+        if not kant and sti[:1] not in {(c,) for c in CLAIM_FIELDS}:
+            continue
+        paastand = () if kant else sti[:1]
+        maerket = (element, *paastand, "sikkerhed")
+        if sti == maerket[1:] or sti == paastand and "sikkerhed" in (s["ret_til"] or {}):
+            givet.add(maerket)
+        elif not all(map(genfundet, s["belaeg"])):
+            ud.add(maerket)
+    return ud - givet
+
+
 def foer_ind(reg: dict, skift: list[dict], klar: list[int]) -> tuple[dict, dict[int, object]]:
     """Et nyt register med posterne ført ind, og den værdi, hver af dem gav; reg røres ikke."""
     poster, skrevet = P.steder(reg), {}
@@ -262,6 +309,11 @@ def foer_ind(reg: dict, skift: list[dict], klar: list[int]) -> tuple[dict, dict[
             del poster[s["element"]]
         else:
             poster[s["element"]] = ny
+    for element, *sti in nedsatte(skift, klar):
+        paastand = poster.get(element) if len(sti) == 1 else poster[element].get(sti[0])
+        if paastand and paastand["sikkerhed"] == "verificeret":
+            poster[element] = sat(poster[element], sti, "sandsynlig")
+            skrevet |= {i: {**skrevet[i], "sikkerhed": "sandsynlig"} for i in klar if (skift[i]["element"], skift[i]["felt"]) == (element, "kant") and skrevet[i]}
     liste = lambda sektion: [p for navn, p in poster.items() if sektion == ("huller" if navn.startswith("hul: ") else "edges" if "|" in navn else "nodes")]
     return {**reg, **{sektion: liste(sektion) for sektion in ("nodes", "edges", "huller")}}, skrevet
 
@@ -283,6 +335,8 @@ def kontrol(foer: dict, efter: dict, skift: list[dict], klar: list[int]) -> list
     stier = defaultdict(list)
     for i in klar:
         stier[skift[i]["element"]].append(tuple(P.led(skift[i]["felt"])))
+    for element, *sti in nedsatte(skift, klar):
+        stier[element].append(tuple(sti))
     fejl = []
     for r in R.raekker(foer, efter):
         navn = {"nodes": lambda p: p[0], "edges": lambda p: "|".join(p[:3]), "huller": lambda p: f"hul: {p[0]}"}.get(r.sektion, str)(r.post)
@@ -359,6 +413,9 @@ def rapport(trin: Trin, skift: list[dict], gruppe: list[list[int]], siden: str) 
         ud += ["", f"Grunde (en post kan have flere): {', '.join(f'{HOLDT[art]} {arter[art]}' for art in HOLDT if arter[art])}. {len(alene)} poster holdes kun ude, fordi de venter på andre."]
     if a.klar:
         ud += ["", "Kontrol af registeret bagefter: " + ("OK." if not trin.fejl else "FEJL, så intet må skrives.")]
+    dage = naevnte_dage(skift)
+    if anden := [f"{navn(i)}: {', '.join(sorted(dage[i]))}" for i in nye if dage[i] and d not in dage[i] and skift[i]["dato"] == d]:
+        ud += ["", f"**Se efter, om dagen er rigtig: {len(anden)} poster citerer en anden af listens dage og ikke {d}**", "", *(f"- {x}" for x in anden)]
     if trin.fejl:
         ud += ["", f"**{len(trin.fejl)} fejl**", "", *(f"- {x}" for x in trin.fejl[:200])]
     for art in ("føres ind", "holdes ude"):
@@ -367,7 +424,8 @@ def rapport(trin: Trin, skift: list[dict], gruppe: list[list[int]], siden: str) 
             ud += ["", f"**Lovændringer, der {art}: {len(dele)}**", ""]
         for g in dele.values():
             if art == "føres ind":
-                ud.append(f"- {gruppenavn(g, skift)}: {len([i for i in g if i in a.klar])} poster")
+                ind = [i for i in g if i in a.klar]
+                ud += [f"- {gruppenavn(g, skift)}: {len(ind)} poster", f"  - {', '.join(map(navn, ind))}"]
                 continue
             ude = [i for i in g if i in a.holdt]
             ud.append(f"- {gruppenavn(g, skift)}: {len(ude)} poster")
@@ -488,6 +546,9 @@ def selftest() -> None:
     ]
     sidste = post(f"hul: {reg['huller'][2]['emne']}", "beskrivelse", "Alle ændringer er ført ind.", ri + "9003", bemaerkning="Føres ind efter de andre poster for 1/1/2027.")
     kommende = [post("lov-lejeloven", "note", "Først den 20.", bek, senere), post(kant, "kant", None, bek, senere)]
+    for s in kommende:
+        s["belaeg"][0]["citat"] = "Reglerne træder i kraft den 20. januar 2027"
+        s["belaeg"][0]["opslag"]["noegle"] = noegle(s["belaeg"][0])
     kommende[1]["nu"]["beskrivelse"] = "Lejelovens § 200, som ændret."
     liste = {"skift": [*gruppe_a, *gruppe_b, sidste, *kommende], "aabne": []}
     a, b, nr_sidste, uaendret = set(range(7)), set(range(7, 16)), 16, 15
@@ -537,6 +598,29 @@ def selftest() -> None:
     ude(med(8, belaeg=[ikke]), b_ude, "1 af 1 citater er ikke genfundet", laeser=True)
     ude({**liste, "aabne": [{"emne": "Hvornår?", "element": [raad]}]}, a | {nr_sidste}, "rører det åbne spørgsmål »Hvornår?«")
     ude(liste, a | {nr_sidste}, "står som ført ind i en journal", foerte={3})
+
+    ude(med(8, dato="2027-01-02"), b - {8, uaendret} | {nr_sidste}, "har ikke samme dag, og citaterne bekræfter ikke dagen for post 8 (2027-01-02): post 7 ")
+    ude(med(1, dato=senere), a - {1} | {nr_sidste}, "bekræfter ikke dagen for post 1 (2027-01-20)")
+    assert "poster citerer" not in rapport(trin, liste["skift"], grupper(liste["skift"]), "")
+    tidlig = med(17, dato=dag)
+    assert f"1 poster citerer en anden af listens dage og ikke {dag}**\n\n- post 17 lov-lejeloven (note): {senere}\n" in rapport(udfald(tidlig), tidlig["skift"], grupper(tidlig["skift"]), "")
+    ude(med(17, dato="2026-12-01"), {17}, "bekræfter ikke dagen for post 17 (2026-12-01)", pr="2026-12-01")
+    t = udfald(med(8, dato="2027-01-02", nu="en helt anden tekst"), pr="2027-01-02")
+    assert t.afgoerelse.fejl == [8], "en forkert dag må ikke skjule, at registeret er et andet"
+
+    linje = rapport(trin, liste["skift"], grupper(liste["skift"]), "")
+    assert all(f"post {i} {liste['skift'][i]['element']} ({liste['skift'][i]['felt']})" in linje for i in trin.skrevet), linje
+
+    l = copy.deepcopy(liste)
+    for i in (*b, *a):
+        l["skift"][i]["belaeg"][0].pop("opslag")
+    t = udfald(l, laeser=True)
+    efter = P.steder(t.efter)
+    ressort = "min-social|ressortansvar|sty-social-og-boligstyrelsen"
+    maerker = lambda p: (p["lov-lejeloven"]["hjemmel"]["sikkerhed"], p["lov-lejeloven"]["identifikatorer"]["sikkerhed"], p[kant]["sikkerhed"])
+    assert t.fejl == [] and maerker(poster) == ("verificeret",) * 3 and maerker(efter) == ("sandsynlig",) * 3, (t.fejl, maerker(poster), maerker(efter))
+    assert efter["lov-lejeloven"]["url"] == poster["lov-lejeloven"]["url"], "en påstand, ingen post ændrer, beholder sit mærke"
+    assert efter[ressort]["sikkerhed"] == t.skrevet[11]["sikkerhed"] == P.steder(trin.efter)[ressort]["sikkerhed"], "et mærke, listen selv giver, står ved magt"
 
     drevet = med(8, nu="en helt anden tekst")
     t = udfald(drevet)
@@ -612,8 +696,9 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     assert afgoer(helt, liste, dag, set(), False, grupper(liste["skift"])).fejl == [1]
 
     P.CACHE.mkdir()
-    b = [{"kilde": "x", "url": u, "citat": c} for u, c in (("https://a.dk/1", "ordret som det står"), ("https://a.dk/1", "noget andet end siden siger"), ("https://a.dk/2", "ordret"))]
-    P.gemt("https://a.dk/1")[1].write_text("<p>Her er det ordret som det står på siden.</p>", encoding="utf-8")
+    b = [{"kilde": "x", "url": u, "citat": c} for u, c in (("https://a.dk/1", "ordret som det står"), ("https://a.dk/1", "noget andet end siden siger"), ("https://a.dk/2", "ordret"),
+                                                          ("https://a.dk/1", "Reglerne i loven her træder i kraft den 1. januar 2031"))]
+    P.gemt("https://a.dk/1")[1].write_text("<p>Her er det ordret som det står på siden. Reglerne i loven her træder i kraft den 1. januar 2027.</p>", encoding="utf-8")
     skriv_liste({"skift": [{**liste["skift"][0], "belaeg": b}], "aabne": []})
     netvaerk, P.urllib.request.urlopen = P.urllib.request.urlopen, None
     try:
@@ -621,8 +706,8 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     finally:
         P.urllib.request.urlopen = netvaerk
     fundet = json.loads(P.SKIFTELISTE.read_text(encoding="utf-8"))["skift"][0]["belaeg"]
-    assert kode == 1 and [genfundet(x) for x in fundet] == [True, False, None] and fundet[0]["opslag"]["dag"] == "2026-12-28", (ud, fundet)
-    assert "1 citater genfundet, 1 ikke genfundet, 1 uden opslag" in ud and "ikke slået op: https://a.dk/2" in ud, ud
+    assert kode == 1 and [genfundet(x) for x in fundet] == [True, False, None, False] and fundet[0]["opslag"]["dag"] == "2026-12-28", (ud, fundet)
+    assert "1 citater genfundet, 2 ikke genfundet, 1 uden opslag" in ud and "ikke slået op: https://a.dk/2" in ud, ud
 
 
 def main() -> int:

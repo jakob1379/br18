@@ -314,7 +314,8 @@ def fetch(url: str) -> tuple[str, str]:
             page = raw.decode("utf-8")
         except UnicodeDecodeError:
             page = raw.decode("latin-1")
-        text = html.unescape(re.sub(r"(?s)<(script|style)\b.*?</\1>|<[^>]+>", " ", page))
+        # Retsinformation skriver linjeskift i felter som JournalNumber som tegnene \ og n; uden mellemrum hænger n'et på det næste ord
+        text = html.unescape(re.sub(r"(?s)<(script|style)\b.*?</\1>|<[^>]+>", " ", page)).replace("\\n", " ")
     text = " ".join(text.split())
     return ("ok", text) if text else ("ukendt", "tom side")
 
@@ -1057,8 +1058,9 @@ def selftest() -> None:
     eli = "https://www.retsinformation.dk/eli/lta/2025/275"
     (CACHE / (hashlib.sha1((eli + "/xml").encode()).hexdigest() + ".raw")).write_bytes(
         "<Dokument><Meta><DocumentType>LBK H#X</DocumentType><DocumentTitle>Bekendtgørelse af sundhedsloven</DocumentTitle><Year>2025</Year>"
-        "<DiesSigni>2025-03-12</DiesSigni><Status>Historic</Status><Number>275</Number></Meta><Char>§ 1. Tekst</Char></Dokument>".encode())
+        "<DiesSigni>2025-03-12</DiesSigni><Status>Historic</Status><Number>275</Number><JournalNumber>Sundhedsmin.,\\nSundhedsstyrelsen, j.nr. 7</JournalNumber></Meta><Char>§ 1. Tekst</Char></Dokument>".encode())
     assert ri_meta(eli)["Status"] == "Historic" and ri_meta(eli + "/pdf")["Number"] == "275" and "§ 1. Tekst" in fetch(eli)[1]
+    assert quoted("Sundhedsstyrelsen, j.nr. 7", fetch(eli)[1]) == 1.0
     law = {"id": "lov-x", "navn": "Sundhedsloven", "type": "lov", "ministerium": "ingen", "status": "aktiv", "url": {"vaerdi": eli, "belaeg": []},
            "identifikatorer": {"lovtidende": "LBK nr. 999 af 01/01/2020", "belaeg": []}}
     lovregler, _, euregler = (regler for *_, regler in REGLER)

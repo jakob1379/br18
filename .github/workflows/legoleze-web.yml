@@ -31,5 +31,9 @@ jobs:
       - if: ${{ !cancelled() }}
         shell: bash
         run: nix develop -c uv run --project legoleze --locked python legoleze/pipeline/skift.py proev --alle | tee -a "$GITHUB_STEP_SUMMARY"
+      # Uden --laeser stopper et citat, der ikke er slået op, posten, før den bliver kontrolleret.
+      - if: ${{ !cancelled() }}
+        shell: bash
+        run: nix develop -c uv run --project legoleze --locked python legoleze/pipeline/skift.py proev --alle --laeser | tee -a "$GITHUB_STEP_SUMMARY"
       - if: ${{ !cancelled() && github.event_name == 'pull_request' }}
         run: nix develop -c uv run --project legoleze --locked python legoleze/pipeline/register.py diff HEAD^1 HEAD --resume >> "$GITHUB_STEP_SUMMARY"
