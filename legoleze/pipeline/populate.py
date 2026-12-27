@@ -10,7 +10,8 @@
     python3 populate.py huller STATUS.json...  # luk, omskriv eller lad huller stå efter apply: en påstand tæller kun, når FUND.kontrol.json har den verificeret;
                                              # skriver registry.yaml + STATUS.huller.kontrol.json
     python3 populate.py ajour                # slå alle aktive retsakter op: gældende version, senere ændringer og de kanter, Retsinformation fører;
-                                             # én journal pr. kørsel i raw/populate/DATO[TKLOKKESLÆT]-ajour.kontrol.json
+                                             # én journal pr. kørsel i raw/populate/DATO[TKLOKKESLÆT]-ajour.kontrol.json; noder, som SKIFTELISTE
+                                             # har en ændring til, der ikke er ført ind, slås ikke op og står der med venter_paa_skift
     python3 populate.py sitemap              # Retsinformations sitemap som fortegnelse over alle dokumenter: intermediate/corpus/retsinformation_sitemap.jsonl
     python3 populate.py selftest
 
@@ -55,61 +56,39 @@ except ModuleNotFoundError:
     yaml = None
     sys.modules["yaml"] = types.ModuleType("yaml")
 
+sys.path.append(str(Path(__file__).resolve().parent))
+
+from skema import (
+    ACCESS,
+    BINDING,
+    CERTAINTY,
+    CLAIM_FIELDS,
+    EDGE_TYPES,
+    EMPTY,
+    ENDS,
+    HUL_TYPES,
+    INSTANCE_TYPES,
+    NO_URL,
+    NODE_TYPES,
+    PAASTANDE,
+    PRIMARY,
+    PUBLIC,
+    REGLER,
+    RI_TYPES,
+    RULE_TEXT,
+    SECONDARY,
+    STATUS,
+    VALUE_KEYS,
+    fejl,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 REG = ROOT / "dk-regulering" / "registry.yaml"
 _spec = importlib.util.spec_from_file_location("build", REG.parent / "scripts" / "build.py")
 B = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(B)
 
-HUL_TYPES = {"betalingsmur", "kun-pdf", "ingen-api", "uklart", "ikke-fundet", "andet"}
-VALUE_KEYS = {
-    "hjemmel": ("tekst",), "dokumenttyper": ("liste",), "url": ("vaerdi",), "adgang": ("vaerdier", "note"),
-    "identifikatorer": ("eli", "lovtidende", "celex", "journalnr", "andet"), "licens": ("tekst",),
-    "opdatering": ("frekvens", "versionshistorik"),
-}
-EMPTY = {
-    "hjemmel": {"tekst": "ikke undersøgt"}, "dokumenttyper": {"liste": []}, "url": {"vaerdi": B.NOT_FOUND},
-    "adgang": {"vaerdier": ["ukendt"]}, "identifikatorer": {}, "licens": {"tekst": "ikke undersøgt"},
-    "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
-}
-RULE_TEXT = {
-    "retsinformation-adgang-vejledninger": {
-        "vaerdier": ["ELI", "HTML", "PDF"],
-        "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
-                "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen kan derfor være forskellig fra vejledning til vejledning.",
-        "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
-                   "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
-                   "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
-        "sikkerhed": "sandsynlig", "regel": "retsinformation-adgang-vejledninger"},
-    "ophavsret-9-vejledninger": {
-        "tekst": "Myndighedsvejledninger er ikke retligt bindende 'administrative forskrifter' (Justitsministeriets vejledning om administrative forskrifter "
-                 "behandler vejledninger særskilt). Om de er 'lignende offentlige aktstykker' efter ophavsretslovens § 9, stk. 1 og dermed fri for ophavsret, er ikke "
-                 "generelt afklaret i de fundne kilder. Status bør angives som 'sandsynligvis fri efter § 9, stk. 1 – ikke afklaret'. Selvstændige bidrag (fx "
-                 "illustrationer, fotos, eksterne forfatteres bidrag) kan under alle omstændigheder være beskyttet (§ 9, stk. 2).",
-        "hjemmel": "Lov om ophavsret § 9 (fortolkning)",
-        "kilder": ["https://www.retsinformation.dk/eli/lta/2023/1093/pdf", "https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html",
-                   "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
-        "sikkerhed": "sandsynlig", "regel": "ophavsret-9-vejledninger"},
-    "retsinformation-opdatering-vejledninger": {
-        "frekvens": "uregelmæssig (efter behov hos udstedende myndighed)",
-        "versionshistorik": "Der er ingen fast opdateringsfrekvens. Vejledninger revideres af den udstedende myndighed efter behov, typisk ved udsendelse "
-                            "af en ny vejledning. For vejledninger på Retsinformation sker optagelse ved myndighedens indberetning, og Retsinformation "
-                            "opdateres dagligt.",
-        "kilder": ["https://sprogressource.digst.govcloud.dk/dataset/retsinformation", "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
-        "sikkerhed": "sandsynlig", "regel": "retsinformation-opdatering-vejledninger"},
-}
-RI_TYPES = {"lov", "bekendtgørelse", "cirkulære", "vejledning"}
 DOC_KINDS = {"Lov": "LOV", "Lovbekendtgørelse": "LBK", "Bekendtgørelse": "BEK", "Anordning": "AND", "Cirkulære": "CIR", "Vejledning": "VEJ"}
-PUBLIC = B.INSTANCE_TYPES - {"privat-organisation", "standardiseringsorgan"}
-ENDS = {
-    "ressortansvar": ({"ministerium"}, None), "delegation": (B.INSTANCE_TYPES, B.INSTANCE_TYPES), "hjemmel_for": (B.DOCUMENT_TYPES, None),
-    "udsteder": (B.INSTANCE_TYPES, B.DOCUMENT_TYPES), "klageinstans": (B.INSTANCE_TYPES, B.INSTANCE_TYPES), "tilsyn": (B.INSTANCE_TYPES, None),
-    "domstolsproevelse": ({"domstol"}, None),
-    "implementerer_EU": (B.DOCUMENT_TYPES, B.DOCUMENT_TYPES), "henviser_til": (B.DOCUMENT_TYPES, B.DOCUMENT_TYPES),
-}
-PRIMARY = {"retsinformation.dk", "lovtidende.dk", "ft.dk", "europa.eu", "domstol.dk", "stm.dk", "regeringen.dk"}
-SECONDARY = {"lovguiden.dk", "lex.dk", "wikipedia.org", "danskelove.dk", "jurabibliotek.dk", "jurabibliotek.ai", "themis.dk"}
 FASE7 = ("Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL "
          "og ordret citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser "
          "nummer, dato, titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om "
@@ -129,6 +108,7 @@ FASE7 = ("Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én res
          "noteres i journalen; hviler den kun på Retsinformations relation 'lovgivning, forskriften vedrører', bliver den sandsynlig.")
 RI = "https://www.retsinformation.dk"
 KAT = REG.parent / "katalog"
+SKIFTELISTE = ROOT / "raw" / "populate" / "2026-12-25-ikraft2027-skifteliste.json"
 SITEMAP = ROOT / "intermediate" / "corpus" / "retsinformation_sitemap.jsonl"
 RELATION = "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører."
 UDEN_FOR = (RELATION + " Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel "
@@ -177,14 +157,14 @@ def _claim(where: str, c: str, val, err) -> None:
     if extra:
         err(f"{where}: ukendte nøgler {sorted(extra)}")
     _belaeg(where, val.get("belaeg"), err)
-    if c == "url" and val.get("vaerdi") not in B.NO_URL and not B.URL_RE.match(str(val.get("vaerdi"))):
+    if c == "url" and val.get("vaerdi") not in NO_URL and not B.URL_RE.match(str(val.get("vaerdi"))):
         err(f"{where}.vaerdi: ikke en URL")
     for a in val.get("vaerdier", []) if c == "adgang" else []:
-        if a not in B.ACCESS:
-            err(f"{where}: ukendt værdi {a!r}; tilladt: {sorted(B.ACCESS)}")
+        if a not in ACCESS:
+            err(f"{where}: ukendt værdi {a!r}; tilladt: {sorted(ACCESS)}")
     for d in val.get("liste", []) if c == "dokumenttyper" else []:
-        if not d.get("type") or d.get("bindende") not in B.BINDING:
-            err(f"{where}: hver post skal have type og bindende i {sorted(B.BINDING)}")
+        if not d.get("type") or d.get("bindende") not in BINDING:
+            err(f"{where}: hver post skal have type og bindende i {sorted(BINDING)}")
 
 
 def check(f: dict, ids: dict, edges: set) -> list[str]:
@@ -201,18 +181,18 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         elif nid in ids or nid in new:
             err(f"{nid}: findes allerede – brug den eksisterende node i kanter, og skriv ændringsforslag i noter")
         new[nid] = n.get("type")
-        if n.get("type") not in B.NODE_TYPES:
+        if n.get("type") not in NODE_TYPES:
             err(f"{nid}: ukendt type {n.get('type')!r}")
-        if n.get("status") not in B.STATUS:
+        if n.get("status") not in STATUS:
             err(f"{nid}: ukendt status {n.get('status')!r}")
         if not n.get("navn"):
             err(f"{nid}: navn mangler")
         m = mins[nid] = n.get("ministerium")
         if m != "ingen" and ids.get(m) != "ministerium":
             err(f"{nid}: ministerium {m!r} er hverken et eksisterende ministerie-id eller 'ingen'")
-        if not any(c in n for c in B.CLAIM_FIELDS):
+        if not any(c in n for c in CLAIM_FIELDS):
             err(f"{nid}: ingen påstandsfelter")
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if c in n:
                 _claim(f"{nid}.{c}", c, n[c], err)
         for p in n.get("tidligere_navne", []):
@@ -230,8 +210,8 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
     for e in f.get("kanter", []):
         key = (e.get("from"), e.get("type"), e.get("to"))
         lab = "|".join(map(str, key))
-        if e.get("type") not in B.EDGE_TYPES:
-            err(f"kant {lab}: ukendt kanttype; tilladt: {sorted(B.EDGE_TYPES)}")
+        if e.get("type") not in EDGE_TYPES:
+            err(f"kant {lab}: ukendt kanttype; tilladt: {sorted(EDGE_TYPES)}")
         for end in ("from", "to"):
             if e.get(end) not in known:
                 err(f"kant {lab}: {end}-node findes ikke")
@@ -242,7 +222,7 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         linked.update(key)
         for end, allowed in zip(("from", "to"), ENDS.get(e.get("type"), (None, None))):
             if allowed and known.get(e.get(end)) not in allowed | {None}:
-                kind = "ministerium" if allowed == {"ministerium"} else "domstol" if allowed == {"domstol"} else "instans" if allowed == B.INSTANCE_TYPES else "dokument"
+                kind = "ministerium" if allowed == {"ministerium"} else "domstol" if allowed == {"domstol"} else "instans" if allowed == INSTANCE_TYPES else "dokument"
                 err(f"kant {lab}: {end} skal være {kind}, men {e.get(end)} er {known.get(e.get(end))}")
         if not e.get("beskrivelse"):
             err(f"kant {lab}: beskrivelse mangler")
@@ -261,8 +241,8 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
             if not r.get("navn"):
                 err(f"{where}: navn mangler")
             _belaeg(where, r.get("belaeg"), err)
-        elif r.get("felt") not in B.CLAIM_FIELDS:
-            err(f"{where}: felt skal være et af {list(B.CLAIM_FIELDS)} eller tidligere_navne")
+        elif r.get("felt") not in CLAIM_FIELDS:
+            err(f"{where}: felt skal være et af {list(CLAIM_FIELDS)} eller tidligere_navne")
         else:
             _claim(where, r["felt"], r, err)
 
@@ -536,7 +516,7 @@ def review(f: dict, pages: dict | None = None) -> list[dict]:
         head = f"{n['navn']} ({n['type']}, ministerium {n['ministerium']})"
         for p in n.get("tidligere_navne", []):
             out.append({"hvor": f"{n['id']}.tidligere_navne[{p['navn']}]", "paastand": f"{head} hed tidligere {p['navn']} ({p.get('periode')})", "belaeg": p["belaeg"]})
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if c in n:
                 val = json.dumps({k: v for k, v in n[c].items() if k != "belaeg"}, ensure_ascii=False)
                 out.append({"hvor": f"{n['id']}.{c}", "paastand": f"{head}: {c} = {val}", "belaeg": n[c]["belaeg"]})
@@ -600,7 +580,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 for p in n.get("tidligere_navne", [])
             ],
         }
-        for c in B.CLAIM_FIELDS:
+        for c in CLAIM_FIELDS:
             if meta and c == "identifikatorer":
                 ids = {"eli": own_url[nid], "lovtidende": betegnelse(meta)}
                 given = {k: v for k, v in n.get(c, {}).items() if k != "belaeg"}
@@ -624,7 +604,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
             elif regel := B.regel_for(out, c):
                 out[c] = rule(c, regel)
-            elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
+            elif c == "licens" and n["type"] in INSTANCE_TYPES:
                 out[c] = {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
             else:
                 out[c] = {**copy.deepcopy(EMPTY[c]), "kilder": [], "sikkerhed": "ukendt"}
@@ -707,7 +687,26 @@ def hent(f: dict) -> dict:
     return pages
 
 
-def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
+def ventende(reg: dict, skift: list[dict]) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
+    """To opslag {node-id eller kant fra|type|til: ["dato felt", ...]} over skiftelistens poster. Første: poster, der ikke er ført ind:
+    registry'et har stadig postens nu, eller postens dag er ikke kommet, og registry'et har ikke dens ret_til. Andet: poster, hvis dag er
+    kommet, og hvor registry'et hverken har nu eller ret_til, så det ikke kan ses, om de er ført ind. En post, hvor nu og ret_til er ens,
+    ændrer intet og tæller ikke; en post om et hul gør heller ikke."""
+    steder = {n["id"]: n for n in reg["nodes"]} | {"|".join((e["from"], e["type"], e["to"])): e for e in reg.get("edges", [])}
+    venter, uvis = collections.defaultdict(list), collections.defaultdict(list)
+    for s in skift:
+        if s["nu"] == s["ret_til"] or s["element"].startswith("hul:"):
+            continue
+        har = steder.get(s["element"])
+        for led in re.findall(r"[^.\[\]]+", s["felt"]) if s["felt"] not in ("node", "kant") else ():
+            har = dict(enumerate(har)).get(int(led)) if isinstance(har, list) else (har or {}).get(led)
+        er_nu, er_ret_til = (v == ({k: har.get(k) for k in v} if isinstance(har, dict) and isinstance(v, dict) else har) for v in (s["nu"], s["ret_til"]))
+        if er_nu or not er_ret_til:
+            (venter if er_nu or s["dato"] > str(datetime.date.today()) else uvis)[s["element"]].append(f"{s['dato']} {s['felt']}")
+    return venter, uvis
+
+
+def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict] | tuple = ()) -> list:
     """Slå hver aktiv retsakt op hos Retsinformation. Historiske versioner flyttes til den gældende; nummer, dato, dokumenttype og senere
     ændringer skrives fra kilden; og de ressortansvar-, hjemmel_for- og implementerer_EU-kanter, Retsinformation selv fører mellem
     registry'ets noder, bekræftes eller tilføjes. En node, hvis navn ikke svarer til det dokument, den peger på, røres ikke (titel_afviger).
@@ -722,10 +721,27 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
     bliver den sandsynlig med beskrivelsen UDEN_FOR, ellers røres den ikke. Retsinformations relationsliste alene hæver ikke en sandsynlig
     hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har), eller når kantens
     beskrivelse har sætningen UDEN_PRAEAMBEL.
+    En node, som skift (skiftelistens poster) har en ændring til, der ikke er ført ind, slås ikke op og røres ikke, og det gør dens kanter
+    og en kant med sin egen ventende post heller ikke; journalen nævner noden og hver kant, opslaget ellers ville have ændret, med
+    venter_paa_skift. En post, hvis dag er kommet, og som
+    hverken passer før eller efter ændringen, holder intet tilbage, men journalen nævner den med skift_passer_ikke.
     Returnér journalen over noder og berørte kanter."""
     journal, ri_min, node_af, relationer, citeret, opslag = [], {}, {}, [], {}, {}
+    venter, uvis = ventende(reg, skift)
+    journal += [{"hvor": "kant " * ("|" in k) + k, "skift_passer_ikke": poster} for k, poster in uvis.items()]
+
+    def kant_venter(fra: str, typ: str, til: str) -> bool:
+        poster = [p for k in (f"{fra}|{typ}|{til}", fra, til) for p in venter.get(k, [])]
+        j = {"hvor": f"kant {fra}|{typ}|{til}", "venter_paa_skift": poster}
+        if poster and j not in journal:
+            journal.append(j)
+        return bool(poster)
+
     for n in reg["nodes"]:
         if n["type"] not in RI_TYPES or n["status"] != "aktiv":
+            continue
+        if n["id"] in venter:
+            journal.append({"hvor": n["id"], "venter_paa_skift": venter[n["id"]]})
             continue
         ids = n["identifikatorer"]
         url = str(n["url"].get("vaerdi"))
@@ -787,6 +803,8 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
         m, kilde = ri_min.get(e["to"], (None, None)) if e["type"] == "ressortansvar" else (None, None)
         hvor = "kant " + "|".join((e["from"], e["type"], e["to"]))
         if m and m == ministre.get(e["from"]) and e["sikkerhed"] != "verificeret":
+            if kant_venter(e["from"], e["type"], e["to"]):
+                continue
             journal.append({"hvor": hvor, "ministerium": m, "opgraderet_fra": e["sikkerhed"]})
             e["sikkerhed"], e["kilder"] = "verificeret", list(dict.fromkeys([kilde, *e["kilder"]]))
         elif m in ministre.values() and (m, e["to"]) not in delt:
@@ -799,6 +817,8 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
 
     def skriv(fra: str, typ: str, til: str, kilde: str, beskrivelse: str, **ekstra) -> None:
         e, hvor = kanter.get((fra, typ, til)), f"kant {fra}|{typ}|{til}"
+        if (e is None or e["sikkerhed"] != "verificeret") and kant_venter(fra, typ, til):
+            return
         if e is None:
             kanter[fra, typ, til] = {"type": typ, "from": fra, "to": til, "beskrivelse": beskrivelse, "kilder": [kilde], "sikkerhed": "verificeret",
                                      "domaener": domaener[til if typ == "hjemmel_for" else fra]}
@@ -824,7 +844,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
         nævnt = {familie.get(c) for c, _ in henvist}
         for e in [e for e in reg["edges"] if henvist and e["type"] == "hjemmel_for" and e["to"] == til
                   and (kid.get(e["from"]) in familie or e.get("beskrivelse") == tekst["hjemmel_for"])]:
-            if familie.get(kid.get(e["from"]), "") in nævnt:
+            if familie.get(kid.get(e["from"]), "") in nævnt or kant_venter(e["from"], e["type"], til):
                 continue
             versioner = {"-".join(str(d.get("href")).split("/")[-3:]) for d in tidslinje(opslag.get(e["from"], {}))}
             i_tidslinjen = list(dict.fromkeys(b for c, bs in henvist if c in versioner for b in bs))
@@ -894,7 +914,7 @@ def apply(paths: list[str]) -> int:
         journal = merge(f, reg, pages, primary, dom)
         merged += 1
         Path(path).with_suffix(".kontrol.json").write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
-        tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(B.CERTAINTY)}
+        tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(CERTAINTY)}
         used = {site(b["url"]) for j in journal for b in j["belaeg"]}
         print(f"\n{path}: {len(f.get('noder', []))} noder, {len(f.get('kanter', []))} kanter, {len(f.get('rettelser', []))} rettelser, {len(f.get('huller', []))} huller; påstande {tal}")
         print(*(f"  {k} {j['hvor']}: {j[k]}\n" for j in journal for k in ("afvist", "genbelagt", "konflikt", "flyttet_fra") if k in j), sep="", end="")
@@ -987,6 +1007,10 @@ def huller(paths: list[str]) -> int:
 
 
 def selftest() -> None:
+    paastand = {"kilder": [], "sikkerhed": "ukendt"}
+    assert not [k for c, felter in VALUE_KEYS.items() for k in felter if k not in PAASTANDE[c].felter]
+    assert [x for c in CLAIM_FIELDS for x in fejl(PAASTANDE[c], {**EMPTY[c], **paastand}, c)] == []
+    assert [x for *_, regler in REGLER for c, r in regler.items() if r in RULE_TEXT for x in fejl(PAASTANDE[c], RULE_TEXT[r], r)] == []
     global CACHE, REG
     CACHE = Path(tempfile.mkdtemp())
 
@@ -1004,7 +1028,7 @@ def selftest() -> None:
     assert ri_meta(eli)["Status"] == "Historic" and ri_meta(eli + "/pdf")["Number"] == "275" and "§ 1. Tekst" in fetch(eli)[1]
     law = {"id": "lov-x", "navn": "Sundhedsloven", "type": "lov", "ministerium": "ingen", "status": "aktiv", "url": {"vaerdi": eli, "belaeg": []},
            "identifikatorer": {"lovtidende": "LBK nr. 999 af 01/01/2020", "belaeg": []}}
-    lovregler, _, euregler = (regler for *_, regler in B.REGLER)
+    lovregler, _, euregler = (regler for *_, regler in REGLER)
     reg0 = {"nodes": [{"id": "t", "type": "lov", **{c: {"regel": r} for c, r in lovregler.items()}}], "edges": [], "huller": []}
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     got = reg0["nodes"][1]
@@ -1216,6 +1240,40 @@ def selftest() -> None:
             ajour({"nodes": [copy.deepcopy(lovu), bekr], "edges": [kant]}, {"lta-2026-9": "lta-2026-9"})
             assert bekr["identifikatorer"].get("lovtidende") == efter and bekr["identifikatorer"]["sikkerhed"] == "verificeret"
             assert (kant["sikkerhed"], kant["beskrivelse"]) == (sikkerhed, grund)
+    lovh = {**copy.deepcopy(kun_katalog), "id": "lov-holdt", "identifikatorer": {"eli": RI + "/eli/lta/2026/99", "kilder": [], "sikkerhed": "sandsynlig"},
+            "dokumenttyper": {"liste": [{"type": "lov"}], "kilder": [], "sikkerhed": "ukendt"}}
+    lovt = {**copy.deepcopy(lovh), "id": "lov-t", "katalog_id": "lta-2026-12"}
+    lovr = {**copy.deepcopy(lovr), "identifikatorer": {"eli": RI + "/eli/lta/2026/12", "kilder": [], "sikkerhed": "sandsynlig"}}
+    skift = lambda element, felt, nu, ret_til: {"dato": "2027-01-01", "element": element, "felt": felt, "nu": nu, "ret_til": ret_til}
+    eli99, eli9 = RI + "/eli/lta/2026/99", RI + "/eli/lta/2026/9"
+    familier = {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-11": "lta-2026-11", "lta-2026-12": "lta-2026-12"}
+    kant = lambda fra, sikkerhed: {"type": "hjemmel_for", "from": fra, "to": "bek-p", "beskrivelse": RELATION, "kilder": [], "sikkerhed": sikkerhed}
+    venter_t = skift("lov-t", "note", None, "ny")
+    for post in (skift("lov-holdt", "identifikatorer.eli", eli99, eli9), skift("lov-holdt", "dokumenttyper.liste[0].type", "lov", "lovbekendtgørelse"),
+                 skift("lov-holdt", "identifikatorer.journalnr", None, "1")):
+        reg2 = {"nodes": copy.deepcopy([lovh, lovt, lovr, bekp]), "edges": [kant("lov-t", "verificeret"), kant("lov-r", "sandsynlig")]}
+        foer = copy.deepcopy(reg2)
+        log = ajour(reg2, familier, [post, venter_t, skift("lov-r|hjemmel_for|bek-p", "kant", {"beskrivelse": RELATION}, None), skift("hul: x", "hul", {"emne": "x"}, None)])
+        assert reg2["nodes"][:2] == foer["nodes"][:2] and reg2["edges"] == foer["edges"] and reg2["nodes"][2] != foer["nodes"][2]
+        assert [(j["hvor"], j["venter_paa_skift"]) for j in log if "venter_paa_skift" in j] == [
+            ("lov-holdt", [f"2027-01-01 {post['felt']}"]), ("lov-t", ["2027-01-01 note"]), ("kant lov-t|hjemmel_for|bek-p", ["2027-01-01 note"]),
+            ("kant lov-r|hjemmel_for|bek-p", ["2027-01-01 kant"]), ("kant lov-holdt|hjemmel_for|bek-p", [f"2027-01-01 {post['felt']}"])]
+    reg2 = {"nodes": copy.deepcopy([lovh, bekp]), "edges": []}
+    reg2["nodes"][0]["identifikatorer"]["eli"] = eli9
+    foert = [skift("lov-holdt", "identifikatorer.eli", eli99, eli9), skift("lov-holdt", "navn", "Sundhedsloven", "Sundhedsloven")]
+    log = ajour(reg2, familier, [*foert, skift("lov-holdt|hjemmel_for|bek-p", "kant", None, {"type": "hjemmel_for"})])
+    assert log[0]["status"] == "Valid" and [j["hvor"] for j in log if "venter_paa_skift" in j] == ["kant lov-holdt|hjemmel_for|bek-p"] and reg2["edges"] == []
+    assert ajour(reg2, familier, foert)[-1]["ny"] and reg2["edges"][0]["from"] == "lov-holdt"
+    for dato, felt, holdt, kanter in (("9999-12-31", "venter_paa_skift", True, {}),
+                                      ("2026-01-01", "skift_passer_ikke", False, {"kant lov-r|hjemmel_for|bek-p": ["2026-01-01 kant"]})):
+        reg2 = {"nodes": copy.deepcopy([lovh]), "edges": [kant("lov-r", "sandsynlig")]}
+        reg2["nodes"][0]["identifikatorer"]["eli"] = eli9
+        foer = copy.deepcopy(reg2)
+        log = ajour(reg2, familier, [{**skift(element, felt_, nu, ret_til), "dato": dato} for element, felt_, nu, ret_til in (
+            ("lov-holdt", "navn", "Et ældre navn", "Et nyt navn"), ("lov-holdt", "note", "gammel", lovh.get("note")),
+            ("lov-r|hjemmel_for|bek-p", "kant", {"beskrivelse": "§ 1."}, None), ("lov-r|hjemmel_for|bek-p", "kant", None, {"beskrivelse": RELATION}))])
+        assert {j["hvor"]: j[felt] for j in log if felt in j} == {"lov-holdt": [f"{dato} navn"], **kanter}
+        assert (reg2 == foer) == holdt
     b = [{"url": "https://www.retsinformation.dk/eli/lta/1/1", "citat": q}]
     assert certainty(b, PRIMARY, {b[0]["url"]: ("ok", page)})[0] == "verificeret"
     assert certainty(b, set(), {b[0]["url"]: ("ok", page)})[0] == "sandsynlig"
@@ -1340,16 +1398,17 @@ if __name__ == "__main__":
     elif cmd == "ajour":
         text = REG.read_text(encoding="utf-8")
         registry = yaml.load(text, Loader=yaml.CSafeLoader)
+        skift = json.loads(SKIFTELISTE.read_text(encoding="utf-8"))["skift"]
         familie = {}
         for fil in KAT.glob("retsinformation_*.jsonl"):
             with fil.open(encoding="utf-8") as fh:
                 familie.update((d["id"], d.get("gaeldende_version") or d.get("nyeste_version_afloeser_mangler") or d["id"]) for d in map(json.loads, fh))
-        log = ajour(registry, familie)
+        log = ajour(registry, familie, skift)
         gem(text, registry)
         (ROOT / "raw" / "populate" / f"{datetime.datetime.now():%Y-%m-%dT%H%M}-ajour.kontrol.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
         noder = [j for j in log if not j["hvor"].startswith("kant ")]
-        vis = ("flyttet_til", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
-        print({k: sum(j["status"] == k for j in noder) for k in ("Valid", "Historic", "ulæselig")},
+        vis = ("venter_paa_skift", "skift_passer_ikke", "flyttet_til", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
+        print({k: sum(j.get("status") == k for j in noder) for k in ("Valid", "Historic", "ulæselig")},
               {k: sum(k in j for j in log) for k in (*vis, "ny", "opgraderet_fra")},
               *(f"  {j['hvor']}: {' | '.join(f'{k}: {j[k]}' for k in vis if k in j)}" for j in log if j.keys() & set(vis)), sep="\n")
     else:

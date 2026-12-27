@@ -66,7 +66,7 @@ def tilfoej_dokumenter(data: Path, skabelon: str, antal: int, **felter) -> list[
     """Opdigtede kopier af et dokument, fordelt på årene 2000-2009."""
     samling = skabelon.split("-")[0]
     fil = data / f"dk-regulering/katalog/retsinformation_{samling}.jsonl"
-    original = dokumenter(data)[skabelon]
+    original = {k: v for k, v in dokumenter(data)[skabelon].items() if k != "registry_ids"}
     nye = []
     for i in range(antal):
         aar = 2000 + i % 10

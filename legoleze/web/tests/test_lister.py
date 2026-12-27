@@ -223,6 +223,8 @@ class ListerTest(unittest.TestCase):
         rod = ny_mappe()
         shutil.copytree(WEB, rod / "web", ignore=shutil.ignore_patterns(".venv", "build", "tests", "__pycache__"))
         shutil.copytree(WEB.parent / "dk-regulering/scripts", rod / "dk-regulering/scripts")
+        (rod / "pipeline").mkdir()
+        shutil.copy(WEB.parent / "pipeline/skema.py", rod / "pipeline")
         opsaetning = rod / "web/zensical.toml"
         opsaetning.write_text(opsaetning.read_text(encoding="utf-8").replace('"eu/index.md"', '"eu/forsvundet.md"'), encoding="utf-8")
 

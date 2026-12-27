@@ -4,12 +4,13 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from skema import CLAIM_FIELDS as CF
+
 SP = Path(__file__).resolve().parent
 m = json.load(open(SP / "data" / "final.json"))
 prov = json.load(open(SP / "data" / "provenance_stats.json"))
 N = {n["id"]: n for n in m["nodes"]}
 bl = m["baseline"]
-CF = ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering")
 cert = Counter(n[f]["sikkerhed"] for n in m["nodes"] for f in CF) + Counter(e["sikkerhed"] for e in m["edges"])
 tot = sum(cert.values())
 pct = {k: round(100 * v / tot) for k, v in cert.items()}

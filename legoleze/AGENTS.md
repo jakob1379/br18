@@ -12,7 +12,7 @@ The site in `web/` is generated from this data: a new field, type or label can s
 After a change, regenerate in this order and commit the result with the change:
 
 1. `tekst.py indeks` when `tekst.py` changed what the text index holds (offline, about a minute)
-2. `eksport.py katalog` when the registry's nodes, the readers or the catalog code changed
+2. `eksport.py katalog` when the registry's nodes, the readers or the catalog code changed (`build.py` stops when a node's `katalog_id` and the document's `registry_ids` disagree)
 3. `eval.py saml` then `eval.py maal x` when answers, corrections or catalog edges changed
 4. `bash pipeline/views.sh`
 5. `python dk-regulering/scripts/build.py --check` must print `OK`
@@ -24,6 +24,14 @@ Run from `legoleze/`, with this prefix for every Python script and for `views.sh
     env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --offline --no-project --with pyyaml==6.0.3 python pipeline/corpus/eksport.py katalog
     env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --offline --no-project --with pyyaml==6.0.3 bash pipeline/views.sh
 
+`pipeline/register.py` puts the registry through the database and needs SQLAlchemy, so it runs in the uv project of this folder (`pyproject.toml`). The first run in a checkout needs network access (`pypi.org`, `files.pythonhosted.org`); after that, add `--offline`:
+
+    env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --project . --locked python pipeline/register.py tjek
+
+`tjek` loads `registry.yaml` into a new database in memory, reads it back and stops if anything differs, if a field is unknown, missing, of the wrong type or written twice in one object, or if `build.py` finds an error. It changes nothing, and CI runs it on every pull request. The fields, the allowed values and the rules are in `pipeline/skema.py` (plain Python; `build.py` and `populate.py` import it, and the tables in `pipeline/model.py` are generated from it). A new field on a post or claim takes a line there and a migration in `pipeline/migrationer/versions/`; a new allowed value takes only the line. A field that a findings file may fill in also goes in `VALUE_KEYS` there. Why: [`adr/0002-legoleze-registry-through-an-orm.md`](../adr/0002-legoleze-registry-through-an-orm.md).
+
+`register.py diff BASE HEAD` compares the registry in two git revisions and prints a Markdown table with one row per changed claim: what happened, the node, relation or gap, the field, before, after, sources and certainty mark. Removed claims come first, then claims that lost a field. It stops if its rows do not turn the old registry into the new one; the order of posts and fields is not compared. On a pull request CI puts the table in the job summary (job `check-registry`) with `--resume`: a value over 300 characters is cut to the place that changed, a cell holds at most 12 lines, and rows that do not fit in 900 kB are left out from the end, with their number stated above the table. Without `--resume` everything is printed.
+
 Each script lists its commands in its docstring and has a `selftest` command. New logic gets a case in the module's `selftest`; run the selftest of every module you touched. Lint with `nix develop -c ruff check <files>`; `dk-regulering/scripts/build.py` has two old findings that stay.
 
 ## Fetching from Retsinformation
@@ -33,6 +41,7 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - Use only addresses and API routes that already appear in the code or that a fetched page links to. When a source cannot be found, write "ikke fundet".
 - Keep the client's own User-Agent.
 - A command that fetches needs the host allowed in the sandbox (`www.retsinformation.dk`).
+- `populate.py ajour` does not look up or change a node while the change list (`SKIFTELISTE` in `populate.py`, part `skift`) has an entry for it that is not applied, that is, while the registry still holds the entry's `nu`, or while the entry's day has not come and the registry does not hold its `ret_til`. The node's edges, and an edge with such an entry of its own, are left alone too. The journal names them with `venter_paa_skift`. An entry whose day has come and that matches neither `nu` nor `ret_til` holds nothing back; the journal and the output name it with `skift_passer_ikke`, and a person decides whether it was applied.
 
 ## Claims in the registry
 
@@ -40,7 +49,7 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - Edge types: `ressortansvar`, `delegation`, `hjemmel_for`, `udsteder`, `klageinstans`, `domstolsproevelse`, `tilsyn`, `implementerer_EU`, `henviser_til`. A `klageinstans` edge between authorities runs from the complaint body to the deciding body.
 - `domstolsproevelse` is court review of a decision by an authority or board, and runs from the court to the body or the act. It is not a complaint: use it only where an act gives a special route (a named court, a deadline, a right to demand the case brought, or a duty on the authority). The from-node is the court the act itself names: "domstolene", or "retten" where the act does not show which court, is `dom-domstolene`; never the district court by way of retsplejelovens § 224. An appeal from one court to another stays `klageinstans`.
 - An abolished or renamed body is recorded on its successor with "tidligere navn".
-- `adgang`, `licens` and `opdatering` of a law, order, circular, guidance document or EU act at its official publisher follow a shared rule (the claim's field `regel`; its sources may include the document's own page), unless the claim has its own source and no `regel`. `meta.felter.regler` states the nine rules with their evidence; `REGLER` in `build.py` holds the condition of each, and `REGEL_UNDTAGELSER` and `REGEL_IKKE_SAT` list the exceptions; `populate.py` sets the rule on a new node by the same condition. An exception excuses only its own breach. `build.py` stops on a claim whose value differs from its rule, on a rule outside its condition, and on a claim that has neither the rule nor a source. A rule text is changed on all its nodes and in `RULE_TEXT` in `populate.py` at once. "Ikke relevant" is a habit of the registry, not one of these rules, and is not checked.
+- `adgang`, `licens` and `opdatering` of a law, order, circular, guidance document or EU act at its official publisher follow a shared rule (the claim's field `regel`; its sources may include the document's own page), unless the claim has its own source and no `regel`. `meta.felter.regler` states the nine rules with their evidence; `REGLER` in `pipeline/skema.py` holds the condition of each, and `REGEL_UNDTAGELSER` and `REGEL_IKKE_SAT` list the exceptions; `populate.py` sets the rule on a new node by the same condition. An exception excuses only its own breach. `build.py` stops on a claim whose value differs from its rule, on a rule outside its condition, and on a claim that has neither the rule nor a source. A rule text is changed on all its nodes and in `RULE_TEXT` in `pipeline/skema.py` at once. "Ikke relevant" is a habit of the registry, not one of these rules, and is not checked.
 - Registry text is in Danish.
 - Everything a reader sees (names, notes, descriptions, gap topics and texts) is plain Danish without ticket numbers, file paths or file names, tool, agent, model or run names, graph terms or notes joined with " | ". The trail behind a text goes in the `proveniens` list on the node, edge or gap (`fil`, `felter`, `tekst`; not shown on the site) or in the findings file's `noter`. `build.py`, `populate.py apply` and `populate.py huller` stop on the common forms of a working note (the pattern `ARBEJDSNOTE` in `build.py`); the pattern does not catch every wording, so read new text too.
 - `populate.py apply` writes the findings file's `omraade` as the edge's domain tag; replace it with real domain tags afterwards.

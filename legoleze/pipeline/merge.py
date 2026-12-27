@@ -7,21 +7,13 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import yaml
+from skema import CLAIM_FIELDS as CLAIMS
+from skema import EMPTY
 
 SP = Path(__file__).resolve().parent
 WF = Path("/root/.claude/projects/-home-user-ai-job-search-fork/9c9ad245-1536-5d87-980d-1a4837c57ed1/subagents/workflows")
 OUT = SP / "dk-regulering" / "registry.yaml"
 RANK = {"verificeret": 2, "sandsynlig": 1, "ukendt": 0}
-CLAIMS = ("hjemmel", "dokumenttyper", "url", "adgang", "identifikatorer", "licens", "opdatering")
-EMPTY = {
-    "hjemmel": {"tekst": "ikke undersøgt"},
-    "dokumenttyper": {"liste": []},
-    "url": {"vaerdi": "ikke fundet"},
-    "adgang": {"vaerdier": ["ukendt"]},
-    "identifikatorer": {},
-    "licens": {"tekst": "ikke undersøgt"},
-    "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
-}
 TYPE_MAP = [
     (r"^ministerium", "ministerium"), (r"klageinstans|klagenævn", "klagenævn"), (r"^nævn", "nævn"),
     (r"direktorat", "direktorat"), (r"^styrelse|forvaltningsmyndighed", "styrelse"), (r"^tilsyn", "tilsyn"),
