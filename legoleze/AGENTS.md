@@ -24,6 +24,12 @@ Run from `legoleze/`, with this prefix for every Python script and for `views.sh
     env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --offline --no-project --with pyyaml==6.0.3 python pipeline/corpus/eksport.py katalog
     env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --offline --no-project --with pyyaml==6.0.3 bash pipeline/views.sh
 
+`pipeline/register.py` puts the registry through the database and needs SQLAlchemy, so it runs in the uv project of this folder (`pyproject.toml`). The first run in a checkout needs network access (`pypi.org`, `files.pythonhosted.org`); after that, add `--offline`:
+
+    env UV_CACHE_DIR=$TMPDIR/uv-cache uv run -q --project . --locked python pipeline/register.py tjek
+
+`tjek` loads `registry.yaml` into a new database in memory, reads it back and stops if anything differs, if a field is unknown, missing or of the wrong type, or if `build.py` finds an error. It changes nothing, and CI runs it on every pull request. The fields and allowed values are in `pipeline/skema.py` (plain Python; the tables in `pipeline/model.py` are generated from it). A new field on a post or claim takes a line there and a migration in `pipeline/migrationer/versions/`; a new allowed value takes only the line, and until `build.py` and `populate.py` import `skema.py`, the same change in their own lists. Why: [`adr/0002-legoleze-registry-through-an-orm.md`](../adr/0002-legoleze-registry-through-an-orm.md).
+
 Each script lists its commands in its docstring and has a `selftest` command. New logic gets a case in the module's `selftest`; run the selftest of every module you touched. Lint with `nix develop -c ruff check <files>`; `dk-regulering/scripts/build.py` has two old findings that stay.
 
 ## Fetching from Retsinformation
