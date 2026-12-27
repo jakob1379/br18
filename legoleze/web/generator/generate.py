@@ -20,7 +20,7 @@ from data import Data, indlaes
 WEB = Path(__file__).resolve().parents[1]
 MODULER = (om, emner, lister, dokument, relationer, register, eu)
 MAERKEFIL = ".legoleze-web"
-MAKS_SIDER = 55_000  # zensical går i stå uden besked ved omkring 63.000 sider
+MAKS_SIDER = 55_000  # zensical går i stå uden besked ved omkring 63.500 sider, se LIMITS.md
 
 
 def saml(data: Data) -> dict[str, str]:

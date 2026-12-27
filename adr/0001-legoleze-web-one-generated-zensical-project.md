@@ -17,7 +17,7 @@ The catalog marks 104,071 documents `gældende`. That means "not marked historic
 
 ## Decision
 
-- **One zensical project**, `legoleze/web/`, separate from the br18 site and with its own uv project (zensical 0.1.7). A generator writes Markdown from the data. The pages are not committed.
+- **One zensical project**, `legoleze/web/`, separate from the br18 site and with its own uv project and its own zensical pin. A generator writes Markdown from the data. The pages are not committed.
 - **A page per document for Regler and Vejledning** (27,902). **A row with its own anchor for Praksis and Forarbejder** (76,169): a bill or a ruling is not law in force, but must be findable. A row has a search hit and a link to the source.
 - **The theme's own search**, with one heading per row. It finds titles and numbers, not law text. No patched index, no own JavaScript, no template overrides.
 - **CI tests a small fixture. The full build runs outside CI**, because it needs the LFS data and about 5 GB of memory (about 7 GB before the tags plugin was dropped and the HTML minified, 2026-12-24).
@@ -49,7 +49,7 @@ No real phone and no Safari was tried.
 
 | Option | Why not |
 |---|---|
-| Several projects (8), one search index each | They cost an orchestrator, a merge of the outputs that relies on zensical internals, and 2.3 GB of files on disk |
+| Several projects (8), one search index each | They cost an orchestrator, a merge of the outputs that relies on zensical internals, and 2.3 GB of files on disk. Zensical's roadmap lists combining projects as an open item (read 2026-12-27) |
 | A page for each of the 104,071 documents | It needs the several projects above, and a page for a bill repeats its row |
 | Rewriting `search.json` after the build | Same hits as the native index with headings, but depends on an undocumented format |
 | Full-text search | The index is already 39.1 MB for titles and numbers alone, and phones are slow with it. Above 131,072 items zensical cuts each section to 4,096 words |
@@ -61,4 +61,4 @@ No real phone and no Safari was tried.
 - Search is slow on a phone. Older phones may close the tab; that is not measured.
 - A new document type, label or topic stops the build until a person places it. Which layer a type belongs to is a legal judgement, in one table in `generator/data.py`.
 - CI does not notice a regression that only shows at full size. zensical is pre-1.0 and pinned; an upgrade needs a full build before it is trusted.
-- There is room to grow, but not without limit: zensical hangs without a message near 63,000 pages, and the generator stops above 55,000.
+- There is room to grow, but not without limit: zensical hangs without a message at about 63,500 pages, also in 0.1.8 (measured 2026-12-27, `legoleze/web/LIMITS.md`), and the generator stops above 55,000.
